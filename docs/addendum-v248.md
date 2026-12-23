@@ -63,20 +63,20 @@ which simplifies (with $\alpha^2 = -1/V''(w_*)$) to the formula above. $\square$
 ## 2. All-orders asymptotics of the state integrals and four-fold symmetry of $\mathcal{B}_1, \dots, \mathcal{B}_4$
 
 Recall from `v19` §1 and `v22` §1 that for $u = r b + a'/b$ ($r \in \{0, 1\}$, $a' \in (0, 1)$ decaying or $a' \in (-1, 0)$ growing),
-$$I\!\left(rb + \frac{a'}{b}\right) = \frac{1}{2\pi b}\int \frac{e^{r w}\,e^{Q(w)/t}}{\Phi_b(w/(2\pi b))}\,dw, \qquad Q(w) = -\frac{w^2}{2} - 2\pi i a' w, \qquad V(w) = Q(w) + \mathrm{Li}_2(-e^w),$$
-with saddle $w_* = \mathrm{Log} W$ ($W^2 + W = e^{-2\pi i a'} = 1/z$, $|\mathrm{Im} w_*| < \pi$) and $V''(w_*) = -\frac{1 + 2W}{1 + W}$.
+$$I\!\left(rb + \frac{a'}{b}\right) = \frac{1}{2\pi b}\int \frac{e^{r w}\,e^{Q(w)/t}}{\Phi_b(w/(2\pi b))}\,dw, \qquad Q(w) = -\frac{w^2}{2} - 2\pi i a' w, \qquad V_{a'}(w) = Q(w) + \mathrm{Li}_2(-e^w),$$
+so the potential depends on the integral through $a'$: it is $V_a$ for the decaying integral $I(a/b)$, $V_{a-1}$ for the growing integral $I((a-1)/b)$, and $V_{\pm1/2}$ for $I(b \pm 1/(2b))$. Each has its saddle $w_* = \mathrm{Log} W$ ($W^2 + W = e^{-2\pi i a'} = 1/z$, $|\mathrm{Im} w_*| < \pi$) and $V''(w_*) = -\frac{1 + 2W}{1 + W}$.
 
 Define the Eulerian-type polynomials $P_m(u) \in \mathbb{Z}[u]$ inductively by $P_0(u) := u$ and $P_{m+1}(u) := u(1 - u) P_m'(u)$ ($m \ge 0$). Setting $u := \frac{e^w}{1 + e^w}$ gives $\frac{du}{dw} = u(1 - u)$, so $V''(w) = -(1 + u)$, $V^{(k)}(w) = -P_{k-2}(u)$ for all $k \ge 3$, and $\mathrm{Li}_{2 - 2j}(-e^w) = -P_{2j - 2}(u)$ for all $j \ge 1$ (since $\mathrm{Li}_0(-e^w) = -u$ and $\frac{d}{dw}\mathrm{Li}_m(-e^w) = \mathrm{Li}_{m-1}(-e^w)$).
 
 **Theorem 271 (proved, given `v16` Lemma S, `v19` Lemma B and §§4–5, `v22` §§2–3, `v26` §§2–3, `v12` §4, `v23` Lemma U, and Lemma P337).**
 1. *(All-orders state integrals for general $z$.)* Fix $0 < a < 1$, $z = e^{2\pi i a}$, and $N \ge 1$. Uniformly as $|x| \to 0$:
    - *(Decaying, $0 \le \arg x \le 60^\circ$, upgrading `v19` Theorem 7 and `v26` Theorem 7′):* with $W_1$ the root of $W^2 + W = 1/z$ in $\mathrm{Im} W < 0$, $w_1 = \mathrm{Log} W_1$,
-     $$I\!\left(\frac{a}{b}\right) = \frac{1}{2\pi b}\left(\frac{2\pi t(1 + W_1)}{1 + 2W_1}\right)^{1/2} e^{V(w_1)/t}\left(\sum_{k=0}^{N-1} c_k^{\mathrm{int}}(W_1; 0)\,t^k + O(|t|^N)\right);$$
+     $$I\!\left(\frac{a}{b}\right) = \frac{1}{2\pi b}\left(\frac{2\pi t(1 + W_1)}{1 + 2W_1}\right)^{1/2} e^{V_a(w_1)/t}\left(\sum_{k=0}^{N-1} c_k^{\mathrm{int}}(W_1; 0)\,t^k + O(|t|^N)\right);$$
    - *(Growing, $0 \le \arg x \le \varepsilon(a)$, upgrading `v22` Theorem 13):* with $W_0$ the root of $W^2 + W = 1/z$ in $\mathrm{Im} W > 0$, $w_0 = \mathrm{Log} W_0$,
-     $$I\!\left(\frac{a - 1}{b}\right) = \frac{1}{2\pi b}\left(\frac{2\pi t(1 + W_0)}{1 + 2W_0}\right)^{1/2} e^{V(w_0)/t}\left(\sum_{k=0}^{N-1} c_k^{\mathrm{int}}(W_0; 0)\,t^k + O(|t|^N)\right)$$
+     $$I\!\left(\frac{a - 1}{b}\right) = \frac{1}{2\pi b}\left(\frac{2\pi t(1 + W_0)}{1 + 2W_0}\right)^{1/2} e^{V_{a-1}(w_0)/t}\left(\sum_{k=0}^{N-1} c_k^{\mathrm{int}}(W_0; 0)\,t^k + O(|t|^N)\right)$$
      (square root with positive real part upon division by $-i$);
    - *($e^w$-integrals at $a = 1/2$, upgrading `v19` Theorem 6):* with $W_1 = e^{-2\pi i/3}$ ($0 \le \arg x \le 60^\circ$) and $W_0 = e^{2\pi i/3}$ ($0 \le \arg x \le 11^\circ$),
-     $$I\!\left(b \pm \frac{1}{2b}\right) = \frac{e^{\mp 2\pi i/3}}{2\pi b}\left(\frac{2\pi t(1 + W)}{1 + 2W}\right)^{1/2} e^{V(w_*)/t}\left(\sum_{k=0}^{N-1} c_k^{\mathrm{int}}(W; 1)\,t^k + O(|t|^N)\right).$$
+     $$I\!\left(b \pm \frac{1}{2b}\right) = \frac{e^{\mp 2\pi i/3}}{2\pi b}\left(\frac{2\pi t(1 + W)}{1 + 2W}\right)^{1/2} e^{V_{\pm1/2}(w_*)/t}\left(\sum_{k=0}^{N-1} c_k^{\mathrm{int}}(W; 1)\,t^k + O(|t|^N)\right).$$
    Here each $c_k^{\mathrm{int}}(W; r) \in \mathbb{Q}(W)$ is given by Lemma P337 at $u_0 = W/(1 + W)$ with $V^{(j)}(w_*) = -P_{j-2}(u_0)$, $\alpha^2 = (1 + u_0)^{-1}$, and amplitude $\sum_m a_m(w_* + s) t^m = e^{r s}\exp\!\left(-\sum_{j \ge 1}\frac{B_{2j}(1/2)}{(2j)!} t^{2j-1} P_{2j-2}(u(w_* + s))\right)$.
 2. *(Closed form at order $1$.)* For every $W \neq -\frac{1}{2}$,
    $$c_1^{\mathrm{int}}(W; 0) = \frac{W(4W^2 + 5W - 1)}{12\,(2W + 1)^3}, \qquad c_1^{\mathrm{int}}(W; 1) = \frac{(4W + 3)(7W^2 + 5W + 2)}{12\,(2W + 1)^3}.$$
@@ -136,7 +136,7 @@ and their conjugate (decaying-sector) series $s(t) := \overline{\bar{s}}(t)$, $s
 $$\psi_1^*(e^{2\pi i/X}) = P\cdot\bigl[J(1/(2b)) + (-1)^X w_X\,I(1/(2b)) - w_X\,I(-1/(2b))\bigr],$$
 and similarly for $\psi_0^*$ with $e^{\pi i/X} P$ and $u = b \pm 1/(2b)$. By `v23` Lemma J (or `v16` Theorem 3), $|P\cdot J(1/(2b))| \le 2^{-3/2} = O(1)$ (and $|P\cdot J(b + 1/(2b))| = O(1)$ by `v16` Theorem 3 at $K = 0$), and by Theorem 271 (1) (or `v19` Theorem 6), $|P\cdot I(1/(2b))| = O(X^{1/2} e^{-\mathrm{Cl}_2 X/(2\pi)})$ (and likewise for $I(b + 1/(2b))$). Both are exponentially smaller than $X^{-N}$ times the leading growing term $-w_X P\cdot I(-1/(2b))$ (resp. $-w_X e^{\pi i/X} P\cdot I(b - 1/(2b))$), whose all-orders expansion is given by Theorem 271 (1) and (3) at real $x = 1/X$ (verified to $O(X^{-7})$, residuals $\sim 2.4 \times 10^{-18}$ at $X = 2000, 2001$, in Check 4). $\square$
 
-**Corollary 112 (proved, given `v22` Theorem 14, `v23` Lemma J and Theorem 15, and Theorem 271).** For every $0 < a < 1$, $z = e^{2\pi i a}$, and every $N \ge 1$, let $W$ be the root of $W^2 + W = 1/z$ with $\mathrm{Im} W > 0$, $w_0 = \mathrm{Log} W$, $V(w) = -w^2/2 - 2\pi i(a - 1)w + \mathrm{Li}_2(-e^w)$, and set $s(W; t) = \sum_{k=0}^\infty s_k(W)\,t^k := e^{t/6}\sum_{k=0}^\infty c_k^{\mathrm{int}}(W; 0)\,t^k \in \mathbb{Q}(W)[[t]]$. Then as $X \to \infty$ through even integers ($t = -2\pi i / X$),
+**Corollary 112 (proved, given `v22` Theorem 14, `v23` Lemma J and Theorem 15, and Theorem 271).** For every $0 < a < 1$, $z = e^{2\pi i a}$, and every $N \ge 1$, let $W$ be the root of $W^2 + W = 1/z$ with $\mathrm{Im} W > 0$, $w_0 = \mathrm{Log} W$, $V(w) = V_{a-1}(w) = -w^2/2 - 2\pi i(a - 1)w + \mathrm{Li}_2(-e^w)$ (the potential of the growing integral; it is not the $V_a$ of the decaying integral in Theorem 271 (1)), and set $s(W; t) = \sum_{k=0}^\infty s_k(W)\,t^k := e^{t/6}\sum_{k=0}^\infty c_k^{\mathrm{int}}(W; 0)\,t^k \in \mathbb{Q}(W)[[t]]$. Then as $X \to \infty$ through even integers ($t = -2\pi i / X$),
 $$F(z; e^{2\pi i/X}) = (1 + W)\,W^{1/2}\left(\frac{\pi}{t(1 + 2W)}\right)^{1/2} e^{(V(w_0) + \pi^2/12)/t}\left(\sum_{k=0}^{N-1} s_k(W)\left(\frac{-2\pi i}{X}\right)^k + O(X^{-N})\right),$$
 with explicit first-order correction
 $$-\frac{2\pi i\,s_1(W)}{X} = -2\pi i\,\frac{(W + 1)(20 W^2 + 9 W + 2)}{12\,(2W + 1)^3}\,\frac{1}{X}.$$
