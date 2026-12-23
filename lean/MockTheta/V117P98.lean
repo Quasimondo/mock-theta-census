@@ -732,7 +732,7 @@ Scope: formal, in `K⸨X⸩` with `p = X`; (G), (H), (J), (K) and the Taylor ser
 `ve_Cr Y k = C_{k+1}(Y)`. Not included: that `F` is meromorphic with at most simple poles and
 that `ℋ` is entire in `T` and `Y` (analytic statements; the formal counterpart proved here is
 that (H) converges at every `T`, and `ℋ = Σ h_N T^N` where `F` converges).
-[formalises: v117 Lemma P98 (iii) (identities, convergence of (H))] -/
+[formalises: v117 Lemma P98 (iii, identities and convergence of (H))] -/
 theorem lemmaP98_iii (Y : K⸨X⸩) :
     (∀ T : K⸨X⸩, Valued.v T ≤ 1 → HasSum (fun x ↦ ve_P * ve_g T Y x) (ve_F T Y)) ∧
     (∀ T : K⸨X⸩, Valued.v T ≤ 1 →
@@ -1302,7 +1302,7 @@ Scope: formal, in `K⸨X⸩` with `p = X`; identities at every `T` with `v(T) �
 `ve_χe`, `ve_χo` are the indicators of even and odd `k` (`r = k + 1`); `o_{−1} = 0`
 (`ve_oprev`). Not included: that `ℋ_e`, `ℋ_o` are entire and that the poles of `F_e`, `F_o`
 are actual poles (analytic statements); the formal counterpart is the pole expansion above.
-[formalises: v117 Lemma P98 (iv) (identities, pole expansions)] -/
+[formalises: v117 Lemma P98 (iv, identities and pole expansions)] -/
 theorem lemmaP98_iv (Y : K⸨X⸩) :
     (∀ T : K⸨X⸩, Valued.v T ≤ 1 → ve_F T Y = ve_Fe T Y + ve_Fo T Y) ∧
     (∀ T : K⸨X⸩, Valued.v T ≤ 1 →
