@@ -1,4 +1,4 @@
-"""Checks for Sections 8 and 9 of the paper (the second family: lattice values, constant terms, Theorem 2.7).
+"""Checks for Sections 8, 9 and 10 of the paper (the second family: lattice values, constant terms, Theorems 2.7, 2.8).
 
 Functions of verify_rows.py (series arithmetic, V, Cm, gamma, ipoch, ...) and of verify_collapse.py (Phi, the sums
 over the tuples) are loaded without running their checks. Series: dicts (4 * exponent of Q) -> Fraction, below Q^T.
@@ -11,6 +11,9 @@ over the tuples) are loaded without running their checks. Series: dicts (4 * exp
     Theorem 9.1 (y~_kappa = -2 V_{-kappa}); Lemma 9.6 (the folding).
  5. Theorem 2.7 through (8.4), and more generally sum_rho C_{l,rho} N_{r,rho}[V] = -(1/2) Q^{(r-1)/2} N^-_{(2k+2-2r, beta)}
     (cone sums of p = 2k + 2, p' = 2k + 1) for 1 <= r <= k + 1; k = 1 from the single term.
+11 to 15. Section 10: Lemma 10.1 (the weights omega~_r: closed form, recurrence, value at 1); Lemma 10.2 (ii);
+    Theorem 2.8 through (10.1) for k <= kmax and, for k = 2, from the sums over the tuples; Remark 10.3 (c)
+    (the row r = k + 2; k = 1, r = 4, 5).
 Usage: python3 verify_second.py [kmax] [T]
 """
 import sys, ast, os
@@ -316,5 +319,154 @@ for k in range(1, KMAX + 1):
                     if f: rhs = add(rhs, sh(f, e4))
             ok &= (sh(cone2(k, alpha, beta), 2 * j) == rhs); cnt += 1
 report("10. Lemma 9.6: the folding of the second family, k <= %d, below Q^%d" % (KMAX, T), ok, cnt)
+# ---- Section 10 -----------------------------------------------------------------------------------------
+def pmul(a, b):                                              # exact product (no cut)
+    r = {}
+    for e, v in a.items():
+        for f, w in b.items(): r[e + f] = r.get(e + f, 0) + v * w
+    return {e: v for e, v in r.items() if v}
+def padd(a, b, c=1):
+    r = dict(a)
+    for e, v in b.items():
+        w = r.get(e, 0) + c * v
+        if w: r[e] = w
+        else: r.pop(e, None)
+    return r
+def psh(a, d): return {e + d: v for e, v in a.items()}
+def negpoch(m):                                              # (-Q; Q)_m, exact
+    out = {0: Fr(1)}
+    for i in range(1, m + 1): out = pmul(out, {0: Fr(1), 4 * i: Fr(1)})
+    return out
+def qb_sq(A, B): return {2 * e: v for e, v in qb(A, B).items()}          # Gaussian binomial in the base Q^2
+OM = {}
+def om(r):                                                   # omega~_r: {i: coefficient of x^{-i}}, closed form of Lemma 10.1 (i)
+    if r not in OM:
+        d = {}
+        for t in range(0, (r - 1) // 2 + 1 if r >= 1 else 0):
+            m = r - 1 - 2 * t
+            d[m] = psh(scal(pmul(negpoch(m), qb_sq(r - 1 - t, t)), (-1) ** t), 4 * t * t)
+        OM[r] = d
+    return OM[r]
+def om_from_q(r):                                            # the formula of Theorem 2.8 in q, then q -> 1/Q
+    d = {}
+    for t in range(0, (r - 1) // 2 + 1):
+        m = r - 1 - 2 * t
+        cq = psh(scal(pmul(negpoch(m), qb_sq(r - 1 - t, t)), (-1) ** t), -4 * (t * t + 2 * t * m + m * (m + 1) // 2))
+        d[m] = inv(cq)
+    return d
+def xpadd(P, i, c):
+    v = padd(P.get(i, {}), c)
+    if v: P[i] = v
+    else: P.pop(i, None)
+def om_step(r):                                              # the right side of Lemma 10.1 (ii), from the operations on x
+    P = {}
+    for i, a in om(r).items():                               # a x^{-i}
+        xpadd(P, i - 1, psh(a, -4)); xpadd(P, i + 1, a)                               # (x/Q + 1/x) a x^{-i}
+        xpadd(P, i - 1, scal(psh(a, 4 * i - 4), -1)); xpadd(P, i + 1, psh(a, 4 * i + 4))   # -(x/Q - Q/x) a Q^i x^{-i}
+    for i, a in om(r - 1).items(): xpadd(P, i, scal(psh(a, -4), -1))
+    return P
+ok, cnt = True, 0
+for r in range(1, 10):
+    ok &= (om(r) == om_from_q(r)); cnt += 1
+    ok &= (om_step(r) == om(r + 1)); cnt += 1
+    ok &= all(0 <= i <= r - 1 and (r - 1 - i) % 2 == 0 for i in om(r)); cnt += 1
+for r in range(0, 7):
+    tot = {}
+    for a in om(r).values(): tot = padd(tot, a)
+    ok &= (tot == gt(r)); cnt += 1
+ok &= (om(2) == {1: {0: Fr(1), 4: Fr(1)}}) and (om(3) == {2: pmul({0: Fr(1), 4: Fr(1)}, {0: Fr(1), 8: Fr(1)}), 0: {4: Fr(-1)}}); cnt += 1
+report("11. Lemma 10.1: the weights in closed form, the recurrence (r <= 9), the value at 1 (r <= 6)", ok, cnt)
+# 12: Lemma 10.2 (ii)
+def Vfull(j):                                                # V_j; exact below Q^(T - max(j, 0))
+    return sh(Wv(-j), -4 * j) if j <= 0 else Vser(j)
+def zeta(vec):                                               # multiplication by z + 1/z in the basis H_lambda
+    out = {}
+    for la, c in vec.items():
+        xpadd(out, la + 1, c)
+        if la >= 1: xpadd(out, la - 1, padd(c, psh(c, 4 * la), -1))
+    return out
+def Uz(c, vec):                                              # U_c(z) vec
+    if c < 0: return {}
+    a, b = {}, dict(vec)
+    for _ in range(c):
+        n = zeta(b)
+        for la, v in a.items(): xpadd(n, la, scal(v, -1))
+        a, b = b, n
+    return b
+def cutq(a, c4): return {e: v for e, v in a.items() if e <= c4}
+ok, cnt = True, 0
+CUT = T4 - 4 * 10
+for r in range(0, 6):
+    for ka in range(0, 6):
+        lhs = {}
+        for i, a in om(r).items(): lhs = add(lhs, sh(mul(a, Vfull(i - ka)), -2 * ka))
+        rhs = {}
+        if r >= 1:
+            for la, c in Uz(r - 1, {ka: ONE}).items():       # M_2[U_r H_kappa], U_r = q^{(1-r)/2} U_{r-1}
+                rhs = add(rhs, sh(mul(c, Vfull(-la)), 2 * (1 - r) - 2 * la))
+        for i in range(1, r):                                # (tau(Gamma~_r H_kappa))(Q)
+            for la, c in Uz(r - i - 1, {ka: ONE}).items():
+                rhs = add(rhs, sh(mul(c, gt(i)), 2 * (1 - (r - i)) + 2 * la))
+        ok &= (cutq(lhs, CUT) == cutq(rhs, CUT)); cnt += 1
+report("12. Lemma 10.2 (ii), r <= 5, kappa <= 5, below Q^%d" % (CUT // 4), ok, cnt)
+# 13: Theorem 2.8
+def tiltrow(k, r, rho):                                      # M_rho[omega_r; V] of (10.1)
+    out = {}
+    for ka in range(0, 2 * T + 2):
+        v = {e: c for e, c in V(k, ka, 1, rho).items() if e <= T4}
+        if not v: continue
+        lam = {}
+        for i, a in om(r).items(): lam = add(lam, mul(a, Vfull(i - ka)))
+        out = add(out, sh(mul(mul(v, lam), ipoch(ka)), -2 * ka))
+    return out
+def target(k, l, r):
+    return add(scal(cone2(k, 2 * k + 2 - 2 * r, 2 * k + 1 - 2 * l), Fr(-1, 2)), gt(r - l) if r - l >= 1 else {})
+def rule_T(k, l, r):                                         # (10.1); k = 1: the single term
+    if k == 1:
+        out = {}
+        for i, a in om(r).items(): out = add(out, mul(a, Vfull(i)))
+        return out
+    out = {}
+    for rho in range(1, k + 1): out = add(out, mul(Cm(k, l, rho), tiltrow(k, r, rho)))
+    return out
+ok, cnt = True, 0
+CUT = T4 - 4 * 12
+RT = {}
+for k in range(1, KMAX + 1):
+    for l in range(1, k + 1):
+        for r in range(1, k + 3):
+            RT[(k, l, r)] = rule_T(k, l, r)
+            if r <= k + 1: ok &= (cutq(RT[(k, l, r)], CUT) == cutq(target(k, l, r), CUT)); cnt += 1
+report("13. Theorem 2.8 through (10.1), k <= %d, all l, 1 <= r <= k + 1, below Q^%d" % (KMAX, CUT // 4), ok, cnt)
+ok, cnt = True, 0
+k = 2
+for l in (1, 2):
+    for r in (2, 3):
+        rule = {}
+        for s_ in range(0, 14):
+            for ka in range(0, 18):
+                ph = COL["Phi"](k, l, 0, s_ + ka)
+                if not ph: continue
+                num = {}
+                for mu_, pol in ph.items():
+                    for e, c in pol.items():
+                        ee = e + 4 * (s_ * (s_ + 1) // 2 - mu_ * s_)
+                        num[ee] = num.get(ee, 0) + c
+                num = {e: Fr(c) for e, c in num.items() if c and e <= T4}
+                if not num: continue
+                lat = {}
+                for i, a in om(r).items(): lat = add(lat, mul(a, Vfull(i - ka)))
+                rule = add(rule, mul(mul(mul(num, lat), ipoch(s_)), ipoch(ka)), (-1) ** s_)
+        c4 = 4 * min(T - 12, 10)
+        ok &= (cutq(rule, c4) == cutq(target(k, l, r), c4)); cnt += 1
+report("14. Theorem 2.8 for k = 2, r = 2, 3: the rule from the tuples, below Q^%d" % min(T - 12, 10), ok, cnt)
+# 15: outside the theorem (Remark 10.3)
+ok, cnt = True, 0
+for k in range(1, KMAX + 1):
+    for l in range(1, k + 1):
+        ok &= (cutq(RT[(k, l, k + 2)], CUT) == cutq(target(k, l, k + 2), CUT)); cnt += 1
+d4 = add(rule_T(1, 1, 4), target(1, 1, 4), -1); d5 = add(rule_T(1, 1, 5), target(1, 1, 5), -1)
+ok &= (cutq(d4, CUT) == {4: Fr(1)}) and (cutq(d5, CUT) == {8: Fr(1), 12: Fr(1)}); cnt += 2
+report("15. Remark 10.3: the row r = k + 2 (k <= %d) has the formula of the theorem; k = 1, r = 4, 5 differ by Q and Q^2 + Q^3" % KMAX, ok, cnt)
 print("failures:", fails)
 sys.exit(1 if fails else 0)

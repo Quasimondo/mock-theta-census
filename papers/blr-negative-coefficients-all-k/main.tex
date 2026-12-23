@@ -83,7 +83,7 @@ The first of the five questions at the end of \cite{BLR} asks for hypergeometric
 \todo{This subsection rests on the answer to reading request L8 (\texttt{docs/literature-requests.md} in the repository; page images, 23 Dec). Open: search request S6 (whether the formula of Proposition \ref{prop:collapse} is printed in a later paper).}
 
 \subsection{Scope and status of the claims}
-The identities of Theorems \ref{thm:A}, \ref{thm:C}, \ref{thm:D}, \ref{thm:E} are identities of formal series, and Sections 3 to 9 will contain complete proofs. Three things are taken from the literature and are named where they enter: the two Bailey pairs of \cite[Lemma 3.1]{BLR}, used in the proof of Theorem \ref{thm:A} only; the theorem of Zwegers \cite{Zw} together with the criterion of \cite{BLR}, by which the cone sums are the two halves of the Fourier expansions of Maass forms (they are not used in any proof of an identity); and the results of \cite{K1} for $k=1$. The proofs of Theorems \ref{thm:C}, \ref{thm:D}, \ref{thm:E}, and that of Theorem \ref{thm:A} given the Bailey pairs, are formalised in Lean~4 with Mathlib (Section 10).
+The identities of Theorems \ref{thm:A}, \ref{thm:C}, \ref{thm:D}, \ref{thm:E} are identities of formal series, and Sections 3 to 10 contain complete proofs. Three things are taken from the literature and are named where they enter: the two Bailey pairs of \cite[Lemma 3.1]{BLR}, used in the proof of Theorem \ref{thm:A} only; the theorem of Zwegers \cite{Zw} together with the criterion of \cite{BLR}, by which the cone sums are the two halves of the Fourier expansions of Maass forms (they are not used in any proof of an identity); and the results of \cite{K1} for $k=1$. The proofs of Theorems \ref{thm:C}, \ref{thm:D}, \ref{thm:E}, and that of Theorem \ref{thm:A} given the Bailey pairs, are formalised in Lean~4 with Mathlib (Section 11).
 
 \section{Setting and results}\label{sec:setting}
 
@@ -229,7 +229,7 @@ At $q=1/Q$ the term of $F_2$ is $Q^{-n(n+1)}(Q^2;Q^2)_n\,R_{\mathbf n}(Q^n)$ and
 \begin{equation}\label{eq:V}
 V_0=-\tfrac12\,\sigma^*(Q^2),\qquad V_{-1}=-\tfrac12\,Q\,\sigma(-Q),\qquad (1+Q^{j})\,V_j=1+Q^{j-2}\,V_{j-2},
 \end{equation}
-and let $\Lambda_2[x^j]=V_j$, $\Lambda_2'[x^j]=Q^{j-1}V_{j-1}$. As in Definition \ref{def:rule}, $\Rl(F_2(k,\ell))=\sum_{\mathbf n}\Lambda_2[R_{\mathbf n}]$ and $\Rl(F_4(k,\ell))=-2\sum_{\mathbf n}\Lambda_2'[R_{\mathbf n}]$; these families are summable.
+and let $\Lambda_2[x^j]=V_j$, $\Lambda_2'[x^j]=Q^{j-1}V_{j-1}$. As in Definition \ref{def:rule}, $\Rl(F_2(k,\ell))=\sum_{\mathbf n}\Lambda_2[R_{\mathbf n}]$ and $\Rl(F_4(k,\ell))=-2\sum_{\mathbf n}\Lambda_2'[R_{\mathbf n}]$; these families are summable (Section \ref{sec:second}, after Corollary \ref{cor:V}).
 
 \begin{theorem}\label{thm:D}
 For every $k\ge1$ and $1\le\ell\le k$, with $\beta=2k-2\ell+1$,
@@ -261,12 +261,16 @@ For every $k\ge1$, $1\le\ell\le k$ and $1\le r\le k+1$,
 For $r\ge2$ the terms of $T_r$ grow like $q^{-(r-1)n}$, and $T_r$ is not a series in $q$: for these forms the half at $1/Q$ is a statement about a multiple sum, and no $q$-hypergeometric series for the positive coefficients is given here.
 
 \begin{proposition}\label{prop:maass2}
-By the theorem of Zwegers and the criterion of \cite{BLR}, $q^{2c}\Np_{(\alpha,\beta)}(q^2)$ and $Q^{-2c}\Nm_{(\alpha,\beta)}(Q^2)$ are the two halves of the Fourier expansion of a Maass form of eigenvalue $1/4$; the forms of \cite{BLR} are $\alpha=2k$, where $\Np=2F_2(k,\ell;q)$, and $\alpha=0$, where $\Np=-F_4(k,\ell;q)$.
+For every pair $(\alpha,\beta)$ of this subsection, $q^{2c}\Np_{(\alpha,\beta)}(q^2)$ and $Q^{-2c}\Nm_{(\alpha,\beta)}(Q^2)$ are, with the same constant in front, the series of positive and of negative Fourier coefficients of one Maass form of eigenvalue $1/4$ on a congruence subgroup, by \cite[Definition 2.1 and Theorem 2.4]{Zw} and \cite[Theorem 1.2]{BLR}. The forms of \cite{BLR} are those with $\alpha=2k$ and $\alpha=0$:
+\[
+\Np_{(2k,\beta)}(q)=2F_2(k,\ell;q),\qquad \Np_{(0,\beta)}(q)=-F_4(k,\ell;q).
+\]
 \end{proposition}
-\todo{Reading request L6 (answered 23 Dec from the page images of \cite{BLR} by the local research session; see \texttt{docs/literature-requests.md} in the repository): (1) \cite[Proposition 3.2, (3.8)]{BLR} gives $\Np_{(2k,\beta)}=2F_2(k,\ell;q)$ after $n\mapsto-n-1$ in the half with $q^{2n+1}$, and $\Np_{(0,\beta)}=-F_4(k,\ell;q)$ after $n\mapsto-n$; here $p=2k+2$. (2) In the proof of \cite[Theorem 1.1]{BLR}: $F_2(k,\ell;q^2)$ is, up to a rational power of $q$, $\tfrac12S_{a,b;M}$ with $M=4k+3$, $a=(k/(2(k+1)),\beta/(2(2k+1)))$, $b=(1/(8(k+1)),1/(4(2k+1)))$; for $F_4$, $a=(0,\beta/(2(2k+1)))$ and the same $b$, with no factor stated; the power is $q^{2c}$, and $S_{a,b;M}(\tau)=q^{2c}\Np_{(\alpha,\beta)}(q^2)$. (3) Both series use \cite[Lemma 3.1]{BLR}: (3.3), (3.4) for $F_2$ and (3.1), (3.2) for $F_4$. (4) \cite{BLR} prove the positive halves only; the statement on $\Nm$ needs the second sum of Zwegers' function (the complementary cone; no boundary in this family, by parity), as in Section \ref{sec:setting} for the first family. To be written in stage 5 as a two-line proof for $\Np$ and one line with \cite{Zw} for $\Nm$.}
+
+The proof is in Section \ref{sec:rowsE}. In \cite{BLR} the positive halves are treated; the statement on $\Nm$ is read off from the second sum in Zwegers' function, and in this family no lattice point lies on the edge of a cone.
 
 \subsection{Plan of the paper}
-Section \ref{sec:pos}: Theorem \ref{thm:A}. Section \ref{sec:rule}: the lattice values and Proposition \ref{prop:summable}. Section \ref{sec:collapse}: the collapse. Section \ref{sec:rows}: the matrix of the collapse, the moments, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section \ref{sec:weights}: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
+Section \ref{sec:pos}: Theorem \ref{thm:A}. Section \ref{sec:rule}: the lattice values and Proposition \ref{prop:summable}. Section \ref{sec:collapse}: the collapse. Section \ref{sec:rows}: the matrix of the collapse, the moments, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section \ref{sec:weights}: the weights at $1/Q$; Theorem \ref{thm:C}. Section \ref{sec:second}: the lattice values of the second family. Section \ref{sec:second2}: these lattice values as constant terms; Theorem \ref{thm:D}. Section \ref{sec:rowsE}: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 11: computations, formalisation, concordance with the project repository.
 
 \section{The positive coefficients: proof of Theorem \ref{thm:A}}\label{sec:pos}
 
@@ -1408,7 +1412,7 @@ For $N\ge1$ the exponent $a(2N-a)$ of $\Omega(2N-1)$ is invariant under $a\to2N-
 \[
 \mathcal A_{-1}=-\sum_{N\ge0}Q^{N^2}(Q^{2N+2};Q^2)_\infty+2\sum_{n\ge0}Q^{2n+1}\,(Q^2;Q^2)_n\,(-Q;Q^2)_n .
 \]
-By Euler the first sum is $(Q^2;Q^2)_\infty(-Q;Q^2)_\infty$. Replace $Q$ by $-Q$: since $(Q^2;Q^2)_n(Q;Q^2)_n=(Q)_{2n}$, $-\mathcal A_{-1}(-Q)=\Qi+2\sum_{n\ge0}Q^{2n+1}(Q)_{2n}$. On the other hand $\sum_{n\ge0}Q^{n+1}(Q)_n=1-\Qi$ (the sum telescopes), so $1+\sum_{n\ge0}(-1)^nQ^{n+1}(Q)_n=\Qi+2\sum_{n\ge0}Q^{2n+1}(Q)_{2n}$. It remains to recall that $1+\sum_{n\ge0}(-1)^nQ^{n+1}(Q)_n=\sum_{l\ge0}Q^{l(l+1)/2}/(-Q)_l=\sigma(Q)$: with $S(z)=\sum_{n\ge0}(-1)^nz^{n+1}(Q)_n$ we have $(1+z)S(z)=z+zS(zQ)$, and with $a_l=\prod_{m=1}^{l}(1+Q^{-m})=Q^{-l(l+1)/2}(-Q)_l$ and $t_l=S(Q^{l+1})/a_l$ this reads $t_l=t_{l-1}-1/a_l$, where $t_l\to0$; so $S(Q)=t_0=\sum_{l\ge1}1/a_l$.
+By Euler the first sum is $(Q^2;Q^2)_\infty(-Q;Q^2)_\infty$. Replace $Q$ by $-Q$: since $(Q^2;Q^2)_n(Q;Q^2)_n=(Q)_{2n}$, $-\mathcal A_{-1}(-Q)=\Qi+2\sum_{n\ge0}Q^{2n+1}(Q)_{2n}$. On the other hand $\sum_{n\ge0}Q^{n+1}(Q)_n=1-\Qi$ (the sum telescopes), so $1+\sum_{n\ge0}(-1)^nQ^{n+1}(Q)_n=\Qi+2\sum_{n\ge0}Q^{2n+1}(Q)_{2n}$. It remains to recall that $1+\sum_{n\ge0}(-1)^nQ^{n+1}(Q)_n=\sum_{l\ge0}Q^{l(l+1)/2}/(-Q)_l=\sigma(Q)$: with $g(z)=\sum_{n\ge0}(-1)^nz^{n+1}(Q)_n$ we have $(1+z)g(z)=z+zg(zQ)$, and with $d_l=\prod_{m=1}^{l}(1+Q^{-m})=Q^{-l(l+1)/2}(-Q)_l$ and $g_l=g(Q^{l+1})/d_l$ this reads $g_l=g_{l-1}-1/d_l$, where $g_l\to0$; so $g(Q)=g_0=\sum_{l\ge1}1/d_l$.
 
 (iii) Split the sum \eqref{eq:calA} for $j=-\kappa$ according to the sign of $M=2N-\kappa$. For $M\ge1$ the term is $(Q^{\kappa+M+2};Q^2)_\infty\Omega(M)=\Omega(M)+O(Q^{\kappa+3})$, and these terms sum to $\sum_{M\ge1,\,M\equiv\kappa\,(2)}\Omega(M)+O(Q^{\kappa+3})$. For $M=-r$ with $1\le r\le\kappa$, $r\equiv\kappa\pmod2$, the term is $(Q^{\kappa-r+2};Q^2)_\infty(-2-\Omega(r-2))$ by \eqref{eq:Omega}; the term $M=0$ is $0$. There are $\lceil\kappa/2\rceil$ such $r$, and
 \[
@@ -1638,7 +1642,159 @@ Theorem \ref{thm:D} for $k=1$, with $\Rl(F_2(1,1))=V_0=-\frac12\sigma^*(Q^2)$ an
 
 The proof of Corollary \ref{cor:hecke} is not circular: the series $V_0$ and $V_{-1}$ are defined by \eqref{eq:V} through $\sigma^*$ and $\sigma$, and Theorem \ref{thm:Vct} identifies them with constant terms by the recurrence and the sizes; no Bailey pair and no arithmetic of a quadratic field enters. In the proof of Proposition \ref{prop:ysize} the constant comes out as $\mathfrak D(Q)-\mathfrak D(Q^2)$ by Lemma \ref{lem:ELt} (ii), which is the theorem of Sylvester that a number is a sum of consecutive positive integers in as many ways as it has odd divisors.
 
-\todo{To be written: the proofs of Theorem \ref{thm:E} and Proposition \ref{prop:maass2} (addenda v202 to v204, with the answers to the reading requests L6 and L7), and the last section (computations, formalisation, concordance).}
+\section{The other rows of the second family, and the Maass forms}\label{sec:rowsE}
+
+In this section we prove Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. The proof of the theorem is that of Proposition \ref{prop:B}; it is shorter, because the relation of the $V_j$ has two terms.
+
+\subsection{The rule of \texorpdfstring{$T_r$}{T}}
+We use the notation of Section \ref{sec:weights}, which does not depend on $k$ and $p$: $\mathfrak q=Q^{1/2}$, $\mathcal P$, $\mathrm{Sym}$, $\zeta$, $U_c$, $\eta$, $\mathbf Z$, $\tau$, $\mathcal U_m$, and $\widetilde w$, $w^\vee$ for a Laurent polynomial $w$. At $q=1/Q$ the factor $\omega_r(q^n)$ is $\omega_r^\vee(Q^n)$, so the term of $T_r$ with indices $(\mathbf n,n)$ is $Q^{-n(n+1)}(Q^2;Q^2)_n\,\omega_r^\vee(Q^n)R_{\mathbf n}(Q^n)$ with the $R_{\mathbf n}$ of Section \ref{sec:second} for $b=0$, and
+\[
+\Rl\bigl(T_r(k,\ell)\bigr)=\sum_{\mathbf n}\Lambda_2\bigl[\omega_r^\vee R_{\mathbf n}\bigr].
+\]
+The proof of Proposition \ref{prop:summable} and Sections \ref{sec:collapse} and \ref{sec:rows} up to the first formula of Proposition \ref{prop:matrix} use of the weight $\psi_m$ only that $\psi_m^\vee$ is a polynomial in $x$, and of the lattice values only what was said in Section \ref{sec:second}. So the family is summable, and for $k\ge2$
+\begin{equation}\label{eq:ruleT}
+\Rl\bigl(T_r(k,\ell)\bigr)=\sum_{\rho=1}^{k}C_{\ell,\rho}\;\mathfrak M_\rho[\omega_r;V],\qquad
+\mathfrak M_\rho[w;V]=\sum_{\kappa\ge0}\frac{Q^{-\kappa/2}\,V_\kappa(1,\rho)}{(Q)_\kappa}\;\Lambda_2\bigl[x^{-\kappa}w^\vee(x)\bigr].
+\end{equation}
+For $k=1$ there is one tuple, with $R_{\mathbf n}=1$, and $\Rl(T_r(1,1))=\Lambda_2[\omega_r^\vee]$.
+
+\subsection{The weights}
+
+\begin{lemma}\label{lem:omega}
+Let $\widetilde\omega_0=0$.
+\begin{itemize}
+\item[(i)] For $r\ge1$,
+\[
+\widetilde\omega_r(x)=\sum_{t=0}^{\lfloor(r-1)/2\rfloor}(-1)^t\,Q^{t^2}\,(-Q;Q)_{r-1-2t}\,\qbin{r-1-t}{t}_{Q^2}\,x^{-(r-1-2t)} .
+\]
+\item[(ii)] For $r\ge1$,
+\[
+\widetilde\omega_{r+1}(x)=\Bigl(\frac xQ+\frac1x\Bigr)\widetilde\omega_r(x)-\Bigl(\frac xQ-\frac Qx\Bigr)\widetilde\omega_r(x/Q)-Q^{-1}\,\widetilde\omega_{r-1}(x).
+\]
+\item[(iii)] $\widetilde\omega_r(1)=\tilde\gamma_r$ for every $r\ge0$.
+\end{itemize}
+\end{lemma}
+
+So $\widetilde\omega_2=(1+Q)/x$ and $\widetilde\omega_3=(1+Q)(1+Q^2)/x^2-Q$.
+
+\begin{proof}
+(i) $(-1/Q;1/Q)_m=Q^{-m(m+1)/2}(-Q;Q)_m$, and a Gaussian binomial $\qbin nt$ in the base $1/B$ is $B^{-t(n-t)}$ times the one in the base $B$; here $B=Q^2$, $n-t=m$, and the exponent of $Q$ is $t^2+2tm+m(m+1)/2-m(m+1)/2-2tm=t^2$.
+
+(ii) For a monomial, $(x/Q+1/x)\,x^{-i}-(x/Q-Q/x)\,Q^{i}x^{-i}=(1+Q^{i+1})\,x^{-i-1}+Q^{-1}(1-Q^{i})\,x^{1-i}$. Let $a_{r,i}$ be the coefficient of $x^{-i}$ in the right side of (i), so $a_{r,r-1-2t}=c_{r,t}:=(-1)^tQ^{t^2}(-Q;Q)_{r-1-2t}\qbin{r-1-t}{t}_{Q^2}$. The claim is that for $i=r-2t$
+\[
+c_{r+1,t}=(1+Q^{i})\,a_{r,i-1}+Q^{-1}(1-Q^{i+1})\,a_{r,i+1}-Q^{-1}a_{r-1,i},
+\]
+where $a_{r,i-1}=c_{r,t}$, $a_{r,i+1}=c_{r,t-1}$ and $a_{r-1,i}=c_{r-1,t-1}$. For $r=1$ this is $\widetilde\omega_2=(1+Q)/x$. In general, divide by $(-1)^tQ^{t^2}(-Q;Q)_i$ and write $B=Q^2$, $n=r-t$, so that $(1-Q^{i+1})(1+Q^{i+1})=1-B^{n-t+1}$; the claim becomes, for Gaussian binomials in the base $B$,
+\[
+\qbin nt=\qbin{n-1}t+B^{-t}\Bigl(\qbin{n-1}{t-1}-(1-B^{n-t+1})\qbin n{t-1}\Bigr).
+\]
+Since $(1-B^{n-t+1})\qbin n{t-1}=(1-B^t)\qbin nt$ and $\qbin nt-\qbin{n-1}{t-1}=B^t\qbin{n-1}t$, the bracket is $B^t\bigl(\qbin nt-\qbin{n-1}t\bigr)$.
+
+(iii) Let $\Psi(x,y)=\sum_{r\ge1}\widetilde\omega_r(x)\,y^{r-1}$. By (ii), $(1-y/x)(1-yx/Q)\,\Psi(x,y)=1-y\,(x/Q-Q/x)\,\Psi(x/Q,y)$. At $x=Q^{-i}$ the factors are $(1-yQ^i)(1-yQ^{-i-1})$ and $Q^{-i-1}(1-Q^{2i+2})$, so, iterating from $x=1$,
+\[
+T(y):=\Psi(1,y)=\sum_{n\ge0}T_n(y),\qquad T_n(y)=\frac{(-y)^n\,Q^{-n(n+1)/2}\,(Q^2;Q^2)_n}{(y;Q)_{n+1}\,\prod_{i=1}^{n+1}(1-yQ^{-i})}.
+\]
+Let $t_n=(-y)^nQ^{-n(n+1)/2}(Q^2;Q^2)_{n-1}/\bigl((y;Q)_n\prod_{i=1}^{n}(1-yQ^{-i})\bigr)$ for $n\ge1$. Then $T_n(y)-Qy\,T_{n-1}(Qy)=t_n-t_{n+1}$ for $n\ge1$: with the common factor $(-y)^nQ^{-n(n+1)/2}(Q^2;Q^2)_{n-1}/\bigl((y;Q)_{n+1}\prod_{i=1}^{n+1}(1-yQ^{-i})\bigr)$ taken out, the left side is $(1-Q^{2n})+Q^{2n}(1-yQ^{-n})(1-yQ^{-n-1})$ and the right side is $(1-yQ^{n})(1-yQ^{-n-1})+yQ^{-n-1}(1-Q^{2n})$; both are $1-yQ^n-yQ^{n-1}+y^2/Q$. The $t_n$ tend to $0$ in the $y$-adic sense, so
+\[
+T(y)-Qy\,T(Qy)=T_0(y)+t_1=\frac{1-y/Q}{(1-y)(1-y/Q)}=\frac1{1-y}.
+\]
+Since $\tilde\gamma_{n+1}=1+Q^n\tilde\gamma_n$, the series $\sum_{r\ge1}\tilde\gamma_ry^{r-1}=\widetilde L(y)/y$ satisfies the same equation, and the equation determines the coefficients one after the other.
+\end{proof}
+
+\subsection{Multiplication by the weights}
+Let $\Lambda_{2,-}$ be the $\mathbb K$-linear map from $\mathcal P$ to $\Q((\mathfrak q))$ with $\Lambda_{2,-}[x^e]=V_{-e}$, and $M_2[f]=\Lambda_{2,-}[\tau f]$ for $f\in\mathrm{Sym}$. As in \eqref{eq:Lminus}, $\Lambda_2[x^{-\kappa}w^\vee(x)]=\Lambda_{2,-}[x^\kappa\widetilde w(x)]$; and $M_2[H_\kappa]=\mathfrak q^{-\kappa}V_{-\kappa}$, so by Theorem \ref{thm:Vct}
+\begin{equation}\label{eq:M2}
+M_2[f]=-\tfrac12\,\CT\bigl[\Theta(z)\,E(z)\,\widetilde L(\mathfrak qz)\,f(z)\bigr]\qquad(f\in\mathrm{Sym}).
+\end{equation}
+The relation \eqref{eq:V} at $j=-e$ is $V_{-e-2}=(Q^2+Q^{e+2})V_{-e}-Q^{e+2}$. For $G=x^e$, and hence for every $G\in\mathcal P$, this says
+\begin{equation}\label{eq:E2}
+\Lambda_{2,-}[\eta G]=\Lambda_{2,-}\bigl[(x^2/Q^2-1)\,G\bigr]+G(Q).
+\end{equation}
+Let $\widetilde\Gamma_r(z)=\sum_{i=1}^{r-1}\tilde\gamma_i\,\mathcal U_{r-i}(z)$ for $r\ge0$.
+
+\begin{lemma}\label{lem:mult2}
+\begin{itemize}
+\item[(i)] For all $\psi,F\in\mathcal P$:
+\[
+\Lambda_{2,-}\bigl[\psi\cdot\mathfrak q^{-1}\mathbf ZF\bigr]=\Lambda_{2,-}\Bigl[\Bigl(\Bigl(\frac xQ+\frac1x\Bigr)\psi-\Bigl(\frac xQ-\frac Qx\Bigr)\psi(x/Q)\Bigr)F\Bigr]-\psi(1)\,F(Q).
+\]
+\item[(ii)] For every $r\ge0$ and every $f\in\mathrm{Sym}$:
+\[
+\Lambda_{2,-}\bigl[\widetilde\omega_r\cdot\tau f\bigr]=M_2\bigl[\mathcal U_r\,f\bigr]+\tfrac12\,\CT\bigl[\Theta\,E\,\widetilde\Gamma_r\,f\bigr].
+\]
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) $\psi\cdot\mathfrak q^{-1}\mathbf ZF=(x/Q+1/x)\,\psi F-x^{-1}\psi\cdot\eta F$, and $x^{-1}\psi\cdot\eta F=\eta g$ for $g(x)=(Q/x)\,\psi(x/Q)\,F(x)$. By \eqref{eq:E2}, $\Lambda_{2,-}[\eta g]=\Lambda_{2,-}[(x/Q-Q/x)\,\psi(x/Q)\,F]+\psi(1)F(Q)$.
+
+(ii) Put $c_r(f)=\Lambda_{2,-}[\widetilde\omega_r\cdot\tau f]-M_2[\mathcal U_rf]$. By Lemma \ref{lem:omega} (ii), by (i) with $\psi=\widetilde\omega_r$ and $F=\tau f$, by Lemma \ref{lem:basic} (ii) and by Lemma \ref{lem:omega} (iii),
+\[
+\Lambda_{2,-}\bigl[\widetilde\omega_{r+1}\,\tau f\bigr]=\Lambda_{2,-}\bigl[\widetilde\omega_r\,\tau(\mathfrak q^{-1}\zeta f)\bigr]+\tilde\gamma_r\,(\tau f)(Q)-Q^{-1}\Lambda_{2,-}\bigl[\widetilde\omega_{r-1}\,\tau f\bigr]\qquad(r\ge1).
+\]
+With $\mathcal U_{r+1}=\mathfrak q^{-1}\zeta\,\mathcal U_r-Q^{-1}\mathcal U_{r-1}$ this gives $c_{r+1}(f)=c_r(\mathfrak q^{-1}\zeta f)-Q^{-1}c_{r-1}(f)+\tilde\gamma_r\,(\tau f)(Q)$, and $c_0=c_1=0$. As in the proof of Lemma \ref{lem:mult} (ii), with $\tilde\gamma$ for $\gamma$, the functions $d_r(f)=(\tau(\widetilde\Gamma_rf))(Q)$ satisfy the same recurrence with $d_0=d_1=0$. So $c_r=d_r$, and $d_r(f)=\frac12\CT[\Theta E\,\widetilde\Gamma_rf]$ by Lemma \ref{lem:basic} (iii).
+\end{proof}
+
+Compare Lemma \ref{lem:mult}: there the relation \eqref{eq:three} has three terms, and $\eta$ is removed with the help of the operator $\mathcal D$; here \eqref{eq:E2} removes it at once.
+
+\subsection{Proof of Theorem \ref{thm:E}}
+Let $k\ge2$. By \eqref{eq:ruleT} and $\mathfrak q^{-\kappa}x^\kappa=\tau(H_\kappa)$,
+\[
+\Rl(T_r)=\sum_\rho C_{\ell,\rho}\,\mathfrak M_\rho[\omega_r;V],\qquad\mathfrak M_\rho[\omega_r;V]=\sum_{\kappa\ge0}\frac{V_\kappa(1,\rho)}{(Q)_\kappa}\;\Lambda_{2,-}\bigl[\widetilde\omega_r\cdot\tau H_\kappa\bigr],
+\]
+and by Lemma \ref{lem:mult2} (ii), $\Lambda_{2,-}[\widetilde\omega_r\cdot\tau H_\kappa]=\mathfrak q^{1-r}M_2[U_{r-1}H_\kappa]+\frac12\CT[\Theta E\,\widetilde\Gamma_rH_\kappa]$. Both parts are summable against $V_\kappa(1,\rho)/(Q)_\kappa$, as in the proof of Proposition \ref{prop:B} ($M_2[H_\lambda]=\mathfrak q^{-\lambda}V_{-\lambda}$ has order at least $\lambda/2$ by Corollary \ref{cor:V}).
+
+\emph{The first part.} As in the proof of Proposition \ref{prop:B}, with \eqref{eq:M2} in place of \eqref{eq:M},
+\[
+\sum_\kappa\frac{V_\kappa(1,\rho)}{(Q)_\kappa}\,M_2[U_{r-1}H_\kappa]=-\tfrac12\sum_{n\ge1}\tilde\gamma_n\,\mathfrak q^n\,\CT\bigl[z^nE\,G_{r,\rho}\bigr]=\mathfrak N_{r,\rho}[V]
+\]
+(the last equality is in the proof of Theorem \ref{thm:rows2}). By Theorem \ref{thm:rows2}, $\mathfrak q^{1-r}\sum_\rho C_{\ell,\rho}\,\mathfrak N_{r,\rho}[V]=-\frac12\Nm_{(2k+2-2r,\beta)}$.
+
+\emph{The second part.} This step of the proof of Proposition \ref{prop:B} contains neither the lattice values nor $p$: with $\tilde\gamma_i$ for $\gamma_i$ and $r$ for $m$ it gives
+\[
+\sum_\rho C_{\ell,\rho}\sum_\kappa\frac{V_\kappa(1,\rho)}{(Q)_\kappa}\,\tfrac12\CT\bigl[\Theta E\,\widetilde\Gamma_rH_\kappa\bigr]=\tfrac12\sum_{i=1}^{r-1}\tilde\gamma_i\,\mathfrak q^{1+i-r}\bigl(b_\beta(r-i-1)-b_\beta(i-r-1)\bigr),
+\]
+where $1\le r-i\le k$ because $r\le k+1$; only $i=r-\ell$ contributes, if $r-\ell\ge1$, and the value is $\tilde\gamma_{r-\ell}$. This proves the theorem for $k\ge2$.
+
+Let $k=1$, so $\ell=1$ and $r\in\{1,2\}$. $\Rl(T_1(1,1))=\Lambda_2[1]=V_0=-\frac12\Nm_{(2,1)}$ by Corollary \ref{cor:hecke}. And $\omega_2^\vee=(1+Q)\,x$, so by \eqref{eq:V} with $j=1$ and by Corollary \ref{cor:hecke}
+\[
+\Rl(T_2(1,1))=(1+Q)\,V_1=1+Q^{-1}V_{-1}=1-\tfrac12\,\sigma(-Q)=-\tfrac12\,\Nm_{(0,1)}+\tilde\gamma_1 ,
+\]
+which is the theorem for $k=1$. \qed
+
+\begin{remark}\label{rem:tilt}
+(a) By Theorem \ref{thm:D} and Theorem \ref{thm:E} with $r=k+1$, the component $(0,\beta)$ has two series: $\Rl(F_4(k,\ell))+2\,\Rl(T_{k+1}(k,\ell))=2\tilde\gamma_{k+1-\ell}$.
+
+(b) The weights $\omega_r$ were found from Lemma \ref{lem:omega} (ii), which is what Lemma \ref{lem:mult2} (i) asks for. They are also the weights that Bailey's lemma with $a=q$, $\rho_1=q^{1+j}$, $\rho_2=-q^{1+j'}$ would assign, term by term, to the Hecke-type sum of the coset $\alpha=2k+2-2r$; but for $r\ge2$ the lemma is used outside its range, the series $T_r$ diverges for $|q|<1$, and we make no statement at $q$.
+
+(c) The range $r\le k+1$ is that of Theorem \ref{thm:rows2}. In the cases computed ($k\le3$, every $\ell$; Section 11) the formula of Theorem \ref{thm:E} holds for $r=k+2$ as well, where $\alpha=-2$. It does not hold beyond: for $k=1$ the two sides differ by $Q$ for $r=4$ and by $Q^2+Q^3$ for $r=5$.
+\end{remark}
+
+\subsection{Proof of Proposition \ref{prop:maass2}}
+Let $M=4k+3$, and for $\lambda,\mu\in\Q^2$ let $\mathsf Q(\lambda)=p\lambda_1^2-p'\lambda_2^2$ and $\mathsf B(\lambda,\mu)=2p\lambda_1\mu_1-2p'\lambda_2\mu_2$; this is the quadratic form of $A=\mathrm{diag}(M+1,1-M)$ in \cite[Section 3.1]{BLR}. Let $a=(\alpha/(2p),\beta/(2p'))$ and $b=(1/(4p),1/(4p'))$; for $\alpha=2k$ and for $\alpha=0$ these are the vectors of $F_2$ and of $F_4$ in the proof of \cite[Theorem 1.1]{BLR}. For $\lambda=a+(n,\nu)$ we have $\lambda=(X/(2p),Y/(2p'))$, so
+\[
+\mathsf Q(\lambda)=\frac{X^2}{4p}-\frac{Y^2}{4p'}=2c+2\Bigl(\frac{X^2}{8p}-\frac{Y^2}{8p'}-c\Bigr),\qquad e^{2\pi i\mathsf B(\lambda,b)}=e^{\pi i(\lambda_1-\lambda_2)}=(-1)^{n+\nu}\,e^{2\pi i\mathsf B(a,b)} .
+\]
+With the vectors $c_1,c_2$ of \cite[Section 3.1]{BLR}, $\mathsf B(\lambda,c_1)\mathsf B(\lambda,c_2)$ is a positive multiple of $\lambda_2^2-\lambda_1^2$, and $c_1^\perp$, $c_2^\perp$ are $(1,-1)$ and $(1,1)$, so that $\mathsf B(\lambda,c_1^\perp)\mathsf B(\lambda,c_2^\perp)=X^2-Y^2$. Hence, in the function $\Phi_{a,b}=\Phi^{c_1,c_2}_{a,b}$ of \cite[Definition 2.1]{Zw}, the point $\lambda$ has the weight $1$ in the first sum if $p'|X|>p|Y|$ and $0$ if $p'|X|<p|Y|$, and in the second sum the weight $1$ if $|X|<|Y|$ and $0$ if $|X|>|Y|$. No point lies on an edge: $|X|\ne|Y|$ by parity; and $p'|X|=p|Y|$ would give $p\mid X$, so $p\mid\alpha$, $\alpha=0$ and $2p'|n|=|Y|$, which is impossible because $Y$ is odd. On the first cone $\mathsf Q(\lambda)\ge\lambda_1^2>0$, and on the second $\mathsf Q(\lambda)<0$, because $p|\lambda_1|<p'|\lambda_2|$ there (and $\mathsf Q\ne0$ on all of $a+\Z^2$, since $pp'$ lies strictly between $(2k+1)^2$ and $(2k+2)^2$ and is not a square). So with $\tau=x+iy$
+\[
+e^{-2\pi i\mathsf B(a,b)}\,\Phi_{a,b}(\tau)=\pm\,y^{1/2}\sum_{(n,\nu)}(-1)^{n+\nu}\,K_0\bigl(2\pi|\mathsf Q(\lambda)|\,y\bigr)\,e^{2\pi i\mathsf Q(\lambda)x},
+\]
+the sum over the points of the two cones, with one sign for both. The terms with $\mathsf Q(\lambda)>0$ are those of the first cone, and $\sum(-1)^{n+\nu}q^{\mathsf Q(\lambda)}$ over it is $q^{2c}\Np_{(\alpha,\beta)}(q^2)$; the others are those of the second cone, and $\sum(-1)^{n+\nu}Q^{-\mathsf Q(\lambda)}$ over it is $Q^{-2c}\Nm_{(\alpha,\beta)}(Q^2)$.
+
+$\Phi_{a,b}$ is a Maass form by the criterion \cite[Theorem 1.2]{BLR}, whose hypotheses hold for every pair $(\alpha,\beta)$ (in \cite{BLR} they are verified for $\alpha=2k$ and $\alpha=0$). Let $\gamma_M=\bigl(\begin{smallmatrix}M&M-1\\M+1&M\end{smallmatrix}\bigr)$ and $\lambda^*=(-\lambda_1,\lambda_2)$. Since $M=2p-1=2p'+1$, $pa_1=\alpha/2$ and $p'a_2=\beta/2$,
+\[
+\gamma_Ma=a^*+(\alpha+\beta)(1,1),\quad \gamma_Ma^*=a+(\beta-\alpha)(1,1),\quad \gamma_Mb=b^*+(1,1),\quad \gamma_Mb^*=b,
+\]
+and $\mathsf B(\,\cdot\,,(1,1))$ is integral on $a$, on $a^*$ and on $\Z^2$. Moreover $a\ne0$, and $a_1\pm a_2=(p'\alpha\pm p\beta)/(2pp')$ is not an integer, because $0<|p'\alpha\pm p\beta|<2pp'$ ($p'\alpha=\pm p\beta$ would give $p\mid\alpha$, so $\alpha=0$ and $\beta=0$; and $p'\alpha+p\beta\le2kp'+(2k-1)p$). This is the second alternative of \cite[Theorem 1.2]{BLR}. In that case its proof gives $2\widehat\Phi_{a,b}=\Phi_{a,b}+\Phi_{a^*,b^*}$ for the completed function $\widehat\Phi_{a,b}$ of \cite[Theorem 2.4]{Zw}, which is an eigenfunction of the Laplace operator with eigenvalue $1/4$ and transforms like a Maass form on a congruence subgroup (with a multiplier); and $\Phi_{a^*,b^*}=\Phi_{a,b}$ term by term, because $\lambda\mapsto\lambda^*$ maps $a+\Z^2$ onto $a^*+\Z^2$ and preserves $\mathsf Q$, the two weights and $\mathsf B(\lambda,b)=\mathsf B(\lambda^*,b^*)$.
+
+Finally, by \cite[Proposition 3.2]{BLR},
+\begin{align*}
+2F_2(k,\ell;q)&=\sum_{n\ge0}\sum_{|\nu|\le n}(-1)^{n+\nu}q^{(k+1)n^2+kn-(p'\nu^2+\beta\nu)/2}\,(1-q^{2n+1}),\\
+-F_4(k,\ell;q)&=2\sum_{n\ge1}\sum_{\nu=-n}^{n-1}(-1)^{n+\nu}q^{(k+1)n^2-(p'\nu^2+\beta\nu)/2}.
+\end{align*}
+For $\alpha=2k$ the exponent of \eqref{eq:Np} is $(k+1)n^2+kn-(p'\nu^2+\beta\nu)/2$, and $(k+1)n^2+kn+2n+1$ is its value at $-n-1$; the cone $|n+a_1|>|\nu+a_2|$ is $-n\le\nu\le n$ for $n\ge0$ and $n+1\le\nu\le-n-1$ for $n<0$, because $0<a_1-a_2$ (as $k(2k+1)>(k+1)\beta$) and $a_1+a_2<1$. So the first line is $\Np_{(2k,\beta)}$. For $\alpha=0$ the cone $|n|>|\nu+a_2|$ is $-|n|\le\nu\le|n|-1$, and the terms of $n$ and $-n$ are equal; so the second line is $\Np_{(0,\beta)}$. \qed
+
+\todo{To be written: the last section (computations, formalisation, concordance).}
 
 \begin{thebibliography}{99}
 \bibitem{ABF} G. E. Andrews, R. J. Baxter, P. J. Forrester, Eight-vertex SOS model and generalized Rogers--Ramanujan-type identities, J. Stat. Phys. 35 (1984), 193--266.
