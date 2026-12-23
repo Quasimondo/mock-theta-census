@@ -5267,6 +5267,24 @@
    ]
   },
   {
+   "id": "Lemma P163",
+   "v": 169,
+   "kind": "Lemma",
+   "label": "P163",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP163",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R169.lean",
+     "line": 318,
+     "scope": "**Lemma P163** (v169), whole."
+    }
+   ]
+  },
+  {
    "id": "Lemma P169",
    "v": 175,
    "kind": "Lemma",
@@ -5335,9 +5353,8 @@
    "v": 185,
    "kind": "Lemma",
    "label": "P181",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "identity for v(z) ≤ 1 and z = q^{−n}, not every complex z": "proved",
     "the series identity": "proved"
    },
    "decls": [
@@ -5351,16 +5368,12 @@
     },
     {
      "name": "MockTheta.RK.lemmaP181_whole",
-     "part": "identity for v(z) ≤ 1 and z = q^{−n}, not every complex z",
+     "part": null,
      "status": "proved",
      "file": "lean/MockTheta/R185D.lean",
-     "line": 168,
+     "line": 230,
      "scope": "**Lemma P181** (v185), whole: (a) `Σ_{m≥0} (−z)^m q^{m(m+1)/2}/(−q; q)_m = 1 − z·Σ_{j≥0} (−1)^j q^{j+1}(−zq; q)_j`; (b) `d437 = E(q) − U(q)·V₀(q)` with `U = Σ_{j≥0} (−1)^j q^{j+1}(−q; q)_j`, `V₀ = 1 + 2Σ_{n≥1} (−1)^n q^{n²}/(1 + q^n)` and `E = Σ_{n≥0} (q^{(3n²−n)/2}/(−q; q)_n)·(1 − Σ_{j<n} (−1)^j q^{j+1−n}(−q^{1−n}; q)_j)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
