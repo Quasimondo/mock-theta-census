@@ -2,7 +2,7 @@
 
 The PDFs of the project's library are on Mario's computer, in `papers/` (table in [`library.md`](library.md)). Only the local research session can read them: it runs on that machine, it can render page images, and it does the Hexagon searches. The remote sessions (Fable, Opus, the Lean instance) cannot reach that folder. Each time a remote session reads a paper again from an upload, the tokens are spent twice. So **any task in a remote session that needs a formula, a page or a comparison from a paper writes a request here instead of asking for an upload.** The local session answers it and marks it done.
 
-This was agreed with Mario on 23 Dec 2026. Searches in Semantic Scholar stay in [`search-requests.md`](search-requests.md); this file is for reading papers.
+**The papers never enter the repository (copyright): no PDFs, page images or extracted text are committed, by any session. Answers quote only the few lines a question needs, with the place in the paper; anything longer is paraphrased.** This was agreed with Mario on 23 Dec 2026. Searches in Semantic Scholar stay in [`search-requests.md`](search-requests.md); this file is for reading papers.
 
 ## How to write a request
 
