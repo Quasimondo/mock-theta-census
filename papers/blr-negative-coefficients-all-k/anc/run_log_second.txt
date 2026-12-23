@@ -4,4 +4,9 @@ PASS  2. Lemma 8.2 (i), (ii), (iii): the series A_j, j from -24 to 12, below Q^4
 PASS  3. Corollary 8.3: the V_j, the relation of (2.11), integrality and orders, j from -20 to 12  (68)
 PASS  4. (8.4) for k = 2: the two rules from the tuples against the rows, below Q^12  (4)
 PASS  5. Theorem 2.7 through (8.4), and all rows r <= k + 1 against the cone sums of (2k+2, 2k+1), k <= 3, below Q^40  (22)
+PASS  6. Lemma 9.2: the identities (P1), (P2), on a grid of rational points  (540)
+PASS  7. Lemma 9.2 (ii) and Lemma 9.3 (i), (ii), (iii): the recurrences of x~, G~, y~, below Q^40  (41)
+PASS  8. Lemma 9.4: the Laurent coefficients of E L~, and r = D(Q) - D(Q^2), N <= 11  (24)
+PASS  9. Proposition 9.5 and Theorem 9.1: y~_kappa = -2 V_{-kappa}, kappa <= 9, below Q^40  (19)
+PASS  10. Lemma 9.6: the folding of the second family, k <= 3, below Q^40  (20)
 failures: 0

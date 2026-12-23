@@ -1,4 +1,4 @@
-"""Checks for Section 8 of the paper (the lattice values of the second family), and, numerically, for Theorem 2.7.
+"""Checks for Sections 8 and 9 of the paper (the second family: lattice values, constant terms, Theorem 2.7).
 
 Functions of verify_rows.py (series arithmetic, V, Cm, gamma, ipoch, ...) and of verify_collapse.py (Phi, the sums
 over the tuples) are loaded without running their checks. Series: dicts (4 * exponent of Q) -> Fraction, below Q^T.
@@ -7,6 +7,8 @@ over the tuples) are loaded without running their checks. Series: dicts (4 * exp
     both of their series; (iii) the size of A_{-kappa}.
  3. Corollary 8.3: V_j = Q^{-j} A_j / 2 satisfies the relation of (2.11); orders.
  4. (8.4) for k = 2: the rule of F_2 and of F_4 from the tuples against sum_rho C N_{r,rho}[V].
+ 6 to 10. Section 9: the identities (P1), (P2); the recurrences of Lemmas 9.2, 9.3; Lemma 9.4; Proposition 9.5 and
+    Theorem 9.1 (y~_kappa = -2 V_{-kappa}); Lemma 9.6 (the folding).
  5. Theorem 2.7 through (8.4), and more generally sum_rho C_{l,rho} N_{r,rho}[V] = -(1/2) Q^{(r-1)/2} N^-_{(2k+2-2r, beta)}
     (cone sums of p = 2k + 2, p' = 2k + 1) for 1 <= r <= k + 1; k = 1 from the single term.
 Usage: python3 verify_second.py [kmax] [T]
@@ -188,5 +190,131 @@ for k in range(1, KMAX + 1):
             rhs = scal(sh(cone2(k, 2 * k + 2 - 2 * r, beta), 2 * (r - 1)), Fr(-1, 2))
             ok &= (lhs == rhs); cnt += 1
 report("5. Theorem 2.7 through (8.4), and all rows r <= k + 1 against the cone sums of (2k+2, 2k+1), k <= %d, below Q^%d" % (KMAX, T), ok, cnt)
+# ---- Section 9 ------------------------------------------------------------------------------------------
+def gt(n):                                                   # gamma-tilde_n
+    out = {}
+    for b in range(0, n):
+        e = b * (2 * n - 1 - b)
+        assert e % 2 == 0
+        out = add(out, mono(2 * e))
+    return out
+def pochs(start, m):                                         # (Q^start; Q)_m
+    r = dict(ONE)
+    for i in range(m): r = add(r, sh(r, 4 * (start + i)), -1)
+    return r
+def emj(m, j): return add(pochs(j, m), sh(pochs(j + 1, m), 4 * j))
+def phim(m):
+    out = {}
+    for j in range(0, 2 * T):
+        if j * (j + 1) // 2 > T: break
+        out = add(out, sh(qbt(m + j, j), 2 * j * (j + 1)), (-1) ** j)
+    return out
+def xt(m):
+    out = {}
+    for j in range(0, 2 * T):
+        if j * (j + 1) // 2 + m > T: break
+        out = add(out, sh(mul(emj(m, j), gt(m + 2 * j)), 2 * j * (j + 1)), (-1) ** j)
+    return sh(out, 4 * m)
+def yt(ka):                                                  # y-tilde_kappa from the constant term
+    y = {}
+    for n in range(1, 2 * T + 1):
+        inner = {}
+        for i in range(-2 * T, 2 * T + 1):
+            if 2 * abs(i) + 2 * n > T4: continue
+            m_ = mu(n + i, ka)
+            if m_: inner = add(inner, mul(Ec(i), {e: v for e, v in m_.items() if e <= T4}))
+        y = add(y, sh(mul(gt(n), inner), 2 * n))
+    return sh(y, 2 * ka)
+# 6: the two polynomial identities of the proof of Lemma 9.2
+ok, cnt = True, 0
+for Qv in (Fr(2), Fr(3, 5), Fr(-7, 4), Fr(5, 3), Fr(1, 6)):
+    for th in (Fr(3), Fr(2, 7), Fr(-5, 2), Fr(7, 5), Fr(1, 4), Fr(-3, 8)):
+        for xi in (Fr(2), Fr(-3), Fr(1, 3), Fr(5, 2), Fr(-4, 7), Fr(7), Fr(9, 5), Fr(-1, 6), Fr(11, 3)):
+            pi_ = lambda x: 1 + x - th * x * x
+            c_ = (1 - th * xi ** 2) / (th * xi ** 2) - (1 - th * xi) * (1 - Qv * th * xi ** 2) / th - Qv * xi ** 2 * (1 - th * xi) * (1 - Qv * th * xi) * (1 - Qv ** 2 * th * xi ** 2)
+            d_ = (1 - th * xi ** 2) / (th * xi ** 2) + (1 - th * xi) * (1 - Qv * th * xi) * (1 - Qv ** 2 * th * xi ** 2) / th
+            ok &= (th * xi ** 2 * c_ == (1 - xi) * pi_(xi) + Qv ** 2 * th ** 2 * xi ** 5 * (1 - th * xi) * pi_(Qv * xi)); cnt += 1
+            ok &= ((1 - xi) * pi_(xi) - th * xi ** 2 * d_ + 2 * xi ** 2 * (1 - th * xi) == Qv * th * xi ** 3 * (1 - th * xi) * pi_(Qv * xi)); cnt += 1
+report("6. Lemma 9.2: the identities (P1), (P2), on a grid of rational points", ok, cnt)
+# 7: Lemma 9.2 (ii), Lemma 9.3
+XT = {m: xt(m) for m in range(0, 14)}
+ok, cnt = True, 0
+for m in range(0, 10):
+    rhs = add(add(sh(XT[m], 4 * (m + 2)), sh(XT[m + 1], 4), -1), sh(mul(pochs(1, m), phim(m)), 4 * (m + 2)), 2)
+    ok &= (XT[m + 2] == rhs); cnt += 1
+YT = {ka: yt(ka) for ka in range(0, 10)}
+def Gt(i):
+    out = {}
+    for l in range(0, T + 1):
+        if i + l > T: break
+        out = add(out, mul(xt(i + l) if i + l not in XT else XT[i + l], ipoch(l)))
+    return out
+GT = {i: Gt(i) for i in range(0, 9)}
+for i in range(0, 8):
+    alt = {}
+    for ka in range(0, i + 1):
+        alt = add(alt, sh(mul(qbt(i, ka), YT[ka]), 2 * (i - ka) * (i - ka + 1)), (-1) ** (i - ka))
+    ok &= (GT[i] == alt); cnt += 1
+for i in range(0, 7):
+    lhs = add(add(GT[i + 2], add(sh(GT[i + 1], 4), sh(GT[i + 1], 4 * (i + 2)))), sh(GT[i], 4 * (i + 2)), -1)
+    ok &= (lhs == scal(sh(pochs(1, i), 4 * (i + 2)), 2)); cnt += 1
+for ka in range(0, 8):
+    rhs = add(add(sh(YT[ka], 8), sh(YT[ka], 4 * (ka + 2))), mono(4 * (ka + 2)), 2)
+    ok &= (YT[ka + 2] == rhs); cnt += 1
+    ok &= (not YT[ka] or min(YT[ka]) >= 4 * ka); cnt += 1
+report("7. Lemma 9.2 (ii) and Lemma 9.3 (i), (ii), (iii): the recurrences of x~, G~, y~, below Q^%d" % T, ok, cnt)
+# 8: Lemma 9.4
+ok, cnt = True, 0
+DQ = {}
+for n in range(1, T + 1):
+    for m_ in range(1, T // n + 1): DQ = add(DQ, mono(4 * n * m_))
+rr = {}
+for i in range(1, T + 1):
+    for t_ in range(0, T + 1):
+        e = i * (i + 1 + 2 * t_)
+        if e // 2 > T: break
+        rr = add(rr, mono(2 * e))
+ok &= (rr == add(DQ, DQ2, -1)); cnt += 1
+PINF2 = mul(PINF, PINF)
+def fN(N):
+    out = {}
+    for n in range(1, 2 * T + 1):
+        if 2 * n + 2 * abs(N - n) > T4: continue
+        out = add(out, sh(mul(gt(n), Ec(N - n)), 2 * n))
+    return out
+for N in range(1, 12):
+    ap = sh(mul(PINF2, fN(N)), -2 * N)
+    d = add(add(ap, scal(ONE, N), -1), rr, -1)
+    ok &= all(e >= 4 * N for e in d if e <= T4 - 2 * N); cnt += 1
+for N in range(0, 12):
+    am = sh(mul(PINF2, fN(-N)), -2 * N)
+    d = add(am, rr, -1)
+    ok &= all(e >= 4 * (N + 2) for e in d if e <= T4 - 2 * N); cnt += 1
+report("8. Lemma 9.4: the Laurent coefficients of E L~, and r = D(Q) - D(Q^2), N <= 11", ok, cnt)
+# 9: Proposition 9.5 and Theorem 9.1
+ok, cnt = True, 0
+for ka in range(1, 10):
+    d = add(add(sh(YT[ka], -4 * ka), scal(ONE, ka), -1), DQ2, 2)
+    ok &= all(e >= 4 * ka for e in d if e <= T4 - 4 * ka); cnt += 1
+for ka in range(0, 10):
+    ok &= (YT[ka] == scal(sh(Wv(ka), 4 * ka), -2)); cnt += 1
+report("9. Proposition 9.5 and Theorem 9.1: y~_kappa = -2 V_{-kappa}, kappa <= 9, below Q^%d" % T, ok, cnt)
+# 10: Lemma 9.6 (the folding of the second family)
+ok, cnt = True, 0
+for k in range(1, KMAX + 1):
+    for l in range(1, k + 1):
+        beta = 2 * k + 1 - 2 * l
+        for j in range(0, k + 1):
+            alpha = 2 * k - 2 * j
+            rhs = {}
+            for a_ in range(0, 2 * T + 2):
+                for b_ in range(0, 2 * T + 2):
+                    n = a_ + b_ + 1
+                    e4 = 4 * a_ * b_ + 2 * b_ * (b_ + 1) + 2 * n
+                    if e4 > T4: break
+                    f = add(bb(k, l, n + j), bb(k, l, n - j - 2), -1)
+                    if f: rhs = add(rhs, sh(f, e4))
+            ok &= (sh(cone2(k, alpha, beta), 2 * j) == rhs); cnt += 1
+report("10. Lemma 9.6: the folding of the second family, k <= %d, below Q^%d" % (KMAX, T), ok, cnt)
 print("failures:", fails)
 sys.exit(1 if fails else 0)

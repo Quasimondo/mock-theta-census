@@ -223,7 +223,7 @@ F_4(k,\ell;q)&=2\sum_{n\ge1}(-q)^n(q^2;q^2)_{n-1}\,H_n(k,\ell;1;q),
 \end{equation}
 where the first sum is the limit of the averages of two consecutive partial sums. (In \cite[(1.4)]{BLR} the second series is written with the factor $(-1;q)_n(q)_{n-1}$, which is $2(q^2;q^2)_{n-1}$.) For $k=1$, $2F_2(1,1;q)=\sigma(q^2)$ and $F_4(1,1;q)=-\sigma^*(-q)$.
 
-In this subsection and in Sections \ref{sec:second} and 9 let $p=2k+2$, $p'=2k+1$, and let $(\alpha,\beta)$ be a pair with $\alpha$ even, $0\le\alpha\le2k$, and $\beta$ odd, $1\le\beta\le2k-1$. The cone sums $\mathcal N^{\pm}_{(\alpha,\beta)}$ are defined by \eqref{eq:Np}, \eqref{eq:Nm} with these $p$, $p'$; now $X$ is even and $Y$ is odd, so $|X|\ne|Y|$ and the weight $\tfrac12$ does not occur.
+In this subsection and in Sections \ref{sec:second} and \ref{sec:second2} let $p=2k+2$, $p'=2k+1$, and let $(\alpha,\beta)$ be a pair with $\alpha$ even, $0\le\alpha\le2k$, and $\beta$ odd, $1\le\beta\le2k-1$. The cone sums $\mathcal N^{\pm}_{(\alpha,\beta)}$ are defined by \eqref{eq:Np}, \eqref{eq:Nm} with these $p$, $p'$; now $X$ is even and $Y$ is odd, so $|X|\ne|Y|$ and the weight $\tfrac12$ does not occur.
 
 At $q=1/Q$ the term of $F_2$ is $Q^{-n(n+1)}(Q^2;Q^2)_n\,R_{\mathbf n}(Q^n)$ and that of $F_4$ is $-2\,Q^{-n^2}(Q^2;Q^2)_{n-1}\,R_{\mathbf n}(Q^n)$, with Laurent polynomials $R_{\mathbf n}$ as before. The formal sums $\sum_{n\ge0}Q^{jn}Q^{-n(n+1)}(Q^2;Q^2)_n$ satisfy a relation with two terms. Let $V_j\in\Q((Q))$, $j\in\Z$, be given by
 \begin{equation}\label{eq:V}
@@ -243,7 +243,7 @@ For $k=1$ the theorem says $\Nm_{(2,1)}(Q)=\sigma^*(Q^2)$ and $\Nm_{(0,1)}(Q)=\s
 \sigma(-Q)&=\sum_{|8n|<|6\nu+1|}(-1)^{\nu+n}Q^{\nu(3\nu+1)/2-2n^2},\\
 \sigma^*(Q^2)&=\sum_{|8n+2|<|6\nu+1|}(-1)^{\nu+n}Q^{\nu(3\nu+1)/2-n(2n+1)}.
 \end{align*}
-The first formula is \cite[(6.4)]{ADH}. \todo{both papers are now read (23 Dec). The first formula is (6.4) of \cite{ADH} with $q=-Q$. For the second compare \cite[(8)]{Co}, where $\sigma^*$ has two Hecke-type forms, over $\Z[\sqrt2]$ and $\Z[\sqrt3]$, with other cones (read from the page image by the local research session, reading request L3, both lines verified). Ours is a series in $Q$ whose odd powers cancel; it is over $\Z[\sqrt3]$ like Cohen's second form, but no elementary substitution was found that turns one into the other (units $\pm(2+\sqrt3)^j$, $|j|\le3$, tried), so the text must not say that ours follows from (8). Neither formula is claimed as new. To settle in stage 5: where the second formula is proved (it is Corollary 62 of addendum v200; the paper needs that proof or a citation, since for $k=1$ the value of the rule must not be the definition of the right side). To add in the introduction: \cite[Corollary 4.2]{Co}, the identity $\sum_{n\ge0}\xi^{n+1}(\xi^2;\xi^2)_n=\sum_{n\ge0}(\xi^{-1}-1)\cdots(\xi^{-n}-1)$ at roots of unity, which with the proof of Corollary 4.3 there gives $\sigma(1/\xi)=-\sigma^*(\xi)$: the root-of-unity form of the rule for $k=1$.}
+The first formula is \cite[(6.4)]{ADH}. \todo{both papers are now read (23 Dec). The first formula is (6.4) of \cite{ADH} with $q=-Q$. For the second compare \cite[(8)]{Co}, where $\sigma^*$ has two Hecke-type forms, over $\Z[\sqrt2]$ and $\Z[\sqrt3]$, with other cones (read from the page image by the local research session, reading request L3, both lines verified). Ours is a series in $Q$ whose odd powers cancel; it is over $\Z[\sqrt3]$ like Cohen's second form, but no elementary substitution was found that turns one into the other (units $\pm(2+\sqrt3)^j$, $|j|\le3$, tried), so the text must not say that ours follows from (8). Neither formula is claimed as new. Both formulas are proved here, as Corollary \ref{cor:hecke}, from the constant-term formula of Theorem \ref{thm:Vct}; that proof does not use \cite{ADH} or \cite{Co}. To add in the introduction: \cite[Corollary 4.2]{Co}, the identity $\sum_{n\ge0}\xi^{n+1}(\xi^2;\xi^2)_n=\sum_{n\ge0}(\xi^{-1}-1)\cdots(\xi^{-n}-1)$ at roots of unity, which with the proof of Corollary 4.3 there gives $\sigma(1/\xi)=-\sigma^*(\xi)$: the root-of-unity form of the rule for $k=1$.}
 
 For $r\ge1$ let
 \[
@@ -1358,7 +1358,7 @@ So the first part is $\Nm_{(\alpha,\beta)}+\theta_j$, and $\theta_j=[d\ge1]$.
 
 \section{The second family: the lattice values}\label{sec:second}
 
-In this section and the next $p=2k+2$, $p'=2k+1$, as in Section \ref{sec:setting}. The rule of the second family uses the series $V_j$ of \eqref{eq:V}. The paper \cite{K1} treats the first family only, so the facts about the $V_j$ that correspond to \cite[Sections 3 to 7]{K1} are proved here: in this section the $V_j$ are written as regularised double sums, which gives their size; in Section 9 they are written as constant terms, which gives Theorem \ref{thm:D}.
+In this section and the next $p=2k+2$, $p'=2k+1$, as in Section \ref{sec:setting}. The rule of the second family uses the series $V_j$ of \eqref{eq:V}. The paper \cite{K1} treats the first family only, so the facts about the $V_j$ that correspond to \cite[Sections 3 to 7]{K1} are proved here: in this section the $V_j$ are written as regularised double sums, which gives their size; in Section \ref{sec:second2} they are written as constant terms, which gives Theorem \ref{thm:D}.
 
 \subsection{Windows}
 As in \cite{K1} let $\Omega(r)=Q^r\gamma_r$ and $\Omega(-r)=-\gamma_r$ for $r\ge0$; so $\Omega(r)=\sum_{a=1}^{r}Q^{a(r+1-a)}$ for $r\ge1$, $\Omega(0)=0$, $\Omega(-1)=-1$, and $\Omega(M)$ has order $M$ for $M\ge1$. By Lemma \ref{lem:basic} (iv),
@@ -1438,7 +1438,207 @@ The proof of Proposition \ref{prop:summable} and Sections \ref{sec:collapse} and
 \end{equation}
 where $\mathfrak N_{r,\rho}[V]=\sum_{\kappa\ge0}Q^{-\kappa/2}V_\kappa(r,\rho)\,V_{-\kappa}/(Q)_\kappa$ is the sum $\mathfrak N_{r,\rho}$ of Section \ref{sec:rows} with the lattice values $V_{-\kappa}$ in place of $u_{-\kappa}$ (the polynomials $V_\kappa(r,\rho)$ are not to be confused with the series $V_j$), and $C$ is the matrix of Section \ref{sec:rows}: the first formula is that of $\Rl(F_1)$ in Proposition \ref{prop:matrix}, and the second is $-2$ times that of $\Rl(F_3)$ with the sign of $R_{\mathbf n}$ changed. For $k=1$ there is one term: $\Rl(F_2(1,1))=V_0$ and $\Rl(F_4(1,1))=-2Q^{-1}V_{-1}$, and \eqref{eq:rule24} holds as well ($C_{1,1}=1$, $\mathfrak N_{1,1}[V]=V_0$, $\mathfrak N_{2,1}[V]=Q^{-1/2}V_{-1}$).
 
-\todo{To be written: Section 9 (the constant terms of the second family: the recurrence, the two starting values, the rows and the folding; proofs of Theorems \ref{thm:D}, \ref{thm:E} and Proposition \ref{prop:maass2}; addenda v198 to v204), and Section 10 (computations, formalisation, concordance).}
+\section{The second family: constant terms, and the proof of Theorem \ref{thm:D}}\label{sec:second2}
+
+\subsection{The statement}
+Recall $\tilde\gamma_n=\sum_{b=0}^{n-1}Q^{b(2n-1-b)/2}$ for $n\ge1$ and $\tilde\gamma_0=0$, and let
+\begin{gather*}
+\widetilde L(x)=\sum_{n\ge1}\tilde\gamma_n\,x^n=\sum_{a,b\ge0}Q^{ab+b(b+1)/2}\,x^{a+b+1},\\
+\tilde y_\kappa=Q^{\kappa/2}\,\CT\bigl[\Theta(z)\,E(z)\,H_\kappa(z)\,\widetilde L(Q^{1/2}z)\bigr]\quad(\kappa\ge0).
+\end{gather*}
+So $\widetilde L$ is $L$ with the kernel $Q^{ab+b(b+1)/2}$ in place of $Q^{ab}$, and $\tilde\gamma_{n+1}=1+Q^n\tilde\gamma_n$ for $n\ge0$ (the term $b=0$ is $1$, and $b\to b+1$ in the others).
+
+\begin{theorem}\label{thm:Vct}
+For every $\kappa\ge0$,
+\[
+V_{-\kappa}=-\tfrac12\,Q^{\kappa/2}\,\CT\bigl[\Theta(z)\,E(z)\,H_\kappa(z)\,\widetilde L(Q^{1/2}z)\bigr].
+\]
+\end{theorem}
+
+This is the second statement of Theorem \ref{thm:B} with $\widetilde L$ in place of $L$. The proof follows \cite{K1}: both sides satisfy the same recurrence with step two (Lemma \ref{lem:yrec} and Lemma \ref{lem:calA} (i)), and their sizes for large $\kappa$ (Proposition \ref{prop:ysize} and \eqref{eq:Vsize}) fix the two free constants. From \cite{K1} we use, for $m\ge0$ and $j\in\Z$, $e_{m,j}=(Q^j)_m+Q^j(Q^{j+1})_m$ and $\varphi_m=\sum_{j\ge0}(-1)^jQ^{j(j+1)/2}\qbin{m+j}{j}$, and
+\begin{gather}
+\CT\bigl[\Theta\,H_m\,z^{m+2j}\bigr]=(-1)^jQ^{j(j-1)/2}\,e_{m,j},\qquad e_{m,j}=\frac{(1-Q^{m+2j})\,(Q)_{m+j-1}}{(Q)_j}\quad(j\ge1),\label{eq:emj}\\
+e_{m,0}=(Q)_m\ (m\ge1),\qquad e_{0,0}=2,\qquad\sum_{m\ge i}\qbin miQ^m\varphi_m=Q^i\quad(i\ge0)\notag
+\end{gather}
+(\cite[Lemma 4.1 (ii), (iii) and Lemma 4.2 (iii)]{K1}).
+
+\subsection{The recurrence}
+Let $\tilde x_m=Q^{m/2}\,\CT[\Theta\,H_m\,\widetilde L(Q^{1/2}z)]$ and $\widetilde G_i=\sum_{l\ge0}\tilde x_{i+l}/(Q)_l$.
+
+\begin{lemma}\label{lem:xt}
+\begin{itemize}
+\item[(i)] $\tilde x_m=Q^m\sum_{j\ge0}(-1)^jQ^{j(j+1)/2}\,e_{m,j}\,\tilde\gamma_{m+2j}$; so $\tilde x_m\in\Z[[Q]]$ and $\tilde x_m=O(Q^m)$.
+\item[(ii)] $\tilde x_{m+2}=Q^{m+2}\,\tilde x_m-Q\,\tilde x_{m+1}+2\,Q^{m+2}\,(Q)_m\,\varphi_m$ for every $m\ge0$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) As \cite[Lemma 4.2 (i)]{K1}, from \eqref{eq:emj}. (ii) Fix $m$ and write $\theta=Q^m$, $\xi=Q^j$ and $g_j=\tilde\gamma_{m+1+2j}$. By $\tilde\gamma_{n+1}=1+Q^n\tilde\gamma_n$,
+\[
+\tilde\gamma_{m+2j}=\frac{g_j-1}{\theta\xi^2},\qquad\tilde\gamma_{m+2+2j}=1+Q\theta\xi^2g_j,\qquad g_j=1+\theta\xi^2+Q^{-1}\theta^2\xi^4g_{j-1}\quad(j\ge1).
+\]
+Let $m\ge1$ and $\varepsilon_j=(-1)^jQ^{j(j+1)/2}(Q)_{m+j-1}/(Q)_j$. By \eqref{eq:emj}, $(-1)^jQ^{j(j+1)/2}$ times $e_{m,j}$, $e_{m+1,j}$, $e_{m+2,j}$ is $\varepsilon_j$ times $(1-\theta\xi^2)$, $(1-\theta\xi)(1-Q\theta\xi^2)$, $(1-\theta\xi)(1-Q\theta\xi)(1-Q^2\theta\xi^2)$, also for $j=0$. So, by (i),
+\begin{gather*}
+\mathcal C:=\frac{\tilde x_m}{\theta}-\frac{\tilde x_{m+1}}{Q\theta^2}-\frac{\tilde x_{m+2}}{Q^2\theta^2}=\sum_{j\ge0}\varepsilon_j\,c(\xi)\,g_j-\sum_{j\ge0}\varepsilon_j\,d(\xi),\\
+c(\xi)=\frac{1-\theta\xi^2}{\theta\xi^2}-\frac{(1-\theta\xi)(1-Q\theta\xi^2)}{\theta}-Q\xi^2(1-\theta\xi)(1-Q\theta\xi)(1-Q^2\theta\xi^2),\\
+d(\xi)=\frac{1-\theta\xi^2}{\theta\xi^2}+\frac{(1-\theta\xi)(1-Q\theta\xi)(1-Q^2\theta\xi^2)}{\theta}.
+\end{gather*}
+Let $\pi(\xi)=1+\xi-\theta\xi^2$, $\Phi_j=\varepsilon_j(1-\xi)\,\pi(\xi)/(\theta\xi^2)$ and $\Psi_j=\theta\xi^2\Phi_j$. Since $\varepsilon_{j+1}=-\varepsilon_jQ\xi(1-\theta\xi)/(1-Q\xi)$, we have $\Phi_{j+1}=-\varepsilon_j(1-\theta\xi)\,\pi(Q\xi)/(Q\theta\xi)$. There are two polynomial identities in $\xi$, $\theta$, $Q$ (checked by expansion):
+\begin{align*}
+\textup{(P1)}\quad&\theta\xi^2\,c(\xi)=(1-\xi)\,\pi(\xi)+Q^2\theta^2\xi^5(1-\theta\xi)\,\pi(Q\xi),\\
+\textup{(P2)}\quad&(1-\xi)\,\pi(\xi)-\theta\xi^2\,d(\xi)+2\xi^2(1-\theta\xi)=Q\theta\xi^3(1-\theta\xi)\,\pi(Q\xi).
+\end{align*}
+(P1) says $\varepsilon_jc(\xi)=\Phi_j-Q^3\theta^2\xi^4\Phi_{j+1}$, and $Q^3\theta^2\xi^4$ is the factor $Q^{-1}\theta^2(Q\xi)^4$ of $g_j$ in $g_{j+1}$. As $\Phi_0=0$,
+\[
+\sum_{j\ge0}\varepsilon_j\,c(\xi)\,g_j=\sum_{j\ge1}\Phi_j\,\bigl(g_j-Q^{-1}\theta^2\xi^4g_{j-1}\bigr)=\sum_{j\ge1}\Phi_j\,(1+\theta\xi^2).
+\]
+(P2) says $\Phi_j(1+\theta\xi^2)-\varepsilon_jd(\xi)+2\varepsilon_j(1-\theta\xi)/\theta=(\Psi_j-\Psi_{j+1})/\theta$, for $j=0$ too. Summed over $j\ge0$: $\mathcal C+2\theta^{-1}\sum_j\varepsilon_j(1-\theta\xi)=\Psi_0/\theta=0$. And $\varepsilon_j(1-\theta\xi)=(Q)_m(-1)^jQ^{j(j+1)/2}\qbin{m+j}{j}$. So $\mathcal C=-2\theta^{-1}(Q)_m\varphi_m$, which is (ii) multiplied by $-Q^{-2}\theta^{-2}$. All sums over $j$ converge: the $j$-th terms have order at least $j(j+1)/2-2j$.
+
+For $m=0$: $e_{0,j}=1+\xi$ for every $j\ge0$, $e_{1,j}=1-Q\xi^2$, $e_{2,j}=(1-Q\xi)(1-Q^2\xi^2)$. The computation is the same with $\varepsilon^\circ_j=(-1)^jQ^{j(j+1)/2}$ in place of $\varepsilon_j(1-\xi)$ and with (P1), (P2) at $\theta=1$ divided by $1-\xi$; now $\Phi_j=\varepsilon^\circ_j\pi(\xi)/\xi^2$, $\Psi_j=\xi^2\Phi_j$, $\Phi_0=\Psi_0=\pi(1)=1$ and $g_0=\tilde\gamma_1=1$, so $\sum_j\varepsilon^\circ_jc\,g_j=\Phi_0g_0+\sum_{j\ge1}\Phi_j(1+\xi^2)=-\Phi_0+\sum_{j\ge0}\Phi_j(1+\xi^2)$ and $\mathcal C+2\varphi_0=-\Phi_0+\Psi_0=0$.
+\end{proof}
+
+\begin{lemma}\label{lem:yrec}
+\begin{itemize}
+\item[(i)] $\widetilde G_i=\sum_{\kappa=0}^{i}\qbin i\kappa(-1)^{i-\kappa}Q^{(i-\kappa)(i-\kappa+1)/2}\,\tilde y_\kappa$, and $\tilde y_\kappa=\sum_{i=0}^{\kappa}\qbin\kappa iQ^{\kappa-i}\widetilde G_i$; so $\tilde y_\kappa\in\Z[[Q]]$ and $\tilde y_\kappa=O(Q^\kappa)$.
+\item[(ii)] $\widetilde G_{i+2}+(Q+Q^{i+2})\,\widetilde G_{i+1}-Q^{i+2}\,\widetilde G_i=2\,Q^{i+2}\,(Q)_i$ for every $i\ge0$.
+\item[(iii)] $\tilde y_{\kappa+2}=(Q^2+Q^{\kappa+2})\,\tilde y_\kappa+2\,Q^{\kappa+2}$ for every $\kappa\ge0$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) The proof of \cite[Lemma 4.4]{K1} multiplies an identity of $\Q[w][z,z^{-1}][[Q^{1/2}]]$ by $\Theta(z)L(Q^{1/2}z)$ and takes the constant term; it uses of $L$ only that $L(Q^{1/2}z)$ is an element of $\mathcal R$. So it holds with $\widetilde L$, which is the first formula. The second is its inverse, as in the proof of \cite[Proposition 4.6]{K1}; with Lemma \ref{lem:xt} (i), $\widetilde G_i\in\Z[[Q]]$ and $\widetilde G_i=O(Q^i)$.
+
+(ii) By Lemma \ref{lem:xt} (ii), $\widetilde G_{i+2}=\sum_l\bigl(Q^{i+l+2}\tilde x_{i+l}-Q\tilde x_{i+l+1}+2Q^{i+l+2}(Q)_{i+l}\varphi_{i+l}\bigr)/(Q)_l$. With $Q^l/(Q)_l=1/(Q)_l-1/(Q)_{l-1}$, $\sum_lQ^l\tilde x_{i+l}/(Q)_l=\widetilde G_i-\widetilde G_{i+1}$. With $(Q)_{i+l}/(Q)_l=(Q)_i\qbin{i+l}{i}$ and the last formula of \eqref{eq:emj}, the third sum is $2Q^{i+2}(Q)_i$.
+
+(iii) Let $U(w)=\sum_\kappa\tilde y_\kappa w^\kappa/(Q)_\kappa$, $e(w)=1/(Qw)_\infty$ and $W=U/e=\sum_i\widetilde G_iw^i/(Q)_i$ (by (i)); let $Tf(w)=f(Qw)$ and $D=(1-T)/w$, so that $D(w^\kappa/(Q)_\kappa)=w^{\kappa-1}/(Q)_{\kappa-1}$, $TD=Q^{-1}DT$, $Te=(1-Qw)e$ and $D(eW)=e\,(D+QT)W$. Comparing coefficients of $w^\kappa/(Q)_\kappa$, the claim for all $\kappa$ is $(D^2-Q^2-Q^2T)U=2Q^2e$, that is $\mathcal LW=2Q^2$ with
+\[
+\mathcal L=(D+QT)^2-Q^2-Q^2(1-Qw)T=D^2+(1+Q)DT+Q^2T^2-Q^2-Q^2T+Q^3wT .
+\]
+The coefficient of $w^i/(Q)_i$ in $\mathcal LW=2Q^2$ is, for $i\ge0$ (with $\widetilde G_{-1}=0$),
+\[
+\widetilde G_{i+2}+(1+Q)Q^{i+1}\widetilde G_{i+1}+(Q^{2i+2}-Q^2-Q^{i+2})\widetilde G_i+Q^{i+2}(1-Q^i)\widetilde G_{i-1}=2Q^2\delta_{i,0} .
+\]
+Let $\Delta_i=\widetilde G_{i+2}+(Q+Q^{i+2})\widetilde G_{i+1}-Q^{i+2}\widetilde G_i-2Q^{i+2}(Q)_i$. The left side minus the right side is $\Delta_0$ for $i=0$ and $\Delta_i+(Q^{i+1}-Q)\Delta_{i-1}$ for $i\ge1$; the inhomogeneous terms cancel because $Q^{i+2}(Q)_i+(Q^{i+1}-Q)Q^{i+1}(Q)_{i-1}=0$. By (ii) every $\Delta_i$ is $0$.
+\end{proof}
+
+\subsection{The size}
+Let $E(z)=\sum_iE_iz^i$ and $E(z)\widetilde L(Q^{1/2}z)=\sum_Nf_Nz^N$, and
+\begin{gather*}
+S(i)=\sum_{j\ge0}(-1)^jQ^{j(j+1)/2+ji},\qquad\mathfrak r=\sum_{i\ge1}\frac{Q^{i(i+1)/2}}{1-Q^i},\\
+a^+(N)=\Qi^2\,Q^{-N/2}f_N\quad(N\ge1),\qquad a^-(N)=\Qi^2\,Q^{-N/2}f_{-N}\quad(N\ge0).
+\end{gather*}
+By \cite[Lemma 6.1 (i)]{K1}, $E_i=E_{-i}=Q^{|i|/2}S(|i|)/\Qi^2$, and $S(i)=1+O(Q^{i+1})$.
+
+\begin{lemma}\label{lem:ELt}
+\begin{itemize}
+\item[(i)] $a^+(N)=N+\mathfrak r+O(Q^N)$ for $N\ge1$, and $a^-(N)=\mathfrak r+O(Q^{N+2})$ for $N\ge0$.
+\item[(ii)] $\mathfrak r=\mathfrak D(Q)-\mathfrak D(Q^2)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) $f_N=\sum_{n\ge1}\tilde\gamma_nQ^{n/2}E_{N-n}$, and $Q^{n/2}Q^{|N-n|/2}$ is $Q^{N/2}$ for $n\le N$ and $Q^{N/2}Q^{n-N}$ for $n>N$. So
+\[
+a^+(N)=\sum_{n=1}^{N}\tilde\gamma_n\,S(N-n)+\sum_{d\ge1}\tilde\gamma_{N+d}\,Q^d\,S(d).
+\]
+Write $\tilde\gamma_n=1+\rho_n$ with $\rho_n=\sum_{b=1}^{n-1}Q^{b(2n-1-b)/2}=O(Q^{n-1})$; then $\sum_{n\ge1}\rho_n=\sum_{b\ge1}\sum_{n>b}Q^{b(2n-1-b)/2}=\mathfrak r$. In the first sum the part with $j=0$ of $S$ is $\sum_{n=1}^{N}\tilde\gamma_n=N+\mathfrak r+O(Q^N)$. The part with a fixed $j\ge1$ is $(-1)^jQ^{j(j+1)/2}\sum_{d=0}^{N-1}(1+\rho_{N-d})Q^{jd}=(-1)^jQ^{j(j+1)/2}/(1-Q^j)+O(Q^N)$. The second sum is $\sum_{d\ge1}Q^dS(d)+O(Q^{N+1})$, and
+\[
+\sum_{d\ge1}Q^d\,S(d)=\sum_{j\ge0}(-1)^jQ^{j(j+1)/2}\,\frac{Q^{j+1}}{1-Q^{j+1}}=-\sum_{i\ge1}\frac{(-1)^iQ^{i(i+1)/2}}{1-Q^i},
+\]
+which cancels the parts with $j\ge1$ of the first sum. Next $f_{-N}=\sum_n\tilde\gamma_nQ^{n/2}E_{N+n}$, so $a^-(N)=\sum_{n\ge1}\tilde\gamma_nQ^nS(N+n)=\widetilde L(Q)+O(Q^{N+2})$, and $\widetilde L(Q)=\sum_{a,b\ge0}Q^{ab+b(b+1)/2+a+b+1}=\sum_{b\ge0}Q^{(b+1)(b+2)/2}/(1-Q^{b+1})=\mathfrak r$.
+
+(ii) $\mathfrak r=\sum_{i\ge1,\,t\ge0}Q^{i(i+1+2t)/2}$ and $\mathfrak D(Q)-\mathfrak D(Q^2)=\sum_nQ^n/(1-Q^{2n})=\sum_{n\ge1,\ h\ge1\text{ odd}}Q^{nh}$. For odd $i$ put $h=i$, $n=(i+1+2t)/2$; for even $i$ put $n=i/2$, $h=i+1+2t$. This is a bijection from the pairs $(i,t)$ onto the pairs $(n,h)$: the first case gives the pairs with $h<2n$, the second those with $h>2n$.
+\end{proof}
+
+\begin{proposition}\label{prop:ysize}
+$Q^{-\kappa}\,\tilde y_\kappa=\kappa-2\,\mathfrak D(Q^2)+O(Q^\kappa)$ for every $\kappa\ge1$.
+\end{proposition}
+
+\begin{proof}
+As in the proof of \cite[Proposition 6.2]{K1}: $\tilde y_\kappa=Q^{\kappa/2}\sum_Nf_N\CT[\Theta H_\kappa z^N]$, and by \eqref{eq:emj} and the invariance of $\Theta$ and $H_\kappa$ under $z\to1/z$ the constant term is $(-1)^jQ^{j(j-1)/2}e_{\kappa,j}$ for $N=\pm(\kappa+2j)$, $j\ge0$, and $0$ otherwise. So
+\[
+\Qi^2\,Q^{-\kappa}\tilde y_\kappa=\sum_{j\ge0}(-1)^jQ^{j(j+1)/2}\,e_{\kappa,j}\,\bigl(a^+(\kappa+2j)+a^-(\kappa+2j)\bigr).
+\]
+Here $e_{\kappa,j}=(\Qi/(Q)_j)(1+O(Q^\kappa))$ and, by Lemma \ref{lem:ELt}, $a^+(\kappa+2j)+a^-(\kappa+2j)=\kappa+2j+2\mathfrak r+O(Q^\kappa)$. With $\sum_j(-1)^jQ^{j(j+1)/2}/(Q)_j=\Qi$ and $\sum_j(-1)^jjQ^{j(j+1)/2}/(Q)_j=-\Qi\,\mathfrak D(Q)$ \cite[(2.5)]{K1},
+\[
+\Qi\,Q^{-\kappa}\tilde y_\kappa=\Qi\bigl(\kappa+2\mathfrak r-2\mathfrak D(Q)\bigr)+O(Q^\kappa),
+\]
+and $2\mathfrak r-2\mathfrak D(Q)=-2\mathfrak D(Q^2)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:Vct}]
+Let $\eta_\kappa=Q^{-\kappa}\tilde y_\kappa$ and $a_\kappa=-\mathcal A_{-\kappa}=-2Q^{-\kappa}V_{-\kappa}$; these are power series (Lemma \ref{lem:yrec} (i), Corollary \ref{cor:V}). By Lemma \ref{lem:yrec} (iii), $\eta_{\kappa+2}=(1+Q^\kappa)\eta_\kappa+2$, and by Lemma \ref{lem:calA} (i) at $j=-\kappa$, $a_{\kappa+2}=(1+Q^\kappa)a_\kappa+2$. So $d_\kappa=\eta_\kappa-a_\kappa$ satisfies $d_{\kappa+2}=(1+Q^\kappa)d_\kappa$:
+\[
+d_{2m}=d_0\prod_{i=0}^{m-1}(1+Q^{2i}),\qquad d_{2m+1}=d_1\prod_{i=0}^{m-1}(1+Q^{2i+1}).
+\]
+By Proposition \ref{prop:ysize} and \eqref{eq:Vsize}, $d_\kappa=O(Q^\kappa)$ for $\kappa\ge1$. The two products are power series with constant term $2$ (for $m\ge1$) and $1$. If $d_0\ne0$, then $d_{2m}$ has the order of $d_0$ for every $m\ge1$, against $d_{2m}=O(Q^{2m})$; so $d_0=0$, in the same way $d_1=0$, and then every $d_\kappa$ is $0$.
+\end{proof}
+
+\subsection{The rows and the folding}
+
+\begin{lemma}\label{lem:fold2}
+Let $k\ge1$, $1\le\ell\le k$, $\beta=p'-2\ell$, $0\le j\le k$ and $\alpha=2k-2j$. Then, for the cone sums of $p=2k+2$, $p'=2k+1$ and with $n=a+b+1$,
+\[
+Q^{j/2}\,\Nm_{(\alpha,\beta)}(Q)=\sum_{a,b\ge0}Q^{ab+b(b+1)/2+n/2}\bigl(b_\beta(n+j)-b_\beta(n-j-2)\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+As for Lemma \ref{lem:fold}. Write the points as $X=2pn_0+\alpha$, $Y=2p'\nu+\beta$. For $a,b\ge0$ attach to the two terms the points
+\begin{center}
+\begin{tabular}{l|l|l|l}
+term & $m$ & $X$ & $|Y|$\\\hline
+$b_\beta(n+j)$ & $n+j$ & $-(2pb+p+2j+2)$ & $2a+2pb+p+2j+3$\\
+$-b_\beta(n-j-2)$ & $n-j-2$ & $2pb+\alpha$ & $2a+2pb+\alpha+1$
+\end{tabular}
+\end{center}
+with $Y=\pm|Y|$, the sign being the one for which $Y\equiv\beta\pmod{2p'}$.
+
+\emph{Exponents.} For both rows
+\[
+8pp'\Bigl(ab+\frac{b(b+1)}2+\frac{n-j}2+\frac{m(m+2)}{2p'}+\frac{(p'-2)^2-\beta^2}{8p'}\Bigr)=pY^2-p'X^2+p'\alpha^2-p\beta^2 .
+\]
+The quadratic part of $8pp'\,ab+4pp'\,b^2+4p\,n^2$ is $4pa^2+8p(p'+1)ab+4p(p'+1)b^2=p(2a+2pb)^2-p'(2pb)^2$, because $p'+1=p$. With $m=n+c$ ($c=j$ or $c=-j-2$) the linear part is $4p(p+2c+3)\,a+8p(p+c+1)\,b$, which is the linear part of $p|Y|^2-p'|X|^2$ for $|Y|=2a+2pb+y_0$, $|X|=2pb+x_0$ exactly when $y_0=p+2c+3$ and $x_0=p+2c+2$. The constant terms agree; with $p=p'+1$ and $\alpha=p'-1-2j$ this is a polynomial identity in $p'$ and $j$, checked by expansion.
+
+\emph{The cone.} In both rows $|Y|-|X|=2a+1$, so every point has $|X|<|Y|$; and $X$ is even and $Y$ is odd, so the cone has no point with $|X|=|Y|$. All weights are $1$.
+
+\emph{One to one.} In both rows $X\equiv\alpha\pmod{2p}$, since $-(p+2j+2)=\alpha-2p$, and $|Y|=2(m+1)+p'+2p'b$; so $|Y|\equiv\pm\beta\pmod{2p'}$ if and only if $m+1\equiv\pm\ell\pmod{p'}$, that is, if and only if $b_\beta(m)\ne0$. Conversely a point of the cone with $X\ge0$ is the second row with $b=(X-\alpha)/(2p)$, a point with $X<0$ is the first row with $b=(-X-2p+\alpha)/(2p)\ge0$, and $a=(|Y|-|X|-1)/2\ge0$ is an integer.
+
+\emph{Signs.} As in the proof of Lemma \ref{lem:fold}: with $m+1=p't+r'$, $0<r'<p'$, the sign of $b_\beta(m)$ is $(-1)^t$ and $\nu=\mp(t+b+1)$; in the second row $n_0=b$ and $(-1)^{\nu+n_0}=(-1)^{t+1}$, in the first row $n_0=-b-1$ and $(-1)^{\nu+n_0}=(-1)^t$.
+\end{proof}
+
+Against Lemma \ref{lem:fold}: there the kernel is $Q^{ab}$, the sum is symmetric in $a$ and $b$, and the diagonal is the edge of the cone with the weight $\frac12$; here the kernel is $Q^{ab+b(b+1)/2}$, the quadrant is the whole cone, and the edge is empty.
+
+\begin{theorem}\label{thm:rows2}
+Let $k\ge1$, $1\le r\le k+1$ and $1\le\ell\le k$. Then, with the cone sums of $p=2k+2$, $p'=2k+1$,
+\[
+\sum_{\rho=1}^{k}C_{\ell,\rho}\;\mathfrak N_{r,\rho}[V]=-\tfrac12\,Q^{(r-1)/2}\,\Nm_{(2k+2-2r,\;2k+1-2\ell)}(Q).
+\]
+\end{theorem}
+
+\begin{proof}
+The proof of Lemma \ref{lem:double} (i) uses Theorem \ref{thm:B} only in the form $Q^{-\kappa/2}u_{-\kappa}=-\frac12\CT[\Theta EH_\kappa L(Q^{1/2}z)]$, together with the order of $u_{-\kappa}$ and Lemma \ref{lem:moments}. With Theorem \ref{thm:Vct} and Corollary \ref{cor:V} in their place, and $\tilde\gamma_n$ for $\gamma_n$ (a polynomial with constant term $1$, like $\gamma_n$), it gives $\mathfrak N_{r,\rho}[V]=-\frac12\sum_{n\ge1}\tilde\gamma_nQ^{n/2}\CT[z^nE\,G_{r,\rho}]$. Lemma \ref{lem:double} (ii) does not contain the lattice values. Hence
+\[
+\sum_\rho C_{\ell,\rho}\,\mathfrak N_{r,\rho}[V]=-\tfrac12\sum_{a,b\ge0}Q^{ab+b(b+1)/2+n/2}\bigl(b_\beta(n+r-1)-b_\beta(n-r-1)\bigr),
+\]
+and Lemma \ref{lem:fold2} with $j=r-1$, $\alpha=2k+2-2r$ gives the claim.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:D}]
+By \eqref{eq:rule24} and Theorem \ref{thm:rows2} with $r=1$: $\Rl(F_2(k,\ell))=-\frac12\Nm_{(2k,\beta)}$. With $r=k+1$: $\Rl(F_4(k,\ell))=-2Q^{-k/2}\cdot(-\frac12Q^{k/2})\Nm_{(0,\beta)}=\Nm_{(0,\beta)}$.
+\end{proof}
+
+\begin{corollary}\label{cor:hecke}
+For the cone sums of $p=4$, $p'=3$: $\Nm_{(2,1)}(Q)=\sigma^*(Q^2)$ and $\Nm_{(0,1)}(Q)=\sigma(-Q)$, that is, the two formulas after Theorem \ref{thm:D} hold.
+\end{corollary}
+
+\begin{proof}
+Theorem \ref{thm:D} for $k=1$, with $\Rl(F_2(1,1))=V_0=-\frac12\sigma^*(Q^2)$ and $\Rl(F_4(1,1))=-2Q^{-1}V_{-1}=\sigma(-Q)$; in \eqref{eq:Nm}, $X=8n+\alpha$ and $Y=6\nu+1$.
+\end{proof}
+
+The proof of Corollary \ref{cor:hecke} is not circular: the series $V_0$ and $V_{-1}$ are defined by \eqref{eq:V} through $\sigma^*$ and $\sigma$, and Theorem \ref{thm:Vct} identifies them with constant terms by the recurrence and the sizes; no Bailey pair and no arithmetic of a quadratic field enters. In the proof of Proposition \ref{prop:ysize} the constant comes out as $\mathfrak D(Q)-\mathfrak D(Q^2)$ by Lemma \ref{lem:ELt} (ii), which is the theorem of Sylvester that a number is a sum of consecutive positive integers in as many ways as it has odd divisors.
+
+\todo{To be written: the proofs of Theorem \ref{thm:E} and Proposition \ref{prop:maass2} (addenda v202 to v204, with the answers to the reading requests L6 and L7), and the last section (computations, formalisation, concordance).}
 
 \begin{thebibliography}{99}
 \bibitem{ABF} G. E. Andrews, R. J. Baxter, P. J. Forrester, Eight-vertex SOS model and generalized Rogers--Ramanujan-type identities, J. Stat. Phys. 35 (1984), 193--266.
