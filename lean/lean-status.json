@@ -11397,11 +11397,19 @@
    "v": 246,
    "kind": "Theorem",
    "label": "267",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "gcd, and M97 only in the direction zero ⇒ p = 5": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.Z3.theorem267_full",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z3M97.lean",
+     "line": 150,
+     "scope": "**Theorem 267** (v246), with the equivalence of Observation M97. Let `m = p^a` be an odd prime power, `ζ` a primitive `m`-th root of unity, `η = ζ^{(m+1)/2}`. Then `gcd(Q_m, Q*_m)` is `u + 1` for `m = 3` (`Q_3 = Q*_3 = u + 1`), `(u − η)(u − η⁻¹)` for `p = 5` (`Q_m = (u − η)(u − η⁻¹)G`, `Q*_m = (u − η)(u − η⁻¹)G*`, `G ⟂ G*`), and `1` for `p ≥ 7` or `p = 3`, `a ≥ 2`. Consequently Observation M97 (a) and (b) hold for every odd prime power `m`: for `ζ = e^{2πih/m}`, `gcd(h, m) = 1`, on `|z| = 1` with `|w| < 1`, `A(h/m; z) = 0` if and only if `p = 5` and either (`z = 1`, `h ≡ ±2 (mod 5)`) or (`z = ζ`, `h ≡ ±1 (mod 5)`); and `W_j = A(h/m; ζ^j) = 0` if and only if `p = 5` and either (`j ≡ 0 (mod m)`, `h ≡ ±2`) or (`j ≡ 1 (mod m)`, `h ≡ ±1`)."
+    },
     {
      "name": "MockTheta.Z3.theorem267",
      "part": "gcd, and M97 only in the direction zero ⇒ p = 5",
