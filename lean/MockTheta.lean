@@ -520,3 +520,6 @@ public import MockTheta.M5K11
 public import MockTheta.M5K12
 public import MockTheta.M5Theorem119
 public import MockTheta.M5Dagger
+public import MockTheta.M6Formal
+public import MockTheta.M6Eval
+public import MockTheta.M6Cor26

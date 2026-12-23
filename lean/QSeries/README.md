@@ -145,6 +145,8 @@ RogersRamanujan, never `MockTheta`.
   modulo Φ₁₄₀ (`cyPev_phi140`), with 2cos(πn/70) and √5 written in powers of ζ₁₄₀.
 - `ThetaSign.lean`: the signed theta series Σ(−1)^s e^{πiz(Ns+a)²/(2N)}, its S-transformation
   (Poisson summation), the cosine form, and η(−1/t) = (−it)^{1/2}η(t).
+- `LaurentEvalExpand.lean`: evaluation commutes with the substitution X ↦ X^N
+  (`LEv.expandL_iff`: `LEv (expandL N f) s v B ↔ LEv f (s ^ N) v B`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 

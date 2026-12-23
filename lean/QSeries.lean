@@ -79,6 +79,7 @@ public import QSeries.Analytic.RectSum
 public import QSeries.Analytic.HankelLift
 public import QSeries.Modular.CycloCheck
 public import QSeries.Modular.ThetaSign
+public import QSeries.Analytic.LaurentEvalExpand
 
 /-!
 # QSeries
