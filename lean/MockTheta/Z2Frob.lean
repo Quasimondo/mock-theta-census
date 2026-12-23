@@ -6,6 +6,7 @@ public import MockTheta.LemmaP135
 public import Mathlib.LinearAlgebra.Matrix.CharP
 public import Mathlib.Algebra.CharP.Lemmas
 public import Mathlib.Data.Nat.Choose.Lucas
+public import Mathlib.RingTheory.Polynomial.Dickson
 import Mathlib.Tactic
 
 /-!
@@ -348,6 +349,135 @@ theorem zf_P334_2 {p a r : ℕ} (hp : p.Prime) (hp2 : p ≠ 2) (hr : ¬ p ∣ r)
     exact e
 
 end Red
+
+section RealSub
+
+lemma zf_qChoose_natDegree : ∀ n k : ℕ, (qChoose (X : ℤ[X]) n k).natDegree ≤ k * (n - k)
+  | _, 0 => by simp [qChoose_zero]
+  | 0, k + 1 => by simp [qChoose]
+  | n + 1, k + 1 => by
+    rw [qChoose_succ_succ]
+    refine (natDegree_add_le _ _).trans (max_le ?_ ?_)
+    · exact (zf_qChoose_natDegree n k).trans (by
+        rw [show n + 1 - (k + 1) = n - k by omega]; exact Nat.mul_le_mul_right _ (by omega))
+    · rcases lt_or_ge n (k + 1) with h | h
+      · rw [qChoose_eq_zero_of_lt h, mul_zero, natDegree_zero]; exact Nat.zero_le _
+      · refine natDegree_mul_le.trans ?_
+        rw [natDegree_X_pow]
+        have := zf_qChoose_natDegree n (k + 1)
+        have e : (k + 1) * (n + 1 - (k + 1)) = (k + 1) + (k + 1) * (n - (k + 1)) := by
+          rw [show n + 1 - (k + 1) = (n - (k + 1)) + 1 by omega]; ring
+        omega
+
+lemma zf_qChoose_eval (q : ℂ) (n k : ℕ) :
+    eval₂ (Int.castRingHom ℂ) q (qChoose (X : ℤ[X]) n k) = qChoose q n k := by
+  rw [← coe_eval₂RingHom, map_qChoose, coe_eval₂RingHom, eval₂_X]
+
+/-- The Gaussian binomial is palindromic. -/
+lemma zf_qChoose_reflect {n k : ℕ} (hk : k ≤ n) :
+    reflect (k * (n - k)) (qChoose (X : ℤ[X]) n k) = qChoose X n k := by
+  apply Polynomial.map_injective (Int.castRingHom ℂ) (RingHom.injective_int _)
+  rw [← reflect_map]
+  apply eq_of_infinite_eval_eq
+  refine Set.Infinite.mono (s := {0}ᶜ) (fun q hq ↦ ?_) (Set.finite_singleton 0).infinite_compl
+  have hq : q ≠ 0 := hq
+  have : Invertible q⁻¹ := invertibleOfNonzero (inv_ne_zero hq)
+  have h := eval₂_reflect_mul_pow (RingHom.id ℂ) q⁻¹ (k * (n - k))
+    ((qChoose (X : ℤ[X]) n k).map (Int.castRingHom ℂ))
+    (by rw [natDegree_map_eq_of_injective (RingHom.injective_int _)]
+        exact zf_qChoose_natDegree n k)
+  rw [invOf_eq_inv, inv_inv, eval₂_id, eval₂_id, eval_map, zf_qChoose_eval, inv_pow] at h
+  change eval q _ = eval q _
+  rw [eval_map, zf_qChoose_eval, ← MockTheta.RS.qChoose_inv hq n k hk, ← h]
+  field_simp
+
+/-- A palindromic polynomial of degree `≤ 2D` takes the value `η^D y` with `y ∈ ℤ[η + η⁻¹]`. -/
+lemma zf_pal (P : ℤ[X]) (D : ℕ) (hdeg : P.natDegree ≤ 2 * D)
+    (hsym : ∀ j ≤ 2 * D, P.coeff j = P.coeff (2 * D - j)) {η : ℂ} (hη : η ≠ 0) :
+    ∃ y ∈ Algebra.adjoin ℤ {η + η⁻¹}, aeval η P = η ^ D * y := by
+  set A := Algebra.adjoin ℤ {η + η⁻¹}
+  have hdk : ∀ k : ℕ, η ^ k + η⁻¹ ^ k ∈ A := fun k ↦ by
+    rw [← dickson_one_one_eval_add_inv η η⁻¹ (mul_inv_cancel₀ hη) k,
+      show dickson 1 (1 : ℂ) k = (dickson 1 (1 : ℤ) k).map (Int.castRingHom ℂ) by
+        rw [map_dickson, map_one], eval_map]
+    change _ ∈ Algebra.adjoin ℤ {η + η⁻¹}
+    rw [Algebra.adjoin_singleton_eq_range_aeval]
+    exact ⟨dickson 1 (1 : ℤ) k, by rw [AlgHom.toRingHom_eq_coe, RingHom.coe_coe, aeval_def,
+      algebraMap_int_eq]⟩
+  refine ⟨(P.coeff D : ℂ) + ∑ j ∈ range D, (P.coeff j : ℂ) * (η ^ (D - j) + η⁻¹ ^ (D - j)),
+    A.add_mem (A.intCast_mem _)
+      (A.sum_mem fun j _ ↦ A.mul_mem (A.intCast_mem _) (hdk _)), ?_⟩
+  rw [aeval_eq_sum_range' (n := 2 * D + 1) (by omega)]
+  rw [show 2 * D + 1 = D + (D + 1) by omega, sum_range_add, sum_range_succ', add_zero]
+  have hrefl : ∑ k ∈ range D, P.coeff (D + (k + 1)) • η ^ (D + (k + 1)) =
+      ∑ j ∈ range D, P.coeff j • η ^ (2 * D - j) := by
+    rw [← sum_range_reflect]
+    refine sum_congr rfl fun j hj ↦ ?_
+    have hj := mem_range.1 hj
+    rw [show D + (D - 1 - j + 1) = 2 * D - j by omega, hsym j (by omega)]
+  rw [hrefl, mul_add, mul_sum]
+  have hterm : ∀ j ∈ range D, η ^ D * ((P.coeff j : ℂ) * (η ^ (D - j) + η⁻¹ ^ (D - j))) =
+      P.coeff j • η ^ j + P.coeff j • η ^ (2 * D - j) := fun j hj ↦ by
+    have hj := mem_range.1 hj
+    have e1 : η ^ D = η ^ j * η ^ (D - j) := by rw [← pow_add]; congr 1; omega
+    have e2 : η ^ (2 * D - j) = η ^ D * η ^ (D - j) := by rw [← pow_add]; congr 1; omega
+    rw [zsmul_eq_mul, zsmul_eq_mul, e2, e1, inv_pow]
+    field_simp
+    ring
+  rw [sum_congr rfl hterm, sum_add_distrib, zsmul_eq_mul]
+  ring
+
+lemma zf_dk_mem {ζ : ℂ} (hζ : ζ ≠ 0) (k : ℕ) :
+    ζ ^ k + ζ⁻¹ ^ k ∈ Algebra.adjoin ℤ {ζ + ζ⁻¹} := by
+  rw [← dickson_one_one_eval_add_inv ζ ζ⁻¹ (mul_inv_cancel₀ hζ) k,
+    show dickson 1 (1 : ℂ) k = (dickson 1 (1 : ℤ) k).map (Int.castRingHom ℂ) by
+      rw [map_dickson, map_one], eval_map, Algebra.adjoin_singleton_eq_range_aeval]
+  exact ⟨dickson 1 (1 : ℤ) k, by rw [AlgHom.toRingHom_eq_coe, RingHom.coe_coe, aeval_def,
+    algebraMap_int_eq]⟩
+
+/-- `c_i ∈ ℤ[ζ + ζ⁻¹]` (Lemma P334 (1)). -/
+lemma zf_cQ_realsub {m : ℕ} {ζ : ℂ} (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) {i : ℕ}
+    (hi : i ≤ (m - 1) / 2) : zf_cQ m ζ i ∈ Algebra.adjoin ℤ {ζ + ζ⁻¹} := by
+  obtain ⟨d, rfl⟩ := hodd
+  have hd : (2 * d + 1 - 1) / 2 = d := by omega
+  rw [hd] at hi
+  have h0 : ζ ≠ 0 := hζ.ne_zero (by omega)
+  set η := ζ ^ (d + 1) with hηdef
+  have hη0 : η ≠ 0 := pow_ne_zero _ h0
+  have hη2 : η ^ 2 = ζ := by
+    rw [← pow_mul, show (d + 1) * 2 = (2 * d + 1) + 1 by ring, pow_succ, hζ.pow_eq_one, one_mul]
+  set n := 2 * d - i
+  set N := i * (n - i)
+  set G := qChoose (X : ℤ[X]) n i
+  have hG : reflect N G = G := zf_qChoose_reflect (n := n) (k := i) (by omega)
+  have hGd : G.natDegree ≤ N := zf_qChoose_natDegree n i
+  obtain ⟨y, hy, hHy⟩ := zf_pal (expand ℤ 2 G) N
+    (by rw [natDegree_expand, mul_comm]; exact Nat.mul_le_mul_left 2 hGd)
+    (fun j hj ↦ by
+      rw [coeff_expand two_pos, coeff_expand two_pos]
+      by_cases h2 : 2 ∣ j
+      · simp only [h2, show 2 ∣ 2 * N - j by omega, ite_true]
+        conv_lhs => rw [← hG, coeff_reflect, revAt_le (by omega)]
+        congr 1; omega
+      · simp only [h2, show ¬ 2 ∣ 2 * N - j by omega, ite_false])
+    hη0
+  have hHe : aeval η (expand ℤ 2 G) = qChoose ζ n i := by
+    rw [expand_aeval, hη2, aeval_def, algebraMap_int_eq, zf_qChoose_eval]
+  have hc : zf_cQ (2 * d + 1) ζ i = y := by
+    rw [zf_cQ, hd, show 2 * d + 1 - 1 - i = n by omega, ← hHe, hHy, ← hη2, ← pow_mul, ← pow_mul,
+      ← pow_mul]
+    have he : η ^ (2 * (i ^ 2 + i)) * η ^ (2 * (d * i)) * η ^ N = 1 := by
+      rw [← pow_add, ← pow_add, show 2 * (i ^ 2 + i) + 2 * (d * i) + N = (2 * d + 1) * (2 * i) by
+        simp only [N, n]; zify [show i ≤ 2 * d - i by omega, show i ≤ 2 * d by omega]; ring,
+        hηdef, ← pow_mul, show (d + 1) * ((2 * d + 1) * (2 * i)) = (2 * d + 1) * ((d + 1) * (2 * i))
+          by ring, pow_mul, hζ.pow_eq_one, one_pow]
+    linear_combination y * he
+  rw [hc]
+  refine Algebra.adjoin_le (Set.singleton_subset_iff.2 ?_) hy
+  have := zf_dk_mem h0 (d + 1)
+  rwa [inv_pow] at this
+
+end RealSub
 
 section P334one
 
@@ -1350,6 +1480,46 @@ lemma zf_lucas (p : ℕ) [Fact p.Prime] (A B : ℕ) : ∀ j : ℕ,
     rw [h1, h1, h2, h2, Nat.choose_self, one_mul]
     exact zf_lucas p A B j
 
+lemma zf_sum_trunc {M : Type*} [AddCommMonoid M] (f : ℕ → M) {n N : ℕ} (hn : n ≤ N)
+    (h : ∀ i, n ≤ i → i < N → f i = 0) : ∑ i ∈ range N, f i = ∑ i ∈ range n, f i := by
+  rw [← sum_range_add_sum_Ico _ hn, sum_eq_zero (fun i hi ↦ h i (mem_Ico.1 hi).1 (mem_Ico.1 hi).2),
+    add_zero]
+
+/-- **Lemma P309 (a)** in the form used by Lemma P334 (3):
+`tr N_m(x; q) − 1 = Σ_{i=1}^{(m−1)/2} t_i(q) xⁱ` for odd `m`, any `q`, `x` in a field. -/
+lemma zf_trace_ti {K : Type*} [Field K] (q x : K) {m : ℕ} (hm : Odd m) :
+    (zf_Mf q x 0 m).trace - 1 =
+      ∑ j ∈ range ((m - 1) / 2), x ^ (j + 1) * zf_ti m (j + 1) q := by
+  obtain ⟨d, rfl⟩ := hm
+  rw [zf_Mf_entries, trace_fin_two_of]
+  have hS : zf_P q x 0 1 (2 * d + 1 + 1) = zf_S q x (2 * d + 1) := rfl
+  have hSt : ∑ i ∈ range (2 * d + 1), zf_a q x (2 * d + 1) (i + 1) =
+      ∑ i ∈ range d, zf_a q x (2 * d + 1) (i + 1) :=
+    zf_sum_trunc (fun i ↦ zf_a q x (2 * d + 1) (i + 1)) (by omega) fun i hi _ ↦ by
+      simp only [zf_a]; rw [qChoose_eq_zero_of_lt (by omega), mul_zero]
+  rw [hS, zf_S_sum q x (2 * d + 1) (2 * d + 2) (by omega), sum_range_succ', zf_a_zero, hSt]
+  rw [show (2 * d + 1 - 1) / 2 = d by omega]
+  rcases Nat.eq_zero_or_pos d with rfl | hd
+  · simp [zf_P]
+  have hT : zf_P q x 1 0 (2 * d + 1) = zf_T q x (2 * d - 1 + 1) := by
+    simp only [zf_T]; congr 1; omega
+  have hTt : ∑ i ∈ range (2 * d), x ^ (i + 1) * q ^ (i ^ 2 + i) * qChoose q (2 * d - 1 - i) i =
+      ∑ i ∈ range d, x ^ (i + 1) * q ^ (i ^ 2 + i) * qChoose q (2 * d - 1 - i) i :=
+    zf_sum_trunc (fun i ↦ x ^ (i + 1) * q ^ (i ^ 2 + i) * qChoose q (2 * d - 1 - i) i)
+      (by omega) fun i hi _ ↦ by
+        rw [qChoose_eq_zero_of_lt (by omega), mul_zero]
+  rw [hT, zf_T_sum, show 2 * d - 1 + 1 = 2 * d by omega, hTt]
+  have e : ∑ j ∈ range d, x ^ (j + 1) * zf_ti (2 * d + 1) (j + 1) q =
+      ∑ i ∈ range d, zf_a q x (2 * d + 1) (i + 1) +
+        ∑ i ∈ range d, x ^ (i + 1) * q ^ (i ^ 2 + i) * qChoose q (2 * d - 1 - i) i := by
+    rw [← sum_add_distrib]
+    refine sum_congr rfl fun j hj ↦ ?_
+    have hj := mem_range.1 hj
+    rw [zf_a, zf_ti, show (j + 1) ^ 2 - (j + 1) = j ^ 2 + j by ring_nf; omega,
+      show 2 * d + 1 - 1 - (j + 1) = 2 * d - 1 - j by omega, show j + 1 - 1 = j by omega]
+    ring
+  rw [e]; ring
+
 variable {p : ℕ} [hp : Fact p.Prime]
 
 /-- `(1 + π)^{p^v i₀} − 1 = π^{p^v} g` with `g(0) = i₀` in `𝔽_p[π]`. -/
@@ -1458,6 +1628,92 @@ theorem zf_P334_3_coeff {a : ℕ} (ha : 1 ≤ a) {i : ℕ} (hi1 : 1 ≤ i)
     have : p ^ (a - 1) ≤ p ^ a := Nat.pow_le_pow_right hpp.pos (by omega)
     omega
 
+/-- **Lemma P334 (3)** (Lucas trace congruence): for an odd prime `p` and `a ≥ 1`,
+`tr N_{pᵃ}(x; q) − 1 = Σ_{i=1}^{(pᵃ−1)/2} t_i(q) xⁱ` with `t_i ∈ ℤ[q]`, and in `𝔽_p[π]`, for
+`q = 1 + π`, `t_i(1 + π) ≡ k^{−1} C(p − 1 − k, k − 1) π^{φ(pᵃ)}` if `i = k p^{a−1}` and `≡ 0`
+otherwise, modulo `π^{φ(pᵃ)+1}`. -/
+theorem zf_P334_3 {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2) {a : ℕ} (ha : 1 ≤ a) :
+    (∀ {K : Type} [Field K] (q x : K), (zf_Mf q x 0 (p ^ a)).trace - 1 =
+      ∑ j ∈ range ((p ^ a - 1) / 2), x ^ (j + 1) * zf_ti (p ^ a) (j + 1) q) ∧
+    ∀ i, 1 ≤ i → i ≤ (p ^ a - 1) / 2 →
+      X ^ (p ^ a - p ^ (a - 1) + 1) ∣ zf_ti (p ^ a) i (1 + X : (ZMod p)[X]) -
+        (if p ^ (a - 1) ∣ i then C (((i / p ^ (a - 1) : ℕ) : ZMod p)⁻¹ *
+          ((p - 1 - i / p ^ (a - 1)).choose (i / p ^ (a - 1) - 1) : ZMod p)) *
+          X ^ (p ^ a - p ^ (a - 1)) else 0) :=
+  ⟨fun q x ↦ zf_trace_ti q x ((Nat.Prime.odd_of_ne_two Fact.out hp2).pow),
+    fun _ hi1 hid ↦ zf_P334_3_coeff ha hi1 hid⟩
+
 end P334three
+
+
+section LemmaP334
+
+local notation "𝒪" => integralClosure ℤ ℂ
+
+/-- **Lemma P334** (v246). Let `m ≥ 3` be odd and `ζ` a primitive `m`-th root of unity,
+`d = (m − 1)/2`, `η = ζ^{(m+1)/2}`.
+(1) Every `c_i` is real and lies in `ℤ[ζ + ζ⁻¹]`, with `c_0 = c_d = 1`; `Q_m`, `Q*_m` are monic
+of degree `d` with constant term `1`. Every zero `z` of `A(h/m; z)` on `|z| = 1` gives a
+unit-circle common root `u = η/z` of `Q_m` and `Q*_m`.
+(2) For `m = pᵃ r` (`p` odd prime, `p ∤ r`), `ζ_m = ζ_r ζ_{pᵃ}`, and a prime `𝔓` above `p`:
+`Q_m ≡ (1 + 4u^r)^{(pᵃ−1)/2} Q_r(u; ζ_r)` and `Q*_m ≡ (u^r + 4)^{(pᵃ−1)/2} Q*_r(u; ζ_r)` mod `𝔓`.
+(3) For an odd prime `p` and `a ≥ 1`, with `q = 1 + π` in `𝔽_p[π][x]`,
+`tr N_{pᵃ}(x; 1 + π) − 1 ≡ π^{(p−1)p^{a−1}} Σ_{k=1}^{(p−1)/2} k⁻¹ C(p − 1 − k, k − 1) x^{k p^{a−1}}`
+modulo `π^{(p−1)p^{a−1}+1}`.
+
+Scope: over `ℂ`. `A(h/m; z)` is `W_0` with the cyclic data `w² + w = z^{−m}`, `y^m = w` of
+Theorem 245. In (2) the primes are primes `𝔓` of the ring `ℤ̄` of algebraic integers, and the
+congruence is stated coefficientwise (`zf_inP 𝔓`); every prime `𝔭` of `ℤ[ζ_m]` above `p` is
+`𝔓 ∩ ℤ[ζ_m]` for some such `𝔓` (lying over), and an element of `ℤ[ζ_m]` lies in `𝔭` iff it lies
+in `𝔓`. `ζ_{pᵃ}` is only required to satisfy `ζ_{pᵃ}^{pᵃ} = 1`. The convention `Q_1 = Q*_1 = 1`
+is the definition at `r = 1`. In (3) the trace is `S_m + T_{m−1}` of `zf_Mf`, written as
+`Σ_{i=1}^{d} t_i(q) xⁱ` with `t_i ∈ ℤ[q]` over any field (Lemma P309 (a)), and the congruence is
+stated for each coefficient `t_i(1 + π)` in `𝔽_p[π]`. Lemma P309 and Theorem 245 (c) enter as
+the formalised `zf_S_add_T`, `zf_det_root`, `zf_T_sum`, `zf_S_sum` and `zf_thm245_c`.
+
+[formalises: v246 Lemma P334] -/
+theorem lemmaP334 :
+    (∀ {m : ℕ} {ζ : ℂ}, IsPrimitiveRoot ζ m → Odd m →
+      (∀ i ≤ (m - 1) / 2, starRingEnd ℂ (zf_cQ m ζ i) = zf_cQ m ζ i ∧
+        zf_cQ m ζ i ∈ Algebra.adjoin ℤ {ζ + ζ⁻¹}) ∧
+      zf_cQ m ζ 0 = 1 ∧ zf_cQ m ζ ((m - 1) / 2) = 1 ∧
+      (zf_Q m ζ).Monic ∧ (zf_Q m ζ).natDegree = (m - 1) / 2 ∧ (zf_Q m ζ).eval 0 = 1 ∧
+      (zf_Qs m ζ).Monic ∧ (zf_Qs m ζ).natDegree = (m - 1) / 2 ∧ (zf_Qs m ζ).eval 0 = 1 ∧
+      ∀ {z w y : ℂ}, ‖z‖ = 1 → w ^ 2 + w = (z ^ m)⁻¹ → y ^ m = w → zf_Wc m ζ z y 0 = 0 →
+        ‖ζ ^ ((m + 1) / 2) / z‖ = 1 ∧
+        (zf_Q m ζ).eval (ζ ^ ((m + 1) / 2) / z) = 0 ∧
+        (zf_Qs m ζ).eval (ζ ^ ((m + 1) / 2) / z) = 0) ∧
+    (∀ (𝔓 : Ideal 𝒪) [𝔓.IsPrime] {p a r : ℕ}, p.Prime → p ≠ 2 → ¬ p ∣ r → Odd r →
+      ∀ {ζ ζr ζp : ℂ}, IsPrimitiveRoot ζr r → ζp ^ p ^ a = 1 → ζ = ζr * ζp → zf_inP 𝔓 p →
+      ∀ i : ℕ,
+        zf_inP 𝔓 ((zf_Q (p ^ a * r) ζ -
+          (1 + 4 * X ^ r) ^ ((p ^ a - 1) / 2) * zf_Q r ζr).coeff i) ∧
+        zf_inP 𝔓 ((zf_Qs (p ^ a * r) ζ -
+          (X ^ r + 4) ^ ((p ^ a - 1) / 2) * zf_Qs r ζr).coeff i)) ∧
+    (∀ {p : ℕ} [Fact p.Prime], p ≠ 2 → ∀ {a : ℕ}, 1 ≤ a →
+      (∀ {K : Type} [Field K] (q x : K), (zf_Mf q x 0 (p ^ a)).trace - 1 =
+        ∑ j ∈ range ((p ^ a - 1) / 2), x ^ (j + 1) * zf_ti (p ^ a) (j + 1) q) ∧
+      ∀ i, 1 ≤ i → i ≤ (p ^ a - 1) / 2 →
+        X ^ (p ^ a - p ^ (a - 1) + 1) ∣ zf_ti (p ^ a) i (1 + X : (ZMod p)[X]) -
+          (if p ^ (a - 1) ∣ i then C (((i / p ^ (a - 1) : ℕ) : ZMod p)⁻¹ *
+            ((p - 1 - i / p ^ (a - 1)).choose (i / p ^ (a - 1) - 1) : ZMod p)) *
+            X ^ (p ^ a - p ^ (a - 1)) else 0)) := by
+  refine ⟨fun {m ζ} hζ hodd ↦ ?_, fun 𝔓 _ _ _ _ hp hp2 hr hrodd _ _ _ hζr hζp hζ hpP i ↦
+    zf_P334_2 𝔓 hp hp2 hr hrodd hζr hζp hζ hpP i, fun hp2 _ ha ↦ zf_P334_3 hp2 ha⟩
+  have hm := hodd.pos
+  obtain ⟨h1, h0', htop, hW⟩ := zf_P334_1 hζ hodd
+  have hQd : (zf_Q m ζ).natDegree = (m - 1) / 2 :=
+    natDegree_eq_of_le_of_coeff_ne_zero (zf_Q_natDegree_le m ζ) (by
+      rw [zf_Q_coeff]; simp [htop])
+  have hQsd : (zf_Qs m ζ).natDegree = (m - 1) / 2 :=
+    natDegree_eq_of_le_of_coeff_ne_zero (zf_Qs_natDegree_le m ζ) (by
+      rw [zf_Qs_coeff]; simp [h0'])
+  refine ⟨fun i hi ↦ ⟨(h1 i hi).1, zf_cQ_realsub hζ hodd hi⟩, h0', htop,
+    zf_Q_monic hζ.pow_eq_one hodd, hQd, zf_Q_eval_zero m ζ, zf_Qs_monic m ζ, hQsd, ?_,
+    fun {z w y} hz hw hy hW0 ↦ ⟨?_, hW hz hw hy hW0⟩⟩
+  · rw [← coeff_zero_eq_eval_zero, zf_Qs_coeff]; simp [htop]
+  · rw [norm_div, norm_pow, hζ.norm'_eq_one hm.ne', one_pow, hz, div_one]
+
+end LemmaP334
 
 end MockTheta.Z2
