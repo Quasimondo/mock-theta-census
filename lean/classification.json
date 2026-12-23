@@ -9252,5 +9252,294 @@
   "lean": "C",
   "note": "For a = 1 − c/X, uniformly for 0 < c ≤ C₀: |Y/Π − 1| = φ^{−1−2c} + O(X^{−1/2}). On the side a = c/X it is φ^{1−2c} (v256): the two sides of z = 1 diff…",
   "given": []
+ },
+ {
+  "id": "v264 Lemma P358",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "At an angle (|x| ≤ sin ε) the dual series of Theorem Z is 1 up to 2·e^{−π·sin ε/|x|}: F(z; q) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)(1+δ₁) + p·T·I(a/b)(1+δ₂)]; exponential bounds on |p|, |T|",
+  "given": []
+ },
+ {
+  "id": "v264 Observation M109",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "F(z; q) at 182 points (a, ε = 5°…85°, |x| = 1/60, 1/120) is growing saddle T_grow + kernel saddle p·T·T_ker + 1/(1 − 2z), residual res2 ≤ 2.02; without T_ker the quotient reaches 178",
+  "given": []
+ },
+ {
+  "id": "v265 Lemma P359",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "On the double sector between the line of v12 and ℓ_θ, 0 ≤ ε ≤ 60°: |f(w)| ≤ C·(2πb)^{−1}·|e^{a·w/x}|·|e^{G₀(w)/t}|; bounds on 1/Φ_b at complex x",
+  "given": [
+   "v16 Lemma Φ",
+   "v16 Lemma F",
+   "v19 Lemma B"
+  ]
+ },
+ {
+  "id": "v265 Lemma P360",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Rates on ℓ_θ at complex x: Φ(w) = Re(i·e^{−iε}(G₀(w) − G₀(0))) ≤ −log 2·sin θ_s·min(r, r_θ) − ½r²·sin φ etc.; the bounds of Lemma P357 with θ_s",
+  "given": []
+ },
+ {
+  "id": "v265 Theorem 298",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "At arg x = ε ≤ 60°, cases (a)/(b) by the sign of γ·sin θ_s − a·cos θ_s: |i·P·e^{−πia}·(J(a/b) − I(a/b)) − 1/(1 − 2z)| ≤ C·|x|, resp. |i·P·e^{−πia}·J(a/b) − 1/(1 − 2z)| ≤ C·|x|; contour shift of the kernel integral",
+  "given": [
+   "v265 Lemma P359",
+   "v265 Lemma P360",
+   "v19 Lemma B"
+  ]
+ },
+ {
+  "id": "v265 Corollary 132",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "F at an angle ε₀ ≤ ε ≤ 60°: F(z; q) = G·(1+δ₁) + K·(1+δ₃) + 1/(1 − 2z) + O(|x|) (resp. with p·T·K), K = T_ker·(1 + O(t)); M109 of v264 up to G ~ T_grow",
+  "given": [
+   "v265 Theorem 298",
+   "v264 Lemma P358",
+   "v26 Theorem 7′"
+  ]
+ },
+ {
+  "id": "v265 Corollary 133",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For 0 < a < 1, 0 < ε ≤ 60°, tan ε < a/γ: K = O(|x|), hence sin ε·Re(V_a(w₁) + π²/12) ≤ cos ε·Vol(z), i.e. r_k(a, ε) ≤ 0 (inequality obtained from the asymptotics)",
+  "given": [
+   "v265 Theorem 298",
+   "v26 Theorem 7′"
+  ]
+ },
+ {
+  "id": "v266 Lemma P361",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(i) |1/Φ_b(w)| ≤ C·(1 + |p·e^{w/x}|)·|e^{Li₂(−e^w)/t}| above the strip, π ≤ Im w ≤ 3π; (ii) E_ε ≤ cos ε·E₀ on a contour in {E₀ < 0} ∩ {E₉₀ < 0} outside a wedge; (iii) sectors of descent at the saddle [(ii) is elementary trigonometry]",
+  "given": [
+   "v16 Lemma Φ",
+   "v19 Lemma B"
+  ]
+ },
+ {
+  "id": "v266 Observation M110",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "The saddle is the pass at every angle: for 9 values of a and ε = 0°…85° the ends of the contour connect inside {height < c} at c* = 0 within the grid (|c*| ≤ 5·10⁻⁴), through w₀ only",
+  "given": []
+ },
+ {
+  "id": "v266 Observation M111",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Largest ε_max (steps of 5°) for which the contour ends connect in Q outside the wedge of angle ε_max, per a; one contour for a sector, so Lemma P361 (ii) applies",
+  "given": []
+ },
+ {
+  "id": "v267 Lemma P362",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For a ∈ [0.30, 0.95] a contour C_a of ≤ 4 straight pieces through w₀ with Im D ≥ 0.05·min(d², d), Re D ≤ 0, outside the wedge of v266 up to 60° [interval-arithmetic certificate certify_contour.py, Arb]",
+  "given": []
+ },
+ {
+  "id": "v267 Theorem 299",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniformly for 0.30 ≤ a ≤ 0.95 and 0 ≤ arg x ≤ 60°, as x → 0: G = −i·P·e^{−πia}·I((a−1)/b) = T_grow·(1 + O(|x|)) (saddle point asymptotics)",
+  "given": [
+   "v267 Lemma P362",
+   "v19 Lemma B",
+   "v19 Lemma L",
+   "v265 Lemma P359",
+   "v266 Lemma P361",
+   "v22 Theorem 13"
+  ]
+ },
+ {
+  "id": "v267 Corollary 134",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For 0.30 ≤ a ≤ 0.95 and ε₀ ≤ arg x ≤ 60°: F(z; q) = T_grow·(1 + O(|x|)) + kernel term + 1/(1 − 2z) + O(|x|), uniformly",
+  "given": [
+   "v267 Theorem 299",
+   "v265 Corollary 132"
+  ]
+ },
+ {
+  "id": "v268 Lemma P363",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For a ∈ [0.05, 0.30] a contour C_a of seven straight pieces through w₀ with Im D ≥ 0.02·min(d², d), Re D ≤ 0, outside the wedge of ε₁(a) [certificate certify_contour2.py, Arb]",
+  "given": []
+ },
+ {
+  "id": "v268 Theorem 300",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniformly for 0.05 ≤ a ≤ 0.30 and 0 ≤ arg x ≤ ε₁(a): |G/T_grow − 1| ≤ C·|x|",
+  "given": [
+   "v268 Lemma P363",
+   "v19 Lemma B",
+   "v19 Lemma L",
+   "v265 Lemma P359",
+   "v266 Lemma P361",
+   "v22 Theorem 13"
+  ]
+ },
+ {
+  "id": "v268 Corollary 135",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For 0.05 ≤ a ≤ 0.95 and ε₀ ≤ arg x ≤ ε₁(a): F(z; q) = T_grow·(1 + O(|x|)) + p·T·T_ker·(1 + O(|x|)) + 1/(1 − 2z) + O(|x|), uniformly",
+  "given": [
+   "v267 Theorem 299",
+   "v268 Theorem 300",
+   "v265 Corollary 132"
+  ]
+ },
+ {
+  "id": "v269 Lemma P364",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a) windows: Im(e^{−iε′}D), Im(e^{−iε″}D) ≥ c·m imply E_ε ≤ −c·m for ε′ ≤ ε ≤ ε″ (elementary trigonometry); (b) contours for 0.05 ≤ a ≤ 0.30 on [15°, 30°], [30°, 60°]; (c) Lemma P362 for 0.95 ≤ a ≤ 0.99 [(b), (c) Arb certificates]",
+  "given": []
+ },
+ {
+  "id": "v269 Theorem 301",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniformly for 0.05 ≤ a ≤ 0.99 and 0 ≤ arg x ≤ 60°, as x → 0: G = T_grow·(1 + O(|x|))",
+  "given": [
+   "v269 Lemma P364",
+   "v267 Theorem 299",
+   "v268 Theorem 300",
+   "v19 Lemma B",
+   "v19 Lemma L",
+   "v265 Lemma P359",
+   "v266 Lemma P361",
+   "v22 Theorem 13"
+  ]
+ },
+ {
+  "id": "v269 Corollary 136",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "F inside the disc: for 0.05 ≤ a ≤ 0.99 and ε₀ ≤ arg x ≤ 60°, F(z; q) = T_grow·(1 + O(|x|)) + kernel term + 1/(1 − 2z) + O(|x|), uniformly",
+  "given": [
+   "v269 Theorem 301",
+   "v265 Corollary 132"
+  ]
+ },
+ {
+  "id": "v270 Lemma P365",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For a ∈ [0.95, 1] the contour left ray | line through w₀ down to height −1 | ray r − i has Im D ≥ 0.05·min(d², d), Re D ≤ 0 [certificate certify_z1.py, Arb]",
+  "given": []
+ },
+ {
+  "id": "v270 Theorem 302",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniformly for 0.95 ≤ a ≤ 1 and 0 ≤ arg x ≤ 60°: |G/T_grow − 1| ≤ C·|x|, the point z = 1 included; with Theorems 299–301 for all 0.05 ≤ a ≤ 1",
+  "given": [
+   "v270 Lemma P365",
+   "v19 Lemma B",
+   "v19 Lemma L",
+   "v265 Lemma P359",
+   "v266 Lemma P361",
+   "v22 Theorem 13"
+  ]
+ },
+ {
+  "id": "v270 Corollary 137",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(i) For 0.95 ≤ a ≤ 1 and 40° ≤ arg x ≤ 60°: K = O(|x|) and F(z; q) = T_grow·(1 + O(|x|)) + 1/(1 − 2z) + O(|x|) (at z = 1 the growth of ψ₁); (ii) Corollary 136 on 0.05 ≤ a ≤ a₂ for every a₂ < 1",
+  "given": [
+   "v270 Theorem 302",
+   "v265 Theorem 298",
+   "v264 Lemma P358"
+  ]
+ },
+ {
+  "id": "v271 Lemma P366",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "The dictionary: with N_t = n − n_t, ν_j = n_{j+1} − n_j, each term of H_n(k, ℓ; b; 1/Q) is Q^{(k−1)bn−(k−1)n(n+1)} times the term of Warnaar's fermionic sum (W5) for K = k − 1, i = ℓ, i′ = k, L = 2n − b + 1; (1.3) of BLR term by term (finite sums, q-binomials)",
+  "given": []
+ },
+ {
+  "id": "v271 Lemma P367",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "The terms of (W5) with N₁ + … + N_K = P are the generating function of the Gordon-type partitions (f_j + f_{j+1} ≤ K, bounded parts) with exactly P parts [proof via Warnaar's lattice-path moves, literature; = Berkovich–Paule (3.1); a Lean proof needs that bijection]",
+  "given": []
+ },
+ {
+  "id": "v271 Corollary 138",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "(Q)_c·g_n(P; Q) = Q^{(k−1)n(n+1)}·Σ_{s+κ=c} (−1)ˢ[c; s]Q^{−κn}Σ_ρ Q^{E₁}X_s(ℓ, ρ)X̃_κ(1, ρ), c = 2(k − 1)n + ℓ − 1 − 2P, g_n(P) = 0 if c < 0: partitions by size and number of parts as a bilinear form in finitized characters of M(k, k+1)",
+  "given": [
+   "v271 Lemma P367",
+   "v146 Theorem 143"
+  ]
+ },
+ {
+  "id": "v271 Lemma P368",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Q^{s(s+1)/2−(c−ℓ+1)/2}·Σ′, Σ′ the summands of the Berkovich–Paule sum F_{ν,k−ℓ}(c, κ; 1/Q) with m_ν = 0, ν = k − 1 (reindexing of finite q-binomial sums)",
+  "given": []
+ },
+ {
+  "id": "v271 Observation M112",
+  "status": "verified",
+  "cls": "D",
+  "lean": "D",
+  "note": "In the finite Andrews–Gordon sums F̃_{s,b}(L), the summands with m_ν = h count Bressoud paths with h horizontal steps; (b) with N₁ = t also t peaks when one end is on the axis [exact, verified ν ≤ 3, L ≤ 7; class A once proved via Bressoud's bijection]",
+  "given": []
+ },
+ {
+  "id": "v271 Observation M113",
+  "status": "verified",
+  "cls": "D",
+  "lean": "D",
+  "note": "(a) D_{0,L}(h, a; 1/Q) = Q^{−(L²−(a−h)²)/4}·X_L(a+1, h+1) (paths in a strip, ABF); (b) (−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Q^{…}·Σ_h D_{0,κ}(h, 0; Q)·D_{0,s}(h, ℓ−1; 1/Q) [exact, verified k ≤ 4; (a) is Lemma P120 of v146 reweighted]",
+  "given": []
  }
 ]

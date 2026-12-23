@@ -24,6 +24,12 @@ to `classification.json` with the same fields: A 133, B 28, C 202, D 30 (7 A-blo
 1 B-blocked-by-C, 1 A-blocked-by-B). The counts in the table above are for v12–v188 only. The
 notes are the title and the start of the statement; a class can move when a proof is attempted.
 
+**Addendum (23 Dec 2026): v264–v271.** The 28 statements of v264–v271 were classified by hand
+and appended with the same fields: A 4, B 0, C 19, D 5 (none blocked). v264–v270 (F(z; q) inside
+the disc at an angle: contours, saddle bounds, Arb certificates) are all C or numerical; the four
+of class A are the finite q-series and partition statements of v271 (Lemmas P366, P367, P368,
+Corollary 138). Its Observations M112, M113 are exact but only verified, so D for now.
+
 ## How it was made, and its limits
 
 - The classes were assigned by AI models (six in parallel, one rubric) from the text of each
