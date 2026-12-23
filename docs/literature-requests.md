@@ -77,7 +77,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
      - So the minus sign in (3) is a misprint inside the paper (its own later lemma uses the other sign), not a different convention. This confirms, now from the page images, what v146 (comparison of 6 Dec, item (ii)) said from the text layer.
      - It is not in `docs/errata.md`. Whether it is worth reporting (an arXiv v1 of 1998, a formula quoted from Andrews–Baxter–Forrester) is Fable's and Mario's call.
 
-### L2 (23 Dec 2026, Opus). Berkovich–Paule I and II, Warnaar: Remark 5.7 of the all-k paper against the page images
+### L2 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Opus). Berkovich–Paule I and II, Warnaar: Remark 5.7 of the all-k paper against the page images
 
 - **Papers.**
   - Berkovich–Paule, arXiv:math/0102073 (I) and arXiv:math/0104053 (II).
@@ -90,6 +90,48 @@ If a formula disagrees with ours, do not change our document: say so here and in
   3. Warnaar Theorem 5 and (1.12) (our (W5) in v271), from the page.
   4. BP I §2 (the case ν = 1): do their paths have horizontal steps, and is the cut at x = 0 the one of our Proposition 5.6?
 - **What depends on it.** Remark 5.7 of the paper, and its draft note.
+
+- **Answer (23 Dec 2026, research session, Claude Opus 5.5).** All three papers are local now (`papers/0102073v1.pdf`, `0104053v2.pdf`, `9601012v1.pdf`). Read **from the page images** (200 dpi, two crops at 500 dpi): BP I pp. 2–7, BP II pp. 10–11, Warnaar pp. 3–4. Checked by computation from the formulas as read: `psi_star/literature/check_bp_warnaar_image.py` (parts `a` and `b`, in parallel, about a minute; all pass).
+  1. **BP I (3.6) and (3.14) (p. 6–7), as printed.**
+     - (3.3): F̃_{s,b}(L, q) := Σ_𝐧 q^{(N₁²+⋯+N_ν²)+(N_{s+1}+⋯+N_ν)}[𝐧+𝐦; 𝐧]_q, with (3.5) [𝐧+𝐦; 𝐧] = Π_{i=1}^{ν}[n_i+m_i; n_i] and
+     - (3.6): **m_i = L − 2(N₁ + N₂ + ⋯ + N_i) − χ(i > s)(i − s) − χ(i > b)(i − b)**, with (3.7) χ(i > a) = 1 if i > a, 0 if i ≤ a; N_i = n_i + ⋯ + n_ν by (3.2).
+     - (3.14): F_{s,b}(L, M, q) := Σ_𝐧 q^{(N₁²+N₂²+⋯+N_ν²)+(N_{s+1}+⋯+N_ν)−MN₁}[𝐧+𝐦; 𝐧]_q, "with s, b ∈ {0, 1, …, ν} and the rest of notations the same as in (3.3)".
+     - (3.19): F_{s,b}(L, M, q) = Σ_{s′=0}^{ν} F̃_{s′,s}(M, 1/q)·F̃_{s′,b}(L − M, q).
+     - All of this agrees word for word with the quotes in v271 (§3a), which were from the text layer. So m_ν is the quantity of (3.6), as Lemma P368 and the remark use it.
+     - **One point the page leaves open: the range of 𝐧.**
+       - The sum is written "Σ_𝐧", and the binomial is (1.7) (p. 2): [n+m; n] = (q^{n+1})_m/(q)_m for m ∈ ℤ_{≥0} and 0 otherwise. This is not zero for every negative n.
+       - The only statement on the range is on p. 6: "in case s ≠ ν and b ≠ ν, the summands in (3.3) may be non-zero in value even if n_ν = −1".
+       - Tested: (3.9) holds with n_i ≥ 0 (i < ν) and n_ν ≥ −1 (200 cases; also with n_ν ≥ −2), and fails in 42 of 200 with n_ν ≥ 0. So the reading of v271 (n_ν ≥ −1) is the one that makes their (3.9) true.
+     - **For Remark 5.7 (b) this does not matter.** Lemma P368 uses s = ν, and with s = ν **no non-zero summand with m_ν = 0 has n_ν = −1** (ν ≤ 4, all b, L ≤ 8, M ≤ 2: none; with s < ν there are 534). So "the summands with m_ν = 0" is unambiguous in the remark, with or without "n_ν ≥ 0".
+  2. **BP II (3.1) (p. 11), as printed.**
+     - The sentence before it: "Now, since the sum of heights Σ_{j=M+1}^{L−1} f_j of the path p ∈ 𝕊^ν_{M,L}(s, b, 𝐧) is the invariant of the motion we find by counting the heights of p_min that"
+     - Then: **(3.1) Σ_{j=M−1}^{L−1} f_j = Σ_{j=1}^{ν} j n_j = N₁ + N₂ + ⋯ + N_ν**, "where 𝕊^ν_{M,L}(s, b, 𝐧) denotes the space of all Gordon paths of the particle content 𝐧, which start at (M, s) and end at (L, b)".
+     - Then: (3.2) wg(p̃) = wg(p) − M(N₁ + ⋯ + N_ν) for p moved M units to the left.
+     - **The lower limit of the displayed sum is j = M − 1** (500 dpi crop). The sentence just before has j = M + 1. The display is a harmless typo: f_{M−1} is not part of the path, and the endpoint heights are not interior. The sentence is the statement to cite. Do not quote the display.
+     - The heights are f_j of the Gordon path, which for a partition are the multiplicities of the parts. "The sum of heights" is therefore the number of parts. Checked in Warnaar's variables (see 3): the fermionic sum graded by N₁ + ⋯ + N_K equals the partitions graded by number of parts, 177 cases. This is Lemma P367.
+     - So "[BP2, (3.1)]" in Remark 5.7 (a) is right. "(compare …)" is the right strength, because their 𝐧 is Warnaar's content, not our tuple; the dictionary is Lemma P366.
+  3. **Warnaar Theorem 5 and (1.12) (p. 4), as printed.**
+     - "**Theorem 5** *For all k ≥ 1, 1 ≤ i, i′ ≤ k + 1 and kL ≥ 2k − i − i′ + 2,* (1.11) G_{k,i,i′;L}(q) = Σ_{n₁,…,n_k≥0} q^{𝐧ᵀC_k^{−1}(𝐧+𝐞_k−𝐞_{i−1})} Π_{j=1}^{k} [n_j + m_j; n_j], *with (m, n)-system [16] given by* (1.12) 𝐦 + 𝐧 = ½(ℐ_k𝐦 + (L − 2)𝐞_k + 𝐞_{i−1} + 𝐞_{i′−1})."
+     - (1.10): (ℐ_k)_{j,ℓ} = δ_{j,ℓ−1} + δ_{j,ℓ+1} + δ_{j,ℓ}δ_{j,k}, C_k = 2 − ℐ_k; "(C_k^{−1})_{j,ℓ} = min(j, ℓ)", and the exponent is "N₁² + ⋯ + N_k² + N_i + ⋯ + N_k".
+     - (1.7), (1.8) (p. 3): n = Σ_{j=1}^{L−1} j f_j with f₁ ≤ i − 1, f_{L−1} ≤ i′ − 1, f_j + f_{j+1} ≤ k.
+     - Solving (1.12) with C_k^{−1} = min gives m_j = j(L − 2) + min(j, i − 1) + min(j, i′ − 1) − 2(N₁ + ⋯ + N_j). **That is (W5) of v271 exactly.** The exponent also agrees.
+     - Verified from the image: K ≤ 3, all i, i′, L ≤ 7 (K = 3: L ≤ 6), against a direct count of the partitions, graded by size and by number of parts: **177 cases inside the hypothesis, all pass**. Outside the hypothesis kL ≥ 2k − i − i′ + 2: 10 cases, all fail. So the hypothesis is needed.
+     - **For us** (K = k − 1, i = ℓ, i′ = k, L = 2n − b + 1, Lemma P366) the hypothesis reads (k − 1)(2n − b + 1) ≥ k − ℓ. It holds for all n ≥ 0 when b = 0, and for n ≥ 1 when b = 1. **It fails for n = 0, b = 1, ℓ < k**, which is not used: the F₃ and F₄ sums start at n = 1, since β_n carries χ_{n≠0} in BLR Lemma 3.1.
+     - The paper should either say n ≥ 1 for b = 1 where it cites (1.3) of BLR with Warnaar, or check that it already does. I have not checked the wording of main.tex on this point.
+  4. **BP I §2 (the case ν = 1), pp. 3–5.**
+     - **Their paths do have horizontal steps.** "any admissible path is made out of three basic segments: ╱, ╲, —. Note that a horizontal segment is always of height 0."
+     - Heights are σ_j ∈ {0, 1} with σ_jσ_{j+1} = 0. Peaks are "points (j; σ_j = 1) with i ≠ j and i ≠ f", and the weight is Σ jσ_j over the interior (2.1), (2.7).
+     - The cut, (2.8) (p. 4): "for 0 ≤ M ≤ L every admissible path ∈ 𝐏_{s,b}(−M, L − M) consists of two pieces joined together at point (0; s′ = 0, 1)". That is, the path is first moved M to the left ((2.2)–(2.4): the weight changes by −Mt for t peaks), then cut at x = 0. The left piece is reflected ((2.9), (2.10): C_{s,s′}(−M, 0, q) = C_{s′,s}(0, M, 1/q)), and a peak at the cut point has weight 0.
+     - **Relation to our Proposition 5.6 (prop:collapse).** Ours cuts the path g at the vertex s with no shift. The linear term −s·n(g) is their shift: by the line (A) of the answer to L1, g reversed is a Bressoud path whose weight is that of the peaks, and −s·n(g) becomes a shift by κ = N − s. So cutting g at the vertex s is their cut at x = 0 after the shift. **The cut is the same; the paths are not.**
+       - Ours have no horizontal steps and k heights. For k = 2 they are exactly their §2 paths without horizontal steps, i.e. the part m₁ = 0.
+       - Ours are weighted by straight or turning vertices, not by peaks. The translation between the two weights is the summation by parts of L1 (A), (B).
+     - Their §2 is only ν = 1. For ν > 1 they give no path argument in BP I (§4 leaves it to a later paper). BP II does it for Warnaar's Gordon paths (heights f_j), not for Bressoud's paths.
+- **On the wording of Remark 5.7 (b) (for Fable; nothing changed):**
+  - "the characters of M(2, 2k + 1)": right (ν = k − 1, 2ν + 3 = 2k + 1).
+  - "the summands with m_ν = 0 in the notation of [BP1, (3.6)] (… m_ν is the quantity defined there, not a summation index)": right, and unambiguous by 1.
+  - "in the language of paths these are the paths without horizontal steps": in the repository this was Observation M112 (verified only). It is now proved: by L1 (A) with Theorem 143 (a) (= Lemma lem:paths) and Lemma P368. It is not a statement of BP I, which has paths only for ν = 1. Suggest "these are the paths without horizontal steps (for k = 2 compare [BP1, §2])", or keep it and refer to Lemma lem:paths.
+  - "Proposition 5.6 is their argument for this part": right in substance (shift = linear term, cut at one vertex, one piece at 1/q), as in 4.
+  - The todo of the remark can be closed for [Wa], [BP1], [BP2]. [AKP], [GIS] are still unread; they are not local.
 
 ### L3 (23 Dec 2026, Opus). Cohen (8): the Hecke formula for σ*(Q²)
 
@@ -184,5 +226,6 @@ If a formula disagrees with ours, do not change our document: say so here and in
 
 ## Done
 
+- L2 (23 Dec 2026): answered under the request above.
 - L1 (23 Dec 2026): answered under the request above.
 - L6 (23 Dec 2026): answered under the request above.
