@@ -749,12 +749,29 @@
    "v": 76,
    "kind": "Lemma",
    "label": "P45",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "a, on the annulus |q| < |z| < |q|⁻¹": "proved"
+    "a, on the annulus |q| < |z| < |q|⁻¹": "proved",
+    "b": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V76C.lemmaP45_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/V76P45b.lean",
+     "line": 575,
+     "scope": "**Lemma P45 (b)** (v76): `K(z) = c_K·j(−z;q)·j(tz;q)/j(z;q)` with `c_K = (q;q)∞/((−q;q)∞²(t;t²)∞²)`, as meromorphic functions on `ℂ ∖ {0}`."
+    },
+    {
+     "name": "MockTheta.V76C.lemmaP45",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V76P45b.lean",
+     "line": 634,
+     "scope": "**Lemma P45** (v76), both parts: for `q = t²`, `0 < |t| < 1`, as meromorphic functions on `ℂ ∖ {0}`, (a) `B(z) = (q;q)∞(q²;q²)∞·j(qz²;q²)/j(z;q)` and (b) `K(z) = c_K·j(−z;q)j(tz;q)/j(z;q)`."
+    },
     {
      "name": "MockTheta.V76C.lemmaP45_a",
      "part": "a, on the annulus |q| < |z| < |q|⁻¹",
@@ -771,10 +788,6 @@
      "line": 752,
      "scope": "**Lemma P45 (a)** (v76) on `ℂ ∖ {0}`: `B(z) = (q;q)∞(q²;q²)∞·j(qz²;q²)/j(z;q)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
