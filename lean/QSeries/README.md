@@ -137,6 +137,9 @@ RogersRamanujan, never `MockTheta`.
   `‖q‖ < ‖x‖ < ‖q‖⁻¹` with `E(xq) = E(x)` is constant there
   (`eqOn_const_of_mul_periodic_annulus`), by the maximum principle on a compact sub-annulus; the
   annulus is open and preconnected.
+- `QPochhammerHolo.lean`: `‖(a; q)_n‖ ≤ exp(‖a‖/(1 − ‖q‖))`, uniform convergence of `(a; q)_n` on
+  balls, `(a; q)_∞ = 0 ↔ ∃ i, aqⁱ = 1` (`qPochhammerInf_eq_zero_iff`), and over `ℂ` the function
+  `a ↦ (a; q)_∞` is entire (`differentiable_qPochhammerInf`).
 
 ## Licence
 
