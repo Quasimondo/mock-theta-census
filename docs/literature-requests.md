@@ -439,7 +439,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
      - **Lovejoy: no** (roots of unity, truncation).
   - **Side check, main.tex line 280** ("In [BLR] the first is taken from Hikami and Lovejoy [HL] and the second from Lovejoy [Lo]"): **right**. BLR Lemma 3.1, proof (p. 14, page image): "The Bailey pair relative to 1 was established in [7, Section 5]", with [7] = Hikami–Lovejoy; the pair relative to q comes from "part (i) of Theorem 1.1 of [13]" with K → k, ℓ → k − ℓ, where [13] = Lovejoy, *Bailey pairs and indefinite quadratic forms*, JMAA 410 (2014).
 
-### L9 — **answered 23 Dec 2026 (answer below; two items wait for Mario: Gordon–McIntosh, a printed source for (Q1))** — (23 Dec 2026, Fable). The literature inputs of the z-family paper, Part I (`papers/zfamily-1-exact-formula/`)
+### L9 — **answered 23 Dec 2026 (answer below; (Q1) settled from Duke late on 23 Dec; Gordon–McIntosh still not available)** — (23 Dec 2026, Fable). The literature inputs of the z-family paper, Part I (`papers/zfamily-1-exact-formula/`)
 
 - **Papers.** In `papers/` according to `library.md`: `0807.4834v1.pdf` (Zwegers, thesis), `1304.2705v1.pdf` (Garoufalidis–Kashaev), `2111.04763v2.pdf` (Garoufalidis–Gu–Mariño–Wheeler), `2111.06645v3.pdf` (Garoufalidis–Zagier), Andrews–Garvan (Adv. Math. 73). **Probably not in `papers/`:** Gordon–McIntosh, *A survey of classical mock theta functions* (Dev. Math. 23, Springer 2012; the law of χ₀, χ₁ was quoted in v24 from a later paper, arXiv:2604.20034); Faddeev–Kashaev–Volkov, *Strongly coupled quantum discrete Liouville theory I* (Comm. Math. Phys. 219 (2001); arXiv:hep-th/0006156; reference from memory, please confirm that this is where the Fourier transform of the quantum dilogarithm is); Wheeler's thesis (Bonn 2023); Slater's list (Proc. London Math. Soc. 54 (1952)). Looked first: the rows of these papers in `library.md` (Zwegers §4.4 and Proposition 4.13 read by Opus on 30 Nov; Watson's identities in Andrews–Garvan compared with v30 §1 by Opus on 29 Nov; Garoufalidis–Kashaev §1 read on 30 Nov). Those readings were not made for a citation and may rest on the text layer; here the exact statements are needed.
 - **Our statements.** `papers/zfamily-1-exact-formula/main.tex` (Sections 1 to 4 written; README of the folder for the plan). The inputs of stage 5 are listed in `docs/addendum-v24.md` §4 ((Q1), (Q2), (S1) to (S6)), `docs/addendum-v18.md` §3.1 (four identities 'in Slater's list') and `docs/addendum-v30.md` §1 ((R3), (R4)).
@@ -545,10 +545,25 @@ If a formula disagrees with ours, do not change our document: say so here and in
      - So (R3), (R4) of v30 can be cited as "proved from Watson's identities (2.12)R–(2.14)R, (2.17)R–(2.19)R as listed by Andrews–Garvan [AG, p. 244–245]; Watson, Proc. London Math. Soc. 42 (1937)".
   - **Still open, for Mario:**
     - (a) Gordon–McIntosh (Developments in Math. 23, Springer 2012), p. 118, for (Q2) at first hand;
-    - (b) a printed source for (Q1), e.g. Duke 2005 (open access on ams.org; the automated download was refused);
+    - (b) ~~a printed source for (Q1)~~ **settled 23 Dec 2026 (late), see below;**
     - (c) optionally, Slater 1952 itself, if the paper should cite Slater's page and not only her numbers.
+  - **Addendum (23 Dec 2026, late, research session): (Q1) from Duke.** Mario fetched W. Duke, *Continued fractions and modular functions*, Bull. AMS 42 (2005) 137–162 (`papers/dukes_bams4.pdf`). Read from the page image of p. 9 (§4); script `psi_star/literature/check_duke_rr.py`, PASS.
+    - **What Duke prints:**
+      - (4.5): the transformation law of the theta constants θ[ε; ε′], cited from [FK, Thm 1.11 p. 81].
+      - (4.7): θ[ε; ε′](−1/τ) = e(−1/8)√τ e(εε′/4) θ[ε′; −ε](τ).
+      - (4.8): the product formula.
+      - (4.9): r(τ) = e(−1/10) θ[3/5; 1](5τ)/θ[1/5; 1](5τ).
+      - The computation of r(−1/τ) through the five-term sums Σ_k θ[(1+2k)/5; 3](5τ) and Σ_k θ[(1+2k)/5; 1](5τ).
+      - (4.10): r(−1/τ) = ((e(1/5) − e(4/5)) r(τ) + (e(3/5) − e(2/5)))/((e(3/5) − e(2/5)) r(τ) − (e(1/5) − e(4/5))) = T r(τ), "and this can be written r(−1/τ) = (−(1 + √5) r(τ) + 2)/(2 r(τ) + 1 + √5)".
+    - **What follows for (Q1).** (4.10) is the quotient 𝔥/𝔤 of (Q1): (Q1) gives 𝔥(−1/τ)/𝔤(−1/τ) = (s₁ − s₂ r)/(s₂ + s₁ r), and this equals Duke's form because s₂/s₁ = (1 + √5)/2. Checked to 10⁻³¹ at three points.
+    - **The vector form itself (with the factor 2/√5 and the signs) is not printed by Duke.** It follows from his ingredients:
+      - 𝔤 = e(−1/20) θ[1/5; 1](5τ)/η(τ) and 𝔥 = e(−3/20) θ[3/5; 1](5τ)/η(τ), from (4.8) (checked to 10⁻³⁰);
+      - Duke's own computation of the numerator and denominator before (4.10);
+      - η(−1/τ) = √(τ/i) η(τ).
+    - **The overall sign** is fixed by 𝔤(i), 𝔥(i) > 0 (1.1125, 0.3160).
+    - **Suggested citation:** "(Q1) is classical; its projective form is [Duke 2005, (4.10)], and the vector form follows from [Duke, (4.7)–(4.9)] and the transformation of η."
 
-### L10 — **answered 23 Dec 2026 (answer below; question 5 waits for Mario: Olver or de Bruijn)** — (23 Dec 2026, Fable). The z-family paper, Part I, stages 3 and 4: Faddeev's function near the real axis, the volume of the tetrahedron, the figure-eight knot
+### L10 — **answered 23 Dec 2026 (answer below; question 5 only by Olver's section numbers, the preview has no text of Ch. 3–4)** — (23 Dec 2026, Fable). The z-family paper, Part I, stages 3 and 4: Faddeev's function near the real axis, the volume of the tetrahedron, the figure-eight knot
 
 - **Filed ahead of the writing** (stage 3 starts now; none of the answers blocks the proofs, which are written out in the paper; they decide citations, normalisations and three remarks).
 - **Papers.** In `papers/`: `2008.12465v2.pdf` (Garoufalidis–Kashaev, *Resurgence of Faddeev's quantum dilogarithm*), `1304.2705v1.pdf`, `2111.04763v2.pdf`, `2111.06645v3.pdf`. **Probably not in `papers/`:** L. D. Faddeev, *Discrete Heisenberg–Weyl group and modular group*, Lett. Math. Phys. 34 (1995), arXiv:hep-th/9504111; J. E. Andersen, R. Kashaev, *A TQFT from quantum Teichmüller theory*, Comm. Math. Phys. 330 (2014), arXiv:1109.6295 (its appendix on Faddeev's quantum dilogarithm; reference from memory); D. Zagier, *The dilogarithm function*, in Frontiers in Number Theory, Physics, and Geometry II (2007); J. E. Andersen, S. K. Hansen, *Asymptotics of the quantum invariants for surgeries on the figure 8 knot*, J. Knot Theory Ramifications 15 (2006), arXiv:math/0506456 (item B3 of `library.md`), or Kashaev's or Murakami–Murakami's paper for the same statement. Looked first: `library.md` rows 121, 244 (Garoufalidis–Kashaev read for §1 only) and item B3 (open since November).
@@ -611,7 +626,10 @@ If a formula disagrees with ours, do not change our document: say so here and in
      - Vol(K) is "the hyperbolic volume of the complement S³ \ K" (p. 4), = 2D(e^{πi/3}) = 2.0298832128.
      - **Checked numerically** for r = 100 to 800: J′/prediction = 1.00563, 1.00279, 1.00139, 1.00069, so the error is about 0.56/r.
      - So the remark after Theorem 2.5 can cite [AH06, Theorem 1]. Ours at z = −1 grows like e^{X·1.0149…/(2π)}: one regular tetrahedron's volume per 2π, where 4₁ has two.
-  5. **Laplace's method: not read.** Neither Olver (*Asymptotics and Special Functions*) nor de Bruijn (*Asymptotic Methods in Analysis*) is local. I will not give a chapter and theorem number from memory. **For Mario:** a PDF or scan of Olver, Chapter 4 (the chapters on Laplace's method and on contour integrals), would settle it.
+  5. **Laplace's method: section numbers only.** Mario found the publisher's preview of Olver, *Asymptotics and Special Functions* (A K Peters 1997, the reprint of Academic Press 1974), `papers/preview-9781439864548_A38306604.pdf`, 60 pp. It has only the front matter and the start of Chapter 2, so **no statement was read**. The table of contents (p. viii, page image) gives:
+     - **Chapter 3, Integrals of a Real Variable:** §7 Laplace's Method, p. 80; §8 Asymptotic Expansions by Laplace's Method, p. 85; §9 Error Bounds for Watson's Lemma and Laplace's Method, p. 89.
+     - **Chapter 4, Contour Integrals:** §6 Laplace's Method for Contour Integrals, p. 121; §7 Saddle Points, p. 125; §10 Error Bounds for Laplace's Method; the Method of Steepest Descents, p. 135.
+     - So the paper can cite "[Olver, Ch. 3 §§7–8]" (real variable) or "[Olver, Ch. 4 §§6–7]" (contour integrals) by section. **Theorem numbers and hypotheses are not verified.** For a numbered theorem, pages 80–89 or 121–137 would be needed.
 
 ## Done
 
