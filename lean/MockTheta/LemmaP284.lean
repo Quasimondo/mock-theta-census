@@ -64,7 +64,7 @@ lemma pochQ_inv (q : ℂ) (hq : q ≠ 0) (m : ℕ) :
 
 Scope: the identity of the terms; `G(s; q) = Σ_m s^m q^{m(m+1)/2}/(q²; q²)_m` is `Gs`, and its
 terms for `s = −1` are the right-hand side. Part (b), `g(n) = E(n) − O(n)` by the partitions into
-parts of alternating parity, is not formalised. -/
+parts of alternating parity, is `V224.lemmaP284_b` (`Z2V224.lean`). -/
 theorem lemmaP284_a {q : ℂ} (hq : q ≠ 0) (hp : pochQ (q ^ 2) m ≠ 0) :
     q⁻¹ ^ (m * (m + 1) / 2) * (pochQ (q⁻¹ ^ 2) m)⁻¹ =
       (-1) ^ m * q ^ (m * (m + 1) / 2) * (pochQ (q ^ 2) m)⁻¹ := by
