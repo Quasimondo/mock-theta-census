@@ -33,7 +33,7 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `2509.02777v1.pdf` | Andersen–Anderson, *Transcendental formulas for the coefficients of Ramanujan's mock theta functions* | §1 |
 | `2512.15334v1.pdf` | X.-J. Zhu, *Quadratic Gauss sums over ℤⁿ/cℤⁿ* | §1 |
 | `2602.14483v2.pdf` | Du–Ji–Shen–Xu, *Modular Nahm sums for symmetrizable matrices* | §1 |
-| `2603.13915v1.pdf` | Mukherjee, *Parity of parts and excludant statistics in partitions* | §1; errata item 9 can be compared with the page images |
+| `2603.13915v1.pdf` | Mukherjee, *Parity of parts and excludant statistics in partitions* | §1; errata item 9 compared with the page images on 23 Dec |
 | `2607.23257v3.pdf` | Shi–Wang, *Nahm sums dual to Zagier's rank three examples* | §1 |
 | `2608.26918v1.pdf` | Koizumi–Yokoi, *Apéry-type approximations and irrationality measures for certain q-series* | B33 (downloaded 23 Dec, not read) |
 | `2610.00967v2.pdf` | Chen–Yin, *Indefinite theta vectors and generalized Nahm sums of arbitrary rank* | §1 |
