@@ -422,3 +422,6 @@ public import MockTheta.K2T140
 public import MockTheta.K2P157
 public import MockTheta.K2C23
 public import MockTheta.Z2V206
+public import MockTheta.T325
+public import MockTheta.T325b
+public import MockTheta.T325c

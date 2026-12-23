@@ -139,6 +139,9 @@ RogersRamanujan, never `MockTheta`.
   (`QSeries.Identities.Pade`) with `Q = q^δ`: if `Φ_d ∣ cᵖ + zᵖ − 1`, `p = d/gcd(d, δ)`, then
   `Φ_d^{⌈⌊M/p⌋/2⌉} ∣ Q_M(z)` and (for `c ≠ 1`) `Φ_d^{⌊M/(2p)⌋} ∣ P_M(z)`, over `ℂ[q]` and over
   `S[q]` for every domain `S ↪ ℂ` (`cyclotomic_pow_dvd_padeDenom_padeNum`).
+- `Transfer.lean`: identities at primitive `m`-th roots of unity transfer through `Φ_m`: a
+  polynomial vanishing at one complex primitive root is divisible by `Φ_m` and so vanishes at every
+  root of `Φ_m` in any commutative ring (`aeval_eq_zero_of_cyclotomic`).
 
 ### Analytic q-series (`QSeries/Analytic/`)
 

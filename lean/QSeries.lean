@@ -44,6 +44,7 @@ public import QSeries.Identities.MacdonaldBase
 public import QSeries.Identities.BaileyInversion
 public import QSeries.Analytic.LaurentUnique
 public import QSeries.Analytic.BlochWigner
+public import QSeries.Cyclotomic.Transfer
 
 /-!
 # QSeries
