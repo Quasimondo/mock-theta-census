@@ -2108,12 +2108,14 @@
    "v": 117,
    "kind": "Lemma",
    "label": "P98",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "formal identities": "proved",
     "i": "proved",
     "ii": "proved",
+    "iii, analytic": "proved",
     "iii, identities and convergence of (H)": "proved",
+    "iv, analytic": "proved",
     "iv, identities and pole expansions": "proved"
    },
    "decls": [
@@ -2154,15 +2156,33 @@
      "part": "formal identities",
      "status": "proved",
      "file": "lean/MockTheta/V117P98.lean",
-     "line": 1198,
+     "line": 1200,
      "scope": "Lemma P98: parts (i)–(iv) (see `lemmaP98_i` … `lemmaP98_iv`)."
+    },
+    {
+     "name": "MockTheta.V117C.lemmaP98_iii_analytic",
+     "part": "iii, analytic",
+     "status": "proved",
+     "file": "lean/MockTheta/V117P98C.lean",
+     "line": 746,
+     "scope": "Lemma P98 (iii) over `ℂ`: for `0 < |p| < 1`, `q = p²` and every `Y`: (G) and (H) for `|Tp| < 1`; (I) for `|pu²| < 1` (that is `|u| < |p|^{−1/2}`); the series (H) converges for every `T` that is not of the form `−p^{−r}`, its sum `F̂` is holomorphic there, meromorphic on `ℂ`, and `F̂ − C_r/(1 + Tpʳ)` is holomorphic near `−p^{−r}` (at most simple poles); `F̂ = F` for `|Tp| < 1`; `ℋ(T, Y) = Σ_r C_r(Y)·Π_{k≠r}(1 + Tpᵏ)` is entire in `(T, Y)` and equals `(−Tp; p)∞·F̂` away from the poles, so `ℋ = (−Tp; p)∞·F` for `|Tp| < 1`."
+    },
+    {
+     "name": "MockTheta.V117C.lemmaP98_iv_analytic",
+     "part": "iv, analytic",
+     "status": "proved",
+     "file": "lean/MockTheta/V117P98C.lean",
+     "line": 791,
+     "scope": "Lemma P98 (iv) over `ℂ`: for `0 < |p| < 1` and every `Y`, with `ω_e`, `ω_o` the even and odd parts of `ω₀` and `F_e`, `F_o` the sums of (i) with them: for `|Tp| < 1`, `F_e = Σ_{k even} C_{k+1}/(1 + Tp^{k+1})` and `F_o = Σ_{k odd} C_{k+1}/(1 + Tp^{k+1})`; these series define `F̂_e`, `F̂_o`, holomorphic away from `T = −p^{−r}` with `r` odd, resp. `r` even; `ℋ_e = (−pT; q)∞F_e` and `ℋ_o = (−qT; q)∞F_o` extend to entire functions of `(T, Y)`."
+    },
+    {
+     "name": "MockTheta.V117C.lemmaP98_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V117P98C.lean",
+     "line": 834,
+     "scope": "Lemma P98: the formal identities of (i)–(iv) (`MockTheta.V117.lemmaP98`) and the analytic statements of (iii) and (iv) over `ℂ` (`lemmaP98_iii_analytic`, `lemmaP98_iv_analytic`)."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv"
    ]
   },
   {
@@ -2172,15 +2192,33 @@
    "label": "P99",
    "status": "partial",
    "parts": {
-    "i, the identity for every Y": "proved"
+    "i": "proved",
+    "i, the identity for every Y": "proved",
+    "iii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V118C.lemmaP99_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/V118P99C.lean",
+     "line": 277,
+     "scope": "Lemma P99 (i) of v118 over `ℂ`: for `|p| < 1` and every `Y`, `ω₀(Y)·ω₀(−pY) + ω₀(−Y)·ω₀(pY) = 2`; in particular `A_n·B_{n+1} + A_{n+1}·B_n = 2` for every integer `n`, with `A_n = W(i·p₀^{n+1})`, `B_n = W(−i·p₀^{n+1})`, `W = ω₀` at the nome `p₀ = e^{πix}`, `Im x > 0`."
+    },
+    {
+     "name": "MockTheta.V118C.lemmaP99_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/V118P99C.lean",
+     "line": 291,
+     "scope": "Lemma P99 (iii) of v118: with `Ẽ₀ = Ẽ(i·Q̃^{1/4})`, `Õ₀ = Õ(i·Q̃^{1/4})`, `m_n = A_n·Ẽ₀ + (−1)ⁿ·B_n·Õ₀`, and `m_n·B_{n+1} + m_{n+1}·B_n = 2·Ẽ₀`, for every integer `n`."
+    },
     {
      "name": "MockTheta.V119.lemmaP99_i",
      "part": "i, the identity for every Y",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 543,
+     "line": 544,
      "scope": "Lemma P99 (i) of v118: `ω₀(Y)·ω₀(−pY) + ω₀(−Y)·ω₀(pY) = 2` for every `Y`."
     }
    ],
@@ -2209,7 +2247,7 @@
      "part": "i",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 556,
+     "line": 557,
      "scope": "Lemma P100 (i): `F(−T, −p) = Σ_n (−T)ⁿpⁿ(p; q)_n·ã_n` with `ã_n = (−1)ⁿω₀(−p^{n+1})`, a solution of the recurrence of the `a_n`; `F(T, p) = ω₀(p)·U + ω₀(1)·V`, `F(−T, −p) = ω₀(−p)·U − ω₀(−1)·V`, the determinant of this system is `−2`, and `U = ½·[ω₀(−1)F(T, p) + ω₀(1)F(−T, −p)]`, `V = ½·[ω₀(−p)F(T, p) − ω₀(p)F(−T, −p)]`."
     },
     {
@@ -2217,7 +2255,7 @@
      "part": "ii",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 579,
+     "line": 580,
      "scope": "Lemma P100 (ii): `X_n = (−1)ⁿ·Σ_{m=0}^{⌊n/2⌋} p^{(n−2m)(n−2m+1)/2}·[n−m, m]` for `n ≥ 0`, `Y_n = (−1)^{n−1}·Σ_{m=0}^{⌊(n−1)/2⌋} p^{(n−2m)(n−2m+1)/2−1}·[n−1−m, m]` for `n ≥ 1`, and the double sums for `U(T)` and `V(T)`."
     },
     {
@@ -2225,7 +2263,7 @@
      "part": "iii",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 602,
+     "line": 603,
      "scope": "Lemma P100 (iii): `X(z) = Σ X_n zⁿ`, `Y(z) = Σ Y_n zⁿ` satisfy `(1 − z²)X(z) + pz·X(pz) = 1` and `(1 − z²)Y(z) + pz·Y(pz) = z`, and `U(T)`, `V(T)` are the constant terms in `z` of `X(z)·f(−pT/z)`, `Y(z)·f(−pT/z)`."
     },
     {
@@ -2233,7 +2271,7 @@
      "part": "iv, coefficients, Newton polygon and characteristic equations",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 626,
+     "line": 627,
      "scope": "Lemma P100 (iv): `L = Σ_{k=0}^{4} a_k(T)σ^k` with `a₀ = 1 − p²T²`, `a₁ = −p²T`, `a₂ = p³(1 + p²)T²`, `a₃ = p³T`, `a₄ = −p⁶T²`; the orders of vanishing at `T = 0` are `0, 1, 2, 1, 2`; the lower Newton polygon has the edge of slope `1/3` from `k = 0` to `k = 3` and the edge of slope `1` from `k = 3` to `k = 4`; and the characteristic equations: the lowest terms of `a₀`, `a₃` with `σ³h/h = λ³p^{−1}T^{−1}` give `1 + p²λ³`, those of `a₃`, `a₄` with `σ^k h/h = μ^k p^{−k(k−1)/2}T^{−k}` give `μ³ − μ⁴`."
     },
     {
@@ -2241,7 +2279,7 @@
      "part": "formal content",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 653,
+     "line": 654,
      "scope": "Lemma P100: parts (i)–(iv) (see `lemmaP100_i` … `lemmaP100_iv`)."
     }
    ],
