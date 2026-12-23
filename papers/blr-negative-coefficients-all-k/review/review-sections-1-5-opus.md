@@ -106,3 +106,40 @@ Proposition 6.3 for general α is not tested on its own. Its three special cases
 
 12. **The letter s now has two meanings.** It is Q^{1/2} and also the summation index of Section 5 and of Lemma 6.1 ((r, s) with 1 ≤ s ≤ k). The proof of Proposition 6.3 has to say which is meant in each place. Calling Q^{1/2} something else (t, or r^{1/2} as in the addenda) would remove this.
 13. **After Lemma 6.7.** "The quadratic form is ab + (a+b)²/(2p′), of discriminant 4pp′": the discriminant 4pp′ is that of 2p′ times the form, that is a² + 2(p′+1)ab + b². The form itself has discriminant p/p′. A small rewording fixes this.
+
+## Follow-up (23 Dec 2026, evening, commit `62cdf3a`): Section 7, and the changes since `e1d7dc2`
+
+**Changes since the last read.** These were all read and are all in order:
+- suggestions 12 and 13 (Q^{1/2} is written out in Section 6; the discriminant sentence after Lemma 6.7);
+- Remark 5.7 after reading requests L2 and L5. Part (a) now states the range of n; for b = 1, n = 0, ℓ < k, Warnaar's Theorem 5 does not apply, which agrees with H₀(k,ℓ;1;q) = 0 there. Part (b) now cites [AKP, Proposition 1] and [GIS, (3.5)];
+- the draft note after Theorem 2.7, after reading request L3;
+- the note at Proposition 2.9, after L6;
+- the removed note on Gasper–Rahman (II.5), after L4.
+
+The PDF builds without undefined references.
+
+**Section 7** (the weights; Lemmas 7.1–7.3, 7.5–7.8, Proposition 7.4, and the proof of Theorem 2.6 for every component). I read all of it and redid the following by hand:
+- the recurrence of ψ̃_m (the identity Q^r e_r = (1 − x/Q)e_r(x/Q) + (x/Q)e_r);
+- the generating-function arguments for Lemma 7.2 (ii) and Lemma 7.5 (iii): the telescoping t_n − t_{n+1} and the polynomial identities;
+- the inductions for W_m and W_j;
+- Steps 1–3 of Lemma 7.7 (iii);
+- the pairing argument and the bookkeeping in the proof of Theorem 2.6.
+
+My script `check_section_7_opus.py` takes nothing from `anc/verify_weights.py`. It runs 23 tests, all pass, in about 40 s; log in `run_log_section7_opus.txt`. Ranges are given where the test does not cover everything:
+- (7.1); Lemma 7.1 (i)–(iv).
+- Lemma 7.2 (i), exactly for m ≤ 7, and (ii), ψ̃_m(1) = γ_m for m ≤ 9.
+- Lemma 7.3 (i), exactly on random Laurent polynomials; Lemma 7.3 (ii) for m ≤ 5.
+- Lemma 7.5 (i), exactly for j ≤ 6; (ii) for j ≤ 3; (iii).
+- Lemma 7.6 (i)–(iii).
+- Lemma 7.7 (i) and (ii).
+- **Lemma 7.8 (i)–(iv) for k ≤ 4 and all ℓ, with (ii) against the cone sums (2.4).**
+- The final bookkeeping: the alternating sum of θ_t, θ_j = [d ≥ 1], the second part, and Q^{d−1}γ_{d−1} = Σ_{i=1}^{d−1}Q^{i(d−i)}.
+
+Lemma 7.7 (iii) is not tested on its own. With Lemma 7.8 it is the step between Proposition 6.3 and Theorem 2.6 for A_α, and Theorem 2.6 itself is tested from Definition 2.3 for k ≤ 3 in `check_sections_1_4_opus.py`.
+
+**No gap.** One minor point (14): the letter M is now used three times:
+- M[f] = Λ_−[τf] in Section 7;
+- M = m + 1 in the proofs of Lemmas 6.5 and 7.7 (i);
+- M as the level 4k + 3 in the note at Proposition 2.9.
+
+Within each proof the meaning is clear, so this is cosmetic.

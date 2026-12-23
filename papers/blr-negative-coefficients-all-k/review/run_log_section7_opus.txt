@@ -1,0 +1,24 @@
+ok   1 (7.1) zeta H_k = H_{k+1} + (1-Q^k) H_{k-1}, k <= 9
+ok   2 Lemma 7.1 (i) Lambda_-[D x^e] = 1, |e| <= 10
+ok   2 Lemma 7.1 (ii) tau(zeta H_k) = Z tau(H_k)
+ok   2 Lemma 7.1 (iii) (1/2) CT[Theta E H_k] = s^k, k <= 5
+ok   2 Lemma 7.1 (iv) gamma_1, gamma_2 and the recurrence
+ok   3 Lemma 7.2 (i) recurrence of psi~_m, m <= 7, exact
+ok   3 Lemma 7.2 (ii) psi~_m(1) = gamma_m, m <= 9
+ok   4 Lemma 7.3 (i), 20 random Laurent polynomials, exact
+ok   4 Lemma 7.3 (ii), m <= 5, f = H_k, k <= 4
+ok   5 Lemma 7.5 (i) recurrence of phi*_j, j <= 6, exact; phi*_{-1} = 1, phi*_0 = 1/x
+ok   5 Lemma 7.5 (ii), j <= 3, f = H_k, k <= 3
+ok   5 Lemma 7.5 (iii) phi*_n(1/Q) = Q^{n+1} gamma_{n+1} - Q^n gamma_n, n <= 7
+ok   6 Lemma 7.6 (i), k <= 7, exact
+ok   6 Lemma 7.6 (ii), lambda <= 4, |N| <= 6
+ok   6 Lemma 7.6 (iii) on the basis
+ok   7 Lemma 7.7 (i) b(-m-2) = -b(m), b(m+p') = -Q^{m+p'/2+1} b(m), k <= 4
+ok   7 Lemma 7.7 (ii), k <= 4, all rho
+ok   8 Lemma 7.8 (i), k <= 4, all l
+ok   8 Lemma 7.8 (ii) against the cone sums (2.4), k <= 4, all l
+ok   8 Lemma 7.8 (iii), k <= 4, all l
+ok   8 Lemma 7.8 (iv), first statement, c <= k, k <= 4, all l
+ok   8 Lemma 7.8 (iv), second statement, k <= 4, all l
+ok   9 the bookkeeping of the proof of Theorem 2.6 (k <= 7)
+ALL PASS
