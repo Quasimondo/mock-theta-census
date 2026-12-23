@@ -60,7 +60,7 @@ As in rounds 1–22 (`docs/psi-star-stress-test-brief-v1.md` §2):
 
 **Priority 2: the kernel term (v256, v262, v263).**
 - Theorem 294 for 0 < a ≤ a₁ with a₁ close to log 2/(2π) = 0.1103 (take a₁ = 0.11), and Theorem 296 on [a₁, 1] including a = 1. Report how the O(1/X) constant behaves as a₁ → log 2/(2π).
-- Theorem 285 in the layer: the endpoint at w = 0 and the constants κ_e, κ_o.
+- Theorem 285 in the layer: the endpoint at w = 0 and the constant κ_e. *(Corrected 24 Dec 2026, after the run: the brief also named a constant 'κ_o', which does not occur in any addendum; the odd-X layer is in Corollaries 116–118. The tester noticed and tested κ_e.)*
 
 **Priority 3: odd X and the Stokes line (v254, v257, v258).**
 - Theorem 282 (the exact formula at odd X) at five a and X ≤ 41: exact against the finite sum.
