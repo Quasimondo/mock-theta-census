@@ -143,7 +143,7 @@ two elements of $\tfrac12\Z[[Q]]$ ($u_0=\tfrac12Q+Q^2+\tfrac12Q^3+\dots$), and l
 \begin{equation}\label{eq:three}
 u_j=1-Q^{j-1}u_{j-1}+Q^{j-2}u_{j-2}\qquad(j\in\Z).
 \end{equation}
-This is the relation that the divergent sums $s_j=\sum_{n\ge0}Q^{jn}\,Q^{-n(n+1)}(Q)_n$ satisfy formally: by $(Q)_n=(Q)_{n-1}(1-Q^n)$ and the shift $n\mapsto n+1$, $s_j=1+Q^{j-2}s_{j-2}-Q^{j-1}s_{j-1}$. The relation determines all $u_j$ from two of them, in both directions, and $u_j\in\tfrac12\Z[[Q]]$ for every $j$ (Section 4). We call the $u_j$ the lattice values of $k=1$.
+This is the relation that the divergent sums $s_j=\sum_{n\ge0}Q^{jn}\,Q^{-n(n+1)}(Q)_n$ satisfy formally: by $(Q)_n=(Q)_{n-1}(1-Q^n)$ and the shift $n\mapsto n+1$, $s_j=1+Q^{j-2}s_{j-2}-Q^{j-1}s_{j-1}$. The relation determines all $u_j$ from two of them, in both directions, and $u_j\in\tfrac12\Z[[Q]]$ for every $j$ (Lemma \ref{lem:lattice}). We call the $u_j$ the lattice values of $k=1$.
 
 \begin{theorem}[\cite{K1}, Theorems 1.1 and 1.3]\label{thm:B}
 For $k=1$,
@@ -163,11 +163,11 @@ Fix $k$, $\ell$ and $\alpha$. Expanding $H_n$ by \eqref{eq:H}, the series $B_\al
 \[
 (1/Q;1/Q)_n=(-1)^nQ^{-n(n+1)/2}(Q)_n,\qquad \qbin{N+c}{N}\text{ at }q=1/Q\ =\ Q^{-Nc}\,\frac{(Q^{N+1})_c}{(Q)_c}.
 \]
-Hence for every tuple $\mathbf n=(n_1,\dots,n_{k-1})$ there is a Laurent polynomial $R_{\mathbf n}(x)$ in $x$ over $\Z[Q,Q^{-1}]$ such that the term of $B_\alpha$ with indices $(\mathbf n,n)$, at $q=1/Q$, is
+Hence for every tuple $\mathbf n=(n_1,\dots,n_{k-1})$ there is a Laurent polynomial $R_{\mathbf n}(x)$ in $x$ with coefficients in $\Z((Q))$, given explicitly in Lemma \ref{lem:R}, such that the term of $B_\alpha$ with indices $(\mathbf n,n)$, at $q=1/Q$, is
 \[
 Q^{-n(n+1)}\,(Q)_n\,R_{\mathbf n}(Q^n)\qquad(n\ge n_{k-1}),
 \]
-and $R_{\mathbf n}(Q^n)=0$ for $0\le n<n_{k-1}$ (Section 4). In the same way the term of $A_\alpha$ with indices $(\mathbf n,n)$, at $q=1/Q$, is $Q^{-n^2}(Q)_{n-1}\,R_{\mathbf n}(Q^n)$ for $n\ge\max(1,n_{k-1})$, with a Laurent polynomial $R_{\mathbf n}$ that vanishes at $Q^n$ for $1\le n<n_{k-1}$.
+and $R_{\mathbf n}(Q^n)=0$ for $0\le n<n_{k-1}$ (Lemma \ref{lem:R}). In the same way the term of $A_\alpha$ with indices $(\mathbf n,n)$, at $q=1/Q$, is $Q^{-n^2}(Q)_{n-1}\,R_{\mathbf n}(Q^n)$ for $n\ge\max(1,n_{k-1})$, with a Laurent polynomial $R_{\mathbf n}$ that vanishes at $Q^n$ for $1\le n<n_{k-1}$.
 
 \begin{definition}\label{def:rule}
 Let $\Lambda$ and $\Lambda'$ be the $\Q((Q))$-linear functionals on Laurent polynomials in $x$ with
@@ -256,7 +256,7 @@ For $r\ge2$ the terms of $T_r$ grow like $q^{-(r-1)n}$, and $T_r$ is not a serie
 \end{proposition}
 
 \subsection{Plan of the paper}
-Section \ref{sec:pos}: Theorem \ref{thm:A}. Section 4: the lattice values and Proposition \ref{prop:summable}. Section 5: the collapse. Section 6: the moments, orthogonality, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
+Section \ref{sec:pos}: Theorem \ref{thm:A}. Section \ref{sec:rule}: the lattice values and Proposition \ref{prop:summable}. Section 5: the collapse. Section 6: the moments, orthogonality, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
 
 \section{The positive coefficients: proof of Theorem \ref{thm:A}}\label{sec:pos}
 
@@ -455,7 +455,102 @@ the series of $F_3$ with the factor $q^n$ removed, and the series of $F_1$ plus 
 \textup{(c)} For $|q|<1$ all series of this section converge absolutely and the identities hold as identities of analytic functions.
 \end{remark}
 
-\todo{Sections 4 to 10 are to be written (stages 3 to 6 of the plan in the README of this folder).}
+\section{The lattice values and the rule}\label{sec:rule}
+
+In this section the base is $Q$. We prove the statements about the lattice values and about the polynomials $R_{\mathbf n}$ that were used in Section \ref{sec:setting}, and Proposition \ref{prop:summable}.
+
+\subsection{The lattice values}
+
+\begin{lemma}\label{lem:lattice}
+$u_j\in\tfrac12\Z[[Q]]$ for every $j\in\Z$, and $\operatorname{ord}u_{-\kappa}\ge\kappa$ for every $\kappa\ge0$.
+\end{lemma}
+
+\begin{proof}
+In \eqref{eq:u0} the quotients are
+\[
+\frac{(Q)_{i+j}^2}{(Q)_i(Q)_j}=\qbin{i+j}{i}(Q)_{i+j},\qquad \frac{(Q)_{i+j-1}(Q)_{i+j}}{(Q)_i(Q)_j}=\qbin{i+j}{i}(Q)_{i+j-1},
+\]
+polynomials with integer coefficients, and the powers $Q^{i+j+1}$, $Q^{i+j}$ make the two double sums summable. So $u_0,u_{-1}\in\tfrac12\Z[[Q]]$, $\operatorname{ord}u_0\ge1$ and $\operatorname{ord}u_{-1}\ge1$. The relation \eqref{eq:three} for the index $2-\kappa$ reads
+\[
+u_{-\kappa}=Q^{\kappa}\,(u_{2-\kappa}-1)+Q\,u_{1-\kappa},
+\]
+which gives the statements for $\kappa\ge2$ by induction. For $j=1$ the relation is $u_1=1-u_0+Q^{-1}u_{-1}$, and for $j\ge2$ it contains only non-negative powers of $Q$.
+\end{proof}
+
+\subsection{The polynomials $R_{\mathbf n}$}
+For a Laurent polynomial $w(x)=\sum_{i,e}w_{i,e}\,q^ex^i$ in $x$ over $\Z[q,q^{-1}]$ put
+\[
+w^{\vee}(x)=\sum_{i,e}w_{i,e}\,Q^{-e}x^{-i},
+\]
+so that $w(q^n)$ at $q=1/Q$ is $w^\vee(Q^n)$. Let $k\ge2$, $b\in\{0,1\}$ and $\mathbf n=(n_1,\dots,n_{k-1})$ with $0\le n_1\le\dots\le n_{k-1}$. We write
+\[
+\mu=n_{k-1},\qquad c_i=\sum_{r\le i}(2n_r+\chi_r-b)\quad(0\le i\le k-1),\qquad c=c_{k-1},
+\]
+as in \eqref{eq:H}, and
+\begin{equation}\label{eq:e0}
+P_{\mathbf n}=\prod_{i=1}^{k-2}\qbin{n_{i+1}-n_i+c_i}{c_i},\qquad
+e_0(\mathbf n)=-\sum_{i=1}^{k-1}\bigl(n_i^2+(1-b)n_i\bigr)-\sum_{i=1}^{k-2}(n_{i+1}-n_i)\,c_i+\mu c .
+\end{equation}
+$P_{\mathbf n}$ is a polynomial in $Q$ with non-negative integer coefficients; it is $0$ if some $c_i$ with $i\le k-2$ is negative, which can happen only for $b=1$. For $k=1$ there is one (empty) tuple, and we put $\mu=c=e_0=0$ and $P_{\mathbf n}=1$.
+
+\begin{lemma}\label{lem:R}
+Let $m=(p-\alpha)/2$. The Laurent polynomials of Section \ref{sec:setting} are, for $B_\alpha$ (with $b=0$) and for $A_\alpha$ (with $b=1$; $R_{\mathbf n}=0$ if $c<0$),
+\begin{align}
+R_{\mathbf n}(x)&=Q^{e_0(\mathbf n)}\,P_{\mathbf n}\;\psi_m^\vee(x)\;x^{-c}\,\frac{(xQ^{1-\mu})_c}{(Q)_c},\label{eq:RB}\\
+R_{\mathbf n}(x)&=-\,Q^{e_0(\mathbf n)}\,P_{\mathbf n}\;x\,\varphi_\alpha^\vee(x)\;x^{-c}\,\frac{(xQ^{1-\mu})_c}{(Q)_c}.\label{eq:RA}
+\end{align}
+Their coefficients lie in $\Z((Q))$. In both cases $R_{\mathbf n}(Q^n)=0$ for the integers $n$ with $\mu-c\le n<\mu$, and these include all $n$ with $0\le n<\mu$, respectively $1\le n<\mu$.
+\end{lemma}
+
+\begin{proof}
+At $q=1/Q$ we have $(q)_n=(-1)^nQ^{-n(n+1)/2}(Q)_n$, so $(-1)^nq^{n(n+1)/2}(q)_n=Q^{-n(n+1)}(Q)_n$ and $(-1)^nq^{n(n-1)/2}(q)_{n-1}=-Q^{n}\cdot Q^{-n^2}(Q)_{n-1}$; and $\qbin{N+c}{N}$ becomes $Q^{-Nc}\qbin{N+c}{c}$. In \eqref{eq:H} the factors with $i\le k-2$ become $Q^{-n_i^2-(1-b)n_i-(n_{i+1}-n_i)c_i}\qbin{n_{i+1}-n_i+c_i}{c_i}$, and the factor $i=k-1$, where $n_k=n$, becomes
+\[
+Q^{-\mu^2-(1-b)\mu-(n-\mu)c}\,\qbin{n-\mu+c}{c}=Q^{-\mu^2-(1-b)\mu+\mu c}\;(Q^n)^{-c}\,\frac{(Q^{n}Q^{1-\mu})_c}{(Q)_c}\qquad(n\ge\mu).
+\]
+Multiplying, and writing $x$ for $Q^n$, gives \eqref{eq:RB} and \eqref{eq:RA}; the factor $-x$ in \eqref{eq:RA} is the factor $-Q^n$ above. The coefficients are in $\Z[Q,Q^{-1}]$ divided by $(Q)_c$. The product $(Q^{n+1-\mu})_c$ contains the factor $1-Q^0$ exactly if $\mu-c\le n\le\mu-1$. For $b=0$ we have $c\ge2\mu$, so $\mu-c\le0$. For $b=1$ and $P_{\mathbf n}\ne0$ we have $c_{k-2}\ge0$ and $c=c_{k-2}+2\mu+\chi_{k-1}-1\ge2\mu-1$, so $\mu-c\le1$.
+\end{proof}
+
+So the formula ``$Q^{-n(n+1)}(Q)_nR_{\mathbf n}(Q^n)$'' gives the term of the series for $n\ge\mu$ and gives $0$ for $n<\mu$, where the series has no term: for each tuple the sum over $n$ may be taken over all $n\ge0$.
+
+\subsection{The exponent}
+
+\begin{lemma}\label{lem:E}
+For $b\in\{0,1\}$, every tuple $\mathbf n$ and every integer $j$,
+\begin{equation}\label{eq:E}
+e_0(\mathbf n)+\frac{j(j-1)}2+(1-\mu)j=\sum_{i=1}^{k-2}(n_i^2-n_i)+\Bigl(\frac{\mu^2}2-\mu\Bigr)+\frac{(j-\mu)^2}2+\frac j2+\sum_{i=1}^{k-1}\chi_in_i .
+\end{equation}
+We call this integer $E(\mathbf n,j)$. For $j\ge0$ it is non-negative, and $E(\mathbf n,j)\ge\frac12(\mu^2-2\mu)+\frac12(j-\mu)^2$.
+\end{lemma}
+
+\begin{proof}
+Since $c_i-c_{i-1}=2n_i+\chi_i-b$ and $c_0=0$, summation by parts gives $\sum_{i\le k-2}(n_{i+1}-n_i)c_i=\mu c_{k-2}-\sum_{i\le k-2}n_i(2n_i+\chi_i-b)$, and $\mu(c-c_{k-2})=\mu(2\mu+\chi_{k-1}-b)$. Inserting this into \eqref{eq:e0}, the terms with $b$ cancel:
+\[
+e_0(\mathbf n)=\sum_{i=1}^{k-2}(n_i^2-n_i+\chi_in_i)+\mu^2-\mu+\chi_{k-1}\mu .
+\]
+And $\mu^2-\mu+j(j-1)/2+(1-\mu)j=\mu^2/2-\mu+(j-\mu)^2/2+j/2$. Each $n_i^2-n_i$ is non-negative and $\mu^2/2-\mu\ge-\frac12$, so for $j\ge0$ the integer $E$ is at least $-\frac12$, hence non-negative.
+\end{proof}
+
+\subsection{Proof of Proposition \ref{prop:summable}}
+By the $q$-binomial theorem, $(z)_c=\sum_{j=0}^{c}(-1)^jQ^{j(j-1)/2}\qbin cj z^j$, and $\qbin cj/(Q)_c=1/((Q)_j(Q)_{c-j})$. So
+\begin{equation}\label{eq:expand}
+x^{-c}\,\frac{(xQ^{1-\mu})_c}{(Q)_c}=\sum_{j=0}^{c}\frac{(-1)^j\,Q^{j(j-1)/2+(1-\mu)j}}{(Q)_j\,(Q)_{c-j}}\;x^{j-c}.
+\end{equation}
+Write $\psi_m^\vee(x)=\sum_ia_ix^i$ and $\varphi_\alpha^\vee(x)=\sum_ia_ix^i$, finite sums with $a_i\in\Z[Q,Q^{-1}]$. By Lemma \ref{lem:R}, \eqref{eq:expand}, Lemma \ref{lem:E} and Definition \ref{def:rule},
+\begin{align}
+\Lambda[R_{\mathbf n}]&=\sum_{j=0}^{c}\sum_i(-1)^j\,Q^{E(\mathbf n,j)}\,\frac{P_{\mathbf n}\,a_i}{(Q)_j(Q)_{c-j}}\;u_{j-c+i},\label{eq:LamB}\\
+\Lambda'[R_{\mathbf n}]&=-\sum_{j=0}^{c}\sum_i(-1)^j\,Q^{E(\mathbf n,j)}\,\frac{P_{\mathbf n}\,a_i}{(Q)_j(Q)_{c-j}}\;Q^{j-c+i}u_{j-c+i}.\label{eq:LamA}
+\end{align}
+Here $P_{\mathbf n}/((Q)_j(Q)_{c-j})\in\Z[[Q]]$, the finitely many $a_i$ have order at least $-C$ for a constant $C$ that depends on $\alpha$ only, $u_t\in\tfrac12\Z[[Q]]$ for all $t$, and $Q^tu_t\in\tfrac12Q^{-C'}\Z[[Q]]$ for all $t$, with a constant $C'$ depending on $\alpha$ only: for $t\le0$ this is the second statement of Lemma \ref{lem:lattice}, and $t=j-c+i\le i$ is bounded above. So the term with indices $(\mathbf n,j,i)$ has order at least
+\[
+E(\mathbf n,j)-C-C'\ \ge\ \tfrac12(\mu^2-2\mu)+\tfrac12(j-\mu)^2-C-C'.
+\]
+For a given bound only finitely many $\mu$ and $j$ are below it, and for each $\mu$ there are finitely many tuples, because $n_i\le\mu$. Hence the family of all terms, indexed by $(\mathbf n,j,i)$, is summable in $\Q((Q))$; in particular $(\Lambda[R_{\mathbf n}])_{\mathbf n}$ and $(\Lambda'[R_{\mathbf n}])_{\mathbf n}$ are summable, the order of the term of $\mathbf n$ is at least $\frac12(\mu^2-2\mu)-C-C'$, and $\Rl(B_\alpha),\Rl(A_\alpha)\in\tfrac12\Z((Q))$. \qed
+
+\begin{remark}\label{rem:regroup}
+Because the family indexed by $(\mathbf n,j,i)$ is summable, the terms of the rule may be grouped in any way. In Section 5 they are grouped by $s=j$ and $\kappa=c-j$.
+\end{remark}
+
+\todo{Sections 5 to 10 are to be written (stages 3 to 6 of the plan in the README of this folder). Section 5 (the collapse) will follow the short route of the note of 23 December: the tuples are paths in a strip; a shifted path is cut at one point and one piece is read at $1/Q$ (Berkovich and Paule); the pieces are the finitized characters (Andrews, Baxter and Forrester). No claim of novelty for the collapse.}
 
 \begin{thebibliography}{99}
 \bibitem{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
