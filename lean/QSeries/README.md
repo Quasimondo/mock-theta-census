@@ -122,6 +122,10 @@ RogersRamanujan, never `MockTheta`.
 - `QHermiteConnection.lean`: the q-binomial theorem as a `HasSum`, and the connection formula
   `(βtζ)∞(βt/ζ)∞/((tζ)∞(t/ζ)∞) = Σ_N t^N Σ_{κ+2k=N} (H_κ(ζ)/(Q)_κ)(−β)ᵏQ^{C(k,2)}(β)_{κ+k}/(Q)_k`
   for the continuous q-Hermite polynomials, in complete strongly non-archimedean rings.
+- `Hankel.lean`: for `g` holomorphic on `ℂ∖{0}`, the integral over a Hankel contour (two
+  horizontal rays from `−∞` joined by a C¹ path in the slit plane) equals `∮_{|z|=1} g`
+  (`hankel_eq_circleIntegral`, via a primitive of `g(e^w)e^w`); circle integrals of absolutely
+  convergent Laurent-type sums pick out the `z^{−1}` coefficients.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 

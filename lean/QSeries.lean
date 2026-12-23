@@ -64,6 +64,7 @@ public import QSeries.Modular.ThetaGauss
 public import QSeries.Modular.ThetaCongruence
 public import QSeries.Modular.Valence
 public import QSeries.Arithmetic.GoldenInt
+public import QSeries.Analytic.Hankel
 
 /-!
 # QSeries

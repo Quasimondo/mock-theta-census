@@ -453,3 +453,6 @@ public import MockTheta.M3Cor8Congruence
 public import MockTheta.M3Valence
 public import MockTheta.Z5P252
 public import MockTheta.Z5C71
+public import MockTheta.Z7P194
+public import MockTheta.Z7Cor99e
+public import MockTheta.Z7P99
