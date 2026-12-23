@@ -46,6 +46,7 @@ public import QSeries.Analytic.LaurentUnique
 public import QSeries.Analytic.BlochWigner
 public import QSeries.Cyclotomic.Transfer
 public import QSeries.Identities.ThetaPartialFractions
+public import QSeries.Analytic.TsumHolo
 
 /-!
 # QSeries

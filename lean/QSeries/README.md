@@ -182,6 +182,10 @@ RogersRamanujan, never `MockTheta`.
   series that agree on a circle `|z| = R` have the same coefficients (`laurent_coeff_eq`).
 - `BlochWigner.lean`: the dilogarithm `li2` on the closed unit disc and the **Bloch–Wigner
   dilogarithm** `D` on `ℂ` (by inversion outside the disc), with `D(z̄) = −D(z)` and `D = 0` on `ℝ`.
+- `TsumHolo.lean`: Cauchy's bound on the derivative of a bounded holomorphic function on a ball
+  in a normed space over `ℂ` (`norm_fderiv_le_of_ball`), and Weierstrass's theorem in several
+  variables: a series of holomorphic functions with a summable bound on each ball is holomorphic
+  (`differentiableOn_tsum_of_locally_bounded`).
 
 ## Licence
 

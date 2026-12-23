@@ -538,7 +538,8 @@ lemma ve_newton (k : ℕ) (hk : k ≤ 4) :
 
 Scope: formal, in `K⸨X⸩` with `p = X`, every `Y ∈ K⸨X⸩` (for `|p| < 1`, every `Y`); the proof is
 the one of the text (`C(Y) = C(pY)` and `C(pⁿY) → C(0) = 2`). Not included: the clause
-"in particular `A_n·B_{n+1} + A_{n+1}·B_n = 2`", which concerns the nome `p₀` and `Y = i·p₀^{n+1}`.
+"in particular `A_n·B_{n+1} + A_{n+1}·B_n = 2`", which concerns the nome `p₀` and `Y = i·p₀^{n+1}`
+(over `ℂ`, with that clause: `MockTheta.V118C.lemmaP99_i`).
 [formalises: v118 Lemma P99 (i, the identity for every Y)] -/
 theorem lemmaP99_i (Y : K⸨X⸩) :
     ve_ω Y * ve_ω (-(pp * Y)) + ve_ω (-Y) * ve_ω (pp * Y) = 2 :=

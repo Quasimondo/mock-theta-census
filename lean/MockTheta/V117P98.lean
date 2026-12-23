@@ -1193,7 +1193,9 @@ theorem lemmaP98_iv (Y : K⸨X⸩) :
 Scope: as in the parts; formal, in `K⸨X⸩` with `p = X`. Not included: meromorphy of `F` in
 `T`, and that `ℋ`, `ℋ_e`, `ℋ_o` are entire (analytic statements); their formal counterparts
 (convergence of (H) at every `T`, the pole expansions of `F_e`, `F_o`, and the Taylor series of
-`ℋ`, `ℋ_e`, `ℋ_o`) are included.
+`ℋ`, `ℋ_e`, `ℋ_o`) are included. The analytic statements over `ℂ` are
+`MockTheta.V117C.lemmaP98_iii_analytic` and `lemmaP98_iv_analytic`; the whole lemma is
+`MockTheta.V117C.lemmaP98_whole` (`V117P98C.lean`).
 [formalises: v117 Lemma P98 (formal identities)] -/
 theorem lemmaP98 :
     (∀ T : K⸨X⸩, Valued.v T ≤ 1 → ∀ Y : K⸨X⸩,
