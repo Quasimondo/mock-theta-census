@@ -49,8 +49,9 @@ theorem theorem140_a (ℓ : ℕ) (hℓ : 1 ≤ ℓ) (hℓk : ℓ ≤ 2) :
 
 Scope: in `K((s))`, `Q = s²`, `K` a field with `2 ≠ 0`, `k = K' + 2`, `1 ≤ ℓ ≤ k`; `R_{k,ℓ}` is
 `ruleB K' ℓ 1`, `R^{(3)}_{k,ℓ}` is `R3 K' ℓ`, `C_{ℓ,ρ}` is `Cm`, `𝔐_ρ` is `frakN k 1 ρ`, `𝔐³_ρ` is
-`frakM3 k 0 ρ` (the form of Theorem 148, weight `φ₁ = x`). From `corollary23_a_whole`. Not
-formalised: `det C = Q^{k(k−1)/4}` (needs the Macdonald identity of type `C_k`).
+`frakM3 k 0 ρ` (the form of Theorem 148, weight `φ₁ = x`). From `corollary23_a_whole`. The
+determinant `det C = Q^{k(k−1)/4}` is `corollary20_det`, the whole corollary `corollary20_whole`
+(both in `K143Det.lean`, from the Macdonald identity of type `C_k`).
 
 [formalises: v143 Corollary 20 (collapse)] -/
 theorem corollary20_collapse (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2) :
