@@ -290,6 +290,11 @@ RogersRamanujan, never `MockTheta`.
   to the direction on which `αu² ≥ 0` (`mordellInt_eq_turned`), `|2cosh Z − 1| ≥ e^{Re Z}/15` on
   `|Im Z| ≤ Re Z`, and `|L_a(α)| ≤ 15·(2π/(3|α|))^{1/2}` for `|a| ≤ 1` on the whole half-plane
   `Re α > 0` (`norm_mordellInt_le`).
+- `InvQPochhammerPF.lean`: in a complete normed field, `0 < ‖q‖ < 1`, the partial fractions
+  `Σ_{j≥0} (−1)ʲq^{j(j+1)/2}/((q; q)_j(1 − wqʲ)) = (q; q)_∞/(w; q)_∞` for `wqʲ ≠ 1`
+  (`hasSum_inv_qPochhammerInf_pf`, from `(1 − w)F(w) = F(wq)`, without continuation), the form
+  with two Lambert denominators (`hasSum_pf_two`), and `inf_j ‖1 − wqʲ‖ > 0`
+  (`exists_le_norm_one_sub_mul_pow`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -428,6 +433,25 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `ThetaQuotient.lean`: the partial fractions of `j(z; q)/j(−z; q)` (`jTheta_div_jTheta_neg`)
   and its Laurent series `[j(−1; q)/(q)∞³]·Σ_{m∈ℤ} (−1)ᵐzᵐ/(1 + qᵐ)` in `|q| < |z| < 1`
   (`hasSum_tqS_int`, `hasSum_tqS_laurent`).
+- `ThetaLog.lean`: the logarithmic derivative of theta, `thetaL q ζ = Σ_{k≥0} ζqᵏ/(1 − ζqᵏ) −
+  Σ_{k≥1} (qᵏ/ζ)/(1 − qᵏ/ζ)`, and the elliptic function `thetaEll q x ζ = L(ζ) − L(xζ)` as a sum
+  over `ℤ` (`thetaEll_eq_sub`, `thetaEll_mul_q`); its difference as a theta quotient
+  (`thetaEll_sub`); `m(x, q, z₁) − m(x, q, z₀) = [ℓ_x(z₁) − ℓ_x(z₀)]/j(x; q)`
+  (`appellLerch_sub_eq_thetaEll`); the duplication `P(z; q) + P(−z; q) = 4P(z²; q²)`
+  (`weierP_add_neg`).
+- `EllipticPoles.lean`: analyticity of `j`, `P` and `ℓ_x` off their poles, the simple zero of
+  `j(·; q)` at `qᵏ` (`meromorphicOrderAt_jTheta_zpow`), pole orders of a quotient
+  (`neg_le_meromorphicOrderAt_of_eq_div`), and the leading terms `(1 − ζ)²P(ζ) → −1`,
+  `(1 − ζ)ℓ_x(ζ) → 1` at `ζ = 1` (`tendsto_weierP_one`, `tendsto_thetaEll_one`).
+- `EulerSum.lean`: the bilateral sum `calA q u ζ = Σ_r (−1)ʳq^{r(r+1)/2}ζʳ/((1 − ζqʳ)(ζuqʳ; q)∞)`
+  and `Σ_j c_j·m(qʲu, q, ζ) = (q; q)∞·[m(1, q, ζ)/(u; q)∞ + ζ·calA/j(ζ; q)]` with
+  `c_j = (−1)ʲq^{j(j−1)/2}qʲ·uqʲ/((q; q)_j(1 − uqʲ))` (`hasSum_calACoeff_mul_appellLerch`, by the
+  partial fractions of `1/(w; q)∞`); the even part of Euler's identity
+  (`hasSum_eulerCoeff_even`).
+- `JacobiQuartic.lean`: Jacobi's `φ(r)⁴ − φ(−r)⁴ = 16r·ψ(r²)⁴` as
+  `j(−r; r²)⁴ − j(r; r²)⁴ = 16r(r²; r²)∞⁴(−r²; r²)∞⁸` (`jTheta_quartic`) and
+  `(−r; r²)∞⁸ − (r; r²)∞⁸ = 16r(−r²; r²)∞⁸` (`qPochhammerInf_quartic`), from the two evaluations
+  of `m(1, r², −r) − m(1, r², r)`.
 
 ## Licence
 

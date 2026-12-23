@@ -612,3 +612,8 @@ public import MockTheta.N17D22
 public import MockTheta.N17D23
 public import MockTheta.N17D24
 public import MockTheta.N17Cor125
+public import MockTheta.N18A
+public import MockTheta.N18T47
+public import MockTheta.N18P19
+public import MockTheta.N18T66
+public import MockTheta.N18T80

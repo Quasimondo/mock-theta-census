@@ -693,6 +693,60 @@
    ]
   },
   {
+   "id": "Lemma P18",
+   "v": 64,
+   "kind": "Lemma",
+   "label": "P18",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N18.n18_lemmaP18",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N18P19.lean",
+     "line": 262,
+     "scope": "**Lemma P18** (v64): (1) `a(Qζ) = a(ζ)`; (2) `a` is meromorphic on `ℂ ∖ {0}`, with poles of order at most `2` at the points of `Q^ℤ`, of order at most `1` at the points of `p⁻¹Q^ℤ`, and no others; (3) `(1 − ζ)²·a(ζ) → −1/(Π·(Q; Q)∞³)` for `ζ → 1`. Scope: the whole lemma; \"pole of order at most `n`\" is `−n ≤ meromorphicOrderAt`, \"no others\" is analyticity of `a` (with the values of its series) at the other points. Parts 2 and 3 are proved from the closed form `n18_a_eq`, not from the series of `𝒜` as in the text. [formalises: v64 Lemma P18]"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P19",
+   "v": 64,
+   "kind": "Lemma",
+   "label": "P19",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N18.n18_lemmaP19",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N18P19.lean",
+     "line": 85,
+     "scope": "**Lemma P19** (v64): there are numbers `C`, `β` (depending on `p` only) with `a(ζ) = C + P(ζ)/(Π·(Q; Q)∞³) + β·ℓ(ζ)`, `ℓ(ζ) = L(ζ) − L(pζ)`, for `ζ ∉ Q^ℤ ∪ p⁻¹Q^ℤ`; and `a(−1/p) − a(−1) = −φ(−p)⁴/(4Π·(Q; Q)∞³) = −e₁⁷/(4e₂⁶)`, `e_k = (p^k; p^k)∞`. Scope: the whole lemma, `P` and `L` being the one-sided series of the text (`n14_P`, `thetaL`). The proof is not the residue argument of the text: the representation and the value come from Step B at a general point (`n18_a_sub`) and the change of `z` in `m(x, q, z)`. [formalises: v64 Lemma P19]"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 47",
+   "v": 64,
+   "kind": "Theorem",
+   "label": "47",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N18.n18_theorem47",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N18T47.lean",
+     "line": 352,
+     "scope": "**Theorem 47** (v64): `s₀ − Δ = −Π·𝔪(p) + 2·𝔪(p²)/Π² − e₁⁶/(4e₂⁵)`, and in the variable `t = −p`: `s₀ − Δ = −Π·𝔪(−t) + 2·𝔪(t²)/Π² − ¼·Π⁶·(t²; t²)∞`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P22",
    "v": 65,
    "kind": "Lemma",
@@ -853,6 +907,24 @@
      "file": "lean/MockTheta/V76T72e.lean",
      "line": 211,
      "scope": "**Proposition U** (v73), as Theorem 72 (d) at `i = 0, 1` (v76, Corollary to Theorem 72): `Υ₀ = −(q²;q²)∞·Σ_k (−1)ᵏq^{(k+1)²}/(q;q)_{2k+1}` and `Υ₁ = (q²;q²)∞·Σ_k (−1)ᵏq^{k²}/(q;q)_{2k}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 66",
+   "v": 73,
+   "kind": "Theorem",
+   "label": "66",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N18.n18_theorem66",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N18T66.lean",
+     "line": 768,
+     "scope": "**Theorem 66** (v73): the free component `X = 𝔰 + (−q; q)∞·𝔐` of v72 is `X = 𝒮/(q²; q²)∞ + ½(q; q²)∞²·[𝔪(q) − φ_ev(q)/(4(q; q)∞³)]`, and also `X = Σ_{k≥0} (−1)ᵏq^{k²}·m(q^{2k}, q², q)/(q; q)_{2k}`."
     }
    ]
   },
@@ -1216,6 +1288,26 @@
      "file": "lean/MockTheta/T5078d.lean",
      "line": 924,
      "scope": "**Theorem 76** (v78), all of (a)–(d), for `0 < |Q| < 1`:"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 80",
+   "v": 82,
+   "kind": "Theorem",
+   "label": "80",
+   "status": "partial",
+   "parts": {
+    "the constant ε and its values, given Theorem 79 and I2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N18.n18_theorem80_eps",
+     "part": "the constant ε and its values, given Theorem 79 and I2",
+     "status": "proved",
+     "file": "lean/MockTheta/N18T80.lean",
+     "line": 172,
+     "scope": "**Theorem 80** (v82), the constant `ε(ν)` of the pair: `W − Δ = 2𝔪(t²)/Π² − ¼Π⁶J`; `ε(ν) = [m(1, t², ν) − 𝔪(t²)]/Π² + ⅛Π⁶J = ⅛Π⁶J − c_B·T_B(−ν)²/Π²`; `ε(−1) = ⅛Π⁶J = −ε(t)` and `ε(−t) = −s^h(t)/8`; and `𝐪₀/Π + m(1, t², ν)·V₊/Π² = G + ε(ν)·V₊` for `G = ½𝔱V₋ + ½WV₊`, given (I2)."
     }
    ]
   },

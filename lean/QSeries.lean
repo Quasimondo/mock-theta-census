@@ -112,6 +112,11 @@ public import QSeries.AppellLerch.ThetaQuotient
 public import QSeries.Analytic.MordellBound
 public import QSeries.Arithmetic.Kronecker
 public import QSeries.Cyclotomic.ReduceModPrime
+public import QSeries.Analytic.InvQPochhammerPF
+public import QSeries.AppellLerch.ThetaLog
+public import QSeries.AppellLerch.EllipticPoles
+public import QSeries.AppellLerch.EulerSum
+public import QSeries.AppellLerch.JacobiQuartic
 
 /-!
 # QSeries
