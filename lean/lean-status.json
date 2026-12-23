@@ -818,6 +818,24 @@
    ]
   },
   {
+   "id": "Lemma P65",
+   "v": 90,
+   "kind": "Lemma",
+   "label": "P65",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V90.lemmaP65",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V90P65.lean",
+     "line": 403,
+     "scope": "**v90 Lemma P65** (the connection formula at `μ = r = Q^{1/2}`): `R_r(z) = ½J·[Hi(−ζ)/j_r(−ζQ^{−1/4}) + Hi(ζ)/j_r(ζQ^{−1/4})]`, `z = −ζ²`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 1",
    "v": 92,
    "kind": "Corollary",
