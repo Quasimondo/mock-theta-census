@@ -95,6 +95,10 @@ public import QSeries.Analytic.RogersRamanujanEval
 public import QSeries.Analytic.RootOfUnityLower
 public import QSeries.Analytic.EulerSwap
 public import QSeries.Identities.MultisetSeries
+public import QSeries.Modular.OddCuspDescent
+public import QSeries.Modular.RogersRamanujanTheta
+public import QSeries.Modular.RogersRamanujanCusp
+public import QSeries.Modular.RogersRamanujanVector
 
 /-!
 # QSeries

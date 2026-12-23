@@ -570,3 +570,8 @@ public import MockTheta.N12C101
 public import MockTheta.N13Paths
 public import MockTheta.N13Fermi
 public import MockTheta.N13M112
+public import MockTheta.N11Lost
+public import MockTheta.N11Vector
+public import MockTheta.N11P315
+public import MockTheta.N11Radial
+public import MockTheta.N11Growth

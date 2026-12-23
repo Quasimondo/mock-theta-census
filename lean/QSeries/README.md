@@ -191,6 +191,29 @@ RogersRamanujan, never `MockTheta`.
 - `MultisetSeries.lean`: the generating function of the multisets in `{0, …, c − 1}` by size
   and sum, `multisetSeries q c = Σ_j [j + c − 1; j]_q zʲ` in `R⟦X⟧` (any commutative ring; `1`
   for `c = 0`), with `(1 − z)·M_{c+1}(z) = M_c(qz)` (`one_sub_X_mul_multisetSeries`).
+- `OddCuspDescent.lean`: vector-valued laws at the cusps `h/m` with odd `m` (the `Γ₀(2)`-orbit
+  of `0`): a pair `(V, U)` with `V(x + 1) = μΔV(x)`, `U(y + 2) = μΞU(y)`,
+  `V(x) = σ𝒮U(−1/x)` (`OddCuspData`, unitary `𝒮`, `Δ`, `Ξ`, weight exponent `e`) satisfies
+  `V(x) = λ·M·U(−(cx + d)/(mx − h))` with `|λ|²(2|mx − h|)^e = 1`, `md + hc = 1`, `c` even,
+  and one unitary `M` for all pairs with the same matrices (`exists_cuspLaw`, Euclidean
+  descent), for every such `(c, d)` (`exists_cuspLaw_of_det`); `M` is the word in `𝒮`, `Δ⁻¹` of
+  a word in `S`, `T` for `±(−h, −d; m, −c)` (`CuspWord`, `CuspWord.mem_closure`); the dual law
+  for `U` (`cuspLaw_dual`); unitary `2 × 2` matrices with a zero entry.
+- `RogersRamanujanTheta.lean`: `G(q) = q^{1/60}ϑ_{10,1}/η`, `H(q) = q^{−11/60}ϑ_{10,3}/η`
+  (signed theta series over `η`, from Euler's pentagonal number theorem and the
+  Rogers–Ramanujan identities); `rrG = q^{−1/60}G`, `rrH = q^{11/60}H` and their laws under
+  `x ↦ x + 1`, `x ↦ −1/x`.
+- `RogersRamanujanCusp.lean`: `|rrG(y)| ≥ L·e^{π Im y/30}` and `|rrH(y)| ≤ e⁸` for `Im y ≥ 1`;
+  at a cusp `H/m` with `5 ∣ m`: `rrG` is bounded on the vertical line if `H ≡ ±2 (mod 5)`, `rrH`
+  if `H ≡ ±1 (mod 5)` (`norm_rrG_cusp_le`, `norm_rrH_cusp_le`, through the transformation of
+  theta functions with characteristics and of `η`).
+- `RogersRamanujanVector.lean`: the `S`-matrix `(2/√5)(cos(π/10), cos(3π/10); cos(3π/10),
+  −cos(π/10))` and `T`-matrix of `(rrH, −rrG)` as unitary matrices (`rrS`, `rrT`,
+  `oddCuspData_rrVec`); the shape of the matrix `M` of `exists_cuspLaw` at `5 ∣ m`
+  (`rr_cusp_shape`: an entry vanishes according to `h mod 5`); `θ₄`, `θ₂` (`th4`, `th2`) with
+  their `S`-laws, `q`-series and the product `ψ(q) = (q²; q²)_∞/(q; q²)_∞` (`ramPsi`); the
+  `S`-law `trB(x) = (−2ix)^{−1/2}·𝒮·trD(−1/x)` of the vectors of products of `θ₂`, `θ₄` with the
+  Rogers–Ramanujan functions (`trB_S`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
