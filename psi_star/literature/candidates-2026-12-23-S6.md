@@ -1,5 +1,7 @@
 # Literature candidates (Semantic Scholar)
 
+**Run WITHOUT the API key** (23 Dec 2026: the key was not on the research session's machine and the tool did not stop; all 12 requests were answered all the same, after 15 refusals). The tool now stops when no key is found, unless `--no-key` is given.
+
 Data from Semantic Scholar (https://www.semanticscholar.org); R. Kinney et al., *The Semantic Scholar Open Data Platform*, arXiv:2301.10140 (2023).
 
 5 anchors, 0 negative seeds, 320 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.

@@ -398,11 +398,20 @@ def main():
     ap.add_argument("--backoff", type=float, default=5.0,
                     help="seconds before the first retry after a refusal, doubling, at most 300 "
                          "(default 5: eight attempts span about 10 minutes)")
+    ap.add_argument("--no-key", action="store_true",
+                    help="run without an API key on purpose (otherwise a missing key stops the run)")
     ap.add_argument("--merge", nargs="+", metavar="CACHE",
                     help="merge these caches of earlier runs into --cache (candidates and anchors "
                          "of all, unresolved only if unresolved in each), then rerank: what one run "
                          "lost to refusals another may supply")
     a = ap.parse_args()
+    # A missing key must not pass silently (23 Dec 2026: two runs went out anonymously and were
+    # refused, and nobody noticed until afterwards). Stop, unless --no-key says it is intended.
+    a.key_used = None if (a.rerank or a.merge) else bool(find_key(a.key))  # None: no requests
+    if not a.key_used and not (a.rerank or a.merge) and not a.no_key:
+        sys.exit("ERROR: no Semantic Scholar API key found (--key, $S2_API_KEY, "
+                 "~/.config/semantic-scholar/key). Put the key there, or rerun with --no-key "
+                 "to search anonymously on purpose (expect many HTTP 429 refusals).")
     if a.merge:
         merge_caches(a.cache, a.merge)
         a.rerank = True
@@ -521,6 +530,8 @@ def write(a, anchors, neg, unresolved, cand):
     with open(a.out, "w", encoding="utf-8") as f:
         f.write("# Literature candidates (Semantic Scholar)\n\n")
         f.write(CREDIT + "\n\n")
+        if getattr(a, "key_used", None) is False:
+            f.write("**Run WITHOUT an API key** (--no-key): anonymous rate limit, refusals likely.\n\n")
         f.write(f"{len(anchors)} anchors, {len(neg)} negative seeds, {len(cand)} candidates; "
                 f"score = 2 × (number of anchors/groups it comes from) + keyword weight.\n\n")
         if unresolved:
@@ -591,6 +602,8 @@ def requests_mode(a):
                 + (f"  - {ab[:400]}{'…' if len(ab) > 400 else ''}\n" if ab else ""))
 
     out = ["# Semantic Scholar requests\n", CREDIT + "\n"]
+    if not a.key_used:
+        out.append("\n**Run WITHOUT an API key** (--no-key): anonymous rate limit, refusals likely.\n")
     for q in a.search:
         res = s2.search(q)
         out.append(f"\n## Search: {q} ({len(res)} results)\n\n" + "".join(fmt(p) for p in res))

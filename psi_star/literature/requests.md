@@ -66,7 +66,7 @@ users, which fits. So: an anchor that the title match resolves to another paper 
 the keyword search) or a single `search:` request is the part most likely to fail; such requests
 are retried at a later hour.
 
-An API key (1 request per second, approved 9 Dec 2026, kept outside the repo) did not change
+**Since 23 Dec 2026 the tool stops when it finds no key** (`--key`, `$S2_API_KEY` or `~/.config/semantic-scholar/key`, in that order); `--no-key` runs anonymously on purpose and marks the result file. (On 23 Dec two runs of the research session went out without a key and nobody noticed until afterwards.) An API key (1 request per second, approved 9 Dec 2026, kept outside the repo) did not change
 this on the day: 30 requests with and 30 without the key, one every 2 s, got 13 and 9 answers.
 The key is recognised (a wrong key gets 403), so the refusals seem to come from the gateway in
 front of all users. The script sends the key correctly (`x-api-key` header on every
