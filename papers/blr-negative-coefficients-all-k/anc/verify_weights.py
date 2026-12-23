@@ -16,7 +16,7 @@ import sys, ast, os
 from fractions import Fraction as Fr
 from functools import lru_cache
 KMAX = int(sys.argv[1]) if len(sys.argv) > 1 else 3
-T = int(sys.argv[2]) if len(sys.argv) > 2 else 24
+T = int(sys.argv[2]) if len(sys.argv) > 2 else 44
 T4 = 4 * T
 _src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "verify_rows.py")).read()
 _tree = ast.parse(_src)
