@@ -346,7 +346,7 @@ has `𝒯₂ψ_m = x^{1−m}(1 − q^mx^{2m})/(1 − qx²)` at every `x = qⁿ`.
 
 Scope: in `K⸨X⸩` at `q = X`, at the points `x = qⁿ` (the form in which Theorem 113 uses it);
 the identity behind it, `x^m(1 − qx²)𝒯₂ψ_m(x) = x(1 − q^mx^{2m})`, is `Sψ_eq` for any `x ≠ 0`,
-`q ≠ 0` in any field. The uniqueness of `ψ_m` (Step 3) is not formalised.
+`q ≠ 0` in any field. The uniqueness of `ψ_m` (Step 3) is in `K2P104.lean`.
 
 [formalises: v128 Lemma P104 (ψ_m)] -/
 theorem lemmaP104_ψ (m n : ℕ) :
@@ -372,7 +372,7 @@ theorem lemmaP104_ψ (m n : ℕ) :
 
 Scope: in `K⸨X⸩` at `q = X`, at the points `x = qⁿ`, `n ≥ 1` (the form in which Theorem 113 uses
 it); the identity behind it, `(1 + x)x^a𝒯₁φ(x) = x(1 + x^{2a+1})`, is `Sφ_eq` for any `x ≠ 0`,
-`q ≠ 0` in any field. The uniqueness of `φ_α` (Step 3) is not formalised.
+`q ≠ 0` in any field. The uniqueness of `φ_α` (Step 3) is in `K2P104.lean`.
 
 [formalises: v128 Lemma P104 (φ_α)] -/
 theorem lemmaP104_φ (a n : ℕ) (hn : 1 ≤ n) :

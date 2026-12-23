@@ -173,6 +173,8 @@ RogersRamanujan, never `MockTheta`.
   `Σ_{n∈ℤ} (−1)ⁿq^{n(n−1)/2}tⁿ = (q; q)∞(t; q)∞(q/t; q)∞` for `t ≠ 0` (`hasSum_jacobi_triple`).
 - `LaurentUnique.lean`: uniqueness of Laurent coefficients: two absolutely convergent Laurent
   series that agree on a circle `|z| = R` have the same coefficients (`laurent_coeff_eq`).
+- `BlochWigner.lean`: the dilogarithm `li2` on the closed unit disc and the **Bloch–Wigner
+  dilogarithm** `D` on `ℂ` (by inversion outside the disc), with `D(z̄) = −D(z)` and `D = 0` on `ℝ`.
 
 ## Licence
 
