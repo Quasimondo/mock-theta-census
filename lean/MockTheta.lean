@@ -451,3 +451,5 @@ public import MockTheta.Z4P208
 public import MockTheta.Z4P246
 public import MockTheta.M3Cor8Congruence
 public import MockTheta.M3Valence
+public import MockTheta.Z5P252
+public import MockTheta.Z5C71

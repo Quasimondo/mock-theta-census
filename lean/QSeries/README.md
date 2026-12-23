@@ -123,6 +123,12 @@ RogersRamanujan, never `MockTheta`.
   `(βtζ)∞(βt/ζ)∞/((tζ)∞(t/ζ)∞) = Σ_N t^N Σ_{κ+2k=N} (H_κ(ζ)/(Q)_κ)(−β)ᵏQ^{C(k,2)}(β)_{κ+k}/(Q)_k`
   for the continuous q-Hermite polynomials, in complete strongly non-archimedean rings.
 
+### Arithmetic (`QSeries/Arithmetic/`)
+
+- `GoldenInt.lean`: `ℤ[φ]` as `QuadraticAlgebra ℤ 1 1`: norm-Euclidean, hence a PID; `absNorm` of
+  principal ideals; primes `p ≡ ±2 (mod 5)` are inert, `p ≡ ±1 (mod 5)` split (quadratic
+  reciprocity), `√5` is prime; the number of ideals of norm `M` is `Σ_{d∣M} χ₅(d)` (`rI_eq_rD`).
+
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
 - `Window.lean`: counting in windows of consecutive indices: `c^{#}` divides `∏_{i<L} f(a+i)`
