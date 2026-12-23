@@ -39,6 +39,7 @@ public import QSeries.Identities.MacdonaldDim
 public import QSeries.Identities.MacdonaldWeyl
 public import QSeries.Identities.MacdonaldRoots
 public import QSeries.Analytic.JacobiTripleProduct
+public import QSeries.Identities.MacdonaldEval
 
 /-!
 # QSeries
