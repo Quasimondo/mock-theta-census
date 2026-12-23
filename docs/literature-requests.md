@@ -165,14 +165,19 @@ If a formula disagrees with ours, do not change our document: say so here and in
   - Possible separate routes: Cohen's negative coefficients T(n), n < 0, of φ with his (6), via ℤ[√3]; or the Zwegers completion of the k = 1 indefinite theta function. Neither is written out here.
   - The numerical check stays: `review/check_sections_1_4_opus.py` test 8, and this script.
 
-### L4 (23 Dec 2026, Opus). Gasper–Rahman (II.5)
+### L4 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Opus). Gasper–Rahman (II.5)
 
 - **Paper.** G. Gasper, M. Rahman, *Basic hypergeometric series*, 2nd ed., Appendix II. Not in `papers/` as far as the table shows; Mario may have to get the page.
 - **Our statement.** `main.tex`, (3.4): Σ_s (b)_s(−c/b)^s q^{s(s−1)/2}/((q)_s(c)_s) = (c/b)∞/(c)∞, quoted as (II.5).
 - **Questions.**
   1. Is it (II.5)? Quote the line, from the page image.
 - **What depends on it.** The draft note after Lemma 3.2.
-- **Status (23 Dec 2026, research session): open, waiting for the page.** Gasper–Rahman is not among the local PDFs (`docs/library.md`, local copies). Mario has been asked for a scan or photo of Appendix II (the page with (II.5)). Nothing is said here from memory.
+- **Answer (23 Dec 2026, research session, Claude Opus 5.5).** Local copy of the whole book: `papers/GasperRahman_BasicHypergeometricSeries_2ed.pdf` (2nd ed., 456 pages). Read **from the page images** of book pp. 354 (Appendix II, PDF page 382) and 4 (the definition (1.2.22), PDF page 32), 220–250 dpi.
+  1. **Yes, it is (II.5).** Appendix II, "Selected summation formulas", "Sums of basic hypergeometric series": "The sum of a ₁φ₁ series, (II.5) ₁φ₁(a; c; q, c/a) = (c/a; q)_∞/(c; q)_∞." The page states no condition on a, c and no |q| < 1 at (II.5); the book's general convention (p. 4) is |q| < 1 for non-terminating series.
+     - By (1.2.22), _rφ_s(a₁, …, a_r; b₁, …, b_s; q, z) = Σ_{n≥0} (a₁; q)_n⋯(a_r; q)_n/((q; q)_n(b₁; q)_n⋯(b_s; q)_n)·[(−1)ⁿq^{\binom{n}{2}}]^{1+s−r} zⁿ, with \binom{n}{2} = n(n−1)/2. For ₁φ₁ the exponent 1 + s − r is 1, so ₁φ₁(a; c; q, c/a) = Σ_n (a)_n (−1)ⁿ q^{n(n−1)/2} (c/a)ⁿ/((q)_n(c)_n).
+     - With a = b this is the left side of (3.4) (eq:1phi1) of main.tex **term by term**: (b)_s(−c/b)^s q^{s(s−1)/2}/((q)_s(c)_s). The right side is the same. **The citation [GR, (II.5)] is correct.**
+     - Numerical control: q = 0.37, b = 0.61, c = −0.29, 80 terms, agreement to 40 digits.
+  2. Remark on the use in main.tex (not a problem): the paper takes b = q^B, c = q^C with B, C ≥ 1 and reads both sides as Laurent series. The ₁φ₁ with z = c/a converges for all a, c, because of the factor q^{\binom{n}{2}}. So (II.5) holds identically in b and c (|q| < 1, c ∉ q^{−ℕ}), and the specialisation is legitimate. The todo after Lemma 3.2 ("quoted from memory") can be closed.
 
 ### L5 (23 Dec 2026, Opus). Andrews–Knopfmacher–Paule and Garrett–Ismail–Stanton, as cited for k = 2
 
@@ -253,6 +258,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
 
 ## Done
 
+- L4 (23 Dec 2026): answered under the request above.
 - L3 (23 Dec 2026): answered under the request above.
 - L2 (23 Dec 2026): answered under the request above.
 - L1 (23 Dec 2026): answered under the request above.
