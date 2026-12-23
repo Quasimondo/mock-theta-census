@@ -191,6 +191,24 @@
    ]
   },
   {
+   "id": "Observation W (v38)",
+   "v": 38,
+   "kind": "Observation",
+   "label": "W",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.T2.observationW",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/T2V38.lean",
+     "line": 522,
+     "scope": "**Observation W** (v38): the sine matrix `M = (√(2/60)·sin(πab/60))_{1≤a,b≤59}` of level 60 maps `span(u₁, u₇)` to itself, and in the basis `(u₁, −u₇)` it is `−𝒮`, `𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]`: for every coordinate `1 ≤ b ≤ 59`, `M u₁ = −(𝒮₁₁ u₁ + 𝒮₂₁ (−u₇))` and `M (−u₇) = −(𝒮₁₂ u₁ + 𝒮₂₂ (−u₇))`."
+    }
+   ]
+  },
+  {
    "id": "Proposition X (v38)",
    "v": 38,
    "kind": "Proposition",
@@ -431,6 +449,24 @@
      "file": "lean/MockTheta/Theorem42.lean",
      "line": 125,
      "scope": "**Theorem 42** (v60), the identity (I3) of v59 (in the base `p = −t`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 43",
+   "v": 60,
+   "kind": "Theorem",
+   "label": "43",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.T2.theorem43",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/T2V76.lean",
+     "line": 962,
+     "scope": "**Theorem 43** (v60), the identities (I1) of v59: `Θ₁ = φ·B₁/Π` and `Θ₂ = φ·B₀/Π`, with `Π = (−t;t²)∞`, `φ = Σ_{n∈ℤ} t^{n²}`, `θ_k = Σ_{|n|≤k} t^{−n²}`, `ε = (1, 1, −1, −1)`, `ε′ = (1, −1, −1, 1)`."
     }
    ]
   },
@@ -731,6 +767,40 @@
     "b",
     "c",
     "d"
+   ]
+  },
+  {
+   "id": "Theorem 73",
+   "v": 76,
+   "kind": "Theorem",
+   "label": "73",
+   "status": "partial",
+   "parts": {
+    "a, second statement": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.T2.theorem73_a",
+     "part": "a, second statement",
+     "status": "proved",
+     "file": "lean/MockTheta/T2V76.lean",
+     "line": 609,
+     "scope": "**Theorem 73 (a)**, second statement (v76): for every `I ∈ ℤ`, with `q = t²`, `𝔑(t^{2I+1}) = (t^{−I²}/Π)·Σ_{m≥0} ε′_{I−m}·t^{(I−m)(I−m−1)/2}/(t²;t²)_m`, `Π = (−t;t²)∞`."
+    },
+    {
+     "name": "MockTheta.T2.theorem73_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/T2V76.lean",
+     "line": 912,
+     "scope": "**Theorem 73 (c)** (v76): for every `I ∈ ℤ`, with `q = t²`, `Θ^{(I)} = (φ·t^{−I²}/Π)·Σ_{m≥0} ε_{I−m}·t^{(I−m)(I−m−1)/2}/(t²;t²)_m`, where `Θ^{(I)} = Σ_{j≥0} (−1)ʲ t^{2j²+(2I+1)j} θ_{j+I}/(t²;t²)_j`, `θ_k = Σ_{|n|≤k} t^{−n²}` (`k ≥ 0`), `θ_{−k−1} = −θ_k`, `Π = (−t;t²)∞`, `φ = Σ_{n∈ℤ} t^{n²}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -10705,7 +10775,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/T244.lean",
-     "line": 489,
+     "line": 319,
      "scope": "**Lemma P329 (a)** (v244): `(α^{(1)}, 1)` is a Bailey pair relative to `a = q`, and `(α^{(0)}, 𝟏_{n≥1})` is a Bailey pair relative to `a = 1`: for all `n ≥ 0`, `Σ_{r≤n} α^{(1)}_r/((q)_{n−r}(q²;q)_{n+r}) = 1` and `Σ_{r≤n} α^{(0)}_r/((q)_{n−r}(q)_{n+r}) = 0` for `n = 0`, `1` for `n ≥ 1`."
     }
    ],
