@@ -91,6 +91,18 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
 
 - **Done (local instance, 14 Dec 2026):** `psi_star/literature/candidates-2026-12-14-S5.md` (spec `psi_star/literature/specs/S5.json`): all five anchors resolved (four by their arXiv ids), no request given up; 149 candidates, 146 new (42 of them already in earlier lists, marked), 3 in the library. Recommendations cut at 100. Forward citations: Jang 4, Folsom–Males–Rolen–Storzer 4, Andrews 1984 48, arXiv:2607.01210 1, arXiv:2604.08013 2. Single requests: `psi_star/literature/requests-2026-12-14-S5.md` (the search found 3 papers).
 
+### S6 (23 Dec 2026; from Claude Fable 5.2). Is the collapse (Proposition 5.6 of the all-k paper, Observation M29) written anywhere as a formula?
+
+- **Why.** v271 showed that the collapse is the shift-cut-reflect argument of Berkovich and Paule applied to paths in a strip, with the finitized characters of Andrews, Baxter and Forrester; the paper says so and claims nothing new there. What is not known is whether the formula itself (a finite multiple sum of Andrews–Gordon type with a linear term = a sum over ρ of a finitized character of M(k, k+1) of length s at q times one of length κ at 1/q) is printed in a later paper. If it is, Section 5 of the all-k paper cites it and can be shortened; the related-work paragraph (§1.4 of `papers/blr-negative-coefficients-all-k/main.tex`) waits for this.
+- **Anchors (forward citations; recommendations cut at 50):**
+  - "Variants of the Andrews-Gordon identities" (Berkovich, Paule 2001)
+  - "Lattice paths, q-multinomials and two variants of the Andrews-Gordon identities" (Berkovich, Paule 2001)
+  - "The Andrews-Gordon identities and q-multinomial coefficients" (Warnaar 1997)
+  - "Melzer's identities revisited" (Foda, Welsh 1998)
+  - "Variants of the Rogers-Ramanujan identities" (Garrett, Ismail, Stanton 1999)
+- **Keywords:** "finitized character", "finitization", "minimal model", "M(p,p+1)", "q -> 1/q", "dual", "bilinear", "two lengths", "paths in a strip", "restricted solid-on-solid", "Bressoud path", "shift", "Engel expansion", "Andrews-Gordon".
+- **Note.** Forward citations of Bringmann–Lovejoy–Rolen and of Zwegers were collected completely for S2 on 9 Dec; if the script allows it, a list of what has been added to those two since 9 Dec would close the related-work paragraph (answer "none new" is as useful as a list).
+
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.

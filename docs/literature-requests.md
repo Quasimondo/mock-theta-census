@@ -85,6 +85,20 @@ If a formula disagrees with ours, do not change our document: say so here and in
   2. Is the case m_ν = 0 (our k = 2 collapse, Theorem 140 (a) of v143) visible in either?
 - **What depends on it.** The citation in Remark 5.7 (b), and the claim of the note that both are cited unread.
 
+### L6 (23 Dec 2026, Fable). Bringmann–Lovejoy–Rolen, Proposition 3.2 and the proof of Theorem 1.1 for F₂, F₄ (stage 5 of the all-k paper)
+
+- **Paper.** `papers/1603.01783v3.pdf` (Bringmann, Lovejoy, Rolen, *On some special families of q-hypergeometric Maass forms*). Fable read it in full from an upload on 23 Dec, but the formulas below were taken from the text layer, and they are needed exactly.
+- **Our statement.**
+  - `papers/blr-negative-coefficients-all-k/main.tex`, Proposition 2.9 and the draft note behind it: the forms of the paper are α = 2k, where 𝒩⁺ = 2F₂(k, ℓ; q), and α = 0, where 𝒩⁺ = −F₄(k, ℓ; q); and F₂(k, ℓ; q²) = ½·S_{a,b;M} with M = 4k + 3, a = (k/(2(k+1)), β/(2(2k+1))), and a = (0, β/(2(2k+1))) for F₄ (this line of the note is from memory of the reading and may be wrong in M and in the vectors).
+  - `docs/addendum-v204.md`, Corollary 67 and Lemma P225 (the cones of the second family against the paper's), checked numerically by Opus on 10 Dec.
+- **Questions.**
+  1. Quote Proposition 3.2 in full (both formulas, with the ranges of summation and the weights on the boundary, if any), from the page image.
+  2. In the proof of Theorem 1.1, quote the lines that identify F₂ and F₄ with the functions of Theorem 2.5 (Zwegers' theorem as the paper states it): the quadratic form or matrix, the vectors a and b, the level M, and the power of q by which the series is multiplied. From the page image.
+  3. Quote the two Bailey pairs (or the one lemma) that the paper uses for F₂ and F₄ in Section 3, with its number, so that the all-k paper can cite the exact place, as it cites Lemma 3.1 for F₁ and F₃.
+  4. Does the paper state the result for F₂ at q or at q² (the factor ½, the substitution q → q²)? Give the normalisation in its words.
+  5. Compare with our Proposition 2.9: is "𝒩⁺_{(2k,β)} = 2F₂(k, ℓ; q) and 𝒩⁺_{(0,β)} = −F₄(k, ℓ; q)" the content of Proposition 3.2 after a change of variables (and which), or does it need more than that proposition?
+- **What depends on it.** Sections 8 and 9 of the all-k paper (Theorems 2.7, 2.8 and Proposition 2.9), which are stage 5 and not yet written: the wording of Proposition 2.9 and of its draft note, and which statements of the paper are cited as inputs for the second family. If question 5 is "more than that proposition", Proposition 2.9 gets its own short proof from Lemma P225; otherwise it is a citation.
+
 ## Done
 
 (none yet)
