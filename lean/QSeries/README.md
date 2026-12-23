@@ -116,6 +116,9 @@ RogersRamanujan, never `MockTheta`.
   `Σ_{n∈ℤ} (−1)ⁿq^{n(n+1)/2}/(1 − zqⁿ) = (q; q)∞²/((z; q)∞(q/z; q)∞)` (`hasSum_inv_theta`), at
   `z = −1` (`hasSum_inv_theta_neg_one`), `θ₄ = (q)∞/(−q)∞`, the Lambert series
   `θ₄² = 1 + 4Σ_{n≥1}(−1)ⁿq^{n(n+1)/2}/(1 + qⁿ)` and `A(−1) = −½θ₄²` (`hasSum_appell_neg_one`).
+- `WeightFiltration.lean`: weight filtrations `wI a b V` of `A[X][X]` (spanned by the monomials
+  `C (X^j) * X^i` with `a·j + b·i ≥ V`), closed under products, substitution, derivatives and
+  second-order Taylor expansion, with the matrix predicate `MI` for "every entry in the ideal".
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
