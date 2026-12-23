@@ -3,6 +3,7 @@ module
 public import MockTheta.G3BoundaryThm
 public import QSeries.Modular.ThetaQuotient
 public import QSeries.Modular.ThetaCusp
+public import QSeries.Modular.EtaTransform
 import Mathlib.Tactic
 
 /-!
@@ -21,6 +22,9 @@ For `a, A ∈ ℤ`, `b, B ≥ 1`, `δ ∈ ℤ` (`ε = (−1)^δ`) and `τ ∈ �
 * `m1_G_differentiableOn`, `m1_G_cusp`: `G` is holomorphic on `ℍ` and `(cτ + d)⁻¹ G(γτ)` is
   `O(e^{K Im τ})` at every cusp (when `j(xQ_h, Q) ≢ 0`; otherwise `G = 0`, `m1_G_degenerate`);
 * `m1_modular`: the three properties together under the assumptions of Theorem 251;
+* `m1_M_eq_H`, `m1_H_transform`, `m1_modular_half`: `M = q^{B(3α² − 3α + 1/12)/2} H` with
+  `H = G/η(Bτ)` of weight `1/2` (multiplier of modulus 1 on `Γ(8B³b²)`, via `eta_transform`),
+  holomorphic on `ℍ`, with moderate growth at every cusp;
 * `m1_Mpm_eq`: on the ray `q = ζ_k^h e^{−t}` the functions `g3_Mpm (±1)` of Corollaries 103 and
   104 are `m1_M` at `τ = h/k + it/(2π)`, with `δ = 0` for `ε = 1` and `δ = 1` for `ε = −1`;
 * `corollary103_modular`, `corollary104_modular`: v238 Corollary 103 and v242 Corollary 104 with
@@ -350,42 +354,204 @@ theorem m1_M_eq (δ a : ℤ) (b : ℕ) (A : ℤ) {B : ℕ} (hB : 0 < B) {τ : �
   rw [m1_G, eq_div_iff hP, ← mul_assoc, ← mul_assoc, ← Complex.exp_add]
   simp
 
+
+/-! ### Weight `1/2`: `H = G/η(Bτ)` -/
+
+/-- `H(τ) = G(τ)/η(Bτ)`, so that `M = e^{πi(3α² − 3α + 1/12)Bτ} H` (`m1_M_eq_H`). -/
+def m1_H (δ a : ℤ) (b : ℕ) (A : ℤ) (B : ℕ) (τ : ℂ) : ℂ :=
+  m1_G δ a b A B τ / ModularForm.eta (B * τ)
+
+lemma norm_eq_one_of_pow_24 {κ : ℂ} (h : κ ^ 24 = 1) : ‖κ‖ = 1 := by
+  have := congrArg norm h
+  rw [norm_pow, norm_one] at this
+  exact (pow_eq_one_iff_of_nonneg (norm_nonneg κ) (by norm_num)).1 this
+
+/-- `M = e^{πi(3α² − 3α + 1/12)Bτ} H(τ)` on `ℍ`: `M` is `H` up to a rational power of `q`. -/
+theorem m1_M_eq_H (δ a : ℤ) (b : ℕ) (A : ℤ) {B : ℕ} (hB : 0 < B) {τ : ℂ} (hτ : 0 < τ.im) :
+    m1_M δ a b A B τ =
+      cexp (π * I * (3 * m1_α A B ^ 2 - 3 * m1_α A B + 1 / 12) * (B * τ)) * m1_H δ a b A B τ := by
+  have hσ : 0 < ((B : ℂ) * τ).im := by
+    simpa using mul_pos (show (0 : ℝ) < B by exact_mod_cast hB) hτ
+  have hQ : qOf τ ^ B = qOf (B * τ) := by rw [qOf, qOf, ← Complex.exp_nat_mul]; ring_nf
+  have hη := eta_eq_qPochhammerInf hσ
+  have he := ModularForm.eta_ne_zero (show (B : ℂ) * τ ∈ UpperHalfPlane.upperHalfPlaneSet from hσ)
+  rw [m1_M_eq δ a b A hB hτ, m1_H, hQ]
+  have hP : qPochhammerInf (qOf (B * τ)) (qOf (B * τ)) ≠ 0 := by
+    intro h0; rw [h0, mul_zero] at hη; exact he hη
+  rw [hη]
+  have hE : cexp (π * I * (3 * m1_α A B ^ 2 - 3 * m1_α A B + 1 / 12) * (B * τ)) =
+      cexp (π * I * (3 * m1_α A B ^ 2 - 3 * m1_α A B) * (B * τ)) *
+        cexp (2 * π * I * (B * τ) / 24) := by
+    rw [← Complex.exp_add]; ring_nf
+  rw [hE]
+  field_simp
+
+/-- **`H` has weight `1/2`**: for `γ ∈ Γ(8B³b²)` there is `χ` with `‖χ‖ = 1` and
+`H(γτ) = χ (cτ + d)^{1/2} H(τ)` (principal branch). -/
+theorem m1_H_transform (δ a : ℤ) {b : ℕ} (hb : 0 < b) (A : ℤ) {B : ℕ} (hB : 0 < B)
+    {γ : SL(2, ℤ)} (hγ : γ ∈ CongruenceSubgroup.Gamma (8 * B ^ 3 * b ^ 2)) :
+    ∃ χ : ℂ, ‖χ‖ = 1 ∧ ∀ τ : ℍ,
+      m1_H δ a b A B ((γ • τ : ℍ) : ℂ) = χ * dnm γ τ ^ (1 / 2 : ℂ) * m1_H δ a b A B τ := by
+  have hγ' : γ ∈ CongruenceSubgroup.Gamma (B * (8 * B ^ 2 * b ^ 2)) := by
+    convert hγ using 2; ring
+  have hdvd := dvd_of_mem_Gamma_mul hγ'
+  obtain ⟨κ, hκ, hη⟩ := eta_transform (scaleSL B γ hdvd)
+  have hκ1 := norm_eq_one_of_pow_24 hκ
+  have hκ0 : κ ≠ 0 := fun h ↦ by rw [h, norm_zero] at hκ1; exact zero_ne_one hκ1
+  refine ⟨κ⁻¹, by rw [norm_inv, hκ1, inv_one], fun τ ↦ ?_⟩
+  obtain ⟨hs, hd⟩ := scaleSL_smul B hB γ hdvd τ
+  have h1 := hη (scaleH B hB τ)
+  rw [hs, hd, coe_scaleH] at h1
+  have hσ := (scaleH B hB τ).im_pos
+  have he := ModularForm.eta_ne_zero hσ
+  have hsq := sqrt_dnm_sq γ τ
+  have hs0 : dnm γ τ ^ (1 / 2 : ℂ) ≠ 0 := fun h0 ↦ by
+    rw [h0, zero_pow two_ne_zero] at hsq; exact dnm_ne_zero γ τ hsq.symm
+  rw [m1_H, m1_H, h1, m1_G_transform δ a hb A hB hγ τ,
+    show (B : ℂ) * (τ : ℂ) = ((scaleH B hB τ : ℍ) : ℂ) from rfl]
+  set r := dnm γ τ ^ (1 / 2 : ℂ)
+  rw [← hsq]
+  field_simp
+
+
+/-- The bundled weight-`1/2` statement for `H = G/η(Bτ)`: multiplier of modulus 1 on
+`Γ(8B³b²)`, holomorphy on `ℍ`, and moderate growth of `(cτ + d)^{−1/2} H(γτ)` at every cusp. -/
+def m1_IsModularHalf (δ a : ℤ) (b : ℕ) (A : ℤ) (B : ℕ) : Prop :=
+  (∀ γ ∈ CongruenceSubgroup.Gamma (8 * B ^ 3 * b ^ 2), ∃ χ : ℂ, ‖χ‖ = 1 ∧ ∀ τ : ℍ,
+    m1_H δ a b A B ((γ • τ : ℍ) : ℂ) = χ * dnm γ τ ^ (1 / 2 : ℂ) * m1_H δ a b A B τ) ∧
+  DifferentiableOn ℂ (m1_H δ a b A B) {τ : ℂ | 0 < τ.im} ∧
+  ∀ γ : SL(2, ℤ), ∃ C K : ℝ, ∀ τ : ℍ, (B : ℝ) ≤ τ.im →
+    ‖m1_H δ a b A B ((γ • τ : ℍ) : ℂ)‖ ≤ C * Real.exp (K * τ.im) * ‖dnm γ τ ^ (1 / 2 : ℂ)‖
+
+/-- **Modularity of `M^±` in weight `1/2`** (Jang–Löbrich Lemma 3.1): under the assumptions of
+Theorem 251, `H = q^{−B(3α² − 3α + 1/12)/2} M = G/η(Bτ)` satisfies `m1_IsModularHalf`. -/
+theorem m1_modular_half (δ a : ℤ) {b : ℕ} (hb : 0 < b) (hab : IsCoprime a b) (A : ℤ) {B : ℕ}
+    (hB : 0 < B) (hBA : b = 1 → ¬ (B : ℤ) ∣ A) : m1_IsModularHalf δ a b A B := by
+  obtain ⟨-, hdiff, hcusp⟩ := m1_modular δ a hb hab A hB hBA
+  have hBpos : (0 : ℝ) < B := by exact_mod_cast hB
+  refine ⟨fun γ hγ ↦ m1_H_transform δ a hb A hB hγ, ?_, fun γ ↦ ?_⟩
+  · intro τ hτ
+    have hσ : 0 < ((B : ℂ) * τ).im := by simpa using mul_pos hBpos (show 0 < τ.im from hτ)
+    have he := ModularForm.eta_ne_zero (show (B : ℂ) * τ ∈ UpperHalfPlane.upperHalfPlaneSet from hσ)
+    have hη : DifferentiableAt ℂ (fun w : ℂ ↦ ModularForm.eta (B * w)) τ :=
+      (ModularForm.differentiableAt_eta_of_mem_upperHalfPlaneSet hσ).comp τ (by fun_prop)
+    exact ((hdiff τ hτ).differentiableAt (isOpen_im_pos.mem_nhds hτ)).div hη he
+      |>.differentiableWithinAt
+  · obtain ⟨C, K, hC⟩ := hcusp γ
+    obtain ⟨γ', a', b', d', ha, hd, had, h00, h01, h10, h11⟩ := exists_hermite γ hB
+    obtain ⟨κ, hκ, hη⟩ := eta_transform γ'
+    have hκ1 := norm_eq_one_of_pow_24 hκ
+    refine ⟨C * B * Real.exp 2, K + π * B / 12, fun τ hτ ↦ ?_⟩
+    obtain ⟨hs, hdn⟩ := scale_smul_hermite ha hd h00 h01 h10 h11 τ
+    set τ' := hermitePt a' b' d' ha hd τ
+    have hy : τ'.im = a' * τ.im / d' := im_hermitePt a' b' d' ha hd τ
+    have hB' : (B : ℝ) = a' * d' := by exact_mod_cast had.symm
+    have ha1 : (1 : ℝ) ≤ a' := by exact_mod_cast ha
+    have hd1 : (1 : ℝ) ≤ d' := by exact_mod_cast hd
+    have hy0 := τ.im_pos
+    have hy1 : 1 ≤ τ'.im := by
+      rw [hy, le_div_iff₀ (by linarith)]; nlinarith
+    have hy2 : τ'.im ≤ B * τ.im := by
+      rw [hy, div_le_iff₀ (by linarith), hB']
+      nlinarith [mul_nonneg (mul_nonneg (by linarith : (0 : ℝ) ≤ a') hy0.le)
+        (by nlinarith : (0 : ℝ) ≤ (d' : ℝ) * d' - 1)]
+    have hητ := hη τ'
+    rw [← hs] at hητ
+    set D := dnm γ τ
+    set D'' := dnm γ' τ'
+    set X := m1_G δ a b A B ((γ • τ : ℍ) : ℂ) / D
+    have hX := hC τ hτ
+    have hC0 : 0 ≤ C := by
+      have := (norm_nonneg X).trans hX
+      exact nonneg_of_mul_nonneg_left this (Real.exp_pos _)
+    have hD0 : D ≠ 0 := dnm_ne_zero γ τ
+    have hD''0 : D'' ≠ 0 := dnm_ne_zero γ' τ'
+    have hG : m1_G δ a b A B ((γ • τ : ℍ) : ℂ) = D * X := by simp only [X]; field_simp
+    set s := ‖D ^ (1 / 2 : ℂ)‖
+    set s'' := ‖D'' ^ (1 / 2 : ℂ)‖
+    have hs2 : s ^ 2 = ‖D‖ := by rw [← norm_pow, sqrt_dnm_sq]
+    have hs2'' : s'' ^ 2 = ‖D''‖ := by rw [← norm_pow, sqrt_dnm_sq]
+    have hDD : ‖D‖ = d' * ‖D''‖ := by
+      rw [hdn, norm_mul, Complex.norm_intCast, abs_of_pos (by linarith)]
+    have hs''0 : 0 < s'' := by
+      have : 0 < ‖D''‖ := norm_pos_iff.2 hD''0
+      by_contra h
+      have h0 : s'' = 0 := le_antisymm (not_lt.1 h) (norm_nonneg _)
+      rw [h0] at hs2''; linarith
+    have hs0 : 0 ≤ s := norm_nonneg _
+    have hdB : (d' : ℝ) ≤ B := by rw [hB']; nlinarith
+    have hss : s ≤ B * s'' := by
+      by_contra hc
+      push Not at hc
+      have h0 : (B * s'') ^ 2 < s ^ 2 := pow_lt_pow_left₀ hc (by positivity) two_ne_zero
+      have h1 : s ^ 2 = d' * s'' ^ 2 := by rw [hs2, hDD, hs2'']
+      have hB1 : (1 : ℝ) ≤ B := by exact_mod_cast hB
+      have h2 : (d' : ℝ) * s'' ^ 2 ≤ B ^ 2 * s'' ^ 2 :=
+        mul_le_mul_of_nonneg_right (by nlinarith) (sq_nonneg _)
+      linarith [show (B * s'') ^ 2 = B ^ 2 * s'' ^ 2 by ring]
+    have hDle : ‖D‖ ≤ B * s * s'' := by
+      rw [← hs2]; nlinarith
+    have hEη := norm_eta_ge (w := (τ' : ℂ)) hy1
+    have hEpos : 0 < Real.exp (-2) * Real.exp (-(π * τ'.im / 12)) := by positivity
+    have hEB : Real.exp (-2) * Real.exp (-(π * (B * τ.im) / 12)) ≤
+        ‖ModularForm.eta (τ' : ℂ)‖ := by
+      refine le_trans ?_ hEη
+      gcongr
+      exact hy2
+    have hm : 0 < Real.exp (-2) * Real.exp (-(π * (B * τ.im) / 12)) := by positivity
+    rw [m1_H, hητ, hG, norm_div, norm_mul, norm_mul, norm_mul, hκ1, one_mul]
+    rw [div_le_iff₀ (mul_pos hs''0 (lt_of_lt_of_le hm hEB))]
+    calc ‖D‖ * ‖X‖ ≤ (B * s * s'') * (C * Real.exp (K * τ.im)) := by gcongr
+      _ = C * B * Real.exp 2 * Real.exp ((K + π * B / 12) * τ.im) * s *
+          (s'' * (Real.exp (-2) * Real.exp (-(π * (B * τ.im) / 12)))) := by
+          rw [show (K + π * B / 12) * τ.im = K * τ.im + π * (B * τ.im) / 12 by ring,
+            Real.exp_add]
+          have e1 : Real.exp 2 * Real.exp (-2) = 1 := by rw [← Real.exp_add]; norm_num
+          have e2 : Real.exp (π * (B * τ.im) / 12) * Real.exp (-(π * (B * τ.im) / 12)) = 1 := by
+            rw [← Real.exp_add]; norm_num
+          linear_combination (-(B * s * s'' * C * Real.exp (K * τ.im) *
+            (Real.exp (π * (B * τ.im) / 12) * Real.exp (-(π * (B * τ.im) / 12))))) * e1 +
+            (-(B * s * s'' * C * Real.exp (K * τ.im))) * e2
+      _ ≤ _ := by gcongr
+
 /-- **v238 Corollary 103**, with the modularity of `M^±`: the limits of `corollary103` (some
 `M ∈ {0, M⁺, M⁻}` with `g₃(ζ_b^a q^A, q^B) − M(q) → F_{k′}^{Sch}(X₀; Q₀)`, `= G_{k′}(X₀; Q₀)`
 when moreover `α ≠ 1/2`), where `M^± = g3_Mpm (±1)` are the functions `m1_M 0`, `m1_M 1` on the
-ray `τ = h/k + it/(2π)` (`m1_Mpm_eq`), `M = e^{πi(3α² − 3α)Bτ} G/(q^B; q^B)_∞` (`m1_M_eq`), and
-`G` is a weakly holomorphic modular form of weight 1 for `Γ(8B³b²)` (`m1_modular`).
+ray `τ = h/k + it/(2π)` (`m1_Mpm_eq`), `M = q^{B(3α² − 3α + 1/12)/2} H` (`m1_M_eq_H`), and
+`H = G/η(Bτ)` is a weakly holomorphic modular form of weight `1/2` for `Γ(8B³b²)`
+(`m1_modular_half`); also `G` has weight 1 with trivial multiplier (`m1_M_eq`, `m1_modular`).
 
 Scope: assumptions as in `corollary103`; the cited results of Jang–Löbrich used for the limits
 are explicit hypotheses there (`g3_JL7`, `g3_JL25`); their Lemma 3.1 (modularity of `M^±`) is
-now proved. "Weight-1/2 weakly holomorphic modular form in the sense of Jang–Löbrich Remark 2.1"
-is formalised as: `M^± = q^{B(3α² − 3α)/2} G/(q^B; q^B)_∞ = q^{B(3α² − 3α + 1/12)/2} G/η(Bτ)` with
-`G` holomorphic on `ℍ`, `G(γτ) = (cτ + d)G(τ)` on `Γ(8B³b²)` (the level is not optimised), and
-`(cτ + d)⁻¹G(γτ) = O(e^{K Im τ})` at every cusp; i.e. `M^±` is modular of weight `1/2` with the
-multiplier of `1/η(Bτ)` up to a rational power of `q`. When `A/B + 1/2, a/b + δ/2 ∈ ℤ`, the form
-`M^{(−1)^δ}` has `j(xQ_h, Q) ≡ 0` (undefined; `0` in Lean) and the statement is trivial for it.
-The remark on Rhoades' Question 1.2 is not formalised.
+proved. "Weakly holomorphic modular form of weight 1/2 (for some congruence subgroup and
+multiplier) up to a rational power of `q`" (Jang–Löbrich Remark 2.1) is formalised as
+`M^± = q^r H` with `r = B(3α² − 3α + 1/12)/2` and `H` holomorphic on `ℍ`,
+`H(γτ) = χ(γ)(cτ + d)^{1/2}H(τ)` on `Γ(8B³b²)` with `‖χ(γ)‖ = 1` (principal square root; the
+level is not optimised), and `‖H(γτ)‖ ≤ C e^{K Im τ} ‖(cτ + d)^{1/2}‖` for `Im τ ≥ B` at every
+cusp `γ ∈ SL₂(ℤ)`. When `A/B + 1/2, a/b + δ/2 ∈ ℤ`, the form `M^{(−1)^δ}` has `j(xQ_h, Q) ≡ 0`
+(undefined; `0` in Lean) and the statement is trivial for it. The remark on Rhoades'
+Question 1.2 is not formalised.
 
-[formalises: v238 Corollary 103 (with M^± = q^r·G/η(Bτ), G of weight 1 on Γ(N))] -/
+[formalises: v238 Corollary 103] -/
 theorem corollary103_modular :
-    type_of% @MockTheta.G3.corollary103 ∧ type_of% @m1_Mpm_eq ∧ type_of% @m1_M_eq ∧
-      type_of% @m1_modular :=
-  ⟨MockTheta.G3.corollary103, @m1_Mpm_eq, @m1_M_eq, @m1_modular⟩
+    type_of% @MockTheta.G3.corollary103 ∧ type_of% @m1_Mpm_eq ∧ type_of% @m1_M_eq_H ∧
+      type_of% @m1_modular_half ∧ type_of% @m1_M_eq ∧ type_of% @m1_modular :=
+  ⟨MockTheta.G3.corollary103, @m1_Mpm_eq, @m1_M_eq_H, @m1_modular_half, @m1_M_eq, @m1_modular⟩
 
 /-- **v242 Corollary 104**, with the modularity of `M^±`: the limits of `corollary104` at every
 cusp, with `M` in the fixed set `{0, M⁺, M⁻, M⁺/2, M⁻/2}`, together with the modularity of `M^±`
-(`m1_Mpm_eq`, `m1_M_eq`, `m1_modular`; `M^±/2` are constant multiples) as in
-`corollary103_modular`.
+in weight `1/2` up to a rational power of `q` (`m1_Mpm_eq`, `m1_M_eq_H`, `m1_modular_half`;
+`M^±/2` are constant multiples), as in `corollary103_modular`.
 
 Scope: assumptions as in `corollary104`; the cited results `g3_JL7`, `g3_JL25` of Jang–Löbrich
 used for the limits are explicit hypotheses there; modularity as in `corollary103_modular`
-(weight `1/2` with the multiplier of `1/η(Bτ)` up to a rational power of `q`, level
-`Γ(8B³b²)`). The remark on Rhoades' Question 1.2 is not formalised.
+(`M^± = q^r H`, `H` of weight `1/2` with a multiplier of modulus 1 on `Γ(8B³b²)`, holomorphic,
+moderate growth at the cusps). The remark on Rhoades' Question 1.2 is not formalised.
 
-[formalises: v242 Corollary 104 (with M^± = q^r·G/η(Bτ), G of weight 1 on Γ(N))] -/
+[formalises: v242 Corollary 104] -/
 theorem corollary104_modular :
-    type_of% @MockTheta.G3.corollary104 ∧ type_of% @m1_Mpm_eq ∧ type_of% @m1_M_eq ∧
-      type_of% @m1_modular :=
-  ⟨@MockTheta.G3.corollary104, @m1_Mpm_eq, @m1_M_eq, @m1_modular⟩
+    type_of% @MockTheta.G3.corollary104 ∧ type_of% @m1_Mpm_eq ∧ type_of% @m1_M_eq_H ∧
+      type_of% @m1_modular_half ∧ type_of% @m1_M_eq ∧ type_of% @m1_modular :=
+  ⟨@MockTheta.G3.corollary104, @m1_Mpm_eq, @m1_M_eq_H, @m1_modular_half, @m1_M_eq, @m1_modular⟩
 
 end MockTheta.M1

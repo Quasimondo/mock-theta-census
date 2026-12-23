@@ -327,11 +327,12 @@ For `‖α‖ ≠ 1/6` the limit is stated as `F_{k′}^{Sch}`, which is `G_{k�
 (`theorem250_ratFunc`), and as Lean's `g3_G` when moreover `α ≠ 1/2` (there `g3_G`, the
 unreduced quotient with `1 + x^{3k′}` in the denominator, is not defined); for `‖α‖ = 1/6` the
 value `[u⁰](e^{3(1/2 − A/B)u} G_{k′}(X₀e^u; Q₀))` is `C₀ + 3(1/2 − A/B)R` for the Laurent
-coefficients `R, C₀` (`theorem260`). The modularity of `M^±` (Jang–Löbrich Lemma 3.1) is cited,
-not formalised: `M^±` are the explicit functions (4.1). The remark on Rhoades' Question 1.2 is
-not formalised.
+coefficients `R, C₀` (`theorem260`). This theorem gives the limits only: `M^±` are the explicit
+functions (4.1). Their modularity (Jang–Löbrich Lemma 3.1) is proved in
+`MockTheta.M1.corollary104_modular` (`MockTheta/M1G3Modular.lean`), which bundles it with these
+limits under the whole tag. The remark on Rhoades' Question 1.2 is not formalised.
 
-[formalises: v242 Corollary 104 (limits; modularity of M^± cited, not formalised)] -/
+[formalises: v242 Corollary 104 (limits)] -/
 theorem corollary104 (hJL : g3_JL7) (hJL25 : g3_JL25) {a : ℤ} {b : ℕ} (hb : 0 < b)
     (hab : IsCoprime a b) (A : ℤ) {B : ℕ} (hB : 0 < B) (hBA : b = 1 → ¬ (B : ℤ) ∣ A) {h : ℤ}
     {k : ℕ} (hk : 0 < k) (hhk : IsCoprime h k) :

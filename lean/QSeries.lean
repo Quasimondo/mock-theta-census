@@ -55,6 +55,7 @@ public import QSeries.Modular.ThetaProduct
 public import QSeries.Modular.ThetaQuotient
 public import QSeries.Modular.ThetaBounds
 public import QSeries.Modular.ThetaCusp
+public import QSeries.Modular.EtaTransform
 
 /-!
 # QSeries

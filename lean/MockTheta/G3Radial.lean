@@ -656,12 +656,13 @@ identity (7) of Jang–Löbrich (arXiv:1504.05365v3, proof of Lemma 3.6, p. 8), 
 `hJL25 : g3_JL25`, their Theorem 2.5 (the radial limit `F_{k′}^{fwd}(X₀; Q₀)` for
 `α ∈ (1/6, 5/6)`). `G_{k′}` in the addendum is the rational function; Lean's `g3_G` is the
 unreduced quotient with `1 + x^{3k′}` in the denominator, which vanishes at `α = 1/2`, so there
-the limit is stated as `F_{k′}^{Sch}`, equal to `G_{k′}` in `K(X)` (`theorem250_ratFunc`). The
-modularity of `M^±` (Jang–Löbrich Lemma 3.1: they are weakly holomorphic modular forms) is
-cited, not formalised: `M^±` are the explicit functions (4.1). The remark on Rhoades'
-Question 1.2 is not formalised.
+the limit is stated as `F_{k′}^{Sch}`, equal to `G_{k′}` in `K(X)` (`theorem250_ratFunc`). This
+theorem gives the limits only: `M^±` are the explicit functions (4.1). Their modularity
+(Jang–Löbrich Lemma 3.1) is proved in `MockTheta.M1.corollary103_modular`
+(`MockTheta/M1G3Modular.lean`), which bundles it with these limits under the whole tag. The
+remark on Rhoades' Question 1.2 is not formalised.
 
-[formalises: v238 Corollary 103 (limits; modularity of M^± cited, not formalised)] -/
+[formalises: v238 Corollary 103 (limits)] -/
 theorem corollary103 :
     type_of% @g3_corollary103 ∧ type_of% @g3_corollary103_G :=
   ⟨@g3_corollary103, @g3_corollary103_G⟩

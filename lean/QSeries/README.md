@@ -193,6 +193,28 @@ RogersRamanujan, never `MockTheta`.
   `f ∈ 𝕜⸨X⸩` has no negative terms and `Σ coeff_k f·Q^k = v` converges absolutely (norm sum
   `≤ B`); closed under sums, Cauchy products, powers and `X`-adic sums with summable bounds.
 
+### Modular transformations of theta functions (`QSeries/Modular/`)
+
+- `ThetaChar.lean`: the odd theta function `ϑ(z, τ)` (`= −θ₁`) and theta functions with
+  characteristics `Θ_{(a,b)}(τ) = e^{πi(ab + a²τ)}ϑ(aτ + b, τ)`; T and S laws, integer shifts
+  of `z` and of the characteristic (an explicit phase).
+- `ThetaTransform.lean`: the Jacobi-form law of `ϑ` for every `γ ∈ SL₂(ℤ)` with a nowhere-zero
+  multiplier `J_γ` (induction over `S`, `T`), and `Θ_{(a,b)}(γτ) = J_γ(τ)Θ_{(a,b)γ}(τ)` without
+  phase.
+- `ThetaProduct.lean`: Jacobi's triple product for `jacobiTheta₂`; `∂_zϑ(0, τ) = −2πη(τ)³`
+  (`thetaD`) and its law `thetaD(γτ) = (cτ + d)J_γ thetaD(τ)`; holomorphy of `Θ`, `thetaD`;
+  `Θ_{(a,b)} ≠ 0` on `ℍ` for non-integral real `(a, b)`.
+- `ThetaQuotient.lean`: one multiplier for all characteristics in `(1/L)ℤ²` on `Γ(2L²)`;
+  quotients `thetaD(Mτ)^k ∏Θᵢ(Mτ)^{eᵢ}` with `Σeᵢ + k = 0` have weight `k` and trivial
+  multiplier on `Γ(2ML²)`.
+- `ThetaBounds.lean`: `‖(z; q)_∞‖ ≥ e^{−2‖z‖/(1−‖q‖)}` (`‖z‖ ≤ 1/2`); for `Im w ≥ 1` and real
+  characteristics, `‖Θ‖ ≤ e⁶`, `‖Θ‖ ≥ L e^{−π Im w/4}` (non-integral), `‖thetaD‖ ≤ 2πe⁶`.
+- `ThetaCusp.lean`: Hermite decomposition `diag(B, 1)γ = γ''(a' b'; 0 d')`; moderate growth at
+  every cusp of `thetaD Θ₁²/(Θ₂²Θ₃)` at `Bτ`.
+- `EtaTransform.lean`: `η(γτ) = κ_γ (cτ + d)^{1/2} η(τ)` with `κ_γ²⁴ = 1` for every
+  `γ ∈ SL₂(ℤ)` (from Mathlib's `Δ`); `η = e^{2πiτ/24}(q; q)_∞`, a lower bound for `‖η‖`,
+  `thetaD = −2πη³`, and the theta multiplier `J_γ(τ) = ζ_γ (cτ + d)^{1/2}` with `ζ_γ⁸ = 1`.
+
 ## Licence
 
 MIT, as the rest of the repository (`../../LICENSE`).
