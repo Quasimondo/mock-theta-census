@@ -365,3 +365,6 @@ public import MockTheta.V117P98
 public import MockTheta.Z2Schur
 public import MockTheta.Z2SchurRoot
 public import MockTheta.V119P100
+public import MockTheta.Z2Gauss
+public import MockTheta.Z2Rogers
+public import MockTheta.Z2RogersInt
