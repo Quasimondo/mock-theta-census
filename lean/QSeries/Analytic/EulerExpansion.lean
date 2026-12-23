@@ -266,4 +266,22 @@ theorem hasSum_qPochhammerInf_euler (hq0 : q ≠ 0) (hq : ‖q‖ < 1) (a : 𝕜
   rw [← tendsto_nhds_unique tendsto_const_nhds hlim]
   exact hs a
 
+/-- **Euler** for `‖q‖ < 1`, `q = 0` included: at `q = 0` both sides are `1 − a`. -/
+theorem hasSum_qPochhammerInf_euler' (hq : ‖q‖ < 1) (a : 𝕜) :
+    HasSum (fun k ↦ eulerCoeff q k * a ^ k) (qPochhammerInf a q) := by
+  rcases ne_or_eq q 0 with hq0 | rfl
+  · exact hasSum_qPochhammerInf_euler hq0 hq a
+  have h1 : qPochhammerInf a (0 : 𝕜) = 1 - a := by
+    rw [qPochhammerInf_eq_qPochhammer_mul a hq 1]
+    simp [qPochhammer, qPochhammerInf]
+  rw [h1]
+  convert hasSum_sum_of_ne_finset_zero (s := range 2) (f := fun k ↦ eulerCoeff (0 : 𝕜) k * a ^ k)
+    fun k hk ↦ ?_ using 1
+  · simp [eulerCoeff, qPochhammer, sum_range_succ]
+    ring
+  · rw [mem_range, not_lt] at hk
+    have : k.choose 2 ≠ 0 := (Nat.choose_pos hk).ne'
+    simp [eulerCoeff, zero_pow this]
+  · infer_instance
+
 end QSeries.Analytic
