@@ -5559,5 +5559,3698 @@
   "lean": "D",
   "note": "Numerical fit of rate-0 terms.",
   "given": []
+ },
+ {
+  "id": "v189 Theorem 195",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the parity term: For n → ∞, OE(n) = M*(n) + (−1)ⁿ·C₀·n^{−3/4}·e^{√(Vn)}·[cos(√(Vn) + 3π/8) + O(n^{−1/2})], where M*(n) = (1/2π)·∫_{|θ| ≤ λt_n} 𝒪(e^{−t…",
+  "given": []
+ },
+ {
+  "id": "v189 Theorem 196",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the arc at q =: M*(n) = e^{π√(n/5)}/(2√5·n^{3/4})·(1 + O(n^{−1/2})). With Theorem 195 this is a proof of Jang's theorem OE(n) ~ e^{π√(n/5)}/(2√5·n^{3/…",
+  "given": []
+ },
+ {
+  "id": "v189 Corollary 49",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the alternating sum: As t → 0+: Σ_n (−1)ⁿ OE(n) e^{−nt} = 2·3^{−1/4}·cos(V/(2t) + π/4) + O(t). The sum without the sign is (2/√5)^{1/2}·e^{π²/(20t)}·(…",
+  "given": []
+ },
+ {
+  "id": "v189 Lemma P184",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "For Re τ > 0 and |c| = 1, g_c(τ) = (2πτ)^{−1/2}·∫_ℝ e^{−u²/(2τ)} / (c·e^{−τ/2+iu}; Q)_∞ du (principal value of the root). *Proof.* cⁿe^{−τn(n+1)/2} = …",
+  "given": []
+ },
+ {
+  "id": "v189 Lemma P185",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let r(y) = 1/(1 − e^{−y}) − 1/y − ½. (a) For |Q| < 1 and |z| < 1: log(1/(z; Q)_∞) = Σ_{m≥1} z^m/(m(1 − Q^m)). Hence, for |z| = e^{−t/2} and Q = e^{−2t…",
+  "given": []
+ },
+ {
+  "id": "v189 Lemma P186",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let 0 < t ≤ 1/4, N = ⌊t^{−1/2}⌋, β real, and let h, k be coprime integers with 1 ≤ k ≤ N and |β/(2π) − h/k| ≤ 1/(kN) (they exist by Dirichlet's theore…",
+  "given": []
+ },
+ {
+  "id": "v189 Lemma P187",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a) For real u: Re Φ_i(u) ≤ −(3/8)(u + π/6)², with equality for −π/2 ≤ u ≤ 3π/2, and Im Φ_i(u) = ½·Cl₂(u + π/2), so |Im Φ_i(u)| ≤ V/2. Φ_i(−π/6) = iV/…",
+  "given": []
+ },
+ {
+  "id": "v189 Lemma P188",
+  "status": "classical / literature",
+  "cls": "C",
+  "lean": "C",
+  "note": "proof included: Let Ψ and a be continuous on [−δ, δ] and analytic in a neighbourhood of 0, Ψ(0) = Ψ′(0) = 0, Ψ″(0) = −β ≠ 0. Let T be a set of complex…",
+  "given": []
+ },
+ {
+  "id": "v189 Lemma P189",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "There are t₀, C such that for τ = t(1 + iσ) with 0 < t ≤ t₀: (a) for 0 ≤ σ ≤ λ: g_i(τ) = e^{iV/(2τ)}·((2/√3)^{1/2} + ε), |ε| ≤ Ct; here |e^{iV/(2τ)}| …",
+  "given": []
+ },
+ {
+  "id": "v190 Theorem 197",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the parity term to every order: For every J ≥ 1, as n → ∞, OE(n) = M*(n) + (−1)ⁿ·Re[(1 + i)·(2/√3)^{1/2}·Σ_{j<J} b_j·𝔅_j(A₁, n)] + O(n^{−3/4−J/2}·e^{√…",
+  "given": [
+   "v189 Theorem 195"
+  ]
+ },
+ {
+  "id": "v190 Theorem 198",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the arc at q = 1 to every order: For every J ≥ 1: M*(n) = (2/√5)^{1/2}·Σ_{j<J} a_j·𝔅_j(A₀, n) + O(n^{−3/4−J/2}·e^{π√(n/5)}). The sum is the series M(n…",
+  "given": [
+   "v189 Lemma P186",
+   "v189 Lemma P189"
+  ]
+ },
+ {
+  "id": "v190 Lemma P192",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the functions in the sector: For every J: g_i(τ) = e^{iV/(2τ)}·(2/√3)^{1/2}·(Σ_{j<J} b_jτ^j + O(|τ|^J)) for 0 ≤ σ ≤ λ, and g₁(τ) = e^{π²/(20τ)}·(2/√5)…",
+  "given": [
+   "v189 Lemma P184",
+   "v189 Lemma P187"
+  ]
+ },
+ {
+  "id": "v190 Corollary 50",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the two sums on the radius to every order: For every J, as t → 0+: Σ_n (−1)ⁿOE(n)e^{−nt} = (2/√3)^{1/2}·Re[(1 + i)·e^{iV/(2t)}·Σ_{j<J} b_jt^j] + O(t^J…",
+  "given": []
+ },
+ {
+  "id": "v190 Lemma P193",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the coefficients: a_j and b_j are given by one recipe (R): the formal Gaussian integral of an explicit series whose coefficients are polynomials in y₀…",
+  "given": []
+ },
+ {
+  "id": "v190 Lemma P190",
+  "status": "classical / literature",
+  "cls": "C",
+  "lean": "C",
+  "note": "proof included: Let δ > 0, and let Ψ and 𝔞₀, 𝔞₁, 𝔞₂, … be continuous on [−δ, δ] and analytic in a neighbourhood of 0, with Ψ(0) = Ψ′(0) = 0, Ψ″(0) = −…",
+  "given": []
+ },
+ {
+  "id": "v190 Lemma P194",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the Bessel terms: Let j ≥ 0. (a) For every complex A and n ≥ 1: (1/2πi)·∫_H e^{A/τ+nτ}·τ^j dτ = 𝔅_j(A, n), for every contour H from −∞ to −∞ once arou…",
+  "given": []
+ },
+ {
+  "id": "v190 Lemma P191",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "log(1/(z;Q)_∞) asymptotic expansion Li₂, Bernoulli, O(|τ|",
+  "given": [
+   "v189 Lemma P185"
+  ]
+ },
+ {
+  "id": "v191 Theorem 199",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Ψ at the roots of even order: Let N = 2M. For every J ≥ 1: Ψ(ζe^{−t}) = 1 − Σ_{j<NJ} (−1)^j q^{j+1}(−q)_j + O(t^{J−1/2}), the sum taken at q = ζe^{−t}…",
+  "given": [
+   "v180 Lemma P174",
+   "v185 Lemma P181"
+  ]
+ },
+ {
+  "id": "v191 Theorem 200",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Ψ at the roots of odd order: Let N be odd. The series Σ_m a_m converges at q = ζ, and lim_{t→0+} Ψ(ζe^{−t}) = Σ_{m≥0} a_m(ζ) = (2/3)·Σ_{m<N} a_m(ζ) = …",
+  "given": [
+   "v187 Lemma P183"
+  ]
+ },
+ {
+  "id": "v191 Lemma P197",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "V_e at the roots of odd order: For N odd and e odd: V_e(ζe^{−t}) = V_e°(ζ) + O(t^{1/2}), V_e°(ζ) = 1 + Σ_{r=1}^{N} c_r(ζ). 4.",
+  "given": []
+ },
+ {
+  "id": "v191 Lemma P196",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let N be odd. There are t₀ > 0 and C such that |a_m(ζe^{−t})| ≤ C·1.3^{−⌊m/N⌋} for all m ≥ 0 and 0 < t ≤ t₀. *Proof.* Let x = e^{−t}, q = ζx, and D = …",
+  "given": []
+ },
+ {
+  "id": "v191 Lemma P195",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "bound A(V) ≥ V + V log(1/V), tail ratio",
+  "given": []
+ },
+ {
+  "id": "v191 Corollary 51",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Ψ values f_e",
+  "given": [
+   "v187 Theorem 193"
+  ]
+ },
+ {
+  "id": "v192 Theorem 201",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the coefficients of θ₄·𝒪: For every J ≥ 1, as n → ∞, c(n) = (−1)ⁿ·√π·Re[(1 + i)·(2/√3)^{1/2}·Σ_{j<J} b_j·𝔅^{½}_j(A₁, n)] + O(n^{−(J+1)/2}·e^{√(Vn)}). …",
+  "given": [
+   "v189 Lemma P186",
+   "v189 Lemma P187",
+   "v189 Lemma P189",
+   "v190 Lemma P192"
+  ]
+ },
+ {
+  "id": "v192 Corollary 52",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a) limsup_{n→∞} log|c(n)|/√n = √V = (Cl₂(π/3))^{1/2}: the square root of the volume of the regular ideal tetrahedron is the exponential rate of growt…",
+  "given": []
+ },
+ {
+  "id": "v192 Corollary 53",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the coefficients of P: For every J: −2·p(n) = (−1)ⁿ·√π·Re[(1 + i)·(2/√3)^{1/2}·Σ_{j<J} b_j·𝔅^{½}_j(A₁, n)] + O(n^{−(J+1)/2}·e^{√(Vn)}). This is the se…",
+  "given": []
+ },
+ {
+  "id": "v192 Lemma P198",
+  "status": "classical / literature",
+  "cls": "B",
+  "lean": "B",
+  "note": "For Re τ > 0, with the principal root: θ₃(e^{−τ}) = (π/τ)^{1/2}·Σ_{k∈ℤ} e^{−π²k²/τ}, θ₄(e^{−τ}) = (π/τ)^{1/2}·Σ_{k∈ℤ} e^{−π²(k+½)²/τ}. Hence, with y =…",
+  "given": []
+ },
+ {
+  "id": "v192 Lemma P199",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let j ≥ 0. (a) For every complex A and n ≥ 1, (1/2πi)·∫_H e^{A/τ+nτ}·τ^{j−1/2} dτ = 𝔅^{½}_j(A, n), for every contour H from −∞ to −∞ once around 0 in …",
+  "given": []
+ },
+ {
+  "id": "v193 Lemma P200",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "the theta form of Ψ: Ψ(q) = Σ_{n≥0} q^{n(3n+1)/2}(1 − q^{2n+1}) = Σ_{n∈ℤ} sgn(n + 1/6)·q^{n(3n+1)/2}. In v186 and v191 this was quoted from memory; it…",
+  "given": []
+ },
+ {
+  "id": "v193 Theorem 202",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Ψ through Dawson's function: For Re τ > 0: q^{1/24}·Ψ(q) = (4/√α)·Σ_{k≥1} sin(πk/3)·F(πk/√α), q = e^{−τ}, α = 3τ/2 (the series as the limit of its par…",
+  "given": [
+   "v193 Lemma P200"
+  ]
+ },
+ {
+  "id": "v193 Theorem 203",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the values at the roots of unity: For ζ = e(−h/N) the radial limit Ψ(ζ) = lim_{t→0+} Ψ(ζe^{−t}) exists, and with y = N/h: Ψ(ζ)·ζ^{1/24} = −2e^{iπ/4}·(…",
+  "given": [
+   "v193 Theorem 202"
+  ]
+ },
+ {
+  "id": "v193 Corollary 54",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "h = 1; for (b), (c) given Theorems 199, 200 of v: (a) 𝒢(N, 1) = (√3/6)·e(N/6)·(2 + (−1)^N), so Ψ(e(−1/N))·e(−1/(24N)) = −(1/3)·(2 + (−1)^N)·e^{iπ/4}·N…",
+  "given": [
+   "v191 Theorem 199",
+   "v191 Theorem 200"
+  ]
+ },
+ {
+  "id": "v194 Theorem 204",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "identity (VII: 𝒥(r) + 𝒦(r) = ψ(r)·(r²; r⁴)_∞·𝒪(r). The third factor, written in v8 as Σ r^{m(m+1)/2}/(r²; r²)_m, is the generating function of the odd…",
+  "given": []
+ },
+ {
+  "id": "v194 Lemma P201",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the same with a variable: For z ≠ 0 and |Q| < 1, with ϑ(x) = Σ_{m∈ℤ} Q^{m²}x^m: Σ_{m∈ℤ} z^m·Q^{m²}/(−Q; Q)_m = (Q; Q²)_∞·[ϑ(z)·Σ_{j≥0} Q^{j²+j}z^{−j}/…",
+  "given": []
+ },
+ {
+  "id": "v195 Lemma P202",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "to P204 (proved: The double sum is A₀/2. The sums A_j satisfy A_j = (1 + Q^{−j−1})·A_{j+1} − 2 for every integer j, and A_{−κ} = −2κ + 2𝔇 + O(Q^κ). A …",
+  "given": []
+ },
+ {
+  "id": "v195 Lemma P205",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "2Y = Σ_{i≥1} [(−Qⁱ)∞ − (Qⁱ)∞].",
+  "given": []
+ },
+ {
+  "id": "v195 Lemma P206",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Y = (−Q)∞·C(Q); that is, with c_n = (Q²; Q²)_{n−1}Qⁿ, Σ c_n/(Q)_n = (−Q)∞·Σ c_n. Together with (a) this is (b). 4.",
+  "given": []
+ },
+ {
+  "id": "v195 Corollary 55",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(a) Σ_{n≥0} [1/(−Q)_n − 1/(−Q)∞] = −σ\\*(Q) − 𝔇/(−Q)∞ (",
+  "given": []
+ },
+ {
+  "id": "v195 Lemma P207",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "The double sums of k = 1: Ĝ(−Q^k) = ½·Q^{−k}·A′_k for every integer k (this part is Lemma P80 of v102 in the present notation); A′_{j+1} = Q^{j+1}(A′_…",
+  "given": []
+ },
+ {
+  "id": "v195 Corollary 56",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "H·A′₀ + G·A′₋₁ = 2𝔇 + 2𝔭 − 1 with 𝔭 = Σ_{κ≥2} Q^κp_κ = Q² + 2Q³ + 3Q⁴ + 4Q⁵ + 6Q⁶ + …, p_κ the polynomials of §5. Given Theorem 103 of v96: H·P₁ + G·P…",
+  "given": []
+ },
+ {
+  "id": "v195 Lemma P203",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "A_j = (1 + Q^{−j−1})·A_{j+1} − 2 for every integer j. *Proof.* By Lemma P202 (i), A_{j+1} = Q^{j+1}·Σ_{N≥0} Q^N(Q^{N+1})∞·X_N with X_N = Ω(N + j) + 2.…",
+  "given": []
+ },
+ {
+  "id": "v195 Lemma P204",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For κ ≥ 1: A_{−κ} = −2κ + 2·Σ_{i≥1} [1 − (Qⁱ)∞] + O(Q^κ). *Proof.* Split A_{−κ} at N = κ. For N = κ + M with M ≥ 0 the terms are (Q^{κ+M+1})∞Ω(M) = Ω(…",
+  "given": []
+ },
+ {
+  "id": "v195 Theorem 205",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Observation M12 of v101; §1 to: coefficients identity",
+  "given": []
+ },
+ {
+  "id": "v196 Lemma P208",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every k ≥ 0: Σ_{N>k} Q^{(k+1)N}(Q^{N+1})∞ = Q^{k(k+1)}·Σ_{n≥k} Q^{n+1}(Q)_n[n; k]. Hence for every sequence c₁, c₂, … (of numbers, or of Laurent m…",
+  "given": []
+ },
+ {
+  "id": "v196 Theorem 206",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(a) Σ_{N≥1} (Q^{N+1})∞·Σ_{m=1}^{N} x^{m−1}Q^{m(2N+1−m)/2} = Σ_{n≥0} Q^{n+1}·(Q)_n·(−xQ)_n, (b) Σ_{N≥1} (Q^{N+1})∞·Σ_{a=1}^{N} x^{a−1}Q^{a(N+1−a)} = Σ_…",
+  "given": []
+ },
+ {
+  "id": "v196 Corollary 57",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(a) (",
+  "given": []
+ },
+ {
+  "id": "v196 Lemma P209",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "𝒜_j = (1 + Q^{−j−2})·𝒜_{j+2} − 2 for every integer j; 𝒜_{2i} is A_i of v195 in base Q²; 𝒜_{−2κ−1} = −2κ − 1 + 2𝔇(Q²) + O(Q^{2κ}). 5.",
+  "given": []
+ },
+ {
+  "id": "v196 Observation M78",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For k = 1, 2, 3, 4, every 1 ≤ ℓ ≤ k and β = 2k + 1 − 2ℓ, with the cone sums of (p, p′) = (2k + 2, 2k + 1): rule(F₂(k, ℓ)) = −½·𝒩⁻_{(2k,β)}, rule(F₄(k,…",
+  "given": [
+   "v144 Corollary 21",
+   "v151 Lemma P135",
+   "v151 Lemma P136",
+   "v196 Corollary 63"
+  ]
+ },
+ {
+  "id": "v197 Theorem 207",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every j ≥ 0: u_j = ½·Σ_{n≥0} Q^{n+1}·(Q)_n·h_n(Q^j) + ½·Σ_{i=1}^{j} Q^{(i−1)(j−i)}·(Q)_{j−i}. 2.",
+  "given": []
+ },
+ {
+  "id": "v197 Corollary 58",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(a) (",
+  "given": []
+ },
+ {
+  "id": "v198 Lemma P210",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every integer j: V_j = (−Q)∞·Σ_{i≥0} (−Q)ⁱ·u_{j+i}/(Q)_i. The lattice values of the second family are an Euler transform, along the lattice, of th…",
+  "given": []
+ },
+ {
+  "id": "v198 Observation M79",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "For every κ ≥ 0: V_{−κ} = −½·Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L̃(sz)]. This is Theorem 144 of v149 with L̃ in place of L: the same theta function, the same…",
+  "given": []
+ },
+ {
+  "id": "v198 Lemma P211",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the folding: Let P ≥ 3 be odd, p = P + 1, 0 ≤ j ≤ (P − 1)/2, α = P − 1 − 2j and β odd with 1 ≤ β ≤ P − 2. Then, with n = a + b + 1, Q^{j/2}·𝒩⁻_{(α,β)}…",
+  "given": []
+ },
+ {
+  "id": "v198 Theorem 208",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every k ≥ 1, 1 ≤ ℓ ≤ k, 1 ≤ r ≤ k + 1 and β = 2k + 1 − 2ℓ, with (p, P) = (2k + 2, 2k + 1): Σ_{ρ=1}^{k} C_{ℓ,ρ}·𝔑_{r,ρ}[V] = −½·Q^{(r−1)/2}·𝒩⁻_{(2k…",
+  "given": [
+   "v198 Observation M79",
+   "v144 Corollary 21",
+   "v151 Lemma P135",
+   "v151 Lemma P136"
+  ]
+ },
+ {
+  "id": "v198 Corollary 59",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Observation M79 holds if and only if (R) ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2Q^{κ+2} for every κ ≥ 0, and (H) 𝒩⁻_{(2,1)} = σ\\*(Q²) and 𝒩⁻_{(0,1)} = σ(−Q) …",
+  "given": []
+ },
+ {
+  "id": "v199 Lemma P212",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every m ≥ 0: x̃_{m+2} = Q^{m+2}·x̃_m − Q·x̃_{m+1} + 2·Q^{m+2}·(Q)_m·φ_m(1). (For the first family, Lemma P127 (ii) of v149: the same without the t…",
+  "given": []
+ },
+ {
+  "id": "v199 Lemma P213",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every i ≥ 0: G̃_{i+2} + (Q + Q^{i+2})·G̃_{i+1} − Q^{i+2}·G̃_i = 2·Q^{i+2}·(Q)_i. 3.",
+  "given": []
+ },
+ {
+  "id": "v199 Theorem 209",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every κ ≥ 0: ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2·Q^{κ+2}. This is (R) of v198. With ỹ₀ = 𝒩⁻_{(2,1)} and ỹ₁ = Q·𝒩⁻_{(0,1)} (v198, Corollary 59) all ỹ_…",
+  "given": []
+ },
+ {
+  "id": "v199 Corollary 61",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Equivalent: (i) (H); (ii) Observation M78 of v196 at k = 1; (iii) Observation M79 of v198. Given Corollary 21 of v144 and Lemmas P135, P136 of v151, e…",
+  "given": []
+ },
+ {
+  "id": "v199 Corollary 60",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "cone sums W recurrence identity",
+  "given": [
+   "v151 Lemma P135",
+   "v151 Lemma P136"
+  ]
+ },
+ {
+  "id": "v200 Theorem 210",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every κ ≥ 1: Q^{−κ}·ỹ_κ = κ − 2𝔇(Q²) + O(Q^κ). 2.",
+  "given": []
+ },
+ {
+  "id": "v200 Theorem 211",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "ỹ_κ = −2·V_{−κ} for every κ ≥ 0, that is V_{−κ} = −½·Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L̃(sz)]. This is Observation M79 of v198. 3.",
+  "given": []
+ },
+ {
+  "id": "v200 Corollary 62",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(H) holds: for (p, P) = (4, 3), 𝒩⁻_{(2,1)} = σ\\*(Q²) and 𝒩⁻_{(0,1)} = σ(−Q). In explicit form σ(−Q) = Σ_{|8n| < |6ν+1|} (−1)^{ν+n}·Q^{ν(3ν+1)/2 − 2n²}…",
+  "given": []
+ },
+ {
+  "id": "v200 Lemma P214",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "- (i) E_i = E_{−i} = s^{|i|}·S(|i|)/(Q)∞². - (ii) φ(N) = N + R + O(Q^N) for N ≥ 1. - (iii) ψ(N) = R + O(Q^{N+2}) for N ≥ 0. - (iv) (classical) R = 𝔇(Q…",
+  "given": []
+ },
+ {
+  "id": "v200 Lemma P215",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(a) For κ ≥ 1: (Q)∞²·η_κ = Σ_{j≥0} (−1)ʲ·Q^{j(j+1)/2}·e_{κ,j}·(φ(κ + 2j) + ψ(κ + 2j)). (b) Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}/(Q)_j = (Q)∞ and Σ_{j≥0} (−1)ʲ·j·…",
+  "given": []
+ },
+ {
+  "id": "v200 Corollary 63",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "cone sums identity k ≤ 4",
+  "given": [
+   "v144 Corollary 21",
+   "v151 Lemma P135",
+   "v151 Lemma P136"
+  ]
+ },
+ {
+  "id": "v201 Theorem 213",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "y_κ = −Q^κ·A′_{−κ} for every κ ≥ 0. For κ = 0, 1, with Lemma P130 of v149: P₁ = −½·A′₀, P₃ = −½·A′₋₁. This is Theorem 103 of v96. The proof uses the r…",
+  "given": []
+ },
+ {
+  "id": "v201 Lemma P216",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Θ(z)·E(z)² = (z⁻¹ − z)·(L(sz) − L(s/z))/(s·(Q)∞). 3.",
+  "given": []
+ },
+ {
+  "id": "v201 Lemma P217",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Σ_{κ≥0} y_κ/(Q)_κ = 0 and Σ_{κ≥0} Q^κ·A′_{−κ}/(Q)_κ = 0. 4.",
+  "given": []
+ },
+ {
+  "id": "v201 Theorem 212",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Q^{−κ}·y_κ = 2κ − 1 − 2𝔇 + O(Q^{κ−1}) for κ ≥ 1. The lattice values have the same size: −A′_{−κ} = 2κ − 1 − 2𝔇 + O(Q^{κ−1}) (Lemma P207 of v195). 5.",
+  "given": []
+ },
+ {
+  "id": "v201 Corollary 64",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "H·P₁ + G·P₃ = ½ − 𝔇 − 𝔭 (Corollary 56 of v195, there given Theorem 103), and the statements of v97 to v197 that are labelled \"given Theorem 103\" have …",
+  "given": []
+ },
+ {
+  "id": "v201 Lemma P218",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let φ_L(N) = (Q)∞²·s^{−N}·[z^N](E(z)L(sz)) for N ≥ 1 and ψ_L(N) = (Q)∞²·s^{−N}·[z^{−N}](E(z)L(sz)) for N ≥ 0. Then φ_L(N) = 2N − 1 + 𝔇 + O(Q^{N−1}) an…",
+  "given": []
+ },
+ {
+  "id": "v201 Lemma P219",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "H·g\\* − G·h\\* = −1 exactly. (Only the constant term is used in §4. This lemma was added after the check recorded at the top.) Let F(x) = Σ_{n≥0} xⁿQ^{…",
+  "given": []
+ },
+ {
+  "id": "v202 Lemma P220",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every solution v and all Laurent polynomials m, F: Λ_v[m·𝐙F] = Λ_v[(𝒵̃m)·F] − s·m(1)·F(Q). With m = 1: multiplication by z + 1/z on the side of th…",
+  "given": []
+ },
+ {
+  "id": "v202 Lemma P221",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "ψ̃_r contains only the powers x^{−i} with 0 ≤ i ≤ r − 1 and i ≡ r − 1 mod 2, and ψ̃_r(1) = γ̃_r. 4.",
+  "given": []
+ },
+ {
+  "id": "v202 Lemma P222",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every solution v, every r ≥ 0 and every f in Sym: Λ_v[ψ̃_r·τf] = M_v[𝒰_r·f] + (τ(P̃_r·f))(x = Q). 5.",
+  "given": []
+ },
+ {
+  "id": "v202 Observation M80",
+  "status": "proved",
+  "cls": "D",
+  "lean": "D",
+  "note": "ψ_r is the weight that the formal Bailey transform with ρ₁ = q^{1+j}, ρ₂ = −q^{1+j′} assigns to the target x^{1−r}(1 − q^r x^{2r})/(1 − qx²) of v105. …",
+  "given": []
+ },
+ {
+  "id": "v202 Theorem 214",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the collapse as in Corollary 21 of v144, cone sums, rule identities",
+  "given": []
+ },
+ {
+  "id": "v203 Lemma P223",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every r ≥ 1: ψ̃_r(x) = Σ_{t=0}^{⌊(r−1)/2⌋} (−1)ᵗ·Q^{t²}·(−Q; Q)_{r−1−2t}·[r − 1 − t; t]_{Q²}·x^{−(r−1−2t)}. 2.",
+  "given": []
+ },
+ {
+  "id": "v203 Corollary 66",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Σ_t (−1)ᵗ·Q^{t²}·(−Q; Q)_{r−1−2t}·[r − 1 − t; t]_{Q²} = γ̃_r = Σ_{b=0}^{r−1} Q^{b(2r−1−b)/2}. 3.",
+  "given": []
+ },
+ {
+  "id": "v203 Lemma P224",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(i) There is exactly one linear map 𝒯 on the Laurent polynomials in 1/x with 𝒯W_{j,j′} = I_{j,j′} for all j, j′ ≥ 0. (ii) 𝒯(𝒵_q ψ) = (1/x + qx)·𝒯ψ. 4.",
+  "given": []
+ },
+ {
+  "id": "v203 Corollary 65",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "𝒯ψ_r = D_r for every r ≥ 1. This is Observation M80 of v202: the weights that the lattice relation produces are the weights that the formal Bailey tra…",
+  "given": []
+ },
+ {
+  "id": "v203 Observation M81",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "h_κ = Q^{κ/2}·CT[Θ·E·H_κ·Σ_{n∈ℤ} Q^{n²/2}zⁿ] satisfies h_{κ+2} = (Q² + Q^{κ+2})·h_κ: the homogeneous solutions of the lattice relation (R₂) are the co…",
+  "given": []
+ },
+ {
+  "id": "v204 Lemma P225",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "part (iii): given the criterion of the paper as quoted in v: For every pair (α, β) above: ρ_A(r) = 1 on p′|X| > p|Y| and 0 elsewhere, ρ_A^⊥(r) = 1 on …",
+  "given": []
+ },
+ {
+  "id": "v204 Corollary 67",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "The Maass form of the paper for F₂(k, ℓ) is a constant times u_{(2k,β)}, the one for F₄(k, ℓ) a constant times u_{(0,β)}, and | component | positive h…",
+  "given": [
+   "v204 Lemma P225",
+   "v204 Proposition 3",
+   "v200 Corollary 63",
+   "v202 Theorem 214"
+  ]
+ },
+ {
+  "id": "v204 Observation M82",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Φ_{a,b}(−1/τ) equals the right side of Zwegers' formula (S) with Φ in place of Φ̂. The cosets on the right are not among the k(k + 1) pairs: the vecto…",
+  "given": [
+   "v209 Theorem 219",
+   "v204 Corollary 72"
+  ]
+ },
+ {
+  "id": "v205 Theorem 215",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every κ ≥ 0: h_κ = 2·(Q²; Q²)∞·Q^κ·(−1; Q)_κ·(−Q^{κ+1}; Q²)∞. Hence h_{κ+2} = (Q² + Q^{κ+2})·h_κ, which is Observation M81 of v203. In particular …",
+  "given": []
+ },
+ {
+  "id": "v205 Lemma P226",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For formal β and t: (βtz)∞(βt/z)∞ / ((tz)∞(t/z)∞) = Σ_{κ≥0} (H_κ(z)/(Q)_κ)·t^κ·Σ_{k≥0} (−β)ᵏQ^{k(k−1)/2}·(β)_{κ+k}·t^{2k}/(Q)_k. This is the expansion…",
+  "given": []
+ },
+ {
+  "id": "v205 Corollary 68",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "row sums of h are unary theta series",
+  "given": [
+   "v151 Lemma P135",
+   "v151 Lemma P136"
+  ]
+ },
+ {
+  "id": "v206 Theorem 216",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "As power series in a over ℚ[[Q]], and for every a in ℚ[[Q]]: Φ(a) = R(a) = −σ\\*(Q)/(2·(a; Q²)∞) − Σ_{i≥0} a·Q^{2i+1}/((1 − aQ^{2i+1})·(a; Q²)_{i+1}). …",
+  "given": []
+ },
+ {
+  "id": "v206 Lemma P229",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "W₂(Q) = −2R(−1). L(Q) = R(−Q) by definition. 3.",
+  "given": []
+ },
+ {
+  "id": "v206 Lemma P230",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "B_j + B_{j+1} = A_j and A_{j+1} = Q^{j+1}(2 + B_j − B_{j+1}) for every integer j: the relations of the formal sums of W₁ and LL at 1/Q. Two values fix…",
+  "given": []
+ },
+ {
+  "id": "v206 Corollary 69",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "A₀ = −2W₂(Q) and B₀ = 2L(Q). In the language of v101: the rule (read the series at q = 1/Q, expand, keep half of the window of each inner sum) gives r…",
+  "given": []
+ },
+ {
+  "id": "v206 Observation M83",
+  "status": "proved",
+  "cls": "D",
+  "lean": "D",
+  "note": "In ℚ(√3) no rule is needed: read at q = 1/Q term by term, Lovejoy's series M₃ is −N₃(Q) with N₃(Q) = Σ_{n≥1} Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n}, a convergent …",
+  "given": []
+ },
+ {
+  "id": "v206 Lemma P227",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For l ≥ 1: (1 + Q^l)·T_l = T_{l−1} − Q^l·(Q)_{l−1}. T₀ = −σ\\*(Q)/2. *Proof.* T₀ is Theorem 205 (b) of v195. (Q^{N+1})∞(1 − Q^N) = (Q^N)∞, so T_{l−1} −…",
+  "given": []
+ },
+ {
+  "id": "v206 Lemma P228",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(1 − a)·R(a) = R(aQ²) − aQ/(1 − aQ). *Proof.* Let ρ̂_n = (Q²; Q²)_n/(aQ; Q²)_{n+2} and X = Σ_n Q^{n+1}ρ̂_n, Y = Σ_n Q^{3n+4}ρ̂_n. Since (aQ³; Q²)_{n+1…",
+  "given": []
+ },
+ {
+  "id": "v207 Corollary 70",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "M₃(q) = ½𝒩⁺(q) and, term by term, M₃ at q = 1/Q is −N₃(Q) = −½𝒩⁻(Q), for the two cones of the form 3n² − j². So Lovejoy's series of ℚ(√3) and Σ_{n≥1} …",
+  "given": []
+ },
+ {
+  "id": "v207 Lemma P232",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "it uses the inversion of Bailey pairs, which is classical; in the literature: Andrews 1986, Lemma: β_n = (x)_n/(x)_{2n} = 1/(x^{n+1})_n and α_{2k} = x…",
+  "given": []
+ },
+ {
+  "id": "v207 Lemma P231",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(A) W_n + xⁿU_n + x^{2n−2}U_{n−1} = 0 and (B) xⁿW_n + x^{2n}U_n + U_{n+1} = 2(−1)ⁿx^{n(n+1)/2}. Hence U_{n+1} − x^{3n−2}U_{n−1} = 2(−1)ⁿx^{n(n+1)/2}, …",
+  "given": []
+ },
+ {
+  "id": "v207 Lemma P233",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For a Bailey pair relative to 1 in base Q² with α₀ = β₀ = 1: Σ_{n≥1} (Q; Q²)_n(Q²; Q²)_{n−1}Qⁿβ_n = Λ + Σ_{n≥1} Qⁿα_n/(1 − Q^{2n}). And Λ + 2Σ_{n≥1} (…",
+  "given": []
+ },
+ {
+  "id": "v207 Theorem 217",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "N₃(Q) = Σ_{m≥1} (−1)^{m+1}Q^{m²} − Σ_{a≥1} Σ_{|b| ≤ a−2, b ≡ a (2)} (−1)^a·Q^{(3a²−b²)/2} = ½·[ Σ_{|j| > 3|n|} + ½·Σ_{|j| = 3|n|, n ≠ 0} ] (−1)^{n+j+1…",
+  "given": []
+ },
+ {
+  "id": "v208 Theorem 218",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "With one parameter of Bailey's lemma at infinity the three pairs give G₂ = Σ_{n≥1} (−1)^{n−1}x^{n(n−1)/2}(1 + x^{3n})·U_n, G₁ = Σ_{n≥1} (−1)ⁿx^{n(n+1)…",
+  "given": []
+ },
+ {
+  "id": "v208 Corollary 71",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "G₀(x) = −Σ_𝔞 x^{N(𝔞)} = −Σ_{m≥1} r(m)x^m = −Σ_{d≥1} χ₅(d)·x^d/(1 − x^d), G₁(x) = −Σ_{N(𝔞) ≡ 4 (5)} x^{(N(𝔞)+1)/5} = −Σ_{m≥1} r(5m − 1)x^m, G₂(x) = Σ_{…",
+  "given": []
+ },
+ {
+  "id": "v208 Lemma P234",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "to P236 (proved: The pairs of ℱ₁ and ℱ₂ in terms of U_n; the two cases of Bailey's lemma used; the two fundamental domains in O_K. 5.",
+  "given": []
+ },
+ {
+  "id": "v208 Lemma P235",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(i) If (α_n, β_n) is a Bailey pair relative to x, then Σ_{n≥0} (−1)ⁿx^{n(n+1)/2}(x)_n·β_n = (1 − x)·Σ_{n≥0} (−1)ⁿx^{n(n+1)/2}·α_n. (ii) If (α_n, β_n) …",
+  "given": []
+ },
+ {
+  "id": "v208 Lemma P236",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Every nonzero ideal of O_K has (i) exactly one generator γ = (b + a√5)/2 with N(γ) < 0, a ≥ 1 and −a ≤ b < a; (ii) exactly one generator γ = (c + b√5)…",
+  "given": []
+ },
+ {
+  "id": "v209 Lemma P237",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "part (d): given the formula (S) quoted there; part (e): given the criterio: For every k ≥ 1: - (a) *Symmetries.* For a class x of either kind and λ ∈ …",
+  "given": []
+ },
+ {
+  "id": "v209 Theorem 219",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "For every k ≥ 1, with the blocks and matrices of the notation: - (a) u(−1/τ) = C·𝔳(τ), C = (2/√(pp′))·C₁ ⊗ C₂. - (b) C₁·C₁ᵀ = (p/2)·diag(2, 1, …, 1) a…",
+  "given": [
+   "v209 Lemma P237"
+  ]
+ },
+ {
+  "id": "v209 Corollary 72",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "the non-vanishing in (b) verified for k ≤: - (a) Observation M82 of v204: for α even and β odd, Φ_{a,b}(−1/τ) = (e(B(a, b))/√(4pp′))·Σ_{a′} Φ_{a′,a}(τ…",
+  "given": [
+   "v209 Theorem 219"
+  ]
+ },
+ {
+  "id": "v209 Theorem 220",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B-blocked-by-C",
+  "note": "For every k ≥ 1 and every g among the 6k(k + 1) functions u_{α,β}, 𝔳_{j,l} + 𝔴_{j,l}, 𝔳_{j,l} − 𝔴_{j,l}: at every rational point x₀ the function F_g h…",
+  "given": [
+   "v209 Theorem 219",
+   "v94 Lemma P71",
+   "v97 Theorem 104",
+   "v98 Theorem 106"
+  ]
+ },
+ {
+  "id": "v209 Observation M84",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "b) exactly for |n| ≤: - (a) For k ≤ 4 the 6k(k + 1) functions of the three blocks are linearly independent: the matrix of their Fourier coefficients w…",
+  "given": []
+ },
+ {
+  "id": "v210 Lemma P238",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a) For |z| < 1 and Re τ > 0: log 1/(z; Q)_∞ = Li₂(z)/(2τ) − ½·log(1 − z) + ∫₀^∞ e^{−s/τ}·ρ̂(z, s) ds, |ρ̂(z, s)| ≤ |z|/(6(1 − |z|)) for s ≥ 0. (b) Th…",
+  "given": []
+ },
+ {
+  "id": "v210 Lemma P239",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Put E(u, s) = Σ_{k≥1} ρ̂^{∗k}(u, s)/k!, where ρ̂^{∗k} is the k-fold convolution in s of ρ̂(e^{iu}, ·) along the segment from 0 to s. - (a) E is analyt…",
+  "given": [
+   "v210 Lemma P238"
+  ]
+ },
+ {
+  "id": "v210 Lemma P243",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "- (a) As formal series, (2/√5)^{1/2}·Σ_j a_jτ^j = (2π)^{−1/2}·e^{τ/8}·Σ_j 𝔟_j·Γ(j + ½)·τ^j, and |a_j| ≤ K·j!·ρ^{−j} for all j ≥ 0. - (b) For 0 < t ≤ t…",
+  "given": [
+   "v210 Lemma P242",
+   "v190 Lemma P192"
+  ]
+ },
+ {
+  "id": "v210 Theorem 221",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "With J = J(n) = ⌊ρ/t_n⌋ = ⌊0.26·(4n/V)^{1/2}⌋: M\\*(n) = M_J(n) + O(n^C·e^{c₁√n}), c₁ = √V/2 + A₀/√V = 0.99355, M_J(n) = (2/√5)^{1/2}·Σ_{j<J} a_j·(A₀/n…",
+  "given": [
+   "v210 Lemma P243",
+   "v210 Lemma P242"
+  ]
+ },
+ {
+  "id": "v210 Corollary 73",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "With J(n) as above: - (a) OE(n) = M_{J(n)}(n) + (−1)ⁿ·W\\*(n) + O(e^{0.994√n}). - (b) For every J′ ≥ 1: OE(n) = M_{J(n)}(n) + (−1)ⁿ·Re[(1 + i)·(2/√3)^{…",
+  "given": [
+   "v210 Theorem 221",
+   "v189 Theorem 195"
+  ]
+ },
+ {
+  "id": "v210 Lemma P240",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "- (a) f = A₀ − Φ is analytic on a neighbourhood of the closed rectangle Ḡ, |f′| ≤ 6 there, |f| > ρ_G = 0.27 on the boundary of G, and u₀ is the only z…",
+  "given": []
+ },
+ {
+  "id": "v210 Lemma P241",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let 𝗌₁ = (2σ₁)^{1/2} and u₁ = u(𝗌₁) = 0.53996 + 0.43208·i, and H(u) = (|Φ(u)| + Re Φ(u))/2. - (a) For every real σ: t·Re(Φ(u)/τ) = (Re Φ + σ·Im Φ)/(1 …",
+  "given": []
+ },
+ {
+  "id": "v210 Lemma P242",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "- (a) 𝔟 is analytic and bounded on the disc |σ| ≤ ρ, and 𝔟(0) = √2·φ^{1/2}·(1 + φ/2)^{−1/2}, so that 𝔟(0)·Γ(½)/(2π)^{1/2} = (2/√5)^{1/2}. - (b) There …",
+  "given": [
+   "v210 Lemma P239",
+   "v210 Lemma P240",
+   "v210 Lemma P241",
+   "v189 Lemma P184"
+  ]
+ },
+ {
+  "id": "v211 Lemma P244",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "- (a) ρ̂_i and E_i are analytic on a neighbourhood of U × {|s| ≤ 1} and bounded there. - (b) There are t₀, C such that for 0 < t ≤ t₀, |σ| ≤ λ and u ∈…",
+  "given": [
+   "v210 Lemma P238",
+   "v210 Lemma P239"
+  ]
+ },
+ {
+  "id": "v211 Lemma P245",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the saddle: The local coordinate 𝗌 with Φ_i = A₁ − 𝗌²/2. The real axis is mapped into the sector 0 ≤ arg 𝗌² ≤ π/2, with arg 𝗌² → π/6 at the saddle; on…",
+  "given": []
+ },
+ {
+  "id": "v211 Lemma P246",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "- (a) 𝔟_i is analytic and bounded on |σ| ≤ ρ_i, and 𝔟_i(0)·Γ(½)/(2π)^{1/2} = (2/√3)^{1/2}. - (b) There are t₀, C such that for 0 < t ≤ t₀ and 0 ≤ σ ≤ …",
+  "given": [
+   "v211 Lemma P244",
+   "v211 Lemma P245",
+   "v189 Lemma P184",
+   "v189 Lemma P189"
+  ]
+ },
+ {
+  "id": "v211 Lemma P247",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "- (a) As formal series, (2/√3)^{1/2}·Σ_j b_jτ^j = (2π)^{−1/2}·e^{τ/8}·Σ_j 𝔟_{i,j}·Γ(j + ½)·τ^j, and |b_j| ≤ K·j!·ρ_i^{−j} for all j ≥ 0. - (b) For 0 <…",
+  "given": [
+   "v211 Lemma P246",
+   "v190 Lemma P192"
+  ]
+ },
+ {
+  "id": "v211 Theorem 222",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let κ\\* = min(ρ_i/16, 1). For every 0 < κ ≤ κ\\* there are c₂ < √V and C such that, with J′ = J′(n) = ⌊κ/t_n⌋ = ⌊κ·(4n/V)^{1/2}⌋: |W\\*(n) − W_{J′}(n)| …",
+  "given": [
+   "v211 Lemma P247",
+   "v189 Lemma P189"
+  ]
+ },
+ {
+  "id": "v211 Theorem 223",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Conjecture 1 with cut series: For every 0 < κ ≤ κ\\* there is c < √V such that OE(n) = (2/√5)^{1/2}·Σ_{j<J(n)} a_j·(A₀/n)^{(j+1)/2}·I_{j+1}(2√(A₀n)) + …",
+  "given": [
+   "v211 Theorem 222",
+   "v210 Corollary 73"
+  ]
+ },
+ {
+  "id": "v212 Lemma P248",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "- (a) f_i is analytic on a neighbourhood of Ḡ_i, |f_i′| ≤ 6 there, |f_i| > ρ_G = 0.30 on the boundary of G_i, and x₀ is the only zero of f_i in G_i, a…",
+  "given": []
+ },
+ {
+  "id": "v212 Lemma P249",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "given Lemma P245 (b) of v: Let σ₁ = 0.2. - (a) There are exactly two real points x⁻ < x₀ < x⁺ in (−π/2, 7π/6) with |f_i(x^±)| = σ₁: x⁻ = −1.170830807……",
+  "given": [
+   "v211 Lemma P245"
+  ]
+ },
+ {
+  "id": "v212 Lemma P250",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "- (a) 𝔟_i is analytic and bounded on |σ| ≤ ρ_i = 0.28. - (b) For 0 < t ≤ t₀ and 0 ≤ σ ≤ λ: g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}·[∫₀^{σ₁} e^{−σ/τ}σ^{−1…",
+  "given": [
+   "v212 Lemma P248",
+   "v212 Lemma P249",
+   "v211 Lemma P244",
+   "v211 Lemma P246",
+   "v211 Lemma P247"
+  ]
+ },
+ {
+  "id": "v212 Theorem 224",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "With J′ = J′(n) = ⌊√n/4⌋: W\\*(n) = W_{J′}(n) + O(n^C·e^{0.9·√V·√n}), 0.9·√V = 0.90670. *Proof.* As for Theorem 222 of v211, with t = t_n, κ = √V/8 (so…",
+  "given": [
+   "v212 Lemma P250",
+   "v212 Lemma P189"
+  ]
+ },
+ {
+  "id": "v212 Theorem 225",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Conjecture 1 with explicit cuts: OE(n) = (2/√5)^{1/2}·Σ_{j<⌊0.5162√n⌋} a_j·(A₀/n)^{(j+1)/2}·I_{j+1}(2√(A₀n)) + (−1)ⁿ·Re[(1 + i)·(2/√3)^{1/2}·Σ_{j<⌊√n/…",
+  "given": [
+   "v212 Theorem 224",
+   "v210 Corollary 73"
+  ]
+ },
+ {
+  "id": "v212 Observation M85",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For A = 0 and B = 0 the coefficients a₁, a₂, … of the recipe of v45 are those of exp(Σ_{k≥1} B_{2k}·h^{2k−1}·Li_{2−2k}(s)/(2k)!), that is of the expan…",
+  "given": [
+   "v213 Lemma P252",
+   "v212 Corollary 74"
+  ]
+ },
+ {
+  "id": "v213 Theorem 226",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "c_j(y₀) = 2^j·a_j(½, ¼; 1/y₀) as rational functions of y₀, for every j. At y₀ = φ and y₀ = e^{2πi/3}:",
+  "given": []
+ },
+ {
+  "id": "v213 Lemma P252",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "for general A, B (proved: For real s > 0, A > 0 (or A = 0 and s < 1) and real B the recipe (S) gives the asymptotic expansion of F_s(e^{−h}) as h → 0+…",
+  "given": []
+ },
+ {
+  "id": "v213 Lemma P253",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the dictionary: Let 0 < s ≤ 1, A = ½, B = ¼, and w₀, L, y₀ as in Lemma P251. Then X = 1 − w₀, μ\\* = 2L, y = 1/y₀, Ψ(μ\\*) = L² + Li₂(w₀), and X^B(X + A…",
+  "given": []
+ },
+ {
+  "id": "v213 Corollary 74",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "the case A =: Let e_j(s) be defined by Σ_j e_j(s)h^j = exp(Σ_{k≥1} B_{2k}·h^{2k−1}·Li_{2−2k}(s)/(2k)!). Then a_j(0, 0; (1 − s)/s) = e_j(s) for every j…",
+  "given": [
+   "v213 Lemma P252",
+   "v190 Lemma P191"
+  ]
+ },
+ {
+  "id": "v213 Corollary 75",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "the series of the note: (a) Lemma P193 (ii) of v190 holds for every j. (b) In Theorems 197 and 198 of v190, Theorem 221 and Corollary 73 of v210, Theo…",
+  "given": [
+   "v213 Theorem 226"
+  ]
+ },
+ {
+  "id": "v213 Lemma P254",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the duality of the formal recipe: For all A, B, y with A + y ≠ 0 and every j ≥ 0: a_j(1 − A, ½ − B; −1 − y) = (−1)^j·a_j(A, B; y). *Proof.* Let ι(y) =…",
+  "given": []
+ },
+ {
+  "id": "v213 Corollary 76",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "the parity: a_j(½, ¼; −1 − y) = (−1)^j·a_j(½, ¼; y), and c_j(−y₀/(1 + y₀)) = (−1)^j·c_j(y₀). For every j: α_j = a_j ∈ ℚ for even j and ∈ ℚ·√5 for odd …",
+  "given": [
+   "v213 Lemma P254",
+   "v213 Theorem 226"
+  ]
+ },
+ {
+  "id": "v213 Lemma P251",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "saddle w₀, asymptotic",
+  "given": [
+   "v189 Lemma P184",
+   "v190 Lemma P190",
+   "v190 Lemma P191"
+  ]
+ },
+ {
+  "id": "v214 Observation M86",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "By Corollary 76 of v213 the partner coefficients are (−1)^k times the coefficients themselves, at both points. So the relation is one of each series w…",
+  "given": []
+ },
+ {
+  "id": "v214 Lemma P255",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "The saddles of Φ₁ and Φ_i on all sheets of the dilogarithm and their values: A₀ + 2π²ℤ and 9π²/20 + 2π²ℤ at q = 1; A₁ + π²ℤ and Ā₁ + π²ℤ at q = −1. Th…",
+  "given": []
+ },
+ {
+  "id": "v215 Lemma P256",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "i^{m(m+1)/2} is z^{3m} for even m and z^{m+1} for odd m. So 𝒪(i·e^{−τ}) = ½·[z·G_z + G_{z³} − z·G_{−z} + G_{−z³}], and each G_c is an exact integral: …",
+  "given": []
+ },
+ {
+  "id": "v215 Lemma P257",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the product in the base −Q: 1/(w; −Q)_∞ = (−w; Q²)_∞/((w; Q²)_∞·(−w; Q)_∞), so log(1/(w; −Q)_∞) = Li₂(w²)/(8τ) − ½·log(1 − w) + (Bernoulli terms) + (r…",
+  "given": [
+   "v189 Lemma P185",
+   "v190 Lemma P191"
+  ]
+ },
+ {
+  "id": "v215 Lemma P258",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the exponent: The exponent is Φ⁽⁴⁾(u) = ¼Φ_i(2u): the saddle is at u = −π/12 with the value iV/8, and the inequalities of v189 carry over with the con…",
+  "given": [
+   "v189 Lemma P187"
+  ]
+ },
+ {
+  "id": "v215 Lemma P259",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the four functions in the sector: For c = ±z and 0 ≤ σ ≤ λ: G_c(τ) = e^{iV/(8τ)}·𝔠_±·(Σ_{j<J} b^±_jτ^j + O(|τ|^J)) for every J, with coefficients give…",
+  "given": []
+ },
+ {
+  "id": "v215 Theorem 227",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "For 0 ≤ σ ≤ λ: 𝒪(i·e^{−τ}) = e^{iV/(8τ)}·(Σ_{j<J} d⁺_jτ^j + O(|τ|^J)) + O(t^{−C}·e^{V/(32t)}), and for −λ ≤ σ ≤ 0 the same with e^{−iV/(8τ)} and d⁻_j.",
+  "given": []
+ },
+ {
+  "id": "v215 Corollary 77",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "on the radius: For every J ≥ 1, as t → 0+: 𝒪(i·e^{−t}) = e^{iV/(8t)}·Σ_{j<J} d⁺_j·t^j + e^{−iV/(8t)}·Σ_{j<J} d⁻_j·t^j + O(t^J), with d⁺₀ = i·(3(2 + √3…",
+  "given": []
+ },
+ {
+  "id": "v215 Conjecture 2",
+  "status": "conjecture",
+  "cls": "D",
+  "lean": "D",
+  "note": "For c(n), the coefficients of θ₄·𝒪, the main series at q = 1 is absent, and (i) is the cut of the tetrahedron series with an error below e^{(√V/2)√n};…",
+  "given": []
+ },
+ {
+  "id": "v216 Lemma P260",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the product in the base ξQ: For ξ of the order N′: (w; ξQ)_∞ = Π_{r<N′} (wξ^rQ^r; Q^{N′})_∞, so log(1/(w; ξQ)_∞) = Σ_r [Li₂(z_r)/(2N′τ) − ½log(1 − z_r…",
+  "given": [
+   "v189 Lemma P185",
+   "v190 Lemma P191"
+  ]
+ },
+ {
+  "id": "v216 Lemma P261",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the characters: ω^{m(m+1)/2} and (e^{iπ/3})^{m(m+1)/2} as sums of three, resp. six, characters c^m; at the order 3 all have c³ = 1, at the order 6 all…",
+  "given": []
+ },
+ {
+  "id": "v216 Theorem 228",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the order 3; §5, with Lemma P: For |σ| ≤ 1: 𝒪(ω·e^{−τ}) = e^{π²/(180τ)}·(Σ_{j<J} d_jτ^j + O(|τ|^J)) for every J; for 1 ≤ |σ| ≤ λ: |𝒪(ω·e^{−τ})| ≤ C·t^…",
+  "given": []
+ },
+ {
+  "id": "v216 Theorem 229",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the order 6; §6, with Lemma P: For 0 ≤ σ ≤ λ: 𝒪(e^{iπ/3}·e^{−τ}) = e^{iV/(18τ)}·(Σ_{j<J} d⁺_jτ^j + O(|τ|^J)) + O(t^{−C}e^{V/(72t)}), and for −λ ≤ σ ≤ …",
+  "given": []
+ },
+ {
+  "id": "v216 Corollary 80",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the bounds near these roots: In the sector |σ| ≤ λ: |𝒪(ζ·e^{−τ})| ≤ C·t^{−C}·e^{π²/(180t)} for ζ of the order 3 (0.0548/t) and ≤ C·t^{−C}·e^{V/(36t)} …",
+  "given": []
+ },
+ {
+  "id": "v216 Lemma P264",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let ξ ∈ {ω, ω²} and c³ = 1; let w₀ = c·φ^{−1/3}, ũ₀ = iL/3, and E = π²/180, 𝔠 = 𝔠(ξ, c), b_j = c⁽³⁾_j(ξ, c) the numbers of the recipe (R₃). For every …",
+  "given": [
+   "v216 Lemma P260",
+   "v216 Lemma P261",
+   "v216 Lemma P262",
+   "v190 Lemma P190"
+  ]
+ },
+ {
+  "id": "v216 Corollary 78",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "the constants at the order: d₀² = 3/2 − √5/10 + i·(√3/2 + √15/10), d₁/d₀ = −11√5/40 − i√3/20, d₂/d₀ = 4089/3200 + 17i√15/160: the closed forms that v4…",
+  "given": []
+ },
+ {
+  "id": "v216 Lemma P263",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let ξ ∈ {ω, ω²} and c³ = i (c = −i·ω^k); let ũ₀ = −π/18, w₀ = c·e^{−iπ/18}, and E = iV/18, 𝔠 = 𝔠(ξ, c), b_j = c⁽³⁾_j(ξ, c) the numbers of the recipe (…",
+  "given": [
+   "v216 Lemma P260",
+   "v216 Lemma P261",
+   "v216 Lemma P262",
+   "v190 Lemma P190"
+  ]
+ },
+ {
+  "id": "v216 Corollary 79",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the vanishing constant: d⁺₀ = 0. So for 0 ≤ σ ≤ λ: 𝒪(ζ·e^{−τ}) = τ·e^{iV/(18τ)}·(d⁺₁ + O(|τ|)) + O(t^{−C}e^{V/(72t)}). *Proof.* Write w_j = e^{−5πi/9}…",
+  "given": []
+ },
+ {
+  "id": "v216 Lemma P262",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Re Φ⁽³⁾ ≤ −(3/8)(u + π/18)², Clausen",
+  "given": [
+   "v189 Lemma P187"
+  ]
+ },
+ {
+  "id": "v217 Lemma P265",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the majorant near every root: If h/k approximates β/(2π) as in Lemma P186 of v189, then S(t, β) ≤ π²/(6k²·|2t − iβ₀|) + C·t^{−1/2}·log(1/t), β₀ = β − …",
+  "given": []
+ },
+ {
+  "id": "v217 Theorem 230",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "𝒪 on the circle: For q = e^{−t+iθ} outside the sectors of the width Λ at ±1 and of the width λ at ±i: |𝒪(q)| ≤ exp(π²/(180t) + C·t^{−1/2}·log(1/t)). π…",
+  "given": []
+ },
+ {
+  "id": "v217 Corollary 81",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "θ₄·𝒪 on the circle: The same bound holds for θ₄(q)·𝒪(q) outside the sector of the width Λ at q = −1 and the two sectors at ±i: near q = 1 the factor θ…",
+  "given": [
+   "v217 Theorem 230"
+  ]
+ },
+ {
+  "id": "v217 Lemma P266",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the side where the exponential is small; §2; with the constant 0.0265 in v223, Lemma P: Re Φ_i(u) − s·Im Φ_i(u) ≤ 0.035·(1 + s²) for all real u and al…",
+  "given": []
+ },
+ {
+  "id": "v217 Lemma P267",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the wider sector at q = ±: The product lemmas of v189, v190 hold in every sector 𝒮_Λ. At q = −1 the expansion of g_i to every order holds for 0 ≤ σ ≤ …",
+  "given": []
+ },
+ {
+  "id": "v218 Theorem 231",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the coefficients of θ₄·𝒪 down to the fourth roots of unity: With J = J(n) = ⌊√n/2⌋, as n → ∞: c(n) = (−1)ⁿ·√π·Re[(1 + i)·(2/√3)^{1/2}·Σ_{j<J} β_j·𝔅^{½…",
+  "given": []
+ },
+ {
+  "id": "v218 Corollary 82",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "b) also given the identity (L1) of v: (a) c(n) = C_{J(n)}(n) + O(n^{−1/2}·e^{(√V/2)√n}), where C_J is the series C(n) of Conjecture 2 of the note cut …",
+  "given": [
+   "v218 Theorem 231"
+  ]
+ },
+ {
+  "id": "v218 Lemma P268",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the dual factor: If the Laplace integral of Lemma P238 of v210 is taken along the ray of the direction of τ, the product changes by the factor Π_{k≤0}…",
+  "given": []
+ },
+ {
+  "id": "v218 Lemma P269",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the geometry: |f| ≥ 0.3855 on the boundary of G_i (so 𝔟_i is analytic on |ξ| ≤ 0.385); a point p with f(p) = 0.375·e^{iπ/3} and a ray from it on which…",
+  "given": []
+ },
+ {
+  "id": "v218 Lemma P270",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the Laplace form in the direction of τ: For 0.4 ≤ σ ≤ 8: g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}·[∫₀^{γe^{iφ}} e^{−ξ/τ}ξ^{−1/2}𝔟_i(ξ)dξ + O(t^{−C}e^{−γ/|…",
+  "given": [
+   "v218 Lemma P268",
+   "v218 Lemma P269"
+  ]
+ },
+ {
+  "id": "v218 Lemma P271",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a) |β_j| ≤ K·j!·R^{−j} for all j ≥ 0, R = 0.385. (b) For 0 < t ≤ t₀, 0.4 ≤ σ ≤ 8 and every J ≥ 1: |g_i(τ) − (2/√3)^{1/2}·e^{A₁/τ}·Σ_{j<J} β_jτ^j| ≤ C…",
+  "given": [
+   "v218 Lemma P270",
+   "v211 Lemma P247",
+   "v213 Theorem 226"
+  ]
+ },
+ {
+  "id": "v219 Theorem 232",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the coefficients of θ₄·𝒪 with both series cut: With J = ⌊√n/2⌋ and J₄ = ⌊√n/8⌋: c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999·√n}). The terms of the four…",
+  "given": [
+   "v219 Lemma P273",
+   "v218 Theorem 231"
+  ]
+ },
+ {
+  "id": "v219 Corollary 83",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the formula of Folsom, Males, Rolen and Storzer: (a) (proved) (−1)ⁿ times the main term of their Theorem 1.3 for V₁(n), as recorded in v47, is F₄(n), …",
+  "given": []
+ },
+ {
+  "id": "v219 Corollary 84",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the two statements of Conjecture 2 are equivalent: For every c′ ≥ 0.4999: (−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{c′√n}) if and only if −2p(n) = C_{J(n)}(…",
+  "given": [
+   "v219 Theorem 232"
+  ]
+ },
+ {
+  "id": "v219 Lemma P272",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the product in the base −Q as a Laplace integral: and",
+  "given": []
+ },
+ {
+  "id": "v219 Lemma P273",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the Laplace form and the bound with factorials for G_{±z}: |d^±_j| ≤ K·j!·0.096^{−j}, and the remainder of the expansion at q = ±i after J terms is at…",
+  "given": []
+ },
+ {
+  "id": "v220 Theorem 233",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the coefficients of P: With J = ⌊√n/2⌋: −2·p(n) = C_J(n) + O(e^{0.4999·√n}). 2.",
+  "given": [
+   "v218 Theorem 231",
+   "v220 Lemma P276"
+  ]
+ },
+ {
+  "id": "v220 Corollary 85",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Conjecture 2 with the series cut: (a) c(n) = C_J(n) + (−1)ⁿV₁(n) + O(e^{0.4999√n}). (b) (−1)ⁿV₁(n) = C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n}). Here 0.4999 < √V/…",
+  "given": [
+   "v220 Theorem 233",
+   "v219 Theorem 232"
+  ]
+ },
+ {
+  "id": "v220 Lemma P274",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the partial products near a root of unity: −Σ_{k<M} log|1 + q^{2k+1}| = Re[(Li₂(ε) − Li₂(εe^{−2νMτ}))/(2ν²τ)] + O(log(1/t)) for q = ζe^{−τ}, uniformly…",
+  "given": []
+ },
+ {
+  "id": "v220 Lemma P275",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "two inequalities: E⁺ ≤ 0.03 for |σ| ≤ 30, E⁻ ≤ 0.058 for 10 ≤ |σ| ≤ 30, and E⁻ ≤ π²/20 always.",
+  "given": []
+ },
+ {
+  "id": "v220 Lemma P276",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "There are t₀, C such that for 0 < t ≤ t₀: (a) for q = e^{−τ} with |σ| ≤ 30: |v₁(q)| ≤ C·t^{−C}·e^{0.03/t}; (b) for q = e^{−t+iθ} with |θ − π| ≥ 10t (m…",
+  "given": [
+   "v220 Lemma P274",
+   "v220 Lemma P275",
+   "v217 Lemma P265"
+  ]
+ },
+ {
+  "id": "v220 Corollary 86",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "v₁ and θ₄·𝒪 near q = ±i: For q = ±i·e^{−τ}, |σ| ≤ 30: |v₁(−q) − θ₄(q)𝒪(q)| ≤ C·t^{−C}e^{0.0075/t}, while both functions have the size e^{Vσ/(8t(1+σ²))…",
+  "given": [
+   "v220 Lemma P276"
+  ]
+ },
+ {
+  "id": "v220 Conjecture 3",
+  "status": "conjecture",
+  "cls": "D",
+  "lean": "D",
+  "note": "of the note, and Conjecture 1 with every c > √V/: --- ## Scripts `psi_star/v220/pbound.py` with `run_log.txt` (7 checks, 19 seconds; python-flint, num…",
+  "given": []
+ },
+ {
+  "id": "v221 Theorem 234",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the coefficients of P up to the arc at q = −: For every fixed J ≥ 1 and 20 ≤ Σ ≤ 70: −2·p(n) = 𝔄_Σ(n) + C⁽⁶⁾_J(n) + O(n^{−(J+1)/2}·e^{√(Vn)/3}). For J…",
+  "given": [
+   "v216 Theorem 229",
+   "v217 Lemma P265",
+   "v220 Lemma P274",
+   "v221 Lemma P277",
+   "v221 Lemma P278",
+   "v221 Lemma P279",
+   "v221 Lemma P280"
+  ]
+ },
+ {
+  "id": "v221 Corollary 87",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "P at the sixth roots: For q = ζ·e^{−τ}, |σ| ≤ √15: |2P(q) + θ₄(q)·𝒪(q)| ≤ C·t^{−C}·e^{0.0023/t}; so −2P has the expansion of θ₄·𝒪 there, (π/τ)^{1/2}·(…",
+  "given": []
+ },
+ {
+  "id": "v221 Corollary 88",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "what is left: The statement −2·p(n) = C_J(n) + S₆(n) + O(n^{−1}e^{√(Vn)/3}) is equivalent to 𝔄_Σ(n) = C_J(n) + O(n^{−1}e^{√(Vn)/3}), a statement about…",
+  "given": [
+   "v221 Theorem 234"
+  ]
+ },
+ {
+  "id": "v221 Lemma P277",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the partial products of v₁ at every root of unity: the formula of Lemma P274 (b) of v220 for every root of unity ζ.",
+  "given": []
+ },
+ {
+  "id": "v221 Lemma P278",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "three inequalities: E⁺ ≤ 0.02 for |σ| ≤ 70; E⁻ ≤ 0.0275 for 20 ≤ |σ| ≤ 70; E⁻ ≤ 0.135 for √15 ≤ |σ| ≤ 70.",
+  "given": []
+ },
+ {
+  "id": "v221 Lemma P279",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "There are t₀, C such that for 0 < t ≤ t₀: (a) for q = ξ·e^{−τ} with |σ| ≤ 70, where ξ = 1 or ξ is a primitive third root of unity: |v₁(q)| ≤ C·t^{−C}·…",
+  "given": [
+   "v221 Lemma P277",
+   "v221 Lemma P278",
+   "v220 Lemma P274",
+   "v217 Lemma P265"
+  ]
+ },
+ {
+  "id": "v221 Lemma P280",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "θ₄ at the sixth roots: θ₄(ζe^{−τ}) = (π/τ)^{1/2}·(−i/√3 + O(e^{−π²/(144t)})) for |σ| ≤ √15. 5.",
+  "given": []
+ },
+ {
+  "id": "v221 Observation M87",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "the series of the sixth roots: For 14 values of n from 400 to 6402: (−2p(n) − C_J(n))·√n·e^{−x} differs from S₆(n)·√n·e^{−x} by at most 0.041 (at n = …",
+  "given": []
+ },
+ {
+  "id": "v221 Observation M88",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "what the cut at q = −1 needs at this radius; the conclusions are heuristic: The gain of Lemma P270 of v218 would have to exceed V·(σ/(2m) − m/36), whi…",
+  "given": []
+ },
+ {
+  "id": "v222 Theorem 235",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the radius 0.48; (b) given: (a) |β_j| ≤ K·j!·0.48^{−j} for all j (0.385 in v218, 0.28 in v212). (b), (c) The remainder bounds of Lemma P271 (b) of v21…",
+  "given": [
+   "v222 Lemma P282",
+   "v211 Lemma P247",
+   "v213 Theorem 226",
+   "v218 Lemma P270",
+   "v212 Lemma P250"
+  ]
+ },
+ {
+  "id": "v222 Lemma P281",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the rectangle G′: |f| ≥ 0.482 on the boundary of G′ and the winding number of f along it is 2; so the inverse u(𝗌) exists on |𝗌|²/2 < 0.482 with value…",
+  "given": []
+ },
+ {
+  "id": "v222 Lemma P282",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "𝔟_i on the larger disc: 𝔟_i is analytic and bounded on |ξ| ≤ 0.48. 4.",
+  "given": [
+   "v222 Lemma P281",
+   "v210 Lemma P238",
+   "v210 Lemma P239"
+  ]
+ },
+ {
+  "id": "v223 Lemma P283",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the side where the exponential is small: For all real u and all s ≥ 0: Re Φ_i(u) − s·Im Φ_i(u) ≤ 0.0265·(1 + s²). (Lemma P266 of v217 has 0.035; the l…",
+  "given": []
+ },
+ {
+  "id": "v223 Corollary 89",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For every fixed Λ and −Λ ≤ σ ≤ 0: |g_i(τ)| ≤ C·t^{−C}·e^{0.0265/t}. So on the circle t = √V/(6√n) the part of 𝒪(−e^{−τ}) with the small exponential co…",
+  "given": [
+   "v223 Lemma P283"
+  ]
+ },
+ {
+  "id": "v223 Observation M89",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "the arithmetic of the cut; the plan is heuristic: On the circle t = √V/(6√n) the remainder of the cut series must gain more than need(σ) = Vσ/(2m²) − …",
+  "given": []
+ },
+ {
+  "id": "v224 Lemma P284",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the other side: Term by term 𝒪(1/q) = G(−1; q). g(n) is the number of odd-even partitions of n with an even number of parts minus the number of those …",
+  "given": []
+ },
+ {
+  "id": "v224 Observation M90",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "the other side is the same expansion with −ε: (a) At q = 1: G(−1; e^{−ε}) = (2/√5)^{1/2}·e^{−π²/(20ε)}·(Σ_{j<J} α_j(−ε)ʲ + O(εᴶ)), tested for ε = 1/8,…",
+  "given": []
+ },
+ {
+  "id": "v224 Corollary 90",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the second term of c(n) and p(n: c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}[(1 + κ/√n)cos(√(Vn) + π/4 − κ/√n) + O(1/n)], κ = 17√(3V)/432, and the same for …",
+  "given": [
+   "v192 Theorem 201"
+  ]
+ },
+ {
+  "id": "v224 Observation M91",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "all 33 pairs of consecutive coefficients of V₄ = −p with the same sign below n = 12 000 are at ⌊t_m + 17√3/216⌋; at m = 27 and m = 32 this differs fro…",
+  "given": []
+ },
+ {
+  "id": "v224 Observation M92",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "for V₁(n) the shifts are 0.5115 (even n) and −0.4313 (odd n), larger than ¼; all 86 triples of consecutive coefficients of the same sign for 250 ≤ n <…",
+  "given": []
+ },
+ {
+  "id": "v225 Theorem 236",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the arc at q = −1 at the level of the sixth roots: For 20 ≤ Σ ≤ 70 and every J = J(n) with ⌊√n/2⌋ ≤ J ≤ 0.77·√n: 𝔄_Σ(n) = C_J(n) + O(e^{0.988·√(Vn)/3}…",
+  "given": [
+   "v225 Lemma P285",
+   "v225 Lemma P286",
+   "v225 Lemma P287",
+   "v222 Theorem 235",
+   "v212 Lemma P250",
+   "v223 Corollary 89",
+   "v217 Lemma P267",
+   "v192 Lemma P198",
+   "v192 Lemma P199"
+  ]
+ },
+ {
+  "id": "v225 Corollary 91",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the coefficients of P to the level of the sixth roots: With J = ⌊√n/2⌋: (a) for every fixed J′ ≥ 1: −2·p(n) = C_J(n) + C⁽⁶⁾_{J′}(n) + O(n^{−(J′+1)/2}·…",
+  "given": [
+   "v225 Theorem 236",
+   "v221 Theorem 234",
+   "v216 Theorem 229"
+  ]
+ },
+ {
+  "id": "v225 Lemma P285",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the geometry: |f| ≥ 0.482 on the boundary of G″ (so the lifts lie in G″); the point x_♭ = −1.47 with |f| ≤ 0.479; the point p with f(p) = 0.47·e^{iπ/3…",
+  "given": []
+ },
+ {
+  "id": "v225 Lemma P286",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the Laplace form in the direction of τ: For 0.35 ≤ σ ≤ 20: g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}·[∫₀^{γe^{iφ}} e^{−ξ/τ}ξ^{−1/2}𝔟_i(ξ)dξ + O(t^{−C}e^{−γ…",
+  "given": [
+   "v225 Lemma P285",
+   "v218 Lemma P268",
+   "v222 Lemma P281",
+   "v222 Lemma P282",
+   "v189 Lemma P184",
+   "v189 Lemma P185",
+   "v217 Lemma P267"
+  ]
+ },
+ {
+  "id": "v225 Lemma P287",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the remainder with factorials; the single terms: (b) For 0.35 ≤ σ ≤ 20 the remainder after J terms is at most C·t^{−C}|e^{A₁/τ}|(e^{−γ/|τ|} + J·max Γ(…",
+  "given": [
+   "v225 Lemma P286",
+   "v222 Theorem 235"
+  ]
+ },
+ {
+  "id": "v226 Observation M93",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "the dual factor, one function at a time: On rays arg τ = θ with 1.547 ≤ θ ≤ 1.566, |τ| = 1/40, 1/50, 1/60, |p| from 10⁻⁴ to 0.04: G(i; q) = e₁(p)·𝔖₊(τ…",
+  "given": []
+ },
+ {
+  "id": "v226 Observation M94",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "the two Borel sums: In the upper directions K₊(τ) = 𝔖^B₊(τ), K₋(τ) = 𝔖^B₋(τ). Tested: (a) K₋ against the cut series 𝔖₋ at 12 points near the imaginary…",
+  "given": []
+ },
+ {
+  "id": "v227 Theorem 237",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the recessive combination: For τ ∈ 𝒰: (a) K₋(τ) = −i·p·c₀·∫_{ℒ′} 𝔑(u) du, and on ℒ′: 𝔑(u) = e^{iu/2}·(1 − z)^{−1/2}·𝔅_φ(û)·e^{Ψ(u)/τ}, Ψ(u) = −u²/2 + …",
+  "given": [
+   "v218 Lemma P268",
+   "v189 Lemma P184"
+  ]
+ },
+ {
+  "id": "v227 Corollary 92",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "c), (d) also given Lemma P267 (b) of v: Exactly, wherever e₁(p) ≠ 0 (for instance |p| ≤ 1/2): G(−i; q) = −(o₁(p)/e₁(p))·G(i; q) + K₋/e₁(p), 𝒪(−q) = ½(…",
+  "given": [
+   "v227 Theorem 237",
+   "v217 Lemma P267"
+  ]
+ },
+ {
+  "id": "v227 Lemma P288",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the integrals: Let Re τ > 0. (a) For n ≥ 0 the function 𝔦·z̃₀ⁿ is integrable on H, and ∫_H 𝔦·z̃₀ⁿ du = (−i)ⁿ·p^{−n(n−1)/2}·c₀^{−1}·g_{i(−1)ⁿ}(τ). (b) …",
+  "given": [
+   "v189 Lemma P184"
+  ]
+ },
+ {
+  "id": "v227 Lemma P289",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the product formula on the whole strip: Let 0 < φ < π/2. (a) 𝔐 and 𝔑 are meromorphic in the plane, with simple poles exactly at û = 2πk − 2jτ·i, k ≥ 1…",
+  "given": [
+   "v218 Lemma P268"
+  ]
+ },
+ {
+  "id": "v227 Lemma P290",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "ℒ′ is a line of descent: Let π/12 ≤ φ ≤ π/2, Y = λ·sin φ, X = 5π/3 + λ·cos φ. (a) h(0) = h′(0) = 0 and h″(λ) = ½cos φ + ½Re[e^{iφ}/(1 − e^{iû})] = ¾co…",
+  "given": []
+ },
+ {
+  "id": "v227 Lemma P291",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "from H to ℒ′; the Phragmén–Lindelöf theorem is classical: Let τ ∈ 𝒰. Then 𝔑 is integrable on ℒ′ and ∫_H 𝔑 du = ∫_{ℒ′} 𝔑 du. *Proof.* Let P be the poin…",
+  "given": [
+   "v227 Lemma P289",
+   "v227 Lemma P290"
+  ]
+ },
+ {
+  "id": "v228 Theorem 238",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the dominant combination: For τ ∈ 𝒰: (a) K₊ + i·K₋ = c₀·∫_𝔏 𝔐(u) du, and on 𝔏: 𝔐(u) = e^{iu/2}·(1 − z)^{−1/2}·𝔅_θ(û)·e^{Φ(u)/τ}, |𝔅_θ − 1| ≤ C|τ|; (b)…",
+  "given": [
+   "v210 Lemma P238",
+   "v210 Lemma P239",
+   "v189 Lemma P184",
+   "v227 Theorem 237",
+   "v217 Lemma P267"
+  ]
+ },
+ {
+  "id": "v228 Corollary 93",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the dual factor law at q = −: For τ ∈ 𝒰 and every J ≥ 1, with one and the same ε′: G(i; q) = e₁(p)·(2/√3)^{1/2}e^{iV/(2τ)}·(Σ_{j<J} β_jτ^j + ε′) − o₂(…",
+  "given": [
+   "v228 Theorem 238",
+   "v228 Theorem 237"
+  ]
+ },
+ {
+  "id": "v228 Observation M95",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "the two lateral Borel sums: The Borel transform of the series S₊ is singular at ξ = iV. Its Borel sum along rays below that direction is K₊ (v226). Al…",
+  "given": []
+ },
+ {
+  "id": "v228 Lemma P293",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "𝔏 is a line of descent: For π/12 ≤ φ ≤ π/2 and all real λ: h_φ(λ) ≥ 0.05·min(λ², |λ|). *Proof.* *Reduction to two directions.* For φ between φ_a = π/1…",
+  "given": []
+ },
+ {
+  "id": "v228 Lemma P294",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "from H to 𝔏: For τ ∈ 𝒰, 𝔐 is integrable on 𝔏 and ∫_H 𝔐 du = ∫_𝔏 𝔐 du. *Proof.* As Lemma P291, with P the crossing point of H and 𝔏, Σ₁ = {P + re^{iϑ}:…",
+  "given": [
+   "v228 Lemma P292",
+   "v228 Lemma P293",
+   "v227 Lemma P291"
+  ]
+ },
+ {
+  "id": "v228 Lemma P295",
+  "status": "classical / literature",
+  "cls": "C",
+  "lean": "C",
+  "note": "proof included: Let 𝔣, a₀, …, a_{K−1} be analytic on a disc |λ| ≤ δ₁, 𝔣(0) = 𝔣′(0) = 0, 𝔣″(0) = β ≠ 0. There are δ* ∈ (0, δ₁] and numbers γ₀ = a₀(0), …",
+  "given": []
+ },
+ {
+  "id": "v228 Lemma P292",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Laplace form ray turned, integral",
+  "given": [
+   "v210 Lemma P238",
+   "v210 Lemma P239"
+  ]
+ },
+ {
+  "id": "v229 Lemma P297",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the Laplace form along a fixed ray: For τ ∈ 𝒰₀: K₊ + i·K₋ = c₀·e^{iV/(2τ)}·[∫₀^{v₀} e^{−ξ/τ}·ξ^{−1/2}·𝔟_i(ξ) dξ + ε], |ε| ≤ C·|τ|·e^{−γ₀𝗄}. This is th…",
+  "given": [
+   "v229 Lemma P296",
+   "v229 Lemma P292",
+   "v229 Lemma P293",
+   "v228 Theorem 238",
+   "v222 Lemma P281",
+   "v222 Lemma P282"
+  ]
+ },
+ {
+  "id": "v229 Theorem 239",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "remainders with factorials: For τ ∈ 𝒰₀ and every J ≥ 1, with 𝔯_J = K₊/((2/√3)^{1/2}e^{iV/(2τ)}) − Σ_{j<J} β_jτ^j: (a) |𝔯_J| ≤ C·(e^{−γ₀𝗄} + J·𝔐_J(𝗄)),…",
+  "given": [
+   "v229 Lemma P297",
+   "v227 Theorem 237",
+   "v211 Lemma P247",
+   "v213 Theorem 226"
+  ]
+ },
+ {
+  "id": "v229 Corollary 94",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the dual factor law with an exponentially small error: For τ ∈ 𝒰₀, |τ| ≤ 0.3, J₀ = ⌊0.9γ₀𝗄⌋ (about 0.33/|τ| to 0.35/|τ| terms): 𝒪(−q) = ½(1 + i)·𝒪(−p)…",
+  "given": [
+   "v229 Theorem 239",
+   "v228 Corollary 93"
+  ]
+ },
+ {
+  "id": "v229 Lemma P296",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the lifts and the two rays; (a) given Lemma P285 of v: (a) The lifts u_+([0, v₀]) and u_−([0, v₀]) lie in G″ ∩ S^{ψ₀}; each of their points has the di…",
+  "given": [
+   "v225 Lemma P285"
+  ]
+ },
+ {
+  "id": "v230 Lemma P298",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the saddle series is universal: For a saddle û\\* of Φ plus a linear function, on any sheet, the normalised coefficients 𝔟_jΓ(j + ½)/(𝔟₀Γ(½)) of the Bo…",
+  "given": []
+ },
+ {
+  "id": "v230 Lemma P299",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the conjugate saddle: The point û^σ = π − i·log φ is a saddle of Φ⁽⁻¹⁾ with the value −A₀, in the middle of the strip 𝕊, at the distance 3.18 from the…",
+  "given": []
+ },
+ {
+  "id": "v230 Theorem 240",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the main series: (a) Σ𝔟^σ_jΓ(j + ½)τ^j/𝔟^σ₀ = e^{−τ/4}·Σ𝔟_jΓ(j + ½)(−τ)^j/𝔟₀. (b) |𝔟_j| ≤ K·1.95^{−j}: the function 𝔟 of v210 continues analytically t…",
+  "given": [
+   "v230 Lemma P298",
+   "v230 Lemma P299",
+   "v210 Lemma P242",
+   "v210 Lemma P243",
+   "v230 Theorem 226",
+   "v213 Corollary 76"
+  ]
+ },
+ {
+  "id": "v230 Corollary 95",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the Bessel series converges: (a) (given Theorem 240 (c)) For every n ≥ 1 the series M(n) = (2/√5)^{1/2}·Σ_{j≥0} α_j·(A₀/n)^{(j+1)/2}·I_{j+1}(2√(A₀n)) …",
+  "given": [
+   "v230 Theorem 240",
+   "v212 Theorem 225",
+   "v210 Lemma P243"
+  ]
+ },
+ {
+  "id": "v231 Lemma P301",
+  "status": "classical / literature",
+  "cls": "C",
+  "lean": "C",
+  "note": "proof included: Let η > 0, and let f be analytic in a neighbourhood of {Re x ≥ ½, |Im x| ≤ η} with |f(x)| ≤ C/(1 + |x|²) there. Let 0 < η₊, η₋ ≤ η and…",
+  "given": []
+ },
+ {
+  "id": "v231 Lemma P302",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let 0 ≤ α ≤ ½. (a) *The saddle.* For α < ½ the equation w² + w = e^{−2πiα} has exactly one root with |w| < 1. With X\\* = s\\* + iy\\* = −log w: s\\* > 0,…",
+  "given": []
+ },
+ {
+  "id": "v231 Theorem 242",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let m be even, gcd(h, m) = 1, ζ = e^{2πih/m}, |z| = 1. There are t₀ > 0 and C depending on m only such that for 0 < t ≤ t₀ | F(z; ζe^{−t}) − Σ_{n=0}^{…",
+  "given": []
+ },
+ {
+  "id": "v231 Corollary 96",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "In the conjecture \"FOR FABLE\" of `docs/open-questions.md` (16 Dec 2026): (a) part 1 holds, in the sharper form of Theorem 241 (b): for odd m, κ₁(m·a) …",
+  "given": [
+   "v231 Theorem 241",
+   "v231 Theorem 242"
+  ]
+ },
+ {
+  "id": "v231 Observation M96",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "(a) At z = 1 (y = φ^{−1/m}) and odd m ≤ 35, |A(h/m; 1)| < 10⁻²² exactly at the 28 fractions h/m with 5 | m and h ≡ ±2 (mod 5); at all other h/m, |A| ≥…",
+  "given": []
+ },
+ {
+  "id": "v231 Theorem 241",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "radial growth at odd order m, saddle, leading term",
+  "given": [
+   "v189 Lemma P185",
+   "v189 Lemma P188"
+  ]
+ },
+ {
+  "id": "v231 Lemma P300",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "saddle amplitude asymptotic",
+  "given": [
+   "v189 Lemma P185"
+  ]
+ },
+ {
+  "id": "v232 Theorem 243",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "With J = J(n) = ⌊√n/2⌋, as n → ∞: OE(n) = M_J(n) + (−1)ⁿ·W_J(n) + F₄(n) + O(n^{−5/4}·e^{(√V/2)·√n}), F₄(n) = 2·Re{ i^{−n}·[ i·a₊·B₀(iV/8, n) + a₋·B₀(−…",
+  "given": []
+ },
+ {
+  "id": "v232 Corollary 97",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a) F₄(n) = K₄·n^{−3/4}·e^{w}·[a₊·cos(w + 5π/8 − πn/2) + a₋·cos(w + π/8 + πn/2)] + O(n^{−5/4}e^{w}), with w = √(Vn)/2 and K₄ = (2V)^{1/4}/(2√π) = V^{1…",
+  "given": [
+   "v232 Theorem 243",
+   "v230 Theorem 240"
+  ]
+ },
+ {
+  "id": "v232 Lemma P303",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the geometry at q =: In the half-strip 0 < Re u < π, Im u > 0 the zero set of Im Φ is a graph y = y(x) over the real axis, from u₀ to π; on it Φ decre…",
+  "given": []
+ },
+ {
+  "id": "v232 Lemma P304",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a) The function 𝔟 so defined on [0, γ₀] is the analytic continuation of the function 𝔟 of Lemma P242 of v210, and 𝔟(σ) = Σ_j 𝔟_jσ^j there, with |𝔟_j|…",
+  "given": [
+   "v232 Lemma P303",
+   "v210 Lemma P238",
+   "v210 Lemma P239",
+   "v210 Lemma P240",
+   "v210 Lemma P241",
+   "v210 Lemma P242",
+   "v189 Lemma P184",
+   "v230 Theorem 240"
+  ]
+ },
+ {
+  "id": "v232 Lemma P305",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For every Λ > 0 there are t₀, C such that for 0 < t ≤ t₀ and |σ| ≤ Λ: (a) for every J ≥ 1: |g₁(τ) − (2/√5)^{1/2}·e^{A₀/τ}·Σ_{j<J} α_jτ^j| ≤ C·t^{−1/2}…",
+  "given": [
+   "v232 Lemma P304",
+   "v230 Theorem 240",
+   "v213 Theorem 226"
+  ]
+ },
+ {
+  "id": "v233 Theorem 244",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let m ≥ 1 be odd, gcd(h, m) = 1, ζ = e(h/m). Let c be an even integer and d an integer with md + hc = 1, g = (m −h; c d) ∈ Γ₀(2) and γ = ι(g)^{−1}·S =…",
+  "given": [
+   "v233 Lemma P306",
+   "v233 Lemma P307",
+   "v233 Theorem 16",
+   "v233 Theorem 17"
+  ]
+ },
+ {
+  "id": "v233 Corollary 98",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "(the amplitude of v231; proved, given Theorems 241, 244; §4). For odd m: |𝔤·A(h/m; 1)| = (m/2)^{1/2}·|ϱ(γ)₁₁|/((2/√5)·s₂), that is (m/2)^{1/2} times 1…",
+  "given": []
+ },
+ {
+  "id": "v233 Lemma P306",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a) *The law.* For x ∈ ℍ: Ψ̃(x) = (π/t)^{1/2}·𝒮·Φ̃(−1/x) − ½·M(x), with the principal root. (b) *The two periods.* Ψ̃(x + l) = e(l/6)·ϱ(T^{−l})·Ψ̃(x) …",
+  "given": [
+   "v233 Theorem 16",
+   "v233 Theorem 17"
+  ]
+ },
+ {
+  "id": "v233 Lemma P307",
+  "status": "classical / literature",
+  "cls": "B",
+  "lean": "B",
+  "note": "proofs included except where marked: (a) 𝒮² = 1 and (𝒮·ϱ(T))³ = 1 (classical: these are the transformation formulas of the Rogers–Ramanujan functions,…",
+  "given": []
+ },
+ {
+  "id": "v233 Lemma P315",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "bilateral series computation, radial limit rate",
+  "given": []
+ },
+ {
+  "id": "v234 Theorem 245",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let m be odd, ζ, z, w, y as in the notation, N = (S_m T_m; S_{m−1} T_{m−1}) at q = ζ and x = 1/z. (a) 𝒜^m = 1, and the solutions f of 𝒜f = f form the …",
+  "given": []
+ },
+ {
+  "id": "v234 Corollary 99",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(z = 1; proved, given Lemma P88 of v107, which proves Schur's two identities; the last part also given Theorem 241). With w = 1/φ: | | S_m(1; ζ) | T_m…",
+  "given": []
+ },
+ {
+  "id": "v234 Observation M97",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "(a) For odd 3 ≤ m ≤ 27 and all h prime to m, I computed all roots x of T_m(x; ζ)/x (1356 roots, 50 digits) and tested the second condition of Theorem …",
+  "given": [
+   "v234 Theorem 267",
+   "v234 Theorem 268",
+   "v234 Corollary 109"
+  ]
+ },
+ {
+  "id": "v234 Lemma P308",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the system: With the notation above: (a) c_{r+m} = c_r for all r ∈ ℤ (c_r for r < 0 by the recurrence backwards; all factors are nonzero). (b) W_j = z…",
+  "given": []
+ },
+ {
+  "id": "v234 Lemma P309",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "the polynomials: For k ≥ −1 let S_k, T_k ∈ ℤ[q, x] be given by P_k = P_{k−1} + x q^{k−1} P_{k−2} (k ≥ 1), (S_{−1}, S₀) = (0, 1), (T_{−1}, T₀) = (1, 0)…",
+  "given": []
+ },
+ {
+  "id": "v234 Lemma P310",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Schur's polynomials at a root of unity: Let ζ be a primitive m-th root of unity, m odd, and for 5 | m let ε = ζ^{m/5}, a primitive fifth root of unity…",
+  "given": [
+   "v107 Lemma P88"
+  ]
+ },
+ {
+  "id": "v235 Corollary 100",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "tested directly for all n ≤ 30 000, 0 mismatches: Let D(n) = 60n − 1 (for ψ₀, and f₀ at odd n) or 60n + 11 (for ψ₁, and f₁ at even n), and p ≥ 7 prime…",
+  "given": [
+   "v235 Theorem 246"
+  ]
+ },
+ {
+  "id": "v235 Lemma P311",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "a) proved, given the classical dissections in `docs/addendum-v30.md`; (b) classical / verified exact to q⁵⁰⁰: (a) For all m ≥ 0: c(f₀; 2m + 1) = c(ψ₀;…",
+  "given": []
+ },
+ {
+  "id": "v235 Lemma P312",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "for k = 1 part (a) is Corollary 9 of v105, and since v244 also Lemma P329 (b) of `docs/addendum-v244.md`, whose: (a) As exact power series in ℤ[[q]]: …",
+  "given": []
+ },
+ {
+  "id": "v235 Observation M98",
+  "status": "proved, given",
+  "cls": "D",
+  "lean": "D",
+  "note": "(M0) c(ψ₀; n) ≡ H(60n − 1) + 2·A₀(60n − 1) (mod 4) (n ≥ 1), (M1) c(ψ₁; n) ≡ H(60n + 11) + 2·B₁(60n + 11) (mod 4) (n ≥ 0). By Lemma P312, 2A₀(60n − 1) …",
+  "given": [
+   "v235 Theorem 263"
+  ]
+ },
+ {
+  "id": "v235 Lemma P313",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Let K = ℚ(√15), 𝒪_K = ℤ[√15], and ψ₅ : (ℤ/5ℤ)× → {±1, ±i} be the quartic character with ψ₅(1) = 1, ψ₅(2) = i, ψ₅(3) = −i, ψ₅(4) = −1. (a) The map χ₀(x…",
+  "given": []
+ },
+ {
+  "id": "v236 Lemma P314",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let m ≥ 1 be odd, gcd(h, m) = 1, ζ = e(h/m). (a) For every z ∈ ℂ with |z| > 2^{−1/m}, the series f₁(z; ζ) = Σ_{n≥0} z^{−n}ζ^{n²+n}/(−ζ; ζ)_n converges…",
+  "given": []
+ },
+ {
+  "id": "v236 Theorem 248",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let m ≥ 1 be odd with 5 | m, gcd(h, m) = 1, ζ = e(h/m). (a) *(ψ₁, f₁ and ψ₀, f₀.)* - If h ≡ ±2 (mod 5): lim_{r→1⁻} ψ₁(rζ) = −½f₁(ζ) = −(ψ₁)_{[m]}(ζ), …",
+  "given": [
+   "v236 Lemma P314",
+   "v236 Lemma P315"
+  ]
+ },
+ {
+  "id": "v236 Corollary 101",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "(a) *(Exact finite identities for φ₀, φ₁ at every primitive odd-order root ζ.)* At w = −ζ², φ₀(w) and φ₁(w) terminate at n = (m − 1)/2, and φ₀(−ζ²) = …",
+  "given": [
+   "v236 Lemma P314",
+   "v236 Theorem 248"
+  ]
+ },
+ {
+  "id": "v236 Theorem 247",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "general z: three vertical integrals, radial limit",
+  "given": []
+ },
+ {
+  "id": "v237 Lemma P316",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let m ≥ 5 be odd with 5 | m, gcd(h, m) = 1, h ≡ ±1 (mod 5), ζ = e(h/m). (a) N(ζ⁻¹; ζ) = M_m(1)⁻¹·N(1; ζ)·M_m(1) = (−1/φ 0; ζ√5 φ), so S_{m−1}(ζ⁻¹; ζ) …",
+  "given": [
+   "v237 Lemma P309",
+   "v237 Theorem 245",
+   "v234 Corollary 99"
+  ]
+ },
+ {
+  "id": "v237 Observation M99",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "(a) S_{m−1}′(1; ζ) ≠ 0 at all 136 fractions with odd 5 | m ≤ 85, gcd(h, m) = 1, h ≡ ±1 (mod 5); the smallest modulus is 2sin(π/5) = 1.175570505 at h/m…",
+  "given": []
+ },
+ {
+  "id": "v237 Theorem 249",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "radial growth 5 | m",
+  "given": [
+   "v231 Lemma P300",
+   "v231 Lemma P301",
+   "v231 Lemma P302",
+   "v233 Theorem 244",
+   "v234 Corollary 99",
+   "v237 Lemma P316"
+  ]
+ },
+ {
+  "id": "v238 Lemma P317",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let $m \\ge 1$ be an integer and $q$ be a primitive $m$-th root of unity.* *(a) For every $m \\ge 1$, $(-1)^m q^{-3m(m+1)/2} = -1$.* *(b) The rational f…",
+  "given": []
+ },
+ {
+  "id": "v238 Lemma P318",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every integer $m \\ge 1$ and indeterminates $x, q$, set $S_m(x, q) := \\sum_{j=1}^m (q/x; q)_{j-1} (x; q)_j q^j$ and $T_m(x, q) := \\sum_{n=0}^{m-1} …",
+  "given": []
+ },
+ {
+  "id": "v238 Theorem 250",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every integer $m \\ge 1$ and every primitive $m$-th root of unity $q$, the four rational functions are identically equal in $\\mathbb{Q}(q)(x)$:* G_…",
+  "given": []
+ },
+ {
+  "id": "v238 Corollary 102",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let $k \\ge 1$ be an integer and $q$ be a primitive $3k$-th root of unity.* *(a) (Exact $3k$-reduction.) Identically in $\\mathbb{Q}(q)(x)$,* G_{3k}(x; …",
+  "given": []
+ },
+ {
+  "id": "v238 Lemma P319",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "In the notation above, assume $\\|\\alpha\\| < \\frac{1}{6}$, i.e. $\\alpha \\in [0, \\frac{1}{6}) \\cup (\\frac{5}{6}, 1)$, and set $\\varepsilon = (-1)^{hB'-1…",
+  "given": []
+ },
+ {
+  "id": "v238 Theorem 251",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let $a, b, A, B \\in \\mathbb{Z}$ with $b, B > 0$, $(a, b) = 1$, and $B \\nmid A$ whenever $b = 1$. Let $h/k \\in \\mathbb{Q}$ with $k > 0$, $(h, k) = 1$, …",
+  "given": []
+ },
+ {
+  "id": "v238 Corollary 103",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For every choice of $a, b, A, B$ as in Theorem 251 and every cusp $h/k \\in \\mathbb{Q}$ with $\\{k'(\\frac{a}{b} + \\frac{Ah}{k})\\} \\notin \\{\\frac{1}{6}, …",
+  "given": [
+   "v238 Theorem 251"
+  ]
+ },
+ {
+  "id": "v239 Theorem 252",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every integer $b \\ge 2$, Cohen's $q$-series value $\\sigma^*(1/b) = 2 \\sum_{n \\ge 1} \\frac{(-1)^n b^{-n^2}}{(1/b; 1/b^2)_n}$ is irrational and sati…",
+  "given": [
+   "v239 Lemma P320",
+   "v239 Lemma P321"
+  ]
+ },
+ {
+  "id": "v239 Theorem 253",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every integer $b \\ge 2$, Euler's infinite product $(1/b; 1/b)_\\infty = \\prod_{n \\ge 1} (1 - b^{-n})$ is irrational and satisfies $$\\mu\\bigl((1/b; …",
+  "given": [
+   "v239 Lemma P320",
+   "v239 Lemma P321"
+  ]
+ },
+ {
+  "id": "v239 Lemma P320",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let $G_a(z; Q) := \\sum_{n \\ge 0} \\frac{(Q; Q)_n}{(a; Q)_n} z^n$ as a formal power series in $z$ over $\\mathbb{Q}(a, Q)$. (a) *(First-order $q$-differe…",
+  "given": []
+ },
+ {
+  "id": "v239 Lemma P321",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "(a) *(Post-acceleration cyclotomic divisibility.)* Let $M, k \\ge 1$ and let $d \\ge 1$ be any integer if $(\\delta, a) = (1, 0)$, or any",
+  "given": [
+   "v239 Lemma P320"
+  ]
+ },
+ {
+  "id": "v239 Lemma P322",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let $Q = q^2$, $a = -q^s$ with $s \\in \\{3, 4\\}$, and $M \\ge 1$. (a) *(Sharp degree bound on $p_m$, $B_{M, M}$, and $A_{M, M}$.)* For every $0 \\le m \\l…",
+  "given": [
+   "v239 Lemma P320"
+  ]
+ },
+ {
+  "id": "v239 Theorem 254",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every integer $b \\ge 2$, the $\\mathbb{Q}(\\sqrt{2})$ Maass-form companion values $$W_2(1/b) = \\sum_{n \\ge 1} \\frac{(-1; 1/b^2)_n (-1/b)^n}{(1/b; 1/…",
+  "given": [
+   "v239 Lemma P320",
+   "v239 Lemma P321",
+   "v239 Lemma P322"
+  ]
+ },
+ {
+  "id": "v239 Observation M100",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "(a) *(First-order Heine search on census series.)* Testing $16$ $q$-series from our census and mock-theta work ($\\psi_1, \\psi_0, \\psi_1^*, \\psi_0^*, F…",
+  "given": []
+ },
+ {
+  "id": "v240 Lemma P323",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let $H_{u_0}(z; Q) := \\sum_{n \\ge 0} (u_0; Q)_n z^n$ as a formal power series in $z$ over $\\mathbb{Q}(u_0, Q)$. (a) *(First-order $q$-difference equat…",
+  "given": []
+ },
+ {
+  "id": "v240 Theorem 255",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every integer $b \\ge 2$, the six values of Ramanujan's third-order mock theta functions $$\\psi(\\pm 1/b), \\qquad \\phi(\\pm 1/b), \\qquad \\nu(\\pm 1/b)…",
+  "given": [
+   "v240 Lemma P323",
+   "v239 Lemma P321"
+  ]
+ },
+ {
+  "id": "v240 Theorem 256",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every integer $b \\ge 2$, Ramanujan's false theta value $$\\Psi_3(1/b) := \\sum_{k=0}^\\infty (-1)^k \\left(b^{-k(3k+2)} + b^{-(k+1)(3k+1)}\\right) = \\s…",
+  "given": [
+   "v240 Lemma P323",
+   "v239 Lemma P321"
+  ]
+ },
+ {
+  "id": "v240 Theorem 257",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every integer $b \\ge 2$, the $\\mathbb{Q}(\\sqrt{2})$ Maass-form companion values $W_2(1/b)$ and $L(1/b)$ (`v206`, `v239` Theorem 254) satisfy $$\\mu…",
+  "given": [
+   "v240 Lemma P324",
+   "v239 Lemma P320",
+   "v239 Lemma P321",
+   "v239 Lemma P322"
+  ]
+ },
+ {
+  "id": "v240 Lemma P324",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Padé e_j, p_m polynomial identity Q = q²",
+  "given": [
+   "v239 Lemma P320"
+  ]
+ },
+ {
+  "id": "v241 Lemma P325",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "(a) *(Ordered-sum vanishing in $\\mathbb{F}_5$.)* For any integers $k \\ge 1$ and $a_1, \\dots, a_k \\ge 0$ with $k + a_1 + \\dots + a_k \\le 4$, $$\\sum_{4 …",
+  "given": [
+   "v241 Lemma P309",
+   "v241 Lemma P310",
+   "v234 Corollary 99"
+  ]
+ },
+ {
+  "id": "v241 Theorem 258",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "Let $m = 5^a r$ with $a \\ge 1$, $r \\ge 1$ odd, $5 \\nmid r$, and let $\\zeta = e(h/m)$ be any primitive $m$-th root of unity ($\\gcd(h, m) = 1$). (a) For…",
+  "given": [
+   "v241 Lemma P325",
+   "v241 Lemma P316",
+   "v237 Theorem 249"
+  ]
+ },
+ {
+  "id": "v241 Theorem 259",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let $m \\ge 1$, $\\gcd(h, m) = 1$, $\\zeta = e(h/m)$, $q = \\zeta e^{-t}$ ($t > 0$). (a) *(Odd order $m$.)* With $w = 1/\\varphi$, $y = \\varphi^{-1/m}$, $\\…",
+  "given": [
+   "v241 Lemma P300",
+   "v241 Lemma P301",
+   "v241 Lemma P302",
+   "v231 Theorem 241",
+   "v231 Theorem 242",
+   "v241 Theorem 245",
+   "v234 Corollary 99",
+   "v236 Theorem 248"
+  ]
+ },
+ {
+  "id": "v242 Theorem 260",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let $a, b, A, B \\in \\mathbb{Z}$ with $b, B > 0$, $(a, b) = 1$, and $B \\nmid A$ whenever $b = 1$. Let $h/k \\in \\mathbb{Q}$ with $k > 0$, $(h, k) = 1$, …",
+  "given": [
+   "v242 Lemma P326",
+   "v242 Lemma P327",
+   "v242 Lemma P319",
+   "v238 Theorem 250"
+  ]
+ },
+ {
+  "id": "v242 Corollary 104",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let $a, b, A, B \\in \\mathbb{Z}$ with $b, B > 0$, $(a, b) = 1$, and $B \\nmid A$ whenever $b = 1$. Then for",
+  "given": [
+   "v242 Theorem 260",
+   "v238 Corollary 103"
+  ]
+ },
+ {
+  "id": "v242 Lemma P326",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "invariance of Φ under (x₁, x₂) ↦ (x₁q₀, x₂q₀), cyclic sum, polynomial identity",
+  "given": [
+   "v238 Theorem 250"
+  ]
+ },
+ {
+  "id": "v242 Lemma P327",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "radial limit α ∈ {1/6, 5/6}",
+  "given": [
+   "v238 Lemma P319"
+  ]
+ },
+ {
+  "id": "v243 Lemma P328",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "(a) *(Irrationality-exponent criterion over $\\mathbb{Z}$ and $\\mathbb{Z}[\\omega_3]$, and negative-base cyclotomic estimate.)* (a1) Let $\\mathcal{O} \\i…",
+  "given": []
+ },
+ {
+  "id": "v243 Theorem 261",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let $k = \\lfloor \\kappa M \\rfloor$ with $\\kappa \\in (0, \\infty)$ be the number of $q$-difference iterations in the diagonal $[M/M]$ Padé constructions…",
+  "given": [
+   "v243 Lemma P320",
+   "v243 Lemma P321",
+   "v243 Lemma P322",
+   "v243 Lemma P323",
+   "v243 Lemma P324",
+   "v243 Lemma P328"
+  ]
+ },
+ {
+  "id": "v243 Theorem 262",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every nonzero integer $b$ with $|b| \\ge 2$, the four remaining third-order mock theta functions of Ramanujan, $$f(q) = \\sum_{n \\ge 0} \\frac{q^{n^2…",
+  "given": [
+   "v243 Lemma P328"
+  ]
+ },
+ {
+  "id": "v243 Corollary 105",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "All seven of Ramanujan's third-order mock theta functions* $f, \\phi, \\psi, \\nu, \\omega, \\chi, \\rho$, evaluated at $q = 1/b$ for every nonzero integer …",
+  "given": [
+   "v243 Theorem 255",
+   "v243 Theorem 261",
+   "v243 Theorem 262"
+  ]
+ },
+ {
+  "id": "v244 Theorem 263",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "(Proves Observation M98 of `docs/addendum-v235.md`.)* For all integers $n \\ge 1$ (resp. $n \\ge 0$), $$(\\mathrm{M0}) \\qquad c(\\psi_0; n) \\equiv H(60n -…",
+  "given": [
+   "v244 Lemma P329",
+   "v244 Lemma P330",
+   "v244 Lemma P331",
+   "v235 Lemma P312"
+  ]
+ },
+ {
+  "id": "v244 Theorem 246",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "and",
+  "given": []
+ },
+ {
+  "id": "v244 Corollary 106",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Theorem 246 and Corollary 100 of `docs/addendum-v235.md` hold unconditionally (without the numerical Observation M98, and without Corollary 9 of `v105…",
+  "given": [
+   "v244 Theorem 263",
+   "v235 Lemma P311",
+   "v235 Lemma P312",
+   "v235 Lemma P313"
+  ]
+ },
+ {
+  "id": "v244 Lemma P329",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "(a) *(Two elementary Bailey pairs.)* Define sequences $(\\alpha^{(1)}_r)_{r \\ge 0}$ and $(\\alpha^{(0)}_r)_{r \\ge 0}$ by $$\\alpha^{(1)}_r := q^{2r^2 + r…",
+  "given": []
+ },
+ {
+  "id": "v244 Lemma P330",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "For every positive integer $D \\equiv 3 \\pmod 4$ with $\\left(\\frac{D}{5}\\right) = +1$ (in particular, for all $D = 60n - 1$ with $n \\ge 1$ and all $D =…",
+  "given": []
+ },
+ {
+  "id": "v244 Lemma P331",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Let $D > 0$ satisfy $D \\equiv 11$ or $59 \\pmod{60}$. Then for every odd integer $y$ with $15y^2 < D$, $H(D - 15y^2)$ is an even integer. Consequently,…",
+  "given": []
+ },
+ {
+  "id": "v245 Lemma P332",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "In $\\mathbb{Z}[[q]]$, $$\\theta_4(0, q)\\,\\phi_{10}(q) = \\left(\\sum_{a, b \\ge 0} - \\sum_{a, b < 0}\\right) (-1)^{a+b} q^{a^2 + 3ab + b^2 + a + b} = \\sum_…",
+  "given": []
+ },
+ {
+  "id": "v245 Theorem 264",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Let $f = \\phi_{10}$ with $M(n) := 5n + 1$ ($n \\ge 0$), or $f = \\psi_{10}$ with $M(n) := 5n - 1$ ($n \\ge 1$). Write $M(n) = 2^a M_{\\mathrm{odd}}$ with …",
+  "given": [
+   "v245 Lemma P332"
+  ]
+ },
+ {
+  "id": "v245 Corollary 107",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Let $f = \\phi_{10}$ ($M(n) = 5n + 1$) or $f = \\psi_{10}$ ($M(n) = 5n - 1$). 1. For every prime $p \\equiv 1 \\pmod 4$ ($p \\neq 5$) and every $n$ with $p…",
+  "given": [
+   "v245 Theorem 264"
+  ]
+ },
+ {
+  "id": "v245 Theorem 265",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "The five zero-shadow $8$-dissection components of $\\phi_{10}(q)$ and the five zero-shadow $8$-dissection components of $\\psi_{10}(q)$ are exact infini…",
+  "given": [
+   "v245 Lemma P332"
+  ]
+ },
+ {
+  "id": "v245 Corollary 108",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-B",
+  "note": "The following congruences hold in $\\mathbb{Z}[[q]]$: 1. $\\Phi_0(q) \\equiv (q^2, q^3, q^5; q^5)_\\infty \\pmod 8$ and $\\Psi_2(q) \\equiv (q, q^4, q^5; q^5…",
+  "given": [
+   "v245 Theorem 265"
+  ]
+ },
+ {
+  "id": "v245 Lemma P333",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "For every positive integer $D \\equiv 3 \\pmod 4$ with $\\left(\\frac{D}{5}\\right) = +1$, $$\\sum_{y \\in \\mathbb{Z}} (-1)^y H(D - 5y^2) + \\sum_{\\substack{2…",
+  "given": []
+ },
+ {
+  "id": "v245 Theorem 266",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Let $\\mathrm{nh}_5(D) := \\sum_{20k^2 - x^2 = D,\\; k > 0,\\; 0 < x < 4k} (5k - x)$ and $\\sigma_1^{\\chi_5}(D) := \\sum_{d \\mid D} \\left(\\frac{5}{d}\\right)…",
+  "given": [
+   "v245 Lemma P332",
+   "v245 Theorem 264",
+   "v245 Lemma P333"
+  ]
+ },
+ {
+  "id": "v245 Observation M101",
+  "status": "proved, given",
+  "cls": "D",
+  "lean": "D",
+  "note": "1. *(Exact $\\mathbb{Q}(\\sqrt{10})$ Hecke–Rogers identities for the even-index parts of $\\phi_{10}$ and $\\psi_{10}$.)* Let $\\phi_{10,\\mathrm{even}}(q) …",
+  "given": [
+   "v245 Theorem 269",
+   "v245 Theorem 270"
+  ]
+ },
+ {
+  "id": "v246 Lemma P334",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let $m \\ge 3$ be odd and $\\zeta$ a primitive $m$-th root of unity. 1.",
+  "given": [
+   "v234 Lemma P309",
+   "v234 Theorem 245"
+  ]
+ },
+ {
+  "id": "v246 Lemma P335",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "1.",
+  "given": [
+   "v246 Lemma P334"
+  ]
+ },
+ {
+  "id": "v246 Theorem 267",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let $m = p^a$ be any odd prime power ($p \\ge 3$ prime, $a \\ge 1$) and $\\zeta$ a primitive $m$-th root of unity. Then $$\\gcd\\bigl(Q_m(u; \\zeta),\\, Q_m^…",
+  "given": [
+   "v234 Theorem 245",
+   "v234 Corollary 99",
+   "v246 Lemma P334",
+   "v246 Lemma P335"
+  ]
+ },
+ {
+  "id": "v246 Theorem 268",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let $m \\ge 3$ be odd and $\\zeta$ a primitive $m$-th root of unity. 1.",
+  "given": [
+   "v234 Lemma P310",
+   "v234 Theorem 245",
+   "v234 Corollary 99",
+   "v246 Lemma P334"
+  ]
+ },
+ {
+  "id": "v246 Corollary 109",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every odd integer $m$ with $3 \\le m \\le 501$ (all $250$ odd orders, covering $51{,}032$ primitive fractions $h/m$) and every primitive $m$-th root…",
+  "given": [
+   "v246 Lemma P334",
+   "v246 Theorem 267",
+   "v246 Theorem 268"
+  ]
+ },
+ {
+  "id": "v247 Theorem 269",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "In $\\mathbb{Z}[[q]]$, $$\\theta_4(0, q)\\,\\phi_{10,\\mathrm{even}}(q) = \\sum_{\\substack{x^2 - 10y^2 = 10m + 1 \\\\ x > 0,\\; |10y| < 3x}} (-1)^y \\chi_{10}^*…",
+  "given": [
+   "v245 Lemma P332"
+  ]
+ },
+ {
+  "id": "v247 Corollary 110",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Write $A_\\phi(q) := \\theta_4(0, q)\\phi_{10,\\mathrm{even}}(q) = \\sum_{m=0}^\\infty a_\\phi(m)\\,q^m$ and $A_\\psi(q) := \\theta_4(0, q)\\psi_{10,\\mathrm{even…",
+  "given": [
+   "v247 Theorem 269"
+  ]
+ },
+ {
+  "id": "v247 Lemma P336",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "1. $c_n(E_B) = 0$ identically whenever $n = 0$, $n$ is even, or $n \\equiv 1, 7 \\pmod 8$. 2. For every positive integer $D = 5^a M \\equiv 3 \\pmod 8$ ($…",
+  "given": []
+ },
+ {
+  "id": "v247 Theorem 270",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Let $$G_{10}(\\tau) := \\frac{1}{2}\\theta_2(20\\tau)\\,\\widehat{\\mathcal{H}}(2\\tau) = \\frac{1}{2}\\bigl(\\theta_3(5\\tau) - \\theta_3(20\\tau)\\bigr)\\widehat{\\m…",
+  "given": [
+   "v247 Lemma P336"
+  ]
+ },
+ {
+  "id": "v247 Corollary 111",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "The mod-8 Hurwitz congruence of `v245` Theorem 266, $$c(f; n) \\equiv 2 H(D) + \\frac{1}{2}\\sigma_1^{\\chi_5}(D) + 2\\,\\mathrm{nh}_5(D) + (\\theta_4 f)[n] …",
+  "given": [
+   "v245 Theorem 264",
+   "v245 Lemma P333",
+   "v247 Theorem 270"
+  ]
+ },
+ {
+  "id": "v248 Lemma P337",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let $\\Gamma$ be a contour consisting of finitely many segments, rays, or lines in $\\mathbb{C}$, let $w_*$ be an interior point of a straight piece of …",
+  "given": []
+ },
+ {
+  "id": "v248 Theorem 271",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "1. *(All-orders state integrals for general $z$.)* Fix $0 < a < 1$, $z = e^{2\\pi i a}$, and $N \\ge 1$. Uniformly as $|x| \\to 0$: - *(Decaying, $0 \\le …",
+  "given": [
+   "v16 Lemma S",
+   "v19 Lemma B",
+   "v23 Lemma U",
+   "v248 Lemma P337"
+  ]
+ },
+ {
+  "id": "v248 Theorem 272",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let $A := (\\pi/\\sqrt{3})^{1/2}$, $S := \\pi^2/3 - i\\mathrm{Cl}_2(\\pi/3)$, $\\bar{S} := \\pi^2/3 + i\\mathrm{Cl}_2(\\pi/3)$, and fix any $N \\ge 1$. 1. *(For…",
+  "given": [
+   "v12 Theorem C",
+   "v17 Theorem 5",
+   "v19 Theorem 8",
+   "v20 Theorem 9",
+   "v21 Theorem 11",
+   "v23 Lemma J",
+   "v248 Theorem 271"
+  ]
+ },
+ {
+  "id": "v248 Corollary 112",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For every $0 < a < 1$, $z = e^{2\\pi i a}$, and every $N \\ge 1$, let $W$ be the root of $W^2 + W = 1/z$ with $\\mathrm{Im} W > 0$, $w_0 = \\mathrm{Log} W…",
+  "given": [
+   "v22 Theorem 14",
+   "v23 Lemma J",
+   "v23 Theorem 15",
+   "v248 Theorem 271"
+  ]
+ },
+ {
+  "id": "v249 Theorem 273",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For every M ≥ 0, in ℤ[q, q⁻¹]: (a) Σ_{n=0}^{M−1} (q)_n (q^{n+1} h_n − q^{−n(n+1)}) = −(q)_M Σ_{j=0}^{M−1} q^{−j(j+1)} H_{M−1−j}(q^{−j}); (b) Σ_{n=1}^{…",
+  "given": []
+ },
+ {
+  "id": "v249 Corollary 113",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "At every root of unity ζ: F₁(ζ⁻¹) = −2P₁(ζ) and F₃(ζ⁻¹) = 2P₃(ζ), where P₁(ζ), P₃(ζ) are the values of the single sums, which terminate at ζ. Equivale…",
+  "given": []
+ },
+ {
+  "id": "v250 Lemma P338",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "For integers $M \\ge 1$ and $0 \\le i \\le M$, define in $\\mathbb{Z}[q]$ $$S_1(i, M) := \\sum_{n=i}^{M-1} (q)_n\\, q^{n+1} \\begin{bmatrix} n \\\\ i \\end{bmat…",
+  "given": []
+ },
+ {
+  "id": "v250 Theorem 274",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "refining Theorem 273 of `v249`: 1. *(Two-variable Habiro congruences.)* For every integer $M \\ge 1$, in $\\mathbb{Z}[q, q^{-1}, x]$: $$\\sum_{n=0}^{M-1}…",
+  "given": [
+   "v250 Lemma P338",
+   "v249 Theorem 273"
+  ]
+ },
+ {
+  "id": "v250 Lemma P339",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let $\\zeta$ be a primitive $m$-th root of unity ($m \\ge 1$), set $Q = \\zeta e^{-t}$ with $t > 0$, and let $$c_m := \\begin{cases} 1 & \\text{if } m \\in …",
+  "given": []
+ },
+ {
+  "id": "v250 Theorem 275",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "1. *(Exact two-variable double-sum and row-sum identities.)* For all $|Q| < 1$ and $|x| \\le 1$, both series converge absolutely and satisfy $$G_1(x; Q…",
+  "given": [
+   "v250 Lemma P338",
+   "v250 Theorem 274",
+   "v250 Lemma P339"
+  ]
+ },
+ {
+  "id": "v251 Lemma P340",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Define polynomials $\\pi_\\kappa(x; q) \\in \\mathbb{Z}[q, x]$ inductively by $$\\pi_0(x; q) := 0, \\qquad \\pi_{\\kappa+1}(x; q) := q\\,\\pi_\\kappa(qx; q) + qx…",
+  "given": [
+   "v250 Theorem 274"
+  ]
+ },
+ {
+  "id": "v251 Theorem 276",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "Write $2 u_{-\\kappa}^{(M)}(q) := v_\\kappa^{(M)}(1; q) - \\pi_\\kappa(1; q)$ for the $M$-th truncation of `v154` Corollary 29. 1. *(Habiro ring for all $…",
+  "given": [
+   "v154 Lemma P146",
+   "v154 Corollary 29",
+   "v250 Theorem 275",
+   "v251 Lemma P340"
+  ]
+ },
+ {
+  "id": "v251 Lemma P341",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "1. *(Master $q$-binomial Habiro congruence, Cohen, and Kontsevich–Zagier.)* For any sequence $(c_i)_{i \\ge 0}$ in a commutative $\\mathbb{Z}[q, q^{-1}]…",
+  "given": [
+   "v250 Lemma P338",
+   "v250 Lemma P339",
+   "v196 Theorem 206"
+  ]
+ },
+ {
+  "id": "v251 Theorem 277",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "1. *(Habiro ring modulo $(q^2; q^2)_M$.)* For every $\\kappa \\ge 0$ and every $M \\ge 1$, in $\\mathbb{Z}[q, q^{-1}]$, $$2 V_{-\\kappa}^{(M)}(q) \\equiv 2\\…",
+  "given": [
+   "v196 Lemma P209",
+   "v196 Corollary 57",
+   "v251 Lemma P341"
+  ]
+ },
+ {
+  "id": "v251 Theorem 278",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "Let $k \\ge 1$, $1 \\le \\ell \\le k$, and $M \\ge 1$. 1. *(First BLR family, all $k \\ge 1$.)* For every valid tuple with $m \\le M - 1$ ($F_1$) or $m \\le M…",
+  "given": [
+   "v251 Theorem 276",
+   "v251 Theorem 277"
+  ]
+ },
+ {
+  "id": "v252 Lemma P342",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "1. *(Saddle properties.)* For every $a \\in (0, 1)$: - (a) $W(1 - a) = -1 - \\overline{W(a)} = \\overline{W_1(a)}$, so $r_0(1 - a) = -r_0(a)$, $w_1(a) = …",
+  "given": []
+ },
+ {
+  "id": "v252 Lemma P343",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let $\\delta > 0$ and $K \\ge 1$. There exists a constant $C_{K,\\delta} > 0$, depending only on $K$ and $\\delta$, such that for every real $x = 1/X$ ($X…",
+  "given": []
+ },
+ {
+  "id": "v252 Theorem 279",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "1. *(Uniform volume rule.)* There exist absolute constants $C, C' > 0$, independent of $a \\in (0, 1)$ and even $X \\ge 2$, such that $$\\left|\\frac{F(e^…",
+  "given": [
+   "v22 Theorem 14",
+   "v23 Lemma J",
+   "v25 Theorem 18",
+   "v16 Lemma F",
+   "v19 Lemma B"
+  ]
+ },
+ {
+  "id": "v252 Theorem 280",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let $0 < a < 1$, choose the tilt $\\varphi_1 = \\varphi_1(a) \\in (0, \\pi/2)$ by $\\tan\\varphi_1 := \\frac{\\mathrm{Vol}(a)}{4\\pi^2}$, and write $d := |w - …",
+  "given": []
+ },
+ {
+  "id": "v253 Theorem 281",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let (x₁, x₂) ∈ (ℂ^×)² with (1 − x₁^m)(1 − x₂^m) = 1, and let γ be any number with γ^m = 1/(1 − x₁^m). Then T_m(x₁, x₂) = (g/m) · s(x₁; γ) · s(q₀x₂; q₀…",
+  "given": []
+ },
+ {
+  "id": "v253 Corollary 114",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "(2.2) g^m = (−1)^{m(m+3)/2} q₀^{2(m−1)m(m+1)/3} (m^m/D_m) u^{m(m+1)/2}. And given (2.1), Lemma P326 (a) is equivalent to (2.2). *Proof.* Insert (2.1) …",
+  "given": [
+   "v242 Lemma P326"
+  ]
+ },
+ {
+  "id": "v254 Theorem 282",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the odd counterpart of Theorem 14 of v: For odd X ≥ 1, x = 1/X, b = X^{−1/2}, ζ = e^{2πi/X} and every a ∈ ℂ with 2z^X ≠ 1, z = e^{2πia}: S_X(z)/(1 − 2…",
+  "given": []
+ },
+ {
+  "id": "v254 Lemma P344",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the shift identity at odd X: I((a−1)/b) + z^X·I(a/b) = z^X·I((a+1)/b), with a plus sign where v252 Lemma P342 (2) has a minus sign for even X. Verifie…",
+  "given": []
+ },
+ {
+  "id": "v254 Observation M102",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "the Stokes line: On |z| = 1 the radial limit of F(z; q) at the odd root ζ exists and equals S_X(z)/(1 − 2z^X) when |arg z^X| > θ_c = 0.674599479768…, …",
+  "given": []
+ },
+ {
+  "id": "v254 Theorem 283",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the volume rule at odd X: For 0 < a < 1, as X → ∞ through odd integers, S_X(z) = Π(a, X)·(1 + O(1/X)) with the same Π as at even X (v23 Theorem 15), s…",
+  "given": []
+ },
+ {
+  "id": "v255 Theorem 284",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the uniform volume rule at odd X: With an absolute constant C₀ and for every odd X ≥ 3: - on [0.15, 1): |S_X/Π − 1| ≤ C₀/X + |1 − 2z^X|·T_J + (1 + C₀/…",
+  "given": []
+ },
+ {
+  "id": "v255 Corollary 115",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the expansion to all orders at odd X: For fixed a, S_X = Π·(Σ_{k<N} s_k(W)·(−2πi/X)^k + O(X^{−N})) with the coefficients s_k of v248 Corollary 112. In…",
+  "given": []
+ },
+ {
+  "id": "v255 Corollary 116",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the boundary layer: At a = c/X with c > 0 fixed, the decaying term of the odd decomposition has modulus 2|E₀/Π| = 2φ^{1−2c} + O(1/X), φ = (1 + √5)/2. …",
+  "given": []
+ },
+ {
+  "id": "v255 Observation M103",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "In the same layer the kernel term is also of order one and oscillates with X, at both parities. So |S_X/Π − 1| and, at even X, |F/Π − 1| stay of order…",
+  "given": []
+ },
+ {
+  "id": "v256 Lemma P345",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the difference is an integral with a cut-off at w =: For real x > 0 and 0 < a < 1, J(a/b) − I(a/b) = −∫_L g(y)·e^{2πy/b}/(1 + e^{2πy/b}) dy with g = g…",
+  "given": []
+ },
+ {
+  "id": "v256 Theorem 285",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "endpoint asymptotics: For every C > 0, uniformly in 0 < c ≤ C, at either parity, J(a/b)/I(a/b) − 1 = κ_e·φ^c·e^{i(3π/4 − πX/120)}·X^{−1/2}·(1 + O_C(1/…",
+  "given": []
+ },
+ {
+  "id": "v256 Corollary 117",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "|P·(J(a/b) − I(a/b))|/|Π| = κ_e·φ^{1−c}·X^{−1/2}·(1 + O_C(1/X)). It decays like φ^{−c} in the layer, while E₀/Π decays like φ^{−2c}. 4.",
+  "given": [
+   "v256 Theorem 285"
+  ]
+ },
+ {
+  "id": "v256 Corollary 118",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the volume rule in the layer, both parities: With δ := J/I − 1 from Theorem 285: - odd X: S_X/Π − 1 = (E₀/Π)·[e^{−2πic} + (e^{−2πic} − 2)·δ] + ρ₊; - e…",
+  "given": []
+ },
+ {
+  "id": "v256 Lemma P346",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Localization on the −45° line through 0. Let ℓ := e^{−iπ/4}ℝ, oriented like L. Define G₀ on ℓ by the principal Li₂(−e^w) for Re w ≤ 0 and by the inver…",
+  "given": []
+ },
+ {
+  "id": "v256 Theorem 289",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "= Proposition M of v24, bilinear integral at real x",
+  "given": []
+ },
+ {
+  "id": "v257 Theorem 286",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the dual sum: For H(θ, c; τ) := Σ_{k≥0} e^{iθk − τ(k² + ck)}·Π_{j<k}(1 + e^{−(2j+1)τ}), as τ → 0 with Re τ > 0 and |Im τ| ≤ K|τ|²: - if θ_c < |θ| ≤ π,…",
+  "given": []
+ },
+ {
+  "id": "v257 Theorem 287",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the radial limit of F: If θ_c < |θ| ≤ π, then F(z; ζe^{−s}) → S_X(z)/(1 − 2z^X) as s → 0⁺. This is part 1 of Observation M102. With Theorem 282 of v25…",
+  "given": []
+ },
+ {
+  "id": "v257 Corollary 119",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "growth: If |θ| < θ_c, then F(z; ζe^{−s}) = i·P·e^{−πia}·𝔖(θ, 2 − 2a; τ)·(c_X(a) + o(1)) + O(1), with c_X(a) := −I((a−1)/b) + z^X·I(a/b)/Y₊(θ) at x = 1…",
+  "given": []
+ },
+ {
+  "id": "v257 Lemma P347",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let 0 ≤ θ ≤ π. - (a) *The imaginary axis.* Re S_θ(±iv) = (3/2)v² ∓ θv for 0 ≤ v ≤ π/2. - (b) *Horizontal lines.* For |v| ≤ 1.25 and r ≥ 0: ρ_v′(r) = −…",
+  "given": []
+ },
+ {
+  "id": "v257 Lemma P348",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let K ≥ 0, τ ∈ 𝒯_K with |τ| ≤ 1/20 and K|τ| ≤ 1/20. For every κ with u = τκ ∈ U: f(κ) = exp( S_θ(u)/τ − c·u + E ), |E| ≤ 3|τ|, and f has no pole with …",
+  "given": []
+ },
+ {
+  "id": "v257 Lemma P349",
+  "status": "classical / literature",
+  "cls": "C",
+  "lean": "C",
+  "note": "the Abel–Plana form with base point −½: Let Y₁, Y₂ > 0 and let f be analytic on a neighbourhood of the half-strip Σ := {κ: Re κ ≥ −½, −Y₂ ≤ Im κ ≤ Y₁}…",
+  "given": []
+ },
+ {
+  "id": "v258 Lemma P350",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "c_X(a) = Y₊·I(a/b) − z^X·I((a+1)/b). And: the sequence I_n = I((a+n)/b), n ∈ ℤ, satisfies I_{n+1} = I_n + z^{−X}·I_{n−1}, so I_n = A·λ₊ⁿ + B·λ₋ⁿ with …",
+  "given": []
+ },
+ {
+  "id": "v258 Lemma P351",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "On a compact K ⊂ (0, 1) the error terms of v19 Theorem 7 and v22 Theorem 13 (a) at real x are bounded by C_K·|t|. Consequence: |I(a/b)|/|I((a−1)/b)| =…",
+  "given": []
+ },
+ {
+  "id": "v258 Theorem 288",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "For every compact K ⊂ (0, 1) there is X₀(K) such that for all odd X ≥ X₀(K) and all a ∈ K: c_X(a) = −I((a−1)/b)·(1 + ρ), |ρ| ≤ 2φ·e^{−Vol(z)·X/π} < 1.…",
+  "given": []
+ },
+ {
+  "id": "v258 Corollary 120",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "For a ∈ K with |θ| < θ_c and odd X ≥ X₀(K): F(z; ζe^{−s}) = Π(a, X)·𝔖(θ, 2 − 2a; τ)·(1 + ε + o(1)) + O(1) as s → 0⁺, with |ε| ≤ C_K/X independent of s…",
+  "given": []
+ },
+ {
+  "id": "v258 Observation M104",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "not proved): c_X vanishes: At a = 1/X, for every odd X = 3, …, 45 and X = 85, 105: φ·I(b) = ω_X·I(b + 1/b), ω_X = e^{3πi(X−5)/5}, φ = (1 + √5)/2. So c…",
+  "given": []
+ },
+ {
+  "id": "v259 Theorem 290",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For all integers m, n: I(m·b + n/b) = λ_{m,n}·I(0), where λ_{m,n} is a finite combination of exponentials e^{πi(αx + β/x)} with coefficients in ℤ[φ], …",
+  "given": [
+   "v259 Theorem 289"
+  ]
+ },
+ {
+  "id": "v259 Corollary 121",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Observation M: The formulas hold for real 0 < x ≤ 1 (Lemma R3′ of v25). At x = 1/X, for every integer X ≥ 1: φ·I(b) = e^{3πi(X−5)/5}·I(b + 1/b) and |I…",
+  "given": []
+ },
+ {
+  "id": "v259 Corollary 122",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the table is a computation; §4): all points a = k/X: c_X(k/X) = (φ·j_k − ℓ_k)·I(0) with two explicit sequences. For odd X ≤ 75 and 0 ≤ k < X it vanish…",
+  "given": []
+ },
+ {
+  "id": "v259 Lemma P352",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Write g, h for g(w), h(w) and g₂, h₂ for g(τ₂), h(τ₂). Then g(σ) = c₅·(s₂·g + s₁·h), h(σ) = c₅·(s₁·g − s₂·h), g(τ₁) = c₅·(s₁·g₂ + s₂·e(−1/10)·h₂), h(τ…",
+  "given": []
+ },
+ {
+  "id": "v259 Corollary 123",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "the four fifth-order functions, transformation/state integral",
+  "given": [
+   "v18 Theorem Z"
+  ]
+ },
+ {
+  "id": "v260 Lemma P353",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the dual series near a root of unity of odd order: If p = p₀·e^{−τ} with Re τ > 0, |Im τ| ≤ K|τ|² and τ small, then |(p; p²)ₙ| ≤ C·|τ| for all n ≥ (h …",
+  "given": []
+ },
+ {
+  "id": "v260 Theorem 291",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the exact formula: F_k(z) = i·P·e^{−πia}·[ J(a/b) − I((a−1)/b)·𝒲_{[h]}(T₀; p₀) + p₀T₀·I(a/b)·𝒲_{[h]}(p₀²T₀; p₀) ], with the state integrals at the rea…",
+  "given": []
+ },
+ {
+  "id": "v260 Theorem 292",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "the growth: For fixed h and k → ∞, locally uniformly in a ∈ (0, 1): F_k(z) = 𝒲_{[h]}(T₀; p₀)·Π(z; x₀) + O_{a,h}((h/k)·|Π(z; x₀)|), Π(z; x) = (1 + W)·W…",
+  "given": []
+ },
+ {
+  "id": "v260 Corollary 124",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "limsup (1/k)·log|F_k(z)| ≤ Vol(z)/(2πh), and (1/k)·log|F_k(z)| → Vol(z)/(2πh) along every sequence of k on which |𝒲_{[h]}(T₀; p₀)| ≥ e^{−o(k)}. For h …",
+  "given": []
+ },
+ {
+  "id": "v260 Observation M105",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "For every odd h ≤ 31 and every primitive h-th root p, the polynomial T ↦ 𝒲_{[h]}(T; p) has no root on |T| = 1; the closest root is at distance 6.1·10⁻…",
+  "given": []
+ },
+ {
+  "id": "v261 Lemma P354",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "If ℓ is a prime divisor of h and h = ℓ^a·r with ℓ ∤ r, then modulo every prime above ℓ the coefficients c_n with n > (r − 1)/2 vanish and the others b…",
+  "given": []
+ },
+ {
+  "id": "v261 Theorem 293",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let N_r ∈ ℤ be the norm of the resultant of 𝒲_{[r]}(T; ρ) and its conjugate reciprocal T^{(r−1)/2}·𝒲_{[r]}(1/T; ρ⁻¹) (N₁ = 1). If some prime ℓ | h, h …",
+  "given": []
+ },
+ {
+  "id": "v261 Corollary 125",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "and (4) with exact computations: No zero on the unit circle for: - (1) every odd prime power h = ℓ^a; - (2) every h = 3·ℓ^a (N₃ = 4); - (3) every h = …",
+  "given": []
+ },
+ {
+  "id": "v261 Corollary 126",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For these h, every z ≠ 1 on the unit circle and even k prime to h: F(z; e^{2πih/k}) = 𝒲_{[h]}(T₀; p₀)·Π(z; h/k)·(1 + O(h/k)), and (1/k)·log|F(z; e^{2π…",
+  "given": []
+ },
+ {
+  "id": "v261 Lemma P355",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Let Q = p², again a primitive h-th root of unity, and G_d(x; Q) := Σ_{m=0}^{d} Q^{m²}·x^m/(Q; Q)_m, the Rogers–Ramanujan series in x cut off at m = d …",
+  "given": []
+ },
+ {
+  "id": "v261 Observation M106",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Of the 14 pairs (r, ℓ) with ℓ·r ≤ 9999 at which the criterion fails, 13 have ℓ ≡ ±1 (mod r); the exception is (57, 7), where 7 has order 3 modulo 57. …",
+  "given": []
+ },
+ {
+  "id": "v261 Observation M107",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "`psi_star/v261/zero_geometry_a.py`, `zero_geometry_b.py`, roots with mpmath at 40 and 60 digits: - (a) For Q = e^{2πi/h} the number of zeros of P_{h,Q…",
+  "given": []
+ },
+ {
+  "id": "v261 Corollary 127",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "φ₀(−ζ) ≠ 0 and φ₁(−ζ) ≠ 0 for every primitive root of unity ζ whose odd order h is in the range of Corollary 125: all prime powers, 3ℓ^a, 5ℓ^a (ℓ ≠ 29…",
+  "given": []
+ },
+ {
+  "id": "v262 Lemma P356",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "∫_{e^{−iπ/4}ℝ} e^{(a − iγ)s}·e^s/(1 + e^s) ds = −π/sin(π(a − iγ)) for −1 + γ < a < γ, and 2√2·sin(π(a − iγ)) = 3·sin πa − i·cos πa. 2.",
+  "given": []
+ },
+ {
+  "id": "v262 Theorem 295",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniformly in 0 < a ≤ a₁: - even X: F(z; e^{2πi/X}) = Π·(1 + ρ₊) + i·P·e^{−πia}·I(a/b) + 1/(1 − 2z) + O(1/X); - odd X: S_X(z) = Π·(1 + ρ₊) + i·P·e^{−πi…",
+  "given": [
+   "v262 Theorem 294",
+   "v252 Theorem 279",
+   "v255 Theorem 284"
+  ]
+ },
+ {
+  "id": "v262 Corollary 129",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "For 0 < a ≤ a₁ and all integers X ≥ X₀: |F/Π − 1| and |S_X/Π − 1| are at most C·(1/X + |W|·e^{−2κ} + X^{−1/2}·e^{−κ}). The term T_J of v252 and v255, …",
+  "given": []
+ },
+ {
+  "id": "v262 Observation M108",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "For a = 0.2, …, 0.95, outside the range of the proof, i·P·e^{−πia}·J(a/b) = 1/(1 − 2z) + c₁·t + …, with c₁ = −3z/(1 − 2z)³ of v33: X·|i·P·e^{−πia}·J −…",
+  "given": []
+ },
+ {
+  "id": "v262 Theorem 294",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Let 0 < a₁ < γ. There are X₀ and C, depending on a₁ only, such that for all real X ≥ X₀ and all 0 < a ≤ a₁: | i·P·e^{−πia}·(J(a/b) − I(a/b)) − 1/(1 − …",
+  "given": [
+   "v256 Lemma P345",
+   "v256 Lemma P346",
+   "v16 Lemma D",
+   "v19 Lemma B"
+  ]
+ },
+ {
+  "id": "v262 Corollary 128",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For 0 < a ≤ a₁ and integers X ≥ X₀: i·P·e^{−πia}·J(a/b) = 1/(1 − 2z) + z^{−X}·E₀ + O(1/X) with |E₀| = |Π|·|W|·e^{−2κ}·(1 + ρ₂), |ρ₂| ≤ C₀/X. For fixed…",
+  "given": [
+   "v262 Theorem 294",
+   "v255 Theorem 284",
+   "v252 Theorem 279"
+  ]
+ },
+ {
+  "id": "v263 Lemma P357",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "The bounds of Lemma P346 of v256 on every line ℓ_θ, 0 < θ ≤ 45°: ψ₀(w) ≤ −γ·sin θ·|w| on the right half; a·Re w + ψ₀(w) ≤ −(a·cos θ − γ·sin θ)·|w| on …",
+  "given": []
+ },
+ {
+  "id": "v263 Theorem 296",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "For every 0 < a₁ ≤ 1 there are C and X₀ such that for all a₁ ≤ a ≤ 1 and real X ≥ X₀:",
+  "given": [
+   "v263 Lemma P357",
+   "v16 Lemma D",
+   "v19 Lemma B"
+  ]
+ },
+ {
+  "id": "v263 Theorem 297",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniformly in 0.15 ≤ a < 1: - even X: F(z; e^{2πi/X}) = Π·(1 + ρ₁) + i·P·e^{−πia}·z^X·I(a/b) + 1/(1 − 2z) + O(1/X); - odd X: S_X(z) = Π·(1 + ρ₁) + i·P·…",
+  "given": [
+   "v263 Theorem 296",
+   "v252 Theorem 279",
+   "v255 Theorem 284"
+  ]
+ },
+ {
+  "id": "v263 Corollary 130",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "There are absolute C and X₀ with |Y/Π − 1| ≤ C·(1/X + |W|·e^{−2κ} + X^{−1/2}·e^{−κ}) for all 0 < a < 1 and all integers X ≥ X₀, Y = F for even X and Y…",
+  "given": []
+ },
+ {
+  "id": "v263 Corollary 131",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "For a = 1 − c/X, uniformly for 0 < c ≤ C₀: |Y/Π − 1| = φ^{−1−2c} + O(X^{−1/2}). On the side a = c/X it is φ^{1−2c} (v256): the two sides of z = 1 diff…",
+  "given": []
  }
 ]

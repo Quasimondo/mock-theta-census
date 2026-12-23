@@ -18,6 +18,12 @@ statement of class A whose inputs, transitively, include a statement of class C 
 v170 Lemma P164 and Theorem 164; the last three rest on v168 Theorem 161, Lemma P162 and
 v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 
+**Addendum (23 Dec 2026): v189–v263.** The 393 statements of v189–v263 were classified by one
+Lean instance (keyword rules, then about 110 corrected by hand from the statements) and appended
+to `classification.json` with the same fields: A 133, B 28, C 202, D 30 (7 A-blocked-by-C,
+1 B-blocked-by-C, 1 A-blocked-by-B). The counts in the table above are for v12–v188 only. The
+notes are the title and the start of the statement; a class can move when a proof is attempted.
+
 ## How it was made, and its limits
 
 - The classes were assigned by AI models (six in parallel, one rubric) from the text of each
