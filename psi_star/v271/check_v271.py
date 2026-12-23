@@ -9,6 +9,7 @@
 5. Theorem 6 of Warnaar as read from the page image (q-multinomials), against a direct count.
 6, 7. (3.9) and (3.19) of Berkovich and Paule (arXiv:math/0102073) as read from the page images.
 8. Lemma P368: T_l[s, kappa] of v143 is the part m_nu = 0 of their sum F_{nu,k-l}(s+kappa, kappa; 1/Q), nu = k-1.
+9. (4.6) of their second paper (arXiv:math/0104053) as read from the page image.
 Usage: python3 check_v271.py
 """
 import sys, itertools
@@ -300,5 +301,43 @@ for k in (2, 3, 4):
                 b = shift(slice_BP(k, l, s, ka), s * (s + 1) // 2 - (c - l + 1) // 2)
                 ok &= (a == b); cnt += 1; nz += bool(a)
 report("8. Lemma P368: the terms T_l[s, kappa] are the part m_nu = 0 of F_{nu,k-l}(s+kappa, kappa; 1/Q), k = 2, 3, 4 (%d non-zero)" % nz, ok, cnt)
+# 9 (added 23 Dec, later): Berkovich and Paule, arXiv:math/0104053 ---------------------------------
+def Gpath(nu, M, L, s, b):
+    """Gordon paths f_M = s, ..., f_L = b, f_j + f_{j+1} <= nu, weight sum_{M<j<L} j f_j"""
+    if L == M: return dict(ONE) if s == b else {}
+    state = {s: dict(ONE)}
+    for j in range(M + 1, L):
+        new = {}
+        for g, pol in state.items():
+            for f in range(0, nu - g + 1):
+                new[f] = add(new.get(f, {}), shift(pol, j * f))
+        state = new
+    out = {}
+    for g, pol in state.items():
+        if g + b <= nu: out = add(out, pol)
+    return out
+def lhs46(nu, s, b, L, M):
+    out = {}
+    bound = nu * L
+    for n in itertools.product(range(0, L + 1), repeat=nu):
+        Ns = [sum(n[j:]) for j in range(nu)]
+        t = mono(sum(x * x for x in Ns) + sum(Ns[s:]) - M * sum(Ns)); good = True
+        for i in range(1, nu + 1):
+            m = i * L - 2 * sum(Ns[:i]) - max(0, i - s) - max(0, i - b)
+            if m < 0: good = False; break
+            t = mul(t, qbin(n[i - 1] + m, n[i - 1]))
+        if good: out = add(out, t)
+    return out
+ok, cnt = True, 0
+for nu in (1, 2, 3):
+    for s in range(0, nu + 1):
+        for b in range(0, nu + 1):
+            for L in range(2, 7 if nu < 3 else 6):
+                for M in range(0, L + 1):
+                    rhs = {}
+                    for sp in range(0, nu + 1):
+                        rhs = add(rhs, mul(inv(Gpath(nu, 0, M, sp, nu - s)), Gpath(nu, 0, L - M, sp, nu - b)))
+                    ok &= (lhs46(nu, s, b, L, M) == rhs); cnt += 1
+report("9. Berkovich-Paule, second paper, (4.6) as read: the sums of Warnaar with -M(N_1+...+N_nu), nu <= 3", ok, cnt)
 print("failures:", fails)
 sys.exit(1 if fails else 0)
