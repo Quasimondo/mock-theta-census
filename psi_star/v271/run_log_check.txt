@@ -1,0 +1,6 @@
+PASS  1. Lemma P366: the dictionary N_t = n - n_t, term by term, k = 2, 3, 4, n <= 3  (431 cases)
+PASS  2. Lemma P367: Theorem 5 of Warnaar by the number of parts, k <= 3, L <= 7  (174 cases)
+PASS  3. Corollary 138: partitions with P parts against the bilinear form, k = 2, 3, 4 (116 non-zero)  (148 cases)
+PASS  4. control: with rho = kappa mod 2 the identity fails somewhere  (1 cases)
+PASS  5. Theorem 6 of Warnaar as read from the page image, k <= 3, L <= 6  (145 cases)
+failures: 0
