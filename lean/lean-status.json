@@ -12352,6 +12352,7 @@
    "status": "partial",
    "parts": {
     "1": "proved",
+    "3": "proved",
     "3, given Corollary 29": "proved"
    },
    "decls": [
@@ -12370,6 +12371,14 @@
      "file": "lean/MockTheta/N6V251B.lean",
      "line": 759,
      "scope": "**Theorem 276 (3)**, given the analytic form of v154 Corollary 29 / Lemma P146 (ii): for every `κ ≥ 0` and primitive `m`-th root `ζ`, `u_{−κ}(ζe^{−t}) → 𝒢(−ζ^{−κ}; ζ^{−1}) = 2u_{−κ}^{term}(ζ)` as `t → 0⁺`."
+    },
+    {
+     "name": "MockTheta.N8.n8_theorem276_3",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N8Lattice.lean",
+     "line": 145,
+     "scope": "**Theorem 276 (3)** (v251): for every `κ ≥ 0` and every primitive `m`-th root of unity `ζ`, `lim_{t → 0⁺} u_{−κ}(ζe^{−t}) = 𝒢(−ζ^{−κ}; ζ^{−1}) = 2u_{−κ}^{term}(ζ)`."
     }
    ]
   },
