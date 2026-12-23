@@ -7,4 +7,8 @@ PASS  6. Berkovich-Paule (3.9) as read from the page image (n_i >= 0 for i < nu,
 PASS  7. Berkovich-Paule (3.19) as read: F_{s,b}(L, M) bilinear in the polynomials at 1/q and at q, nu <= 3  (604 cases)
 PASS  8. Lemma P368: the terms T_l[s, kappa] are the part m_nu = 0 of F_{nu,k-l}(s+kappa, kappa; 1/Q), k = 2, 3, 4 (169 non-zero)  (345 cases)
 PASS  9. Berkovich-Paule, second paper, (4.6) as read: the sums of Warnaar with -M(N_1+...+N_nu), nu <= 3  (613 cases)
+PASS  10a. Observation M112: the summands with m_nu = h are the Bressoud paths with h horizontal steps, nu <= 3  (216 cases)
+PASS  10b. Observation M112: and N_1 is the number of peaks if one end is on the axis  (113 cases)
+PASS  11. Observation M113 (a): D_{0,L}(h, a; 1/Q) = Q^{-(L^2-(a-h)^2)/4} X_L(a+1, h+1), k = 2, 3, 4, L <= 7  (232 cases)
+PASS  12. Observation M113 (b): numerator of T_l[s, kappa] = Q^{...} sum_h D_{0,kappa}(h, 0; Q) D_{0,s}(h, l-1; 1/Q) (169 non-zero)  (345 cases)
 failures: 0

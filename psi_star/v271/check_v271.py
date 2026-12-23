@@ -10,6 +10,8 @@
 6, 7. (3.9) and (3.19) of Berkovich and Paule (arXiv:math/0102073) as read from the page images.
 8. Lemma P368: T_l[s, kappa] of v143 is the part m_nu = 0 of their sum F_{nu,k-l}(s+kappa, kappa; 1/Q), nu = k-1.
 9. (4.6) of their second paper (arXiv:math/0104053) as read from the page image.
+10. Observation M112: Bressoud paths by horizontal steps and peaks against the summands by m_nu and N_1.
+11, 12. Observation M113: strip paths against X_L; the numerators of T by cutting a shifted strip path at 0.
 Usage: python3 check_v271.py
 """
 import sys, itertools
@@ -339,5 +341,85 @@ for nu in (1, 2, 3):
                         rhs = add(rhs, mul(inv(Gpath(nu, 0, M, sp, nu - s)), Gpath(nu, 0, L - M, sp, nu - b)))
                     ok &= (lhs46(nu, s, b, L, M) == rhs); cnt += 1
 report("9. Berkovich-Paule, second paper, (4.6) as read: the sums of Warnaar with -M(N_1+...+N_nu), nu <= 3", ok, cnt)
+# 10, 11, 12 (added 23 Dec, evening): Bressoud paths; the collapse by shifting and cutting -----------
+def bressoud(nu, M, L, y0, y1):
+    """Bressoud paths from (M, y0) to (L, y1): NE, SE (from height > 0), horizontal (on the axis); heights <= nu;
+    weight = sum of the x-coordinates of the peaks. Returns dict (number of horizontal steps, number of peaks) -> polynomial."""
+    state = {(y0, 'S', 0, 0): dict(ONE)}
+    for x in range(M, L):
+        new = {}
+        for (y, prev, h, pk), pol in state.items():
+            if y + 1 <= nu:
+                key = (y + 1, 'N', h, pk); new[key] = add(new.get(key, {}), pol)
+            if y > 0:
+                if prev == 'N':
+                    key = (y - 1, 'D', h, pk + 1); new[key] = add(new.get(key, {}), shift(pol, x))
+                else:
+                    key = (y - 1, 'D', h, pk); new[key] = add(new.get(key, {}), pol)
+            if y == 0:
+                key = (0, 'H', h + 1, pk); new[key] = add(new.get(key, {}), pol)
+        state = new
+    out = {}
+    for (y, prev, h, pk), pol in state.items():
+        if y == y1: out[(h, pk)] = add(out.get((h, pk), {}), pol)
+    return {k: v for k, v in out.items() if v}
+def sum_side(nu, s, b, L):
+    out = {}
+    for n, Ns, ms, t in BPterms(nu, s, b, L):
+        key = (ms[-1], Ns[0], n[-1] < 0)
+        out[key] = add(out.get(key, {}), shift(t, sum(x * x for x in Ns) + sum(Ns[s:])))
+    return {k: v for k, v in out.items() if v}
+from collections import Counter
+okh, okf, cnt, cntf = True, True, 0, 0
+for nu in (1, 2, 3):
+    for s in range(0, nu + 1):
+        for b in range(0, nu + 1):
+            for L in range(0, 8 if nu < 3 else 7):
+                P = bressoud(nu, 0, L, nu - s, nu - b)
+                S2 = {}
+                for (mv, N1, neg), pol in sum_side(nu, s, b, L).items():
+                    S2[(mv, N1)] = add(S2.get((mv, N1), {}), pol)
+                S2 = {k: v for k, v in S2.items() if v}
+                def forget(Dc):
+                    o = {}
+                    for k, v in Dc.items(): o[k[0]] = add(o.get(k[0], {}), v)
+                    return {k: v for k, v in o.items() if v}
+                okh &= (forget(P) == forget(S2)); cnt += 1
+                if s == nu or b == nu:
+                    okf &= (P == S2); cntf += 1
+report("10a. Observation M112: the summands with m_nu = h are the Bressoud paths with h horizontal steps, nu <= 3", okh, cnt)
+report("10b. Observation M112: and N_1 is the number of peaks if one end is on the axis", okf, cntf)
+def Dstrip(nu, L, a, b):
+    out = {}
+    for (h, pk), pol in bressoud(nu, 0, L, a, b).items():
+        if h == 0: out = add(out, pol)
+    return out
+ok, cnt = True, 0
+for k in (2, 3, 4):
+    nu = k - 1
+    for L in range(0, 8):
+        for h in range(0, nu + 1):
+            for a in range(0, nu + 1):
+                d = inv(Dstrip(nu, L, h, a)); x = X(k, L, a + 1, h + 1)
+                if not d and not x: cnt += 1; continue
+                if not d or not x: ok = False; cnt += 1; continue
+                e = Fr(L * L - (a - h) ** 2, 4)
+                ok &= (e.denominator == 1 and d == shift(x, -int(e))); cnt += 1
+report("11. Observation M113 (a): D_{0,L}(h, a; 1/Q) = Q^{-(L^2-(a-h)^2)/4} X_L(a+1, h+1), k = 2, 3, 4, L <= 7", ok, cnt)
+ok, cnt, nz = True, 0, 0
+for k in (2, 3, 4):
+    nu = k - 1
+    for l in range(1, k + 1):
+        for s in range(0, 7 if k < 4 else 5):
+            for ka in range(0, 7 if k < 4 else 5):
+                c = s + ka
+                a = Tnum(k, l, s, ka)
+                if (c - l + 1) % 2:
+                    ok &= (a == {}); cnt += 1; continue
+                rhs = {}
+                for h in range(0, nu + 1):
+                    rhs = add(rhs, mul(Dstrip(nu, ka, h, 0), inv(Dstrip(nu, s, h, l - 1))))
+                ok &= (a == shift(rhs, s * (s + 1) // 2 - (c - l + 1) // 2)); cnt += 1; nz += bool(a)
+report("12. Observation M113 (b): numerator of T_l[s, kappa] = Q^{...} sum_h D_{0,kappa}(h, 0; Q) D_{0,s}(h, l-1; 1/Q) (%d non-zero)" % nz, ok, cnt)
 print("failures:", fails)
 sys.exit(1 if fails else 0)
