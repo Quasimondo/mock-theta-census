@@ -9133,18 +9133,16 @@
    "v": 242,
    "kind": "Lemma",
    "label": "P327",
-   "status": "partial",
-   "parts": {
-    "limit 0 with rate O(t^{1/2}), not the exponential rate": "proved"
-   },
+   "status": "proved",
+   "parts": {},
    "decls": [
     {
-     "name": "MockTheta.G3.lemmaP327_weak",
-     "part": "limit 0 with rate O(t^{1/2}), not the exponential rate",
+     "name": "MockTheta.G3.lemmaP327",
+     "part": null,
      "status": "proved",
-     "file": "lean/MockTheta/G3Boundary.lean",
-     "line": 615,
-     "scope": "**Lemma P327**, in the weak form proved here: at `α ∈ {1/6, 5/6}` there are `C, t₀ > 0` with `|AL_ε(X, Q)| ≤ C t^{1/2}` for `0 < t ≤ t₀`; in particular `AL_ε(X, Q) → 0` as `t → 0⁺`."
+     "file": "lean/MockTheta/G3BoundaryRate.lean",
+     "line": 497,
+     "scope": "**Lemma P327** (v242 §2): at `α ∈ {1/6, 5/6}`, `AL_ε(X, Q) = O(exp(−π²/(18k′²Bt)))` as `t → 0⁺`; in particular `AL_ε(X, Q) → 0`."
     }
    ]
   },
