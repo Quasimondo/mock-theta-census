@@ -38,14 +38,14 @@
 \title[A two-variable family containing the fifth-order mock theta functions, I]{A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 23 December 2026. Sections 1 to 10 are written; Sections 11 and 12 are not yet in this file.}
+\date{Draft, 23 December 2026. Not yet proofread by a second reader.}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 57K32, 41A60}
 \keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, Nahm sums, ideal tetrahedron, Bloch--Wigner dilogarithm, Mordell integrals, roots of unity}
 
 \begin{document}
 
 \begin{abstract}
-The series $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ contains Ramanujan's fifth-order mock theta functions $\psi_1$ ($z=1$) and $\psi_0$ ($z=q$). We prove an exact formula for it, for every $z$ and every $q$ in the unit disc: $F(z;q)$ is a state integral of Faddeev's quantum dilogarithm with a kernel, plus two state integrals without kernel times the series of the same kind at the dual nome. The state integrals without kernel are bilinear in a Nahm sum of rank one with a Jacobi variable. From the formula we derive the behaviour of $F(z;q)$ at the roots of unity $q=e^{2\pi i/X}$ with $X$ even, where the series is a finite sum: for $|z|=1$, $z\ne1$, it grows like $e^{X\Vol(z)/2\pi}$, where $\Vol(z)$ is the volume of the ideal hyperbolic tetrahedron with shape parameter $-\overline W$, $W^2+W=1/z$, with an explicit leading term. The proof is a saddle-point analysis on explicit contours, without computer assistance. At $z=1$ and $z=q$ the volume is $0$, the state integrals become entries of the $S$-matrix of the Rogers--Ramanujan functions, the kernel integral becomes a Mordell integral, and the formula becomes the transformation laws of the fifth-order mock theta functions of Zwegers and of Gordon and McIntosh. This is the first part of a series; the later parts treat the modular group, the continuation across the real axis, and all roots of unity.
+The series $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ contains Ramanujan's fifth-order mock theta functions $\psi_1$ ($z=1$) and $\psi_0$ ($z=q$). We prove an exact formula for it, for every $z$ and every $q$ in the unit disc: $F(z;q)$ is a state integral of Faddeev's quantum dilogarithm with a kernel, plus two state integrals without kernel times the series of the same kind at the dual nome. The state integrals without kernel are bilinear in a Nahm sum of rank one with a Jacobi variable. From the formula we derive the behaviour of $F(z;q)$ at the roots of unity $q=e^{2\pi i/X}$ with $X$ even, where the series is a finite sum: for $|z|=1$, $z\ne1$, it grows like $e^{X\Vol(z)/2\pi}$, where $\Vol(z)$ is the volume of the ideal hyperbolic tetrahedron with shape parameter $-\overline W$, $W^2+W=1/z$, with an explicit leading term. The proof is a saddle-point analysis on explicit contours, without computer assistance. At $z=1$ and $z=q$ the volume is $0$, the state integrals become entries of the $S$-matrix of the Rogers--Ramanujan functions, the kernel integral becomes a Mordell integral, and the formula becomes the classical transformation laws of the fifth-order mock theta functions. The exact formula and its form at $z=1$ and $z=q$ are formalised in Lean~4. This is the first part of a series; the later parts treat the modular group, the continuation across the real axis, and all roots of unity.
 \end{abstract}
 
 \maketitle
@@ -76,7 +76,7 @@ For $0<a<1$ the three terms behave differently as $x\to0$: the integral with the
 \]
 with an explicit leading term and bounds for the three errors. At $z=-1$ the tetrahedron is the regular one, and $\Vol(z)\to0$ as $z\to1$.
 
-At $z=1$ and $z=q$ (Theorem \ref{thm:classical}) the four state integrals that occur are powers of $q$ and $p$ times $\frac2{\sqrt5}\sin\frac\pi5$ and $\frac2{\sqrt5}\sin\frac{2\pi}5$, the dual series are again fifth-order mock theta functions, and the kernel integrals are Mordell integrals; the exact formula is then the set of transformation laws of $\psi_1,\psi_0,f_1,f_0$ due to Zwegers \cite{Zw} and to Gordon and McIntosh \cite{GM}. So along the family one kernel integral passes from a Mordell integral at $z=1$ to the Borel sum of a divergent series at $z=-1$, and the state integrals pass from being $S$-matrix entries to carrying a hyperbolic volume.
+At $z=1$ and $z=q$ (Theorem \ref{thm:classical}) the four state integrals that occur are powers of $q$ and $p$ times $\frac2{\sqrt5}\sin\frac\pi5$ and $\frac2{\sqrt5}\sin\frac{2\pi}5$, the dual series are again fifth-order mock theta functions, and the kernel integrals are Mordell integrals; the exact formula is then the set of the classical transformation laws of $\psi_1,\psi_0,f_1,f_0$ (Zwegers \cite{Zw}; with Mordell integrals, Gordon and McIntosh \cite{GM}). So along the family one kernel integral passes from a Mordell integral at $z=1$ to the Borel sum of a divergent series at $z=-1$, and the state integrals pass from being $S$-matrix entries to carrying a hyperbolic volume.
 
 \subsection{Context, and what is not claimed}
 The structure of the formula is the one found by Garoufalidis, Gu, Mari\~no and Wheeler \cite[\S2.2 and Theorem 7]{GGMW} for the figure-eight knot: there the matrix of $q$-series is completed by a trivial column $(1,0,0)^T$, and the new entries are state integrals with the kernel $\tanh(\pi y/b)$ that factorise into a $q$-series plus products of $q$-series and series at the dual nome. Our kernel is $1/(1+e^{2\pi y/b})=\frac12(1-\tanh(\pi y/b))$. State integrals that are bilinear in Nahm sums are treated by Garoufalidis and Kashaev \cite{GK}, Garoufalidis and Zagier \cite{GZ} and Wheeler \cite{W}. The integrals of \cite{GK} are $\int\Phi_b(y)^Be^{-A\pi iy^2}dy$ with natural numbers $B>A>0$; by the inversion relation our $I(u)$ is of this form with $B=1$, $A=2$ and a linear term in the exponent, which is outside that range: the contour of \cite{GK} has to be turned, the contour cannot be closed (Remark \ref{rem:noclose}), and the bilinear formula of Theorem \ref{thm:bilinear} comes from two Gaussian integrals and the Fourier transform of $\Phi_b$ instead of a sum of residues.
@@ -84,7 +84,7 @@ The structure of the formula is the one found by Garoufalidis, Gu, Mari\~no and 
 The family treated here does not come from a knot, has a continuous Jacobi variable, and ends in Ramanujan's functions. The laws at $z=1$ are not new. We did not find the family with $z$ as a variable, a state integral of Faddeev's function for a mock theta function, or a growth rate at $e^{2\pi i/X}$ given by the volume of a tetrahedron that depends on a parameter. The search behind this sentence went through the papers citing \cite{GGMW}, \cite{GK}, \cite{GZ} and three papers on resurgence and modularity of mock theta functions (266 candidates, most of them judged by title and abstract; the record is in the project repository). It is partial, and nothing here is a claim of priority. The nearest results we know are the asymptotics of Nahm sums at roots of unity of Garoufalidis and Zagier \cite{GZ2}, where twisted Nahm sums occur with a fixed root of unity as twist.
 
 \subsection{Status of the claims}
-Every proof in this paper was written by an AI system and checked by a second one with programs of its own; none has been read by a mathematician. The proofs are complete arguments in the sense of the text: where a classical fact is used it is named, and Theorem \ref{thm:classical} is proved given the classical identities and the known laws that are listed in Section 2. Nothing in this paper is formalised in a proof assistant.
+Every proof in this paper was written by an AI system and checked by a second one with programs of its own; none has been read by a mathematician. The proofs are complete arguments in the sense of the text: where a statement of the literature is used it is named, with the place where it is printed. Theorems \ref{thm:exact}, \ref{thm:bilinear} and \ref{thm:classical} are formalised in Lean~4, without assumptions (Section \ref{sec:comp}). The asymptotic part, Theorems \ref{thm:integrals}, \ref{thm:even}, \ref{thm:volume} and Proposition \ref{prop:J}, is not formalised; it is tested numerically from the definitions (Section \ref{sec:comp}).
 
 \section{Setting and statements}\label{sec:setting}
 
@@ -211,23 +211,46 @@ The constants $C(a)$, $C'(a)$ are locally bounded on $0<a<1$; the proofs do not 
 
 \subsection{The classical points}
 
+Besides $\psi_1,\psi_0,f_1,f_0$ we need four more of Ramanujan's fifth-order functions,
+\begin{gather*}
+\varphi_0(q)=\sum_{n\ge0}q^{n^2}(-q;q^2)_n,\qquad\varphi_1(q)=\sum_{n\ge0}q^{(n+1)^2}(-q;q^2)_n,\\
+F_0(q)=\sum_{n\ge0}\frac{q^{2n^2}}{(q;q^2)_n},\qquad F_1(q)=\sum_{n\ge0}\frac{q^{2n^2+2n}}{(q;q^2)_{n+1}},
+\end{gather*}
+and the Mordell integral
+\[
+L(r,\alpha)=\int_0^\infty e^{-3\alpha v^2/2}\,\frac{\cosh((3r-2)\alpha v)+\cosh((3r-1)\alpha v)}{\cosh(3\alpha v/2)}\,dv\qquad(\re\alpha>0).
+\]
+Let $s_1=\sin\frac\pi5$, $s_2=\sin\frac{2\pi}5$ and $c_\pm=\bigl(\pi(5\pm\sqrt5)/(10t)\bigr)^{1/2}$ with principal roots, so that $c_+=(\pi/t)^{1/2}\frac2{\sqrt5}s_2$ and $c_-=(\pi/t)^{1/2}\frac2{\sqrt5}s_1$.
+
 \begin{theorem}\label{thm:classical}
 Let $x\in\HH$.
 \begin{itemize}
-\item[(i)] $I(0)$, $I(1/b)$, $I(b)$ and $I(b+1/b)$ are powers of $q$ and of $p$ times $\frac2{\sqrt5}\sin\frac\pi5$ or $\frac2{\sqrt5}\sin\frac{2\pi}5$, the entries of the $S$-matrix of the Rogers--Ramanujan functions.
-\item[(ii)] At $a=0$ and at $a=x$, that is at $z=1$ and $z=q$, the formulas \eqref{eq:exact}, \eqref{eq:exactcheck} become four transformation laws, for $\psi_1$, $f_1$, $\psi_0$, $f_0$, in which the dual series are fifth-order mock theta functions of the nome $-p$ and the kernel integrals are $M_1=2i\,q^{11/60}P\,J(1/b)$ and $M_0=2i\,q^{29/60}P\,J(b+1/b)$.
-\item[(iii)] $M_1=(60t/\pi)^{1/2}L(\tfrac25,10t)$ and $M_0=(60t/\pi)^{1/2}L(\tfrac15,10t)$, where $L(r,\alpha)$ is the Mordell integral of the fifth-order laws; with this the four laws of (ii) are those of \cite{Zw} and \cite{GM}.
+\item[(i)] The state integrals at the four points that belong to $z=1$ and $z=q$ are
+\begin{align*}
+I(0)&=e^{-\pi i/4}\,\tfrac2{\sqrt5}\,s_2\;q^{-1/60}\,p^{1/30},&I(1/b)&=e^{-\pi i/4}\,\tfrac2{\sqrt5}\,s_1\;q^{-1/60}\,p^{19/30},\\
+I(b)&=e^{-\pi i/4}\,\tfrac2{\sqrt5}\,s_1\;q^{-19/60}\,p^{1/30},&I(b+1/b)&=-e^{-\pi i/4}\,\tfrac2{\sqrt5}\,s_2\;q^{-19/60}\,p^{19/30}.
+\end{align*}
+\item[(ii)] With the kernel integrals $M_1=2i\,q^{11/60}\,P\,J(1/b)$ and $M_0=2i\,q^{29/60}\,P\,J(b+1/b)$, the formulas \eqref{eq:exact}, \eqref{eq:exactcheck} at $z=1$ and $z=q$ are
+\begin{align*}
+q^{11/60}f_1(q)&=M_1+2c_+\,p^{-1/120}\bigl(F_0(p)-1\bigr)-2c_-\,p^{71/120}F_1(p),\\
+2q^{11/60}\psi_1(q)&=-M_1+2c_+\,p^{-1/120}\varphi_0(-p)+2c_-\,p^{-49/120}\varphi_1(-p),\\
+q^{-1/60}f_0(q)&=M_0+2c_-\,p^{-1/120}\bigl(F_0(p)-1\bigr)+2c_+\,p^{71/120}F_1(p),\\
+2q^{-1/60}\psi_0(q)&=-M_0+2c_-\,p^{-1/120}\varphi_0(-p)-2c_+\,p^{-49/120}\varphi_1(-p).
+\end{align*}
+\item[(iii)] The kernel integrals are Mordell integrals: $M_1=(60t/\pi)^{1/2}L(\tfrac25,10t)$ and $M_0=(60t/\pi)^{1/2}L(\tfrac15,10t)$.
 \end{itemize}
-Parts (i) and (ii) are proved given classical identities of Rogers--Ramanujan type, and part (iii) given, in addition, the known transformation law of the fifth-order functions $\chi_0$, $\chi_1$; all of them are listed in Section 11.
 \end{theorem}
-\todo{The exact exponents in (i), the four laws in (ii), the definition of $L(r,\alpha)$ and the list of inputs are to be written with Section 11 (stage 5), after the reading request for the literature inputs.}
+
+With (iii) the four formulas of (ii) are the classical transformation laws of $f_1,\psi_1,f_0,\psi_0$ under $x\mapsto-1/x$: the state integrals have become the entries of the $S$-matrix of the Rogers--Ramanujan functions, the dual series are fifth-order functions of the nome $p$, and the kernel integral is the Mordell integral. The matrix of the coefficients is the one of Zwegers \cite[Propositions 4.10, 4.13]{Zw}, who states the laws for the completed vector-valued forms; laws with the integrals $L(r,\alpha)$ are in the survey of Gordon and McIntosh \cite{GM}, which we know through \cite{CDS}.
+
+The status of the three parts is as follows. In Section \ref{sec:classical}, (i) and (ii) are proved given six identities of Rogers--Ramanujan type from Slater's list and the transformation of the Rogers--Ramanujan pair under $\tau\mapsto-1/\tau$; (iii) is proved given, in addition, relations between the fifth-order functions proved by Watson and the transformation law of the functions $\chi_0,\chi_1$ as quoted in \cite{CDS} from \cite{GM}. All three parts are also formalised in Lean (Section \ref{sec:comp}), and there none of these statements is assumed: the identities are proved, and (iii) is obtained by comparing (ii) with the laws of $f_0$, $f_1$, which are proved there by the method of Zwegers.
 
 \begin{remark}\label{rem:minus}
 At $z=-1$ ($a=\frac12$, $T=1$) formula \eqref{eq:exact} is $F(-1;q)=P\,[J(\frac1{2b})+I(\frac1{2b})\,p\,\cW(p^2;p)-I(-\frac1{2b})\,\cW(1;p)]$. There the kernel integral is the Borel sum of a divergent power series in $t$, and $F(-1;q)$ is not a modular form, a mock modular form or a false theta function; this is proved in the project repository and will be the subject of another part. It is not used here.
 \end{remark}
 
 \subsection{Plan of the paper}
-Section \ref{sec:kernel}: the kernel integral as a one-sided sum plus a dual sum of state integrals, the three-term relation, and the proof of Theorem \ref{thm:exact}. Section \ref{sec:bilinear}: the Fourier transform of Faddeev's function and the proof of Theorem \ref{thm:bilinear}. Section \ref{sec:faddeev}: Faddeev's function near the real axis. Section \ref{sec:laplace}: the critical points and Laplace's method. Sections \ref{sec:dec} and \ref{sec:grow}: the two state integrals (Theorem \ref{thm:integrals}). Section \ref{sec:J}: the kernel integral at real $x$. Section \ref{sec:even}: Theorems \ref{thm:even} and \ref{thm:volume}. Section 11: Theorem \ref{thm:classical}. Section 12: computations and concordance with the project repository.
+Section \ref{sec:kernel}: the kernel integral as a one-sided sum plus a dual sum of state integrals, the three-term relation, and the proof of Theorem \ref{thm:exact}. Section \ref{sec:bilinear}: the Fourier transform of Faddeev's function and the proof of Theorem \ref{thm:bilinear}. Section \ref{sec:faddeev}: Faddeev's function near the real axis. Section \ref{sec:laplace}: the critical points and Laplace's method. Sections \ref{sec:dec} and \ref{sec:grow}: the two state integrals (Theorem \ref{thm:integrals}). Section \ref{sec:J}: the kernel integral at real $x$. Section \ref{sec:even}: Theorems \ref{thm:even} and \ref{thm:volume}. Section \ref{sec:classical}: Theorem \ref{thm:classical}. Section \ref{sec:comp}: the formalisation, the computations, and the concordance with the project repository.
 
 \section{The kernel identity and the proof of Theorem \ref{thm:exact}}\label{sec:kernel}
 
@@ -915,11 +938,193 @@ For the other $z$ on the unit circle the tetrahedron of shape $-\overline W$ tak
 The terms $T_J$ and $T_{\mathrm{dec}}$ are explicit, and $0.618<|W|<1.619$. The constants $C(a)$, $C'(a)$ come from Laplace's method on contours that depend on $a$, and the proofs do not bound them as $a\to0$ or $a\to1$, where the critical points approach the edge of the strip and $\Vol(z)\to0$. In the computations of Section 12, $X|\rho_1|$ is close to $1.6$, $1.45$, $1.19$ at $a=\frac12$, $0.3$, $0.75$ and $X|\rho_2|$ close to $0.2$. For odd $X$ the dual nome tends to $-1$, the dual series do not tend to $1$, and the series $F(z;q)$ has no finite radial limit in general; this case and the other roots of unity are treated in Part IV.
 \end{remark}
 
-\todo{To be written: Sections 11 and 12.}
+\section{The classical points}\label{sec:classical}
+
+In this section $x\in\HH$, $r=p^{1/2}=e^{-\pi i/(2x)}$, $r^\alpha=p^{\alpha/2}$, and $\mathsf G$, $\mathsf H$ are the Rogers--Ramanujan functions
+\[
+\mathsf G(y)=\sum_{n\ge0}\frac{y^{n^2}}{(y;y)_n},\qquad\mathsf H(y)=\sum_{n\ge0}\frac{y^{n^2+n}}{(y;y)_n}\qquad(|y|<1).
+\]
+
+\subsection{The series at the special points}
+Comparing terms,
+\begin{equation}\label{eq:special}
+\cW(1/p;p)=\varphi_0(-p),\qquad p\,\cW(p;p)=-\varphi_1(-p),\qquad\cG_0(p;p)=F_0(p),\qquad\cG_1(p;p)=F_1(p),
+\end{equation}
+for instance $\cW(1/p;p)=\sum_k(-1)^kp^{k^2}(p;p^2)_k$ and $\varphi_0(-p)=\sum_n(-p)^{n^2}(p;p^2)_n$.
+
+\subsection{What is taken from the literature}
+\emph{Six identities of Rogers.} For $|y|<1$,
+\begin{align}
+\sum_{n\ge0}\frac{y^{n^2}}{(y^4;y^4)_n}&=\frac{\mathsf G(y)}{(-y^2;y^2)_\infty},&\sum_{n\ge0}\frac{y^{n^2+2n}}{(y^4;y^4)_n}&=\frac{\mathsf H(y)}{(-y^2;y^2)_\infty},\label{eq:S12}\\
+\sum_{m\ge0}\frac{y^{m^2}}{(y;y)_{2m}}&=\frac{\mathsf G(y^4)}{(y;y^2)_\infty},&\sum_{m\ge0}\frac{y^{m^2+m}}{(y;y)_{2m+1}}&=\frac{\mathsf H(-y)}{(y;y^2)_\infty},\label{eq:S34}\\
+\sum_{m\ge0}\frac{y^{m^2+m}}{(y;y)_{2m}}&=\frac{\mathsf G(-y)}{(y;y^2)_\infty},&\sum_{m\ge0}\frac{y^{m^2+2m}}{(y;y)_{2m+1}}&=\frac{\mathsf H(y^4)}{(y;y^2)_\infty}.\label{eq:S56}
+\end{align}
+In Slater's list \cite{Sl} these are the identities 20, 16, 79, 94, 99, 96; we quote the numbers and the forms from \cite[Appendix A, (A.45), (A.44), (A.158), (A.161), (A.159), (A.162)]{Si}, where they are attributed to Rogers.
+
+\emph{The transformation of the Rogers--Ramanujan pair.} For $\tau\in\HH$ let $\mathfrak g(\tau)=e^{-2\pi i\tau/60}\,\mathsf G(e^{2\pi i\tau})$ and $\mathfrak h(\tau)=e^{22\pi i\tau/60}\,\mathsf H(e^{2\pi i\tau})$, and $\omega=e^{2\pi i/60}$. Then
+\begin{equation}\label{eq:Q1}
+\begin{pmatrix}\mathfrak g\\\mathfrak h\end{pmatrix}(\tau+1)=\begin{pmatrix}\omega^{-1}&0\\0&\omega^{11}\end{pmatrix}\begin{pmatrix}\mathfrak g\\\mathfrak h\end{pmatrix}(\tau),\qquad
+\begin{pmatrix}\mathfrak g\\\mathfrak h\end{pmatrix}(-1/\tau)=\frac2{\sqrt5}\begin{pmatrix}s_2&s_1\\s_1&-s_2\end{pmatrix}\begin{pmatrix}\mathfrak g\\\mathfrak h\end{pmatrix}(\tau).
+\end{equation}
+The first rule is clear. The second is classical; for the quotient $\mathfrak h/\mathfrak g$ it is \cite[(4.10)]{D}, and the vector form follows from the product formulas of $\mathsf G$, $\mathsf H$ as quotients of theta constants and $\eta$ \cite[(4.7)--(4.9)]{D} and the transformation of $\eta$.
+
+\subsection{Three lemmas}
+
+\begin{lemma}\label{lem:casorati}
+For $|Q|<1$ let $H(y;Q)=\sum_{m\ge0}y^mQ^{m^2/4}/(Q;Q)_m$, with a fixed fourth root $Q^{1/4}$. Then
+\[
+H(1;Q)\,H(-Q^{1/2};Q)+H(-1;Q)\,H(Q^{1/2};Q)=2 .
+\]
+\end{lemma}
+
+\begin{proof}
+Since $(1-Q^m)/(Q;Q)_m=1/(Q;Q)_{m-1}$, we have $H(y;Q)-H(Qy;Q)=y\,Q^{1/4}\,H(Q^{1/2}y;Q)$. Let $w(y)=H(y)H(-Q^{1/2}y)+H(-y)H(Q^{1/2}y)$. Replacing $H(\pm Qy)$ by $H(\pm y)\mp yQ^{1/4}H(\pm Q^{1/2}y)$ in $w(Q^{1/2}y)$, the two products of $H(Q^{1/2}y)$ and $H(-Q^{1/2}y)$ cancel, and $w(Q^{1/2}y)=w(y)$. So $w(y)=w(Q^{n/2}y)\to w(0)=2$.
+\end{proof}
+
+\begin{lemma}\label{lem:T}
+With $r=p^{1/2}$,
+\begin{align*}
+\mathsf G(q^4)&=q^{1/15}\,\tfrac2{\sqrt5}\bigl[s_2\,r^{-1/60}\mathsf G(r)+s_1\,r^{11/60}\mathsf H(r)\bigr],\\
+\mathsf H(q^4)&=q^{-11/15}\,\tfrac2{\sqrt5}\bigl[s_1\,r^{-1/60}\mathsf G(r)-s_2\,r^{11/60}\mathsf H(r)\bigr],\\
+\mathsf G(-q)&=q^{1/60}\,\tfrac2{\sqrt5}\bigl[s_1\,r^{-1/60}\mathsf G(-r)+s_2\,r^{11/60}\mathsf H(-r)\bigr],\\
+\mathsf H(-q)&=q^{-11/60}\,\tfrac2{\sqrt5}\bigl[s_2\,r^{-1/60}\mathsf G(-r)-s_1\,r^{11/60}\mathsf H(-r)\bigr].
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+Let $\sigma=-1/(4x)$, so $r=e^{2\pi i\sigma}$ and $-1/\sigma=4x$. The second rule of \eqref{eq:Q1} at $\tau=\sigma$ gives the first line, because $\mathfrak g(4x)=q^{-1/15}\mathsf G(q^4)$ and $\mathfrak h(4x)=q^{11/15}\mathsf H(q^4)$.
+
+For the second line, $-q=e^{2\pi i(x+1/2)}$ and $-r=e^{2\pi i(\sigma+1/2)}$, and $\sigma+\frac12=(x-\frac12)/(2x)$ is obtained from $\tau'=x+\frac12$ by the chain $\tau'\mapsto\tau'-1\mapsto-1/(\tau'-1)\mapsto-1/(\tau'-1)-2\mapsto$ its negative reciprocal; all points of the chain lie in $\HH$. With $\mathcal T=\operatorname{diag}(\omega^{-1},\omega^{11})$ and $\mathcal S$ the matrix of the second rule, $\mathcal S^2=1$, this gives $(\mathfrak g,\mathfrak h)^T(x+\frac12)=\mathcal T\mathcal S\mathcal T^2\mathcal S\,(\mathfrak g,\mathfrak h)^T(\sigma+\frac12)$, and a computation in $\mathbb Q(\omega)$, with $s_1=(\omega^6-\omega^{-6})/(2i)$, $s_2=(\omega^{12}-\omega^{-12})/(2i)$, $i=\omega^{15}$ and $\sqrt5=4s_1s_2$, gives
+\[
+\mathcal T\mathcal S\mathcal T^2\mathcal S=\frac2{\sqrt5}\begin{pmatrix}s_1&s_2\,\omega^{-6}\\s_2\,\omega^6&-s_1\end{pmatrix}.
+\]
+Since $\mathfrak g(x+\frac12)=e^{-\pi i/60}q^{-1/60}\mathsf G(-q)$ and $\mathfrak h(x+\frac12)=e^{11\pi i/60}q^{11/60}\mathsf H(-q)$, and the same with $(\sigma,r)$ in place of $(x,q)$, the phases cancel: $\omega^{\mp6}e^{\pm12\pi i/60}=1$.
+\end{proof}
+
+\begin{lemma}\label{lem:Dvalues}
+The series $D(u)$ of \eqref{eq:D} has the values
+\begin{align*}
+D(0)&=\tfrac{2\sqrt2}{\sqrt5}\,s_2\,q^{1/40}p^{-1/20},&D(1/b)&=\tfrac{2\sqrt2}{\sqrt5}\,s_1\,q^{1/40}p^{1/20},\\
+D(b)&=\tfrac{2\sqrt2}{\sqrt5}\,s_1\,q^{-1/40}p^{-1/20},&D(b+1/b)&=\tfrac{2\sqrt2}{\sqrt5}\,s_2\,q^{-1/40}p^{1/20}.
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+\emph{Bilinear forms.} By Theorem \ref{thm:bilinear}, $D(a/b)=H_e(\zeta;q)H(-\tilde\zeta p;p^2)+H_o(\zeta;q)H(\tilde\zeta p;p^2)$. The four points are $a=0,1,x,x+1$, with $(\zeta,\tilde\zeta p)=(1,p)$, $(-1,1)$, $(q^{1/2},-p)$, $(-q^{1/2},-1)$; and $H_e(-y)=H_e(y)$, $H_o(-y)=-H_o(y)$. By \eqref{eq:S34} and \eqref{eq:S56} at $y=q$,
+\begin{align*}
+(q;q^2)_\infty\,H_e(1;q)&=\mathsf G(q^4),&(q;q^2)_\infty\,H_o(1;q)&=q^{1/4}\,\mathsf H(-q),\\
+(q;q^2)_\infty\,H_e(q^{1/2};q)&=\mathsf G(-q),&(q;q^2)_\infty\,H_o(q^{1/2};q)&=q^{3/4}\,\mathsf H(q^4),
+\end{align*}
+and by \eqref{eq:S12} at $y=\pm r$, since $H(y;p^2)=\sum_ny^nr^{n^2}/(r^4;r^4)_n$ and $(-r^2;r^2)_\infty=(-p;p)_\infty$,
+\[
+(-p;p)_\infty\cdot\bigl(H(\pm1;p^2),\ H(\pm p;p^2)\bigr)=\bigl(\mathsf G(\pm r),\ \mathsf H(\pm r)\bigr).
+\]
+Hence, with $\Delta=(q;q^2)_\infty(-p;p)_\infty$,
+\begin{align*}
+\Delta\,D(0)&=\mathsf G(q^4)\mathsf H(-r)+q^{1/4}\mathsf H(-q)\mathsf H(r),&\Delta\,D(1/b)&=\mathsf G(q^4)\mathsf G(-r)-q^{1/4}\mathsf H(-q)\mathsf G(r),\\
+\Delta\,D(b)&=\mathsf G(-q)\mathsf H(r)+q^{3/4}\mathsf H(q^4)\mathsf H(-r),&\Delta\,D(b+1/b)&=\mathsf G(-q)\mathsf G(r)-q^{3/4}\mathsf H(q^4)\mathsf G(-r).
+\end{align*}
+
+\emph{The collapse.} Insert Lemma \ref{lem:T}. In each of the four expressions the two terms with equal letters cancel ($\mathsf H(r)\mathsf H(-r)$ in the first and the third, $\mathsf G(r)\mathsf G(-r)$ in the second and the fourth; the powers of $q$ agree because $\frac14-\frac{11}{60}=\frac1{15}$ and $\frac34-\frac{11}{15}=\frac1{60}$), and what remains is a multiple of $\mathsf G(r)\mathsf H(-r)+\mathsf G(-r)\mathsf H(r)=2\,(-p;p)_\infty^2$, by Lemma \ref{lem:casorati} with $Q=p^2$. So the four right sides are
+\[
+\tfrac4{\sqrt5}\,(-p;p)_\infty^2\cdot\bigl(s_2\,q^{1/15}p^{-1/120},\ \ s_1\,q^{1/15}p^{11/120},\ \ s_1\,q^{1/60}p^{-1/120},\ \ s_2\,q^{1/60}p^{11/120}\bigr).
+\]
+
+\emph{The products.} By Euler, $(-p;p)_\infty(p;p^2)_\infty=1$ and $(-q;q)_\infty(q;q^2)_\infty=1$, and the two forms of $P$ in \eqref{eq:P} give $(q;q^2)_\infty(p;p^2)_\infty=\sqrt2\,q^{1/24}p^{1/24}$. So $(-p;p)_\infty^2/\Delta=1/(\sqrt2\,q^{1/24}p^{1/24})$, and the statement follows from $\frac1{15}-\frac1{24}=\frac1{40}$, $\frac1{60}-\frac1{24}=-\frac1{40}$, $-\frac1{120}-\frac1{24}=-\frac1{20}$, $\frac{11}{120}-\frac1{24}=\frac1{20}$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:classical} (i) and (ii)}
+(i) By Theorem \ref{thm:bilinear}, $I(u)=c\,e^{-\pi iu^2/2}D(u)$ with $c=e^{-\pi i/4}2^{-1/2}q^{-1/24}p^{1/12}$, and $e^{-\pi iu^2/2}$ is $1$, $p^{1/2}$, $q^{-1/4}$, $-q^{-1/4}p^{1/2}$ at $u=0$, $1/b$, $b$, $b+1/b$ (for the last one, $u^2=x+2+1/x$). With Lemma \ref{lem:Dvalues} the exponents are $-\frac1{24}+\frac1{40}=-\frac1{60}$ and $-\frac1{24}-\frac14-\frac1{40}=-\frac{19}{60}$ for $q$, and $\frac1{12}-\frac1{20}=\frac1{30}$ and $\frac1{12}+\frac12+\frac1{20}=\frac{19}{30}$ for $p$.
+
+(ii) We use $J(u)+J(u+1/b)=I(u)$ and \eqref{eq:special}.
+
+\emph{$\psi_1$.} Formula \eqref{eq:exact} at $a=1$, where $z=1$, $T=1/p$ and $e^{-\pi ia}=-1$: $\psi_1(q)=-iP\,[J(1/b)-I(0)\,\varphi_0(-p)-I(1/b)\,\varphi_1(-p)/p]$.
+
+\emph{$\psi_0$.} Formula \eqref{eq:exact} at $a=x+1$, where $z=q$, $T=1/p$, $e^{-\pi ia}=-q^{-1/2}$, $a/b=b+1/b$ and $(a-1)/b=b$: $\psi_0(q)=q\,F(q;q)=-iP\,q^{1/2}\,[J(b+1/b)-I(b)\,\varphi_0(-p)-I(b+1/b)\,\varphi_1(-p)/p]$.
+
+\emph{$f_1$.} Formula \eqref{eq:exactcheck} at $a=0$, where $T=p$: $f_1(q)=-2iP\,[J(0)-I(0)F_0(p)+I(1/b)F_1(p)]$, and $J(0)=I(0)-J(1/b)$.
+
+\emph{$f_0$.} Formula \eqref{eq:exactcheck} at $a=x$, where $1/z=1/q$, $T=p$ and $e^{\pi ia}=q^{1/2}$: $f_0(q)=-2iP\,q^{1/2}\,[J(b)-I(b)F_0(p)+I(b+1/b)F_1(p)]$, and $J(b)=I(b)-J(b+1/b)$.
+
+\emph{The coefficients.} By \eqref{eq:P}, $P=2^{-1/2}q^{-1/6}p^{-1/24}/b$, and $1/b=e^{-\pi i/4}(2\pi/t)^{1/2}$. With (i),
+\begin{align*}
+2iP\,q^{11/60}I(0)&=2c_+\,p^{-1/120},&2iP\,q^{11/60}I(1/b)&=2c_-\,p^{71/120},\\
+2iP\,q^{29/60}I(b)&=2c_-\,p^{-1/120},&2iP\,q^{29/60}I(b+1/b)&=-2c_+\,p^{71/120},
+\end{align*}
+because $i\,e^{-\pi i/2}=1$, $-\frac16-\frac1{60}+\frac{11}{60}=0=-\frac16-\frac{19}{60}+\frac{29}{60}$, $-\frac1{24}+\frac1{30}=-\frac1{120}$ and $-\frac1{24}+\frac{19}{30}=\frac{71}{120}$. Multiplying the four formulas by $q^{11/60}$, $q^{11/60}$, $q^{-1/60}$, $q^{-1/60}$ gives (ii). \qed
+
+\begin{remark}\label{rem:which}
+Adding the laws in pairs, $q^{11/60}(f_1+2\psi_1)$ and $q^{-1/60}(f_0+2\psi_0)$ contain no integral. In the formula of the family this is the relation $J(u)+J(u+1/b)=I(u)$: the two choices $a$ and $a+1$ for the same $z$ differ by a state integral, which at $z=1$ and $z=q$ is a power of $q$ and $p$. For $z\ne1$ on the unit circle the corresponding difference is the exponentially large state integral of Theorem \ref{thm:integrals} (ii).
+\end{remark}
+
+\subsection{Proof of Theorem \ref{thm:classical} (iii)}
+Let $\chi_0(q)=\sum_{n\ge0}q^n/(q^{n+1};q)_n$ and $\chi_1(q)=\sum_{n\ge0}q^n/(q^{n+1};q)_{n+1}$. We use the following statements.
+
+\emph{Watson's relations} \cite{Wa}, in the list of Andrews and Garvan \cite[(2.12)$_R$--(2.14)$_R$, (2.17)$_R$--(2.19)$_R$]{AG}:
+\begin{align*}
+\varphi_0(-q)+\chi_0(q)&=2F_0(q),&f_0(-q)+2F_0(q^2)-2&=\varphi_0(-q^2)+\psi_0(-q),\\
+\chi_1(q)-q^{-1}\varphi_1(-q)&=2F_1(q),&f_1(-q)-2q\,F_1(q^2)&=q^{-1}\varphi_1(-q^2)+\psi_1(-q).
+\end{align*}
+(In \cite{AG} both sides of each relation of the right column are equated to $\vartheta_4(0,q)\,\mathsf G(q)$ and $\vartheta_4(0,q)\,\mathsf H(q)$.) Replacing $q$ by $-q$ in the right column and using the left column at $q^2$,
+\begin{equation}\label{eq:R34}
+\psi_0(q)-f_0(q)+2=\chi_0(q^2),\qquad\psi_1(q)-f_1(q)=q\,\chi_1(q^2).
+\end{equation}
+
+\emph{The law of $\chi_0$, $\chi_1$} \cite[p.~118]{GM}, which we quote from \cite[(5), (6a), (6b)]{CDS}; we have not seen \cite{GM}. For $\re\alpha>0$, with the nomes $e^{-\alpha}$ and $q_1=e^{-\pi^2/\alpha}$, it expresses $e^{\alpha/120}(\chi_0(e^{-\alpha})-2)$ and $e^{-71\alpha/120}\chi_1(e^{-\alpha})$ by $q_1^{-1/30}(\chi_0(q_1^4)-2)$, $q_1^{71/30}\chi_1(q_1^4)$ and $L(\frac15,5\alpha)$, $L(\frac25,5\alpha)$. At $\alpha=2t$ the nome is $q^2$, the dual nome is $q_1^4=p$, the coefficients $(\pi(5\pm\sqrt5)/(5\alpha))^{1/2}$ are $c_\pm$, and the law reads
+\begin{align*}
+q^{-1/60}\bigl(\chi_0(q^2)-2\bigr)&=-c_-\,p^{-1/120}\bigl(\chi_0(p)-2\bigr)-c_+\,p^{71/120}\chi_1(p)-\bigl(135t/\pi\bigr)^{1/2}L(\tfrac15,10t),\\
+q^{71/60}\,\chi_1(q^2)&=-c_+\,p^{-1/120}\bigl(\chi_0(p)-2\bigr)+c_-\,p^{71/120}\chi_1(p)-\bigl(135t/\pi\bigr)^{1/2}L(\tfrac25,10t).
+\end{align*}
+
+\emph{Proof of (iii).} Subtract the laws of (ii) in pairs and use the left column of Watson's relations at the nome $p$, in the form $\chi_0(p)-2=2(F_0(p)-1)-\varphi_0(-p)$ and $p^{71/120}\chi_1(p)=2p^{71/120}F_1(p)+p^{-49/120}\varphi_1(-p)$:
+\begin{align*}
+q^{11/60}\bigl(\psi_1(q)-f_1(q)\bigr)&=-\tfrac32M_1-c_+\,p^{-1/120}\bigl(\chi_0(p)-2\bigr)+c_-\,p^{71/120}\chi_1(p),\\
+q^{-1/60}\bigl(\psi_0(q)-f_0(q)\bigr)&=-\tfrac32M_0-c_-\,p^{-1/120}\bigl(\chi_0(p)-2\bigr)-c_+\,p^{71/120}\chi_1(p).
+\end{align*}
+By \eqref{eq:R34} the left sides are $q^{71/60}\chi_1(q^2)$ and $q^{-1/60}(\chi_0(q^2)-2)$. Comparing with the law of $\chi_0,\chi_1$: $\frac32M_1=(135t/\pi)^{1/2}L(\frac25,10t)$ and $\frac32M_0=(135t/\pi)^{1/2}L(\frac15,10t)$, and $\frac23\sqrt{135}=\sqrt{60}$. \qed
+
+\begin{remark}\label{rem:second}
+(a) Read in the other direction, given (ii) and Watson's relations, (iii) is equivalent to the law of $\chi_0$, $\chi_1$. In the formalisation (Section \ref{sec:comp}) that law is not used: there the two laws of $f_1$ and $f_0$ with the Mordell integrals are proved by the method of Zwegers' thesis (the transformation of an indefinite theta series for the form $5a^2-2b^2$, whose cone sum is Andrews' Hecke-type series for $f_0$, $f_1$), and (iii) follows by comparing them with (ii).
+
+(b) We do not have a proof of (iii) from the integral $J(1/b)$ itself. Such a proof would derive the fifth-order laws from the formula of the family.
+
+(c) Along the family the kernel integral $P\,J(a/b)$ is thus: a Mordell integral at $a=1$; bounded on the unit circle by $1/(2\sqrt2\sin\pi a)$ for $0<a<1$ and real $x$ (Proposition \ref{prop:J}); and at $a=\frac12$ the Borel sum of a divergent series (Remark \ref{rem:minus}). Only the kernel $e^{2\pi as}/(1+e^{2\pi s})$ changes.
+\end{remark}
+
+\section{Formalisation, computations, concordance}\label{sec:comp}
+
+\subsection*{Formalisation}
+Theorems \ref{thm:exact}, \ref{thm:bilinear} and \ref{thm:classical} are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}. The objects are those of Section \ref{sec:setting}: $\im x>0$, $b=x^{1/2}$, $\Phi_b$ by the products \eqref{eq:Phi}, the integrals \eqref{eq:IJ} over $L=e^{-i\delta}\R$ with $0<\delta<\pi/2-\arg b$, and the series from their definitions. The main declarations, in the namespace \texttt{MockTheta}, are:
+\begin{itemize}
+\item \texttt{N21.n21\_thmA} (Proposition \ref{prop:A}), \texttt{N21.n21\_thmB} (Propositions \ref{prop:rec} and \ref{prop:dual}), \texttt{N21.n21\_thmC} (Theorem \ref{thm:bilinear}) and \texttt{N21.n21\_thmZ} (Theorem \ref{thm:exact} for every $a\in\C$, with the second form of Theorem \ref{thm:bilinear}); file \texttt{MockTheta/N21Z.lean}.
+\item \texttt{N21.n21\_propM} (Theorem \ref{thm:classical} (i)), \texttt{N21.n21\_thm16} ((ii)) and \texttt{N21.n21\_thm17} ((iii)); file \texttt{N21Thm17.lean}. The identities \eqref{eq:S12} to \eqref{eq:S56}, Lemma \ref{lem:casorati} and the rules \eqref{eq:Q1} are proved there (\texttt{N21M1.lean}, \texttt{QSeries/Modular}).
+\item \texttt{N19.n19\_hyp1617f} (the laws of $f_1$, $f_0$ with the Mordell integrals, by Zwegers' method; \texttt{N19Law.lean}) and \texttt{N19.n19\_thm16} (the four laws with the Mordell integrals; \texttt{N19P306.lean}), which \texttt{n21\_thm17} uses in place of the law of $\chi_0$, $\chi_1$.
+\end{itemize}
+Not formalised: Sections \ref{sec:faddeev} to \ref{sec:even}, that is Faddeev's function at real $b$, the asymptotics of the state integrals, the kernel integral at real $x$, and the roots of unity. Each formal statement was compared with the written one by a second model; the comparison is the file \texttt{docs/lean-review.md} of the repository.
+
+\subsection*{Computations}
+The ancillary files contain four programs (Python~3 with mpmath; the second and the third also use numpy) with their logs. They compute the objects from their definitions: $\Phi_b$ from the products for $x\in\HH$ and from Faddeev's integral for real $x$, the integrals by quadrature along $L$, the series by summation.
+\begin{itemize}
+\item \texttt{anc/verify\_exact.py} (Sections \ref{sec:setting} to \ref{sec:bilinear}; 30 digits, about three minutes): Lemma \ref{lem:bounds}, Propositions \ref{prop:A}, \ref{prop:rec}, \ref{prop:dual}, Theorems \ref{thm:exact} and \ref{thm:bilinear} for real and complex $a$, and Lemma \ref{lem:fourier} (ii), at two points $x$; all to $10^{-22}$ or better.
+\item \texttt{anc/verify\_saddle.py} (Sections \ref{sec:faddeev} to \ref{sec:J}; about three minutes): Lemmas \ref{lem:Fad}, \ref{lem:strip}, \ref{lem:crit}, \ref{lem:decline}, \ref{lem:heights}; Theorem \ref{thm:integrals} at $x=1/8,\dots,1/64$ and $a=0.5$, $0.3$, $0.75$, where the deviations of the two quotients from $1$ fall like $x$ (at $x=1/64$ they are between $0.003$ and $0.009$); the integrals over the contours of Sections \ref{sec:dec} and \ref{sec:grow} against those over $L$; Proposition \ref{prop:J} for sixteen pairs $(x,a)$, where the largest value of $|P\,J(a/b)|\,2\sqrt2\sin\pi a$ is $0.966$.
+\item \texttt{anc/verify\_even.py} (Section \ref{sec:even}; about eight minutes): Lemmas \ref{lem:radial} and \ref{lem:dual}; Theorem \ref{thm:even} at $X=2,4,6$ with the integrals over $L$ (to $10^{-11}$, four values of $a$) and at $X=10,16$ with the state integrals over the contours of Sections \ref{sec:dec}, \ref{sec:grow}; Lemma \ref{lem:leading} to $10^{-29}$; Theorem \ref{thm:volume} and Corollary \ref{cor:relative} at $X=16,\dots,128$; and the quotient of Remark \ref{rem:fig8}, which is $0.99943$ at $X=1600$.
+\item \texttt{anc/verify\_classical.py} (Section \ref{sec:classical}; 30 digits, one minute): \eqref{eq:special}; the identities \eqref{eq:S12} to \eqref{eq:S56} and Lemma \ref{lem:casorati}; the rules \eqref{eq:Q1}, Lemma \ref{lem:T}, and the matrix identity in its proof exactly in $\mathbb Q(\omega)$; Theorem \ref{thm:classical} (i), (ii), (iii) with the integrals by quadrature, to $10^{-24}$; Watson's relations and the law of $\chi_0$, $\chi_1$ as quoted.
+\end{itemize}
+Double precision limits the tests at real $x$: over $L$ the integrand of the growing integral exceeds the integral by many orders of magnitude, so beyond $X=6$ the state integrals are computed over the contours of the proofs. The statements were first proved and tested in the addenda of the repository (see the concordance below); there a second model checked each addendum with programs of its own, and further models tested the chain in several rounds, whose reports are in the folder \texttt{docs/}.
+
+\subsection*{Concordance}
+The repository uses its own labels. Proposition \ref{prop:A}, Propositions \ref{prop:rec}, \ref{prop:dual} and Theorem \ref{thm:bilinear} are Theorems A, B, C of its addendum v12, and Theorem \ref{thm:exact} is Theorem Z of v18. Section \ref{sec:faddeev} is Lemmas $\Phi$, S, F, D, B of v16 and v19; Lemma \ref{lem:crit} is v18 \S2; Lemma \ref{lem:laplace} is Lemma L of v19 and v26, proved there in outline only. Theorem \ref{thm:integrals} (i) is Theorem 7 of v19 and Theorem 7$'$ of v26, and (ii) is Theorem 13 of v22; Proposition \ref{prop:J} is Lemma J of v23. Lemmas \ref{lem:radial}, \ref{lem:dual}, \ref{lem:cont} are Lemmas R1, R2, R3 of v20 and R3$'$ of v25; Theorem \ref{thm:even} is Theorem 14 of v22 with Theorem 18 (c) of v25; Theorem \ref{thm:volume} and Corollary \ref{cor:relative} are Theorems 15 and 15$'$ of v23 and v27; Lemma \ref{lem:leading} is new here. Theorem \ref{thm:classical} is Proposition M and Theorems 16, 17 of v24, with v30 \S1 for \eqref{eq:R34}. The repository writes $w$ for $e^{2\pi y/b}$ and $t$ for the dual variable $T$ in v12, and $\psi_1^*$ for $F(-1;q)$.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems (Claude Fable 5.2 and Claude Opus 5.5, Anthropic; ChatGPT, OpenAI; Gemini Neon, Google), which also wrote the formalisation and the programs of Section \ref{sec:comp} and carried out the literature search. The author directed the project and is responsible for the content.
 
 \begin{thebibliography}{99}
+\bibitem{AG} G. E. Andrews, F. G. Garvan, Ramanujan's ``lost'' notebook VI: the mock theta conjectures, Adv. Math. 73 (1989), 242--255.
 \bibitem{AH} J. E. Andersen, S. K. Hansen, Asymptotics of the quantum invariants for surgeries on the figure 8 knot, J. Knot Theory Ramifications 15 (2006), 479--548; arXiv:math/0506456.
 \bibitem{AK} J. E. Andersen, R. Kashaev, A TQFT from quantum Teichm\"uller theory, Comm. Math. Phys. 330 (2014), 887--934; arXiv:1109.6295.
+\bibitem{CDS} O. Costin, G. V. Dunne, and Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034.
+\bibitem{D} W. Duke, Continued fractions and modular functions, Bull. Amer. Math. Soc. 42 (2005), 137--162.
 \bibitem{F} L. D. Faddeev, Discrete Heisenberg--Weyl group and modular group, Lett. Math. Phys. 34 (1995), 249--254; arXiv:hep-th/9504111.
 \bibitem{FKV} L. D. Faddeev, R. M. Kashaev, A. Yu. Volkov, Strongly coupled quantum discrete Liouville theory. I: Algebraic approach and duality, Comm. Math. Phys. 219 (2001), 199--219; arXiv:hep-th/0006156.
 \bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, arXiv:2111.04763.
@@ -929,7 +1134,10 @@ The terms $T_J$ and $T_{\mathrm{dec}}$ are explicit, and $0.618<|W|<1.619$. The 
 \bibitem{GZ} S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055; arXiv:2111.06645.
 \bibitem{GZ2} S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021), 219--238; arXiv:1812.07690.
 \bibitem{O} F. W. J. Olver, Asymptotics and Special Functions, A K Peters, 1997 (reprint of the edition of Academic Press, 1974).
+\bibitem{Si} A. V. Sills, An Invitation to the Rogers--Ramanujan Identities, CRC Press, 2018.
+\bibitem{Sl} L. J. Slater, Further identities of the Rogers--Ramanujan type, Proc. London Math. Soc. (2) 54 (1952), 147--167.
 \bibitem{W} C. Wheeler, Modular $q$-difference equations and quantum invariants of hyperbolic three-manifolds, dissertation, Universit\"at Bonn, 2023.
+\bibitem{Wa} G. N. Watson, The mock theta functions (2), Proc. London Math. Soc. (2) 42 (1937), 274--304.
 \bibitem{Za} D. Zagier, The dilogarithm function, in: Frontiers in Number Theory, Physics, and Geometry II, Springer, 2007, 3--65.
 \bibitem{Zw} S. Zwegers, Mock theta functions, PhD thesis, Universiteit Utrecht, 2002; arXiv:0807.4834.
 \end{thebibliography}

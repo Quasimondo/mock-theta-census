@@ -1,0 +1,12 @@
+PASS  1. The series at z = 1, q and T = p, 1/p  (largest error 2.78e-25)
+PASS  2. (S1) to (S6) and (R5)  (largest error 4.41e-31)
+PASS  3. (Q1), (T1) to (T4); the matrix identity exactly in Q(zeta_60): holds  (largest error 1.28e-30)
+PASS  4. Theorem 2.6 (i): I(0), I(1/b), I(b), I(b + 1/b) by quadrature, and the four values of D  (largest error 4.89e-28)
+PASS  5. Theorem 2.6 (ii): the four laws with the kernel integrals; J(0) + J(1/b) = I(0); c_+, c_-  (largest error 2.79e-25)
+PASS  6. Watson's relations and (R3), (R4)  (largest error 4.49e-23)
+PASS  7. The law of chi_0, chi_1 as printed, and Theorem 2.6 (iii): M_1, M_0 against the Mordell integrals  (largest error 2.8e-25)
+failures: 0
+
+real	1m4.003s
+user	1m3.883s
+sys	0m0.004s
