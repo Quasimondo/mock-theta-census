@@ -1,0 +1,27 @@
+   (r, l): orbits of rho, orbits with a common root of A_r, B_r
+     ( 5,  29):  2 orbits, 1 with a common root
+     (15, 419):  4 orbits, 1 with a common root
+     (21,  41):  6 orbits, 1 with a common root
+     (21, 167):  6 orbits, 1 with a common root
+     (21, 211): 12 orbits, 2 with a common root
+     (23,  47): 22 orbits, 2 with a common root
+     (25, 349): 10 orbits, 1 with a common root
+     (27,  53):  9 orbits, 1 with a common root
+     (27, 109): 18 orbits, 2 with a common root
+     (27, 271): 18 orbits, 2 with a common root
+     (41, 163): 20 orbits, 1 with a common root
+     (49, 197): 42 orbits, 2 with a common root
+     (57,   7): 12 orbits, 2 with a common root
+     (69, 137): 22 orbits, 1 with a common root
+PASS 1a. at each of the 14 pairs some orbit has a common root (the criterion of Theorem 293 fails, as in v261)
+PASS 1b. at each of the 14 pairs some orbit has no common root (the criterion of Theorem 303 holds)
+PASS 1c. control: (3, 5) and (5, 3), one orbit, no common root
+   r: phi(r), N_r^(1/phi(r)), the odd primes below 10^7 in N_r with their exponents, digits of the cofactor
+     r =  5: phi =  4, N_r^(1/phi) = 5.385, 29^2, cofactor 1
+     r =  7: phi =  6, N_r^(1/phi) = 139.4, 2^6, 338687^2, cofactor 1
+     r =  9: phi =  6, N_r^(1/phi) = 7835.0, 512009^2, 939349^2, cofactor 1
+     r = 11: phi = 10, N_r^(1/phi) = 3.517e+5, 19997^2, cofactor of 47 digits
+     r = 13: phi = 12, N_r^(1/phi) = 5.762e+6, none, cofactor of 82 digits
+     r = 15: phi =  8, N_r^(1/phi) = 1.011e+9, 419^2, 906539^2, cofactor of 55 digits
+PASS 3. for odd 5 <= r <= 15 no odd prime l prime to r has l^phi(r) | N_r (primes below 10^7 by trial division; a larger prime would need N_r >= 10^(7 phi(r)) in the cofactor)
+4 of 4 checks pass, 4 s
