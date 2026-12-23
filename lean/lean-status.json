@@ -8710,6 +8710,42 @@
    ]
   },
   {
+   "id": "Lemma P309",
+   "v": 234,
+   "kind": "Lemma",
+   "label": "P309",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Z2.lemmaP309",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Schur.lean",
+     "line": 272,
+     "scope": "**Lemma P309** (v234): Schur's polynomials with a parameter. `S_k, T_k` (`zf_S`, `zf_T`) solve `P_k = P_{k−1} + x q^{k−1} P_{k−2}` with `(S_{−1}, S₀) = (0, 1)`, `(T_{−1}, T₀) = (1, 0)`. (a) `S_k = Σ_i x^i q^{i²}[k − i; i]` and `T_k = x S_{k−1}(xq) = Σ_i x^{i+1} q^{i²+i}[k−1−i; i]`; (b) `S_k T_{k−1} − S_{k−1} T_k = (−x)^k q^{k(k−1)/2}`; (c) at `x = 1`, `S_k = X₀(k)`, `T_k = X₁(k)` of Lemma P88 (v107); (d) at a primitive `m`-th root of unity `ζ`, `m` odd: `S_m + T_{m−1} = 1` and `S_m T_{m−1} − S_{m−1} T_m = −x^m`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P310",
+   "v": 234,
+   "kind": "Lemma",
+   "label": "P310",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Z2.lemmaP310",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2SchurRoot.lean",
+     "line": 248,
+     "scope": "**Lemma P310** (v234): Schur's polynomials at a root of unity. Let `ζ` be a primitive `m`-th root of unity, `m` odd, and for `5 ∣ m` let `ε = ζ^{m/5}`. Then `S_m(1; ζ) = 1` for `m ≡ ±1 (mod 5)`, `0` for `m ≡ ±2`, `−(ε² + ε³)` for `5 ∣ m`; `T_m(1; ζ) = ±ζ^k` for some `k` if `5 ∤ m`, and `0` if `5 ∣ m`. For `ζ = e^{2πih/m}`, `−(ε² + ε³) = −2cos(4πh/5)`, which is `φ` for `h ≡ ±1` and `−1/φ` for `h ≡ ±2 (mod 5)`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 102",
    "v": 238,
    "kind": "Corollary",
