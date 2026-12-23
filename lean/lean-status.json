@@ -10147,9 +10147,36 @@
    "label": "241",
    "status": "partial",
    "parts": {
-    "a at z = 1": "proved"
+    "a": "proved",
+    "a at z = 1": "proved",
+    "a, and b with A ≠ 0 read as |𝔏| ≠ 0": "proved",
+    "b, with A ≠ 0 read as |𝔏| ≠ 0": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.Z10.theorem241_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Z10Thm241a.lean",
+     "line": 529,
+     "scope": "**Theorem 241 (a)** of v231: for odd `m`, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, `z = e^{2πia}`, `α = m·a − N` with `|α| < ½`, `w` the root of `w² + w = e^{−2πiα}` with `|w| < 1`, `X* = −log w`, `y = e^{−X*/m}`, `β = (1 + 2w)/(1 + w)`: as `t → 0⁺`, `F(z; ζe^{−t}) = (2π/(m²tβ))^{1/2}e^{V_α(X*)/(m²t)}(𝔤(y)A + O(t)) + O(1)`, stated as `|F(z; ζe^{−t}) − (2π/(m²tβ))^{1/2}e^{V_α(X*)/(m²t)}𝔤(y)A| ≤ C(t^{1/2}e^{Re V_α(X*)/(m²t)} + 1)` for `0 < t ≤ t₀`."
+    },
+    {
+     "name": "MockTheta.Z10.theorem241_b",
+     "part": "b, with A ≠ 0 read as |𝔏| ≠ 0",
+     "status": "proved",
+     "file": "lean/MockTheta/Z10Thm241b.lean",
+     "line": 349,
+     "scope": "**Theorem 241 (b)** of v231. For odd `m`, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, `z = e^{2πia}`, `α = m·a − N ∈ (−½, ½]`: `Φ*` (`z10_Phi`) is strictly decreasing on `[0, ½)` with `Φ*(0) = π²/60` and one zero `a₀ ∈ (0, ½)` (`z10_a0`); `Re V_α(X*) = Φ*(|α|)`; for `|α| < a₀` and `A ≠ 0`: `F = 𝔏(t)(1 + O(t))` and `log|F| = Re V_α(X*)/(m²t) + ½·log(1/t) + log|(2π/(m²β))^{1/2}𝔤(y)A| + O(t)`; for `|α| = a₀`: `F = O(t^{−1/2})`; for `a₀ < |α| ≤ ½`: `F = O(1)`."
+    },
+    {
+     "name": "MockTheta.Z10.theorem241",
+     "part": "a, and b with A ≠ 0 read as |𝔏| ≠ 0",
+     "status": "proved",
+     "file": "lean/MockTheta/Z10Thm241b.lean",
+     "line": 416,
+     "scope": "**Theorem 241** of v231: parts (a) (`theorem241_a`) and (b) (`theorem241_b`)."
+    },
     {
      "name": "MockTheta.Z8.theorem241_a_one",
      "part": "a at z = 1",
