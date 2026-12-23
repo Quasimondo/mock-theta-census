@@ -253,4 +253,300 @@ theorem lemmaP354 {ℓ a r h : ℕ} (hℓ : ℓ.Prime) (hodd : Odd h) (hh : h = 
 
 end P354
 
+section Resultant
+
+variable {R : Type*} [CommRing R]
+
+/-- `A(T) = Σ_{n≤d} c_n(ρ) Tⁿ`. -/
+def zf_Apol (d : ℕ) (ρ : R) : R[X] := ∑ n ∈ range (d + 1), C (zf_cR ρ n) * X ^ n
+
+/-- `B(T) = Σ_{n≤d} c_n(ρ′) T^{d−n}` (`ρ′ = ρ⁻¹`). -/
+def zf_Bpol (d : ℕ) (ρ' : R) : R[X] := ∑ n ∈ range (d + 1), C (zf_cR ρ' n) * X ^ (d - n)
+
+lemma zf_Apol_map {S : Type*} [CommRing S] (f : R →+* S) (d : ℕ) (ρ : R) :
+    (zf_Apol d ρ).map f = zf_Apol d (f ρ) := by
+  rw [zf_Apol, zf_Apol, Polynomial.map_sum]
+  refine sum_congr rfl fun n _ ↦ ?_
+  rw [Polynomial.map_mul, map_C, Polynomial.map_pow, map_X, zf_cR_map]
+
+lemma zf_Bpol_map {S : Type*} [CommRing S] (f : R →+* S) (d : ℕ) (ρ : R) :
+    (zf_Bpol d ρ).map f = zf_Bpol d (f ρ) := by
+  rw [zf_Bpol, zf_Bpol, Polynomial.map_sum]
+  refine sum_congr rfl fun n _ ↦ ?_
+  rw [Polynomial.map_mul, map_C, Polynomial.map_pow, map_X, zf_cR_map]
+
+lemma zf_Bpol_split (d : ℕ) (ρ : R) :
+    zf_Bpol d ρ = X ^ d + ∑ n ∈ range d, C (zf_cR ρ (n + 1)) * X ^ (d - (n + 1)) := by
+  rw [zf_Bpol, sum_range_succ']
+  simp [zf_cR, add_comm]
+
+lemma zf_Bpol_rest_deg (d : ℕ) (ρ : R) :
+    (∑ n ∈ range d, C (zf_cR ρ (n + 1)) * X ^ (d - (n + 1))).degree < (d : WithBot ℕ) := by
+  rw [← mem_degreeLT]
+  refine Submodule.sum_mem _ fun n hn ↦ ?_
+  rw [mem_degreeLT]
+  refine lt_of_le_of_lt (degree_C_mul_X_pow_le _ _) ?_
+  have := mem_range.1 hn
+  exact_mod_cast (by omega : d - (n + 1) < d)
+
+lemma zf_Bpol_monic [Nontrivial R] (d : ℕ) (ρ : R) : (zf_Bpol d ρ).Monic := by
+  rw [zf_Bpol_split]; exact monic_X_pow_add (zf_Bpol_rest_deg d ρ)
+
+lemma zf_Bpol_natDegree [Nontrivial R] (d : ℕ) (ρ : R) : (zf_Bpol d ρ).natDegree = d := by
+  rw [zf_Bpol_split, natDegree_add_eq_left_of_degree_lt, natDegree_X_pow]
+  rw [degree_X_pow]; exact zf_Bpol_rest_deg d ρ
+
+lemma zf_Apol_natDegree (d : ℕ) (ρ : R) : (zf_Apol d ρ).natDegree ≤ d := by
+  rw [zf_Apol]
+  refine natDegree_sum_le_of_forall_le _ _ fun n hn ↦ ?_
+  exact (natDegree_C_mul_X_pow_le _ _).trans (by have := mem_range.1 hn; omega)
+
+/-- `R(Y) = Res_T(A(T; Y), B(T; Y^{r−1}))` in `ℤ[Y]`, degrees `(d, d)`, `d = (r − 1)/2`. -/
+def zf_Rgen (r : ℕ) : ℤ[X] :=
+  resultant (zf_Apol ((r - 1) / 2) (X : ℤ[X])) (zf_Bpol ((r - 1) / 2) ((X : ℤ[X]) ^ (r - 1)))
+    ((r - 1) / 2) ((r - 1) / 2)
+
+/-- `N_r = Res_Y(Φ_r(Y), R(Y)) = Norm_{ℚ(ρ)/ℚ} R_r`. -/
+def zf_N (r : ℕ) : ℤ := resultant (cyclotomic r ℤ) (zf_Rgen r)
+
+/-- `N₁ = 1`. -/
+lemma zf_N_one : zf_N 1 = 1 := by
+  have hA : zf_Apol 0 (X : ℤ[X]) = C 1 := by simp [zf_Apol, zf_cR]
+  have hR : zf_Rgen 1 = 1 := by
+    rw [zf_Rgen, show (1 - 1) / 2 = 0 by rfl, hA, resultant_C_zero_left, pow_zero]
+  rw [zf_N, hR, ← C_1]
+  conv_lhs => rw [natDegree_C]
+  rw [resultant_C_zero_right, one_pow]
+
+lemma zf_Rgen_eval (r : ℕ) (μ : ℂ) :
+    aeval μ (zf_Rgen r) = resultant (zf_Apol ((r - 1) / 2) μ)
+      (zf_Bpol ((r - 1) / 2) (μ ^ (r - 1))) ((r - 1) / 2) ((r - 1) / 2) := by
+  have := resultant_map_map (zf_Apol ((r - 1) / 2) (X : ℤ[X]))
+    (zf_Bpol ((r - 1) / 2) ((X : ℤ[X]) ^ (r - 1))) ((r - 1) / 2) ((r - 1) / 2)
+    (eval₂RingHom (Int.castRingHom ℂ) μ)
+  rw [zf_Apol_map, zf_Bpol_map, coe_eval₂RingHom, eval₂_X, eval₂_X_pow] at this
+  rw [aeval_def, algebraMap_int_eq, zf_Rgen]
+  exact this.symm
+
+lemma zf_N_eq {r : ℕ} (hr : 0 < r) :
+    ((zf_N r : ℤ) : ℂ) = ∏ μ ∈ primitiveRoots r ℂ, aeval μ (zf_Rgen r) := by
+  have hζ := Complex.isPrimitiveRoot_exp r hr.ne'
+  have e1 := resultant_map_map (cyclotomic r ℤ) (zf_Rgen r) (cyclotomic r ℤ).natDegree
+    (zf_Rgen r).natDegree (Int.castRingHom ℂ)
+  have hdeg : (cyclotomic r ℤ).natDegree =
+      (∏ μ ∈ primitiveRoots r ℂ, (X - C μ)).natDegree := by
+    rw [← cyclotomic_eq_prod_X_sub_primitiveRoots hζ, natDegree_cyclotomic, natDegree_cyclotomic]
+  rw [zf_N, ← eq_intCast (Int.castRingHom ℂ), ← e1, map_cyclotomic,
+    cyclotomic_eq_prod_X_sub_primitiveRoots hζ, hdeg,
+    resultant_prod_left _ _ _ _ (by simp) natDegree_map_le]
+  refine prod_congr rfl fun μ _ ↦ ?_
+  rw [natDegree_X_sub_C, resultant_X_sub_C_left _ _ _ natDegree_map_le, eval_map,
+    aeval_def, algebraMap_int_eq]
+
+end Resultant
+
+section Thm293
+
+/-- `Res(f, Π(X − β)) = Π (−1)^m f(β)`. -/
+lemma zf_res_prod (f : ℂ[X]) (m : ℕ) (hf : f.natDegree ≤ m) (s : Multiset ℂ) :
+    resultant f (s.map fun β ↦ X - C β).prod m (Multiset.card s) =
+      (s.map fun β ↦ (-1) ^ m * f.eval β).prod := by
+  induction s using Multiset.induction with
+  | empty => simp
+  | cons a s ih =>
+    rw [Multiset.map_cons, Multiset.prod_cons, Multiset.card_cons, Multiset.map_cons,
+      Multiset.prod_cons, add_comm, ← ih]
+    have e := resultant_mul_right f (X - C a) (s.map fun β ↦ X - C β).prod m hf
+    rw [natDegree_X_sub_C, natDegree_multiset_prod_X_sub_C_eq_card] at e
+    rw [e, resultant_X_sub_C_right _ _ _ hf]
+
+/-- `p = p_r p_ℓ` with `p_r` of order `r` and `p_ℓ^{ℓ^a} = 1`. -/
+lemma zf_decomp {ℓ a r : ℕ} (hℓ : ℓ.Prime) (ha : 0 < a) (hr : ¬ ℓ ∣ r) (hr0 : 0 < r) {p : ℂ}
+    (hp : IsPrimitiveRoot p (ℓ ^ a * r)) :
+    ∃ pr pl : ℂ, IsPrimitiveRoot pr r ∧ pl ^ ℓ ^ a = 1 ∧ p = pr * pl := by
+  set L := ℓ ^ a with hL
+  have hL1 : 1 < L := Nat.one_lt_pow ha.ne' hℓ.one_lt
+  have hcop : L.Coprime r := Nat.Coprime.pow_left a ((Nat.Prime.coprime_iff_not_dvd hℓ).2 hr)
+  obtain ⟨u, -, hu⟩ := Nat.exists_mul_mod_eq_of_coprime 1 hcop hr0.ne'
+  obtain ⟨v, -, hv⟩ := Nat.exists_mul_mod_eq_of_coprime 1 hcop.symm (by omega)
+  have hpL : IsPrimitiveRoot (p ^ L) r := hp.pow (by positivity) rfl
+  have hucop : u.Coprime r := by
+    have : (L * u).Coprime r := by
+      rw [Nat.Coprime, Nat.gcd_comm, Nat.gcd_rec, hu, ← Nat.gcd_rec, Nat.gcd_comm]
+      simp
+    exact Nat.Coprime.coprime_mul_left this
+  refine ⟨(p ^ L) ^ u, (p ^ r) ^ v, hpL.pow_of_coprime u hucop, ?_, ?_⟩
+  · rw [← pow_mul, ← pow_mul, show r * (v * L) = L * r * v by ring, pow_mul, hp.pow_eq_one,
+      one_pow]
+  · have hmod : L * u + r * v ≡ 1 [MOD L * r] := by
+      refine (Nat.modEq_and_modEq_iff_modEq_mul hcop).1 ⟨?_, ?_⟩
+      · change (L * u + r * v) % L = 1 % L
+        rw [Nat.add_mod, Nat.mul_mod_right, zero_add, Nat.mod_mod, hv]
+      · change (L * u + r * v) % r = 1 % r
+        rw [Nat.add_mod, Nat.mul_mod_right, add_zero, Nat.mod_mod, hu]
+    have hk : ∀ k, p ^ k = p ^ (k % (L * r)) := fun k ↦ by
+      conv_lhs => rw [← Nat.div_add_mod k (L * r), pow_add, pow_mul, hp.pow_eq_one, one_pow,
+        one_mul]
+    rw [← pow_mul, ← pow_mul, ← pow_add, hk, hmod, ← hk, pow_one]
+
+lemma zf_W_int {h : ℕ} {q T : ℂ} (hq : IsIntegral ℤ q) (hT : IsIntegral ℤ T) :
+    IsIntegral ℤ (zf_W h q T) :=
+  IsIntegral.sum _ fun n _ ↦ (zf_c_int hq n).mul (hT.pow n)
+
+lemma zf_Apol_eval (r : ℕ) (ρ T : ℂ) : (zf_Apol ((r - 1) / 2) ρ).eval T = zf_W r ρ T := by
+  simp [zf_Apol, zf_W, eval_finsetSum, zf_cR_eq]
+
+lemma zf_aeval_int (q : ℤ[X]) {μ : ℂ} (hμ : IsIntegral ℤ μ) : IsIntegral ℤ (aeval μ q) := by
+  rw [aeval_eq_sum_range]
+  exact IsIntegral.sum _ fun i _ ↦ by
+    rw [zsmul_eq_mul]; exact (isIntegral_algebraMap (x := q.coeff i)).mul (hμ.pow i)
+
+variable {𝔓 : Ideal (integralClosure ℤ ℂ)} [𝔓.IsPrime]
+
+omit [𝔓.IsPrime] in
+/-- `𝒲_{[h]}(T; q) ≡ 𝒲_{[r]}(T; q_r)` from (ii), (iii) of Lemma P354. -/
+lemma zf_red {h r : ℕ} (hle : (r - 1) / 2 ≤ (h - 1) / 2) {q qr T : ℂ} (hT : IsIntegral ℤ T)
+    (h2 : ∀ n, (r - 1) / 2 < n → zf_inP 𝔓 (zf_c q n))
+    (h3 : ∀ n, zf_inP 𝔓 (zf_c q n - zf_c qr n)) : zf_inP 𝔓 (zf_W h q T - zf_W r qr T) := by
+  rw [zf_W, zf_W, ← sum_range_add_sum_Ico _ (by omega : (r - 1) / 2 + 1 ≤ (h - 1) / 2 + 1)]
+  have e : ∑ n ∈ range ((r - 1) / 2 + 1), zf_c q n * T ^ n +
+      ∑ n ∈ Ico ((r - 1) / 2 + 1) ((h - 1) / 2 + 1), zf_c q n * T ^ n -
+      ∑ n ∈ range ((r - 1) / 2 + 1), zf_c qr n * T ^ n =
+      ∑ n ∈ range ((r - 1) / 2 + 1), T ^ n * (zf_c q n - zf_c qr n) +
+      ∑ n ∈ Ico ((r - 1) / 2 + 1) ((h - 1) / 2 + 1), T ^ n * zf_c q n := by
+    rw [add_sub_right_comm, ← sum_sub_distrib]
+    congr 1 <;> refine sum_congr rfl fun n _ ↦ by ring
+  rw [e]
+  exact zf_inP_add (zf_inP_sum _ fun n _ ↦ zf_inP_mul_left (hT.pow n) (h3 n))
+    (zf_inP_sum _ fun n hn ↦ zf_inP_mul_left (hT.pow n) (h2 n (by
+      have := (mem_Ico.1 hn).1; omega)))
+
+/-- The pair `T, T′ = 1/T` of zeros of `𝒲_{[h]}(·; p)`, `𝒲_{[h]}(·; p⁻¹)` does not exist when
+`ℓ ∤ N_r`. -/
+lemma zf_thm293_pair {h ℓ a r : ℕ} (hodd : Odd h) (h3 : 3 ≤ h) (hℓ : ℓ.Prime) (ha : 0 < a)
+    (hh : h = ℓ ^ a * r) (hr : ¬ ℓ ∣ r) (hN : ¬ (ℓ : ℤ) ∣ zf_N r) {p : ℂ}
+    (hp : IsPrimitiveRoot p h) {T T' : ℂ} (hT : zf_W h p T = 0) (hT' : zf_W h p⁻¹ T' = 0)
+    (hTT : T * T' = 1) : False := by
+  have hrodd : Odd r := (Nat.odd_mul.1 (hh ▸ hodd : Odd (ℓ ^ a * r))).2
+  have hr0 := hrodd.pos
+  set d := (r - 1) / 2 with hd
+  obtain ⟨pr, pl, hpr, hpl, hpe⟩ := zf_decomp hℓ ha hr hr0 (hh ▸ hp)
+  obtain ⟨𝔓, h𝔓, hℓP⟩ := zf_exists_P hℓ
+  have hpri : IsIntegral ℤ pr := zf_root_int hr0 hpr.pow_eq_one
+  have hpri' : IsIntegral ℤ pr⁻¹ := zf_root_int hr0 hpr.inv.pow_eq_one
+  have hpi : IsIntegral ℤ p⁻¹ := hp.inv.isIntegral (by omega)
+  have hTe : T = T'⁻¹ := eq_inv_of_mul_eq_one_left hTT
+  have hTi : IsIntegral ℤ T := hTe ▸ (zf_inv_int hpi h3 hT').2
+  have hT'e : T' = T⁻¹ := eq_inv_of_mul_eq_one_left (by rw [mul_comm]; exact hTT)
+  have hT'i : IsIntegral ℤ T' := hT'e ▸ (zf_inv_int (hp.isIntegral (by omega)) h3 hT).2
+  have hle : d ≤ (h - 1) / 2 := by
+    have : r ≤ h := hh ▸ Nat.le_mul_of_pos_left r (pow_pos hℓ.pos a)
+    omega
+  obtain ⟨-, P2, P3⟩ := lemmaP354 hℓ hodd hh hr hpr hpl hpe hℓP
+  obtain ⟨-, Q2, Q3⟩ := lemmaP354 hℓ hodd hh hr hpr.inv (p := p⁻¹) (pl := pl⁻¹)
+    (by rw [inv_pow, hpl, inv_one]) (by rw [hpe, mul_inv]) hℓP
+  -- `A_r(T) ∈ 𝔓` and `B_r(T) ∈ 𝔓`
+  have hA : zf_inP 𝔓 (zf_W r pr T) := by
+    have := zf_inP_neg (zf_red hle hTi P2 P3)
+    rwa [hT, zero_sub, neg_neg] at this
+  have hW' : zf_inP 𝔓 (zf_W r pr⁻¹ T') := by
+    have := zf_inP_neg (zf_red hle hT'i Q2 Q3)
+    rwa [hT', zero_sub, neg_neg] at this
+  set B := zf_Bpol d (pr ^ (r - 1)) with hBdef
+  have hinv : pr ^ (r - 1) = pr⁻¹ := eq_inv_of_mul_eq_one_left (by
+    rw [← pow_succ, Nat.sub_add_cancel hr0, hpr.pow_eq_one])
+  have hBT : B.eval T = T ^ d * zf_W r pr⁻¹ T' := by
+    rw [hBdef, zf_Bpol, zf_W, eval_finsetSum, mul_sum, hinv]
+    refine sum_congr rfl fun n hn ↦ ?_
+    have hn := mem_range.1 hn
+    simp only [eval_mul, eval_C, eval_pow, eval_X, zf_cR_eq]
+    have hpow : (T * T') ^ n = 1 := by rw [hTT, one_pow]
+    rw [show d = d - n + n by omega, pow_add, Nat.add_sub_cancel]
+    linear_combination (-(zf_c pr⁻¹ n * T ^ (d - n))) * hpow
+  have hB : zf_inP 𝔓 (B.eval T) := hBT ▸ zf_inP_mul_left (hTi.pow d) hW'
+  -- factor `B` over its roots, which are algebraic integers
+  have hBm : B.Monic := zf_Bpol_monic d _
+  have hBd : B.natDegree = d := zf_Bpol_natDegree d _
+  have hcard : Multiset.card B.roots = d := by rw [IsAlgClosed.card_roots_eq_natDegree, hBd]
+  have hsplit : (B.roots.map fun β ↦ X - C β).prod = B :=
+    prod_multiset_X_sub_C_of_monic_of_roots_card_eq hBm (by rw [hcard, hBd])
+  have hroot : ∀ β ∈ B.roots, IsIntegral ℤ β := fun β hβ ↦ by
+    have hd0 : d ≠ 0 := by
+      rintro h0; rw [h0] at hcard; rw [Multiset.card_eq_zero.1 hcard] at hβ; simp at hβ
+    have hev : B.eval β = 0 := (mem_roots hBm.ne_zero).1 hβ
+    rw [hBdef, zf_Bpol_split, eval_add, eval_pow, eval_X, eval_finsetSum,
+      ← sum_range_reflect] at hev
+    refine zf_int_root hd0 (fun i ↦ zf_c pr⁻¹ (d - i)) (fun i ↦ zf_c_int hpri' _) ?_
+    rw [← hev]
+    congr 1
+    refine sum_congr rfl fun i hi ↦ ?_
+    have hi := mem_range.1 hi
+    simp only [eval_mul, eval_C, eval_pow, eval_X, zf_cR_eq, hinv]
+    rw [show d - 1 - i + 1 = d - i by omega, show d - (d - i) = i by omega]
+  have hBprod : B.eval T = (B.roots.map fun β ↦ T - β).prod := by
+    conv_lhs => rw [← hsplit]
+    rw [eval_multiset_prod, Multiset.map_map]
+    simp
+  obtain ⟨β, hβ, hTβ⟩ := zf_inP_prod_exists B.roots (fun β ↦ T - β)
+    (fun β hβ ↦ hTi.sub (hroot β hβ)) (hBprod ▸ hB)
+  have hβi := hroot β hβ
+  -- `A_r(β) ∈ 𝔓`
+  have hAβ : zf_inP 𝔓 (zf_W r pr β) := by
+    have hdiff : zf_inP 𝔓 (zf_W r pr T - zf_W r pr β) := by
+      rw [zf_W, zf_W, ← sum_sub_distrib]
+      refine zf_inP_sum _ fun n _ ↦ ?_
+      rw [← mul_sub, ← Commute.geom_sum₂_mul (Commute.all T β)]
+      exact zf_inP_mul_left (zf_c_int hpri n) (zf_inP_mul_left
+        (IsIntegral.sum _ fun i _ ↦ (hTi.pow _).mul (hβi.pow _)) hTβ)
+    have := zf_inP_sub hA hdiff
+    rwa [sub_sub_cancel] at this
+  -- `R_r ∈ 𝔓`, then `N_r ∈ 𝔓`
+  have hR : zf_inP 𝔓 (aeval pr (zf_Rgen r)) := by
+    rw [zf_Rgen_eval, ← hd, ← hBdef]
+    have e := zf_res_prod (zf_Apol d pr) d (zf_Apol_natDegree d pr) B.roots
+    rw [hsplit, hcard] at e
+    rw [e]
+    refine zf_inP_prod B.roots _ hβ ?_ fun b hb ↦ ?_
+    · rw [hd, zf_Apol_eval]
+      exact zf_inP_mul_left (isIntegral_one.neg.pow _) hAβ
+    · rw [hd, zf_Apol_eval]
+      exact (isIntegral_one.neg.pow _).mul (zf_W_int hpri (hroot b hb))
+  have hNP : zf_inP 𝔓 ((zf_N r : ℤ) : ℂ) := by
+    rw [zf_N_eq hr0]
+    exact zf_inP_prod_fin _ (fun μ ↦ aeval μ (zf_Rgen r))
+      ((mem_primitiveRoots hr0).2 hpr) hR fun μ hμ ↦ zf_aeval_int _
+        (zf_root_int hr0 ((mem_primitiveRoots hr0).1 hμ).pow_eq_one)
+  exact zf_inP_int_not hℓ hℓP hN hNP
+
+
+/-- **Theorem 293** (v261). Let `h ≥ 3` be odd, `ℓ` a prime with `h = ℓ^a r`, `a ≥ 1`, `ℓ ∤ r`,
+and `ℓ ∤ N_r`. Then for every primitive `h`-th root of unity `p` there is no pair `T, T′` with
+`𝒲_{[h]}(T; p) = 0`, `𝒲_{[h]}(T′; p⁻¹) = 0` and `T T′ = 1`. In particular `𝒲_{[h]}(T; p) ≠ 0`
+for `|T| = 1`.
+
+Scope: `𝒲_{[h]}(T; p) = Σ_{n ≤ (h−1)/2} c_n(p) Tⁿ` is `zf_W h p T`. `d = (r − 1)/2`,
+`A_r(T) = Σ_{n≤d} c_n(ρ) Tⁿ` (`zf_Apol`), `B_r(T) = T^d 𝒲_{[r]}(1/T; ρ⁻¹)` (`zf_Bpol`, monic
+of degree `d`). `R_r = Res_T(A_r, B_r)` with the degrees `(d, d)`, formed once in `ℤ[Y]` with
+`ρ = Y`, `ρ⁻¹ = Y^{r−1}` (`zf_Rgen`), and `N_r = Res_Y(Φ_r(Y), R_r(Y)) ∈ ℤ` (`zf_N`); `zf_N_eq`
+shows `N_r = Π_μ R_r(μ)` over all primitive `r`-th roots `μ`, which is `Norm_{ℚ(ρ)/ℚ} R_r`;
+`N₁ = 1` is `zf_N_one`.
+`ℤ̄ = integralClosure ℤ ℂ`. The proof is the addendum's: `T` and `T′` are algebraic integers, a
+prime `𝔓 ∋ ℓ` of `ℤ̄` exists, Lemma P354 (`lemmaP354`) reduces both equations to `A_r(T) ≡ 0`,
+`B_r(T) ≡ 0`, `B_r = Π(X − β)` over algebraic integers `β`, `T ≡ β` for one of them, so
+`A_r(β) ≡ 0`, `R_r = Π (−1)^d A_r(β) ∈ 𝔓` and `N_r ∈ 𝔓 ∩ ℤ = ℓℤ`.
+
+[formalises: v261 Theorem 293] -/
+theorem theorem293 {h ℓ a r : ℕ} (hodd : Odd h) (h3 : 3 ≤ h) (hℓ : ℓ.Prime) (ha : 0 < a)
+    (hh : h = ℓ ^ a * r) (hr : ¬ ℓ ∣ r) (hN : ¬ (ℓ : ℤ) ∣ zf_N r) {p : ℂ}
+    (hp : IsPrimitiveRoot p h) :
+    (¬ ∃ T T' : ℂ, zf_W h p T = 0 ∧ zf_W h p⁻¹ T' = 0 ∧ T * T' = 1) ∧
+    ∀ T : ℂ, ‖T‖ = 1 → zf_W h p T ≠ 0 := by
+  refine ⟨fun ⟨T, T', hT, hT', hTT⟩ ↦ zf_thm293_pair hodd h3 hℓ ha hh hr hN hp hT hT' hTT,
+    fun T hTn hT ↦ ?_⟩
+  have hT0 : T ≠ 0 := fun e ↦ by rw [e, norm_zero] at hTn; exact zero_ne_one hTn
+  exact zf_thm293_pair hodd h3 hℓ ha hh hr hN hp hT
+    (zf_W_conj (hp.norm'_eq_one (by omega)) hTn hT) (mul_inv_cancel₀ hT0)
+
+end Thm293
+
 end MockTheta.Z2
