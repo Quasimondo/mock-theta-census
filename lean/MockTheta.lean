@@ -331,3 +331,8 @@ public import MockTheta.R185
 public import MockTheta.R186
 public import MockTheta.R187
 public import MockTheta.V90P64
+public import MockTheta.G3Taylor
+public import MockTheta.G3BoundaryAux
+public import MockTheta.G3Boundary
+public import MockTheta.G3BoundaryMain
+public import MockTheta.G3BoundaryLocal

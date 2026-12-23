@@ -441,6 +441,50 @@ lemma g3_ω_inv (hω : ω ^ 2 - ω + 1 = 0) : ω⁻¹ = 1 - ω := by
   have := g3_ω_ne_zero hω
   field_simp; linear_combination hω
 
+/-- `S_fwd + S_tail` is differentiable at `Y = 1`. -/
+lemma g3_Ssum_differentiableAt (hm : 0 < m) (hq : IsPrimitiveRoot q m) {X₀ : ℂ}
+    (hω : (X₀ ^ m) ^ 2 - X₀ ^ m + 1 = 0) :
+    DifferentiableAt ℂ (fun Y ↦ g3_Sfwd m q X₀ Y + g3_Stail m q X₀ Y) 1 := by
+  set ω := X₀ ^ m with hωdef
+  have hX0 : X₀ ≠ 0 := by
+    rintro rfl; rw [zero_pow hm.ne'] at hωdef; rw [hωdef] at hω; norm_num at hω
+  have hω0 := g3_ω_ne_zero hω
+  have hωi := g3_ω_inv hω
+  have hΔ1 : g3_Δ2 m X₀ X₀⁻¹ = 1 := by
+    rw [g3_Δ2, inv_pow, ← hωdef, hωi]; linear_combination -hω
+  have h11 := lemmaP326_b_11 hm hq hX0 one_ne_zero
+  simp only [mul_one, inv_one] at h11
+  have hS1 : g3_Sfwd m q X₀ 1 = g3_T2 m q X₀ X₀⁻¹ := by
+    rw [h11.1 (by rw [hΔ1]; exact one_ne_zero), hΔ1, div_one, one_mul]
+  -- the right-hand sides of (1.1)
+  set F : ℂ → ℂ := fun Y ↦ Y⁻¹ * g3_T2 m q (X₀ * Y⁻¹) (X₀⁻¹ * Y⁻¹) /
+      g3_Δ2 m (X₀ * Y⁻¹) (X₀⁻¹ * Y⁻¹) +
+    ((1 - g3_Δ2 m (X₀ * Y) (X₀⁻¹ * Y)) / X₀ - Y * g3_T2 m q (X₀ * Y) (X₀⁻¹ * Y))
+  have hcont : ContinuousAt (fun Y : ℂ ↦ g3_Δ2 m (X₀ * Y) (X₀⁻¹ * Y)) 1 := by
+    simp only [g3_Δ2]; fun_prop
+  have hev : (fun Y ↦ g3_Sfwd m q X₀ Y + g3_Stail m q X₀ Y) =ᶠ[𝓝 1] F := by
+    filter_upwards [hcont.eventually_ne (by simp only [mul_one]; rw [hΔ1]; exact one_ne_zero),
+      continuousAt_id.eventually_ne one_ne_zero] with Y hY hY0
+    have h := lemmaP326_b_11 hm hq hX0 (Y := Y) hY0
+    simp only [F]; rw [h.1 hY, h.2]
+  -- derivatives
+  have hi : HasDerivAt (fun Y : ℂ ↦ Y⁻¹) (-1) 1 := by
+    simpa using hasDerivAt_inv (one_ne_zero : (1 : ℂ) ≠ 0)
+  have ha1 := hi.const_mul X₀
+  have hb1 := hi.const_mul X₀⁻¹
+  have ha2 := (hasDerivAt_id (1 : ℂ)).const_mul X₀
+  have hb2 := (hasDerivAt_id (1 : ℂ)).const_mul X₀⁻¹
+  have hT1 := g3_T2_hasDerivAt (m := m) (q := q) ha1 hb1
+  have hT2 := g3_T2_hasDerivAt (m := m) (q := q) ha2 hb2
+  have hD1 := g3_Δ2_hasDerivAt (m := m) ha1 hb1
+  have hD2 := g3_Δ2_hasDerivAt (m := m) ha2 hb2
+  simp only [inv_one, mul_one, id, mul_neg] at hT1 hT2 hD1 hD2
+  have hF := ((hi.mul hT1).div hD1
+    (by simp only [inv_one, mul_one]; rw [hΔ1]; exact one_ne_zero)).add
+    ((hD2.const_sub 1).div_const X₀ |>.sub ((hasDerivAt_id (1 : ℂ)).mul hT2))
+  simp only [Pi.mul_apply, inv_one, mul_one, one_mul, id, hΔ1] at hF
+  exact (hF.congr_of_eventuallyEq hev).differentiableAt
+
 /-- `S_fwd(1) = T₀` and `(Y d/dY)(S_fwd + S_tail)(1) = (m − 2)T₀ − 2 D₊T_m − m/X₀`. -/
 lemma g3_S_deriv (hm : 0 < m) (hq : IsPrimitiveRoot q m) {X₀ : ℂ}
     (hω : (X₀ ^ m) ^ 2 - X₀ ^ m + 1 = 0) :
