@@ -195,6 +195,8 @@ RogersRamanujan, never `MockTheta`.
 - `Recurrence.lean`: second-order recurrences `Y_i − Y_{i+1} + c_iY_{i+2} = 0` on `ℤ` with all
   `c_i ≠ 0`: uniqueness from two values, the Casoratian step `c_iW_{i+1} = W_i`, two solutions with
   `W₀ ≠ 0` span all solutions; boundedness of real sequences with summable perturbations.
+- `LaurentEvalInv.lean`: `LEv` for geometric series, `1/(x; x)_n` and `1/(x; x)_∞` (formal and
+  analytic Euler), and absolute convergence over `k ∈ ℤ` for Laurent series with a pole at `0`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -217,6 +219,10 @@ RogersRamanujan, never `MockTheta`.
 - `EtaTransform.lean`: `η(γτ) = κ_γ (cτ + d)^{1/2} η(τ)` with `κ_γ²⁴ = 1` for every
   `γ ∈ SL₂(ℤ)` (from Mathlib's `Δ`); `η = e^{2πiτ/24}(q; q)_∞`, a lower bound for `‖η‖`,
   `thetaD = −2πη³`, and the theta multiplier `J_γ(τ) = ζ_γ (cτ + d)^{1/2}` with `ζ_γ⁸ = 1`.
+- `ThetaMixed.lean`: one 8th-root multiplier for all `Θ_{(r/L,s/L)}(Mτ)` on `Γ(2ML²)`, the law of
+  `η²`, bounds for `Θ` at scaled arguments and for `‖η(γτ)²‖`; a function multiplied by roots of
+  unity of bounded order under a finite-index subgroup is invariant under a smaller finite-index
+  subgroup (`exists_finiteIndex_invariant`).
 
 ## Licence
 
