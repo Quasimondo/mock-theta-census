@@ -2063,6 +2063,24 @@
    ]
   },
   {
+   "id": "Theorem 119",
+   "v": 108,
+   "kind": "Theorem",
+   "label": "119",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.M5.theorem119",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/M5Theorem119.lean",
+     "line": 242,
+     "scope": "**Theorem 119** (v108; Observation M16): `m(z)·W₁ = W₂·m(−1/z)` for all `z` in the upper half plane."
+    }
+   ]
+  },
+  {
    "id": "Lemma P89",
    "v": 109,
    "kind": "Lemma",
