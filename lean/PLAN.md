@@ -512,7 +512,7 @@ PALOMAR-2026-12-22-000038 version 1
 (https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000038&version=1).
 Do not delete `lean-root-*` tags: registered entries depend on them.
 
-## Missing infrastructure (blockers), 22 Dec 2026
+## Missing infrastructure (blockers), 22 Dec 2026, updated 23 Dec
 
 "Blocked" means: not yet, because a piece below is missing. The order of work is: first all
 results reachable now, then these pieces, most results unblocked per effort first. Update this
@@ -530,11 +530,11 @@ list whenever a fork reports a blocker or a piece is built.
 | Appell–Lerch decomposition of `g₃` (Jang–Löbrich eq. (7)) | cited; hypothesis | v238 Lemma P319, Theorem 251, Corollary 103 | used as explicit hypothesis `g3_JL7` (with Theorem 2.5 as `g3_JL25`); P319, Theorem 251, Corollary 103 formalised; the rate (4.5) only up to a factor e^{K/√t} |
 | (K5) of Gordon–McIntosh and Andrews' relation (second-order mock theta identities) | large (Appell–Lerch) | v63 Proposition B, Corollary B (now proved with them as hypotheses) | cited hypotheses |
 | Modularity of `M^±` (Jang–Löbrich Lemma 3.1) | large (modular forms) | v238 Corollary 103 (the limits are proved) | cited, not formalised |
-| Macdonald identity of type C₄ (Rosengren–Schlosser determinant form, Prop. 6.1) | large | v142 Theorem 139, Corollary 19 | open |
-| Substitution `X ↦ X^N` on `K⸨X⸩` (continuous, preserves sums) | small | v150 Lemmas P131–P133 | done (`QSeries/Identities/Expand.lean`); P132, P133 proved, P131 open |
+| Macdonald identity of type Cₙ (Rosengren–Schlosser determinant form, Prop. 6.1) | large | v142 Theorem 139, Corollary 19; v143 Corollary 20 | done for every n over any field of characteristic 0 (`QSeries/Identities/Macdonald*.lean`, 079b33d7, 9ae5039e); v143 Corollary 20 (c6827fa2), v142 Theorem 139, Corollary 19, v141 Observation M28 (3b530636) whole |
+| Substitution `X ↦ X^N` on `K⸨X⸩` (continuous, preserves sums) | small | v150 Lemmas P131–P133 | done (`QSeries/Identities/Expand.lean`); P131, P132, P133 proved |
 | Bridge between the `Q = X` framework (Theorem 111) and `K((s))`, `Q = s²` (ruleB, frakN) | small–medium | v145 Corollary 22 (b), (c); v150 Corollary 26 (b) | done (`K150Bridge.lean`): Corollary 22 whole; Corollary 26 (b) for 𝔲± |
-| Analytic continuation of `F(x)` (v92) to `ℂ∖{0}`, meromorphy | medium | v92 Theorem 96 (c), (d); Theorem 95 (v) | open |
+| Analytic continuation of `F(x)` (v92) to `ℂ∖{0}`, meromorphy | medium | v92 Theorem 96 (c), (d); Theorem 95 (v) | done: periodic functions on an annulus are constant (maximum principle), `(a;q)∞` entire with simple zeros, Euler and Jacobi over complete normed fields (`QSeries/Analytic/`); Theorems 95, 96 whole (cd4e295c); the same tools gave v76 Theorem 72, Lemma P45 (a) |
 | Bloch–Wigner dilogarithm | medium | v161 Lemma P157 (volume 0) | open |
-| Rogers' false theta identity; the `θ₄²` Lambert series | small–medium | v163 Lemma P158 (iii); Theorem 155 (value of C₀) | open |
-| Modular transformation laws (`τ → −1/τ`), indefinite theta series, Appell–Lerch sums, Macdonald identities | large | the class-B results of `classification.json` (about 33) | open |
+| Rogers' false theta identity; the `θ₄²` Lambert series | small–medium | v163 Lemma P158 (iii); Theorem 155 (value of C₀) | false theta done (`QSeries/Identities/FalseTheta.lean`), P158 whole; the Lambert series open |
+| Modular transformation laws (`τ → −1/τ`), indefinite theta series, Appell–Lerch sums | large | the class-B results of `classification.json` (about 33) | open |
 
