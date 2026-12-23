@@ -81,6 +81,10 @@ public import QSeries.Modular.CycloCheck
 public import QSeries.Modular.ThetaSign
 public import QSeries.Analytic.LaurentEvalExpand
 public import QSeries.Analytic.OneSubExp
+public import QSeries.Analytic.LaurentEvalZ
+public import QSeries.LinearAlgebra.TriangularRank
+public import QSeries.LinearAlgebra.SingularMinMax
+public import QSeries.LinearAlgebra.GramCert
 
 /-!
 # QSeries

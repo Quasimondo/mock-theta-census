@@ -233,6 +233,9 @@ RogersRamanujan, never `MockTheta`.
   `W₀ ≠ 0` span all solutions; boundedness of real sequences with summable perturbations.
 - `LaurentEvalInv.lean`: `LEv` for geometric series, `1/(x; x)_n` and `1/(x; x)_∞` (formal and
   analytic Euler), and absolute convergence over `k ∈ ℤ` for Laurent series with a pole at `0`.
+- `LaurentEvalZ.lean`: `LEvZ f s v`, evaluation of Laurent series with a pole at `0` (`s ≠ 0`):
+  the value `lev s f = Σ_{k∈ℤ} coeff_k f·s^k`, closed under ring operations, finite sums and
+  products, determinants, `X^n` (`n ∈ ℤ`) and Gaussian binomials.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -280,6 +283,16 @@ RogersRamanujan, never `MockTheta`.
 - `ThetaCount.lean`, `ThetaKron.lean`: sums of products of unary theta series as lattice-point
   counts, and the kernel-checked comparison of counts by Kronecker substitution (`kron_sound`,
   `counts_eq_of_kron`): equal counts below the valence bound give equal forms.
+
+### Linear algebra (`QSeries/LinearAlgebra/`)
+
+- `TriangularRank.lean`: rows with distinct first nonzero positions are independent; the rank of
+  `M·G` for invertible `M` and `G` with such rows on a set `P` is `|P|`.
+- `SingularMinMax.lean`: one half of Courant–Fischer: `c‖x‖ ≤ ‖Tx‖` on a subspace of dimension
+  `j + 1` gives `c ≤ σ_j(T)` (Mathlib's `LinearMap.singularValues`).
+- `GramCert.lean`: certificates for lower bounds of singular values of complex matrices: rows
+  `z_κ·B_κ` with `|z_κ| ≥ 1`, a real approximation `B₀` of `B` with entrywise errors, test
+  vectors `V` and the strict diagonal dominance of `VᵀB₀ᵀB₀V − c²VᵀV`.
 
 ## Licence
 

@@ -524,3 +524,7 @@ public import MockTheta.M6Formal
 public import MockTheta.M6Eval
 public import MockTheta.M6Cor26
 public import MockTheta.N4P90
+public import MockTheta.N3M26d
+public import MockTheta.N3M26dCert
+public import MockTheta.N3M26dFinal
+public import MockTheta.N3M30c
