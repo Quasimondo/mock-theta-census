@@ -1042,7 +1042,7 @@ open Classical in
 /-- **Theorem 268 (4)**, the general lifting criterion. The hypothesis `gcd(Q_r, 1 + 4u^r) = 1`
 of the paper is not needed. -/
 theorem zf_thm268_4 {p a r : ℕ} (hp : p.Prime) (hp7 : 7 ≤ p) (hr : ¬ p ∣ r) (hrodd : Odd r)
-    (hr3 : 3 ≤ r) {ζ ζr ζp : ℂ} (hζm : IsPrimitiveRoot ζ (p ^ a * r))
+    (hr3 : 1 ≤ r) {ζ ζr ζp : ℂ} (hζm : IsPrimitiveRoot ζ (p ^ a * r))
     (hζr : IsPrimitiveRoot ζr r) (hζp : ζp ^ p ^ a = 1) (hζ : ζ = ζr * ζp) (hpP : zf_inP 𝔓 p)
     (h1 : IsCoprime (zf_Q r (zf_psi 𝔓 (zf_lift (zf_root_int hrodd.pos hζr.pow_eq_one))))
       (X ^ r + 4))
@@ -1430,7 +1430,7 @@ theorem theorem268 :
     fun hp hp7 ha _ hζ D h1 h2 ↦ zf_thm268_3 hp hp7 ha hζ D h1 h2,
     fun hp hp7 ha _ hζ _ _ _ hz hw hy hw1 ↦ zf_M97_3 hp hp7 ha hζ hz hw hy hw1,
     fun 𝔓 _ _ _ _ hp hp7 hr hrodd hr3 _ _ _ hζm hζr hζp hζ hpP h1 hg ↦
-      zf_thm268_4 𝔓 hp hp7 hr hrodd hr3 hζm hζr hζp hζ hpP h1 hg⟩
+      zf_thm268_4 𝔓 hp hp7 hr hrodd (by omega) hζm hζr hζp hζ hpP h1 hg⟩
 
 end Thm268four
 
@@ -1645,6 +1645,41 @@ theorem zf_P334_3 {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2) {a : ℕ} (ha : 1 ≤
 
 end P334three
 
+
+section Thm267
+
+local notation "𝒪" => integralClosure ℤ ℂ
+
+lemma zf_Q_one {R : Type*} [CommRing R] (q : R) : zf_Q 1 q = 1 ∧ zf_Qs 1 q = 1 := by
+  constructor <;> simp [zf_Q, zf_Qs, zf_cQ]
+
+open Classical in
+/-- Theorem 267, case `p ≥ 7`: `Q_{pᵃ}` and `Q*_{pᵃ}` are coprime. -/
+theorem zf_thm267_7 {p a : ℕ} (hp : p.Prime) (hp7 : 7 ≤ p) {ζ : ℂ}
+    (hζ : IsPrimitiveRoot ζ (p ^ a)) : IsCoprime (zf_Q (p ^ a) ζ) (zf_Qs (p ^ a) ζ) := by
+  obtain ⟨𝔓, h𝔓, hpP⟩ := zf_exists_P hp
+  have hr : ¬ p ∣ 1 := fun h ↦ hp.one_lt.ne' (Nat.dvd_one.1 h)
+  have h := (zf_thm268_4 𝔓 hp hp7 hr odd_one le_rfl (ζp := ζ) (by rwa [mul_one])
+    IsPrimitiveRoot.one hζ.pow_eq_one (one_mul ζ).symm hpP
+    (by rw [(zf_Q_one _).1]; exact isCoprime_one_left)
+    (by rw [(zf_Q_one _).1, (zf_Q_one _).2, EuclideanDomain.gcd_one_left, natDegree_one]
+        simp)).1 (by norm_num)
+  rwa [mul_one] at h
+
+/-- Theorem 267, case `m = 3`: `Q_3 = Q*_3 = u + 1`. -/
+theorem zf_thm267_3 {ζ : ℂ} (hζ : IsPrimitiveRoot ζ 3) :
+    zf_Q 3 ζ = X + 1 ∧ zf_Qs 3 ζ = X + 1 := zf_Q3 hζ.pow_eq_one
+
+/-- Theorem 267, case `m = 5`: `Q_5 = Q*_5 = (u − η)(u − η⁻¹)`. -/
+theorem zf_thm267_5 {ζ : ℂ} (hζ : IsPrimitiveRoot ζ 5) :
+    zf_Q 5 ζ = (X - C (ζ ^ 3)) * (X - C (ζ ^ 3)⁻¹) ∧
+      zf_Qs 5 ζ = (X - C (ζ ^ 3)) * (X - C (ζ ^ 3)⁻¹) := by
+  have h : (ζ ^ 3)⁻¹ = ζ ^ 2 := by
+    refine inv_eq_of_mul_eq_one_left ?_
+    rw [← pow_add]; exact hζ.pow_eq_one
+  rw [h]; exact zf_Q5 hζ
+
+end Thm267
 
 section LemmaP334
 
