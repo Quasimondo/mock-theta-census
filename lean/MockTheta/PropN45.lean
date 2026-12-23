@@ -22,7 +22,7 @@ AxiomMath/RogersRamanujan at base `q²`). (N5): `(−q;q)ₙ = (q²;q²)ₙ/(q;q
 `1/(q^{2n+2};q²)∞ = Σⱼ q^{(2n+2)j}/(q²;q²)ⱼ`.
 
 Everything is in `K⸨X⸩` with the `X`-adic topology; the double sums are unordered sums over
-`ℤ × ℕ` and `ℕ × ℕ`. (N3) needs identities (I), (II) of v2, which are not formalised.
+`ℤ × ℕ` and `ℕ × ℕ`. (N3), with identities (I), (II) of v2, is in `MockTheta/K2N3.lean`.
 -/
 
 open Finset Filter WithZero
