@@ -4322,11 +4322,12 @@
    "v": 145,
    "kind": "Theorem",
    "label": "142",
-   "status": "proved",
+   "status": "partial",
    "parts": {
     "a": "proved",
+    "a, b, and the collapse in c": "proved",
     "b": "proved",
-    "c": "proved"
+    "c, the collapse": "proved"
    },
    "decls": [
     {
@@ -4347,7 +4348,7 @@
     },
     {
      "name": "MockTheta.V152.theorem142_c",
-     "part": "c",
+     "part": "c, the collapse",
      "status": "proved",
      "file": "lean/MockTheta/K145T142b.lean",
      "line": 338,
@@ -4355,12 +4356,17 @@
     },
     {
      "name": "MockTheta.V152.theorem142",
-     "part": null,
+     "part": "a, b, and the collapse in c",
      "status": "proved",
      "file": "lean/MockTheta/K145T142b.lean",
      "line": 354,
      "scope": "**Theorem 142** (v145), whole: (a) the finitized characters of `M(3, 4)` are finite products (`theorem142_a`); (b) `(Q)∞Z_ℓ` and `(Q)∞ζ_ℓ` are characters of `M(4, 7)` (`theorem142_b`); (c) the collapse `R_{3,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ`, `R^{(3)}_{3,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ` (`theorem142_c`)."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -7032,10 +7038,11 @@
    "v": 190,
    "kind": "Lemma",
    "label": "P194",
-   "status": "proved",
+   "status": "partial",
    "parts": {
-    "a": "proved",
     "a for ray contours, b and c": "proved",
+    "a in the slit plane, b and c": "proved",
+    "a, for contours in the slit plane": "proved",
     "a, for ray contours joined by a C¹ path": "proved",
     "b": "proved",
     "c": "proved"
@@ -7059,7 +7066,7 @@
     },
     {
      "name": "MockTheta.N1.lemmaP194_a_gen",
-     "part": "a",
+     "part": "a, for contours in the slit plane",
      "status": "proved",
      "file": "lean/MockTheta/N1P194.lean",
      "line": 369,
@@ -7067,7 +7074,7 @@
     },
     {
      "name": "MockTheta.N1.lemmaP194",
-     "part": null,
+     "part": "a in the slit plane, b and c",
      "status": "proved",
      "file": "lean/MockTheta/N1P194.lean",
      "line": 384,
@@ -7089,6 +7096,11 @@
      "line": 247,
      "scope": "**Lemma P194** of v190, the whole lemma."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
