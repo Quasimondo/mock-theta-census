@@ -926,17 +926,17 @@ E(z)\sum_{\rho=1}^{k}C_{\ell,\rho}\,G_{r,\rho}(z)=(z^{r-1}-z^{-r-1})\,B_\beta(z)
 \begin{proof}
 In this proof exponents of $Q$ are in $\frac1{4Kp'}\Z$, and $S(c)=\sum_{t\in\Z}Q^{(2Kp't+c)^2/(4Kp')}$ for an integer $c$; $S(-c)=S(c)=S(c+2Kp')$.
 
-\emph{The series $B_\beta$.} Put $M=m+1$. Then $b_\beta(m)\ne0$ exactly for $M=p't+\varepsilon\ell$ with $t\in\Z$, $\varepsilon=\pm1$, and then
+\emph{The series $B_\beta$.} Put $\bar m=m+1$. Then $b_\beta(m)\ne0$ exactly for $\bar m=p't+\varepsilon\ell$ with $t\in\Z$, $\varepsilon=\pm1$, and then
 \[
-b_\beta(m)=\varepsilon\,(-1)^t\,Q^{(M^2-\ell^2)/(2p')+(\ell-1)/2}.
+b_\beta(m)=\varepsilon\,(-1)^t\,Q^{(\bar m^2-\ell^2)/(2p')+(\ell-1)/2}.
 \]
-Indeed $m(m+2)=M^2-1$ and $((p'-2)^2-(p'-2\ell)^2)/(8p')=(\ell-1)/2+(1-\ell^2)/(2p')$; for $M=p't+\ell$, $\lfloor m/p'\rfloor=t$, and for $M=p't-\ell$, $m=p'(t-1)+(p'-\ell-1)$ and $\lfloor m/p'\rfloor=t-1$. The exponent is $t(p't+2\varepsilon\ell)/2+(\ell-1)/2$, a non-negative half-integer because $2\ell<p'$.
+Indeed $m(m+2)=\bar m^2-1$ and $((p'-2)^2-(p'-2\ell)^2)/(8p')=(\ell-1)/2+(1-\ell^2)/(2p')$; for $\bar m=p't+\ell$, $\lfloor m/p'\rfloor=t$, and for $\bar m=p't-\ell$, $m=p'(t-1)+(p'-\ell-1)$ and $\lfloor m/p'\rfloor=t-1$. The exponent is $t(p't+2\varepsilon\ell)/2+(\ell-1)/2$, a non-negative half-integer because $2\ell<p'$.
 
-\emph{The right side.} The coefficient of $z^d$ in $-z^{-1}J(z)B_\beta(z)$ is the sum over $n-M=d$ of $-(-1)^nQ^{n^2/2}b_\beta(M-1)$. For $n=d+M$,
+\emph{The right side.} The coefficient of $z^d$ in $-z^{-1}J(z)B_\beta(z)$ is the sum over $n-\bar m=d$ of $-(-1)^nQ^{n^2/2}b_\beta(\bar m-1)$. For $n=d+\bar m$,
 \[
-\frac{n^2}2+\frac{M^2}{2p'}=\frac{d^2}{4K}+\frac{(p'd+2KM)^2}{4Kp'},\qquad(-1)^{n+t}=(-1)^{d+(p'+1)t+\varepsilon\ell}=(-1)^{d+\ell},
+\frac{n^2}2+\frac{\bar m^2}{2p'}=\frac{d^2}{4K}+\frac{(p'd+2K\bar m)^2}{4Kp'},\qquad(-1)^{n+t}=(-1)^{d+(p'+1)t+\varepsilon\ell}=(-1)^{d+\ell},
 \]
-and $p'd+2KM=2Kp't+(p'd+2K\varepsilon\ell)$. So the coefficient is
+and $p'd+2K\bar m=2Kp't+(p'd+2K\varepsilon\ell)$. So the coefficient is
 \[
 R_d=-(-1)^{d+\ell}\,Q^{(\ell-1)/2-\ell^2/(2p')+d^2/(4K)}\,\bigl(S(p'd+2K\ell)-S(p'd-2K\ell)\bigr).
 \]
@@ -952,7 +952,7 @@ e=\frac{\ell-1}2-\frac{\ell^2}{2p'}+\frac{(\rho-2Kj)^2}{4K}+\frac{(p'\rho-2K\ell
 \emph{The consequence.} Divide by $\Qi$, multiply by $E(z)(z^{-r}-z^{r})$ and use \eqref{eq:J}; $-z^{-1}(z^{-r}-z^{r})=z^{r-1}-z^{-r-1}$.
 \end{proof}
 
-In the coordinates $(d,c)=(n-M,\,p'n+M)$ the form $n^2/2+M^2/(2p')$ is $d^2/(4K)+c^2/(4Kp')$: the first part is the exponent of the series $\vartheta_{\pm\rho}$, the second that of the numerators $N(\rho,2\ell)$. No identity between characters is used.
+In the coordinates $(d,c)=(n-\bar m,\,p'n+\bar m)$ the form $n^2/2+\bar m^2/(2p')$ is $d^2/(4K)+c^2/(4Kp')$: the first part is the exponent of the series $\vartheta_{\pm\rho}$, the second that of the numerators $N(\rho,2\ell)$. No identity between characters is used.
 
 \subsection{The rows as double sums}
 
@@ -1263,7 +1263,7 @@ and $R_{-1}=0$, $w_{-1}=0$. The sum $S_c(\rho')$ converges by Lemma \ref{lem:V} 
 \end{lemma}
 
 \begin{proof}
-(i) With $M=m+1$, $b_\beta(m)=\varepsilon(-1)^tQ^{(M^2-\ell^2)/(2p')+(\ell-1)/2}$ for $M=p't+\varepsilon\ell$, and $0$ otherwise (proof of Lemma \ref{lem:theta2}). $M\to-M$ changes $\varepsilon$; $M\to M+p'$ changes $t$ by $1$ and the exponent by $M+p'/2$.
+(i) With $\bar m=m+1$, $b_\beta(m)=\varepsilon(-1)^tQ^{(\bar m^2-\ell^2)/(2p')+(\ell-1)/2}$ for $\bar m=p't+\varepsilon\ell$, and $0$ otherwise (proof of Lemma \ref{lem:theta2}). $\bar m\to-\bar m$ changes $\varepsilon$; $\bar m\to \bar m+p'$ changes $t$ by $1$ and the exponent by $\bar m+p'/2$.
 
 (ii) The coefficient of $z^{K-\rho-2Ki}$ in $\vartheta_{K-\rho}$ is $Q^{Ki^2-(K-\rho)i}$, and in $\mathfrak q^\rho z^{-K}\vartheta_{-\rho}(z/\mathfrak q)$ the term $j=i-1$ has the same power of $z$ and the coefficient $\mathfrak q^\rho\,Q^{Kj^2+\rho j}\,\mathfrak q^{\rho+2Kj}=Q^{Kj^2+Kj+\rho j+\rho}$, which is the same. In the same way $\vartheta_{-(K-\rho)}(z)=\mathfrak q^\rho z^{-K}\vartheta_\rho(z/\mathfrak q)$ (term by term in $j$: $Q^{Kj^2-\rho j}\,\mathfrak q^{-\rho+2Kj}\,\mathfrak q^\rho=Q^{Kj^2+(K-\rho)j}$).
 
@@ -1311,7 +1311,7 @@ For integers $m$ and $a$ let
 \end{lemma}
 
 \begin{proof}
-(i) By Lemma \ref{lem:raised} (i), $b_\beta(p'-2-m)=-Q^{-m-1+p'/2}\,b_\beta(-m-2)=Q^{-m-1+p'/2}\,b_\beta(m)$, and $\mathfrak q^{-(p'-2-m)}Q^{-m-1+p'/2}=\mathfrak q^{-m}$. For $0\le m\le p'-2$, $M=m+1$ is $\ell$ or $p'-\ell$ if $b_\beta(m)\ne0$: with $t=0$, $\varepsilon=1$ and exponent $(\ell-1)/2=m/2$, or with $t=1$, $\varepsilon=-1$ and exponent $(p'-2\ell)/2+(\ell-1)/2=m/2$.
+(i) By Lemma \ref{lem:raised} (i), $b_\beta(p'-2-m)=-Q^{-m-1+p'/2}\,b_\beta(-m-2)=Q^{-m-1+p'/2}\,b_\beta(m)$, and $\mathfrak q^{-(p'-2-m)}Q^{-m-1+p'/2}=\mathfrak q^{-m}$. For $0\le m\le p'-2$, $\bar m=m+1$ is $\ell$ or $p'-\ell$ if $b_\beta(m)\ne0$: with $t=0$, $\varepsilon=1$ and exponent $(\ell-1)/2=m/2$, or with $t=1$, $\varepsilon=-1$ and exponent $(p'-2\ell)/2+(\ell-1)/2=m/2$.
 
 (ii) By Lemma \ref{lem:raised} (i), $\mathcal W(a)=\mathfrak q^{-a}\sum_n\gamma_n\mathfrak q^n\bigl(b_\beta(n+a)-b_\beta(n-a-2)\bigr)$, which is $2\Nm_{(p'-2a,\beta)}$ by Lemma \ref{lem:fold} with $j=a$.
 
