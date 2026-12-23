@@ -34,7 +34,7 @@
 \title[Negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen]{The negative coefficients of the $q$-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for every $k$}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 23 December 2026. Sections 1 to 5 are written; Sections 6 to 10 are not yet in this file.}
+\date{23 December 2026}
 \subjclass[2020]{Primary 11F27; Secondary 11F37, 33D15, 05A30}
 \keywords{Maass forms, $q$-hypergeometric series, indefinite theta series, Hecke-type double sums, Bailey pairs, $q$-Hermite polynomials}
 
@@ -1692,11 +1692,11 @@ Since $(1-B^{n-t+1})\qbin n{t-1}=(1-B^t)\qbin nt$ and $\qbin nt-\qbin{n-1}{t-1}=
 
 (iii) Let $\Psi(x,y)=\sum_{r\ge1}\widetilde\omega_r(x)\,y^{r-1}$. By (ii), $(1-y/x)(1-yx/Q)\,\Psi(x,y)=1-y\,(x/Q-Q/x)\,\Psi(x/Q,y)$. At $x=Q^{-i}$ the factors are $(1-yQ^i)(1-yQ^{-i-1})$ and $Q^{-i-1}(1-Q^{2i+2})$, so, iterating from $x=1$,
 \[
-T(y):=\Psi(1,y)=\sum_{n\ge0}T_n(y),\qquad T_n(y)=\frac{(-y)^n\,Q^{-n(n+1)/2}\,(Q^2;Q^2)_n}{(y;Q)_{n+1}\,\prod_{i=1}^{n+1}(1-yQ^{-i})}.
+\Xi(y):=\Psi(1,y)=\sum_{n\ge0}\Xi_n(y),\qquad \Xi_n(y)=\frac{(-y)^n\,Q^{-n(n+1)/2}\,(Q^2;Q^2)_n}{(y;Q)_{n+1}\,\prod_{i=1}^{n+1}(1-yQ^{-i})}.
 \]
-Let $t_n=(-y)^nQ^{-n(n+1)/2}(Q^2;Q^2)_{n-1}/\bigl((y;Q)_n\prod_{i=1}^{n}(1-yQ^{-i})\bigr)$ for $n\ge1$. Then $T_n(y)-Qy\,T_{n-1}(Qy)=t_n-t_{n+1}$ for $n\ge1$: with the common factor $(-y)^nQ^{-n(n+1)/2}(Q^2;Q^2)_{n-1}/\bigl((y;Q)_{n+1}\prod_{i=1}^{n+1}(1-yQ^{-i})\bigr)$ taken out, the left side is $(1-Q^{2n})+Q^{2n}(1-yQ^{-n})(1-yQ^{-n-1})$ and the right side is $(1-yQ^{n})(1-yQ^{-n-1})+yQ^{-n-1}(1-Q^{2n})$; both are $1-yQ^n-yQ^{n-1}+y^2/Q$. The $t_n$ tend to $0$ in the $y$-adic sense, so
+Let $\xi_n=(-y)^nQ^{-n(n+1)/2}(Q^2;Q^2)_{n-1}/\bigl((y;Q)_n\prod_{i=1}^{n}(1-yQ^{-i})\bigr)$ for $n\ge1$. Then $\Xi_n(y)-Qy\,\Xi_{n-1}(Qy)=\xi_n-\xi_{n+1}$ for $n\ge1$: with the common factor $(-y)^nQ^{-n(n+1)/2}(Q^2;Q^2)_{n-1}/\bigl((y;Q)_{n+1}\prod_{i=1}^{n+1}(1-yQ^{-i})\bigr)$ taken out, the left side is $(1-Q^{2n})+Q^{2n}(1-yQ^{-n})(1-yQ^{-n-1})$ and the right side is $(1-yQ^{n})(1-yQ^{-n-1})+yQ^{-n-1}(1-Q^{2n})$; both are $1-yQ^n-yQ^{n-1}+y^2/Q$. The $\xi_n$ tend to $0$ in the $y$-adic sense, so
 \[
-T(y)-Qy\,T(Qy)=T_0(y)+t_1=\frac{1-y/Q}{(1-y)(1-y/Q)}=\frac1{1-y}.
+\Xi(y)-Qy\,\Xi(Qy)=\Xi_0(y)+\xi_1=\frac{1-y/Q}{(1-y)(1-y/Q)}=\frac1{1-y}.
 \]
 Since $\tilde\gamma_{n+1}=1+Q^n\tilde\gamma_n$, the series $\sum_{r\ge1}\tilde\gamma_ry^{r-1}=\widetilde L(y)/y$ satisfies the same equation, and the equation determines the coefficients one after the other.
 \end{proof}
@@ -1771,7 +1771,7 @@ which is the theorem for $k=1$. \qed
 \end{remark}
 
 \subsection{Proof of Proposition \ref{prop:maass2}}
-Let $M=4k+3$, and for $\lambda,\mu\in\Q^2$ let $\mathsf Q(\lambda)=p\lambda_1^2-p'\lambda_2^2$ and $\mathsf B(\lambda,\mu)=2p\lambda_1\mu_1-2p'\lambda_2\mu_2$; this is the quadratic form of $A=\mathrm{diag}(M+1,1-M)$ in \cite[Section 3.1]{BLR}. Let $a=(\alpha/(2p),\beta/(2p'))$ and $b=(1/(4p),1/(4p'))$; for $\alpha=2k$ and for $\alpha=0$ these are the vectors of $F_2$ and of $F_4$ in the proof of \cite[Theorem 1.1]{BLR}. For $\lambda=a+(n,\nu)$ we have $\lambda=(X/(2p),Y/(2p'))$, so
+For $\lambda,\mu\in\Q^2$ let $\mathsf Q(\lambda)=p\lambda_1^2-p'\lambda_2^2$ and $\mathsf B(\lambda,\mu)=2p\lambda_1\mu_1-2p'\lambda_2\mu_2$; this is the quadratic form of \cite[Section 3.1]{BLR} for the value $4k+3$ of the parameter of that paper, which is $2p-1=2p'+1$. Let $a=(\alpha/(2p),\beta/(2p'))$ and $b=(1/(4p),1/(4p'))$; for $\alpha=2k$ and for $\alpha=0$ these are the vectors of $F_2$ and of $F_4$ in the proof of \cite[Theorem 1.1]{BLR}. For $\lambda=a+(n,\nu)$ we have $\lambda=(X/(2p),Y/(2p'))$, so
 \[
 \mathsf Q(\lambda)=\frac{X^2}{4p}-\frac{Y^2}{4p'}=2c+2\Bigl(\frac{X^2}{8p}-\frac{Y^2}{8p'}-c\Bigr),\qquad e^{2\pi i\mathsf B(\lambda,b)}=e^{\pi i(\lambda_1-\lambda_2)}=(-1)^{n+\nu}\,e^{2\pi i\mathsf B(a,b)} .
 \]
@@ -1781,9 +1781,9 @@ e^{-2\pi i\mathsf B(a,b)}\,\Phi_{a,b}(\tau)=\pm\,y^{1/2}\sum_{(n,\nu)}(-1)^{n+\n
 \]
 the sum over the points of the two cones, with one sign for both. The terms with $\mathsf Q(\lambda)>0$ are those of the first cone, and $\sum(-1)^{n+\nu}q^{\mathsf Q(\lambda)}$ over it is $q^{2c}\Np_{(\alpha,\beta)}(q^2)$; the others are those of the second cone, and $\sum(-1)^{n+\nu}Q^{-\mathsf Q(\lambda)}$ over it is $Q^{-2c}\Nm_{(\alpha,\beta)}(Q^2)$.
 
-$\Phi_{a,b}$ is a Maass form by the criterion \cite[Theorem 1.2]{BLR}, whose hypotheses hold for every pair $(\alpha,\beta)$ (in \cite{BLR} they are verified for $\alpha=2k$ and $\alpha=0$). Let $\gamma_M=\bigl(\begin{smallmatrix}M&M-1\\M+1&M\end{smallmatrix}\bigr)$ and $\lambda^*=(-\lambda_1,\lambda_2)$. Since $M=2p-1=2p'+1$, $pa_1=\alpha/2$ and $p'a_2=\beta/2$,
+$\Phi_{a,b}$ is a Maass form by the criterion \cite[Theorem 1.2]{BLR}, whose hypotheses hold for every pair $(\alpha,\beta)$ (in \cite{BLR} they are verified for $\alpha=2k$ and $\alpha=0$). Let $\gamma=\bigl(\begin{smallmatrix}2p-1&2p'\\2p&2p'+1\end{smallmatrix}\bigr)$, the matrix of \cite[(2.8)]{BLR} for this parameter, and $\lambda^*=(-\lambda_1,\lambda_2)$. Since $pa_1=\alpha/2$ and $p'a_2=\beta/2$,
 \[
-\gamma_Ma=a^*+(\alpha+\beta)(1,1),\quad \gamma_Ma^*=a+(\beta-\alpha)(1,1),\quad \gamma_Mb=b^*+(1,1),\quad \gamma_Mb^*=b,
+\gamma a=a^*+(\alpha+\beta)(1,1),\quad \gamma a^*=a+(\beta-\alpha)(1,1),\quad \gamma b=b^*+(1,1),\quad \gamma b^*=b,
 \]
 and $\mathsf B(\,\cdot\,,(1,1))$ is integral on $a$, on $a^*$ and on $\Z^2$. Moreover $a\ne0$, and $a_1\pm a_2=(p'\alpha\pm p\beta)/(2pp')$ is not an integer, because $0<|p'\alpha\pm p\beta|<2pp'$ ($p'\alpha=\pm p\beta$ would give $p\mid\alpha$, so $\alpha=0$ and $\beta=0$; and $p'\alpha+p\beta\le2kp'+(2k-1)p$). This is the second alternative of \cite[Theorem 1.2]{BLR}. In that case its proof gives $2\widehat\Phi_{a,b}=\Phi_{a,b}+\Phi_{a^*,b^*}$ for the completed function $\widehat\Phi_{a,b}$ of \cite[Theorem 2.4]{Zw}, which is an eigenfunction of the Laplace operator with eigenvalue $1/4$ and transforms like a Maass form on a congruence subgroup (with a multiplier); and $\Phi_{a^*,b^*}=\Phi_{a,b}$ term by term, because $\lambda\mapsto\lambda^*$ maps $a+\Z^2$ onto $a^*+\Z^2$ and preserves $\mathsf Q$, the two weights and $\mathsf B(\lambda,b)=\mathsf B(\lambda^*,b^*)$.
 

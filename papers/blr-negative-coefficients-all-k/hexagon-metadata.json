@@ -1,0 +1,60 @@
+{
+  "title": "The negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for every k",
+  "abstract": "Bringmann, Lovejoy and Rolen attached Maass cusp forms of eigenvalue $1/4$ to four families $F_j(k,\\ell;q)$ of $q$-hypergeometric series, whose coefficients are the positive Fourier coefficients of the forms, and asked for $q$-hypergeometric interpretations of the negative coefficients and for their relation to the series under $q\\mapsto1/q$. For $k=1$ and the families $F_1$, $F_3$ an earlier paper gave the negative coefficients as two double sums. Here we treat every $k\\ge1$ and all four families. We define an algebraic operation on the series, the rule: read the summand at $q=1/Q$ and replace the divergent sum over the last index by the value of a linear functional. The functional is determined by a three-term relation and two power series, and these are the two double sums of $k=1$. We prove that the rule, applied to the series of positive coefficients, gives the series of negative coefficients, for every $k$ and every component of the vector of Maass forms that contains the forms of $F_1$ and $F_3$; for the components that are not in the original families we first give $q$-hypergeometric series for the positive coefficients. For $F_2$ and $F_4$ the same holds with a two-term relation and with Ramanujan's functions $\\sigma^*(Q^2)$ and $\\sigma(-Q)$ as the two power series. All these statements are identities of formal power series between multiple sums and Hecke-type sums over a cone, and their proofs use formal power series only. Apart from the two Bailey pairs of Bringmann, Lovejoy and Rolen, which enter on the positive side, the identities are formalised in Lean 4.",
+  "subject": "math.NT",
+  "crossListSubjects": [],
+  "mscCodes": [
+    "11F27",
+    "11F37",
+    "33D15",
+    "05A30"
+  ],
+  "authorshipMode": "mixed",
+  "authors": [
+    {
+      "name": "Mario Klingemann"
+    }
+  ],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Mario Klingemann",
+  "humanUnderstanding": "some",
+  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. It continues the paper hexagon:2612.04997 on the case k = 1. The statements were found there numerically and proved by Claude Fable 5.2 (Anthropic) in the repository addenda v105, v128, v143 to v153 and v195 to v204 (December 2026), and the same model wrote this paper from them. Claude Opus 5.5 (Anthropic) rechecked each addendum with programs of its own and proofread every section of the paper, again with its own programs. Gemini Neon (Google) ran adversarial tests of the addenda. A separate session of Claude Opus 5.5 read the cited literature from the page images and answered numbered reading requests; what the paper quotes from the literature rests on those readings. A further AI session formalised the identities in Lean 4 with Mathlib (folder lean/ of the repository). The author directed the work and moved material between the sessions. The proofs have not been checked by a human mathematician.",
+  "correctnessConfirmed": true,
+  "communityInterestConfirmed": true,
+  "citationsConfirmed": true,
+  "license": "CC BY 4.0",
+  "rightsConfirmed": true,
+  "comments": "44 pages. Ancillary files: seven verification programs (Python 3, no packages) and their logs. Lean 4 formalisation: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.V105.corollary9, MockTheta.V152.corollary28, MockTheta.V152.corollary63_whole, MockTheta.V152.theorem214_whole)",
+  "tags": [
+    "Maass forms",
+    "q-hypergeometric series",
+    "indefinite theta series",
+    "Hecke-type double sums",
+    "Bailey pairs",
+    "q-Hermite polynomials",
+    "Andrews-Gordon identities",
+    "Lean 4"
+  ],
+  "aiSystems": [
+    {
+      "provider": "Anthropic",
+      "name": "Claude Fable",
+      "version": "5.2"
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Claude Opus",
+      "version": "5.5"
+    },
+    {
+      "provider": "Google",
+      "name": "Gemini",
+      "version": "Neon"
+    },
+    {
+      "provider": "Lean FRO",
+      "name": "Lean 4 with Mathlib",
+      "version": "4.36.0"
+    }
+  ]
+}
