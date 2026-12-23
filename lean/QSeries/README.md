@@ -182,6 +182,12 @@ RogersRamanujan, never `MockTheta`.
 - `RootOfUnityLower.lean`: `‖(Q; Q)∞‖ ≥ exp(−π²/(6m²t) + C_m log(1 − e^{−t}))` for `Q = ζe^{−t}`,
   `ζ` a primitive `m`-th root of unity (`norm_qPochhammerInf_self_ge`), the counterpart of
   `log_norm_qPochhammerInf_le`.
+- `EulerSwap.lean`: in a complete normed field, `‖p‖, ‖r‖, ‖x‖ < 1`, `‖t‖ ≤ 1`, the interchange
+  of Euler's two expansions `Σ_i xⁱ(ytⁱ; r)_∞/(p; p)_i = Σ_k (−1)ᵏr^{k(k−1)/2}yᵏ/((r; r)_k
+  (xtᵏ; p)_∞)` (`exists_hasSum_euler_swap`; the rearrangement behind Watson's relations for the
+  fifth-order mock theta functions); `(a; q)_∞ = (a; q²)_∞(aq; q²)_∞`,
+  `(a; q)_∞(−a; q)_∞ = (a²; q²)_∞`, `(q; q)_∞ ≠ 0`, `(−q; q)_∞ ≠ 0` for `‖q‖ < 1`; Gauss's
+  `1 + 2Σ_{n≥1}(−1)ⁿq^{n²} = (q; q)_∞/(−q; q)_∞` over `ℂ` (`theta4_eq_qPochhammerInf_div`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 

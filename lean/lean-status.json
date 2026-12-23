@@ -10573,11 +10573,38 @@
    "label": "101",
    "status": "partial",
    "parts": {
+    "a": "proved",
+    "a and b, given Lemma P315": "proved",
     "a and b, given Lemma P315, Watson's relations": "proved",
     "a, given Watson's relations": "proved",
+    "b, given Lemma P315": "proved",
     "b, given Lemma P315, Watson's relations": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N12.n12_c101_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N12C101.lean",
+     "line": 62,
+     "scope": "**Corollary 101 (a)** (v236): at every primitive root of unity `ζ = e(h/m)` of odd order `m`, `φ₀(−ζ²)` and `φ₁(−ζ²)` terminate at `n = (m − 1)/2` and `φ₀(−ζ²) = ½f₀(ζ) = (ψ₀)_{[m]}(ζ)`, `φ₁(−ζ²) = −(ζ/2)f₁(ζ) = −ζ(ψ₁)_{[m]}(ζ)`."
+    },
+    {
+     "name": "MockTheta.N12.n12_c101_b",
+     "part": "b, given Lemma P315",
+     "status": "proved",
+     "file": "lean/MockTheta/N12C101.lean",
+     "line": 85,
+     "scope": "**Corollary 101 (b)** (v236), given Lemma P315 (c): for `5 | m`, `ζ = e(h/m)`, `ω = ζ²`: if `h ≡ ±1 (mod 5)`, `F₀(rω) → 1 − (ψ₀)_{[m]}(ζ) = 1 − φ₀(−ω)` and `χ₀(rω) → 2 − 3(ψ₀)_{[m]}(ζ) = 2 − 3φ₀(−ω)`; if `h ≡ ±2 (mod 5)`, `F₁(rω) → −ζ⁻¹(ψ₁)_{[m]}(ζ) = ω⁻¹φ₁(−ω)` and `χ₁(rω) → −3ζ⁻¹(ψ₁)_{[m]}(ζ) = 3ω⁻¹φ₁(−ω)`, as `r → 1⁻`."
+    },
+    {
+     "name": "MockTheta.N12.n12_c101",
+     "part": "a and b, given Lemma P315",
+     "status": "proved",
+     "file": "lean/MockTheta/N12C101.lean",
+     "line": 115,
+     "scope": "**Corollary 101** (v236), (a) and (b), given Lemma P315 (c): the statements of `n12_c101_a` and `n12_c101_b`."
+    },
     {
      "name": "MockTheta.N9.n9_c101_a",
      "part": "a, given Watson's relations",

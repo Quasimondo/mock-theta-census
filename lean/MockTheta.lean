@@ -565,3 +565,5 @@ public import MockTheta.N10P366
 public import MockTheta.N10Cor138
 public import MockTheta.N10P368
 public import MockTheta.N10M113
+public import MockTheta.N12Watson
+public import MockTheta.N12C101
