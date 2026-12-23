@@ -10,7 +10,9 @@ import Mathlib.Tactic
 If `Σ_{i∈ℤ} aᵢzⁱ = 0` for every `z` on a circle `|z| = R > 0`, and `Σ_i ‖aᵢ‖Rⁱ < ∞`, then every
 `aᵢ = 0` (`laurent_coeff_eq_zero`); so two such Laurent series that agree on the circle have the
 same coefficients (`laurent_coeff_eq`). The proof integrates `Σ_i aᵢz^{i−n−1}` over the circle,
-term by term.
+term by term. For power series: two series `Σ_{n≥0} aₙzⁿ`, `Σ_{n≥0} bₙzⁿ` with `Σ‖aₙ‖rⁿ`,
+`Σ‖bₙ‖rⁿ < ∞` that agree on the circle `|z| = r > 0` (`powerSeries_coeff_eq`), or on the punctured
+disc `0 < |z| ≤ r` (`powerSeries_coeff_eq_of_punctured`), have the same coefficients.
 -/
 
 @[expose] public section
@@ -83,5 +85,48 @@ theorem laurent_coeff_eq {a b : ℤ → ℂ} {R : ℝ} (hR : 0 < R)
       obtain ⟨s, h1, h2⟩ := h z hz
       simpa [sub_mul] using h1.sub h2) n
   exact sub_eq_zero.mp hd
+
+/-- A power series as a Laurent series: `aᵢ` for `i ≥ 0`, `0` for `i < 0`. -/
+noncomputable def natExt (a : ℕ → ℂ) (i : ℤ) : ℂ := if 0 ≤ i then a i.toNat else 0
+
+lemma natExt_natCast (a : ℕ → ℂ) (n : ℕ) : natExt a n = a n := by simp [natExt]
+
+lemma eq_zero_of_notMem_range_natCast {M : Type*} [Zero M] {f : ℤ → M}
+    (hf : ∀ i < 0, f i = 0) : ∀ i ∉ Set.range ((↑) : ℕ → ℤ), f i = 0 := fun i hr ↦
+  hf i (by by_contra h; exact hr ⟨i.toNat, by omega⟩)
+
+lemma hasSum_natExt_iff (a : ℕ → ℂ) (z : ℂ) (s : ℂ) :
+    HasSum (fun i : ℤ ↦ natExt a i * z ^ i) s ↔ HasSum (fun n : ℕ ↦ a n * z ^ n) s := by
+  rw [← (Nat.cast_injective (R := ℤ)).hasSum_iff (eq_zero_of_notMem_range_natCast fun i hi ↦ by
+    simp [natExt, not_le.mpr hi])]
+  simp only [Function.comp_def, natExt_natCast, zpow_natCast]
+
+lemma summable_natExt_iff (a : ℕ → ℂ) (r : ℝ) :
+    Summable (fun i : ℤ ↦ ‖natExt a i‖ * r ^ i) ↔ Summable (fun n : ℕ ↦ ‖a n‖ * r ^ n) := by
+  rw [← (Nat.cast_injective (R := ℤ)).summable_iff (eq_zero_of_notMem_range_natCast fun i hi ↦ by
+    simp [natExt, not_le.mpr hi])]
+  simp only [Function.comp_def, natExt_natCast, zpow_natCast]
+
+/-- **Power series that agree on a circle** `|z| = r > 0`, both absolutely convergent there, have
+the same coefficients. -/
+theorem powerSeries_coeff_eq {a b : ℕ → ℂ} {r : ℝ} (hr : 0 < r)
+    (ha : Summable fun n ↦ ‖a n‖ * r ^ n) (hb : Summable fun n ↦ ‖b n‖ * r ^ n)
+    (h : ∀ z : ℂ, ‖z‖ = r → ∑' n, a n * z ^ n = ∑' n, b n * z ^ n) (n : ℕ) : a n = b n := by
+  have hs : ∀ (c : ℕ → ℂ), Summable (fun n ↦ ‖c n‖ * r ^ n) → ∀ z : ℂ, ‖z‖ = r →
+      Summable fun n ↦ c n * z ^ n := fun c hc z hz ↦
+    Summable.of_norm (hc.congr fun n ↦ by rw [norm_mul, norm_pow, hz])
+  have := laurent_coeff_eq (a := natExt a) (b := natExt b) hr ((summable_natExt_iff a r).mpr ha)
+    ((summable_natExt_iff b r).mpr hb) (fun z hz ↦ ⟨∑' n, a n * z ^ n,
+      (hasSum_natExt_iff a z _).mpr (hs a ha z hz).hasSum,
+      (hasSum_natExt_iff b z _).mpr (by rw [h z hz]; exact (hs b hb z hz).hasSum)⟩) n
+  simpa [natExt_natCast] using this
+
+/-- **Power series that agree on a punctured disc** `0 < |z| ≤ r`, both absolutely convergent at
+`|z| = r`, have the same coefficients. -/
+theorem powerSeries_coeff_eq_of_punctured {a b : ℕ → ℂ} {r : ℝ} (hr : 0 < r)
+    (ha : Summable fun n ↦ ‖a n‖ * r ^ n) (hb : Summable fun n ↦ ‖b n‖ * r ^ n)
+    (h : ∀ z : ℂ, 0 < ‖z‖ → ‖z‖ ≤ r → ∑' n, a n * z ^ n = ∑' n, b n * z ^ n) (n : ℕ) :
+    a n = b n :=
+  powerSeries_coeff_eq hr ha hb (fun z hz ↦ h z (hz ▸ hr) hz.le) n
 
 end QSeries.Analytic
