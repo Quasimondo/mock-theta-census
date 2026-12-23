@@ -426,3 +426,5 @@ public import MockTheta.T325
 public import MockTheta.T325b
 public import MockTheta.T325c
 public import MockTheta.Z2V205
+public import MockTheta.K2T155
+public import MockTheta.K2P124

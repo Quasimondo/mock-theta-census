@@ -112,6 +112,10 @@ RogersRamanujan, never `MockTheta`.
   the algebraic closure) and in the form of Rosengren–Schlosser (`macdonald_Cn_RS`).
 - `BaileyInversion.lean`: **Bailey inversion**: for any `β`, `(alpha a q β, β)` is a Bailey pair
   relative to `a` when `(q; q)_k ≠ 0` and `(aq; q)_k ≠ 0` for all `k` (`isBaileyPair_alpha`).
+- `ThetaPartialFractions.lean`: in `K⸨X⸩`, the partial fractions of `1/θ` (Kronecker, Lerch)
+  `Σ_{n∈ℤ} (−1)ⁿq^{n(n+1)/2}/(1 − zqⁿ) = (q; q)∞²/((z; q)∞(q/z; q)∞)` (`hasSum_inv_theta`), at
+  `z = −1` (`hasSum_inv_theta_neg_one`), `θ₄ = (q)∞/(−q)∞`, the Lambert series
+  `θ₄² = 1 + 4Σ_{n≥1}(−1)ⁿq^{n(n+1)/2}/(1 + qⁿ)` and `A(−1) = −½θ₄²` (`hasSum_appell_neg_one`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
