@@ -116,15 +116,15 @@ lemma n2_tendsto_vert (y c : ℝ) :
   rw [← h, intervalIntegral.integral_mul_const, neg_neg, mul_comm]
 
 /-- `V(Ψ) = Ψ(−1 + i) − ∫_{−∞}^{−1} g(x + i) dx = lim_{X→∞} Ψ(−X + i)`. -/
-def n2_V (A : ℂ) (n : ℝ) (j : ℕ) (Ψ : ℂ → ℂ) : ℂ :=
+def n2_VLim (A : ℂ) (n : ℝ) (j : ℕ) (Ψ : ℂ → ℂ) : ℂ :=
   Ψ (-1 + (1 : ℝ) * I) - ∫ x in Iic (-1 : ℝ), bI A n j (x + (1 : ℝ) * I)
 
 omit hn hΨ in
 lemma n2_V_sub (Ψ₁ Ψ₂ : ℂ → ℂ) :
-    n2_V A n j Ψ₁ - n2_V A n j Ψ₂ = Ψ₁ (-1 + (1 : ℝ) * I) - Ψ₂ (-1 + (1 : ℝ) * I) := by
-  simp only [n2_V]; ring
+    n2_VLim A n j Ψ₁ - n2_VLim A n j Ψ₂ = Ψ₁ (-1 + (1 : ℝ) * I) - Ψ₂ (-1 + (1 : ℝ) * I) := by
+  simp only [n2_VLim]; ring
 
-lemma n2_tendsto_V : Tendsto (fun X : ℝ ↦ Ψ (-X + (1 : ℝ) * I)) atTop (𝓝 (n2_V A n j Ψ)) := by
+lemma n2_tendsto_V : Tendsto (fun X : ℝ ↦ Ψ (-X + (1 : ℝ) * I)) atTop (𝓝 (n2_VLim A n j Ψ)) := by
   have hlim := intervalIntegral_tendsto_integral_Iic (-1)
     ((z7_integrableOn_ray A hn j one_ne_zero 1).mono_set (Iic_subset_Iic.2 (by norm_num)))
     tendsto_neg_atTop_atBot
@@ -166,12 +166,12 @@ lemma n2_F_sub_le {z : ℂ} (hzre : z.re ≤ -1) {X : ℝ} (hX : -X ≤ z.re) :
 
 /-- `|Ψ(z) − V(Ψ)| ≤ K|z|^j e^{n Re z}` for `Re z ≤ −1`. -/
 lemma n2_F_V_le {z : ℂ} (hzre : z.re ≤ -1) :
-    ‖Ψ z - n2_V A n j Ψ‖ ≤ n1_K A n j * ‖z‖ ^ j * Real.exp (n * z.re) := by
+    ‖Ψ z - n2_VLim A n j Ψ‖ ≤ n1_K A n j * ‖z‖ ^ j * Real.exp (n * z.re) := by
   set e : ℝ → ℂ := fun X ↦ (Ψ (-X + z.im * I) - Ψ (-X + (1 : ℝ) * I)) +
-    (Ψ (-X + (1 : ℝ) * I) - n2_V A n j Ψ)
+    (Ψ (-X + (1 : ℝ) * I) - n2_VLim A n j Ψ)
   have he : Tendsto e atTop (𝓝 0) := by
     have h := (n2_tendsto_vert A hn j hΨ z.im 1).add
-      ((n2_tendsto_V A hn j hΨ).sub_const (n2_V A n j Ψ))
+      ((n2_tendsto_V A hn j hΨ).sub_const (n2_VLim A n j Ψ))
     rw [sub_self, add_zero] at h
     exact h
   have hlim : Tendsto (fun X ↦ n1_K A n j * ‖z‖ ^ j * Real.exp (n * z.re) + ‖e X‖) atTop
@@ -180,7 +180,7 @@ lemma n2_F_V_le {z : ℂ} (hzre : z.re ≤ -1) :
   refine ge_of_tendsto hlim ?_
   filter_upwards [eventually_ge_atTop (-z.re)] with X hX
   have h1 := n2_F_sub_le A hn j hΨ hzre (X := X) (by linarith)
-  calc ‖Ψ z - n2_V A n j Ψ‖
+  calc ‖Ψ z - n2_VLim A n j Ψ‖
       = ‖(Ψ z - Ψ (-X + z.im * I)) + e X‖ := by simp only [e]; ring_nf
     _ ≤ _ := (norm_add_le _ _).trans (by gcongr)
 
@@ -188,9 +188,9 @@ lemma n2_F_V_le {z : ℂ} (hzre : z.re ≤ -1) :
 lemma n2_end_eq {γ γ' : ℝ → ℂ} (hγ : Continuous γ) {C : Set ℝ} (hC : C.Countable)
     (hd : ∀ s ∉ C, HasDerivAt γ (γ' s) s) (hre : Tendsto (fun s ↦ (γ s).re) atTop atBot)
     (hi : Integrable (fun s ↦ bI A n j (γ s) * γ' s)) {L : ℂ}
-    (hL : Tendsto (fun s ↦ Ψ (γ s)) atTop (𝓝 L)) : L = n2_V A n j Ψ := by
+    (hL : Tendsto (fun s ↦ Ψ (γ s)) atTop (𝓝 L)) : L = n2_VLim A n j Ψ := by
   by_contra hne
-  set ε := ‖L - n2_V A n j Ψ‖
+  set ε := ‖L - n2_VLim A n j Ψ‖
   have hε : 0 < ε := norm_pos_iff.2 (sub_ne_zero.2 hne)
   have hK := n1_K_pos A hn j
   set δ := ε / 2 / (n1_K A n j * Real.exp ‖A‖)
@@ -207,11 +207,11 @@ lemma n2_end_eq {γ γ' : ℝ → ℂ} (hγ : Continuous γ) {C : Set ℝ} (hC :
       have := (abs_le.1 (Complex.abs_re_le_norm (γ s))).1; linarith
     have h1 := n2_F_V_le A hn j hΨ hs3
     have h2 := n1_norm_bI_ge A n j hz1
-    have h3 : ε ≤ ‖Ψ (γ s) - n2_V A n j Ψ‖ + ‖Ψ (γ s) - L‖ := by
-      have := norm_sub_le (Ψ (γ s) - n2_V A n j Ψ) (Ψ (γ s) - L)
+    have h3 : ε ≤ ‖Ψ (γ s) - n2_VLim A n j Ψ‖ + ‖Ψ (γ s) - L‖ := by
+      have := norm_sub_le (Ψ (γ s) - n2_VLim A n j Ψ) (Ψ (γ s) - L)
       simp only [ε]
-      calc ‖L - n2_V A n j Ψ‖
-          = ‖(Ψ (γ s) - n2_V A n j Ψ) - (Ψ (γ s) - L)‖ := by ring_nf
+      calc ‖L - n2_VLim A n j Ψ‖
+          = ‖(Ψ (γ s) - n2_VLim A n j Ψ) - (Ψ (γ s) - L)‖ := by ring_nf
         _ ≤ _ := this
     have h5 : ‖γ s‖ ^ j * Real.exp (n * (γ s).re) ≤ Real.exp ‖A‖ * ‖bI A n j (γ s)‖ := by
       have e : ‖γ s‖ ^ j * Real.exp (n * (γ s).re) = Real.exp ‖A‖ *
@@ -292,14 +292,14 @@ theorem n2_hankelWind (A : ℂ) {n : ℝ} (hn : 0 < n) (j : ℕ) {γ γ' : ℝ �
       tendsto_neg_atTop_atBot)).congr fun S ↦ ?_
     simp only [hftc]; ring
   -- near `+∞`, `Φ(ℓ) = Ψ₊(γ)`
-  have hUp : Φ (ℓ 0) + ∫ s in Ioi 0, bI A n j (γ s) * γ' s = n2_V A n j Ψp := by
+  have hUp : Φ (ℓ 0) + ∫ s in Ioi 0, bI A n j (γ s) * γ' s = n2_VLim A n j Ψp := by
     refine n2_end_eq A hn j hΨp hγ hC hd hreT hi (hLp.congr' ?_)
     filter_upwards [himT, hreT.eventually (eventually_lt_atBot 0)] with s hs hre
     have h := n2_lift_eq (hexp s) hre hcp (by
       rw [show (π * I : ℂ).im = π by simp, abs_lt]; constructor <;> linarith [hs.1, hs.2])
     exact congrArg Φ h
   -- near `−∞`, `Φ(ℓ) = Ψ₋(γ)`, along the reversed path
-  have hUm : Φ (ℓ 0) - ∫ s in Iic 0, bI A n j (γ s) * γ' s = n2_V A n j Ψm := by
+  have hUm : Φ (ℓ 0) - ∫ s in Iic 0, bI A n j (γ s) * γ' s = n2_VLim A n j Ψm := by
     refine n2_end_eq A hn j hΨm (γ' := fun s ↦ -γ' (-s)) (C := Neg.neg ⁻¹' C)
       (hγ.comp continuous_neg) (hC.preimage neg_injective) (fun s hs ↦ ?_)
       (hreB.comp tendsto_neg_atTop_atBot) ?_ (hLm.congr' ?_)
@@ -314,15 +314,15 @@ theorem n2_hankelWind (A : ℂ) {n : ℝ} (hn : 0 < n) (j : ℕ) {γ γ' : ℝ �
         rw [show (-(π * I) : ℂ).im = -π by simp, abs_lt]; constructor <;> linarith [hs.1, hs.2])
       exact congrArg Φ h
   -- the integral is `V(Ψ₊) − V(Ψ₋) = ∮ g`
-  have hint : ∫ s, bI A n j (γ s) * γ' s = n2_V A n j Ψp - n2_V A n j Ψm := by
+  have hint : ∫ s, bI A n j (γ s) * γ' s = n2_VLim A n j Ψp - n2_VLim A n j Ψm := by
     have h1 := intervalIntegral_tendsto_integral hi tendsto_neg_atTop_atBot tendsto_id
     have h2 : Tendsto (fun S : ℝ ↦ ∫ s in (-S)..id S, bI A n j (γ s) * γ' s) atTop
-        (𝓝 (n2_V A n j Ψp - n2_V A n j Ψm)) := by
+        (𝓝 (n2_VLim A n j Ψp - n2_VLim A n j Ψm)) := by
       rw [← hUp, ← hUm]
       refine (hLp.sub hLm).congr fun S ↦ ?_
       simp only [id, hftc]
     exact tendsto_nhds_unique h1 h2
-  have hP : n2_V A n j Ψp - n2_V A n j Ψm =
+  have hP : n2_VLim A n j Ψp - n2_VLim A n j Ψm =
       ∮ z in C(0, 1), cexp (A / z + n * z) * z ^ j := by
     rw [n2_V_sub]
     simp only [Ψp, Ψm]
