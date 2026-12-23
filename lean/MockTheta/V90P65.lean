@@ -1,14 +1,15 @@
 module
 
 public import MockTheta.V90P64
+public import QSeries.Identities.QPochhammerSplit
 import Mathlib.Tactic
 
 /-!
 # v90 Lemma P65: the connection formula at `μ = Q^{1/2}`
 
-Formal setting: `s = Q^{1/4} = X` (`pp`) in `K⸨X⸩`, `Q = s⁴`, `r = Q^{1/2} = s²`; `ζ` a nonzero
-constant in `K`, `z = −ζ²`. `Hi(ζ) = Σ_{n≥0} (−ζ)ⁿQ^{(n²+2n)/4}/(Q; Q)ₙ`, `j_r(t) = j(t; r)`,
-`J = (Q; Q)∞`, `J_r = (r; r)∞`.
+Formal setting: `s = Q^{1/4} = X` (`pp`) in `K⸨X⸩`, `Q = s⁴`, `r = Q^{1/2} = s²`; `ζ` of
+valuation `1` (e.g. a nonzero constant of `K`), `z = −ζ²`.
+`Hi(ζ) = Σ_{n≥0} (−ζ)ⁿQ^{(n²+2n)/4}/(Q; Q)ₙ`, `j_r(t) = j(t; r)`, `J = (Q; Q)∞`, `J_r = (r; r)∞`.
 -/
 
 open Finset Filter WithZero
@@ -22,43 +23,6 @@ open MockTheta.Theorem31 QSeries.Identities
 
 variable {K : Type*} [Field K]
 
-section Products
-
-variable {q : K⸨X⸩}
-
-/-- `(a; q)∞(−a; q)∞ = (a²; q²)∞`. -/
-lemma ve_poch_neg (hq : IsTopologicallyNilpotent q) (a : K⸨X⸩) :
-    (a; q)_∞ * (-a; q)_∞ = (a ^ 2; q ^ 2)_∞ := by
-  have hq2 : IsTopologicallyNilpotent (q ^ 2) :=
-    isTopologicallyNilpotent_pow hq (k := 2) (by norm_num)
-  have hfin : ∀ n, (a; q)_n * (-a; q)_n = (a ^ 2; q ^ 2)_n := fun n ↦ by
-    induction n with
-    | zero => simp
-    | succ n ih => rw [qPochhammer_succ', qPochhammer_succ', qPochhammer_succ', ← ih]; ring
-  refine tendsto_nhds_unique ((tendsto_qPochhammer_qPochhammerInf hq).mul
-    (tendsto_qPochhammer_qPochhammerInf hq)) ?_
-  simp_rw [hfin]
-  exact tendsto_qPochhammer_qPochhammerInf hq2
-
-/-- `(a; q)∞ = (a; q²)∞(aq; q²)∞`. -/
-lemma ve_poch_split (hq : IsTopologicallyNilpotent q) (a : K⸨X⸩) :
-    (a; q)_∞ = (a; q ^ 2)_∞ * (a * q; q ^ 2)_∞ := by
-  have hq2 : IsTopologicallyNilpotent (q ^ 2) :=
-    isTopologicallyNilpotent_pow hq (k := 2) (by norm_num)
-  have hfin : ∀ n, (a; q)_(2 * n) = (a; q ^ 2)_n * (a * q; q ^ 2)_n := fun n ↦ by
-    induction n with
-    | zero => simp
-    | succ n ih =>
-      rw [show 2 * (n + 1) = 2 * n + 1 + 1 by ring, qPochhammer_succ', qPochhammer_succ', ih,
-        qPochhammer_succ', qPochhammer_succ']
-      ring
-  have h := (tendsto_qPochhammer_qPochhammerInf (a := a) hq).comp
-    (tendsto_id.const_mul_atTop' (by norm_num : 0 < 2))
-  refine tendsto_nhds_unique h ?_
-  simp only [Function.comp_def, id, hfin]
-  exact (tendsto_qPochhammer_qPochhammerInf hq2).mul (tendsto_qPochhammer_qPochhammerInf hq2)
-
-end Products
 
 lemma ve_pp4_ne : ((pp : K⸨X⸩) ^ 4) ≠ 0 := pow_ne_zero _ pp_ne_zero
 
@@ -309,8 +273,8 @@ lemma ve_jr_prod {ζ : K⸨X⸩} (hζv : Valued.v ζ = 1) :
   have e1 : (pp : K⸨X⸩) ^ 2 / -(ζ * (pp : K⸨X⸩)⁻¹) = -((pp : K⸨X⸩) ^ 2 / (ζ * (pp : K⸨X⸩)⁻¹)) :=
     div_neg _
   rw [e1]
-  have h1 := ve_poch_neg ve_tn2' (ζ * (pp : K⸨X⸩)⁻¹)
-  have h2 := ve_poch_neg ve_tn2' ((pp : K⸨X⸩) ^ 2 / (ζ * (pp : K⸨X⸩)⁻¹))
+  have h1 := qPochhammerInf_mul_neg (ζ * (pp : K⸨X⸩)⁻¹) ve_tn2'
+  have h2 := qPochhammerInf_mul_neg ((pp : K⸨X⸩) ^ 2 / (ζ * (pp : K⸨X⸩)⁻¹)) ve_tn2'
   rw [← pow_mul, show 2 * 2 = 4 by rfl] at h1 h2
   have h3 := qPochhammerInf_eq_qPochhammer_mul_qPochhammerInf (a := ζ ^ 2 / (pp : K⸨X⸩) ^ 2) 1
     ve_tn4
@@ -323,7 +287,7 @@ lemma ve_jr_prod {ζ : K⸨X⸩} (hζv : Valued.v ζ = 1) :
   have e5 : (ζ * (pp : K⸨X⸩)⁻¹) ^ 2 = ζ ^ 2 / (pp : K⸨X⸩) ^ 2 := by
     rw [mul_pow, inv_pow, div_eq_mul_inv]
   have e6 : (pp : K⸨X⸩) ^ 4 / ((pp : K⸨X⸩) ^ 2 * ζ ^ 2) = pp ^ 2 / ζ ^ 2 := by field_simp
-  have h5 := ve_poch_split ve_tn2' ((pp : K⸨X⸩) ^ 2)
+  have h5 := qPochhammerInf_eq_mul_sq ((pp : K⸨X⸩) ^ 2) ve_tn2'
   rw [← pow_add, ← pow_mul] at h5
   rw [e3] at h3
   rw [e4] at h4
@@ -435,7 +399,7 @@ theorem lemmaP65 (h2 : (2 : K) ≠ 0) {ζ : K⸨X⸩} (hζv : Valued.v ζ = 1) :
     (neg_ne_zero.mpr (pow_ne_zero _ hζ0)) hθ hA]
   have hΨ := ve_Psi_eq h2' hζ0 hζv
   have hpr := ve_jr_prod hζv
-  have hsp := ve_poch_split ve_tn2' ((pp : K⸨X⸩) ^ 2)
+  have hsp := qPochhammerInf_eq_mul_sq ((pp : K⸨X⸩) ^ 2) ve_tn2'
   rw [← pow_add, ← pow_mul] at hsp
   norm_num at hsp
   rw [mul_neg] at hΨ hθ ⊢
