@@ -75,3 +75,34 @@ Items 1 to 4 are corrected in `main.tex`, and the PDF has been rebuilt. Items 5 
 11. **Not checked by me.** Theorem 2.8 (Theorem E, the ω_r) and Proposition 2.9 for k ≥ 2. The draft notes (Gasper–Rahman (II.5), Cohen (8), the comparisons in Remark 5.7) are open as the notes say.
 
 No gap was found in any proof of Sections 3 to 5.
+
+## Follow-up (23 Dec 2026, evening, commit `e1d7dc2`): the suggestions, and Section 6
+
+**Suggestions 5–10 are all carried out**, and I checked each change:
+- C′ is removed from the proof of Proposition 2.4.
+- The unsupported sentence of Remark 3.7 (b) is dropped.
+- (q²; q) is now written out in Section 3.
+- The introduction separates Andrews–Dyson–Hickerson from Cohen.
+- The link to Proposition 2.9 works; the draft note now comes after the statement.
+- `\texorpdfstring` is used in two section titles. One harmless hyperref warning remains.
+
+**Section 6** (the matrix of the collapse, the moments, the product of two theta series, the folding; Lemmas 6.1–6.7, Proposition 6.3, Theorem 6.8, Corollary 6.9). I read all of it and redid the following by hand:
+- the exponent completions in Lemmas 6.1, 6.2 (i) and 6.5 (the S(c) bookkeeping, the four residue classes of d mod 2K);
+- the table of Lemma 6.7: the exponents, the cone, the correspondence and the signs;
+- the order bounds that make each regrouping summable.
+
+My script `check_section_6_opus.py` uses its own code and takes nothing from `anc/verify_rows.py`. It runs 10 tests, all pass, in about 3 minutes; log in `run_log_section6_opus.txt`.
+- Lemma 6.1 holds for k ≤ 5.
+- The symmetries (6.2) of X hold, and Lemma 6.2 (i)–(iv) holds for k ≤ 5.
+- Lemma 6.4 (i)–(iii) holds, with Θ computed from its product.
+- Lemma 6.5 holds coefficient by coefficient for k ≤ 4, and B_β has non-negative half-integer exponents.
+- The second statement of Theorem 2.2 (quoted from [K1]) holds for κ ≤ 5.
+- **Theorem 6.8 holds from the lattice values for k ≤ 3, all 1 ≤ r ≤ k + 1 and all ℓ.**
+- **Lemma 6.7 (the folding) holds against the cone sums (2.4)** for k ≤ 4, all ℓ and 0 ≤ j ≤ k.
+
+Proposition 6.3 for general α is not tested on its own. Its three special cases, together with Theorem 6.8, are Corollary 6.9, and that is tested as part of Theorem 2.6 in `check_sections_1_4_opus.py`.
+
+**No gap. Two suggestions:**
+
+12. **The letter s now has two meanings.** It is Q^{1/2} and also the summation index of Section 5 and of Lemma 6.1 ((r, s) with 1 ≤ s ≤ k). The proof of Proposition 6.3 has to say which is meant in each place. Calling Q^{1/2} something else (t, or r^{1/2} as in the addenda) would remove this.
+13. **After Lemma 6.7.** "The quadratic form is ab + (a+b)²/(2p′), of discriminant 4pp′": the discriminant 4pp′ is that of 2p′ times the form, that is a² + 2(p′+1)ab + b². The form itself has discriminant p/p′. A small rewording fixes this.

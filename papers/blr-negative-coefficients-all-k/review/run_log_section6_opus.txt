@@ -1,0 +1,11 @@
+ok   1 Lemma 6.1, k <= 5, all 1 <= r, s <= k
+ok   2 the symmetries of X_L(r,s) (all r, s in [-3, k+2])
+ok   2 Lemma 6.2 (i), (ii), (iii), k <= 5, kappa <= 8
+ok   2 Lemma 6.2 (iv): ord V_kappa(1,rho) >= (kappa - rho + 1)/4
+ok   3 Lemma 6.4 (i)-(iii) (moments, expansion, coefficients of G and its symmetry)
+ok   4 Lemma 6.5: exponents of B_beta non-negative half-integers
+ok   4 Lemma 6.5: the identity, coefficients of z^d for |d| <= 10, k <= 4
+ok   5 Theorem 2.2 second statement (from [K1]) for kappa <= 5
+ok   5 Theorem 6.8 from the lattice values, k <= 3, 1 <= r <= k+1, all l
+ok   6 Lemma 6.7 (folding) against (2.4), k <= 4, all l, 0 <= j <= k
+ALL PASS
