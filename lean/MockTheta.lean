@@ -339,3 +339,7 @@ public import MockTheta.G3BoundaryLocal
 public import MockTheta.K150P132
 public import MockTheta.K150Bridge
 public import MockTheta.K131T126
+public import MockTheta.R175T
+public import MockTheta.R185D
+public import MockTheta.R187C
+public import MockTheta.R182

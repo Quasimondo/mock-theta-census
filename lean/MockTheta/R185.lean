@@ -100,11 +100,9 @@ lemma rk_FF_eq {w : K⸨X⸩} (hw : Valued.v w ≤ 1) :
     rk_FF w + (1 + w * pp) * rk_FF (w * pp) = 2 :=
   rk_FF_eq' (rk_summable_Ft hw) (rk_summable_Ft (by simpa using rk_v_le_one_pp hw 1))
 
-lemma rk_RR_eq {w : K⸨X⸩} (hw : Valued.v w ≤ 1) :
+/-- `R(w) + (1 + wq)·R(wq) = 2`, whenever the series of `R(w)` converges. -/
+lemma rk_RR_eq' {w : K⸨X⸩} (s1 : Summable (rk_Rt w)) :
     rk_RR w + (1 + w * pp) * rk_RR (w * pp) = 2 := by
-  have hwq : Valued.v (w * pp) ≤ 1 := by simpa using rk_v_le_one_pp hw 1
-  have s1 := rk_summable_Rt hw
-  have s2 := rk_summable_Rt hwq
   have hstep : ∀ j : ℕ, (1 + w * pp) * (pp * rk_Rt (w * pp) j) = -rk_Rt w (j + 1) := fun j ↦ by
     rw [rk_Rt, rk_Rt, qPochhammer_succ, show -(w * pp) * pp = -(w * pp * pp) by ring]
     ring
@@ -115,6 +113,10 @@ lemma rk_RR_eq {w : K⸨X⸩} (hw : Valued.v w ≤ 1) :
   have h0 : rk_Rt w 0 = pp := by simp [rk_Rt, qPochhammer_zero]
   rw [h0]
   linear_combination -e
+
+lemma rk_RR_eq {w : K⸨X⸩} (hw : Valued.v w ≤ 1) :
+    rk_RR w + (1 + w * pp) * rk_RR (w * pp) = 2 :=
+  rk_RR_eq' (rk_summable_Rt hw)
 
 lemma rk_FF_sub_one {w : K⸨X⸩} (hw : Valued.v w ≤ 1) :
     Valued.v (rk_FF w - 1) ≤ Valued.v w := by
