@@ -743,6 +743,7 @@
    "label": "P45",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "a, on the annulus |q| < |z| < |q|⁻¹": "proved"
    },
    "decls": [
@@ -753,6 +754,14 @@
      "file": "lean/MockTheta/V76T72c.lean",
      "line": 684,
      "scope": "**Lemma P45 (a)** (v76): `B(z) = (q;q)∞(q²;q²)∞·j(qz²;q²)/j(z;q)`."
+    },
+    {
+     "name": "MockTheta.V76C.lemmaP45_a_whole",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/V76T72c.lean",
+     "line": 752,
+     "scope": "**Lemma P45 (a)** (v76) on `ℂ ∖ {0}`: `B(z) = (q;q)∞(q²;q²)∞·j(qz²;q²)/j(z;q)`."
     }
    ],
    "parts_stated": [
