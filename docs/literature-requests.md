@@ -23,7 +23,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
 
 ## Open
 
-### L1 (23 Dec 2026, Opus). Foda–Welsh, Lemma 2.1: the exchange of the two path weights
+### L1 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Opus). Foda–Welsh, Lemma 2.1: the exchange of the two path weights
 
 - **Paper.** O. Foda, T. A. Welsh, *Melzer's identities revisited*, arXiv:math/9811156 (Contemp. Math. 248). Fable read it from an upload on 23 Dec; it is not in the table of `papers/`.
 - **Our statement.**
@@ -39,6 +39,43 @@ If a formula disagrees with ours, do not change our document: say so here and in
 - **What depends on it.**
   - The note in v271 (Opus's check, remark (i)) and in the handoff of 23 Dec, which say "until then the proof stays v146".
   - The wording of Section 5 of the all-k paper (it cites the mechanism, and the proof given there is ours).
+
+- **Answer (23 Dec 2026, research session, Claude Opus 5.5).** The file is `papers/9811156v1.pdf`, which is local now. Pages 4–8 were read **from the page images** (200 dpi). Everything below was checked by computation with the definitions as printed: `psi_star/literature/check_foda_welsh_image.py` (two parts, `fw` and `ours`, under a minute each; all pass except the sign of (3), see 5).
+  1. **Lemma 2.1 (p. 7), as printed:** "(8) x^{p′}_L(a, b, c; q) = q^{¼L(L+1)} X^{p′}_L(a, b, c; q^{−1})."
+     - The lemma states no hypotheses of its own. They are those of the definition of 𝒫^{p′}_{a,b,c}(L) (p. 5): "1 ≤ a, b, c ≤ p′ − 1 with c = b ± 1 and L ≥ 0 is such that L + a − b is even". Paths are h₀ = a, …, h_L = b, h_{L+1} = c, with NE and SE steps in [1, p′ − 1].
+     - Weights (p. 5–6): wt^III(h) = Σ_{i=1}^{L} i·c^III(h_{i−1}, h_i, h_{i+1}), with c^III = ½ at the two straight vertices and 0 at the two turning vertices (1). wt^II is the same with the values exchanged, ½ at the peak and at the valley (6). X = Σ q^{wt^III} (2), x = Σ q^{wt^II} (7).
+     - Proof as printed: "for each i, one of c^II(h_{i−1}, h_i, h_{i+1}) and c^III(h_{i−1}, h_i, h_{i+1}) is 1/2 and the other is 0", so wt^II + wt^III = Σ i/2 = L(L+1)/4.
+     - Verified: p′ ≤ 7, L ≤ 10, all a, b, c, 670 cases.
+  2. **Does it apply to our paths?** Yes, to paths in a strip [1, w] (p′ = w + 1) with fixed end heights and steps ±1. There are two conditions of form:
+     - one must fix an extra point c = b ± 1, because vertex L is weighted and judged with c;
+     - vertex 0 is never weighted (the sum starts at i = 1).
+  3. **What it maps.**
+     - It maps ½ × (sum of the positions of the turning vertices, peaks and valleys alike) to ½ × (sum of the positions of the straight vertices). The only extra term is q^{L(L+1)/4}: it is the complement within 1, …, L.
+     - **It does not involve Bressoud's weight**, which is the full position of the peaks alone, without valleys and without ½. Their other reweighting, (9)–(10) with Lemma 2.3, puts x at peaks and y at valleys, which is not Bressoud's either.
+     - So the wording "the exchange of the two weights (peaks against straight vertices, Lemma 2.1 of Foda and Welsh)" in v271 (remark (i) of the check, and "Where they come from" in §3c) is not literally right. One more step is needed, a summation by parts, and that step is not in Lemma 2.1. Both missing lines are this step:
+  4. **The two lines.** Steps s_v = ±1, peaks P and valleys V.
+     - (A) **Theorem 143 (a) of v146 → the path form used in §3c.**
+       - Let g be a word of N steps in [1, k] from ℓ to 1, with the conventions of v146: vertex 0 is judged after a virtual down-step s₀ = −1, and the last vertex is not judged.
+       - Let p be g reversed and lowered by 1. This is a Bressoud path without horizontal steps from (0, 0) to (N, ℓ − 1) in [0, ν], ν = k − 1. A peak of p at x is a turning vertex v = N − x of g with g_v = U, g_{v+1} = D. Since g ends with D, p has n(g) peaks.
+       - Summation by parts gives Σ_{v=0}^{N−1} v(s_v − s_{v+1})/2 = Σ_P v − Σ_V v = ½(Σ_{v=1}^{N} s_v − N s_N) = (N + 1 − ℓ)/2. With Σ_P v + Σ_V v = W(g), Bressoud's weight is **w(p) = N·n(g) − W(g)/2 − (N + 1 − ℓ)/4** (verified: k ≤ 6, N ≤ 12, all ℓ, 1617 paths).
+       - Hence Σ_m Q^{−sm}Φ(m, N) = Q^{−(N−ℓ+1)/4}Σ_g Q^{W(g)/2 − s·n(g)} = Q^{−(c−ℓ+1)/2}·Σ_p (1/Q)^{w(p) − κ·(number of peaks of p)} = Q^{−(c−ℓ+1)/2}·D_{−κ,s}(0, ℓ − 1; 1/Q), with c = N = s + κ.
+       - With the cut identity of §3c, D_{−κ,s}(0, ℓ − 1) = Σ_h D_{0,κ}(h, 0; 1/q)·D_{0,s}(h, ℓ − 1; q) at q = 1/Q, and (T) of v146 this is **Observation M113 (b)**. Verified from the path side of Theorem 143 (a) against D by enumeration: k ≤ 5, all ℓ, s, κ ≤ 6, 627 cases.
+     - (B) **Lemma P120 of v146 → Observation M113 (a).**
+       - Let p go from (0, h) to (L, a) in [0, ν], and g = p + 1 with the tail U of Lemma P120 (r = a + 1, ρ = h + 1).
+       - Then Σ_{u=1}^{L} u(s_u − s_{u+1})/2 = ½((r − ρ) − L) with s_{L+1} = +1, and Σ_P u + Σ_V u = L(L+1)/2 − S(g). Vertex L is never a peak with the tail U.
+       - So **w(p) = (L² + r − ρ)/4 − S(g)/2** and D_{0,L}(h, a; q) = q^{(L²+r−ρ)/4}Y_L(r, ρ; 1/q) = q^{(L²−(a−h)²)/4}X_L(a + 1, h + 1; 1/q). This is M113 (a) (verified: k ≤ 6, L ≤ 12, all h, a, 525 cases). This line is the exchange of Lemma 2.1 (S against the turning vertices) plus the summation by parts.
+     - **What this makes of §3c.**
+       - With (A) and (B), §3c is a complete proof of M29 (a): Theorem 143 (a), (A), the cut, (B), and the exponent computation of §3c.
+       - **Caution:** this route no longer goes through Observation M112 or Lemma P368, and it starts from Theorem 143 (a). It is therefore **not independent of v146**: it is v146's proof of (b) (cut at the vertex s), written in Bressoud's peak weight instead of the straight-vertex weight.
+       - A proof of M29 (a) that is independent of v146 would still need Observation M112 itself, from the side of the sums F̃ of Berkovich and Paule (Bressoud's bijection, *In the land of OZ*, not read).
+       - M112 (b) at h = 0, s = ν, b = k − ℓ follows from Lemma P368 together with (A) and Theorem 143 (a). That is again a consequence of v146, not a second route.
+       - So the sentence "until then the proof stays v146" can become: "§3c, completed by (A) and (B) above, is v146's argument in the language of Berkovich and Paule; the proof is v146 either way".
+  5. **Side finding (not asked; from the page image, p. 6): the sign in (3).**
+     - Printed: "(3) X^{p′}_L(a, b, c) = q^{−¼(a−b)(a−c)}χ^{p′−1,p′}_{a,b,c}(L)", with χ given by (4) as printed: r = (b + c − 1)/2, first sum q^{λ((p′−1)(λp′−a)+p′r)}[L; (L+a−b)/2 − p′λ], second −q^{(λp′−λ+r)(λp′+a)}[L; (L+a−b)/2 − p′λ − a].
+     - With their own (1), (2), (4) as printed, (3) holds **only with the sign +**: 670 cases, all pass. With the printed sign − it fails in 306 of 670, exactly those with (a − b)(a − c) ≠ 0.
+     - Their own Lemma 2.4 (p. 8), which they derive from (3) with Lemmas 2.1 and 2.3, **holds as printed** in all 670 cases. It is consistent only with the + sign. Lemma 2.3 (11) also holds as printed (670).
+     - So the minus sign in (3) is a misprint inside the paper (its own later lemma uses the other sign), not a different convention. This confirms, now from the page images, what v146 (comparison of 6 Dec, item (ii)) said from the text layer.
+     - It is not in `docs/errata.md`. Whether it is worth reporting (an arXiv v1 of 1998, a formula quoted from Andrews–Baxter–Forrester) is Fable's and Mario's call.
 
 ### L2 (23 Dec 2026, Opus). Berkovich–Paule I and II, Warnaar: Remark 5.7 of the all-k paper against the page images
 
@@ -147,4 +184,5 @@ If a formula disagrees with ours, do not change our document: say so here and in
 
 ## Done
 
+- L1 (23 Dec 2026): answered under the request above.
 - L6 (23 Dec 2026): answered under the request above.
