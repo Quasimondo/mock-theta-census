@@ -61,7 +61,70 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `Wheeler_thesis_Bonn_2023.pdf` | C. Wheeler, *Modular q-difference equations and quantum invariants of hyperbolic three-manifolds*, dissertation, Bonn 2023 (461 pages; from bonndoc.ulb.uni-bonn.de) | §1 and B38 (downloaded 23 Dec; §6.4, §7.10 not read) |
 | `zagier_topology.pdf` | Zagier, *Vassiliev invariants and a strange identity related to the Dedekind eta-function*, Topology 40 (2001) 945–960 | not yet in §1 |
 
-The papers that Fable read on 23 Dec from Mario's uploads (Andrews–Dyson–Hickerson, Cohen, Andrews–Baxter–Forrester, Warnaar, Berkovich–Paule, Prodinger) are not in this folder.
+| *From Mario's phone (copied 23 Dec 2026; papers he shared with sessions between 26 Nov and 23 Dec):* | | |
+| `AndrewsDysonHickerson_InventMath91_1988.pdf` | Andrews–Dyson–Hickerson, *Partitions and indefinite quadratic forms*, Invent. Math. 91 (1988) 391–407 (Göttingen scan) | §1 |
+| `Cohen_InventMath91_1988.pdf` | H. Cohen, *q-identities for Maass waveforms*, Invent. Math. 91 (1988) 409–422 (Göttingen scan) | §1 |
+| `AndrewsBaxterForrester_JStatPhys35_1984.pdf` | Andrews–Baxter–Forrester, *Eight-vertex SOS model and generalized Rogers–Ramanujan-type identities*, J. Stat. Phys. 35 (1984) | §1 |
+| `Spiridonov_StPetersburgMathJ15_2004.pdf`, `0303205v2.pdf` | Spiridonov, *Theta hypergeometric integrals* (journal and arXiv; the file uploaded as Date–Jimbo–Kuniba–Miwa–Okado) | all-k README; not needed |
+| `9601012v1.pdf` | Warnaar, *The Andrews–Gordon identities and q-multinomial coefficients* | §1 |
+| `0102073v1.pdf`, `0104053v2.pdf` | Berkovich–Paule, *Variants of the Andrews–Gordon identities*; *Lattice paths, q-multinomials and two variants of the Andrews–Gordon identities* | §1 |
+| `0004012v1.pdf` | Prodinger, *Schur's old determinant proves a brand-new theorem of Garrett–Ismail–Stanton* | §1 |
+| `9710025v1.pdf`, `9810043v1.pdf`, `9811156v1.pdf` | Foda–Lee–Welsh, *A Burge tree of Virasoro-type polynomial identities*; Foda–Lee–Pugai–Welsh, *Path generating transforms*; Foda–Welsh, *Melzer's identities revisited* | §1 |
+| `9909053v1.pdf` | Bressoud–Ismail–Stanton, *Change of base in Bailey pairs* | |
+| `0411072v2.pdf` | Boulet–Pak, *A combinatorial proof of the Rogers–Ramanujan and Schur identities* | |
+| `TheBaileyLattice.pdf` | Agarwal–Andrews–Bressoud, *The Bailey lattice*, J. Indian Math. Soc. 51 (1987) 57–73 (scan, no text layer) | §1; errata item 2 |
+| `pjm-v136-n2-p01-s.pdf` | Agarwal–Bressoud, *Lattice paths and multiple basic hypergeometric series*, Pacific J. Math. 136 (1989) | §1 |
+| `2403.11608v2.pdf` | Ding–Sun, *Truncated theta series from the Bailey lattice* | §1; errata item 3 |
+| `Baileyindef4.pdf` | Lovejoy, *Bailey pairs and indefinite quadratic forms* (I) | §1 |
+| `generalU_accepted.pdf`, `1409.6243v1.pdf` | Hikami–Lovejoy, *Torus knots and quantum modular forms* (accepted version and arXiv) | §1 |
+| `1502.01109v2.pdf` | Lovejoy–Osburn, *Real quadratic double sums* | |
+| `2508.12152v2.pdf` | Perryman-Deskins, *An explicit Cohen-style threefield identity* | §1 |
+| `2106.12953v1.pdf`, `2604.08013v1.pdf` | El Bachraoui, *On the vanishing of some mock theta functions at odd roots of unity*; El Bachraoui, arXiv:2604.08013 | §1; errata item 13 |
+| `2607.01210v2.pdf` | Kalita–Kundu–Storzer–Wang, *On a conjecture of Andrews and almost alternating sign patterns* | §1; errata items 11, 12 |
+| `2607.20858v2.pdf` | Kalita, arXiv:2607.20858 | §1 |
+| `signpattern.pdf`, `2305.16654v5.pdf` | Folsom–Males–Rolen–Storzer, *Oscillating asymptotics and conjectures of Andrews* (two versions) | §1 |
+| `2_6_2_147014998_3.pdf` | *n-color overpartitions, twisted divisor functions, and Rogers–Ramanujan identities*, South East Asian J. Math. Math. Sci. 6 (2008) 23–36 | |
+| `1-s2.0-S0022314X21001657-main.pdf` | L. Wang, *Parity of coefficients of mock theta functions*, J. Number Theory 229 (2021) 53–99 | |
+| `1-s2.0-0001870884900173-main.pdf` | Andrews, *Ramanujan's "Lost" Notebook IV: Stacks and alternating parity in partitions*, Adv. Math. 53 (1984) 55–74 | §1; errata item 1 |
+| `1-s2.0-0001870889900704-main.pdf` | Andrews–Garvan, *Ramanujan's "Lost" Notebook VI: The mock theta conjectures*, Adv. Math. 73 (1989) 242–255 | §1 |
+| `newmock57.pdf` | Garvan, *New fifth and seventh order mock theta function identities* | |
+| `1972Quintuple.pdf` | Carlitz–Subbarao, *A simple proof of the quintuple product identity*, Proc. AMS | |
+| `schoenberg.pdf` | I. J. Schoenberg, *Metric spaces and positive definite functions*, Trans. AMS 44 (1938) 522–536 (JSTOR scan; **not** Schoeneberg's theta-series paper of item B16) | |
+| `0504603v2.pdf` | *Schoenberg's theorem via the law of large numbers* (math.PR) | |
+| `Serre-Course in Arithmetic.pdf` | Serre, *A Course in Arithmetic* (book, scan) | |
+| `sokal1980.pdf` | Sokal, *An improvement of Watson's theorem on Borel summability*, J. Math. Phys. 21 (1980) 261 | |
+| `s11139-023-00776-4.pdf` | *On restricted approximation measures of Jacobi's triple product*, Ramanujan J. 63 (2024) 1–12 | |
+| `1412.4115v1.pdf` | Leinonen–Leinonen–Matala-aho, *On approximation measures of q-exponential function* | §1 |
+| `MatalaahoVaananen_RamanujanJ4_2000.pdf` | Matala-aho–Väänänen, *On Diophantine approximations of mock theta functions of third order*, Ramanujan J. 4 (2000) 13–28 | **incomplete copy: 5 pages, headed 13 to 17, ending in the reference list; not read** (the irrationality entries say it probably has a 7/2 bound for the third-order values) |
+| `rsta.2018.0439.pdf` | *Three-manifold quantum invariants and mock theta functions*, Phil. Trans. R. Soc. A (2019) | |
+| `0807.4834v1.pdf` | Zwegers, *Mock theta functions*, thesis, Utrecht 2002 | §1 |
+| `1109.6560v1.pdf` | Bringmann–Folsom–Rhoades, *Partial theta functions and mock modular forms as q-hypergeometric series* | §1 |
+| `1604.00941v1.pdf` | Folsom–Garthwaite–Kang–Swisher–Treneer, *Quantum mock modular forms arising from eta-theta functions* | §1 |
+| `1003.4433v1.pdf` | Waldherr, *On certain explicit congruences for mock theta functions* | §1; errata item 4 |
+| `1208.4074v2.pdf` | Dabholkar–Murthy–Zagier, *Quantum black holes, wall crossing, and mock modular forms* | §1 |
+| `1811.07686v3.pdf` | Chen–Wang, *Representations of mock theta functions* | §1 |
+| `2010.14315v1.pdf` | Chen–Garvan, *A proof of the mod 4 unimodal sequence conjectures and related mock theta functions* | §1 |
+| `2209.13472v3.pdf` | Mortenson, *On Ramanujan's lost notebook and new tenth-order like identities…* | §1 |
+| `1703.01837v1.pdf` | Jang, *Asymptotic behavior of odd-even partitions* | §1 |
+| `2411.06412v1.pdf` | Dixit–Kumar, *The Rogers–Ramanujan dissection of a theta function* | §1 |
+| `1304.2705v1.pdf` | Garoufalidis–Kashaev, *From state integrals to q-series* | §1; errata item 10 |
+| `2008.12465v2.pdf` | Garoufalidis–Kashaev, *Resurgence of Faddeev's quantum dilogarithm* | §1 |
+| `2410.20973v1.pdf` | Fantini–Wheeler, *Summability for state integrals of hyperbolic knots* | §1 |
+| `2611.36965v1.pdf` | Aljanabi–Mondal, *Quantum modularity and resurgence of the q-Pochhammer symbol* | §1 |
+| `2111.04763v2.pdf` | Garoufalidis–Gu–Mariño–Wheeler, *Resurgence of Chern–Simons theory at the trivial flat connection* | §1 |
+| `2111.06645v3.pdf` | Garoufalidis–Zagier, *Knots, perturbative series and quantum modularity* | §1 |
+| `2304.09377v2.pdf` | Garoufalidis–Zagier, *Knots and their related q-series* | §1 |
+| `2203.17029v1.pdf` | Garoufalidis–Wheeler, *Modular q-holonomic modules* | §1 |
+| `2403.02880v2.pdf` | An–Garoufalidis–Li, *Algebraic aspects of holomorphic quantum modular forms* | §1 |
+| `2412.04241v2.pdf` | Garoufalidis–Scholze–Wheeler–Zagier, *The Habiro ring of a number field* | §1 |
+| `2402.14214v2.pdf` | Di Francesco–Kedem–Khoroshkin–Schrader–Shapiro, *Ruijsenaars wavefunctions as modular group matrix coefficients* | §1 |
+| `2403.14920v3.pdf` | Cheng–Coman–Kucharski–Passaro–Sgroi, *3d modularity revisited* | §1 |
+| `2306.14765v1.pdf` | Liles–McSpirit, *Infinite families of quantum modular 3-manifold invariants* | §1 |
+| `2609.40276v1.pdf` | Costin–Dunne–Saraeb, *Resurgent rigidity of mock theta functions* | §1 |
+| `2610.00516v2.pdf` | Jagadale, *Mock modularity, resurgence, and dual false theta functions* | §1 |
+| `2301.11643v1.pdf` | Deninger, *Primes, knots and periodic orbits* | |
+
+Files on the phone that were left out: our own drafts (`draft-*.pdf`, `main.pdf`; they are in the repository), a second copy of Wheeler's thesis, and two PDFs unrelated to the project.
 
 Status: **have** = Mario has the PDF; **read** = which session read it and for what; **wanted** = needed, not yet obtained.
 
