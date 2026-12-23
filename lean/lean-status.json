@@ -9919,6 +9919,31 @@
    ]
   },
   {
+   "id": "Lemma P325",
+   "v": 241,
+   "kind": "Lemma",
+   "label": "P325",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V241.lemmaP325_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/S241.lean",
+     "line": 28,
+     "scope": "**Lemma P325** (v241), part (a): the ordered sums `Σ_{4 ≥ j₁ > ⋯ > j_k ≥ 0} Π jᵢ^{aᵢ}` vanish in `𝔽₅` whenever `k + Σ aᵢ ≤ 4`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Corollary 104",
    "v": 242,
    "kind": "Corollary",
@@ -10672,6 +10697,26 @@
      "file": "lean/MockTheta/BlrRadialThm275.lean",
      "line": 343,
      "scope": "**v250 Theorem 275**, all three parts: (1) the single-sum, double-sum and row forms of `G₁`, `G₃` (`theorem275_1`), (2) their radial limits at a primitive `m`-th root of unity for `‖x‖ < 1` (`theorem275_2`), and (3) the limits at `x = 1`, those of the cone sums `P₁`, `P₃` of Theorem 103, `−F₁(ζ⁻¹) = 2P₁^term(ζ)` and `F₃(ζ⁻¹) = 2P₃^term(ζ)`, and of the single-sum tails (`theorem275_3`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P340",
+   "v": 251,
+   "kind": "Lemma",
+   "label": "P340",
+   "status": "partial",
+   "parts": {
+    "1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.BlrRoots.lemmaP340_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/S251.lean",
+     "line": 101,
+     "scope": "**Lemma P340** (v251), part 1: for every `κ ≥ 0` and `M`, in a commutative ring with `q·q⁻¹ = 1`, `v_κ^{(M)}(x) ≡ π_κ(x) + x^κ Σ_{n<M} (q)_n q^{−n(n+1)−κn} xⁿ (mod (q)_M)`."
     }
    ]
   },
