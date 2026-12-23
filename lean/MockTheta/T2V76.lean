@@ -602,8 +602,8 @@ lemma t2v_N_eq (I : ℤ) : Q ^ (I ^ 2) * t2v_N Q I = t2v_a Q (t2v_c' Q) I := by
 
 Scope: Laurent series over a field `K` in a base `t = Q` with `v(Q) = exp(−d)`, `d > 0`
 (`V73.IsBase`); `𝔑(t^{2I+1})` is `t2v_N`, `ε′` is `t2v_ε'`, `(I−m)(I−m−1)/2` is `V76.tri`. The
-generating-function statement of (a) for complex `z ≠ 0` is not formalised; the proof is not
-v76's (see the module docstring).
+generating-function statement of (a) for complex `z ≠ 0` is `V76C.theorem73_a_gen`
+(`V76T73C.lean`); the proof is not v76's (see the module docstring).
 
 [formalises: v76 Theorem 73 (a, second statement)] -/
 theorem theorem73_a (I : ℤ) :
@@ -905,8 +905,8 @@ lemma t2v_Θ_eq (I : ℤ) : Q ^ (I ^ 2) * t2v_Θ Q I = t2v_a Q (t2v_c Q) I := by
 
 Scope: Laurent series over a field `K` with `2 ≠ 0` in a base `t = Q` with `v(Q) = exp(−d)`,
 `d > 0` (`V73.IsBase`); `Θ^{(I)}` is `t2v_Θ`, `θ` is `t2v_θ`, `ε` is `t2v_ε`, `(I−m)(I−m−1)/2` is
-`V76.tri`. The analytic statement for complex `|t| < 1` and the generating function (b) are not
-formalised; the proof is not v76's (see the module docstring).
+`V76.tri`. The generating function (b) over `ℂ` is `V76C.theorem73_b` (`V76T73C.lean`); the
+proof is not v76's (see the module docstring).
 
 [formalises: v76 Theorem 73 (c)] -/
 theorem theorem73_c (h2 : (2 : K) ≠ 0) (I : ℤ) :
