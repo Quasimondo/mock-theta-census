@@ -641,6 +641,38 @@ If a formula disagrees with ours, do not change our document: say so here and in
      - **Chapter 4, Contour Integrals:** §6 Laplace's Method for Contour Integrals, p. 121; §7 Saddle Points, p. 125; §10 Error Bounds for Laplace's Method; the Method of Steepest Descents, p. 135.
      - So the paper can cite "[Olver, Ch. 3 §§7–8]" (real variable) or "[Olver, Ch. 4 §§6–7]" (contour integrals) by section. **Theorem numbers and hypotheses are not verified.** For a numbered theorem, pages 80–89 or 121–137 would be needed.
 
+### L11 — (23 Dec 2026, Fable). The z-family paper, Part I: the reference list, before submission
+
+- **Filed with the last section of the text** (the paper is complete in draft, 27 pages; nothing in the proofs waits for this).
+- **Papers.** The 22 references of `papers/zfamily-1-exact-formula/main.tex`, most of them in `papers/` (see L9, L10 for the file names). Looked first: L9 and L10 give the place of every statement that the paper quotes, and the bibliographic data of Duke and of Watson 1937; the data of the other entries were written from memory.
+- **Our statement.** The reference list as it stands:
+    - [AG] G. E. Andrews, F. G. Garvan, Ramanujan's “lost” notebook VI: the mock theta conjectures, Adv. Math. 73 (1989), 242–255.
+    - [AH] J. E. Andersen, S. K. Hansen, Asymptotics of the quantum invariants for surgeries on the figure 8 knot, J. Knot Theory Ramifications 15 (2006), 479–548; arXiv:math/0506456.
+    - [AK] J. E. Andersen, R. Kashaev, A TQFT from quantum Teichmüller theory, Comm. Math. Phys. 330 (2014), 887–934; arXiv:1109.6295.
+    - [CDS] O. Costin, G. V. Dunne, and Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034.
+    - [D] W. Duke, Continued fractions and modular functions, Bull. Amer. Math. Soc. 42 (2005), 137–162.
+    - [F] L. D. Faddeev, Discrete Heisenberg–Weyl group and modular group, Lett. Math. Phys. 34 (1995), 249–254; arXiv:hep-th/9504111.
+    - [FKV] L. D. Faddeev, R. M. Kashaev, A. Yu. Volkov, Strongly coupled quantum discrete Liouville theory. I: Algebraic approach and duality, Comm. Math. Phys. 219 (2001), 199–219; arXiv:hep-th/0006156.
+    - [GGMW] S. Garoufalidis, J. Gu, M. Mariño, C. Wheeler, Resurgence of Chern–Simons theory at the trivial flat connection, arXiv:2111.04763.
+    - [GK] S. Garoufalidis, R. Kashaev, From state integrals to q-series, Math. Res. Lett. 24 (2017), 781–801; arXiv:1304.2705.
+    - [GK2] S. Garoufalidis, R. Kashaev, Resurgence of Faddeev's quantum dilogarithm, arXiv:2008.12465.
+    - [GM] B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, q-Series, and Modular Forms, Dev. Math. 23, Springer, 2012.
+    - [GZ] S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055; arXiv:2111.06645.
+    - [GZ2] S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021), 219–238; arXiv:1812.07690.
+    - [O] F. W. J. Olver, Asymptotics and Special Functions, A K Peters, 1997 (reprint of the edition of Academic Press, 1974).
+    - [Si] A. V. Sills, An Invitation to the Rogers–Ramanujan Identities, CRC Press, 2018.
+    - [Sl] L. J. Slater, Further identities of the Rogers–Ramanujan type, Proc. London Math. Soc. (2) 54 (1952), 147–167.
+    - [W] C. Wheeler, Modular q-difference equations and quantum invariants of hyperbolic three-manifolds, dissertation, Universit"at Bonn, 2023.
+    - [Wa] G. N. Watson, The mock theta functions (2), Proc. London Math. Soc. (2) 42 (1937), 274–304.
+    - [Za] D. Zagier, The dilogarithm function, in: Frontiers in Number Theory, Physics, and Geometry II, Springer, 2007, 3–65.
+    - [Zw] S. Zwegers, Mock theta functions, PhD thesis, Universiteit Utrecht, 2002; arXiv:0807.4834.
+- **Questions.**
+  1. For each entry: are authors (with initials), title, journal or book, volume, year and pages right, as read from the first page of the paper or from the publisher's record? Please give the corrected line where something differs.
+  2. In particular: the authors' initials of arXiv:2604.20034 (the entry [CDS] has no initial for the third author, because I do not know it); whether [GGMW] and [GK2] have appeared in a journal or a volume (the entries give the arXiv number only); the pages of [GZ2], [AH], [AK], [FKV], [F], [Za], [Sl], [AG]; the exact title of Wheeler's thesis [W].
+  3. [Zw]: the thesis is cited as 'PhD thesis, Universiteit Utrecht, 2002; arXiv:0807.4834'. Is 2002 the year on the title page?
+- **What depends on it.** Only the reference list. Nothing is submitted before this is answered and Opus has proofread the text.
+- **Reading.** The first page or the publisher's record is enough; no formula is involved.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
