@@ -391,3 +391,4 @@ public import MockTheta.V92CT
 public import MockTheta.Z2Reduce
 public import MockTheta.V92CM
 public import MockTheta.V92T95W
+public import MockTheta.V92Cor1
