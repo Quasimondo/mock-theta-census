@@ -10204,6 +10204,82 @@
      "scope": "**v250 Theorem 275**, all three parts: (1) the single-sum, double-sum and row forms of `G₁`, `G₃` (`theorem275_1`), (2) their radial limits at a primitive `m`-th root of unity for `‖x‖ < 1` (`theorem275_2`), and (3) the limits at `x = 1`, those of the cone sums `P₁`, `P₃` of Theorem 103, `−F₁(ζ⁻¹) = 2P₁^term(ζ)` and `F₃(ζ⁻¹) = 2P₃^term(ζ)`, and of the single-sum tails (`theorem275_3`)."
     }
    ]
+  },
+  {
+   "id": "Theorem 281",
+   "v": 253,
+   "kind": "Theorem",
+   "label": "281",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Z2.theorem281",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Gauss.lean",
+     "line": 219,
+     "scope": "**Theorem 281** (v253): let `q₀` be a primitive `m`-th root of unity, `(x₁, x₂) ∈ (ℂ^×)²` with `(1 − x₁^m)(1 − x₂^m) = 1`, and `γ^m = 1/(1 − x₁^m)`. Then `T_m(x₁, x₂) = (g/m) s(x₁; γ) s(q₀x₂; q₀/γ)` with `g = Σ_{k<m} u^k q₀^{−k(k−1)/2}`, `u = −q₀x₂/(x₁γ)`; and `u^m = (−1)^{m−1}`, `|g|² = m`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 125",
+   "v": 261,
+   "kind": "Corollary",
+   "label": "125",
+   "status": "partial",
+   "parts": {
+    "1 and 2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z2.corollary125_1_2",
+     "part": "1 and 2",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2RogersInt.lean",
+     "line": 267,
+     "scope": "**Corollary 125 (1), (2)** (v261): `𝒲_{[h]}(T; p) ≠ 0` for `|T| = 1` and every primitive `h`-th root of unity `p`, when (1) `h = ℓ^a`, `ℓ` an odd prime, `a ≥ 1`, or (2) `h = 3ℓ^a`, `ℓ ≥ 5` prime, `a ≥ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 127",
+   "v": 261,
+   "kind": "Corollary",
+   "label": "127",
+   "status": "partial",
+   "parts": {
+    "1 and 2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z2.corollary127_1_2",
+     "part": "1 and 2",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2RogersInt.lean",
+     "line": 318,
+     "scope": "**Corollary 127** (v261), for the range of Corollary 125 (1), (2): `φ₀(−ζ) ≠ 0` and `φ₁(−ζ) ≠ 0` for every primitive root of unity `ζ` of order `h = ℓ^a` (`ℓ` an odd prime) or `h = 3ℓ^a` (`ℓ ≥ 5` prime), `a ≥ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P355",
+   "v": 261,
+   "kind": "Lemma",
+   "label": "P355",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Z2.lemmaP355",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Rogers.lean",
+     "line": 86,
+     "scope": "**Lemma P355** (v261): `𝒲_{[h]}(T; p) = (Q; Q)_d T^d G_d(p/T; Q)`, `Q = p²`, `G_d(x; Q) = Σ_{m ≤ d} Q^{m²} x^m / (Q; Q)_m`, `d = (h − 1)/2`."
+    }
+   ]
   }
  ]
 }
