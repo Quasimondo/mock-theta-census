@@ -2081,6 +2081,67 @@
    ]
   },
   {
+   "id": "Lemma P90",
+   "v": 110,
+   "kind": "Lemma",
+   "label": "P90",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z9.z9_lemmaP90_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/Z9T120.lean",
+     "line": 498,
+     "scope": "**Lemma P90 (i) of v110**: for `0 < |q| < 1`, `v ∈ ℂ` and `0 < δ ≤ 1` with `δ ≤ |1 − vqⁿ|` for all `n ≥ 0`, `|(v; q)∞| ≥ δ²·|q|^{1/2}·(|q|; |q|)∞²·exp((log⁺|v|)²/(2·log(1/|q|)))`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
+   "id": "Theorem 120",
+   "v": 110,
+   "kind": "Theorem",
+   "label": "120",
+   "status": "proved",
+   "parts": {
+    "the contours C(y₀; θ₁, θ₂)": "proved",
+    "the contours Γ(δ₁, δ₂)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z9.z9_theorem120_C",
+     "part": "the contours C(y₀; θ₁, θ₂)",
+     "status": "proved",
+     "file": "lean/MockTheta/Z9C120.lean",
+     "line": 419,
+     "scope": "**Theorem 120 of v110** for the contours `C(y₀; θ₁, θ₂)`: `∫_C F(y) dy = 𝓡(u)`."
+    },
+    {
+     "name": "MockTheta.Z9.z9_theorem120",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z9C120.lean",
+     "line": 676,
+     "scope": "**Theorem 120 of v110**: for every `u`, the integral of `F(y) = Φ_b(y)e^{−πiy²/2 + 2πiuy}` over the contours `Γ(δ₁, δ₂)`, `0 < δ₁, δ₂ ≤ ½`, and `C(y₀; θ₁, θ₂)`, `π/2 + β < θ₁ < π`, `0 < θ₂ < π/2 − β`, all poles above, is `−ib·e^{−πic_b²/2 + 2πiuc_b}·((Q)∞/(Q̃)∞)·[EẼ + EÕ + OẼ − OÕ]`."
+    },
+    {
+     "name": "MockTheta.Z9.z9_theorem120_Gamma",
+     "part": "the contours Γ(δ₁, δ₂)",
+     "status": "proved",
+     "file": "lean/MockTheta/Z9T120.lean",
+     "line": 342,
+     "scope": "**Theorem 120 of v110** for the contours `Γ(δ₁, δ₂)`, `0 < δ₁, δ₂ ≤ ½`: `∫_{Γ(δ₁,δ₂)} F(y) dy = 𝓡(u)`, the closed form `−ib·e^{−πic_b²/2 + 2πiuc_b}·((Q)∞/(Q̃)∞)·[EẼ + EÕ + OẼ − OÕ]` (`z7_R120`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P93",
    "v": 111,
    "kind": "Lemma",
@@ -2370,10 +2431,11 @@
    "v": 118,
    "kind": "Lemma",
    "label": "P99",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "i, the identity for every Y": "proved",
+    "ii": "proved",
     "ii, given Theorem 120": "proved",
     "iii": "proved"
    },
@@ -2409,12 +2471,23 @@
      "file": "lean/MockTheta/Z7P99.lean",
      "line": 140,
      "scope": "**Lemma P99 (ii)** of v118, given Theorem 120 of v110."
+    },
+    {
+     "name": "MockTheta.Z9.z9_lemmaP99_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Z9C120.lean",
+     "line": 694,
+     "scope": "**Lemma P99 (ii) of v118**: at `u = ct/(2πb)`, the integral of Theorem 120 over its contours is `e^{π²/(12t) + iπc − t(1/48 + c/2)}·M_c`."
+    },
+    {
+     "name": "MockTheta.Z9.z9_lemmaP99",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z9C120.lean",
+     "line": 720,
+     "scope": "**Lemma P99 of v118**, all three parts: (i) the Wronskian identity `ω₀(Y)ω₀(−pY) + ω₀(−Y)ω₀(pY) = 2` and `A_nB_{n+1} + A_{n+1}B_n = 2`; (ii) the integral of Theorem 120 at `u = ct/(2πb)` is `e^{π²/(12t) + iπc − t(1/48 + c/2)}·M_c`; (iii) `m_n = A_n·Ẽ₀ + (−1)ⁿB_n·Õ₀` and `m_nB_{n+1} + m_{n+1}B_n = 2Ẽ₀`."
     }
-   ],
-   "parts_stated": [
-    "ii",
-    "i",
-    "iii"
    ]
   },
   {
