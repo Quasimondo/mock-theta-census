@@ -502,3 +502,4 @@ public import MockTheta.Z10Lap
 public import MockTheta.Z10Thm241a
 public import MockTheta.Z10P302b
 public import MockTheta.Z10Thm241b
+public import MockTheta.Z10Thm241c
