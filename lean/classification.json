@@ -7859,8 +7859,8 @@
   "id": "v234 Corollary 99",
   "status": "proved",
   "cls": "A",
-  "lean": "A",
-  "note": "(z = 1; proved, given Lemma P88 of v107, which proves Schur's two identities; the last part also given Theorem 241). With w = 1/φ: | | S_m(1; ζ) | T_m…",
+  "lean": "A-blocked-by-C",
+  "note": "(z = 1; proved, given Lemma P88 of v107, which proves Schur's two identities; the last part also given Theorem 241). With w = 1/φ: | | S_m(1; ζ) | T_m… [(a)–(d) algebraic via Theorem 245 (d); (e) needs the asymptotics of v231 Theorem 241]",
   "given": []
  },
  {
@@ -7914,9 +7914,9 @@
  {
   "id": "v235 Lemma P311",
   "status": "proved, given",
-  "cls": "A",
-  "lean": "A",
-  "note": "a) proved, given the classical dissections in `docs/addendum-v30.md`; (b) classical / verified exact to q⁵⁰⁰: (a) For all m ≥ 0: c(f₀; 2m + 1) = c(ψ₀;…",
+  "cls": "B",
+  "lean": "B",
+  "note": "a) proved, given the classical dissections in `docs/addendum-v30.md`; (b) classical / verified exact to q⁵⁰⁰: (a) For all m ≥ 0: c(f₀; 2m + 1) = c(ψ₀;… [(b) classical, checked to q^500: needs Hecke-type identities; (a) given the Watson dissections of v30]",
   "given": []
  },
  {
@@ -8516,9 +8516,9 @@
  {
   "id": "v246 Corollary 109",
   "status": "proved, given",
-  "cls": "A",
-  "lean": "A",
-  "note": "For every odd integer $m$ with $3 \\le m \\le 501$ (all $250$ odd orders, covering $51{,}032$ primitive fractions $h/m$) and every primitive $m$-th root…",
+  "cls": "D",
+  "lean": "D",
+  "note": "For every odd integer $m$ with $3 \\le m \\le 501$ (all $250$ odd orders, covering $51{,}032$ primitive fractions $h/m$) and every primitive $m$-th root… [finite-field certificate for 250 orders m ≤ 501: a computation, not a Lean target without native_decide]",
   "given": [
    "v246 Lemma P334",
    "v246 Theorem 267",
@@ -9101,7 +9101,7 @@
   "status": "proved",
   "cls": "A",
   "lean": "A",
-  "note": "and (4) with exact computations: No zero on the unit circle for: - (1) every odd prime power h = ℓ^a; - (2) every h = 3·ℓ^a (N₃ = 4); - (3) every h = …",
+  "note": "and (4) with exact computations: No zero on the unit circle for: - (1) every odd prime power h = ℓ^a; - (2) every h = 3·ℓ^a (N₃ = 4); - (3) every h = … [(1), (2) algebraic; (3) exact norms and (4) a certificate for odd h ≤ 9999 are computations]",
   "given": []
  },
  {
