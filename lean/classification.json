@@ -6273,9 +6273,9 @@
  {
   "id": "v204 Lemma P225",
   "status": "proved, given",
-  "cls": "A",
-  "lean": "A",
-  "note": "part (iii): given the criterion of the paper as quoted in v: For every pair (α, β) above: ρ_A(r) = 1 on p′|X| > p|Y| and 0 elsewhere, ρ_A^⊥(r) = 1 on …",
+  "cls": "C",
+  "lean": "C",
+  "note": "part (iii): given the criterion of the paper as quoted in v: For every pair (α, β) above: ρ_A(r) = 1 on p′|X| > p|Y| and 0 elsewhere, ρ_A^⊥(r) = 1 on … [non-holomorphic indefinite theta Φ_{a,b} with K₀-Bessel terms: not in Mathlib]",
   "given": []
  },
  {
@@ -6745,7 +6745,7 @@
   "status": "proved",
   "cls": "A",
   "lean": "A",
-  "note": "the dictionary: Let 0 < s ≤ 1, A = ½, B = ¼, and w₀, L, y₀ as in Lemma P251. Then X = 1 − w₀, μ\\* = 2L, y = 1/y₀, Ψ(μ\\*) = L² + Li₂(w₀), and X^B(X + A…",
+  "note": "the dictionary: Let 0 < s ≤ 1, A = ½, B = ¼, and w₀, L, y₀ as in Lemma P251. Then X = 1 − w₀, μ\\* = 2L, y = 1/y₀, Ψ(μ\\*) = L² + Li₂(w₀), and X^B(X + A… [formal from Li2R_reflection and the P251/P252 files]",
   "given": []
  },
  {

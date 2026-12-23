@@ -368,3 +368,10 @@ public import MockTheta.V119P100
 public import MockTheta.Z2Gauss
 public import MockTheta.Z2Rogers
 public import MockTheta.Z2RogersInt
+public import MockTheta.S195b
+public import MockTheta.S195c
+public import MockTheta.S195d
+public import MockTheta.S195e
+public import MockTheta.S195f
+public import MockTheta.S197
+public import MockTheta.S198
