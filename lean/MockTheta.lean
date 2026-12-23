@@ -359,3 +359,5 @@ public import MockTheta.S190
 public import MockTheta.S193
 public import MockTheta.S195
 public import MockTheta.S201
+public import MockTheta.K150P131
+public import MockTheta.K125T125
