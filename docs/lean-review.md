@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day, and eleven more (v189 Lemmas P184, P185, P187–P189, v190 Lemmas P190–P192, v210 Lemmas P238, P239, P241) at commit `e5a6b0b`. Ten more (v197 Corollary 58, v243 Theorems 261, 262 and Corollary 105, v249 Theorem 273 and Corollary 113, v250 Lemmas P338, P339, Theorems 274, 275) reviewed 21 Dec 2026 against commit `665609a`; all match (Corollary 58 in parts (a), (b)). Twenty-four more (v137 Lemmas P109, P110, Theorem 131; v138 Lemma P111, Theorem 132; v139 Lemma P112, Theorems 133, 134; v142 Lemma P114, Theorem 137, Corollary 18; v154 Lemmas P145–P147, Theorem 149, Corollary 29; v155 Lemma P148; v158 Lemmas P153, P154; v238 Lemmas P317, P318, Theorem 250, Corollary 102; v242 Lemma P326) reviewed 22 Dec 2026 against commit `95d6454`, from the tags in the Lean files: `lean-status.json` had not yet been regenerated for them, so their status there is to be checked once it is. No `sorry`, `axiom`, `admit` or `native_decide` in the files. All match, except that the tag of Lemma P326 claimed all of part (b) where only (1.1) is formalised (fixed in `9873083`). The regenerated `lean-status.json` (`4322d97`) gives all twenty-four the statuses recorded below. Nine more (v132 Lemma P107, Theorem 127; v133 Theorem 128; v134 Theorem 129; v135 Lemma P108, Theorem 130; v238 Lemma P319, Theorem 251, Corollary 103) reviewed 22 Dec 2026 against commits `6dc07c4` and `f94ef8f`: all match, with two clauses under whole tags not formalised (since resolved: Theorem 251 is whole, the tag of Corollary 103 qualified, `8acabf7`). Seventeen more (v63 Proposition B, Corollary B; v136 Observation M27; v137 Corollary 15; v138 Corollary 16; v139 Corollary 17; v140 Theorem 135; v141 Lemma P113, Observation M28, Theorem 136; v142 Lemma P115, Theorem 138; v156 Lemmas P149, P150, Theorem 150, Corollary 30; v158 Theorem 152) reviewed 22 Dec 2026 against commit `4206ab3`, and seven entries whose status changed (v137 P109, v138 P111, v139 P112 and v142 Theorem 137 now whole, v238 P319 with the exact rate (4.5), Theorem 251 whole, Corollary 103 with a qualified tag) updated. No `sorry`, `axiom`, `admit` or `native_decide` in their files. All match as their tags state; one exponent in a docstring was wrong (the statement was right) and three parts of M27 were proved but not tagged (both since done). v75 Lemma P43 reviewed the same day at `e9dbacf`: matches. Thirteen more (v85 Theorem 86; v143 Theorem 140, Corollary 20; v145 Lemma P119, Theorem 142; v147 Observation M33; v148 Lemma P125, Observation M34, Corollary 24; v150 Theorem 145, Corollary 26; v151 Corollary 27, Observation M36) and the now whole Theorem 136 reviewed 22 Dec 2026 against commit `9c24260` (Theorem 86 from its tags). All match as their tags state, with clauses not stated under three whole tags (since added, `53559cb`) and, in Lemma P119 (a), "power series in Q" weakened to "in Q^{1/2}". Nine more (v89 Lemma P62; v92 Theorems 94, 95, Corollary 1; v149 Corollary 25; v157 Lemmas P151, P152, Theorem 151; v158 Corollary 31) reviewed 23 Dec 2026 against commit `5f175fd`, and eleven entries updated (v136 M27, v141 Theorem 136, v147 M33, v148 M34, v151 P135, v156 P149, P150, Corollary 30, v197 Corollary 58, v242 P326 now whole; v85 Theorem 86 now in `lean-status.json`). All match as their tags state; no open requests. Theorem 94 (b) for k < 0 and Theorem 95 (iii) (`60b5afc`) reviewed the same day: match. Ninety-five more (all results of `lean-status.json` without an entry, from v33 Lemma B to v261 Theorem 293) reviewed 23 Dec 2026 against commit `7f36a51`, and forty-three entries whose status changed from partial to proved updated (v28 Proposition N to v243 Lemma P328; each marked "re-reviewed 23 Dec 2026"). All match as their tags state; seven are partial by their tags (v111 P93, v118 P99, v119 P100, v125 M26, v231 Theorem 241, v261 Corollaries 125, 127), and results proved given cited hypotheses are recorded as such (v242 Corollary 104 and Theorem 260 given Jang–Löbrich (7), (2.5); v253 Corollary 114 given (2.1); v118 P99 (ii) given Theorem 120). One clause not stated under a whole tag: the four identities that open v145 Theorem 142 (c) (open request). Later the same day, at `245e6f6`: v110 Lemma P90 (partial, (i)) and Theorem 120 (whole, with the inversion relation of Φ_b proved) reviewed, and v118 P99, v145 Theorem 142, v190 P194, v231 Theorem 241 updated (now whole; the open request on Theorem 142 (c) is done, and P194 (a) now covers contours that cross the negative axis). All match. In the afternoon, at `87dbba5`: v108 Theorem 119 (whole; the array of theta characteristics compared numerically with the m(z) of v108 built from the tables of v106) reviewed, and v110 P90, v150 Corollary 26 (now whole, (d) unconditional with Ψ as the defect), v125 M26 (d), v144 M30 (c) updated. All match as tagged. At `ed26a5e`: v125 Observation M26 and v144 Observation M30 now whole; match (the first differences of M30 (c) showed that v144 gave Q²⁷ for all ℓ where it is Q²⁷, Q²⁸, Q²⁹ by ℓ; v144 corrected).
+Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day, and eleven more (v189 Lemmas P184, P185, P187–P189, v190 Lemmas P190–P192, v210 Lemmas P238, P239, P241) at commit `e5a6b0b`. Ten more (v197 Corollary 58, v243 Theorems 261, 262 and Corollary 105, v249 Theorem 273 and Corollary 113, v250 Lemmas P338, P339, Theorems 274, 275) reviewed 21 Dec 2026 against commit `665609a`; all match (Corollary 58 in parts (a), (b)). Twenty-four more (v137 Lemmas P109, P110, Theorem 131; v138 Lemma P111, Theorem 132; v139 Lemma P112, Theorems 133, 134; v142 Lemma P114, Theorem 137, Corollary 18; v154 Lemmas P145–P147, Theorem 149, Corollary 29; v155 Lemma P148; v158 Lemmas P153, P154; v238 Lemmas P317, P318, Theorem 250, Corollary 102; v242 Lemma P326) reviewed 22 Dec 2026 against commit `95d6454`, from the tags in the Lean files: `lean-status.json` had not yet been regenerated for them, so their status there is to be checked once it is. No `sorry`, `axiom`, `admit` or `native_decide` in the files. All match, except that the tag of Lemma P326 claimed all of part (b) where only (1.1) is formalised (fixed in `9873083`). The regenerated `lean-status.json` (`4322d97`) gives all twenty-four the statuses recorded below. Nine more (v132 Lemma P107, Theorem 127; v133 Theorem 128; v134 Theorem 129; v135 Lemma P108, Theorem 130; v238 Lemma P319, Theorem 251, Corollary 103) reviewed 22 Dec 2026 against commits `6dc07c4` and `f94ef8f`: all match, with two clauses under whole tags not formalised (since resolved: Theorem 251 is whole, the tag of Corollary 103 qualified, `8acabf7`). Seventeen more (v63 Proposition B, Corollary B; v136 Observation M27; v137 Corollary 15; v138 Corollary 16; v139 Corollary 17; v140 Theorem 135; v141 Lemma P113, Observation M28, Theorem 136; v142 Lemma P115, Theorem 138; v156 Lemmas P149, P150, Theorem 150, Corollary 30; v158 Theorem 152) reviewed 22 Dec 2026 against commit `4206ab3`, and seven entries whose status changed (v137 P109, v138 P111, v139 P112 and v142 Theorem 137 now whole, v238 P319 with the exact rate (4.5), Theorem 251 whole, Corollary 103 with a qualified tag) updated. No `sorry`, `axiom`, `admit` or `native_decide` in their files. All match as their tags state; one exponent in a docstring was wrong (the statement was right) and three parts of M27 were proved but not tagged (both since done). v75 Lemma P43 reviewed the same day at `e9dbacf`: matches. Thirteen more (v85 Theorem 86; v143 Theorem 140, Corollary 20; v145 Lemma P119, Theorem 142; v147 Observation M33; v148 Lemma P125, Observation M34, Corollary 24; v150 Theorem 145, Corollary 26; v151 Corollary 27, Observation M36) and the now whole Theorem 136 reviewed 22 Dec 2026 against commit `9c24260` (Theorem 86 from its tags). All match as their tags state, with clauses not stated under three whole tags (since added, `53559cb`) and, in Lemma P119 (a), "power series in Q" weakened to "in Q^{1/2}". Nine more (v89 Lemma P62; v92 Theorems 94, 95, Corollary 1; v149 Corollary 25; v157 Lemmas P151, P152, Theorem 151; v158 Corollary 31) reviewed 23 Dec 2026 against commit `5f175fd`, and eleven entries updated (v136 M27, v141 Theorem 136, v147 M33, v148 M34, v151 P135, v156 P149, P150, Corollary 30, v197 Corollary 58, v242 P326 now whole; v85 Theorem 86 now in `lean-status.json`). All match as their tags state; no open requests. Theorem 94 (b) for k < 0 and Theorem 95 (iii) (`60b5afc`) reviewed the same day: match. Ninety-five more (all results of `lean-status.json` without an entry, from v33 Lemma B to v261 Theorem 293) reviewed 23 Dec 2026 against commit `7f36a51`, and forty-three entries whose status changed from partial to proved updated (v28 Proposition N to v243 Lemma P328; each marked "re-reviewed 23 Dec 2026"). All match as their tags state; seven are partial by their tags (v111 P93, v118 P99, v119 P100, v125 M26, v231 Theorem 241, v261 Corollaries 125, 127), and results proved given cited hypotheses are recorded as such (v242 Corollary 104 and Theorem 260 given Jang–Löbrich (7), (2.5); v253 Corollary 114 given (2.1); v118 P99 (ii) given Theorem 120). One clause not stated under a whole tag: the four identities that open v145 Theorem 142 (c) (open request). Later the same day, at `245e6f6`: v110 Lemma P90 (partial, (i)) and Theorem 120 (whole, with the inversion relation of Φ_b proved) reviewed, and v118 P99, v145 Theorem 142, v190 P194, v231 Theorem 241 updated (now whole; the open request on Theorem 142 (c) is done, and P194 (a) now covers contours that cross the negative axis). All match. In the afternoon, at `87dbba5`: v108 Theorem 119 (whole; the array of theta characteristics compared numerically with the m(z) of v108 built from the tables of v106) reviewed, and v110 P90, v150 Corollary 26 (now whole, (d) unconditional with Ψ as the defect), v125 M26 (d), v144 M30 (c) updated. All match as tagged. At `ed26a5e`: v125 Observation M26 and v144 Observation M30 now whole; match (the first differences of M30 (c) showed that v144 gave Q²⁷ for all ℓ where it is Q²⁷, Q²⁸, Q²⁹ by ℓ; v144 corrected). Ten more at `435e0d5` (v169 M46, v170 P164 and Theorem 164, v213 Corollary 74, v236 Corollary 101, v241 Theorem 258, v251 P341, Theorems 276 to 278): all match as tagged; the Lean statements of Corollary 101 assume, besides Lemma P314 and Theorem 248, Watson's relations and the bounds for θ₄, G, H, which the tags do not name (open request).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-None at present.
+- **v236 Corollary 101** (23 Dec 2026, `435e0d5`): `n6_c101_a`, `n6_c101_b` take as hypotheses Watson's relations of v30 §1 (named in the label) and the bounds |θ₄(0, ζe^{−t})| ≤ Ct^{−1/2}e^{−π²/(4m²t)}, |G|, |H| ≤ Ce^{π²/(60m²t)} (called standard in the proof); the tags say only "given Lemma P314" (and Theorem 248). Either name all givens in the tags, or prove the bounds (the θ₄ bound is the S-transformation of θ₄; the G, H bounds follow from the modular law (Q1) of Rogers–Ramanujan).
 
 **Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S5 are done (9 and 14 Dec 2026; lists in `psi_star/literature/candidates-2026-12-*-S*.md`), none open.
 
@@ -2760,4 +2760,111 @@ None at present.
 - **Definitions:** m(z)_{ij} = Σ_c C[i, j, c]ϑ_c(z)/η(z), ϑ_c(z) = Σ_s(−1)ˢe(z(70s + c)²/280), η Mathlib's, the array C (`m5_C`) with rows (5,3), (5,1), (3,3), (3,1), (1,3), (1,1) and columns (3,1), (1,1); W₁ = (2/√5)cos(παα′/10), W₂ = (4/√35)cos(παα′/14)cos(πββ′/10), as in v99 and v108 §1. **Checked:** the array C reproduces the m(z) of v108 §0 item 1 (−ε_a e((Q₁ − Q₂(a))z) times the theta tables of v106 over (Q)∞, signs and fractional powers included): with my own construction of m from `psi_star/v108/check_v108.py` the twelve entries agree to 10⁻³⁰ at z = 0.13 + 1.05i and −0.31 + 0.92i. So the Lean m is the addendum's m, not only a matrix of the same shape.
 - **Statement:** m(z)W₁ = W₂m(−1/z) for Im z > 0.
 - **Scope:** over ℂ; the S-laws of ϑ_c and η are proved (Poisson summation, Mathlib's Jacobi theta functional equation and η(−1/z)), and the 204 identities in ℚ(ζ₁₄₀) are checked by the kernel modulo Φ₁₄₀, as `exact.py` did them. The second relation of Observation M16, m(z + 1) = D₂m(z)D₁⁻¹, is not part of Theorem 119 and is not stated.
+- **Verdict:** matches.
+
+## v169 Observation M46
+
+- **Lean:** `MockTheta.N6.n6_v170_observationM46`, `lean/MockTheta/N6V170T164.lean`; status proved.
+- **Definitions:** Λ₀ = λ₀, Λ₂ = λ₁ of `rk_lam163` with x = φ^{−1/N} and 𝑴 = `rk_M163`, as in the entry of v169 Lemma P163; ρ = Λ₂/Λ₀; χ = (N/5) is Mathlib's Legendre symbol.
+- **Statement:**
+  - (a) For ζ a primitive root of order N = 2M with 5 ∤ N: |ρ| = φ^{−χ}, and (ρφ^χ)^N = 1.
+  - (b) For 5 | N and ζ = e(h/N), gcd(h, N) = 1: both off-diagonal entries of 𝑴(ζ) vanish; Λ₂ = 0 for h ≡ ±1 mod 5 and Λ₀ = 0 for h ≡ ±2 mod 5.
+- **Scope:**
+  - Over ℂ, for every even N, not only the 173 roots with N ≤ 40 of the verification.
+  - (b) says that 𝑴 is diagonal, which is stronger than "triangular" in the text and consistent with Theorem 164 (ii) of v170 (T diagonal).
+  - The table and the remark on Schur are commentary.
+- **Verdict:** matches.
+
+## v170 Lemma P164
+
+- **Lean:** `MockTheta.N6.n6_v170_lemmaP164`, `lean/MockTheta/N6V170P164.lean`; status proved.
+- **Definitions:**
+  - S_n = A₀⋯A_{n−1} with A_k = [[1, w^{k+1}], [1, 0]], and T(w) = S_N.
+  - D and e follow the recurrence y_{κ+2} = y_{κ+1} + w^κy_κ, with (D₀, D₁) = (0, 1) and (e₀, e₁) = (1, 0).
+- **Statement:**
+  - (a) S_n = [[D_{n+1}, ζⁿD_n], [e_{n+1}, ζⁿe_n]] for every n, the form of T, and det T = −1.
+  - (b) T(ζ)(−Λ₀, Λ₂) = φ(−Λ₀, Λ₂) and T(ζ̄)(Λ₂, Λ₀) = −φ⁻¹(Λ₂, Λ₀); trace 1; the eigenvalues are exactly φ and −1/φ; e_N = 1 − D_{N+1}.
+  - (c) The table of v170 §0, row by row: N ≡ 2, 4, 6, 8, 0 mod 10 give D_{N+1} = 0, 1, 1, 0, ζ^{N/10} + ζ^{−N/10} and e_{N+1} = ζ^{(N−2)/10}, ζ^{−(N+1)/5}, ζ^{(N−1)/5}, ζ^{−(N+2)/10}, 0.
+  - Also the vanishing of the Gaussian binomials [N; c] at ζ for 0 < c < N, and D_{N+1}, e_{N+1} as the sums of Lemma P88 of v107.
+- **Scope:** over ℂ, ζ a primitive root of order 2M. The givens of the label (Corollary 35 of v168, Lemma P163, Lemma P88) are formalised.
+- **Verdict:** matches.
+
+## v170 Theorem 164
+
+- **Lean:** `n6_v170_theorem164_i` ("i"), `n6_v170_theorem164_ii` ("ii") and the whole `n6_v170_theorem164`, `lean/MockTheta/N6V170T164.lean`; status proved.
+- **Statement:**
+  - (i) For 5 ∤ N: Λ₀, Λ₂ ≠ 0, and ρ = −e_{N+1}/(D_{N+1} + 1/φ). The four closed forms are −φζ^m (N = 10m + 2), −ζ^{−(2m+1)}/φ (10m + 4), −ζ^{2m+1}/φ (10m + 6) and −φζ^{−(m+1)} (10m + 8); these are the text's −φζ^{(N−2)/10}, −ζ^{−(N+1)/5}/φ, −ζ^{(N−1)/5}/φ, −φζ^{−(N+2)/10}. Also |ρ| = φ^{−(N/5)} and (ρφ^{(N/5)})^N = 1.
+  - (ii) For 5 | N, ζ = e(h/N): T = diag(δ, 1 − δ) with δ = 2cos(πh/5) = ζ^{N/10} + ζ^{−N/10}. For h ≡ ±1 mod 5, δ = φ and Λ₂ = 0 ≠ Λ₀; for h ≡ ±2 mod 5, δ = −1/φ and Λ₀ = 0 ≠ Λ₂.
+- **Scope:** over ℂ. (ii) adds the non-vanishing of the other Λ, which the text implies.
+- **Verdict:** matches.
+
+## v213 Corollary 74
+
+- **Lean:** `MockTheta.N6.n6_corollary74`, `lean/MockTheta/N6Cor74.lean`; status proved.
+- **Statement:** for every j and complex s ≠ 0, 1: a_j(0, 0; (1 − s)/s) = [h^j] exp(Σ_{k≥1} B_{2k}h^{2k−1}Li_{2−2k}(s)/(2k)!), with a_j the coefficients of Lemma P252 (`aS`).
+- **Scope:** pointwise for every s ≠ 0, 1, which is the identity of rational functions in the text. Lemmas P252 and P191 (the givens) are formalised.
+- **Verdict:** matches.
+
+## v236 Corollary 101
+
+- **Lean:** `MockTheta.N6.n6_c101_a` ("a, given Lemma P314") and `n6_c101_b` ("b, given Lemma P314 and Theorem 248"), `lean/MockTheta/N6C101.lean`; status partial.
+- **Statement:**
+  - (a) For odd m and ζ = e(h/m): φ₀(−ζ²), φ₁(−ζ²) terminate at n = (m − 1)/2; φ₀(−ζ²) = ½f₀(ζ) = (ψ₀)_{[m]}(ζ) and φ₁(−ζ²) = −(ζ/2)f₁(ζ) = −ζ(ψ₁)_{[m]}(ζ).
+  - (b) For 5 | m: the radial limits of F₀ and χ₀ for h ≡ ±1 mod 5, and of F₁ and χ₁ for h ≡ ±2 mod 5. These are the text's cases k ≡ ±2 and k ≡ ±1 for ω = ζ² = e(k/m), by the equivalence stated there.
+- **Scope:** the hypotheses are more than the tag names.
+  - Besides the conclusions of Lemma P314 (b) (radial continuity of f₀, f₁ and their values) and, in (b), Theorem 248, the Lean statements assume Watson's relations of v30 §1 (2φ₀(−q²) − f₀ = θ₄G, f₁ + 2φ₁(−q²)/q = θ₄H, and the two relations for F₀, F₁).
+  - They also assume the bounds |θ₄(0, ζe^{−t})| ≤ Ct^{−1/2}e^{−π²/(4m²t)} and |G|, |H| ≤ Ce^{π²/(60m²t)}.
+  - The label names Watson's relations as a given. The proof calls the bounds "standard" and derives the second from the Rogers–Ramanujan modular law, but they are not named in the label or the tag.
+  - The tags would be exact as "a, given Lemma P314, Watson's relations and the bounds for θ₄, G, H" (and the same plus Theorem 248 for b).
+- **Verdict:** matches in part, given more than the tag names (the hypotheses are listed above).
+
+## v241 Theorem 258
+
+- **Lean:** `MockTheta.N6.n6_t258_a` ("a"), `n6_t258_b` ("b, given Theorem 249") and `n6_t258` ("a and b, given Theorem 249"), `lean/MockTheta/N6T258.lean`; status partial.
+- **Statement:**
+  - (a), first half: for K = ℚ(ζ_m), m = 5^a r with a ≥ 1 and r odd, 5 ∤ r, every primitive ζ ∈ 𝓞_K and every prime 𝔭 ∋ 5: v_𝔭(S′_{m−1}(1; ζ)) = v_𝔭(T′_m(1; ζ)) = 2·5^{a−1} − 1 (as `emultiplicity` of the principal ideal; `t3_dP ζ 1 0 1 m` and `t3_dP ζ 1 1 0 (m+1)` are these derivatives by their docstrings), so both are non-zero.
+  - (a), second half: for ζ = e(h/m) ∈ ℂ, S′ ≠ 0, T′(1) ≠ 0, T_m(1) = T_m(ζ⁻¹) = 0 and T′_m(ζ⁻¹) = S′_{m−1}(1), so both roots are simple.
+  - (b): for h ≡ ±1 mod 5, the asymptotic of |F(ζ; ζe^{−t})| as hypothesis (`n6_t258_asym`, the content of Theorem 249); then S′ ≠ 0 and |F| → ∞.
+- **Scope:** the text says that (b) holds "unconditionally"; the label and the Lean statement give it from Theorem 249, whose asymptotic is assumed. What (b) adds to Theorem 249 is S′ ≠ 0 and hence the unboundedness, and that is proved.
+- **Verdict:** matches in part ((a) whole; (b) given Theorem 249), as tagged.
+
+## v251 Lemma P341
+
+- **Lean:** `MockTheta.N6.n6_lemmaP341_1` ("1", `N6V251A.lean`) and `n6_lemmaP341_2` ("2, without the x-family", `N6V251B.lean`); status partial.
+- **Statement:**
+  - (1): the master identity for any sequence c_i in a commutative ring with q·q⁻¹ = 1 (exact, with the remainder (q)_M Σc_iR₁(i, M)), and its specialisation c_i = q^{i(i+1)/2}x^i. The text's congruence modulo (q)_M is given here with the explicit quotient.
+  - Also the Kontsevich–Zagier congruence (x = −1) as existence of a quotient, and Cohen's identity σ^{(M)}(q⁻¹) + σ*^{(M)}(q) = (q)_M(q^{−M(M+1)/2} + 2Σq^{i(i+1)/2}R₁(i, M)).
+  - (2): the bound on |(ζe^{−t})_n| for 0 < t ≤ 1/m with c_m of Lemma P339, the O(t) statement for bounded a_n, and the radial limits of σ and σ* with σ^{term}(ζ) = −σ*^{term}(ζ⁻¹) and the converse.
+- **Scope:** the uniform limit for the x-family (|x| ≤ 1) in (2) is not formalised, as the tag says.
+- **Verdict:** matches in part, as tagged.
+
+## v251 Theorem 276
+
+- **Lean:** `MockTheta.N6.n6_theorem276_1` ("1", `N6V251A.lean`) and `n6_theorem276_3` ("3, given Corollary 29", `N6V251B.lean`); status partial.
+- **Statement:**
+  - (1): 2u^{(M)}_{−κ} = v^{(M)}_κ(1; q) − π_κ ≡ 𝒢^{(M)}_κ modulo (q)_M (existence of the quotient), and the equality at a primitive m-th root of unity in any field.
+  - (3): for functions U_κ on |Q| < 1 with U₀ = −2P₁, U₁ = −2QP₃ (the analytic cone sums) and the recurrence of −2u_{−κ} (the analytic form of Corollary 29 of v154): U_κ(ζe^{−t}) → 2𝒢^{(m)}_κ(ζ) = 2u^{term}_{−κ}(ζ).
+- **Scope:** (2), the radial limits for |x| < 1, is not formalised, as the tags show.
+- **Verdict:** matches in part ((1); (3) given Corollary 29), as tagged.
+
+## v251 Theorem 277
+
+- **Lean:** `MockTheta.N6.n6_theorem277_1` ("1", `N6V251A.lean`), `n6_theorem277_2` ("2") and the whole `n6_theorem277` (`N6V251B.lean`); status proved.
+- **Statement:**
+  - (1): 2V^{(M)}_{−κ} ≡ 2𝓕^{(M)}_{−κ} modulo (q²; q²)_M and modulo (q)_M. The k = 1 cases appear in their truncated forms: Σ(q²)^{n+1}(q⁴; q⁴)_n ≡ 𝓕^{(M)}_0 (−½σ*(q²) against F₂(1,1; q⁻¹)), and σ^{(2M)}(−q) ≡ −2Σ(q²; q²)_r q^{−(r+1)²} (F₄(1,1; q⁻¹)).
+  - (2): V_{−κ}(ζe^{−t}) → 𝓕^{(m)}_{−κ}(ζ) = V^{term}_{−κ}(ζ) for every κ ≥ 0 and every primitive m-th root of unity.
+- **Scope:** in any commutative ring with q·q⁻¹ = 1 for (1); over ℂ for (2). "In the inverse limit" in the text is the family of congruences for all M.
+- **Verdict:** matches.
+
+## v251 Theorem 278
+
+- **Lean:** `MockTheta.N6.n6_t278_part1` ("1"), `n6_t278_part2` ("2") and the whole `n6_t278_theorem278`, `lean/MockTheta/N6V251T278.lean`; status proved.
+- **Statement:**
+  - For every m ≤ c, the inner j-sum numerators of the truncated rules (N1, N3 for F₁, F₃ with the lattice values 2u^{(M+c)}; N2, N4 for F₂, F₄ with 2V^{(M+c)}) equal (q)_c times an explicit element, given the congruence of Theorem 276 (1), resp. 277 (1), with quotient A.
+  - The quotients are congruent to the tuple's contribution modulo (q)_M.
+  - For all k, ℓ, M: 2R^{(M)}_{k,ℓ} ≡ F₁^{(M)}(k, ℓ; q⁻¹) and 2R^{(3),(M)}_{k,ℓ} ≡ F₃^{(M)} modulo (q)_M.
+  - At every primitive root of unity of order ≤ M, in any field, the equality.
+  - For the second family: 2rule^{(M)}(F₂) ≡ 2F₂^{(M)} and rule^{(M)}(F₄) ≡ F₄^{(M)} modulo (q²; q²)_M and (q)_M.
+  - Where (q)_c is a non-zero-divisor, the quotients are unique.
+- **Scope:** in a commutative ring with q·q⁻¹ = 1. The rule sums are written with the quotients `Qt`, which is "the inner numerator is divisible by (q)_c" made explicit.
 - **Verdict:** matches.
