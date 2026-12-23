@@ -223,7 +223,7 @@ F_4(k,\ell;q)&=2\sum_{n\ge1}(-q)^n(q^2;q^2)_{n-1}\,H_n(k,\ell;1;q),
 \end{equation}
 where the first sum is the limit of the averages of two consecutive partial sums. (In \cite[(1.4)]{BLR} the second series is written with the factor $(-1;q)_n(q)_{n-1}$, which is $2(q^2;q^2)_{n-1}$.) For $k=1$, $2F_2(1,1;q)=\sigma(q^2)$ and $F_4(1,1;q)=-\sigma^*(-q)$.
 
-In this subsection and in Sections 8 and 9 let $p=2k+2$, $p'=2k+1$, and let $(\alpha,\beta)$ be a pair with $\alpha$ even, $0\le\alpha\le2k$, and $\beta$ odd, $1\le\beta\le2k-1$. The cone sums $\mathcal N^{\pm}_{(\alpha,\beta)}$ are defined by \eqref{eq:Np}, \eqref{eq:Nm} with these $p$, $p'$; now $X$ is even and $Y$ is odd, so $|X|\ne|Y|$ and the weight $\tfrac12$ does not occur.
+In this subsection and in Sections \ref{sec:second} and 9 let $p=2k+2$, $p'=2k+1$, and let $(\alpha,\beta)$ be a pair with $\alpha$ even, $0\le\alpha\le2k$, and $\beta$ odd, $1\le\beta\le2k-1$. The cone sums $\mathcal N^{\pm}_{(\alpha,\beta)}$ are defined by \eqref{eq:Np}, \eqref{eq:Nm} with these $p$, $p'$; now $X$ is even and $Y$ is odd, so $|X|\ne|Y|$ and the weight $\tfrac12$ does not occur.
 
 At $q=1/Q$ the term of $F_2$ is $Q^{-n(n+1)}(Q^2;Q^2)_n\,R_{\mathbf n}(Q^n)$ and that of $F_4$ is $-2\,Q^{-n^2}(Q^2;Q^2)_{n-1}\,R_{\mathbf n}(Q^n)$, with Laurent polynomials $R_{\mathbf n}$ as before. The formal sums $\sum_{n\ge0}Q^{jn}Q^{-n(n+1)}(Q^2;Q^2)_n$ satisfy a relation with two terms. Let $V_j\in\Q((Q))$, $j\in\Z$, be given by
 \begin{equation}\label{eq:V}
@@ -1356,7 +1356,89 @@ So the first part is $\Nm_{(\alpha,\beta)}+\theta_j$, and $\theta_j=[d\ge1]$.
 
 \emph{The case $k=1$.} Here $\ell=1$, $\beta=1$, there is one (empty) tuple with $R(x)=\psi_m^\vee(x)$, respectively $-x\,\varphi_\alpha^\vee(x)$ (Lemma \ref{lem:R}), and the four series are $B_3=F_1$, $B_1$, $A_3$ and $A_1=F_3$. By Theorem \ref{thm:B}, $\Rl(B_3)=u_0=-\Nm_{(3,1)}$ and $\Rl(A_1)=-\Lambda'[1]=-Q^{-1}u_{-1}=\Nm_{(1,1)}$. Since $\varphi_3=1$, $\Rl(A_3)=-\Lambda'[x]=-u_0=\Nm_{(3,1)}$, and $d=1$. Since $\psi_2=1+x^{-1}$, $\Rl(B_1)=\Lambda[1+x]=u_0+u_1=1+Q^{-1}u_{-1}=1-\Nm_{(1,1)}$ by \eqref{eq:three} at $j=1$, and $e=0$. \qed
 
-\todo{Sections 8 to 10 are to be written (stages 5, 6 of the plan in the README of this folder).}
+\section{The second family: the lattice values}\label{sec:second}
+
+In this section and the next $p=2k+2$, $p'=2k+1$, as in Section \ref{sec:setting}. The rule of the second family uses the series $V_j$ of \eqref{eq:V}. The paper \cite{K1} treats the first family only, so the facts about the $V_j$ that correspond to \cite[Sections 3 to 7]{K1} are proved here: in this section the $V_j$ are written as regularised double sums, which gives their size; in Section 9 they are written as constant terms, which gives Theorem \ref{thm:D}.
+
+\subsection{Windows}
+As in \cite{K1} let $\Omega(r)=Q^r\gamma_r$ and $\Omega(-r)=-\gamma_r$ for $r\ge0$; so $\Omega(r)=\sum_{a=1}^{r}Q^{a(r+1-a)}$ for $r\ge1$, $\Omega(0)=0$, $\Omega(-1)=-1$, and $\Omega(M)$ has order $M$ for $M\ge1$. By Lemma \ref{lem:basic} (iv),
+\begin{equation}\label{eq:Omega}
+\Omega(M)=Q^{M}\bigl(\Omega(M-2)+2\bigr)\quad(M\in\Z),\qquad \Omega(-r)=-2-\Omega(r-2)\quad(r\ge1)
+\end{equation}
+(the first is \cite[Lemma 3.1 (i)]{K1}; the second is $\gamma_r=2+Q^{r-2}\gamma_{r-2}$ for $r\ge2$, and $\gamma_1=1$). Let $\mathfrak D(Q)=\sum_{n\ge1}Q^n/(1-Q^n)$, and for $j\in\Z$ let
+\begin{equation}\label{eq:calA}
+\mathcal A_j=\sum_{N\ge0}(Q^{2N+2};Q^2)_\infty\;\Omega(2N+j)\ \in\Z[[Q]].
+\end{equation}
+Formally, $\sum_{n}Q^{jn}Q^{-n(n+1)}(Q^2;Q^2)_n$ becomes, after Euler's expansion of $(Q^2;Q^2)_n=(Q^2;Q^2)_\infty/(Q^{2n+2};Q^2)_\infty$, a double sum over $N$ and $n$ in which the exponent of $Q$ is positive exactly for $0\le n\le2N+j-1$; $\frac12Q^{-j}\mathcal A_j$ keeps this window and halves it. Only the definition \eqref{eq:calA} is used below.
+
+\begin{lemma}\label{lem:tail}
+\begin{itemize}
+\item[(i)] For every integer $i\ge0$: $\displaystyle\sum_{N>i}Q^{(i+1)N}\,(Q^{N+1})_\infty=Q^{i(i+1)}\sum_{n\ge i}Q^{n+1}\,(Q)_n\,\qbin ni$.
+\item[(ii)] Let $c_1,c_2,\dots$ be Laurent monomials in $Q$ such that the orders of $c_mQ^{mN}$, $1\le m\le N$, tend to infinity with $N$, uniformly in $m$. Then
+\[
+\sum_{N\ge1}(Q^{N+1})_\infty\sum_{m=1}^{N}c_m\,Q^{mN}=\sum_{n\ge0}Q^{n+1}\,(Q)_n\sum_{i=0}^{n}c_{i+1}\,Q^{i(i+1)}\,\qbin ni .
+\]
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) Both sides equal $Q^{(i+1)^2}\sum_{l\ge0}(-1)^lQ^{l(l+1)/2+(i+1)l}/((Q)_l(1-Q^{i+l+1}))$. For the left side use Euler's expansion $(Q^{N+1})_\infty=\sum_l(-1)^lQ^{l(l+1)/2+Nl}/(Q)_l$ and $\sum_{N>i}Q^{N(i+1+l)}=Q^{(i+1)(i+1+l)}/(1-Q^{i+1+l})$. For the right side put $n=i+t$; then $(Q)_n=(Q)_i(Q^{i+1})_t$ and $(Q^{i+1})_t=\sum_l(-1)^lQ^{l(l-1)/2+(i+1)l}\qbin tl$. Since $\qbin{i+t}{t}\qbin tl=\qbin{i+l}{l}\qbin{i+t}{t-l}$ and $\sum_{t'\ge0}Q^{t'}\qbin{i+l+t'}{t'}=1/(Q)_{i+l+1}$,
+\[
+\sum_{t\ge0}Q^t\,\qbin{i+t}{t}\,(Q^{i+1})_t=\sum_l\frac{(-1)^lQ^{l(l+1)/2+(i+1)l}\qbin{i+l}{l}}{(Q)_{i+l+1}}=\frac1{(Q)_i}\sum_l\frac{(-1)^lQ^{l(l+1)/2+(i+1)l}}{(Q)_l\,(1-Q^{i+l+1})} ;
+\]
+multiply by $Q^{i(i+1)}Q^{i+1}(Q)_i$. (ii) Exchange the sums on the left ($m=i+1$, $N>i$), apply (i), and exchange again.
+\end{proof}
+
+\begin{lemma}\label{lem:calA}
+\begin{itemize}
+\item[(i)] $\mathcal A_{j-2}=(1+Q^{-j})\,\mathcal A_j-2$ for every integer $j$.
+\item[(ii)] $\mathcal A_0=-\sigma^*(Q^2)$ and $\mathcal A_{-1}=-\sigma(-Q)$.
+\item[(iii)] $\mathcal A_{-\kappa}=-\kappa+2\,\mathfrak D(Q^2)+O(Q^{\kappa})$ for every $\kappa\ge1$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) By \eqref{eq:Omega}, $\mathcal A_j=Q^j\sum_{N\ge0}Q^{2N}(Q^{2N+2};Q^2)_\infty X_N$ with $X_N=\Omega(2N+j-2)+2$. Now $Q^{2N}(Q^{2N+2};Q^2)_\infty=(Q^{2N+2};Q^2)_\infty-(Q^{2N};Q^2)_\infty$, and $(Q^0;Q^2)_\infty=0$. Summation by parts, as in the proof of \cite[Lemma 3.1 (ii)]{K1}: for $K\to\infty$, $X_K\to2$, and $X_N-X_{N+1}=\Omega(2N+j-2)-\Omega(2N+j)$, so $\mathcal A_j=Q^j(2+\mathcal A_{j-2}-\mathcal A_j)$.
+
+(ii) We use $\sigma^*(Q)=-2\sum_{n\ge0}Q^{n+1}(Q^2;Q^2)_n$ \cite[(2)]{Co}. For $N\ge1$ the exponent $a(2N+1-a)$ of $\Omega(2N)$ is invariant under $a\to2N+1-a$, so $\Omega(2N)=2\sum_{m=1}^{N}Q^{m(2N+1-m)}$. Lemma \ref{lem:tail} (ii) in the base $Q^2$ with $c_m=Q^{-m(m-1)}$ (so that $c_mQ^{2mN}=Q^{m(2N+1-m)}$ and $c_{i+1}Q^{2i(i+1)}=Q^{i(i+1)}$), and $\sum_iQ^{i(i+1)}\qbin ni_{Q^2}=(-Q^2;Q^2)_n$, give
+\[
+\mathcal A_0=2\sum_{n\ge0}Q^{2n+2}\,(Q^2;Q^2)_n\,(-Q^2;Q^2)_n=2\sum_{n\ge0}Q^{2n+2}\,(Q^4;Q^4)_n=-\sigma^*(Q^2).
+\]
+For $N\ge1$ the exponent $a(2N-a)$ of $\Omega(2N-1)$ is invariant under $a\to2N-a$, so $\Omega(2N-1)=2\sum_{a=1}^{N}Q^{a(2N-a)}-Q^{N^2}$; and $\Omega(-1)=-1$. Lemma \ref{lem:tail} (ii) in the base $Q^2$ with $c_a=Q^{-a^2}$ (so that $c_{i+1}Q^{2i(i+1)}=Q^{i^2-1}$), and $\sum_iQ^{i^2}\qbin ni_{Q^2}=(-Q;Q^2)_n$, give
+\[
+\mathcal A_{-1}=-\sum_{N\ge0}Q^{N^2}(Q^{2N+2};Q^2)_\infty+2\sum_{n\ge0}Q^{2n+1}\,(Q^2;Q^2)_n\,(-Q;Q^2)_n .
+\]
+By Euler the first sum is $(Q^2;Q^2)_\infty(-Q;Q^2)_\infty$. Replace $Q$ by $-Q$: since $(Q^2;Q^2)_n(Q;Q^2)_n=(Q)_{2n}$, $-\mathcal A_{-1}(-Q)=\Qi+2\sum_{n\ge0}Q^{2n+1}(Q)_{2n}$. On the other hand $\sum_{n\ge0}Q^{n+1}(Q)_n=1-\Qi$ (the sum telescopes), so $1+\sum_{n\ge0}(-1)^nQ^{n+1}(Q)_n=\Qi+2\sum_{n\ge0}Q^{2n+1}(Q)_{2n}$. It remains to recall that $1+\sum_{n\ge0}(-1)^nQ^{n+1}(Q)_n=\sum_{l\ge0}Q^{l(l+1)/2}/(-Q)_l=\sigma(Q)$: with $S(z)=\sum_{n\ge0}(-1)^nz^{n+1}(Q)_n$ we have $(1+z)S(z)=z+zS(zQ)$, and with $a_l=\prod_{m=1}^{l}(1+Q^{-m})=Q^{-l(l+1)/2}(-Q)_l$ and $t_l=S(Q^{l+1})/a_l$ this reads $t_l=t_{l-1}-1/a_l$, where $t_l\to0$; so $S(Q)=t_0=\sum_{l\ge1}1/a_l$.
+
+(iii) Split the sum \eqref{eq:calA} for $j=-\kappa$ according to the sign of $M=2N-\kappa$. For $M\ge1$ the term is $(Q^{\kappa+M+2};Q^2)_\infty\Omega(M)=\Omega(M)+O(Q^{\kappa+3})$, and these terms sum to $\sum_{M\ge1,\,M\equiv\kappa\,(2)}\Omega(M)+O(Q^{\kappa+3})$. For $M=-r$ with $1\le r\le\kappa$, $r\equiv\kappa\pmod2$, the term is $(Q^{\kappa-r+2};Q^2)_\infty(-2-\Omega(r-2))$ by \eqref{eq:Omega}; the term $M=0$ is $0$. There are $\lceil\kappa/2\rceil$ such $r$, and
+\[
+-2\sum_{i=1}^{\lceil\kappa/2\rceil}(Q^{2i};Q^2)_\infty=-2\lceil\kappa/2\rceil+2\,\mathfrak D(Q^2)+O(Q^{\kappa+1}),
+\]
+because $\sum_{i\ge1}[1-(Q^{i})_\infty]=\mathfrak D(Q)$ (see the proof of \cite[Lemma 3.1 (iii)]{K1}) and $1-(Q^{2i};Q^2)_\infty=O(Q^{2i})$. In the remaining sum, $-\sum_r(Q^{\kappa-r+2};Q^2)_\infty\Omega(r-2)$, the factor is $1+O(Q^{\kappa-r+2})$ and $\Omega(r-2)=O(Q^{r-2})$ for $r\ge2$, so it equals $-\sum_{M\equiv\kappa\,(2),\ M\le\kappa-2}\Omega(M)+O(Q^{\kappa})$, where $M=r-2$ starts at $M=-1$ if $\kappa$ is odd and at $M=0$ if $\kappa$ is even. Adding the first part, the terms $\Omega(M)$ with $1\le M\le\kappa-2$ cancel, $\sum_{M\ge\kappa}\Omega(M)=O(Q^\kappa)$, and for odd $\kappa$ the term $-\Omega(-1)=1$ remains. So $\mathcal A_{-\kappa}=-2\lceil\kappa/2\rceil+[\kappa\text{ odd}]+2\mathfrak D(Q^2)+O(Q^\kappa)$.
+\end{proof}
+
+\begin{corollary}\label{cor:V}
+$V_j=\frac12Q^{-j}\mathcal A_j$ for every integer $j$. Hence $V_j\in\frac12\Z[[Q]]$ for every $j$, $V_{-\kappa}$ has order at least $\kappa$ for $\kappa\ge0$, and
+\begin{equation}\label{eq:Vsize}
+-2\,Q^{-\kappa}\,V_{-\kappa}=\kappa-2\,\mathfrak D(Q^2)+O(Q^{\kappa})\qquad(\kappa\ge1).
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+By Lemma \ref{lem:calA} (ii) the series $\frac12Q^{-j}\mathcal A_j$ have the values \eqref{eq:V} at $j=0$ and $j=-1$, and by (i), $Q^{j-2}\cdot\frac12Q^{2-j}\mathcal A_{j-2}=\frac12(1+Q^{-j})\mathcal A_j-1=(1+Q^j)\cdot\frac12Q^{-j}\mathcal A_j-1$, which is the relation of \eqref{eq:V}; the relation determines all $V_j$ from $V_0$ and $V_{-1}$ in both directions. For $j=-\kappa\le0$, $V_{-\kappa}=\frac12Q^\kappa\mathcal A_{-\kappa}$ with $\mathcal A_{-\kappa}\in\Z[[Q]]$; for $j\ge1$ the relation gives $V_j=(1+Q^{j-2}V_{j-2})/(1+Q^j)$, and $Q^{-1}V_{-1}=\frac12\mathcal A_{-1}$. The last statement is Lemma \ref{lem:calA} (iii).
+\end{proof}
+
+\subsection{The rule of the second family}
+For a tuple $\mathbf n$ and $b\in\{0,1\}$ let $R_{\mathbf n}(x)=Q^{e_0(\mathbf n)}P_{\mathbf n}\,x^{-c}(xQ^{1-\mu})_c/(Q)_c$, the polynomial \eqref{eq:RB} with $\psi_m=1$; by Lemma \ref{lem:R} and its proof, $H_n(k,\ell;b;1/Q)=\sum_{\mathbf n}R_{\mathbf n}(Q^n)$ for $b=0$, $n\ge0$ and for $b=1$, $n\ge1$. Since $(1/Q^2;1/Q^2)_n=(-1)^nQ^{-n(n+1)}(Q^2;Q^2)_n$, the term of $F_2$ with indices $(\mathbf n,n)$ at $q=1/Q$ is $Q^{-n(n+1)}(Q^2;Q^2)_n\,R_{\mathbf n}(Q^n)$ with $b=0$, and that of $F_4$ is $-2\,Q^{-n^2}(Q^2;Q^2)_{n-1}\,R_{\mathbf n}(Q^n)$ with $b=1$; these are the polynomials meant in Section \ref{sec:setting}, and $\Rl(F_2(k,\ell))=\sum_{\mathbf n}\Lambda_2[R_{\mathbf n}]$, $\Rl(F_4(k,\ell))=-2\sum_{\mathbf n}\Lambda_2'[R_{\mathbf n}]$. For $b=1$ the polynomial $R_{\mathbf n}$ is minus the one of \eqref{eq:RA} for $\varphi_1=x$.
+
+The proof of Proposition \ref{prop:summable} and Sections \ref{sec:collapse} and \ref{sec:rows} up to Proposition \ref{prop:matrix} use of the lattice values only that $u_t\in\frac12\Z[[Q]]$ for all $t$ and that $u_{-\kappa}$ has order at least $\kappa$. By Corollary \ref{cor:V} they hold with $V$ in place of $u$: the two rules are summable, and for $k\ge2$
+\begin{equation}\label{eq:rule24}
+\Rl(F_2(k,\ell))=\sum_{\rho=1}^{k}C_{\ell,\rho}\;\mathfrak N_{1,\rho}[V],\qquad
+\Rl(F_4(k,\ell))=-2\,Q^{-k/2}\sum_{\rho=1}^{k}C_{\ell,\rho}\;\mathfrak N_{k+1,\rho}[V],
+\end{equation}
+where $\mathfrak N_{r,\rho}[V]=\sum_{\kappa\ge0}Q^{-\kappa/2}V_\kappa(r,\rho)\,V_{-\kappa}/(Q)_\kappa$ is the sum $\mathfrak N_{r,\rho}$ of Section \ref{sec:rows} with the lattice values $V_{-\kappa}$ in place of $u_{-\kappa}$ (the polynomials $V_\kappa(r,\rho)$ are not to be confused with the series $V_j$), and $C$ is the matrix of Section \ref{sec:rows}: the first formula is that of $\Rl(F_1)$ in Proposition \ref{prop:matrix}, and the second is $-2$ times that of $\Rl(F_3)$ with the sign of $R_{\mathbf n}$ changed. For $k=1$ there is one term: $\Rl(F_2(1,1))=V_0$ and $\Rl(F_4(1,1))=-2Q^{-1}V_{-1}$, and \eqref{eq:rule24} holds as well ($C_{1,1}=1$, $\mathfrak N_{1,1}[V]=V_0$, $\mathfrak N_{2,1}[V]=Q^{-1/2}V_{-1}$).
+
+\todo{To be written: Section 9 (the constant terms of the second family: the recurrence, the two starting values, the rows and the folding; proofs of Theorems \ref{thm:D}, \ref{thm:E} and Proposition \ref{prop:maass2}; addenda v198 to v204), and Section 10 (computations, formalisation, concordance).}
 
 \begin{thebibliography}{99}
 \bibitem{ABF} G. E. Andrews, R. J. Baxter, P. J. Forrester, Eight-vertex SOS model and generalized Rogers--Ramanujan-type identities, J. Stat. Phys. 35 (1984), 193--266.

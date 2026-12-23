@@ -1,0 +1,192 @@
+"""Checks for Section 8 of the paper (the lattice values of the second family), and, numerically, for Theorem 2.7.
+
+Functions of verify_rows.py (series arithmetic, V, Cm, gamma, ipoch, ...) and of verify_collapse.py (Phi, the sums
+over the tuples) are loaded without running their checks. Series: dicts (4 * exponent of Q) -> Fraction, below Q^T.
+ 1. Lemma 8.1 (i).
+ 2. Lemma 8.2: (i) the relation of the A_j; (ii) A_0 = -sigma*(Q^2), A_{-1} = -sigma(-Q), with sigma, sigma* from
+    both of their series; (iii) the size of A_{-kappa}.
+ 3. Corollary 8.3: V_j = Q^{-j} A_j / 2 satisfies the relation of (2.11); orders.
+ 4. (8.4) for k = 2: the rule of F_2 and of F_4 from the tuples against sum_rho C N_{r,rho}[V].
+ 5. Theorem 2.7 through (8.4), and more generally sum_rho C_{l,rho} N_{r,rho}[V] = -(1/2) Q^{(r-1)/2} N^-_{(2k+2-2r, beta)}
+    (cone sums of p = 2k + 2, p' = 2k + 1) for 1 <= r <= k + 1; k = 1 from the single term.
+Usage: python3 verify_second.py [kmax] [T]
+"""
+import sys, ast, os
+from fractions import Fraction as Fr
+from functools import lru_cache
+KMAX = int(sys.argv[1]) if len(sys.argv) > 1 else 3
+T = int(sys.argv[2]) if len(sys.argv) > 2 else 30
+T4 = 4 * T
+HERE = os.path.dirname(os.path.abspath(__file__))
+def load(name, ns):
+    tree = ast.parse(open(os.path.join(HERE, name)).read())
+    keep = [n for n in tree.body if isinstance(n, ast.FunctionDef)]
+    exec(compile(ast.Module(body=keep, type_ignores=[]), name + ":functions", "exec"), ns)
+load("verify_rows.py", globals())
+COL = {"lru_cache": lru_cache, "itertools": __import__("itertools")}
+load("verify_collapse.py", COL)
+ONE = {0: Fr(1)}
+fails = 0
+def report(name, ok, n):
+    global fails
+    print(("PASS  " if ok else "FAIL  ") + name + "  (" + str(n) + ")")
+    if not ok: fails += 1
+def ipoch2(n):                                               # 1/(Q^2; Q^2)_n, n = -1 for infinity
+    return {2 * e: v for e, v in ipoch(n if n < 0 else n).items() if 2 * e <= T4}
+def poch2(n): return {2 * e: v for e, v in poch(n).items() if 2 * e <= T4}
+def tail2(N):                                                # (Q^{2N+2}; Q^2)_infinity
+    return mul(inv_series(ipoch2(-1)), ipoch2(N)) if False else mul(P2INF, ipoch2(N))
+def geom(a):                                                 # 1/a for a series with constant term 1
+    out = dict(ONE); cur = dict(ONE); b = add(ONE, a, -1)
+    for _ in range(T + 1):
+        cur = mul(cur, b)
+        if not cur: break
+        out = add(out, cur)
+    return out
+P2INF = geom(ipoch2(-1))                                     # (Q^2; Q^2)_infinity
+def Omega(r):
+    if r >= 0: return sh(gamma(r), 4 * r) if r > 0 else {}
+    return scal(gamma(-r), -1)
+def calA(j):
+    out = {}
+    for N in range(0, T + abs(j) + 3):
+        om = Omega(2 * N + j)
+        if om: out = add(out, mul(tail2(N), om))
+    return out
+# sigma and sigma* ---------------------------------------------------------------------------------------
+def sub(a, f):                                               # a(f(Q)): Q -> c Q^m, f = (c, m)
+    c, m = f
+    return {e * m: v * (c ** (e // 4)) for e, v in a.items() if e * m <= T4}
+def sigma_star_1():                                          # -2 sum Q^{n+1} (Q^2; Q^2)_n
+    out = {}
+    for n in range(0, T + 1): out = add(out, sh(poch2(n), 4 * (n + 1)), -2)
+    return out
+def sigma_star_2():                                          # 2 sum_{n>=1} (-1)^n Q^{n^2} / (Q; Q^2)_n
+    out = {}; den = dict(ONE)
+    for n in range(1, T + 1):
+        if n * n > T: break
+        den = mul(den, add(ONE, mono(4 * (2 * n - 1)), -1))
+        out = add(out, sh(geom(den), 4 * n * n), 2 * (-1) ** n)
+    return out
+def sigma_1():                                               # sum Q^{n(n+1)/2} / (-Q; Q)_n
+    out = dict(ONE); den = dict(ONE)
+    for n in range(1, T + 1):
+        if n * (n + 1) // 2 > T: break
+        den = mul(den, add(ONE, mono(4 * n)))
+        out = add(out, sh(geom(den), 2 * n * (n + 1)))
+    return out
+def sigma_2():                                               # 1 + sum (-1)^n Q^{n+1} (Q)_n
+    out = dict(ONE)
+    for n in range(0, T + 1): out = add(out, sh(poch(n), 4 * (n + 1)), (-1) ** n)
+    return out
+# 1 --------------------------------------------------------------------------------------------------
+ok, cnt = True, 0
+PINF = geom(ipoch(-1))
+for i in range(0, 6):
+    lhs = {}
+    for N in range(i + 1, T + 2): lhs = add(lhs, sh(mul(PINF, ipoch(N)), 4 * (i + 1) * N))
+    rhs = {}
+    for n in range(i, T + 1): rhs = add(rhs, sh(mul(poch(n), qbt(n, i)), 4 * (n + 1 + i * (i + 1))))
+    ok &= (lhs == rhs); cnt += 1
+report("1. Lemma 8.1 (i), i <= 5, below Q^%d" % T, ok, cnt)
+# 2 --------------------------------------------------------------------------------------------------
+A = {j: calA(j) for j in range(-24, 13)}
+ok, cnt = True, 0
+for j in range(-22, 13):
+    rhs = add(add(A[j], sh(A[j], -4 * j)), ONE, -2)
+    cut = T4 - 4 * max(0, j)
+    ok &= ({e: v for e, v in A[j - 2].items() if e <= cut} == {e: v for e, v in rhs.items() if e <= cut}); cnt += 1
+ss1, ss2, s1, s2 = sigma_star_1(), sigma_star_2(), sigma_1(), sigma_2()
+ok &= (ss1 == ss2); ok &= (s1 == s2); cnt += 2
+ok &= (A[0] == scal(sub(ss1, (1, 2)), -1)); ok &= (A[-1] == scal(sub(s1, (-1, 1)), -1)); cnt += 2
+DQ2 = {}
+for n in range(1, T + 1):
+    for m in range(1, T // (2 * n) + 1): DQ2 = add(DQ2, mono(8 * n * m))
+for ka in range(1, 23):
+    d = add(add(A[-ka], scal(ONE, ka)), DQ2, -2)
+    ok &= (not d or min(d) >= 4 * ka); cnt += 1
+report("2. Lemma 8.2 (i), (ii), (iii): the series A_j, j from -24 to 12, below Q^%d" % T, ok, cnt)
+# 3 --------------------------------------------------------------------------------------------------
+def Vser(j):                                                 # V_j = Q^{-j} A_j / 2 (exact up to the cut for j > 0)
+    return scal(sh(A[j], -4 * j), Fr(1, 2))
+ok, cnt = True, 0
+ok &= (Vser(0) == scal(sub(ss1, (1, 2)), Fr(-1, 2))); ok &= (Vser(-1) == sh(scal(sub(s1, (-1, 1)), Fr(-1, 2)), 4)); cnt += 2
+for j in range(-20, 13):
+    lhs = add(Vser(j), sh(Vser(j), 4 * j))
+    rhs = add(ONE, sh(Vser(j - 2), 4 * (j - 2)))
+    cut = T4 - 4 * (abs(j) + 2)                               # shifts by Q^j and Q^{j-2} of truncated series
+    ok &= ({e: v for e, v in lhs.items() if e <= cut} == {e: v for e, v in rhs.items() if e <= cut}); cnt += 1
+for j in range(-20, 13):
+    v = Vser(j)
+    ok &= all(e >= 0 and e % 4 == 0 and (2 * c).denominator == 1 for e, c in v.items()); cnt += 1
+    if j <= 0 and v: ok &= (min(v) >= -4 * j)
+report("3. Corollary 8.3: the V_j, the relation of (2.11), integrality and orders, j from -20 to 12", ok, cnt)
+# rows with V -----------------------------------------------------------------------------------------------
+WV = {}
+def Wv(ka):                                                  # Q^{-kappa} V_{-kappa} = A_{-kappa} / 2, to the full order
+    if ka not in WV: WV[ka] = scal(calA(-ka), Fr(1, 2))
+    return WV[ka]
+def rowNV(k, r, rho):
+    out = {}
+    for ka in range(0, 2 * T + 2):
+        v = {e: c for e, c in V(k, ka, r, rho).items() if e <= T4}
+        if v: out = add(out, sh(mul(mul(v, Wv(ka)), ipoch(ka)), 2 * ka))
+    return out
+def cone2(k, alpha, beta):                                   # N^-_{(alpha,beta)} with p = 2k + 2, p' = 2k + 1
+    p, pp = 2 * k + 2, 2 * k + 1
+    out = {}
+    R = 4 * T + 40
+    for n in range(-R, R + 1):
+        Xv = 2 * p * n + alpha
+        for nu in range(-R, R + 1):
+            Yv = 2 * pp * nu + beta
+            if abs(Xv) >= abs(Yv): continue
+            num = p * Yv * Yv - pp * Xv * Xv + pp * alpha * alpha - p * beta * beta
+            assert num % (8 * p * pp) == 0
+            e = num // (8 * p * pp)
+            if e <= T: out = add(out, {4 * e: Fr((-1) ** (n + nu))})
+    return out
+# 4 --------------------------------------------------------------------------------------------------
+ok, cnt = True, 0
+k = 2
+T10 = 4 * min(T, 12)
+def lowq(a): return {e: v for e, v in a.items() if e <= T10}
+for l in (1, 2):
+    for b in (0, 1):
+        rule = {}
+        for s_ in range(0, 14):
+            for ka in range(0, 16):
+                ph = COL["Phi"](k, l, b, s_ + ka)
+                if not ph: continue
+                num = {}
+                for mu_, pol in ph.items():
+                    for e, c in pol.items():
+                        ee = e + 4 * (s_ * (s_ + 1) // 2 - mu_ * s_)
+                        num[ee] = num.get(ee, 0) + c
+                num = {e: Fr(c) for e, c in num.items() if c and e <= T4}
+                if not num: continue
+                lat = sh(Wv(ka), 4 * ka) if b == 0 else Wv(ka + 1)      # V_{-kappa}, resp. Q^{-kappa-1} V_{-kappa-1}
+                term = mul(mul(mul(num, lat), ipoch(s_)), ipoch(ka))
+                rule = add(rule, term, (-1) ** s_ * (1 if b == 0 else -2))
+        rhs = {}
+        r = 1 if b == 0 else k + 1
+        for rho in range(1, k + 1): rhs = add(rhs, mul(Cm(k, l, rho), rowNV(k, r, rho)))
+        if b == 1: rhs = scal(sh(rhs, -2 * k), -2)
+        ok &= (lowq(rule) == lowq(rhs)); cnt += 1
+report("4. (8.4) for k = 2: the two rules from the tuples against the rows, below Q^%d" % (T10 // 4), ok, cnt)
+# 5 --------------------------------------------------------------------------------------------------
+ok, cnt = True, 0
+ok &= (Vser(0) == scal(cone2(1, 2, 1), Fr(-1, 2))); cnt += 1                    # rule(F_2(1,1)) = V_0
+ok &= (scal(Wv(1), -2) == cone2(1, 0, 1)); cnt += 1                             # rule(F_4(1,1)) = -2 V_{-1} / Q
+for k in range(1, KMAX + 1):
+    rows = {(r, rho): rowNV(k, r, rho) for r in range(1, k + 2) for rho in range(1, k + 1)}
+    for l in range(1, k + 1):
+        beta = 2 * k + 1 - 2 * l
+        for r in range(1, k + 2):
+            lhs = {}
+            for rho in range(1, k + 1): lhs = add(lhs, mul(Cm(k, l, rho), rows[(r, rho)]))
+            rhs = scal(sh(cone2(k, 2 * k + 2 - 2 * r, beta), 2 * (r - 1)), Fr(-1, 2))
+            ok &= (lhs == rhs); cnt += 1
+report("5. Theorem 2.7 through (8.4), and all rows r <= k + 1 against the cone sums of (2k+2, 2k+1), k <= %d, below Q^%d" % (KMAX, T), ok, cnt)
+print("failures:", fails)
+sys.exit(1 if fails else 0)
