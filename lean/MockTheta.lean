@@ -532,3 +532,13 @@ public import MockTheta.N5M26
 public import MockTheta.N5M30cLead
 public import MockTheta.N5M30c
 public import MockTheta.N5M30cRes
+public import MockTheta.N6Cor74
+public import MockTheta.N6V251A
+public import MockTheta.N6V251B
+public import MockTheta.N6T258a
+public import MockTheta.N6T258
+public import MockTheta.N6C101Cont
+public import MockTheta.N6C101
+public import MockTheta.N6V170P164
+public import MockTheta.N6V170T164
+public import MockTheta.N6V251T278
