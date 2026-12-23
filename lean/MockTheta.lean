@@ -492,3 +492,13 @@ public import MockTheta.Z9Phi
 public import MockTheta.Z9T120
 public import MockTheta.Z9Inv
 public import MockTheta.Z9C120
+public import MockTheta.Z10U
+public import MockTheta.Z10P300
+public import MockTheta.Z10Saddle
+public import MockTheta.Z10Main
+public import MockTheta.Z10Dec
+public import MockTheta.Z10Amp
+public import MockTheta.Z10Lap
+public import MockTheta.Z10Thm241a
+public import MockTheta.Z10P302b
+public import MockTheta.Z10Thm241b

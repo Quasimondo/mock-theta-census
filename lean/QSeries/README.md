@@ -136,6 +136,8 @@ RogersRamanujan, never `MockTheta`.
   (`pgramInt_div_eq_sum_residues`), and moving rays by translation and rotation.
 - `QPochhammerLower.lean`: lower bounds for `‖(v; q)_∞‖` away from its zeros over any complete
   normed field (`norm_qPochhammerInf_ge`), and the derivative of `(z; q)_∞` at `0`.
+- `RectSum.lean`: sums of holomorphic functions as shifted contour integrals with the kernel
+  `(e^{2πix} − 1)⁻¹` on rectangles, plus error terms (`sum_eq_shifted_contour`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
