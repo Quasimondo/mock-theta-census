@@ -638,6 +638,42 @@
    ]
   },
   {
+   "id": "Lemma P4",
+   "v": 52,
+   "kind": "Lemma",
+   "label": "P4",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_lemmaP4",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N26P4.lean",
+     "line": 643,
+     "scope": "**Lemma P4** (v52): for `Im z > 0`: `g^{AB}(z) = (−iz/2)^{−3/2}·𝒮J₀·g^{AB}(−4/z)`, where `g^{AB}(z) = Σ_{n≥1} n·χ^{AB}(n)·e^{πin²z/120}`, `χ^{AB} = (χ_A, −χ_B)ᵀ` with the characters modulo 60 of v38, `𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]`, `s_j = sin(jπ/5)`, `J₀ = [0, −1; 1, 0]`. In particular `g^{AB}` is exponentially small at the cusp `0` in every sector `δ ≤ arg z ≤ π − δ`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P8",
+   "v": 54,
+   "kind": "Lemma",
+   "label": "P8",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_lemmaP8",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N26P8.lean",
+     "line": 320,
+     "scope": "**Lemma P8** (v54): for `Im z > 0`, `h₃(−1/z) = −(−iz)^{3/2}·ρ₃·h₃(z)`, where `h₃ = (g₁, g₀, −g₂)ᵀ`, `g₀(z) = Σ_{n∈ℤ} (−1)ⁿ(n + ⅓)e^{3πi(n+⅓)²z}`, `g₁(z) = −Σ_{n∈ℤ} (n + ⅙)e^{3πi(n+⅙)²z}`, `g₂(z) = Σ_{n∈ℤ} (n + ⅓)e^{3πi(n+⅓)²z}` and `ρ₃ = [0, 1, 0; 1, 0, 0; 0, 0, −1]`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P14",
    "v": 60,
    "kind": "Lemma",
@@ -898,6 +934,62 @@
      "file": "lean/MockTheta/N18T47.lean",
      "line": 352,
      "scope": "**Theorem 47** (v64): `s₀ − Δ = −Π·𝔪(p) + 2·𝔪(p²)/Π² − e₁⁶/(4e₂⁵)`, and in the variable `t = −p`: `s₀ − Δ = −Π·𝔪(−t) + 2·𝔪(t²)/Π² − ¼·Π⁶·(t²; t²)∞`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 48",
+   "v": 64,
+   "kind": "Theorem",
+   "label": "48",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "1 to 3 and G = G* of 4": "proved",
+    "2": "proved",
+    "3": "proved",
+    "4, G = G* only": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_theorem48_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T48c.lean",
+     "line": 39,
+     "scope": "**Theorem 48** (v64), part 1: `𝔪(q) = ½μ(q) − (q; q)∞⁵/(4(q²; q²)∞⁴) = ¼μ(q) − A(−q)`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem48_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T48c.lean",
+     "line": 64,
+     "scope": "**Theorem 48** (v64), part 2: (I4′) of v62, `s₀ − Δ = μ(t²)/Π² − ½Π·μ(−t) − ½(t²; t⁴)∞⁵(t⁴; t⁴)∞/Π²`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem48_3",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T48c.lean",
+     "line": 84,
+     "scope": "**Theorem 48** (v64), part 3: (I4) of v59, `W − Δ = Ω₀`, that is `W = W*`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem48_4",
+     "part": "4, G = G* only",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T48c.lean",
+     "line": 106,
+     "scope": "**Theorem 48** (v64), part 4, the clause `G = G*`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem48",
+     "part": "1 to 3 and G = G* of 4",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T48c.lean",
+     "line": 131,
+     "scope": "**Theorem 48** (v64), parts 1, 2, 3 and the clause `G = G*` of part 4: 1. `𝔪(q) = ½μ(q) − (q; q)∞⁵/(4(q²; q²)∞⁴) = ¼μ(q) − A(−q)`; 2. `s₀ − Δ = μ(t²)/Π² − ½Π·μ(−t) − ½(t²; t⁴)∞⁵(t⁴; t⁴)∞/Π²`; 3. `W − Δ = Ω₀`, that is `W = W*`; 4. `G = G*`."
     }
    ]
   },
@@ -1337,6 +1429,58 @@
    ]
   },
   {
+   "id": "Theorem 75",
+   "v": 77,
+   "kind": "Theorem",
+   "label": "75",
+   "status": "partial",
+   "parts": {
+    "a second equality, b and c": "proved",
+    "a, second equality": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_theorem75_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T75.lean",
+     "line": 114,
+     "scope": "**Theorem 75 (b)** (v77): with `Ψ̂_i = Ψ_i − (𝔪 − ĉ)·ν_i`, for `|q| < |z| < 1`, `Σ_i zⁱq^{i(i−1)/2}·Ψ̂_i = E(z)·[ĉ − (J₁³/(4ψ²))·T(z)²] = (q/z;q)∞·(J₁³/(4ψ²))·[T₊·j(−z; q) − j(z; q)²/j(−z; q)]`, with `T₊ = ½[T(q^{1/2})² + T(−q^{1/2})²]`. Equivalently `𝔪 − ĉ = ½[m(1, q, q^{1/2}) + m(1, q, −q^{1/2})]`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem75_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T75.lean",
+     "line": 156,
+     "scope": "**Theorem 75 (c)** (v77): for all `i ∈ ℤ`, `q^{i(i−1)/2}·Ψ̂_i = ĉ·q^{i(i−1)/2}·ν_i − ((−1)ⁱ/(2ψ))·Λ_i`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem75_a",
+     "part": "a, second equality",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T75a.lean",
+     "line": 403,
+     "scope": "**Theorem 75 (a)** (v77), the second equality: with `Ψ̂_i = Ψ_i − (𝔪 − ĉ)·ν_i` and `q = Q`, `X·U₊ + Y·U₋ = (−Ψ̂₀, Q·Ψ̂₁)/(2(−Q; Q)∞)`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem75",
+     "part": "a second equality, b and c",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T75a.lean",
+     "line": 448,
+     "scope": "**Theorem 75** (v77), without the first equality of (a): with `Ψ̂_i = Ψ_i − (𝔪 − ĉ)·ν_i`, `ĉ = φ_ev/(4J₁³)` and `q = Q`:"
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P47",
    "v": 78,
    "kind": "Lemma",
@@ -1443,6 +1587,89 @@
      "file": "lean/MockTheta/T5078d.lean",
      "line": 924,
      "scope": "**Theorem 76** (v78), all of (a)–(d), for `0 < |Q| < 1`:"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P48",
+   "v": 79,
+   "kind": "Lemma",
+   "label": "P48",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_t77_P48_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T77P48.lean",
+     "line": 39,
+     "scope": "**Lemma P48 (i)** (v79), Kronecker's formula: for `|Q| < |x| < 1` and `y ∉ Q^ℤ`, `Σ_{r∈ℤ} xʳ/(1 − yQʳ) = J₁³·j(xy)/(j(x)·j(y))`."
+    },
+    {
+     "name": "MockTheta.N26.n26_t77_P48_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T77P48.lean",
+     "line": 55,
+     "scope": "**Lemma P48 (ii)** (v79): for `z ∉ −Q^ℤ` and `μ ∉ Q^ℤ`, `m(1, Q, −z) − m(1, Q, μ) = c·[T(−μ)² − T(z)²] = μ·J₁³·j(−zμ)·j(−z/μ)/(j(−z)²·j(μ)²)`, with `c = J₁³/(4ψ²)`, `T(z) = j(z)/j(−z)`."
+    },
+    {
+     "name": "MockTheta.N26.n26_t77_lemmaP48",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N26T77P48.lean",
+     "line": 84,
+     "scope": "**Lemma P48** (v79). (i) (Kronecker) For `|Q| < |x| < 1` and `y ∉ Q^ℤ`: `Σ_{r∈ℤ} xʳ/(1 − yQʳ) = J₁³·j(xy)/(j(x)·j(y))`. (ii) For `z ∉ −Q^ℤ` and `μ ∉ Q^ℤ`: `m(1, Q, −z) − m(1, Q, μ) = c·[T(−μ)² − T(z)²] = μ·J₁³·j(−zμ)·j(−z/μ)/(j(−z)²·j(μ)²)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 77",
+   "v": 79,
+   "kind": "Theorem",
+   "label": "77",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_theorem77_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T77.lean",
+     "line": 61,
+     "scope": "**Theorem 77 (a)** (v79): for `μ ∉ Q^ℤ` the `q`-Borel sum `f_μ` is meromorphic on `ℂ ∖ {0}`, with at most simple poles on `−μ⁻¹Q^ℤ`, and `f_μ(z) = 1 + (z/Q)·f_μ(z/Q) + (z/Q²)·f_μ(z/Q²)`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem77_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T77.lean",
+     "line": 144,
+     "scope": "**Theorem 77 (b)** (v79): on the lattice `z_i = −Qⁱ`, `f_μ(z_i) = G_i` for `Ψ* = Ψ − m(1, Q, μ)·ν` (the map `Ψ* ↦ G` of Theorem 76 (a) of v78). Equivalently, for `|Q| < |z| < 1`, `Σ_n zⁿQ^{n(n−1)/2}Ψ*_n = E(z)·[m(1, Q, −z) − m(1, Q, μ)] = E(z)·c·[T(−μ)² − T(z)²] = μ·(Q/z; Q)∞·J₁³·j(−zμ)·j(−z/μ)/(j(−z)·j(μ)²)`, with `E(z) = (Q/z; Q)∞·j(−z)`, `c = J₁³/(4ψ²)`, `T(z) = j(z)/j(−z)`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem77_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T77.lean",
+     "line": 219,
+     "scope": "**Theorem 77 (c)** (v79): so `f_μ` has both expansions of Theorem 76 of v78 (`b = 0`), and its constant in the sense of v77, v78 is `c·T(−μ)²`. The generating function vanishes at `z = −μ` and `z = −1/μ`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem77",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N26T77.lean",
+     "line": 319,
+     "scope": "**Theorem 77** (v79). For `μ ∉ Q^ℤ`: (a) `f_μ` is meromorphic on `ℂ ∖ {0}`, with at most simple poles on `−μ⁻¹Q^ℤ`, and `f_μ(z) = 1 + (z/Q)·f_μ(z/Q) + (z/Q²)·f_μ(z/Q²)`. (b) On the lattice, `f_μ(z_i) = G_i` for `Ψ* = Ψ − m(1, Q, μ)·ν` (`z_i = −Qⁱ`; the map `Ψ* ↦ G` of Theorem 76 (a) of v78). Equivalently, for `|Q| < |z| < 1`, `Σ_n zⁿQ^{n(n−1)/2}Ψ*_n = E(z)·[m(1, Q, −z) − m(1, Q, μ)] = E(z)·c·[T(−μ)² − T(z)²] = μ·(Q/z; Q)∞·J₁³·j(−zμ)·j(−z/μ)/(j(−z)·j(μ)²)`. (c) So `f_μ` has both expansions of Theorem 76 (`b = 0`), and its constant in the sense of v77, v78 is `c·T(−μ)²`. The generating function vanishes at `z = −μ` and `z = −1/μ`. (`c = J₁³/(4ψ²)`, `E(z) = (Q/z; Q)∞·j(−z)`, `T(z) = j(z)/j(−z)`.)"
     }
    ]
   },
@@ -1664,6 +1891,53 @@
      "file": "lean/MockTheta/N23P52.lean",
      "line": 469,
      "scope": "**Lemma P52** (v84), the constants as values of one elliptic function `S_B(ν) = Σ_{n∈ℤ} νBⁿ/(1 − νBⁿ)²`: (a) `m(1, B, ν) − m(1, B, ν′) = [S_B(ν′) − S_B(ν)]/J_B³` for every base `B`; (b) `ε(ν) = [½S_B(−1) + ½S_B(R) − S_B(ν)]/(Π²·J_B³)` for `B = R²`; (c) `δ(μ) := ĉ − c_Q·T_Q(−μ)² = [½S_Q(Q^{1/2}) + ½S_Q(−Q^{1/2}) − S_Q(μ)]/J_Q³`; (d) for `B = P² = e^{2πi/x}`: `S_B(e^{2πiα/x}) − S_B(e^{2πiα′/x}) = x²·[S_Q(e^{2πiα}) − S_Q(e^{2πiα′})]`, and the points of order two correspond; (e) `κ₊·x²/(Π²·J_B³) = (Q; Q²)²∞/(2J_Q³)` for `R = −P`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P53",
+   "v": 84,
+   "kind": "Lemma",
+   "label": "P53",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_lemmaP53",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N26P53.lean",
+     "line": 478,
+     "scope": "**Lemma P53** (v84): let `u = 1 − 1/w`, `p = e^{πiw}`. Then `Π⁶J_B/s^h = 𝔣(u)⁸/(𝔣₁(u)⁸ − 𝔣₂(u)⁸) = 𝔣₂(w)⁸/(𝔣(w)⁸ + 𝔣₁(w)⁸) = 8p·(1 − 20p² + O(p⁴))` and `s^h = R^{1/6}·e^{−πi/6}·(−iw)^{1/2}·p^{−5/12}·(1 + O(p²))`, where the O-terms are power series in `p²` (convergent near `p = 0`; the second for `|p| < 1`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 84",
+   "v": 84,
+   "kind": "Theorem",
+   "label": "84",
+   "status": "partial",
+   "parts": {
+    "given Theorem 50 and the law of V₊": "proved",
+    "the law of ε": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_theorem84_eps",
+     "part": "the law of ε",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T84.lean",
+     "line": 206,
+     "scope": "**Theorem 84** (v84), the law of `ε`: for `Im u > 0` and every direction `β ∉ ℤ + uℤ`, `ε[β](u) = ρ₊·ε[−β/u](−1/u)`, where `ε[β](u) = ε(ν)` at the nome `R = e^{πiu}` with `ν = e^{2πiβ}`, and `ρ₊ = −(−iu)^{−1/2}(R/R̃)^{1/6}`."
+    },
+    {
+     "name": "MockTheta.N26.n26_theorem84",
+     "part": "given Theorem 50 and the law of V₊",
+     "status": "proved",
+     "file": "lean/MockTheta/N26T84.lean",
+     "line": 266,
+     "scope": "**Theorem 84** (v84): let `Im u > 0`, `R = e^{πiu}`, `R̃ = e^{−πi/u}`, `β ∉ ℤ + uℤ`, `ν = e^{2πiβ}`, `ν̃ = e^{−2πiβ/u}`, `𝐠_ν(R) = (g_ν(−1), g_ν(−1/R²))`. Then the continued law of the pair holds for the Borel sums: `N = 𝐠_ν(R) − M·𝐠_ν̃(R̃)`, that is `n₊ = ½[W_{[β]}(u) − ρ₊·W_{[−β/u]}(−1/u)]`, equivalently `ε[β](u) = ρ₊·ε[−β/u](−1/u)`."
     }
    ]
   },
@@ -2435,6 +2709,24 @@
    ]
   },
   {
+   "id": "Observation M14",
+   "v": 103,
+   "kind": "Observation",
+   "label": "M14",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_observationM14",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N26M14.lean",
+     "line": 85,
+     "scope": "**Observation M14** (v103): with `f(a) = Σ_{s∈ℤ} (−1)ˢQ^{(35s²+as)/2} = (Q^{(35−a)/2}, Q^{(35+a)/2}, Q³⁵; Q³⁵)∞` for odd `a`, for `k = 2`"
+    }
+   ]
+  },
+  {
    "id": "Corollary 8",
    "v": 104,
    "kind": "Corollary",
@@ -2849,6 +3141,24 @@
      "file": "lean/MockTheta/Characters.lean",
      "line": 732,
      "scope": "**Theorem 118** (v107), Rogers' identities as theta series: `(q)∞z₀₀ = T₂`, `(q)∞z₀₁ = T₃`, `(q)∞z₁₀ = T₁`, `(q)∞z₁₁ = T₄`, with `T_a = Σ_{n∈ℤ} (q^{15n²+(5−3a)n} − q^{15n²+(5+3a)n+a})`."
+    }
+   ]
+  },
+  {
+   "id": "Observation M16",
+   "v": 108,
+   "kind": "Observation",
+   "label": "M16",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_observationM16",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N26M16.lean",
+     "line": 131,
+     "scope": "**Observation M16** (v108): `m(z)·W₁ = W₂·m(−1/z)`, and `m(z + 1) = D₂·m(z)·D₁⁻¹`."
     }
    ]
   },
@@ -8143,6 +8453,24 @@
      "file": "lean/MockTheta/Theorem198.lean",
      "line": 240,
      "scope": "**Theorem 198** of v190."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P198",
+   "v": 192,
+   "kind": "Lemma",
+   "label": "P198",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N26.n26_lemmaP198",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N26P198.lean",
+     "line": 215,
+     "scope": "**Lemma P198** (v192): for `Re τ > 0`, with the principal root, `θ₃(e^{−τ}) = (π/τ)^{1/2}·Σ_{k∈ℤ} e^{−π²k²/τ}`, `θ₄(e^{−τ}) = (π/τ)^{1/2}·Σ_{k∈ℤ} e^{−π²(k+½)²/τ}`. Hence, with `y = Re(1/τ) ≥ 1`: `θ₃(e^{−τ}) = (π/τ)^{1/2}·(1 + ϑ)` with `|ϑ| ≤ 3e^{−π²y}`, and `|θ₄(e^{−τ})| ≤ 3·|π/τ|^{1/2}·e^{−π²y/4}`. For `τ = t(1 + iσ)`: `y = 1/(t(1 + σ²))`."
     }
    ]
   },

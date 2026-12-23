@@ -132,6 +132,15 @@ public import QSeries.Modular.EtaDual
 public import QSeries.Analytic.QDifferenceVanish
 public import QSeries.Analytic.QPochhammerDeriv
 public import QSeries.AppellLerch.ThetaInvSum
+public import QSeries.Modular.ThetaOddChar
+public import QSeries.Modular.Weber
+public import QSeries.Analytic.QPochhammerParam
+public import QSeries.Analytic.DilationVanish
+public import QSeries.Analytic.OnePhiOne
+public import QSeries.AppellLerch.KroneckerSum
+public import QSeries.AppellLerch.InvJTheta
+public import QSeries.AppellLerch.PhiDissection
+public import QSeries.Identities.QBinomialPF
 
 /-!
 # QSeries

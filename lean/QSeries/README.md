@@ -133,6 +133,11 @@ RogersRamanujan, never `MockTheta`.
   (1 − q^{n+1})xH_n(x)` of the Rogers–Szegő polynomials, Gauss' evaluation
   `Σ_j (−1)ʲ[2M; j]_q = (q; q²)_M` (odd case `0`), `Σ_j [N; j]_{x²}xʲ = (−x; x)_N`, and the
   reflection `Σ_j [N; j]_q x^{N−j} = H_N(x)` (`rogersSzego_neg_one`, `rogersSzego_sq`).
+- `QBinomialPF.lean`: over a field, the finite partial fractions `Σ_{k≤N}
+  (−1)ᵏq^{k(k+1)/2}q^{(N−k)m}/((q)_k(q)_{N−k}(1 − wqᵏ)) = (wq^N)ᵐ/(w; q)_{N+1}` for `m ≤ N`
+  (`sum_inv_qPochhammer_pf`, `sum_pow_div_qPochhammer_pf`), and two Bailey pairs: `β_n = 1/(−q;
+  q)_n²` relative to `a = 1` (`bailey_pair_neg_one`) and `β_n = 1/(q; q²)_{n+1}²` relative to `a =
+  q²` in base `q²` (`bailey_pair_odd`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
@@ -319,6 +324,17 @@ RogersRamanujan, never `MockTheta`.
   `d/da (a; q)_∞ = −(a; q)_∞·Σ_{i≥0} qⁱ/(1 − aqⁱ)` for `aqⁱ ≠ 1` (`hasDerivAt_qPochhammerInf`,
   from `P(a) = (1 − a)·P(aq)`, without differentiating the product), and the convergence of the
   series (`summable_pow_div_one_sub_mul_pow`).
+- `QPochhammerParam.lean`: `‖(a; q)_∞ − 1‖ ≤ exp(‖a‖/(1 − ‖q‖)) − 1` (also for `(a; q)_n`), `≤
+  2e²‖a‖` for `‖a‖ ≤ 1`, `‖q‖ ≤ ½`, and the `O` form `isBigO_qPochhammerInf_sub_one`; `(0; q)_∞ =
+  1`; `differentiableOn_qPochhammerInf_comp`: `z ↦ (a(z); q(z))_∞` is holomorphic on an open set
+  where `a`, `q` are holomorphic and `‖q‖ < 1` (e.g. `p ↦ (−p; p²)_∞` on the unit disc).
+- `DilationVanish.lean`: over `ℂ`, `0 < ‖q‖ < ‖c‖ < 1`: a function `F` holomorphic on `ℂ ∖ {0}` with
+  `c·F(qd) = F(d)` for all `d ≠ 0` vanishes (`eq_zero_of_mul_dilation_eq`; growth argument and
+  Liouville, no Laurent expansion); `zpow_mul_dilation_eq` (`cⁿF(qⁿd) = F(d)`, `n ∈ ℤ`),
+  `exists_zpow_mul_mem_annulus`.
+- `OnePhiOne.lean`: the `₁φ₁` sum (q-Gauss, `b → ∞`) over a complete normed field: `Σ_i (A;
+  q)_i(−1)ⁱq^{i(i−1)/2}Bⁱ/((q; q)_i(AB; q)_i) = (B; q)∞/(AB; q)∞` (`hasSum_onePhiOne`); the analytic
+  counterpart of `Identities.hasSum_qGauss_limit`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -427,6 +443,22 @@ RogersRamanujan, never `MockTheta`.
   `q̃^{1/24}(q̃; q̃)_∞ = (−ix)^{1/2}q^{1/24}(q; q)_∞` (`qPochhammerInf_self_dual`) and
   `(−q; q)_∞ = 2^{−1/2}q^{−1/24}p^{−1/24}(p; p²)_∞` (`qPochhammerInf_neg_self_dual`), from
   `η(−1/x) = (−ix)^{1/2}η(x)` at `x` and at `2x`.
+- `ThetaOddChar.lean`: unary theta series of weight 3/2. `thetaResDeriv M a z = Σ_k (Mk +
+  a)e^{πi(Mk+a)²z/M}` with its vector `S`-law `thetaResDeriv_S` (from Mathlib's
+  `jacobiTheta₂'_functional_equation`); `oddCharTheta M c z = F_c(z) = Σ_{n≥1} n·c(n)e^{πin²z/M}`
+  and `oddCharHat M c = ĉ` for an odd `M`-periodic `c`, with `F_c = ½Σ_a c(a)D_{M,a}`
+  (`oddCharTheta_eq_sum`), the sine form of `ĉ` (`oddCharHat_eq_sin`), the `S`-law `F_ĉ(−1/z) =
+  (−iz)^{3/2}F_c(z)` (`oddCharTheta_S`, `oddCharTheta_S_inv`) and the bound `|F_c(w)| ≤ C·e^{−π Im
+  w/M}` for `Im w ≥ Y` (`oddCharTheta_norm_le`); also `tsum_int_residue` (a sum over `ℤ` by residue
+  classes), `tsum_sign_thetaResDeriv`, and `sin(kπ/6)`, `sin(kπ/5)` for integer `k`
+  (`sin_int_mul_pi_div_six`, `sin_int_mul_pi_div_five`).
+- `Weber.lean`: Weber's functions `𝔣 = r^{−1/24}(−r; r²)_∞`, `𝔣₁ = r^{−1/24}(r; r²)_∞`, `𝔣₂ =
+  √2·r^{1/12}(−r²; r²)_∞`, `r = e^{πiu}` (`weberF`, `weberF1`, `weberF2`); the η-quotients `𝔣 =
+  e^{−πi/24}η((u+1)/2)/η(u)`, `𝔣₁ = η(u/2)/η(u)`, `𝔣₂ = √2·η(2u)/η(u)`; `𝔣𝔣₁𝔣₂ = √2`, `𝔣⁸ = 𝔣₁⁸ +
+  𝔣₂⁸`, `(𝔣₁⁸ − 𝔣₂⁸)² = 𝔣¹⁶ − 64/𝔣⁸`; `θ₃ = η𝔣²`; the laws under `u → u + 1` (`𝔣 → e^{−πi/24}𝔣₁`,
+  `𝔣₁ → e^{−πi/24}𝔣`, `𝔣₂ → e^{πi/12}𝔣₂`, `η → e^{πi/12}η`) and `u → −1/u` (`𝔣 → 𝔣`, `𝔣₁ ↔ 𝔣₂`); at
+  the cusp `1`, `u = 1 − 1/w`: `𝔣(u) = e^{−πi/24}𝔣₂(w)`, `𝔣₁(u) = e^{−πi/24}𝔣(w)`, `𝔣₂(u) =
+  e^{πi/12}𝔣₁(w)`, `η(u) = e^{πi/12}(−iw)^{1/2}η(w)`.
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
@@ -515,6 +547,17 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `ThetaInvSum.lean`: in a complete normed field, `0 < ‖q‖ < 1`, the sum of `1/j` over a
   `q`-spiral: `Σ_{n∈ℤ} 1/j(qⁿz; q) = 1` for `z ∉ q^ℤ` (`hasSum_one_div_jTheta_zpow_mul`), with
   the terms `1/j(qⁿz) = (−1)ⁿq^{n(n−1)/2}zⁿ/j(z)` (`one_div_jTheta_zpow_mul`).
+- `KroneckerSum.lean`: Kronecker's formula `Σ_{r∈ℤ} xʳ/(1 − yqʳ) = (q; q)∞³·j(xy)/(j(x)·j(y))` for
+  `0 < |q| < |x| < 1`, `y ∉ q^ℤ` (`hasSum_kronecker`, absolute convergence
+  `summable_norm_kronTerm`); `kronHat q x y = Σ_r xʳ·jDiv q r y` holomorphic on `ℂ ∖ {0}`
+  (`differentiableOn_kronHat`), `kronHat_mul_q` (`K̂(qy) = −K̂(y)/(xy)`), `kronHat_one`,
+  `kronHat_eq`, `jDiv_mul_q`.
+- `InvJTheta.lean`: over `ℂ`, the partial fractions of `1/j`, `Σ_{r∈ℤ} (−1)ʳq^{r(r+1)/2}/(1 − xqʳ) =
+  (q; q)∞³/j(x; q)` (`hasSum_inv_jTheta`); the Lambert series `1 + 4Σ_{n≥1} (−1)ⁿq^{n(n+1)/2}/(1 +
+  qⁿ) = (q; q)∞²/(−q; q)∞²` of `φ(−q)²` (`hasSum_lambert_alt_nat`,
+  `one_add_four_mul_tsum_lambert_alt`).
+- `PhiDissection.lean`: over `ℂ`, in product form, the 2-dissection `φ(q) = φ(q⁴) + 2qψ(q⁸)`
+  (`qPochhammerInf_phi_dissection`) and `φ(q)² + φ(−q)² = 2φ(q²)²` (`qPochhammerInf_phi_sq_add_sq`).
 
 ## Licence
 
