@@ -274,6 +274,11 @@ RogersRamanujan, never `MockTheta`.
   fifth-order mock theta functions); `(a; q)_∞ = (a; q²)_∞(aq; q²)_∞`,
   `(a; q)_∞(−a; q)_∞ = (a²; q²)_∞`, `(q; q)_∞ ≠ 0`, `(−q; q)_∞ ≠ 0` for `‖q‖ < 1`; Gauss's
   `1 + 2Σ_{n≥1}(−1)ⁿq^{n²} = (q; q)_∞/(−q; q)_∞` over `ℂ` (`theta4_eq_qPochhammerInf_div`).
+- `MordellBound.lean`: the Mordell integrals
+  `L_a(α) = ∫₀^∞ e^{−3αu²/2}·2cosh(aαu)/(2cosh(αu) − 1) du` (`mordellInt`): the ray can be turned
+  to the direction on which `αu² ≥ 0` (`mordellInt_eq_turned`), `|2cosh Z − 1| ≥ e^{Re Z}/15` on
+  `|Im Z| ≤ Re Z`, and `|L_a(α)| ≤ 15·(2π/(3|α|))^{1/2}` for `|a| ≤ 1` on the whole half-plane
+  `Re α > 0` (`norm_mordellInt_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

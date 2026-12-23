@@ -582,3 +582,5 @@ public import MockTheta.N14AppellLerch
 public import MockTheta.N14P22
 public import MockTheta.N14T74a
 public import MockTheta.N14T74c
+public import MockTheta.N16Cor98
+public import MockTheta.N16P306

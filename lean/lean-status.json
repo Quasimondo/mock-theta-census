@@ -10548,6 +10548,69 @@
    ]
   },
   {
+   "id": "Corollary 98",
+   "v": 233,
+   "kind": "Corollary",
+   "label": "98",
+   "status": "proved",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N16.n16_cor98_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N16Cor98.lean",
+     "line": 159,
+     "scope": "**Corollary 98 (a)** (v233): `|𝔤·A(h/m; 1)| = (m/2)^{1/2}·|ϱ(γ)₁₁|/((2/√5)·s₂)`."
+    },
+    {
+     "name": "MockTheta.N16.n16_cor98",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N16Cor98.lean",
+     "line": 261,
+     "scope": "**Corollary 98** (v233). Let `m` be odd, `gcd(h, m) = 1`, `𝔤`, `A = A(h/m; 1)` the quantities of Theorem 241 of v231 at `z = 1` (`w = 1/φ`, `y = φ^{−1/m}`), `γ` as in Theorem 244. (a) `|𝔤·A(h/m; 1)| = (m/2)^{1/2}·|ϱ(γ)₁₁|/((2/√5)·s₂)`. (b) `|𝔤·A|·(2/m)^{1/2}` is `1` for `m ≡ ±1 (mod 5)`, `s₁/s₂ = 1/φ` for `m ≡ ±2 (mod 5)`, `1/((2/√5)s₂) = (√5/φ)^{1/2} = 1.17557` for `5 ∣ m`, `h ≡ ±1 (mod 5)`, and `0` for `5 ∣ m`, `h ≡ ±2 (mod 5)`. (c) `A(h/m; 1) = 0` if and only if `5 ∣ m` and `h ≡ ±2 (mod 5)`; the amplitude vanishes exactly where `ψ₁` is bounded on the radius."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P306",
+   "v": 233,
+   "kind": "Lemma",
+   "label": "P306",
+   "status": "partial",
+   "parts": {
+    "b and c": "proved",
+    "given Theorems 16, 17 of v24": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N16.n16_p306_bc",
+     "part": "b and c",
+     "status": "proved",
+     "file": "lean/MockTheta/N16P306.lean",
+     "line": 520,
+     "scope": "**Lemma P306 (b), (c)** (v233). (b) *The two periods.* `Ψ̃(x + l) = e(l/6)·ϱ(T^{−l})·Ψ̃(x)` and `Φ̃(y + 2k) = e(−k/24)·ϱ(T^{−2k})·Φ̃(y)` for integers `l`, `k`. (c) *The Mordell integrals are bounded.* There is `C₀` with `|M₁(x)|, |M₀(x)| ≤ C₀` for all `x ∈ ℍ`."
+    },
+    {
+     "name": "MockTheta.N16.n16_p306",
+     "part": "given Theorems 16, 17 of v24",
+     "status": "proved",
+     "file": "lean/MockTheta/N16P306.lean",
+     "line": 546,
+     "scope": "**Lemma P306** (v233), (a)–(d), given the laws of Theorems 16, 17 of v24 for `ψ₁`, `ψ₀` (`n16_Hyp1617`). (a) *The law.* For `x ∈ ℍ`: `Ψ̃(x) = (π/t)^{1/2}·𝒮·Φ̃(−1/x) − ½·M(x)`, with the principal root. (b) *The two periods.* `Ψ̃(x + l) = e(l/6)·ϱ(T^{−l})·Ψ̃(x)` and `Φ̃(y + 2k) = e(−k/24)·ϱ(T^{−2k})·Φ̃(y)`. (c) There is `C₀` with `|M₁(x)|, |M₀(x)| ≤ C₀` for all `x ∈ ℍ`. (d) *The moves.* For `x ∈ ℍ` and integers `l`, `k`, with `x′ = γ₂^{−k}·x = x/(1 − 2kx)`: (T) `Ψ̃(x + l) = e(l/6)·ϱ(ι(T^l))·Ψ̃(x)`, (E) `Ψ̃(x′) = (1 − 2kx)^{1/2}·e(−k/24)·ϱ(ι(γ₂^{−k}))·(Ψ̃(x) + ½M(x)) − ½M(x′)`, with the principal root, `ι(T^l) = T^{−l}` and `ι(γ₂^{−k}) = γ₂^{k}`; `γ₂ = (1 0; 2 1) = S·T^{−2}·S^{−1}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
    "id": "Lemma P307",
    "v": 233,
    "kind": "Lemma",

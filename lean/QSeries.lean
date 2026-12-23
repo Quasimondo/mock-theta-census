@@ -109,6 +109,7 @@ public import QSeries.AppellLerch.Special
 public import QSeries.AppellLerch.WeierstrassP
 public import QSeries.AppellLerch.HalfPeriod
 public import QSeries.AppellLerch.ThetaQuotient
+public import QSeries.Analytic.MordellBound
 
 /-!
 # QSeries
