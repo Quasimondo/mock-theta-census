@@ -10431,9 +10431,11 @@
    "v": 241,
    "kind": "Lemma",
    "label": "P325",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -10443,12 +10445,31 @@
      "file": "lean/MockTheta/S241.lean",
      "line": 28,
      "scope": "**Lemma P325** (v241), part (a): the ordered sums `Σ_{4 ≥ j₁ > ⋯ > j_k ≥ 0} Π jᵢ^{aᵢ}` vanish in `𝔽₅` whenever `k + Σ aᵢ ≤ 4`."
+    },
+    {
+     "name": "MockTheta.T3.lemmaP325_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/T325b.lean",
+     "line": 618,
+     "scope": "**Lemma P325 (b)** (v241, base case `a = 1`). Let `R` have characteristic `5`, `r ≥ 1` odd with `5 ∤ r`, `z` a root of `Φ_r` in `R`, and `q = z(1 + π)` with `π = X`. Then in `M₂(R[π])`: `N_{5r}(1; q) = 3I + π² D_r + O(π³)` and `N′_{5r}(1; q) = π K_r + O(π²)`, with `D_r = (r/5) diag(1, −1)` and `K_r = (0, r T_r(1; z); −r S_{r−1}(1; z), 0)`. Here `N_k(x; q) = (S_k, T_k; S_{k−1}, T_{k−1})` with `S_k = P(0,1)(k+1)`, `T_k = P(1,0)(k+1)` (`t3_N`), `N′` is the `x`-derivative (`t3_dN`), and `O(πⁿ)` means `πⁿ • E` for some matrix `E`."
+    },
+    {
+     "name": "MockTheta.T3.lemmaP325_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/T325c.lean",
+     "line": 562,
+     "scope": "**Lemma P325 (c)** (v241, all powers `5^a r`). Let `R` have characteristic `5`, `r ≥ 1` odd with `5 ∤ r`, `z` a root of `Φ_r` in `R`, and `q = z(1 + π)` with `π = X`. For every `a ≥ 1`, with `d_a = 2·5^{a−1}`, in `M₂(R[π])`: `N_{5^a r}(1; q) = 3I + π^{d_a} D_r + O(π^{d_a+1})` and `N′_{5^a r}(1; q) = π^{d_a−1} K_r + O(π^{d_a})`, with `D_r = (r/5) diag(1, −1)` and `K_r = (0, r T_r(1; z); −r S_{r−1}(1; z), 0)`; `O(πⁿ)` means `πⁿ • E` for some matrix `E`."
+    },
+    {
+     "name": "MockTheta.T3.lemmaP325",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/T325c.lean",
+     "line": 583,
+     "scope": "**Lemma P325** (v241): (a) the ordered sums `Σ_{4 ≥ j₁ > ⋯ > j_k ≥ 0} Π jᵢ^{aᵢ}` vanish in `𝔽₅` when `k + Σ aᵢ ≤ 4`; (b) `N_{5r}(1; q) = 3I + π² D_r + O(π³)`, `N′_{5r}(1; q) = π K_r + O(π²)`; (c) for every `a ≥ 1`, with `d_a = 2·5^{a−1}`, `N_{5^a r}(1; q) = 3I + π^{d_a} D_r + O(π^{d_a+1})`, `N′_{5^a r}(1; q) = π^{d_a−1} K_r + O(π^{d_a})`. Notation as in `lemmaP325_b` and `lemmaP325_c`; (a) is `V241.lemmaP325_a`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
