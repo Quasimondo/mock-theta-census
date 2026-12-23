@@ -99,6 +99,9 @@ public import QSeries.Modular.OddCuspDescent
 public import QSeries.Modular.RogersRamanujanTheta
 public import QSeries.Modular.RogersRamanujanCusp
 public import QSeries.Modular.RogersRamanujanVector
+public import QSeries.Modular.RogersRamanujanRep
+public import QSeries.Modular.IcosahedralWord
+public import QSeries.Modular.RogersRamanujanMod5
 
 /-!
 # QSeries

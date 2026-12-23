@@ -225,7 +225,8 @@ the scalars `e(1/6)`, which go into `λ`. `M`, `g` depend on `m, h, c, d` only. 
 `μ_n(x)^{−1}(π/t_n)^{1/2}` is a complex number `λ` of the stated absolute value. `gcd(h, m) = 1`
 follows from `md + hc = 1`.
 
-[formalises: v236 Lemma P315 (b, with ϱ(γ) as a unitary along a word for ±γ)] -/
+The form of the text, with the representation `ϱ` constructed, is `MockTheta.N15.n15_p315_b`
+(`MockTheta/N15P315.lean`), which carries the tag. -/
 theorem n11_p315_b :
     (∀ (x : ℂ) (l : ℤ), n11_B (x + l) =
       ![qOf (11 * l / 60) * n11_B x 0, qOf (-l / 60) * n11_B x 1]) ∧
@@ -568,7 +569,8 @@ of Lemma P307 of v233 is not constructed), and the scalar of (b) is a complex `�
 absolute value; `X = P(1 + O(t))` is `|X − P| ≤ C·t·P` for `0 < t ≤ t₀`. The proof of (a) is by
 Watson's relations and two Lost Notebook relations, not by Theorem 16 of v24.
 
-[formalises: v236 Lemma P315 (a, c, and b with ϱ(γ) along a word for ±γ)] -/
+The whole lemma with `ϱ(γ)` in (b) is `MockTheta.N15.n15_p315` (`MockTheta/N15P315.lean`),
+which carries the tag. -/
 theorem n11_p315 :
     (∀ x : ℂ, 0 < x.im → n11_B x = (1 / (-I * (2 * x)) ^ (1 / 2 : ℂ)) •
       ((rrS : Matrix (Fin 2) (Fin 2) ℂ) *ᵥ n11_D (-1 / x))) ∧

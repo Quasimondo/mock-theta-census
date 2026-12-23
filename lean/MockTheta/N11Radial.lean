@@ -292,7 +292,8 @@ other cases) are not formalised. Bounded on the radius means `|ψ_j(ζe^{−t})|
 goes through Lemma P315 (c) of v236 (`n11_p315_c`) and Theorem 248 (a), which give the limits
 `ψ_j(rζ) → −(ψ_j)_{[m]}(ζ)`.
 
-[formalises: v233 Theorem 244 (ψ₁, ψ₀ bounded at 5 ∣ m, h ≡ ±2 resp. ±1)] -/
+The whole theorem (asymptotic, table and both equivalences) is `MockTheta.N15.n15_t244`
+(`MockTheta/N15T244.lean`), which carries the tag. -/
 theorem n11_t244_bdd {m h : ℕ} (hm : Odd m) (hm5 : 5 ∣ m) (hh : h.Coprime m) {ζ : ℂ}
     (hζ : ζ = cexp (2 * π * I * (h / m))) :
     (h % 5 = 2 ∨ h % 5 = 3 → ∃ C t₁ : ℝ, 0 < t₁ ∧ ∀ t : ℝ, 0 < t → t ≤ t₁ →

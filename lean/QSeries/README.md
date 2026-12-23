@@ -214,6 +214,26 @@ RogersRamanujan, never `MockTheta`.
   their `S`-laws, `q`-series and the product `ψ(q) = (q²; q²)_∞/(q; q²)_∞` (`ramPsi`); the
   `S`-law `trB(x) = (−2ix)^{−1/2}·𝒮·trD(−1/x)` of the vectors of products of `θ₂`, `θ₄` with the
   Rogers–Ramanujan functions (`trB_S`).
+- `RogersRamanujanRep.lean`: the Rogers–Ramanujan representation
+  `rrRho : SL(2, ℤ) →* unitaryGroup (Fin 2) ℂ`: `ϱ(γ)` is the matrix with
+  `(g(γz), h(γz)) = ϱ(γ)(g(z), h(z))` for `g = rrG`, `h = rrH` (`rrW_smul`; it exists by the two
+  laws and is unique because `g`, `h` are linearly independent, `rr_linearIndependent`);
+  `ϱ(S) = 𝒮`, `ϱ(T) = diag(e(−1/60), e(11/60))`, `ϱ(−γ) = ϱ(γ)`, uniqueness of the homomorphism
+  (`rrRho_unique`), `𝒮² = (𝒮ϱ(T))³ = 1`.
+- `IcosahedralWord.lean`: a normal form for homomorphisms `φ : SL₂(ℤ) → P` whose values
+  `s = φ(S)`, `t = φ(T)` satisfy `s² = t⁵ = (st)³ = 1` and `st²s = t²set²` for an involution `e`
+  with `es = se`, `tet = e` (`IcoRel`): `φ(γ) = t^{ab}e^{ε(d)}` for `5 ∣ c` and
+  `t^{a/c}se^{ε(c)}t^{d/c}` for `5 ∤ c` (`IcoRel.map_eq_eval`), so `φ` factors through
+  `PSL₂(𝔽₅)`; the Bruhat normal form is carried along a word in `S`, `T` (the two step tables
+  are checked by `decide`), no presentation of `SL₂(𝔽₅)` is used.
+- `RogersRamanujanMod5.lean`: modulo scalars `𝒮`, `ϱ(T)`, `E = (0, 1; −1, 0)` satisfy `IcoRel`
+  (`rrIcoRel`; the relation `𝒮ϱ(T)²𝒮 = λϱ(T)²𝒮Eϱ(T)²` is `rr_r4`); hence `ϱ(γ) = u·N(γ)` with
+  the normal form `N(γ)` (`rrRho_eq_smul_eval`), `ϱ(γ) = u·ϱ(γ')` for `γ ≡ ±γ' (mod 5)`
+  (`rrRho_congr`), and the entries: `ϱ(γ)` is diagonal or antidiagonal for `5 ∣ c` (`d ≡ ±1`,
+  `±2`) and has the absolute values `(2/√5)sin(2π/5)`, `(2/√5)sin(π/5)` of the entries of `𝒮`
+  for `c ≡ ±1`, exchanged for `c ≡ ±2 (mod 5)` (`rrRho_entries`); `ϱ(Tⁿ)` (`rrRho_T_zpow`);
+  the matrices of the words of `OddCuspDescent.lean` for `rrS`, `rrT` are `u·ϱ(γ)`
+  (`rrRho_of_mem_closure`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 

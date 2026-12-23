@@ -10439,22 +10439,66 @@
    ]
   },
   {
+   "id": "Lemma P307",
+   "v": 233,
+   "kind": "Lemma",
+   "label": "P307",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N15.n15_p307_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N15P307.lean",
+     "line": 53,
+     "scope": "**Lemma P307 (a)** (v233): for `ϱ(T) = diag(e(−1/60), e(11/60))` and `ϱ(S) = 𝒮 = (2/√5)(s₂, s₁; s₁, −s₂)`, `s₁ = sin(π/5)`, `s₂ = sin(2π/5)`: `𝒮² = 1` and `(𝒮ϱ(T))³ = 1`, and `ϱ` extends to a homomorphism of `PSL₂(ℤ)` into the unitary `2 × 2` matrices."
+    },
+    {
+     "name": "MockTheta.N15.n15_p307_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N15P307.lean",
+     "line": 76,
+     "scope": "**Lemma P307 (b)** (v233): `ϱ(T)⁵ = e(−1/12)·1`; so modulo scalars `ϱ` kills `T⁵`, and it factors through the reduction `PSL₂(ℤ) → PSL₂(𝔽₅)`."
+    },
+    {
+     "name": "MockTheta.N15.n15_p307_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N15P307.lean",
+     "line": 98,
+     "scope": "**Lemma P307 (c)** (v233): let `γ = (a b; c d) ∈ SL₂(ℤ)`. If `5 ∣ c`: `ϱ(γ)` is diagonal for `d ≡ ±1 (mod 5)` and antidiagonal for `d ≡ ±2 (mod 5)`. If `5 ∤ c`: `|ϱ(γ)₁₁| = |ϱ(γ)₂₂| = (2/√5)s₂` and `|ϱ(γ)₂₁| = |ϱ(γ)₁₂| = (2/√5)s₁` for `c ≡ ±1 (mod 5)`, and the two values exchanged for `c ≡ ±2 (mod 5)`; `s₁ = sin(π/5)`, `s₂ = sin(2π/5)`."
+    },
+    {
+     "name": "MockTheta.N15.n15_p307",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N15P307.lean",
+     "line": 129,
+     "scope": "**Lemma P307** (v233), (a)–(c): the statements of `n15_p307_a`, `n15_p307_b`, `n15_p307_c` for the Rogers–Ramanujan representation `ϱ` with `ϱ(T) = diag(e(−1/60), e(11/60))`, `ϱ(S) = 𝒮 = (2/√5)(s₂, s₁; s₁, −s₂)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 244",
    "v": 233,
    "kind": "Theorem",
    "label": "244",
-   "status": "partial",
-   "parts": {
-    "ψ₁, ψ₀ bounded at 5 ∣ m, h ≡ ±2 resp. ±1": "proved"
-   },
+   "status": "proved",
+   "parts": {},
    "decls": [
     {
-     "name": "MockTheta.N11.n11_t244_bdd",
-     "part": "ψ₁, ψ₀ bounded at 5 ∣ m, h ≡ ±2 resp. ±1",
+     "name": "MockTheta.N15.n15_t244",
+     "part": null,
      "status": "proved",
-     "file": "lean/MockTheta/N11Radial.lean",
-     "line": 296,
-     "scope": "**Theorem 244** (v233), the bounded cases: for odd `m` with `5 ∣ m`, `gcd(h, m) = 1`, `ζ = e(h/m)`, `ψ₁` is bounded on the radius at `ζ` if `h ≡ ±2 (mod 5)`, and `ψ₀` is bounded on the radius at `ζ` if `h ≡ ±1 (mod 5)`."
+     "file": "lean/MockTheta/N15T244.lean",
+     "line": 524,
+     "scope": "**Theorem 244** (v233). Let `m ≥ 1` be odd, `gcd(h, m) = 1`, `ζ = e(h/m)`, `c` an even integer and `d` an integer with `md + hc = 1`, `γ = (−h −d; m −c)`. Then for `x = h/m + it/(2π)`, `t → 0⁺`: `Ψ̃(x) = E(t)·ϱ(γ)·(1, 0)ᵀ + O(1)` with `|E(t)| = (π/(mt))^{1/2}e^{π²/(60m²t)}`, that is `ψ₁(ζe^{−t}) = E₁(t)ϱ(γ)₁₁ + O(1)` and `ψ₀(ζe^{−t}) = E₀(t)ϱ(γ)₂₁ + O(1)` with `E₁ = q^{−11/60}E`, `E₀ = q^{1/60}E`, `|E₁(t)| = e^{11t/60}(π/(mt))^{1/2}e^{π²/(60m²t)}`, `|E₀(t)| = e^{−t/60}(π/(mt))^{1/2}e^{π²/(60m²t)}`. The table: `(|ϱ(γ)₁₁|, |ϱ(γ)₂₁|)` is `((2/√5)s₂, (2/√5)s₁)` for `m ≡ ±1 (mod 5)`, `((2/√5)s₁, (2/√5)s₂)` for `m ≡ ±2 (mod 5)`, `(1, 0)` for `5 ∣ m`, `h ≡ ±1 (mod 5)` and `(0, 1)` for `5 ∣ m`, `h ≡ ±2 (mod 5)` (`s₁ = sin(π/5)`, `s₂ = sin(2π/5)`). In particular `ψ₁` is bounded on the radius at `ζ` if and only if `5 ∣ m` and `h ≡ ±2 (mod 5)`, and `ψ₀` if and only if `5 ∣ m` and `h ≡ ±1 (mod 5)`."
     }
    ]
   },
@@ -10710,37 +10754,20 @@
    "v": 236,
    "kind": "Lemma",
    "label": "P315",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "a, c, and b with ϱ(γ) along a word for ±γ": "proved",
-    "b, with ϱ(γ) as a unitary along a word for ±γ": "proved",
+    "b": "proved",
     "c": "proved"
    },
    "decls": [
-    {
-     "name": "MockTheta.N11.n11_p315_b",
-     "part": "b, with ϱ(γ) as a unitary along a word for ±γ",
-     "status": "proved",
-     "file": "lean/MockTheta/N11P315.lean",
-     "line": 229,
-     "scope": "**Lemma P315 (b)** (v236): the periods of `B`, `D` and the `Γ₀(2)` descent. For `l, k ∈ ℤ`, `B(x + l) = diag(e(11l/60), e(−l/60))·B(x)`, `D(y + 2k) = diag(e(−k/120), e(71k/120))·D(y)`; and for odd `m ≥ 1`, integers `c` (even), `d` with `md + hc = 1`, `γ = (−h −d; m −c)` and `x = h/m + it/(2π)`, `t > 0`: `B(x) = λ·ϱ(γ)·D(2πi/(m²t) − c/m)` with `|λ| = (π/(mt))^{1/2}`."
-    },
     {
      "name": "MockTheta.N11.n11_p315_c",
      "part": "c",
      "status": "proved",
      "file": "lean/MockTheta/N11P315.lean",
-     "line": 393,
+     "line": 394,
      "scope": "**Lemma P315 (c)** (v236), exponential decay at `5 ∣ m`: for odd `m` with `5 ∣ m`, `gcd(h, m) = 1`, `ζ = e(h/m)`, as `t → 0⁺`: `|2ψ₁(ζe^{−t}) + f₁(ζe^{−t})| = 4(π/(mt))^{1/2}e^{−71π²/(60m²t)}(1 + O(t))` if `h ≡ ±2 (mod 5)`, `|2ψ₀(ζe^{−t}) + f₀(ζe^{−t})| = 4(π/(mt))^{1/2}e^{−71π²/(60m²t)}(1 + O(t))` if `h ≡ ±1 (mod 5)`, `|φ₀(ζe^{−t}) + F₀(−ζe^{−t}) − 1| = 2(π/(mt))^{1/2}e^{−71π²/(120m²t)}(1 + O(t))` if `h ≡ ±1`, `|φ₁(ζe^{−t}) + ζe^{−t}F₁(−ζe^{−t})| = 2(π/(mt))^{1/2}e^{−71π²/(120m²t)}(1 + O(t))` if `h ≡ ±2`."
-    },
-    {
-     "name": "MockTheta.N11.n11_p315",
-     "part": "a, c, and b with ϱ(γ) along a word for ±γ",
-     "status": "proved",
-     "file": "lean/MockTheta/N11P315.lean",
-     "line": 572,
-     "scope": "**Lemma P315** (v236), (a)–(c): the exact `S`-law `B(x) = (−2ix)^{−1/2}·𝒮·D(−1/x)` of the bilateral vector, its periods and `Γ₀(2)` descent `B(x) = λ·ϱ(γ)·D(2πi/(m²t) − c/m)`, `|λ| = (π/(mt))^{1/2}`, and the four decay laws at `5 ∣ m`: the statements of `n11_p315_a`, `n11_p315_b`, `n11_p315_c`."
     },
     {
      "name": "MockTheta.N11.n11_p315_a",
@@ -10749,12 +10776,23 @@
      "file": "lean/MockTheta/N11Vector.lean",
      "line": 192,
      "scope": "**Lemma P315 (a)** (v236), the exact `S`-law: for all `x` in the upper half-plane, `B(x) = (−2ix)^{−1/2}·𝒮·D(−1/x)` (principal root), with `B(x) = (q^{11/60}(2ψ₁(q) + f₁(q)), q^{−1/60}(2ψ₀(q) + f₀(q)))`, `q = e(x)`, `D(y) = (2p^{−1/120}(φ₀(−p) + F₀(p) − 1), 2p^{71/120}(φ₁(−p)/p − F₁(p)))`, `p = e(y/2)`, and `𝒮 = (2/√5)(cos(π/10), cos(3π/10); cos(3π/10), −cos(π/10))`."
+    },
+    {
+     "name": "MockTheta.N15.n15_p315_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N15P315.lean",
+     "line": 109,
+     "scope": "**Lemma P315 (b)** (v236): the periods of `B`, `D` and the `Γ₀(2)` descent. `B(x + l) = e(l/6)·ϱ(T^{−l})·B(x)` and `D(y + 2k) = e(−k/24)·ϱ(T^{−2k})·D(y)` for `l, k ∈ ℤ`; and for odd `m ≥ 1`, integers `c` (even), `d` with `md + hc = 1`, `γ = (−h −d; m −c)` and `x = h/m + it/(2π)`, `t > 0`: `B(x) = λ·ϱ(γ)·D(y_n)`, `y_n = 2πi/(m²t) − c/m`, with `|λ| = (π/(mt))^{1/2}`."
+    },
+    {
+     "name": "MockTheta.N15.n15_p315",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N15P315.lean",
+     "line": 136,
+     "scope": "**Lemma P315** (v236), (a)–(c): the exact `S`-law `B(x) = (−2ix)^{−1/2}·𝒮·D(−1/x)` of the bilateral vector, its periods `B(x + l) = e(l/6)ϱ(T^{−l})B(x)`, `D(y + 2k) = e(−k/24)ϱ(T^{−2k})D(y)` and `Γ₀(2)` descent `B(x) = λ·ϱ(γ)·D(2πi/(m²t) − c/m)`, `|λ| = (π/(mt))^{1/2}`, `γ = (−h −d; m −c)`, and the four decay laws at `5 ∣ m`: the statements of `N11.n11_p315_a`, `n15_p315_b`, `N11.n11_p315_c`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {

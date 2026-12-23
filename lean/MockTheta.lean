@@ -575,3 +575,6 @@ public import MockTheta.N11Vector
 public import MockTheta.N11P315
 public import MockTheta.N11Radial
 public import MockTheta.N11Growth
+public import MockTheta.N15P307
+public import MockTheta.N15P315
+public import MockTheta.N15T244
