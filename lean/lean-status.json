@@ -744,6 +744,24 @@
    ]
   },
   {
+   "id": "Proposition V (v78)",
+   "v": 78,
+   "kind": "Proposition",
+   "label": "V",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.T2.propositionV",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/T2V78.lean",
+     "line": 115,
+     "scope": "**Proposition V** (v78): `2(−Q;Q)²∞·σ^h(Q) = −4ĉ`; hence, for every `E`, the constant `ĉ − 2(−Q;Q)²∞·E·σ^h` of the generating function of Theorem 75 (b) for the solution `W + E(Z)·s^h` is `ĉ·(1 + 4E)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 86",
    "v": 85,
    "kind": "Theorem",
@@ -10655,6 +10673,50 @@
    ]
   },
   {
+   "id": "Lemma P329",
+   "v": 244,
+   "kind": "Lemma",
+   "label": "P329",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.T2.lemmaP329_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/T244.lean",
+     "line": 489,
+     "scope": "**Lemma P329 (a)** (v244): `(α^{(1)}, 1)` is a Bailey pair relative to `a = q`, and `(α^{(0)}, 𝟏_{n≥1})` is a Bailey pair relative to `a = 1`: for all `n ≥ 0`, `Σ_{r≤n} α^{(1)}_r/((q)_{n−r}(q²;q)_{n+r}) = 1` and `Σ_{r≤n} α^{(0)}_r/((q)_{n−r}(q)_{n+r}) = 0` for `n = 0`, `1` for `n ≥ 1`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "id": "Lemma P336",
+   "v": 247,
+   "kind": "Lemma",
+   "label": "P336",
+   "status": "partial",
+   "parts": {
+    "1 and the closed form in 2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.T2.lemmaP336",
+     "part": "1 and the closed form in 2",
+     "status": "proved",
+     "file": "lean/MockTheta/T247.lean",
+     "line": 338,
+     "scope": "**Lemma P336** (v247), part 1 and the closed form of part 2: (1) `c_n(E_B) = 0` for `n = 0`, `n` even, or `n ≡ 1, 7 (mod 8)`; (2) for `D = 5^a M ≡ 3 (mod 8)`, `5 ∤ M`: `c_D(E_B) = (3 + (−5)^a χ₅(M))/8 · σ₁^{χ₄₀}(M)`, `σ₁^{χ₄₀}(M) = Σ_{d|M} χ₄₀(d)d`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 113",
    "v": 249,
    "kind": "Corollary",
@@ -10795,9 +10857,10 @@
    "v": 251,
    "kind": "Lemma",
    "label": "P340",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "1": "proved"
+    "1": "proved",
+    "2": "proved"
    },
    "decls": [
     {
@@ -10807,6 +10870,22 @@
      "file": "lean/MockTheta/S251.lean",
      "line": 101,
      "scope": "**Lemma P340** (v251), part 1: for every `κ ≥ 0` and `M`, in a commutative ring with `q·q⁻¹ = 1`, `v_κ^{(M)}(x) ≡ π_κ(x) + x^κ Σ_{n<M} (q)_n q^{−n(n+1)−κn} xⁿ (mod (q)_M)`."
+    },
+    {
+     "name": "MockTheta.T2.lemmaP340_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/T251.lean",
+     "line": 174,
+     "scope": "**Lemma P340** (v251), part 2: at `x = 1`, `π_κ(1; q) = π_κ^{v154}(q)` for every `κ ≥ 0`."
+    },
+    {
+     "name": "MockTheta.T2.lemmaP340",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/T251.lean",
+     "line": 203,
+     "scope": "**Lemma P340** (v251), both parts: (1) `v_κ^{(M)}(x) ≡ π_κ(x) + x^κ Σ_{n<M} (q)_n q^{−n(n+1)−κn} xⁿ (mod (q)_M)` for every `κ`, `M`; (2) `π_κ(1; q) = π_κ^{v154}(q)`."
     }
    ]
   },
