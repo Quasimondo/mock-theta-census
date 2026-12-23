@@ -9278,8 +9278,9 @@
    "v": 210,
    "kind": "Lemma",
    "label": "P240",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "b": "proved",
     "c": "proved"
    },
@@ -9299,6 +9300,14 @@
      "file": "lean/MockTheta/LemmaP240Final.lean",
      "line": 77,
      "scope": "**Lemma P240 (b), (c)** of v210: the inverse `u(𝗌)` (`Hyp240`), certified in ball arithmetic."
+    },
+    {
+     "name": "MockTheta.Z6.lemmaP240a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Z6P240a.lean",
+     "line": 120,
+     "scope": "**v210, Lemma P240 (a).** `f = A₀ − Φ` is analytic on the upper half-plane, a neighbourhood of `Ḡ = closure G`, with derivative `f′ = fD`; `|f′| ≤ 6` on `Ḡ`; `|f| > 0.27` on the boundary `∂G = Ḡ \\ G`; `u₀ = i·log φ` is the only zero of `f` in `Ḡ`; and it is a double zero: `f(u₀) = f′(u₀) = 0`, `f″(u₀) = 1 + φ⁻¹/(2(1 − φ⁻¹)) ≠ 0`."
     }
    ],
    "parts_stated": [
@@ -9429,7 +9438,7 @@
    "v": 211,
    "kind": "Lemma",
    "label": "P246",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and b, with unspecified radii": "proved",
     "b": "proved"
@@ -9450,11 +9459,15 @@
      "file": "lean/MockTheta/Z4P246.lean",
      "line": 40,
      "scope": "**Lemma P246** (v211), soft form. There are `û` (holomorphic on `|𝗌| < R`, `R ≤ 1`, with values in `G`), `0 < r < R` such that for `𝔟_i = e^{−iπ/4}·bB û`: (a) `𝔟_i` is holomorphic on `|σ| < R²/2`, bounded on `|σ| ≤ ρ` for every `ρ < R²/2`, and `𝔟_i(0)·Γ(½)/(2π)^{1/2} = (2/√3)^{1/2}`; (b) there are `t₀, κ₀ > 0` and `C` such that for `τ = t(1 + iσ)`, `0 < t ≤ t₀`, `0 ≤ σ ≤ λ = √15`: `g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}[∫₀^{σ₁} e^{−σ/τ}σ^{−1/2}𝔟_i(σ) dσ + ε]`, `|ε| ≤ C·t^{−1}·e^{−κ₀ϰ}`, `σ₁ = r²/2`, `ϰ = Re(1/τ)`."
+    },
+    {
+     "name": "MockTheta.Z6.lemmaP246",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z6P246.lean",
+     "line": 492,
+     "scope": "**Lemma P246** of v211, with the radii of v211: for the certified Morse map `û(𝗌)` on `|𝗌| < 𝗌₀ = 0.70`, every `σ₁` with `0 < σ₁ ≤ 0.158` and every `ρ_i` with `σ₁ < ρ_i < min(𝗌₀²/2, 1)`, and `𝔟_i = e^{−iπ/4}·bB û`: (a) `𝔟_i` is holomorphic on `|σ| < 𝗌₀²/2` (a neighbourhood of `|σ| ≤ ρ_i`), bounded on `|σ| ≤ ρ_i`, and `𝔟_i(0)·Γ(½)/(2π)^{1/2} = (2/√3)^{1/2}`; (b) there are `t₀ > 0` and `C` such that for `τ = t(1 + iσ)`, `0 < t ≤ t₀`, `0 ≤ σ ≤ λ = √15`: `g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}[∫₀^{σ₁} e^{−σ/τ}σ^{−1/2}𝔟_i(σ) dσ + ε]`, `|ε| ≤ C·t^{−1}·e^{−0.8σ₁ϰ}`, `ϰ = Re(1/τ) = 1/(t(1 + σ²))`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
@@ -9462,7 +9475,7 @@
    "v": 211,
    "kind": "Lemma",
    "label": "P247",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and b, with unspecified radii": "proved",
     "a, soft": "proved",
@@ -9492,11 +9505,15 @@
      "file": "lean/MockTheta/Z4P246.lean",
      "line": 83,
      "scope": "**Lemma P247** (v211), soft form, for the `𝔟_i = e^{−iπ/4}·bB û` of `lemmaP246`: with `B : BD` the data `𝔟_i`, `σ₁ = r²/2`, `σ₁ < ρ < ρ′ = R²/2`: (a) `(2/√3)^{1/2}Σ_j b_jτ^j = (2π)^{−1/2}e^{τ/8}Σ_j 𝔟_{i,j}Γ(j + ½)τ^j` coefficientwise (`B.dK j`), and `|b_j| ≤ K·j!·ρ^{−j}` for all `j`; (b) there are `t₀, κ₁ > 0` and `C` such that for `0 < t ≤ t₀`, `0 ≤ σ ≤ λ = √15`, `τ = t(1 + iσ)`, `ϰ = Re(1/τ)` and every `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C·t^{−2}·|e^{A₁/τ}|·(e^{−κ₁ϰ} + J·𝔐_J(ϰ))`."
+    },
+    {
+     "name": "MockTheta.Z6.lemmaP247",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z6P246.lean",
+     "line": 539,
+     "scope": "**Lemma P247** of v211, with the radii of v211: for `û`, `σ₁ ∈ (0, 0.158]`, `σ₁ < ρ_i < min(𝗌₀²/2, 1)` and `𝔟_i` as in `lemmaP246`, with `B : BD` the data `𝔟_i`, `σ₁`, `ρ_i`: (a) `(2/√3)^{1/2}Σ_j b_jτ^j = (2π)^{−1/2}e^{τ/8}Σ_j 𝔟_{i,j}Γ(j + ½)τ^j` coefficientwise (`B.dK j`), and `|b_j| ≤ K·j!·ρ_i^{−j}` for all `j`; (b) there are `t₀ > 0` and `C` such that for `0 < t ≤ t₀`, `0 ≤ σ ≤ λ = √15`, `τ = t(1 + iσ)`, `ϰ = Re(1/τ)` and every `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C·t^{−2}·|e^{A₁/τ}|·(e^{−0.8σ₁ϰ} + J·𝔐_J(ϰ))`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
