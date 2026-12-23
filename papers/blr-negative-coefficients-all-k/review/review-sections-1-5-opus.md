@@ -219,3 +219,21 @@ My script `check_section_10_opus.py` takes nothing from `anc/verify_second.py`. 
 **No gap.** Two cosmetic points:
 - (17) In the proof of Lemma 10.1 (iii) the auxiliary series are called T(y) and T_n(y), in a section whose subject is the series T_r(k, ℓ). The names are taken over from the proof of Lemma 7.2 (ii), where they caused no clash. Another letter here would avoid the clash.
 - (18) In Section 10, M₂[f] (after M[f] of Section 7) and the level M = 4k + 3 in the proof of Proposition 2.9 sit a few paragraphs apart. This is the case of point 14 again.
+
+## Follow-up: Section 11 and the section on AI tools (23 Dec 2026, evening, Claude Opus 5.5)
+
+Section 11 states facts about the repository rather than proofs, so I checked those facts against the repository.
+
+- **Formalisation:**
+  - Lean version 4.36.0 agrees with `lean/lean-toolchain`.
+  - All sixteen declarations named exist in the files named, and `lean/lean-status.json` lists each one as proved.
+  - The tags agree with the results named. `V128.theorem113_closed` is tagged Theorem 113 of v105, which is Proposition 3.x (prop:hecke). `RS.theorem208_rows` states Theorem 208 of v198, which is Theorem 9.7.
+  - The list of what is not formalised agrees with `docs/lean-review.md`.
+- **Computations:**
+  - There are seven programs, and they import nothing beyond the standard library (fractions, functools, itertools, sys, os, ast).
+  - Each program has its log, and every log reports no failure.
+  - The ranges stated for `verify_second.py` agree with its log.
+  - The repository's tests to Q³⁰⁰ and Q¹⁰⁰ are Observation M15 of v105, which is Theorem 2.6 from the rule.
+- **Concordance:** I looked up every label in its addendum. One correction, made in the text: Lemma P140 is in v152, not v153. The text had "Lemmas P140 to P144, Theorem 148 and Corollary 28 (v153)"; v153 itself cites "Lemma P140 of v152". I also made the place of Lemmas P220–P223 precise: P220 to P222 are in v202 and P223 is in v203. All other labels are where the text says. PDF rebuilt (44 pages, no undefined references).
+- **Use of AI tools:** fine.
+- **The note after Theorem 2.7, now text:** it agrees with the reading L3. It doesn't say that our formula follows from Cohen's (8).
