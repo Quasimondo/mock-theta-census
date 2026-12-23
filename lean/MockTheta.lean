@@ -395,3 +395,7 @@ public import MockTheta.V92Cor1
 public import MockTheta.V60P14C
 public import MockTheta.Z2Frob
 public import MockTheta.V102P80
+public import MockTheta.T251
+public import MockTheta.T247
+public import MockTheta.T2V78
+public import MockTheta.T244
