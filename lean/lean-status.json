@@ -1949,7 +1949,7 @@
    "v": 106,
    "kind": "Lemma",
    "label": "P86",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "with the SL₂(ℤ)-index m in place of 2μ": "proved"
    },
@@ -1961,6 +1961,50 @@
      "file": "lean/MockTheta/M3Valence.lean",
      "line": 35,
      "scope": "**Lemma P86** (v106): let `N ≥ 3` and `f ≠ 0` a modular form of weight `k` on `Γ(N)`. Then the least exponent `ord_∞ f` of `Q = e^{2πiτ}` in `f` satisfies `2N · ord_∞ f ≤ ⌊km/12⌋`, where `m = [SL(2, ℤ) : Γ(N)]`; since `−1 ∉ Γ(N)`, `m = 2μ`, `μ = [PSL(2, ℤ) : Γ(N)]`, so this is `ord_∞ f ≤ kμ/(12N)` (with the floor, slightly stronger)."
+    },
+    {
+     "name": "MockTheta.M4.lemmaP86_exact",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/M4Valence.lean",
+     "line": 33,
+     "scope": "**Lemma P86** (v106): let `N ≥ 3` and `f ≠ 0` a modular form of weight `k ≥ 0` on `Γ(N)`. Then `[SL(2, ℤ) : Γ(N)] = 2μ` with `μ = [PSL(2, ℤ) : Γ̄(N)]` (as `−1 ∉ Γ(N)`), and the least exponent of `Q = e^{2πiτ}` in `f` satisfies `ord_∞ f ≤ kμ/(12N)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 116",
+   "v": 106,
+   "kind": "Theorem",
+   "label": "116",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.M4.theorem116",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/M4Theorem116.lean",
+     "line": 238,
+     "scope": "**Theorem 116** (v106): the eight identities of v106 §2,"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 117",
+   "v": 106,
+   "kind": "Theorem",
+   "label": "117",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.M4.theorem117",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/M4Theorem116.lean",
+     "line": 276,
+     "scope": "**Theorem 117** (v106): for the two components with `α = 3` of v105, in `rule(A₃(2, ℓ)) = 𝒜*u₀ + ℬ*u₋₁ + 𝒞*`,"
     }
    ]
   },
