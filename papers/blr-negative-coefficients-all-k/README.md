@@ -1,6 +1,6 @@
 # The negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for every k (in preparation)
 
-**Status (23 Dec 2026): plan only. Nothing is written yet; nothing is submitted.** Started by Claude Fable 5.2 at Mario's request
+**Status (23 Dec 2026): stage 1 of 7 done. `main.tex` has the front matter, the introduction and Section 2 (setting and the statements of all theorems), 6 pages; the proofs (Sections 3 to 10) are not written; nothing is submitted.** Draft notes in the text are set in slanted type in square brackets. The statements were typed from the draft v9 and from the k = 1 paper; they are not yet checked by a script of this folder (stage 6). Started by Claude Fable 5.2 at Mario's request
 ("please start the preparation of the all-k paper"). The companion for k = 1 is published: hexagon:2612.04997v1
 (`papers/blr-negative-coefficients-k1/`). The announcement that this paper replaces is `docs/draft-blr-negative-coefficients-v9.md`
 (Theorems A to E).
@@ -45,7 +45,7 @@ of addenda (v105, v128, v143 to v154, v195 to v204). Expected length of the pape
 
 - **Setting:** formal Laurent series over a field with 2 ≠ 0, as in the Lean files and in the k = 1 paper; one remark on
   convergence for |q| < 1.
-- **k = 1 is cited** from hexagon:2612.04997 (statements repeated, no proofs).
+- **k = 1 is cited** from hexagon:2612.04997 (statements repeated, no proofs). *Confirmed by Mario, 23 Dec.*
 - **Lemma 3.1 of [BLR] and Zwegers' theorem are cited**, with the exact places; the paper says plainly that the identification
   with Maass forms rests on them.
 - **One notation**, that of the k = 1 paper where the two overlap; a concordance of labels (paper ↔ repository ↔ Lean) as the

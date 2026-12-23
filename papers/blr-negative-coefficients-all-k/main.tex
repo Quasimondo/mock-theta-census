@@ -1,0 +1,272 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\qbin}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}}
+\newcommand{\CT}{\operatorname{CT}}
+\newcommand{\Rl}{\operatorname{rule}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Np}{\mathcal{N}^{+}}
+\newcommand{\Nm}{\mathcal{N}^{-}}
+\newcommand{\Qi}{(Q)_\infty}
+\newcommand{\todo}[1]{\par\smallskip\noindent\textsl{[Draft note: #1]}\par\smallskip}
+
+\title[Negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen]{The negative coefficients of the $q$-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for every $k$}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{Draft in preparation, 23 December 2026. Sections 1 and 2 are written; the proofs (Sections 3 to 10) are not yet in this file.}
+\subjclass[2020]{Primary 11F27; Secondary 11F37, 33D15, 05A30}
+\keywords{Maass forms, $q$-hypergeometric series, indefinite theta series, Hecke-type double sums, Bailey pairs, $q$-Hermite polynomials}
+
+\begin{document}
+
+\begin{abstract}
+Bringmann, Lovejoy and Rolen attached Maass cusp forms of eigenvalue $1/4$ to four families $F_j(k,\ell;q)$ of $q$-hypergeometric series, whose coefficients are the positive Fourier coefficients of the forms, and asked for $q$-hypergeometric interpretations of the negative coefficients and for their relation to the series under $q\mapsto1/q$. For $k=1$ and the families $F_1$, $F_3$ an earlier paper gave the negative coefficients as two double sums. Here we treat every $k\ge1$ and all four families. We define an algebraic operation on the series, the rule: read the summand at $q=1/Q$ and replace the divergent sum over the last index by the value of a linear functional. The functional is determined by a three-term relation and two power series, and these are the two double sums of $k=1$. We prove that the rule, applied to the series of positive coefficients, gives the series of negative coefficients, for every $k$ and every component of the vector of Maass forms that contains the forms of $F_1$ and $F_3$; for the components that are not in the original families we first give $q$-hypergeometric series for the positive coefficients. For $F_2$ and $F_4$ the same holds with a two-term relation and with Ramanujan's functions $\sigma^*(Q^2)$ and $\sigma(-Q)$ as the two power series. All these statements are identities of formal power series between multiple sums and Hecke-type sums over a cone, and their proofs use formal power series only. Apart from the two Bailey pairs of Bringmann, Lovejoy and Rolen, which enter on the positive side, the identities are formalised in Lean~4.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{The question}
+Andrews, Dyson and Hickerson \cite{ADH} and Cohen \cite{Co} showed that the coefficients of Ramanujan's series $\sigma(q)=\sum_{n\ge0}q^{n(n+1)/2}/(-q;q)_n$ and of its companion $\sigma^*(q)=2\sum_{n\ge1}(-1)^nq^{n^2}/(q;q^2)_n$ are the positive and the negative Fourier coefficients of one Maass form of eigenvalue $1/4$. Bringmann, Lovejoy and Rolen \cite{BLR} constructed four families $F_j(k,\ell;q)$, $k\ge1$, $1\le\ell\le k$, of $q$-hypergeometric multiple sums with the same property for the positive coefficients \cite[Theorem 1.1]{BLR}; for $k=1$ the families $F_2$ and $F_4$ contain $\sigma$ and $\sigma^*$. In the last section of their paper they ask for $q$-hypergeometric interpretations of the negative coefficients of their forms, whether these are related to the series by $q\mapsto1/q$ as $\sigma$ and $\sigma^*$ are, and for interpretations of the coefficients of the other components of the vectors in which their forms lie.
+
+For $k=1$ and the families $F_1$, $F_3$ the first question was answered in \cite{K1}: the negative coefficients of the two forms are the double sums \eqref{eq:u0} below. The present paper treats every $k$ and all four families.
+
+\subsection{The answer}
+The series $F_j(k,\ell;q)$ do not converge for $|q|>1$, and for $k\ge2$ we do not know a convergent $q$-hypergeometric series for the negative coefficients. What we prove is that the negative coefficients are obtained from the \emph{same multiple sum}, read at $q=1/Q$, by one algebraic operation that we call the rule. At $q=1/Q$ the dependence of the summand on the last index $n$ is a factor $Q^{-n(n+1)}(Q;Q)_n$ times a Laurent polynomial in $Q^n$. The rule replaces the divergent sums $\sum_{n\ge0}Q^{jn}\,Q^{-n(n+1)}(Q;Q)_n$ by power series $u_j$ that satisfy the three-term relation which these sums satisfy formally; such a family is determined by $u_0$ and $u_{-1}$, and these are taken to be the two double sums of $k=1$. Then (Theorem \ref{thm:C}): for every $k$, the rule applied to $F_1(k,\ell;q)$ and to $F_3(k,\ell;q)$ is, up to sign, the series of negative coefficients of the same Maass form. The same is true for all $k(k+1)$ components of the vector, once $q$-hypergeometric series for their positive coefficients are given (Theorem \ref{thm:A}); there a Laurent polynomial has to be added, the same on both sides. For $F_2$ and $F_4$ the relation of the formal sums has two terms, the two power series are $-\tfrac12\sigma^*(Q^2)$ and $-\tfrac12Q\,\sigma(-Q)$, and the statement is the same without correction (Theorem \ref{thm:D}); it extends to the other forms of that family (Theorem \ref{thm:E}).
+
+So the case $k=1$ carries the data for every $k$: two power series and a relation. The rule is a definition. Nothing is claimed about an analytic continuation of the series across the unit circle.
+
+\subsection{The proofs in outline}
+The statement about positive coefficients (Theorem \ref{thm:A}) is proved with the two Bailey pairs of \cite{BLR} and Bailey's lemma, specialised at points where a factor of the infinite product vanishes. The statements about the rule use neither Bailey pairs nor identities of Rogers--Ramanujan type. For the first family the steps are these.
+\begin{enumerate}
+\item \emph{Collapse.} The multiple sum of the rule is a sum over paths in a strip of $k$ heights. Cut at one vertex, it becomes a finite matrix of power series, applied to single sums over the values $u_{-\kappa}$, $\kappa\ge0$, with finitized characters at $1/Q$ as weights.
+\item \emph{The values $u_{-\kappa}$ are moments.} By \cite{K1}, $u_{-\kappa}$ is the constant term of a product of two theta series and a double series against the continuous $q$-Hermite polynomial $H_\kappa$.
+\item \emph{Orthogonality.} Paired with the theta series, the finitized characters sum to a difference of two monomials. The single sums become double sums over a quadrant with theta coefficients.
+\item \emph{A product of two theta series.} The sum over the rows of the matrix of step 1 is a product of two theta series in other coordinates.
+\item \emph{Folding.} The quadrant folds along its diagonal onto the cone of the negative coefficients; the diagonal is the edge of the cone and gets the weight $\tfrac12$.
+\item \emph{The other components.} At $1/Q$ the weights of Theorem \ref{thm:A} satisfy recurrences that let them act on the rows of step 1; the correction polynomials arise here.
+\end{enumerate}
+For the second family step 2 is replaced by its analogue, which is proved here, and the cone has no points on its edge.
+
+\subsection{Related work}
+\todo{to be written after the literature search (README of the paper folder, Section 5). In hand: Li, Ngo and Rhoades \cite{LNR} (renormalisation; needs convergent terms at $1/q$ and does not apply to the series of \cite{BLR}); Krauel, Rolen and Woodbury \cite{KRW}; the discussion in \cite{K1}. Needed: \cite{BLR} Sections 3, 4 in full; \cite{ADH}, \cite{Co} for the relation between $\sigma$ and $\sigma^*$; the papers on finitized characters and path sums that Sections 5 and 6 resemble.}
+
+\subsection{Scope and status of the claims}
+The identities of Theorems \ref{thm:A}, \ref{thm:C}, \ref{thm:D}, \ref{thm:E} are identities of formal series, and Sections 3 to 9 will contain complete proofs. Three things are taken from the literature and are named where they enter: the two Bailey pairs of \cite[Lemma 3.1]{BLR}, used in the proof of Theorem \ref{thm:A} only; the theorem of Zwegers \cite{Zw} together with the criterion of \cite{BLR}, by which the cone sums are the two halves of the Fourier expansions of Maass forms (they are not used in any proof of an identity); and the results of \cite{K1} for $k=1$. The proofs of Theorems \ref{thm:C}, \ref{thm:D}, \ref{thm:E}, and that of Theorem \ref{thm:A} given the Bailey pairs, are formalised in Lean~4 with Mathlib (Section 10).
+
+\section{Setting and results}\label{sec:setting}
+
+\subsection{Conventions}
+$q$ and $Q$ are indeterminates; $q$ is the variable of the positive coefficients and $Q$ that of the negative ones. We write $(x)_n=(x;q)_n=\prod_{i=0}^{n-1}(1-xq^i)$ where the base is $q$ and $(x)_n=(x;Q)_n$ where it is $Q$; other bases are written out. $\qbin{A}{B}$ is the Gaussian binomial coefficient in the base at hand, and it is $0$ unless $0\le B\le A$. For an expression $f(q)$ that is a Laurent polynomial in $q$, ``$f$ at $q=1/Q$'' is the Laurent polynomial $f(1/Q)$ in $Q$. Identities are identities in $\Z((q))$ or in $\Q((Q))$; a sum over infinitely many terms is meant in the sense that every coefficient receives contributions from finitely many terms only.
+
+\subsection{The series of Bringmann, Lovejoy and Rolen}
+Let $k\ge1$ and $1\le\ell\le k$, and put $\chi_r=1$ for $r<\ell$ and $\chi_r=0$ otherwise. For $b\in\{0,1\}$ the polynomials of \cite[(1.1)]{BLR} are
+\begin{equation}\label{eq:H}
+\begin{aligned}
+H_n(k,\ell;b;q)&=\sum_{n=n_k\ge n_{k-1}\ge\dots\ge n_1\ge0}\ \prod_{i=1}^{k-1}q^{n_i^2+(1-b)n_i}\qbin{n_{i+1}-n_i+c_i}{n_{i+1}-n_i},\\
+c_i&=\sum_{r\le i}(2n_r+\chi_r)-b\,i,
+\end{aligned}
+\end{equation}
+so that $H_n(1,1;b;q)=1$. The series of the first two families are
+\begin{equation}\label{eq:F13}
+\begin{aligned}
+F_1(k,\ell;q)&=\sum_{n\ge0}(-1)^nq^{n(n+1)/2}(q)_n\,H_n(k,\ell;0;q),\\
+F_3(k,\ell;q)&=\sum_{n\ge1}(-1)^nq^{n(n+1)/2}(q)_{n-1}\,H_n(k,\ell;1;q).
+\end{aligned}
+\end{equation}
+
+\subsection{Components and cone sums}
+In Sections \ref{sec:setting} to 7 let $p=2k+3$, $p'=2k+1$ and $\beta=2k-2\ell+1$. A \emph{component} is a pair $(\alpha,\beta)$ of odd integers with $1\le\alpha\le2k+1$ and $1\le\beta\le2k-1$. For $(n,\nu)\in\Z^2$ put $X=2pn+\alpha$, $Y=2p'\nu+\beta$ and $c=\alpha^2/(8p)-\beta^2/(8p')$, and
+\begin{align}
+\Np_{(\alpha,\beta)}(q)&=\sum_{p'|X|>p|Y|}(-1)^{n+\nu}\,q^{X^2/(8p)-Y^2/(8p')-c},\label{eq:Np}\\
+\Nm_{(\alpha,\beta)}(Q)&=\sum_{|X|\le|Y|}w\,(-1)^{n+\nu}\,Q^{Y^2/(8p')-X^2/(8p)+c},\qquad w=\tfrac12\text{ if }|X|=|Y|,\ w=1\text{ otherwise}.\label{eq:Nm}
+\end{align}
+The exponents are integers, bounded below, and each occurs finitely often.
+
+By a theorem of Zwegers \cite{Zw} and the criterion of \cite{BLR}, $q^{c}\Np_{(\alpha,\beta)}$ and $Q^{-c}\Nm_{(\alpha,\beta)}$ are the series of positive and of negative Fourier coefficients of one Maass form $u_{\alpha,\beta}$ of eigenvalue $1/4$, and the vector of the $k(k+1)$ forms $u_{\alpha,\beta}$ is mapped to itself by $\tau\mapsto-1/\tau$. The forms of \cite{BLR} are those with $\alpha=2k+1$ and $\alpha=1$:
+\begin{equation}\label{eq:pos}
+\Np_{(2k+1,\beta)}(q)=F_1(k,\ell;q),\qquad \Np_{(1,\beta)}(q)=-F_3(k,\ell;q).
+\end{equation}
+These facts give the cone sums their meaning. No proof below uses them; \eqref{eq:pos} is contained in Theorem \ref{thm:A}.
+
+\subsection{Two series for every component}
+For $j\ge0$ and $m\ge1$ define Laurent polynomials in $x$ over $\Z[q,q^{-1}]$ by
+\begin{align*}
+\varphi_1(x)&=x,\qquad \varphi_{2j+3}(x)=x+\sum_{r=0}^{j}q^{-(r+1)(j-r)}\qbin{j+r+2}{2r+2}\,x^{-r}(x)_{r+1},\\
+\psi_m(x)&=\sum_{r=0}^{m-1}q^{-r(m-1-r)}\qbin{m+r}{2r+1}\,x^{-r}(qx)_r,
+\end{align*}
+and for odd $1\le\alpha\le2k+1$, with $m=(p-\alpha)/2$,
+\begin{align}
+A_\alpha(k,\ell;q)&=\sum_{n\ge1}(-1)^nq^{n(n-1)/2}(q)_{n-1}\,\varphi_\alpha(q^n)\,H_n(k,\ell;1;q),\label{eq:A}\\
+B_\alpha(k,\ell;q)&=\sum_{n\ge0}(-1)^nq^{n(n+1)/2}(q)_{n}\,\psi_m(q^n)\,H_n(k,\ell;0;q).\label{eq:B}
+\end{align}
+The first polynomials are $\varphi_3=1$, $\psi_1=1$, $\psi_2=1+x^{-1}$, so that $A_1=F_3$ and $B_{2k+1}=F_1$.
+
+\begin{theorem}\label{thm:A}
+Assume the two Bailey pairs of \cite[Lemma 3.1]{BLR}. For every $k\ge1$ and every component $(\alpha,\beta)$, with $d=(\alpha-\beta)/2$ and $e=(\beta-\alpha)/2$,
+\[
+A_\alpha(k,\ell;q)=-\Np_{(\alpha,\beta)}(q)-\sum_{i=1}^{d-1}q^{-i(d-i)},\qquad B_\alpha(k,\ell;q)=+\Np_{(\alpha,\beta)}(q)+\sum_{i=0}^{e}q^{-i(e-i)},
+\]
+where empty sums are $0$.
+\end{theorem}
+
+So every component has two $q$-hypergeometric series for its positive coefficients, and they are the series $F_3$ and $F_1$ with one more Laurent polynomial in $q^n$ in the summand. For $\alpha=2k+1$ and $\alpha=1$ the theorem is \eqref{eq:pos}.
+
+\subsection{The lattice values of $k=1$}
+Let
+\begin{equation}\label{eq:u0}
+u_0=\frac12\sum_{i,j\ge0}\frac{(Q)_{i+j}^2}{(Q)_i\,(Q)_j}\,Q^{i+j+1},\qquad u_{-1}=-\frac Q2\Bigl(1-\sum_{i+j\ge1}\frac{(Q)_{i+j-1}\,(Q)_{i+j}}{(Q)_i\,(Q)_j}\,Q^{i+j}\Bigr),
+\end{equation}
+two elements of $\tfrac12\Z[[Q]]$ ($u_0=\tfrac12Q+Q^2+\tfrac12Q^3+\dots$), and let $u_j\in\Q((Q))$, $j\in\Z$, be given by
+\begin{equation}\label{eq:three}
+u_j=1-Q^{j-1}u_{j-1}+Q^{j-2}u_{j-2}\qquad(j\in\Z).
+\end{equation}
+This is the relation that the divergent sums $s_j=\sum_{n\ge0}Q^{jn}\,Q^{-n(n+1)}(Q)_n$ satisfy formally: by $(Q)_n=(Q)_{n-1}(1-Q^n)$ and the shift $n\mapsto n+1$, $s_j=1+Q^{j-2}s_{j-2}-Q^{j-1}s_{j-1}$. The relation determines all $u_j$ from two of them, in both directions, and $u_j\in\tfrac12\Z[[Q]]$ for every $j$ (Section 4). We call the $u_j$ the lattice values of $k=1$.
+
+\begin{theorem}[\cite{K1}, Theorems 1.1 and 1.3]\label{thm:B}
+For $k=1$,
+\[
+\Nm_{(3,1)}(Q)=-u_0,\qquad \Nm_{(1,1)}(Q)=-Q^{-1}u_{-1},
+\]
+and for every $\kappa\ge0$, with the notation of Section 6,
+\[
+u_{-\kappa}=-\tfrac12\,Q^{\kappa/2}\,\CT\bigl[\Theta(z)\,E(z)\,H_\kappa(z)\,L(Q^{1/2}z)\bigr].
+\]
+\end{theorem}
+
+In \cite{K1} the right sides of \eqref{eq:u0} are written with the Rogers--Szeg\H{o} polynomials $h_n=\sum_i\qbin{n}{i}$, the cone sums are $P_1=\Nm_{(3,1)}$ and $P_3=\Nm_{(1,1)}$, and the constant term in the second statement is the sequence $y_\kappa$: there $y_0=2P_1$, $y_1=2QP_3$ and $y_{\kappa+2}=Q^{\kappa+2}(y_\kappa+2)+Q\,y_{\kappa+1}$, which is \eqref{eq:three} for $-2u_{-\kappa}$.
+
+\subsection{The rule}
+Fix $k$, $\ell$ and $\alpha$. Expanding $H_n$ by \eqref{eq:H}, the series $B_\alpha(k,\ell;q)$ is a sum over $0\le n_1\le\dots\le n_{k-1}\le n$. Only the factor $i=k-1$ of the product in \eqref{eq:H} contains $n$, and
+\[
+(1/Q;1/Q)_n=(-1)^nQ^{-n(n+1)/2}(Q)_n,\qquad \qbin{N+c}{N}\text{ at }q=1/Q\ =\ Q^{-Nc}\,\frac{(Q^{N+1})_c}{(Q)_c}.
+\]
+Hence for every tuple $\mathbf n=(n_1,\dots,n_{k-1})$ there is a Laurent polynomial $R_{\mathbf n}(x)$ in $x$ over $\Z[Q,Q^{-1}]$ such that the term of $B_\alpha$ with indices $(\mathbf n,n)$, at $q=1/Q$, is
+\[
+Q^{-n(n+1)}\,(Q)_n\,R_{\mathbf n}(Q^n)\qquad(n\ge n_{k-1}),
+\]
+and $R_{\mathbf n}(Q^n)=0$ for $0\le n<n_{k-1}$ (Section 4). In the same way the term of $A_\alpha$ with indices $(\mathbf n,n)$, at $q=1/Q$, is $Q^{-n^2}(Q)_{n-1}\,R_{\mathbf n}(Q^n)$ for $n\ge\max(1,n_{k-1})$, with a Laurent polynomial $R_{\mathbf n}$ that vanishes at $Q^n$ for $1\le n<n_{k-1}$.
+
+\begin{definition}\label{def:rule}
+Let $\Lambda$ and $\Lambda'$ be the $\Q((Q))$-linear functionals on Laurent polynomials in $x$ with
+\[
+\Lambda[x^j]=u_j,\qquad \Lambda'[x^j]=Q^{j-1}u_{j-1}\qquad(j\in\Z).
+\]
+For the series $S=B_\alpha(k,\ell;q)$ and $S=A_\alpha(k,\ell;q)$ put
+\[
+\Rl(B_\alpha)=\sum_{\mathbf n}\Lambda[R_{\mathbf n}],\qquad \Rl(A_\alpha)=\sum_{\mathbf n}\Lambda'[R_{\mathbf n}],
+\]
+the sums over all $0\le n_1\le\dots\le n_{k-1}$.
+\end{definition}
+
+So the divergent sum over $n$ is replaced by the value of the functional. $\Lambda'$ is $\Lambda$ after the shift $n\mapsto n+1$: formally $\sum_{n\ge1}Q^{jn}Q^{-n^2}(Q)_{n-1}=Q^{j-1}s_{j-1}$. For $k=1$ there is one term: $\Rl(F_1(1,1))=u_0$ and $\Rl(F_3(1,1))=-Q^{-1}u_{-1}$.
+
+\begin{proposition}\label{prop:summable}
+For every $k$, $\ell$, $\alpha$ the families $(\Lambda[R_{\mathbf n}])_{\mathbf n}$ and $(\Lambda'[R_{\mathbf n}])_{\mathbf n}$ are summable in $\Q((Q))$: the order in $Q$ of the term of $\mathbf n$ is bounded below and tends to infinity with $n_{k-1}$.
+\end{proposition}
+
+\begin{remark}\label{rem:rule}
+Three things are to be kept apart: the series $S$, which is a power series in $q$; its summand at $q=1/Q$, which does not give a summable family; and $\Rl(S)$, a power series in $Q$ defined by an algebraic operation. The functional is not chosen freely: it has to respect the identity $(Q)_n=(Q)_{n-1}(1-Q^n)$ of the summands, which is \eqref{eq:three}, so that its only input is the two series \eqref{eq:u0}.
+\end{remark}
+
+\subsection{The negative coefficients, first family}
+
+\begin{theorem}\label{thm:C}
+For every $k\ge1$, every $1\le\ell\le k$ and every odd $1\le\alpha\le2k+1$, with $d$ and $e$ as in Theorem \ref{thm:A},
+\begin{align*}
+\Rl\bigl(A_\alpha(k,\ell)\bigr)&=+\Nm_{(\alpha,\beta)}(Q)-\sum_{i=1}^{d-1}Q^{i(d-i)},\\
+\Rl\bigl(B_\alpha(k,\ell)\bigr)&=-\Nm_{(\alpha,\beta)}(Q)+\sum_{i=0}^{e}Q^{i(e-i)}.
+\end{align*}
+In particular $\Rl(F_1(k,\ell))=-\Nm_{(2k+1,\beta)}$ and $\Rl(F_3(k,\ell))=+\Nm_{(1,\beta)}$.
+\end{theorem}
+
+Together with Theorem \ref{thm:A}: the pair (series, rule of the series) is $(\mp\Np,\pm\Nm)$ up to one Laurent polynomial, read at $q$ and at $1/q$. For the forms of \cite{BLR} there is no polynomial: the series of positive coefficients, read at $1/q$ through the rule, is minus the series of negative coefficients. For $k=1$ the statement is Theorem \ref{thm:B} and the relation \eqref{eq:three}.
+
+\subsection{The second family}
+The other two families of \cite{BLR} are
+\begin{equation}\label{eq:F24}
+\begin{aligned}
+F_2(k,\ell;q)&=\sum_{n\ge0}(-1)^n(q^2;q^2)_n\,H_n(k,\ell;0;q),\\
+F_4(k,\ell;q)&=2\sum_{n\ge1}(-q)^n(q^2;q^2)_{n-1}\,H_n(k,\ell;1;q),
+\end{aligned}
+\end{equation}
+where the first sum is the limit of the averages of two consecutive partial sums. (In \cite[(1.4)]{BLR} the second series is printed with $(q)_{n-1}$; with $(q^2;q^2)_{n-1}$ it agrees with (1.6) and Proposition 3.2 there, and this is what we use.) For $k=1$, $2F_2(1,1;q)=\sigma(q^2)$ and $F_4(1,1;q)=-\sigma^*(-q)$.
+
+In this subsection and in Sections 8 and 9 let $p=2k+2$, $p'=2k+1$, and let $(\alpha,\beta)$ be a pair with $\alpha$ even, $0\le\alpha\le2k$, and $\beta$ odd, $1\le\beta\le2k-1$. The cone sums $\mathcal N^{\pm}_{(\alpha,\beta)}$ are defined by \eqref{eq:Np}, \eqref{eq:Nm} with these $p$, $p'$; now $X$ is even and $Y$ is odd, so $|X|\ne|Y|$ and the weight $\tfrac12$ does not occur.
+
+At $q=1/Q$ the term of $F_2$ is $Q^{-n(n+1)}(Q^2;Q^2)_n\,R_{\mathbf n}(Q^n)$ and that of $F_4$ is $-2\,Q^{-n^2}(Q^2;Q^2)_{n-1}\,R_{\mathbf n}(Q^n)$, with Laurent polynomials $R_{\mathbf n}$ as before. The formal sums $\sum_{n\ge0}Q^{jn}Q^{-n(n+1)}(Q^2;Q^2)_n$ satisfy a relation with two terms. Let $V_j\in\Q((Q))$, $j\in\Z$, be given by
+\begin{equation}\label{eq:V}
+V_0=-\tfrac12\,\sigma^*(Q^2),\qquad V_{-1}=-\tfrac12\,Q\,\sigma(-Q),\qquad (1+Q^{j})\,V_j=1+Q^{j-2}\,V_{j-2},
+\end{equation}
+and let $\Lambda_2[x^j]=V_j$, $\Lambda_2'[x^j]=Q^{j-1}V_{j-1}$. As in Definition \ref{def:rule}, $\Rl(F_2(k,\ell))=\sum_{\mathbf n}\Lambda_2[R_{\mathbf n}]$ and $\Rl(F_4(k,\ell))=-2\sum_{\mathbf n}\Lambda_2'[R_{\mathbf n}]$; these families are summable.
+
+\begin{theorem}\label{thm:D}
+For every $k\ge1$ and $1\le\ell\le k$, with $\beta=2k-2\ell+1$,
+\[
+\Rl\bigl(F_2(k,\ell)\bigr)=-\tfrac12\,\Nm_{(2k,\beta)}(Q),\qquad \Rl\bigl(F_4(k,\ell)\bigr)=+\Nm_{(0,\beta)}(Q).
+\]
+\end{theorem}
+
+For $k=1$ the theorem says $\Nm_{(2,1)}(Q)=\sigma^*(Q^2)$ and $\Nm_{(0,1)}(Q)=\sigma(-Q)$, that is
+\[
+\sigma(-Q)=\sum_{|8n|<|6\nu+1|}(-1)^{\nu+n}Q^{\nu(3\nu+1)/2-2n^2},\qquad \sigma^*(Q^2)=\sum_{|8n+2|<|6\nu+1|}(-1)^{\nu+n}Q^{\nu(3\nu+1)/2-n(2n+1)}.
+\]
+\todo{compare with the Hecke-type formulas of \cite{ADH} and \cite{Co}; these two formulas are not claimed as new.}
+
+For $r\ge1$ let
+\[
+\omega_r(x)=\sum_{t=0}^{\lfloor(r-1)/2\rfloor}(-1)^t\,q^{-t^2-2tm-m(m+1)/2}\,(-q;q)_m\,\qbin{r-1-t}{t}_{q^2}\,x^{-m},
+\]
+where $m=r-1-2t$ in the term of $t$, and let $T_r(k,\ell)$ denote the formal sum $\sum_{n\ge0}(-1)^n(q^2;q^2)_n\,\omega_r(q^n)\,H_n(k,\ell;0;q)$; so $\omega_1=1$ and $T_1=F_2$. Its term at $q=1/Q$ has the shape of that of $F_2$, and $\Rl(T_r)$ is defined in the same way. Put $\tilde\gamma_m=\sum_{b=0}^{m-1}Q^{b(2m-1-b)/2}$ for $m\ge1$ and $\tilde\gamma_m=0$ for $m\le0$.
+
+\begin{theorem}\label{thm:E}
+For every $k\ge1$, $1\le\ell\le k$ and $1\le r\le k+1$,
+\[
+\Rl\bigl(T_r(k,\ell)\bigr)=-\tfrac12\,\Nm_{(2k+2-2r,\,\beta)}(Q)+\tilde\gamma_{r-\ell}.
+\]
+\end{theorem}
+
+For $r\ge2$ the terms of $T_r$ grow like $q^{-(r-1)n}$, and $T_r$ is not a series in $q$: for these forms the half at $1/Q$ is a statement about a multiple sum, and no $q$-hypergeometric series for the positive coefficients is given here.
+
+\begin{proposition}\label{prop:maass2}
+\todo{statement and proof after \cite{BLR}, Section 3, has been read in full.} By the theorem of Zwegers and the criterion of \cite{BLR}, $q^{2c}\Np_{(\alpha,\beta)}(q^2)$ and $Q^{-2c}\Nm_{(\alpha,\beta)}(Q^2)$ are the two halves of the Fourier expansion of a Maass form of eigenvalue $1/4$; the forms of \cite{BLR} are $\alpha=2k$, where $\Np=2F_2(k,\ell;q)$, and $\alpha=0$, where $\Np=-F_4(k,\ell;q)$.
+\end{proposition}
+
+\subsection{Plan of the paper}
+Section 3: Theorem \ref{thm:A}. Section 4: the lattice values and Proposition \ref{prop:summable}. Section 5: the collapse. Section 6: the moments, orthogonality, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
+
+\todo{Sections 3 to 10 are to be written (stages 2 to 6 of the plan in the README of this folder).}
+
+\begin{thebibliography}{99}
+\bibitem{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
+\bibitem{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, Int. Math. Res. Not. IMRN 2018, no. 18, 5537--5561; arXiv:1603.01783.
+\bibitem{Co} H. Cohen, $q$-identities for Maass waveforms, Invent. Math. 91 (1988), 409--422.
+\bibitem{K1} M. Klingemann, The negative coefficients of two $q$-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, Hexagon 2612.04997 (2026), \url{https://hexagonmath.org/2612.04997v1}.
+\bibitem{KRW} M. Krauel, L. Rolen, M. Woodbury, On a relation between certain $q$-hypergeometric series and Maass waveforms, Proc. Amer. Math. Soc. 145 (2017), 543--557; arXiv:1512.04452.
+\bibitem{LNR} Y. Li, H. T. Ngo, R. C. Rhoades, Renormalization and quantum modular forms, Part I: Maass wave forms, arXiv:1311.3043.
+\bibitem{Zw} S. Zwegers, Mock Maass theta functions, Q. J. Math. 63 (2012), 753--770.
+\end{thebibliography}
+
+\end{document}
