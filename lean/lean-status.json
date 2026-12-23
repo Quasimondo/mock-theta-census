@@ -2103,11 +2103,28 @@
    "v": 110,
    "kind": "Lemma",
    "label": "P90",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "ii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N4.n4_lemmaP90_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N4P90.lean",
+     "line": 474,
+     "scope": "**Lemma P90 (ii) of v110**: let `ψ > 0`, `β = arg b` and `c₁ = (π/2)·min(sin 2ψ, sin 2β, tan β)`. There are constants `C > 0` and `c₂`, depending on `x`, `u`, `ψ`, such that for all `y` with `ψ ≤ arg y ≤ π − ψ` and `ρ = min(1, dist(y, P)) > 0`: `|F(y)| ≤ C·ρ⁻²·exp(−c₁|y|² + c₂|y|)`; the same bound holds for the holomorphic integrand `G`."
+    },
+    {
+     "name": "MockTheta.N4.n4_lemmaP90",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N4P90.lean",
+     "line": 495,
+     "scope": "**Lemma P90 of v110**, both parts: (i) for `0 < |q| < 1`, `v ∈ ℂ` and `0 < δ ≤ 1` below every `|1 − vqⁿ|`, `|(v; q)∞| ≥ δ²|q|^{1/2}(|q|; |q|)∞²exp((log⁺|v|)²/(2 log(1/|q|)))`; (ii) for `ψ > 0`, `|F(y)| ≤ C·ρ⁻²·exp(−c₁|y|² + c₂|y|)` for `ψ ≤ arg y ≤ π − ψ`, `ρ = min(1, dist(y, P)) > 0`, `c₁ = (π/2)·min(sin 2ψ, sin 2β, tan β)` (and the same for `G`)."
+    },
     {
      "name": "MockTheta.Z9.z9_lemmaP90_i",
      "part": "i",
@@ -2116,10 +2133,6 @@
      "line": 498,
      "scope": "**Lemma P90 (i) of v110**: for `0 < |q| < 1`, `v ∈ ℂ` and `0 < δ ≤ 1` with `δ ≤ |1 − vqⁿ|` for all `n ≥ 0`, `|(v; q)∞| ≥ δ²·|q|^{1/2}·(|q|; |q|)∞²·exp((log⁺|v|)²/(2·log(1/|q|)))`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
