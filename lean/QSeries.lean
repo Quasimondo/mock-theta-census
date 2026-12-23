@@ -80,6 +80,7 @@ public import QSeries.Analytic.HankelLift
 public import QSeries.Modular.CycloCheck
 public import QSeries.Modular.ThetaSign
 public import QSeries.Analytic.LaurentEvalExpand
+public import QSeries.Analytic.OneSubExp
 
 /-!
 # QSeries

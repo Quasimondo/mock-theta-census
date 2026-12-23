@@ -147,6 +147,8 @@ RogersRamanujan, never `MockTheta`.
   (Poisson summation), the cosine form, and η(−1/t) = (−it)^{1/2}η(t).
 - `LaurentEvalExpand.lean`: evaluation commutes with the substitution X ↦ X^N
   (`LEv.expandL_iff`: `LEv (expandL N f) s v B ↔ LEv f (s ^ N) v B`).
+- `OneSubExp.lean`: `|1 − e^ξ| ≥ e⁻¹·min(1, |ξ − 2πik|)` for a suitable `k ∈ ℤ`, i.e. a lower
+  bound by the distance of `ξ` to `2πiℤ`.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
