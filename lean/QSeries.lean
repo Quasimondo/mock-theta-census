@@ -88,6 +88,11 @@ public import QSeries.LinearAlgebra.SingularMinMax
 public import QSeries.LinearAlgebra.GramCert
 public import QSeries.Analytic.SqEval
 public import QSeries.Analytic.UniformBound
+public import QSeries.Analytic.LaplaceQuad
+public import QSeries.Analytic.OddRootRadial
+public import QSeries.Analytic.ThetaOddRoot
+public import QSeries.Analytic.RogersRamanujanEval
+public import QSeries.Analytic.RootOfUnityLower
 
 /-!
 # QSeries

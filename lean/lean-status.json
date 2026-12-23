@@ -10573,25 +10573,122 @@
    "label": "101",
    "status": "partial",
    "parts": {
-    "a, given Lemma P314, Watson's relations, θ₄/G/H bounds": "proved",
-    "b, given P314, Theorem 248, Watson's relations, θ₄/G/H bounds": "proved"
+    "a and b, given Lemma P315, Watson's relations": "proved",
+    "a, given Watson's relations": "proved",
+    "b, given Lemma P315, Watson's relations": "proved"
    },
    "decls": [
     {
-     "name": "MockTheta.N6.n6_c101_a",
-     "part": "a, given Lemma P314, Watson's relations, θ₄/G/H bounds",
+     "name": "MockTheta.N9.n9_c101_a",
+     "part": "a, given Watson's relations",
      "status": "proved",
-     "file": "lean/MockTheta/N6C101.lean",
-     "line": 244,
-     "scope": "**Corollary 101 (a)** (v236): at every primitive root of unity `ζ = e(h/m)` of odd order `m`, `φ₀(−ζ²)` and `φ₁(−ζ²)` terminate at `n = (m − 1)/2` and `φ₀(−ζ²) = ½f₀(ζ) = (ψ₀)_{[m]}(ζ)`, `φ₁(−ζ²) = −(ζ/2)f₁(ζ) = −ζ(ψ₁)_{[m]}(ζ)`."
+     "file": "lean/MockTheta/N9C101b.lean",
+     "line": 43,
+     "scope": "**Corollary 101 (a)** (v236), given Watson's relations: at every primitive root of unity `ζ = e(h/m)` of odd order `m`, `φ₀(−ζ²)` and `φ₁(−ζ²)` terminate at `n = (m − 1)/2` and `φ₀(−ζ²) = ½f₀(ζ) = (ψ₀)_{[m]}(ζ)`, `φ₁(−ζ²) = −(ζ/2)f₁(ζ) = −ζ(ψ₁)_{[m]}(ζ)`."
     },
     {
-     "name": "MockTheta.N6.n6_c101_b",
-     "part": "b, given P314, Theorem 248, Watson's relations, θ₄/G/H bounds",
+     "name": "MockTheta.N9.n9_c101_b",
+     "part": "b, given Lemma P315, Watson's relations",
      "status": "proved",
-     "file": "lean/MockTheta/N6C101.lean",
-     "line": 318,
-     "scope": "**Corollary 101 (b)** (v236): for `5 | m`, `ζ = e(h/m)`, `ω = ζ²`: if `h ≡ ±1 (mod 5)`, `F₀(rω) → 1 − (ψ₀)_{[m]}(ζ) = 1 − φ₀(−ω)` and `χ₀(rω) → 2 − 3(ψ₀)_{[m]}(ζ) = 2 − 3φ₀(−ω)`; if `h ≡ ±2 (mod 5)`, `F₁(rω) → −ζ⁻¹(ψ₁)_{[m]}(ζ) = ω⁻¹φ₁(−ω)` and `χ₁(rω) → −3ζ⁻¹(ψ₁)_{[m]}(ζ) = 3ω⁻¹φ₁(−ω)`, as `r → 1⁻`."
+     "file": "lean/MockTheta/N9C101b.lean",
+     "line": 73,
+     "scope": "**Corollary 101 (b)** (v236), given Lemma P315 (c) and Watson's relations: for `5 | m`, `ζ = e(h/m)`, `ω = ζ²`: if `h ≡ ±1 (mod 5)`, `F₀(rω) → 1 − (ψ₀)_{[m]}(ζ) = 1 − φ₀(−ω)` and `χ₀(rω) → 2 − 3(ψ₀)_{[m]}(ζ) = 2 − 3φ₀(−ω)`; if `h ≡ ±2 (mod 5)`, `F₁(rω) → −ζ⁻¹(ψ₁)_{[m]}(ζ) = ω⁻¹φ₁(−ω)` and `χ₁(rω) → −3ζ⁻¹(ψ₁)_{[m]}(ζ) = 3ω⁻¹φ₁(−ω)`, as `r → 1⁻`."
+    },
+    {
+     "name": "MockTheta.N9.n9_c101",
+     "part": "a and b, given Lemma P315, Watson's relations",
+     "status": "proved",
+     "file": "lean/MockTheta/N9C101b.lean",
+     "line": 113,
+     "scope": "**Corollary 101** (v236), (a) and (b), given Lemma P315 (c) and Watson's relations: the statements of `n9_c101_a` and `n9_c101_b`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "id": "Lemma P314",
+   "v": 236,
+   "kind": "Lemma",
+   "label": "P314",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N9.n9_p314_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N9P314.lean",
+     "line": 193,
+     "scope": "**Lemma P314 (a)** (v236): for odd `m`, `gcd(h, m) = 1`, `ζ = e(h/m)` and `z ∈ ℂ` with `|z| > 2^{−1/m}`, the series `f₁(z; ζ) = Σ_n z^{−n}ζ^{n²+n}/(−ζ; ζ)_n` converges absolutely, its terms repeat with ratio `1/(2z^m)` per block of `m` terms, and `(1/(2z))·f₁(z; ζ) = F_{[m]}(z; ζ)/(2z^m − 1)`."
+    },
+    {
+     "name": "MockTheta.N9.n9_p314_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N9P314.lean",
+     "line": 358,
+     "scope": "**Lemma P314 (b)** (v236): for odd `m`, `gcd(h, m) = 1`, `ζ = e(h/m)`: for every `z ∈ ℂ` with `|z| ≥ 1`, `f₁(z; ζe^{−t}) = f₁(z; ζ) + O(t)` as `t → 0⁺`; the same for the moving parameter `z = q = ζe^{−t}`, where `f₁(q; q) = f₀(q)`; and at every primitive root of odd order `lim_{r→1⁻} f₁(rζ) = f₁(ζ) = 2(ψ₁)_{[m]}(ζ)`, `lim_{r→1⁻} f₀(rζ) = f₀(ζ) = 2(ψ₀)_{[m]}(ζ)`."
+    },
+    {
+     "name": "MockTheta.N9.n9_p314",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N9P314.lean",
+     "line": 392,
+     "scope": "**Lemma P314** (v236), (a) and (b): the statements of `n9_p314_a` (for every `z` with `|z| > 2^{−1/m}`) and `n9_p314_b`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 248",
+   "v": 236,
+   "kind": "Theorem",
+   "label": "248",
+   "status": "partial",
+   "parts": {
+    "a and b, given Lemma P315": "proved",
+    "a, given Lemma P315": "proved",
+    "b, given Lemma P315": "proved",
+    "b, reversal identities and radial continuity": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N9.n9_t248_a",
+     "part": "a, given Lemma P315",
+     "status": "proved",
+     "file": "lean/MockTheta/N9T248.lean",
+     "line": 290,
+     "scope": "**Theorem 248 (a)** (v236), given Lemma P315 (c). Let `m` be odd with `5 ∣ m`, `gcd(h, m) = 1`, `ζ = e(h/m)`. If `h ≡ ±2 (mod 5)`: `lim_{r→1⁻} ψ₁(rζ) = −½f₁(ζ) = −(ψ₁)_{[m]}(ζ)` and `ψ₁(ζe^{−t}) + ½f₁(ζe^{−t}) = O(t^{−1/2}e^{−71π²/(60m²t)})`. If `h ≡ ±1 (mod 5)`: the same for `ψ₀`, `f₀`."
+    },
+    {
+     "name": "MockTheta.N9.n9_t248_b_root",
+     "part": "b, reversal identities and radial continuity",
+     "status": "proved",
+     "file": "lean/MockTheta/N9T248.lean",
+     "line": 326,
+     "scope": "**Theorem 248 (b)** (v236), the part at every primitive root of odd order: for odd `m`, `gcd(h, m) = 1`, `ω = e(h/m)` (whether `5 ∣ m` or not), `F₀(−ω)` and `F₁(−ω)` converge absolutely with `m`-block ratio `½`, are radially continuous with `F_j(−ωe^{−t}) = F_j(−ω) + O(t)`, and `F₀(−ω) = 1 + (φ₀)_{[m]}(ω)`, `F₁(−ω) = ω⁻¹(φ₁)_{[m]}(ω)`."
+    },
+    {
+     "name": "MockTheta.N9.n9_t248_b",
+     "part": "b, given Lemma P315",
+     "status": "proved",
+     "file": "lean/MockTheta/N9T248.lean",
+     "line": 402,
+     "scope": "**Theorem 248 (b)** (v236), given Lemma P315 (c). For odd `m`, `gcd(h, m) = 1`, `ω = e(h/m)`: `F₀(−ω)`, `F₁(−ω)` converge absolutely with `m`-block ratio `½`, `F_j(−ωe^{−t}) = F_j(−ω) + O(t)`, `F₀(−ω) = 1 + (φ₀)_{[m]}(ω)`, `F₁(−ω) = ω⁻¹(φ₁)_{[m]}(ω)` (for every odd `m`); and when `5 ∣ m`: if `h ≡ ±1 (mod 5)`, `lim_{r→1⁻} φ₀(rω) = 1 − F₀(−ω) = −(φ₀)_{[m]}(ω)` with `φ₀(ωe^{−t}) + F₀(−ωe^{−t}) − 1 = O(t^{−1/2}e^{−71π²/(120m²t)})`; if `h ≡ ±2 (mod 5)`, `lim_{r→1⁻} φ₁(rω) = −ωF₁(−ω) = −(φ₁)_{[m]}(ω)` with `φ₁(ωe^{−t}) + ωe^{−t}F₁(−ωe^{−t}) = O(t^{−1/2}e^{−71π²/(120m²t)})`."
+    },
+    {
+     "name": "MockTheta.N9.n9_t248",
+     "part": "a and b, given Lemma P315",
+     "status": "proved",
+     "file": "lean/MockTheta/N9T248.lean",
+     "line": 438,
+     "scope": "**Theorem 248** (v236), (a) and (b), given Lemma P315 (c): the statements of `n9_t248_a` and `n9_t248_b` at `ζ = ω = e(h/m)`."
     }
    ],
    "parts_stated": [
@@ -10614,6 +10711,26 @@
      "file": "lean/MockTheta/T4237.lean",
      "line": 607,
      "scope": "**Lemma P316** (v237). Let `m` be odd with `5 ∣ m`, `gcd(h, m) = 1`, `h ≡ ±1 (mod 5)`, `ζ = e(h/m)`, `φ = (1 + √5)/2`; `S_k(x; ζ)`, `T_k(x; ζ)` are Schur's polynomials (`zf_S`, `zf_T`), `N(x; ζ) = (S_m T_m; S_{m−1} T_{m−1})` (`t3_N`), `M_m(1) = (1 ζ⁻¹; 1 0)` (`t4_M`). (a) `N(ζ⁻¹; ζ) = M_m(1)⁻¹ N(1; ζ) M_m(1)`, `N(1; ζ) = diag(φ, −1/φ)`, and the product is `(−1/φ 0; ζ√5 φ)`, so `S_{m−1}(ζ⁻¹; ζ) = ζ√5`. (b) `ζ⁻¹ S′_m(ζ⁻¹; ζ) + m/√5 = S′_{m−1}(1; ζ)` and `S′_{m−1}(1; ζ) = (1/φ) Σ_{j=0}^{m−2} (−1)^j ζ^{−j(j+1)/2} S_j S_{j+1}` (at `x = 1`). (c) With `w = 1/φ`, `y = φ^{−1/m}`, `β = √5/φ` and the amplitude `A(h/m; z) = W₀` (`zf_Wc m ζ z (y(z)) 0`, Theorem 245 of v234): `(z dA/dz)(ζ) = −m S′_{m−1}(1; ζ)/((1 + w) ζ y² (1 + y) conj A(h/m; 1))` and `|(2πm²/β)^{1/2} (𝔤(y)/m²) (z dA/dz)(ζ)| = (π/(5m))^{1/2} φ^{1/m} |S′_{m−1}(1; ζ)|`. (d) For `m = 5`: `S₄(x; ζ) = 1 − x(1 + ζ⁴) + x²ζ⁴`, `S′₄(1; ζ) = ζ⁻¹ − 1`, and `|S′₄(1; ζ)| = 2 sin(π/5) ≠ 0`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 249",
+   "v": 237,
+   "kind": "Theorem",
+   "label": "249",
+   "status": "partial",
+   "parts": {
+    "given Theorem 244": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N9.n9_t249",
+     "part": "given Theorem 244",
+     "status": "proved",
+     "file": "lean/MockTheta/N9T249.lean",
+     "line": 199,
+     "scope": "**Theorem 249** (v237), given Theorem 244 of v233. Let `m` be odd with `5 ∣ m`, `gcd(h, m) = 1`, `h ≡ ±1 (mod 5)`, `ζ = e(h/m)`, `y > 0` with `y^m = 1/φ` (i.e. `y = φ^{−1/m}`), and assume that `ψ₀` is bounded on the radius at `ζ` (`n9_t249_psi0_bdd ζ`). Then:"
     }
    ]
   },
@@ -11295,7 +11412,9 @@
    "status": "partial",
    "parts": {
     "a": "proved",
+    "a and b, given Theorem 244": "proved",
     "a and b, given Theorem 249": "proved",
+    "b, given Theorem 244": "proved",
     "b, given Theorem 249": "proved"
    },
    "decls": [
@@ -11322,6 +11441,22 @@
      "file": "lean/MockTheta/N6T258.lean",
      "line": 252,
      "scope": "**Theorem 258** (v241), (a) and (b) given Theorem 249 of v237: the statements of `n6_t258_a` and `n6_t258_b`."
+    },
+    {
+     "name": "MockTheta.N9.n9_t258_b",
+     "part": "b, given Theorem 244",
+     "status": "proved",
+     "file": "lean/MockTheta/N9T258.lean",
+     "line": 73,
+     "scope": "**Theorem 258 (b)** (v241), given Theorem 244 of v233. For odd `m` with `5 ∣ m`, `gcd(h, m) = 1`, `h ≡ ±1 (mod 5)`, `ζ = e(h/m)`, if `ψ₀` is bounded on the radius at `ζ`: `S′_{m−1}(1; ζ) ≠ 0`, `|F(ζ; ζe^{−t})| = (πt/(5m))^{1/2} φ^{1/m} |S′_{m−1}(1; ζ)| e^{π²/(60m²t)} + O(t e^{π²/(60m²t)})` as `t → 0⁺` (`n6_t258_asym m ζ`), and `|F(ζ; ζe^{−t})| → ∞` (so `F(ζ; ζe^{−t})` is unbounded)."
+    },
+    {
+     "name": "MockTheta.N9.n9_t258",
+     "part": "a and b, given Theorem 244",
+     "status": "proved",
+     "file": "lean/MockTheta/N9T258.lean",
+     "line": 89,
+     "scope": "**Theorem 258** (v241), (a) and (b) given Theorem 244 of v233: the statements of `n6_t258_a` and `n9_t258_b`."
     }
    ],
    "parts_stated": [

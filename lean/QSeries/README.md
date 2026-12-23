@@ -159,6 +159,29 @@ RogersRamanujan, never `MockTheta`.
   polynomials in `s²` (`SqEv.eval₂`), unique values, and the evaluation at `s` (`SqEv.hasSum_sq`).
 - `UniformBound.lean`: uniform convergence on a set from an error bound `‖F i x − f x‖ ≤ E i`,
   `E → 0` (`tendstoUniformlyOn_of_norm_sub_le`); `e^{−z} ≤ 2/z²` for `z > 0`.
+- `LaplaceQuad.lean`: Laplace's method for an amplitude vanishing to second order at the
+  saddle: if `‖Ψ(v) + (β/2)v²‖ ≤ C₃|v|³` on `|v| ≤ δ` (`C₃δ ≤ β/4`) and
+  `‖Q(v) − (av² + bτ)‖ ≤ C_R(|v|³ + τ|v| + τ²)` with `0 ≤ τ ≤ T ≤ 1`, then
+  `∫_{−δ}^{δ} e^{Ψ(v)/T} Q(v) dv = (2πT/β)^{1/2}(aT/β + bτ) + O(T²)`, the constant depending only
+  on `β, δ, C₃, C_R, a, b` (`laplace_quad`); `∫ x² e^{−bx²} dx = √(π/b)/(2b)`.
+- `OddRootRadial.lean`: series with block ratio (`f(n+m) = c·f(n)`, `‖c‖ < 1`: absolutely
+  convergent, sum `(Σ_{n<m} f n)/(1 − c)`); `Π_{l<m}(1 + xη^l) = 1 + x^m` and
+  `‖1 + yw‖ ≥ c > 0` at roots of unity of odd order; `oddRoot_radial`: for `ζ` primitive of odd
+  order `m`, `a ≤ 2` coprime to `m`, `G(ρ) = Σ_n d_n ρ^{e_n}/Π_{j<n+s}(1 + (ρζ)^{aj+b})`
+  (`‖d_n‖ ≤ 1`, `n² ≤ e_n ≤ E(n+1)²`) converges absolutely on `ρ₀ ≤ ρ ≤ 1` with
+  `‖G(ρ) − G(1)‖ ≤ C(1 − ρ)` (block domination `ρ^{n²}/|P_{n+s}(ρ)| ≤ D(4/7)^{⌊n/m⌋}` and the
+  mean value inequality per term).
+- `ThetaOddRoot.lean`: `θ₄(q) = Σ_{k∈ℤ} (−1)^k q^{k²}` at `q = ζe^{−t}`, `ζ = e^{2πih/m}`, `m` odd:
+  `|θ₄| ≤ C t^{−1/2} e^{−π²/(4m²t)}` for `0 < t ≤ 1` (`norm_theta4_odd_root_le`), by residue
+  classes mod `m` and Poisson summation of `Σ_j (−1)^j e^{−t(r+Mj)²}` (`norm_tsum_alt_gauss_le`);
+  the one- and two-sided series agree (`theta4_nat_eq_tsum_int`).
+- `RogersRamanujanEval.lean`: the Rogers–Ramanujan sums in a complete normed field in Bailey
+  form, `G(Q) = (Q; Q)∞⁻¹ Σ_r Q^{r²} αt₁ Q r`, `H(Q) = (1 − Q)(Q; Q)∞⁻¹ Σ_r Q^{r+r²} αt₂ Q r`
+  (`hasSum_rr_first_bailey`, `hasSum_rr_second_bailey`), hence
+  `|G(Q)| ≤ 2/((1 − ‖Q‖)|(Q; Q)∞|)`, `|H(Q)| ≤ 2/((1 − ‖Q‖)²|(Q; Q)∞|)`.
+- `RootOfUnityLower.lean`: `‖(Q; Q)∞‖ ≥ exp(−π²/(6m²t) + C_m log(1 − e^{−t}))` for `Q = ζe^{−t}`,
+  `ζ` a primitive `m`-th root of unity (`norm_qPochhammerInf_self_ge`), the counterpart of
+  `log_norm_qPochhammerInf_le`.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 

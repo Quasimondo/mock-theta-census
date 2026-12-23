@@ -545,3 +545,15 @@ public import MockTheta.N6V251T278
 public import MockTheta.N8Lattice
 public import MockTheta.N7V251A
 public import MockTheta.N7V251B
+public import MockTheta.N9T249a
+public import MockTheta.N9T249b
+public import MockTheta.N9T249c
+public import MockTheta.N9T249d
+public import MockTheta.N9T249
+public import MockTheta.N9P314
+public import MockTheta.N9T248
+public import MockTheta.N9C101
+public import MockTheta.N9T258
+public import MockTheta.N9Theta
+public import MockTheta.N9RR
+public import MockTheta.N9C101b
