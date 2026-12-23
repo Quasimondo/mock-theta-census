@@ -9076,6 +9076,24 @@
    ]
   },
   {
+   "id": "Lemma P308",
+   "v": 234,
+   "kind": "Lemma",
+   "label": "P308",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Z2.lemmaP308",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Cyclic.lean",
+     "line": 521,
+     "scope": "**Lemma P308** (v234): the cyclic system. With `m` odd, `ζ` a primitive `m`-th root of unity, `z ≠ 0`, `x = 1/z`, `w² + w = z^{−m}`, `y^m = w`: (a) `c_{r+m} = c_r`; (b) `W_j = zyζ^{j+1}W_{j+1} + zy²ζ^{j+2}W_{j+2}`, `W ≠ 0`; (c) `V_j = V_{j+1} + xζ^{−(j+1)}V_{j+2}`, `V_{j+m} = μV_j`, `μ = z^m w = 1/(1 + w)`, `(V₀, V₁) ≠ (0, 0)`; (d) `U_j = U_{j+1} + xζ^{j+1}U_{j+2}`, `U_{j+m} = z^m w′ U_j`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P309",
    "v": 234,
    "kind": "Lemma",
@@ -9109,6 +9127,33 @@
      "line": 248,
      "scope": "**Lemma P310** (v234): Schur's polynomials at a root of unity. Let `ζ` be a primitive `m`-th root of unity, `m` odd, and for `5 ∣ m` let `ε = ζ^{m/5}`. Then `S_m(1; ζ) = 1` for `m ≡ ±1 (mod 5)`, `0` for `m ≡ ±2`, `−(ε² + ε³)` for `5 ∣ m`; `T_m(1; ζ) = ±ζ^k` for some `k` if `5 ∤ m`, and `0` if `5 ∣ m`. For `ζ = e^{2πih/m}`, `−(ε² + ε³) = −2cos(4πh/5)`, which is `φ` for `h ≡ ±1` and `−1/φ` for `h ≡ ±2 (mod 5)`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 245",
+   "v": 234,
+   "kind": "Theorem",
+   "label": "245",
+   "status": "partial",
+   "parts": {
+    "b, c and e": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z2.theorem245_bce",
+     "part": "b, c and e",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Cyclic.lean",
+     "line": 552,
+     "scope": "**Theorem 245 (b), (c), (e)** (v234). `N = (S_m T_m; S_{m−1} T_{m−1})` at `q = ζ`, `x = 1/z`. (b) `tr N = 1`, `det N = −z^{−m}`, the eigenvalues `1 + w`, `−w` are the roots of the characteristic polynomial `λ² − λ − z^{−m}`, and `N(V₀, V₁)ᵀ = (1 + w)(V₀, V₁)ᵀ`. (c) For `w ≠ −1/2`: `W₀ = 0` iff `T_m(1/z; ζ) = 0` and `S_m(1/z; ζ) = −w`; `T_m(x; ζ)/x` is a polynomial of degree `(m − 1)/2` with constant term `1`. (e) For `w ≠ −1/2`: `W₁` formed with `(ζ, w)` vanishes iff `W₀` formed with `(ζ⁻¹, w′)` vanishes, for any `m`-th roots `y`, `y′` of `w`, `w′`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
    ]
   },
   {
@@ -10481,6 +10526,24 @@
      "file": "lean/MockTheta/BlrRadialThm275.lean",
      "line": 343,
      "scope": "**v250 Theorem 275**, all three parts: (1) the single-sum, double-sum and row forms of `G₁`, `G₃` (`theorem275_1`), (2) their radial limits at a primitive `m`-th root of unity for `‖x‖ < 1` (`theorem275_2`), and (3) the limits at `x = 1`, those of the cone sums `P₁`, `P₃` of Theorem 103, `−F₁(ζ⁻¹) = 2P₁^term(ζ)` and `F₃(ζ⁻¹) = 2P₃^term(ζ)`, and of the single-sum tails (`theorem275_3`)."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 114",
+   "v": 253,
+   "kind": "Corollary",
+   "label": "114",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Z2.corollary114",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2GaussCor.lean",
+     "line": 158,
+     "scope": "**Corollary 114** (v253): on the Fermat curve, with `γ^m = 1/(1 − x₁^m)`, `u`, `g` as in Theorem 281 and `D_m = Π_{j=1}^{m−1} (1 − q₀^j)^j`: (2.2) `g^m = (−1)^{m(m+3)/2} q₀^{2(m−1)m(m+1)/3} (m^m/D_m) u^{m(m+1)/2}`; and, given (2.1), Lemma P326 (a) is equivalent to (2.2)."
     }
    ]
   },
