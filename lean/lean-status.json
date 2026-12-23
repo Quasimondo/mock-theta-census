@@ -2741,14 +2741,40 @@
    "v": 111,
    "kind": "Lemma",
    "label": "P93",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "k = 1, values of Φ₋": "proved",
     "k = 2, series identities": "proved",
+    "k = 2, the formula for the correction at N = 0": "proved",
     "k = 3, values of Φ₊": "proved",
-    "series identities": "proved"
+    "series identities": "proved",
+    "the arguments of Φ₊ and Φ₋": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N22.n22_C2_special",
+     "part": "k = 2, the formula for the correction at N = 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N22P93.lean",
+     "line": 107,
+     "scope": "Lemma P93 (k = 2), the formula for the correction: for `N = 0`, `𝒞₂(u_{j,0}) = c·[(Σ_{t≥1} A_t)·X₁(Q̃) − i(−1)ʲQ̃^{−1/4}·(Σ_{t≥1} (−1)ᵗA_t)·χ(Q̃)]`, with the convergence of the two series in `Q`."
+    },
+    {
+     "name": "MockTheta.N22.n22_lemmaP93_arguments",
+     "part": "the arguments of Φ₊ and Φ₋",
+     "status": "proved",
+     "file": "lean/MockTheta/N22P93.lean",
+     "line": 173,
+     "scope": "Lemma P93, the arguments of `Φ_±` at `u = u_{j,N}`: `(−1)^{m+1}i·Ỹ₀ = (−1)^{m+1+j}Q̃^{1/4−N}` (the argument of `Φ₊` in (C₃)) and `(−1)ᵗ·Ỹ₀ = (−1)^{t+j}(−i)Q̃^{1/4−N}` (that of `Φ₋` in (C₁)), with `Ỹ₀ = e^{−2πu/b} = −i(−1)ʲQ̃^{1/4−N}`."
+    },
+    {
+     "name": "MockTheta.N22.n22_lemmaP93",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N22P93.lean",
+     "line": 207,
+     "scope": "**v111 Lemma P93**, whole. Let `u = u_{j,N}`, so `Ỹ₀ = e^{−2πu/b} = −i(−1)ʲQ̃^{1/4−N}`, and `p = Q̃^{1/2}`."
+    },
     {
      "name": "MockTheta.V111.lemmaP93_k3",
      "part": "k = 3, values of Φ₊",

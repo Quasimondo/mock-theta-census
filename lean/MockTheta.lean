@@ -658,3 +658,8 @@ public import MockTheta.N21M2
 public import MockTheta.N21M3
 public import MockTheta.N21Z
 public import MockTheta.N21Thm17
+public import MockTheta.N22Defs
+public import MockTheta.N22Res
+public import MockTheta.N22C2
+public import MockTheta.N22Series
+public import MockTheta.N22P93

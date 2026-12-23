@@ -125,6 +125,7 @@ public import QSeries.Analytic.RecurrenceSum
 public import QSeries.Identities.RogersSzegoEval
 public import QSeries.Modular.RogersSlater
 public import QSeries.Modular.RogersRamanujanHalf
+public import QSeries.AppellLerch.Residue
 
 /-!
 # QSeries

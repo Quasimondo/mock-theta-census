@@ -488,6 +488,11 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `ThetaCube.lean`: `(a; q)∞ = (a; q³)∞(aq; q³)∞(aq²; q³)∞`, `j(q; q³) = j(q²; q³) = (q; q)∞`
   (`jTheta_cube_self`, `jTheta_cube_sq`; Euler's pentagonal number theorem), and Mathlib's
   `jacobiTheta₂ z τ = j(−e^{2πiz}e^{πiτ}; e^{2πiτ})` (`jacobiTheta₂_eq_jTheta`).
+- `Residue.lean`: the simple poles of the Appell–Lerch sum in `x`: for `xz ∉ q^ℤ`,
+  `(1 − q^{r−1}xz)·Σ_n (−1)ⁿq^{n(n−1)/2}zⁿ/(1 − q^{n−1}xz) = Ŝ(xz)/ĵ_{r−1}(xz)`
+  (`one_sub_mul_alSum`), and its limit `(−1)^r q^{r(r−1)/2}zʳ` as `xz → q^{−(r−1)}`
+  (`tendsto_one_sub_mul_alSum`); `alSum` is continuous in `x` off the poles
+  (`continuousAt_alSum`).
 
 ## Licence
 
