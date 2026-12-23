@@ -984,7 +984,8 @@
     "iv": "proved",
     "iv, C(1)": "proved",
     "iv, 𝔇": "proved",
-    "iv, 𝔐": "proved"
+    "iv, 𝔐": "proved",
+    "v, given the last clause of Theorem 96 (d)": "proved"
    },
    "decls": [
     {
@@ -1042,6 +1043,14 @@
      "file": "lean/MockTheta/V92T95.lean",
      "line": 463,
      "scope": "**Theorem 95 (ii)** (v92): `𝔐 = Σ_{m≥1} w_m·Φ_{m−1}` with `w_m = (Q)∞Q^{m²}/(Q)_m²`, and `Σ_{m≥0} w_m = 1`."
+    },
+    {
+     "name": "MockTheta.V92.theorem95_v_of",
+     "part": "v, given the last clause of Theorem 96 (d)",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T96cd.lean",
+     "line": 441,
+     "scope": "**Theorem 95 (v)** (v92), given `𝔐 = F̃′(1)/(Q)∞²`: `𝔐 = (Q)∞⁻¹·Σ_{m≥1} Q^{m²}J_m/(Q)_m`."
     }
    ],
    "parts_stated": [
@@ -1060,7 +1069,9 @@
    "status": "partial",
    "parts": {
     "a": "proved",
-    "b": "proved"
+    "b": "proved",
+    "c, formal functional equations and the series G": "proved",
+    "d, values of G at powers of Q and the sum of (2k+1)f_k": "proved"
    },
    "decls": [
     {
@@ -1078,6 +1089,22 @@
      "file": "lean/MockTheta/V92T96.lean",
      "line": 159,
      "scope": "**Theorem 96 (b)** (v92): for `1 < |x| < |Q|⁻¹`, `F(xQ) = Q·x²·F(x) + Q·x·(Q)∞·[1/(1/x;Q)∞ − 1/(xQ;Q)∞]`."
+    },
+    {
+     "name": "MockTheta.V92.theorem96_c_formal",
+     "part": "c, formal functional equations and the series G",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T96cd.lean",
+     "line": 405,
+     "scope": "**Theorem 96 (c)** (v92), formal part: `F̃(xQ) + x·F̃(x) = (Q)∞·[(1/x;Q)∞ − (xQ;Q)∞]` on the overlap `1 < |x| < |Q|⁻¹` of the annulus with its image under `x ↦ xQ`, `F̃(1/x) = −x·F̃(x)` on the annulus; the series `G(x) = Σ_{k≥0} f_k·(x^k − x^{−k−1})` with `f_k = (−1)ᵏQ^{−k(k+1)/2}·Σ_{m>k} Q^{m²}(Q^{m+1};Q)∞` converges at every `x ≠ 0` and satisfies both relations there."
+    },
+    {
+     "name": "MockTheta.V92.theorem96_d_formal",
+     "part": "d, values of G at powers of Q and the sum of (2k+1)f_k",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T96cd.lean",
+     "line": 426,
+     "scope": "**Theorem 96 (d)** (v92), formal part, for the series `G` of (c): `G(1) = 0`, `G(Qⁱ) = (−1)ⁱQ^{i(i−1)/2}(Q)∞²·H_{i−1}` for `i ≥ 1`, and `Σ_{k≥0} (2k+1)·f_k = (Q)∞·Σ_{m≥1} Q^{m²}J_m/(Q)_m` with `J_m = Σ_{k<m} (−1)ᵏ(2k+1)Q^{−k(k+1)/2}`."
     }
    ],
    "parts_stated": [
