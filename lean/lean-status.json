@@ -9986,7 +9986,8 @@
    "label": "103",
    "status": "partial",
    "parts": {
-    "limits; modularity of M^± cited, not formalised": "proved"
+    "limits; modularity of M^± cited, not formalised": "proved",
+    "with M^± = q^r·G/η(Bτ), G of weight 1 on Γ(N)": "proved"
    },
    "decls": [
     {
@@ -9996,6 +9997,14 @@
      "file": "lean/MockTheta/G3Radial.lean",
      "line": 665,
      "scope": "**v238 Corollary 103**: given the cited results of Jang–Löbrich, for every `a, b, A, B` as in Theorem 251 and every cusp `h/k` with `α = {k′(a/b + Ah/k)} ∉ {1/6, 5/6}` there is `M ∈ {0, M⁺, M⁻}` (a fixed set of three functions of `q`, independent of `h, k`) with `g₃(ζ_b^a q^A, q^B) − M(q) → F_{k′}^{Sch}(X₀; Q₀)` (`g3_corollary103`), and the limit is `G_{k′}(X₀; Q₀)` when moreover `α ≠ 1/2` (`g3_corollary103_G`)."
+    },
+    {
+     "name": "MockTheta.M1.corollary103_modular",
+     "part": "with M^± = q^r·G/η(Bτ), G of weight 1 on Γ(N)",
+     "status": "proved",
+     "file": "lean/MockTheta/M1G3Modular.lean",
+     "line": 370,
+     "scope": "**v238 Corollary 103**, with the modularity of `M^±`: the limits of `corollary103` (some `M ∈ {0, M⁺, M⁻}` with `g₃(ζ_b^a q^A, q^B) − M(q) → F_{k′}^{Sch}(X₀; Q₀)`, `= G_{k′}(X₀; Q₀)` when moreover `α ≠ 1/2`), where `M^± = g3_Mpm (±1)` are the functions `m1_M 0`, `m1_M 1` on the ray `τ = h/k + it/(2π)` (`m1_Mpm_eq`), `M = e^{πi(3α² − 3α)Bτ} G/(q^B; q^B)_∞` (`m1_M_eq`), and `G` is a weakly holomorphic modular form of weight 1 for `Γ(8B³b²)` (`m1_modular`)."
     }
    ]
   },
@@ -10602,7 +10611,8 @@
    "label": "104",
    "status": "partial",
    "parts": {
-    "limits; modularity of M^± cited, not formalised": "proved"
+    "limits; modularity of M^± cited, not formalised": "proved",
+    "with M^± = q^r·G/η(Bτ), G of weight 1 on Γ(N)": "proved"
    },
    "decls": [
     {
@@ -10612,6 +10622,14 @@
      "file": "lean/MockTheta/G3BoundaryThm.lean",
      "line": 335,
      "scope": "**v242 Corollary 104.** Given the cited results `g3_JL7` and `g3_JL25` of Jang–Löbrich: for every `a, b, A, B` as in Theorem 251 and **every** cusp `h/k` there is `M` in the fixed set `{0, M⁺, M⁻, M⁺/2, M⁻/2}` with: `M = 0` for `1/6 < α < 5/6`, `M = M^ε` for `‖α‖ < 1/6`, `M = M^ε/2` for `‖α‖ = 1/6` (`ε = (−1)^{hB′−1}`), and the radial limit of `g₃(ζ_b^a q^A, q^B) − M(q)` is `F^{Sch}_{k′}(X₀; Q₀)` for `‖α‖ ≠ 1/6` (`= G_{k′}(X₀; Q₀)` if moreover `α ≠ 1/2`) and `C₀ + 3(1/2 − A/B)R` for `‖α‖ = 1/6`."
+    },
+    {
+     "name": "MockTheta.M1.corollary104_modular",
+     "part": "with M^± = q^r·G/η(Bτ), G of weight 1 on Γ(N)",
+     "status": "proved",
+     "file": "lean/MockTheta/M1G3Modular.lean",
+     "line": 386,
+     "scope": "**v242 Corollary 104**, with the modularity of `M^±`: the limits of `corollary104` at every cusp, with `M` in the fixed set `{0, M⁺, M⁻, M⁺/2, M⁻/2}`, together with the modularity of `M^±` (`m1_Mpm_eq`, `m1_M_eq`, `m1_modular`; `M^±/2` are constant multiples) as in `corollary103_modular`."
     }
    ]
   },
