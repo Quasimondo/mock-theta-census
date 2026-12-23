@@ -1580,7 +1580,7 @@
    "v": 83,
    "kind": "Lemma",
    "label": "P51",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the identities i and ii": "proved"
    },
@@ -1592,11 +1592,15 @@
      "file": "lean/MockTheta/N20T90P51.lean",
      "line": 293,
      "scope": "**Lemma P51** (v83, classical). (i) For `z₀, z₁, xz₀, xz₁ ∉ q^ℤ`: `m(x, q, z₁) − m(x, q, z₀) = z₀·J³·j(z₁/z₀)·j(xz₀z₁)/(j(z₀)·j(z₁)·j(xz₀)·j(xz₁))` (`j = j(·; q)`, `J = (q; q)∞`). (ii) Hence, for directions `μ ≠ μ′` (mod `Q^ℤ`) and `ν ≠ ν′` (mod `B^ℤ`): `f_μ(z) − f_μ′(z) = e_Q(z)·n_Q(z)`, `e_Q(z) = μ′·J_Q³·j(μ/μ′)·j(−μμ′z)·j(−z)/(2(−Q; Q)∞·j(−μz)·j(−μ′z)·j(μ)·j(μ′))` (`j = j(·; Q)`), `g_ν(w) − g_ν′(w) = e_P(w)·n_P(w)`, `e_P(w) = ν′·J_B³·j(νν′·(−w))·j(ν/ν′)·j(−w)/(Π·j(−νw)·j(−ν′w)·j(ν)·j(ν′))` (`j = j(·; B)`), where `n_Q(z) = ρ(1/z)/j(−z; Q)`, `ρ(y) = Σ_j Q^{j²}yʲ/(Q; Q)_j`, `n_P(w) = ρ_R(1/w)/j(−w; B)`, `ρ_R(y) = Σ_j RʲB^{j²}yʲ/(B; B)_j`, `B = R²`, `Π = (−R; B)∞`."
+    },
+    {
+     "name": "MockTheta.N23.n23_lemmaP51",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N23P51.lean",
+     "line": 245,
+     "scope": "**Lemma P51** (v83, classical). (i) For `z₀, z₁, xz₀, xz₁ ∉ q^ℤ`: `m(x, q, z₁) − m(x, q, z₀) = z₀·J³·j(z₁/z₀)·j(xz₀z₁)/(j(z₀)·j(z₁)·j(xz₀)·j(xz₁))` (`j = j(·; q)`, `J = (q; q)∞`). (ii) Hence, for directions `μ ≠ μ′` (mod `Q^ℤ`) and `ν ≠ ν′` (mod `B^ℤ`): `f_μ(z) − f_μ′(z) = e_Q(z)·n_Q(z)` and `g_ν(w) − g_ν′(w) = e_P(w)·n_P(w)`, with the theta quotients `e_Q` (`n23_eQ`), `e_P` (`n23_eP`), and `n_Q(z) = ρ(1/z)/j(−z; Q)`, `ρ(y) = Σ_j Q^{j²}yʲ/(Q; Q)_j`, `n_P(w) = ρ_R(1/w)/j(−w; B)`, `ρ_R(y) = Σ_j RʲB^{j²}yʲ/(B; B)_j`, `B = R²`. `e_Q` is invariant under `z → Qz` and `e_P` under `w → Bw`; each has simple poles at the two points given by the directions, a zero on `−Q^ℤ` (on `−B^ℤ`), and one further zero."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
@@ -1604,9 +1608,13 @@
    "v": 84,
    "kind": "Lemma",
    "label": "P52",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved",
+    "e": "proved"
    },
    "decls": [
     {
@@ -1616,14 +1624,47 @@
      "file": "lean/MockTheta/N20T90c.lean",
      "line": 376,
      "scope": "**Lemma P52 (a)** (v84): for every base `B`, `m(1, B, ν) − m(1, B, ν′) = [S_B(ν′) − S_B(ν)]/J_B³`."
+    },
+    {
+     "name": "MockTheta.N23.n23_lemmaP52_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N23P52.lean",
+     "line": 44,
+     "scope": "**Lemma P52 (b)** (v84): `ε(ν) = [½S_B(−1) + ½S_B(R) − S_B(ν)]/(Π²·J_B³)` for `B = R²`."
+    },
+    {
+     "name": "MockTheta.N23.n23_lemmaP52_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N23P52.lean",
+     "line": 104,
+     "scope": "**Lemma P52 (c)** (v84): `δ(μ) := ĉ − c_Q·T_Q(−μ)² = [½S_Q(Q^{1/2}) + ½S_Q(−Q^{1/2}) − S_Q(μ)]/J_Q³`."
+    },
+    {
+     "name": "MockTheta.N23.n23_lemmaP52_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N23P52.lean",
+     "line": 325,
+     "scope": "**Lemma P52 (d)** (v84): for `B = P² = e^{2πi/x}`, `S_B(e^{2πiα/x}) − S_B(e^{2πiα′/x}) = x²·[S_Q(e^{2πiα}) − S_Q(e^{2πiα′})]`, and the points of order two correspond: `α = x/2, ½ + x/2, ½` (`μ ≡ Q^{1/2}, −Q^{1/2}, −1`) go to `ν = −1, R, −R` for `R = −P`."
+    },
+    {
+     "name": "MockTheta.N23.n23_lemmaP52_e",
+     "part": "e",
+     "status": "proved",
+     "file": "lean/MockTheta/N23P52.lean",
+     "line": 363,
+     "scope": "**Lemma P52 (e)** (v84): `κ₊·x²/(Π²·J_B³) = (Q; Q²)²∞/(2J_Q³)` for `R = −P`."
+    },
+    {
+     "name": "MockTheta.N23.n23_lemmaP52",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N23P52.lean",
+     "line": 469,
+     "scope": "**Lemma P52** (v84), the constants as values of one elliptic function `S_B(ν) = Σ_{n∈ℤ} νBⁿ/(1 − νBⁿ)²`: (a) `m(1, B, ν) − m(1, B, ν′) = [S_B(ν′) − S_B(ν)]/J_B³` for every base `B`; (b) `ε(ν) = [½S_B(−1) + ½S_B(R) − S_B(ν)]/(Π²·J_B³)` for `B = R²`; (c) `δ(μ) := ĉ − c_Q·T_Q(−μ)² = [½S_Q(Q^{1/2}) + ½S_Q(−Q^{1/2}) − S_Q(μ)]/J_Q³`; (d) for `B = P² = e^{2πi/x}`: `S_B(e^{2πiα/x}) − S_B(e^{2πiα′/x}) = x²·[S_Q(e^{2πiα}) − S_Q(e^{2πiα′})]`, and the points of order two correspond; (e) `κ₊·x²/(Π²·J_B³) = (Q; Q²)²∞/(2J_Q³)` for `R = −P`."
     }
-   ],
-   "parts_stated": [
-    "b",
-    "a",
-    "c",
-    "d",
-    "e"
    ]
   },
   {
@@ -1638,6 +1679,22 @@
     "c": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N23.n23_theorem86_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N23T86.lean",
+     "line": 357,
+     "scope": "**Theorem 86 (b)** (v85) over `ℂ`: for `0 < |Q| < 1` and every `ζ`, `Hi(ζ)Hi(−ζ′) + Hi(ζ′)Hi(−ζ) = 2` and `Tt(ζ) − c·Tt(ζ′) = (Q; Q)∞ − Hi(ζ′)`, `ζ′ = ζQ^{−1/2}`, `c = ζQ^{−3/4}`."
+    },
+    {
+     "name": "MockTheta.N23.n23_theorem86_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N23T86.lean",
+     "line": 408,
+     "scope": "**Theorem 86 (c)** (v85) over `ℂ`: let `Λ` be closed under `ζ ↦ −ζ` and `ζ ↦ ζQ^{−1/2}` and `Θr(ζ) − ζQ^{−3/4}·Θr(ζQ^{−1/2}) = 1` on `Λ`. With `𝒯̂ = (Q; Q)∞·Θr − Tt` and `Ĝ = ½[Hi(−ζ)·𝒯̂(ζ) + Hi(ζ)·𝒯̂(−ζ)]`, `z = −ζ²`: `Ĝ(z) = 1 + (z/Q)·Ĝ(z/Q) − (z/Q²)·Ĝ(z/Q²)` for `ζ ∈ Λ`."
+    },
     {
      "name": "MockTheta.V85.theorem86_a",
      "part": "a",
@@ -1669,6 +1726,52 @@
      "file": "lean/MockTheta/V85T86.lean",
      "line": 435,
      "scope": "**Theorem 86** (v85), all three parts: (a) `theorem86_a`, (b) `theorem86_b`, (c) `theorem86_c`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 87",
+   "v": 86,
+   "kind": "Theorem",
+   "label": "87",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N23.n23_theorem87_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N23T87Mero.lean",
+     "line": 285,
+     "scope": "**Theorem 87 (a)** (v86) over `ℂ`: for a direction `d ∉ B^ℤ`, `B = Q^{1/2}`, `Θ_d(ζ) − ζQ^{−3/4}·Θ_d(ζQ^{−1/2}) = 1`; so `Ĝ_d` is a meromorphic solution of the equation of `𝒢` at `1/q`, `Ĝ(z) = 1 + (z/Q)·Ĝ(z/Q) − (z/Q²)·Ĝ(z/Q²)`, with poles at most on `z ∈ −d^{−2}Q^{ℤ+1/2}`."
+    },
+    {
+     "name": "MockTheta.N23.n23_theorem87_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N23T87Mero.lean",
+     "line": 315,
+     "scope": "**Theorem 87 (b)** (v86) over `ℂ`: for a direction `d ∉ B^ℤ`, `Θ_d(ζ) + ζ⁻¹Q^{1/4} + ζ⁻²·Θ_{1/d}(1/ζ) = 0`; so the mean over `d` and `1/d` satisfies \"the bilateral theta series is `0`\" for every `ζ`, and at `ζ = ±1` it has the values `∓½Q^{1/4}`."
+    },
+    {
+     "name": "MockTheta.N23.n23_theorem87_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N23T87Mero.lean",
+     "line": 341,
+     "scope": "**Theorem 87 (c)** (v86) over `ℂ`: for a direction `d ∉ B^ℤ`, `𝒯̂_d(ζ) = Σ_{j≥0} [(−ζ)ʲQ^{j²/4}/(Q; Q)_j]·m(−ζQ^{−(2j+1)/4}, Q^{1/2}, d)`."
+    },
+    {
+     "name": "MockTheta.N23.n23_theorem87",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N23T87Mero.lean",
+     "line": 358,
+     "scope": "**Theorem 87** (v86) over `ℂ`, all three parts: (a) `n23_theorem87_a`, (b) `n23_theorem87_b`, (c) `n23_theorem87_c`."
     }
    ]
   },
@@ -1709,15 +1812,45 @@
    ]
   },
   {
+   "id": "Observation M7",
+   "v": 89,
+   "kind": "Observation",
+   "label": "M7",
+   "status": "proved",
+   "parts": {
+    "the statements about tau": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N23.n23_obsM7",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N23T92.lean",
+     "line": 154,
+     "scope": "**Observation M7 of v89**: the solutions of v86 are `Ĝ_d = 𝒰_μ + τ(d)·R_μ`, `μ = d²Q^{1/2}`, `τ(d) = λ_{Q^{1/2}}(d) − ½ − λ_Q(μ)`; `τ` is an elliptic function of `d` for the base `Q^{1/2}`, with `τ(1/d) = −τ(d)`; `τ(−1) = 0`, `τ(±i) ≠ 0`."
+    },
+    {
+     "name": "MockTheta.N23.n23_obsM7_tau",
+     "part": "the statements about tau",
+     "status": "proved",
+     "file": "lean/MockTheta/N23Tau.lean",
+     "line": 307,
+     "scope": "**The function `τ` of Observation M7** (v89 §0 item 3): `τ` is an elliptic function of `d` for the base `Q^{1/2}`, with `τ(1/d) = −τ(d)`; `τ(−1) = 0`, `τ(±i) ≠ 0`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 90",
    "v": 89,
    "kind": "Theorem",
    "label": "90",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
     "c, the identities; not the statements on the poles": "proved",
+    "c, the statements on the poles": "proved",
+    "d, the statement on the poles": "proved",
     "d, the two formulas; not the statement on the poles": "proved"
    },
    "decls": [
@@ -1752,6 +1885,30 @@
      "file": "lean/MockTheta/N20T90d.lean",
      "line": 60,
      "scope": "**Theorem 90 (d)** (v89), the two formulas: `𝒰_μ = 𝒢̃_μ + [λ(−z) − λ(−μz) + λ(μ) − ½]·R_μ − μ∂_μR_μ`, with `μ∂_μR_μ = −μJ⁵·j(−μ²z)·j(−z)·n(z)/(j(−μz)²·j(μ)²)`."
+    },
+    {
+     "name": "MockTheta.N23.n23_theorem90",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N23T90.lean",
+     "line": 64,
+     "scope": "**Theorem 90** (v89; the regularised sums). For every direction `μ ∉ B^ℤ`:"
+    },
+    {
+     "name": "MockTheta.N23.n23_theorem90_c_poles",
+     "part": "c, the statements on the poles",
+     "status": "proved",
+     "file": "lean/MockTheta/N23T90Poles.lean",
+     "line": 336,
+     "scope": "**Theorem 90 (c)** (v89), the poles of `𝒢̃_μ`: `𝒢̃_μ` has no poles on `S_μ`; its poles are simple and lie on the lattice."
+    },
+    {
+     "name": "MockTheta.N23.n23_theorem90_d_poles",
+     "part": "d, the statement on the poles",
+     "status": "proved",
+     "file": "lean/MockTheta/N23T90Poles.lean",
+     "line": 372,
+     "scope": "**Theorem 90 (d)** (v89), the poles of `𝒰_μ`: `𝒰_μ` has at most simple poles, on `S_μ` only."
     }
    ]
   },
@@ -1763,6 +1920,14 @@
    "status": "proved",
    "parts": {},
    "decls": [
+    {
+     "name": "MockTheta.N23.n23_lemmaP64",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N23P64.lean",
+     "line": 149,
+     "scope": "**Lemma P64 of v90** over `ℂ`: `R_μ(z) = −μ·Ψ(μ, μz)/(θ₁(μz)·(μ; Q)∞)`, and the bilateral series `Ψ(μ, w) = Σ_{m∈ℤ} (μ; Q)_m·Q^{m(m+1)/2}·wᵐ` converges absolutely for every `w ≠ 0`."
+    },
     {
      "name": "MockTheta.V90.lemmaP64",
      "part": null,
@@ -1782,12 +1947,56 @@
    "parts": {},
    "decls": [
     {
+     "name": "MockTheta.N23.n23_lemmaP65",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N23P65.lean",
+     "line": 348,
+     "scope": "**Lemma P65 of v90** over `ℂ`, the connection formula at `μ = Q^{1/2}`: `R_{Q^{1/2}}(z) = ½J·[Hi(−ζ)/j_r(−ζQ^{−1/4}) + Hi(ζ)/j_r(ζQ^{−1/4})]`, `z = −ζ²`."
+    },
+    {
      "name": "MockTheta.V90.lemmaP65",
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/V90P65.lean",
      "line": 371,
      "scope": "**v90 Lemma P65** (the connection formula at `μ = r = Q^{1/2}`): `R_r(z) = ½J·[Hi(−ζ)/j_r(−ζQ^{−1/4}) + Hi(ζ)/j_r(ζQ^{−1/4})]`, `z = −ζ²`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P66",
+   "v": 90,
+   "kind": "Lemma",
+   "label": "P66",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N23.n23_lemmaP66",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N23P66.lean",
+     "line": 83,
+     "scope": "**Lemma P66** (v90): let `D(d, z)` be holomorphic on the set of all `(d, z)` with `d, z ≠ 0` and `d²rz ∉ −Q^ℤ`, with `D(rd, z) = D(d, z)` and `L₋₁D = 0` in `z`. Then `D = 0`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 92",
+   "v": 90,
+   "kind": "Theorem",
+   "label": "92",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N23.n23_theorem92",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N23T92.lean",
+     "line": 126,
+     "scope": "**Theorem 92 of v90** (Observation M7 of v89): for `d ∉ r^ℤ` with `μ = d²r ∉ Q^ℤ`, `Ĝ_d(z) = 𝒰_μ(z) + τ(d)·R_μ(z)`, `τ(d) = λ_r(d) − ½ − λ(μ)`; equivalently `Ĝ_d = K₁ − (z∂_z + λ(−μz) − λ_r(d) + 1)·R_μ`."
     }
    ]
   },

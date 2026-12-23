@@ -129,6 +129,9 @@ public import QSeries.AppellLerch.Residue
 public import QSeries.Analytic.EvenOddParts
 public import QSeries.AppellLerch.PsiProduct
 public import QSeries.Modular.EtaDual
+public import QSeries.Analytic.QDifferenceVanish
+public import QSeries.Analytic.QPochhammerDeriv
+public import QSeries.AppellLerch.ThetaInvSum
 
 /-!
 # QSeries

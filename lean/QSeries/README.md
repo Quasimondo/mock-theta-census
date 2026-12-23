@@ -310,6 +310,15 @@ RogersRamanujan, never `MockTheta`.
   normed ring, `2·Σ_n f(2n) = Σ_n f(n) + Σ_n (−1)ⁿf(n)` and
   `2·Σ_n f(2n + 1) = Σ_n f(n) − Σ_n (−1)ⁿf(n)` (`two_mul_tsum_even`, `two_mul_tsum_odd`), with
   the summability of `(−1)ⁿf(n)` (`summable_neg_one_pow_mul`).
+- `QDifferenceVanish.lean`: over `ℂ`, `0 < ‖q‖ < 1`, `β ≠ 0`: a function `F` holomorphic on
+  `ℂ ∖ {0}` with `d²·F(d) = α·F(qd) + β·F(q²d)` is `0` (`eq_zero_of_sq_mul_eq_qDilations`; a
+  growth argument with Liouville's theorem in place of Laurent coefficients), and the version
+  for removable singularities with the equation off a discrete set
+  (`eq_zero_of_sq_mul_eq_qDilations_of_removable`).
+- `QPochhammerDeriv.lean`: over `ℂ`, `‖q‖ < 1`, the derivative in `a` off the zeros:
+  `d/da (a; q)_∞ = −(a; q)_∞·Σ_{i≥0} qⁱ/(1 − aqⁱ)` for `aqⁱ ≠ 1` (`hasDerivAt_qPochhammerInf`,
+  from `P(a) = (1 − a)·P(aq)`, without differentiating the product), and the convergence of the
+  series (`summable_pow_div_one_sub_mul_pow`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -503,6 +512,9 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   (`continuousAt_alSum`).
 - `PsiProduct.lean`: Gauss' product for Ramanujan's `ψ` in a complete normed field with `2 ≠ 0`,
   `‖q‖ < 1`: `Σ_{n≥0} q^{n(n+1)/2} = (q²; q²)∞/(q; q²)∞` (`tsum_psi_eq_qPochhammerInf_div`).
+- `ThetaInvSum.lean`: in a complete normed field, `0 < ‖q‖ < 1`, the sum of `1/j` over a
+  `q`-spiral: `Σ_{n∈ℤ} 1/j(qⁿz; q) = 1` for `z ∉ q^ℤ` (`hasSum_one_div_jTheta_zpow_mul`), with
+  the terms `1/j(qⁿz) = (−1)ⁿq^{n(n−1)/2}zⁿ/j(z)` (`one_div_jTheta_zpow_mul`).
 
 ## Licence
 
