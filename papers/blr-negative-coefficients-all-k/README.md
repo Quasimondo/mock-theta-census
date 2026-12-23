@@ -83,7 +83,7 @@ Needed before the paper can cite them properly:
 - **[BLR] arXiv:1603.01783, the latest version, in full.** So far only parts were read (the definitions, Theorem 1.2, Theorem 2.5,
   Proposition 2.6, Lemma 3.1). Needed in full: Section 3 (F₂, F₄, Proposition 3.2) and Section 4 (the questions). If the
   published version (Int. Math. Res. Not.) differs in numbering, that one too.
-- **Andrews–Dyson–Hickerson**, Invent. Math. 91 (1988) 391–407, and **Cohen**, Invent. Math. 91 (1988) 409–422: the relation
+- *23 Dec: Andrews–Dyson–Hickerson received (scan) and read in part from page images; notes in `docs/library.md`. It has σ, its Hecke-type forms and the series of S\*, but not the name σ\* and not the relation at roots of unity; those need Cohen.* Still needed: **Cohen**, Invent. Math. 91 (1988) 409–422 (GDZ: LOG_0039 of the same volume). The original request was for **Andrews–Dyson–Hickerson**, Invent. Math. 91 (1988) 391–407, and **Cohen**: the relation
   σ(q) = −σ\*(1/q) at roots of unity is quoted from memory in the draft.
 - *Corrected 23 Dec: **Foda–Welsh, arXiv:math/9811156, was already in the library** (read in full by Opus on 6 Dec for v146, compared by `psi_star/v146/compare_fw.py`); it should not have been on this list. Read again by Fable on 23 Dec; what the paper cites from it is in its row of `docs/library.md`. Also in hand from the same reading: Foda–Lee–Pugai–Welsh arXiv:q-alg/9810043, Foda–Lee–Welsh arXiv:q-alg/9710025, Warnaar arXiv:hep-th/9508079 (parts).* Still needed:
 - **Andrews–Baxter–Forrester**, J. Stat. Phys. 35 (1984) 193–266 (Theorem 2.3.1, which Foda–Welsh quote for their (3), (4)); it was listed together with Foda–Welsh: the finitized characters
