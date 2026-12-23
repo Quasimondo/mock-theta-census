@@ -1056,6 +1056,7 @@
     "a": "proved",
     "b": "proved",
     "c": "proved",
+    "d": "proved",
     "d, first statement": "proved"
    },
    "decls": [
@@ -1088,12 +1089,25 @@
      "part": "d, first statement",
      "status": "proved",
      "file": "lean/MockTheta/T5078.lean",
-     "line": 1174,
+     "line": 1173,
      "scope": "**Theorem 76 (d)**, first statement (v78): the solutions of (R) with both expansions are those with `Ψ* = Ψ + a·ν`. For the solution `G` with `Ψ* = Ψ + a·ν + b·Υ`: `G` always has the expansion of `F` at `z → 0` (Theorem 76 (b)), and it has the expansion of the other half at `z → ∞`, `z_{−I}G_{−I} = Σ_{n<N} h_n z_{−I}^{−n} + O(|Q|^{NI})` for every `N`, if and only if `b = 0`."
+    },
+    {
+     "name": "MockTheta.T5.theorem76_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/T5078d.lean",
+     "line": 892,
+     "scope": "**Theorem 76 (d)** (v78): the solutions of (R) with both expansions are those with `Ψ* = Ψ + a·ν` (`b = 0`), and for them `(G₀, G₋₁) = X_a·U₊ + Y·U₋` with `Y = (−Q;Q)∞(½ + Λ)` for every `a` and `X_a = 𝒮/(Q²;Q²)∞ − ½a(Q;Q²)²∞`. For the solution `G` with `Ψ* = Ψ + a·ν + b·Υ`:"
+    },
+    {
+     "name": "MockTheta.T5.theorem76",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/T5078d.lean",
+     "line": 924,
+     "scope": "**Theorem 76** (v78), all of (a)–(d), for `0 < |Q| < 1`:"
     }
-   ],
-   "parts_stated": [
-    "a"
    ]
   },
   {
