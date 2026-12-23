@@ -8785,7 +8785,7 @@
      "part": "b, identity (1.2)",
      "status": "proved",
      "file": "lean/MockTheta/G3FermatDeriv.lean",
-     "line": 684,
+     "line": 728,
      "scope": "**Identity (1.2).** Let `X₀^m = 1/2 + σ i√3/2` (`σ = ±1`), so `Δ_m(X₀, X₀^{−1}) = 1`. The Laurent expansion `G_m(X₀e^u; q₀) = R/u + C₀ + o(1)` (`u → 0`, `u ≠ 0`) exists, and for every such `R, C₀`, every `A ∈ ℤ` and `B ∈ ℤ_{>0}`, identity (1.2) holds, with `Y d/dY (S_fwd + S_tail)|_{Y=1}` written as `deriv … 1`."
     },
     {
@@ -8793,7 +8793,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/G3FermatDeriv.lean",
-     "line": 707,
+     "line": 751,
      "scope": "**Lemma P326 (b)**: the identities (1.1) for every `Y ≠ 0` (the first one where `Δ_m(X₀Y, X₀^{−1}Y) ≠ 0`), `Δ_m(X₀, X₀^{−1}) = 1`, and (1.2)."
     },
     {
@@ -8801,7 +8801,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/G3FermatDeriv.lean",
-     "line": 733,
+     "line": 777,
      "scope": "**Lemma P326**: (a) and (b)."
     },
     {
@@ -8811,6 +8811,26 @@
      "file": "lean/MockTheta/G3P326.lean",
      "line": 95,
      "scope": "**v242 Lemma P326 (b)**, the identities (1.1): for a primitive `m`-th root of unity `q₀` and nonzero `X₀, Y` with `Δ_m(X₀Y, X₀^{−1}Y) ≠ 0`, `S_fwd(Y) = Y^{−1} T_m(X₀Y^{−1}, X₀^{−1}Y^{−1}) / Δ_m(X₀Y^{−1}, X₀^{−1}Y^{−1})`, and for all nonzero `X₀, Y`, `S_tail(Y) = (1 − Δ_m(X₀Y, X₀^{−1}Y))/X₀ − Y T_m(X₀Y, X₀^{−1}Y)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P327",
+   "v": 242,
+   "kind": "Lemma",
+   "label": "P327",
+   "status": "partial",
+   "parts": {
+    "limit 0 with rate O(t^{1/2}), not the exponential rate": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.G3.lemmaP327_weak",
+     "part": "limit 0 with rate O(t^{1/2}), not the exponential rate",
+     "status": "proved",
+     "file": "lean/MockTheta/G3Boundary.lean",
+     "line": 615,
+     "scope": "**Lemma P327**, in the weak form proved here: at `α ∈ {1/6, 5/6}` there are `C, t₀ > 0` with `|AL_ε(X, Q)| ≤ C t^{1/2}` for `0 < t ≤ t₀`; in particular `AL_ε(X, Q) → 0` as `t → 0⁺`."
     }
    ]
   },
