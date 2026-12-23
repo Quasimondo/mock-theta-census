@@ -804,18 +804,16 @@
    "v": 90,
    "kind": "Lemma",
    "label": "P64",
-   "status": "partial",
-   "parts": {
-    "R_μ in the form of v89 Remark 1": "proved"
-   },
+   "status": "proved",
+   "parts": {},
    "decls": [
     {
      "name": "MockTheta.V90.lemmaP64",
-     "part": "R_μ in the form of v89 Remark 1",
+     "part": null,
      "status": "proved",
      "file": "lean/MockTheta/V90P64.lean",
-     "line": 164,
-     "scope": "Lemma P64: `R_μ(z) = −μ·Ψ(μ, μz)/(θ₁(μz)·(μ; Q)∞)`."
+     "line": 439,
+     "scope": "Lemma P64: `R_μ(z) = −μ·Ψ(μ, μz)/(θ₁(μz)·(μ; Q)∞)`, with `R_μ = K(z; μ, −1)/J` and `K(z; μ, E) = z⁻¹Σ_n φ̂_E(μQ^{−n})/θ₁(μQ^{−n}z)` as defined in v89."
     }
    ]
   },
