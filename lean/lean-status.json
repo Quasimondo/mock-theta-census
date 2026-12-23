@@ -2588,9 +2588,11 @@
    "v": 125,
    "kind": "Observation",
    "label": "M26",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
+    "c": "proved",
     "d": "proved"
    },
    "decls": [
@@ -2609,13 +2611,31 @@
      "file": "lean/MockTheta/N3M26dFinal.lean",
      "line": 442,
      "scope": "**Observation M26 (d)** (v125): for `k = 2, 3, 4, 5` and `Q = 1/7`, `Q = −3/11` (any `s` with `s² = Q`), the coefficients `h_κ(ℓ)` of `u_{−κ}` in `R_{k,ℓ}` converge absolutely at `Q`, and the matrix `(h_κ(ℓ)(Q))`, `1 ≤ ℓ ≤ k`, has rank `⌈k/2⌉` on the even `κ ≤ 22`, rank `⌊k/2⌋` on the odd `κ ≤ 21` and rank `k` on all `κ ≤ 22`; for the matrices normalised as in `rank.py` (each row `κ` divided by `max_ℓ |h_κ(ℓ)|`) the next singular value is below `10⁻⁴⁰` (it is `0`) while the last nonzero one is above `0.8`."
+    },
+    {
+     "name": "MockTheta.N5.n5_m26b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N5M26.lean",
+     "line": 47,
+     "scope": "**Observation M26 (b)** (v125): with `r = Q^{1/2}`, `(Q)∞Z₁(r) = Σ_{n∈ℤ} (−1)^{⌊n/2⌋}r^{n(7n−1)/2}`, `(Q)∞Z₂(r) = r·Σ_n (−1)^{⌊n/2⌋}r^{n(7n−5)/2}`, `(Q)∞Z₃(r) = r·Σ_n (−1)^{⌊n/2⌋}r^{n(7n+3)/2}`; `(Q)∞ζ₁ = Σ_n (−1)ⁿQ^{7n²+3n}`, `(Q)∞ζ₂ = Σ_n (−1)ⁿQ^{7n²+n}`, `(Q)∞ζ₃ = Q·Σ_n (−1)ⁿQ^{7n²+5n}`."
+    },
+    {
+     "name": "MockTheta.N5.n5_m26c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N5M26.lean",
+     "line": 84,
+     "scope": "**Observation M26 (c)** (v125): with `N(ρ, σ) = Σ_{n∈ℤ}(r^{45n²+(9ρ−5σ)n} − r^{45n²+(9ρ+5σ)n+ρσ})` and `x_κ = a_κ` or `b_κ` in place of `u_{−κ}`, `𝔘[a] = Π_r·N(1,1)`, `𝔘[b] = Π_r·r·N(3,1)`, `𝔘°[a] = Π_Q·Q³·N(4,1)`, `𝔘°[b] = Π_Q·N(2,1)`, `𝔙[a] = Π_r·r³·N(4,4)`, `𝔙[b] = Π_r·N(2,4)`, `𝔙°[a] = Π_Q·N(1,4)`, `𝔙°[b] = Π_Q·Q⁻¹·N(3,4)`, `Π_r = (−r; Q)∞/(Q)∞`, `Π_Q = (−Q; Q)∞/(Q)∞`."
+    },
+    {
+     "name": "MockTheta.N5.n5_m26",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N5M26.lean",
+     "line": 103,
+     "scope": "**Observation M26** (v125), whole: (a) `det 𝐙 = −1`, (b) the six theta series, (c) the eight pairings, (d) the numerical ranks."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -4199,10 +4219,12 @@
    "v": 144,
    "kind": "Observation",
    "label": "M30",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, b": "proved",
-    "c, the bounds": "proved"
+    "c": "proved",
+    "c, the bounds": "proved",
+    "c, the first differences": "proved"
    },
    "decls": [
     {
@@ -4220,12 +4242,31 @@
      "file": "lean/MockTheta/N3M30c.lean",
      "line": 301,
      "scope": "**Observation M30 (c)** (v144), the bounds: for `k = 5` and every `1 ≤ ℓ ≤ 5` (`β = 11 − 2ℓ`), in `K((s))`, `Q = s²`, `Σ_{s ≤ 26, κ ≤ 30} T_ℓ[s, κ]·u_{−κ} = −𝒩⁻_{(11,β)} + O(Q⁷⁶)` and `Σ_{s ≤ 26, 1 ≤ κ ≤ 30} T³_ℓ[s, κ]·u_{−κ} = +𝒩⁻_{(1,β)} + O(Q⁵⁶)`; with the cut `s ≤ 18`, `κ ≤ 16` the agreement holds below `Q²⁷` and `Q¹⁶`."
+    },
+    {
+     "name": "MockTheta.N5.n5_m30c_first",
+     "part": "c, the first differences",
+     "status": "proved",
+     "file": "lean/MockTheta/N5M30cRes.lean",
+     "line": 219,
+     "scope": "**Observation M30 (c)** (v144), the first differences: for `k = 5` and every `1 ≤ ℓ ≤ 5`, in `K((s))`, `Q = s²`, with the cut `s ≤ 18`, `κ ≤ 16`: the difference `Σ_{s≤18, κ≤16} T_ℓ[s, κ]·u_{−κ} + 𝒩⁻_{(11,β)}` vanishes below `s^{N₁(ℓ)}` and its coefficient of `s^{N₁(ℓ)}` is `−c₁(ℓ)/2 ≠ 0`, where `N₁ = 54, 54, 56, 56, 58` and `c₁ = 33, −33, 66, −33, 33` for `ℓ = 1, …, 5`; the difference `Σ_{s≤18, 1≤κ≤16} T³_ℓ[s, κ]·u_{−κ} − 𝒩⁻_{(1,β)}` vanishes below `s³²` and its coefficient of `s³²` is `−c₃(ℓ)/2 ≠ 0`, `c₃ = (−1)^{ℓ+1}·33`. So the first differences come from the cut, as the text says, and for `F₃` the agreement ends at `Q¹⁶` for every `ℓ`."
+    },
+    {
+     "name": "MockTheta.N5.n5_m30c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N5M30cRes.lean",
+     "line": 254,
+     "scope": "**Observation M30 (c)** (v144), whole: the bounds (`MockTheta.N3.n3_m30c_bounds`) and the first differences (`n5_m30c_first`)."
+    },
+    {
+     "name": "MockTheta.N5.n5_m30",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N5M30cRes.lean",
+     "line": 266,
+     "scope": "**Observation M30** (v144), whole: (a) and (b) for every `k ≥ 2` (Corollary 28 of v153) and (c) for `k = 5`."
     }
-   ],
-   "parts_stated": [
-    "c",
-    "a",
-    "b"
    ]
   },
   {
