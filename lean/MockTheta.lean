@@ -437,3 +437,4 @@ public import MockTheta.Z3P335
 public import MockTheta.T4244C
 public import MockTheta.T4033
 public import MockTheta.K3P121
+public import MockTheta.M1G3Modular

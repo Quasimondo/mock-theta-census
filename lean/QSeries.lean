@@ -49,6 +49,12 @@ public import QSeries.Identities.ThetaPartialFractions
 public import QSeries.Analytic.TsumHolo
 public import QSeries.WeightFiltration
 public import QSeries.Analytic.LaurentEval
+public import QSeries.Modular.ThetaChar
+public import QSeries.Modular.ThetaTransform
+public import QSeries.Modular.ThetaProduct
+public import QSeries.Modular.ThetaQuotient
+public import QSeries.Modular.ThetaBounds
+public import QSeries.Modular.ThetaCusp
 
 /-!
 # QSeries
