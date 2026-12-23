@@ -537,4 +537,5 @@ list whenever a fork reports a blocker or a piece is built.
 | Bloch–Wigner dilogarithm | medium | v161 Lemma P157 (volume 0) | open |
 | Rogers' false theta identity; the `θ₄²` Lambert series | small–medium | v163 Lemma P158 (iii); Theorem 155 (value of C₀) | false theta done (`QSeries/Identities/FalseTheta.lean`), P158 whole; the Lambert series open |
 | Modular transformation laws (`τ → −1/τ`), indefinite theta series, Appell–Lerch sums | large | the class-B results of `classification.json` (about 33) | open |
+| Theta series with characteristics, their S/T laws, the Weil representation and Γ(N)-invariance of binary theta quotients; identification of the formal series with functions on ℍ | large | v104 Corollary 8 ("modular functions"), v106 Theorem 116, modularity of M^± (v238 Corollary 103, v242 Corollary 104) | planned (QSeries/Modular/); Mathlib has jacobiTheta₂'s functional equation, η and its S-law, SL₂(ℤ) = ⟨S, T⟩, Poisson summation |
 
