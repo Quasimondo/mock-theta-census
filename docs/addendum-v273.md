@@ -4,7 +4,7 @@ Claude Fable 5.2 with Mario Klingemann, 23 Dec 2026 (Mario: "Would this be a goo
 
 **Searched first** (`tools/results_find.py`, v260, v261, v272; v246 for the method of reduction): the divisibility of R_r by a prime in the ring ℤ[ρ] was introduced in v272 a few hours ago; v261 and v272 test it only through the norm N_r (r ≤ 15) and at 14 pairs (r, ℓ).
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 23 Dec 2026; `psi_star/v273/check_v273_opus.py`, own code, nothing from `content.py`; log `run_log_check_opus.txt`, all pass, 4 minutes). The traces are computed exactly by a route that uses no complex numbers: σ_m(R_r) modulo primes q ≡ 1 (mod r) as Sylvester determinants over 𝔽_q, the traces as finite Fourier sums there, and the integers by the Chinese remainder theorem with a Hadamard bound. Read, no gap: Lemma P369 (the trace form has discriminant prime to ℓ), Corollary 140, §3 (the reduction of the question to one statement per r). Tested: **Theorem 304, g_r for every odd 3 ≤ r ≤ 99 as in the table**; R_r real for all these r; R₅ = −1 + 6(ρ + ρ⁻¹); Lemma P369 on 300 random elements; the sizes 1.0, …, 364.8. **Two corrections in §2 and §3, made in the text.** (1) The smallest odd h covered by neither Corollary 140 nor Corollary 125 (4) is 10005 = 3·5·23·29, not 10403; 10403 = 101·103 is the smallest with at most two prime factors. (2) In the heuristic sum the second largest term is 3^{−48} (r = 119), not 11^{−24} (r = 105), which is about 10^{−25}. The sum is 1.0·10^{−21}, so the statement that it is below 10^{−20} stands.
 
 Script and output: `psi_star/v273/content.py` (ball arithmetic with python-flint; 5 minutes for r ≤ 99), `run_log_3_75.txt`, `run_log_77_99.txt`.
 
@@ -52,7 +52,7 @@ What this covers and what it does not:
 - every h = r·ℓ^a with r ≤ 99: for each of the 49 cofactors, all primes ℓ and all exponents;
 - every odd h = ℓ₁^a·ℓ₂^b below 10⁴ (the smaller prime power is below 100), without the certificates of v261;
 - not every odd h < 10⁴: h = 11·13·17 = 2431 has the cofactors 221, 187, 143. For those, Corollary 125 (4) of v261 stands (every odd h ≤ 9999).
-- The smallest odd h covered by neither: h = 101·103 = 10403.
+- The smallest odd h covered by neither: h = 10005 = 3·5·23·29 (cofactors 3335, 2001, 435, 345). With at most two prime factors the smallest is 101·103 = 10403. *(Corrected 23 Dec 2026 by the second instance; the text had 10403 for all odd h.)*
 
 ## 3. The question for all odd h
 
@@ -67,7 +67,7 @@ The hypothesis is one statement for each r, with no reference to h, and Theorem 
 - R_r lies in the real subfield: its coordinates in the ρ^{−j} are symmetric under j ↦ −j (r = 5, 7, 11, 13, 17, 19 looked at). R₅ = 7(ρ + ρ⁻¹) + (ρ² + ρ⁻²) = −1 + 6(ρ + ρ⁻¹), of norm 29².
 - The coordinates show no small entry or other pattern that would make the content visibly 1 (r = 7: 676, 198, 410, all even; r = 11: seven-digit numbers).
 - Size: log₁₀ of the largest |σ(R_r)| is 1.0, 12.1, 30.1, 99.8, 218.8, 364.8 at r = 5, 15, 25, 49, 75, 99, about 0.037·r². A prime ℓ | R_r must satisfy ℓ^{φ(r)} ≤ |N_r|, which allows ℓ up to about 10^{0.03·r²}; no bound of this kind excludes anything.
-- On the model of v272 §3 the chance of ℓ | R_r is about ℓ^{−φ(r)/2}. Summed over the odd primes ℓ ∤ r and over the odd r ≥ 101 this is below 10^{−20} (the largest terms are 3^{−44} at r = 115, where φ(r) = 88, and 11^{−24} at r = 105). So if R_r behaves like a random real cyclotomic integer, there is no exception at all beyond the range tested. This is a heuristic.
+- On the model of v272 §3 the chance of ℓ | R_r is about ℓ^{−φ(r)/2}. Summed over the odd primes ℓ ∤ r and over the odd r ≥ 101 this is below 10^{−20} (the largest terms are 3^{−44} at r = 115, where φ(r) = 88, then 3^{−48} at r = 119 and 3^{−50} at r = 101, 125; the sum is about 10^{−21}. *Corrected 23 Dec 2026 by the second instance: the text named 11^{−24} at r = 105 as the next term, which is about 10^{−25}.*). So if R_r behaves like a random real cyclotomic integer, there is no exception at all beyond the range tested. This is a heuristic.
 
 *What was tried for a proof, and did not work.* (a) Reduction modulo the primes of r: R_r ≡ ±R_{r′} modulo every prime above ℓ′, for ℓ′^b ∥ r and r′ = r/ℓ′^b (the leading coefficients of A_r vanish there and B_r becomes T^{d−d′}·B_{r′}; A_r(0) = 1); for a prime power r this gives R_r ≡ ±1 modulo the prime above ℓ′. This says something about R_r modulo the primes **of r**, and the question is about the primes **not** dividing r; nothing follows. (b) A coordinate of R_r that is always ±1: none seen. (c) Sizes: above.
 

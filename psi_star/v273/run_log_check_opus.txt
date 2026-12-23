@@ -1,0 +1,7 @@
+ok   1 Theorem 304: g_r for every odd 3 <= r <= 99 as in the table; no odd prime of g_r prime to r
+ok   2 R_r in the real subfield (t_i = t_-i), r <= 99; R_5 = -1 + 6(rho + rho^-1) up to sign  [t(R_5) = [-16, 19, -11, -11, 19]]
+ok   3 Lemma P369 on 300 random elements
+ok   4 Corollary 140: all odd h = l1^a l2^b < 10^4 covered; 2431 not; first uncovered odd h > 9999 is 10005, with <= 2 primes 10403  [first = 10005, first with <= 2 primes = 10403]
+ok   5 log10 of the largest |sigma(R_r)|  [{5: np.float64(1.0), 15: np.float64(12.1), 25: np.float64(30.1), 49: np.float64(99.8), 75: np.float64(218.8), 99: np.float64(364.8)}]
+ok   6 heuristic sum below 1e-20; largest terms 3^-44 (r = 115), 3^-48 (r = 119), 3^-50 (r = 101, 125) (as corrected)  [sum = 1.03e-21, top = [(115, 3), (119, 3), (125, 3), (101, 3)]]
+ALL PASS

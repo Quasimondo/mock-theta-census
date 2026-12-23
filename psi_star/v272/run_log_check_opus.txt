@@ -1,0 +1,12 @@
+ok   1 N_5 = 29^2  [841]
+ok   1 N_7 = 2^6 * 338687^2  [7341368574016]
+ok   1 N_9 = 512009^2 * 939349^2  [231317848751869514063881]
+     r=11: small primes {19997: 2}, max odd exponent 2, cofactor 47 digits (needs >= 70)
+     r=13: small primes {}, max odd exponent 0, cofactor 82 digits (needs >= 84)
+     r=15: small primes {419: 2, 906539: 2}, max odd exponent 2, cofactor 55 digits (needs >= 56)
+ok   1 r = 11, 13, 15: no l^phi(r) | N_r with l odd, l not dividing r (exponents, cofactor digits)
+     |N_r|^(1/phi(r)): {5: '5.39', 7: '139', 9: '7.83e+03', 11: '3.52e+05', 13: '5.76e+06', 15: '1.01e+09'}
+ok   1 |N_r|^(1/phi(r)) = 5.4, 139, 7.8e3, 3.5e5, 5.8e6, 1.0e9 (to 2 digits)
+ok   2 the table of the 14 pairs (orbits; orbits with R_r = 0 modulo the prime)
+ok   3 (b) <=> (c) of Theorem 303 on the 14 pairs and 200 random pairs (Res = 0 mod prime <=> common root)
+ALL PASS
