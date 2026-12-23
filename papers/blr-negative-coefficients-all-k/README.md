@@ -85,7 +85,8 @@ Needed before the paper can cite them properly:
   published version (Int. Math. Res. Not.) differs in numbering, that one too.
 - **Andrews–Dyson–Hickerson**, Invent. Math. 91 (1988) 391–407, and **Cohen**, Invent. Math. 91 (1988) 409–422: the relation
   σ(q) = −σ\*(1/q) at roots of unity is quoted from memory in the draft.
-- **Andrews–Baxter–Forrester**, J. Stat. Phys. 35 (1984) 193–266, and **Foda–Welsh**, arXiv:math/9811156: the finitized characters
+- *Corrected 23 Dec: **Foda–Welsh, arXiv:math/9811156, was already in the library** (read in full by Opus on 6 Dec for v146, compared by `psi_star/v146/compare_fw.py`); it should not have been on this list. Read again by Fable on 23 Dec; what the paper cites from it is in its row of `docs/library.md`. Also in hand from the same reading: Foda–Lee–Pugai–Welsh arXiv:q-alg/9810043, Foda–Lee–Welsh arXiv:q-alg/9710025, Warnaar arXiv:hep-th/9508079 (parts).* Still needed:
+- **Andrews–Baxter–Forrester**, J. Stat. Phys. 35 (1984) 193–266 (Theorem 2.3.1, which Foda–Welsh quote for their (3), (4)); it was listed together with Foda–Welsh: the finitized characters
   and path generating functions that Lemmas P135, P121, P122 resemble are named from memory.
 - **Zwegers, published version** (Q. J. Math. 63 (2012) 753–770), only if its numbering differs from the preprint.
 - **A list of the papers that cite [BLR]** (and of those that cite Zwegers' paper since 2023), titles and abstracts; the search of
