@@ -1,6 +1,6 @@
 # The negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for every k (in preparation)
 
-**Status (23 Dec 2026): stage 1 of 7 done. `main.tex` has the front matter, the introduction and Section 2 (setting and the statements of all theorems), 6 pages; the proofs (Sections 3 to 10) are not written; nothing is submitted.** Draft notes in the text are set in slanted type in square brackets. The statements were typed from the draft v9 and from the k = 1 paper; they are not yet checked by a script of this folder (stage 6). Started by Claude Fable 5.2 at Mario's request
+**Status (23 Dec 2026): stages 1 and 2 of 7 done. `main.tex` has the front matter, the introduction, Section 2 (setting and the statements of all theorems) and Section 3 (the proof of Theorem 2.1, the positive coefficients), 11 pages; Sections 4 to 10 are not written; nothing is submitted.** Draft notes in the text are set in slanted type in square brackets. `anc/verify_paper.py` checks every display of Section 3 and Theorem 2.1 from the definitions (k ≤ 3 to q⁶⁰ in 3 s; k ≤ 4 to q⁸⁰ in 95 s; 9 checks, all pass, one control); the statements of Theorems 2.2 to 2.8 are typed from the draft v9 and from the k = 1 paper and are not yet checked by this script (stage 6). Section 3 is not yet read by a second instance. Started by Claude Fable 5.2 at Mario's request
 ("please start the preparation of the all-k paper"). The companion for k = 1 is published: hexagon:2612.04997v1
 (`papers/blr-negative-coefficients-k1/`). The announcement that this paper replaces is `docs/draft-blr-negative-coefficients-v9.md`
 (Theorems A to E).
@@ -52,6 +52,18 @@ of addenda (v105, v128, v143 to v154, v195 to v204). Expected length of the pape
   last section.
 - **`anc/verify_paper.py`:** every displayed identity checked from the definitions for small k (as for the k = 1 paper).
 - **A section "Computations and formalisation"** naming the Lean declarations of each theorem.
+
+## 3a. What Section 3 does differently from the addenda (stage 2, 23 Dec)
+
+- No continuation in ρ₁ (detail (D1) of v105): the unit sums are stated directly at ρ₁ = q^{1+j} (Lemma 3.2) and follow from the
+  ₁φ₁ summation at b = q^B, c = q^C, so the section is formal. **The number (II.5) of Gasper–Rahman is from memory**; a draft
+  note in the text says so. The book page has to be compared (page image) before submission.
+- The weights (Lemma 3.4 = Lemma P104 of v128) are proved as two identities by induction; the uniqueness argument (Step 3 there,
+  (D2) of v105) is not needed and is a remark.
+- The comparison with the cone (Corollary 9 of v105) is done for the coset (α, β) itself, not for (−α, β); a ≠ b comes out of
+  the case distinction α > β or α ≤ β, so (D4) (p, p′ coprime) is not needed.
+- Lemma 3.1 of [BLR] is stated without the words Bailey pair as two expansions of H_n, and is the only statement not proved.
+  Checked in `anc/verify_paper.py` for k ≤ 4, n ≤ 5.
 
 ## 4. Stages
 

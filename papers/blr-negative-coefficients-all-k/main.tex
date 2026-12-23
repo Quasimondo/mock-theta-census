@@ -256,16 +256,216 @@ For $r\ge2$ the terms of $T_r$ grow like $q^{-(r-1)n}$, and $T_r$ is not a serie
 \end{proposition}
 
 \subsection{Plan of the paper}
-Section 3: Theorem \ref{thm:A}. Section 4: the lattice values and Proposition \ref{prop:summable}. Section 5: the collapse. Section 6: the moments, orthogonality, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
+Section \ref{sec:pos}: Theorem \ref{thm:A}. Section 4: the lattice values and Proposition \ref{prop:summable}. Section 5: the collapse. Section 6: the moments, orthogonality, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
 
-\todo{Sections 3 to 10 are to be written (stages 2 to 6 of the plan in the README of this folder).}
+\section{The positive coefficients: proof of Theorem \ref{thm:A}}\label{sec:pos}
+
+In this section the base is $q$. For integers $r\ge0$ put
+\[
+\sigma_r=\sum_{\nu=-r}^{r}(-1)^\nu q^{-(p'\nu^2+\beta\nu)/2},\qquad \sigma_r^{-}=\sum_{\nu=-r}^{r-1}(-1)^\nu q^{-(p'\nu^2+\beta\nu)/2};
+\]
+the exponents are integers, because $p'$ and $\beta$ are odd.
+
+\subsection{The input from \cite{BLR}}
+
+\begin{lemma}[{\cite[Lemma 3.1]{BLR}}]\label{lem:pairs}
+For $n\ge1$, respectively $n\ge0$,
+\begin{align}
+H_n(k,\ell;1;q)&=\sum_{r=1}^{n}\frac{a_r}{(q)_{n-r}(q)_{n+r}},& a_r&=-q^{(k+1)r^2-r}\,(1-q^{2r})\,\sigma_r^{-},\label{eq:pair1}\\
+H_n(k,\ell;0;q)&=\sum_{r=0}^{n}\frac{a'_r}{(q)_{n-r}(q^2)_{n+r}},& a'_r&=\frac{1-q^{2r+1}}{1-q}\,q^{(k+1)r^2+kr}\,\sigma_r.\label{eq:pair2}
+\end{align}
+\end{lemma}
+
+In the language of Bailey pairs, \eqref{eq:pair1} says that $(a_r,H_r(k,\ell;1;q))$, with both entries $0$ at $r=0$, is a Bailey pair relative to $1$, and \eqref{eq:pair2} that $(a'_r,H_r(k,\ell;0;q))$ is one relative to $q$. In \cite{BLR} the first is taken from Hikami and Lovejoy \cite{HL} and the second from Lovejoy \cite{Lo}. Lemma \ref{lem:pairs} is the only statement of this paper that we do not prove; everything below is proved from it. The orders in $q$ satisfy
+\begin{equation}\label{eq:orders}
+\operatorname{ord}a_r\ge\tfrac12r(r-1),\qquad \operatorname{ord}\,(1-q)a'_r\ge\tfrac12r(r+1),
+\end{equation}
+since the largest value of $(p'\nu^2+\beta\nu)/2$ on the range of $\nu$ is $(p'r^2-\beta r)/2$, respectively $(p'r^2+\beta r)/2$, and $\beta\ge1$, $\beta\le 2k-1$.
+
+\subsection{The unit sums}
+
+\begin{lemma}\label{lem:unit}
+\textup{(i)} For integers $j\ge-1$ and $r\ge1$,
+\[
+\sum_{n\ge r}\frac{(-1)^nq^{n(n-1)/2-jn}\,(q)_{n+j}}{(q)_{n-r}(q)_{n+r}}=(-1)^rq^{r(r-1)/2-jr}\cdot
+\begin{cases}(q^{r-j})_{2j+1},&j\ge0,\\[2pt] q^{r}/(1-q^r),&j=-1.\end{cases}
+\]
+\textup{(ii)} For integers $j\ge0$ and $r\ge0$,
+\[
+\sum_{n\ge r}\frac{(-1)^nq^{n(n+1)/2-jn}\,(q)_{n+j}}{(q)_{n-r}(q^2)_{n+r}}=(1-q)\,(-1)^rq^{r(r+1)/2-jr}\,(q^{r+1-j})_{2j}.
+\]
+The right sides are $0$ for $r\le j$ in \textup{(i)} and for $r<j$ in \textup{(ii)}.
+\end{lemma}
+
+\begin{proof}
+We use the summation
+\begin{equation}\label{eq:1phi1}
+\sum_{s\ge0}\frac{(b)_s\,(-c/b)^s\,q^{s(s-1)/2}}{(q)_s\,(c)_s}=\frac{(c/b)_\infty}{(c)_\infty}
+\end{equation}
+\cite[(II.5)]{GR}, for $b=q^{B}$ and $c=q^{C}$ with integers $B,C\ge1$; for such $b$, $c$ the term of index $s$ has order at least $s(s-1)/2+(C-B)s$, so both sides are Laurent series in $q$. In (i) write $n=r+s$. Then $(q)_{n+j}=(q)_{r+j}(q^{r+j+1})_s$, $(q)_{n+r}=(q)_{2r}(q^{2r+1})_s$ and $n(n-1)/2-jn=r(r-1)/2-jr+s(s-1)/2+(r-j)s$, so the left side is
+\[
+(-1)^rq^{r(r-1)/2-jr}\,\frac{(q)_{r+j}}{(q)_{2r}}\sum_{s\ge0}\frac{(q^{r+j+1})_s\,(-q^{r-j})^s\,q^{s(s-1)/2}}{(q)_s\,(q^{2r+1})_s}
+=(-1)^rq^{r(r-1)/2-jr}\,\frac{(q)_{r+j}\,(q^{r-j})_\infty}{(q)_\infty}
+\]
+by \eqref{eq:1phi1} with $b=q^{r+j+1}$ and $c=q^{2r+1}$ (here $r+j+1\ge1$). If $r\le j$ the product $(q^{r-j})_\infty$ has the factor $1-q^0$; if $r>j$ the quotient is $(q)_{r+j}/(q)_{r-j-1}$, which is $(q^{r-j})_{2j+1}$ for $j\ge0$ and $1/(1-q^r)$ for $j=-1$. In (ii) the same substitution, with $(q^2)_{n+r}=(q^2)_{2r}(q^{2r+2})_s$ and $n(n+1)/2-jn=r(r+1)/2-jr+s(s-1)/2+(r+1-j)s$, and \eqref{eq:1phi1} with $b=q^{r+j+1}$, $c=q^{2r+2}$ give $(-1)^rq^{r(r+1)/2-jr}(q)_{r+j}(q^{r+1-j})_\infty/(q^2)_\infty$, and $(q)_{r+j}(q^{r+1-j})_\infty/(q^2)_\infty=(1-q)(q^{r+1-j})_{2j}$.
+\end{proof}
+
+\todo{the number (II.5) in \cite{GR} is quoted from memory; compare with the book (page image). The identity itself is checked in \texttt{anc/verify\_paper.py} and is in the Lean development.}
+
+\begin{lemma}\label{lem:transfer}
+\textup{(i)} For $j\ge-1$,
+\[
+\sum_{n\ge1}(-1)^nq^{n(n-1)/2-jn}\,(q)_{n+j}\,H_n(k,\ell;1;q)=\sum_{r\ge1}(-1)^rq^{r(r-1)/2}\,g_j(q^r)\,\frac{a_r}{1-q^r},
+\]
+where $g_j(x)=x^{-j}(1-x)(xq^{-j})_{2j+1}$ for $j\ge0$ and $g_{-1}(x)=x$.
+
+\textup{(ii)} For $j\ge0$,
+\[
+\sum_{n\ge0}(-1)^nq^{n(n+1)/2-jn}\,(q)_{n+j}\,H_n(k,\ell;0;q)=(1-q)\sum_{r\ge0}(-1)^rq^{r(r+1)/2}\,h_j(q^r)\,a'_r,
+\]
+where $h_j(x)=x^{-j}(xq^{1-j})_{2j}$.
+\end{lemma}
+
+\begin{proof}
+Insert \eqref{eq:pair1}, respectively \eqref{eq:pair2}, and sum over $n$ first. The term with indices $(n,r)$, $r\le n$, has order at least $n(n-1)/2-jn+r(r-1)/2$ by \eqref{eq:orders}, which tends to infinity with $n$; so the double series is summable and the order of summation may be changed. The inner sums are those of Lemma \ref{lem:unit}.
+\end{proof}
+
+\subsection{The weights}
+For a Laurent polynomial $f$ in $x$ write
+\begin{align*}
+\mathcal A[f]&=\sum_{n\ge1}(-1)^nq^{n(n-1)/2}(q)_{n-1}\,f(q^n)\,H_n(k,\ell;1;q),\\
+\mathcal B[f]&=\sum_{n\ge0}(-1)^nq^{n(n+1)/2}(q)_{n}\,f(q^n)\,H_n(k,\ell;0;q),
+\end{align*}
+so that $A_\alpha=\mathcal A[\varphi_\alpha]$ and $B_\alpha=\mathcal B[\psi_m]$. Since $(q)_{n+j}=(q)_{n-1}(q^n)_{j+1}=(q)_n(q^{n+1})_j$, the left sides of Lemma \ref{lem:transfer} are $\mathcal A[x^{-j}(x)_{j+1}]$ (and $\mathcal A[x]$ for $j=-1$) and $\mathcal B[x^{-j}(qx)_j]$. The polynomials $\varphi_\alpha$ and $\psi_m$ are the combinations of these for which the weights on the right become simple:
+
+\begin{lemma}\label{lem:weights}
+With $g_r$, $h_r$ as in Lemma \ref{lem:transfer}: for $j\ge0$ and $m\ge1$,
+\begin{align}
+x+\sum_{r=0}^{j}q^{-(r+1)(j-r)}\qbin{j+r+2}{2r+2}\,g_r(x)&=\frac{x^{-j}(1+x^{2j+3})}{1+x},\label{eq:W1}\\
+\sum_{r=0}^{m-1}q^{-r(m-1-r)}\qbin{m+r}{2r+1}\,h_r(x)&=\frac{x^{1-m}(1-q^mx^{2m})}{1-qx^2}.\label{eq:W2}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+We use the following consequence of the two forms of Pascal's rule: for $N\ge2$ and all integers $K$,
+\begin{equation}\label{eq:pascal3}
+\qbin{N}{K}=q^{N-K}\qbin{N-2}{K-2}+(1+q^K)\qbin{N-1}{K}-q^K\qbin{N-2}{K}.
+\end{equation}
+Indeed $\qbin NK-\qbin{N-1}K=q^{N-K}\qbin{N-1}{K-1}$, $\qbin{N-1}K-\qbin{N-2}K=q^{N-1-K}\qbin{N-2}{K-1}$ and $\qbin{N-1}{K-1}=\qbin{N-2}{K-2}+q^{K-1}\qbin{N-2}{K-1}$, so the right side of \eqref{eq:pascal3} minus $\qbin{N-1}K$ is $q^{N-K}\bigl(\qbin{N-2}{K-2}+q^{K-1}\qbin{N-2}{K-1}\bigr)=q^{N-K}\qbin{N-1}{K-1}$.
+
+\emph{Proof of \eqref{eq:W1}.} Put $y=x+x^{-1}$, $s_i=q^i+q^{-i}$ and $P_r(y)=\prod_{i=1}^{r}(y-s_i)$. Since $(1-xq^i)(1-xq^{-i})=x(y-s_i)$ and $(1-x)^2=x(y-2)$, we have $g_r(x)=x\,(y-2)\,P_r(y)$. Let $C_n=x^{-n}(1+x^{2n+1})/(1+x)$; then $C_0=1$, $C_1=y-1$ and $C_{n+1}=yC_n-C_{n-1}$, so $C_n$ is a polynomial in $y$ with $C_n(2)=1$, and $R_j=(C_{j+1}-1)/(y-2)$ is a polynomial with
+\[
+R_{-1}=0,\qquad R_0=1,\qquad R_j=1+yR_{j-1}-R_{j-2}\quad(j\ge1).
+\]
+The right side of \eqref{eq:W1} is $x\,C_{j+1}=x+x(y-2)R_j$. So \eqref{eq:W1} says that $S_j:=\sum_{r}c_{j,r}P_r$ equals $R_j$, where $c_{j,r}=q^{-(r+1)(j-r)}\qbin{j+r+2}{2r+2}$ (which is $0$ unless $0\le r\le j$). We have $S_{-1}=0$ and $S_0=1$. Since $yP_r=P_{r+1}+s_{r+1}P_r$, the recurrence $S_j=1+yS_{j-1}-S_{j-2}$ follows from
+\[
+c_{j,r}=\delta_{r,0}+c_{j-1,r-1}+(q^{r+1}+q^{-r-1})\,c_{j-1,r}-c_{j-2,r}\qquad(j\ge1,\ r\ge0).
+\]
+Multiplied by $q^{(r+1)(j-r)}$ this is \eqref{eq:pascal3} with $N=j+r+2$, $K=2r+2$; for $r=0$ the term $\delta_{r,0}$ becomes $q^{j}=q^{N-K}\qbin{N-2}{0}$.
+
+\emph{Proof of \eqref{eq:W2}.} Put $z=x^{-1}+qx$, $t_i=q^i+q^{1-i}$ and $Q_r(z)=\prod_{i=1}^{r}(z-t_i)$. Since $(1-xq^i)(1-xq^{1-i})=x(z-t_i)$, we have $h_r(x)=Q_r(z)$. The right side of \eqref{eq:W2}, $D_m$ say, satisfies $D_0=0$, $D_1=1$ and $D_m=zD_{m-1}-qD_{m-2}$, because $x^{-1}$ and $qx$ are the roots of $\lambda^2-z\lambda+q$. With $d_{m,r}=q^{-r(m-1-r)}\qbin{m+r}{2r+1}$ and $zQ_r=Q_{r+1}+t_{r+1}Q_r$, the same recurrence for $\sum_rd_{m,r}Q_r$ follows from
+\[
+d_{m,r}=d_{m-1,r-1}+(q^{r+1}+q^{-r})\,d_{m-1,r}-q\,d_{m-2,r}\qquad(m\ge2,\ r\ge0),
+\]
+which, multiplied by $q^{r(m-1-r)}$, is \eqref{eq:pascal3} with $N=m+r$, $K=2r+1$. The initial values agree: the sum is $0$ for $m=0$ and $1$ for $m=1$.
+\end{proof}
+
+\begin{remark}
+The left sides of \eqref{eq:W1} and \eqref{eq:W2} are expansions of polynomials of Chebyshev type in the Newton bases $P_r(y)$ and $Q_r(z)$; at $q=1$ they are the expansions of Chebyshev polynomials in powers of $y-2$. The maps $x^{-j}(x)_{j+1}\mapsto g_j$ and $x^{-j}(qx)_j\mapsto h_j$ are injective, so $\varphi_\alpha$ and $\psi_m$ are the only Laurent polynomials in the span of $x$ and the $x^{-j}(x)_{j+1}$, respectively of the $x^{-j}(qx)_j$, with the images on the right. We do not use this.
+\end{remark}
+
+\subsection{Hecke-type forms}
+
+\begin{proposition}\label{prop:hecke}
+For every $k\ge1$, $1\le\ell\le k$ and odd $\alpha$ with $1\le\alpha\le2k+1$, with $m=(p-\alpha)/2$,
+\begin{align}
+A_\alpha(k,\ell;q)&=-\sum_{n\ge1}\ \sum_{\nu=-n}^{n-1}(-1)^{n+\nu}\,q^{pn^2/2-\alpha n/2-(p'\nu^2+\beta\nu)/2}\,(1+q^{\alpha n}),\label{eq:heckeA}\\
+B_\alpha(k,\ell;q)&=\sum_{n\ge0}\ \sum_{\nu=-n}^{n}(-1)^{n+\nu}\,q^{pn^2/2+\alpha n/2-(p'\nu^2+\beta\nu)/2}\,(1-q^{m(2n+1)}).\label{eq:heckeB}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+Let $\alpha=2j+3$ with $j\ge-1$. By the definition of $\varphi_\alpha$, by Lemma \ref{lem:transfer} (i) for each term, and by \eqref{eq:W1} (for $j=-1$ directly),
+\[
+A_\alpha=\sum_{r\ge1}(-1)^rq^{r(r-1)/2}\,\frac{q^{-jr}(1+q^{\alpha r})}{1+q^r}\cdot\frac{a_r}{1-q^r}
+=-\sum_{r\ge1}(-1)^rq^{r(r-1)/2-jr+(k+1)r^2-r}\,(1+q^{\alpha r})\,\sigma_r^{-},
+\]
+and $r(r-1)/2-jr+(k+1)r^2-r=pr^2/2-\alpha r/2$. In the same way, by Lemma \ref{lem:transfer} (ii) and \eqref{eq:W2},
+\begin{align*}
+B_\alpha&=(1-q)\sum_{r\ge0}(-1)^rq^{r(r+1)/2}\,\frac{q^{(1-m)r}(1-q^{m(2r+1)})}{1-q^{2r+1}}\,a'_r\\
+&=\sum_{r\ge0}(-1)^rq^{r(r+1)/2+(1-m)r+(k+1)r^2+kr}\,(1-q^{m(2r+1)})\,\sigma_r,
+\end{align*}
+and $r(r+1)/2+(1-m)r+(k+1)r^2+kr=pr^2/2+(p/2-m)r=pr^2/2+\alpha r/2$.
+\end{proof}
+
+For $\alpha=1$ and $\alpha=2k+1$ these are the formulas for $F_3$ and $F_1$ in \cite[Proposition 3.2]{BLR}.
+
+\subsection{From the Hecke-type forms to the cone}
+
+\begin{proof}[Proof of Theorem \ref{thm:A}]
+For $(n,\nu)\in\Z^2$ put $E(n,\nu)=pn^2/2+\alpha n/2-(p'\nu^2+\beta\nu)/2$; this is the exponent $X^2/(8p)-Y^2/(8p')-c$ of \eqref{eq:Np}. Let $a=\alpha/(2p)$ and $b=\beta/(2p')$, so $0<a,b<\frac12$, and let
+\[
+\mathcal C=\{(n,\nu):\ |n+a|>|\nu+b|\}
+\]
+be the set of summation of \eqref{eq:Np}. Row by row,
+\begin{equation}\label{eq:cone}
+\mathcal C\cap\{n\}\times\Z=\begin{cases}
+\{-n\le\nu\le n-1\}\ \cup\ \{\nu=n\text{ if }b<a\},&n\ge0,\\
+\{1-|n|\le\nu\le |n|-1\}\ \cup\ \{\nu=n\text{ if }a<b\},&n\le-1.
+\end{cases}
+\end{equation}
+(For $n\ge0$ and $\nu\ge0$ the condition is $\nu-n<a-b$, and $-\frac12<a-b<\frac12$; for $\nu<0$ it is $-\nu-n<a+b$, and $0<a+b<1$. For $n=-|n|\le-1$ and $\nu\ge0$ it is $\nu-|n|<-a-b$; for $\nu<0$ it is $-\nu-|n|<b-a$.) Moreover $a\ne b$: if $\alpha>\beta$ then $\alpha p'-\beta p=(\alpha-\beta)p'-2\beta\ge2p'-2\beta>0$, so $b<a$; if $\alpha\le\beta$ then $\alpha p'\le\beta p'<\beta p$, so $a<b$. On the diagonal the sign $(-1)^{n+\nu}$ is $+1$ and, with $d=(\alpha-\beta)/2$,
+\begin{equation}\label{eq:diag}
+E(n,n)=n^2+dn.
+\end{equation}
+
+\emph{The series $A_\alpha$.} In \eqref{eq:heckeA} the term without $q^{\alpha n}$ has the exponent $E(-n,\nu)$ and the term with $q^{\alpha n}$ the exponent $E(n,\nu)$; the sign $(-1)^{n+\nu}$ is the same at $(n,\nu)$ and $(-n,\nu)$. So
+\[
+A_\alpha=-\sum_{(n,\nu)\in\mathcal D}(-1)^{n+\nu}q^{E(n,\nu)},\qquad \mathcal D=\{(n,\nu):\ n\ne0,\ -|n|\le\nu\le|n|-1\}.
+\]
+By \eqref{eq:cone}: if $a<b$ then $\mathcal D=\mathcal C$, so $A_\alpha=-\Np_{(\alpha,\beta)}$; here $d\le0$ and the sum in the theorem is empty. If $b<a$ then $\mathcal C\setminus\mathcal D=\{(n,n):n\ge0\}$ and $\mathcal D\setminus\mathcal C=\{(-i,-i):i\ge1\}$, so by \eqref{eq:diag}
+\[
+A_\alpha=-\Np_{(\alpha,\beta)}+\sum_{n\ge0}q^{n^2+dn}-\sum_{i\ge1}q^{i^2-di}=-\Np_{(\alpha,\beta)}-\sum_{i=1}^{d-1}q^{-i(d-i)},
+\]
+because $d\ge1$ and the terms with $i\ge d$ of the second sum are those of the first ($i=n+d$).
+
+\emph{The series $B_\alpha$.} In \eqref{eq:heckeB}, $E(n,\nu)+m(2n+1)=E(-n-1,\nu)$, because $p-\alpha=2m$, and the sign at $(-n-1,\nu)$ is $-(-1)^{n+\nu}$. So
+\[
+B_\alpha=\sum_{(n,\nu)\in\mathcal D'}(-1)^{n+\nu}q^{E(n,\nu)},\qquad \mathcal D'=\{n\ge0,\ |\nu|\le n\}\cup\{n\le-1,\ |\nu|\le|n|-1\}.
+\]
+By \eqref{eq:cone}: if $b<a$ then $\mathcal D'=\mathcal C$, so $B_\alpha=\Np_{(\alpha,\beta)}$; here $e=-d<0$ and the sum in the theorem is empty. If $a<b$ then $\mathcal D'\setminus\mathcal C=\{(n,n):n\ge0\}$ and $\mathcal C\setminus\mathcal D'=\{(-i,-i):i\ge1\}$, so with $e=-d\ge0$
+\[
+B_\alpha=\Np_{(\alpha,\beta)}+\sum_{n\ge0}q^{n^2-en}-\sum_{i\ge1}q^{i^2+ei}=\Np_{(\alpha,\beta)}+\sum_{i=0}^{e}q^{-i(e-i)},
+\]
+because the terms with $n\ge e+1$ of the first sum are those of the second ($n=i+e$).
+\end{proof}
+
+\begin{remark}\label{rem:second}
+\textup{(a)} $A_\alpha+B_\alpha$ is a Laurent polynomial in $q$. For $\alpha=2k+1$, where $d=\ell$, this gives a second series for $F_1$, with the polynomials $H_n(k,\ell;1;q)$:
+\[
+F_1(k,\ell;q)=-A_{2k+1}(k,\ell;q)-\sum_{i=1}^{\ell-1}q^{-i(\ell-i)}.
+\]
+\textup{(b)} The first cases beyond \cite{BLR} are
+\begin{align*}
+A_3&=\sum_{n\ge1}(-1)^nq^{n(n-1)/2}(q)_{n-1}H_n(k,\ell;1;q),\\
+B_{2k-1}&=\sum_{n\ge0}(-1)^n(q)_n\bigl(q^{n(n+1)/2}+q^{n(n-1)/2}\bigr)H_n(k,\ell;0;q):
+\end{align*}
+the series of $F_3$ with the factor $q^n$ removed, and the series of $F_1$ plus the same series with $q^{-n}$ inserted. No single insertion of a power $q^{in}$ into the series of $F_1$ gives a component; the components are sums of such insertions.
+
+\textup{(c)} For $|q|<1$ all series of this section converge absolutely and the identities hold as identities of analytic functions.
+\end{remark}
+
+\todo{Sections 4 to 10 are to be written (stages 3 to 6 of the plan in the README of this folder).}
 
 \begin{thebibliography}{99}
 \bibitem{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
 \bibitem{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, Int. Math. Res. Not. IMRN 2018, no. 18, 5537--5561; arXiv:1603.01783.
 \bibitem{Co} H. Cohen, $q$-identities for Maass waveforms, Invent. Math. 91 (1988), 409--422.
+\bibitem{GR} G. Gasper, M. Rahman, Basic hypergeometric series, 2nd ed., Cambridge University Press, 2004.
+\bibitem{HL} K. Hikami, J. Lovejoy, Torus knots and quantum modular forms, Res. Math. Sci. 2 (2015), Art. 2.
 \bibitem{K1} M. Klingemann, The negative coefficients of two $q$-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, Hexagon 2612.04997 (2026), \url{https://hexagonmath.org/2612.04997v1}.
 \bibitem{KRW} M. Krauel, L. Rolen, M. Woodbury, On a relation between certain $q$-hypergeometric series and Maass waveforms, Proc. Amer. Math. Soc. 145 (2017), 543--557; arXiv:1512.04452.
+\bibitem{Lo} J. Lovejoy, Bailey pairs and indefinite quadratic forms, J. Math. Anal. Appl. 410 (2014), 1002--1013.
 \bibitem{LNR} Y. Li, H. T. Ngo, R. C. Rhoades, Renormalization and quantum modular forms, Part I: Maass wave forms, arXiv:1311.3043.
 \bibitem{Zw} S. Zwegers, Mock Maass theta functions, Q. J. Math. 63 (2012), 753--770.
 \end{thebibliography}
