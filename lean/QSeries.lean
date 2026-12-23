@@ -56,6 +56,7 @@ public import QSeries.Modular.ThetaQuotient
 public import QSeries.Modular.ThetaBounds
 public import QSeries.Modular.ThetaCusp
 public import QSeries.Modular.EtaTransform
+public import QSeries.Analytic.Recurrence
 
 /-!
 # QSeries

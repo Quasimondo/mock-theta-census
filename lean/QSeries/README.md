@@ -192,6 +192,9 @@ RogersRamanujan, never `MockTheta`.
 - `LaurentEval.lean`: evaluation of formal series at a complex `Q`: `LEv f Q v B` says that
   `f ∈ 𝕜⸨X⸩` has no negative terms and `Σ coeff_k f·Q^k = v` converges absolutely (norm sum
   `≤ B`); closed under sums, Cauchy products, powers and `X`-adic sums with summable bounds.
+- `Recurrence.lean`: second-order recurrences `Y_i − Y_{i+1} + c_iY_{i+2} = 0` on `ℤ` with all
+  `c_i ≠ 0`: uniqueness from two values, the Casoratian step `c_iW_{i+1} = W_i`, two solutions with
+  `W₀ ≠ 0` span all solutions; boundedness of real sequences with summable perturbations.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
