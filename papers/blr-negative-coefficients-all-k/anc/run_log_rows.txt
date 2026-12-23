@@ -1,0 +1,13 @@
+python3 verify_rows.py 3 40
+PASS  1. Lemma 6.1: sums of the finitized characters, k <= 3, below Q^40  (14)
+PASS  2. Lemma 6.2: the polynomials V, the rows k and k + 1, the order of V_kappa(1, rho), k <= 4, kappa <= 8  (849)
+PASS  3. Theorem 2.2 as quoted: the lattice values are constant terms, kappa <= 6, below Q^40  (7)
+PASS  4. Lemma 6.4: moments of the V against Theta are the coefficients of G, k <= 3, |N| <= 12, below Q^40  (950)
+PASS  5. Lemma 6.5: the product of two theta series, k <= 3, |d| <= 14, below Q^40  (928)
+PASS  6. Lemma 6.7: the folding, k <= 3, below Q^40  (20)
+PASS  7. Theorem 6.8: the rows against the cone sums, k <= 3, below Q^40  (20)
+PASS  8. Proposition 6.3 with Theorem 2.6: the collapsed sums of every component, k <= 3, below Q^16  (36)
+failures: 0
+real	1m9.181s
+user	1m8.898s
+sys	0m0.116s

@@ -150,7 +150,7 @@ For $k=1$,
 \[
 \Nm_{(3,1)}(Q)=-u_0,\qquad \Nm_{(1,1)}(Q)=-Q^{-1}u_{-1},
 \]
-and for every $\kappa\ge0$, with the notation of Section 6,
+and for every $\kappa\ge0$, with the notation of Section \ref{sec:rows},
 \[
 u_{-\kappa}=-\tfrac12\,Q^{\kappa/2}\,\CT\bigl[\Theta(z)\,E(z)\,H_\kappa(z)\,L(Q^{1/2}z)\bigr].
 \]
@@ -256,7 +256,7 @@ For $r\ge2$ the terms of $T_r$ grow like $q^{-(r-1)n}$, and $T_r$ is not a serie
 \end{proposition}
 
 \subsection{Plan of the paper}
-Section \ref{sec:pos}: Theorem \ref{thm:A}. Section \ref{sec:rule}: the lattice values and Proposition \ref{prop:summable}. Section \ref{sec:collapse}: the collapse. Section 6: the moments, orthogonality, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
+Section \ref{sec:pos}: Theorem \ref{thm:A}. Section \ref{sec:rule}: the lattice values and Proposition \ref{prop:summable}. Section \ref{sec:collapse}: the collapse. Section \ref{sec:rows}: the matrix of the collapse, the moments, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
 
 \section{The positive coefficients: proof of Theorem \ref{thm:A}}\label{sec:pos}
 
@@ -574,7 +574,7 @@ For integers $r,s$ and $L\ge0$ with $L\equiv r-s\pmod 2$ let
 \begin{equation}\label{eq:X}
 \begin{split}X_L(r,s)=\sum_{j\in\Z}\Bigl\{&Q^{j(k(k+1)j+(k+1)r-ks)}\qbin{L}{\frac{L-r+s}2-(k+1)j}\\&-Q^{(kj+r)((k+1)j+s)}\qbin{L}{\frac{L-r-s}2-(k+1)j}\Bigr\},\end{split}
 \end{equation}
-a Laurent polynomial in $Q$, and let $\widetilde X_L(r,s)$ be $X_L(r,s)$ with $Q$ replaced by $1/Q$. For $1\le r\le k-1$ and $1\le s\le k$ these are the finitized characters of $M(k,k+1)$ of \cite{ABF}; we need $r=k$ as well.
+a Laurent polynomial in $Q$; for $L\not\equiv r-s\pmod 2$ we put $X_L(r,s)=0$. Let $\widetilde X_L(r,s)$ be $X_L(r,s)$ with $Q$ replaced by $1/Q$. For $1\le r\le k-1$ and $1\le s\le k$ these are the finitized characters of $M(k,k+1)$ of \cite{ABF}; we need $r=k$ as well.
 
 \begin{lemma}\label{lem:Xrec}
 For all integers $r$, all $1\le s\le k$ and $L\ge1$ with $L\equiv r-s\pmod2$,
@@ -738,7 +738,313 @@ and $(\ell-\rho)(\ell-\rho+1)-(\rho-k)(\rho-k+1)=\ell^2-2\ell\rho+\ell+2(k-1)\rh
 \todo{Before submission: compare the two statements of this remark once more with the page images of \cite{Wa}, \cite{BP1}, \cite{BP2} (they are Lemmas P366 to P368 of addendum v271 of the project, checked there numerically); \cite{AKP} and \cite{GIS} are cited from \cite{BP1} and have not been read.}
 \end{remark}
 
-\todo{Sections 6 to 10 are to be written (stages 4 to 6 of the plan in the README of this folder).}
+\section{The matrix of the collapse, the moments, and the folding}\label{sec:rows}
+
+In this section we sum the bilinear forms of Proposition \ref{prop:collapse} over $s$, which gives a $k\times k$ matrix $C$ that is the same for all components and both families (Proposition \ref{prop:matrix}), and we evaluate the sums over the lattice values that remain in the three cases $F_1=B_{2k+1}$, $A_3$ and $F_3=A_1$ (Theorem \ref{thm:rows}, Corollary \ref{cor:three}). The other components need the weights and are the subject of Section 7.
+
+\subsection{Notation}
+Let $s=Q^{1/2}$ and $K=k+1$, so that $p'=2K-1$ and $p=2K+1$. Series are in $\Q((s))$. Let $\mathcal R=\Q[z,z^{-1}][[s]]$, and write $\CT$ for the constant term in $z$ and $[z^d]f$ for the coefficient of $z^d$. As in \cite{K1} let, in $\mathcal R$,
+\begin{gather*}
+\Theta(z)=\Qi\,(z^2)_\infty\,(z^{-2})_\infty,\qquad E(z)=\frac{1}{(sz)_\infty\,(s/z)_\infty},\qquad H_\kappa(z)=\sum_{m=0}^{\kappa}\qbin{\kappa}{m}z^{\kappa-2m},\\
+L(x)=\sum_{a,b\ge0}Q^{ab}x^{a+b+1}=\sum_{n\ge1}\gamma_nx^n,\qquad\gamma_n=\sum_{b=0}^{n-1}Q^{b(n-1-b)} .
+\end{gather*}
+With these the second statement of Theorem \ref{thm:B} reads
+\[
+u_{-\kappa}=-\tfrac12\,s^{\kappa}\,\CT\bigl[\Theta(z)\,E(z)\,H_\kappa(z)\,L(sz)\bigr]\qquad(\kappa\ge0).
+\]
+For integers $\rho,\sigma$ with $1\le\rho\le k$, $1\le\sigma\le2k$, and for $1\le\ell,\rho\le k$, let
+\begin{gather*}
+N(\rho,\sigma)=\sum_{n\in\Z}\Bigl(Q^{n(Kp'n+p'\rho-K\sigma)}-Q^{(Kn+\rho)(p'n+\sigma)}\Bigr),\\
+C_{\ell,\rho}=(-1)^{\ell-\rho}\,Q^{((\ell-\rho)^2+\ell-1)/2}\,\frac{N(\rho,2\ell)}{\Qi}.
+\end{gather*}
+All exponents in $N(\rho,\sigma)$ are non-negative, because $|p'\rho-K\sigma|<Kp'$; so $N(\rho,\sigma)\in\Z[[Q]]$ and $C_{\ell,\rho}\in\Z[[s]]$. (The $N(\rho,\sigma)$ are the numerators of the characters of the minimal model $M(k+1,2k+1)$; we do not use this.)
+
+\subsection{The sum over $s$}
+
+\begin{lemma}\label{lem:durfee}
+For $1\le r,s\le k$,
+\[
+\sum_{\substack{L\ge0\\ L\equiv r-s\ (2)}}Q^{L^2/4}\,\frac{X_L(r,s)}{(Q)_L}=Q^{(r-s)^2/4}\,\frac{N(s,2r)}{\Qi}.
+\]
+\end{lemma}
+
+\begin{proof}
+For every integer $t$,
+\begin{equation}\label{eq:durfee}
+\sum_{\substack{L\ge|t|\\ L\equiv t\ (2)}}\frac{Q^{L^2/4}}{(Q)_L}\qbin{L}{\frac{L+t}2}=\frac{Q^{t^2/4}}{\Qi}.
+\end{equation}
+Indeed with $a=(L-|t|)/2$ the term is $Q^{t^2/4}\,Q^{a(a+|t|)}/((Q)_a(Q)_{a+|t|})$, and $\sum_{a\ge0}Q^{a(a+|t|)}/((Q)_a(Q)_{a+|t|})=1/\Qi$ by Durfee rectangles: a partition $\lambda$ has a largest $a\ge0$ with $\lambda_a\ge a+|t|$; removing the rectangle with $a$ rows and $a+|t|$ columns leaves a partition with at most $a$ parts to its right and a partition with parts at most $a+|t|$ below it.
+
+In \eqref{eq:X} all exponents of $Q$ are non-negative for $1\le r,s\le k$ (because $|Kr-ks|<kK$), so the terms of the left side of the lemma, indexed by $L$, $j$ and the two sums of \eqref{eq:X}, have order at least $L^2/4$, and for every $L$ only finitely many are not zero: the family is summable. Sum over $L$ first, by \eqref{eq:durfee}. In the first sum of \eqref{eq:X} the binomial is $\qbin{L}{(L+t)/2}$ with $t=s-r-2Kj$, and
+\[
+j(kKj+Kr-ks)+\tfrac14(r-s+2Kj)^2=\tfrac14(r-s)^2+Kp'j^2+(2Kr-p's)j .
+\]
+In the second sum $t=-s-r-2Kj$, and
+\begin{align*}
+(kj+r)(Kj+s)+\tfrac14(r+s+2Kj)^2&=\tfrac14(r-s)^2+Kp'j^2+(2Kr+p's)j+2rs\\
+&=\tfrac14(r-s)^2+(Kj+s)(p'j+2r).
+\end{align*}
+With $n=-j$ in the first case and $n=j$ in the second these are $\frac14(r-s)^2$ plus the exponents of $N(s,2r)$.
+\end{proof}
+
+For integers $r$ and $\kappa\ge0$ and $1\le\rho\le k$ let
+\[
+V_\kappa(r,\rho)=Q^{(\kappa^2-(\rho-r)^2)/4}\,\widetilde X_\kappa(r,\rho)\quad\text{if }\kappa\equiv r-\rho\pmod2,\qquad V_\kappa(r,\rho)=0\quad\text{otherwise.}
+\]
+
+\begin{lemma}\label{lem:V}
+\begin{itemize}
+\item[(i)] $V_\kappa(r,\rho)=\sum_{j\in\Z}\Bigl(Q^{Kj^2-\rho j}\qbin{\kappa}{\frac{\kappa-r+\rho}2-Kj}-Q^{Kj^2+\rho j}\qbin{\kappa}{\frac{\kappa-r-\rho}2-Kj}\Bigr)$; it is a polynomial in $Q$ with integer coefficients.
+\item[(ii)] $V_\kappa(k,\rho)=s^{\,k-\rho-\kappa}\,V_\kappa(1,k+1-\rho)$.
+\item[(iii)] $V_0(k+1,\rho)=0$, and $V_\kappa(k+1,\rho)=s^{\,k+1-\rho-\kappa}\,(1-Q^\kappa)\,V_{\kappa-1}(1,k+1-\rho)$ for $\kappa\ge1$.
+\item[(iv)] The order of $V_\kappa(1,\rho)$ in $Q$ is at least $(\kappa-\rho+1)/4$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) At $1/Q$ the binomial $\qbin\kappa m$ becomes $Q^{-m(\kappa-m)}\qbin\kappa m$, and $m(\kappa-m)=(\kappa^2-t^2)/4$ for $m=(\kappa+t)/2$. In the first sum of $\widetilde X_\kappa(r,\rho)$ the term $j$ has $t=\rho-r-2Kj$, and its exponent, with the factor in front, is
+\[
+\tfrac14\bigl(t^2-(\rho-r)^2\bigr)-j(kKj+Kr-k\rho)=K^2j^2-Kj(\rho-r)-kKj^2-Kjr+kj\rho=Kj^2-\rho j .
+\]
+In the second sum $t=-\rho-r-2Kj$, $\frac14(t^2-(\rho-r)^2)=r\rho+Kj(\rho+r)+K^2j^2$, and subtracting $(kj+r)(Kj+\rho)$ leaves $Kj^2+\rho j$. For $1\le\rho\le k$ both exponents are non-negative.
+
+(ii), (iii) From \eqref{eq:X}, for all integers $r,s$:
+\begin{equation}\label{eq:Xsym}
+X_L(-r,-s)=X_L(r,s),\qquad X_L(r,-s)=-Q^{-rs}\,X_L(r,s).
+\end{equation}
+For the first, replace $j$ by $-j$ and use $\qbin Lm=\qbin L{L-m}$. For the second, $(kj+r)(Kj+s)=j(kKj+Kr+ks)+rs$, so the second term of $X_L(r,s)$ is $Q^{rs}$ times the first term of $X_L(r,-s)$, and the second term of $X_L(r,-s)$ is $Q^{-rs}$ times the first term of $X_L(r,s)$. Now let $1\le s\le k$. By Lemma \ref{lem:Xrec} with $r=1$ and with $r=k$, for $L\ge1$,
+\begin{align*}
+X_L(1,s)&=X_{L-1}(k-1,k+1-s),\\
+X_L(k,s)&=Q^{(L-k+s)/2}X_{L-1}(k-1,s)=Q^{(L-k+s)/2}X_L(1,k+1-s),
+\end{align*}
+and $X_L(k,s)=Q^{(L-k+s)/2}X_L(1,k+1-s)$ holds for $L=0$ too (both sides are $\delta_{s,k}$). By Lemma \ref{lem:Xrec} with $r=k+1$, by \eqref{eq:Xsym} in the form $X_{L-1}(-1,t)=X_{L-1}(1,-t)=-Q^{-t}X_{L-1}(1,t)$ with $t=k+1-s$, and by the formula for $X_{L-1}(k,s)$,
+\begin{align*}
+X_L(k+1,s)&=X_{L-1}(-1,k+1-s)+Q^{(L-k-1+s)/2}X_{L-1}(k,s)\\
+&=-Q^{s-k-1}(1-Q^{L})\,X_{L-1}(1,k+1-s)\qquad(L\ge1),
+\end{align*}
+and $X_0(k+1,s)=0$, since in \eqref{eq:X} with $L=0$ a term is not zero only if $s\equiv\pm(k+1)\pmod{2K}$. Replacing $Q$ by $1/Q$ gives $\widetilde X_\kappa(k,\rho)=Q^{-(\kappa-k+\rho)/2}\widetilde X_\kappa(1,k+1-\rho)$ and $\widetilde X_\kappa(k+1,\rho)=Q^{k+1-\rho-\kappa}(1-Q^\kappa)\widetilde X_{\kappa-1}(1,k+1-\rho)$. The factors in the definition of $V$ are the same for $V_\kappa(k,\rho)$ and $V_\kappa(1,k+1-\rho)$, which gives (ii); for (iii) they differ by $Q$ to the power $\frac14(\kappa^2-(\rho-k-1)^2)-\frac14((\kappa-1)^2-(k-\rho)^2)=(\kappa-k+\rho-1)/2$.
+
+(iv) For $k=1$, $V_\kappa(1,1)=\delta_{\kappa,0}$ by Lemma \ref{lem:Xrec} ($X_L(1,1)=X_{L-1}(0,1)=0$ for $L\ge1$). Let $k\ge2$. By the form (B) of Lemma \ref{lem:Y}, $Q^{-(\rho-1)(\rho-2)/4}\widetilde X_\kappa(1,\rho)$ is a sum of powers $Q^{-\frac12\sum u}$ with $u$ running over a subset of $[1,\kappa-1]$, so its order is at least $-\kappa(\kappa-1)/4$, and $\frac14(\kappa^2-(\rho-1)^2)+\frac14(\rho-1)(\rho-2)-\frac14\kappa(\kappa-1)=\frac14(\kappa-\rho+1)$.
+\end{proof}
+
+For a Laurent polynomial $w$ in $x$ over $\Z[q,q^{-1}]$, with $w^\vee$ as in Section \ref{sec:rule}, for $1\le\rho\le k$ and an integer $r$ let
+\begin{align*}
+\mathfrak M_\rho[w]&=\sum_{\kappa\ge0}\frac{s^{-\kappa}\,V_\kappa(1,\rho)}{(Q)_\kappa}\;\Lambda\bigl[x^{-\kappa}w^\vee(x)\bigr],&
+\mathfrak M'_\rho[w]&=s^{-\rho}\sum_{\kappa\ge0}\frac{V_\kappa(1,k+1-\rho)}{(Q)_\kappa}\;\Lambda'\bigl[x^{1-\kappa}w^\vee(x)\bigr],\\
+\mathfrak N_{r,\rho}&=\sum_{\kappa\ge0}\frac{s^{-\kappa}\,V_\kappa(r,\rho)}{(Q)_\kappa}\;u_{-\kappa}.
+\end{align*}
+These sums converge in $\Q((s))$. By Lemma \ref{lem:lattice}, $u_t\in\frac12\Z[[Q]]$ for all $t$ and $u_{-\kappa}$ has order at least $\kappa$; so $\Lambda[x^{-\kappa}w^\vee]$ has order at least $\kappa-c_w$ and $\Lambda'[x^{1-\kappa}w^\vee]$ has order at least $-c_w$, with a constant $c_w$. Hence the terms of $\mathfrak M_\rho[w]$ and of $\mathfrak N_{r,\rho}$ have order at least $\kappa/2-c_w$, and those of $\mathfrak M'_\rho[w]$ have order at least $(\kappa-k)/4-c_w$ by Lemma \ref{lem:V} (iv).
+
+\begin{proposition}\label{prop:matrix}
+Let $k\ge2$. For every component $(\alpha,\beta)$, with $m=(p-\alpha)/2$,
+\[
+\Rl(B_\alpha)=\sum_{\rho=1}^{k}C_{\ell,\rho}\;\mathfrak M_\rho[\psi_m],\qquad
+\Rl(A_\alpha)=-s\sum_{\rho=1}^{k}C_{\ell,\rho}\;\mathfrak M'_\rho[\varphi_\alpha].
+\]
+Moreover $\mathfrak M_\rho[1]=\mathfrak N_{1,\rho}$, $\mathfrak M'_\rho[1]=s^{-k}\,\mathfrak N_{k,\rho}$ and $\mathfrak M'_\rho[x]=s^{-k-1}\,\mathfrak N_{k+1,\rho}$, so that
+\begin{gather*}
+\Rl(F_1(k,\ell))=\sum_\rho C_{\ell,\rho}\,\mathfrak N_{1,\rho},\qquad
+\Rl(A_3(k,\ell))=-s^{1-k}\sum_\rho C_{\ell,\rho}\,\mathfrak N_{k,\rho},\\
+\Rl(F_3(k,\ell))=-s^{-k}\sum_\rho C_{\ell,\rho}\,\mathfrak N_{k+1,\rho}.
+\end{gather*}
+\end{proposition}
+
+\begin{proof}
+By \eqref{eq:ruleB} and \eqref{eq:coll0}, and since $Q^{(\kappa^2-2\kappa)/4}\widetilde X_\kappa(1,\rho)=Q^{(\rho-1)^2/4}s^{-\kappa}V_\kappa(1,\rho)$, the rule of $B_\alpha$ is the sum over $s,\kappa\ge0$ and $1\le\rho\le k$ of
+\[
+(-1)^s\,\frac{Q^{s^2/4}X_s(\ell,\rho)}{(Q)_s}\;Q^{((\ell-1)(\ell+3-2\rho)+(\rho-1)^2)/4}\;\frac{s^{-\kappa}V_\kappa(1,\rho)}{(Q)_\kappa}\;\Lambda\bigl[x^{-\kappa}\psi_m^\vee(x)\bigr]
+\]
+(in the exponents and indices $s$ is the summation index, in $s^{-\kappa}$ it is $Q^{1/2}$). By Lemma \ref{lem:Y}, $Q^{(\ell-\rho)(\ell-\rho+1)/4}X_s(\ell,\rho)$ is a polynomial in $Q^{1/2}$, so the term has order at least $s^2/4+\kappa/2-c$ with a constant $c$: the family indexed by $(s,\kappa,\rho)$ is summable, and its sums over $\rho$ are the terms of \eqref{eq:ruleB}, which are a grouping of the summable family of Section \ref{sec:rule} (Remark \ref{rem:regroup}). So we may sum over $s$ first. The term vanishes unless $s\equiv\ell-\rho\pmod 2$, and by Lemma \ref{lem:durfee} with $(r,s)=(\ell,\rho)$,
+\[
+\sum_{s}(-1)^s\,\frac{Q^{s^2/4}X_s(\ell,\rho)}{(Q)_s}=(-1)^{\ell-\rho}\,Q^{(\ell-\rho)^2/4}\,\frac{N(\rho,2\ell)}{\Qi}.
+\]
+Since $(\ell-1)(\ell+3-2\rho)+(\rho-1)^2+(\ell-\rho)^2=2(\ell-\rho)^2+2(\ell-1)$, the coefficient of the sum over $\kappa$ is $C_{\ell,\rho}$. This is the first formula.
+
+For $A_\alpha$, by \eqref{eq:ruleA} and \eqref{eq:coll1} and $Q^{\kappa^2/4}\widetilde X_\kappa(1,k+1-\rho)=Q^{(k-\rho)^2/4}V_\kappa(1,k+1-\rho)$, the rule is minus the sum of
+\[
+(-1)^s\,\frac{Q^{s^2/4}X_s(\ell,\rho)}{(Q)_s}\;Q^{(\ell^2+2\ell-2\ell\rho+2(k-1)\rho-k^2+(k-\rho)^2)/4}\;\frac{V_\kappa(1,k+1-\rho)}{(Q)_\kappa}\;\Lambda'\bigl[x^{1-\kappa}\varphi_\alpha^\vee(x)\bigr],
+\]
+a summable family by Lemma \ref{lem:V} (iv). The sum over $s$ is as before, and $\ell^2+2\ell-2\ell\rho+2(k-1)\rho-k^2+(k-\rho)^2+(\ell-\rho)^2=2(\ell-\rho)^2+2(\ell-1)+2(1-\rho)$. So the coefficient of $\sum_\kappa V_\kappa(1,k+1-\rho)\Lambda'[\,\cdot\,]/(Q)_\kappa$ is $-C_{\ell,\rho}\,s^{1-\rho}$, which is the second formula.
+
+The three special cases. $\Lambda[x^{-\kappa}]=u_{-\kappa}$ gives $\mathfrak M_\rho[1]=\mathfrak N_{1,\rho}$. Next $\Lambda'[x^{1-\kappa}]=Q^{-\kappa}u_{-\kappa}$, and by Lemma \ref{lem:V} (ii) $V_\kappa(1,k+1-\rho)=s^{\kappa+\rho-k}V_\kappa(k,\rho)$; so $\mathfrak M'_\rho[1]=s^{-k}\sum_\kappa s^{-\kappa}V_\kappa(k,\rho)u_{-\kappa}/(Q)_\kappa$. Finally $x^\vee=x^{-1}$ and $\Lambda'[x^{-\kappa}]=Q^{-\kappa-1}u_{-\kappa-1}$, and by Lemma \ref{lem:V} (iii) with $\kappa+1$ in place of $\kappa$, $V_\kappa(1,k+1-\rho)/(Q)_\kappa=s^{\kappa+1+\rho-k-1}\,V_{\kappa+1}(k+1,\rho)/(Q)_{\kappa+1}$; so
+\[
+\mathfrak M'_\rho[x]=s^{-k-1}\sum_{\kappa\ge0}\frac{s^{-(\kappa+1)}\,V_{\kappa+1}(k+1,\rho)}{(Q)_{\kappa+1}}\,u_{-\kappa-1}=s^{-k-1}\,\mathfrak N_{k+1,\rho},
+\]
+because $V_0(k+1,\rho)=0$. The last line of the proposition follows with $\psi_1=1$, $\varphi_3=1$, $\varphi_1=x$.
+\end{proof}
+
+\subsection{Moments}
+For integers $N$ and $\kappa\ge0$ let $\mu_{N,\kappa}=\CT[\Theta(z)\,z^N H_\kappa(z)]$, a polynomial in $Q$. For $1\le\rho\le k$ and an integer $r$ let, in $\mathcal R$,
+\[
+\vartheta_{\pm\rho}(z)=\sum_{j\in\Z}Q^{Kj^2\mp\rho j}\,z^{\pm\rho-2Kj},\qquad G_{r,\rho}(z)=(z^{-r}-z^{r})\bigl(\vartheta_\rho(z)-\vartheta_{-\rho}(z)\bigr).
+\]
+
+\begin{lemma}\label{lem:moments}
+\begin{itemize}
+\item[(i)] \textup{(\cite[Lemma 4.1]{K1})} $\mu_{N,\kappa}=0$ unless $N\equiv\kappa\pmod2$ and $|N|\ge\kappa$; $\mu_{\pm\kappa,\kappa}=(Q)_\kappa$ for $\kappa\ge1$ and $\mu_{0,0}=2$; and $\mu_{-N,\kappa}=\mu_{N,\kappa}$.
+\item[(ii)] For every integer $N$, $z^N+z^{-N}=\sum_{\kappa\ge0}\mu_{N,\kappa}\,H_\kappa(z)/(Q)_\kappa$, a finite sum.
+\item[(iii)] For all integers $N$ and $r$ and $1\le\rho\le k$: $\sum_{\kappa\ge0}V_\kappa(r,\rho)\,\mu_{N,\kappa}/(Q)_\kappa=[z^N]\,G_{r,\rho}(z)$, a finite sum; and $G_{r,\rho}(1/z)=G_{r,\rho}(z)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) In \cite[Lemma 4.1 (ii), (iii)]{K1}, $\CT[\Theta H_\kappa z^{\kappa+2j}]$ is computed for all $j$: it is $0$ for $-\kappa<j<0$, it is $(Q)_\kappa$ for $j=0$, $\kappa\ge1$, and $2$ for $j=\kappa=0$, and $\CT[\Theta H_\kappa z^N]=0$ for $N\not\equiv\kappa$. The symmetry holds because $\Theta$ and $H_\kappa$ are invariant under $z\to1/z$.
+
+(ii) By (i), $\CT[\Theta H_\kappa H_\lambda]=0$ for $\kappa\ne\lambda$, since the polynomial with the smaller index has only exponents of absolute value below the larger index; and $\CT[\Theta H_\kappa^2]=\CT[\Theta H_\kappa(z^\kappa+z^{-\kappa})]=2(Q)_\kappa$ for $\kappa\ge1$, $\CT[\Theta H_0^2]=2$. Let $N\ge0$. Since $H_\kappa=z^\kappa+z^{-\kappa}+{}$(terms of smaller exponents) for $\kappa\ge1$ and $H_0=1$, the symmetric Laurent polynomial $z^N+z^{-N}$ is a combination $\sum_{\kappa\le N}a_\kappa H_\kappa$. Pairing with $\Theta H_\lambda$ gives $2\mu_{N,\lambda}=2a_\lambda(Q)_\lambda$. For $N<0$ use $\mu_{-N,\kappa}=\mu_{N,\kappa}$.
+
+(iii) Taking the coefficient of $z^t$ in (ii): $\sum_\kappa\qbin{\kappa}{(\kappa+t)/2}\mu_{N,\kappa}/(Q)_\kappa=\delta_{t,N}+\delta_{t,-N}$ for all integers $t$ (the binomial is $0$ if $\kappa\not\equiv t$). For a given $N$ only $\kappa\le|N|$ contribute, and each $V_\kappa$ is a finite sum over $j$. By Lemma \ref{lem:V} (i), with $t_1=\rho-r-2Kj$ and $t_2=-\rho-r-2Kj$ (and $\qbin\kappa m=\qbin\kappa{\kappa-m}$),
+\[
+\sum_\kappa\frac{V_\kappa(r,\rho)\,\mu_{N,\kappa}}{(Q)_\kappa}=\sum_j\Bigl(Q^{Kj^2-\rho j}(\delta_{t_1,N}+\delta_{t_1,-N})-Q^{Kj^2+\rho j}(\delta_{t_2,N}+\delta_{t_2,-N})\Bigr),
+\]
+which is the coefficient of $z^N$ in
+\begin{multline*}
+\sum_j\Bigl(Q^{Kj^2-\rho j}(z^{t_1}+z^{-t_1})-Q^{Kj^2+\rho j}(z^{t_2}+z^{-t_2})\Bigr)\\
+=z^{-r}\vartheta_\rho(z)+z^{r}\vartheta_\rho(1/z)-z^{-r}\vartheta_{-\rho}(z)-z^{r}\vartheta_{-\rho}(1/z).
+\end{multline*}
+With $j\to-j$, $\vartheta_\rho(1/z)=\vartheta_{-\rho}(z)$. So this is $G_{r,\rho}(z)$, and it is invariant under $z\to1/z$.
+\end{proof}
+
+\subsection{A product of two theta series}
+Let $1\le\ell\le k$ and $\beta=p'-2\ell$. For an integer $m$ let
+\[
+b_\beta(m)=\begin{cases}(-1)^{\lfloor m/p'\rfloor}\,Q^{\,m(m+2)/(2p')+((p'-2)^2-\beta^2)/(8p')}&\text{if }m+1\equiv\pm\ell\pmod{p'},\\0&\text{otherwise,}\end{cases}
+\]
+and let $B_\beta(z)=\sum_{m\in\Z}b_\beta(m)\,z^{-m}$ and $J(z)=\sum_{n\in\Z}(-1)^nQ^{n^2/2}z^n$. By the Jacobi triple product identity $\sum_n(-1)^nQ^{n(n-1)/2}x^n=\Qi(x)_\infty(Q/x)_\infty$ at $x=sz$,
+\begin{equation}\label{eq:J}
+J(z)=\Qi\,(sz)_\infty\,(s/z)_\infty=\Qi/E(z).
+\end{equation}
+
+\begin{lemma}\label{lem:theta2}
+The exponents of $Q$ in $B_\beta$ are non-negative half-integers, each occurring finitely often, so $B_\beta\in\mathcal R$; and
+\[
+\sum_{\rho=1}^{k}(-1)^{\ell-\rho}\,Q^{((\ell-\rho)^2+\ell-1)/2}\,N(\rho,2\ell)\,\bigl(\vartheta_\rho(z)-\vartheta_{-\rho}(z)\bigr)=-z^{-1}\,J(z)\,B_\beta(z).
+\]
+Hence for every integer $r$
+\[
+E(z)\sum_{\rho=1}^{k}C_{\ell,\rho}\,G_{r,\rho}(z)=(z^{r-1}-z^{-r-1})\,B_\beta(z).
+\]
+\end{lemma}
+
+\begin{proof}
+In this proof exponents of $Q$ are in $\frac1{4Kp'}\Z$, and $S(c)=\sum_{t\in\Z}Q^{(2Kp't+c)^2/(4Kp')}$ for an integer $c$; $S(-c)=S(c)=S(c+2Kp')$.
+
+\emph{The series $B_\beta$.} Put $M=m+1$. Then $b_\beta(m)\ne0$ exactly for $M=p't+\varepsilon\ell$ with $t\in\Z$, $\varepsilon=\pm1$, and then
+\[
+b_\beta(m)=\varepsilon\,(-1)^t\,Q^{(M^2-\ell^2)/(2p')+(\ell-1)/2}.
+\]
+Indeed $m(m+2)=M^2-1$ and $((p'-2)^2-(p'-2\ell)^2)/(8p')=(\ell-1)/2+(1-\ell^2)/(2p')$; for $M=p't+\ell$, $\lfloor m/p'\rfloor=t$, and for $M=p't-\ell$, $m=p'(t-1)+(p'-\ell-1)$ and $\lfloor m/p'\rfloor=t-1$. The exponent is $t(p't+2\varepsilon\ell)/2+(\ell-1)/2$, a non-negative half-integer because $2\ell<p'$.
+
+\emph{The right side.} The coefficient of $z^d$ in $-z^{-1}J(z)B_\beta(z)$ is the sum over $n-M=d$ of $-(-1)^nQ^{n^2/2}b_\beta(M-1)$. For $n=d+M$,
+\[
+\frac{n^2}2+\frac{M^2}{2p'}=\frac{d^2}{4K}+\frac{(p'd+2KM)^2}{4Kp'},\qquad(-1)^{n+t}=(-1)^{d+(p'+1)t+\varepsilon\ell}=(-1)^{d+\ell},
+\]
+and $p'd+2KM=2Kp't+(p'd+2K\varepsilon\ell)$. So the coefficient is
+\[
+R_d=-(-1)^{d+\ell}\,Q^{(\ell-1)/2-\ell^2/(2p')+d^2/(4K)}\,\bigl(S(p'd+2K\ell)-S(p'd-2K\ell)\bigr).
+\]
+
+\emph{The left side.} Completing the squares, $N(\rho,2\ell)=Q^{-(p'\rho-2K\ell)^2/(4Kp')}\bigl(S(p'\rho-2K\ell)-S(p'\rho+2K\ell)\bigr)$. The exponents of $z$ in $\vartheta_\rho$ are $d=\rho-2Kj$ and in $\vartheta_{-\rho}$ they are $d=-\rho-2Kj$; for $1\le\rho\le k$ these are all residues modulo $2K$ except $0$ and $K$, each $d$ once.
+
+\emph{Comparison.} For $d=\rho-2Kj$: $S(p'd\pm2K\ell)=S(p'\rho\pm2K\ell)$, so $R_d=(-1)^{\rho+\ell}Q^{e}N(\rho,2\ell)$ with
+\[
+e=\frac{\ell-1}2-\frac{\ell^2}{2p'}+\frac{(\rho-2Kj)^2}{4K}+\frac{(p'\rho-2K\ell)^2}{4Kp'}=\frac{\ell-1}2+\frac{(\ell-\rho)^2}2+Kj^2-\rho j
+\]
+(the terms in $\rho^2$: $1/(4K)+p'/(4K)=1/2$; the terms in $\ell^2$: $-1/(2p')+K/p'=1/2$). This is the coefficient of $z^d$ on the left. For $d=-\rho-2Kj$: $S(p'd+2K\ell)=S(p'\rho-2K\ell)$ and $S(p'd-2K\ell)=S(p'\rho+2K\ell)$, so $R_d=-(-1)^{\rho+\ell}Q^{e'}N(\rho,2\ell)$ with $e'=\frac12(\ell-1)+\frac12(\ell-\rho)^2+Kj^2+\rho j$, again the left side. For $d\equiv0\pmod{2K}$: $p'd\equiv0\pmod{2Kp'}$ and $S(2K\ell)-S(-2K\ell)=0$. For $d\equiv K\pmod{2K}$: $p'd\equiv Kp'\pmod{2Kp'}$ and $S(Kp'+2K\ell)=S(-Kp'-2K\ell)=S(Kp'-2K\ell)$, so $R_d=0$.
+
+\emph{The consequence.} Divide by $\Qi$, multiply by $E(z)(z^{-r}-z^{r})$ and use \eqref{eq:J}; $-z^{-1}(z^{-r}-z^{r})=z^{r-1}-z^{-r-1}$.
+\end{proof}
+
+In the coordinates $(d,c)=(n-M,\,p'n+M)$ the form $n^2/2+M^2/(2p')$ is $d^2/(4K)+c^2/(4Kp')$: the first part is the exponent of the series $\vartheta_{\pm\rho}$, the second that of the numerators $N(\rho,2\ell)$. No identity between characters is used.
+
+\subsection{The rows as double sums}
+
+\begin{lemma}\label{lem:double}
+Let $k\ge1$, $r$ an integer, $1\le\rho\le k$ and $1\le\ell\le k$. In all double sums $n=a+b+1$.
+\begin{itemize}
+\item[(i)] $\mathfrak N_{r,\rho}=-\frac12\sum_{n\ge1}\gamma_n\,s^n\,\CT\bigl[z^n\,E(z)\,G_{r,\rho}(z)\bigr]$.
+\item[(ii)] For every integer $n$: $\sum_\rho C_{\ell,\rho}\,\CT[z^nE(z)G_{r,\rho}(z)]=b_\beta(n+r-1)-b_\beta(n-r-1)$.
+\item[(iii)] $\sum_\rho C_{\ell,\rho}\,\mathfrak N_{r,\rho}=-\frac12\sum_{a,b\ge0}Q^{ab+n/2}\bigl(b_\beta(n+r-1)-b_\beta(n-r-1)\bigr)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) Write $E(z)=\sum_iE_iz^i$; $E_i=\sum_{a-b=i}s^{a+b}/((Q)_a(Q)_b)$ has order at least $|i|/2$ in $Q$. By Theorem \ref{thm:B},
+\[
+s^{-\kappa}u_{-\kappa}=-\tfrac12\,\CT\bigl[\Theta\,E\,H_\kappa\,L(sz)\bigr]=-\tfrac12\sum_{n\ge1}\sum_{i\in\Z}\gamma_n\,s^n\,E_i\,\mu_{n+i,\kappa},
+\]
+and $\mu_{n+i,\kappa}=0$ unless $\kappa\le|n+i|\le n+|i|$. So the family $V_\kappa(r,\rho)\,\gamma_ns^n\,E_i\,\mu_{n+i,\kappa}/(Q)_\kappa$, indexed by $(\kappa,n,i)$, has orders at least $(n+|i|)/2$ and finitely many members below any given order: it is summable, and its sum is $-2\,\mathfrak N_{r,\rho}$. Summing over $\kappa$ first, by Lemma \ref{lem:moments} (iii),
+\[
+\mathfrak N_{r,\rho}=-\tfrac12\sum_{n\ge1}\gamma_ns^n\sum_iE_i\,[z^{n+i}]G_{r,\rho}=-\tfrac12\sum_{n\ge1}\gamma_ns^n\,\CT\bigl[z^n\,E\,G_{r,\rho}\bigr],
+\]
+using $[z^{n+i}]G_{r,\rho}=[z^{-n-i}]G_{r,\rho}$.
+
+(ii) By Lemma \ref{lem:theta2} the left side is the coefficient of $z^{-n}$ in $(z^{r-1}-z^{-r-1})\sum_mb_\beta(m)z^{-m}$.
+
+(iii) From (i) and (ii), and $\sum_{n\ge1}\gamma_ns^nf(n)=\sum_{a,b\ge0}Q^{ab+n/2}f(n)$.
+\end{proof}
+
+\subsection{The folding}
+
+\begin{lemma}\label{lem:fold}
+Let $k\ge1$, $1\le\ell\le k$, $\beta=p'-2\ell$, $0\le j\le k$ and $\alpha=p'-2j$. Then
+\[
+2\,s^{j}\,\Nm_{(\alpha,\beta)}(Q)=\sum_{a,b\ge0}Q^{ab+n/2}\bigl(b_\beta(n+j)-b_\beta(n-j-2)\bigr),\qquad n=a+b+1.
+\]
+\end{lemma}
+
+\begin{proof}
+We write the points of \eqref{eq:Nm} as $X=2pn_0+\alpha$, $Y=2p'\nu+\beta$, so that the term of \eqref{eq:Nm} is $w\,(-1)^{n_0+\nu}Q^{(pY^2-p'X^2+p'\alpha^2-p\beta^2)/(8pp')}$. The summand on the right depends on $a,b$ through $ab$ and $a+b$, so the sum is the sum over $a\ge b\ge0$ with the weight $2$ for $a>b$ and $1$ for $a=b$. For $a\ge b\ge0$ we attach a point to each of the two terms:
+\begin{center}
+\begin{tabular}{l|l|l|l}
+term & $m$ & $X$ & $|Y|$\\\hline
+$b_\beta(n+j)$ & $n+j$ & $-(2pb+p+2j+2)$ & $2a+2(p'+1)b+p+2j+2$\\
+$-b_\beta(n-j-2)$ & $n-j-2$ & $2pb+\alpha$ & $2a+2(p'+1)b+\alpha$
+\end{tabular}
+\end{center}
+with $Y=\pm|Y|$, the sign being the one for which $Y\equiv\beta\pmod{2p'}$ (see below).
+
+\emph{Exponents.} For both rows
+\[
+8pp'\Bigl(ab+\frac{n-j}2+\frac{m(m+2)}{2p'}+\frac{(p'-2)^2-\beta^2}{8p'}\Bigr)=pY^2-p'X^2+p'\alpha^2-p\beta^2 .
+\]
+Indeed $8pp'\,ab+4p\,n^2=4pa^2+4pb^2+8p(p'+1)ab+8p(a+b)+4p$, and $p\,(2a+2(p'+1)b)^2-p'(2pb)^2$ has the same quadratic part, since $4p(p'+1)^2-4p^2p'=4p$. The linear parts are $4p(p'\pm(2j+2))\,n$ and fix the constants $p+2j+2$ in the first row and $\alpha$ in the second. The constant terms agree: for the second row, at $a=b=0$, $4p((1-j)p'+j^2-1)+p((p'-2)^2-\beta^2)-2\alpha^2=p'\alpha^2-p\beta^2$, and for the first row $4p((1-j)p'+(j+1)(j+3))+p((p'-2)^2-\beta^2)-2(p+2j+2)^2=p'\alpha^2-p\beta^2$; both are polynomial identities in $p'$ and $j$ with $p=p'+2$, $\alpha=p'-2j$.
+
+\emph{The cone.} In both rows $|Y|-|X|=2(a-b)$: $a\ge b$ is $|X|\le|Y|$, and $a=b$ is the edge, with the weights $2$ and $1$, which are twice the weights $w$.
+
+\emph{One to one.} In both rows $X\equiv\alpha\pmod{2p}$ (as $-(p+2j+2)\equiv p-2j-2=\alpha$), and $|Y|=2(m+1)+p'+2p'b$. So $|Y|\equiv\pm\beta\pmod{2p'}$ if and only if $m+1\equiv\pm(p'-\beta)/2=\pm\ell\pmod{p'}$, that is, if and only if $b_\beta(m)\ne0$. Conversely a point $(X,Y)$ of the cone with $X>0$ is the second row with $b=(X-\alpha)/(2p)$, a point with $X<0$ is the first row with $b=(-X-p-2j-2)/(2p)\ge0$ (because $X\le\alpha-2p$), and $a=(|Y|-|X|)/2+b\ge b$ is an integer.
+
+\emph{Signs.} Write $m+1=p't+r'$ with $0<r'<p'$, so $\lfloor m/p'\rfloor=t$. If $r'=\ell$ then $|Y|=2p'(t+1+b)-\beta$, $Y=-|Y|$ and $\nu=-(t+b+1)$; if $r'=p'-\ell$ then $|Y|=2p'(t+1+b)+\beta$, $Y=|Y|$ and $\nu=t+b+1$. In the second row $n_0=b$ and $(-1)^{\nu+n_0}=(-1)^{t+1}$, the sign of $-b_\beta(m)$; in the first row $n_0=-b-1$ and $(-1)^{\nu+n_0}=(-1)^t$, the sign of $b_\beta(m)$.
+
+So the right side of the lemma is $2\,Q^{j/2}$ times the sum \eqref{eq:Nm}.
+\end{proof}
+
+The terms with $n-j-2<0$ are included: for negative $m$ the definition of $b_\beta(m)$ is used as it stands. The quadratic form is $ab+(a+b)^2/(2p')$, of discriminant $4pp'$.
+
+\begin{theorem}\label{thm:rows}
+Let $k\ge1$, $1\le r\le k+1$ and $1\le\ell\le k$. Then
+\[
+\sum_{\rho=1}^{k}C_{\ell,\rho}\;\mathfrak N_{r,\rho}=-\,s^{\,r-1}\,\Nm_{(2k+3-2r,\;2k+1-2\ell)}(Q).
+\]
+\end{theorem}
+
+\begin{proof}
+Lemma \ref{lem:double} (iii), and Lemma \ref{lem:fold} with $j=r-1$, $\alpha=p'-2j=2k+3-2r$.
+\end{proof}
+
+\begin{corollary}\label{cor:three}
+Theorem \ref{thm:C} holds for the series $B_{2k+1}=F_1$, $A_3$ and $A_1=F_3$: for every $k\ge2$ and $1\le\ell\le k$,
+\[
+\Rl(F_1(k,\ell))=-\Nm_{(2k+1,\beta)},\qquad\Rl(A_3(k,\ell))=+\Nm_{(3,\beta)},\qquad\Rl(F_3(k,\ell))=+\Nm_{(1,\beta)} .
+\]
+\end{corollary}
+
+\begin{proof}
+Proposition \ref{prop:matrix} and Theorem \ref{thm:rows} with $r=1,k,k+1$: the three rules are $-\Nm_{(2k+1,\beta)}$, $-s^{1-k}\cdot(-s^{k-1})\Nm_{(3,\beta)}$ and $-s^{-k}\cdot(-s^{k})\Nm_{(1,\beta)}$. For these three series the polynomials of Theorem \ref{thm:C} are empty: $e=(\beta-\alpha)/2<0$ for $\alpha=2k+1$, and $d=(\alpha-\beta)/2\le1$ for $\alpha\le3$.
+\end{proof}
+
+For $k=1$, $C_{1,1}=1$, $\mathfrak N_{1,1}=u_0$ and $\mathfrak N_{2,1}=s^{-1}u_{-1}$, and Theorem \ref{thm:rows} is the first statement of Theorem \ref{thm:B}. So for the forms of \cite{BLR} themselves the chain is complete at this point: the rule is a multiple sum with the lattice values of $k=1$ in place of the divergent sums (Section \ref{sec:rule}); it collapses to the matrix $C$ times $k$ single sums (Section \ref{sec:collapse}, Proposition \ref{prop:matrix}); the lattice values are moments against $\Theta EL$ (Theorem \ref{thm:B}), which turns the single sums into double sums of signed powers of $Q$ (Lemmas \ref{lem:moments} to \ref{lem:double}); and folding along the diagonal gives the cone (Lemma \ref{lem:fold}).
+
+\todo{Sections 7 to 10 are to be written (the second half of stage 4, and stages 5, 6 of the plan in the README of this folder).}
 
 \begin{thebibliography}{99}
 \bibitem{ABF} G. E. Andrews, R. J. Baxter, P. J. Forrester, Eight-vertex SOS model and generalized Rogers--Ramanujan-type identities, J. Stat. Phys. 35 (1984), 193--266.
