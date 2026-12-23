@@ -445,7 +445,188 @@ I(u)=\frac i{\sqrt2\,b}\;\frac{(p^2;p^2)_\infty}{(q;q)_\infty}\;\Phi_b(0)^2\,e^{
 \]
 For $\lambda=u/2+ic_b/2$ we have $e^{2\pi i\lambda b}=-i\,q^{-1/4}e^{\pi iub}$ and $e^{2\pi i\lambda/b}=-i\,p^{1/2}e^{\pi iu/b}$, so $Y=e^{\pi iub}$ and $\widetilde Y=-p\,e^{\pi iu/b}$, and the double sum is $D(u)$. Finally $(p^2;p^2)_\infty/(q;q)_\infty=q^{1/24}p^{-1/12}e^{-\pi i/4}b$ (the transformation of $\eta$; $\sqrt{-ix}=e^{-\pi i/4}b$), $\Phi_b(0)^2=q^{1/24}p^{-1/12}$ and $e^{\pi ic_b^2}=e^{-\pi i(x+2+1/x)/4}=-i\,q^{-1/8}p^{1/4}$, so the constant is $2^{-1/2}e^{-\pi i/4}q^{-1/24}p^{1/12}=c$. The form with $H$ is \eqref{eq:D} at $u=a/b$, split by the parity of $k$: the sum over $n$ is $H((-1)^{k+1}\tilde\zeta p;p^2)$. \qed
 
-\todo{To be written: Sections 5 to 12.}
+\section{Faddeev's function near the real axis}\label{sec:faddeev}
+
+From here on $x$ may be real. We say that $x$ is \emph{in the range} if $0\le\arg x\le\pi/3$ and $0<|x|\le\frac14$; constants called $C$, $c$ do not depend on $x$ in the range unless this is said.
+
+\subsection{Faddeev's integral}
+For $\re b>0$ and $|\im y|<\re(b+1/b)/2$ let
+\begin{equation}\label{eq:Fint}
+\Phi_b(y)=\exp\Bigl(\int_{\R+i0}\frac{e^{-2iy\xi}}{4\,\sinh(b\xi)\,\sinh(\xi/b)}\,\frac{d\xi}\xi\Bigr),
+\end{equation}
+the contour passing above the pole at $0$.
+
+\begin{lemma}\label{lem:Fad}
+\begin{itemize}
+\item[(i)] For $\im b^2>0$ the function \eqref{eq:Fint} is the quotient of products \eqref{eq:Phi}.
+\item[(ii)] \eqref{eq:Fint} is analytic in $b$ on $\re b>0$. For all such $b$ it continues to a meromorphic function of $y$ with
+\begin{gather*}
+\Phi_b(y+ib)=\frac{\Phi_b(y)}{1+q^{1/2}e^{2\pi by}},\qquad\Phi_b(y+i/b)=\frac{\Phi_b(y)}{1+p^{-1}e^{2\pi y/b}},\\
+\Phi_b(y)\,\Phi_b(-y)=e^{-t/24+\pi^2/(6t)}\,e^{\pi iy^2},
+\end{gather*}
+where $q^{1/2}=e^{\pi ib^2}$ and $p^{-1}=e^{\pi i/b^2}$. Its poles are among the points $c_b+ibk+in/b$ and its zeros among the points $-c_b-ibk-in/b$, $k,n\ge0$.
+\item[(iii)] For real $b>0$ and real $y$: $|\Phi_b(y)|=1$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) Let $\Psi$ be the function \eqref{eq:Fint} and $\im b^2>0$. The exponents of $\Psi(y-ib/2)$ and $\Psi(y+ib/2)$ differ by $-\int_{\R+i0}e^{-2iy\xi}/(2\xi\sinh(\xi/b))\,d\xi$, which is $\log(1+e^{2\pi by})$ by the Fourier integral
+\begin{equation}\label{eq:Fourier0}
+\int_{\R+i0}\frac{e^{-iu\sigma}}{2\sigma\,\sinh\pi\sigma}\,d\sigma=-\log(1+e^u)\qquad(|\im u|<\pi).
+\end{equation}
+(Both sides of \eqref{eq:Fourier0} tend to $0$ as $\re u\to-\infty$ and have the same derivative: the principal value of $\int e^{-iu\sigma}/\sinh(\pi\sigma)\,d\sigma$ is $-i\tanh(u/2)$, and passing above the pole at $0$ adds $-\pi i$ times the residue $1/\pi$, so $\int_{\R+i0}e^{-iu\sigma}/\sinh(\pi\sigma)\,d\sigma=-i(1+\tanh(u/2))$, and $-\frac i2$ times this is $-e^u/(1+e^u)$.) The integral is symmetric under $b\to1/b$, so the same holds with $1/b$. Hence $\Psi(y-ib^{\pm1}/2)=(1+e^{2\pi b^{\pm1}y})\,\Psi(y+ib^{\pm1}/2)$. The quotient of products satisfies the same two equations (see the proof of Proposition \ref{prop:rec}), and it has no zero and no pole in the strip $|\im y|<\re(b+1/b)/2$ (Lemma \ref{lem:bounds} (iii)). So the quotient $R$ of $\Psi$ by it is analytic and without zeros in the strip and satisfies $R(y+ib)=R(y)$, $R(y+i/b)=R(y)$ wherever both points lie in the strip. The strip is higher than $\re b$ and than $\re(1/b)$, so $R$ extends to an entire function with the periods $ib$ and $i/b$; these are independent over $\R$ because $b^2$ is not real, so $R$ is constant. As $y\to-\infty$ on the real line the products tend to $1$, and so does $\Psi$ (move the contour to $\im\xi=c$ with a small $c>0$; there $|e^{-2iy\xi}|=e^{2cy}$). So $R=1$.
+
+(ii) The integral is analytic in $b$. The two functional equations hold for $\Psi$ by the computation in (i), for all $\re b>0$, and they continue $\Phi_b$ to a meromorphic function of $y$ with poles and zeros in the stated sets. For the inversion relation, both sides are analytic in $b$ and agree for $\im b^2>0$ by Lemma \ref{lem:bounds} (i), since $q^{1/24}p^{-1/12}=e^{-t/24+\pi^2/(6t)}$.
+
+(iii) Let $f(\xi)$ be the integrand of \eqref{eq:Fint}, with the factor $1/\xi$. For real $b$ and $y$, $\overline{f(\xi)}=-f(-\bar\xi)$. The map $\xi\mapsto-\bar\xi$ sends the contour $\R+i0$ to itself with the orientation reversed, so the conjugate of the integral is minus the integral: $\log\Phi_b(y)$ is purely imaginary.
+\end{proof}
+
+For real $x>0$ the integrals $I(u)$, $J(u)$ of \eqref{eq:IJ} are defined with the function of Lemma \ref{lem:Fad}; that they converge is shown in Lemma \ref{lem:realconv}.
+
+\subsection{The variable \texorpdfstring{$w$}{w}}
+Let $w=2\pi by$. Substituting $\xi=\pi b\sigma$ in \eqref{eq:Fint} and turning the contour back to the real line (no pole is crossed, because $|\arg b|\le\pi/6$) gives, for $x$ in the range,
+\begin{equation}\label{eq:Lambda}
+\Lambda(w):=\log\Phi_b\Bigl(\frac w{2\pi b}\Bigr)=\int_{\R+i0}\frac{e^{-iw\sigma}}{4\sigma\,\sinh(\pi\sigma)\,\sinh(\pi x\sigma)}\,d\sigma\qquad(|\im w|<\pi(1+\re x)).
+\end{equation}
+In this variable $e^{2\pi by}=e^w$ and $e^{2\pi y/b}=e^{w/x}$; the second functional equation shifts $w$ by $2\pi i$, and the inversion relation reads
+\begin{equation}\label{eq:inv}
+\Lambda(w)+\Lambda(-w)=-\frac t{24}+\frac{\pi^2}{6t}+\frac{w^2}{2t}.
+\end{equation}
+We write $\Phi_b(w)$ for $\Phi_b$ at the point $y=w/(2\pi b)$ when no confusion can arise. For $u=a'/b$,
+\begin{equation}\label{eq:Iw}
+I(a'/b)=\frac1{2\pi b}\int\frac{e^{Q(w)/t}}{\Phi_b(w)}\,dw,\qquad Q(w)=-\frac{w^2}2-2\pi ia'w,
+\end{equation}
+over the image of $L$, because $-\pi iy^2=-w^2/(2t)$ and $2\pi uy=-2\pi ia'w/t$.
+
+The dilogarithm $\Li(-e^w)$ is taken as follows. In the closed strip $|\im w|\le\pi$ it is the principal value, with boundary values from inside the strip. For $\re w\le0$ it is the sum of the power series $\sum_{n\ge1}(-e^w)^n/n^2$, which is $2\pi i$-periodic and bounded by $\pi^2/6$. For $\re w\ge0$ we put
+\begin{equation}\label{eq:Lright}
+\mathcal L(w)=-\frac{\pi^2}6-\frac{w^2}2-\sum_{n\ge1}\frac{(-e^{-w})^n}{n^2}.
+\end{equation}
+In the strip all three agree where they are defined, by the inversion formula of the dilogarithm.
+
+\begin{lemma}\label{lem:strip}
+Let $x$ be in the range.
+\begin{itemize}
+\item[(i)] For $\re w\le0$ and $|\im w|\le\pi$: $\bigl|\Lambda(w)+\Li(-e^w)/t\bigr|\le C_1\,e^{\re w/2}$.
+\item[(ii)] Let $0<\varepsilon_1<\pi$. For $|\im w|\le\pi-\varepsilon_1$ and every $\re w$: $\Lambda(w)=-\Li(-e^w)/t+O(|t|)$, with a constant that depends on $\varepsilon_1$ only.
+\item[(iii)] In the closed strip $|\im w|\le\pi$, for every $\re w$: $1/|\Phi_b(w)|\le C\,\bigl|\exp(\Li(-e^w)/t)\bigr|$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+We use two integrals: for $|\im w|<\pi$,
+\begin{equation}\label{eq:twoint}
+\int_{\R+i0}\frac{e^{-iw\sigma}}{4\sigma^2\sinh\pi\sigma}\,d\sigma=-\frac i2\,\Li(-e^w),\qquad\int_{\R+i0}\frac{e^{-iw\sigma}}{4\sinh\pi\sigma}\,d\sigma=-\frac i2\,\frac{e^w}{1+e^w}.
+\end{equation}
+(For $\re w<0$ close the contour in the upper half-plane: the residues at $\sigma=in$, $n\ge1$, are $-(-e^w)^n/(4\pi n^2)$ and $(-e^w)^n/(4\pi)$. Both sides are analytic in the strip.) Since $\pi x=it/2$, the first of them shows that $\Lambda(w)+\Li(-e^w)/t$ is \eqref{eq:Lambda} with $1/\sinh(\pi x\sigma)$ replaced by $r_1(\pi x\sigma)$, $r_1(u)=1/\sinh u-1/u$.
+
+(i) The integral $\int_{\R+i0}e^{-iw\sigma}r_1(\pi x\sigma)/(4\sigma\sinh\pi\sigma)\,d\sigma$ converges for $|\im w|\le\pi$ and is continuous there. Move the contour to $\im\sigma=\frac12$: no pole is crossed, since $r_1$ is regular at $0$, the zeros of $\sinh\pi\sigma$ other than $0$ start at $\sigma=i$, and the poles of $r_1(\pi x\sigma)$ are the points $in/x$, $n\ne0$, with $|\im(i/x)|=\re(1/x)\ge2$. On the new line, with $\sigma=s+\frac i2$: $|e^{-iw\sigma}|=e^{\re w/2+s\,\im w}\le e^{\re w/2}e^{\pi|s|}$ and $|\sinh\pi\sigma|=\cosh\pi s$, so $e^{\pi|s|}/\cosh\pi s\le2$; and $|r_1(u)|\le C\min(|u|,1/|u|)$ for $u=\pi x\sigma$ on the line, because $u$ stays at distance at least $1$ from the poles $i\pi n$ of $r_1$ and $|\re u|\ge|u|/3$ for large $|u|$. Hence the integrand is at most $e^{\re w/2}\,C\min(|x|,1/(|x|\,|\sigma|^2))$, and the integral of the minimum over the line is bounded by a constant.
+
+(ii) Let $r_2(u)=r_1(u)+u/6$. On the rays $\arg u=\arg x$ and $\arg x+\pi$ we have $|r_2(u)|\le C|u|^3$: for $|u|\le1$ by the Laurent series, for $|u|\ge1$ because $1/\sinh u$ is bounded there. By \eqref{eq:twoint}, $\Lambda(w)+\Li(-e^w)/t=-\frac t{24}\,e^w/(1+e^w)+\int_\R e^{-iw\sigma}r_2(\pi x\sigma)/(4\sigma\sinh\pi\sigma)\,d\sigma$. The last integral is regular at $0$ and at most $C|x|^3\int_\R|\sigma|^2e^{(\pi-\varepsilon_1)|\sigma|}/(4|\sinh\pi\sigma|)\,d\sigma$, since $|e^{-iw\sigma}|=e^{\sigma\im w}$ on the real line; and $|e^w/(1+e^w)|$ is bounded for $|\im w|\le\pi-\varepsilon_1$.
+
+(iii) For $\re w\le0$ this is (i). For $\re w\ge0$, \eqref{eq:inv} gives $-\Lambda(w)=\Lambda(-w)+t/24-\pi^2/(6t)-w^2/(2t)$, and (i) at $-w$ gives $\Lambda(-w)=-\Li(-e^{-w})/t+O(1)$; by \eqref{eq:Lright}, $-\Li(-e^{-w})-\pi^2/6-w^2/2=\Li(-e^w)$ in the strip.
+\end{proof}
+
+By (ii), $1/\Phi_b(w)=\exp(\Li(-e^w)/t)\,(1+O(|t|))$ for $|\im w|\le\pi-\varepsilon_1$.
+
+\begin{lemma}\label{lem:outside}
+\begin{itemize}
+\item[(i)] Let $x$ be real and in the range, $\re w\le0$ and $\im w\ge-\pi$, and let $N\ge0$ be the least integer with $\im w-2\pi N\le\pi$. Then $1/|\Phi_b(w)|\le C\,2^N\,|\exp(\Li(-e^w)/t)|$.
+\item[(ii)] Let $x$ be real and in the range, $\re w\ge x\log2$ and $\im w\le\pi$, and let $M\ge0$ be the least integer with $\im w+2\pi M\ge-\pi$. Then $1/|\Phi_b(w)|\le C\,2^M\,|\exp(\mathcal L(w)/t)|$.
+\item[(iii)] Let $x$ be in the range and $w=i\pi-\rho\,e^{-i\delta_1}$ with $\rho\ge0$ and $0\le\delta_1\le\pi/2-\arg x$. Then $1/|\Phi_b(w)|\le C\,2^N\,|\exp(\Li(-e^w)/t)|$ with $N\le1+\rho/(2\pi)$. The same holds for $w=r+2\pi i$ with $r\le-\pi\tan(\arg x)$, with $N=1$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+By Lemma \ref{lem:Fad} (ii), for $N\ge0$,
+\[
+\frac1{\Phi_b(w)}=\frac{\prod_{j<N}\bigl(1+p^{2j+1}e^{w/x}\bigr)}{\Phi_b(w-2\pi iN)},\qquad
+\frac1{\Phi_b(w)}=\frac1{\Phi_b(w+2\pi iN)\,\prod_{j<N}\bigl(1+p^{-(2j+1)}e^{w/x}\bigr)} .
+\]
+(i) For real $x$, $|p|=1$ and $|e^{w/x}|=e^{\re w/x}\le1$, so each factor of the first product is at most $2$; the point $w-2\pi iN$ lies in the closed strip, has the same real part and the same $e^w$, and Lemma \ref{lem:strip} (iii) applies to it.
+
+(ii) Use the second formula with $N=M$. Now $|e^{w/x}|=e^{\re w/x}\ge2$, so each factor has modulus at least $e^{\re w/x}-1\ge\frac12e^{\re w/x}$, and $\re w/x=2\pi\re w/|t|$. By Lemma \ref{lem:strip} (iii) at the point $w+2\pi iM$ of the strip, where $\Li(-e^w)=\mathcal L$,
+\[
+\frac1{|\Phi_b(w)|}\le C\,2^M\,e^{-2\pi M\re w/|t|}\,\bigl|\exp\bigl(\mathcal L(w+2\pi iM)/t\bigr)\bigr| .
+\]
+Since $\mathcal L(w+2\pi iM)-\mathcal L(w)=-2\pi iMw+2\pi^2M^2$ and $1/t=i/|t|$, we have $\re((\mathcal L(w+2\pi iM)-\mathcal L(w))/t)=2\pi M\re w/|t|$, and the two exponentials cancel.
+
+(iii) In the first formula $|p^{2j+1}e^{w/x}|=|\exp((w-i\pi(2j+1))/x)|\le|\exp((w-i\pi)/x)|$ for $j\ge0$, because $|p|\le1$. On the ray, $(w-i\pi)/x=-(\rho/|x|)\,e^{-i(\delta_1+\arg x)}$ has real part $-(\rho/|x|)\cos(\delta_1+\arg x)\le0$. On the line $w=r+2\pi i$, $\re((w-i\pi)/x)=(r\cos\varphi+\pi\sin\varphi)/|x|$ with $\varphi=\arg x$, which is at most $0$ for $r\le-\pi\tan\varphi$. So each factor is at most $2$, and Lemma \ref{lem:strip} (iii) applies to the shifted point, which has $\re w\le0$ and the same $e^w$.
+\end{proof}
+
+\begin{lemma}\label{lem:realconv}
+Let $x$ be real and in the range, and $a'\in\R$. For every $0<\delta<\pi/2$ the integral $I(a'/b)$ over $L=e^{-i\delta}\R$ converges absolutely, and it does not depend on $\delta$. The same holds for $J(a'/b)$.
+\end{lemma}
+
+\begin{proof}
+On $L$ we have $w=\rho\,e^{-i\delta}$, $\rho\in\R$, and for real $x$, $|e^{Q(w)/t}|=e^{-\im Q(w)/|t|}$ with $\im Q(w)=-\re w\,(\im w+2\pi a')$. On the left ray, $\re w=-|\rho|\cos\delta$ and $\im w=|\rho|\sin\delta$, so $\im Q=|\rho|\cos\delta\,(|\rho|\sin\delta+2\pi a')$, and by Lemma \ref{lem:outside} (i) the integrand of \eqref{eq:Iw} is at most $C\,2^{1+|\rho|/(2\pi)}e^{\pi^2/(6|t|)}e^{-\im Q/|t|}$, which decays like a Gaussian. On the right ray, for $\rho\cos\delta\ge x\log2$, Lemma \ref{lem:outside} (ii) gives the bound $C\,2^{1+\rho/(2\pi)}\,|\exp((Q+\mathcal L)(w)/t)|$, and $\im(Q+\mathcal L)(w)=-\re w\,(2\im w+2\pi a')+O(1)=\rho\cos\delta\,(2\rho\sin\delta-2\pi a')+O(1)$. The same estimates hold on every ray between two admissible directions, and the zeros of $\Phi_b$ lie on the negative imaginary axis, so the contour may be turned. For $J$ the additional factor $1/(1+e^{w/x})$ is bounded on the rays and has no pole in the regions swept.
+\end{proof}
+
+\section{The potential and Laplace's method}\label{sec:laplace}
+
+\subsection{Critical points and heights}
+Let $0<a<1$ and let $V_k$ be the potential \eqref{eq:V}, with $\Li(-e^w)$ as in Section \ref{sec:faddeev}; so $V_k=Q+\Li(-e^w)$ with $a'=a+k$ in \eqref{eq:Iw}. In the strip,
+\[
+V_k'(w)=-w-2\pi i\,(a+k)-\log(1+e^w),\qquad V_k''(w)=-\frac{1+2e^w}{1+e^w},
+\]
+with the principal logarithm.
+
+\begin{lemma}\label{lem:crit}
+Let $W$, $W_1$, $w_0$, $w_1$ be as in Section \ref{sec:setting}.
+\begin{itemize}
+\item[(i)] $\arg W+\arg(1+W)=2\pi(1-a)$ and $\arg W_1+\arg(1+W_1)=-2\pi a$, with arguments in $(0,\pi)$ and in $(-\pi,0)$ respectively, and $|W(1+W)|=|W_1(1+W_1)|=1$. Hence $V_{-1}'(w_0)=0$ and $V_0'(w_1)=0$.
+\item[(ii)] $\im V_{-1}(w_0)=D_{BW}(-W)=-\Vol(z)$ and $\im V_0(w_1)=D_{BW}(-W_1)=+\Vol(z)$.
+\item[(iii)] $V_{-1}''(w_0)=-(1+2W)/(1+W)\ne0$ and $V_0''(w_1)=-(1+2W_1)/(1+W_1)\ne0$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) $W(1+W)=e^{-2\pi ia}$ has modulus $1$. Both $W$ and $1+W$ lie in the upper half-plane, so the sum of their arguments lies in $(0,2\pi)$ and is congruent to $-2\pi a$ modulo $2\pi$: it is $2\pi(1-a)$. Hence $w_0+2\pi i(a-1)+\operatorname{Log}(1+W)=0$. For $W_1$ both arguments lie in $(-\pi,0)$, and the sum is $-2\pi a$.
+
+(ii) For real $a$, $\im V_k(w)=\im\Li(-e^w)-\re w\,(\im w+2\pi(a+k))$. At a critical point of (i), $\im w+2\pi(a+k)=-\arg(1+e^w)$, so $\im V_k=\im\Li(-e^w)+\log|e^w|\arg(1+e^w)=D_{BW}(-e^w)$. The function $D_{BW}$ is negative in the lower half-plane and positive in the upper one, and $-W_1=1-(-W)$, so $D_{BW}(-W_1)=-D_{BW}(-W)$.
+
+(iii) $1+2W=0$ would give $W=-\frac12$, which is real.
+\end{proof}
+
+For $t$ with $\arg t=\varepsilon-\pi/2$, $0\le\varepsilon<\pi/2$, put $\tau=\tan\varepsilon$ and
+\begin{equation}\label{eq:height}
+H_\tau(w)=-\im V(w)+\tau\,\re V(w),\qquad\text{so that}\qquad\bigl|e^{V(w)/t}\bigr|=\exp\bigl(\cos\varepsilon\;H_\tau(w)/|t|\bigr),
+\end{equation}
+because $1/t=ie^{-i\varepsilon}/|t|$. Here $\varepsilon=\arg x$, and $\tau=0$ for real $x$.
+
+\subsection{Laplace's method}
+
+\begin{lemma}\label{lem:laplace}
+Let $0\le\varepsilon_1<\pi/2$. Let $\Gamma$ be a contour that consists of finitely many segments, rays and lines, $n$ pieces in all, and let $w^*$ be a point in the interior of one of them, at distance at least $r_1>0$ from its ends, such that no other piece of $\Gamma$ meets the disc $|w-w^*|\le r_1$; let $d$ be the direction of that piece, $|d|=1$. Let $V$ be a continuous function on $\Gamma$ that is analytic in the disc $|w-w^*|<2r_1$, with $V'(w^*)=0$ and $|V''|,|V'''|,|V''''|\le M$ in the disc $|w-w^*|\le r_1$. Let $T$ be a set of numbers $t\ne0$ with $\arg t=\varepsilon-\pi/2$, $0\le\varepsilon\le\varepsilon_1$, and suppose that there are constants $c,C>0$ such that for every $t\in T$, with $\tau=\tan\varepsilon$:
+\begin{itemize}
+\item[(L1)] $H_\tau(w)-H_\tau(w^*)\le-c\,\min\bigl(|w-w^*|^2,|w-w^*|\bigr)$ for $w\in\Gamma$;
+\item[(L2)] $E_t$ is a continuous function on $\Gamma$ with $|E_t(w)|\le C\,e^{C|w-w^*|}\,|e^{V(w)/t}|$ on $\Gamma$ and $|E_t(w)\,e^{-V(w)/t}-1|\le C|t|$ for $w\in\Gamma$, $|w-w^*|\le r_1$.
+\end{itemize}
+Then there are $t_1>0$ and $C'$, depending only on $n$, $r_1$, $M$, $c$, $C$, $\varepsilon_1$, such that for $t\in T$ with $|t|\le t_1$
+\[
+\int_\Gamma E_t(w)\,dw=\Bigl(\frac{2\pi t}{-V''(w^*)}\Bigr)^{1/2}e^{V(w^*)/t}\,(1+\rho),\qquad|\rho|\le C'|t|,
+\]
+with the square root whose quotient by $d$ has positive real part.
+\end{lemma}
+
+\begin{proof}
+Write $A=|t|$ and $\varsigma=\cos\varepsilon\ge\cos\varepsilon_1$, and divide $E_t$ by $e^{V(w^*)/t}$; so we may assume $V(w^*)=0$. By \eqref{eq:height} and (L1), $|e^{V(w)/t}|\le\exp(-\varsigma c\min(|w-w^*|^2,|w-w^*|)/A)$ on $\Gamma$. Let $A\le\min(\frac14,r_1^3,\varsigma c/(2C))$.
+
+\emph{The tail.} Let $w\in\Gamma$ with $|w-w^*|\ge A^{1/3}$. If $|w-w^*|\le1$, then by (L2) $|E_t(w)|\le Ce^{C}e^{-\varsigma cA^{-1/3}}$. If $|w-w^*|\ge1$, then $|E_t(w)|\le C\exp((C-\varsigma c/A)|w-w^*|)\le C\exp(-\varsigma c\,|w-w^*|/(2A))$. A straight piece meets the disc $|w-w^*|\le1$ in a set of length at most $2$, and on each piece $|w-w^*|$ is at least the distance along the piece from the point of the piece nearest to $w^*$; so the integral of $|E_t|$ over the part of $\Gamma$ with $|w-w^*|\ge A^{1/3}$ is at most $2nCe^Ce^{-\varsigma cA^{-1/3}}+2nC\int_0^\infty e^{-\varsigma c\max(1,s)/(2A)}\,ds\le C''e^{-\varsigma cA^{-1/3}}$.
+
+\emph{The centre.} For $w=w^*+sd$ with $|s|\le A^{1/3}$ we have $V(w)=\frac12V''(w^*)d^2s^2+\frac16V'''(w^*)d^3s^3+R(s)$ with $|R(s)|\le Ms^4/24$. Put $\kappa=-V''(w^*)d^2/(2t)$. Dividing (L1) by $s^2$ and letting $s\to0$ gives $\re\kappa\ge\varsigma c/A$; also $|\kappa|\le M/(2A)$. Let $g(s)=(\frac16V'''(w^*)d^3s^3+R(s))/t$; then $|g(s)|\le M$, $|R(s)/t|\le Ms^4/A$ and $|e^{g}-1-g|\le e^M|g|^2\le e^MM^2s^6/A^2$. By (L2),
+\[
+E_t(w)=e^{-\kappa s^2}\,e^{g(s)}\,(1+\rho_t(w)),\qquad|\rho_t|\le CA,
+\]
+and therefore
+\begin{align*}
+\int_{|s|\le A^{1/3}}E_t(w^*+sd)\,d\,ds&=d\int_{|s|\le A^{1/3}}e^{-\kappa s^2}\Bigl(1+\frac{V'''(w^*)d^3s^3}{6t}\Bigr)ds\\
+&\quad+O\Bigl(\int_\R e^{-\varsigma cs^2/A}\Bigl(\frac{s^4}A+\frac{s^6}{A^2}+A\Bigr)ds\Bigr).
+\end{align*}
+The term with $s^3$ integrates to $0$. The error is $O(A^{3/2})$. The first term is $d\,(\pi/\kappa)^{1/2}$, with the root of positive real part, up to $2\int_{A^{1/3}}^\infty e^{-\varsigma cs^2/A}ds\le(A^{2/3}/(\varsigma c))\,e^{-\varsigma cA^{-1/3}}$. Since $|(\pi/\kappa)^{1/2}|\ge(2\pi A/M)^{1/2}$, all errors, the exponentially small ones included, are $O(A)$ times the main term when $A$ is small, and $d\,(\pi/\kappa)^{1/2}$ is the square root of $2\pi t/(-V''(w^*))$ whose quotient by $d$ has positive real part.
+\end{proof}
+
+\todo{To be written: Sections 7 to 12.}
 
 \begin{thebibliography}{99}
 \bibitem{F} L. D. Faddeev, Discrete Heisenberg--Weyl group and modular group, Lett. Math. Phys. 34 (1995), 249--254; arXiv:hep-th/9504111.
