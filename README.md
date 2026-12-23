@@ -19,9 +19,9 @@ containing Ramanujan's fifth-order mock theta functions $\psi_1, \psi_0$ ($y = -
 | [1. The z-family F(z, y; q)](#1-the-z-family-fz-y-q) | Proved | partial | Rounds 1–12, 16d |
 | [2. Sign twists (z = −1)](#2-sign-twists-z--1) | Proved | partial (identities) | Rounds 1–12 |
 | [3. Maass forms of Bringmann–Lovejoy–Rolen](#3-maass-forms-of-bringmannlovejoyrolen) | Proved | k = 1 paper complete; much of the rest | Rounds 11, 13–20 |
-| [4. Rank-2 census (double sums)](#4-rank-2-census-double-sums) | Proved; asymptotics numerical | — | Rounds 21–22 |
+| [4. Rank-2 census (double sums)](#4-rank-2-census-double-sums) | Proved; asymptotics numerical | formal identities (v161–v187) | Rounds 21–22 |
 | [5. Odd–even partitions OE(n)](#5-oddeven-partitions-oen) | Proved (partly computer-assisted) | main theorems | Rounds 4, 5, 17, 19 |
-| [6. The universal mock theta function g₃ at roots of unity](#6-the-universal-mock-theta-function-g₃-at-roots-of-unity) | Proved | — | not yet |
+| [6. The universal mock theta function g₃ at roots of unity](#6-the-universal-mock-theta-function-g₃-at-roots-of-unity) | Proved | complete (two cited inputs) | not yet |
 | [7. Irrationality exponents at q = ±1/b](#7-irrationality-exponents-at-q--1b) | Proved | complete | not yet |
 | [8. Congruences mod 4 and mod 8 for fifth- and tenth-order functions](#8-congruences-mod-4-and-mod-8-for-fifth--and-tenth-order-functions) | Proved | — | not yet |
 
@@ -57,7 +57,7 @@ $q$-hypergeometric formulas for the negative coefficients (an open question of t
 The 24 zero-volume double sums fall into four classes, reduced at the roots of unity where they grow to third- and fifth-order mock theta functions, with proved exponents and leading constants; $d_{1151} = \theta_4 \cdot f + 4R$; all 916 sign-twist functions settled at every root of unity (`v176`–`v181`, Corollary 47).
 
 - **Status:** Proved (`v159`–`v181`); saddle-volume asymptotics numerical (`v183`–`v188`)
-- **Lean 4:** —
+- **Lean 4:** the formal identities of v161–v187 (Lemmas P156, P158, P159, P163, P169, P176, P181–P183, Theorems 153–155, 157, 172, 192, Corollary 32; `lean/MockTheta/R1*.lean`); Rogers' false theta identity in `lean/QSeries`
 - **Stress tests:** Rounds 21–22 (all of `v159`–`v188` covered)
 - **Where to read:** [census2-classes-theorems-v1.md](docs/census2-classes-theorems-v1.md)
 
@@ -75,7 +75,7 @@ A parity term $(-1)^n W(n) \sim n^{-3/4} e^{\sqrt{\mathrm{Cl}_2 n}}$ after Jang'
 For a primitive $m$-th root of unity $q$, the finite expressions of Jang–Löbrich and of Schneider for $g_3(x, q)$ are one rational function $G_m(x; q)$; Conjecture 2.8 of Jang and Löbrich (arXiv:1504.05365) is proved after the correction of a misprint in its statement; radial limits $\lim (g_3 - M^{\pm})$ in the interior (`v238`) and $\lim (g_3 - \tfrac12 M^{\pm})$ at the boundary cusps (`v242`), so a limit at every cusp (a question of Rhoades).
 
 - **Status:** Proved (`v238`, `v242`; written by Gemini Neon, rechecked by the second model)
-- **Lean 4:** —
+- **Lean 4:** every result of the paper (23 Dec 2026, `lean/MockTheta/G3*.lean`), with Jang–Löbrich's eq. (7) and Theorem 2.5 as explicit hypotheses and the modularity of M^± cited (Corollaries 103, 104 partial); Lemma P326 (a) by a new algebraic proof without Liouville's theorem (`G3Fermat.lean`)
 - **Stress tests:** Not yet
 - **Where to read:** [addendum-v238.md](docs/addendum-v238.md), [addendum-v242.md](docs/addendum-v242.md)
 
