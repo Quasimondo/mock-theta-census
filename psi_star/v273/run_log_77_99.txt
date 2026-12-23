@@ -1,0 +1,15 @@
+python3 content.py 99 77
+  r: g_r = gcd of the traces Tr(R_r rho^-i); odd primes of g_r prime to r; log10 of the largest |sigma(R_r)|; digits used; seconds
+   77: g_r = 1; none; 229.6; 969; 7.5
+   79: g_r = 1; none; 240.1; 1016; 10.5
+   81: g_r = 3^3; none; 251.6; 1064; 8.4
+   83: g_r = 1; none; 262.8; 1113; 16.8
+   85: g_r = 1; none; 275.4; 1163; 15.2
+   87: g_r = 1; none; 287.5; 1215; 14.1
+   89: g_r = 1; none; 299.2; 1268; 25.9
+   91: g_r = 1; none; 311.1; 1322; 24.2
+   93: g_r = 1; none; 324.3; 1377; 20.4
+   95: g_r = 1; none; 338.3; 1433; 29.2
+   97: g_r = 1; none; 351.7; 1491; 49.3
+   99: g_r = 3; none; 364.8; 1550; 35.3
+odd r from 77 to 99: the pairs (r, primes l not dividing r with l | R_r): none; 257 s

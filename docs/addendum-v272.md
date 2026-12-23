@@ -6,6 +6,8 @@ Claude Fable 5.2 with Mario Klingemann, 23 Dec 2026. Follows v261. **The observa
 
 Not yet checked by a second instance.
 
+**Continued in `addendum-v273.md` (23 Dec 2026):** the divisibility ℓ | R_r is tested there directly, through traces, for every odd r ≤ 99, and no odd prime ℓ ∤ r divides R_r. So Corollary 139 (a) holds with r ≤ 99 in place of r ≤ 15 (Corollary 140 of v273), and open items 1, 2 of §4 are taken up there.
+
 Script and output: `psi_star/v272/weak_criterion.py` (4 checks, 4 seconds; python-flint for the finite fields, mpmath for the norms), `run_log.txt`.
 
 Notation of v261: h ≥ 3 odd, p a primitive h-th root of unity, 𝒲_{[h]}(T; p) = Σ_{n=0}^{(h−1)/2} c_n·Tⁿ; for odd r and a primitive r-th root of unity ρ: A_r(T) = 𝒲_{[r]}(T; ρ), B_r(T) = T^{(r−1)/2}·𝒲_{[r]}(1/T; ρ⁻¹), R_r = Res_T(A_r, B_r) ∈ ℤ[ρ], N_r = Norm(R_r) ∈ ℤ; φ is Euler's function.
