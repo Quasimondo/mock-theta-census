@@ -494,10 +494,8 @@ lemma kf_Z_parts :
 
 Scope: formal Laurent series `K⸨X⸩`, `Q = X`, over any field; `E`, `O`, `C` as in v131 §2
 (`kf_E`, `kf_O`, `kf_C`: `E`, `O` the parts of `A₊` even and odd in `r = Q^{1/2}`, through
-`(−r; Q)_n = e_n + r·o_n`), evaluated at `x = Q^j` for every `j ∈ ℤ`, not as series in a formal
-variable `x`.
-
-[formalises: v131 Theorem 126 (i, at x = Q^j)] -/
+`(−r; Q)_n = e_n + r·o_n`), evaluated at `x = Q^j` for every `j ∈ ℤ`. The statement for every
+`x` is `theorem126_i_all` in `K131T126x.lean`, which carries the tag. -/
 theorem theorem126_i (j : ℤ) :
     kf_E (K := K) j - kf_O (j + 1) - (1 + (pp : K⸨X⸩) ^ (j + 1)) * kf_E (j + 2) +
         kf_O (j + 3) = 0 ∧
@@ -513,9 +511,8 @@ theorem theorem126_i (j : ℤ) :
 Scope: as `theorem126_i`; `D(Q^j)` is `kf_D j` (the determinant expanded along the first row),
 for every `j ∈ ℤ`. The proof is that of the text: `D(Qx) = D(x)` from (e1)–(e3)
 (`kf_D_succ`), and `D(Q^j) → −1` as `j → ∞` in the `X`-adic topology (Step 4 with `x → 0`
-replaced by `x = Q^j`, `j → ∞`).
-
-[formalises: v131 Theorem 126 (ii, at x = Q^j)] -/
+replaced by `x = Q^j`, `j → ∞`). The statement for every `x` is `theorem126_ii_all` in
+`K131T126x.lean`, which carries the tag. -/
 theorem theorem126_ii (j : ℤ) : kf_D (K := K) j = -1 := kf_D_eq j
 
 /-- **Theorem 126 (iii)** (v131): `det 𝐙 = −1`, hence `𝐙⁻¹ = −adj 𝐙`.
