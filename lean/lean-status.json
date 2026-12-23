@@ -4223,11 +4223,19 @@
    "v": 146,
    "kind": "Lemma",
    "label": "P121",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the generating function of the cuttings": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K3.lemmaP121",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K3P121.lean",
+     "line": 469,
+     "scope": "**Lemma P121** (v146), whole. A cutting `r` of a word `h` into `R` blocks (the first a power of `p`, any possibly empty) with the cuts `t₁, …, t_{R−1}` (`k3_cuts`) and `m_v` the number of cuts equal to `v`, `0 ≤ v ≤ C` (`k3_m`): `r ↦ d = (m − ε(h))/2` is a bijection onto the `d ∈ ℕ^{C+1}` with `Σ d_v = 𝔡`, `m_v = ε_v(h) + 2d_v` for `v < C` and `m_C = 2d_C` (`k3_mD`), `Σ_j t_j = W(h) + 2Σ_v v·d_v`; hence (`cnt_eq`) `Σ_r t^{Σ t_j} = t^{W(h)}·[C + 𝔡; C]_{t²}`; and the empty word has exactly one cutting into `R` blocks, all of whose cuts are `0`."
+    },
     {
      "name": "MockTheta.Paths.cnt_eq",
      "part": "the generating function of the cuttings",
@@ -4243,11 +4251,19 @@
    "v": 146,
    "kind": "Lemma",
    "label": "P122",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "ii and iii, summed over the paths": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K3.lemmaP122",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K3P121.lean",
+     "line": 728,
+     "scope": "**Lemma P122** (v146), whole: the contraction. `𝒢` is the set of the paths `g` in `[1, w+1]` from `a + σ` to `β` whose canonical form `D^{ρ₁}U^{ρ₂}⋯` (`k3_canon`: `blk` of it is `g`, the factors after the first are non-empty, and it is the only such block list) has exactly `R = R' + 1` factors; `r(g) = (ρ₁ − σ, ρ₂ − 1, …)` (`k3_rg`), `h(g) = blk D r(g)`. Then (i) `ρ₁ ≥ σ` (`shiftL σ r(g)` is the canonical form, so `r(g) ∈ ℕ^R` without truncation), and `h(g)` is a path in `[1, w]` from `a` to `β′` of length `|g| − σ − (R − 1)`; (ii) `g ↦ (h(g), r(g))` is a bijection from `𝒢` onto the pairs `(h, r)` of a path `h` in `[1, w]` from `a` to `β′` and a cutting `r` of `h` into `R` blocks; (iii) `W(g) = Σ_j t_j + (R − 1)σ + (R − 1)(R − 2)/2`; and, with Lemma P121, the summed form `contraction`."
+    },
     {
      "name": "MockTheta.Paths.contraction",
      "part": "ii and iii, summed over the paths",
@@ -4256,11 +4272,6 @@
      "line": 669,
      "scope": "**Lemmas P121 and P122** (v146) together: the path sum of the strip `[1, w+1]` over the paths with `R′ + 1` factors is `t^{R′σ + R′(R′−1)/2}` times the sum over the paths of `[1, w]` with the number of their cuttings into `R′ + 1` blocks."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
