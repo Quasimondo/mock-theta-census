@@ -48,9 +48,10 @@
    "v": 12,
    "kind": "Theorem",
    "label": "C",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "the formula for I, without the four special values": "proved"
+    "the formula for I, without the four special values": "proved",
+    "the four special values and the constant": "proved"
    },
    "decls": [
     {
@@ -60,6 +61,22 @@
      "file": "lean/MockTheta/N21Z.lean",
      "line": 51,
      "scope": "**Theorem C** of v12 (the kernel-free integral). For every `u ∈ ℂ`: `I(u) = c·e^{−πi·u²/2}·D(u)`, with `c = 2^{−1/2}e^{−iπ/4}q^{−1/24}q̃^{1/24}` and `D(u) = Σ_{k,n≥0} (−1)^{kn+n}e^{πiu(bk+n/b)}q^{k²/4}p^{n²/2+n}/((q; q)_k(p²; p²)_n)`."
+    },
+    {
+     "name": "MockTheta.N24.n24_thmC_special",
+     "part": "the four special values and the constant",
+     "status": "proved",
+     "file": "lean/MockTheta/N24C.lean",
+     "line": 234,
+     "scope": "The \"in particular\" clause of **Theorem C** of v12 (the four special values): `I(1/(2b)) = c·p^{1/8}·𝓑₂`, `I(−1/(2b)) = c·p^{1/8}·𝓑₄`, `I(b + 1/(2b)) = −i·c·q^{−1/4}·p^{1/8}·𝓑₁`, `I(b − 1/(2b)) = +i·c·q^{−1/4}·p^{1/8}·𝓑₃`, and `c·p^{1/8} = κ/(2P)`."
+    },
+    {
+     "name": "MockTheta.N24.n24_thmC",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N24C.lean",
+     "line": 263,
+     "scope": "**Theorem C** of v12 (the kernel-free integral). For every `u ∈ ℂ`, `I(u) = c·e^{−πi·u²/2}·D(u)`. In particular `I(1/(2b)) = c·p^{1/8}·𝓑₂`, `I(−1/(2b)) = c·p^{1/8}·𝓑₄`, `I(b + 1/(2b)) = −i·c·q^{−1/4}·p^{1/8}·𝓑₁`, `I(b − 1/(2b)) = +i·c·q^{−1/4}·p^{1/8}·𝓑₃`, and `c·p^{1/8} = κ/(2P)`."
     }
    ]
   },

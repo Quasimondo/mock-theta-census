@@ -126,6 +126,9 @@ public import QSeries.Identities.RogersSzegoEval
 public import QSeries.Modular.RogersSlater
 public import QSeries.Modular.RogersRamanujanHalf
 public import QSeries.AppellLerch.Residue
+public import QSeries.Analytic.EvenOddParts
+public import QSeries.AppellLerch.PsiProduct
+public import QSeries.Modular.EtaDual
 
 /-!
 # QSeries

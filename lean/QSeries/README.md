@@ -306,6 +306,10 @@ RogersRamanujan, never `MockTheta`.
   (`tsum_alt_of_rec_down`, `tsum_alt_of_rec_up`), by iterating the functional equation of the
   generating function along `z = p^{2k}`; the dual sums of state integrals of Faddeev's
   quantum dilogarithm are of this form.
+- `EvenOddParts.lean`: even and odd parts of a series: for a summable `f : ℕ → R` in a complete
+  normed ring, `2·Σ_n f(2n) = Σ_n f(n) + Σ_n (−1)ⁿf(n)` and
+  `2·Σ_n f(2n + 1) = Σ_n f(n) − Σ_n (−1)ⁿf(n)` (`two_mul_tsum_even`, `two_mul_tsum_odd`), with
+  the summability of `(−1)ⁿf(n)` (`summable_neg_one_pow_mul`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -410,6 +414,10 @@ RogersRamanujan, never `MockTheta`.
   `rrH_four_mul`) and at `x + ½` in terms of `−1/(4x) + ½` (`rrG_add_half`, `rrH_add_half`:
   `g(x + ½) = B·g(σ + ½) + A·e^{−πi/5}·h(σ + ½)`, `h(x + ½) = A·e^{πi/5}·g(σ + ½) − B·h(σ + ½)`),
   the matrix product `T𝒮T²𝒮` being evaluated in `ℚ(e^{πi/10})`.
+- `EtaDual.lean`: for `Im x > 0`, `q = e(x)`, `q̃ = e(−1/x)`, `p = e(−1/(2x))`:
+  `q̃^{1/24}(q̃; q̃)_∞ = (−ix)^{1/2}q^{1/24}(q; q)_∞` (`qPochhammerInf_self_dual`) and
+  `(−q; q)_∞ = 2^{−1/2}q^{−1/24}p^{−1/24}(p; p²)_∞` (`qPochhammerInf_neg_self_dual`), from
+  `η(−1/x) = (−ix)^{1/2}η(x)` at `x` and at `2x`.
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
@@ -493,6 +501,8 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   (`one_sub_mul_alSum`), and its limit `(−1)^r q^{r(r−1)/2}zʳ` as `xz → q^{−(r−1)}`
   (`tendsto_one_sub_mul_alSum`); `alSum` is continuous in `x` off the poles
   (`continuousAt_alSum`).
+- `PsiProduct.lean`: Gauss' product for Ramanujan's `ψ` in a complete normed field with `2 ≠ 0`,
+  `‖q‖ < 1`: `Σ_{n≥0} q^{n(n+1)/2} = (q²; q²)∞/(q; q²)∞` (`tsum_psi_eq_qPochhammerInf_div`).
 
 ## Licence
 

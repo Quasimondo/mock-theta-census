@@ -663,3 +663,6 @@ public import MockTheta.N22Res
 public import MockTheta.N22C2
 public import MockTheta.N22Series
 public import MockTheta.N22P93
+public import MockTheta.N24Defs
+public import MockTheta.N24Series
+public import MockTheta.N24C
