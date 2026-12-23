@@ -141,6 +141,10 @@ RogersRamanujan, never `MockTheta`.
 - `HankelLift.lean`: continuous logarithms along paths in `ℂ∖{0}` (`exists_continuous_log`, via
   the covering map `exp`), and path integrals of `g` through a primitive of `g(e^w)e^w` along such
   a logarithm; Hankel contours that cross the negative real axis.
+- `CycloCheck.lean`: kernel-checked identities in ℤ[ζ₁₄₀] through integer polynomial arithmetic
+  modulo Φ₁₄₀ (`cyPev_phi140`), with 2cos(πn/70) and √5 written in powers of ζ₁₄₀.
+- `ThetaSign.lean`: the signed theta series Σ(−1)^s e^{πiz(Ns+a)²/(2N)}, its S-transformation
+  (Poisson summation), the cosine form, and η(−1/t) = (−it)^{1/2}η(t).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
