@@ -30,8 +30,8 @@ Contents:
   (`theorem76_c`: v78's proof, the recurrence of `z_{−I}G_{−I}` and the limits above), and the
   first statement of **(d)** (`theorem76_d_first`).
 
-Not formalised: the second statement of (d), `(G₀, G₋₁) = X_a·U₊ + Y·U₋` in the frame of v72
-(it needs the frame `U_±`, `𝒮`, and the Casoratians `ν₀Ψ₁ − ν₁Ψ₀`, `Υ₀Ψ₁ − Υ₁Ψ₀` over `ℂ`).
+The second statement of (d), `(G₀, G₋₁) = X_a·U₊ + Y·U₋` in the frame of v72, and the whole of
+Theorem 76 are in `MockTheta.T5078d`.
 -/
 
 @[expose] public section
@@ -1168,8 +1168,7 @@ of `F` at `z → 0` (Theorem 76 (b)), and it has the expansion of the other half
 
 Scope: over `ℂ`, `0 < |Q| < 1`; expansions as in `theorem76_b`, `theorem76_c` (explicit constants
 for all `i, I ∈ ℕ`). The second statement of (d), the value of `(G₀, G₋₁)` in the frame `U₊, U₋`
-of v72 with `X_a`, `Y`, is not formalised here (it needs the frame, `𝒮` and the other two
-Casoratians of Lemma P38 (iii) over `ℂ`).
+of v72 with `X_a`, `Y`, is in `MockTheta.T5078d` (`theorem76_d`).
 [formalises: v78 Theorem 76 (d, first statement)] -/
 theorem theorem76_d_first (hQ0 : Q ≠ 0) (hQ : ‖Q‖ < 1) (a b : ℂ) (G : ℤ → ℂ)
     (hG : ∀ i, G i = -(-1) ^ i * Q ^ zChoose2 i *
