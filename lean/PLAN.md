@@ -525,8 +525,8 @@ list whenever a fork reports a blocker or a piece is built.
 | (K5) of Gordon–McIntosh and Andrews' relation (second-order mock theta identities) | large (Appell–Lerch) | v63 Proposition B, Corollary B (now proved with them as hypotheses) | cited hypotheses |
 | Modularity of `M^±` (Jang–Löbrich Lemma 3.1) | large (modular forms) | v238 Corollary 103 (the limits are proved) | cited, not formalised |
 | Macdonald identity of type C₄ (Rosengren–Schlosser determinant form, Prop. 6.1) | large | v142 Theorem 139, Corollary 19 | open |
-| Substitution `X ↦ X^N` on `K⸨X⸩` (continuous, preserves sums) | small | v150 Lemmas P131–P133 (base t, Q = t⁶⁰) | in progress (QSeries) |
-| Bridge between the `Q = X` framework (Theorem 111) and `K((s))`, `Q = s²` (ruleB, frakN) | small–medium | v145 Corollary 22 (b), (c); v150 Corollary 26 (b) | in progress |
+| Substitution `X ↦ X^N` on `K⸨X⸩` (continuous, preserves sums) | small | v150 Lemmas P131–P133 | done (`QSeries/Identities/Expand.lean`); P132, P133 proved, P131 open |
+| Bridge between the `Q = X` framework (Theorem 111) and `K((s))`, `Q = s²` (ruleB, frakN) | small–medium | v145 Corollary 22 (b), (c); v150 Corollary 26 (b) | done (`K150Bridge.lean`): Corollary 22 whole; Corollary 26 (b) for 𝔲± |
 | Analytic continuation of `F(x)` (v92) to `ℂ∖{0}`, meromorphy | medium | v92 Theorem 96 (c), (d); Theorem 95 (v) | open |
 | Bloch–Wigner dilogarithm | medium | v161 Lemma P157 (volume 0) | open |
 | Rogers' false theta identity; the `θ₄²` Lambert series | small–medium | v163 Lemma P158 (iii); Theorem 155 (value of C₀) | open |
