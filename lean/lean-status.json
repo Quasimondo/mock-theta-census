@@ -687,7 +687,9 @@
    "label": "72",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "a, second statement": "proved",
+    "b": "proved",
     "b, for ν": "proved"
    },
    "decls": [
@@ -696,7 +698,7 @@
      "part": "a, second statement",
      "status": "proved",
      "file": "lean/MockTheta/Theorem72.lean",
-     "line": 267,
+     "line": 268,
      "scope": "**Theorem 72 (a)**, second statement (v76): for every `i ∈ ℤ`, `ν_i = (q;q²)∞·q^{−i(i−1)/2}·Σ_k (−1)ᵏq^{k²+k}/(q;q)_{i+2k}`, with `1/(q;q)_n = 0` for `n < 0`."
     },
     {
@@ -704,8 +706,24 @@
      "part": "b, for ν",
      "status": "proved",
      "file": "lean/MockTheta/Theorem72.lean",
-     "line": 281,
+     "line": 282,
      "scope": "**Theorem 72 (b)** for `ν` (v76): `L(ν)_i = ν_i − ν_{i+1} + q^{i+1}ν_{i+2} = 0` for every `i ∈ ℤ`."
+    },
+    {
+     "name": "MockTheta.V76.theorem72_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/V76T72U.lean",
+     "line": 218,
+     "scope": "**Theorem 72 (b)** (v76): `L(Υ)_i = Υ_i − Υ_{i+1} + q^{i+1}Υ_{i+2} = 0` for every `i ∈ ℤ`, and the same for `ν`."
+    },
+    {
+     "name": "MockTheta.V76C.theorem72_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/V76T72aC.lean",
+     "line": 124,
+     "scope": "**Theorem 72 (a)** (v76): the generating function `Σ_{i∈ℤ} zⁱq^{i(i−1)/2}·ν_i = (q/z;q)∞·j(−z; q)` for `z ≠ 0`, and the closed form `ν_i = (q;q²)∞·q^{−i(i−1)/2}·Σ_k (−1)ᵏq^{k²+k}/(q;q)_{i+2k}` for all `i ∈ ℤ`."
     }
    ],
    "parts_stated": [
