@@ -100,7 +100,9 @@ RogersRamanujan, never `MockTheta`.
   progress towards the Macdonald identity of type `Cₙ` in the determinant form of
   Rosengren–Schlosser, Prop. 6.1): the ring `K[x₁^±, …, xₙ^±]⟦p⟧`, quasi-periodicity on
   coefficients (`IsQP`, closed under sums and products), the theta functions `thq` with their
-  Jacobi triple product expansion, and the quasi-periodicity of both sides (`isQP_Lc`, `isQP_Wc`).
+  Jacobi triple product expansion, and the quasi-periodicity of both sides (`isQP_Lc`, `isQP_Wc`); `MacdonaldSym.lean`,
+  `MacdonaldDim.lean`: antisymmetry under signed permutations, and the space of `Cₙ` theta
+  functions is a line (`eq_zero_of_isCn`), so `a_ρ(W)·L = a_ρ(L)·W` (`sc_ac_rho_mul_Lc`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
