@@ -1,0 +1,891 @@
+# Literature candidates (Semantic Scholar)
+
+Data from Semantic Scholar (https://www.semanticscholar.org); R. Kinney et al., *The Semantic Scholar Open Data Platform*, arXiv:2301.10140 (2023).
+
+5 anchors, 0 negative seeds, 320 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.
+
+**Cut at a limit** (more papers exist): recommendations for 5 seeds (limit 100)
+
+Earlier lists compared: candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09, candidates-2026-12-14-S4, candidates-2026-12-14-S5, triage-2026-12-06, triage-2026-12-10, triage-2026-12-14; 56 of the new candidates are already in one of them (marked).
+
+New candidates: 313, of them 313 with score ≥ 2 (listed) and 0 below (not listed; `--rerank --min-score N` lists them from the cache without new requests). Already in the library: 7.
+
+Scores of the new candidates (score: count): 13: 1, 11: 1, 10: 3, 8: 1, 7: 9, 6: 7, 5: 16, 4: 21, 3: 32, 2: 222
+
+## New (score ≥ 2)
+
+- **A new path description for the models and the dual graded parafermions** — P. Jacob, P. Mathieu (2007), arXiv:0709.1658; score 13, cited by 11
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Melzer's identities revisited
+  - We present a new path description for the states of the non-unitary models. This description differs from the one induced by the Forrester–Baxter solution, in terms of configuration sums, of their restricted-solid-on-solid model. The proposed path representation is actually very similar to the one underlying the unitary minimal models , with an analogous Fermi-gas interpretation. This interpretati…
+- **Fermi-gas interpretation of the RSOS path representation of the superconformal unitary minimal models** — P. Jacob, P. Mathieu (2008), arXiv:0805.2380; score 11, cited by 5
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Melzer's identities revisited; cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Abstract We derive new finitized fermionic characters for the superconformal unitary minimal models by interpreting the RSOS configuration sums as Fermi-gas partition functions. This extends to the supersymmetric case the method introduced by Warnaar for the Virasoro unitary minimal models. The key point in this construction is the proper identification of Fermi-type charged particles in terms of …
+- **A quartet of fermionic expressions for M(k,2k ± 1) Virasoro characters via half-lattice paths** — O. Blondeau-Fournier, P. Mathieu, T. Welsh (2017), arXiv:1705.06775; score 10, cited by 7
+  - via: cites: Melzer's identities revisited
+  - Abstract We derive new fermionic expressions for the characters of the Virasoro minimal models M ( k , 2 k ± 1 ) by analysing the recently introduced half-lattice paths. These fermionic expressions display a quasiparticle formulation characteristic of the ϕ 2 , 1 and ϕ 1 , 5 integrable perturbations. We find that they arise by imposing a simple restriction on the RSOS quasiparticle states of the u…
+- **Paths and partitions: Combinatorial descriptions of the parafermionic states** — P. Mathieu (2009), arXiv:0903.3550; score 10, cited by 9
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Melzer's identities revisited; cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - The Zk parafermionic conformal field theories, despite the relative complexity of their modes algebra, offer the simplest context for the study of the bases of states and their different combinatorial representations. Three bases are known. The classic one is given by strings of the fundamental parafermionic operators whose sequences of modes are in correspondence with restricted partitions with p…
+- **On the Combinatorics of Forrester-Baxter Models** — O. Foda, T. Welsh (2000), arXiv:math/0002100; score 10, cited by 36
+  - via: cites: Melzer's identities revisited
+  - We provide further boson-fermion q-polynomial identities for the “finitized” Virasoro characters χ r.s p.p′ of the Forrester—Baxter minimal models M (p, p′) for certain values of r and s. The construction is based on a detailed analysis of the combinatorics of the set \(\mathcal{P}_{{a.b.c}}^{{p.p'}}(L)\) of q-weighted, length-L Forrester-Baxter paths, whose generating function \(X_{a.b.c}^{p.p'} …
+- **$\vec M$ Versions of Andrews-Gordon Identities Revisited** — A. Berkovich, Aritram Dhar (2026), arXiv:2609.07490; score 8, cited by 0
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: The Andrews–Gordon Identities and q-Multinomial Co; cites: Variants of the Andrews-Gordon Identities
+  - In this paper, we revisit the work of Berkovich and Paule on variants of the Andrews-Gordon identities. We find a generalization of their principal polynomial identity and, as a consequence, obtain new $\vec M$ versions of the Andrews-Gordon identities. More precisely, for non-negative integers $M_1\ge M_2\ge M_3\ge\ldots\ge M_\nu$, we show that a broad class of multi-sums of the form $$ \sum\limi…
+- **Binomial Andrews-Gordon-Bressoud identities** — D. Stanton (2016), arXiv:1608.01294; score 7, cited by 0
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+  - Binomial versions of the Andrews-Gordon-Bressoud identities are given.
+- **Fused RSOS lattice models as higher-level nonunitary minimal cosets** — Elena Tartaglia, P. A. Pearce (2015), arXiv:1509.07576; score 7, cited by 8
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We consider the Forrester–Baxter RSOS lattice models with crossing parameter λ = (m′−m)π/m′ in Regime III. In the continuum scaling limit, these models are described by the minimal models  ( m , m ′ ) ?> . We conjecture that, for λ < π/n, the n × n fused RSOS models with n ≥ 2 ?> are described by the higher-level coset ( A 1 ( 1 ) ) k ⨂ ( A 1 ( 1 ) ) n / ( A 1 ( 1 ) ) k + n ?> at fractional level…
+- **Half-lattice Paths and Virasoro Characters** — O. Blondeau-Fournier, P. Mathieu, T. Welsh (2011), arXiv:1109.0578; score 7, cited by 5
+  - via: cites: Melzer's identities revisited
+  - We first briefly review the role of lattice paths in the derivation of fermionic expressions for the M(p, p′) minimal model characters of the Virasoro Lie algebra. We then focus on the recently introduced half-lattice paths for the M(p, 2p ± 1) characters, reformulating them in such a way that the two cases may be treated uniformly. That the generating functions of these half-lattice paths are ind…
+- **Path representation of suˆ(2)k states II: Operator construction of the fermionic character and spin-12–RSOS factorization** — J. Lamy-Poirier, P. Mathieu (2010), arXiv:1012.4722; score 7, cited by 2
+  - via: cites: Melzer's identities revisited
+  - Abstract This is the second of two articles (independent of each other) devoted to the analysis of the path description of the states in su ˆ ( 2 ) k WZW models. Here we present a constructive derivation of the fermionic character at level k based on these paths. The starting point is the expression of a path in terms of a sequence of nonlocal (formal) operators acting on the vacuum ground-state p…
+- **Particles in RSOS paths** — P. Jacob, P. Mathieu (2009), arXiv:0901.1814; score 7, cited by 10
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We introduce a new representation of the paths of the Forrester–Baxter restricted-solid-on-solid (RSOS) models which represents the states of the irreducible modules of the minimal models . This representation is obtained by transforming the RSOS paths, for the cases p ⩾ 2p′ − 1, to new paths for which horizontal edges are allowed at certain heights. These new paths are much simpler in that their …
+- **A Bijection Between Paths for the $${\mathcal{M}(p, 2p + 1)}$$ Minimal Model Virasoro Characters** — O. Blondeau-Fournier, P. Mathieu, T. Welsh (2009), arXiv:0912.0427; score 7, cited by 8
+  - via: cites: Melzer's identities revisited
+  - The states in the irreducible modules of the minimal models can be represented by infinite lattice paths arising from consideration of the corresponding RSOS statistical models. For the $${\mathcal{M}(p, 2p + 1)}$$ models, a completely different path representation has been found recently, this one on a half-integer lattice; it has no known underlying statistical-model interpretation. The correctn…
+- **A nonlocal operator basis from the path representation of the and the minimal models** — P. Jacob, P. Mathieu (2008), arXiv:0802.4298; score 7, cited by 4
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Melzer's identities revisited
+  - We reinterpret a path describing a state in an irreducible module of the unitary minimal model in terms of a string of charged operators acting on the module's ground-state path. Each such operator acts non-locally on a path. The path characteristics are then translated into a set of conditions on sequences of operators that provide an operator basis. As an application, we re-derive the vacuum fin…
+- **From Andrews' Formula for the Fibonacci Numbers to the Rogers-Ramanujan Identities** — Hei-Chi Chan (2007), https://www.semanticscholar.org/paper/e31acddde056e8a001b8ccc19363a0840617f765; score 7, cited by 2
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co; cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+  - In 1970, Andrews proved a certain polynomial identity (which can be traced back to Schur) and this identity, under appropiate limits, gives the celebrated Rogers-Ramanujan identities. Andrews’ method forms the basis for many exciting developments in the last three decades. In this paper, we give an alternative proof of this important result. The key ingredient of our proof is also due to Andrews: …
+- **Paths for $${\mathcal{Z}}_k$$ Parafermionic Models** — P. Jacob, P. Mathieu (2007), arXiv:hep-th/0703010; score 7, cited by 2
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Melzer's identities revisited
+  - We present a simple bijection between restricted Bressoud lattice paths and paths in regime II of the Andrews–Baxter–Forrester restricted solid–on–solid model. Both types of paths describe states in $${\mathcal{Z}}_k$$ parafermionic irreducible modules. The bijection implies a direct correspondence between a RSOS path and a parafermionic state in a quasi-particle basis.
+- **An Andrews-Gordon Type Identity Related to Andrews'Parity Consideration** — Robert X. J. Hao, Xiao-Rui Niu, Doris D. M. Sang, Diane Y. H. Shi (2026), arXiv:2605.04889; score 6, cited by 0
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Andrews investigated parity conditions in the Rogers-Ramanujan-Gordon theorem. Under the conditions that even parts or odd parts appear an even number of times, Andrews discovered two Rogers-Ramanujan-Gordon type partition theorems and derived corresponding generating functions. In the Rogers-Ramanujan-Gordon theorem, there are two parameters $k$ and $a$, where $k-1$ is the maximum number of conse…
+- **Local height probabilities in a composite Andrews–Baxter–Forrester model** — J. Nissinen, E. Ardonne (2012), arXiv:1206.0649; score 6, cited by 1; **already in candidates-2026-12-09**
+  - via: cites: Melzer's identities revisited
+  - We study the local height probabilities in a composite height model, derived from the restricted solid-on-solid model introduced by Andrews, Baxter and Forrester, and their connection with conformal field theory characters. The obtained conformal field theories also describe the critical behavior of the model at two different critical points. In addition, at criticality, the model is equivalent to…
+- **Characters of graded parafermion conformal field theory** — J. Fortin, P. Mathieu, S. O. Warnaar (2006), arXiv:hep-th/0602248; score 6, cited by 15
+  - via: cites: Variants of the Andrews-Gordon Identities
+  - The graded parafermion conformal field theory at level k is a close cousin of the much-studied Z(k) parafermion model. Three character formulas for the graded parafermion theory are presented, one bosonic, one fermionic (both previously known), and one of spinon type (which is new). The main result of this paper is a proof of the equivalence of these three forms using q-series methods combined wit…
+- **Partial Theta Functions. I. Beyond the Lost Notebook** — S. O. Warnaar (2001), arXiv:math/0105002; score 6, cited by 129
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+  - It is shown how many of the partial theta function identities in Ramanujan's lost notebook can be generalized to infinite families of such identities. Key in our construction is the Bailey lemma and a new generalization of the Jacobi triple product identity. By computing residues around the poles of our identities we find a surprising connection between partial theta function identities and Garret…
+- **On the Finitization of the Gordon Identities** — B. Feigin, S. Loktev (2000), arXiv:math/0006221; score 6, cited by 18
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - In this paper we prove an identity generalizing the Andrews-Gordon identity. We also discuss the meaning of our formula from the viewpoints of geometry of affine flag varieties and of geometry of polyhedra.
+- **The Perturbation ϕ2, 1 of the M(p, p + 1) Models of Conformal Field Theory and Related Polynomial-Character Identities** — A. Berkovich, B. McCoy (1998), arXiv:math/9809066; score 6, cited by 11
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Using q-trinomial coefficients of Andrews and Baxter along with the technique of telescopic expansions, we propose and prove a complete set of polynomial identities of Rogers-Ramanujan type for M(p, p + 1) models of conformal field theory perturbed by the operator ϕ2, 1. The bosonic form of our polynomials is closely related to corner transfer matrix sums which arise in the computation of the orde…
+- **Bailey flows and Bose-Fermi identities for the conformal coset models. .** — A. Berkovich, B. McCoy, A. Schilling, S. O. Warnaar (1997), arXiv:hep-th/9702026; score 6, cited by 29
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We use the recently established higher-level Bailey lemma and Bose-Fermi polynomial identities for the minimal models $M(p,p')$ to demonstrate the existence of a Bailey flow from $M(p,p')$ to the coset models $(A^{(1)}_1)_N\times (A^{(1)}_1)_{N'}/(A^{(1)}_1)_{N+N'}$ where $N$ is a positive integer and $N'$ is fractional, and to obtain Bose-Fermi identities for these models. The fermionic side of t…
+- **Bilinear Ernst equations: Projective structure and Pfaffian solutions** — A. Melikyan, A. Pinzul (2026), arXiv:2612.25680; score 5, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We prove that the Pfaffian solutions obtained in arXiv:2610.27420 satisfy all four bilinear Ernst equations for arbitrary $n$. The proof is based on an exact generating formula for Hirota derivatives of arbitrary order, derived using the Grassmann representation of these solutions. We also establish a local correspondence between projective Ernst fields satisfying a differential compatibility cond…
+- **Bilinear sum involving $GL(3)$ Fourier coefficients** — Mohd Harun, Saurabh Kumar Singh (2026), arXiv:2611.30547; score 5, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - In this article, we use the circle method to establish non-trivial bounds for certain summatory functions and a bilinear sum involving the Fourier coefficients of a general Hecke-Maass cusp form on $SL(3,\mathbb{Z})$.
+- **Closed form fermionic expressions for the Macdonald index** — O. Foda, Rui-Dong Zhu (2019), arXiv:1912.01896; score 5, cited by 14
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We interpret aspects of the Schur indices, that were identified with characters of highest weight modules in Virasoro (p, p′) = (2, 2k + 3) minimal models for k = 1, 2, . . . , in terms of paths that first appeared in exact solutions in statistical mechanics. From that, we propose closed-form fermionic sum expressions, that is, q, t-series with manifestly non-negative coefficients, for two infinit…
+- **Bilateral identities of the Rogers–Ramanujan type** — M. Schlosser (2018), arXiv:1806.01153; score 5, cited by 11
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co; cites: Variants of the Rogers-Ramanujan Identities
+  - We derive by analytic means a number of bilateral identities of the Rogers–Ramanujan type. Our results include bilateral extensions of the Rogers–Ramanujan and the Göllnitz–Gordon identities, and of related identities by Ramanujan, Jackson, and Slater. We give corresponding results for multisums including multilateral extensions of the Andrews–Gordon identities, of the Andrews–Bressoud generalizat…
+- **BINOMIAL ANDREWS-GORDON-BRESSOUD IDENTITIES** — Binomial ANDREWS-GORDON-BRESSOUD Identities (2017), https://www.semanticscholar.org/paper/80f4ddbdbe7d49a4759d524b11c3a6844296cad5; score 5, cited by 2
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+- **Rational and logarithmic minimal models and their generalisations** — Elena Tartaglia (2016), https://www.semanticscholar.org/paper/5da63c0b29dc4ea88ccaa93a09af125532eeab02; score 5, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Pseudo q-Engel expansions and Rogers-Ramanujan type identities** — H. Prodinger (2012), https://www.semanticscholar.org/paper/a791c619551ca0f77e7290d8e9a7566cebd90635; score 5, cited by 1
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Shifted versions of the Bailey and Well-Poised Bailey lemmas** — F. Jouhet (2009), arXiv:0906.1870; score 5, cited by 10
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+  - The Bailey lemma is a famous tool to prove Rogers–Ramanujan type identities. We use shifted versions of the Bailey lemma to derive m-versions of multisum Rogers–Ramanujan type identities. We also apply this method to the Well-Poised Bailey lemma and obtain a new extension of the Rogers–Ramanujan identities.
+- **Tau functions in combinatorial Bethe ansatz** — A. Kuniba, Reiho Sakamoto, Yasuhiko Yamada (2006), arXiv:math/0610505; score 5, cited by 48
+  - via: cites: Melzer's identities revisited
+  - Abstract We introduce ultradiscrete tau functions associated with rigged configurations for A n ( 1 ) . They satisfy an ultradiscrete version of the Hirota bilinear equation and play a role analogous to a corner transfer matrix for the box–ball system. As an application, we establish a piecewise linear formula for the Kerov–Kirillov–Reshetikhin bijection in the combinatorial Bethe ansatz. They als…
+- **Paths, Virasoro characters and fermionic expressions** — T. Welsh (2006), https://www.semanticscholar.org/paper/d74d1c73dd98acf4acb771dee4b44883f47d5b6f; score 5, cited by 5
+  - via: cites: Melzer's identities revisited
+  - Baxter's corner transfer matrix method enables the one-point functions of certain 2D statistical models to be expressed as generating functions of weighted paths. In the case of the Forrester-Baxter models, the generating functions are Virasoro characters associated with the conformal minimal models M(p, p'). By combinatorially manipulating the paths, we obtain a quasiparticle description of the e…
+- **Physical Combinatorics of Non-Unitary Minimal Models** — H. Fitzgerald, Honours Thesis (2006), https://www.semanticscholar.org/paper/74d1528f16aab75198a7586205bd0325360a194e; score 5, cited by 1
+  - via: cites: Melzer's identities revisited
+- **Paths, Virasoro characters and fermionic expressions** — T. Welsh (2006), https://www.semanticscholar.org/paper/06262faa2f3b6a3dc6ba46510111d9dff03eb102; score 5, cited by 0
+  - via: cites: Melzer's identities revisited
+  - Baxter's corner transfer matrix method enables the one-point functions of certain 2D statistical models to be expressed as generating functions of weighted paths. In the case of the Forrester-Baxter models, the generating functions are Virasoro characters associated with the conformal minimal models M(p, p′). By combinatorially manipulating the paths, we obtain a quasiparticle description of the e…
+- **Fermionic expressions for minimal model Virasoro characters** — T. Welsh (2002), arXiv:math/0212154; score 5, cited by 45
+  - via: cites: Melzer's identities revisited
+  - Fermionic expressions for all minimal model Virasoro characters $\chi^{p, p'}_{r, s}$ are stated and proved. Each such expression is a sum of terms of fundamental fermionic form type. In most cases, all these terms are written down using certain trees which are constructed for $s$ and $r$ from the Takahashi lengths and truncated Takahashi lengths associated with the continued fraction of $p'/p$. I…
+- **Engel Expansions of q-Series by Computer Algebra** — G. Andrews, A. Knopfmacher, P. Paule, B. Zimmermann (2001), https://www.semanticscholar.org/paper/3dcde482531734e67d7db45f68a867a74ac4d70a; score 5, cited by 5
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **An In nite Family of Engel Expansionsof Rogers-Ramanujan** — TypeGeorge, E. Andrews, UniversityUniversity, Park (2000), https://www.semanticscholar.org/paper/67c1a8f5e045e116763319fd1e5cce42786e2e72; score 5, cited by 1
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Rogers–Schur–Ramanujan Type Identities for the M(p,p′) Minimal Models of Conformal Field Theory
+** — A. Berkovich, B. McCoy, A. Schilling (1996), arXiv:q-alg/9607020; score 5, cited by 96
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Abstract:We present and prove Rogers–Schur–Ramanujan (Bose/Fermi) type identities for the Virasoro characters of the minimal model M(p,p′). The proof uses the continued fraction decomposition of p′/p introduced by Takahashi and Suzuki for the study of the Bethe's Ansatz equations of the XXZ model and gives a general method to construct polynomial generalizations of the fermionic form of the charac…
+- **Partial sums of Rogers-Ramanujan functions** — D. Stanton (2026), arXiv:2611.26719; score 4, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: cites: Variants of the Rogers-Ramanujan Identities; rec: S6 shift-cut, finitized characters
+  - Explicit positive multisums on base q^5 for the Rogers-Ramanujan sum function and its partial sum are given. 32 combinatorial interpretations for these identities are given. The classical mod 5 Rogers-Ramanujan identities are recovered as a limiting case. These results are equivalent to a quintic basic hypergeometric identity.
+- **Combinatorial decompositions of strict partitions and multi-sum Rogers-Ramanujan type identities** — Hai-Jun Li (2026), arXiv:2610.35234; score 4, cited by 1; **already in candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co; rec: S6 shift-cut, finitized characters
+  - While multi-sum Rogers-Ramanujan type identities have been extensively investigated through Bailey pairs, the constant term method, complex contour integration, and related techniques, many still lack an intrinsic combinatorial understanding. In this paper, we establish combinatorial interpretations for several families of triple-sum identities via structural decompositions of strict partitions. F…
+- **Several new product identities in relation to Rogers–Ramanujan type sums and mock theta functions** — Alexandru Pascadi (2021), https://www.semanticscholar.org/paper/fc99728e45436eeb98716c57fc06238533e2b438; score 4, cited by 2; **already in candidates-2026-12-09-S3**
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+- **Several new product identities in relation to two-variable Rogers-Ramanujan type sums and mock theta functions** — Alexandru Pascadi (2020), arXiv:2009.05878; score 4, cited by 2; **already in candidates-2026-12-09-S3**
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+  - Product identities in two variables $x, q$ expand infinite products as infinite sums, which are linear combinations of theta functions; famous examples include Jacobi's triple product identity, Watson's quintuple identity, and Hirschhorn's septuple identity. We view these series expansions as representations in canonical bases of certain vector spaces of quasiperiodic meromorphic functions (relate…
+- **Polynomial solution of quantum Grassmann matrices** — M. Tierz (2017), arXiv:1703.02454; score 4, cited by 12
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+  - We study a model of quantum mechanical fermions with matrix-like index structure (with indices N and L) and quartic interactions, recently introduced by Anninos and Silva. We compute the partition function exactly with q-deformed orthogonal polynomials (Stieltjes–Wigert polynomials), for different values of L and arbitrary N. From the explicit evaluation of the thermal partition function, the ener…
+- **Bressoud polynomials, Rogers–Ramanujan type identities, and applications** — G. Andrews (2016), https://www.semanticscholar.org/paper/f19d7c0c433ed76098576aecce9cbf116a3287be; score 4, cited by 6; **already in candidates-2026-12-09-S3**
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Variants of the Andrews-Gordon Identities
+- **Bressoud polynomials, Rogers–Ramanujan type identities, and applications** — G. Andrews (2015), https://www.semanticscholar.org/paper/85343f91bc00d2367d627da3394b680832eeba71; score 4, cited by 0; **already in candidates-2026-12-09-S3**
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Variants of the Andrews-Gordon Identities
+- **The A_{2n}^{(2)} Rogers-Ramanujan identities** — S. O. Warnaar (2013), arXiv:1309.5216; score 4, cited by 2
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - The famous Rogers-Ramanujan and Andrews--Gordon identities are embedded in a doubly-infinite family of Rogers-Ramanujan-type identities labelled by positive integers m and n. For fixed m and n the product side corresponds to a specialised character of the affine Kac-Moody algebra A_{2n}^{(2)} at level m, and is expressed as a product of n^2 theta functions of modulus 2m+2n+1, or by level-rank dual…
+- **70 10 07 v 1 8 J an 1 99 7 Supernomial coefficients , polynomial identities and q-series** — A. Schilling, S. O. Warnaar (2008), https://www.semanticscholar.org/paper/c33704e615baf5c4379bfd8b7d515d021b8c6235; score 4, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Paths for z_k . . .** — P. Mathieu (2007), https://www.semanticscholar.org/paper/58d4ffd8acb2f7bdd0dc9bf45f5a51d8241ca53a; score 4, cited by 0
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Melzer's identities revisited
+- **Paths for Z k Parafermionic Models** — P. Jacob, P. Mathieu (2007), https://www.semanticscholar.org/paper/3b73f77ffcf951e3484fb9a307a736ced7965a47; score 4, cited by 6
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Melzer's identities revisited
+- **An elliptic BCn Bailey Lemma, multiple Rogers-Ramanujan identities and Euler's Pentagonal Number Theorems** — Hasan Coskun (2006), arXiv:math/0605653; score 4, cited by 22
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+  - An elliptic BC n generalization of the classical two parameter Bailey Lemma is proved, and a basic one parameter BC n Bailey Lemma is obtained as a limiting case. Several summation and transformation formulas associated with the root system BC n are proved as applications, including a 6φ5 summation formula, a generalized Watson transformation and an unspecialized Rogers-Selberg identity. The last …
+- **Arithmetic Properties of Q-fibonacci** — Hao Pan (2006), https://www.semanticscholar.org/paper/d007e70a130d68b58dd3b2e0cb772cca93c73754; score 4, cited by 0
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+- **AN ELLIPTIC BCn BAILEY LEMMA, MULTIPLE ROGERS–RAMANUJAN IDENTITIES AND Euler’s Pentagonal Number Theorems** — Hasan Coskun (2006), https://www.semanticscholar.org/paper/c9e074b664010a9a1eb2e5b841d136ec7dcfe82e; score 4, cited by 2
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+- **Arithmetic properties of q-Fibonacci numbers and q-pell numbers** — Hao Pan (2005), arXiv:math/0508546; score 4, cited by 16
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+  - We investigate some arithmetic properties of the q-Fibonacci numbers and the q-Pell numbers.
+- **Form Factors and Action of on ∞-Cycles** — M. Jimbo, T. Miwa, E. Mukhin, Y. Takeyama (2004), https://www.semanticscholar.org/paper/3a103f38481a83ab0cfb7310083066a41e0447be; score 4, cited by 3
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Variants of the Andrews-Gordon Identities
+- **The WP‐Bailey Tree and its Implications** — G. Andrews, A. Berkovich (2001), arXiv:math/0109141; score 4, cited by 53
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of ; cites: Variants of the Andrews-Gordon Identities
+  - The object of the paper is a thorough analysis of the WP‐Bailey tree, a recent extension of classical Bailey chains. The paper begins by observing how the WP‐Bailey tree naturally requires a finite number of classical q‐hypergeometric transformation formulas. It then shows how to move beyond this closed set of results, and in the process, heretofore mysterious identities of Bressoud are explicated…
+- **A Semi-Infinite Construction of Unitary N=2 Modules** — B. Feigin, A. Semikhatov, I. Tipunin (2000), arXiv:hep-th/0004066; score 4, cited by 3
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We show that each unitary representation of the N=2 superVirasoro algebra can be realized in terms of ``collective excitations'' over a filled Dirac sea of fermionic operators satisfying a generalized exclusion principle. These are semi-infinite forms in the modes of one of the fermionic currents. The constraints imposed on the fermionic operators have a counterpart in the form of a model one-dime…
+- **A Probabilistic Proof of the Rogers–Ramanujan Identities** — Jason E. Fulman (2000), arXiv:math/0001078; score 4, cited by 42
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co; cites: Variants of the Rogers-Ramanujan Identities
+  - The asymptotic probability theory of conjugacy classes of the finite general groups leads to a probability measure on the set of all partitions of natural numbers. A simple method of understanding these measures in terms of Markov chains is given in this paper, leading to an elementary probabilistic proof of the Rogers–Ramanujan identities. This is compared with work on the uniform measure. The ma…
+- **Inhomogeneous Lattice Paths, Generalized Kostka Polynomials and An−1 Supernomials** — A. Schilling, S. O. Warnaar (1998), arXiv:math/9802111; score 4, cited by 136
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Abstract:Inhomogeneous lattice paths are introduced as ordered sequences of rectangular Young tableaux thereby generalizing recent work on the Kostka polynomials by Nakayashiki and Yamada and by Lascoux, Leclerc and Thibon. Motivated by these works and by Kashiwara's theory of crystal bases we define a statistic on paths yielding two novel classes of polynomials. One of these provides a generaliza…
+- **Multinomials and polynomial bosonic forms for the branching functions of the su(2)M x su(2)N/su(2)M+N conformal coset models** — A. Schilling (1995), arXiv:hep-th/9510168; score 4, cited by 37
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We give explicit expressions for the q-multinomial generalizations of the q-binomials and Andrews' and Baxter's q-trinomials. We show that the configuration sums for the generalized RSOS models in regime III studied by Date et al. can be expressed in terms of these multinomials. This generalizes the work of ABF and AB where configuration sums of statistical mechanical models have been expressed in…
+- **Representations and generalized structures of dual Grothendieck orthogonal polynomials** — Jin-Zhou Liu, Sheng-Yu Zhang, Zhao-Wen Yan (2026), https://www.semanticscholar.org/paper/b102e487382f41b10ef4bc8eb284238c26893e54; score 3, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+- **Real stable multivariate Delannoy polynomials and their Rayleigh differences** — Xi Chen, Rui-Qi Mao (2026), arXiv:2611.27395; score 3, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - The univariate Delannoy polynomials are known to have only real zeros. We construct a real stable multivariate refinement of these polynomials using weighted lattice paths and give both algebraic and combinatorial proofs of stability. More strongly, we show that every Rayleigh difference of the multivariate Delannoy polynomials is a perfect square and give an explicit factorization.
+- **Arithmetic and reversal of Hermite Mehler kernels** — Lukas Koebis (2026), https://www.semanticscholar.org/paper/796cac97261f57f76305d6f3ebd531b358c6f956; score 3, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We prove the moment identities of Kuznetsov and Yuan for arbitrary deletion sets and the stronger integrality assertion in their Conjecture 1.9. In fact, we determine the greatest common divisor of all coefficients after rescaling the spatial variables. A first-order Darboux relation gives a recursion at spatial infinity over the integers. It proves polynomiality, gives congruences for arbitrary m…
+- **Hypergeometric evaluations via Euler's telescoping** — Yuta Kadono (2026), arXiv:2612.17049; score 3, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper, we establish a pair of summation formulas for basic hypergeometric series by means of Euler's telescoping identity. Our approach is based on polynomial factorizations and yields evaluations in terms of quotients of infinite q-shifted factorials without imposing degree restrictions on the underlying polynomials. By taking suitable classical limits, we also obtain evaluations of gener…
+- **Size of Multipartitions through Level-Rank Duality** — N. Jacon (2026), https://www.semanticscholar.org/paper/b8b86f5cd52c336375740a36783cf3e809ad0866; score 3, cited by 2
+  - via: rec: S6 shift-cut, finitized characters
+  - We give short purely combinatorial proofs for certain formulae relating the size of an $l$-partition with the one of its $e$-quotient in the sense of Uglov. We deduce a way to compute the size of the $e$-core of multipartitions and the $e$-weight of a multipartition. All these multipartitions naturally appear in the context of level-rank duality for Ariki-Koike algebras and Cherednik algebras.
+- **Moment representations for generalized Lehmer polynomials** — Karin Ikeda, Hideki Murahara (2026), arXiv:2610.36409; score 3, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - We represent normalized generalized Lehmer polynomials as moments of a random variable constructed from two independent negative binomial variables and an independent uniform variable. An integral form of their known exponential generating function yields mixtures of uniform distributions and convergent double series. We recover Eulerian polynomial identities and give a probabilistic interpretatio…
+- **A new realization of mirabolic Hecke algebra** — Zhao-Bing Fan, Ming Liu, Hai-Tao Ma, Zhi-Cheng Zhang (2026), arXiv:2612.10193; score 3, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We first use the Fourier transform to prove that the mirabolic Hecke algebra is isomorphic to a direct sum of matrix algebras over Hecke algebra of type $A$. Based on this isomorphism, we introduce the thin flag variety and provide a new realization of mirabolic Hecke algebra by a convolution algebra over the pair of thin flags. Finally, as an application, we give a geometric approach to Wan's dua…
+- **Spherical functions of the quantum symmetric pair of type FII** — Shao-Long Han (2026), arXiv:2611.19024; score 3, cited by 0; **already in candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - We prove Schl\"osser's conjecture relating quantum FII spherical functions to Askey--Wilson polynomials for equal left and right coideal parameters and determine the corresponding radial operator. An explicit transport formula gives the shifted restrictions for arbitrary nonzero parameters.
+- **Hecke Relations from Self-Duality** — J. Kaidi (2026), arXiv:2611.05002; score 3, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Hecke operators can be used to relate characters of rational conformal field theories with different central charges, but it has remained a mystery how to interpret these relations physically. We offer a simple explanation in terms of self-duality under asymmetric orbifolds. Self-dual orbifolds also give more general identities beyond the familiar Harvey-Wu construction, which we illustrate throug…
+- **Exceptional Monomials in Even Frobenius Orbits: An Explicit Construction and a Residual Equality Criterion** — Breno Nabarrete Passos (2026), https://www.semanticscholar.org/paper/7781611cdc75d6cb367e4ece85cf51f8ee3d7c86; score 3, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - This preliminary research note investigates the construction of exceptional monomials in even Frobenius orbits, addressing the question formulated in §III.5(v) of Rubinstein's exposition of the Alpöge–Claude argument. The proposed construction uses triangular formal series, parity-sum pullback, and torus averaging. Complementary results concerning residual equality criteria and computational verif…
+- **Partition identities associated with $A_r$-Surface singularities** — Pooneh Afsharijoo, P. D. González Pérez, Hussein Mourtada (2026), arXiv:2601.12048; score 3, cited by 2
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We prove a family of partition identities involving integer partitions in three colors. The conditions imposed on the types of partitions appearing in these identities involve constraints that arise in the Rogers-Ramanujan and Andrews-Gordon identities, as well as in their recent extensions. The identities established in this paper are associated with the $A_r$ surface singularities via the arc HP…
+- **Combinatorial approach to Andrews-Gordon and Bressoud type identities** — Jehanne Dousse, F. Jouhet, Isaac Konan (2024), arXiv:2403.05414; score 3, cited by 4
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We provide combinatorial tools inspired by work of Warnaar to give combinatorial interpretations of the sum sides of the Andrews-Gordon and Bressoud identities. More precisely, we give an explicit weight- and length-preserving bijection between sets related to integer partitions, which provides these interpretations. In passing, we discover the $q$-series version of an identity of Kur\c{s}ung\"oz,…
+- **Bilateral Bailey Lattices and Andrews-Gordon Type Identities** — Jehanne Dousse, F. Jouhet, Isaac Konan (2023), arXiv:2307.02346; score 3, cited by 6
+  - via: cites: Variants of the Andrews-Gordon Identities
+  - We show that the Bailey lattice can be extended to a bilateral version in just a few lines from the bilateral Bailey lemma, using a very simple lemma transforming bilateral Bailey pairs relative to $a$ into bilateral Bailey pairs relative to $a/q$. Using this and similar lemmas, we give bilateral versions and simple proofs of other (new and known) Bailey lattices, including a Bailey lattice of War…
+- **Hyper-Dual Leonardo Numbers** — S. O. Karakuş, S. Nurkan, M. Turan (2022), https://www.semanticscholar.org/paper/fb46e275c08ad635b13c7cf2a96aeae2cd9dfe3c; score 3, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - In the present paper, the hyper-dual Leonardo numbers will be introduced with the use of Leonardo numbers. Some algebraic properties of these numbers such as recurrence relation, generating function, Catalan's and Cassini's identity, Binet's formula, sum formulas will also be obtained.
+- **The mixed mock modularity of a new $U$-type function related to the Andrews-Gordon identities** — Nikolay Borozenets (2022), arXiv:2209.12768; score 3, cited by 3; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - In this paper we resolve a question by Bringmann, Lovejoy, and Rolen on a new vector-valued $U$-type function. We obtain an expression for a corresponding family of Hecke--Appell-type sums in terms of mixed mock modular forms; that is, we express the sum in terms of Appell functions and theta functions. This $U$-type function appears from considering the special polynomials related to generating f…
+- **Neighborly partitions and the numerators of Rogers-Ramanujan identities** — Zahraa Mohsen, Hussein Mourtada (2022), arXiv:2201.02481; score 3, cited by 8
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We prove two partition identities which are dual to the Rogers-Ramanujan identities. These identities are inspired by (and proved using) a correspondence between three kinds of objects: a new type of partitions (neighborly partitions), monomial ideals and some infinite graphs. Keywords— Rogers-Ramanujan identities, Integer partitions, monomial ideals, simple graphs, Hilbert series. 2020 Mathematic…
+- **Density of Free Modules over Finite Chain Rings** — Eimear Byrne, Anna-Lena Horlemann, Karan Khathuria, Violetta Weger (2021), arXiv:2106.09403; score 3, cited by 21
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - In this paper we focus on modules over a finite chain ring $\mathcal{R}$ of size $q^s$. We compute the density of free modules of $\mathcal{R}^n$, where we separately treat the asymptotics in $n,q$ and $s$. In particular, we focus on two cases: one where we fix the length of the module and one where we fix the rank of the module. In both cases, the density results can be bounded by the Andrews-Gor…
+- **New companions to the Andrews–Gordon identities motivated by commutative algebra** — Pooneh Afsharijoo, Jehanne Dousse, F. Jouhet, Hussein Mourtada (2021), arXiv:2104.09422; score 3, cited by 14
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We give a proof of a recent combinatorial conjecture due to the first author, which was discovered in the framework of commutative algebra. This result gives rise to new companions to the famous Andrews-Gordon identities. Our tools involve graded quotient rings, Durfee squares and rectangles for integer partitions, and $q$-series identities.
+- **ANDREWS–GORDON IDENTITIES AND COMMUTATIVE ALGEBRA** — Jehanne Dousse, F. Jouhet, Hussein Mourtada (2021), https://www.semanticscholar.org/paper/699553efb6c102b49b80864ff43d3c9fcbb01954; score 3, cited by 7
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Euler’s partition theorem for all moduli and new companions to Rogers–Ramanujan–Andrews–Gordon identities** — Xin-Hua Xiong, W. Keith (2019), https://www.semanticscholar.org/paper/6cfb86295495b9f2e6b84970548ce19bd4ec06cf; score 3, cited by 0
+  - via: cites: Variants of the Andrews-Gordon Identities
+- **Euler’s partition theorem for all moduli and new companions to Rogers–Ramanujan–Andrews–Gordon identities** — Xin-Hua Xiong, W. Keith (2016), arXiv:1607.07583; score 3, cited by 18
+  - via: cites: Variants of the Andrews-Gordon Identities
+  - We generalise Euler’s partition theorem involving odd parts and distinct parts for all moduli and provide new companions to Rogers–Ramanujan–Andrews–Gordon identities related to this theorem.
+- **Lattice Path Enumeration** — C. Krattenthaler (2015), arXiv:1503.05930; score 3, cited by 147
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of 
+  - This is a survey of results in the enumeration of lattice paths.
+- **Polynomial Triangles Revisited** — Nour-Eddine Fahssi (2012), arXiv:1202.0228; score 3, cited by 22
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - A polynomial triangle is an array whose inputs are the coefficients in integral powers of a polynomial. Although polynomial coefficients have appeared in several works, there is no systematic treatise on this topic. In this paper we plan to fill this gap. We describe some aspects of these arrays, which generalize similar properties of the binomial coefficients. Some combinatorial models enumerated…
+- **Rogers–Ramanujan type identities and Nil-DAHA** — I. Cherednik, B. Feigin (2012), arXiv:1209.1978; score 3, cited by 63; **already in candidates-2026-12-09**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Abstract Using the DAHA-Fourier transform of q-Hermite polynomials multiplied by level-one theta functions, we obtain expansions of products of any number of such theta functions in terms of the q-Hermite polynomials. An ample family of modular functions satisfying Rogers–Ramanujan type identities for arbitrary (reduced, twisted) affine root systems is obtained as an application. A relation to Rog…
+- **R-Twisting and 4d/2d Correspondences** — S. Cecotti, Andrew Neitzke, C. Vafa (2010), arXiv:1006.3435; score 3, cited by 417
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We show how aspects of the R-charge of N=2 CFTs in four dimensions are encoded in the q-deformed Kontsevich-Soibelman monodromy operator, built from their dyon spectra. In particular, the monodromy operator should have finite order if the R-charges are rational. We verify this for a number of examples including those arising from pairs of ADE singularities on a Calabi-Yau threefold (some of which …
+- **A multilateral Bailey lemma and multiple Andrews–Gordon identities** — Hasan Coskun (2010), arXiv:1002.0183; score 3, cited by 3
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - A multilateral Bailey lemma is proved, and multiple analogues of the Rogers–Ramanujan identities and Euler’s pentagonal theorem are constructed as applications. The extreme cases of the Andrews–Gordon identities are also generalized using the multilateral Bailey lemma where their final form are written in terms of determinants of theta functions.
+- **n -color overpartitions, lattice paths, and multiple basic hypergeometric series** — Olivier Mallet (2008), https://www.semanticscholar.org/paper/99e3234d53fb0a6cc1d3de4582366cc12c5f9352; score 3, cited by 0
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of 
+- **Multiple partitions, lattice paths and a Burge-Bressoud-type correspondence** — P. Jacob, P. Mathieu (2006), arXiv:math/0609001; score 3, cited by 8
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of 
+  - A bijection is presented between (1): partitions with conditions f"j+f"j"+"[email protected]?k-1 and f"[email protected]?i-1, where f"j is the frequency of the part j in the partition, and (2): sets of k-1 ordered partitions (n^(^1^),n^(^2^),...,n^(^k^-^1^)) such that n"@?^(^j^)>=n"@?"+"1^(^j^)+2j and n"m"""j^(^j^)>=j+max(j-i+1,0)+2j(m"j"+"1+...+m"k"-"1), where m"j is the number of parts in n^(^j^…
+- **Jagged Partitions and Lattice Paths** — P. Jacob, P. Mathieu (2006), arXiv:math/0605551; score 3, cited by 3
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of 
+  - A lattice-path description of K-restricted jagged partitions is presented. The corresponding lattice paths can have peaks only at even x coordinates and the maximal value of the height cannot be larger than K - 1. Its weight is twice that of the corresponding jagged partitions. The equivalence is demonstrated at the level of generating functions. A bijection is given between K-restricted jagged pa…
+- **Overpartitions, lattice paths, and Rogers-Ramanujan identities** — S. Corteel, Olivier Mallet (2006), arXiv:math/0601463; score 3, cited by 53
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of 
+  - We extend partition-theoretic work of Andrews, Bressoud, and Burge to overpartitions, defining the notions of successive ranks, generalized Durfee squares, and generalized lattice paths, and then relating these to overpartitions defined by multiplicity conditions on the parts. This leads to many new partition and overpartition identities, and provides a unification of a number of well-known identi…
+- **A generalization of the q-Saalschutz sum and the Burge transform** — A. Schilling, S. O. Warnaar (1999), arXiv:math/9909044; score 3, cited by 10
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - A generalization of the q-(Pfaff-)Saalschutz summation formula is proved. This implies a generalization of the Burge transform, resulting in an additional dimension of the “Burge tree”. Limiting cases of our summation formula imply the (higher-level) Bailey lemma, provide a new decomposition of the q-multinomial coefficients, and can be used to prove the Lepowsky and Primc formula for the A 1 (1) …
+- **NEW COMBINATORIAL FORMULA FOR MODIFIED HALL-LITTLEWOOD POLYNOMIALS** — A. Kirillov (1998), arXiv:math/9803006; score 3, cited by 60
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We obtain new combinatorial formulae for modified Hall–Littlewood polynomials, for matrix elements of the transition matrix between the elementary symmetric polynomials and Hall-Littlewood’s ones, and for the number of rational points over the finite field of unipotent partial flag variety. The definitions and examples of generalized mahonian statistic on the set of transport matrices and dual mah…
+- **The bivariate generating function for cylindric partitions of rank three** — Shane Chern, T. Nguyen, Chanh Tran, T. Wakhare (2026), arXiv:2610.40079; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - Using a rational analogue of an $\mathrm{A}_2^{(1)}$ Rogers--Ramanujan type identity discovered by Warnaar, we establish sum-like expressions for a bivariate generating function for cylindric partitions of rank three. These expressions provide the finishing touch towards conjectures of Warnaar and Kanade--Russell.
+- **Identities for a new family of Bernoulli-type polynomials** — K. Adegoke, R. Frontczak, T. Goy (2026), arXiv:2612.07182; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - In 2023, Alexanian and Kuznetsov introduced and studied a new sequence of polynomials involving Bernoulli numbers. The aim of this paper is to extend the theory on these Bernoulli-type polynomials. Hereby, we approach the polynomials from two different angles: we use generating functions to prove new algebraic properties resulting in connections of the new polynomials with Stirling numbers of the …
+- **Excedances and Deficiencies of Integer Partitions** — G. Andrews, Brian Hopkins (2026), arXiv:2611.00435; score 2, cited by 0; **already in candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - The notion of a fixed point, applied by Blecher and Knopfmacher to integer partitions, can be considered as a permutation statistic. Here we apply two related permutation statistics, excedance and deficiency, to integer partitions. Using analytic and combinatorial techniques, we establish several generating functions and make connections to partition concepts including Dyson's crank statistic, ove…
+- **Partition statistics and universal mixed mock modular forms** — Koustav Banerjee, Kathrin Bringmann (2026), arXiv:2611.00728; score 2, cited by 2; **already in candidates-2026-12-09-S1**
+  - via: rec: S6 shift-cut, finitized characters
+  - In this note, we construct combinatorial statistics in terms of partitions, overpartitions, and two-color partitions and relate the corresponding generating functions to the universal mock theta functions. Our framework primarily builds on two $q$-series identities of Fine.
+- **On an eleventh order Mock Theta Conjecture of Garvan** — Patrick Nasri-Roudsari (2026), arXiv:2612.25022; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We prove five identities related to higher order mock theta functions, Dyson ranks modulo 11, and coefficients of certain hypergeometric series. These identities include an eleventh order mock theta conjecture of Garvan. We use the theory of R\"ohrig and Zwegers to complete the underlying polynomial-weighted indefinite theta series that occur in the identities. When we combine these completions wi…
+- **Three combinatorial identities of the Rogers-Ramanujan type** — S. Capparelli, A. Meurman, M. Primc (2026), arXiv:2611.32425; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - The purpose of the present paper is to establish three combinatorial Rogers--Ramanujan type identities. Although their motivation comes from the representation theory of affine Lie algebra of type $A_2^{(2)}$, our proofs are entirely combinatorial and analytic. They follow the automata-theoretic approach introduced by Takigiku and Tsuchioka in their proof of Nandi's conjecture and adapt it to the …
+- **Positivity and multivariate extensions of two-parameter Askey-Wilson moments** — Younggwang Cho (2026), arXiv:2611.30684; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Kim and Stanton showed that certain specialized Askey--Wilson moments are polynomials with integer coefficients after normalization, and conjectured that these coefficients are nonnegative. We refine this into the conjecture for the normalized Askey--Wilson mixed moments and prove the refinement by establishing a manifestly positive recurrence. We also construct a combinatorial model that expresse…
+- **Certain Results Involving Continued Fractions of Bilateral q-hypergeometric Series** — G. Pant (2026), https://www.semanticscholar.org/paper/ecfa07c63d6cb02a1f8c28fa941f0ddbf56ebfac; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper, making use of certain results of Ramanujan, results involving bilateral q-series and continued fractions have been established with the help of Ramanujan's summation formula in simple technique. These results are quite interesting and useful. Continued fractions for unilateral q-series have been established by many mathematicians but continued fractions for bilateral q- series are r…
+- **A hook and content pair bijection** — Seamus Albion Ferlinc, Michał Szwej (2026), arXiv:2611.36209; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - Inspired by an isomorphism of $\mathrm{SL}_2(\mathbb{C})$-plethysms due to King, we give two proofs of a new hook and content pair multiset identity. Our first proof is by an explicit bijection and the second is based on the complementation symmetry for Macdonald polynomials. Along the way we give new interpretations of a bijection for hook pairs due to Bessenrodt and Krattenthaler's ``master bije…
+- **Extensions of $q$-supercongruences arising from a quadratic summation of Gasper and Rahman** — Ying Zhong, Qun Mu (2026), arXiv:2611.20776; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper, inspired by recent work of Guo and Zhao, and of Guo and Zudilin, we establish two parametric extensions of their $q$-supercongruences using Gasper and Rahman's quadratic summation, the Chinese remainder theorem, and the creative microscoping method. These extensions yield two one-parameter generalizations of the $q$-supercongruences considered by Guo and Zhao and by Guo and Zudilin.
+- **$q$-Analogues of Van Hamme's (K.2) supercongruence and its refinement** — Song-Xiao Li, Su-Dan Wang (2026), arXiv:2612.20892; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We establish a $q$-analogue of Van Hamme's (K.2) supercongruence, as well as a $q$-analogue of a related supercongruence proposed by Sun. The main feature of our approach is a parameter symmetrization of a basic hypergeometric summation formula due to Wei. More precisely, we average four suitable parameter specializations to symmetrize the otherwise asymmetric weight function occurring in the summ…
+- **Direct Proofs of an Identity of Cao–Rosengren–Wang: Combinatorial and Analytic Approaches** — Hai-Jun Li (2026), https://www.semanticscholar.org/paper/eb338a4c570d33457707893e9176fbe77bf268bc; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+- **INVERTIBLE CHEBYSHEV–BINOMIAL TRANSFORMATIONS** — M. Merca (2026), https://www.semanticscholar.org/paper/0dde5c4fab7a8da3e3cda648dfa0b7432c46aa26; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We show that explicit expansions of the Chebyshev polynomials of the first kind naturally induce several invertible triangular transformations involving classical binomial arrays and closely related ballot-number arrays. Using a unified coefficient-extraction method, we derive direct and inverse formulas relating the coefficients (2n n−k) and the ballot-number differences (2n n+k) − (2n n+k+1) to …
+- **Reciprocity formulas for generalized Dedekind character sums** — Yuan He (2026), arXiv:2610.39075; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper, we apply the Fourier series technique to establish a new formula for the product of the generalized Bernoulli function and the Bernoulli function. As applications, we derive some reciprocity formulas for generalized Dedekind character sums. In particular, we show that the reciprocity formulas of Berndt, Can, and others follow as special cases.
+- **Proofs of Two Conjectural $q$-Generalizations of Van Hamme's Supercongruence (J.2)** — Wei-Wei Qi (2026), arXiv:2612.32204; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper, by employing a basic hypergeometric series identity due to Rahman and a decomposition method at primitive roots of unity, we establish two parametric $q$-supercongruences conjectured by Guo and Xiao, both of which are related to Van Hamme's supercongruence (J.2). For the proof of the first conjecture, we impose an additional restriction on the parameter, so our result is a weaker ve…
+- **Double sums involving quotients of binomial coefficients** — K. Adegoke, R. Frontczak, K. Gryszka (2026), arXiv:2611.10072; score 2, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - This paper is the third part of our detailed investigation of double sums where the inner sum is binomial but incomplete. We prove many identities for these double sums involving quotients of binomial coefficients and additional parameters. In addition, we evaluate some quadratic incomplete sums using Legendre polynomials.
+- **A Proof of the Baruah-Sarma Congruence Conjecture for the Rogers-Ramanujan Continued Fraction** — B. He (2026), arXiv:2611.39734; score 2, cited by 0; **already in candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - Recently, Baruah and Sarma studied congruences satisfied by four infinite products closely related to the celebrated Rogers-Ramanujan continued fraction and proposed a conjecture consisting of three families of congruences. In this paper, we prove this conjecture. Our proof is modular: we realize the relevant quotients as modular functions, construct associated holomorphic modular forms, and apply…
+- **An Analytic Evaluation of Euler Sharp Sums** — Zhen-Lu Wang, Ce Xu, Jian-Qiang Zhao (2026), arXiv:2611.11972; score 2, cited by 0; **already in candidates-2026-12-09-S2, candidates-2026-12-14-S5**
+  - via: rec: S6 shift-cut, finitized characters
+  - We give a direct analytic evaluation of the Euler sharp sums $\zeta^\sharp(2,\{1\}^{d-3},\overline{2})$ for all even integers $d\ge4$, expressing them in terms of ordinary multiple zeta values of depth at most two. The proof reduces these sharp sums to a harmonic-number series and evaluates it using a generating-function identity, thereby proving the even-depth case of a conjecture of Xu and Zhao.
+- **Gaudin's determinantal norm formula and Hall--Littlewood polynomials** — J. F. van Diejen (2026), arXiv:2611.30987; score 2, cited by 2; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - The Hall--Littlewood polynomials are orthogonal with respect to a discrete measure stemming from a discretization of the Lieb--Liniger model that describes $q$-bosons on the circle. This note establishes a previously conjectured Gaudin-type determinantal formula for their quadratic norms.
+- **Estimates of Lucas series and expansions in non-integer bases** — V. Komornik, M. Pedicini (2026), arXiv:2610.41658; score 2, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - Special Fibonacci and Lucas type expansions proved useful to ``correct''some theorems on the number of expansions in non-integer bases \cite{BaiKomLor2021, KomLorPed2024, KomLorPed2025}. The proof of a key lemma was non-constructive. It was made constructive in the Fibonacci case by giving a precise estimate of the growth of the partial sums of the series of the inverses of the Fibonacci numbers \…
+- **On the sum of infinite series involving certain recurrence sequences** — Chiheb ben Bechir, R. Kammoun (2026), https://www.semanticscholar.org/paper/03dc650a308178e65e6461cf36bf64728a3746bc; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper, we establish explicit evaluations for several infinite series involving Bilgici's generalized Fibonacci and Lucas sequences, as well as generalized Jacobsthal and Jacobsthal-Lucas sequences. The obtained results provide closed-form expressions for a number of non-trivial series arising from these recursive sequences.
+- **Explicit Rodriguez--Villegas Supercongruences via Deformations of Ap\'ery Sequence** — Yi-Bing Chen (2026), arXiv:2612.09118; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We give an alternative explicit proof of four Rodriguez-Villegas supercongruences relating truncated hypergeometric series to Fourier coefficients of weight-four modular forms. Our approach is based on two deformations of the classical Ap\'ery sequence: one arising from the polynomial extension of its hypergeometric representation, and the other from the inverse modular parametrization of its gene…
+- **An $\ell$-adic approach to Ramanujan's partition congruences I** — Hua Li (2026), arXiv:2612.27762; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - In this article, we develop an approach to Ramanujan's partition congruences modulo powers of 5 using $\ell$-adic modular forms. We apply this approach to prove the congruences modulo every power of 5. The cases of powers of 7 and 11 will be treated in a subsequent article.
+- **Schubert Calculus in the Eye of the Storm** — Neil J. Y. Fan, Peter L. Guo, Chang-Zheng Li, Rui Xiong (2026), arXiv:2611.25956; score 2, cited by 3; **already in candidates-2026-12-14-S4**
+  - via: rec: S6 shift-cut, finitized characters
+  - We introduce new combinatorial objects, called storm diagrams, to study the torus-equivariant quantum $K$-theory of complete flag varieties $GL_n(\mathbb{C})/B$. We consider the quantum product of an arbitrary Schubert class with a modified Hirzebruch $\lambda_y$-class of a tautological subbundle. We show that its Schubert expansion coefficients are given by the total weights of storm diagrams. As…
+- **A new way to compute values of the Kostant partition function** — J. Lewis, Alejandro H. Morales (2026), arXiv:2612.15223; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - The Kostant vector partition function is an important quantity that appears in the representation theory of finite-dimensional Lie algebras, as well as in algebraic and geometric combinatorics. Its values are difficult to compute in practice. We take advantage of a symmetry in a recursive expression for the Kostant partition function values to give a more efficient algorithm to compute it in vario…
+- **Class-Two infinite series associated with h-functions.** — V. C., Ashwath Rao B (2026), https://www.semanticscholar.org/paper/08b58d7643fbb507f6b39c3ed509118bc4fb1a3a; score 2, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - In this article, we establish a set of intricate relations involving Ramanujan-Type Eisenstein series, thereby demonstrating their convergence to Ramanujan's functions. These relations are subsequently employed to derive new identities linking Class-Two infinite series with the associated  h-functions.
+- **Almost all Kronecker coefficients have a combinatorial interpretation** — I. Pak, Zachary Slonim (2026), arXiv:2612.28645; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We give a combinatorial interpretation of almost all Kronecker coefficients. A single $\#\mathrm{P}$ function agrees with the coefficient on a fraction $1-O(1/n)$ of all triples of partitions of $n$, and with probability tending to one under Plancherel measure. We also prove that every row sum of the character table of $S_n$ has a combinatorial interpretation. Our results prove a positivity conjec…
+- **Recursive statistics for the monomial expansions of $q$-Whittaker and Hall--Littlewood functions** — T. Basu, Aritra Bhattacharya (2026), arXiv:2612.00326; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We present recursive statistics for the monomial expansion of $q$-Whittaker symmetric functions. We also present two statistics for the monomial expansion of modified Hall--Littlewood functions which are recursive versions of the formulae given by Haglund, Haiman and Loehr \cite{HHL} and Ayyer, Mandelshtam and Martin \cite{AMM}. We relate our formulae to counting points of varieties over finite fi…
+- **On the Combinatorics of Khovanov-Lee homology** — Pravakar Paul (2026), arXiv:2612.32458; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Following Bar-Natan and Morrison, we decategorify the Khovanov--Lee homology theory and introduce a combinatorial object, termed the Lucas coloring, associated with a 4-regular graph. We establish an explicit connection between the Lucas coloring and another combinatorial invariant, the interlace polynomial, likewise associated with a 4-regular graph. Employing the interpretation of Alternating Si…
+- **Identities for generalized Bernoulli numbers from a Lie model of the 2-disk** — Urtzi Buijs, J. Moreno-Fernández (2026), arXiv:2611.00825; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - We define generalized Bernoulli numbers as appropriate coefficients of the Baker--Campbell--Hausdorff (BCH) product formula, extending the classical sequence of rational numbers to a 2-dimensional setting. We give an identity involving these numbers and the classical Bernoulli numbers which is equivalent to the existence of a particular complete differential graded Lie algebra modelling a cell dec…
+- **Novel properties of polynomials** — L. de Carli, M. Laporta (2026), arXiv:2610.37743; score 2, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - We establish necessary and sufficient conditions for a complex polynomial to have a prescribed multiset of roots, expressed in terms of its coefficients and complete homogeneous symmetric polynomials. These conditions extend the classical Vieta formulas and yield explicit formulas for the coefficients of the corresponding quotient. We apply our results to obtain characterizations of Kronecker poly…
+- **Frobenius-Stickelberger-type determinant identities for $(n,s)$ curves with one unrestricted Abelian argument** — G. Hesketh (2026), arXiv:2611.40921; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09, candidates-2026-12-14-S4**
+  - via: rec: S6 shift-cut, finitized characters
+  - Frobenius-Stickelberger identities express products of elliptic sigma functions as determinants. We develop a corresponding formula for $(n,s)$ curves in which one argument vector is unrestricted, while the remaining arguments come from points on the curve. The determinant's top rows contain curve-point coordinates, and its bottom rows are explicit linear combinations of Kleinian functions and the…
+- **A Fa\`a di Bruno Convolution Identity in Parafermion Operator Products** — Sam Kault (2026), arXiv:2611.25455; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We give a detailed combinatorial proof of a Fa\`a di Bruno convolution identity used in parafermion operator-product calculations. The identity establishes the cancellation of potentially more singular terms and shows that the leading contribution combines the polynomial indices additively. The proof, originating in the author's doctoral thesis, provides a general derivation of an identity stated …
+- **Mahler measures and vacuum determinants** — Ya-Jun Zhou (2026), arXiv:2612.25106; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - For each $ n\in\mathbb Z_{\geq4}$, we show that the logarithmic Mahler measure $ m(1+x_1+\dots+x_n)$ in the Rodr\'iguez-Villegas family is representable through a corresponding vacuum determinant of Broadhurst--Mellit type. In the case of $n=4$, we give alternative integral and series representations of the logarithmic Mahler measure, based on a recently verified conjecture of Rodr\'iguez-Villegas…
+- **A nilpotent version of the first Kac conjecture** — Lydia Gösmann (2026), arXiv:2610.37207; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We derive a formula for the nilpotent Kac polynomial and define an explicit generalized Kac-Moody Lie algebra (by generators and relations) and conjecture that its graded dimensions recover the constant terms of the nilpotent Kac polynomial. We outline empirical evidence supporting the conjecture and prove it for two special classes of quivers: quivers without oriented cycles except loops and quiv…
+- **Explicit nonvanishing of Poincar\'e series** — N. Andersen, Ethan Donahey, Diana Ellingford (2026), arXiv:2612.25054; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We investigate the vanishing of Poincar\'{e} series for congruence subgroups, building on recent work of Kimmel. For each level $N$, we give explicit bounds on the weight $k$ and index $m$, dependent on $N$ (with stronger results for squarefree $N$), for which the Poincar\'e series $P_{k,m,N}$ does not vanish identically.
+- **Combinatorics of $\gamma$-positivity of inverse descent polynomials with fixed peaks** — Rong-Jian Ge, Zhi-Cong Lin (2026), arXiv:2612.33330; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We provide group action proofs of two refinements of a conjecture of Gessel and Zhuang, which asserts that the inverse descent polynomials on permutations with fixed number of peaks are $\gamma$-positive.
+- **Schreier Sets And the Product of Fibonacci And Catalan Numbers** — K. Beanland, Hùng Việt Chu, Carrie E. Finch-Smith (2026), arXiv:2611.17657; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - First, we introduce strictly super-Schreier sets, which provide a new combinatorial interpretation of products of Fibonacci and Catalan numbers. Second, we show that the numbers of sets in higher-order Schreier families do not satisfy any linear recurrence relation, thus answering a question in the existing literature.
+- **Generalized parafermion and modularity of Nahm sums** — Kai-Wen Sun, Hao-Wu Wang (2026), arXiv:2612.25021; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We introduce the Nahm vertex operator algebra associated with an ordered pair of simply-laced simple Lie algebras as a generalization of parafermions. We show that the Nahm VOA associated with the pair $(\mathfrak{g},\mathfrak{sl}_n)$ gives the parafermion VOA $K(\mathfrak{g},n)$. We prove that all Nahm VOAs are unitary and strongly rational. As an application, we prove the modularity conjecture f…
+- **Symmetric identities and determinants for matrices composed of Legendre symbols** — Roman Le Lan, Keqin Liu (2026), arXiv:2611.33667; score 2, cited by 0; **already in candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper, we prove a series of identities and evaluate the determinants for a class of matrices composed of Legendre symbols given by Sun [10, Conjecture 3.2 (i)]. Together with [6] which proved Conjecture 3.2 (ii) in [10], these results provide a more general approach for a complete proof of Conjecture 3.2 in [10].
+- **Landau's problems through ratios of $L$-functions** — Hao-Zhe Gou, Victor Y. Wang, Max Wenqiang Xu (2026), arXiv:2611.18825; score 2, cited by 4; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions in squarefree progressions and a discriminant cohomology argument, we obtain unc…
+- **Binomial-Faulhaber Sums.** — Kantaphon Kuhapatanakul, Jiratheep Srichunpothikhun, Ponthiwat Waithayawan (2026), https://www.semanticscholar.org/paper/4de08ab9afff699418b294a3a8683e2bab19f905; score 2, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - Faulhaber's formula is the sum of the k-th powers of the first n positive integers. We provide formulas of sum-to-product of the binomial coefficients and Faulhaber's formula for k=1,2,3.
+- **Geometric Proofs of Riemann-Type Theta Relations** — S. Zwegers (2026), arXiv:2610.40408; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - We present a geometric method for deriving theta function identities from automorphisms of positive definite quadratic forms. Given an automorphism of a quadratic form with matrix $A$, we construct a rational isometry of $I_n\otimes A$ that fixes the diagonal subspace pointwise. Elementary lattice decompositions and finite character sums then yield explicit transformation formulas for the associat…
+- **Finite-dimensional irreducible representations of Yangians** — M. Gradov, A. Ilin (2026), arXiv:2610.39589; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We present a direct proof of the well-known classification of finite-dimensional representations of the Yangian $Y(\mathfrak{sl}_2)$ following an approach by Chary-Pressley for $U_q(\mathfrak{ \hat sl_2})$.
+- **A recursion relation for the coefficients of Swinnerton-Dyer type polynomials** — M. Messerschmidt (2026), arXiv:2611.10034; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We study a family of polynomials that are very closely related to the Swinnerton-Dyer polynomials. As main result, we determine a recursion relation for the coefficients of this family of polynomials. We briefly explain our own and others'interest in this family of polynomials.
+- **A new proof of the existence of crystal bases without the grand-loop argument** — Shao-Long Han (2026), arXiv:2612.25980; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We give an alternative algebraic proof of Kashiwara's crystal basis existence theorem for symmetrizable quantum Kac--Moody algebras of finite rank, both for the negative half and for integrable highest-weight modules. Rank-one double-string decompositions and arithmetic integrality close a height induction within the negative half, establishing its crystal basis, near-orthonormality and invariance…
+- **Webs and exponentially large mu-coefficients** — Tom Goertzen, Abel Lacabanne, D. Tubbenhauer, P. Vaz (2026), arXiv:2610.34982; score 2, cited by 2
+  - via: rec: S6 shift-cut, finitized characters
+  - Using webs, we prove that Kazhdan-Lusztig mu-coefficients for symmetric groups grow at least exponentially with the rank, already for pairs labeled by a three-row rectangle.
+- **The q,t-symmetry of Macdonald polynomials via a bijection on fillings** — Graham Hawkes (2026), arXiv:2612.15646; score 2, cited by 2
+  - via: rec: S6 shift-cut, finitized characters
+  - We give a bijective proof of the $q,t$-symmetry of Macdonald polynomials using the fillings of Haglund--Haiman--Loehr.
+- **Ninth degree analogue of Ramanujan’s septic theta function identity** — Sun Kim, Örs Rebák (2026), https://www.semanticscholar.org/paper/c2b37dced1e642ad7094e3c5cc2cced021412e7e; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - On page 206 in his lost notebook, Ramanujan recorded a seventh degree identity for his theta function φ(q). We give an analogous ninth degree identity. We also provide an application of an entry from his second notebook on a cubic equation and an interpretation with theta functions for some of his trigonometric identities. Lastly, we calculate five examples for φ(e−πn√).
+- **Cycle popping and positivity in linear Laurent phenomenon algebras** — R. Glew, P. Pylyavskyy (2026), arXiv:2611.31443; score 2, cited by 1
+  - via: rec: S6 shift-cut, finitized characters
+  - We prove that every monomial in the cluster variables of a linear Laurent phenomenon algebra is a nonnegative combination of cluster monomials, as conjectured by Lam and the second author. The proof uses Wilson's cycle popping. We also give a new proof of Laurent positivity in linear Laurent phenomenon algebras, previously established by the first author.
+- **Kurkov's row identity from Bacher and Reutenauer's recurrences and weighted Dyck paths** — Hao Ma, Wen-Lin Zhang (2026), https://www.semanticscholar.org/paper/2d0a3d9ee558f62e3bbe6d312bb0aa239385cb02; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Kurkov's conjecture that the nth row polynomial of Hanna's triangle equals P(n+1,n) for every n ≥ 0 (OEIS A102086, revision 19, FORMULA, 3 July 2026) follows by signed evaluation and a reversal of the lattice recurrence in Bacher and Reutenauer (2013, §11). We give a weighted Dyck path proof for arbitrary diagonal weights over a commutative ring. A cut at the last return to zero gives the matrix-s…
+- **Jacobi-weighted $L^2$ Markov inequality on the simplex** — Leonardo E. Figueroa, Brayan Sandoval-León (2026), arXiv:2611.35982; score 2, cited by 0; **already in candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - We establish sharp Markov- and Schur-type inequalities in $L^2$ norms with Jacobi weights on the $d$-simplex. To this end, we exploit a Bernstein-type inequality established by Ge and Xu (Constr. Approx. 62:305-328, 2025) and certain structural properties of orthogonal polynomials. From among the latter, we make profuse use of the covariance between Jacobi weight parameters and affine maps that pe…
+- **Hilbert Coefficients of Cohen--Macaulay Graded Modules with Pure Resolutions** — Yukio Nakamura, Kaori Shimada, Kouki Yoshida (2026), arXiv:2612.05036; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We extend the Huneke--Miller theorem, which gives the multiplicity of a Cohen--Macaulay graded module $M$ with a pure resolution, to results concerning general Hilbert coefficients $e_i(M)$. Subsequently, by applying Boij--S\"{o}derberg theory, we determine the possible ranges for $e_1(M)$ and $e_2(M)$.
+- **Integrality and 2-adic Valuation of a Sequence Arising From the Exponential Integral** — Omar Zaki (2026), https://www.semanticscholar.org/paper/ea03210ab9be0dff62ba3b7e8dbd1b95170c3277; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Brent, Glasser, and Guttmann studied the Hadamard product of two generating functions built from the exponential and the exponential integral, and found an asymptotic expansion for its coefficients whose terms are rational numbers. They conjectured that these numbers, multiplied by a suitable power of two, are integers, and they proved a weaker statement in which a factorial appears. We prove thei…
+- **Refined $b$-conjecture, Hurwitz theory and Hilbert schemes** — Sergey Mozgovoy (2026), arXiv:2612.06115; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality. We show that our conjectures are refinements of the matching--Jack and $b$-conjectures. We also reali…
+- **Towards a twistless converse theorem** — A. Booker, Min Lee, Nina Zubrilina (2026), arXiv:2611.07921; score 2, cited by 3; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - We prove a finiteness theorem for Dirichlet series satisfying the Euler product, analytic continuation, and functional equation expected of a holomorphic newform. For any fixed level $N$, even weight $k$, and exponent $\sigma$, only finitely many such series have Dirichlet coefficients $\ll n^\sigma$. No hypotheses on twists by Dirichlet characters are assumed. The proof combines a combinatorial s…
+- **Gamma-positivity of inverse descent polynomials with a fixed pinnacle set** — Hong-Yue Tang, Xue Yan (2026), arXiv:2612.13204; score 2, cited by 1
+  - via: rec: S6 shift-cut, finitized characters
+  - An inverse descent polynomial enumerates permutations by the number of descents of their inverses. Gessel and Zhuang conjectured that these polynomials are $\gamma$-positive for permutations with a fixed number of peaks and for permutations with a fixed pinnacle set. We prove the second conjecture using decreasing binary trees and compatible polynomials, and deduce the first as a corollary.
+- **A Central Limit Theorem for the Number of Steps in the Robinson-Schensted Algorithm** — Jason E. Fulman (2026), arXiv:2612.15835; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We prove central limit theorems for the sum of the hook lengths and for \sum_i (i-1)\lambda_i under Plancherel measure. The latter quantity can be interpreted as the number of steps in the Robinson-Schensted algorithm and so we confirm a conjecture of Romik. The proof combines Kerov's central limit theorem with a Poincare inequality for the Plancherel down-up chain.
+- **Arithmetic means and Dedekind zeta functions, I** — Kai-Qiang Zhang, Yuan-Guo Zeng, Yu-Yu Wang (2026), arXiv:2612.24952; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We reduce the generalized Riemann hypothesis (GRH), a quantitative form of the Bateman--Horn conjecture, the asymptotic formula for the binary Goldbach problem and the conjectures of Elliott--Halberstam, Chowla and Sarnak to a single square-root estimate. This estimate, which we call the local--global averaging conjecture (LGA), bounds the change in an arithmetic mean when two polynomials are inte…
+- **Effective and explicit version of the Kazhdan - Yom-Din formula for characters of tempered representations** — Avraham Aizenbud, D. Gourevitch, David Kazhdan, Eitan Sayag (2026), arXiv:2611.22821; score 2, cited by 2
+  - via: rec: S6 shift-cut, finitized characters
+  - We provide an effective expression for the character of a tempered representation in terms of its matrix coefficient. This formula is an explicit version of a formula proven in [KYD22] which generalizes Harish-Chandra's formula for characters of discrete series representations, see [HC70, Theorem 9].
+- **Modular symbols in arithmetic progressions and the squarefree case** — Svenja zur Verth (2026), arXiv:2612.15022; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Motivated by conjectures of Mazur, Rubin and Stein, the distribution of modular symbols has received considerable attention in recent years. Notably Petridis and Risager established their normal distribution on average over all denominators. In this work we restrict this average to squarefree denominators and prove that the modular symbols remain normally distributed. To this end, we compute the m…
+- **Arithmetic sums and a zero-density estimate** — Shashi Chourasiya, Neea Palojärvi, T. Trudgian (2026), arXiv:2612.29865; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We revisit Ingham's zero-density estimate for the Riemann zeta-function $\zeta(s)$. Central to this proof is an estimate for a restricted sum of the M\"{o}bius function. We refine this estimate, and other aspects of the argument, to give an improved explicit bound on $N(\sigma, T)$, the number of zeroes $\rho$ of $\zeta(s)$ with $\beta\geq \sigma$ and $0<\gamma\leq T$.
+- **The first moment of symmetric cube $L$-functions** — Bing-Rong Huang, Anders Södergren (2026), arXiv:2611.32350; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09**
+  - via: rec: S6 shift-cut, finitized characters
+  - We establish a power saving asymptotic formula for the first moment of symmetric cube central $L$-values over Hecke--Maass forms in short spectral windows. As applications, we prove quantitative non-vanishing, an almost-all Lindel\"of bound, and almost-all decay of cubic periods. We also prove the corresponding first moment asymptotic for central derivatives in the holomorphic weight aspect. Our p…
+- **Generalizing the Gaster--Loustau Theorem via Generalized Discrete Markov Spectra** — Yasuaki Gyoda (2026), arXiv:2611.23868; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We realize generalized Markov numbers (GM numbers) for arbitrary $k_1,k_2,k_3\in\ZZ_{\ge0}$ as $\lambda$-lengths of essential simple ideal arcs based at a distinguished cusp of a hyperbolic orbifold constructed from local monodromy matrices. The McShane identity of Tan--Wong--Zhang on this orbifold yields a summation identity with multiplicities for the gaps between the associated Lagrange constan…
+- **Holomorphic eta quotients, zero-sum sequences and non-unique factorizations** — Nancy S. S. Gu, Wenkai Yang (2026), arXiv:2612.30015; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Cusp orders identify the monoid of holomorphic eta quotients on $\Gamma_0(N)$ with a monoid of labelled zero-sum sequences over a finite abelian group. We prove two conjectures on irreducibility that Bhattacharya posed in 2014 and disprove two others that he stated in 2026. For any integers $2\le a<b$, the monoid of all holomorphic eta quotients contains an element with exactly two factorizations …
+- **Partition identities and characters of affine Lie algebras** — Nicholas Rohland (2026), arXiv:2612.26239; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We study partition identities in the context of the representation theory of affine Lie algebras. The main example is the CMPP conjecture, which connects the generating functions for three families of coloured partitions to specialised characters for $\mathrm{A}_{2n}^{(2)}$, $\mathrm{C}_n^{(1)}$ and $\mathrm{D}_{n+1}^{(2)}$ standard modules. M. Primc and G. Trupčević introduce a lifted version for…
+- **A Lie-theoretic approach to the type $C_n^{(1)}$ partitions of Capparelli, Meurman, Primc and Primc** — Xiang-Yun Ding (2026), arXiv:2611.10654; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Capparelli, Meurman, Primc and Primc (CMPP) extended the frequency conditions in Gordon's partition theorem to paths in coloured arrays. Their conjecture for type $C_n^{(1)}$ identifies the generating function of admissible arrays with a principally specialized character. We prove this conjecture for arbitrary boundary data by constructing an ordered Poincar\'e--Birkhoff--Witt (PBW) basis of the c…
+- **The distribution of the de Moivre experiment** — H. Belbachir, Hamza Zeggada (2026), arXiv:2606.15178; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - In this paper, we focus on the de Moivre random experiment, which allows us to introduce the $s$-Bernoulli distribution and the bi$^{s}$nomial distribution. We present some probabilistic properties such as the expectation, the variance, the skewness and kurtosis coefficients, the moments, the cumulants and the generating functions; the moments are expressed through extended Eulerian numbers and pa…
+- **Double-sum Rogers–Ramanujan type identities** — Duanyu Chen, Xiang-Xing Liu, Lisa Hui Sun (2026), arXiv:2605.06248; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - As the q-analog of Chebyshev polynomials, q-Hermite polynomials form a cornerstone in the family of q-orthogonal polynomials, which play a fundamental role in quantum algebra and mathematical physics. Recently, Andrews obtained a series of Rogers–Ramanujan type identities by constructing Bailey pairs from Chebyshev polynomials. In this paper, by applying the expansion formula of Chebyshev polynomi…
+- **A degeneration of the generalized Zwegers'$\mu$-function according to the Ramanujan difference equation** — G. Shibukawa, S. Tsuchimi (2026), arXiv:2603.03693; score 2, cited by 0; **already in candidates-2026-12-14-S4**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - In this paper, we introduce the little $\mu$-function, which is obtained as a degenerate limit of the generalized $\mu$-function. We derive the little $\mu$-function as the image of the $q$-Borel summation of a divergent solution to the Ramanujan equation which is the most degenerate second order linear $q$-difference equations of Laplace type excluding those of constant coefficients. Moreover, we…
+- **The constant term method and Rogers–Ramanujan type identities** — Su-Ping Cui (2026), https://www.semanticscholar.org/paper/cbd52351a61a9262d3e186f13b22d0dc1f99c8cc; score 2, cited by 0; **already in candidates-2026-12-09-S3, triage-2026-12-10**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - In this paper, by utilizing the integration method and constant term method, we give new proofs of some Rogers–Ramanujan type identities in Slater's classical list. In addition, we obtain some new ones. The method used here is motivated by Andrew's proof of eight Rogers–Ramanujan type identities.
+- **Unified approach to Carlitz and Cigler q-analogue for the bi-periodic Fibonacci and Lucas sequences** — Nassima Belaggoun, H. Belbachir, Athmane Benmezai (2025), https://www.semanticscholar.org/paper/1029ba6be2cbac9e55356f12ff189a5e2256c12e; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Inthis study, our aim is to establish and generalize a q-analogue for the bi-periodic Fibonacci and Lucas polynomials. We introduce two types of q-analogue for the bi-periodic Lucas polynomials, namely the q-bi-periodic Lucas polynomials of the first and second kinds. We extend and unify various aspects including explicit forms, recurrence relations, generating functions, and other combinatorial p…
+- **Formal Calculation of Q-Binomial** — P. Ji (2025), https://www.semanticscholar.org/paper/661d4e6a9693267379a180dafdf9140a699d36db; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - The classical theory of q-binomial coefficients is rich with celebrated identities, yet a unified framework for evaluating nested sums involving products of such coefficients has remained elusive. This paper provides such a framework. Our main result establishes that every nested sum of this type admits three equivalent q-binomial expansions, linked by explicit transformations that reveal inversio…
+- **Modularity from $q$-series** — Ken Ono (2025), arXiv:2509.20316; score 2, cited by 2; **already in candidates-2026-12-09**
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - In 1975, G. E. Andrews challenged the mathematics community to address L. Ehrenpreis'problem, which was to directly prove the modularity of the Rogers-Ramanujan $q$-series'summatory forms. This question is important because many different $q$-series appearing in combinatorics, representation theory, and physics often seem to be mysteriously modular, yet there is no general test to confirm this dir…
+- **Non-Rascoe partitions and a rank parity function associated to the Rogers-Ramanujan partitions** — Atul Dixit, Gaurav Kumar, Aviral Srivastava (2025), arXiv:2508.04359; score 2, cited by 3; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We study the generating function of the excess number of Rogers-Ramanujan partitions with odd rank over those with even rank, and, using combinatorial and analytical techniques, show that this generating function is closely connected with an interesting class of restricted partitions, namely, partitions into distinct parts where the number of parts is not a part. We derive arithmetic properties of…
+- **Generalizations of Rogers–Ramanujan type identities** — Su-Ping Cui, Nancy S. S. Gu, Qian Wang (2025), https://www.semanticscholar.org/paper/84b0438566a31867ef3059a6df28cca3611d0eac; score 2, cited by 0; **already in candidates-2026-12-09-S3**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **$A_1^{(1)}$-Grounded partitions at levels $1$ and $2$, Part I: bijections** — Benedek Dombos, Jihyeug Jang (2025), arXiv:2508.02664; score 2, cited by 1
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Grounded partitions, introduced by Dousse and Konan, are coloured partitions satisfying difference conditions encoded by a matrix. For suitable choices of this matrix, their generating functions are known to coincide with characters of affine Lie algebras. In this paper, we study, from a combinatorial point of view, the grounded partitions introduced by Dousse, Hardiman and Konan and related to th…
+- **Bilateral Bailey lemma and m-versions of Rogers–Ramanujan type identities** — Wenlong Zhang, Ying Zhang (2025), https://www.semanticscholar.org/paper/b6e4102339aca89acd6c00030ea3146028e4e8fa; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - In this paper, with the help of the bilateral Bailey lemma due to Chu and Zhang [Bilateral Bailey lemma and Rogers–Ramanujan identities, Adv. Appl. Math. 42(3) (2009), pp. 358–391.], we establish eleven non-terminating transformation formulas with parameter m between unilateral and bilateral series by using q-Dougall–Dixon summation formula. By specializing further the parameters, forty selected m…
+- **Rogers-Ramanujan Type $q$-Exponential Operator and Stieljes-Widgert Polynomials** — Ronald Orozco López (2025), arXiv:2503.13539; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - In this paper, we use the Rogers-Ramanujan type $q$-exponential operator $\mathcal{R}(qD_{q})$ to derive generating functions, and Mehler and Rogers formulas, for the non-normalized homogeneous Stieljes-Wigert polynomials $\mathrm{S}_{n}(x,y;q)$.
+- **On models of the Lie algebra K5 and Lauricella functions using an integral transformation** — Ayushi Kapoor, Vivek Sahai (2024), https://www.semanticscholar.org/paper/c71303a0b90b1cd181904c58070984107c34d736; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - We construct new (n + 1)-variable models of irreducible representations of the Lie algebra K5. An n-fold integral transformation is used to obtain a new set of models of K5 in terms of difference-differential operators. These models are further exploited to obtain recurrence relations, generating functions and addition theorems.
+- **Sequences of odd length in strict partitions II: the 2-measure and refinements of Euler’s theorem** — Shishuo Fu, Hai-Jun Li (2024), arXiv:2410.16985; score 2, cited by 4
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - The number of sequences of odd length in strict partitions (denoted as sol\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\textrm{sol}$$\end{document}), which plays a pivotal role in the first paper of this series, is …
+- **Hilbert meets Ramanujan: Singularity theory and integer partitions** — Hussein Mourtada (2024), https://www.semanticscholar.org/paper/61e9f4435dea48bed6a4709f1990c56e815f6e0e; score 2, cited by 6
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - What can singularities of algebraic varieties say about the decompositions of a positive integer into a sum of positive integers?
+- **A Note on Overpartition Triples** — Ali H. Al-Saedi, Anaam Mutar Sharqi (2023), https://www.semanticscholar.org/paper/8e1e34c4a2f702bc1d75046182993ff74c865916; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Let n be a positive integer and denotes the number of overpartition triples. In this note, we prove two identities modulo 16 and 32 for . We provide a new method to reprove a result of Lin Wang for completely determining and modulo 16. Also, we find and prove an infinite family of congruences modulo 32 for . The new method relies on expanding the fourth power of the overpartition infinite product …
+- **Generalizations of Baruah and Berndt's Ramanujan-type series for $1/\\pi$** — J. Campbell (2023), https://www.semanticscholar.org/paper/eaefe0a31883564d1f51953bff79a0cd0b423b2a; score 2, cited by 1
+  - via: rec: S6 shift-cut, finitized characters
+  - We introduce infinite families of generalizations of Ramanujan-type series for $\frac{1}{\pi}$ that had been derived using Eisenstein series identities by Baruah and Berndt.
+- **Generalized homogeneous Rogers-Szegö polynomials and identities** — M. N. Hounkonnou, F. Melong (2023), https://www.semanticscholar.org/paper/d178ccd095373214d4c35808ef662d4c6b2c2dc7; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+- **q-Leonardo Bicomplex Numbers** — F. T. Aydın (2023), https://www.semanticscholar.org/paper/1730d69cd9921ca45116553e8c4ba98e98222ed8; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - Abstract: In the paper, we define the $q$-Leonardo bicomplex numbers by using the $q$-integers. Also, we give some algebraic properties of $q$-Leonardo bicomplex numbers such as recurrence relation, generating function, Binet's formula, D'Ocagne's identity, Cassini's identity, Catalan's identity and Honsberger identity.
+- **Extended Prudnikov generating function involving Euler's polynomial** — Robert C. Reynolds (2023), https://www.semanticscholar.org/paper/4a8808b64818e4b31f1b8e2d73c512d54d14961a; score 2, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - This research paper utilizes a technique called contour integral method to obtain and assess the infinite series of the Euler polynomial using the Hurwitz Zeta function. The paper provides equations for various types of infinite series of the Euler polynomial using the Riemann Zeta function and important mathematical constants, such as Catalan's constant.
+- **A New Type of Generalized Ernst Numbers** — E. Çolak, Nazmiye Gönül Bilgin, Y. Soykan (2023), https://www.semanticscholar.org/paper/73e77d2a4be7378eb1dd5e411a2869fad47b1bde; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - This study presents, the Gaussian generalized Ernst numbers as a new complex recursive number sequence. We also give Binet's formulas, Simson's formulas, generating functions for this sequence and we touch on Gaussian Ernst and Gaussian Ernst-Lucas numbers. Besides,we establish some identities and matrices associated with these sequences. This study's contribution to the literature is the construc…
+- **Revisiting the Constant-sum Winternitz One-time Signature with Applications to SPHINCS+ and XMSS** — Kai-Yi Zhang, Hong-Rui Cui, Yu Yu (2023), https://www.semanticscholar.org/paper/b8366af2245cc29e6672386fb76922ab6ceb2e4e; score 2, cited by 12
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Some new identities of Rogers-Ramanujan type** — Jing Gu, Zhizheng Zhang (2023), https://www.semanticscholar.org/paper/394382f87dc339a2f0ceed5df840db340c42bc57; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **On an Identity Involving Stirling Numbers of the Second Kind** — K. Yankson (2023), https://www.semanticscholar.org/paper/49e8dc15e47a3cceaa70df44b23eccc809f7b743; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We investigate two generalized forms for the recurrence relation S(n, k) = kS(n - 1, k) + S(n - 1, k - 1). From these generalized forms, we derive a new identity, for which a proof of the identity is given.
+- **A weighted extension of Fibonacci numbers** — G. Bhatnagar, A. Kumari, M. Schlosser (2023), arXiv:2301.08016; score 2, cited by 2
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We extend Fibonacci numbers with arbitrary weights and generalize a dozen Fibonacci identities. As a special case, we propose an elliptic extension which extends the q-Fibonacci polynomials appearing in Schur's work. The proofs of most of the identities are combinatorial, extending the proofs given by Benjamin and Quinn, and in the q-case, by Garrett. Some identities are proved by telescoping.
+- **A STUDY ON BINOMIAL TRANSFORM OF THE GENERALIZED PADOVAN SEQUENCE** — Y. Soykan, Erkan Taşdemir, I. Okumuş (2022), https://www.semanticscholar.org/paper/a2ea68e2e7550574f9a40d1a0f2549a75a28596e; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper, we define the binomial transform of the generalized Padovan sequence and as special cases, the binomial transform of the Padovan, Perrin, Padovan-Perrin, modified Padovan, adjusted Padovan sequences will be introduced. We investigate their properties in details.
+- **SPHINCS-α: A Compact Stateless Hash-Based Signature Scheme** — Kai-Yi Zhang, Hong-Rui Cui, Yu Yu (2022), https://www.semanticscholar.org/paper/187823918c1c9087fc249161dc1cb542e7c99530; score 2, cited by 15
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **A New (But Very Nearly Old) Proof of the Rogers-Ramanujan Identities** — H. Rosengren (2022), arXiv:2212.02355; score 2, cited by 2
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We present a new proof of the Rogers-Ramanujan identities. Surprisingly, all its ingredients are available already in Rogers seminal paper from 1894, where he gave a considerably more complicated proof.
+- **Two generalizations of Jacobi’s triple product identity and their applications** — Chuan-An Wei, Yuanbo Yu, Qiuxia Hu (2022), https://www.semanticscholar.org/paper/3d8259eb37e5b57c1ef59bd3a5bd41921e234ac3; score 2, cited by 2; **already in candidates-2026-12-09-S3**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Interview with Helmut Prodinger** — Eča (2021), https://www.semanticscholar.org/paper/6b537fdaed8940221bfc7b0786f8a2fb7a430af7; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Helmut Prodinger obtained a Ph.D. from the Technical University of Vienna in 1978 under the supervision of Werner Kuich. In 2016 he obtained a Doctor of Science degree from the University of Stellenbosch. He is currently an emeritus professor at the Department of Mathematics of Stellenbosch University. His numerous awards include the prize from the Austrian Mathematical Society (1985), Gold medal …
+- **A NEW EXTENSIONS OF GEGENBAUER POLYNOMIALS** — A. Atash, A. Al-Gonah (2020), https://www.semanticscholar.org/paper/a71927aaf2c21fcf2c52e91609b8c0a1cb081497; score 2, cited by 1
+  - via: rec: S6 shift-cut, finitized characters
+  - The main aim of this paper is to introduce new extensions of Gegenbauer polynomials of one and two variables by using the extended Gamma function given by Chaudhry and Zubair [3]. Some properties of these extended polynomials such as generating functions, integral representations, and Mellin transform are deduced
+- **Congruence Properties for Bi$$^s$$snomial Coefficients and Like Extended Ram and Kummer Theorems Under Suitable Hypothesis** — H. Belbachir, Oussama Igueroufa (2020), https://www.semanticscholar.org/paper/f0d9a4fc1126b22ba18f2bf19b41b696768ba5d5; score 2, cited by 13
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Jacobi and Related Polynomials** —  (2020), https://www.semanticscholar.org/paper/a1169750fbb8a9d6bb1dcbe12c70ff7a3f444708; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Encyclopedia of Special Functions: The Askey-Bateman Project: Preface** —  (2020), https://www.semanticscholar.org/paper/478026616557454ea7329f5676d876eea988b3a7; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Encyclopedia of Special Functions: The Askey-Bateman Project: Index** —  (2020), https://www.semanticscholar.org/paper/4de410d4bdbeb8b7e421822638329da0e648d61c; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Wilson and Related Polynomials** —  (2020), https://www.semanticscholar.org/paper/b124a1a641bdae25903c98237b76bd2abb02734e; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Matrix-Valued Orthogonal Polynomials and Differential Equations** —  (2020), https://www.semanticscholar.org/paper/0f7e7c390e9b71e61cd84b49cf30190e31c52d7c; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Recursively Defined Polynomials** —  (2020), https://www.semanticscholar.org/paper/01d4ada275fb11aaf94bc6d14e53a4c27401e3cd; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Some Families of Matrix-Valued Jacobi Orthogonal Polynomials** —  (2020), https://www.semanticscholar.org/paper/38e0a67eccd7c24a486a44a63a89d6881509a275; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **The Askey–Wilson Family of Polynomials** —  (2020), https://www.semanticscholar.org/paper/45338f7da8ea2259b964a0362f67d98816ea1b26; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Orthogonal Polynomials on the Unit Circle** — M. Alfaroa (2020), https://www.semanticscholar.org/paper/d5658868635d465ce3d27cbac7827d93c4f25bd7; score 2, cited by 426
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - ACubic Decompositionof Sequencesof Orthogonal Polynomialson the Unit Circle MANUEL ALFARO*, MARI¤A JOSE¤ CANTERO b,y and FRANCISCOMARCELLA¤ Nc,z Departamento de Matema¤ ticas,Universidad de Zaragoza, 50009 Zaragoza, Spain; Departamento de Matema¤ tica Aplicada,Universidad de Zaragoza, 50015 Zaragoza, Spain; Departamento de Matema¤ ticas,Universidad Carlos III de Madrid, Avenida de la Universidad 3…
+- **Zeros of Orthogonal Polynomials** — E. Levin, D. Lubinsky (2020), https://www.semanticscholar.org/paper/1694a536660976f9231b99592d564bbb5e849ce8; score 2, cited by 4
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Some q-Orthogonal Polynomials** — M. Ismail (2020), https://www.semanticscholar.org/paper/3940a564478d98e19b228e330c283eb8fd65ea54; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **General Orthogonal Polynomials** —  (2020), https://www.semanticscholar.org/paper/e41f9693da775e4432b82b1c7484b500f43f4f32; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Discrete Orthogonal Polynomials** — J. Baik, T. Kriecherbauer, R. Mclaughlin, P. D. Miller (2020), https://www.semanticscholar.org/paper/a3714c90c986dcea1893ced8c75783b6b9897049; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Preliminaries** —  (2020), https://www.semanticscholar.org/paper/8876745b2dca4ffb44f818ef1261ce593fb754a0; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Encyclopedia of Special Functions: The Askey-Bateman Project** — W. van Assche (2020), https://www.semanticscholar.org/paper/584ef8e8090a7198f539e6b62f3a1d210942bb04; score 2, cited by 37
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - This is the first of three volumes that form the Encyclopedia of Special Functions, an extensive update of the Bateman Manuscript Project. Volume 1 contains most of the material on orthogonal polynomials, from the classical orthogonal polynomials of Hermite, Laguerre and Jacobi to the Askey–Wilson polynomials, which are the most general basic hypergeometric orthogonal polynomials. Separate chapter…
+- **On the families of polynomials forming a part of the Askey–Wilson scheme and their probabilistic applications** — P. Szabłowski (2020), arXiv:2007.03267; score 2, cited by 5
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - In this paper, we review the properties of six families of orthogonal polynomials that form the main bulk of the collection called the Askey–Wilson scheme of polynomials. We give connection coefficients between them as well as the so-called linearization formulae and other useful important finite and infinite expansions and identities. An important part of the paper is the presentation of probabil…
+- **On the families of polynomials forming a part of the so-called Askey--Wilson scheme and their probabilistic applications** — P. Szabłowski (2020), https://www.semanticscholar.org/paper/31a3d18ae51d793f35491562381b5d094c388a62; score 2, cited by 2
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Connection relations for q-Taylor polynomial bases** — M. Ismail, P. Simeonov (2020), https://www.semanticscholar.org/paper/a2db3868932880dc2f53ccc13308c9e05438593b; score 2, cited by 1
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Abstract We derive the connection relations between three q-Taylor polynomial bases. We also derive the connection relations between two of these bases and the continuous q-Hermite polynomials, as well as several new generating functions for the continuous q-Hermite polynomials. Our results also lead to some new integral evaluations. Using one of these connection relations, we give a new proof of …
+- **On a Ramanujan type entire function and its zeros** — D. Dai, M. Ismail, Xiang-Sheng Wang (2020), https://www.semanticscholar.org/paper/73312f67e068796078f4a579e3050ea89ae4c37b; score 2, cited by 3
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Abstract In this paper, we derive some properties of a Ramanujan type entire function. A mild generalization of the Garret-Ismail-Stanton m-version of the Rogers-Ramanujan identities is obtained. Moreover, we investigate the zeros of the Ramanujan type entire function, and our results generalize those for the zeros of the Ramanujan function. Finally, an integral equation related to the Ramanujan t…
+- **Applications of Gaussian Binomials to Coding Theory for Deletion Error Correction** — Manabu Hagiwara, Justin Kong (2019), arXiv:1906.03385; score 2, cited by 3
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of 
+  - We present new applications of q-binomials, also known as Gaussian binomial coefficients. Our main theorems determine cardinalities of certain error-correcting codes based on Varshamov–Tenengolts codes and prove a curious phenomenon relating to deletion spheres.
+- **Generating Function Associated with the Product of Gegenbauer Polynomials** — N. Khan, M. Kamarujjama, Tarannum Kashmin (2018), https://www.semanticscholar.org/paper/07840dfea86b28617e11d370a44656dd0c7424f0; score 2, cited by 1
+  - via: rec: S6 shift-cut, finitized characters
+  - This paper deals with general expansions which gives as special cases involving Legendre, Ultraspherical, and Tchebcheff polynomials, Appell, Bessel's and generalized hypergeometric functions of mathematical physics. The results extended Pathan and Kamarujjama expansion [7], Exton's generating function [5] and Feldheim's expansion [3]. A number of known and new generating functions are shown to fo…
+- **On the growth of Artin-Tits monoids and the partial theta function** — Ramón J. Flores, Juan González-Meneses (2018), arXiv:1808.03066; score 2, cited by 8; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We present a new procedure to determine the growth function of a homogeneous Garside monoid, with respect to the finite generating set formed by the atoms. In particular, we present a formula for the growth function of each Artin--Tits monoid of spherical type (hence of each braid monoid) with respect to the standard generators, as the inverse of the determinant of a very simple matrix.  Using thi…
+- **Asymptotics of partition functions in a fermionic matrix model and of related q‐polynomials** — D. Dai, M. Ismail, Xiang-Sheng Wang (2018), arXiv:1808.01193; score 2, cited by 3
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - In this paper, we study asymptotics of the thermal partition function of a model of quantum mechanical fermions with matrix‐like index structure and quartic interactions. This partition function is given explicitly by a Wronskian of the Stieltjes‐Wigert polynomials. Our asymptotic results involve the theta function and its derivatives. We also develop a new asymptotic method for general q‐polynomi…
+- **On Jackson’s proof of Ramanujan’s 1ψ1 summation formula** — Jorge Luis Cimadevilla Villacorta (2017), https://www.semanticscholar.org/paper/7bcf2b6edb04a2e8c3e22240b9f774b4d16f927c; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Overpartitions into distinct parts without short sequences** — Youn-seo Choi, Byungchan Kim, Jeremy Lovejoy (2017), https://www.semanticscholar.org/paper/26ab21d3332d4af4bb254bc145e499a9a5333498; score 2, cited by 11; **already in candidates-2026-12-09**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Proof of Xiong's conjectured refinement of Euler's partition theorem** — W. Keith (2016), https://www.semanticscholar.org/paper/f6ecb919df5fa158b45334238688ed7483f477ce; score 2, cited by 0
+  - via: cites: Variants of the Andrews-Gordon Identities
+- **Integrals and Series Representations of $q$-Polynomials and Functions: Part II Schur Polynomials and the Rogers-Ramanujan Identities** — M. Ismail, Ruiming Zhang (2016), arXiv:1605.02728; score 2, cited by 5
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - In part I of this series of papers we derived several integral representations for many q-functions and polynomials including the the q-exponential functions eq, Eq, and our Eq, [20]. We also derived several series identities and transformations. The present work is part II where we continue our studies and establish quite a few series identities and transformation formulas. Some of our formulas g…
+- **Spectral analysis of two doubly infinite Jacobi matrices with exponential entries** — M. Ismail, František Štampach (2016), arXiv:1605.00393; score 2, cited by 2
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We provide a complete spectral analysis of all self-adjoint operators acting on $\ell^{2}(\mathbb{Z})$ which are associated with two doubly infinite Jacobi matrices with entries given by $$ q^{-n+1}\delta_{m,n-1}+q^{-n}\delta_{m,n+1} $$ and $$ \delta_{m,n-1}+\alpha q^{-n}\delta_{m,n}+\delta_{m,n+1}, $$ respectively, where $q\in(0,1)$ and $\alpha\in\mathbb{R}$. As an application, we derive orthogon…
+- **On Certain Generalizations of Rogers-Ramanujan Type Identities** — A. El-Guindy, M. Ismail (2016), arXiv:1602.00316; score 2, cited by 3
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We state and prove a number of unilateral and bilateral q-series identities and explore some of their consequences. Those include certain generalizations of the qbinomial sum which also generalize the q-Airy function introduced by Ramanujan, as well as certain identities with an interesting variable-parameter symmetry based on limiting cases of Heine’s transformation of basic hypergeomteric functi…
+- **The generalized Hahn polynomials** — M. A. Abdlhusein (2015), https://www.semanticscholar.org/paper/bfb907d2e1771381bce072dc5e63031f0f66a1f2; score 2, cited by 2
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper, we represent the generalized Hahn polynomials ?(a)n (x, y) by the Cauchy operator for deriving its identities: generating function, Mehler’s formula, Rogers formula (with some of its applications), Rogers-type formula, extended generating function, extended Mehler’s formula, extended Rogers formula and another extended identities. Also, the Rogers-type formula for the bivariate (gen…
+- **Certain Formulas for Jacobi Polynomials of Several Variables** — A. Atash, S. Barahmah (2015), https://www.semanticscholar.org/paper/48cff67f6953c8a9b5f59d7827e3f331c75a3ead; score 2, cited by 0; **already in candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+  - The aim of this research paper is to derive some generating functions of Jacobi polynomials of several variables [4]. Many applications of our main results lead us to obtain some hypergeometric formulas of Jacobi polynomials of two, three and several variables.Some generating functions (known or new) of Jacobi polynomials have been obtained as special cases of our main results.
+- **Some Relations on Hikami's Mock Theta Functions** — A. K. Bora (2015), https://www.semanticscholar.org/paper/d066f4e9b75f682d47d34b09fff9df018f3a50e8; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+  - In this paper we obtain relations connecting Hikami's mock theta functions,partial mock theta functions and infinite products analogous to the identities of Ramanujan.
+- **Nevanlinna extremal measures for polynomials related to q-1-Fibonacci polynomials** — František Štampach (2015), arXiv:1505.00742; score 2, cited by 5
+  - via: cites: Variants of the Andrews-Gordon Identities
+  - The aim of this paper is the study of q - 1 -Fibonacci polynomials with 0 < q < 1 . First, the q - 1 -Fibonacci polynomials are related to a q-exponential function which allows an asymptotic analysis to be worked out. Second, related basic orthogonal polynomials are investigated with the emphasis on their orthogonality properties. In particular, a compact formula for the reproducing kernel is obta…
+- **On indicators of Hopf algebras** — Kenichi Shimizu (2015), https://www.semanticscholar.org/paper/0c553f5c799e5ea924d4b2cf635e6f5d897dff1b; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **On Some Generalizations via Multinomial Coefficients** — Mahid M. Mangontarum, Najma B. Pendiaman (2015), https://www.semanticscholar.org/paper/6690fbcf442258f6deeb92347f1015da438de504; score 2, cited by 1
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - This paper gives a brief discussion on the Multinomial coefﬁcients. Using this notion, we obtain generalizations of the Vandermonde’s and the Chu Shih-Chieh’s identities for the Binomial coefﬁcients, respectively. This is done through the use of two known principles in Combinatorics, namely, the Addition and the Multiplication principles. Some examples of generating functions of a sequence involvi…
+- **Superconformal index, BPS monodromy and chiral algebras** — S. Cecotti, Jae-Won Song, C. Vafa, Wen-Bin Yan (2015), arXiv:1511.01516; score 2, cited by 74
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - A bstractWe show that specializations of the 4d N=2$$ \mathcal{N}=2 $$ superconformal index labeled by an integer N is given by Tr ℳN where ℳ is the Kontsevich-Soibelman monodromy operator for BPS states on the Coulomb branch. We provide evidence that the states enumerated by these limits of the index lead to a family of 2d chiral algebras AN$$ {\mathcal{A}}_N $$. This generalizes the recent resul…
+- **$q$-Bessel Functions and Rogers-Ramanujan Type Identities** — M. Ismail, Ruiming Zhang (2015), arXiv:1508.06861; score 2, cited by 35
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We evaluate $q$-Bessel functions at an infinite sequence of points and introduce a generalization of the Ramanujan function and give an extension of the $m$-version of the Rogers-Ramanujan identities. We also prove several generating functions for Stieltjes-Wigert polynomials with argument depending on the degree. In addition we give several Rogers-Ramanujan type identities.
+- **Two expansion formulas involving the Rogers–Szegő polynomials with applications** — Zhi-Guo Liu, Jiang Zeng (2015), https://www.semanticscholar.org/paper/0f6f5b999d0e89d84b430d3310682c90dfded3bc; score 2, cited by 30; **already in candidates-2026-12-09-S3**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Using two expansion formulas for the Rogers–Szegő polynomials and the Stieltjes–Wigert polynomials, we give new proofs of a variety of important classical formulas including Bailey's 6ψ6 summation, the Askey–Wilson integral and its extension. Furthermore, we give nontrivial extensions of the Andrews multiple version of the Rogers–Selberg identity, as well as the Sylvester identity.
+- **On some 2D orthogonal q-polynomials** — M. Ismail, Ruiming Zhang (2014), arXiv:1411.5223; score 2, cited by 24
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We introduce two q-analogues of the 2D-Hermite polynomials which are functions of two complex variables. We derive explicit formulas, orthogonality relations, raising and lowering operator relations, generating functions, and Rodrigues formulas for both families. We also introduce a q-2D analogue of the disk polynomials (Zernike polynomials) and derive similar formulas for them as well including e…
+- **Refinements of the Rogers–Ramanujan Identities** — Kathleen M. O'Hara, D. Stanton (2014), arXiv:1410.5803; score 2, cited by 2
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Refinements of the classical Rogers–Ramanujan identities are given in which some parts are weighted. Combinatorial interpretations refining MacMahon’s results are corollaries.
+- **Bootstrapping and Askey-Wilson polynomials** — J. Kim, D. Stanton (2014), arXiv:1403.0053; score 2, cited by 9; **already in candidates-2026-12-09-S3, triage-2026-12-10**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - The mixed moments for the Askey-Wilson polynomials are found using a bootstrapping method and connection coefficients. A similar bootstrapping idea on generating functions gives a new Askey-Wilson generating function. An important special case of this hierarchy is a polynomial which satisfies a four term recurrence, and its combinatorics is studied.
+- **A framework of Rogers–Ramanujan identities and their arithmetic properties** — Michael J. Griffin, Ken Ono, S. O. Warnaar (2014), arXiv:1401.7718; score 2, cited by 76
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - The two Rogers-Ramanujan q-series where σ 0; 1, play many roles in mathematics and physics. By the Rogers- Ramanujan identities, they are essentially modular functions. Their quotient, the Rogers-Ramanujan continued fraction, has the special property that its singular values are algebraic integral units. We find a framework which extends the Rogers- Ramanujan identities to doubly infinite families…
+- **Multiple Stirling Number Identities** — Hasan Coskun (2012), https://www.semanticscholar.org/paper/93291059dd69428d77c3ffe3c357fb3728c1dcd6; score 2, cited by 1
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Some beautiful q-analogues of Fibonacci and Lucas polynomials** — J. Cigler (2011), arXiv:1104.2699; score 2, cited by 11
+  - via: cites: Variants of the Andrews-Gordon Identities
+  - We give an overview about well-known basic properties of two classes of q-Fibonacci and q-Lucas polynomials and offer a common generalization.
+- **On indicators of Hopf algebras** — Kenichi Shimizu (2011), arXiv:1106.2936; score 2, cited by 16
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Kashina, Montgomery and Ng introduced the n-th indicator νn(H) of a finite-dimensional Hopf algebra H and showed that the indicators have some interesting properties such as the gauge invariance. The aim of this paper is to investigate the properties of νn’s. In particular, we obtain the cyclotomic integrality of νn and a formula for νn of the Drinfeld double. Our results are applied to the finite…
+- **Expansions of one density via polynomials orthogonal with respect to the other** — P. Szabłowski (2011), https://www.semanticscholar.org/paper/21ae0c5ce46385ddae1a1560a709eb2f1199fb95; score 2, cited by 6
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Continued fraction proofs of m-versions of some identities of Rogers–Ramanujan–Slater type** — D. Bowman, J. Mc Laughlin, Nancy J. Wyshinski (2011), arXiv:1901.05888; score 2, cited by 3
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We derive two general transformations for certain basic hypergeometric series from the recurrence formulae for the partial numerators and denominators of two q-continued fractions previously investigated by the authors.By then specializing certain free parameters in these transformations, and employing various identities of Rogers–Ramanujan type, we derive m-versions of these identities. Some of t…
+- **In Praise of an Elementary Identity of Euler** — G. Bhatnagar (2011), arXiv:1102.0659; score 2, cited by 14
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We survey the applications of an elementary identity used by Euler in one of his proofs of the Pentagonal Number Theorem. Using a suitably reformulated version of this identity that we call Euler's Telescoping Lemma, we give alternate proofs of all the key summation theorems for terminating Hypergeometric Series and Basic Hypergeometric Series, including the terminating Binomial Theorem, the Chu--…
+- **Mahonian pairs** — Bruce E. Sagan, C. Savage (2011), arXiv:1101.4332; score 2, cited by 40
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We introduce the notion of a Mahonian pair. Consider the set, P^@?, of all words having the positive integers as alphabet. Given finite subsets S,[email protected]?P^@?, we say that (S,T) is a Mahonian pair if the distribution of the major index, maj, over S is the same as the distribution of the inversion number, inv, over T. So the well-known fact that maj and inv are equidistributed over the sy…
+- **On q-Hermite polynomials and their relationship with some other families of orthogonal polynomials** — P. Szabłowski (2011), https://www.semanticscholar.org/paper/836bf3d36b103d748c9bc4e04fbdcecf0d9a3feb; score 2, cited by 3
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **On q-Hermite polynomials and their relationship with some other families of orthogonal polynomials** — P. Szabłowski (2011), arXiv:1101.2875; score 2, cited by 36
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We review properties of the $q-$Hermite polynomials and indicate their links with the Chebyshev, Rogers--Szeg\"{o}, Al-Salam--Chihara, continuous $q-$% utraspherical polynomials. In particular we recall the connection coefficients between these families of polynomials. We also present some useful and important finite and infinite expansions involving polynomials of these families including symmetr…
+- **Asymptotic Enumeration of Labelled Graphs by Genus** — E. Bender, Zhicheng Gao (2011), https://www.semanticscholar.org/paper/32845c8eae011498e3a52180ae1e9b72ebb97425; score 2, cited by 20
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We obtain asymptotic formulas for the number of rooted 2-connected and 3-connected surface maps on an orientable surface of genus $g$ with respect to vertices and edges simultaneously. We also derive the bivariate version of the large face-width result for random 3-connected maps. These results are then used to derive asymptotic formulas for the number of labelled $k$-connected graphs of orientabl…
+- **On the structure and probabilistic interpretation of Askey–Wilson densities and polynomials with complex parameters** — P. Szabłowski (2010), arXiv:1011.1492; score 2, cited by 42
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Abstract We give equivalent forms of the Askey–Wilson polynomials expressing them with the help of the Al-Salam–Chihara polynomials. After restricting parameters of the Askey–Wilson polynomials to complex conjugate pairs we expand the Askey–Wilson weight function in the series similar to the Poisson–Mehler expansion formula and give its probabilistic interpretation. In particular this result can b…
+- **Multiple analogues of binomial coefficients and families of related special numbers** — Hasan Coskun (2010), https://www.semanticscholar.org/paper/9b7a9db7260e829d99ee947ba92a21e7ff0237d5; score 2, cited by 6
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Multiple analogues of binomial coefficients and related families of special numbers** — Hasan Coskun (2010), arXiv:1001.3466; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We construct multiple $qt$-binomial coefficients and related multiple analogues of several celebrated families of special numbers in this paper. These multidimensional generalizations include the first and the second kind of $qt$-Stirling numbers, $qt$-Bell numbers, $qt$-Bernoulli numbers, $qt$-Catalan numbers and the $qt$--Fibonacci numbers. In the course of developing main properties of these ex…
+- **One-parameter generalizations of Rogers-Ramanujan type identities** — Nancy S. S. Gu, H. Prodinger (2009), arXiv:0906.5438; score 2, cited by 8
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Using the recursions satisfied by the polynomials which converge to the right-hand sides of the Rogers-Ramanujan type identities given by Sills (2003) [16] and a determinant method presented in Ismail et al. (2000) [8], we obtain many new one-parameter generalizations of the Rogers-Ramanujan type identities, such as a generalization of the analytic versions of the first and second Gollnitz-Gordon …
+- **Bilateral Bailey lemma and Rogers-Ramanujan identities** — W. Chu, Wen-Long Zhang (2009), https://www.semanticscholar.org/paper/4d87858f0ce935dc173995ea670ad4555b8c89ab; score 2, cited by 39
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We prove a bilateral Bailey lemma and establish twenty-five transformation formulae between unilateral and bilateral summations for nonterminating basic hypergeometric series. Then they are employed to show numerous identities of Rogers-Ramanujan type, including most of Slater's collection of 130 identities.
+- **Degeneracy of non-Abelian quantum Hall states on the torus: domain walls and conformal field theory** — E. Ardonne, E. Bergholtz, J. Kailasvuori, Emma Wikberg (2008), arXiv:0802.0675; score 2, cited by 176
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We analyze the non-Abelian Read–Rezayi quantum Hall states on the torus, where it is natural to employ a mapping of the many-body problem onto a one-dimensional lattice model. On the thin torus—the Tao–Thouless (TT) limit—the interacting many-body problem is exactly solvable. The Read–Rezayi states at filling ν = k/(kM+2) are known to be exact ground states of a local repulsive k+1-body interactio…
+- **Connection between ordinary multinomials, Fibonacci numbers, Bell polynomials and discrete uniform distribution.** — H. Belbachir, S. Bouroubi, A. Khelladi (2008), https://www.semanticscholar.org/paper/9bf541ea716f3d3dbc319d276c76e27e7e9e7335; score 2, cited by 42
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Well–Poised Macdonald Functions Wλ and Jackson Coefficients ωλ On BCn** — Hasan Coskun, R. Gustafson (2008), https://www.semanticscholar.org/paper/58a480263792fefc6de632b4a956c6a549973555; score 2, cited by 45
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Math . Phys . 11 ( 2007 ) 945 – 989 Characters of graded parafermion conformal field theory** — J. Fortin, P. Mathieu, S. O. Warnaar (2007), https://www.semanticscholar.org/paper/c2dd9bac17b732e85426238d8b147caf261926e3; score 2, cited by 0
+  - via: cites: Variants of the Andrews-Gordon Identities
+- **Connection between ordinary multinomials, generalized Fibonacci numbers, partial Bell partition polynomials and convolution powers of discrete uniform distribution** — H. Belbachir, S. Bouroubi, A. Khelladi (2007), arXiv:0708.2195; score 2, cited by 14
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Using an explicit computable expression of ordinary multinomials, we establish three remarkable connections, with the q-generalized Fibonacci sequence, the exponential partial Bell partition polynomials and the density of convolution powers of the discrete uniform distribution. Identities and various combinatorial relations are derived.
+- **On simplifications of certain q-multisums** — A. Sills (2007), arXiv:1812.05546; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Some examples of naturally arising multisum q-series which turn out to have representations as fermionic single sums are presented. The resulting identities are proved using transformation formulas from the theory of basic hypergeometric series.
+- **Proof of the Flohr–Grabow–Koehn conjectures for characters of logarithmic conformal field theory** — S. O. Warnaar (2007), arXiv:0704.3118; score 2, cited by 11
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - In a recent paper, Flohr, Grabow and Koehn conjectured that the characters of the logarithmic conformal field theory ck,1 admit fermionic representations labelled by the Lie algebra Dk. In this paper, we provide a simple analytic proof of this conjecture.
+- **q
+ -Analogs of Generalized Fibonacci and Lucas Polynomials** — C.-Z. Jia, H. Liu, T.-M. Wang (2007), https://www.semanticscholar.org/paper/06bdb4a225dc5faa1c130fc597e4700bef0bdec6; score 2, cited by 5
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - The Fibonacci operator approach inspired by Andrews (2004) is explored to investigate q-analogs of the generalized Fibonacci and Lucas polynomials introduced by Chu and Vicenti (2003). Their generating functions are compactly expressed in terms of Fibonacci operator fractions. A determinant evaluation on q-binomial coefficients is also established which extends a recent result of Sun (2005).
+- **An extension to overpartitions of Rogers-Ramanujan identities for even moduli** — S. Corteel, Jeremy Lovejoy, Olivier Mallet (2006), https://www.semanticscholar.org/paper/60db47f63905691ea97d31faf41625d10777dcf8; score 2, cited by 30
+  - via: cites: Lattice Paths, q-Multinomials and Two Variants of 
+- **Partition bijections, a survey** — I. Pak (2006), https://www.semanticscholar.org/paper/dbedab7426c825ccda7f99ab3ab05057a6c98055; score 2, cited by 165
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Dyson’s New Symmetry and Generalized Rogers-Ramanujan Identities** — Cilanne E. Boulet (2006), arXiv:math/0607138; score 2, cited by 4
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We present a generalization, which we call (k, m)-rank, of Dyson’s notion of rank to integer partitions with k successive Durfee rectangles and give two combinatorial symmetries associated with this new definition. We prove these symmetries bijectively. Using the two symmetries we give a new combinatorial proof of generalized Rogers-Ramanujan identities. We also describe the relationship between (…
+- **An Elliptic $BC_n$ Bailey Lemma and Rogers--Ramanujan Identities Associated To Root Systems** — Hasan Coskun (2006), https://www.semanticscholar.org/paper/08136194b92e8de1e3685b1d27e445646f2173c3; score 2, cited by 2
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Parafermionic derivation of Andrews-type multiple sums** — P. Jacob, P. Mathieu (2005), arXiv:hep-th/0505097; score 2, cited by 10
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - A multi-parafermion basis of states for the parafermionic models is derived. Its generating function is constructed by elementary steps. It corresponds to the Andrews multiple sum which enumerates partitions whose parts separated by the distance k − 1 differ by at least 2. Two analogous bases are derived for graded parafermions; one of these entails a new expression for their fermionic characters.
+- **A Determinant Identity that Implies Rogers-Ramanujan** — Kristina C. Garrett (2005), https://www.semanticscholar.org/paper/197c5584b1c000f138ead88ba548c77c5be5e02c; score 2, cited by 4
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We give a combinatorial proof of a general determinant identity for associated polynomials. This determinant identity gives rise to new polynomial generalizations of known Rogers-Ramanujan type identities. Several examples of new Rogers-Ramanujan type identities are given.
+- **Partition identity bijections related to sign-balance and rank** — Cilanne E. Boulet (2005), https://www.semanticscholar.org/paper/13ea64bddd8fb20dbadb7fe93e4db64fef971a8a; score 2, cited by 4
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **q-ANALOGS OF GENERALIZED FIBONACCI** — L. Polynomials, C.-Z. Jia, H. Liu, T.-M. Wang (2005), https://www.semanticscholar.org/paper/9aeb6974f64ab6567ff0e941e4fdfba7cfcf484e; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **THE SAALSCHUTZ CHAIN REACTIONS AND MULTIPLE Q-SERIES TRANSFORMATIONS** — C. H. U. Wenchang (2005), https://www.semanticscholar.org/paper/5ded5041d56afc48feb06282347aaf1e59202216; score 2, cited by 7
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **An Invitation to the Generalized Saturation Conjecture** — A. Kirillov (2004), arXiv:math/0404353; score 2, cited by 62
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We report about some results, interesting examples, problems and conjectures revolving around the parabolic Kostant partition functions, the parabolic Kostka polynomials and “saturation” properties of several generalizations of the Littlewood– Richardson numbers. The Contents contains the titles of main topics we are going to discuss in the present paper.
+- **Well--Poised Macdonald Functions W_lambda and Jackson Coefficients omega_lambda On BC_n** — Hasan Coskun, R. Gustafson (2004), arXiv:math/0412153; score 2, cited by 2
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - The very well--poised elliptic Macdonald functions W_lambda in n independent variables are defined and their properties are investigated. The W_lambda are generalized by introducing an extra parameter to the elliptic Jackson coefficients omega_lambda and their properties are studied. BC_n multivariable Jackson sums in terms of both W_lambda and omega_lambda functions are proved.
+- **C O ] 3 N ov 2 00 4 A COMBINATORIAL PROOF OF THE ROGERS-RAMANUJAN AND SCHUR IDENTITIES** — I. Pak (2004), https://www.semanticscholar.org/paper/644055910e15a3eadc642ec4efbcc2cc3ff52fb5; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Se p 20 05 A COMBINATORIAL PROOF OF THE ROGERS-RAMANUJAN AND SCHUR IDENTITIES** — I. Pak (2004), https://www.semanticscholar.org/paper/bf6ac234b095ce567bcb90a4245637a602fdfa3e; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Form factors and action of U_{\sqrt{-1}}(sl_2~) on infinite-cycles** — M. Jimbo, T. Miwa, E. Mukhin, Y. Takeyama (2003), arXiv:math/0305323; score 2, cited by 2
+  - via: cites: Variants of the Andrews-Gordon Identities
+  - Let ${\bf p}=\{P_{n,l}\}_{n,l\in\Z_{\ge 0}\atop n-2l=m}$ be a sequence of skew-symmetric polynomials in $X_1,...,X_l$ satisfying $\deg_{X_j}P_{n,l}\le n-1$, whose coefficients are symmetric Laurent polynomials in $z_1,...,z_n$. We call ${\bf p}$ an $\infty$-cycle if $P_{n+2,l+1}\bigl|_{X_{l+1}=z^{-1},z_{n-1}=z,z_n=-z} =z^{-n-1}\prod_{a=1}^l(1-X_a^2z^2)\cdot P_{n,l}$ holds for all $n,l$.  These obj…
+- **q
+ -Fibonacci Polynomials** — J. Cigler (2003), https://www.semanticscholar.org/paper/763b9b1987f1e18efc73b2a342920c5415c1e068; score 2, cited by 0
+  - via: cites: Variants of the Andrews-Gordon Identities
+  - 1 2 ( , ) ( , ) ( , ) n n n F a b aF a b bF a b − − = + and the initial values 0 1 ( , ) 0, ( , ) F a b F a b ε = = , and b) in polynomials ( , , ) n F x s q in the real variables x and s which we call q-Fibonacci polynomials. They are defined by the recursion 2 1 2 ( , , ) ( , , ) ( ) ( , , ) n n n n F x s q xF x s q t q s F x s q − − − = + with initial values 0 1 ( , , ) 0, ( , , ) 1 F x s q F x…
+- **FORM FACTORS AND ACTION OF U √ −1 ( ˜ sl2) ON ∞-CYCLES** —  (2003), https://www.semanticscholar.org/paper/0028768a2573126a23e8b63a47d7374ae6498dde; score 2, cited by 0
+  - via: cites: Variants of the Andrews-Gordon Identities
+- **A Bailey Tree for Integrals** — V. Spiridonov (2003), arXiv:math/0312502; score 2, cited by 55
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We introduce the notion of integral Bailey pairs. Using the single-variable elliptic beta integral, we construct an infinite binary tree of identities for elliptic hypergeometric integrals. Two particular sequences of identities are described explicitly.
+- **Tribasic integrals and identities of Rogers-Ramanujan type** — M. Ismail, D. Stanton (2003), https://www.semanticscholar.org/paper/cb6c2e083236e5228cc8a889eed65344f9e2dd0e; score 2, cited by 20
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Vertex Algebras and Combinatorial Identities** — M. Primc (2002), https://www.semanticscholar.org/paper/fd5e7fba50f91bc91dbb3cce7a93a85d5369710c; score 2, cited by 7
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Integrable $\hat{\mathfrak{sl}_2}$-modules as infinite tensor products** — B. Feigin, E. Feigin (2002), https://www.semanticscholar.org/paper/92ff904dd429e1afae2422ce0d389beaafd8b981; score 2, cited by 5
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Integrable $\hat{\mathfrak{sl}_2}$-modules as infinite tensor products** — B. Feigin, E. Feigin (2002), arXiv:math/0205281; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Absrtact. In this paper we develop an ideas and methods from [1]. Using the fusion product of the representations of the Lie algebra sl 2 , we construct a set of the integrable highest weight c sl 2 -modules L D , depending on the vector D ∈ N k +1 . In a special cases of D our modules are isomorphic to the irreducible c sl 2 -modules L i,k . We construct a basis of the L D and study the decomposi…
+- **Q-characters of the tensor products** — B. Feigin, E. Feigin (2002), https://www.semanticscholar.org/paper/11ac812bbeb0b12e57331b8d8de0301e57bea836; score 2, cited by 11
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Q-characters of the tensor products** — B. Feigin, E. Feigin (2002), arXiv:math/0201111; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - . Let π 1 ,... ,π n be an irreducible ﬁnite-dimensional sl 2 -modules. Using the theory of the representations of the current algebras, we introduce a several ways to construct a q -grading on π 1 ⊗ ... ⊗ π n . We study the corresponding graded modules and prove, that they are essentially the same.
+- **Q-CHARACTERS OF THE TENSOR PRODUCTS IN sl2-CASE** — B. Feigin, E. Feigin (2002), https://www.semanticscholar.org/paper/9944f153c0a090ffd38d68faea8da932906bd372; score 2, cited by 50
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **$Q$-characters of the tensor products in $\germ s\germ l\sb 2$-case.** — L. Boris, E. Feigin (2002), https://www.semanticscholar.org/paper/0ba03ea0b04b6175397cfeabf8b4c3364b076959; score 2, cited by 31
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Combinatorial Formula for Modified** — A. Kirillov (2002), https://www.semanticscholar.org/paper/9d1f29c8503061eb742b13936abb211607332171; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Conjugate Bailey pairs. From configuration sums and fractional-level string functions to Bailey's lemma** — A. Schilling, S. O. Warnaar (2002), https://www.semanticscholar.org/paper/39dbdf45be0fcf9d7900f023f12717a746771342; score 2, cited by 31; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Melzer's identities revisited
+- **The Moment Problem** — A. Gut (2002), https://www.semanticscholar.org/paper/42d4b26f3ac38ec169d8a62ace00c9b72da9966a; score 2, cited by 348
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - The purpose of this paper is to provide some additional insight into the moment problem by connecting a condition by Lin, Bondesson's class of hyperbolically completely monotone densities, and the theory of regularly varying functions. In particular, two questions addressed in a recent paper by Stoyanov concerning powers of random variables and functions that (do not) preserve uniqueness will be i…
+- **Schur’s Determinants and Partition Theorems** — M. Ismail, D. Stanton (2002), https://www.semanticscholar.org/paper/796e3bd54de93bbaa69eabf85d253157a56a02ee; score 2, cited by 25
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Полубесконечная реализация унитарных представлений $N=2$ алгебры и родственные конструкции@@@Semi-Infinite Realization of Unitary Representations of the $N=2$ Algebra and Related Constructions** — A. Semikhatov, A. Semikhatov, I. Tipunin, I. Tipunin (2001), https://www.semanticscholar.org/paper/2a8d7c11dff31fe8c68cd7305f8a8d4432ea3a4e; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Semi-Infinite Realization of Unitary Representations of the N=2 Algebra and Related Constructions** — A. Semikhatov, I. Tipunin, B. Feigin (2001), https://www.semanticscholar.org/paper/1227df7820f33df14fa0e8587045f54ef7726496; score 2, cited by 10
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Integrable and conformal boundary conditions for Z(k) parafermions on a cylinder** — Christian Mercat, P. A. Pearce (2001), arXiv:hep-th/0103232; score 2, cited by 12
+  - via: cites: Melzer's identities revisited
+  - We study integrable and conformal boundary conditions for � s�( 2) Zk parafermions on a cylinder. These conformal field theories are realized as the continuum scaling limit of critical A-D-E lattice models with negative spectral parameter. The conformal boundary conditions labelled by (a, m) ∈ (G, Z2k) are identified with associated integrable lattice boundary conditions labelled by (r, a) ∈ (Ag−2…
+- **Paths, crystals and fermionic formulae** — G. Hatayama, A. Kuniba, M. Okado, T. Takagi (2001), https://www.semanticscholar.org/paper/233437369eea46eb6ff10ae207553e03363cda06; score 2, cited by 91
+  - via: cites: Melzer's identities revisited
+- **Paths, Crystals and Fermionic Formulae** — G. Hatayama, A. Kuniba, M. Okado, T. Takagi (2001), arXiv:math/0102113; score 2, cited by 115
+  - via: cites: Melzer's identities revisited
+  - We introduce a fermionic formula associated with any quantum affine algebra Uq(X (r) N ). Guided by the interplay between corner transfer matrix and Bethe ansatz in solvable lattice models, we study several aspects related to representation theory, most crucially, the crystal basis theory. They include one dimensional sums over both finite and semi-infinite paths, spinon character formulae, Lepows…
+- **A ] 1 5 Fe b 20 01 Paths , Crystals and Fermionic Formulae** — G. Hatayama, A. Kuniba, M. Okado, T. Takagi (2001), https://www.semanticscholar.org/paper/21d7af5fe27ed1286ae42681f5952ccfd467da5c; score 2, cited by 0
+  - via: cites: Melzer's identities revisited
+- **q-ENGEL SERIES EXPANSIONS AND SLATER'S IDENTITIES** — G. Andrews, A. Knopfmacher, P. Paule, H. Prodinger (2001), https://www.semanticscholar.org/paper/c2e6e04401c56f097609b1258cbc47170978733e; score 2, cited by 9
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Gaussian Integrals and the Rogers-Ramanujan Identities** — D. Stanton (2001), https://www.semanticscholar.org/paper/6f2e79a850b0f31d5618978728cc5045eddbd318; score 2, cited by 4
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Lectures on q-Orthogonal Polynomials** — M. Ismail (2001), https://www.semanticscholar.org/paper/e2926165165c422eda637d18142823239cfa984a; score 2, cited by 7; **already in candidates-2026-12-09-S3**
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **-̂FIBONACCI POLYNOMIALS** — J. Cigler (2000), https://www.semanticscholar.org/paper/6f6ae2aebbdbf7cb63b628445a4ff6064c97fd26; score 2, cited by 8
+  - via: cites: Variants of the Andrews-Gordon Identities
+- **Schur ' s Determinants and Partition** — M. Ismail, H. Prodinger, D. Stanton (2000), https://www.semanticscholar.org/paper/92a054c5bb9b9818202bf47639c85d3c9a985899; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Conjugate Bailey pairs** — A. Schilling, S. O. Warnaar (1999), arXiv:math/9906092; score 2, cited by 22; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Melzer's identities revisited
+  - In this paper it is shown that the one-dimensional configuration sums of the  solvable lattice models of Andrews, Baxter and Forrester and the string functions  associated with admissible representations of the affine Lie algebra A$_1^{(1)}$ as  introduced by Kac and Wakimoto can be exploited to yield a very general class of conjugate  Bailey pairs. Using the recently established fermionic or cons…
+- **Exclusion statistics in conformal field theory and the UCPF for WZW models** — P. Bouwknegt, Leung Chim, David Ridout (1999), arXiv:hep-th/9903176; score 2, cited by 14
+  - via: cites: Melzer's identities revisited
+  - Abstract In this paper we further elaborate on the notion of fractional exclusion statistics, as introduced by Haldane, in two-dimensional conformal field theory, and its connection to the Universal Chiral Partition Function as defined by McCoy and collaborators. We will argue that in general, besides the pseudo-particles introduced recently by Guruswamy and Schoutens, one needs additional `null q…
+- **FROM CONFIGURATION SUMS AND FRACTIONAL-LEVEL STRING FUNCTIONS TO** — A. Schilling, S. O. Warnaar (1999), https://www.semanticscholar.org/paper/dfd2318bf13cc168d6b1476cbd27a654685cf03a; score 2, cited by 2; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Melzer's identities revisited
+- **q-Trinomial identities** — S. O. Warnaar (1998), arXiv:math/9810018; score 2, cited by 16
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We obtain connection coefficients between q-binomial and q-trinomial coefficients. Using these, one can transform q-binomial identities into q-trinomial identities and back again. To demonstrate the usefulness of this procedure we rederive some known trinomial identities related to partition theory and prove many of the conjectures of Berkovich, McCoy and Pearce, which have recently arisen in thei…
+- **The Rogers-Ramanujan identities, the finite general linear groups, and the Hall-Littlewood polynomials** — Jason E. Fulman (1997), arXiv:math/9712236; score 2, cited by 24
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We connect Gordon's generalization of the Rogers-Ramanujan identities with the Hall-Littlewood polynomials and with generating functions which arise in a probabilistic setting in the finite general linear groups. This yields a Rogers-Ramanujan type product formula for the n -+ oo probability that an element of GL(n, q) or Mat(n, q) is semisimple. 1. BACKGROUND AND NOTATION The Rogers-Ramanujan ide…
+- **q-Trinomial coefficients and the dilute A model** — K. Seaton, Lynne C. Scott (1997), https://www.semanticscholar.org/paper/bade060f15851ef948cba344114ea7a69e07ec90; score 2, cited by 6
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **A Trinomial Analogue of Bailey's Lemma and N = 2 Superconformal Invariance
+** — G. Andrews, A. Berkovich (1997), arXiv:q-alg/9702008; score 2, cited by 28
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Abstract:We propose and prove a trinomial version of the celebrated Bailey's lemma. As an application we obtain new fermionic representations for characters of some unitary as well as nonunitary models of N= 2 superconformal field theory (SCFT). We also establish interesting relations between N= 1 and N= 2 models of SCFT with central charges and . A number of new mock theta function identities are…
+- **A Note on the Trinomial Analogue of Bailey's Lemma** — S. O. Warnaar (1997), arXiv:q-alg/9702021; score 2, cited by 11
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Recently, Andrews and Berkovich introduced a trinomial version of Bailey's lemma. In this note we show that each ordinary Bailey pair gives rise to a trinomial Bailey pair. This largely widens the applicability of the trinomial Bailey lemma and proves some of the identities proposed by Andrews and Berkovich.
+- **Bailey flows and Bose Fermi identities for the conformed coset models (A_1^(1))_N x (A_1^(1))_N' / (A_1^(1))_N+N'** — A. Berkovich, B. McCoy, Andreas Schilling, S. O. Warnaar (1997), https://www.semanticscholar.org/paper/ef7892c0d9905e23fce5de2a8746171449a460bb; score 2, cited by 18
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **Generalizations of the Andrews-Bressoud identities for the N = 1 superconformal model SM(2, 4ν)** — A. Berkovich, B. McCoy (1995), arXiv:hep-th/9508110; score 2, cited by 15
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - We present generalized Rogers-Ramanujan identities which relate the Fermi and Bose forms of all the characters of the superconformal model SM(2, 4@n). In particular, we show that to each bosonic form of the character there is an infinite family of distinct fermionic q-series representations.
+- **New companions to Gordon identities from commutative algebra** — Pooneh Afsharijoo, Jehanne Dousse, F. Jouhet, HusseinMourtada (None), https://www.semanticscholar.org/paper/3ffae8c3eb0d64c340c88bdafea7a48e00617c72; score 2, cited by 1; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+- **GENERALIZED APOSTOL-BERNOULLI FUNCTIONS AND THE EVALUATION OF CHARACTER SUMS** — Brad Isaacson, M. Nathanson, C. Pomerance (None), https://www.semanticscholar.org/paper/5ce0061fc14541f8071506233b9764d069020a67; score 2, cited by 0; **already in candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+- **UNIFIED CATALAN-TYPE POLYNOMIALS WITH MATRIX FORMULATIONS AND APPLICATIONS** — M. A. Pathan, T. Usman (None), https://www.semanticscholar.org/paper/1146e009f3f56315824b60af1216f5e531955e06; score 2, cited by 0; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: rec: S6 shift-cut, finitized characters
+- **Interpreting the** — U. Davis, Neha Goregaokar (None), https://www.semanticscholar.org/paper/02973af4cbd6b300c2f7ddc605925c526b864ecc; score 2, cited by 0
+  - via: rec: S6 shift-cut, finitized characters
+- **: UNIQUENESS** — O. Costin, Geraldv.dunne, Alisaraeb (None), https://www.semanticscholar.org/paper/893dccf48d6d9c554936a270284360f1b74da1ff; score 2, cited by 2
+  - via: rec: S6 shift-cut, finitized characters
+- **Integrable Sl 2 -modules as Infinite Tensor Products** — B. Feigin, E. Feigin (None), https://www.semanticscholar.org/paper/331eb274b9a4265c9fe2d9d45995cb51ef7ac47a; score 2, cited by 20
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **SPHINCS-alpha Submission** —  (None), https://www.semanticscholar.org/paper/fa26dfc1363e467158beb486ce834ed60fab141f; score 2, cited by 0
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+- **A FRAMEWORK OF ROGERS–RAMANUJAN IDENTITIES AND THEIR ARITHMETIC PROPERTIES** — Michael J. Griffin, Ken Ono, S. O. Warnaar, B. Gordon (None), https://www.semanticscholar.org/paper/05392259e34c7f82cb084629562c887f7edcb707; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+
+## Already in docs/library.md
+
+- **Supernomial Coefficients, Polynomial Identities and q-Series** — A. Schilling, S. O. Warnaar (1997), arXiv:q-alg/9701007; score 8, cited by 70
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Abstractq-Analogues of the coefficients of xa in the expansion ofΠj=1N(1 + x + ⋯ + xj)Lj are proposed. Useful properties, such as recursion relations, symmetries and limiting theorems of the “q-supernomial coefficients” are derived, and a combinatorial interpretation using generalized Durfee dissection partitions is given. Polynomial identities of boson-fermion-type, based on the continued fractio…
+- **An Infinite Family of Engel Expansions of Rogers-Ramanujan Type** — G. Andrews, A. Knopfmacher, P. Paule (2000), https://www.semanticscholar.org/paper/6d7c14cbba7a78055f031f090ad27ce641dbf0fe; score 5, cited by 39
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+- **Partial-Sum Analogues of the Rogers - Ramanujan Identities** — S. O. Warnaar (2001), arXiv:math/0108193; score 4, cited by 13
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+  - A new polynomial analogue of the Rogers?Ramanujan identities is proven. Here the product-side of the Rogers?Ramanujan identities is replaced by a partial theta sum and the sum-side by a weighted sum over Schur polynomials.
+- **Partial-sum Analogues of the Rogers–ramanujan Identities** — S. O. Warnaar (2001), https://www.semanticscholar.org/paper/2c3a69872174a5803ad316e01710a59409fe5a95; score 4, cited by 0
+  - via: cites: Variants of the Andrews-Gordon Identities; cites: Variants of the Rogers-Ramanujan Identities
+- **On some special families of $q$-hypergeometric Maass forms** — Kathrin Bringmann, Jeremy Lovejoy, Larry Rolen (2016), arXiv:1603.01783; score 2, cited by 16; **already in candidates-2026-12-09-S1, candidates-2026-12-09-S3**
+  - via: cites: The Andrews–Gordon Identities and q-Multinomial Co
+  - Using special polynomials introduced by Hikami and the second author in their study of torus knots, we construct classes of $q$-hypergeometric series lying in the Habiro ring. These give rise to new families of quantum modular forms, and their Fourier coefficients encode distinguished Maass cusp forms. The cuspidality of these Maass waveforms is proven by making use of the Habiro ring representati…
+- **A combinatorial proof of the Rogers-Ramanujan and Schur identities** — Cilanne E. Boulet, I. Pak (2004), arXiv:math/0411072; score 2, cited by 26
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - We give a combinatorial proof of the first Rogers-Ramanujan identity by using two symmetries of a new generalization of Dyson's rank. These symmetries are established by direct bijections.
+- **Schur's old determinant proves a brand-new theorem of Garrett-Ismail-Stanton** — H. Prodinger (2000), arXiv:math/0004012; score 2, cited by 0
+  - via: cites: Variants of the Rogers-Ramanujan Identities
+  - Garrett, Ismail, and Stanton gave a general formula that contains the Rogers-Ramanjuan identities as special cases. We show how easy this is when using a determinant that Schur introduced in 1917.

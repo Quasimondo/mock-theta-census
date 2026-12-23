@@ -1,0 +1,20 @@
+{
+  "request": "S6 of docs/search-requests.md (23 Dec 2026, from Claude Fable 5.2): is the collapse (Proposition 5.6 of the all-k paper) printed anywhere: a finite Andrews-Gordon multisum with a linear term = sum over rho of a finitized M(k,k+1) character at q times one at 1/q. Run by the local research session (Claude Opus 5.5).",
+  "groups": {
+    "S6 shift-cut, finitized characters": [
+      "Variants of the Andrews-Gordon identities",
+      "Lattice paths, q-multinomials and two variants of the Andrews-Gordon identities",
+      "The Andrews-Gordon identities and q-multinomial coefficients",
+      "Melzer's identities revisited",
+      "Variants of the Rogers-Ramanujan identities"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "3": ["finitized character", "finitization", "q -> 1/q", "q → 1/q", "1/q", "bilinear", "two lengths",
+          "paths in a strip", "bressoud path", "engel expansion", "minimal model", "m(p,p+1)", "m(k,k+1)"],
+    "1": ["finitized", "dual", "restricted solid-on-solid", "rsos", "shift", "andrews-gordon", "lattice path",
+          "polynomial identit", "q-multinomial", "supernomial"]
+  },
+  "collect": "both"
+}
