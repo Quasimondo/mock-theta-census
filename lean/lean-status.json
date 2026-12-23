@@ -6954,7 +6954,7 @@
    "v": 196,
    "kind": "Corollary",
    "label": "57",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved"
    },
@@ -6966,6 +6966,14 @@
      "file": "lean/MockTheta/Corollary57.lean",
      "line": 566,
      "scope": "**Corollary 57 (a)** (v196): all lattice values with `j ≤ 0`. `𝒜₀ = −σ*(Q²)`, `𝒜₋₁ = −σ(−Q)`, and for `κ ≥ 1` (here `κ + 1`, and `κ` for the odd ones) `𝒜_{−2κ} = −2(−Q²; Q²)_{κ−1}σ*(Q²) − 2Σ_{i=1}^{κ} (−Q^{2i}; Q²)_{κ−i}`, `𝒜_{−2κ−1} = −(−Q; Q²)_κσ(−Q) − 2Σ_{i=1}^{κ} (−Q^{2i+1}; Q²)_{κ−i}`."
+    },
+    {
+     "name": "MockTheta.ZS.corollary57",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V196.lean",
+     "line": 617,
+     "scope": "**Corollary 57** (v196). (a) the lattice values with `j ≤ 0`; (b) Ramanujan's identity `Σ_{n≥0} [(−Q)∞ − 1/(Q; Q²)_{n+1}] = (−Q)∞·(−½ + 𝔇(Q²)) + ½σ(Q)`, from the sum of tails `(−Q; Q²)∞·𝒜₋₁ = 2𝔇(Q²) − 1 + 2Σ_{i≥1} [(−Q^{2i+1}; Q²)∞ − 1]`; (c) given Theorem 103 of v96, `P₁ = −½·Σ_{n≥0} Q^{n+1}(Q)_n·Σ_{k=0}^{n} [n; k]`."
     }
    ]
   },
@@ -7007,7 +7015,7 @@
    "v": 196,
    "kind": "Lemma",
    "label": "P209",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i, j ≤ −2": "proved",
     "iii": "proved"
@@ -7028,12 +7036,15 @@
      "file": "lean/MockTheta/LatticeA.lean",
      "line": 268,
      "scope": "**Lemma P209 (iii)** (v196), with the even case (Lemma P204 of v195 in base `Q²`, through Lemma P209 (ii)) proved in the same way: `−𝒜_{−κ} = κ − 2𝔇(Q²) + O(Q^{κ−1})` for every `κ ≥ 1` (for odd `κ` this is `𝒜_{−κ} = −κ + 2𝔇(Q²) + O(Q^{κ−1})`, that is (iii))."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP209",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V196.lean",
+     "line": 595,
+     "scope": "**Lemma P209** (v196). (i) `𝒜_j = (1 + Q^{−j−2})·𝒜_{j+2} − 2` for every integer `j`; (ii) `𝒜_{2i}(Q) = A_i(Q²)` with `A_i` of v195; (iii) `𝒜_{−2κ−1} = −2κ − 1 + 2𝔇(Q²) + O(Q^{2κ})`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
@@ -7078,7 +7089,7 @@
    "v": 196,
    "kind": "Theorem",
    "label": "206",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, x = 1": "proved",
     "c, second form": "proved"
@@ -7099,6 +7110,14 @@
      "file": "lean/MockTheta/Corollary57.lean",
      "line": 454,
      "scope": "**Theorem 206 (c)** (v196), second form: `𝒜₋₁ = −σ(−Q)`."
+    },
+    {
+     "name": "MockTheta.ZS.theorem206",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V196.lean",
+     "line": 569,
+     "scope": "**Theorem 206** (v196). (a) `Σ_{N≥1} (Q^{N+1})∞·Σ_{m=1}^{N} x^{m−1}Q^{m(2N+1−m)/2} = Σ_{n≥0} Q^{n+1}(Q)_n(−xQ)_n`; (b) `Σ_{N≥1} (Q^{N+1})∞·Σ_{a=1}^{N} x^{a−1}Q^{a(N+1−a)} = Σ_{n≥0} Q^{n+1}(Q)_n·h_n(x)`; (c) `σ(Q) = Σ_{N≥0} (Q^{2N+2}; Q²)∞·w_N`, `w₀ = 1`, `w_N = (−1)^{N−1}Q^{N²}Σ_{|j|<N} (−1)ʲQ^{−j²}`, equivalently `𝒜₋₁ = −σ(−Q)`."
     }
    ]
   },
