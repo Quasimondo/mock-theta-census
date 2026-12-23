@@ -382,3 +382,4 @@ public import MockTheta.Z2Cyclic
 public import MockTheta.S194
 public import MockTheta.S213
 public import MockTheta.S199
+public import MockTheta.V92CF

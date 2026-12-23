@@ -146,6 +146,10 @@ RogersRamanujan, never `MockTheta`.
 - `QPochhammerHolo.lean`: `‖(a; q)_n‖ ≤ exp(‖a‖/(1 − ‖q‖))`, uniform convergence of `(a; q)_n` on
   balls, `(a; q)_∞ = 0 ↔ ∃ i, aqⁱ = 1` (`qPochhammerInf_eq_zero_iff`), and over `ℂ` the function
   `a ↦ (a; q)_∞` is entire (`differentiable_qPochhammerInf`).
+- `EulerExpansion.lean`: Euler's expansions in a complete normed field, `‖q‖ < 1`:
+  `Σ yⁿ/(q; q)_n = 1/(y; q)∞` for `‖y‖ < 1` (`hasSum_inv_qPochhammerInf`) and
+  `Σ (−1)ᵏq^{k(k−1)/2}aᵏ/(q; q)_k = (a; q)∞` for every `a` (`hasSum_qPochhammerInf_euler`);
+  `(q; q)_n ≠ 0`.
 
 ## Licence
 

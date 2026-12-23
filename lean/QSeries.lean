@@ -32,6 +32,7 @@ public import QSeries.Identities.JacobiTheta
 public import QSeries.Analytic.PeriodicAnnulus
 public import QSeries.Analytic.QPochhammerHolo
 public import QSeries.Identities.QuintupleProduct
+public import QSeries.Analytic.EulerExpansion
 
 /-!
 # QSeries
