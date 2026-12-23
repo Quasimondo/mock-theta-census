@@ -11360,7 +11360,7 @@
    "v": 246,
    "kind": "Lemma",
    "label": "P335",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1, weighted expansions": "proved",
     "2": "proved"
@@ -11381,6 +11381,34 @@
      "file": "lean/MockTheta/Z3P335.lean",
      "line": 977,
      "scope": "**Lemma P335 (2)** (case `p = 5`). In `𝔽₅[π][s]` with `wt s = 4`, `wt π = 5`, `J₅ = (3 1; 1 2)` and every `a ≥ 1`: `N_{5^a}(1 + s; 1 + π) = 3I + s²(s⁵ + π⁴)^{(5^{a−1}−1)/2} J₅ + O(wt > 2·5^a − 2)` and `Q_{5^a}(1 + t; 1 + π) = t²(t⁵ + π⁴)^{(5^{a−1}−1)/2} + O(wt > 2·5^a − 2)`."
+    },
+    {
+     "name": "MockTheta.Z3.lemmaP335",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z3Val.lean",
+     "line": 651,
+     "scope": "**Lemma P335** (v246). (1) For `p = 3`, in `𝔽₃[π][s]` with `wt s = 2`, `wt π = 3`, `J₃ = (−1 −1; 1 1)` and `a ≥ 1`: `N_{3^a}(−1 + s; 1 + π) = −I + s(s³ + π²)^{(3^{a−1}−1)/2} J₃ + O(wt > 3^a − 1)` and `Q_{3^a}(−1 + t; 1 + π) = t(t³ + π²)^{(3^{a−1}−1)/2} + O(wt > 3^a − 1)`; for `a ≥ 2`, with `L = 3^{a−1}`, at `x = −η_a^{−1} = −(1 + π)^{(3^a−1)/2}` in `𝔽₃[π]`: `N_{3^a}(−η_a^{−1}; 1 + π) = −I + π^L (1 0; 1 2) + π^{L+1} (1 1; 0 2) + O(π^{L+2})`, so `v_π(Q_{3^a}(−1; ζ)) = L + 1 < 2L = φ(3^a)` and `Q_{3^a}(−1; ζ) ≠ 0`. (2) For `p = 5`, in `𝔽₅[π][s]` with `wt s = 4`, `wt π = 5`, `J₅ = (3 1; 1 2)` and `a ≥ 1`: `N_{5^a}(1 + s; 1 + π) = 3I + s²(s⁵ + π⁴)^{(5^{a−1}−1)/2} J₅ + O(wt > 2·5^a − 2)` and `Q_{5^a}(1 + t; 1 + π) = t²(t⁵ + π⁴)^{(5^{a−1}−1)/2} + O(wt > 2·5^a − 2)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 267",
+   "v": 246,
+   "kind": "Theorem",
+   "label": "267",
+   "status": "partial",
+   "parts": {
+    "gcd, and M97 only in the direction zero ⇒ p = 5": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z3.theorem267",
+     "part": "gcd, and M97 only in the direction zero ⇒ p = 5",
+     "status": "proved",
+     "file": "lean/MockTheta/Z3T267.lean",
+     "line": 701,
+     "scope": "**Theorem 267** (v246). Let `m = p^a` be an odd prime power and `ζ` a primitive `m`-th root of unity, `η = ζ^{(m+1)/2}`. Then `gcd(Q_m(u; ζ), Q*_m(u; ζ))` is `u + 1` for `m = 3` (indeed `Q_3 = Q*_3 = u + 1`), `(u − η)(u − η⁻¹)` for `p = 5` (`Q_m = (u − η)(u − η⁻¹)G`, `Q*_m = (u − η)(u − η⁻¹)G*` with `G ⟂ G*`), and `1` for `p ≥ 7` or `p = 3`, `a ≥ 2`. Consequently Observation M97 (a) and (b) hold for every odd prime power `m`: a zero of `A(h/m; z)` on `|z| = 1` with `|w| < 1` needs `p = 5` and `z ∈ {1, ζ}`, and `W_j = A(h/m; ζ^j)` vanishes only for `p = 5` and `j ≡ 0, 1 (mod m)`."
     }
    ]
   },
