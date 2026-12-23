@@ -621,9 +621,10 @@ terms of `a₀`, `a₃` with `σ³h/h = λ³p^{−1}T^{−1}` give `1 + p²λ³`
 
 Scope: formal, in `K⸨X⸩` with `p = X`; `a_k ∈ K⸨X⸩[T]`, `σ` = `PowerSeries.rescale p` on
 `K⸨X⸩⟦T⟧` (`ve_L` is the operator of Lemma P98 (ii)); the Newton polygon as the inequalities
-`k ≤ 3·o_k`, `k ≤ o_k + 2` for `k ≤ 4`. Not included: the asymptotic ansatz `σh/h ∼ λT^{−1/3}`,
-`σh/h ∼ μ/T` itself; the characteristic equations are the algebraic identities it leads to.
-[formalises: v119 Lemma P100 (iv, coefficients, Newton polygon and characteristic equations)] -/
+`k ≤ 3·o_k`, `k ≤ o_k + 2` for `k ≤ 4`; the characteristic equations as the result of the formal
+substitution into the lowest terms, which is what (iv) asserts (v119, clarified 23 Dec 2026: the
+ansatz `σh/h ∼ λT^{−1/3}`, `σh/h ∼ μ/T` defines the equations and is no claim about solutions).
+[formalises: v119 Lemma P100 (iv)] -/
 theorem lemmaP100_iv :
     (∀ g : PowerSeries K⸨X⸩, ve_L g = ∑ k ∈ Finset.range 5,
       (ve_a (K := K) k : PowerSeries K⸨X⸩) * PowerSeries.rescale ((pp : K⸨X⸩) ^ k) g) ∧
@@ -648,9 +649,9 @@ theorem lemmaP100_iv :
 
 /-- Lemma P100: parts (i)–(iv) (see `lemmaP100_i` … `lemmaP100_iv`).
 
-Scope: as in the parts; formal, in `K⸨X⸩` with `p = X`, `char K ≠ 2`. Not included: the
-asymptotic ansatz behind the characteristic equations of (iv).
-[formalises: v119 Lemma P100 (formal content)] -/
+Scope: as in the parts; formal, in `K⸨X⸩` with `p = X`, `char K ≠ 2`. The characteristic
+equations of (iv) are the formal substitution, as clarified in v119 on 23 Dec 2026.
+[formalises: v119 Lemma P100] -/
 theorem lemmaP100 (h2 : (2 : K) ≠ 0) :
     (∀ T : K⸨X⸩, Valued.v T ≤ 1 →
       HasSum (fun n ↦ (-T) ^ n * (pp : K⸨X⸩) ^ n * ((pp : K⸨X⸩); pp ^ 2)_n *
