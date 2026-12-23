@@ -1543,6 +1543,53 @@
    ]
   },
   {
+   "id": "Lemma P93",
+   "v": 111,
+   "kind": "Lemma",
+   "label": "P93",
+   "status": "partial",
+   "parts": {
+    "k = 1, values of Φ₋": "proved",
+    "k = 2, series identities": "proved",
+    "k = 3, values of Φ₊": "proved",
+    "series identities": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V111.lemmaP93_k3",
+     "part": "k = 3, values of Φ₊",
+     "status": "proved",
+     "file": "lean/MockTheta/V111P93.lean",
+     "line": 192,
+     "scope": "Lemma P93 (k = 3): `Φ₊(p^{1/2}) = ψ(p)`, `Φ₊(−p^{1/2}) = ψ^♭(p)`, `Φ₊(p^{−3/2}) = (1 + φ(p) + ψ(p))/p`, `Φ₊(−p^{−3/2}) = (ψ^♭(p) − 1 − φ^♭(p))/p`."
+    },
+    {
+     "name": "MockTheta.V111.lemmaP93_k1",
+     "part": "k = 1, values of Φ₋",
+     "status": "proved",
+     "file": "lean/MockTheta/V111P93.lean",
+     "line": 284,
+     "scope": "Lemma P93 (k = 1): `Φ₋(±i·p^{1/2}) = (ψ(−p) ± i·ψ^♭(−p))/(1 ± i)`."
+    },
+    {
+     "name": "MockTheta.V111.lemmaP93_k2",
+     "part": "k = 2, series identities",
+     "status": "proved",
+     "file": "lean/MockTheta/V111P93.lean",
+     "line": 481,
+     "scope": "Lemma P93 (k = 2): with `Ỹ₀ = −i(−1)ʲQ̃^{1/4−N}`, `𝔇_± = 𝔇(±Ỹ₀) = D_e ∓ i(−1)ʲD_o`; for `N = 0`: `D_e = X₁(Q̃)`, `D_o = Q̃^{−1/4}χ(Q̃)`; for `N = 1`: `D_e = 2 − χ₁(Q̃) − X₁(Q̃)`, `D_o = Q̃^{−1/4}(X(Q̃) − χ(Q̃))`."
+    },
+    {
+     "name": "MockTheta.V111.lemmaP93",
+     "part": "series identities",
+     "status": "proved",
+     "file": "lean/MockTheta/V111P93.lean",
+     "line": 503,
+     "scope": "**v111 Lemma P93**, its series identities: the parts `k = 2`, `k = 3`, `k = 1` together."
+    }
+   ]
+  },
+  {
    "id": "Lemma P94",
    "v": 113,
    "kind": "Lemma",
