@@ -955,7 +955,7 @@ def t2v_B0 (Q : K⸨X⸩) : K⸨X⸩ :=
 `ε′ = (1, −1, −1, 1)`.
 
 Scope: Laurent series over a field `K` with `2 ≠ 0` in a base `t = Q` with `v(Q) = exp(−d)`,
-`d > 0` (`V73.IsBase`); the analytic statement for complex `|t| < 1` is not formalised. The proof
+`d > 0` (`V73.IsBase`); the analytic statement for complex `|t| < 1` is in `N20I2*.lean`. The proof
 is that of v76 (Theorem 73 (c) at `I = 0, 1`), without Theorems 20 and 37.
 
 [formalises: v60 Theorem 43] -/

@@ -16,7 +16,7 @@ with the `X`-adic topology:
   `Ψ_i = N_i[ψ_{j+i−1}]`,
 * `L(Y)_i = Y_i − Y_{i+1} − p^{2i+3} Y_{i+2}`.
 
-The analytic statements (for complex `|p| < 1`) are not formalised here.
+The analytic statements (for complex `|p| < 1`) are in `MockTheta/N20I2*.lean`.
 -/
 
 open Finset Filter WithZero
@@ -328,7 +328,7 @@ theorem lemmaP15_ii (i : ℕ) :
 
 Scope: Laurent series in `p` over a field `K` (`X`-adic topology); "Y bounded" and the bound on
 `Ψ` are replaced by `v(Y_i) ≤ 1` and `v(Ψ_i) ≤ exp(i² − i)`; the analytic statement for complex
-`|p| < 1` follows by absolute convergence; not formalised.
+`|p| < 1` follows by absolute convergence; over `ℂ` in `N20I2*.lean`.
 
 [formalises: v61 Lemma P16 (limit, formal bounds)] -/
 theorem lemmaP16_limit (Y Ψ r σ : ℕ → K⸨X⸩)
@@ -542,7 +542,7 @@ theorem hasSum_Z :
 
 Scope: Laurent series in `p` over a field `K` (`X`-adic topology), `Q = p²`, with `θ_j = 1 +
 2Σ_{n=1}^{j}(−1)ⁿp^{−n²}` and `psiS n = ψ_{n−1}`; no hypotheses beyond the addendum's; the
-analytic statement for complex `|p| < 1` follows by absolute convergence; not formalised.
+analytic statement for complex `|p| < 1` follows by absolute convergence; over `ℂ` in `N20I2*.lean`.
 
 [formalises: v61 Lemma P15] -/
 theorem lemmaP15 (i : ℕ) :
@@ -574,7 +574,7 @@ lemma v_PsiI_le (i : ℕ) : Valued.v (PsiI (K := K) i) ≤ exp ((i : ℤ) ^ 2 - 
 
 Scope: Laurent series in `p` over a field `K` (`X`-adic topology), `Q = p²`, `Π = (p;p²)∞`; no
 hypotheses beyond the addendum's; the analytic statement for complex `|p| < 1` follows by
-absolute convergence; not formalised.
+absolute convergence; over `ℂ` in `N20I2*.lean`.
 
 [formalises: v61 Theorem 44 (I2−)] -/
 theorem theorem44_minus :
@@ -613,7 +613,7 @@ lemma NN_one_theta_succ :
 
 Scope: Laurent series in `p` over a field `K` (`X`-adic topology), `Q = p²`, `Π = (p;p²)∞`, `θ_j
 = 1 + 2Σ_{n=1}^{j}(−1)ⁿp^{−n²}`; no hypotheses beyond the addendum's; the analytic statement for
-complex `|p| < 1` follows by absolute convergence; not formalised.
+complex `|p| < 1` follows by absolute convergence; over `ℂ` in `N20I2*.lean`.
 
 [formalises: v61 Theorem 44 (I2+)] -/
 theorem theorem44_plus :
@@ -661,7 +661,7 @@ theorem theorem44_plus :
 
 Scope: Laurent series in `p` over a field `K` (`X`-adic topology); "Y bounded" and the bound
 on `Ψ` are replaced by `v(Y_i) ≤ 1` and `v(Ψ_i) ≤ exp(i² − i)`; the analytic statement for
-complex `|p| < 1` is not formalised. -/
+complex `|p| < 1` is in `N20I2*.lean`. -/
 theorem lemmaP16_display (Y Ψ r : ℕ → K⸨X⸩)
     (hY : ∀ i, Y i = Y (i + 1) + pp ^ (2 * i + 3) * Y (i + 2) + r i)
     (hΨ : ∀ i, Ψ i = Ψ (i + 1) + pp ^ (2 * i + 3) * Ψ (i + 2) +
@@ -698,7 +698,7 @@ theorem lemmaP16_display (Y Ψ r : ℕ → K⸨X⸩)
 Scope: (a), (b) in any commutative ring, here stated in Laurent series in `p` over a field `K`
 (`X`-adic topology); (c), (d) with "Y bounded" and the bound on `Ψ` replaced by
 `v(Y_i) ≤ 1` and `v(Ψ_i) ≤ exp(i² − i)`; the analytic statement for complex `|p| < 1` (with
-its bound `|ψ_m| ≤ (m+1)|p|^{−m(m+1)}`) is not formalised.
+its bound `|ψ_m| ≤ (m+1)|p|^{−m(m+1)}`) is in `N20I2*.lean`.
 
 [formalises: v61 Lemma P16] -/
 theorem lemmaP16 (Y Ψ r σ : ℕ → K⸨X⸩)
