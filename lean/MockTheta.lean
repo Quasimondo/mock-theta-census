@@ -528,3 +528,7 @@ public import MockTheta.N3M26d
 public import MockTheta.N3M26dCert
 public import MockTheta.N3M26dFinal
 public import MockTheta.N3M30c
+public import MockTheta.N5M26
+public import MockTheta.N5M30cLead
+public import MockTheta.N5M30c
+public import MockTheta.N5M30cRes

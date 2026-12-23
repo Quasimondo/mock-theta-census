@@ -77,6 +77,10 @@ RogersRamanujan, never `MockTheta`.
   (`N ≥ 1`, any field `K`): its coefficients, `X ↦ X^N`, `C a ↦ C a`, injectivity, the valuation
   `v(f(X^N)) = v(f)^N`, continuity for the `X`-adic topology, so it preserves `HasSum`/`tsum` and
   `(a; q)_∞` (`q` topologically nilpotent); on power series it is Mathlib's `PowerSeries.expand`.
+- `LaurentLeading.lean`: leading terms in `K⸨X⸩` (any field `K`): `IsLead f n α` for
+  `f = αXⁿ + O(X^{n+1})`, closed under products (finite products, powers), sums in a fixed degree,
+  adding terms of higher order and inversion (`α ≠ 0`); for a base `q = X^{−e} + …`, `e ≥ 1`, the
+  leading terms `[n; k]_q = X^{−ek(n−k)} + …` and `(q; q)_c = (−1)^c X^{−e c(c+1)/2} + …`.
 - `FalseTheta.lean`: in `K⸨X⸩` (any field `K`), `v(q) < 1`, **Rogers' false theta identity**
   `Σ (−1)^m q^{m(m+1)/2}/(−q; q)_m = Σ q^{n(3n+1)/2}(1 − q^{2n+1})` (`falseTheta`), through the
   functional equation `E(w) = 2 − (1 + wq)E(wq)` of both sides; the ultrametric bound
