@@ -125,6 +125,12 @@ class S2:
             self.s.headers["x-api-key"] = key
         # with a key: 1 request per second across all endpoints (the approval of 9 Dec 2026)
         # after a refusal: backoff, 2 backoff, 4 backoff, ... seconds, at most 300
+        # Semantic Scholar's terms for the key: below 1 request per second, key in the x-api-key
+        # header. The wait is slept before every attempt (retries included), after the previous
+        # answer, so 1.1 s keeps every interval above 1 s; a smaller --wait is not allowed with a key.
+        if key and wait < 1.1:
+            sys.exit(f"ERROR: --wait {wait} is below 1.1 s; with the API key Semantic Scholar allows "
+                     "less than 1 request per second.")
         self.wait, self.backoff = wait, backoff
         self.stats = {"requests": 0, "ok": 0, "not found": 0, "retried": 0, "gave up": 0}
         self.status = {}  # HTTP status or exception name -> count of failed attempts
