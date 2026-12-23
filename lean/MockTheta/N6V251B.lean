@@ -562,8 +562,9 @@ Scope: `ζ` is a primitive `m`-th root of unity, `0 < m` (every root of unity is
 (the series are summable there). `σ`, `σ*` are the infinite sums `n6_sigA`, `n6_sigsA`, and
 `σ^{term}(ζ)`, `σ*^{term}(ζ)` are the truncations at level `m`, `n6_sigM ζ m`, `n6_sigsM ζ m`;
 `t → 0⁺` is `𝓝[>] 0`. Not covered: the last bullet (the limit of
-`Σ (Q)_n Q^{n+1}(−xQ)_n`, uniformly on `|x| ≤ 1`, via v196 Theorem 206 (a)).
-[formalises: v251 Lemma P341 (2, without the x-family)] -/
+`Σ (Q)_n Q^{n+1}(−xQ)_n`, uniformly on `|x| ≤ 1`, via v196 Theorem 206 (a)); it is
+`MockTheta.N7.n7_lemmaP341_x`, and the whole of (2) is `MockTheta.N7.n7_lemmaP341_2`, which
+carries the tag. -/
 theorem n6_lemmaP341_2 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) :
     (∀ t : ℝ, 0 < t → m * t ≤ 1 → ∀ n : ℕ,
       ‖(bld_Q ζ t; bld_Q ζ t)_n‖ ≤ 2 ^ (m - 1) * Real.exp (2 * m / bld_cm m) *
@@ -755,7 +756,8 @@ takes from v154 Lemma P146 (ii) and Corollary 29 for the analytic functions (for
 `bld_P3an` of v250 Theorem 275 (3). `𝒢(−ζ^{−κ}; ζ^{−1})` is the terminating sum
 `n6_GM ζ ζ⁻¹ κ m`, and `2u_{−κ}^{term}(ζ) = v_κ^{(m)}(1; ζ) − π_κ(ζ)` as in Theorem 276 (1);
 the limit is stated for `2u_{−κ}` (equivalently for `u_{−κ}`); `t → 0⁺` is `𝓝[>] 0`.
-[formalises: v251 Theorem 276 (3, given Corollary 29)] -/
+The hypotheses are proved for the analytic lattice values in `MockTheta/N8Lattice.lean`;
+`MockTheta.N8.n8_theorem276_3` is Theorem 276 (3) without hypotheses and carries the tag. -/
 theorem n6_theorem276_3 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) (U : ℕ → ℂ → ℂ)
     (h0 : ∀ Q : ℂ, ‖Q‖ < 1 → U 0 Q = -2 * bld_P1an Q)
     (h1 : ∀ Q : ℂ, ‖Q‖ < 1 → U 1 Q = -2 * Q * bld_P3an Q)

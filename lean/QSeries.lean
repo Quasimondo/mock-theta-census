@@ -87,6 +87,7 @@ public import QSeries.LinearAlgebra.TriangularRank
 public import QSeries.LinearAlgebra.SingularMinMax
 public import QSeries.LinearAlgebra.GramCert
 public import QSeries.Analytic.SqEval
+public import QSeries.Analytic.UniformBound
 
 /-!
 # QSeries

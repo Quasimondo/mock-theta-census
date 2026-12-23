@@ -157,6 +157,8 @@ RogersRamanujan, never `MockTheta`.
   vanish and `Σ_k [s^{2k}]f·Q^k = v`, the value of `f` as a series in `Q = s²` (no square root
   chosen); closed under sums, differences, scalars and the multiplication by `s^{2j}`, holds for
   polynomials in `s²` (`SqEv.eval₂`), unique values, and the evaluation at `s` (`SqEv.hasSum_sq`).
+- `UniformBound.lean`: uniform convergence on a set from an error bound `‖F i x − f x‖ ≤ E i`,
+  `E → 0` (`tendstoUniformlyOn_of_norm_sub_le`); `e^{−z} ≤ 2/z²` for `z > 0`.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 

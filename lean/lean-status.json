@@ -12320,10 +12320,11 @@
    "v": 251,
    "kind": "Lemma",
    "label": "P341",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
-    "2, without the x-family": "proved"
+    "2": "proved",
+    "2, the x-family": "proved"
    },
    "decls": [
     {
@@ -12335,12 +12336,28 @@
      "scope": "**Lemma P341 (1)** (v251)."
     },
     {
-     "name": "MockTheta.N6.n6_lemmaP341_2",
-     "part": "2, without the x-family",
+     "name": "MockTheta.N7.n7_lemmaP341_x",
+     "part": "2, the x-family",
      "status": "proved",
-     "file": "lean/MockTheta/N6V251B.lean",
-     "line": 567,
-     "scope": "**Lemma P341 (2)**, except the uniform `x`-family limit."
+     "file": "lean/MockTheta/N7V251B.lean",
+     "line": 123,
+     "scope": "**Lemma P341 (2), the `x`-family** (v251): uniformly for `|x| ≤ 1`, `lim_{t→0⁺} Σ_{n≥0} (Q)_n Q^{n+1}(−xQ)_n = Σ_{i<m} (ζ)_i ζ^{−i(i+1)/2} xⁱ = Σ_{n<m} (ζ)_n ζ^{n+1}(−xζ)_n` at `Q = ζe^{−t}`, giving the factor-1 radial limits of `−½σ*` (`x = 1`) and of `U(−1; q) = Σ_n q^{n+1}(q)_n²` (`x = −1`)."
+    },
+    {
+     "name": "MockTheta.N7.n7_lemmaP341_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N7V251B.lean",
+     "line": 165,
+     "scope": "**Lemma P341 (2)** (v251), all of it: the finite-product bound, the `O_m(t)` statement for bounded sequences, the radial limits of Cohen's `σ`, `σ*` (`n6_lemmaP341_2`) and the uniform limit of the `x`-family with its two consequences (`n7_lemmaP341_x`)."
+    },
+    {
+     "name": "MockTheta.N7.n7_lemmaP341",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N7V251B.lean",
+     "line": 201,
+     "scope": "**Lemma P341** (v251), both parts: (1) the master `q`-binomial Habiro congruence with the `x`-identity, the Kontsevich–Zagier and Cohen congruences (`n6_lemmaP341_1`); (2) the uniform finite-product bound and the factor-1 radial limits (`n7_lemmaP341_2`)."
     }
    ]
   },
@@ -12349,11 +12366,11 @@
    "v": 251,
    "kind": "Theorem",
    "label": "276",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
-    "3": "proved",
-    "3, given Corollary 29": "proved"
+    "2": "proved",
+    "3": "proved"
    },
    "decls": [
     {
@@ -12365,12 +12382,20 @@
      "scope": "**Theorem 276 (1)** (v251): `2u_{−κ}^{(M)}(q) = v_κ^{(M)}(1; q) − π_κ(q) ≡ 𝒢_κ^{(M)}(q) (mod (q)_M)`; at a primitive `m`-th root of unity, `2u_{−κ}^{term}(ζ) = 𝒢_κ^{(m)}(ζ)`."
     },
     {
-     "name": "MockTheta.N6.n6_theorem276_3",
-     "part": "3, given Corollary 29",
+     "name": "MockTheta.N7.n7_theorem276_2",
+     "part": "2",
      "status": "proved",
-     "file": "lean/MockTheta/N6V251B.lean",
-     "line": 759,
-     "scope": "**Theorem 276 (3)**, given the analytic form of v154 Corollary 29 / Lemma P146 (ii): for every `κ ≥ 0` and primitive `m`-th root `ζ`, `u_{−κ}(ζe^{−t}) → 𝒢(−ζ^{−κ}; ζ^{−1}) = 2u_{−κ}^{term}(ζ)` as `t → 0⁺`."
+     "file": "lean/MockTheta/N7V251B.lean",
+     "line": 387,
+     "scope": "**Theorem 276 (2)** (v251): for a primitive `m`-th root of unity `ζ`, every `κ ≥ 0` and every `r < 1`, uniformly on `|x| ≤ r`, `lim_{t→0⁺} v_κ(x; ζe^{−t}) = v_κ^{(m)}(x; ζ) = π_κ(x; ζ) + x^κ Σ_{n<m} (ζ)_n ζ^{−n(n+1)−κn} xⁿ`."
+    },
+    {
+     "name": "MockTheta.N7.n7_theorem276",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N7V251B.lean",
+     "line": 418,
+     "scope": "**Theorem 276** (v251), all three parts: (1) the Habiro congruences `2u_{−κ}^{(M)} ≡ 𝒢_κ^{(M)} (mod (q)_M)` and the terminating values (`n6_theorem276_1`); (2) the radial limits of `v_κ(x; ·)`, uniformly on `|x| ≤ r < 1`, without a factor 2 (`n7_theorem276_2`); (3) the radial limits `u_{−κ}(ζe^{−t}) → 𝒢(−ζ^{−κ}; ζ^{−1}) = 2u_{−κ}^{term}(ζ)` (`MockTheta.N8.n8_theorem276_3`)."
     },
     {
      "name": "MockTheta.N8.n8_theorem276_3",
@@ -12406,7 +12431,7 @@
      "part": "2",
      "status": "proved",
      "file": "lean/MockTheta/N6V251B.lean",
-     "line": 667,
+     "line": 668,
      "scope": "**Theorem 277 (2)**: for every `κ ≥ 0` and primitive `m`-th root `ζ`, `V_{−κ}(ζe^{−t}) → 𝓕_{−κ}^{(m)}(ζ) = V_{−κ}^{term}(ζ)` as `t → 0⁺`."
     },
     {
@@ -12414,7 +12439,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N6V251B.lean",
-     "line": 705,
+     "line": 706,
      "scope": "**Theorem 277**, both parts: (1) the congruences `2V_{−κ}^{(M)} ≡ 2𝓕_{−κ}^{(M)}` modulo `(q²; q²)_M` and `(q)_M` with the `k = 1` cases (`n6_theorem277_1`), and (2) the factor-1 radial limits `V_{−κ}(ζe^{−t}) → 𝓕_{−κ}^{(m)}(ζ) = V_{−κ}^{term}(ζ)` (`n6_theorem277_2`)."
     }
    ]
