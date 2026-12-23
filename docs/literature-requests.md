@@ -563,6 +563,16 @@ If a formula disagrees with ours, do not change our document: say so here and in
     - **The overall sign** is fixed by 𝔤(i), 𝔥(i) > 0 (1.1125, 0.3160).
     - **Suggested citation:** "(Q1) is classical; its projective form is [Duke 2005, (4.10)], and the vector form follows from [Duke, (4.7)–(4.9)] and the transformation of η."
 
+  - **Addendum 2 (23 Dec 2026, late, research session): Watson 1937 at first hand.** Mario fetched G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) 274–304 (local copy: `papers/The Mock Theta Functions (2) (Watson, G. N) (z-library.sk, 1lib.sk, z-lib.sk).pdf`, 31 pp., a scan). Read from the page images, pp. 275–279 and §6 (pp. 292–294). Script `psi_star/literature/check_watson_1937.py`: 26 checks, power series to q¹²⁹, **all hold as printed**.
+    - **Notation (p. 275):** Π_m(x, q) = ∏_{r=0}^{m−1}(1 + xq^r), with a plus sign, so Π_n(−q, q) = (q; q)_n. Also ϑ₄(0, q) = Π∞(−q, q)/Π∞(q, q) (J1), and ψ(q) = Σ q^{n(n+1)/2}.
+    - **Definitions:** f₀, φ₀, ψ₀, F₀, χ₀ (p. 277, compact forms p. 278); f₁, φ₁, ψ₁, F₁, χ₁ (p. 278). The footnote on p. 278 notes "a trivial misprint in the definition of φ₁(q) in Ramanujan's Collected papers (1927), 355".
+    - **The relations, as printed:**
+      - (B₀) φ₀(−q) + χ₀(q) = 2F₀(q); (B₁) χ₁(q) − q⁻¹φ₁(−q) = 2F₁(q).
+      - (C₀) and (C₁), with the right sides ϑ₄(0, q)G(q) (remark p. 278) and ϑ₄(0, q)H(q).
+      - (D₀) ψ₀(q) − F₀(q²) + 1 = qψ(q²)H(q⁴); (D₁) ψ₁(q) − qF₁(q²) = ψ(q²)G(q⁴).
+      - (1₀)–(3₁) on p. 279; (R5)–(R7) on p. 277; the two series of (A₀); the double series for χ₁ (p. 279).
+      - All hold. **So χ₀ = 2F₀ − φ₀(−q) and χ₁ = 2F₁ + q⁻¹φ₁(−q) can be cited as Watson's (B₀), (B₁) [W37, p. 277, p. 279].**
+    - **Watson 1937 has no modular transformation law.** No integral, no q₁ and no Mordell function occur. §6 proves only boundedness along radii to roots of unity. So it cannot replace Gordon–McIntosh p. 118 for the χ-law (6a), (6b). That law stays sourced as "[GM, p. 118], as quoted in [CDS 2604.20034, (6a), (6b)]", checked by `check_cds_chi_law.py`.
 ### L10 — **answered 23 Dec 2026 (answer below; question 5 only by Olver's section numbers, the preview has no text of Ch. 3–4)** — (23 Dec 2026, Fable). The z-family paper, Part I, stages 3 and 4: Faddeev's function near the real axis, the volume of the tetrahedron, the figure-eight knot
 
 - **Filed ahead of the writing** (stage 3 starts now; none of the answers blocks the proofs, which are written out in the paper; they decide citations, normalisations and three remarks).
