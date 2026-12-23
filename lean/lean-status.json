@@ -8054,6 +8054,7 @@
    "label": "P226",
    "status": "partial",
    "parts": {
+    "left side as its two q-binomial series": "proved",
     "β = −Q^j, t = s": "proved"
    },
    "decls": [
@@ -8064,6 +8065,14 @@
      "file": "lean/MockTheta/Theorem215.lean",
      "line": 297,
      "scope": "**Lemma P226** (v205) at `t = s`, `β = −Q^j`: `(−Q^j sz; Q)∞(−Q^j s/z; Q)∞·E(z) = Σ_κ c_{j,κ}s^κH_κ(z)/(Q)_κ`, `c_{j,κ} = Σ_k Q^{jk + k(k−1)/2 + k}(−Q^j; Q)_{κ+k}/(Q)_k`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP226_formal",
+     "part": "left side as its two q-binomial series",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V205.lean",
+     "line": 485,
+     "scope": "**Lemma P226** (v205), for formal `β` and `t`. In `P = K[z, z⁻¹][[s]][β]` (`Q = s²`, `zf_β = β`, `zf_q = Q`, `zf_z n = zⁿ`), as power series in `t` over `P`: `(Σ_a (β)_a zᵃtᵃ/(Q)_a)·(Σ_b (β)_b z⁻ᵇtᵇ/(Q)_b)` `= Σ_N t^N Σ_{κ + 2k = N} (H_κ/(Q)_κ)·(−β)ᵏ Q^{k(k−1)/2} (β)_{κ+k}/(Q)_k`."
     }
    ]
   },
