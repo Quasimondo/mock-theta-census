@@ -10847,6 +10847,24 @@
    ]
   },
   {
+   "id": "Lemma P334",
+   "v": 246,
+   "kind": "Lemma",
+   "label": "P334",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Z2.lemmaP334",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Frob.lean",
+     "line": 1675,
+     "scope": "**Lemma P334** (v246). Let `m ≥ 3` be odd and `ζ` a primitive `m`-th root of unity, `d = (m − 1)/2`, `η = ζ^{(m+1)/2}`. (1) Every `c_i` is real and lies in `ℤ[ζ + ζ⁻¹]`, with `c_0 = c_d = 1`; `Q_m`, `Q*_m` are monic of degree `d` with constant term `1`. Every zero `z` of `A(h/m; z)` on `|z| = 1` gives a unit-circle common root `u = η/z` of `Q_m` and `Q*_m`. (2) For `m = pᵃ r` (`p` odd prime, `p ∤ r`), `ζ_m = ζ_r ζ_{pᵃ}`, and a prime `𝔓` above `p`: `Q_m ≡ (1 + 4u^r)^{(pᵃ−1)/2} Q_r(u; ζ_r)` and `Q*_m ≡ (u^r + 4)^{(pᵃ−1)/2} Q*_r(u; ζ_r)` mod `𝔓`. (3) For an odd prime `p` and `a ≥ 1`, with `q = 1 + π` in `𝔽_p[π][x]`, `tr N_{pᵃ}(x; 1 + π) − 1 ≡ π^{(p−1)p^{a−1}} Σ_{k=1}^{(p−1)/2} k⁻¹ C(p − 1 − k, k − 1) x^{k p^{a−1}}` modulo `π^{(p−1)p^{a−1}+1}`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 268",
    "v": 246,
    "kind": "Theorem",
@@ -10859,7 +10877,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Z2Frob.lean",
-     "line": 1263,
+     "line": 1393,
      "scope": "**Theorem 268** (v246). Let `m ≥ 3` be odd and `ζ` a primitive `m`-th root of unity, `η = ζ^{(m+1)/2}`. (1) If `5 ∤ m`, then `T_m(ζ^j; ζ) ≠ 0` for all `j`, hence `W_0 = A(h/m; z) ≠ 0` at every `m`-th root of unity `z`; if `3 ∤ m`, then `T_m(−ζ^j; ζ) ≠ 0` for all `j` and `Q_m(−1; ζ) ≠ 0`. (2) For `p ≥ 7` prime and `a ≥ 1`, `gcd(Q_{5p^a}, Q*_{5p^a}) = (u − η)(u − η^{−1})`. Hence Observation M97 (a) and (b) hold for `m = 5p^a`: the zeros of `A(h/m; z)` on `|z| = 1` are at most `z = 1` and `z = ζ`, and `W_j = A(h/m; ζ^j) = 0` only for `j ≡ 0, 1 (mod m)`. (3) For `p ≥ 7` prime and `a ≥ 1`, `gcd(Q_{3p^a}, Q*_{3p^a})` divides `u + 1`. Hence Observation M97 (a) holds for `m = 3p^a`: `A(h/m; z)` has no zero on `|z| = 1` with `|w| < 1`. (4) For `r ≥ 3` odd, `p ≥ 7` prime, `p ∤ r`, `m = p^a r`: if in `k[u]` `deg gcd(Q_r, Q*_r) = e_r` (`2` if `5 ∣ r`, else `0`) and `gcd(Q_r, u^r + 4) = 1`, then `(★)` holds for `m`: `Q_m ⟂ Q*_m` if `5 ∤ r`, and `gcd(Q_m, Q*_m) = (u − η)(u − η^{−1})` if `5 ∣ r`."
     }
    ]
