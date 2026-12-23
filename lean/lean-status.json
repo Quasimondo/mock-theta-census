@@ -8199,7 +8199,7 @@
    "v": 206,
    "kind": "Theorem",
    "label": "216",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "sum of tails": "proved",
     "the two sums of tails": "proved",
@@ -8229,6 +8229,14 @@
      "file": "lean/MockTheta/Theorem216.lean",
      "line": 949,
      "scope": "**Theorem 216** (v206), the two sums of tails (§0 item 5): `L(Q)·(−Q; Q²)∞ = −σ*(Q)/2 + Σ_i Q^{2i+2}(−Q^{2i+3}; Q²)∞/(1 + Q^{2i+2})` and `W₂(Q)·(−Q²; Q²)∞ = σ*(Q)/2 − Σ_i Q^{2i+1}(−Q^{2i+2}; Q²)∞/(1 + Q^{2i+1})`."
+    },
+    {
+     "name": "MockTheta.V206.theorem216_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V206.lean",
+     "line": 57,
+     "scope": "**Theorem 216** (v206): `Φ(a) = R(a) = Σ_l Φ_l aˡ` for every `a ∈ K[[Q]]` and for a formal `a`; the sum-of-tails form of `R(a)` whenever `(a; Q²)∞` is invertible and for a formal `a`; and the two sums of tails of §0 item 5."
     }
    ]
   },
