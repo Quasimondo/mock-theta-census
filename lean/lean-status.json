@@ -1952,18 +1952,79 @@
    "v": 125,
    "kind": "Theorem",
    "label": "125",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "F₁, ℓ = 1": "proved"
+    "F₁, ℓ = 1": "proved",
+    "F₁, ℓ = 2": "proved",
+    "F₁, ℓ = 3": "proved",
+    "F₃, ℓ = 1": "proved",
+    "F₃, ℓ = 2": "proved",
+    "F₃, ℓ = 3": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K125.theorem125_even",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K125Even.lean",
+     "line": 210,
+     "scope": "**Theorem 125** (v125) with `⟨·⟩` the true even part: for `ℓ = 1, 2, 3`, `rule(F₁(3, ℓ)) = (−1)^χ(⟨Z_ℓ𝔘⟩ − ζ_ℓ𝔘°)` and `rule(F₃(3, ℓ)) = (−1)^{χ+1}(⟨r⁻³Z_ℓ𝔙⟩ − ζ_ℓ𝔙°)`."
+    },
     {
      "name": "MockTheta.K125.theorem125_F1_one",
      "part": "F₁, ℓ = 1",
      "status": "proved",
      "file": "lean/MockTheta/K125T125.lean",
-     "line": 628,
+     "line": 630,
      "scope": "**Theorem 125 (F₁, ℓ = 1)** (v125): `R_{3,1} = ⟨Z₁(r)·𝔘(r)⟩ − ζ₁·𝔘°`."
+    },
+    {
+     "name": "MockTheta.K125.theorem125_F1_two",
+     "part": "F₁, ℓ = 2",
+     "status": "proved",
+     "file": "lean/MockTheta/K125T125.lean",
+     "line": 1654,
+     "scope": "**Theorem 125 (F₁, ℓ = 2)** (v125): `R_{3,2} = −(⟨Z₂(r)·𝔘(r)⟩ − ζ₂·𝔘°)`."
+    },
+    {
+     "name": "MockTheta.K125.theorem125_F1_three",
+     "part": "F₁, ℓ = 3",
+     "status": "proved",
+     "file": "lean/MockTheta/K125T125.lean",
+     "line": 1671,
+     "scope": "**Theorem 125 (F₁, ℓ = 3)** (v125): `R_{3,3} = ⟨Z₃(r)·𝔘(r)⟩ − ζ₃·𝔘°`."
+    },
+    {
+     "name": "MockTheta.K125.theorem125_F3_one",
+     "part": "F₃, ℓ = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/K125T125.lean",
+     "line": 1688,
+     "scope": "**Theorem 125 (F₃, ℓ = 1)** (v125): `R^{(3)}_{3,1} = −(⟨r⁻³·Z₁(r)·𝔙(r)⟩ − ζ₁·𝔙°)`."
+    },
+    {
+     "name": "MockTheta.K125.theorem125_F3_two",
+     "part": "F₃, ℓ = 2",
+     "status": "proved",
+     "file": "lean/MockTheta/K125T125.lean",
+     "line": 1704,
+     "scope": "**Theorem 125 (F₃, ℓ = 2)** (v125): `R^{(3)}_{3,2} = ⟨r⁻³·Z₂(r)·𝔙(r)⟩ − ζ₂·𝔙°`."
+    },
+    {
+     "name": "MockTheta.K125.theorem125_F3_three",
+     "part": "F₃, ℓ = 3",
+     "status": "proved",
+     "file": "lean/MockTheta/K125T125.lean",
+     "line": 1720,
+     "scope": "**Theorem 125 (F₃, ℓ = 3)** (v125): `R^{(3)}_{3,3} = −(⟨r⁻³·Z₃(r)·𝔙(r)⟩ − ζ₃·𝔙°)`."
+    },
+    {
+     "name": "MockTheta.K125.theorem125",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K125T125.lean",
+     "line": 1740,
+     "scope": "**Theorem 125** (v125): for `ℓ = 1, 2, 3`, `rule(F₁(3, ℓ)) = (−1)^χ(⟨Z_ℓ𝔘⟩ − ζ_ℓ𝔘°)` and `rule(F₃(3, ℓ)) = (−1)^{χ+1}(⟨r⁻³Z_ℓ𝔙⟩ − ζ_ℓ𝔙°)`, `χ = ℓ − 1`."
     }
    ]
   },
