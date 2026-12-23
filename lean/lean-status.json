@@ -11248,6 +11248,35 @@
    ]
   },
   {
+   "id": "Lemma P335",
+   "v": 246,
+   "kind": "Lemma",
+   "label": "P335",
+   "status": "partial",
+   "parts": {
+    "1, weighted expansions": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z3.lemmaP335_1",
+     "part": "1, weighted expansions",
+     "status": "proved",
+     "file": "lean/MockTheta/Z3P335.lean",
+     "line": 959,
+     "scope": "**Lemma P335 (1)**, the weighted expansions for `p = 3`. In `𝔽₃[π][s]` with `wt s = 2`, `wt π = 3`, `J₃ = (−1 −1; 1 1)` and every `a ≥ 1`: `N_{3^a}(−1 + s; 1 + π) = −I + s(s³ + π²)^{(3^{a−1}−1)/2} J₃ + O(wt > 3^a − 1)` and `Q_{3^a}(−1 + t; 1 + π) = t(t³ + π²)^{(3^{a−1}−1)/2} + O(wt > 3^a − 1)`."
+    },
+    {
+     "name": "MockTheta.Z3.lemmaP335_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/Z3P335.lean",
+     "line": 977,
+     "scope": "**Lemma P335 (2)** (case `p = 5`). In `𝔽₅[π][s]` with `wt s = 4`, `wt π = 5`, `J₅ = (3 1; 1 2)` and every `a ≥ 1`: `N_{5^a}(1 + s; 1 + π) = 3I + s²(s⁵ + π⁴)^{(5^{a−1}−1)/2} J₅ + O(wt > 2·5^a − 2)` and `Q_{5^a}(1 + t; 1 + π) = t²(t⁵ + π⁴)^{(5^{a−1}−1)/2} + O(wt > 2·5^a − 2)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 268",
    "v": 246,
    "kind": "Theorem",
