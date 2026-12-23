@@ -135,7 +135,7 @@ And e = ⅛R^{1/6}·𝔣⁶·η(u), because Π = R^{1/24}𝔣 and J_B = R^{−1/
 
   s^h = R^{1/6}·e^{−πi/6}·(−iw)^{1/2}·p^{−5/12}·(1 + O(p²)),
 
-where the O-terms are power series in p², convergent for |p| < 1.
+where the O-terms are power series in p². The second converges for |p| < 1. The first is N(p)/D(p) with N = (−p²;p²)⁸∞ and D = ½[(−p;p²)⁸∞ + (p;p²)⁸∞]; D vanishes at p = ±i·e^{−π/2} (w = (1 ± i)/2 + ℤ, u = i: zeros of s^h), so its series converges only for |p| < e^{−π/2}. *(Corrected 24 Dec 2026: the text said 'both convergent for |p| < 1'. Found by the Lean formalisation, `n26_lemmaP53`, `n26_p53_D_zero`; the proof of Theorem 85 (c) uses only the second formula near p = 0 and is not affected.)*
 
 *Proof.* s^h = R^{1/6}θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴ (Lemma P26) and θ₃ = η𝔣², Π⁶J_B = R^{1/6}𝔣⁶η give the first equality. By (W): 𝔣(u) = e^{−πi/24}𝔣₂(w), 𝔣₁(u) = e^{−πi/24}𝔣(w), 𝔣₂(u) = e^{πi/12}𝔣₁(w), η(u) = e^{πi/12}(−iw)^{1/2}η(w). So 𝔣(u)⁸ = e^{−πi/3}𝔣₂(w)⁸ and 𝔣₁(u)⁸ − 𝔣₂(u)⁸ = e^{−πi/3}[𝔣(w)⁸ + 𝔣₁(w)⁸], which is the second equality, and s^h = R^{1/6}·e^{−πi/6}(−iw)^{1/2}·η(w)·[𝔣(w)⁸ + 𝔣₁(w)⁸]/𝔣₂(w)². Insert η(w) = p^{1/12}(p²;p²)∞, 𝔣(w)⁸ + 𝔣₁(w)⁸ = p^{−1/3}[(−p;p²)⁸∞ + (p;p²)⁸∞], 𝔣₂(w)² = 2p^{1/6}(−p²;p²)²∞. ∎
 
