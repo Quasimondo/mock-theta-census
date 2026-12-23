@@ -3443,17 +3443,34 @@
    "v": 143,
    "kind": "Corollary",
    "label": "20",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "collapse": "proved"
+    "collapse": "proved",
+    "det": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V152.corollary20_det",
+     "part": "det",
+     "status": "proved",
+     "file": "lean/MockTheta/K143Det.lean",
+     "line": 482,
+     "scope": "**Corollary 20 (det)** (v143): `det C = Q^{k(k−1)/4}`."
+    },
+    {
+     "name": "MockTheta.V152.corollary20_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K143Det.lean",
+     "line": 501,
+     "scope": "**Corollary 20 (whole)** (v143): `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ`, `R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ`, and `det C = Q^{k(k−1)/4}`."
+    },
     {
      "name": "MockTheta.V152.corollary20_collapse",
      "part": "collapse",
      "status": "proved",
      "file": "lean/MockTheta/K143T140.lean",
-     "line": 56,
+     "line": 57,
      "scope": "**Corollary 20** (v143), the collapse: `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ` and `R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ`."
     }
    ]
@@ -10868,7 +10885,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Z2Frob.lean",
-     "line": 1675,
+     "line": 1710,
      "scope": "**Lemma P334** (v246). Let `m ≥ 3` be odd and `ζ` a primitive `m`-th root of unity, `d = (m − 1)/2`, `η = ζ^{(m+1)/2}`. (1) Every `c_i` is real and lies in `ℤ[ζ + ζ⁻¹]`, with `c_0 = c_d = 1`; `Q_m`, `Q*_m` are monic of degree `d` with constant term `1`. Every zero `z` of `A(h/m; z)` on `|z| = 1` gives a unit-circle common root `u = η/z` of `Q_m` and `Q*_m`. (2) For `m = pᵃ r` (`p` odd prime, `p ∤ r`), `ζ_m = ζ_r ζ_{pᵃ}`, and a prime `𝔓` above `p`: `Q_m ≡ (1 + 4u^r)^{(pᵃ−1)/2} Q_r(u; ζ_r)` and `Q*_m ≡ (u^r + 4)^{(pᵃ−1)/2} Q*_r(u; ζ_r)` mod `𝔓`. (3) For an odd prime `p` and `a ≥ 1`, with `q = 1 + π` in `𝔽_p[π][x]`, `tr N_{pᵃ}(x; 1 + π) − 1 ≡ π^{(p−1)p^{a−1}} Σ_{k=1}^{(p−1)/2} k⁻¹ C(p − 1 − k, k − 1) x^{k p^{a−1}}` modulo `π^{(p−1)p^{a−1}+1}`."
     }
    ]
