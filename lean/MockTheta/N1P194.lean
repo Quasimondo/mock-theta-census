@@ -365,7 +365,7 @@ derivative `γ'` off a countable set (every piecewise `C¹` path), with `Re γ(s
 `∫_ℝ |g(γ(s))γ'(s)| ds < ∞` (absolute convergence). Contours that cross the negative real axis
 are not covered. The ray contours of `lemmaP194_a` are of this kind after reparametrisation.
 
-[formalises: v190 Lemma P194 (a)] -/
+[formalises: v190 Lemma P194 (a, for contours in the slit plane)] -/
 theorem lemmaP194_a_gen (A : ℂ) {n : ℝ} (hn : 0 < n) (j : ℕ) :
     Bj A n j = z7_bess A n j ∧
     ∀ γ γ' : ℝ → ℂ, n1_IsHankelGen γ γ' → Integrable (fun s ↦ bI A n j (γ s) * γ' s) →
@@ -380,7 +380,7 @@ convergent integral); (b) and (c) as in `MockTheta.V210.lemmaP194_b`, `lemmaP194
 exponent `0.75√(Vn)` (text: `0.7421√(Vn)`) and the constant `4^{j+1}`, (c) with the exponent
 `1.054√n` and the constant `2^{j+1}`.
 
-[formalises: v190 Lemma P194] -/
+[formalises: v190 Lemma P194 (a in the slit plane, b and c)] -/
 theorem lemmaP194 (j : ℕ) :
     (∀ (A : ℂ) (n : ℝ), 0 < n →
       Bj A n j = z7_bess A n j ∧

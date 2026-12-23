@@ -334,7 +334,7 @@ Scope: in `K((s))`, `Q = s²`, `K` a field with `2 ≠ 0`, `1 ≤ ℓ ≤ 3`; `R
 `R^{(3)}_{3,ℓ}` is `R3 1 ℓ`. The proof is not the text's (Theorem 125 with (b)): it is the case
 `k = 3` of Corollary 23 (a) of v146 (`corollary23_a_whole`, through Theorem 143 for every `k`).
 
-[formalises: v145 Theorem 142 (c)] -/
+[formalises: v145 Theorem 142 (c, the collapse)] -/
 theorem theorem142_c (h2 : (2 : K) ≠ 0) (ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ 3) :
     ruleB 1 ℓ 1 = ∑ ρ ∈ Icc (1 : ℤ) 3, 𝓛 (Cm 3 ℓ ρ) * frakN 3 1 ρ ∧
     R3 1 ℓ = -sL * ∑ ρ ∈ Icc (1 : ℤ) 3, 𝓛 (Cm 3 ℓ ρ) * frakM3 3 0 ρ := by
@@ -350,7 +350,7 @@ Scope: as the parts: (a) over any field with `Q = t²`, `t ≠ 0`; (b) in `K⸨X
 `r = X`, `Q = X²` for `Z_ℓ` and `Q = X` for `ζ_ℓ`; (c) in `K((s))`, `Q = s²`, `2 ≠ 0` in `K`,
 through Theorem 143 of v146 rather than Theorem 125.
 
-[formalises: v145 Theorem 142] -/
+[formalises: v145 Theorem 142 (a, b, and the collapse in c)] -/
 theorem theorem142 (h2 : (2 : K) ≠ 0) :
     (∀ {F : Type*} [Field F] (t : F), t ≠ 0 → ∀ i : ℕ,
       XX (t ^ 2) 3 (2 * i) 1 1 + t * XX (t ^ 2) 3 (2 * i) 1 3 = (-t; t ^ 2)_i ∧
