@@ -10573,13 +10573,13 @@
    "label": "101",
    "status": "partial",
    "parts": {
-    "a, given Lemma P314": "proved",
-    "b, given Lemma P314 and Theorem 248": "proved"
+    "a, given Lemma P314, Watson's relations, θ₄/G/H bounds": "proved",
+    "b, given P314, Theorem 248, Watson's relations, θ₄/G/H bounds": "proved"
    },
    "decls": [
     {
      "name": "MockTheta.N6.n6_c101_a",
-     "part": "a, given Lemma P314",
+     "part": "a, given Lemma P314, Watson's relations, θ₄/G/H bounds",
      "status": "proved",
      "file": "lean/MockTheta/N6C101.lean",
      "line": 244,
@@ -10587,10 +10587,10 @@
     },
     {
      "name": "MockTheta.N6.n6_c101_b",
-     "part": "b, given Lemma P314 and Theorem 248",
+     "part": "b, given P314, Theorem 248, Watson's relations, θ₄/G/H bounds",
      "status": "proved",
      "file": "lean/MockTheta/N6C101.lean",
-     "line": 317,
+     "line": 318,
      "scope": "**Corollary 101 (b)** (v236): for `5 | m`, `ζ = e(h/m)`, `ω = ζ²`: if `h ≡ ±1 (mod 5)`, `F₀(rω) → 1 − (ψ₀)_{[m]}(ζ) = 1 − φ₀(−ω)` and `χ₀(rω) → 2 − 3(ψ₀)_{[m]}(ζ) = 2 − 3φ₀(−ω)`; if `h ≡ ±2 (mod 5)`, `F₁(rω) → −ζ⁻¹(ψ₁)_{[m]}(ζ) = ω⁻¹φ₁(−ω)` and `χ₁(rω) → −3ζ⁻¹(ψ₁)_{[m]}(ζ) = 3ω⁻¹φ₁(−ω)`, as `r → 1⁻`."
     }
    ],

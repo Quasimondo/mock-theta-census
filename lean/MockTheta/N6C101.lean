@@ -240,7 +240,7 @@ small `t > 0` (`hθ`, `hG`, `hH`, cited in the text as standard and from the Rog
 law (Q1)); and Lemma P314 (b) at this `ζ`, for `f₀` and `f₁`: `lim_{r→1⁻} f_j(rζ) = f_j(ζ)` with
 `f₀(ζ) = 2(ψ₀)_{[m]}(ζ)`, `f₁(ζ) = 2(ψ₁)_{[m]}(ζ)` (`hP0`, `hP1`).
 
-[formalises: v236 Corollary 101 (a, given Lemma P314)] -/
+[formalises: v236 Corollary 101 (a, given Lemma P314, Watson's relations, θ₄/G/H bounds)] -/
 theorem n6_c101_a {m h : ℕ} (hm : Odd m) (hh : h.Coprime m) {ζ : ℂ}
     (hζ : ζ = cexp (2 * π * I * (h / m)))
     (hW0 : ∀ q : ℂ, ‖q‖ < 1 →
@@ -313,7 +313,8 @@ the relations used in the proof); and Theorem 248 (a) at this `ζ`, as the radia
 `ψ₀(rζ) → −(ψ₀)_{[m]}(ζ)` for `5 | m`, `h ≡ ±1` and `ψ₁(rζ) → −(ψ₁)_{[m]}(ζ)` for `5 | m`,
 `h ≡ ±2` (`hT0`, `hT1`).
 
-[formalises: v236 Corollary 101 (b, given Lemma P314 and Theorem 248)] -/
+[formalises: v236 Corollary 101 (b, given P314, Theorem 248, Watson's relations, θ₄/G/H bounds)]
+-/
 theorem n6_c101_b {m h : ℕ} (hm : Odd m) (hm5 : 5 ∣ m) (hh : h.Coprime m) {ζ : ℂ}
     (hζ : ζ = cexp (2 * π * I * (h / m)))
     (hW0 : ∀ q : ℂ, ‖q‖ < 1 →
