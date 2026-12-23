@@ -8,8 +8,8 @@ import Mathlib.Tactic
 
 `𝔤(y) ≠ 0` for `y = e^{−X*/m}` (`|y| < 1`) and `(2π/(m²β))^{1/2} ≠ 0`, so
 `|(2π/(m²β))^{1/2}𝔤(y)A| ≠ 0 ↔ A ≠ 0` (`z10_cL_ne_zero_iff`); with this, Theorem 241 (b) and the
-whole Theorem 241 are restated with the hypothesis `A ≠ 0` of the text (`theorem241_b'`,
-`theorem241'`).
+whole Theorem 241 are restated with the hypothesis `A ≠ 0` of the text (`theorem241_b_text`,
+`theorem241_text`).
 -/
 
 @[expose] public section
@@ -71,7 +71,7 @@ Scope: as `theorem241_b` (`m` odd, `ζ = e^{2πih/m}`, `gcd(h, m) = 1`, `z = e^{
 `F = 𝔏(1 + O(t))` as `|F − 𝔏| ≤ Ct|𝔏|`); the numerical value `a₀ = 0.1073658418` is not
 formalised (only `0 < a₀ < ½` with `Φ*(a₀) = 0`), nor is the limit `Φ*(½⁻) = −π²/3` of
 Lemma P302 (b), which the statement of Theorem 241 does not use. -/
-theorem theorem241_b' {m h : ℕ} {ζ : ℂ} (hodd : Odd m) (hcop : h.Coprime m)
+theorem theorem241_b_text {m h : ℕ} {ζ : ℂ} (hodd : Odd m) (hcop : h.Coprime m)
     (hζd : ζ = Complex.exp (2 * Real.pi * Complex.I * (h / m))) {a : ℝ} {N : ℤ}
     (hα1 : -(1 / 2) < m * a - N) (hα2 : m * a - N ≤ 1 / 2) :
     (StrictAntiOn z10_Phi (Ico 0 (1 / 2)) ∧ z10_Phi 0 = π ^ 2 / 60 ∧ 0 < z10_a0 ∧
@@ -99,16 +99,16 @@ theorem theorem241_b' {m h : ℕ} {ζ : ℂ} (hodd : Odd m) (hcop : h.Coprime m)
   exact (z10_cL_ne_zero_iff hodd hζ hα hw hw1 _).2 hA
 
 /-- **Theorem 241** of v231 with the hypothesis `A ≠ 0`: parts (a) (`theorem241_a`) and (b)
-(`theorem241_b'`).
+(`theorem241_b_text`).
 
 [formalises: v231 Theorem 241]
 
-Scope: as `theorem241_a` and `theorem241_b'`: `m` odd, `ζ = e^{2πih/m}`, `gcd(h, m) = 1`,
+Scope: as `theorem241_a` and `theorem241_b_text`: `m` odd, `ζ = e^{2πih/m}`, `gcd(h, m) = 1`,
 `z = e^{2πia}`, `α = m·a − N ∈ (−½, ½]`; (a) for `|α| < ½` and every root `w` of
 `w² + w = e^{−2πiα}` with `|w| < 1` (at `α = ½` there is none, `z10_no_root_half`); the case
 `z = 1` is also `theorem241_a_one` (real form). The numerical value of `a₀` and the limit
-`Φ*(½⁻) = −π²/3` are not formalised (see `theorem241_b'`). -/
-theorem theorem241' {m h : ℕ} {ζ : ℂ} (hodd : Odd m) (hcop : h.Coprime m)
+`Φ*(½⁻) = −π²/3` are not formalised (see `theorem241_b_text`). -/
+theorem theorem241_text {m h : ℕ} {ζ : ℂ} (hodd : Odd m) (hcop : h.Coprime m)
     (hζd : ζ = Complex.exp (2 * Real.pi * Complex.I * (h / m))) {a : ℝ} {N : ℤ}
     (hα1 : -(1 / 2) < m * a - N) (hα2 : m * a - N ≤ 1 / 2) :
     (|m * a - N| < 1 / 2 → ∀ w : ℂ, w ^ 2 + w = cexp (-(2 * π * I * ((m * a - N : ℝ) : ℂ))) →
@@ -134,6 +134,6 @@ theorem theorem241' {m h : ℕ} {ζ : ℂ} (hodd : Odd m) (hcop : h.Coprime m)
     (z10_a0 < |m * a - N| → ∃ C t₀ : ℝ, 0 < t₀ ∧ ∀ t : ℝ, 0 < t → t ≤ t₀ →
       ‖Fz (cexp (2 * π * I * a)) (ζ * cexp (-(t : ℂ)))‖ ≤ C) :=
   ⟨fun hα _ hw hw1 ↦ theorem241_a hodd hcop hζd hα hw hw1,
-    theorem241_b' hodd hcop hζd hα1 hα2⟩
+    theorem241_b_text hodd hcop hζd hα1 hα2⟩
 
 end MockTheta.Z10
