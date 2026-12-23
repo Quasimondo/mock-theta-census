@@ -9,7 +9,8 @@ import Mathlib.Tactic
 # The main range of the boundary radial limit (v242 §3, Step 2)
 
 An abstract form of Step 2 of the proof of Theorem 260. For `0 < T ≤ δ ≤ 1/64`, blocks
-`s ≤ S` with `ST ≤ δ`, factors `P_r` with `P_r e^{(r+1/2)T} = 1 + T/2 + r²T² + κT + O(r³T³ + rT² + T²)`
+`s ≤ S` with `ST ≤ δ`, factors `P_r` with
+`P_r e^{(r+1/2)T} = 1 + T/2 + r²T² + κT + O(r³T³ + rT² + T²)`
 and block values `F_s = F₀ + F₁ sT + O(s²T² + T)`, `G_s = −F₀ + G₁ sT + O(s²T² + T)`:
 `Σ_{s≤S} (e^{−s²T} Π_s^{−1} F_s + Π_s G_s)` (`Π_s = Π_{r<s} P_r`) equals
 `Σ_{s≤S} e^{−s²T/2}((F₁ + G₁) sT − 2F₀ ψ(s))`, `ψ(s) = sT/2 + s³T²/3 + κsT`, up to `O(T^{1/2})`.

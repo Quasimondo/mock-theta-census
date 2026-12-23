@@ -348,3 +348,7 @@ public import MockTheta.K131T126x
 public import MockTheta.K150W
 public import MockTheta.R169
 public import MockTheta.V111P93
+public import MockTheta.G3BoundaryHyp
+public import MockTheta.G3BoundaryTail
+public import MockTheta.G3BoundaryLimit
+public import MockTheta.G3BoundaryThm
