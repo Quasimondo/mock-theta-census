@@ -976,7 +976,7 @@
    "v": 92,
    "kind": "Theorem",
    "label": "95",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "ii": "proved",
@@ -985,9 +985,18 @@
     "iv, C(1)": "proved",
     "iv, 𝔇": "proved",
     "iv, 𝔐": "proved",
+    "v": "proved",
     "v, given the last clause of Theorem 96 (d)": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V92C.theorem95_v",
+     "part": "v",
+     "status": "proved",
+     "file": "lean/MockTheta/V92CT.lean",
+     "line": 216,
+     "scope": "**Theorem 95 (v)** (v92): `𝔐 = (q)∞⁻¹·Σ_{m≥1} q^{m²}J_m/(q)_m` with `J_m = Σ_{k=0}^{m−1} (−1)ᵏ(2k+1)q^{−k(k+1)/2}`."
+    },
     {
      "name": "MockTheta.V92.theorem95_i",
      "part": "i",
@@ -1070,10 +1079,28 @@
    "parts": {
     "a": "proved",
     "b": "proved",
+    "c": "proved",
     "c, formal functional equations and the series G": "proved",
+    "d, except the meromorphy of F": "proved",
     "d, values of G at powers of Q and the sum of (2k+1)f_k": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V92C.theorem96_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/V92CT.lean",
+     "line": 187,
+     "scope": "**Theorem 96 (c)** (v92): `F̃(x) = (1/x;q)∞(xq;q)∞F(x)` extends to a holomorphic function on `ℂ ∖ {0}`, namely `G(x) = Σ_{k≥0} f_k(x^k − x^{−k−1})` with `f_k = (−1)ᵏq^{−k(k+1)/2}·Σ_{m>k} q^{m²}(q^{m+1};q)∞`, which converges at every `x ≠ 0` and satisfies `G(xq) + x·G(x) = (q)∞·[(1/x;q)∞ − (xq;q)∞]` and `G(1/x) = −x·G(x)`."
+    },
+    {
+     "name": "MockTheta.V92C.theorem96_d",
+     "part": "d, except the meromorphy of F",
+     "status": "proved",
+     "file": "lean/MockTheta/V92CT.lean",
+     "line": 204,
+     "scope": "**Theorem 96 (d)** (v92), without the meromorphy of `F`: for the extension `G` of `F̃`, `G(qⁱ) = (−1)ⁱq^{i(i−1)/2}(q)∞²·H_{i−1}` for `i ≥ 1`, `F̃′(1) = (q)∞²·𝔐`, and `Σ_{k≥0} (2k+1)f_k = (q)∞²·𝔐`."
+    },
     {
      "name": "MockTheta.V92.theorem96_a",
      "part": "a",
