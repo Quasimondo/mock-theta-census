@@ -10897,6 +10897,24 @@
      "scope": "**Lemma P355** (v261): `𝒲_{[h]}(T; p) = (Q; Q)_d T^d G_d(p/T; Q)`, `Q = p²`, `G_d(x; Q) = Σ_{m ≤ d} Q^{m²} x^m / (Q; Q)_m`, `d = (h − 1)/2`."
     }
    ]
+  },
+  {
+   "id": "Theorem 293",
+   "v": 261,
+   "kind": "Theorem",
+   "label": "293",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Z2.theorem293",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Reduce.lean",
+     "line": 539,
+     "scope": "**Theorem 293** (v261). Let `h ≥ 3` be odd, `ℓ` a prime with `h = ℓ^a r`, `a ≥ 1`, `ℓ ∤ r`, and `ℓ ∤ N_r`. Then for every primitive `h`-th root of unity `p` there is no pair `T, T′` with `𝒲_{[h]}(T; p) = 0`, `𝒲_{[h]}(T′; p⁻¹) = 0` and `T T′ = 1`. In particular `𝒲_{[h]}(T; p) ≠ 0` for `|T| = 1`."
+    }
+   ]
   }
  ]
 }
