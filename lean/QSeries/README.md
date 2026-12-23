@@ -335,6 +335,9 @@ RogersRamanujan, never `MockTheta`.
 - `OnePhiOne.lean`: the `₁φ₁` sum (q-Gauss, `b → ∞`) over a complete normed field: `Σ_i (A;
   q)_i(−1)ⁱq^{i(i−1)/2}Bⁱ/((q; q)_i(AB; q)_i) = (B; q)∞/(AB; q)∞` (`hasSum_onePhiOne`); the analytic
   counterpart of `Identities.hasSum_qGauss_limit`.
+- `RaySector.lean`: rotating a ray across a sector `g + ℝ₊v + ℝ₊w` on which `f` is holomorphic
+  and bounded by `Ce^{−κ(a+c)² + L(a+c)}` at `g + av + cw` far out: both ray integrals converge
+  absolutely and agree (`ray_rotate_of_sector_bound`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

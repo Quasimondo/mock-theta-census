@@ -858,7 +858,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N27Pair.lean",
-     "line": 72,
+     "line": 73,
      "scope": "**Theorem 41** (v59): for `Im τ < 0`, `N = n₊·V₊(R) + n₋·V₋(R)` with `n₋ = ½[𝔱(R) − ρ₋·𝔱(P)]`, `n₊ = ½[W(R) − ρ₊·W(P)]`. Also the first two items of its Corollary: `N = G(R) − M·G(P)` with `G = ½𝔱·V₋ + ½W·V₊`, and (S1) `N + M·N′ = 𝔱(R)·V₋(R)`, `N′ = N(−1/τ)`."
     }
    ]
@@ -1032,7 +1032,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N27Pair.lean",
-     "line": 96,
+     "line": 97,
      "scope": "**Theorem 45** (v61): for `Im τ < 0`, with `N = n₊·V₊(R) + n₋·V₋(R)`: (i) `n₋ = ½[𝔱(R) − ρ₋𝔱(P)]`; (ii) `n₊ = R^{1/6}𝔣(u)^{−2}·μ(½; τ) + ½Δ(R) − ½ρ₊Δ(P)`, and `n₊ + ρ₊·n₊′ = 0`; (iii) `N + M·N′ = 𝔱(R)·V₋(R)` (Observation S1 of v57), and `(1 + E)(N + M·N′) = 0` with `E = M·M′` (Observation T of v39). A prime means \"at `−1/τ`\"."
     }
    ]
@@ -1050,7 +1050,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N27Pair.lean",
-     "line": 148,
+     "line": 149,
      "scope": "**Theorem 46** (v61): let `Ω₀(t) = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4(−t; t²)∞²)` and `W* = Ω₀ + Δ`. Then `n₊ = ½[W*(R) − ρ₊W*(P)]`, `N = G*(R) − M·G*(P)`, `G* = ½𝔱·V₋ + ½W*·V₊`. The solutions of the continued law `G = N + M·G′` are exactly `G*(R) + s(τ)·V₊(R)` with `s(τ) = ρ₊(τ)·s(−1/τ)`."
     }
    ]
@@ -1222,7 +1222,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N27T84.lean",
-     "line": 140,
+     "line": 141,
      "scope": "**Theorem 48** (v64), all four parts: (1) `𝔪(q) = ½μ(q) − (q; q)∞⁵/(4(q²; q²)∞⁴) = ¼μ(q) − A(−q)`; (2) (I4′) of v62; (3) (I4) of v59, `W − Δ = Ω₀`, that is `W = W*`; (4) `G = G*`, and `N(τ) = G(R) − M(τ)·G(R̃)` with `G = ½𝔱·V₋ + ½W·V₊` (Observation S2 of v57 in the form of v58)."
     }
    ]
@@ -1330,7 +1330,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N27Pair.lean",
-     "line": 124,
+     "line": 125,
      "scope": "**Theorem 50** (v65): let `W(t) = s₀(t) + (−t; t²)∞·𝔪(−t)`. For `Im τ < 0`: `n₊ = ½[W(R) − ρ₊W(P)]`, `N = G(R) − M·G(P)`, `G = ½𝔱·V₋ + ½W·V₊`. The solutions of the continued law `G = N + M·G′` are exactly `G(R) + s(τ)·V₊(R)` with `s(τ) = ρ₊(τ)·s(−1/τ)`."
     }
    ]
@@ -1566,7 +1566,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N27T67.lean",
-     "line": 114,
+     "line": 115,
      "scope": "**Theorem 67** (v73, Observation S3 of v72): `n₊ = X − ½κ₊·W(−P)`, and `Ψ = 𝒩 + ℳ·G(−P) = X·U₊ + Y·U₋`."
     }
    ]
@@ -1874,7 +1874,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N27T67.lean",
-     "line": 137,
+     "line": 139,
      "scope": "**Theorem 75** (v77), all parts: with `Ψ̂_i = Ψ_i − (𝔪 − ĉ)·ν_i`, `q = Q`: (a) `(Ψ₁°, Ψ₀°) = X·U₊ + Y·U₋ = (−Ψ̂₀, Q·Ψ̂₁)/(2(−Q; Q)∞)`; (b) the generating function of `q^{i(i−1)/2}·Ψ̂_i` for `|q| < |z| < 1` and `𝔪 − ĉ = ½[m(1, q, q^{1/2}) + m(1, q, −q^{1/2})]`; (c) `q^{i(i−1)/2}·Ψ̂_i = ĉ·q^{i(i−1)/2}·ν_i − ((−1)ⁱ/(2ψ))·Λ_i` for all `i ∈ ℤ`."
     }
    ]
@@ -2453,6 +2453,43 @@
      "file": "lean/MockTheta/N23T87Mero.lean",
      "line": 358,
      "scope": "**Theorem 87** (v86) over `ℂ`, all three parts: (a) `n23_theorem87_a`, (b) `n23_theorem87_b`, (c) `n23_theorem87_c`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P58",
+   "v": 88,
+   "kind": "Lemma",
+   "label": "P58",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N28.n28_lemmaP58_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N28P58.lean",
+     "line": 396,
+     "scope": "**Lemma P58 (i)** (v88): for `Im x < 0` and `η > −½` the integral of `e^{−πiy²+2πvy}/Φ_b(y)` along `b·(L* + iη)` is `I(v)`, the integral along `e^{−iδ}ℝ` for every `0 < δ < π/2 − |arg b|`."
+    },
+    {
+     "name": "MockTheta.N28.n28_lemmaP58_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N28P58.lean",
+     "line": 415,
+     "scope": "**Lemma P58 (ii)** (v88): for `Im x < 0`, `w̃ = e^{2πic₀/x}`, `κ̂ = ½ + Im c₀/Im x` and `max(κ̂ − 1, −½) < η < κ̂` there are lines admissible for the strip `0`, and the integral of `e^{−πiy²+2πvy}/(Φ_b(y)(1 + e^{2πy/b}/w̃))` along `b·(L* + iη)` is `J₀(v; w̃)`, its integral along each of them."
+    },
+    {
+     "name": "MockTheta.N28.n28_lemmaP58",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N28P58.lean",
+     "line": 429,
+     "scope": "**Lemma P58** (v88, the turn of the line), both parts: for `Im x < 0` the integrals along the lines `b·(L* + iη)` of v55, v56 are the integrals `I` (v30) and `J₀` (v35)."
     }
    ]
   },

@@ -106,7 +106,8 @@ Q": Theorem 37 is `n27_theorem37`, Theorem 64 is `n27_theorem64`, proved from Th
 at the modulus `1/x`, and Theorem 49 of v65 is `n27_theorem49`). `Im x < 0`, `Q = e^{−2πix}`,
 `P = e^{πi/x}`; `𝒩`, `ℳ`, `Ψ` are `n27_calN`, `n27_calM`, `n27_Psi` (v72 §1: integrals along
 the line `b·L*` of v55 with `Φ_b` by its product at the modulus `1/x`; Lemma P58 of v88, which
-identifies them with the continuations, is not formalised); `X`, `Y` are `n18_X`, `n26_t75_Y`,
+identifies them with the lines of v30, v35, is `N28.n28_lemmaP58`);
+`X`, `Y` are `n18_X`, `n26_t75_Y`,
 `U_±` are `T5.cUp`, `T5.cUm`, `W`, `𝔱`, `G` are `n18_W`, `n20_frt`, `n20_G`. The first clause is
 stated as the decomposition `𝒩 = n₊·U₊ + n₋·U₋` with `n₊ = X − ½κ₊W(−P)`,
 `n₋ = Y − ½κ₋𝔱(−P)` and the uniqueness of the components.
@@ -130,7 +131,8 @@ Scope: the whole theorem, without hypotheses. The first conjunct is the first eq
 which is Theorem 67 of v73: for `Im x < 0` and `Q = e^{−2πix}`, `(Ψ₁°, Ψ₀°) = X·U₊ + Y·U₋`,
 where `(Ψ₁°, Ψ₀°) = 𝒩 + ℳ·G(−P)` is `n27_Psi x` (v72 §1: kernel and state integrals below the
 axis along the line `b·L*` of v55 with `Φ_b` by its product at the modulus `1/x`; Lemma P58 of
-v88, which identifies them with the continuations, is not formalised). The second conjunct is
+v88, which identifies them with the lines of v30, v35, is `N28.n28_lemmaP58`).
+The second conjunct is
 the statement of `MockTheta.N26.n26_theorem75` (the second equality of (a), (b) and (c), with
 its scope: `q, z ∈ ℂ`, `0 < |q| < 1`, `q^{1/2}` any `r` with `r² = q`).
 [formalises: v77 Theorem 75] -/

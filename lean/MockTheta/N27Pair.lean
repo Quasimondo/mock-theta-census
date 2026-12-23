@@ -61,7 +61,8 @@ theorem n27_pair_law {τ : ℂ} (hτ : τ.im < 0) :
 Scope: the whole theorem, without hypotheses. `τ ∈ ℂ`, `Im τ < 0`, `R = e^{−πiτ}`,
 `P = e^{πi/τ}`; `N`, `M` are `n27_N`, `n27_M` (v39 §1 below the axis: the integrals along the
 lines of v55, v56 with `Φ_b` by its product at the modulus `1/τ`; Lemma P58 of v88, which
-identifies them with the continuations, is not formalised), `ρ_±` are `n27_rhoP`, `n27_rhoM`,
+identifies them with the lines of v30, v35, is `N28.n28_lemmaP58`),
+`ρ_±` are `n27_rhoP`, `n27_rhoM`,
 `𝔱`, `V_±` are `n20_frt`, `n20_Vp`, `n20_Vm`; `W = s₀ + (−t; t²)∞·(¼μ(−t) − A(t))` is the `W`
 of v59 (`MockTheta.N26.n26_t48_W`). The two formulas are stated as one decomposition of `N`
 (the coordinates are unique, `n27_g_coord_unique`). The Corollary's item S2 is not included.

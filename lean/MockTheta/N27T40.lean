@@ -50,8 +50,8 @@ theorem n27_J_neg_one_eq {τ : ℂ} (hτ : τ.im < 0) (a₁ : ℂ) :
 
 Scope: the whole statement; `R = e^{−πiτ}`, `P = e^{πi/τ}`. `N` is `n27_N τ`: the kernel
 integrals of v39 §1 below the axis, taken along the line `b·(L* − i/4)` of v56 §1 with `Φ_b` by
-its product at the modulus `1/τ` (the identification with the continuation from the upper
-half-plane, Lemma P58 of v88, is not formalised). The right side is `n27_T40 τ`
+its product at the modulus `1/τ` (the identification with the lines of v30,
+v35, Lemma P58 of v88, is `N28.n28_lemmaP58`). The right side is `n27_T40 τ`
 (`MockTheta.N27Defs`). Theorem 38 of v56 is `n27_theorem38`, so nothing is assumed.
 [formalises: v59 Theorem 40] -/
 theorem n27_theorem40 {τ : ℂ} (hτ : τ.im < 0) : n27_N τ = n27_T40 τ :=

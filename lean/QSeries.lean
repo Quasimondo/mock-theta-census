@@ -141,6 +141,7 @@ public import QSeries.AppellLerch.KroneckerSum
 public import QSeries.AppellLerch.InvJTheta
 public import QSeries.AppellLerch.PhiDissection
 public import QSeries.Identities.QBinomialPF
+public import QSeries.Analytic.RaySector
 
 /-!
 # QSeries

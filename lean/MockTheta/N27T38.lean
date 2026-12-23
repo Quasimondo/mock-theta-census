@@ -40,7 +40,7 @@ Scope: the statement of the text for the integral along `b·(L* + iη)` (`n27_J`
 `Φ_b` is given by its product at the modulus `1/x`). The braces are `n27_T38 x c₀ a₁`. The
 conditions on `η` are written as `−½ < η < ½` and `−½ < η − Im c₀/Im x < ½`, which is
 `κ̂ − 1 < η < κ̂`; such an `η` exists exactly for `−½ < κ̂ < 3/2`. The identification of this
-integral with the continuation from the upper half-plane (Lemma P58 of v88) is not formalised.
+integral with the one of v35 is Lemma P58 of v88 (`N28.n28_lemmaP58`).
 [formalises: v56 Theorem 38] -/
 theorem n27_theorem38 {x : ℂ} (hx : x.im < 0) (a₁ c₀ : ℂ) {η : ℝ}
     (hη : -(1 / 2) < η) (hη2 : η < 1 / 2)
@@ -83,8 +83,8 @@ Scope: the statement of the text for the integrals along `b·L*` (`n27_J x 1 0`,
 below the axis `Φ_b` is given by its product at the modulus `1/x`). `C = C[ρ]`, `E = E[ρ]`,
 `C″ = C[ρ″]`, `E″ = E[ρ″]` are `n27_Cof`, `n27_Eof` with `n27_rho x 1`, `n27_rho2 x`; the
 explicit forms of `C`, `C″` in the notation block of v55 §3 are `n27_Cof_rho_one_eq`,
-`n27_Cof_rho2_eq`. The identification of these integrals with the continuations from the upper
-half-plane (Lemma P58 of v88) is not formalised.
+`n27_Cof_rho2_eq`. The identification of these integrals with those of v30, v35 is Lemma P58
+of v88 (`N28.n28_lemmaP58`).
 [formalises: v55 Theorem 37] -/
 theorem n27_theorem37 {x : ℂ} (hx : x.im < 0) (a : ℂ) :
     n27_J x 1 0 (a / n27_b x) = n27_b x *

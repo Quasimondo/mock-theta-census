@@ -733,3 +733,6 @@ public import MockTheta.N27T40
 public import MockTheta.N27Pair
 public import MockTheta.N27T84
 public import MockTheta.N27T67
+public import MockTheta.N28Line
+public import MockTheta.N28P58
+public import MockTheta.N28Cor

@@ -404,7 +404,7 @@ theorem n27_I_eq_tsum_K2int {x : ℂ} (hx : x.im < 0) (a : ℂ) {η : ℝ}
 Scope: the integrals `J`, `I` are those along `b·L*` and `𝒦`, `𝒦″` those along `L*` (v55 §1, §2),
 in the parametrisation of `N27Defs` (`n27_J x 1 0`, `n27_I x 0`, `n27_Kint x 1 0`, `n27_K2int x 0`:
 the lines at `η = 0`, kernel `1/(1 + w)`, i.e. `w̃ = 1`); the identification with the
-continuations from the upper half-plane (Lemma P58 of v88) is not part of this statement. The
+integrals of v30, v35 (Lemma P58 of v88) is `N28.n28_lemmaP58`. The
 summability of the two series is proved as well. The general lines `L* + iη` and kernels
 `1/(1 + w/w̃)` of v56 are `n27_J_eq_tsum_Kint`, `n27_I_eq_tsum_K2int`.
 [formalises: v55 Lemma P9] -/

@@ -93,7 +93,7 @@ of `V₊` is `n27_propT_i`, Theorem 80 of v82 is `MockTheta.N20.n20_theorem80`).
 `Im u > 0`, `β ≠ m + ku` for all integers `m`, `k`. `N`, `M` are `n27_N (−u)`, `n27_M (−u)`: the
 kernel integrals and the matrix of state integrals of v39 §1 at `τ = −u` below the axis, taken
 along the lines of v55, v56 with `Φ_b` by its product at the modulus `1/τ` (Lemma P58 of v88,
-which identifies them with the continuations from above the axis, is not formalised).
+which identifies them with the lines of v30, v35, is `N28.n28_lemmaP58`).
 `𝐠_ν(R)` is `n26_t84_gvec`, `W_{[β]} = W + 2ε(ν)` is `n26_t84_Wdir`, `ε` is `n18_eps`, `ρ₊` is
 `n26_t84_rho` (equal to `n27_rhoP (−u)`, `n27_rhoP_neg`). The second form is stated as the
 decomposition `N = n₊·V₊(R) + n₋·V₋(R)` with `n₊ = ½[W_{[β]}(u) − ρ₊·W_{[−β/u]}(−1/u)]`,
@@ -132,7 +132,8 @@ conjunct is the last clause of part 4: for `Im τ < 0`, `R = e^{−πiτ}`, `R̃
 `N(τ) = G(R) − M(τ)·G(R̃)` with `N`, `M` the kernel integrals and the matrix of state integrals
 of v39 §1 below the axis (`n27_N`, `n27_M`: the integrals along the lines of v55, v56 with
 `Φ_b` by its product at the modulus `1/τ`; Lemma P58 of v88, which identifies them with the
-continuations, is not formalised) and `G` = `n20_G`. The text's "given Theorems 20, 37, 38 and
+lines of v30, v35, is `N28.n28_lemmaP58`) and `G` = `n20_G`.
+The text's "given Theorems 20, 37, 38 and
 (L1), (L3)" is not assumed: Theorems 37, 38 are `n27_theorem37`, `n27_theorem38`, the
 eigen-relations are proved from Theorem C of v12, and Theorem 49 of v65 (`n27_theorem49`)
 replaces (L1), (L3), as in Theorem 50 of v65.
