@@ -874,9 +874,11 @@
    "v": 76,
    "kind": "Theorem",
    "label": "73",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, second statement": "proved",
+    "b": "proved",
     "c": "proved"
    },
    "decls": [
@@ -895,12 +897,31 @@
      "file": "lean/MockTheta/T2V76.lean",
      "line": 912,
      "scope": "**Theorem 73 (c)** (v76): for every `I ∈ ℤ`, with `q = t²`, `Θ^{(I)} = (φ·t^{−I²}/Π)·Σ_{m≥0} ε_{I−m}·t^{(I−m)(I−m−1)/2}/(t²;t²)_m`, where `Θ^{(I)} = Σ_{j≥0} (−1)ʲ t^{2j²+(2I+1)j} θ_{j+I}/(t²;t²)_j`, `θ_k = Σ_{|n|≤k} t^{−n²}` (`k ≥ 0`), `θ_{−k−1} = −θ_k`, `Π = (−t;t²)∞`, `φ = Σ_{n∈ℤ} t^{n²}`."
+    },
+    {
+     "name": "MockTheta.V76C.theorem73_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/V76T73C.lean",
+     "line": 405,
+     "scope": "**Theorem 73 (b)** (v76): for `q = t²`, `0 < |t| < 1` and `|q| < |z| < 1`, `Σ_{I∈ℤ} z^I t^{I²}·Θ^{(I)} = (q/z;q)∞·K(z)`."
+    },
+    {
+     "name": "MockTheta.V76C.theorem73_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/V76T73C.lean",
+     "line": 450,
+     "scope": "**Theorem 73 (a)** (v76): for `q = t²`, the generating function `Σ_{I∈ℤ} z^I t^{I²}·𝔑_I = (q/z;q)∞·j(−tz; q)` for `z ≠ 0`, and the closed form `𝔑(t^{2I+1}) = (t^{−I²}/Π)·Σ_{m≥0} ε′_{I−m}·t^{(I−m)(I−m−1)/2}/(t²;t²)_m` for all `I ∈ ℤ`."
+    },
+    {
+     "name": "MockTheta.V76C.theorem73",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V76T73C.lean",
+     "line": 468,
+     "scope": "**Theorem 73** (v76), all three parts: for `q = t²`, (a) `Σ_I z^I t^{I²}𝔑_I = (q/z;q)∞·j(−tz; q)` for `z ≠ 0` and the closed form of `𝔑(t^{2I+1})`; (b) `Σ_I z^I t^{I²}Θ^{(I)} = (q/z;q)∞·K(z)` for `|q| < |z| < 1`; (c) the closed form `Θ^{(I)} = (φ·t^{−I²}/Π)·Σ_{m≥0} ε_{I−m}·t^{(I−m)(I−m−1)/2}/(t²;t²)_m` for all `I ∈ ℤ`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
