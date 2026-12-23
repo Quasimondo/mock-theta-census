@@ -8,6 +8,26 @@
  ],
  "results": [
   {
+   "id": "Theorem 16",
+   "v": 24,
+   "kind": "Theorem",
+   "label": "16",
+   "status": "partial",
+   "parts": {
+    "with the Mordell integrals of Theorem 17 as M₁, M₀": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N19.n19_thm16",
+     "part": "with the Mordell integrals of Theorem 17 as M₁, M₀",
+     "status": "proved",
+     "file": "lean/MockTheta/N19P306.lean",
+     "line": 57,
+     "scope": "**Theorem 16 of v24, with the Mordell integrals of Theorem 17**: the transformation laws of Ramanujan's fifth-order mock theta functions `f₁`, `ψ₁`, `f₀`, `ψ₀` under `x → −1/x`. For `x` in the upper half-plane, `q = e(x)`, `t = −2πix`, `p = e(−1/(2x))`, `c_± = (π(5 ± √5)/(10t))^{1/2}` (principal roots):"
+    }
+   ]
+  },
+  {
    "id": "Proposition N (v28)",
    "v": 28,
    "kind": "Proposition",
@@ -10675,7 +10695,8 @@
    "status": "partial",
    "parts": {
     "b and c": "proved",
-    "given Theorems 16, 17 of v24": "proved"
+    "given Theorems 16, 17 of v24": "proved",
+    "with M₁, M₀ the Mordell integrals of v24 Theorem 17": "proved"
    },
    "decls": [
     {
@@ -10693,6 +10714,14 @@
      "file": "lean/MockTheta/N16P306.lean",
      "line": 546,
      "scope": "**Lemma P306** (v233), (a)–(d), given the laws of Theorems 16, 17 of v24 for `ψ₁`, `ψ₀` (`n16_Hyp1617`). (a) *The law.* For `x ∈ ℍ`: `Ψ̃(x) = (π/t)^{1/2}·𝒮·Φ̃(−1/x) − ½·M(x)`, with the principal root. (b) *The two periods.* `Ψ̃(x + l) = e(l/6)·ϱ(T^{−l})·Ψ̃(x)` and `Φ̃(y + 2k) = e(−k/24)·ϱ(T^{−2k})·Φ̃(y)`. (c) There is `C₀` with `|M₁(x)|, |M₀(x)| ≤ C₀` for all `x ∈ ℍ`. (d) *The moves.* For `x ∈ ℍ` and integers `l`, `k`, with `x′ = γ₂^{−k}·x = x/(1 − 2kx)`: (T) `Ψ̃(x + l) = e(l/6)·ϱ(ι(T^l))·Ψ̃(x)`, (E) `Ψ̃(x′) = (1 − 2kx)^{1/2}·e(−k/24)·ϱ(ι(γ₂^{−k}))·(Ψ̃(x) + ½M(x)) − ½M(x′)`, with the principal root, `ι(T^l) = T^{−l}` and `ι(γ₂^{−k}) = γ₂^{k}`; `γ₂ = (1 0; 2 1) = S·T^{−2}·S^{−1}`."
+    },
+    {
+     "name": "MockTheta.N19.n19_p306",
+     "part": "with M₁, M₀ the Mordell integrals of v24 Theorem 17",
+     "status": "proved",
+     "file": "lean/MockTheta/N19P306.lean",
+     "line": 94,
+     "scope": "**Lemma P306** (v233), (a)–(d), without hypotheses. (a) *The law.* For `x ∈ ℍ`: `Ψ̃(x) = (π/t)^{1/2}·𝒮·Φ̃(−1/x) − ½·M(x)`, with the principal root. (b) *The two periods.* `Ψ̃(x + l) = e(l/6)·ϱ(T^{−l})·Ψ̃(x)` and `Φ̃(y + 2k) = e(−k/24)·ϱ(T^{−2k})·Φ̃(y)`. (c) There is `C₀` with `|M₁(x)|, |M₀(x)| ≤ C₀` for all `x ∈ ℍ`. (d) *The moves.* For `x ∈ ℍ` and integers `l`, `k`, with `x′ = γ₂^{−k}·x = x/(1 − 2kx)`: (T) `Ψ̃(x + l) = e(l/6)·ϱ(ι(T^l))·Ψ̃(x)`, (E) `Ψ̃(x′) = (1 − 2kx)^{1/2}·e(−k/24)·ϱ(ι(γ₂^{−k}))·(Ψ̃(x) + ½M(x)) − ½M(x′)`, with the principal root, `ι(T^l) = T^{−l}` and `ι(γ₂^{−k}) = γ₂^{k}`; `γ₂ = (1 0; 2 1) = S·T^{−2}·S^{−1}`."
     }
    ],
    "parts_stated": [

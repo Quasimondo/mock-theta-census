@@ -117,6 +117,10 @@ public import QSeries.AppellLerch.ThetaLog
 public import QSeries.AppellLerch.EllipticPoles
 public import QSeries.AppellLerch.EulerSum
 public import QSeries.AppellLerch.JacobiQuartic
+public import QSeries.AppellLerch.QuasiPeriodic
+public import QSeries.AppellLerch.Mordell
+public import QSeries.AppellLerch.MordellInt
+public import QSeries.AppellLerch.ThetaCube
 
 /-!
 # QSeries

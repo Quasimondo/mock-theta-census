@@ -19,9 +19,9 @@ With `q = e(x)`, `t = −2πix` (`n16_t`), `y = −1/x`, `p = e(y/2)` and
   half-plane (`QSeries.Analytic.norm_mordellInt_le`: the turned ray and the lower bound of the
   kernel). Both without hypotheses.
 * `n16_p306`: the whole lemma, given the laws of Theorems 16, 17 of v24 for `ψ₁`, `ψ₀`
-  (`n16_Hyp1617`, a hypothesis: the transformation laws of the fifth-order functions with
-  Mordell integrals are not formalised): (a) `Ψ̃(x) = (π/t)^{1/2}𝒮Φ̃(−1/x) − ½M(x)`, and (d) the
-  moves (T), (E).
+  (`n16_Hyp1617`, a hypothesis here; it is proved as `MockTheta.N19.n19_hyp1617`, and
+  the lemma without it is `MockTheta.N19.n19_p306`):
+  (a) `Ψ̃(x) = (π/t)^{1/2}𝒮Φ̃(−1/x) − ½M(x)`, and (d) the moves (T), (E).
 * `n16_hyp_iff`: by the exact `S`-law of the bilateral vector (Lemma P315 (a) of v236,
   `N11.n11_p315_a`) the hypothesis is equivalent to the two laws of Theorem 16 for `f₁`, `f₀`
   (`n16_Hyp1617f`): of the four laws of Theorem 16, two imply the other two.

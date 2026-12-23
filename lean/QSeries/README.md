@@ -452,6 +452,21 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   `j(−r; r²)⁴ − j(r; r²)⁴ = 16r(r²; r²)∞⁴(−r²; r²)∞⁸` (`jTheta_quartic`) and
   `(−r; r²)∞⁸ − (r; r²)∞⁸ = 16r(−r²; r²)∞⁸` (`qPochhammerInf_quartic`), from the two evaluations
   of `m(1, r², −r) − m(1, r², r)`.
+- `QuasiPeriodic.lean`: an entire `F` with `F(z + 1) = F(z)` and `F(z + ω) = e^{2πi(z + c)}F(z)`,
+  `Im ω > 0`, is zero (`eq_zero_of_quasi_periodic`; multiplication by a theta function and
+  Liouville's theorem): the uniqueness step of Zwegers' proofs.
+- `Mordell.lean`: the Mordell integral `mordellH z τ = h(z; τ) = ∫_ℝ e^{πiτx² − 2πzx}/cosh(πx) dx`
+  (`Im τ > 0`): `h(z) + h(z + 1) = 2(−iτ)^{−1/2}e^{πi(z + ½)²/τ}` (`mordellH_add_one`),
+  `h(z) + e^{−2πiz − πiτ}h(z + τ) = 2e^{−πiz − πiτ/4}` (`mordellH_add_tau`, by residues),
+  `h(−z) = h(z)`, `h` is entire in `z`, and `h(z/τ; −1/τ) = (−iτ)^{1/2}e^{−πiz²/τ}h(z; τ)`
+  (`mordellH_inv`); the normalisation `mordellM` with `𝔐(z + τ) = e^{2πi(z + τ/2)}(𝔐(z) − 1)`
+  (`mordellM_add_tau`, `mordellM_add_one`).
+- `MordellInt.lean`: the integrals `L_a(α)` of `Analytic/MordellBound.lean` are
+  `(π/(3α))·[h((2a + 1)/6; τ) + h((2a − 1)/6; τ)]`, `τ = 2πi/(3α)`, for `|a| ≤ 1`, `Re α > 0`
+  (`mordellInt_eq_mordellH`).
+- `ThetaCube.lean`: `(a; q)∞ = (a; q³)∞(aq; q³)∞(aq²; q³)∞`, `j(q; q³) = j(q²; q³) = (q; q)∞`
+  (`jTheta_cube_self`, `jTheta_cube_sq`; Euler's pentagonal number theorem), and Mathlib's
+  `jacobiTheta₂ z τ = j(−e^{2πiz}e^{πiτ}; e^{2πiτ})` (`jacobiTheta₂_eq_jTheta`).
 
 ## Licence
 

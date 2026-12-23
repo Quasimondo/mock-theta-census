@@ -617,3 +617,12 @@ public import MockTheta.N18T47
 public import MockTheta.N18P19
 public import MockTheta.N18T66
 public import MockTheta.N18T80
+public import MockTheta.N19IndefA
+public import MockTheta.N19Indef
+public import MockTheta.N19HeckeBailey
+public import MockTheta.N19Hecke
+public import MockTheta.N19Cone
+public import MockTheta.N19Line
+public import MockTheta.N19Core
+public import MockTheta.N19Law
+public import MockTheta.N19P306
