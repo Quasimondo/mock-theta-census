@@ -5237,11 +5237,29 @@
    ]
   },
   {
+   "id": "Lemma P169",
+   "v": 175,
+   "kind": "Lemma",
+   "label": "P169",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP169",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R175T.lean",
+     "line": 574,
+     "scope": "**Lemma P169** (v175): (a) `T₀(k) = (−1)^{k/2}p^{k²/4}` for even `k` and `0` for odd `k`; `T_s(k) = T_{s−1}(k − 1) − p^{k−1}·T_{s−1}(k − 2)`; `T_s(s − k) = T_s(k)`. (b) If `p` is a primitive `N`-th root of unity, `N` even: `T_s(k + N) = T_s(k)` and `Σ_{k mod N} T_s(k) = g(p)·H_s(p)`, `g(p) = Σ_{l=0}^{N/2−1} (−1)^l p^{l²}`, `H_s(p) = Σ_a [s choose a]_p`. (c) For such `p` and `4 ∣ N`: `T_{N−1}(N/2) = T_{N−1}(N/2 − 1) = 0`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 172",
    "v": 175,
    "kind": "Theorem",
    "label": "172",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and c": "proved"
    },
@@ -5253,6 +5271,32 @@
      "file": "lean/MockTheta/R175.lean",
      "line": 85,
      "scope": "**Theorem 172** (v175), parts (a) and (c), for the class of d1151: (a) for every integer `k`, `𝔉(−2k, 2k) + q^{1+k}·𝔉(−2k − 4, 2k + 4) = 2Φ(−2k) + 2q^{1+k}·Φ(2k + 4)`; (c) for every integer `i`, `𝔉(2i, 2i + 4) = (q^{1+i} − 1)·𝔉(2i + 2, 2i + 4) + 2Φ(2i + 4)`, and `𝔉(2, 2) = q²(q³ − 1)(q² − 1)·𝔉(4, 6) − (1 + q³)·𝔉(2, 4) + 2Φ(2) + 2q³Φ(4) + 2q⁵Φ(6)`."
+    },
+    {
+     "name": "MockTheta.RK.theorem172",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R175T.lean",
+     "line": 599,
+     "scope": "**Theorem 172** (v175), for the class of d1151, `𝔉 = rk_G`, `Φ = rk_P`: (a) for every integer `k`, `𝔉(−2k, 2k) + q^{1+k}·𝔉(−2k − 4, 2k + 4) = 2Φ(−2k) + 2q^{1+k}·Φ(2k + 4)`; (b) for integers `i, j` with `s = −(i + j) ≥ 0`, `𝔉(2i, 2j) = (−1)^s·T_s(−i; 1/q)·𝔉(0, 0)` plus an element of `𝒮`; (c) for every integer `i`, `𝔉(2i, 2i + 4) = (q^{1+i} − 1)·𝔉(2i + 2, 2i + 4) + 2Φ(2i + 4)`, and `𝔉(2, 2) = q²(q³ − 1)(q² − 1)·𝔉(4, 6) − (1 + q³)·𝔉(2, 4) + 2Φ(2) + 2q³Φ(4) + 2q⁵Φ(6)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P176",
+   "v": 182,
+   "kind": "Lemma",
+   "label": "P176",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP176",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R182.lean",
+     "line": 402,
+     "scope": "**Lemma P176** (v182), relations in the class of d1152, `𝔊(d, e) = Σ_{m,n≥0} q^{m²−mn+n²+(dm+en)/2}(−q)_m(−q)_n`, `Ψ(e) = Σ_n q^{n²+en/2}(−q)_n`: (a) `𝔊(d, e) = Ψ(e) + q^{1+d/2}·𝔊(d + 4, e − 2) + q^{2+d/2}·𝔊(d + 6, e − 2)`; (b) `𝔊(d, e) = Ψ(d) + Ψ(e) − 1 + q^{1+(d+e)/2}·(𝔊(d+2, e+2) + q𝔊(d+4, e+2) + q𝔊(d+2, e+4) + q²𝔊(d+4, e+4))`, and `d1152 = q·d1244 + 2q²·d1269 + q³·d1329 + 2Ψ(0) − 1`; (c) `Ψ(e) = 1 + q^{1+e/2}Ψ(e + 4) + q^{2+e/2}Ψ(e + 6)`; (d) `𝔊(0, 0) = S₀ + 2Σ_{d≥1} q^{d²}S_d`, `A_{d+1}(j) = A_d(j + 1) + q^{d+1}A_d(j + 2)`, `A_d(j) = (−q)_d + q^{1+d+j}(A_d(j + 2) + (q + q^{d+1})A_d(j + 3) + q^{d+2}A_d(j + 4))`, and every `A_d(j)` (so every `S_d = A_d(0)`) is a combination of `1, A₀(0), …, A₀(3)` with coefficients in `ℚ(q)`."
     }
    ]
   },
@@ -5263,6 +5307,7 @@
    "label": "P181",
    "status": "partial",
    "parts": {
+    "identity for v(z) ≤ 1 and z = q^{−n}, not every complex z": "proved",
     "the series identity": "proved"
    },
    "decls": [
@@ -5271,8 +5316,16 @@
      "part": "the series identity",
      "status": "proved",
      "file": "lean/MockTheta/R185.lean",
-     "line": 193,
+     "line": 195,
      "scope": "**Lemma P181** (v185), the series identity: `Σ_{m≥0} (−z)^m q^{m(m+1)/2}/(−q; q)_m = 1 − z·Σ_{j≥0} (−1)^j q^{j+1}(−zq; q)_j`."
+    },
+    {
+     "name": "MockTheta.RK.lemmaP181_whole",
+     "part": "identity for v(z) ≤ 1 and z = q^{−n}, not every complex z",
+     "status": "proved",
+     "file": "lean/MockTheta/R185D.lean",
+     "line": 168,
+     "scope": "**Lemma P181** (v185), whole: (a) `Σ_{m≥0} (−z)^m q^{m(m+1)/2}/(−q; q)_m = 1 − z·Σ_{j≥0} (−1)^j q^{j+1}(−zq; q)_j`; (b) `d437 = E(q) − U(q)·V₀(q)` with `U = Σ_{j≥0} (−1)^j q^{j+1}(−q; q)_j`, `V₀ = 1 + 2Σ_{n≥1} (−1)^n q^{n²}/(1 + q^n)` and `E = Σ_{n≥0} (q^{(3n²−n)/2}/(−q; q)_n)·(1 − Σ_{j<n} (−1)^j q^{j+1−n}(−q^{1−n}; q)_j)`."
     }
    ],
    "parts_stated": [
@@ -5321,7 +5374,7 @@
    "v": 187,
    "kind": "Lemma",
    "label": "P183",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and b, first claim of c": "proved"
    },
@@ -5333,6 +5386,14 @@
      "file": "lean/MockTheta/R187.lean",
      "line": 315,
      "scope": "**Lemma P183** (v187), parts (a) and (b), and the first statement of (c): continue `a_m` and `V_e^{(m)}` to all integers `m` by `a_m(1 + q^m) = −a_{m−1}q^m` and `V_e^{(m)} − V_e^{(m−1)} = 2c_m(e)`, `c_n(e) = (−1)^n q^{n² + (e+1)n/2}/(1 + q^n)`. (a) For `i ≥ 0`: `a_{−1−i} = −2(−1)^i(−q)_i` and `V_e^{(−1−i)} = 1 − V_{−e}^{(i)}`. (b) At a primitive root `ζ` of odd order `N`: `a_{m+N} = −a_m/2` and `V_e^{(m+N)} − V_e° = −(V_e^{(m)} − V_e°)` for all integers `m`, `(−ζ; ζ)_{N−1} = 1` and `V_e° + V_{−e}° = 1`. (c) At a primitive root of even order `N = 2M`: `a_m = 0` for `m < −M`."
+    },
+    {
+     "name": "MockTheta.RK.lemmaP183",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R187C.lean",
+     "line": 156,
+     "scope": "**Lemma P183** (v187), whole: parts (a) and (b) and the first claim of (c) as in `lemmaP183_ab` (over any field `F`), and the rest of (c) over `ℂ`: at a primitive root `ζ` of even order `N = 2M`, `|(−ζ; ζ)_{M−1}|² = M`, and for `ζ = e(−1/N)`, `(−ζ; ζ)_{M−1} = M^{1/2}·e(−(M−1)/8)`."
     }
    ]
   },
