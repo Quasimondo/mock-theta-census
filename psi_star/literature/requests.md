@@ -78,6 +78,8 @@ which then reranks), so that what one run lost the other may supply; the header 
 
 ## Hexagon (second source, from 18 Dec 2026)
 
+**Standard step of every search request (Mario, 23 Dec 2026):** a search request is not answered until it has also been run on Hexagon, whether or not it has `hexagon:` lines. Run `python3 tools/hexagon_sweep.py --abstracts --json tmp/<file>.json --phrase … --phrase …` (all dates; no `--since`). Use the request's keywords, cut into short literal phrases, plus a few phrases naming its subject. Triage every hit by title and read the abstracts near the question. Write the result to `psi_star/literature/hexagon-<date>-<request>.md` and give it as a separate line of the answer. First done for S6 and S7.
+
 Hexagon (https://hexagonmath.org, beta; identifiers `hexagon:YYMM.NNNNN`, which look like
 arXiv ids but are not) is a repository of unrefereed mathematics, much of it written with AI;
 Semantic Scholar does not index it. Requests in `docs/search-requests.md` may add lines
