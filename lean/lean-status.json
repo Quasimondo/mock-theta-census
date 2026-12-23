@@ -5224,18 +5224,26 @@
    "v": 163,
    "kind": "Lemma",
    "label": "P158",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "i and ii, not iii": "proved"
+    "i and ii": "proved"
    },
    "decls": [
     {
      "name": "MockTheta.RK.lemmaP158",
-     "part": "i and ii, not iii",
+     "part": "i and ii",
      "status": "proved",
      "file": "lean/MockTheta/R163.lean",
      "line": 86,
      "scope": "**Lemma P158** (v163), (i) and (ii): (i) `σ_r := Φ_{1,+}(2r − 1) = (−1)^{r−1}(σ − 2Q_{r−1})/(q; q)_{r−1}` for `r ≥ 1`; (ii) `π_k := Φ_{1,−}(2k − 1)`, `k ∈ ℤ`, satisfies `π_{k−1} = 2 − (1 + q^{k−1})·π_k`."
+    },
+    {
+     "name": "MockTheta.RK.lemmaP158_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R163F.lean",
+     "line": 50,
+     "scope": "**Lemma P158** (v163), whole: (i) `σ_r := Φ_{1,+}(2r − 1) = (−1)^{r−1}(σ − 2Q_{r−1})/(q; q)_{r−1}` for `r ≥ 1`; (ii) `π_k := Φ_{1,−}(2k − 1)`, `k ∈ ℤ`, satisfies `π_{k−1} = 2 − (1 + q^{k−1})·π_k`; (iii) (Rogers) `π = Σ_{k≥0} q^{k(3k+1)/2}(1 − q^{2k+1})`."
     }
    ]
   },
