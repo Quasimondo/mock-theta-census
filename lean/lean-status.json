@@ -8665,7 +8665,7 @@
    "v": 208,
    "kind": "Corollary",
    "label": "71",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "G₀ over the domain of P236 (i)": "proved",
     "G₁ over the domain of P236 (ii)": "proved",
@@ -8695,6 +8695,14 @@
      "file": "lean/MockTheta/Theorem218.lean",
      "line": 1710,
      "scope": "**Corollary 71 (`G₁`), over the domain of Lemma P236 (ii)**: `−G₁ = Σ_γ x^{(N(γ)+1)/5}`, the sum over `γ = (c + b√5)/2` with `N(γ) > 0`, `c ≥ 1`, `−c/5 ≤ b < c/5` and `N(γ) ≡ 4 (5)`."
+    },
+    {
+     "name": "MockTheta.Z5.corollary71",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z5C71.lean",
+     "line": 440,
+     "scope": "**Corollary 71**: with the nonzero ideals `𝔞` of `O_K = ℤ[φ]`, `K = ℚ(√5)`, `r(m) = Σ_{d∣m} χ₅(d)` (`rD`, `r(0) = 0`):"
     }
    ]
   },
@@ -9669,7 +9677,7 @@
    "v": 213,
    "kind": "Lemma",
    "label": "P252",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "b, the case A = ½, B = ¼": "proved"
    },
@@ -9681,11 +9689,15 @@
      "file": "lean/MockTheta/LemmaP252f.lean",
      "line": 347,
      "scope": "**Lemma P252 (b)** for `A = ½`, `B = ¼`: for `0 < w₀ < 1`, `s = w₀e^L` and `y = (1 − w₀)/w₀`, `g_s(h/2) = e^{Ψ*/h}·K·(Σ_{j<J} a_j(½, ¼; y)h^j + O(h^J))` as `h → 0+`."
+    },
+    {
+     "name": "MockTheta.Z5.lemmaP252",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z5P252.lean",
+     "line": 124,
+     "scope": "**Lemma P252** (v213): (a) for every real `A`, `B`, `s > 0`, `h > 0` and `m ≥ 0`, `s^m·Q^{Am²/2 + Bm}/(Q; Q)_m ≤ exp(Ψ(hm)/h − B·hm)`, `Q = e^{−h}`; (b) for `s > 0`, `A ≥ 0` (`s < 1` if `A = 0`) and real `B` the equation `1 − X = sX^A` has exactly one root `X ∈ (0, 1)`, and with `μ* = −log X`, `y = X/(1 − X)`, for every `J`, as `h → 0+`, `F_s(e^{−h}) = e^{Ψ(μ*)/h}·X^B(X + A(1 − X))^{−1/2}·(Σ_{j<J} a_j(A, B; y)h^j + O(h^J))`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
