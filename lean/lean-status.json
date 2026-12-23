@@ -1772,6 +1772,26 @@
    ]
   },
   {
+   "id": "Theorem 125",
+   "v": 125,
+   "kind": "Theorem",
+   "label": "125",
+   "status": "partial",
+   "parts": {
+    "F₁, ℓ = 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.K125.theorem125_F1_one",
+     "part": "F₁, ℓ = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/K125T125.lean",
+     "line": 628,
+     "scope": "**Theorem 125 (F₁, ℓ = 1)** (v125): `R_{3,1} = ⟨Z₁(r)·𝔘(r)⟩ − ζ₁·𝔘°`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P104",
    "v": 128,
    "kind": "Lemma",
@@ -4035,6 +4055,124 @@
     "b",
     "c",
     "d"
+   ]
+  },
+  {
+   "id": "Lemma P131",
+   "v": 150,
+   "kind": "Lemma",
+   "label": "P131",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "ii, U_j Ξ_ε": "proved",
+    "ii, Ξ_ε": "proved",
+    "iii": "proved",
+    "iii, 𝔲₊": "proved",
+    "iii, 𝔲₋": "proved",
+    "iii, 𝔳₊": "proved",
+    "iii, 𝔳₋": "proved",
+    "iii, 𝔴₊": "proved",
+    "iii, 𝔴₋": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.K150.lemmaP131_ii_Ξ",
+     "part": "ii, Ξ_ε",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 82,
+     "scope": "**Lemma P131 (ii, Ξ_ε)** (v150): `CT[Θ·E·z^N·Ξ_ε] = T_ε(N) − T_ε(N − 2)`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_ii_U",
+     "part": "ii, U_j Ξ_ε",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 97,
+     "scope": "**Lemma P131 (ii, U_j Ξ_ε)** (v150): `CT[Θ·E·z^N·U_j·Ξ_ε] = T_ε(N + j) − T_ε(N − j − 2)`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 119,
+     "scope": "**Lemma P131 (ii)** (v150): both identities."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 302,
+     "scope": "**Lemma P131 (i)** (v150): for every `j ≥ 0`, `Σ_{κ≥0} Q^{κ²/4 − jκ/2}·H_κ(z)/(Q)_κ = Q^{−j²/4}·H_j(z)·Ξ(z)/(Q)∞`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_iii_uP",
+     "part": "iii, 𝔲₊",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 413,
+     "scope": "**Lemma P131 (iii, 𝔲₊)** (v150): `(Q)∞·𝔲₊ = −½·Γ_{0,0}`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_iii_uM",
+     "part": "iii, 𝔲₋",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 431,
+     "scope": "**Lemma P131 (iii, 𝔲₋)** (v150): `(Q)∞·𝔲₋ = −½·Q^{1/4}Γ_{0,1}`, i.e. `−½·s·(Q^{−1/4}Γ_{0,1})`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_iii_wP",
+     "part": "iii, 𝔴₊",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 451,
+     "scope": "**Lemma P131 (iii, 𝔴₊)** (v150): `(Q)∞·𝔴₊ = −½·Q^{−1/4}Γ_{1,1}`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_iii_wM",
+     "part": "iii, 𝔴₋",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 469,
+     "scope": "**Lemma P131 (iii, 𝔴₋)** (v150): `(Q)∞·𝔴₋ = −½·Q^{1/2}Γ_{1,0}`, `Q^{1/2} = s`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_iii_vM",
+     "part": "iii, 𝔳₋",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 490,
+     "scope": "**Lemma P131 (iii, 𝔳₋)** (v150): `(Q)∞·𝔳₋ = −½·Q^{5/4}Γ_{2,1}`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_iii_vP",
+     "part": "iii, 𝔳₊",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 521,
+     "scope": "**Lemma P131 (iii, 𝔳₊)** (v150): `(Q)∞·𝔳₊ = −½·Q·Γ_{2,0}`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 566,
+     "scope": "**Lemma P131 (iii)** (v150): `(Q)∞·(𝔲₊, 𝔲₋, 𝔴₊, 𝔴₋, 𝔳₊, 𝔳₋) = −½·(Γ_{0,0}, Q^{1/4}Γ_{0,1}, Q^{−1/4}Γ_{1,1}, Q^{1/2}Γ_{1,0}, Q·Γ_{2,0}, Q^{5/4}Γ_{2,1})`."
+    },
+    {
+     "name": "MockTheta.K150.lemmaP131",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K150P131.lean",
+     "line": 583,
+     "scope": "**Lemma P131** (v150): (i), (ii) and (iii)."
+    }
    ]
   },
   {
