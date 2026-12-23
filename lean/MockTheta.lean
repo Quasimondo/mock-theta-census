@@ -444,3 +444,8 @@ public import MockTheta.Z3T267
 public import MockTheta.Z3M97
 public import MockTheta.M2Cor8Modular
 public import MockTheta.T5078d
+public import MockTheta.Z4P226
+public import MockTheta.Z4C75
+public import MockTheta.Z4P336
+public import MockTheta.Z4P208
+public import MockTheta.Z4P246

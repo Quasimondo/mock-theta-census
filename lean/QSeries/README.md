@@ -119,6 +119,9 @@ RogersRamanujan, never `MockTheta`.
 - `WeightFiltration.lean`: weight filtrations `wI a b V` of `A[X][X]` (spanned by the monomials
   `C (X^j) * X^i` with `a·j + b·i ≥ V`), closed under products, substitution, derivatives and
   second-order Taylor expansion, with the matrix predicate `MI` for "every entry in the ideal".
+- `QHermiteConnection.lean`: the q-binomial theorem as a `HasSum`, and the connection formula
+  `(βtζ)∞(βt/ζ)∞/((tζ)∞(t/ζ)∞) = Σ_N t^N Σ_{κ+2k=N} (H_κ(ζ)/(Q)_κ)(−β)ᵏQ^{C(k,2)}(β)_{κ+k}/(Q)_k`
+  for the continuous q-Hermite polynomials, in complete strongly non-archimedean rings.
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

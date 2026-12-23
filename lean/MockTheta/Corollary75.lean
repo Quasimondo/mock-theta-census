@@ -61,7 +61,7 @@ series `M` and `W` of the note (the coefficients `α_j`, `β_j`).
 Scope: the six statements of `theorem197`, `theorem198`, `theorem221` (with Lemmas P240, P241 (b)
 proved, `hyp240_uL`, `hyp241b_uL`) and `corollary73_a_final` to `corollary73_c_final`, with
 `M_J = MJnote` and `W_J = WJ betaN`. Theorems 222 to 225 of v211 and v212, also cited by the
-corollary, are not formalised, so their restatement is not either. -/
+corollary, are restated in the other parts; the whole is `Z4.corollary75_whole` (`Z4C75.lean`). -/
 theorem corollary75_b :
     (∀ J : ℕ, ∃ C N : ℝ, ∀ n : ℕ, N ≤ n →
       ‖(V189.OE n : ℂ) - Mstar Vcl n - (-1) ^ n * (WJ betaN J n : ℂ)‖ ≤

@@ -59,6 +59,7 @@ public import QSeries.Modular.EtaTransform
 public import QSeries.Analytic.Recurrence
 public import QSeries.Analytic.LaurentEvalInv
 public import QSeries.Modular.ThetaMixed
+public import QSeries.Identities.QHermiteConnection
 
 /-!
 # QSeries
