@@ -9221,6 +9221,33 @@
    ]
   },
   {
+   "id": "Corollary 99",
+   "v": 234,
+   "kind": "Corollary",
+   "label": "99",
+   "status": "partial",
+   "parts": {
+    "a, b, c and d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z2.corollary99_abcd",
+     "part": "a, b, c and d",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Cor99.lean",
+     "line": 375,
+     "scope": "**Corollary 99 (a)–(d)** (v234). `m` odd, `ζ = e^{2πih/m}`, `gcd(h, m) = 1`, `z = 1`, `w = 1/φ`, `y = φ^{−1/m}`, `A = A(h/m; 1) = W₀`, `𝔤 = 𝔤(y)`. (a) `|A|² = m w (w + S_m(1; ζ))/(y(1 + y))`, and `w(w + S_m) = 1, w², √5 w, 0` in the four cases `m ≡ ±1`; `m ≡ ±2`; `5 ∣ m, h ≡ ±1`; `5 ∣ m, h ≡ ±2 (mod 5)`. (b) `|𝔤|² = y(1 + y)/2`, so `|𝔤A| = (m/2)^{1/2}·(1, 1/φ, (√5/φ)^{1/2}, 0)` in these cases. (c) `A(h/m; 1) = 0` iff `5 ∣ m` and `h ≡ ±2`; `A(h/m; ζ) = W₁ = 0` iff `5 ∣ m` and `h ≡ ±1`; for `5 ∣ m` the matrix `N` is diagonal (`T_m = S_{m−1} = 0`). (d) For `5 ∤ m`: `V₁/V₀ = (1 + w − S_m)/T_m`, of absolute value `1/φ` for `m ≡ ±1` and `φ` for `m ≡ ±2 (mod 5)`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ]
+  },
+  {
    "id": "Lemma P308",
    "v": 234,
    "kind": "Lemma",
