@@ -1312,11 +1312,112 @@
    ]
   },
   {
+   "id": "Observation D1",
+   "v": 81,
+   "kind": "Observation",
+   "label": "D1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N20.n20_observationD1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N20T80.lean",
+     "line": 314,
+     "scope": "**Observation D1** (v81; the pair). On the lattice, `(g_ν(−1), g_ν(−1/R²)) = G + ε(ν)·V₊(R)`: the rigid component is that of `G` for every `ν`. And `ε(−1) + ε(R) = 0`, so `G = ½(g₋₁ + g_R)`; `ε(−R) = −s^h(R)/8`, so `g_{−R}` is the solution `W − ¼s^h`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 78",
+   "v": 81,
+   "kind": "Theorem",
+   "label": "78",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N20.n20_theorem78_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T78.lean",
+     "line": 202,
+     "scope": "**Theorem 78 (a)** (v81): the only solution of `(E_{B,s})` of the form `z⁻¹Σ_{n≥0} h_n z^{−n}` is `h_n = −B^{−n(n+1)/2}/(−s; B)_{n+1}`."
+    },
+    {
+     "name": "MockTheta.N20.n20_theorem78_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T78.lean",
+     "line": 355,
+     "scope": "**Theorem 78 (b)** (v81): `φ(ξ) := Σ_n h_n B^{n(n−1)/2} ξⁿ` (which converges for `|ξ| < |B|`) equals `−(1/(−s; B)∞)·Σ_{j≥0} B^{j(j+1)/2}sʲ/((B; B)_j(1 − ξB^{j−1}))`, and the second series converges for all `ξ ∉ B^{1−ℕ₀}`."
+    },
+    {
+     "name": "MockTheta.N20.n20_theorem78_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T78.lean",
+     "line": 608,
+     "scope": "**Theorem 78 (c)** (v81): for `ν ∉ B^ℤ` the series `H_ν(x) := Σ_{n∈ℤ} φ(νB^{−n})/θ₁(νB^{−n}/x)` converges for `x ≠ 0` (absolutely), and `g_ν(z) := z⁻¹H_ν(1/z)` satisfies `(E_{B,s})` for `z ≠ 0`, `θ₁(νz) ≠ 0`; `g_ν` is meromorphic on `ℂ ∖ {0}` (§0 item 1 of v81)."
+    },
+    {
+     "name": "MockTheta.N20.n20_theorem78",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N20T78.lean",
+     "line": 635,
+     "scope": "**Theorem 78** (v81). Let `0 < |B| < 1`, `−s ∉ B^{−ℕ₀}`, `θ₁(x) = Σ_n B^{n(n−1)/2}xⁿ` and `ν ∉ B^ℤ`. (a) The only solution of `(E_{B,s})` of the form `z⁻¹Σ_{n≥0} h_n z^{−n}` is `h_n = −B^{−n(n+1)/2}/(−s; B)_{n+1}`. (b) `φ(ξ) := Σ h_n B^{n(n−1)/2}ξⁿ = −(1/(−s; B)∞)·Σ_{j≥0} B^{j(j+1)/2}sʲ/((B; B)_j(1 − ξB^{j−1}))`. (c) `H_ν(x) := Σ_{n∈ℤ} φ(νB^{−n})/θ₁(νB^{−n}/x)` converges for `x ≠ 0`, `θ₁(ν/x) ≠ 0`, and `g_ν(z) := z⁻¹H_ν(1/z)` satisfies `(E_{B,s})`; it is meromorphic on `ℂ ∖ {0}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 79",
+   "v": 82,
+   "kind": "Theorem",
+   "label": "79",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N20.n20_theorem79_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T79.lean",
+     "line": 210,
+     "scope": "**Theorem 79 (b)** (v82): for all `z`, `g_ν(z) = −(1/(z·(−s; B)∞))·Σ_{j≥0} [B^{j(j+1)/2}sʲ/(B; B)_j]·m(−Bʲ/z, B, −νz)`."
+    },
+    {
+     "name": "MockTheta.N20.n20_theorem79_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T79a.lean",
+     "line": 181,
+     "scope": "**Theorem 79 (a)** (v82): for `ν ∉ B^ℤ` and `|B| < |z| < 1`, `Σ_n zⁿ·(−1)ⁿ(−s; B)∞·H_ν(−Bⁿ) = ν·(sB/z; B)∞·J_B³·j(−zν)·j(−z/ν)/(j(−z)·j(ν)²) = (sB/z; B)∞·j(−z)·[m(1, B, −z) − m(1, B, ν)]`; hence for `n ∈ ℤ` `g_ν(−B^{−n}) = −(−1)ⁿB^{n(n+1)/2}·[Ψ^{(s)}_n − m(1, B, ν)·ν^{(s)}_n]/(−s; B)∞`."
+    },
+    {
+     "name": "MockTheta.N20.n20_theorem79",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N20T79a.lean",
+     "line": 231,
+     "scope": "**Theorem 79** (v82; any `B`, `s`). For `ν ∉ B^ℤ`: (a) for `|B| < |z| < 1`, `Σ_n zⁿ·(−1)ⁿ(−s; B)∞·H_ν(−Bⁿ) = ν·(sB/z; B)∞·J_B³·j(−zν)·j(−z/ν)/(j(−z)·j(ν)²) = (sB/z; B)∞·j(−z)·[m(1, B, −z) − m(1, B, ν)]`, hence `g_ν(−B^{−n}) = −(−1)ⁿB^{n(n+1)/2}·[Ψ^{(s)}_n − m(1, B, ν)·ν^{(s)}_n]/(−s; B)∞` (`n ∈ ℤ`); (b) for all `z`: `g_ν(z) = −(1/(z·(−s; B)∞))·Σ_{j≥0} [B^{j(j+1)/2}sʲ/(B; B)_j]·m(−Bʲ/z, B, −νz)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 80",
    "v": 82,
    "kind": "Theorem",
    "label": "80",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the constant ε and its values, given Theorem 79 and I2": "proved"
    },
@@ -1328,7 +1429,66 @@
      "file": "lean/MockTheta/N18T80.lean",
      "line": 172,
      "scope": "**Theorem 80** (v82), the constant `ε(ν)` of the pair: `W − Δ = 2𝔪(t²)/Π² − ¼Π⁶J`; `ε(ν) = [m(1, t², ν) − 𝔪(t²)]/Π² + ⅛Π⁶J = ⅛Π⁶J − c_B·T_B(−ν)²/Π²`; `ε(−1) = ⅛Π⁶J = −ε(t)` and `ε(−t) = −s^h(t)/8`; and `𝐪₀/Π + m(1, t², ν)·V₊/Π² = G + ε(ν)·V₊` for `G = ½𝔱V₋ + ½WV₊`, given (I2)."
+    },
+    {
+     "name": "MockTheta.N20.n20_theorem80",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N20T80.lean",
+     "line": 277,
+     "scope": "**Theorem 80** (v82; Observation D1 of v81; no integrals). For the pair, `(g_ν(−1), g_ν(−1/R²)) = G + ε(ν)·V₊` with `ε(ν) = [m(1, R², ν) − 𝔪(R²)]/Π² + ⅛Π⁶J = ⅛Π⁶J − c_B·T_B(−ν)²/Π²`. So `ε(−1) = ⅛Π⁶J = −ε(R)` and `ε(−R) = −s^h(R)/8`: `G = ½(g₋₁ + g_R)`, and `g_{−R}` is the solution `W − ¼s^h`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P51",
+   "v": 83,
+   "kind": "Lemma",
+   "label": "P51",
+   "status": "partial",
+   "parts": {
+    "the identities i and ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N20.n20_lemmaP51",
+     "part": "the identities i and ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T90P51.lean",
+     "line": 293,
+     "scope": "**Lemma P51** (v83, classical). (i) For `z₀, z₁, xz₀, xz₁ ∉ q^ℤ`: `m(x, q, z₁) − m(x, q, z₀) = z₀·J³·j(z₁/z₀)·j(xz₀z₁)/(j(z₀)·j(z₁)·j(xz₀)·j(xz₁))` (`j = j(·; q)`, `J = (q; q)∞`). (ii) Hence, for directions `μ ≠ μ′` (mod `Q^ℤ`) and `ν ≠ ν′` (mod `B^ℤ`): `f_μ(z) − f_μ′(z) = e_Q(z)·n_Q(z)`, `e_Q(z) = μ′·J_Q³·j(μ/μ′)·j(−μμ′z)·j(−z)/(2(−Q; Q)∞·j(−μz)·j(−μ′z)·j(μ)·j(μ′))` (`j = j(·; Q)`), `g_ν(w) − g_ν′(w) = e_P(w)·n_P(w)`, `e_P(w) = ν′·J_B³·j(νν′·(−w))·j(ν/ν′)·j(−w)/(Π·j(−νw)·j(−ν′w)·j(ν)·j(ν′))` (`j = j(·; B)`), where `n_Q(z) = ρ(1/z)/j(−z; Q)`, `ρ(y) = Σ_j Q^{j²}yʲ/(Q; Q)_j`, `n_P(w) = ρ_R(1/w)/j(−w; B)`, `ρ_R(y) = Σ_j RʲB^{j²}yʲ/(B; B)_j`, `B = R²`, `Π = (−R; B)∞`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
+   "id": "Lemma P52",
+   "v": 84,
+   "kind": "Lemma",
+   "label": "P52",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N20.n20_lemmaP52_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T90c.lean",
+     "line": 376,
+     "scope": "**Lemma P52 (a)** (v84): for every base `B`, `m(1, B, ν) − m(1, B, ν′) = [S_B(ν′) − S_B(ν)]/J_B³`."
+    }
+   ],
+   "parts_stated": [
+    "b",
+    "a",
+    "c",
+    "d",
+    "e"
    ]
   },
   {
@@ -1378,6 +1538,24 @@
    ]
   },
   {
+   "id": "Lemma P61",
+   "v": 89,
+   "kind": "Lemma",
+   "label": "P61",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N20.n20_lemmaP61",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N20T79.lean",
+     "line": 70,
+     "scope": "**Lemma P61** (v89, neighbouring members): for `−s, −s/B ∉ B^{−ℕ₀}` and `ν ∉ B^ℤ`, `g^s_ν(z) = 1 + (1 + s/B)·(z/B)·g^{s/B}_ν(z/B)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P62",
    "v": 89,
    "kind": "Lemma",
@@ -1392,6 +1570,53 @@
      "file": "lean/MockTheta/V89P62.lean",
      "line": 38,
      "scope": "**Lemma P62** (v89): if `L₋₁u = 0` on an open set `U` with `U/B ⊆ U`, `u` holomorphic there, and `ℓ(z/B) = ℓ(z) + 1` on `U`, then `L₋₁[(z∂_z + ℓ)u] = (z/B²)·u(z/B²)` on `U`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 90",
+   "v": 89,
+   "kind": "Theorem",
+   "label": "90",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c, the identities; not the statements on the poles": "proved",
+    "d, the two formulas; not the statement on the poles": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N20.n20_theorem90_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T90.lean",
+     "line": 465,
+     "scope": "**Theorem 90 (a)** (v89): for every direction `μ ∉ B^ℤ`, `f^E_μ = R_μ/(1 + E) + (K₁ − c₁R_μ) + O(1 + E)` with `c₁ = Σ_{k≥1} Bᵏ/(1 − Bᵏ)`, and `L₋₁R_μ = 0`."
+    },
+    {
+     "name": "MockTheta.N20.n20_theorem90_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T90b.lean",
+     "line": 297,
+     "scope": "**Theorem 90 (b)** (v89): for every direction `μ ∉ B^ℤ`, `L₋₁𝒢̃_μ = 1` and `L₋₁𝒰_μ = 1`."
+    },
+    {
+     "name": "MockTheta.N20.n20_theorem90_c_identities",
+     "part": "c, the identities; not the statements on the poles",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T90d.lean",
+     "line": 37,
+     "scope": "**Theorem 90 (c)** (v89), the identities: `𝒢̃_μ = 𝒢̃_{1/μ}`, and `𝒢̃_μ − 𝒢̃_μ′ = [S_B(μ′) − S_B(μ)]·n/J`; so `𝒢^∘ = 𝒢̃_μ + S_B(μ)·n/J` does not depend on the direction."
+    },
+    {
+     "name": "MockTheta.N20.n20_theorem90_d_identities",
+     "part": "d, the two formulas; not the statement on the poles",
+     "status": "proved",
+     "file": "lean/MockTheta/N20T90d.lean",
+     "line": 60,
+     "scope": "**Theorem 90 (d)** (v89), the two formulas: `𝒰_μ = 𝒢̃_μ + [λ(−z) − λ(−μz) + λ(μ) − ½]·R_μ − μ∂_μR_μ`, with `μ∂_μR_μ = −μJ⁵·j(−μ²z)·j(−z)·n(z)/(j(−μz)²·j(μ)²)`."
     }
    ]
   },
