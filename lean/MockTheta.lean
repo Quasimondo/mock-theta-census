@@ -336,3 +336,6 @@ public import MockTheta.G3BoundaryAux
 public import MockTheta.G3Boundary
 public import MockTheta.G3BoundaryMain
 public import MockTheta.G3BoundaryLocal
+public import MockTheta.K150P132
+public import MockTheta.K150Bridge
+public import MockTheta.K131T126

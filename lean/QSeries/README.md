@@ -73,6 +73,10 @@ RogersRamanujan, never `MockTheta`.
   and its 2-dissection `(q²;q²)(−q;q²)² = (q⁸;q⁸)(−q⁴;q⁸)² + 2q(q⁸;q⁸)(−q⁸;q⁸)²` in a complete
   strong non-archimedean ring; `φ(q)² + φ(−q)² = 2φ(q²)²` in product form in `K⸨X⸩`; the split of
   a sum over `ℤ` into even and odd indices (`HasSum.int_even_odd`).
+- `Expand.lean`: the substitution `X ↦ X^N` on Laurent series, `expandL N : K⸨X⸩ →+* K⸨X⸩`
+  (`N ≥ 1`, any field `K`): its coefficients, `X ↦ X^N`, `C a ↦ C a`, injectivity, the valuation
+  `v(f(X^N)) = v(f)^N`, continuity for the `X`-adic topology, so it preserves `HasSum`/`tsum` and
+  `(a; q)_∞` (`q` topologically nilpotent); on power series it is Mathlib's `PowerSeries.expand`.
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
