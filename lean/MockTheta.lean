@@ -578,3 +578,7 @@ public import MockTheta.N11Growth
 public import MockTheta.N15P307
 public import MockTheta.N15P315
 public import MockTheta.N15T244
+public import MockTheta.N14AppellLerch
+public import MockTheta.N14P22
+public import MockTheta.N14T74a
+public import MockTheta.N14T74c

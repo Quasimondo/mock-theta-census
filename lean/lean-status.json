@@ -675,6 +675,42 @@
    ]
   },
   {
+   "id": "Lemma P17",
+   "v": 64,
+   "kind": "Lemma",
+   "label": "P17",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N14.n14_lemmaP17",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N14AppellLerch.lean",
+     "line": 110,
+     "scope": "**Lemma P17** (v64): the partial sums are Appell–Lerch values. For `Q = p²`: 1. `m(p^M, p, z) = (−1)^M p^{M(M−1)/2}·[m(1, p, z) − σ_M]` for `M ≥ 0`, `z ∉ p^ℤ`; 2. `m(p, Q, −1) = ½`; 3. `θ_j = 2(−1)^j p^{−j²}·m(p^{2j+1}, Q, −1)` for `j ≥ 0`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P22",
+   "v": 65,
+   "kind": "Lemma",
+   "label": "P22",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N14.n14_lemmaP22",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N14P22.lean",
+     "line": 54,
+     "scope": "**Lemma P22** (v65): for `ζ ∉ q^ℤ`, `m(1, q, ζ) = 𝔪(q) + [P(ζ; q) − P(−1; q)]/(q; q)∞³`; in particular `m(1, q, q^{1/2}) = 𝔪(q) − φ(q^{1/2})⁴/(4(q; q)∞³)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P36",
    "v": 72,
    "kind": "Lemma",
@@ -771,6 +807,24 @@
      "file": "lean/MockTheta/LemmaP39.lean",
      "line": 359,
      "scope": "**Lemma P39** (v73): `𝔨 = −(−Q;Q)∞·Λ`; hence `ν₀Ψ₁ − ν₁Ψ₀ = (−Q;Q)∞ − 2𝔨`, and `= 2Y` with `Y = −𝔨 + ½(−Q;Q)∞` (v72) when `2 ≠ 0`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P40",
+   "v": 73,
+   "kind": "Lemma",
+   "label": "P40",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N14.n14_lemmaP40",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N14AppellLerch.lean",
+     "line": 154,
+     "scope": "**Lemma P40** (v73): `m(−1, q, −z) = −m(−1, q, z)` for `z ∉ ±q^ℤ`."
     }
    ]
   },
@@ -997,6 +1051,61 @@
      "file": "lean/MockTheta/V76T73C.lean",
      "line": 468,
      "scope": "**Theorem 73** (v76), all three parts: for `q = t²`, (a) `Σ_I z^I t^{I²}𝔑_I = (q/z;q)∞·j(−tz; q)` for `z ≠ 0` and the closed form of `𝔑(t^{2I+1})`; (b) `Σ_I z^I t^{I²}Θ^{(I)} = (q/z;q)∞·K(z)` for `|q| < |z| < 1`; (c) the closed form `Θ^{(I)} = (φ·t^{−I²}/Π)·Σ_{m≥0} ε_{I−m}·t^{(I−m)(I−m−1)/2}/(t²;t²)_m` for all `I ∈ ℤ`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 74",
+   "v": 77,
+   "kind": "Theorem",
+   "label": "74",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N14.n14_theorem74_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N14AppellLerch.lean",
+     "line": 180,
+     "scope": "**Theorem 74 (b)** (v77): `m(1, q, −1) = 𝔪(q)`, where `𝔪(q) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4ψ(q))` is the Lambert series of v64, and `m(1, q, −z) = 𝔪(q) − [J₁³/(4ψ²)]·T(z)²` for `z ∉ −q^ℤ`."
+    },
+    {
+     "name": "MockTheta.N14.n14_theorem74_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N14T74a.lean",
+     "line": 294,
+     "scope": "**Theorem 74 (a)** (v77): for `|q| < |z| < 1`, `Σ_{i∈ℤ} zⁱq^{i(i−1)/2}Ψ_i = z(q/z; q)∞·Σ_{r∈ℤ} zʳq^{r(r+1)/2}/(1 + zqʳ) = E(z)·m(1, q, −z)`."
+    },
+    {
+     "name": "MockTheta.N14.n14_theorem74_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N14T74c.lean",
+     "line": 36,
+     "scope": "**Theorem 74 (c)** (v77): for `|q| < |z| < 1`, `T(z) = (2ψ/J₁³)·[½ + Σ_{k≥1} (−1)ᵏ(zᵏ + qᵏz^{−k})/(1 + qᵏ)]`."
+    },
+    {
+     "name": "MockTheta.N14.n14_theorem74_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N14T74c.lean",
+     "line": 271,
+     "scope": "**Theorem 74 (d)** (v77): `(q/z; q)∞·j(z; q) = Σ_{n∈ℤ} (−1)ⁿq^{n(n−1)/2}ρ_n zⁿ` for `z ≠ 0`, and `q^{i(i−1)/2}(Ψ_i − 𝔪ν_i) = −((−1)ⁱ/(2ψ))Λ_i` for all `i ∈ ℤ`."
+    },
+    {
+     "name": "MockTheta.N14.n14_theorem74",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N14T74c.lean",
+     "line": 318,
+     "scope": "**Theorem 74** (v77), parts (a)–(d)."
     }
    ]
   },

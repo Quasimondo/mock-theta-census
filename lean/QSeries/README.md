@@ -126,114 +126,9 @@ RogersRamanujan, never `MockTheta`.
 - `QHermiteConnection.lean`: the q-binomial theorem as a `HasSum`, and the connection formula
   `(βtζ)∞(βt/ζ)∞/((tζ)∞(t/ζ)∞) = Σ_N t^N Σ_{κ+2k=N} (H_κ(ζ)/(Q)_κ)(−β)ᵏQ^{C(k,2)}(β)_{κ+k}/(Q)_k`
   for the continuous q-Hermite polynomials, in complete strongly non-archimedean rings.
-- `Hankel.lean`: for `g` holomorphic on `ℂ∖{0}`, the integral over a Hankel contour (two
-  horizontal rays from `−∞` joined by a C¹ path in the slit plane) equals `∮_{|z|=1} g`
-  (`hankel_eq_circleIntegral`, via a primitive of `g(e^w)e^w`); circle integrals of absolutely
-  convergent Laurent-type sums pick out the `z^{−1}` coefficients.
-- `MidpointCauchy.lean`: `|f″| ≤ 4M/r²` by Cauchy's estimate twice, the midpoint rule
-  `|∫_{c−½}^{c+½} f − f(c)| ≤ M/r²` for holomorphic `f`, and elementary sum/exponential bounds.
-- `HankelPath.lean`: the fundamental theorem along paths in the slit plane that are
-  differentiable off a countable set (so piecewise C¹), and a lemma excluding `|g(γ)| ≥ δ` at the
-  ends of an infinite path with integrable `g(γ)γ′`; used for Hankel contours in general.
-- `QuadCauchy.lean`: Cauchy's theorem on quadrilaterals and parallelograms (divergence theorem),
-  the residue theorem on a parallelogram for simple zeros of the denominator
-  (`pgramInt_div_eq_sum_residues`), and moving rays by translation and rotation.
-- `QPochhammerLower.lean`: lower bounds for `‖(v; q)_∞‖` away from its zeros over any complete
-  normed field (`norm_qPochhammerInf_ge`), and the derivative of `(z; q)_∞` at `0`.
-- `RectSum.lean`: sums of holomorphic functions as shifted contour integrals with the kernel
-  `(e^{2πix} − 1)⁻¹` on rectangles, plus error terms (`sum_eq_shifted_contour`).
-- `HankelLift.lean`: continuous logarithms along paths in `ℂ∖{0}` (`exists_continuous_log`, via
-  the covering map `exp`), and path integrals of `g` through a primitive of `g(e^w)e^w` along such
-  a logarithm; Hankel contours that cross the negative real axis.
-- `CycloCheck.lean`: kernel-checked identities in ℤ[ζ₁₄₀] through integer polynomial arithmetic
-  modulo Φ₁₄₀ (`cyPev_phi140`), with 2cos(πn/70) and √5 written in powers of ζ₁₄₀.
-- `ThetaSign.lean`: the signed theta series Σ(−1)^s e^{πiz(Ns+a)²/(2N)}, its S-transformation
-  (Poisson summation), the cosine form, and η(−1/t) = (−it)^{1/2}η(t).
-- `LaurentEvalExpand.lean`: evaluation commutes with the substitution X ↦ X^N
-  (`LEv.expandL_iff`: `LEv (expandL N f) s v B ↔ LEv f (s ^ N) v B`).
-- `OneSubExp.lean`: `|1 − e^ξ| ≥ e⁻¹·min(1, |ξ − 2πik|)` for a suitable `k ∈ ℤ`, i.e. a lower
-  bound by the distance of `ξ` to `2πiℤ`.
-- `SqEval.lean`: `SqEv f Q v` for a power series `f` in `s = Q^{1/2}`: the odd coefficients
-  vanish and `Σ_k [s^{2k}]f·Q^k = v`, the value of `f` as a series in `Q = s²` (no square root
-  chosen); closed under sums, differences, scalars and the multiplication by `s^{2j}`, holds for
-  polynomials in `s²` (`SqEv.eval₂`), unique values, and the evaluation at `s` (`SqEv.hasSum_sq`).
-- `UniformBound.lean`: uniform convergence on a set from an error bound `‖F i x − f x‖ ≤ E i`,
-  `E → 0` (`tendstoUniformlyOn_of_norm_sub_le`); `e^{−z} ≤ 2/z²` for `z > 0`.
-- `LaplaceQuad.lean`: Laplace's method for an amplitude vanishing to second order at the
-  saddle: if `‖Ψ(v) + (β/2)v²‖ ≤ C₃|v|³` on `|v| ≤ δ` (`C₃δ ≤ β/4`) and
-  `‖Q(v) − (av² + bτ)‖ ≤ C_R(|v|³ + τ|v| + τ²)` with `0 ≤ τ ≤ T ≤ 1`, then
-  `∫_{−δ}^{δ} e^{Ψ(v)/T} Q(v) dv = (2πT/β)^{1/2}(aT/β + bτ) + O(T²)`, the constant depending only
-  on `β, δ, C₃, C_R, a, b` (`laplace_quad`); `∫ x² e^{−bx²} dx = √(π/b)/(2b)`.
-- `OddRootRadial.lean`: series with block ratio (`f(n+m) = c·f(n)`, `‖c‖ < 1`: absolutely
-  convergent, sum `(Σ_{n<m} f n)/(1 − c)`); `Π_{l<m}(1 + xη^l) = 1 + x^m` and
-  `‖1 + yw‖ ≥ c > 0` at roots of unity of odd order; `oddRoot_radial`: for `ζ` primitive of odd
-  order `m`, `a ≤ 2` coprime to `m`, `G(ρ) = Σ_n d_n ρ^{e_n}/Π_{j<n+s}(1 + (ρζ)^{aj+b})`
-  (`‖d_n‖ ≤ 1`, `n² ≤ e_n ≤ E(n+1)²`) converges absolutely on `ρ₀ ≤ ρ ≤ 1` with
-  `‖G(ρ) − G(1)‖ ≤ C(1 − ρ)` (block domination `ρ^{n²}/|P_{n+s}(ρ)| ≤ D(4/7)^{⌊n/m⌋}` and the
-  mean value inequality per term).
-- `ThetaOddRoot.lean`: `θ₄(q) = Σ_{k∈ℤ} (−1)^k q^{k²}` at `q = ζe^{−t}`, `ζ = e^{2πih/m}`, `m` odd:
-  `|θ₄| ≤ C t^{−1/2} e^{−π²/(4m²t)}` for `0 < t ≤ 1` (`norm_theta4_odd_root_le`), by residue
-  classes mod `m` and Poisson summation of `Σ_j (−1)^j e^{−t(r+Mj)²}` (`norm_tsum_alt_gauss_le`);
-  the one- and two-sided series agree (`theta4_nat_eq_tsum_int`).
-- `RogersRamanujanEval.lean`: the Rogers–Ramanujan sums in a complete normed field in Bailey
-  form, `G(Q) = (Q; Q)∞⁻¹ Σ_r Q^{r²} αt₁ Q r`, `H(Q) = (1 − Q)(Q; Q)∞⁻¹ Σ_r Q^{r+r²} αt₂ Q r`
-  (`hasSum_rr_first_bailey`, `hasSum_rr_second_bailey`), hence
-  `|G(Q)| ≤ 2/((1 − ‖Q‖)|(Q; Q)∞|)`, `|H(Q)| ≤ 2/((1 − ‖Q‖)²|(Q; Q)∞|)`.
-- `RootOfUnityLower.lean`: `‖(Q; Q)∞‖ ≥ exp(−π²/(6m²t) + C_m log(1 − e^{−t}))` for `Q = ζe^{−t}`,
-  `ζ` a primitive `m`-th root of unity (`norm_qPochhammerInf_self_ge`), the counterpart of
-  `log_norm_qPochhammerInf_le`.
-- `EulerSwap.lean`: in a complete normed field, `‖p‖, ‖r‖, ‖x‖ < 1`, `‖t‖ ≤ 1`, the interchange
-  of Euler's two expansions `Σ_i xⁱ(ytⁱ; r)_∞/(p; p)_i = Σ_k (−1)ᵏr^{k(k−1)/2}yᵏ/((r; r)_k
-  (xtᵏ; p)_∞)` (`exists_hasSum_euler_swap`; the rearrangement behind Watson's relations for the
-  fifth-order mock theta functions); `(a; q)_∞ = (a; q²)_∞(aq; q²)_∞`,
-  `(a; q)_∞(−a; q)_∞ = (a²; q²)_∞`, `(q; q)_∞ ≠ 0`, `(−q; q)_∞ ≠ 0` for `‖q‖ < 1`; Gauss's
-  `1 + 2Σ_{n≥1}(−1)ⁿq^{n²} = (q; q)_∞/(−q; q)_∞` over `ℂ` (`theta4_eq_qPochhammerInf_div`).
 - `MultisetSeries.lean`: the generating function of the multisets in `{0, …, c − 1}` by size
   and sum, `multisetSeries q c = Σ_j [j + c − 1; j]_q zʲ` in `R⟦X⟧` (any commutative ring; `1`
   for `c = 0`), with `(1 − z)·M_{c+1}(z) = M_c(qz)` (`one_sub_X_mul_multisetSeries`).
-- `OddCuspDescent.lean`: vector-valued laws at the cusps `h/m` with odd `m` (the `Γ₀(2)`-orbit
-  of `0`): a pair `(V, U)` with `V(x + 1) = μΔV(x)`, `U(y + 2) = μΞU(y)`,
-  `V(x) = σ𝒮U(−1/x)` (`OddCuspData`, unitary `𝒮`, `Δ`, `Ξ`, weight exponent `e`) satisfies
-  `V(x) = λ·M·U(−(cx + d)/(mx − h))` with `|λ|²(2|mx − h|)^e = 1`, `md + hc = 1`, `c` even,
-  and one unitary `M` for all pairs with the same matrices (`exists_cuspLaw`, Euclidean
-  descent), for every such `(c, d)` (`exists_cuspLaw_of_det`); `M` is the word in `𝒮`, `Δ⁻¹` of
-  a word in `S`, `T` for `±(−h, −d; m, −c)` (`CuspWord`, `CuspWord.mem_closure`); the dual law
-  for `U` (`cuspLaw_dual`); unitary `2 × 2` matrices with a zero entry.
-- `RogersRamanujanTheta.lean`: `G(q) = q^{1/60}ϑ_{10,1}/η`, `H(q) = q^{−11/60}ϑ_{10,3}/η`
-  (signed theta series over `η`, from Euler's pentagonal number theorem and the
-  Rogers–Ramanujan identities); `rrG = q^{−1/60}G`, `rrH = q^{11/60}H` and their laws under
-  `x ↦ x + 1`, `x ↦ −1/x`.
-- `RogersRamanujanCusp.lean`: `|rrG(y)| ≥ L·e^{π Im y/30}` and `|rrH(y)| ≤ e⁸` for `Im y ≥ 1`;
-  at a cusp `H/m` with `5 ∣ m`: `rrG` is bounded on the vertical line if `H ≡ ±2 (mod 5)`, `rrH`
-  if `H ≡ ±1 (mod 5)` (`norm_rrG_cusp_le`, `norm_rrH_cusp_le`, through the transformation of
-  theta functions with characteristics and of `η`).
-- `RogersRamanujanVector.lean`: the `S`-matrix `(2/√5)(cos(π/10), cos(3π/10); cos(3π/10),
-  −cos(π/10))` and `T`-matrix of `(rrH, −rrG)` as unitary matrices (`rrS`, `rrT`,
-  `oddCuspData_rrVec`); the shape of the matrix `M` of `exists_cuspLaw` at `5 ∣ m`
-  (`rr_cusp_shape`: an entry vanishes according to `h mod 5`); `θ₄`, `θ₂` (`th4`, `th2`) with
-  their `S`-laws, `q`-series and the product `ψ(q) = (q²; q²)_∞/(q; q²)_∞` (`ramPsi`); the
-  `S`-law `trB(x) = (−2ix)^{−1/2}·𝒮·trD(−1/x)` of the vectors of products of `θ₂`, `θ₄` with the
-  Rogers–Ramanujan functions (`trB_S`).
-- `RogersRamanujanRep.lean`: the Rogers–Ramanujan representation
-  `rrRho : SL(2, ℤ) →* unitaryGroup (Fin 2) ℂ`: `ϱ(γ)` is the matrix with
-  `(g(γz), h(γz)) = ϱ(γ)(g(z), h(z))` for `g = rrG`, `h = rrH` (`rrW_smul`; it exists by the two
-  laws and is unique because `g`, `h` are linearly independent, `rr_linearIndependent`);
-  `ϱ(S) = 𝒮`, `ϱ(T) = diag(e(−1/60), e(11/60))`, `ϱ(−γ) = ϱ(γ)`, uniqueness of the homomorphism
-  (`rrRho_unique`), `𝒮² = (𝒮ϱ(T))³ = 1`.
-- `IcosahedralWord.lean`: a normal form for homomorphisms `φ : SL₂(ℤ) → P` whose values
-  `s = φ(S)`, `t = φ(T)` satisfy `s² = t⁵ = (st)³ = 1` and `st²s = t²set²` for an involution `e`
-  with `es = se`, `tet = e` (`IcoRel`): `φ(γ) = t^{ab}e^{ε(d)}` for `5 ∣ c` and
-  `t^{a/c}se^{ε(c)}t^{d/c}` for `5 ∤ c` (`IcoRel.map_eq_eval`), so `φ` factors through
-  `PSL₂(𝔽₅)`; the Bruhat normal form is carried along a word in `S`, `T` (the two step tables
-  are checked by `decide`), no presentation of `SL₂(𝔽₅)` is used.
-- `RogersRamanujanMod5.lean`: modulo scalars `𝒮`, `ϱ(T)`, `E = (0, 1; −1, 0)` satisfy `IcoRel`
-  (`rrIcoRel`; the relation `𝒮ϱ(T)²𝒮 = λϱ(T)²𝒮Eϱ(T)²` is `rr_r4`); hence `ϱ(γ) = u·N(γ)` with
-  the normal form `N(γ)` (`rrRho_eq_smul_eval`), `ϱ(γ) = u·ϱ(γ')` for `γ ≡ ±γ' (mod 5)`
-  (`rrRho_congr`), and the entries: `ϱ(γ)` is diagonal or antidiagonal for `5 ∣ c` (`d ≡ ±1`,
-  `±2`) and has the absolute values `(2/√5)sin(2π/5)`, `(2/√5)sin(π/5)` of the entries of `𝒮`
-  for `c ≡ ±1`, exchanged for `c ≡ ±2 (mod 5)` (`rrRho_entries`); `ϱ(Tⁿ)` (`rrRho_T_zpow`);
-  the matrices of the words of `OddCuspDescent.lean` for `rrS`, `rrT` are `u·ϱ(γ)`
-  (`rrRho_of_mem_closure`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
@@ -321,6 +216,64 @@ RogersRamanujan, never `MockTheta`.
 - `LaurentEvalZ.lean`: `LEvZ f s v`, evaluation of Laurent series with a pole at `0` (`s ≠ 0`):
   the value `lev s f = Σ_{k∈ℤ} coeff_k f·s^k`, closed under ring operations, finite sums and
   products, determinants, `X^n` (`n ∈ ℤ`) and Gaussian binomials.
+- `Hankel.lean`: for `g` holomorphic on `ℂ∖{0}`, the integral over a Hankel contour (two
+  horizontal rays from `−∞` joined by a C¹ path in the slit plane) equals `∮_{|z|=1} g`
+  (`hankel_eq_circleIntegral`, via a primitive of `g(e^w)e^w`); circle integrals of absolutely
+  convergent Laurent-type sums pick out the `z^{−1}` coefficients.
+- `MidpointCauchy.lean`: `|f″| ≤ 4M/r²` by Cauchy's estimate twice, the midpoint rule
+  `|∫_{c−½}^{c+½} f − f(c)| ≤ M/r²` for holomorphic `f`, and elementary sum/exponential bounds.
+- `HankelPath.lean`: the fundamental theorem along paths in the slit plane that are
+  differentiable off a countable set (so piecewise C¹), and a lemma excluding `|g(γ)| ≥ δ` at the
+  ends of an infinite path with integrable `g(γ)γ′`; used for Hankel contours in general.
+- `QuadCauchy.lean`: Cauchy's theorem on quadrilaterals and parallelograms (divergence theorem),
+  the residue theorem on a parallelogram for simple zeros of the denominator
+  (`pgramInt_div_eq_sum_residues`), and moving rays by translation and rotation.
+- `QPochhammerLower.lean`: lower bounds for `‖(v; q)_∞‖` away from its zeros over any complete
+  normed field (`norm_qPochhammerInf_ge`), and the derivative of `(z; q)_∞` at `0`.
+- `RectSum.lean`: sums of holomorphic functions as shifted contour integrals with the kernel
+  `(e^{2πix} − 1)⁻¹` on rectangles, plus error terms (`sum_eq_shifted_contour`).
+- `HankelLift.lean`: continuous logarithms along paths in `ℂ∖{0}` (`exists_continuous_log`, via
+  the covering map `exp`), and path integrals of `g` through a primitive of `g(e^w)e^w` along such
+  a logarithm; Hankel contours that cross the negative real axis.
+- `LaurentEvalExpand.lean`: evaluation commutes with the substitution X ↦ X^N
+  (`LEv.expandL_iff`: `LEv (expandL N f) s v B ↔ LEv f (s ^ N) v B`).
+- `OneSubExp.lean`: `|1 − e^ξ| ≥ e⁻¹·min(1, |ξ − 2πik|)` for a suitable `k ∈ ℤ`, i.e. a lower
+  bound by the distance of `ξ` to `2πiℤ`.
+- `SqEval.lean`: `SqEv f Q v` for a power series `f` in `s = Q^{1/2}`: the odd coefficients
+  vanish and `Σ_k [s^{2k}]f·Q^k = v`, the value of `f` as a series in `Q = s²` (no square root
+  chosen); closed under sums, differences, scalars and the multiplication by `s^{2j}`, holds for
+  polynomials in `s²` (`SqEv.eval₂`), unique values, and the evaluation at `s` (`SqEv.hasSum_sq`).
+- `UniformBound.lean`: uniform convergence on a set from an error bound `‖F i x − f x‖ ≤ E i`,
+  `E → 0` (`tendstoUniformlyOn_of_norm_sub_le`); `e^{−z} ≤ 2/z²` for `z > 0`.
+- `LaplaceQuad.lean`: Laplace's method for an amplitude vanishing to second order at the
+  saddle: if `‖Ψ(v) + (β/2)v²‖ ≤ C₃|v|³` on `|v| ≤ δ` (`C₃δ ≤ β/4`) and
+  `‖Q(v) − (av² + bτ)‖ ≤ C_R(|v|³ + τ|v| + τ²)` with `0 ≤ τ ≤ T ≤ 1`, then
+  `∫_{−δ}^{δ} e^{Ψ(v)/T} Q(v) dv = (2πT/β)^{1/2}(aT/β + bτ) + O(T²)`, the constant depending only
+  on `β, δ, C₃, C_R, a, b` (`laplace_quad`); `∫ x² e^{−bx²} dx = √(π/b)/(2b)`.
+- `OddRootRadial.lean`: series with block ratio (`f(n+m) = c·f(n)`, `‖c‖ < 1`: absolutely
+  convergent, sum `(Σ_{n<m} f n)/(1 − c)`); `Π_{l<m}(1 + xη^l) = 1 + x^m` and
+  `‖1 + yw‖ ≥ c > 0` at roots of unity of odd order; `oddRoot_radial`: for `ζ` primitive of odd
+  order `m`, `a ≤ 2` coprime to `m`, `G(ρ) = Σ_n d_n ρ^{e_n}/Π_{j<n+s}(1 + (ρζ)^{aj+b})`
+  (`‖d_n‖ ≤ 1`, `n² ≤ e_n ≤ E(n+1)²`) converges absolutely on `ρ₀ ≤ ρ ≤ 1` with
+  `‖G(ρ) − G(1)‖ ≤ C(1 − ρ)` (block domination `ρ^{n²}/|P_{n+s}(ρ)| ≤ D(4/7)^{⌊n/m⌋}` and the
+  mean value inequality per term).
+- `ThetaOddRoot.lean`: `θ₄(q) = Σ_{k∈ℤ} (−1)^k q^{k²}` at `q = ζe^{−t}`, `ζ = e^{2πih/m}`, `m` odd:
+  `|θ₄| ≤ C t^{−1/2} e^{−π²/(4m²t)}` for `0 < t ≤ 1` (`norm_theta4_odd_root_le`), by residue
+  classes mod `m` and Poisson summation of `Σ_j (−1)^j e^{−t(r+Mj)²}` (`norm_tsum_alt_gauss_le`);
+  the one- and two-sided series agree (`theta4_nat_eq_tsum_int`).
+- `RogersRamanujanEval.lean`: the Rogers–Ramanujan sums in a complete normed field in Bailey
+  form, `G(Q) = (Q; Q)∞⁻¹ Σ_r Q^{r²} αt₁ Q r`, `H(Q) = (1 − Q)(Q; Q)∞⁻¹ Σ_r Q^{r+r²} αt₂ Q r`
+  (`hasSum_rr_first_bailey`, `hasSum_rr_second_bailey`), hence
+  `|G(Q)| ≤ 2/((1 − ‖Q‖)|(Q; Q)∞|)`, `|H(Q)| ≤ 2/((1 − ‖Q‖)²|(Q; Q)∞|)`.
+- `RootOfUnityLower.lean`: `‖(Q; Q)∞‖ ≥ exp(−π²/(6m²t) + C_m log(1 − e^{−t}))` for `Q = ζe^{−t}`,
+  `ζ` a primitive `m`-th root of unity (`norm_qPochhammerInf_self_ge`), the counterpart of
+  `log_norm_qPochhammerInf_le`.
+- `EulerSwap.lean`: in a complete normed field, `‖p‖, ‖r‖, ‖x‖ < 1`, `‖t‖ ≤ 1`, the interchange
+  of Euler's two expansions `Σ_i xⁱ(ytⁱ; r)_∞/(p; p)_i = Σ_k (−1)ᵏr^{k(k−1)/2}yᵏ/((r; r)_k
+  (xtᵏ; p)_∞)` (`exists_hasSum_euler_swap`; the rearrangement behind Watson's relations for the
+  fifth-order mock theta functions); `(a; q)_∞ = (a; q²)_∞(aq; q²)_∞`,
+  `(a; q)_∞(−a; q)_∞ = (a²; q²)_∞`, `(q; q)_∞ ≠ 0`, `(−q; q)_∞ ≠ 0` for `‖q‖ < 1`; Gauss's
+  `1 + 2Σ_{n≥1}(−1)ⁿq^{n²} = (q; q)_∞/(−q; q)_∞` over `ℂ` (`theta4_eq_qPochhammerInf_div`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -368,6 +321,53 @@ RogersRamanujan, never `MockTheta`.
 - `ThetaCount.lean`, `ThetaKron.lean`: sums of products of unary theta series as lattice-point
   counts, and the kernel-checked comparison of counts by Kronecker substitution (`kron_sound`,
   `counts_eq_of_kron`): equal counts below the valence bound give equal forms.
+- `CycloCheck.lean`: kernel-checked identities in ℤ[ζ₁₄₀] through integer polynomial arithmetic
+  modulo Φ₁₄₀ (`cyPev_phi140`), with 2cos(πn/70) and √5 written in powers of ζ₁₄₀.
+- `ThetaSign.lean`: the signed theta series Σ(−1)^s e^{πiz(Ns+a)²/(2N)}, its S-transformation
+  (Poisson summation), the cosine form, and η(−1/t) = (−it)^{1/2}η(t).
+- `OddCuspDescent.lean`: vector-valued laws at the cusps `h/m` with odd `m` (the `Γ₀(2)`-orbit
+  of `0`): a pair `(V, U)` with `V(x + 1) = μΔV(x)`, `U(y + 2) = μΞU(y)`,
+  `V(x) = σ𝒮U(−1/x)` (`OddCuspData`, unitary `𝒮`, `Δ`, `Ξ`, weight exponent `e`) satisfies
+  `V(x) = λ·M·U(−(cx + d)/(mx − h))` with `|λ|²(2|mx − h|)^e = 1`, `md + hc = 1`, `c` even,
+  and one unitary `M` for all pairs with the same matrices (`exists_cuspLaw`, Euclidean
+  descent), for every such `(c, d)` (`exists_cuspLaw_of_det`); `M` is the word in `𝒮`, `Δ⁻¹` of
+  a word in `S`, `T` for `±(−h, −d; m, −c)` (`CuspWord`, `CuspWord.mem_closure`); the dual law
+  for `U` (`cuspLaw_dual`); unitary `2 × 2` matrices with a zero entry.
+- `RogersRamanujanTheta.lean`: `G(q) = q^{1/60}ϑ_{10,1}/η`, `H(q) = q^{−11/60}ϑ_{10,3}/η`
+  (signed theta series over `η`, from Euler's pentagonal number theorem and the
+  Rogers–Ramanujan identities); `rrG = q^{−1/60}G`, `rrH = q^{11/60}H` and their laws under
+  `x ↦ x + 1`, `x ↦ −1/x`.
+- `RogersRamanujanCusp.lean`: `|rrG(y)| ≥ L·e^{π Im y/30}` and `|rrH(y)| ≤ e⁸` for `Im y ≥ 1`;
+  at a cusp `H/m` with `5 ∣ m`: `rrG` is bounded on the vertical line if `H ≡ ±2 (mod 5)`, `rrH`
+  if `H ≡ ±1 (mod 5)` (`norm_rrG_cusp_le`, `norm_rrH_cusp_le`, through the transformation of
+  theta functions with characteristics and of `η`).
+- `RogersRamanujanVector.lean`: the `S`-matrix `(2/√5)(cos(π/10), cos(3π/10); cos(3π/10),
+  −cos(π/10))` and `T`-matrix of `(rrH, −rrG)` as unitary matrices (`rrS`, `rrT`,
+  `oddCuspData_rrVec`); the shape of the matrix `M` of `exists_cuspLaw` at `5 ∣ m`
+  (`rr_cusp_shape`: an entry vanishes according to `h mod 5`); `θ₄`, `θ₂` (`th4`, `th2`) with
+  their `S`-laws, `q`-series and the product `ψ(q) = (q²; q²)_∞/(q; q²)_∞` (`ramPsi`); the
+  `S`-law `trB(x) = (−2ix)^{−1/2}·𝒮·trD(−1/x)` of the vectors of products of `θ₂`, `θ₄` with the
+  Rogers–Ramanujan functions (`trB_S`).
+- `RogersRamanujanRep.lean`: the Rogers–Ramanujan representation
+  `rrRho : SL(2, ℤ) →* unitaryGroup (Fin 2) ℂ`: `ϱ(γ)` is the matrix with
+  `(g(γz), h(γz)) = ϱ(γ)(g(z), h(z))` for `g = rrG`, `h = rrH` (`rrW_smul`; it exists by the two
+  laws and is unique because `g`, `h` are linearly independent, `rr_linearIndependent`);
+  `ϱ(S) = 𝒮`, `ϱ(T) = diag(e(−1/60), e(11/60))`, `ϱ(−γ) = ϱ(γ)`, uniqueness of the homomorphism
+  (`rrRho_unique`), `𝒮² = (𝒮ϱ(T))³ = 1`.
+- `IcosahedralWord.lean`: a normal form for homomorphisms `φ : SL₂(ℤ) → P` whose values
+  `s = φ(S)`, `t = φ(T)` satisfy `s² = t⁵ = (st)³ = 1` and `st²s = t²set²` for an involution `e`
+  with `es = se`, `tet = e` (`IcoRel`): `φ(γ) = t^{ab}e^{ε(d)}` for `5 ∣ c` and
+  `t^{a/c}se^{ε(c)}t^{d/c}` for `5 ∤ c` (`IcoRel.map_eq_eval`), so `φ` factors through
+  `PSL₂(𝔽₅)`; the Bruhat normal form is carried along a word in `S`, `T` (the two step tables
+  are checked by `decide`), no presentation of `SL₂(𝔽₅)` is used.
+- `RogersRamanujanMod5.lean`: modulo scalars `𝒮`, `ϱ(T)`, `E = (0, 1; −1, 0)` satisfy `IcoRel`
+  (`rrIcoRel`; the relation `𝒮ϱ(T)²𝒮 = λϱ(T)²𝒮Eϱ(T)²` is `rr_r4`); hence `ϱ(γ) = u·N(γ)` with
+  the normal form `N(γ)` (`rrRho_eq_smul_eval`), `ϱ(γ) = u·ϱ(γ')` for `γ ≡ ±γ' (mod 5)`
+  (`rrRho_congr`), and the entries: `ϱ(γ)` is diagonal or antidiagonal for `5 ∣ c` (`d ≡ ±1`,
+  `±2`) and has the absolute values `(2/√5)sin(2π/5)`, `(2/√5)sin(π/5)` of the entries of `𝒮`
+  for `c ≡ ±1`, exchanged for `c ≡ ±2 (mod 5)` (`rrRho_entries`); `ϱ(Tⁿ)` (`rrRho_T_zpow`);
+  the matrices of the words of `OddCuspDescent.lean` for `rrS`, `rrT` are `u·ϱ(γ)`
+  (`rrRho_of_mem_closure`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
@@ -378,6 +378,40 @@ RogersRamanujan, never `MockTheta`.
 - `GramCert.lean`: certificates for lower bounds of singular values of complex matrices: rows
   `z_κ·B_κ` with `|z_κ| ≥ 1`, a real approximation `B₀` of `B` with entrywise errors, test
   vectors `V` and the strict diagonal dominance of `VᵀB₀ᵀB₀V − c²VᵀV`.
+
+### Appell–Lerch (`QSeries/AppellLerch/`)
+
+Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `HalfPeriod`) or over
+`ℂ` (the rest), `0 < |q| < 1`.
+
+- `Theta.lean`: `jTheta q z = j(z; q) = (z; q)∞(q/z; q)∞(q; q)∞` with its series (Jacobi's triple
+  product, `hasSum_jTheta`), `j(qz) = −j(z)/z`, `j(1/z) = −j(z)/z`, `j(q^k z)`, the zeros
+  (`jTheta_eq_zero_iff`: exactly `q^ℤ`); over `ℂ`: holomorphy on `ℂ ∖ {0}`, division of a
+  holomorphic function vanishing on `q^ℤ/a` by `j(ax)` (`exists_eq_jTheta_mul`), a holomorphic
+  `q`-periodic function on `ℂ ∖ {0}` is constant (`eq_of_mul_periodic`), and continuous
+  functions equal off a countable set are equal (`eq_of_eq_off_countable`).
+- `Basic.lean`: the Appell–Lerch sum of Hickerson and Mortenson,
+  `appellLerch x q z = m(x, q, z) = j(z; q)⁻¹·Σ_r (−1)ʳq^{r(r−1)/2}zʳ/(1 − q^{r−1}xz)`: absolute
+  convergence (`hasSum_alTerm`), the form with `q^{r(r+1)/2}` (`appellLerch_eq_tri`),
+  `m(x, q, qz) = m(x, q, z)` (`appellLerch_mul_q`), `m(x⁻¹, q, z⁻¹) = x·m(x, q, z)`
+  (`appellLerch_inv`), `m(qx, q, z) = 1 − x·m(x, q, z)` (`appellLerch_q_mul`).
+- `ZChange.lean`: the change of `z` (`appellLerch_sub`):
+  `m(x, q, z₁) − m(x, q, z₀) = z₀(q)∞³·j(z₁/z₀)·j(xz₀z₁)/(j(z₀)·j(z₁)·j(xz₀)·j(xz₁))`, proved by
+  division by theta functions (the entire numerators `jDiv`, `alHat`); consequences
+  `m(x, q, 1/(xz)) = m(x, q, z)`, the closed form of `m(−1, q, z)` (`appellLerch_neg_one`),
+  `m(−1, q, −z) = −m(−1, q, z)`, and `m(1, q, ζ) − m(1, q, −1)` as a theta quotient.
+- `Special.lean`: `m(q^M x, q, z)` (`appellLerch_pow_mul`), `j(−1; q) = 2(−q; q)∞²(q; q)∞ =
+  2Σ_{n≥0} q^{n(n+1)/2}`, the Lambert series of `m(1, q, −1)` (`appellLerch_one_neg_one`), and
+  `m(p, p², −1) = ½`.
+- `WeierstrassP.lean`: `weierP q ζ = −Σ_{k∈ℤ} ζqᵏ/(1 − ζqᵏ)²`, `P(qζ) = P(1/ζ) = P(ζ)`, the
+  formula `P(ζ) − P(z₀) = z₀(q)∞⁶·j(ζ/z₀)·j(z₀ζ)/(j(z₀)²·j(ζ)²)` (`weierP_sub`), and
+  `m(1, q, z₁) − m(1, q, z₀) = [P(z₁) − P(z₀)]/(q)∞³` (`appellLerch_one_sub_eq_weierP`).
+- `HalfPeriod.lean`: `(a; q)∞(−a; q)∞ = (a²; q²)∞`, `(a; q)∞ = (a; q²)∞(aq; q²)∞`, Euler's
+  `(−q; q)∞(q; q²)∞ = 1`, `Σ_{n∈ℤ} r^{n²} = j(−r; r²)`, and
+  `m(1, r², r) = m(1, r², −1) − j(−r; r²)⁴/(4(r²; r²)∞³)` (`appellLerch_one_half_period`).
+- `ThetaQuotient.lean`: the partial fractions of `j(z; q)/j(−z; q)` (`jTheta_div_jTheta_neg`)
+  and its Laurent series `[j(−1; q)/(q)∞³]·Σ_{m∈ℤ} (−1)ᵐzᵐ/(1 + qᵐ)` in `|q| < |z| < 1`
+  (`hasSum_tqS_int`, `hasSum_tqS_laurent`).
 
 ## Licence
 

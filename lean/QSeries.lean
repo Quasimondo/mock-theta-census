@@ -102,6 +102,13 @@ public import QSeries.Modular.RogersRamanujanVector
 public import QSeries.Modular.RogersRamanujanRep
 public import QSeries.Modular.IcosahedralWord
 public import QSeries.Modular.RogersRamanujanMod5
+public import QSeries.AppellLerch.Theta
+public import QSeries.AppellLerch.Basic
+public import QSeries.AppellLerch.ZChange
+public import QSeries.AppellLerch.Special
+public import QSeries.AppellLerch.WeierstrassP
+public import QSeries.AppellLerch.HalfPeriod
+public import QSeries.AppellLerch.ThetaQuotient
 
 /-!
 # QSeries
