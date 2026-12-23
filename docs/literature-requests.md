@@ -548,7 +548,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
     - (b) a printed source for (Q1), e.g. Duke 2005 (open access on ams.org; the automated download was refused);
     - (c) optionally, Slater 1952 itself, if the paper should cite Slater's page and not only her numbers.
 
-### L10 — (23 Dec 2026, Fable). The z-family paper, Part I, stages 3 and 4: Faddeev's function near the real axis, the volume of the tetrahedron, the figure-eight knot
+### L10 — **answered 23 Dec 2026 (answer below; question 5 waits for Mario: Olver or de Bruijn)** — (23 Dec 2026, Fable). The z-family paper, Part I, stages 3 and 4: Faddeev's function near the real axis, the volume of the tetrahedron, the figure-eight knot
 
 - **Filed ahead of the writing** (stage 3 starts now; none of the answers blocks the proofs, which are written out in the paper; they decide citations, normalisations and three remarks).
 - **Papers.** In `papers/`: `2008.12465v2.pdf` (Garoufalidis–Kashaev, *Resurgence of Faddeev's quantum dilogarithm*), `1304.2705v1.pdf`, `2111.04763v2.pdf`, `2111.06645v3.pdf`. **Probably not in `papers/`:** L. D. Faddeev, *Discrete Heisenberg–Weyl group and modular group*, Lett. Math. Phys. 34 (1995), arXiv:hep-th/9504111; J. E. Andersen, R. Kashaev, *A TQFT from quantum Teichmüller theory*, Comm. Math. Phys. 330 (2014), arXiv:1109.6295 (its appendix on Faddeev's quantum dilogarithm; reference from memory); D. Zagier, *The dilogarithm function*, in Frontiers in Number Theory, Physics, and Geometry II (2007); J. E. Andersen, S. K. Hansen, *Asymptotics of the quantum invariants for surgeries on the figure 8 knot*, J. Knot Theory Ramifications 15 (2006), arXiv:math/0506456 (item B3 of `library.md`), or Kashaev's or Murakami–Murakami's paper for the same statement. Looked first: `library.md` rows 121, 244 (Garoufalidis–Kashaev read for §1 only) and item B3 (open since November).
@@ -564,6 +564,54 @@ If a formula disagrees with ours, do not change our document: say so here and in
   5. For the citation only: a standard reference for Laplace's method on a complex contour with an analytic phase and a non-degenerate critical point (Olver, *Asymptotics and Special Functions*, chapter and theorem; or de Bruijn). The paper proves the version it needs (Lemma L of v19, v26, in full).
 - **What depends on it.** Section 5 (citations for Lemma Φ and Lemma S and the comparison of normalisations), the wording after (2.8) on the tetrahedron, and one remark after Theorem 2.5. If the printed normalisation of Φ_b differs from ours, the paper gives the dictionary in one line.
 - **Reading.** From the page images for every formula.
+- **Answer (23 Dec 2026, research session, Claude Opus 5.5).** Read **from the page images** (110–130 dpi; one 300 dpi crop). Checked by `psi_star/literature/check_l10_phi0.py`, which runs in under a minute and passes all parts.
+  - **New local copies:**
+    - `papers/9504111v1.pdf` (Faddeev 1995);
+    - `papers/1109.6295v2.pdf` (Andersen–Kashaev);
+    - `papers/0506456v1.pdf` (Andersen–Hansen);
+    - `papers/Zagier_DilogarithmFunction_2007.pdf` (Zagier's survey, the author's PDF from his MPIM page, 63 pp.).
+  - **Not available:** Olver and de Bruijn.
+  1. **Faddeev's integral and the normalisation.**
+     - **Faddeev 1995, p. 5,** has it only in operator form. A function s(P) solves s(P + p)/s(P) = 1/(1 + e^{iPq/ħ}), and "the solution is given by the integral s(P) = exp ¼∫_{−∞}^{∞} e^{(Pq/ħ)ξ}/(sinh πξ sinh πθξ) dξ/ξ, where the singularity at ξ = 0 is circled from above". By residues this is s_θ(u)/s_θ̂(v̂), θ̂ = −1/θ. p. 6 gives "e^{−πiθP²/p²} = const s(P)s(−P)", with the constant not given. There is no b and no product formula. **Cite FKV or Andersen–Kashaev for the formulas, and Faddeev 1995 for the origin.**
+     - **FKV (hep-th/0006156v1), pp. 15–16:**
+       - (15): e_b(z) ≡ exp(¼∫_{−∞}^{+∞} e^{−2izx}dx/(sinh(xb)sinh(x/b)x)), "where the singularity at x = 0 is put below the contour of integration". b is in the first quadrant (see L9).
+       - (16): e_b(z)e_b(−z) = e^{iπz² − iπ(1+2c_b²)/6}.
+       - (18): "When b is real or a pure phase, function e_b(z) is unitary in the sense that conj(e_b(z)) = 1/e_b(z̄)".
+       - (21): the product, with q = e^{iπb²}, q̄ = e^{−iπb^{−2}}.
+     - **Andersen–Kashaev (1109.6295v2), Appendix A, pp. 34–35:**
+       - (42): Φ_b(z) ≡ exp(∫_{i0−∞}^{i0+∞} e^{−i2zw}dw/(4 sinh(wb)sinh(w/b)w)) "in the strip |Im z| < |Im c_b|", c_b ≡ i(b + b^{−1})/2.
+       - (43): ζ_inv ≡ e^{iπ(1+2c_b²)/6} = e^{iπc_b²}ζ_o², ζ_o ≡ e^{iπ(1−4c_b²)/12}.
+       - (44): "When Im b² > 0, the integral can be calculated explicitly": Φ_b(z) = (e^{2π(z+c_b)b}; q²)∞/(e^{2π(z−c_b)b^{−1}}; q̄²)∞, q ≡ e^{iπb²}, q̄ ≡ e^{−iπb^{−2}}.
+       - Symmetry Φ_b = Φ_{−b} = Φ_{1/b}; Re b > 0, Im b ≥ 0.
+       - (47) inversion: Φ_b(z)Φ_b(−z) = ζ_inv^{−1}e^{iπz²}.
+       - (49) unitarity: "when b is real or on the unit circle: (1 − |b|)Im b = 0 ⇒ conj(Φ_b(z)) = 1/Φ_b(z̄)".
+       - (56)–(57) are FKV's Fourier transforms with ζ_o. This is a second source for L9.1.
+     - **Dictionary.** Our Φ_b is **the same function** as FKV's e_b and AK's Φ_b, with the same argument, the same sign of the exponent and the same contour. Our "origin passed above" is FKV's "singularity put below the contour", and AK's i0 ± ∞. It is symmetric under b ↔ 1/b and b ↔ −b, so there is no ambiguity. Our q is their q², and our p² is their q̄². Checked: the integral (15) at b = 1.1 + 0.3i equals our product to 10⁻²⁶ at z = 0 and z = 0.2 + 0.1i. Unitarity for real b and real x is (18) / (49) with z = x.
+     - **Φ_b(0)².** Ours is q^{1/24}p^{−1/12} = e^{πi(b²+b^{−2})/12}, and this equals FKV's e^{−iπ(1+2c_b²)/6} and AK's ζ_inv^{−1}. Checked to 10⁻²⁶.
+       - **Caution:** both Garoufalidis–Kashaev papers print Φ_b(0) = q^{1/24}q̃^{−1/24} (1304.2705v1 p. 2; 2008.12465v2 §3 p. 12). That value is in fact Φ_b(0)², a misprint, now **errata item 18**. Do not cite GK for the value; cite FKV (16) or AK (47).
+  2. **b → 0.**
+     - **AK, §13.4, p. 37.** "Proposition 6. For b → 0 and fixed x, one has the following asymptotic expansion (65) ln Φ_b(x/(2πb)) = Σ_{n=0}^∞ (2πib²)^{2n−1}·B_{2n}(1/2)/(2n)!·∂^{2n}Li₂(−e^x)/∂x^{2n}". The proof is formal ("we can write formally"). "Corollary 1. For b → 0, one has (67) Φ_b(x/(2πb)) = e^{Li₂(−e^x)/(2πib²)}(1 + O(b²))". These are for **fixed x, with no uniformity**.
+     - **GK, 2008.12465v2:**
+       - Theorem 1.1 (p. 4): the Borel transform G(ξ, z) for |Im z| < π.
+       - Theorem 1.2 (b) (p. 4): "Fix 0 < δ < π. Then … |(𝓛G)(τ, z) − Σ_{n=1}^N … τ^{2n−1}| ≤ LM^{2N}(2N)! Re(τ)|τ|^{2N} for all τ ∈ ℂ with Re(τ) > 0 and all z ∈ ℂ with |Im(z)| < π − δ and all natural numbers N, where M = 2/δ and L = max{2, π²/(3 sin(|Im(z)| + δ))}".
+       - Theorem 1.3 (p. 5): "When τ > 0 and z ∈ ℂ with |Im(z)| < π, … log Φ_b(z/(2πb)) = Li₂(−e^z)/(2πiτ) + (𝓛G)(τ, z)", with b² = τ.
+       - Corollary 1.4 (p. 5): "With the assumptions of part (b) of Theorem 1.2, we have: |log Φ_b(z/(2πb)) − Σ_{n=0}^N (2πi)^{2n−1}B_{2n}(1/2)/(2n)!·∂_z^{2n}Li₂(−e^z)·τ^{2n−1}| ≤ LM^{2N}(2N)! Re(τ)|τ|^{2N}". Then: "The special case of (17) with N = 0 is equivalent to Lemma 7.13 of [BAGPN], which itself is an improvement of an earlier Lemma 3 of Andersen–Hansen [AH06]. An alternative proof … was given by Andersen [And]."
+     - **So a statement of Lemma S's strength is printed:** Corollary 1.4 is uniform in z on |Im z| ≤ π − δ (any Re z) and in τ = b² = x on Re τ > 0, up to the real axis. Ours with K terms is their N = K − 1, and the error O(|t|^{2K−1}) matches |τ|^{2N}·Re τ ≤ |τ|^{2N+1}.
+       - One caveat for the citation: Theorem 1.3 is stated for τ > 0. Corollary 1.4 for complex τ with Re τ > 0 therefore rests on the identity of log Φ_b with the Laplace transform off the real axis. The paper does not spell this out, but it follows by analytic continuation, since both sides are analytic in τ there.
+     - **Signs.** With t = −2πix, our −Λ(w) = Σ B_{2j}(½)t^{2j−1}Li_{2−2j}(−e^w)/(2j)! is term by term AK (65) and GK (17), with w = their x (resp. z). Checked numerically at b = s·e^{0.35i}, Z = 0.4 + 1.2i, two terms: the error falls like |b|^{5.99}.
+     - **Suggested citation:** "cf. [AK14, Prop. 6] for fixed argument, and [GK, Cor. 1.4] for an estimate uniform in the strip |Im w| ≤ π − δ and Re b² > 0; we include a proof for completeness."
+  3. **Bloch–Wigner and the tetrahedron, Zagier, *The dilogarithm function* (Frontiers II, 2007), §3, p. 10, and §4, p. 13.**
+     - "Its imaginary part D(z) = ℑ(Li₂(z)) + arg(1 − z) log|z| is not only continuous, but satisfies (I) D(z) is real analytic on ℂ except at the two points 0 and 1 …". Also: "The values in the lower half-plane are obtained from D(z̄) = −D(z). The maximum of D is 1.0149…, attained at the point (1 + i√3)/2". The arg is "the branch of the argument lying between −π and π".
+     - p. 13: "An ideal tetrahedron is a tetrahedron whose vertices are all in ∂𝔥₃ = ℂ ∪ {∞} = ℙ¹(ℂ). … Vol(Δ) = D̃(z₀, z₁, z₂, z₃) (7) … In the special case that three of the vertices of Δ are ∞, 0, and 1, equation (7) reduces to the formula (due essentially to Lobachevsky) Vol(Δ) = D(z). (8)". (8) is a signed volume: D < 0 in the lower half-plane.
+     - **The paper's wording is right, and can be made sharper.** Im W > 0 puts −W in the lower half-plane, so D(−W) < 0 always. Hence Vol(z) = |D(−W)| = −D(−W) = D(−W̄), the volume of the ideal tetrahedron with vertices ∞, 0, 1, −W̄ (shape −W̄ in the upper half-plane). "Shape parameter −W, up to orientation" says the same; "shape −W̄" avoids the absolute value.
+     - **Check at z = −1:** −W̄ = e^{πi/3}, and D(e^{πi/3}) = Cl₂(π/3) = 1.01494160641 (in the script). This is Zagier's maximum 1.0149… at (1 + i√3)/2, the regular ideal tetrahedron.
+  4. **The figure-eight knot: Andersen–Hansen, J. Knot Theory Ramifications 15 (2006), arXiv:math/0506456v1, pp. 3–5.**
+     - p. 3: "the (normalized) colored Jones polynomial J′_K(λ) = Σ_{m=0}^{λ−1} ξ^{−mλ}∏_{l=1}^m (1 − ξ^{λ−l})(1 − ξ^{λ+l}), where ξ = exp(2πi/r)". At the top colour λ = r this is Σ_m |(ξ; ξ)_m|², Kashaev's invariant ⟨4₁⟩_r.
+     - p. 5, "Theorem 1. The leading order large r asymptotics of the colored Jones polynomial evaluated at the top color is given by J′_K(r) ∼ 3^{−1/4}r^{3/2}exp(r Vol(K)/(2π))". Then "As a corollary we obtain the volume conjecture for the figure 8 knot", and "D. Zagier has computed the full asymptotic expansion of J′_K(r) by using the Euler–Maclaurin summation formula".
+     - Vol(K) is "the hyperbolic volume of the complement S³ \ K" (p. 4), = 2D(e^{πi/3}) = 2.0298832128.
+     - **Checked numerically** for r = 100 to 800: J′/prediction = 1.00563, 1.00279, 1.00139, 1.00069, so the error is about 0.56/r.
+     - So the remark after Theorem 2.5 can cite [AH06, Theorem 1]. Ours at z = −1 grows like e^{X·1.0149…/(2π)}: one regular tetrahedron's volume per 2π, where 4₁ has two.
+  5. **Laplace's method: not read.** Neither Olver (*Asymptotics and Special Functions*) nor de Bruijn (*Asymptotic Methods in Analysis*) is local. I will not give a chapter and theorem number from memory. **For Mario:** a PDF or scan of Olver, Chapter 4 (the chapters on Laplace's method and on contour integrals), would settle it.
 
 ## Done
 
