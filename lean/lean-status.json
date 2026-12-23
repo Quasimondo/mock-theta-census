@@ -12,20 +12,37 @@
    "v": 28,
    "kind": "Proposition",
    "label": "N",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "N1": "proved",
     "N2": "proved",
+    "N3": "proved",
     "N4": "proved",
     "N5": "proved"
    },
    "decls": [
     {
+     "name": "MockTheta.K2N3.propN_N3",
+     "part": "N3",
+     "status": "proved",
+     "file": "lean/MockTheta/K2N3.lean",
+     "line": 675,
+     "scope": "**Proposition N (N3)** (v28): `M·ψ₁*` is the part of (N1) (`s = 1`) with `k` even, and `M·ψ₀*` is the part of (N1) for `Q₀` (`s = 0`) with `k` odd: `M·ψ₁* = Σ_{n≥0, k even} (−1)ⁿq^{Q₁(n,k)}/(q;q)ₖ`, `M·ψ₀* = Σ_{n≥0, k odd} (−1)ⁿq^{Q₀(n,k)}/(q;q)ₖ`, `Q_s(n,k) = n² + sn + nk + k(k+1)/2`."
+    },
+    {
+     "name": "MockTheta.K2N3.propN_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K2N3.lean",
+     "line": 716,
+     "scope": "**Proposition N** (v28), whole: (N1), (N2) (`propN_N1`, `propN_N2`, both `s`), (N3) (`propN_N3`), (N4) (`propN_N4`) and (N5) (`propN_N5`)."
+    },
+    {
      "name": "MockTheta.PropN.propN_N1",
      "part": "N1",
      "status": "proved",
      "file": "lean/MockTheta/PropN.lean",
-     "line": 167,
+     "line": 168,
      "scope": "**Proposition N (N1)** (v28): `M·f₁* = Σ_{n,k≥0} (−1)ⁿ q^{Q₁(n,k)}/(q;q)ₖ` (`s = 1`), and `M·f₀*` is the same with `Q₀` (`s = 0`), `Q_s(n,k) = n² + sn + nk + k(k+1)/2`."
     },
     {
@@ -33,7 +50,7 @@
      "part": "N2",
      "status": "proved",
      "file": "lean/MockTheta/PropN.lean",
-     "line": 192,
+     "line": 193,
      "scope": "**Proposition N (N2)** (v28): `M·θ₄·R₁ = Σ_{n,k≥0} (−1)^{n+k} q^{Q₁(n,k)}/(q;q)ₖ` (`s = 1`), and `M·θ₄·R₀` is the same with `Q₀` (`s = 0`)."
     },
     {
@@ -4376,19 +4393,18 @@
    "v": 148,
    "kind": "Lemma",
    "label": "P124",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "i, and ii at x = sz times z⁻¹ − z": "proved",
     "i, recurrence": "proved"
    },
    "decls": [
     {
      "name": "MockTheta.K2P124.lemmaP124",
-     "part": "i, and ii at x = sz times z⁻¹ − z",
+     "part": null,
      "status": "proved",
      "file": "lean/MockTheta/K2P124.lean",
-     "line": 67,
-     "scope": "**Lemma P124** (v148), whole: (i) `γ₁ = 1`, `γ₂ = 2`, `γ_{n+2} = Qⁿγ_n + 2`, equivalently `L(x) = x²L(Qx) + x(1 + x)/(1 − x)`; (ii) `L(sz) − L(s/z) = s(Q)∞Θ(z)E(z)²/(z⁻¹ − z)`."
+     "line": 261,
+     "scope": "**Lemma P124** (v148): (i) `γ₁ = 1`, `γ₂ = 2`, `γ_{n+2} = Qⁿγ_n + 2`, equivalently `L(x) = x²L(Qx) + x(1 + x)/(1 − x)`; (ii) for `Q < |x| < 1`, `L(x) − L(Q/x) = x(Q)∞²(x²; Q)∞(Q/x²; Q)∞/((x; Q)∞(Q/x; Q)∞)²`, and for `x = sz`, `L(sz) − L(s/z) = s(Q)∞Θ(z)E(z)²/(z⁻¹ − z)`."
     },
     {
      "name": "MockTheta.ZS.lemmaP124_i",
@@ -4398,10 +4414,6 @@
      "line": 177,
      "scope": "**Lemma P124 (i)** (v148): `γ₁ = 1`, `γ₂ = 2`, `γ_{n+2} = Qⁿγ_n + 2`."
     }
-   ],
-   "parts_stated": [
-    "ii",
-    "i"
    ]
   },
   {
