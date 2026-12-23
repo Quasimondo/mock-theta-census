@@ -2353,12 +2353,20 @@
    "v": 128,
    "kind": "Lemma",
    "label": "P104",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "φ_α": "proved",
     "ψ_m": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K2P104.lemmaP104_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K2P104.lean",
+     "line": 402,
+     "scope": "**Lemma P104** (v128), whole: (1) the closed forms `φ_{2a+1}(x) = x + Σ_{r<a} q^{−(r+1)(a−1−r)}[a + r + 1; 2r + 2]x^{−r}(x)_{r+1}` (`φ₁ = x`, `φ_{2j+3}` with `a = j + 1`) and `ψ_m(x) = Σ_{r<m} q^{−r(m−1−r)}[m + r; 2r + 1]x^{−r}(qx)_r` have `𝒯₁φ_{2a+1} = x^{1−a}(1 + x^{2a+1})/(1 + x)` and `𝒯₂ψ_m = x^{1−m}(1 − q^mx^{2m})/(1 − qx²)`; (2) they are the only elements of the domains of `𝒯₁`, `𝒯₂` with these images: an element `c·x + Σ_{j<J} c_j x^{−j}(x)_{j+1}` with image `x^{1−a}(1 + x^{2a+1})/(1 + x)` has `c = 1` and `c_j = A_{a−1,j}` (zero for `j ≥ a`), and an element `Σ_{j<J} c_j x^{−j}(qx)_j` with image `x^{1−m}(1 − q^mx^{2m})/(1 − qx²)` has `c_j = B_{m,j}` (zero for `j ≥ m`)."
+    },
     {
      "name": "MockTheta.V128.lemmaP104_ψ",
      "part": "ψ_m",
@@ -3646,11 +3654,19 @@
    "v": 143,
    "kind": "Lemma",
    "label": "P117",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1 ≤ r, s ≤ k": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K2P117.lemmaP117_all",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K2P117.lean",
+     "line": 305,
+     "scope": "**Lemma P117** (v143), for every `k ≥ 1` and all integers `r, s`: `Σ_{L≥0, L≡r−s mod 2} Q^{L²/4}·X^{(k)}_L(r, s)/(Q)_L = Q^{(r−s)²/4}·N^{(k)}(s, 2r)/(Q)∞`, in the form `Σ_L Q^{(L²−(r−s)²)/4}·X_L(r, s)/(Q)_L = N^{(k)}(s, 2r)/(Q)∞` (both sides divided by `Q^{(r−s)²/4}`), together with `X_L(r, s) = 0` for `L ≢ r − s mod 2` (so the sum over all `L` is the sum of the statement)."
+    },
     {
      "name": "MockTheta.V152.lemmaP117",
      "part": "1 ≤ r, s ≤ k",
@@ -3712,7 +3728,7 @@
    "v": 143,
    "kind": "Theorem",
    "label": "140",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b, M29 (a) for k = 4 and the four weights": "proved"
@@ -3733,11 +3749,15 @@
      "file": "lean/MockTheta/K143T140b.lean",
      "line": 107,
      "scope": "**Theorem 140 (b)** (v143), Observation M29 (a) for `k = 4` and the four weights: for all `1 ≤ ℓ ≤ 4`, `s`, `κ`, M29 (a) holds, and `K(i, 0) = X̃_{2i}(1, 1)`, `J(i, 0) = −X̃_{2i}(1, 3)`, `U_i = X̃_{2i+1}(1, 2)`, `V_i − (1 + Q)U_i = X̃_{2i+1}(1, 4)`."
+    },
+    {
+     "name": "MockTheta.K2T140.theorem140",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K2T140.lean",
+     "line": 56,
+     "scope": "**Theorem 140** (v143), whole: (a) for `k = 2`, Observation M29 (a) and (b) hold for all `ℓ, s, κ`; (b) for `k = 4`, Observation M29 (a) holds for all `ℓ, s, κ`; for all `i ≥ 0`, `K(i, 0) = X̃_{2i}(1, 1)`, `J(i, 0) = −X̃_{2i}(1, 3)`, `U_i = X̃_{2i+1}(1, 2)`, `V_i − (1 + Q)U_i = X̃_{2i+1}(1, 4)`; and the monomials of Observation M28, `(Q)∞·Λ_{ℓ,j} = η_{ℓ,j}·N(ρ_j, 2ℓ)`, are `η_{ℓ,1} = (−1)^{ℓ−1}Q^{ℓ(ℓ−1)/2}`, `η_{ℓ,2} = (−1)^ℓQ^{(ℓ−2)(ℓ−3)/2}`, `η_{ℓ,3} = (−1)^ℓQ^{(ℓ−1)(ℓ−2)/2}`, `η_{ℓ,4} = (−1)^ℓQ^{(ℓ−2)(ℓ−5)/2}` (`ρ_j = 1, 3, 2, 4`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
@@ -4037,11 +4057,13 @@
    "v": 146,
    "kind": "Corollary",
    "label": "23",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a, R_k,ℓ and the rules of B_α and A_α": "proved",
-    "a, R³_k,ℓ and the rows B_2k+1, A₃, A₁": "proved"
+    "a, R³_k,ℓ and the rows B_2k+1, A₃, A₁": "proved",
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -4061,6 +4083,30 @@
      "scope": "**Corollary 23 (a)** (v146), whole: `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ`, `R^{(3)}_{k,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ`, `rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r]`, `rule(A_α) = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α]`, and the rows `B_{2k+1}`, `A₃`, `A₁`."
     },
     {
+     "name": "MockTheta.K2C23.corollary23_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K2C23.lean",
+     "line": 423,
+     "scope": "**Corollary 23 (b)** (v146): `det C = Q^{k(k−1)/4} ≠ 0`; `R_{k,ℓ} = Σ_κ h_ℓ(κ)u_{−κ}` and `R^{(3)}_{k,ℓ} = Σ_λ h³_ℓ(λ)u_{−(λ+1)}`, and for each parity the `k` coefficient sequences span a space of dimension `⌈k/2⌉` (even `κ`) and `⌊k/2⌋` (odd `κ`), and for `R^{(3)}` (`κ = λ + 1`) `⌈k/2⌉` if `κ + k` is even and `⌊k/2⌋` if it is odd."
+    },
+    {
+     "name": "MockTheta.K2C23.corollary23_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/K2C23.lean",
+     "line": 452,
+     "scope": "**Corollary 23 (c)** (v146): Observation M15 for `B_α`, `A_α` is the identity between the collapsed sums `Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r]`, `−Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α]` and the right side; for `F₁ = B_{2k+1}`, `A₃`, `F₃ = A₁` it is the identity of the rows `r = 1, k, k + 1` (Observation M30 (a)); and Observation M11 for `F₁` (`R_{k,ℓ} = −𝒩⁻_{(2k+1, 2k+1−2ℓ)}`) is equivalent to `𝔐_ρ = −Σ_ℓ (C⁻¹)_{ρ,ℓ}𝒩⁻_{(2k+1, 2k+1−2ℓ)}`, and likewise for `F₃`, for every right side `T_ℓ`: `R^{(3)}_{k,ℓ} = T_ℓ` for all `ℓ` iff `𝔐³_ρ = −Q^{−1/2}Σ_ℓ (C⁻¹)_{ρ,ℓ}T_ℓ`."
+    },
+    {
+     "name": "MockTheta.K2C23.corollary23",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K2C23.lean",
+     "line": 493,
+     "scope": "**Corollary 23** (v146), whole: (a) `corollary23_a_whole`, (b) `corollary23_b`, (c) `corollary23_c`."
+    },
+    {
      "name": "MockTheta.V152.corollary23_a",
      "part": "a, R_k,ℓ and the rules of B_α and A_α",
      "status": "proved",
@@ -4068,11 +4114,6 @@
      "line": 696,
      "scope": "**Corollary 23 (a)** (v146), the parts for `R_{k,ℓ}` and the rules of `B_α` and `A_α`: `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ`, `rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]`, `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -5943,11 +5984,19 @@
    "v": 161,
    "kind": "Lemma",
    "label": "P157",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "algebraic part": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K2P157.lemmaP157",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K2P157.lean",
+     "line": 31,
+     "scope": "**Lemma P157** (v161), whole: for `a = c = 2`, `b = −1`, `s₁ = s₂ = 1`, `ε₁ = ε₂ = 1`: (i) the solutions of `x²/y = 1 + x`, `y²/x = 1 + y` with `xy ≠ 0` are `x = (−1 ± i)/2`, `y = x̄`, and `D(−x) + D(−y) = 0`; (ii) the solutions of `x² = 1 + x` are real, and `D` vanishes on the real line."
+    },
     {
      "name": "MockTheta.RK.lemmaP157_alg",
      "part": "algebraic part",
@@ -5956,10 +6005,6 @@
      "line": 451,
      "scope": "**Lemma P157** (v161), the algebraic part: for `a = c = 2`, `b = −1`, `s₁ = s₂ = 1`: (i) the solutions of `x²/y = 1 + x`, `y²/x = 1 + y` with `xy ≠ 0` are exactly `x = (−1 ± i)/2`, `y = x̄`; (ii) the solutions of `x² = 1 + x` are real."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
