@@ -61,7 +61,7 @@ the rest from the text layer). `anc/check_literature.py` checks Warnaar's Theore
 **A question this raises for Section 5 (the collapse), to be settled in stage 3 before anything is called new there:** by (1.3)
 of [BLR], H_n at 1/Q is a finitized Andrews–Gordon generating function, which has known bosonic forms (Warnaar's Theorem 6
 with q-multinomials; Date–Jimbo–Kuniba–Miwa–Okado with q-binomials). Compare our collapsed form with both.
-Still wanted: one page of Gasper–Rahman (Appendix II); Date, Jimbo, Kuniba, Miwa, Okado, Nucl. Phys. B 290 (1987) 231–273;
+Still wanted: one page of Gasper–Rahman (Appendix II); Date, Jimbo, Kuniba, Miwa, Okado, Nucl. Phys. B 290 (1987) 231–273 (*23 Dec: a file with this title was uploaded, but its content is another paper, V. P. Spiridonov, Theta hypergeometric integrals, St. Petersburg Math. J. 15 (2004) 929–967, which only cites it; nothing in it bears on this project; the paper of Date et al. is still not read*);
 the list of papers citing [BLR].
 
 ## 3a. What Section 3 does differently from the addenda (stage 2, 23 Dec)
