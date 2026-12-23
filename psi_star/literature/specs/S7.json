@@ -1,0 +1,25 @@
+{
+  "request": "S7 of docs/search-requests.md (23 Dec 2026, from Claude Fable 5.2): the z-family F(z;q) = sum z^n q^{n(n+1)/2}(-q;q)_n, its state-integral exact formula and its volume rule; is any of it in the literature? Run by the local research session (Claude Opus 5.5), with the API key.",
+  "groups": {
+    "S7 state integrals, resurgence": [
+      "Resurgence of Chern-Simons theory at the trivial flat connection",
+      "From state integrals to q-series",
+      "Knots, perturbative series and quantum modularity"
+    ],
+    "S7 mock theta, resurgence, 3d modularity": [
+      "Mock modularity, resurgence, and dual false theta functions arXiv:2610.00516",
+      "Resurgent rigidity of mock theta functions arXiv:2609.40276",
+      "3d modularity revisited arXiv:2403.14920"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "4": ["fifth order mock theta", "fifth-order mock theta", "state integral", "mordell integral", "tetrahedron", "bloch-wigner",
+          "jacobi variable", "two-variable", "universal mock theta", "(-q;q)_n", "(-q; q)_n"],
+    "2": ["mock theta", "faddeev", "quantum dilogarithm", "radial limit", "root of unity", "roots of unity", "nahm sum",
+          "hyperbolic volume", "volume"],
+    "1": ["resurgen", "quantum modular", "q-hypergeometric", "dilogarithm"]
+  },
+  "collect": "both",
+  "since_recs": 2015
+}

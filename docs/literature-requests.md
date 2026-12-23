@@ -439,7 +439,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
      - **Lovejoy: no** (roots of unity, truncation).
   - **Side check, main.tex line 280** ("In [BLR] the first is taken from Hikami and Lovejoy [HL] and the second from Lovejoy [Lo]"): **right**. BLR Lemma 3.1, proof (p. 14, page image): "The Bailey pair relative to 1 was established in [7, Section 5]", with [7] = Hikami–Lovejoy; the pair relative to q comes from "part (i) of Theorem 1.1 of [13]" with K → k, ℓ → k − ℓ, where [13] = Lovejoy, *Bailey pairs and indefinite quadratic forms*, JMAA 410 (2014).
 
-### L9 — (23 Dec 2026, Fable). The literature inputs of the z-family paper, Part I (`papers/zfamily-1-exact-formula/`)
+### L9 — **answered 23 Dec 2026 (answer below; two items wait for Mario: Gordon–McIntosh, a printed source for (Q1))** — (23 Dec 2026, Fable). The literature inputs of the z-family paper, Part I (`papers/zfamily-1-exact-formula/`)
 
 - **Papers.** In `papers/` according to `library.md`: `0807.4834v1.pdf` (Zwegers, thesis), `1304.2705v1.pdf` (Garoufalidis–Kashaev), `2111.04763v2.pdf` (Garoufalidis–Gu–Mariño–Wheeler), `2111.06645v3.pdf` (Garoufalidis–Zagier), Andrews–Garvan (Adv. Math. 73). **Probably not in `papers/`:** Gordon–McIntosh, *A survey of classical mock theta functions* (Dev. Math. 23, Springer 2012; the law of χ₀, χ₁ was quoted in v24 from a later paper, arXiv:2604.20034); Faddeev–Kashaev–Volkov, *Strongly coupled quantum discrete Liouville theory I* (Comm. Math. Phys. 219 (2001); arXiv:hep-th/0006156; reference from memory, please confirm that this is where the Fourier transform of the quantum dilogarithm is); Wheeler's thesis (Bonn 2023); Slater's list (Proc. London Math. Soc. 54 (1952)). Looked first: the rows of these papers in `library.md` (Zwegers §4.4 and Proposition 4.13 read by Opus on 30 Nov; Watson's identities in Andrews–Garvan compared with v30 §1 by Opus on 29 Nov; Garoufalidis–Kashaev §1 read on 30 Nov). Those readings were not made for a citation and may rest on the text layer; here the exact statements are needed.
 - **Our statements.** `papers/zfamily-1-exact-formula/main.tex` (Sections 1 to 4 written; README of the folder for the plan). The inputs of stage 5 are listed in `docs/addendum-v24.md` §4 ((Q1), (Q2), (S1) to (S6)), `docs/addendum-v18.md` §3.1 (four identities 'in Slater's list') and `docs/addendum-v30.md` §1 ((R3), (R4)).
@@ -452,6 +452,101 @@ If a formula disagrees with ours, do not change our document: say so here and in
   6. **(R3), (R4) of v30 §1** come from relations of Ramanujan's last letter as proved by Watson (1937). Give the printed relations (Watson's paper or Andrews–Garvan (2.12)R to (2.21)R) from the page image, so that the paper can cite them.
 - **What depends on it.** Stage 5 of the paper (Section 11, Theorem 2.6: the classical points) is not written before the answers to 4, 5, 6: it is 'proved, given' exactly these statements, and they have to be cited as printed. Questions 1 to 3 decide the wording of Lemma 4.2, Remark 4.3 and §1.3 (two draft notes in the text). If a printed statement differs from ours, the text says which form is used and where the difference lies.
 - **Reading.** From the page images for every formula.
+- **Answer (23 Dec 2026, research session, Claude Opus 5.5).** Every formula below was read **from the page images** (110–130 dpi; one crop at 300 dpi). Each one was then checked by computation, unless the text says otherwise. Two new local copies: `papers/0006156v1.pdf` (Faddeev–Kashaev–Volkov, arXiv:hep-th/0006156v1, 20 pp.) and `papers/2604.20034.pdf` (Costin–Dunne–Saraeb, *On uniqueness of mock theta functions*, v1). Wheeler's thesis was already local (`papers/Wheeler_thesis_Bonn_2023.pdf`); nothing was asked of it here. **Not available:** Gordon–McIntosh (Dev. Math. 23) and Slater 1952 itself. Slater's numbers below are taken from Sills' book, which prints the list with them.
+  1. **Fourier transform: Faddeev–Kashaev–Volkov, Comm. Math. Phys. 219 (2001), §6, pp. 15–17 of the arXiv version.** The reference from memory is right.
+     - **Their function.** (15) defines e_b(z) by Faddeev's integral. (21) gives the product form e_b(z) = (e^{2π(z+c_b)b}; q²)∞/(e^{2π(z−c_b)b^{−1}}; q̄²)∞, with q = e^{iπb²}, q̄ = e^{−iπb^{−2}}, and c_b = i(b + b^{−1})/2 on p. 15.
+     - **b is complex.** They write: "we choose b to lay in the first quadrant of the complex plane, namely Re b > 0, Im b ≥ 0, which implies that Im τ > 0, τ ≡ b²". So b is **not** restricted to real values. (Strictly, Im b = 0 gives τ real; the product (21) needs Im b > 0.) The inversion relation (16) is e_b(z)e_b(−z) = e^{iπz²−iπ(1+2c_b²)/6}.
+     - **The transforms.** §6.4, (30) and (31), p. 17:
+       - φ₊(w) ≡ ∫_ℝ e_b(x)e^{2πiwx}dx = e^{2πiwc_b − iπ(1−4c_b²)/12}/e_b(−w − c_b) = e^{−iπw² + iπ(1−4c_b²)/12}·e_b(w + c_b);
+       - φ₋(w) ≡ ∫_ℝ e_b(x)^{−1}e^{2πiwx}dx = e^{−2πiwc_b + iπ(1−4c_b²)/12}·e_b(w + c_b) = e^{iπw² − iπ(1−4c_b²)/12}/e_b(−w − c_b).
+       - They are obtained as limits of the "integral Ramanujan identity" (23), (26)–(27): Ψ(u, v, w) = ∫_ℝ e_b(x + u)/e_b(x + v)·e^{2πiwx}dx with the conditions (24). Their remark (25) says these conditions relax by deforming the path, keeping the two ends in the sectors ±(|arg x| − π/2) > arg b. The proof there is a sketch: "using the residue method, we easily come to the following result".
+       - (32) gives the inverse transforms, "where the pole at y = 0 is surrounded from below".
+     - **Comparison with Lemma 4.2 (ii)** (`psi_star/literature/check_fkv_l9.py`, 15 s, PASS):
+       - (a) e_b(z) = Φ_b(z) of the paper (our q = FKV's q², our p² = FKV's q̄²), checked at complex b and z.
+       - (b) The constants agree: e^{−iπ(1−4c_b²)/12} = −ib·(q; q)∞/(p²; p²)∞ and e^{iπ(1−4c_b²)/12} = (i/b)·(p²; p²)∞/(q; q)∞. So **(30) and (31) are exactly the two formulas of Lemma 4.2 (ii)**, with w = ϱ. The only difference is the contour: FKV integrate over ℝ, the paper over C and L, which is the deformation their (25) describes.
+       - (c) The first formula is checked by quadrature on C itself at b = 1.1 + 0.3i, two values of ϱ, to 10⁻²⁰. My first run disagreed; the cause was the branch of q^{1/2} in my own script (the paper's q^{1/2} is e^{πix}, not the principal root). It is not a discrepancy in the paper.
+     - **Garoufalidis–Kashaev.** Neither GK paper prints this transform. 1304.2705 has no Fourier transform. 2008.12465 p. 10, (34)–(43), Fourier-transforms log(1 + e^{θy}) and 1/(1 + e^{y−z}) for its integral formula of log Φ_b, which is not this formula.
+     - **Suggested wording for the remark after Lemma 4.2:** "These are the Fourier transformation formulas (30), (31) of Faddeev, Kashaev and Volkov [FKV, §6.4], who take b in the first quadrant; the constants e^{∓iπ(1−4c_b²)/12} there equal −ib(q;q)∞/(p²;p²)∞ and (i/b)(p²;p²)∞/(q;q)∞. They integrate over ℝ; our contours are deformations of the kind described in their (25)."
+  2. **Garoufalidis–Kashaev, 1304.2705v1, pp. 2–3.**
+     - **Their Φ_b.** (1) is Φ_b(x) = (e^{2πb(x+c_b)}; q)∞/(e^{2πb^{−1}(x−c_b)}; q̃)∞ with q = e^{2πib²}, q̃ = e^{−2πib^{−2}}, Im(b²) > 0. This is the same function as the paper's (e^{2πbc_b} = −q^{1/2}, e^{−2πc_b/b} = −p, q̃ = p²).
+     - **Their range.** p. 2, verbatim: "For natural numbers A, B with B > A > 0, we consider the absolutely convergent integral 𝓘_{A,B}(b) = ∫_{ℝ+iε} Φ_b(x)^B e^{−Aπix²} dx with small positive ε. The condition B > A > 0 ensures not only the convergence of 𝓘_{A,B}(b) for Im(b²) > 0, but also the convergence of the q-series and the q̃-series (for |q|, |q̃| < 1) that appear in Theorem 1.1 below."
+     - **Their series.** (2): F_{A,B}(q, x) = Σ_{m≥0}(−1)^{Am}q^{Am(m+1)/2}x^m/(q)_m^B and F̃_{A,B}(q, x) = F_{B−A,B}(q, x).
+     - **Theorem 1.1, (7), p. 3:** 𝓘_{A,B}(b) = (q̃/q)^{(B−3A)/24}·e^{πi(B+2(A+1))/4}·⟨P_{A,B}(F_{A,B}(q, x)F̃_{A,B}(q̃, x̃))⟩. Here P_{A,B} is the operator-valued residue (4)–(5), and ⟨F⟩ = F(1, 1) by (6). The proof (§2.4) again says "Fix natural numbers A and B with B > A ≥ 1".
+     - **Our integral.** I(u) = ∫_L e^{−πiy²+2πuy}/Φ_b(y)dy. By the inversion relation and y → −y it is Φ_b(0)^{−2}·∫ Φ_b(y)e^{−2πiy² − 2πuy}dy, that is B = 1, A = 2, with a linear term. This is **outside** their range: it needs B > A, and with B = 1 no natural A qualifies.
+     - **Outside the range they say nothing more.** The only statement is the one quoted. Two consequences can be read off from their own definitions:
+       - on their contour ℝ + iε our integrand grows (|e^{−πix²}| = e^{2πεRe x}), so the integral does not converge there; the paper needs the turned line L;
+       - their dual series F̃_{2,1} = F_{−1,1} has q^{−m(m+1)/2} and diverges.
+     - So the announcement's "outside the range of parameters treated in [GK]" is accurate. Remark 4.3 (A = 2, the contour cannot be closed) is consistent with it.
+  3. **Garoufalidis–Gu–Mariño–Wheeler, 2111.04763v2.**
+     - **The trivial row.**
+       - §1.2, p. 4: "completing the matrix J^red(x, q) to a square matrix with one extra row (namely (1, 0, . . . , 0)^T) and column, whose distinguished (σ₀, σ₁) entry is conjecturally the Gukov–Manolescu series".
+       - §2.2, (12), p. 8: J_m(q) = [[1, G_m^{(2)}(q), G_{m+1}^{(2)}(q)], [0, G_m^{(1)}(q), G_{m+1}^{(1)}(q)], [0, G_m^{(0)}(q), G_{m+1}^{(0)}(q)]]. The trivial entries form the first **column**, (1, 0, 0)^T, and the new series G^{(2)} fill the top row.
+     - **The tanh kernel.** §2.6, (73), p. 21: 𝒵(τ) = −(i/(2b³))∫_𝒞 tanh(πy/b)·Φ_b(−y + i/(2b))/Φ_b(y − i/(2b)) dy, over "the horizontal contour 𝒞 slightly below the horizontal line Im(y) = Re(b^{−1})/2". Then §2.7, (76): the descendants 𝒵_{λ,μ}(τ) carry the extra factor e^{−2π(λb−μb^{−1})y}.
+     - **Factorisation.** Theorem 7, (78), p. 22: 𝒵_{λ,μ}(τ) = q^{λ/2}(−1)^μ(G_λ^{(2)}(q) + τ^{−1}G_λ^{(1)}(q)L_μ^{(0)}(q̃) − τ^{−2}G_λ^{(0)}(q)L_μ^{(1)}(q̃)) + ½q^{λ/2}(−1)^μ(τ^{−1}G_λ^{(1)}(q)G_μ^{(0)}(q̃) − τ^{−2}G_λ^{(0)}(q)G_μ^{(1)}(q̃)). The proof: "This follows by applying the residue theorem to the state-integral (76), along the lines of the proof of Theorem 1.1 in [GK17]". Theorem 10 then says W_{S,λ,μ} = J_λ(q̃)^{−1}diag(τ^{3/2}, τ^{1/2}, τ^{−1/2})J_μ(q) "extends to a holomorphic function on ℂ′ and equals to the matrix (𝒵_{λ+i,μ+j}(τ)) (for i, j = 0, 1, 2), up to left-multiplication by a matrix of automorphy factors".
+     - **Verdict: fair, with two precisions.** In the paper the q-series F stands alone (it pairs with the 1), and the dual series 𝒲 pair with state integrals. Rearranged, the kernel integral J = F/(iPe^{−πia}) + (state integrals)·(dual series) has the same shape as (78): a q-series alone plus terms bilinear in q-series and q̃-series. The kernel 1/(1 + e^{2πy/b}) = (1 − tanh(πy/b))/2 even has the same argument πy/b as GGMW's tanh.
+       - (i) In GGMW the trivial entries are a column (1, 0, 0)^T of J_m(q), "one extra row (1, 0, …, 0)^T and column" in their words, not "a row with a trivial entry".
+       - (ii) Their statements about the 4₁ knot mix theorems (Theorems 7 and 10, proofs by residues) with conjectures (Stokes constants, the Gukov–Manolescu entry). Our sentence should cite the theorems.
+     - **Suggested wording:** "…the one found by Garoufalidis, Gu, Mariño and Wheeler [GGMW, §2.2 and Theorem 7] for the figure-eight knot, where the matrix of q-series is completed by a trivial column (1, 0, 0)^T and the new entry is a state integral with the kernel tanh(πy/b) that factorises into a q-series plus products of q-series and q̃-series."
+  4. **Zwegers' thesis (0807.4834v1, book pp. 64–83), from the page images.**
+     - **Conventions.** τ ∈ ℋ, q = e^{2πiτ}, ζ_n = e^{2πi/n}, and the laws are for τ → τ + 1 and τ → −1/τ. This is **not** q = e^{−α}, αβ = π². The definitions of the functions are Watson's, p. 64, e.g. f₀(q) = Σq^{n²}/(−q; q)_n. Note: pp. 72–73 list the eight functions by Andrews' Hecke-type identities, and p. 73 says "Note that there are mistakes in the 3rd and 8th formula in [2]. We will use these identities as the definitions".
+     - **Mordell integral.** Definition 1.1, p. 6: h(z) = h(z; τ) := ∫_ℝ e^{πiτx² − 2πzx}/cosh πx dx (z ∈ ℂ, τ ∈ ℋ). Proposition 1.2 (5): h(z/τ; −1/τ) = √(−iτ)·e^{πiz²/τ}h(z; τ).
+     - **Proposition 1.10, p. 14:** (1) R(u; τ + 1) = e^{−πi/4}R(u; τ); (2) (1/√(−iτ))·e^{πiu²/τ}R(u/τ; −1/τ) + R(u; τ) = h(u; τ). This is the only place where h enters the fifth-order laws.
+     - **Definition 4.1, p. 64:** R_{a,b}(τ) = Σ_{ν∈a+ℤ} sgn(ν)β(2ν²y)e^{−πiν²τ − 2πiνb}, with y = Im τ. Proposition 4.2 (1), p. 65: R_{a,b}(τ) = ie^{−πi(a−½)²τ − 2πi(a−½)b}R((a − ½)τ + b + ½; τ) for a ∈ (0, 1), b ∈ ℝ.
+     - **Proposition 4.10, pp. 75–76:** F_{5,1} = H_{5,1} + G_{5,1}.
+       - F_{5,1} = (q^{−1/60}f₀(q), q^{11/60}f₁(q), q^{−1/240}(−1 + F₀(q^{1/2})), q^{71/240}F₁(q^{1/2}), q^{−1/240}(−1 + F₀(−q^{1/2})), q^{71/240}F₁(−q^{1/2}))^T (p. 74).
+       - H_{5,1} = (1/(2η(τ)))·(ϑ_{(1/10,0),(0,1/4)}, ϑ_{(3/10,0),(0,1/4)}, ϑ_{(1/5,1/4),(1/2,1)}, ϑ_{(2/5,1/4),(1/2,2)}, ζ₈ϑ_{(1/5,1/4),(0,1/4)}, ζ₈ϑ_{(2/5,1/4),(0,1/4)})^T(τ), with A = [[5, 0], [0, −2]], c₁ = (2, 5)^T, c₂ = (−2, 5)^T.
+       - G_{5,1}(τ) = ½·(2ζ₁₂R_{1/30,5/2} + 2ζ₁₂^{−1}R_{11/30,5/2}; 2ζ₁₂R_{13/30,5/2} + 2ζ₁₂^{−1}R_{23/30,5/2}; −R_{19/60,0} − R_{29/60,0} + R_{49/60,0} + R_{59/60,0}; −R_{13/60,0} − R_{23/60,0} + R_{43/60,0} + R_{53/60,0}; ζ₂₄^{−5}R_{19/60,5/2} + ζ₂₄^{5}R_{29/60,5/2} + ζ₂₄R_{49/60,5/2} + ζ₂₄^{−1}R_{59/60,5/2}; ζ₂₄R_{13/60,5/2} + ζ₂₄^{−1}R_{23/60,5/2} + ζ₂₄^{−5}R_{43/60,5/2} + ζ₂₄^{5}R_{53/60,5/2})^T(30τ).
+       - (1) H_{5,1}(τ + 1) = [ζ₆₀^{−1} ⊕ ζ₆₀^{11} ⊕ (the 4 × 4 block swapping components 3↔5 and 4↔6 with ζ₂₄₀^{−1}, ζ₂₄₀^{71})]H_{5,1}(τ), and H_{5,1}(−1/τ) = √(−iτ)·(2/√5)·M₅H_{5,1}(τ).
+       - M₅ = [[0, 0, √2 s₁, √2 s₂, 0, 0], [0, 0, √2 s₂, −√2 s₁, 0, 0], [s₁/√2, s₂/√2, 0, 0, 0, 0], [s₂/√2, −s₁/√2, 0, 0, 0, 0], [0, 0, 0, 0, s₂, s₁], [0, 0, 0, 0, s₁, −s₂]], with s_j = sin(jπ/5).
+       - H_{5,1} is an eigenfunction of Ω_{1/2} with eigenvalue 3/16. (2) G_{5,1} is bounded as τ ↓ ξ ∈ ℚ.
+     - **Proposition 4.13, pp. 80–81:** F_{5,2} = H_{5,2} + G_{5,2}.
+       - F_{5,2} = (2q^{−1/60}ψ₀(q), 2q^{11/60}ψ₁(q), q^{−1/240}φ₀(−q^{1/2}), −q^{−49/240}φ₁(−q^{1/2}), q^{−1/240}φ₀(q^{1/2}), q^{−49/240}φ₁(q^{1/2}))^T (p. 79).
+       - H_{5,2} = (1/(2η(τ)²))·(2ζ₁₂η(2τ)ϑ_{(1/10,1/6),(0,1/6)}, 2ζ₁₂η(2τ)ϑ_{(3/10,1/6),(0,1/6)}, ζ₆₀^{−1}η(τ/2)ϑ_{(1/5,1/6),(1/10,1/6)}, ζ₆₀^{−7}η(τ/2)ϑ_{(2/5,1/6),(1/10,1/6)}, ζ₁₆η((τ+1)/2)ϑ_{(1/5,1/6),(0,1/6)}, ζ₁₆η((τ+1)/2)ϑ_{(2/5,1/6),(0,1/6)})^T(τ), with A = [[5, 0], [0, −3]], c₁ = (3, 5)^T, c₂ = (−3, 5)^T (Lemma 4.11).
+       - G_{5,2}(τ) = −½·(the same vector of R's as G_{5,1})(30τ), so G_{5,2} = −G_{5,1}.
+       - (1) The same T-matrix as in 4.10, and H_{5,2}(−1/τ) = √(−iτ)·(2/√5)·M₅H_{5,2}(τ) "with M₅ as in Proposition 4.10"; eigenvalue 3/16. (2) G_{5,2} is bounded as τ ↓ ξ ∈ ℚ.
+     - **Then Proposition 4.14:** F₅ := F_{5,1} + F_{5,2} is a vector-valued modular form of weight ½ with the same two transformation matrices. Its six components, p. 83, include q^{−1/60}f₀(q) + 2q^{−1/60}ψ₀(q) and q^{11/60}f₁(q) + 2q^{11/60}ψ₁(q), which is the remark "which integral" of v24 §2.
+     - **χ₀, χ₁ are not treated** by Zwegers (p. 83: identities for them "are not available in the literature, as far as I know"). He only states triple-sum identities without proof.
+     - **What this means for the paper.** Zwegers states the laws for the completed vectors, with R_{a,b}. He prints **no law with a Mordell integral of the form L(r, α)**. The laws with h follow from Propositions 1.10 (2) and 4.2 (1), so a citation of Zwegers for the "transformation laws of ψ₁, ψ₀, f₁, f₀ with Mordell integrals" must say that they are derived from 4.10/4.13 through Proposition 1.10. I did not carry out that derivation here.
+     - **The χ-law with L(r, α).** The only printed form I can read is arXiv:2604.20034v1, p. 5 (pages read; the paper is now local):
+       - Its convention, (7): Q = q² = e^{−2α}, Q₁ = q₁² = e^{−2π²/α}, so q = e^{−α}, q₁ = e^{−π²/α}.
+       - (4): χ₀(q) := Σ qⁿ/(q^{n+1}; q)_n and χ₁(q) := Σ qⁿ/(q^{n+1}; q)_{n+1}.
+       - (5): L(r, α) = ∫₀^∞ e^{−3αx²/2}·(cosh((3r − 2)αx) + cosh((3r − 1)αx))/cosh(3αx/2) dx, "([2], page 118)".
+       - (6a): q^{−1/120}(χ₀(q) − 2) = −√(π(5−√5)/(5α))·q₁^{−1/30}(χ₀(q₁⁴) − 2) − √(π(5+√5)/(5α))·q₁^{71/30}χ₁(q₁⁴) − √(135α/(2π))·L(1/5, 5α).
+       - (6b): q^{71/120}χ₁(q) = −√(π(5+√5)/(5α))·q₁^{−1/30}(χ₀(q₁⁴) − 2) + √(π(5−√5)/(5α))·q₁^{71/30}χ₁(q₁⁴) − √(135α/(2π))·L(2/5, 5α).
+       - They are stated "for Re(α) > 0 [2, p. 118]", with [2] = Gordon–McIntosh. Checked as printed by `psi_star/literature/check_cds_chi_law.py` (10 s, PASS): α = 0.7, 1.3, 2.1 and 1 + 0.4i, to 10⁻³⁰. (My first complex run failed through the branch of q^{−1/120} in my script; with the powers taken as e^{−αs} it passes.) This is the form (Q2) of v24.
+       - **Gordon–McIntosh itself is still unread** (not local; Mario would have to obtain Dev. Math. 23, the chapter "A survey of classical mock theta functions", p. 118).
+  5. **The classical identities: Slater numbers from Sills' book**, `papers/Sills_InvitationToRogersRamanujan_2018.pdf`, Appendix A, book pp. 174 and 186 (PDF pp. 197, 209). Notation p. 169: χ(q) = (−q; q²)∞. In Sills, (S1) and (S2) appear as χ(−q²)G(q) and χ(−q²)H(q), which is the same since 1/(−q²; q²)∞ = (q²; q⁴)∞; (S3)–(S6) appear as G(q⁴)/χ(−q) etc. All six were checked as printed in Sills by `psi_star/literature/check_sills_slater_l9.py` (exact series to q²⁰⁰, 2 s, PASS).
+     - (S1) Σ q^{n²}/(q⁴; q⁴)_n = χ(−q²)G(q): **Slater 20**, Sills (A.45), [Rog94, p. 330].
+     - (S2) Σ q^{n²+2n}/(q⁴; q⁴)_n = χ(−q²)H(q): **Slater 16**, (A.44), [Rog17, p. 331, above (7)].
+     - (S3) Σ q^{m²}/(q)_{2m} = G(q⁴)/χ(−q): **Slater 79**, (A.158), [Rog94, p. 330 (3)]. The same sum is also **Slater 98**, (A.160), with the quintuple-product form Q(q¹⁰, −q²)/(q)∞.
+     - (S4) Σ q^{m²+m}/(q)_{2m+1} = H(−q)/χ(−q): **Slater 94**, (A.161), [Rog94, p. 331, eq. (6)].
+     - (S5) Σ q^{m²+m}/(q)_{2m} = G(−q)/χ(−q): **Slater 99**, (A.159), [Rog94, p. 332, eq. (13)].
+     - (S6) Σ q^{m²+2m}/(q)_{2m+1} = H(q⁴)/χ(−q): **Slater 96**, (A.162), [Rog94, p. 331, eq. (7)].
+     - The four identities of v18 §3.1 are (S3), (S4) and (S1), (S2) at the nome r. Rog94 = Rogers, Proc. London Math. Soc. 25 (1894); Rog17 = Rogers, Proc. London Math. Soc. (2) 16 (1917). These are Sills' citations; I did not see Slater's or Rogers' pages.
+     - **(Q1), the S-transformation of (q^{−1/60}G, q^{11/60}H): no printed source found locally.** It is not in Andrews–Berndt Part I (text search) or Sills. Zwegers' M₅ has the block (2/√5)·[[s₂, s₁], [s₁, −s₂]], but for theta functions, not for G, H. Duke, *Continued fractions and modular functions*, Bull. AMS 42 (2005), is open access, but ams.org refused the automated download (it served an HTML page, deleted again). **Ask Mario** to fetch it in his browser, or name another source he prefers.
+  6. **Watson's relations: Andrews–Garvan, Adv. Math. 73 (1989), pp. 244–245** (`papers/1-s2.0-0001870889900704-main.pdf`, page images at 110 dpi, one crop at 300 dpi). Definitions (2.1)–(2.10) as in Watson. Note (2.3) ψ₀(q) = Σ_{n≥1}q^{n(n+1)/2}(−q; q)_{n−1}, which is the paper's qF(q; q), and (2.5) χ₀ has two printed forms, both checked. They write: "In this last letter to G. H. Hardy [11, p. 354], Ramanujan asserted relationships holding in each family. These assertions were all proved by G. N. Watson [13] … The identities established by Watson are"
+     - (2.12)R φ₀(−q) + χ₀(q) = 2F₀(q)
+     - (2.13)R f₀(−q) + 2F₀(q²) − 2 = ϑ₄(0, q)G(q)
+     - (2.14)R φ₀(−q²) + ψ₀(−q) = ϑ₄(0, q)G(q)
+     - (2.15)R 2φ₀(−q²) − f₀(q) = ϑ₄(0, q)G(q)
+     - (2.16)R ψ₀(q) − F₀(q²) + 1 = qψ(q²)H(q⁴)
+     - (2.17)R χ₁(q) − q^{−1}φ₁(−q) = 2F₁(q)
+     - (2.18)R f₁(−q) − 2qF₁(q²) = ϑ₄(0, q)H(q)
+     - (2.19)R q^{−1}φ₁(−q²) + ψ₁(−q) = ϑ₄(0, q)H(q)
+     - (2.20)R 2q^{−1}φ₁(−q²) + f₁(q) = ϑ₄(0, q)H(q)
+     - (2.21)R ψ₁(q) − qF₁(q²) = ψ(q²)G(q⁴)
+     - with (2.22) ϑ₄(0, q) = Σ(−1)ⁿq^{n²} = (q; q)∞/(−q; q)∞ and (2.23) ψ(q) = Σ_{n≥0}q^{n(n+1)/2} = (q²; q²)/(q; q²) [13, p. 276]. **The ∞ subscripts are missing in (2.23) as printed** (300 dpi crop). This is a harmless misprint: the product must be infinite. Cite it as (q²; q²)∞/(q; q²)∞.
+     - (2.24), (2.25): the Rogers–Ramanujan G, H as sums and products.
+     - **Checked literally as printed**, all ten relations and the sum = product forms of (2.22)–(2.25), with `psi_star/literature/check_andrews_garvan_watson.py` (exact series to q¹⁴⁴, 2 s, PASS). The forms of `addendum-v30.md` §1 are related to the printed ones as follows; they hold in the same run:
+       - (R1) is (2.12)R and (R2) is (2.17)R times q.
+       - (A0) is (2.13)R = (2.14)R at q → −q.
+       - (A1) is (2.18)R = (2.19)R at q → −q.
+       - The other chain members quoted in v30 are (2.15)R, (2.20)R, (2.16)R, (2.21)R.
+     - So (R3), (R4) of v30 can be cited as "proved from Watson's identities (2.12)R–(2.14)R, (2.17)R–(2.19)R as listed by Andrews–Garvan [AG, p. 244–245]; Watson, Proc. London Math. Soc. 42 (1937)".
+  - **Still open, for Mario:**
+    - (a) Gordon–McIntosh (Developments in Math. 23, Springer 2012), p. 118, for (Q2) at first hand;
+    - (b) a printed source for (Q1), e.g. Duke 2005 (open access on ams.org; the automated download was refused);
+    - (c) optionally, Slater 1952 itself, if the paper should cite Slater's page and not only her numbers.
 
 ### L10 — (23 Dec 2026, Fable). The z-family paper, Part I, stages 3 and 4: Faddeev's function near the real axis, the volume of the tetrahedron, the figure-eight knot
 
