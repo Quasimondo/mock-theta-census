@@ -5,6 +5,7 @@ public import MockTheta.Z2Cyclic
 public import MockTheta.LemmaP135
 public import Mathlib.LinearAlgebra.Matrix.CharP
 public import Mathlib.Algebra.CharP.Lemmas
+public import Mathlib.Data.Nat.Choose.Lucas
 import Mathlib.Tactic
 
 /-!
@@ -1144,13 +1145,103 @@ theorem zf_thm268_3 {p a : ℕ} (hp : p.Prime) (hp7 : 7 ≤ p) (ha : 0 < a) {ζ 
   · rw [pow_zero]; exact one_dvd _
   · rw [pow_one]
 
+/-- Observation M97 (a) and (b) for `m = 5p^a` (`p ≥ 7`), from Theorem 268 (2) and
+Lemma P334 (1): the zeros of `A(h/m; z)` on `|z| = 1` are at most `z = 1` and `z = ζ`, and
+`W_j = A(h/m; ζ^j)` vanishes at most for `j ≡ 0, 1 (mod m)`. -/
+theorem zf_M97_5 {p a : ℕ} (hp : p.Prime) (hp7 : 7 ≤ p) (ha : 0 < a) {ζ : ℂ}
+    (hζ : IsPrimitiveRoot ζ (p ^ a * 5)) :
+    (∀ {z w y : ℂ}, ‖z‖ = 1 → w ^ 2 + w = (z ^ (p ^ a * 5))⁻¹ → y ^ (p ^ a * 5) = w →
+      zf_Wc (p ^ a * 5) ζ z y 0 = 0 → z = 1 ∨ z = ζ) ∧
+    (∀ (j : ℕ) {w y : ℂ}, w ^ 2 + w = ((ζ ^ j) ^ (p ^ a * 5))⁻¹ → y ^ (p ^ a * 5) = w →
+      zf_Wc (p ^ a * 5) ζ (ζ ^ j) y 0 = 0 → j % (p ^ a * 5) = 0 ∨ j % (p ^ a * 5) = 1) := by
+  set m := p ^ a * 5
+  have hmodd : Odd m := Nat.odd_mul.2 ⟨(hp.odd_of_ne_two (by omega)).pow, ⟨2, rfl⟩⟩
+  have hm1 : 1 < m := by have := Nat.one_le_pow a p hp.pos; omega
+  have h0 : ζ ≠ 0 := hζ.ne_zero (by omega)
+  have hA : ∀ {z w y : ℂ}, ‖z‖ = 1 → w ^ 2 + w = (z ^ m)⁻¹ → y ^ m = w →
+      zf_Wc m ζ z y 0 = 0 → z = 1 ∨ z = ζ := by
+    intro z w y hz hw hy hW
+    have hz0 : z ≠ 0 := fun e ↦ by rw [e, norm_zero] at hz; exact zero_ne_one hz
+    obtain ⟨hQ, hQs⟩ := (zf_P334_1 hζ hmodd).2.2.2 hz hw hy hW
+    obtain ⟨G, Gs, hG, hGs, hc⟩ := zf_thm268_2 hp hp7 ha hζ
+    set η := ζ ^ ((m + 1) / 2)
+    have hη0 : η ≠ 0 := pow_ne_zero _ h0
+    rw [hG] at hQ
+    rw [hGs] at hQs
+    simp only [eval_mul, eval_sub, eval_X, eval_C] at hQ hQs
+    have hF : (η / z - η) * (η / z - η⁻¹) = 0 := by
+      by_contra hF
+      obtain ⟨u, v, huv⟩ := hc
+      have e := congrArg (eval (η / z)) huv
+      rw [eval_add, eval_mul, eval_mul, (mul_eq_zero.1 hQ).resolve_left hF,
+        (mul_eq_zero.1 hQs).resolve_left hF, mul_zero, mul_zero, add_zero, eval_one] at e
+      exact zero_ne_one e
+    rcases mul_eq_zero.1 hF with h | h
+    · left
+      have : η / z = η := by linear_combination h
+      have h' := (div_eq_iff hz0).1 this
+      exact (mul_left_cancel₀ hη0 (by linear_combination -h') : z = 1)
+    · right
+      have hηη : η * η = ζ := by
+        rw [← pow_add, show (m + 1) / 2 + (m + 1) / 2 = m + 1 by obtain ⟨d, hd⟩ := hmodd; omega,
+          pow_succ, hζ.pow_eq_one, one_mul]
+      have : η / z = η⁻¹ := by linear_combination h
+      have h' := (div_eq_iff hz0).1 this
+      have hi := mul_inv_cancel₀ hη0
+      linear_combination (-η) * h' - z * hi + hηη
+  refine ⟨hA, fun j w y hw hy hW ↦ ?_⟩
+  have hn : ‖ζ ^ j‖ = 1 := by rw [norm_pow, hζ.norm'_eq_one (by omega), one_pow]
+  have hred : ζ ^ j = ζ ^ (j % m) := by
+    conv_lhs => rw [← Nat.mod_add_div j m, pow_add, pow_mul, hζ.pow_eq_one, one_pow, mul_one]
+  rcases hA hn hw hy hW with h | h
+  · left
+    rw [hred, ← pow_zero ζ] at h
+    exact hζ.pow_inj (Nat.mod_lt _ (by omega)) (by omega) h
+  · right
+    rw [hred] at h
+    conv_rhs at h => rw [← pow_one ζ]
+    exact hζ.pow_inj (Nat.mod_lt _ (by omega)) hm1 h
+
+/-- Observation M97 (a) for `m = 3p^a` (`p ≥ 7`), from Theorem 268 (3): `A(h/m; z)` has no zero
+on `|z| = 1` with `|w| < 1`. -/
+theorem zf_M97_3 {p a : ℕ} (hp : p.Prime) (hp7 : 7 ≤ p) (ha : 0 < a) {ζ : ℂ}
+    (hζ : IsPrimitiveRoot ζ (p ^ a * 3)) {z w y : ℂ} (hz : ‖z‖ = 1)
+    (hw : w ^ 2 + w = (z ^ (p ^ a * 3))⁻¹) (hy : y ^ (p ^ a * 3) = w) (hw1 : ‖w‖ < 1) :
+    zf_Wc (p ^ a * 3) ζ z y 0 ≠ 0 := by
+  set m := p ^ a * 3
+  have hmodd : Odd m := Nat.odd_mul.2 ⟨(hp.odd_of_ne_two (by omega)).pow, ⟨1, rfl⟩⟩
+  intro hW
+  have hz0 : z ≠ 0 := fun e ↦ by rw [e, norm_zero] at hz; exact zero_ne_one hz
+  obtain ⟨hQ, hQs⟩ := (zf_P334_1 hζ hmodd).2.2.2 hz hw hy hW
+  set η := ζ ^ ((m + 1) / 2)
+  have hd := zf_thm268_3 hp hp7 ha hζ (X - C (η / z)) (dvd_iff_isRoot.2 hQ)
+    (dvd_iff_isRoot.2 hQs)
+  have hroot : (X + 1 : ℂ[X]).eval (η / z) = 0 := by
+    obtain ⟨R, hR⟩ := hd
+    rw [hR, eval_mul, eval_sub, eval_X, eval_C, sub_self, zero_mul]
+  simp only [eval_add, eval_X, eval_one] at hroot
+  have hzη : z = -η := by
+    have : η / z = -1 := by linear_combination hroot
+    have h' := (div_eq_iff hz0).1 this
+    linear_combination h'
+  have hηm : η ^ m = 1 := by rw [← pow_mul, mul_comm, pow_mul, hζ.pow_eq_one, one_pow]
+  rw [hzη, hmodd.neg_pow, hηm, inv_neg, inv_one] at hw
+  have hw3 : w ^ 3 = 1 := by linear_combination (w - 1) * hw
+  have : ‖w‖ ^ 3 = 1 := by rw [← norm_pow, hw3, norm_one]
+  have : ‖w‖ = 1 := by
+    rcases (pow_eq_one_iff_of_nonneg (norm_nonneg w) (by norm_num)).1 this with h; exact h
+  linarith
+
 open Classical in
 /-- **Theorem 268** (v246). Let `m ≥ 3` be odd and `ζ` a primitive `m`-th root of unity,
 `η = ζ^{(m+1)/2}`.
 (1) If `5 ∤ m`, then `T_m(ζ^j; ζ) ≠ 0` for all `j`, hence `W_0 = A(h/m; z) ≠ 0` at every `m`-th
 root of unity `z`; if `3 ∤ m`, then `T_m(−ζ^j; ζ) ≠ 0` for all `j` and `Q_m(−1; ζ) ≠ 0`.
-(2) For `p ≥ 7` prime and `a ≥ 1`, `gcd(Q_{5p^a}, Q*_{5p^a}) = (u − η)(u − η^{−1})`.
-(3) For `p ≥ 7` prime and `a ≥ 1`, `gcd(Q_{3p^a}, Q*_{3p^a})` divides `u + 1`.
+(2) For `p ≥ 7` prime and `a ≥ 1`, `gcd(Q_{5p^a}, Q*_{5p^a}) = (u − η)(u − η^{−1})`. Hence
+Observation M97 (a) and (b) hold for `m = 5p^a`: the zeros of `A(h/m; z)` on `|z| = 1` are at
+most `z = 1` and `z = ζ`, and `W_j = A(h/m; ζ^j) = 0` only for `j ≡ 0, 1 (mod m)`.
+(3) For `p ≥ 7` prime and `a ≥ 1`, `gcd(Q_{3p^a}, Q*_{3p^a})` divides `u + 1`. Hence Observation
+M97 (a) holds for `m = 3p^a`: `A(h/m; z)` has no zero on `|z| = 1` with `|w| < 1`.
 (4) For `r ≥ 3` odd, `p ≥ 7` prime, `p ∤ r`, `m = p^a r`: if in `k[u]`
 `deg gcd(Q_r, Q*_r) = e_r` (`2` if `5 ∣ r`, else `0`) and `gcd(Q_r, u^r + 4) = 1`, then `(★)`
 holds for `m`: `Q_m ⟂ Q*_m` if `5 ∤ r`, and `gcd(Q_m, Q*_m) = (u − η)(u − η^{−1})` if `5 ∣ r`.
@@ -1158,15 +1249,17 @@ holds for `m`: `Q_m ⟂ Q*_m` if `5 ∤ r`, and `gcd(Q_m, Q*_m) = (u − η)(u �
 Scope: over `ℂ`. In (1) `j ∈ ℕ`, which covers `j ∈ ℤ` as `ζ^m = 1`, and `W_0` is taken at any
 `z` with `z^m = 1` and the cyclic data `w² + w = z^{−m}`, `y^m = w` of Theorem 245. A gcd
 statement `gcd(A, B) = F` is stated as `A = F G`, `B = F G*` with `G`, `G*` coprime in `ℂ[u]`, and
-(3) as: every common divisor of `Q_m`, `Q*_m` in `ℂ[u]` divides `u + 1`. The consequences for
-Observations M97(a) and M97(b) are not formalised. In (4), `𝔭` is replaced by a prime `𝔓` of the
-ring of algebraic integers above `p`, and `k` by `Frac(ℤ̄/𝔓) ⊇ ℤ[ζ_r]/(𝔓 ∩ ℤ[ζ_r])`; coprimality and
-gcd degrees do not change under this field extension. `ζ_m = ζ_r ζ_{p^a}` is given as a hypothesis
+(3) as: every common divisor of `Q_m`, `Q*_m` in `ℂ[u]` divides `u + 1`. In M97 the zeros are
+those of `W_0 = A(h/m; z)` with the cyclic data `w² + w = z^{−m}`, `y^m = w` (in (2) for any `w`,
+not only `|w| < 1`), `j ∈ ℕ`; M97 (b) for `3p^a` is (1), as `5 ∤ 3p^a`. In (4), `𝔭` is
+replaced by a prime `𝔓` of the ring of algebraic integers above `p`, and `k` by
+`Frac(ℤ̄/𝔓) ⊇ ℤ[ζ_r]/(𝔓 ∩ ℤ[ζ_r])`; coprimality and gcd degrees do not change under this field
+extension. `ζ_m = ζ_r ζ_{p^a}` is given as a hypothesis
 (every primitive `ζ_m` has such a decomposition, `zf_decomp`). The hypothesis
 `gcd(Q_r, 1 + 4u^r) = 1` of the paper is not needed. Lemma P310 (`zf_T_one_root`) enters for
 `5 ∣ m`; Lemma P334 is `zf_P334_1` and `zf_red_frob`.
 
-[formalises: v246 Theorem 268 (1 to 4, without the Observation M97 consequences in 2 and 3)] -/
+[formalises: v246 Theorem 268] -/
 theorem theorem268 :
     (∀ {ζ : ℂ} {m : ℕ}, IsPrimitiveRoot ζ m → Odd m →
       (¬ 5 ∣ m → (∀ j : ℕ, zf_T ζ (ζ ^ j) m ≠ 0) ∧
@@ -1178,8 +1271,16 @@ theorem theorem268 :
           (X - C (ζ ^ ((p ^ a * 5 + 1) / 2))⁻¹) * G ∧
         zf_Qs (p ^ a * 5) ζ = (X - C (ζ ^ ((p ^ a * 5 + 1) / 2))) *
           (X - C (ζ ^ ((p ^ a * 5 + 1) / 2))⁻¹) * Gs ∧ IsCoprime G Gs) ∧
+    (∀ {p a : ℕ}, p.Prime → 7 ≤ p → 0 < a → ∀ {ζ : ℂ}, IsPrimitiveRoot ζ (p ^ a * 5) →
+      (∀ {z w y : ℂ}, ‖z‖ = 1 → w ^ 2 + w = (z ^ (p ^ a * 5))⁻¹ → y ^ (p ^ a * 5) = w →
+        zf_Wc (p ^ a * 5) ζ z y 0 = 0 → z = 1 ∨ z = ζ) ∧
+      (∀ (j : ℕ) {w y : ℂ}, w ^ 2 + w = ((ζ ^ j) ^ (p ^ a * 5))⁻¹ → y ^ (p ^ a * 5) = w →
+        zf_Wc (p ^ a * 5) ζ (ζ ^ j) y 0 = 0 → j % (p ^ a * 5) = 0 ∨ j % (p ^ a * 5) = 1)) ∧
     (∀ {p a : ℕ}, p.Prime → 7 ≤ p → 0 < a → ∀ {ζ : ℂ}, IsPrimitiveRoot ζ (p ^ a * 3) →
       ∀ D : ℂ[X], D ∣ zf_Q (p ^ a * 3) ζ → D ∣ zf_Qs (p ^ a * 3) ζ → D ∣ X + 1) ∧
+    (∀ {p a : ℕ}, p.Prime → 7 ≤ p → 0 < a → ∀ {ζ : ℂ}, IsPrimitiveRoot ζ (p ^ a * 3) →
+      ∀ {z w y : ℂ}, ‖z‖ = 1 → w ^ 2 + w = (z ^ (p ^ a * 3))⁻¹ → y ^ (p ^ a * 3) = w →
+        ‖w‖ < 1 → zf_Wc (p ^ a * 3) ζ z y 0 ≠ 0) ∧
     (∀ (𝔓 : Ideal 𝒪) [𝔓.IsPrime] {p a r : ℕ}, p.Prime → 7 ≤ p → ¬ p ∣ r →
       ∀ (hrodd : Odd r), 3 ≤ r → ∀ {ζ ζr ζp : ℂ}, IsPrimitiveRoot ζ (p ^ a * r) →
       ∀ (hζr : IsPrimitiveRoot ζr r), ζp ^ p ^ a = 1 → ζ = ζr * ζp → zf_inP 𝔓 p →
@@ -1195,10 +1296,168 @@ theorem theorem268 :
         zf_Qs (p ^ a * r) ζ = (X - C (ζ ^ ((p ^ a * r + 1) / 2))) *
           (X - C (ζ ^ ((p ^ a * r + 1) / 2))⁻¹) * Gs ∧ IsCoprime G Gs)) :=
   ⟨fun hζ hodd ↦ zf_thm268_1 hζ hodd, fun hp hp7 ha _ hζ ↦ zf_thm268_2 hp hp7 ha hζ,
+    fun hp hp7 ha _ hζ ↦ zf_M97_5 hp hp7 ha hζ,
     fun hp hp7 ha _ hζ D h1 h2 ↦ zf_thm268_3 hp hp7 ha hζ D h1 h2,
+    fun hp hp7 ha _ hζ _ _ _ hz hw hy hw1 ↦ zf_M97_3 hp hp7 ha hζ hz hw hy hw1,
     fun 𝔓 _ _ _ _ hp hp7 hr hrodd hr3 _ _ _ hζm hζr hζp hζ hpP h1 hg ↦
       zf_thm268_4 𝔓 hp hp7 hr hrodd hr3 hζm hζr hζp hζ hpP h1 hg⟩
 
 end Thm268four
+
+
+section P334three
+
+/-- `t_i(q) = q^{i²}[m−i; i]_q + q^{i²−i}[m−1−i; i−1]_q`, the coefficient of `xⁱ` in
+`tr N_m(x; q) − 1` (Lemma P309 (a)). -/
+def zf_ti {R : Type*} [CommRing R] (m i : ℕ) (q : R) : R :=
+  q ^ (i ^ 2) * qChoose q (m - i) i + q ^ (i ^ 2 - i) * qChoose q (m - 1 - i) (i - 1)
+
+lemma zf_qChoose_one {R : Type*} [CommRing R] (n k : ℕ) : qChoose (1 : R) n k = n.choose k := by
+  induction n generalizing k with
+  | zero => cases k <;> simp [qChoose]
+  | succ n ih => cases k <;> simp [qChoose, ih, Nat.choose_succ_succ]
+
+/-- `t_i(q)(1 − qⁱ) = (1 − q^m) q^{i²−i}[m−1−i; i−1]_q`. -/
+lemma zf_ti_mul {R : Type*} [CommRing R] (q : R) {m i : ℕ} (hi : 1 ≤ i) (hm : 2 * i ≤ m) :
+    zf_ti m i q * (1 - q ^ i) =
+      (1 - q ^ m) * (q ^ (i ^ 2 - i) * qChoose q (m - 1 - i) (i - 1)) := by
+  have h := zf_qChoose_succ_mul_one_sub q (N := m - 1 - i) (k := i - 1) (by omega)
+  rw [show m - 1 - i + 1 = m - i by omega, show i - 1 + 1 = i by omega] at h
+  have e1 : q ^ (i ^ 2) = q ^ (i ^ 2 - i) * q ^ i := by
+    rw [← pow_add]; congr 1; have : i ≤ i ^ 2 := by nlinarith
+    omega
+  have e2 : q ^ m = q ^ i * q ^ (m - i) := by rw [← pow_add]; congr 1; omega
+  rw [zf_ti, e1, e2]
+  linear_combination (q ^ (i ^ 2 - i) * q ^ i) * h
+
+/-- Lucas: `C(A pʲ + pʲ − 1, B pʲ + pʲ − 1) ≡ C(A, B) (mod p)`. -/
+lemma zf_lucas (p : ℕ) [Fact p.Prime] (A B : ℕ) : ∀ j : ℕ,
+    (A * p ^ j + (p ^ j - 1)).choose (B * p ^ j + (p ^ j - 1)) ≡ A.choose B [MOD p]
+  | 0 => by simp [Nat.ModEq.refl]
+  | j + 1 => by
+    have hp := (Fact.out : p.Prime)
+    have hpj : 1 ≤ p ^ j := Nat.one_le_pow _ _ hp.pos
+    have e : ∀ C, C * p ^ (j + 1) + (p ^ (j + 1) - 1) = p * (C * p ^ j + (p ^ j - 1)) + (p - 1) :=
+      fun C ↦ by
+        zify [hpj, Nat.one_le_pow (j + 1) p hp.pos, hp.one_le]; ring
+    rw [e, e]
+    refine (Choose.choose_modEq_choose_mod_mul_choose_div_nat).trans ?_
+    have hp1 := hp.one_lt
+    have h1 : ∀ n, (p * n + (p - 1)) % p = p - 1 := fun n ↦ by
+      rw [Nat.mul_add_mod, Nat.mod_eq_of_lt (by omega)]
+    have h2 : ∀ n, (p * n + (p - 1)) / p = n := fun n ↦ by
+      rw [Nat.mul_add_div hp.pos, Nat.div_eq_of_lt (by omega), add_zero]
+    rw [h1, h1, h2, h2, Nat.choose_self, one_mul]
+    exact zf_lucas p A B j
+
+variable {p : ℕ} [hp : Fact p.Prime]
+
+/-- `(1 + π)^{p^v i₀} − 1 = π^{p^v} g` with `g(0) = i₀` in `𝔽_p[π]`. -/
+lemma zf_frob_sub (v i0 : ℕ) :
+    ∃ g : (ZMod p)[X], (1 + X) ^ (p ^ v * i0) - 1 = X ^ (p ^ v) * g ∧ g.eval 0 = i0 := by
+  refine ⟨∑ j ∈ range i0, (1 + X ^ p ^ v) ^ j, ?_, ?_⟩
+  · rw [pow_mul, add_pow_char_pow, one_pow, mul_comm]
+    have := geom_sum_mul (1 + X ^ p ^ v : (ZMod p)[X]) i0
+    rw [add_sub_cancel_left] at this
+    exact this.symm
+  · simp [eval_finsetSum]
+
+/-- **Lemma P334 (3)**, coefficientwise: for `1 ≤ i ≤ (pᵃ − 1)/2`, in `𝔽_p[π]`,
+`t_i(1 + π) ≡ k^{−1} C(p − 1 − k, k − 1) π^{φ(pᵃ)}` if `i = k p^{a−1}`, and `≡ 0` otherwise,
+modulo `π^{φ(pᵃ)+1}`. -/
+theorem zf_P334_3_coeff {a : ℕ} (ha : 1 ≤ a) {i : ℕ} (hi1 : 1 ≤ i)
+    (hid : i ≤ (p ^ a - 1) / 2) :
+    X ^ (p ^ a - p ^ (a - 1) + 1) ∣ zf_ti (p ^ a) i (1 + X : (ZMod p)[X]) -
+      (if p ^ (a - 1) ∣ i then C (((i / p ^ (a - 1) : ℕ) : ZMod p)⁻¹ *
+        ((p - 1 - i / p ^ (a - 1)).choose (i / p ^ (a - 1) - 1) : ZMod p)) *
+        X ^ (p ^ a - p ^ (a - 1)) else 0) := by
+  have hpp := hp.out
+  have hpa : p ^ (a - 1) * p = p ^ a := by rw [← pow_succ]; congr 1; omega
+  obtain ⟨v, i0, hi0, rfl⟩ := Nat.exists_eq_pow_mul_and_not_dvd (by omega : i ≠ 0) p hpp.ne_one
+  have hi0pos : 0 < i0 := Nat.pos_of_ne_zero fun h ↦ hi0 (h ▸ dvd_zero p)
+  have hlt : p ^ v * i0 < p ^ a := by
+    have : 2 * (p ^ v * i0) ≤ p ^ a - 1 := by omega
+    omega
+  have hva : v < a := by
+    by_contra h
+    have : p ^ a ≤ p ^ v := Nat.pow_le_pow_right hpp.pos (by omega)
+    have : p ^ v ≤ p ^ v * i0 := Nat.le_mul_of_pos_right _ hi0pos
+    omega
+  obtain ⟨g, hg, hg0⟩ := zf_frob_sub (p := p) v i0
+  have hm : 1 - (1 + X : (ZMod p)[X]) ^ p ^ a = -X ^ p ^ a := by
+    rw [add_pow_char_pow, one_pow]; ring
+  have key := zf_ti_mul (1 + X : (ZMod p)[X]) (m := p ^ a) hi1 (by omega)
+  set t := zf_ti (p ^ a) (p ^ v * i0) (1 + X : (ZMod p)[X])
+  set W := (1 + X : (ZMod p)[X]) ^ ((p ^ v * i0) ^ 2 - p ^ v * i0) *
+    qChoose (1 + X) (p ^ a - 1 - p ^ v * i0) (p ^ v * i0 - 1)
+  have hpv : p ^ v ≤ p ^ a := Nat.pow_le_pow_right hpp.pos hva.le
+  have hXa : (X : (ZMod p)[X]) ^ p ^ a = X ^ p ^ v * X ^ (p ^ a - p ^ v) := by
+    rw [← pow_add]; congr 1; omega
+  have htg : t * g = X ^ (p ^ a - p ^ v) * W := by
+    have e : 1 - (1 + X : (ZMod p)[X]) ^ (p ^ v * i0) = -(X ^ p ^ v * g) := by
+      rw [← hg]; ring
+    rw [e, hm, hXa] at key
+    refine mul_left_cancel₀ (pow_ne_zero (p ^ v) X_ne_zero) ?_
+    linear_combination -key
+  have hXg : ¬ X ∣ g := by
+    rw [X_dvd_iff, coeff_zero_eq_eval_zero, hg0, ZMod.natCast_eq_zero_iff]; exact hi0
+  have hdvd : X ^ (p ^ a - p ^ v) ∣ t :=
+    prime_X.pow_dvd_of_dvd_mul_right _ hXg ⟨W, htg⟩
+  by_cases hv : v = a - 1
+  · subst hv
+    have hdiv : p ^ (a - 1) ∣ p ^ (a - 1) * i0 := dvd_mul_right _ _
+    simp only [hdiv, ite_true]
+    rw [Nat.mul_div_cancel_left _ (pow_pos hpp.pos _)]
+    obtain ⟨w, hw⟩ := hdvd
+    have hwg : w * g = W := by
+      refine mul_left_cancel₀ (pow_ne_zero (p ^ a - p ^ (a - 1)) X_ne_zero) ?_
+      rw [← htg, hw]; ring
+    have hW0 : W.eval 0 = ((p ^ a - 1 - p ^ (a - 1) * i0).choose (p ^ (a - 1) * i0 - 1) :
+        ZMod p) := by
+      simp only [W, eval_mul, eval_pow, eval_add, eval_one, eval_X, add_zero, one_pow, one_mul]
+      rw [← coe_evalRingHom, map_qChoose]
+      simp [zf_qChoose_one]
+    have hluc : ((p ^ a - 1 - p ^ (a - 1) * i0).choose (p ^ (a - 1) * i0 - 1) : ZMod p) =
+        ((p - 1 - i0).choose (i0 - 1) : ZMod p) := by
+      rw [ZMod.natCast_eq_natCast_iff]
+      have hik : 2 * i0 < p := by
+        by_contra h
+        have : p ^ (a - 1) * p ≤ p ^ (a - 1) * (2 * i0) := Nat.mul_le_mul_left _ (by omega)
+        rw [hpa, show p ^ (a - 1) * (2 * i0) = 2 * (p ^ (a - 1) * i0) by ring] at this
+        omega
+      have hL := Nat.one_le_pow (a - 1) p hpp.pos
+      convert zf_lucas p (p - 1 - i0) (i0 - 1) (a - 1) using 2
+      · rw [← hpa]
+        zify [hL, hpp.one_le, show i0 ≤ p - 1 by omega, show 1 ≤ p ^ (a - 1) * p by nlinarith,
+          show p ^ (a - 1) * i0 ≤ p ^ (a - 1) * p - 1 by
+            have : p ^ (a - 1) * i0 < p ^ (a - 1) * p := Nat.mul_lt_mul_of_pos_left
+              (by omega) (by omega)
+            omega,
+          show 1 ≤ p ^ (a - 1) * i0 by nlinarith]
+        ring
+      · zify [hL, show 1 ≤ i0 by omega, show 1 ≤ p ^ (a - 1) * i0 by nlinarith]; ring
+    have hi0K : (i0 : ZMod p) ≠ 0 := by rw [Ne, ZMod.natCast_eq_zero_iff]; exact hi0
+    have hw0 : w.coeff 0 = (i0 : ZMod p)⁻¹ * ((p - 1 - i0).choose (i0 - 1) : ZMod p) := by
+      have := congrArg (eval 0) hwg
+      rw [eval_mul, hg0, hW0, hluc] at this
+      rw [coeff_zero_eq_eval_zero, ← this]; field_simp
+    rw [hw, ← hw0, show X ^ (p ^ a - p ^ (a - 1)) * w -
+      C (w.coeff 0) * X ^ (p ^ a - p ^ (a - 1)) =
+      X ^ (p ^ a - p ^ (a - 1)) * (w - C (w.coeff 0)) by ring, pow_succ]
+    exact mul_dvd_mul_left _ X_dvd_sub_C
+  · have hndiv : ¬ p ^ (a - 1) ∣ p ^ v * i0 := by
+      rintro ⟨c, hc⟩
+      have hv' : v < a - 1 := by omega
+      have : p ^ (a - 1) = p ^ v * p ^ (a - 1 - v) := by rw [← pow_add]; congr 1; omega
+      rw [this, mul_assoc] at hc
+      have := Nat.eq_of_mul_eq_mul_left (pow_pos hpp.pos v) hc
+      exact hi0 (this ▸ (dvd_pow_self p (by omega)).mul_right c)
+    simp only [hndiv, ite_false, sub_zero]
+    refine (pow_dvd_pow X ?_).trans hdvd
+    have : p ^ v < p ^ (a - 1) := Nat.pow_lt_pow_right hpp.one_lt (by omega)
+    have : p ^ (a - 1) ≤ p ^ a := Nat.pow_le_pow_right hpp.pos (by omega)
+    omega
+
+end P334three
 
 end MockTheta.Z2
