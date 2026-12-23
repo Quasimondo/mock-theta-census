@@ -6,6 +6,8 @@ The PDFs of the project's library are on Mario's computer, in `papers/` (table i
 
 ## How to write a request
 
+- **Look first.** Before writing a request, look through this file (the titles under "Open" carry the word **done** once a request is answered, and the list under "Done" names them) and at the row of the paper in `library.md`. If the question is answered there, use the answer; if a request on the same place is open, add your question to it instead of opening a second one.
+
 - **Paper.** Give the file name in `papers/` if it is there; otherwise give the full reference and the arXiv number. Say "not in `papers/`" if Mario has to get it first.
 - **Where.** Give the theorem, equation or page.
 - **Questions.** Number them, and make each answerable with a quotation of at most a few lines, a yes/no, or a short derivation. Say what our statement is, with its file and label, so that the comparison can be made on the spot.
