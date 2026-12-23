@@ -1047,6 +1047,56 @@
    ]
   },
   {
+   "id": "Theorem 76",
+   "v": 78,
+   "kind": "Theorem",
+   "label": "76",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d, first statement": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.T5.theorem76_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/T5078.lean",
+     "line": 631,
+     "scope": "**Theorem 76 (a)** (v78): for `0 < |Q| < 1`, with `ν_i`, `Υ_i`, `Ψ_i` the sums over `j ≥ 0` of v76 for `i ∈ ℤ` (`V76C.cnu`, `V76C.cUps`, `cPsi`) and `σ_i = −2(−1)ⁱQ^{−i(i+1)/2}(−Q;Q)∞`:"
+    },
+    {
+     "name": "MockTheta.T5.theorem76_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/T5078.lean",
+     "line": 783,
+     "scope": "**Theorem 76 (b)** (v78): every solution of (R) has the expansion of `F` at `z → 0`: for every `N`, `G_i = Σ_{n<N} c_n z_iⁿ + O(|Q|^{Ni})` as `i → +∞`, with `z_i = −Qⁱ` and `c_n = Q^{−n(n+1)}(−Q;Q)_n`; here with one constant for all `i ≥ 0`."
+    },
+    {
+     "name": "MockTheta.T5.theorem76_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/T5078.lean",
+     "line": 1065,
+     "scope": "**Theorem 76 (c)** (v78): let `G` be the solution of (R) with `Ψ* = Ψ + a·ν + b·Υ` (Theorem 76 (a)) and `z_{−I} = −Q^{−I}`. Then"
+    },
+    {
+     "name": "MockTheta.T5.theorem76_d_first",
+     "part": "d, first statement",
+     "status": "proved",
+     "file": "lean/MockTheta/T5078.lean",
+     "line": 1174,
+     "scope": "**Theorem 76 (d)**, first statement (v78): the solutions of (R) with both expansions are those with `Ψ* = Ψ + a·ν`. For the solution `G` with `Ψ* = Ψ + a·ν + b·Υ`: `G` always has the expansion of `F` at `z → 0` (Theorem 76 (b)), and it has the expansion of the other half at `z → ∞`, `z_{−I}G_{−I} = Σ_{n<N} h_n z_{−I}^{−n} + O(|Q|^{NI})` for every `N`, if and only if `b = 0`."
+    }
+   ],
+   "parts_stated": [
+    "a"
+   ]
+  },
+  {
    "id": "Theorem 86",
    "v": 85,
    "kind": "Theorem",
