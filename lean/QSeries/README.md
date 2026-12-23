@@ -107,7 +107,9 @@ RogersRamanujan, never `MockTheta`.
   `(1 − y)ⁿ∏(1 − ζ^{±2i}y)∏(1 − ζ^{±i±k}y) = (1 − y^N)^{n−1}(1 − y^{n+1})(1 + y)` (`phi_eq`). `MacdonaldEval.lean`: the **Macdonald identity of type `Cₙ`** in the
   determinant form of Rosengren–Schlosser (Prop. 6.1), `(p; p)∞^{n(n−1)}·L = W`, for every
   `n ≥ 1` over a field of characteristic 0 with a primitive `(2n+2)`-th root of unity
-  (`macdonald_Cn_of_root`), the constant by evaluation at `x_i = ζ^i`.
+  (`macdonald_Cn_of_root`), the constant by evaluation at `x_i = ζ^i`;
+  `MacdonaldBase.lean`: over every field of characteristic 0 (`macdonald_Cn`, by base change to
+  the algebraic closure) and in the form of Rosengren–Schlosser (`macdonald_Cn_RS`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
