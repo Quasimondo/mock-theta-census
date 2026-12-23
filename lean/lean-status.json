@@ -10715,6 +10715,26 @@
    ]
   },
   {
+   "id": "Theorem 268",
+   "v": 246,
+   "kind": "Theorem",
+   "label": "268",
+   "status": "partial",
+   "parts": {
+    "1 to 4, without the Observation M97 consequences in 2 and 3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z2.theorem268",
+     "part": "1 to 4, without the Observation M97 consequences in 2 and 3",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Frob.lean",
+     "line": 1170,
+     "scope": "**Theorem 268** (v246). Let `m ≥ 3` be odd and `ζ` a primitive `m`-th root of unity, `η = ζ^{(m+1)/2}`. (1) If `5 ∤ m`, then `T_m(ζ^j; ζ) ≠ 0` for all `j`, hence `W_0 = A(h/m; z) ≠ 0` at every `m`-th root of unity `z`; if `3 ∤ m`, then `T_m(−ζ^j; ζ) ≠ 0` for all `j` and `Q_m(−1; ζ) ≠ 0`. (2) For `p ≥ 7` prime and `a ≥ 1`, `gcd(Q_{5p^a}, Q*_{5p^a}) = (u − η)(u − η^{−1})`. (3) For `p ≥ 7` prime and `a ≥ 1`, `gcd(Q_{3p^a}, Q*_{3p^a})` divides `u + 1`. (4) For `r ≥ 3` odd, `p ≥ 7` prime, `p ∤ r`, `m = p^a r`: if in `k[u]` `deg gcd(Q_r, Q*_r) = e_r` (`2` if `5 ∣ r`, else `0`) and `gcd(Q_r, u^r + 4) = 1`, then `(★)` holds for `m`: `Q_m ⟂ Q*_m` if `5 ∤ r`, and `gcd(Q_m, Q*_m) = (u − η)(u − η^{−1})` if `5 ∣ r`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P336",
    "v": 247,
    "kind": "Lemma",
