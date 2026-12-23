@@ -697,8 +697,8 @@ theorem lemmaP16_display (Y Ψ r : ℕ → K⸨X⸩)
 
 Scope: (a), (b) in any commutative ring, here stated in Laurent series in `p` over a field `K`
 (`X`-adic topology); (c), (d) with "Y bounded" and the bound on `Ψ` replaced by
-`v(Y_i) ≤ 1` and `v(Ψ_i) ≤ exp(i² − i)`; the analytic statement for complex `|p| < 1` (with
-its bound `|ψ_m| ≤ (m+1)|p|^{−m(m+1)}`) is in `N20I2*.lean`.
+`v(Y_i) ≤ 1` and `v(Ψ_i) ≤ exp(i² − i)`; the analytic identities for complex `|p| < 1` are in
+`N20I2*.lean` (the bound `|ψ_m| ≤ (m+1)|p|^{−m(m+1)}` is not stated there).
 
 [formalises: v61 Lemma P16] -/
 theorem lemmaP16 (Y Ψ r σ : ℕ → K⸨X⸩)
