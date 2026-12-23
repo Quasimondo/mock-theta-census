@@ -256,7 +256,7 @@ For $r\ge2$ the terms of $T_r$ grow like $q^{-(r-1)n}$, and $T_r$ is not a serie
 \end{proposition}
 
 \subsection{Plan of the paper}
-Section \ref{sec:pos}: Theorem \ref{thm:A}. Section \ref{sec:rule}: the lattice values and Proposition \ref{prop:summable}. Section 5: the collapse. Section 6: the moments, orthogonality, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
+Section \ref{sec:pos}: Theorem \ref{thm:A}. Section \ref{sec:rule}: the lattice values and Proposition \ref{prop:summable}. Section \ref{sec:collapse}: the collapse. Section 6: the moments, orthogonality, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
 
 \section{The positive coefficients: proof of Theorem \ref{thm:A}}\label{sec:pos}
 
@@ -547,21 +547,216 @@ E(\mathbf n,j)-C-C'\ \ge\ \tfrac12(\mu^2-2\mu)+\tfrac12(j-\mu)^2-C-C'.
 For a given bound only finitely many $\mu$ and $j$ are below it, and for each $\mu$ there are finitely many tuples, because $n_i\le\mu$. Hence the family of all terms, indexed by $(\mathbf n,j,i)$, is summable in $\Q((Q))$; in particular $(\Lambda[R_{\mathbf n}])_{\mathbf n}$ and $(\Lambda'[R_{\mathbf n}])_{\mathbf n}$ are summable, the order of the term of $\mathbf n$ is at least $\frac12(\mu^2-2\mu)-C-C'$, and $\Rl(B_\alpha),\Rl(A_\alpha)\in\tfrac12\Z((Q))$. \qed
 
 \begin{remark}\label{rem:regroup}
-Because the family indexed by $(\mathbf n,j,i)$ is summable, the terms of the rule may be grouped in any way. In Section 5 they are grouped by $s=j$ and $\kappa=c-j$.
+Because the family indexed by $(\mathbf n,j,i)$ is summable, the terms of the rule may be grouped in any way. In Section \ref{sec:collapse} they are grouped by $s=j$ and $\kappa=c-j$.
 \end{remark}
 
-\todo{Sections 5 to 10 are to be written (stages 3 to 6 of the plan in the README of this folder). Section 5 (the collapse) will follow the short route of the note of 23 December: the tuples are paths in a strip; a shifted path is cut at one point and one piece is read at $1/Q$ (Berkovich and Paule); the pieces are the finitized characters (Andrews, Baxter and Forrester). No claim of novelty for the collapse.}
+\section{The collapse}\label{sec:collapse}
+
+In this section the base is $Q$ and $k\ge2$. We show that the terms of the rule, grouped as in Remark \ref{rem:regroup}, are bilinear forms in the finitized characters of the minimal model $M(k,k+1)$, one factor taken at $Q$ and one at $1/Q$ (Proposition \ref{prop:collapse}). Nothing in this section is claimed as new. The tuples of \eqref{eq:H} are turned into paths in a strip of $k$ heights by a transformation of Foda and Welsh \cite{FW}; a linear term in the exponent then shifts the path, the shifted path is cut at one vertex, and one of the two pieces is read at $1/Q$, which is the argument of Berkovich and Paule \cite{BP1,BP2} for the Andrews--Gordon sums; and the generating functions of the pieces are given by the formula of Andrews, Baxter and Forrester \cite{ABF}. We give complete proofs in our notation.
+
+\subsection{The terms of the rule}
+For $b\in\{0,1\}$ and integers $\mu,N\ge0$ let
+\begin{equation}\label{eq:Phi}
+\Phi^{(b)}(\mu,N)=\sum_{\mathbf n:\ n_{k-1}=\mu,\ c=N}Q^{e_0(\mathbf n)}\,P_{\mathbf n},\qquad e_0(\mathbf n)=\sum_{i=1}^{k-1}(n_i^2-n_i+\chi_in_i),
+\end{equation}
+the sum over the tuples $0\le n_1\le\dots\le n_{k-1}=\mu$ with $c_i\ge0$ for all $i$ and $c_{k-1}=N$ (the $c_i$ depend on $b$; $e_0$ of \eqref{eq:e0} has this form by the proof of Lemma \ref{lem:E}). For $s,\kappa\ge0$ put
+\begin{equation}\label{eq:N}
+\mathsf N^{(b)}(s,\kappa)=Q^{s(s+1)/2}\sum_{\mu\ge0}Q^{-\mu s}\,\Phi^{(b)}(\mu,s+\kappa)=\sum_{\mathbf n:\ c=s+\kappa}Q^{E(\mathbf n,s)}\,P_{\mathbf n},
+\end{equation}
+a polynomial in $Q$ by Lemma \ref{lem:E}; it depends on $k$ and $\ell$. Grouping the terms of \eqref{eq:LamB} and \eqref{eq:LamA} by $s=j$ and $\kappa=c-j$ gives, by Remark \ref{rem:regroup},
+\begin{align}
+\Rl(B_\alpha)&=\sum_{s,\kappa\ge0}\frac{(-1)^s\,\mathsf N^{(0)}(s,\kappa)}{(Q)_s\,(Q)_\kappa}\;\Lambda\bigl[x^{-\kappa}\,\psi_m^\vee(x)\bigr],\label{eq:ruleB}\\
+\Rl(A_\alpha)&=-\sum_{s,\kappa\ge0}\frac{(-1)^s\,\mathsf N^{(1)}(s,\kappa)}{(Q)_s\,(Q)_\kappa}\;\Lambda'\bigl[x^{1-\kappa}\,\varphi_\alpha^\vee(x)\bigr].\label{eq:ruleA}
+\end{align}
+
+\subsection{Finitized characters}
+For integers $r,s$ and $L\ge0$ with $L\equiv r-s\pmod 2$ let
+\begin{equation}\label{eq:X}
+\begin{split}X_L(r,s)=\sum_{j\in\Z}\Bigl\{&Q^{j(k(k+1)j+(k+1)r-ks)}\qbin{L}{\frac{L-r+s}2-(k+1)j}\\&-Q^{(kj+r)((k+1)j+s)}\qbin{L}{\frac{L-r-s}2-(k+1)j}\Bigr\},\end{split}
+\end{equation}
+a Laurent polynomial in $Q$, and let $\widetilde X_L(r,s)$ be $X_L(r,s)$ with $Q$ replaced by $1/Q$. For $1\le r\le k-1$ and $1\le s\le k$ these are the finitized characters of $M(k,k+1)$ of \cite{ABF}; we need $r=k$ as well.
+
+\begin{lemma}\label{lem:Xrec}
+For all integers $r$, all $1\le s\le k$ and $L\ge1$ with $L\equiv r-s\pmod2$,
+\[
+X_L(r,s)=X_{L-1}(k-r,\,k+1-s)+Q^{(L-r+s)/2}\,X_{L-1}(r-1,\,s).
+\]
+Moreover $X_L(0,s)=0$, and $X_0(r,s)=\delta_{r,s}$ for $0\le r\le k$.
+\end{lemma}
+
+\begin{proof}
+Apply $\qbin La=\qbin{L-1}{a-1}+Q^a\qbin{L-1}{a}$ to both binomials in \eqref{eq:X}. With $a=\frac{L-r+s}2-(k+1)j$ the term $Q^a\qbin{L-1}a$ of the first binomial is $Q^{(L-r+s)/2}$ times the first term of $X_{L-1}(r-1,s)$ with the same $j$, because the exponent of the latter is smaller by $(k+1)j$; and with $a'=\frac{L-r-s}2-(k+1)j$ the term $Q^{a'}\qbin{L-1}{a'}$ of the second binomial is $Q^{(L-r+s)/2}$ times the second term of $X_{L-1}(r-1,s)$, whose exponent is smaller by $(k+1)j+s$. The remaining terms are $\qbin{L-1}{a-1}=\qbin{L-1}{L-a}$ and $\qbin{L-1}{a'-1}=\qbin{L-1}{L-a'}$; here $L-a=\frac{L+r-s}2+(k+1)j$ is the lower entry of the first term of $X_{L-1}(k-r,k+1-s)$ with index $-j$, and $L-a'=\frac{L+r+s}2+(k+1)j$ is that of its second term with index $-j-1$, and in both cases the exponents of $Q$ agree. For $r=0$ the substitution $j\mapsto-j$ in the second sum of \eqref{eq:X} and the symmetry of the binomial show that the two sums are equal. For $L=0$ a term is non-zero only if its lower entry is $0$: this needs $s-r=2(k+1)j$, respectively $r+s=-2(k+1)j$, and for $0\le r\le k$, $1\le s\le k$ only $j=0$, $r=s$ in the first sum is possible.
+\end{proof}
+
+\subsection{Words and paths}
+A \emph{word} is a finite sequence $g=g_1g_2\dots g_C$ of steps $D$ (down, $-1$) and $U$ (up, $+1$); $C=|g|$ is its length. Its walk from $a$ has the heights $h_0=a$, $h_v=a+g_1+\dots+g_v$; the vertices are $v=0,\dots,C$. The word is a \emph{path in the strip $[1,w]$ from $a$ to $b$} if all $h_v$ lie in $[1,w]$ and $h_C=b$. For $0\le v\le C-1$ the vertex $v$ is a \emph{turning vertex} if $v=0$ and $g_1=U$, or $v\ge1$ and $g_v\ne g_{v+1}$; otherwise it is \emph{straight}. (The vertex $0$ is judged as if a down-step came before the word; the last vertex is not judged.) We write $\varepsilon_v(g)=1$ or $0$ accordingly,
+\[
+E(g)=\sum_v\varepsilon_v(g),\qquad W(g)=\sum_vv\,\varepsilon_v(g),
+\]
+and $n(g)$ for the number of maximal runs of up-steps of $g$. Every word has a unique \emph{canonical form} $g=D^{\rho_1}U^{\rho_2}D^{\rho_3}\cdots$ with $R$ factors, $\rho_1\ge0$ and $\rho_j\ge1$ for $j\ge2$ (the empty word has $R=1$, $\rho_1=0$). Its turning vertices are $\rho_1+\dots+\rho_j$ for $1\le j\le R-1$, so $E(g)=R-1$ and $n(g)=\lfloor R/2\rfloor$.
+
+\begin{lemma}[paths with a tail; \cite{ABF}]\label{lem:Y}
+Let $1\le r,\rho\le k$ and $L\ge0$ with $L\equiv r-\rho\pmod2$. For a word $g$ of length $L$ put $g_{L+1}=U$ and let $S(g)$ be the sum of the $u\in[1,L]$ with $g_u=g_{u+1}$. Then
+\[
+Y_L(r,\rho):=\sum_gQ^{S(g)/2}=Q^{(r-\rho)(r-\rho+1)/4}\,X_L(r,\rho),
+\]
+the sum over the paths $g$ of $L$ steps in $[1,k]$ from $\rho$ to $r$.
+\end{lemma}
+
+\begin{proof}
+Put $Y_L(0,\rho)=0$; clearly $Y_0(r,\rho)=\delta_{r,\rho}$. Let $L\ge1$. If $g_L=U$, the vertex $L$ counts, with $L/2$, and $g_1\dots g_{L-1}$ is a path from $\rho$ to $r-1$ whose last vertex is judged with the next step $g_L=U$, its tail: these $g$ contribute $Q^{L/2}Y_{L-1}(r-1,\rho)$. If $g_L=D$, the vertex $L$ does not count, and $g_1\dots g_{L-1}$ goes from $\rho$ to $r+1$ with a down-step as tail. Exchanging $U$ and $D$ maps the paths from $\rho$ to $r+1$ onto the paths from $k+1-\rho$ to $k-r$, keeps the strip and keeps which vertices count, and the tail becomes an up-step: these $g$ contribute $Y_{L-1}(k-r,k+1-\rho)$ (nothing if $r=k$). So
+\[
+Y_L(r,\rho)=Y_{L-1}(k-r,\,k+1-\rho)+Q^{L/2}\,Y_{L-1}(r-1,\,\rho)\qquad(1\le r\le k).
+\]
+With $e(r,\rho)=(r-\rho)(r-\rho+1)/4$ we have $e(k-r,k+1-\rho)=e(r,\rho)$ and $L/2+e(r-1,\rho)=e(r,\rho)+(L-r+\rho)/2$, so by Lemma \ref{lem:Xrec} the right side of the claim satisfies the same recurrence, with the same values for $r=0$ and for $L=0$.
+\end{proof}
+
+We use the lemma in three forms. Let $g$ be a path of $L$ steps in $[1,k]$.
+\begin{itemize}
+\item[(F)] Over the paths from $\ell$ to $\rho$, the sum of $Q$ to the power $\frac12\sum(L-v)$, $v$ running over the straight vertices in $[0,L-1]$, is $Y_L(\ell,\rho)$. (Reverse the word, in order and in direction: it becomes a path from $\rho$ to $\ell$, the vertex $v$ becomes $L-v$, inner vertices keep their kind, and the vertex $0$, straight if $g_1=D$, becomes the vertex $L$, which counts for the tail $U$.)
+\item[(B)] Over the paths from $\rho$ to $1$, the sum of $Q$ to the power $-\frac12\sum u$, $u$ running over the straight vertices in $[1,L-1]$, is $Y_L(1,\rho)$ at $1/Q$, that is $Q^{-(\rho-1)(\rho-2)/4}\,\widetilde X_L(1,\rho)$. (Such a path arrives at $1$ by a down-step, so the vertex $L$ does not count for the tail $U$.)
+\item[(B$'$)] Over the paths from $\rho$ to $k$, the same sum is $Q^{-(\rho-k)(\rho-k+1)/4}\,\widetilde X_L(1,k+1-\rho)$. (Exchange $U$ and $D$: the paths from $k+1-\rho$ to $1$.)
+\end{itemize}
+
+\subsection{Cuttings and the contraction}
+A \emph{cutting} of a word $h$ of length $C$ into $R$ blocks is an $r\in\Z_{\ge0}^R$ with $h=D^{r_1}U^{r_2}D^{r_3}\cdots$ ($R$ alternating factors, the first a power of $D$, any of them possibly empty). Its \emph{cuts} are $t_j=r_1+\dots+r_j$, $1\le j\le R-1$.
+
+\begin{lemma}\label{lem:cut}
+Let $h$ be a word of length $C\ge1$ and $R\ge1$ with $R-1\equiv E(h)\pmod2$. The cuttings of $h$ into $R$ blocks correspond to the sequences $d\in\Z_{\ge0}^{C+1}$ with $d_0+\dots+d_C=\mathfrak d:=(R-1-E(h))/2$: the number of cuts equal to $v$ is $\varepsilon_v(h)+2d_v$ for $v<C$ and $2d_C$ for $v=C$. Hence $\sum_jt_j=W(h)+2\sum_vv\,d_v$ and
+\[
+\sum_rQ^{(t_1+\dots+t_{R-1})/2}=Q^{W(h)/2}\,\qbin{C+\mathfrak d}{C}
+\]
+(zero if $\mathfrak d<0$). The empty word has exactly one cutting into $R$ blocks, for every $R$, and all its cuts are $0$.
+\end{lemma}
+
+\begin{proof}
+A cutting is determined by its cuts $0\le t_1\le\dots\le t_{R-1}\le C$, that is by the numbers $m_v\ge0$ of cuts equal to $v$, with $\sum_vm_v=R-1$. Put $M_v=m_0+\dots+m_v$. The step $i$ lies in the block with the number $1+M_{i-1}$, and a sequence of cuts is a cutting of $h$ exactly if every step lies in a block of its own letter: $h_i=U$ if and only if $M_{i-1}$ is odd. For $i=1$ this says $m_0\equiv\varepsilon_0(h)$; given it for $i-1$, it holds for $i$ exactly if $m_{i-1}\equiv[h_i\ne h_{i-1}]=\varepsilon_{i-1}(h)$. So the cuttings are the $m$ with $m_v\equiv\varepsilon_v(h)\pmod2$ for $v<C$, and then $m_C=R-1-\sum_{v<C}m_v\equiv R-1-E(h)\equiv0$. Finally $\sum_jt_j=\sum_vv\,m_v$, and $\sum_dQ^{\sum_vv\,d_v}$ over the $d$ with $\sum_vd_v=\mathfrak d$ is the generating function of the partitions with at most $\mathfrak d$ parts, each at most $C$, which is $\qbin{C+\mathfrak d}{C}$.
+\end{proof}
+
+\begin{lemma}[the contraction]\label{lem:contract}
+Let $w\ge1$, $\sigma\in\{0,1\}$, $1\le a\le w$, and $a=w$ if $\sigma=1$. Let either $R\ge1$ be odd and $(\beta,\beta')=(1,1)$, or $R\ge2$ be even and $(\beta,\beta')=(w+1,w)$. Let $\mathcal G$ be the set of the paths $g$ in $[1,w+1]$ from $a+\sigma$ to $\beta$ whose canonical form $D^{\rho_1}U^{\rho_2}\cdots$ has exactly $R$ factors. For $g\in\mathcal G$ put $r(g)=(\rho_1-\sigma,\rho_2-1,\dots,\rho_R-1)$ and $h(g)=D^{r_1}U^{r_2}D^{r_3}\cdots$. Then
+\begin{itemize}
+\item[(i)] $r(g)\in\Z_{\ge0}^R$, and $h(g)$ is a path in $[1,w]$ from $a$ to $\beta'$ of length $|g|-\sigma-(R-1)$;
+\item[(ii)] $g\mapsto(h(g),r(g))$ is a bijection from $\mathcal G$ onto the pairs $(h,r)$ of a path $h$ in $[1,w]$ from $a$ to $\beta'$ and a cutting $r$ of $h$ into $R$ blocks;
+\item[(iii)] $W(g)=t_1+\dots+t_{R-1}+(R-1)\sigma+(R-1)(R-2)/2$, with the cuts $t_j$ of $r(g)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+If $\sigma=1$, $g$ starts at the top $w+1$ of its strip and is not empty (it ends at $1$, or $R\ge2$), so $g_1=D$ and $\rho_1\ge1$; hence $r(g)\in\Z_{\ge0}^R$. Let $p_j$ be the height of $g$ after its first $j$ factors and $p'_j$ the height of the walk of $h(g)$ from $a$ after the first $j$ blocks of $r(g)$. Then $p_0=p'_0+\sigma$, $p_1=a+\sigma-\rho_1=p'_1$, and for $j\ge2$ the $j$-th factor changes the height by $(-1)^j\rho_j=(-1)^j(r_j+1)$, so
+\[
+p_j=p'_j+[j\text{ even}]\qquad(1\le j\le R).
+\]
+Inside a factor the heights are monotone, down in the odd factors and up in the even ones. So $g$ stays in $[1,w+1]$ exactly if $p_0\le w+1$, $p_j\ge1$ for odd $j$ and $p_j\le w+1$ for even $j$; and $h(g)$ stays in $[1,w]$ exactly if $a\le w$, $p'_j\ge1$ for odd $j$ and $p'_j\le w$ for even $j$. Given $1\le a\le w$ these are the same conditions. The ends: $p_R=p'_R$ for odd $R$ and $p_R=p'_R+1$ for even $R$. The lengths: $\sum\rho_j=\sum r_j+\sigma+R-1$. This is (i). Conversely, for a pair $(h,r)$ the word $D^{r_1+\sigma}U^{r_2+1}D^{r_3+1}\cdots$ is in canonical form with exactly $R$ factors, and by the same comparison it is a path in $[1,w+1]$ from $a+\sigma$ to $\beta$; the two maps are inverse to each other. This is (ii). The turning vertices of $g$ are $\rho_1+\dots+\rho_j=t_j+\sigma+(j-1)$ for $1\le j\le R-1$, which gives (iii).
+\end{proof}
+
+In words: in a strip of $w+1$ heights every run of a path has at least one step. Taking one step from every run (and none from the first run if $\sigma=0$) lowers every peak by one and keeps every valley; the result fits into a strip of $w$ heights, and runs of one step disappear. The cutting records where they were. This is the $\mathcal B$-transform of \cite{FW}, read backwards.
+
+\subsection{The tuples are paths}
+
+\begin{lemma}\label{lem:paths}
+For all $\mu\ge0$ and $N\ge0$,
+\[
+\Phi^{(0)}(\mu,N)=Q^{-(N-\ell+1)/4}\sum_gQ^{W(g)/2},\qquad\Phi^{(1)}(\mu,N)=Q^{(N-k+\ell)/4}\sum_gQ^{W(g)/2},
+\]
+the sums over the paths $g$ of $N$ steps in $[1,k]$ with $n(g)=\mu$, from $\ell$ to $1$ in the first formula and from $\ell$ to $k$ in the second.
+\end{lemma}
+
+\begin{proof}
+For $0\le i\le k-1$ and integers $n,C$ let
+\[
+\Phi_i(n,C)=\sum Q^{\sum_{r\le i}(n_r^2-n_r+\chi_rn_r)}\prod_{r\le i-1}\qbin{n_{r+1}-n_r+c_r}{c_r},
+\]
+the sum over $0\le n_1\le\dots\le n_i=n$ with $c_i=C$ and $c_r\ge0$ for all $r\le i$; $\Phi_0(n,C)=\delta_{n,0}\delta_{C,0}$, and $\Phi_{k-1}=\Phi^{(b)}$. Since $c_{i+1}=c_i+2n_{i+1}+\chi_{i+1}-b$,
+\begin{equation}\label{eq:PhiRec}
+\Phi_{i+1}(n',C')=Q^{n'^2-n'+\chi_{i+1}n'}\sum_{n\le n'}\qbin{n'-n+C}{C}\,\Phi_i(n,C),\qquad C=C'-2n'-\chi_{i+1}+b
+\end{equation}
+(no terms if $C<0$). Put $a_i=\min(i+1,\ell)$, so that $\chi_1+\dots+\chi_i=a_i-1$. We claim, for $0\le i\le k-1$:
+\begin{align*}
+\Phi_i(n,C)&=Q^{-(C-a_i+1)/4}\sum_hQ^{W(h)/2}&&(b=0),\\
+\Phi_i(n,C)&=Q^{(C-i+a_i-1)/4}\sum_hQ^{W(h)/2}&&(b=1),
+\end{align*}
+the sums over the paths $h$ of $C$ steps in $[1,i+1]$ with $n(h)=n$, from $a_i$ to $1$ for $b=0$ and from $a_i$ to $i+1$ for $b=1$.
+For $i=k-1$ this is the lemma, since $a_{k-1}=\ell$. For $i=0$ the strip is $[1,1]$, $a_0=1$, and the only path is the empty one, with $n=0$ and $W=0$: both sides are $\delta_{n,0}\delta_{C,0}$.
+
+\emph{The step from $i$ to $i+1$.} We apply Lemma \ref{lem:contract} with $w=i+1$, $\sigma=\chi_{i+1}$ and $a=a_i$; then $a_i\le w$, and if $\sigma=1$ then $\ell>i+1$, so $a_i=i+1=w$; and $a_i+\sigma=a_{i+1}$.
+
+\emph{$b=0$.} Let $n',C'\ge0$. A path $g$ in $[1,i+2]$ from $a_{i+1}$ to $1$ is empty or ends with $D$, so its canonical form has an odd number $R=2n(g)+1$ of factors. By Lemma \ref{lem:contract} with $R=2n'+1$, the paths $g$ of $C'$ steps with $n(g)=n'$ correspond to the pairs $(h,r)$ of a path $h$ in $[1,i+1]$ from $a_i$ to $1$ of $C=C'-\chi_{i+1}-2n'$ steps (so there is no such $g$ if $C<0$) and a cutting $r$ of $h$ into $2n'+1$ blocks, and $W(g)=\sum_jt_j+2n'\chi_{i+1}+n'(2n'-1)$. Such an $h$ is empty or ends with $D$, so $E(h)=2n(h)$, and by Lemma \ref{lem:cut} (for $C=0$ directly)
+\[
+\sum_gQ^{W(g)/2}=Q^{n'\chi_{i+1}+n'^2-n'/2}\sum_hQ^{W(h)/2}\,\qbin{C+n'-n(h)}{C}.
+\]
+By the claim for $i$ and \eqref{eq:PhiRec},
+\begin{align*}
+\Phi_{i+1}(n',C')&=Q^{n'^2-n'+\chi_{i+1}n'-(C-a_i+1)/4}\sum_hQ^{W(h)/2}\qbin{n'-n(h)+C}{C}\\
+&=Q^{-n'/2-(C-a_i+1)/4}\sum_gQ^{W(g)/2},
+\end{align*}
+and $C'-a_{i+1}+1=C-a_i+1+2n'$. This is the claim for $i+1$.
+
+\emph{$b=1$.} A non-empty path in $[1,i+2]$ from $a_{i+1}$ to $i+2$ ends with $U$, so its canonical form has $R=2n(g)$ factors and $n(g)\ge1$. First let $n'=0$: the only path with $n(g)=0$ is the empty one, which exists exactly if $C'=0$ and $a_{i+1}=i+2$, that is $\chi_{i+1}=1$. In \eqref{eq:PhiRec} only $n=0$ occurs, and by the claim for $i$, $\Phi_i(0,C)$ is $1$ if $C=0$ and $a_i=i+1$, and $0$ otherwise; here $C=C'-\chi_{i+1}+1=0$ means $C'=0$ and $\chi_{i+1}=1$, and then $a_i=i+1$. So both sides of the claim for $i+1$ are $1$ in this case and $0$ otherwise. Now let $n'\ge1$. By Lemma \ref{lem:contract} with $R=2n'$ the paths $g$ of $C'$ steps with $n(g)=n'$ correspond to the pairs $(h,r)$ of a path $h$ in $[1,i+1]$ from $a_i$ to $i+1$ of $C=C'-\chi_{i+1}-(2n'-1)$ steps, which is the $C$ of \eqref{eq:PhiRec}, and a cutting $r$ of $h$ into $2n'$ blocks; and $W(g)=\sum_jt_j+(2n'-1)\chi_{i+1}+(2n'-1)(n'-1)$. If $C\ge1$, $h$ ends with $U$ and $E(h)=2n(h)-1$, so $\mathfrak d=n'-n(h)$ in Lemma \ref{lem:cut}; if $C=0$ there is one cutting and $n(h)=0$. In both cases
+\[
+\sum_gQ^{W(g)/2}=Q^{(2n'-1)\chi_{i+1}/2+(2n'-1)(n'-1)/2}\sum_hQ^{W(h)/2}\,\qbin{C+n'-n(h)}{C}.
+\]
+Now $(2n'-1)\chi_{i+1}/2+(2n'-1)(n'-1)/2=n'^2-n'+\chi_{i+1}n'-n'/2+(1-\chi_{i+1})/2$, and $C'-(i+1)+a_{i+1}-1=C-i+a_i-1+2n'-2(1-\chi_{i+1})$. With the claim for $i$ and \eqref{eq:PhiRec} this gives $\Phi_{i+1}(n',C')=Q^{(C'-i-1+a_{i+1}-1)/4}\sum_gQ^{W(g)/2}$.
+\end{proof}
+
+\subsection{The collapse}
+
+\begin{proposition}\label{prop:collapse}
+For all $s,\kappa\ge0$,
+\begin{align}
+\mathsf N^{(0)}(s,\kappa)&=\sum_{\substack{1\le\rho\le k\\ \rho\equiv\kappa+1\ (2)}}Q^{\,(s^2+\kappa^2-2\kappa+(\ell-1)(\ell+3-2\rho))/4}\;X_s(\ell,\rho)\;\widetilde X_\kappa(1,\rho),\label{eq:coll0}\\
+\mathsf N^{(1)}(s,\kappa)&=\sum_{\substack{1\le\rho\le k\\ \rho\equiv\kappa+k\ (2)}}Q^{\,(s^2+\kappa^2+\ell^2+2\ell-2\ell\rho+2(k-1)\rho-k^2)/4}\;X_s(\ell,\rho)\;\widetilde X_\kappa(1,k+1-\rho).\label{eq:coll1}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+Let $N=s+\kappa$. By \eqref{eq:N} and Lemma \ref{lem:paths},
+\[
+\mathsf N^{(0)}(s,\kappa)=Q^{s(s+1)/2-(N-\ell+1)/4}\sum_gQ^{W(g)/2-s\,n(g)}
+\]
+over all paths $g$ of $N$ steps in $[1,k]$ from $\ell$ to $1$. Such a $g$ has $E(g)=2n(g)$ turning vertices among $0,\dots,N-1$, so
+\[
+\frac{W(g)}2-s\,n(g)=\frac12\sum_{v\text{ turning}}(v-s)=\frac{N(N-1)}4-\frac{Ns}2+\frac12\sum_{v\text{ straight}}(s-v),
+\]
+and $s(s+1)/2+N(N-1)/4-Ns/2-(N-\ell+1)/4=(s^2+\kappa^2-2\kappa+\ell-1)/4$. Now cut $g$ at the vertex $s$: $g=g'g''$ with $g'$ a path of $s$ steps from $\ell$ to $\rho$ and $g''$ a path of $\kappa$ steps from $\rho$ to $1$, where $\rho$ is the height at the vertex $s$; every such pair occurs once. The straight vertices $v<s$ are those of $g'$, with $s-v$ the distance to its end; the vertex $s$ has weight $0$; the straight vertices $v$ with $s<v<N$ are the straight vertices $u=v-s\in[1,\kappa-1]$ of $g''$, with $s-v=-u$. So by the forms (F) and (B) of Lemma \ref{lem:Y},
+\[
+\sum_gQ^{\frac12\sum_{v\text{ straight}}(s-v)}=\sum_\rho Y_s(\ell,\rho)\,Q^{-(\rho-1)(\rho-2)/4}\,\widetilde X_\kappa(1,\rho),
+\]
+where $Y_s(\ell,\rho)=Q^{(\ell-\rho)(\ell-\rho+1)/4}X_s(\ell,\rho)$, and $(\ell-\rho)(\ell-\rho+1)-(\rho-1)(\rho-2)=(\ell-1)(\ell+2-2\rho)$. This gives \eqref{eq:coll0}; the terms with $\rho\not\equiv\kappa+1$ are absent because there is no path of $\kappa$ steps from $\rho$ to $1$.
+
+For $b=1$, $\mathsf N^{(1)}(s,\kappa)=Q^{s(s+1)/2+(N-k+\ell)/4}\sum_gQ^{W(g)/2-s\,n(g)}$ over the paths $g$ of $N$ steps from $\ell$ to $k$. A non-empty $g$ ends with $U$ and has $E(g)=2n(g)-1$, so $W(g)/2-s\,n(g)=\frac12\sum_{v\text{ turning}}(v-s)-\frac s2=N(N-1)/4-Ns/2-s/2+\frac12\sum_{v\text{ straight}}(s-v)$; for the empty $g$ ($N=0$, $s=0$) both sides are $0$. The constant is $s(s+1)/2+(N-k+\ell)/4+N(N-1)/4-Ns/2-s/2=(s^2+\kappa^2+\ell-k)/4$. Cutting at the vertex $s$ as before, with the forms (F) and (B$'$),
+\[
+\sum_gQ^{\frac12\sum_{v\text{ straight}}(s-v)}=\sum_\rho Q^{((\ell-\rho)(\ell-\rho+1)-(\rho-k)(\rho-k+1))/4}X_s(\ell,\rho)\,\widetilde X_\kappa(1,k+1-\rho),
+\]
+and $(\ell-\rho)(\ell-\rho+1)-(\rho-k)(\rho-k+1)=\ell^2-2\ell\rho+\ell+2(k-1)\rho-k^2+k$. This gives \eqref{eq:coll1}.
+\end{proof}
+
+\begin{remark}\label{rem:lit}
+\textup{(a)} By \cite[(1.3)]{BLR}, $H_n(k,\ell;b;1/Q)$ is a power of $Q$ times a finite Andrews--Gordon sum of Warnaar \cite{Wa}, the generating function of certain partitions into parts at most $2n-b$ with bounded frequencies. In terms of the tuples of \eqref{eq:H} the number of parts of such a partition is $\sum_{t<k}(n-n_t)$ (compare \cite[(3.1)]{BP2}), and $c=(k-1)(2n-b)+\ell-1-2\sum_{t<k}(n-n_t)$. So the index $c=s+\kappa$ of this section sorts these partitions by their number of parts.
+
+\textup{(b)} Berkovich and Paule \cite[(3.19)]{BP1} put a linear term into the exponent of the finite Andrews--Gordon sums and obtain one sum of products of two finitized characters of $M(2,2k+1)$, one at $q$ and one at $1/q$. The sum \eqref{eq:N} for $b=0$ is a power of $Q$ times a part of their sum at $q=1/Q$, namely the summands in which the last of their summation indices is zero; in the language of paths these are the paths without horizontal steps, which are the paths of Lemma \ref{lem:paths}. Proposition \ref{prop:collapse} is their argument for this part. For $k=2$ compare also \cite{AKP,GIS}.
+\todo{Before submission: compare the two statements of this remark once more with the page images of \cite{Wa}, \cite{BP1}, \cite{BP2} (they are Lemmas P366 to P368 of addendum v271 of the project, checked there numerically); \cite{AKP} and \cite{GIS} are cited from \cite{BP1} and have not been read.}
+\end{remark}
+
+\todo{Sections 6 to 10 are to be written (stages 4 to 6 of the plan in the README of this folder).}
 
 \begin{thebibliography}{99}
+\bibitem{ABF} G. E. Andrews, R. J. Baxter, P. J. Forrester, Eight-vertex SOS model and generalized Rogers--Ramanujan-type identities, J. Stat. Phys. 35 (1984), 193--266.
+\bibitem{AKP} G. E. Andrews, A. Knopfmacher, P. Paule, An infinite family of Engel expansions of Rogers--Ramanujan type, Adv. Appl. Math. 25 (2000), 2--11.
 \bibitem{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
+\bibitem{BP1} A. Berkovich, P. Paule, Variants of the Andrews--Gordon identities, Ramanujan J. 5 (2001), 391--404; arXiv:math/0102073.
+\bibitem{BP2} A. Berkovich, P. Paule, Lattice paths, $q$-multinomials and two variants of the Andrews--Gordon identities, Ramanujan J. 5 (2001), 409--425; arXiv:math/0104053.
 \bibitem{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, Int. Math. Res. Not. IMRN 2018, no. 18, 5537--5561; arXiv:1603.01783.
 \bibitem{Co} H. Cohen, $q$-identities for Maass waveforms, Invent. Math. 91 (1988), 409--422.
+\bibitem{FW} O. Foda, T. A. Welsh, Melzer's identities revisited, in: Recent developments in quantum affine algebras and related topics, Contemp. Math. 248, Amer. Math. Soc., 1999, 207--234; arXiv:math/9811156.
 \bibitem{GR} G. Gasper, M. Rahman, Basic hypergeometric series, 2nd ed., Cambridge University Press, 2004.
+\bibitem{GIS} K. Garrett, M. E. H. Ismail, D. Stanton, Variants of the Rogers--Ramanujan identities, Adv. Appl. Math. 23 (1999), 274--299.
 \bibitem{HL} K. Hikami, J. Lovejoy, Torus knots and quantum modular forms, Res. Math. Sci. 2 (2015), Art. 2.
 \bibitem{K1} M. Klingemann, The negative coefficients of two $q$-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, Hexagon 2612.04997 (2026), \url{https://hexagonmath.org/2612.04997v1}.
 \bibitem{KRW} M. Krauel, L. Rolen, M. Woodbury, On a relation between certain $q$-hypergeometric series and Maass waveforms, Proc. Amer. Math. Soc. 145 (2017), 543--557; arXiv:1512.04452.
 \bibitem{Lo} J. Lovejoy, Bailey pairs and indefinite quadratic forms, J. Math. Anal. Appl. 410 (2014), 1002--1013.
 \bibitem{LNR} Y. Li, H. T. Ngo, R. C. Rhoades, Renormalization and quantum modular forms, Part I: Maass wave forms, arXiv:1311.3043.
+\bibitem{Wa} S. O. Warnaar, The Andrews--Gordon identities and $q$-multinomial coefficients, Comm. Math. Phys. 184 (1997), 203--232; arXiv:q-alg/9601012.
 \bibitem{Zw} S. Zwegers, Mock Maass theta functions, Q. J. Math. 63 (2012), 753--770.
 \end{thebibliography}
 

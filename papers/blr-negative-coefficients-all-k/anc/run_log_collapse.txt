@@ -1,0 +1,5 @@
+PASS  1. Lemma 5.1: recurrence and initial values of X_L(r, s), k <= 5, L <= 8  (621)
+PASS  2. Lemma 5.2: paths with a tail against X_L(r, rho), k <= 4, L <= 8  (136)
+PASS  3. Lemma 5.5: the tuples are paths in the strip [1, k], k <= 4, N <= 8  (154)
+PASS  4. Proposition 5.6: the collapse, both families, k <= 4 (338 non-zero)  (690)
+failures: 0
