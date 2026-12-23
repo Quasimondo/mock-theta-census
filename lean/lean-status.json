@@ -1054,6 +1054,14 @@
      "scope": "**Theorem 95 (ii)** (v92): `𝔐 = Σ_{m≥1} w_m·Φ_{m−1}` with `w_m = (Q)∞Q^{m²}/(Q)_m²`, and `Σ_{m≥0} w_m = 1`."
     },
     {
+     "name": "MockTheta.V92.theorem95",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V92T95W.lean",
+     "line": 28,
+     "scope": "**Theorem 95** (v92): the five forms of `𝔐`."
+    },
+    {
      "name": "MockTheta.V92.theorem95_v_of",
      "part": "v, given the last clause of Theorem 96 (d)",
      "status": "proved",
@@ -1061,13 +1069,6 @@
      "line": 441,
      "scope": "**Theorem 95 (v)** (v92), given `𝔐 = F̃′(1)/(Q)∞²`: `𝔐 = (Q)∞⁻¹·Σ_{m≥1} Q^{m²}J_m/(Q)_m`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv",
-    "v"
    ]
   },
   {
@@ -1075,16 +1076,33 @@
    "v": 92,
    "kind": "Theorem",
    "label": "96",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
     "c": "proved",
     "c, formal functional equations and the series G": "proved",
+    "d": "proved",
     "d, except the meromorphy of F": "proved",
     "d, values of G at powers of Q and the sum of (2k+1)f_k": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V92C.theorem96_d_whole",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/V92CM.lean",
+     "line": 199,
+     "scope": "**Theorem 96 (d)** (v92): `F` is meromorphic on `ℂ ∖ {0}` with at most simple poles at `x = q^{±i}`, `i ≥ 1`; `F̃(qⁱ) = (−1)ⁱq^{i(i−1)/2}(q)∞²·H_{i−1}` for `i ≥ 1`; and `𝔐 = F̃′(1)/(q)∞² = (q)∞⁻²·Σ_{k≥0}(2k+1)f_k`."
+    },
+    {
+     "name": "MockTheta.V92C.theorem96",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V92CM.lean",
+     "line": 222,
+     "scope": "**Theorem 96** (v92), over `ℂ`: (a) on the annulus `|q| < |x| < |q|⁻¹` the series `F(x)` converges absolutely, `F(1/x) = F(x)`, `F(1) = 𝔐`, and the constant term of `F` is `𝔇`; (b) for `1 < |x| < |q|⁻¹`, `F(xq) = q·x²·F(x) + q·x·(q)∞·[1/(1/x;q)∞ − 1/(xq;q)∞]`; (c) as in `theorem96_c`; (d) as in `theorem96_d_whole`."
+    },
     {
      "name": "MockTheta.V92C.theorem96_c",
      "part": "c",
@@ -1133,12 +1151,6 @@
      "line": 426,
      "scope": "**Theorem 96 (d)** (v92), formal part, for the series `G` of (c): `G(1) = 0`, `G(Qⁱ) = (−1)ⁱQ^{i(i−1)/2}(Q)∞²·H_{i−1}` for `i ≥ 1`, and `Σ_{k≥0} (2k+1)·f_k = (Q)∞·Σ_{m≥1} Q^{m²}J_m/(Q)_m` with `J_m = Σ_{k<m} (−1)ᵏ(2k+1)Q^{−k(k+1)/2}`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
