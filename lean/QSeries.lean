@@ -73,6 +73,8 @@ public import QSeries.Modular.ThetaCount
 public import QSeries.Modular.ThetaKron
 public import QSeries.Analytic.MidpointCauchy
 public import QSeries.Analytic.HankelPath
+public import QSeries.Analytic.QuadCauchy
+public import QSeries.Analytic.QPochhammerLower
 
 /-!
 # QSeries

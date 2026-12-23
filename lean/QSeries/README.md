@@ -131,6 +131,11 @@ RogersRamanujan, never `MockTheta`.
 - `HankelPath.lean`: the fundamental theorem along paths in the slit plane that are
   differentiable off a countable set (so piecewise C¹), and a lemma excluding `|g(γ)| ≥ δ` at the
   ends of an infinite path with integrable `g(γ)γ′`; used for Hankel contours in general.
+- `QuadCauchy.lean`: Cauchy's theorem on quadrilaterals and parallelograms (divergence theorem),
+  the residue theorem on a parallelogram for simple zeros of the denominator
+  (`pgramInt_div_eq_sum_residues`), and moving rays by translation and rotation.
+- `QPochhammerLower.lean`: lower bounds for `‖(v; q)_∞‖` away from its zeros over any complete
+  normed field (`norm_qPochhammerInf_ge`), and the derivative of `(z; q)_∞` at `0`.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 

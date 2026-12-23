@@ -488,3 +488,7 @@ public import MockTheta.Z8Thm241
 public import MockTheta.N1Cert
 public import MockTheta.N1Cor125
 public import MockTheta.N1P194
+public import MockTheta.Z9Phi
+public import MockTheta.Z9T120
+public import MockTheta.Z9Inv
+public import MockTheta.Z9C120
