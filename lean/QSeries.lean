@@ -36,6 +36,8 @@ public import QSeries.Analytic.EulerExpansion
 public import QSeries.Analytic.QPochhammerZeros
 public import QSeries.Identities.MacdonaldCn
 public import QSeries.Identities.MacdonaldDim
+public import QSeries.Identities.MacdonaldWeyl
+public import QSeries.Identities.MacdonaldRoots
 
 /-!
 # QSeries

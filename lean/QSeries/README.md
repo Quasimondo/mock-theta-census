@@ -102,7 +102,9 @@ RogersRamanujan, never `MockTheta`.
   coefficients (`IsQP`, closed under sums and products), the theta functions `thq` with their
   Jacobi triple product expansion, and the quasi-periodicity of both sides (`isQP_Lc`, `isQP_Wc`); `MacdonaldSym.lean`,
   `MacdonaldDim.lean`: antisymmetry under signed permutations, and the space of `Cₙ` theta
-  functions is a line (`eq_zero_of_isCn`), so `a_ρ(W)·L = a_ρ(L)·W` (`sc_ac_rho_mul_Lc`).
+  functions is a line (`eq_zero_of_isCn`), so `a_ρ(W)·L = a_ρ(L)·W` (`sc_ac_rho_mul_Lc`). `MacdonaldWeyl.lean`: the finite `Cₙ` Weyl
+  denominator formula (`det_weyl_C`); `MacdonaldRoots.lean`: the root-of-unity product
+  `(1 − y)ⁿ∏(1 − ζ^{±2i}y)∏(1 − ζ^{±i±k}y) = (1 − y^N)^{n−1}(1 − y^{n+1})(1 + y)` (`phi_eq`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
