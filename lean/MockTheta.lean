@@ -441,3 +441,4 @@ public import MockTheta.M1G3Modular
 public import MockTheta.T5078
 public import MockTheta.Z3Val
 public import MockTheta.Z3T267
+public import MockTheta.Z3M97
