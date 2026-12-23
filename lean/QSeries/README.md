@@ -161,6 +161,9 @@ RogersRamanujan, never `MockTheta`.
   `(q; q)_n ≠ 0`.
 - `QPochhammerZeros.lean`: `(a; q)∞ = (1 − aqⁱ)(a; q)_i(aq^{i+1}; q)∞`, and over `ℂ` with
   `0 < ‖q‖ < 1` the zeros `a = q^{−i}` of `a ↦ (a; q)∞` are simple (`deriv_qPochhammerInf_ne_zero`).
+- `JacobiTripleProduct.lean`: in a complete normed field with `0 < ‖q‖ < 1`, Cauchy's identity
+  `Σ q^{n(n+N)}/((q)ₙ(q)_{n+N}) = 1/(q)∞` (`hasSum_cauchy`) and the **Jacobi triple product**
+  `Σ_{n∈ℤ} (−1)ⁿq^{n(n−1)/2}tⁿ = (q; q)∞(t; q)∞(q/t; q)∞` for `t ≠ 0` (`hasSum_jacobi_triple`).
 
 ## Licence
 
