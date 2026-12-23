@@ -10044,6 +10044,30 @@
    ]
   },
   {
+   "id": "Theorem 241",
+   "v": 231,
+   "kind": "Theorem",
+   "label": "241",
+   "status": "partial",
+   "parts": {
+    "a at z = 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Z8.theorem241_a_one",
+     "part": "a at z = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/Z8Thm241.lean",
+     "line": 223,
+     "scope": "**Theorem 241 (a)** of v231 at `z = 1`: for odd `m`, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, as `t → 0⁺`, `F(1; ζe^{−t}) = (2π/(m²tβ))^{1/2}e^{π²/(60m²t)}(𝔤(y)A + O(t)) + O(1)`, stated as `|F(1; ζe^{−t}) − (2π/(m²tβ))^{1/2}e^{π²/(60m²t)}𝔤(y)A| ≤ C(t^{1/2}e^{π²/(60m²t)} + 1)` for `0 < t ≤ t₀`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Theorem 242",
    "v": 231,
    "kind": "Theorem",
@@ -10066,9 +10090,10 @@
    "v": 234,
    "kind": "Corollary",
    "label": "99",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, b, c and d": "proved",
+    "e": "proved",
     "e, given Theorem 241 (a) at z = 1": "proved"
    },
    "decls": [
@@ -10087,14 +10112,23 @@
      "file": "lean/MockTheta/Z7Cor99e.lean",
      "line": 151,
      "scope": "**Corollary 99 (e)** of v234, given Theorem 241 (a) of v231 at `z = 1`."
+    },
+    {
+     "name": "MockTheta.Z8.corollary99_e",
+     "part": "e",
+     "status": "proved",
+     "file": "lean/MockTheta/Z8Thm241.lean",
+     "line": 244,
+     "scope": "**Corollary 99 (e)** of v234: the size of `ψ₁ = F(1; ·)` on the radius at the cusps with `A ≠ 0`. With `L(t) = (π/(mt))^{1/2}e^{π²/(60m²t)}` (`z7_Lt`): `|ψ₁(ζe^{−t})| = L(t)·κ·(1 + O(t))`, stated as `||ψ₁(ζe^{−t})| − L(t)κ| ≤ C·t·L(t)κ` for `0 < t ≤ t₀`, with `κ = (φ/√5)^{1/2}` (`m ≡ ±1 mod 5`), `κ = (φ/√5)^{1/2}/φ` (`m ≡ ±2`), `κ = 1` (`5 ∣ m`, `h ≡ ±1`)."
+    },
+    {
+     "name": "MockTheta.Z8.corollary99",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z8Thm241.lean",
+     "line": 267,
+     "scope": "**Corollary 99** (v234), all parts: (a)–(d) as in `corollary99_abcd` (the size and the zeros of `A = A(h/m; 1)`, `|𝔤|`, `|𝔤A|` and `V₁/V₀`) and (e) as in `corollary99_e` (the size of `ψ₁` on the radius at the cusps with `A ≠ 0`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d",
-    "e"
    ]
   },
   {
