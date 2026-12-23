@@ -227,7 +227,7 @@ Section 11 states facts about the repository rather than proofs, so I checked th
 - **Formalisation:**
   - Lean version 4.36.0 agrees with `lean/lean-toolchain`.
   - All sixteen declarations named exist in the files named, and `lean/lean-status.json` lists each one as proved.
-  - The tags agree with the results named. `V128.theorem113_closed` is tagged Theorem 113 of v105, which is Proposition 3.x (prop:hecke). `RS.theorem208_rows` states Theorem 208 of v198, which is Theorem 9.7.
+  - The tags agree with the results named. `V128.theorem113_closed` is tagged Theorem 113 of v105, which is Proposition 3.6. `RS.theorem208_rows` states Theorem 208 of v198, which is Theorem 9.7.
   - The list of what is not formalised agrees with `docs/lean-review.md`.
 - **Computations:**
   - There are seven programs, and they import nothing beyond the standard library (fractions, functools, itertools, sys, os, ast).
