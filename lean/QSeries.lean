@@ -65,6 +65,12 @@ public import QSeries.Modular.ThetaCongruence
 public import QSeries.Modular.Valence
 public import QSeries.Arithmetic.GoldenInt
 public import QSeries.Analytic.Hankel
+public import QSeries.Modular.ThetaResidue
+public import QSeries.Modular.ThetaPairForm
+public import QSeries.Modular.ValenceIndex
+public import QSeries.Modular.Index840
+public import QSeries.Modular.ThetaCount
+public import QSeries.Modular.ThetaKron
 
 /-!
 # QSeries

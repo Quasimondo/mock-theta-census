@@ -246,6 +246,17 @@ RogersRamanujan, never `MockTheta`.
 - `Valence.lean`: the valence bound on `Γ(N)` (`N ≥ 3`): `2N·ord_∞ f ≤ ⌊km/12⌋` with
   `m = [SL₂(ℤ) : Γ(N)] ≤ N³`, by the norm to level one and Mathlib's Sturm bound; a form whose
   `q_N`-expansion vanishes below `B` with `kN³ < 24B` is zero (`eq_zero_of_qExpansion_coeff'`).
+- `ThetaResidue.lean`: residue-class theta series `Σ_{M≡ν (K)} e^{πiM²σ/K}` and their
+  transformation through a Gauss sum (`thetaRes_moebius`); `g(1, 2A) = (1 + i)√A`.
+- `ThetaPairForm.lean`: Schoeneberg's theorem for products of two unary theta series: weight-1
+  forms on `Γ(N)` with trivial multiplier (`thetaPair_Gamma`), packaged as `ModularForm (Gamma N) 1`.
+- `ValenceIndex.lean`: `−1 ∉ Γ(N)` and `[SL₂(ℤ) : Γ(N)] = 2μ` for `N ≥ 3`; the valence bound
+  `ord_∞ f ≤ kμ/(12N)`; the index via unimodular rows mod `N`.
+- `Index840.lean`: the index of `Γ(840)` (kernel count of unimodular rows); a weight-1 form on
+  `Γ(840)` whose `q₈₄₀`-coefficients vanish below `840·18433` is zero.
+- `ThetaCount.lean`, `ThetaKron.lean`: sums of products of unary theta series as lattice-point
+  counts, and the kernel-checked comparison of counts by Kronecker substitution (`kron_sound`,
+  `counts_eq_of_kron`): equal counts below the valence bound give equal forms.
 
 ## Licence
 
