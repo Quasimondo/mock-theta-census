@@ -77,9 +77,10 @@
    "v": 29,
    "kind": "Proposition",
    "label": "C2",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
+    "i, ii and iii": "proved",
     "iv": "proved"
    },
    "decls": [
@@ -98,13 +99,23 @@
      "file": "lean/MockTheta/Z2V29.lean",
      "line": 188,
      "scope": "**Proposition C2 (iv)** (v29). `sₙ = Σ_{j ≤ n} (−1)ʲ(−q; q)ⱼ` with `(−q; q)_{−m} = q^{m(m−1)/2}/(2(−q; q)_{m−1})`. For `n = −N − 1 < 0` the series converges and `sₙ = −½·Σ_{k ≥ −n−1} (−1)ᵏq^{k(k+1)/2}/(−q; q)ₖ`, a tail of `σ₋`; `s₋₁ = −½σ₋` and `σ₋ = Σ_n q^{n(3n+1)/2}(1 − q^{2n+1})` (Rogers' false theta identity, `falseTheta`). For `n → +∞`: `s₂ₘ → L₀`, `s₂ₘ₊₁ → L₁`, `L₀ − L₁ = (−q; q)∞ := lim (−q; q)ₙ ≠ 0`, so `sₙ` does not converge."
+    },
+    {
+     "name": "MockTheta.Z2C2.propositionC2_formal",
+     "part": "i, ii and iii",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V29.lean",
+     "line": 741,
+     "scope": "**Proposition C2** (v29), (i)–(iii) on Laurent coefficients in `z`. Here `B(z) = Σ_{m∈ℤ} b_m zᵐ` with `b_m = q^{m(m+1)/2}(−q; q)_m` (`zf_b`, with `(−q; q)_{−m} = q^{m(m−1)/2}/(2(−q; q)_{m−1})`), `F(z) = Σ_j f_j zʲ` (`zf_f`), `G = B − F` (`zf_gc`), and `d_n` (`zf_d`) is the coefficient of `zⁿ` in `D(z) = B(z)F(zq) − B(zq)F(z)`, the convergent sum `Σ_j (b_{n−j}f_j q^j − b_{n−j}q^{n−j}f_j)`. Then (i) `d_n` is also the coefficient of `zⁿ` in `G(z)F(zq) − G(zq)F(z)`; (ii) `d_n = −(−1)ⁿq^{n(n+3)/2}sₙ`; (iii) `d_n = −Σ_k (−1)ᵏq^{k(k+3)/2}·(q^{k+1})^{n−k}b_{n−k}`, the coefficient of `zⁿ` in `−Σ_k (−1)ᵏzᵏq^{k(k+3)/2}B(zq^{k+1})`."
+    },
+    {
+     "name": "MockTheta.Z2C2.propositionC2",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V29.lean",
+     "line": 765,
+     "scope": "**Proposition C2** (v29): (i)–(iii) as in `propositionC2_formal` and (iv) as in `propositionC2_iv`, for the same `q`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv"
    ]
   },
   {
