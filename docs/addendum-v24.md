@@ -40,7 +40,7 @@ Notation: Im x > 0, b = √x, t = −2πix (Re t > 0), q = e^{2πix} = e^{−t},
    So the four formulas of Theorem 16 are the classical transformation laws of Ramanujan's fifth-order functions f₀, f₁, ψ₀, ψ₁, term by term: state integrals ↔ S-matrix entries, dual series ↔ φ₀, φ₁, F₀, F₁, kernel integral ↔ Mordell integral. (The label of this item was updated on 4 Dec 2026, after v30 §1 derived (R3), (R4); before, it called them verified only.)
 4. **Numerically (verified):** everything above to 10⁻³⁰ at six points x; the series identities used to order q³⁰⁰; Theorem 17 also on the unit circle (x = 1/X, X = 5 … 40) to 10⁻¹² or better.
 5. **A correction to v18.** v18 and the README spoke of "Watson's law" for the fifth-order functions. Watson (1937) proved Ramanujan's relations between these functions but did not obtain their transformation laws (so the introduction of Zwegers' thesis); those are in Zwegers' thesis (2002, Propositions 4.10 and 4.13) and, with explicit Mordell integrals, in the survey of Gordon and McIntosh (2012).
-6. **Not done:** a proof of Theorem 17 inside this framework (a direct evaluation of J(1/b)); it would be a new proof of the fifth-order laws.
+6. **Not done:** *(23 Dec 2026: Theorem 17 and Proposition M are proved in Lean, without the givens of item 3: `MockTheta.N21.n21_thm17`, `n21_propM`, see `docs/lean-review.md`.)* a proof of Theorem 17 inside this framework (a direct evaluation of J(1/b)); it would be a new proof of the fifth-order laws.
 
 ---
 
