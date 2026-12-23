@@ -34,6 +34,7 @@ public import QSeries.Analytic.QPochhammerHolo
 public import QSeries.Identities.QuintupleProduct
 public import QSeries.Analytic.EulerExpansion
 public import QSeries.Analytic.QPochhammerZeros
+public import QSeries.Identities.MacdonaldCn
 
 /-!
 # QSeries

@@ -96,6 +96,11 @@ RogersRamanujan, never `MockTheta`.
   from the Jacobi triple product and the pentagonal number theorem only: the coefficient of `z^N`
   in the product of two theta series is evaluated by a shift (`N ≡ 0, 2 mod 3`) or cancels in
   pairs (`N ≡ 1`).
+- `MacdonaldRing.lean`, `MacdonaldQP.lean`, `MacdonaldTheta.lean`, `MacdonaldCn.lean` (work in
+  progress towards the Macdonald identity of type `Cₙ` in the determinant form of
+  Rosengren–Schlosser, Prop. 6.1): the ring `K[x₁^±, …, xₙ^±]⟦p⟧`, quasi-periodicity on
+  coefficients (`IsQP`, closed under sums and products), the theta functions `thq` with their
+  Jacobi triple product expansion, and the quasi-periodicity of both sides (`isQP_Lc`, `isQP_Wc`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
