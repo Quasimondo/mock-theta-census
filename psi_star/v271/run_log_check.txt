@@ -3,4 +3,7 @@ PASS  2. Lemma P367: Theorem 5 of Warnaar by the number of parts, k <= 3, L <= 7
 PASS  3. Corollary 138: partitions with P parts against the bilinear form, k = 2, 3, 4 (116 non-zero)  (148 cases)
 PASS  4. control: with rho = kappa mod 2 the identity fails somewhere  (1 cases)
 PASS  5. Theorem 6 of Warnaar as read from the page image, k <= 3, L <= 6  (145 cases)
+PASS  6. Berkovich-Paule (3.9) as read from the page image (n_i >= 0 for i < nu, n_nu >= -1), nu <= 3  (200 cases)
+PASS  7. Berkovich-Paule (3.19) as read: F_{s,b}(L, M) bilinear in the polynomials at 1/q and at q, nu <= 3  (604 cases)
+PASS  8. Lemma P368: the terms T_l[s, kappa] are the part m_nu = 0 of F_{nu,k-l}(s+kappa, kappa; 1/Q), k = 2, 3, 4 (169 non-zero)  (345 cases)
 failures: 0

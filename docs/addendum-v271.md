@@ -1,4 +1,4 @@
-# Mock theta search: addendum v271 (what the polynomials H_n of Bringmann, Lovejoy and Rolen count at 1/Q, and what the collapse of v143, v146 says there: the index c of the rule is the number of parts of Gordon-type partitions with bounded parts, and the generating function by size and number of parts is a bilinear form in the finitized characters of M(k, k+1); compared with Warnaar's two theorems)
+# Mock theta search: addendum v271 (what the polynomials H_n of Bringmann, Lovejoy and Rolen count at 1/Q, and what the collapse of v143, v146 says there: the index c of the rule is the number of parts of Gordon-type partitions with bounded parts, and the generating function by size and number of parts is a bilinear form in the finitized characters of M(k, k+1); compared with Warnaar's two theorems; and, added the same afternoon, the terms of the rule are the part m_ν = 0 of the sums of Berkovich and Paule, whose 2001 paper has the same kind of bilinear formula for the whole sum)
 
 Session of 23 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task, from the preparation of the all-k paper (`papers/blr-negative-coefficients-all-k/`): equation (1.3) of Bringmann, Lovejoy and Rolen says that H_n at 1/q is a generating function of Gordon-type partitions, for which Warnaar gave a fermionic and a bosonic polynomial formula; is our collapse (v143, v146) one of the known formulas? Answer: **no, it is a statement of another kind, and the comparison gives it a combinatorial meaning.** Warnaar's theorems are about the whole polynomial for each n. The collapse is about its pieces by the number of parts.
 
@@ -30,7 +30,8 @@ Notation. k ≥ 2, 1 ≤ ℓ ≤ k, b ∈ {0, 1}, χ_t = [ℓ > t]; H_n(k, ℓ; 
 
    Equivalently H_n(k, ℓ; 0; 1/Q) = Σ_{s,κ≥0} T_ℓ[s, κ]·Q^{−κn}, where for each c only s + κ = c with 0 ≤ c ≤ 2(k − 1)n + ℓ − 1 contributes, and the part with s + κ = c is Q^{−(k−1)n(n+1)}·g_n(P).
 4. **Against Warnaar's bosonic formula (literature (read): his Theorem 6, verified as read).** Theorem 6 writes G_{K,i,i′;L} as one alternating sum over j of q-multinomial coefficients [L; a]_K^{(r)} with a = ½(KL + K ∓ s − r + 1) + (2K + 3)j: modulus 2K + 3 = 2k + 1, no grading by the number of parts. Corollary 138 has the grading, modulus k(k + 1) twice (once at Q and once at 1/Q), and ordinary Gaussian binomials. They are two different formulas for related objects, and neither is a rewriting of the other that I can see.
-5. **What this does not settle.** Whether the formula of Corollary 138 is in the literature. The places to look are named in §3. No claim of novelty is made.
+5. **A precedent for the mechanism (added 23 Dec, afternoon; §3a; literature (read): Berkovich and Paule, arXiv:math/0102073, (3.3)–(3.19), verified as read).** They put a linear term −M·N₁ into the finite Andrews–Gordon sums of Foda, Quano and Kirillov and prove F_{s,b}(L, M; q) = Σ_{s′=0}^{ν} F̃_{s′,s}(M; 1/q)·F̃_{s′,b}(L − M; q): one sum of products, one factor at 1/q and one at q, the factors being finitized characters of M(2, 2ν + 3). For ν = 1 this is a formula of Andrews, Knopfmacher and Paule, and its limit one of Garrett, Ismail and Stanton. **Lemma P368 (proved):** with ν = k − 1, the numerator of T_ℓ[s, κ] is Q^{s(s+1)/2−(s+κ−ℓ+1)/2} times the part with m_ν = 0 of F_{ν,k−ℓ}(s + κ, κ; 1/Q). So Observation M29 is a formula of the same kind as theirs, for the part m_ν = 0 of the same sums, with the characters of M(k, k + 1) in place of those of M(2, 2k + 1). Their closing section says that the technique is adequate for the other known families of polynomial identities. **So the mechanism of the collapse (a shifted path, cut at one point, one piece read at 1/q) is in the literature since 2001; the formula M29 itself I have not found written, and it is not to be called new.**
+6. **What this does not settle.** Whether Observation M29 or Corollary 138 are in the literature as formulas. The places to look are named in §3. No claim of novelty is made.
 
 ---
 
@@ -85,6 +86,35 @@ Checked from the definitions (direct count of the partitions on the left, the su
 - **Where a formula like Corollary 138 might be (from memory; none read, titles to be confirmed):** A. Berkovich and P. Paule, two papers on variants of the Andrews–Gordon identities and lattice paths (Ramanujan J. 5, 2001); work on Gordon partitions by the number of parts or by parity (Andrews 2010, Kurşungöz); Bressoud's lattice paths (Lecture Notes in Math. 1395). The path picture of v146 is that of Foda and Welsh (read; their generating function is Theorem 143 (a)); the bilinear form of M29 was not found there.
 - **For the all-k paper:** Section 5 can state what H_n at 1/Q counts ((1.3) of [BLR] with Lemma P366) and say that the terms of the rule are the pieces by the number of parts. Nothing about the collapse is to be called new on the strength of this addendum.
 
+## 3a. Berkovich and Paule (added 23 Dec 2026, afternoon)
+
+**Literature (read: pages 6 and 7 of arXiv:math/0102073v1 as page images; the rest in the text layer).** For ν ≥ 1 and 0 ≤ s, b ≤ ν:
+
+  F̃_{s,b}(L; q) = Σ_n q^{N₁²+…+N_ν²+N_{s+1}+…+N_ν}·Π_{i=1}^{ν} [n_i + m_i; n_i],  m_i = L − 2(N₁ + … + N_i) − χ(i > s)(i − s) − χ(i > b)(i − b),
+
+with N_i = n_i + … + n_ν and [n + m; n] = (q^{n+1})_m/(q)_m for m ≥ 0, else 0 (their (1.7), (3.3)–(3.7); a summand can be non-zero for n_ν = −1); (3.9): F̃_{s,b}(L) = B_{s+1,b+1}(L) or B_{2ν+2−s,b+1}(L) according to the parity of L − s − b, with B_{s,b}(L) = Σ_j {q^{2(2ν+3)j²+j(2ν+3−2s)}[L; (L+s−b)/2 − j(2ν+3)] − q^{(2j+1)((2ν+3)j+s)}[L; (L−s−b)/2 − j(2ν+3)]} (attributed there to Foda and Quano, Kirillov, and Berkovich, McCoy and Schilling); (3.14): F_{s,b}(L, M; q) is the same sum with −M·N₁ added to the exponent; and
+
+  (3.19)  F_{s,b}(L, M; q) = Σ_{s′=0}^{ν} F̃_{s′,s}(M; 1/q)·F̃_{s′,b}(L − M; q),
+
+proved from a recurrence in L (their Appendix) and the value at M = L. Their §2 proves the case ν = 1 by moving a path M steps to the left and cutting it at 0; their §4 says that for ν > 1 the path picture needs peaks of several heights (Bressoud's paths) and is left to a later paper, and that the techniques are adequate for the identities of Berkovich and McCoy and of Foda, Lee and Welsh. **Verified as read:** (3.9) for ν ≤ 3 (200 cases, summing over n_i ≥ 0 for i < ν and n_ν ≥ −1) and (3.19) for ν ≤ 3, 0 ≤ M ≤ L (604 cases); checks 6, 7.
+
+**Lemma P368 (proved).** Let k ≥ 2, 1 ≤ ℓ ≤ k, s, κ ≥ 0, c = s + κ, ν = k − 1. Then
+
+  (−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Q^{s(s+1)/2−(c−ℓ+1)/2}·Σ′,
+
+where Σ′ is the sum of the summands of F_{ν,k−ℓ}(c, κ; q) at q = 1/Q with n_ν ≥ 0 and m_ν = 0 (both sides are 0 if c − ℓ + 1 is odd).
+
+*Proof.* A tuple n₁ ≤ … ≤ n_{k−1} of v143 has c_i = Σ_{r≤i} (2n_r + χ_r) and c_{k−1} = c. Put N_j = n_{k−j} for 1 ≤ j ≤ ν, so N₁ ≥ … ≥ N_ν ≥ 0, and ν_j = N_j − N_{j+1} (N_{ν+1} = 0). For i = k − 1 − j with 1 ≤ j ≤ ν − 1: c_i = c − Σ_{r>i} (2n_r + χ_r) = c − 2(N₁ + … + N_j) − max(0, ℓ − 1 − i), and ℓ − 1 − i = j − (k − ℓ); this is m_j of (3.6) for L = c, the first index ν and the second index k − ℓ. For j = ν the same formula gives m_ν = c − c_{k−1} = 0, and conversely m_ν = 0 is the condition c_{k−1} = c. So Π_{i≤k−2} [n_{i+1} − n_i + c_i; c_i] = Π_{j≤ν} [ν_j + m_j; ν_j], the factor j = ν being 1. The exponent of v143 is e₀ + s(s − 1)/2 + (1 − m)s with m = N₁ and e₀ = −Σ(N_j² + N_j) − Σ_j ν_j m_j + N₁c, that is −ΣN_j² + κN₁ − Σ_j ν_j m_j + s(s + 1)/2 − ΣN_j. The summand of F_{ν,k−ℓ}(c, κ; 1/Q) is Q^{−ΣN_j²+κN₁−Σν_jm_j}Π[ν_j + m_j; ν_j] by (3.17) (no linear term, because the first index is ν). And m_ν = 0 says 2ΣN_j = c − (ℓ − 1). ∎
+
+Checked from the tuples of v143 on one side and the summands of (3.14) on the other: k = 2, 3, 4, all ℓ, s, κ ≤ 6 (k = 4: ≤ 4), 345 cases, 169 non-zero (check 8).
+
+*Remarks.*
+
+1. **What the two formulas are.** (3.19) is about the whole sum over n and gives the finitized characters of M(2, 2ν + 3) on both sides of the cut. Observation M29 (Theorem 143 of v146) is about the summands with m_ν = 0, a sum over ν − 1 free indices, and gives the finitized characters of M(ν + 1, ν + 2) = M(k, k + 1). For s = 0 it says, with (3.18), that the part m_ν = 0 of the polynomial F̃_{k−ℓ,ν}(κ; Q) of Foda, Quano and Kirillov is Q^{E₁+(κ−ℓ+1)/2}·X̃_κ(1, ℓ) for κ ≡ ℓ − 1 mod 2. I do not know whether (3.19) implies M29 or the other way round.
+2. **What I expect, from memory, not checked:** the sums with m_ν = 0 are fermionic forms of the unitary minimal models of the type of Melzer and Berkovich (Foda and Welsh, read, have them as their Theorem 4.1 in other variables), so M29 would be the variant, in the sense of Berkovich and Paule, of Melzer's identities. If that is right, the statement is covered by the last paragraph of their paper as something their method can do, whether or not anyone wrote it down.
+3. **For the all-k paper.** The collapse is to be presented as a lemma with our proof (v143, v146), with Berkovich and Paule cited for the mechanism and Garrett, Ismail and Stanton and Andrews, Knopfmacher and Paule for its origin, and without any claim that it is new. The theorems on the negative coefficients do not depend on who found the collapse.
+4. **Still to read:** Berkovich and Paule, arXiv:math/0104053 (their second paper, with q-multinomials and Bressoud's paths; it may treat Warnaar's finitization, which is the one of H_n); Garrett, Ismail, Stanton, Adv. Appl. Math. 23 (1999) 274–299; Andrews, Knopfmacher, Paule, Adv. Appl. Math. 25 (2000) 2–11; Berkovich, McCoy, Schilling, Comm. Math. Phys. 191 (1998) 325–395.
+
 ## 4. Scripts
 
-`psi_star/v271/check_v271.py` (own code from the definitions; 5 checks, all pass, under a second; log `run_log_check.txt`): 1 the dictionary term by term (431 tuples, k = 2, 3, 4, both b, n ≤ 3); 2 Lemma P367 (174 cases); 3 Corollary 138 (148 cases); 4 a control; 5 Warnaar's Theorem 6 as read (145 cases).
+`psi_star/v271/check_v271.py` (own code from the definitions; 8 checks, all pass, a few seconds; log `run_log_check.txt`): 1 the dictionary term by term (431 tuples, k = 2, 3, 4, both b, n ≤ 3); 2 Lemma P367 (174 cases); 3 Corollary 138 (148 cases); 4 a control; 5 Warnaar's Theorem 6 as read (145 cases); 6, 7 (3.9) and (3.19) of Berkovich and Paule as read (200 and 604 cases); 8 Lemma P368 (345 cases).

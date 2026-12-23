@@ -7,6 +7,8 @@
    f_{2n} <= k-1, f_j + f_{j+1} <= k-1, against the bilinear form in the finitized characters of M(k, k+1).
 4. Control: the other parity of rho in Corollary 138 fails.
 5. Theorem 6 of Warnaar as read from the page image (q-multinomials), against a direct count.
+6, 7. (3.9) and (3.19) of Berkovich and Paule (arXiv:math/0102073) as read from the page images.
+8. Lemma P368: T_l[s, kappa] of v143 is the part m_nu = 0 of their sum F_{nu,k-l}(s+kappa, kappa; 1/Q), nu = k-1.
 Usage: python3 check_v271.py
 """
 import sys, itertools
@@ -194,5 +196,109 @@ for k in (1, 2, 3):
                 for P, p in G_count(k, i, ip, L).items(): tot = add(tot, p)
                 ok &= (out == tot); cnt += 1
 report("5. Theorem 6 of Warnaar as read from the page image, k <= 3, L <= 6", ok, cnt)
+# 6, 7, 8 (added 23 Dec, afternoon): Berkovich and Paule, arXiv:math/0102073 -----------------------
+def gbin(n, m):
+    """[n+m; n] of (1.7) of Berkovich-Paule: (q^{n+1})_m/(q)_m if m >= 0, else 0; here only n >= -1 is used"""
+    if m < 0: return {}
+    if n >= 0: return qbin(n + m, n)
+    # n < 0: (q^{n+1})_m/(q)_m ; zero iff some factor 1 - q^0 occurs, i.e. n + m >= 0
+    if n + m >= 0: return {}
+    if m == 0: return dict(ONE)
+    return None      # not needed
+def BPterms(nu, s, b, L, nmin_last=-1):
+    """yield (n tuple, N list, m list, product of binomials) for the summands of (3.3)"""
+    rng = range(0, L + 2)
+    for n in itertools.product(*([rng] * (nu - 1) + [range(nmin_last, L + 2)])):
+        Ns = [sum(n[j:]) for j in range(nu)]
+        ms = [L - 2 * sum(Ns[:i]) - (i - s if i > s else 0) - (i - b if i > b else 0) for i in range(1, nu + 1)]
+        t = ONE; ok = True
+        for ni, mi in zip(n, ms):
+            g = gbin(ni, mi)
+            if g is None: raise ValueError("convention")
+            if not g: ok = False; break
+            t = mul(t, g)
+        if ok: yield n, Ns, ms, t
+def Ft(nu, s, b, L):
+    out = {}
+    for n, Ns, ms, t in BPterms(nu, s, b, L):
+        out = add(out, shift(t, sum(x * x for x in Ns) + sum(Ns[s:])))
+    return out
+def F(nu, s, b, L, M, invert=False):
+    out = {}
+    for n, Ns, ms, t in BPterms(nu, s, b, L):
+        e = sum(x * x for x in Ns) + sum(Ns[s:]) - M * Ns[0]
+        if invert:   # q -> 1/q : [n+m;n] -> q^{-nm}[n+m;n]
+            e = -e - sum(ni * mi for ni, mi in zip(n, ms))
+            out = add(out, shift(t, e))
+        else:
+            out = add(out, shift(t, e))
+    return out
+def B(nu, s, b, L):
+    out = {}
+    if (L - s - b) % 2: return None
+    for j in range(-L - 2, L + 3):
+        out = add(out, shift(qbin(L, (L + s - b) // 2 - j * (2 * nu + 3)), 2 * (2 * nu + 3) * j * j + j * (2 * nu + 3 - 2 * s)))
+        out = add(out, shift(qbin(L, (L - s - b) // 2 - j * (2 * nu + 3)), (2 * j + 1) * ((2 * nu + 3) * j + s)), -1)
+    return out
+
+ok, cnt = True, 0
+for nu in (1, 2, 3):
+    for s in range(0, nu + 1):
+        for b in range(0, nu + 1):
+            for L in range(0, 8 if nu < 3 else 6):
+                rhs = B(nu, s + 1, b + 1, L) if (L - s - b) % 2 == 0 else B(nu, 2 * nu + 3 - (s + 1), b + 1, L)
+                ok &= (Ft(nu, s, b, L) == rhs); cnt += 1
+report("6. Berkovich-Paule (3.9) as read from the page image (n_i >= 0 for i < nu, n_nu >= -1), nu <= 3", ok, cnt)
+ok, cnt = True, 0
+for nu in (1, 2, 3):
+    for s in range(0, nu + 1):
+        for b in range(0, nu + 1):
+            for L in range(0, 7 if nu < 3 else 5):
+                for M in range(0, L + 1):
+                    rhs = {}
+                    for sp in range(0, nu + 1):
+                        rhs = add(rhs, mul(inv(Ft(nu, sp, s, M)), Ft(nu, sp, b, L - M)))
+                    ok &= (F(nu, s, b, L, M) == rhs); cnt += 1
+report("7. Berkovich-Paule (3.19) as read: F_{s,b}(L, M) bilinear in the polynomials at 1/q and at q, nu <= 3", ok, cnt)
+def Tnum(k, l, s, ka):
+    """(-1)^s (Q)_s (Q)_kappa T_l[s, kappa] from the tuples (v143)"""
+    c = s + ka; out = {}
+    chi = [1 if r < l else 0 for r in range(1, k)]
+    def rec(i, lo, acc):
+        if i == k:
+            yield list(acc); return
+        for v in range(lo, c // 2 + 1):
+            yield from rec(i + 1, v, acc + [v])
+    for ns in rec(1, 0, []):
+        cs = []; run = 0
+        for r in range(k - 1):
+            run += 2 * ns[r] + chi[r]; cs.append(run)
+        if cs[-1] != c: continue
+        m = ns[-1]
+        e0 = -sum(x * x + x for x in ns) - sum((ns[i + 1] - ns[i]) * cs[i] for i in range(k - 2)) + m * c
+        t = mono(e0 + s * (s - 1) // 2 + (1 - m) * s)
+        for i in range(k - 2):
+            t = mul(t, qbin(ns[i + 1] - ns[i] + cs[i], cs[i]))
+        out = add(out, t)
+    return out
+def slice_BP(k, l, s, ka):
+    nu = k - 1; c = s + ka; out = {}
+    for n, Ns, ms, t in BPterms(nu, nu, k - l, c, nmin_last=0):
+        if ms[-1] != 0: continue
+        e = -sum(x * x for x in Ns) + ka * Ns[0] - sum(ni * mi for ni, mi in zip(n, ms))
+        out = add(out, shift(t, e))
+    return out
+ok, cnt, nz = True, 0, 0
+for k in (2, 3, 4):
+    for l in range(1, k + 1):
+        for s in range(0, 7 if k < 4 else 5):
+            for ka in range(0, 7 if k < 4 else 5):
+                c = s + ka
+                a = Tnum(k, l, s, ka)
+                if (c - l + 1) % 2:
+                    ok &= (a == {}); cnt += 1; continue
+                b = shift(slice_BP(k, l, s, ka), s * (s + 1) // 2 - (c - l + 1) // 2)
+                ok &= (a == b); cnt += 1; nz += bool(a)
+report("8. Lemma P368: the terms T_l[s, kappa] are the part m_nu = 0 of F_{nu,k-l}(s+kappa, kappa; 1/Q), k = 2, 3, 4 (%d non-zero)" % nz, ok, cnt)
 print("failures:", fails)
 sys.exit(1 if fails else 0)
