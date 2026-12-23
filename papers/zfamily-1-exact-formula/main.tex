@@ -103,7 +103,7 @@ For $x\in\HH$ and $y\in\C$ let
 \begin{equation}\label{eq:Phi}
 \Phi_b(y)=\frac{(-q^{1/2}e^{2\pi by};q)_\infty}{(-p\,e^{2\pi y/b};p^2)_\infty}.
 \end{equation}
-This is Faddeev's function \cite{F}; for real $x>0$ it is defined by Faddeev's integral (Section 5), which agrees with \eqref{eq:Phi} for $x\in\HH$. Fix $\delta$ with $0<\delta<\pi/2-\arg b$, let $L=e^{-i\delta}\R$, oriented by increasing real parameter, and for $u\in\C$ let
+This is Faddeev's function \cite{F}; for real $x>0$ it is defined by Faddeev's integral (Section \ref{sec:faddeev}), which agrees with \eqref{eq:Phi} for $x\in\HH$. Fix $\delta$ with $0<\delta<\pi/2-\arg b$, let $L=e^{-i\delta}\R$, oriented by increasing real parameter, and for $u\in\C$ let
 \begin{equation}\label{eq:IJ}
 I(u)=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)}\,dy,\qquad
 J(u)=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)\,\bigl(1+e^{2\pi y/b}\bigr)}\,dy .
@@ -162,7 +162,7 @@ This is the volume of the ideal hyperbolic tetrahedron with shape parameter $-W$
 \begin{equation}\label{eq:V}
 V_k(w)=-\frac{w^2}2-2\pi i\,(a+k)\,w+\Li(-e^w).
 \end{equation}
-Its critical points are logarithms of the roots of \eqref{eq:shape}, and at every critical point $\im V_k=\pm\Vol(z)$ (Section 6).
+Its critical points are logarithms of the roots of \eqref{eq:shape}, and at the two critical points that matter $\im V_k=\pm\Vol(z)$ (Lemma \ref{lem:crit}).
 
 \begin{theorem}\label{thm:integrals}
 Let $0<a<1$.
@@ -176,9 +176,8 @@ I(a/b)=\frac1{2\pi b}\Bigl(\frac{2\pi t\,(1+W_1)}{1+2W_1}\Bigr)^{1/2}e^{V_0(w_1)
 I\bigl((a-1)/b\bigr)=\frac1{2\pi b}\Bigl(\frac{2\pi t\,(1+W)}{1+2W}\Bigr)^{1/2}e^{V_{-1}(w_0)/t}\,\bigl(1+O(t)\bigr).
 \]
 \end{itemize}
-For real $x$ the integrals are those with Faddeev's function at real $b$, and $|e^{V_0(w_1)/t}|=e^{-\Vol(z)/|t|}$, $|e^{V_{-1}(w_0)/t}|=e^{\Vol(z)/|t|}$. The constants in the error terms are locally uniform in $a$.
+In (i) the square root is the principal one, and in (ii) it is the one whose product with $i$ has positive real part; $\Li(-e^w)$ is principal at $w_0$ and $w_1$. For real $x$ the integrals are those with Faddeev's function at real $b$ (Section \ref{sec:faddeev}), and $|e^{V_0(w_1)/t}|=e^{-\Vol(z)/|t|}$, $|e^{V_{-1}(w_0)/t}|=e^{\Vol(z)/|t|}$. The constants in the error terms are locally uniform in $a$.
 \end{theorem}
-\todo{The branches of the square roots and of $\Li(-e^w)$ at $w_0$, $w_1$ are to be stated here exactly as in the proofs (Sections 7 and 8) when those sections are written.}
 
 \subsection{Even roots of unity and the volume rule}
 For an even integer $X\ge2$ and $q_0=e^{2\pi i/X}$ we have $(-q_0;q_0)_n=0$ for $n\ge X/2$, so $F(z;q_0)$ is the finite sum $\sum_{n<X/2}z^nq_0^{n(n+1)/2}(-q_0;q_0)_n$, and it is the limit of $F(z;q)$ as $q\to q_0$ radially.
@@ -227,7 +226,7 @@ At $z=-1$ ($a=\frac12$, $T=1$) formula \eqref{eq:exact} is $F(-1;q)=P\,[J(\frac1
 \end{remark}
 
 \subsection{Plan of the paper}
-Section \ref{sec:kernel}: the kernel integral as a one-sided sum plus a dual sum of state integrals, the three-term relation, and the proof of Theorem \ref{thm:exact}. Section \ref{sec:bilinear}: the Fourier transform of Faddeev's function and the proof of Theorem \ref{thm:bilinear}. Sections 5 to 9: Faddeev's function near the real axis, Laplace's method, the two state integrals (Theorem \ref{thm:integrals}) and the kernel integral at real $x$. Section 10: Theorems \ref{thm:even} and \ref{thm:volume}. Section 11: Theorem \ref{thm:classical}. Section 12: computations and concordance with the project repository.
+Section \ref{sec:kernel}: the kernel integral as a one-sided sum plus a dual sum of state integrals, the three-term relation, and the proof of Theorem \ref{thm:exact}. Section \ref{sec:bilinear}: the Fourier transform of Faddeev's function and the proof of Theorem \ref{thm:bilinear}. Section \ref{sec:faddeev}: Faddeev's function near the real axis. Section \ref{sec:laplace}: the critical points and Laplace's method. Sections \ref{sec:dec} and \ref{sec:grow}: the two state integrals (Theorem \ref{thm:integrals}). Section \ref{sec:J}: the kernel integral at real $x$. Section 10: Theorems \ref{thm:even} and \ref{thm:volume}. Section 11: Theorem \ref{thm:classical}. Section 12: computations and concordance with the project repository.
 
 \section{The kernel identity and the proof of Theorem \ref{thm:exact}}\label{sec:kernel}
 
@@ -447,7 +446,7 @@ For $\lambda=u/2+ic_b/2$ we have $e^{2\pi i\lambda b}=-i\,q^{-1/4}e^{\pi iub}$ a
 
 \section{Faddeev's function near the real axis}\label{sec:faddeev}
 
-From here on $x$ may be real. We say that $x$ is \emph{in the range} if $0\le\arg x\le\pi/3$ and $0<|x|\le\frac14$; constants called $C$, $c$ do not depend on $x$ in the range unless this is said.
+From here on $x$ may be real. We say that $x$ is \emph{in the range} if $0\le\arg x\le\pi/3$ and $\re(1/x)\ge2$. The range contains the real $x$ with $0<x\le\frac12$ and all $x$ of the sector with $|x|\le\frac14$. Constants called $C$, $c$ do not depend on $x$ in the range unless this is said.
 
 \subsection{Faddeev's integral}
 For $\re b>0$ and $|\im y|<\re(b+1/b)/2$ let
@@ -626,7 +625,131 @@ and therefore
 The term with $s^3$ integrates to $0$. The error is $O(A^{3/2})$. The first term is $d\,(\pi/\kappa)^{1/2}$, with the root of positive real part, up to $2\int_{A^{1/3}}^\infty e^{-\varsigma cs^2/A}ds\le(A^{2/3}/(\varsigma c))\,e^{-\varsigma cA^{-1/3}}$. Since $|(\pi/\kappa)^{1/2}|\ge(2\pi A/M)^{1/2}$, all errors, the exponentially small ones included, are $O(A)$ times the main term when $A$ is small, and $d\,(\pi/\kappa)^{1/2}$ is the square root of $2\pi t/(-V''(w^*))$ whose quotient by $d$ has positive real part.
 \end{proof}
 
-\todo{To be written: Sections 7 to 12.}
+\section{The decaying state integral}\label{sec:dec}
+
+In this section $0<a<1$, $a'=a$ in \eqref{eq:Iw}, $V=V_0$, and $w_1=r_1+i\eta_1$ with $\eta_1=\arg W_1\in(-\pi,0)$.
+
+\begin{lemma}\label{lem:decline}
+On the line $w=r+i\eta_1$, $r\in\R$:
+\begin{itemize}
+\item[(i)] $\im V(w)-\im V(w_1)\ge c\,\min\bigl((r-r_1)^2,|r-r_1|\bigr)$ with a constant $c>0$;
+\item[(ii)] $\re V(w)<\re V(w_1)$ for $r\ne r_1$;
+\item[(iii)] $-2\pi a<\eta_1<-\pi a$.
+\end{itemize}
+The constant $c$ can be chosen locally uniformly in $a$.
+\end{lemma}
+
+\begin{proof}
+(i) $\frac d{dr}\im V(r+i\eta_1)=\im V'=-\eta_1-2\pi a-\arg(1+e^{r+i\eta_1})=\arg(1+W_1)-\arg(1+e^{r-r_1}W_1)$ by Lemma \ref{lem:crit} (i). For $\im W_1<0$ the argument of $1+\lambda W_1$ decreases strictly from $0$ to $\arg W_1$ as $\lambda$ runs from $0$ to $\infty$. So the derivative is negative for $r<r_1$ and positive for $r>r_1$, it has a simple zero at $r_1$, and it tends to $\arg(1+W_1)<0$ and to $\arg(1+W_1)-\arg W_1>0$ at the two ends.
+
+(ii) Let $R(r)=\re V(r+i\eta_1)$. Then $R'(r)=\re V'=-r-\log|1+e^{r+i\eta_1}|=-\frac12\log g(e^r)$ with
+\[
+g(\lambda)=\lambda^2\,|1+\lambda e^{i\eta_1}|^2=\lambda^4+2\gamma\lambda^3+\lambda^2,\qquad\gamma=\cos\eta_1 ,
+\]
+and $g(|W_1|)=|W_1(1+W_1)|^2=1$. We show that $g<1$ on $(0,|W_1|)$ and $g>1$ on $(|W_1|,\infty)$; then $R$ increases up to $r_1$ and decreases after it. We have $g(0)=0$, $g(\infty)=\infty$ and $g'(\lambda)=2\lambda(2\lambda^2+3\gamma\lambda+1)$. If $\gamma\ge-2\sqrt2/3$, the quadratic factor has no change of sign on $\lambda>0$, so $g$ increases strictly and takes the value $1$ once. If $-1<\gamma<-2\sqrt2/3$, then $g$ increases on $(0,\lambda_-)$, decreases on $(\lambda_-,\lambda_+)$ and increases on $(\lambda_+,\infty)$, where $\lambda_\pm=(3|\gamma|\pm(9\gamma^2-8)^{1/2})/4$ and $\frac12<\lambda_-<2^{-1/2}$. At the local maximum, $g(\lambda_-)=\lambda_-^2(1-2|\gamma|\lambda_-+\lambda_-^2)\le\frac12(1-\frac{4\sqrt2}3\cdot\frac12+\frac14)<0.16$, because $1-\frac{4\sqrt2}3\lambda+\lambda^2$ decreases on $[\frac12,2^{-1/2}]$. So $g<1$ on $(0,\lambda_+]$, and on $[\lambda_+,\infty)$ it increases strictly to $\infty$: again the value $1$ is taken once.
+
+(iii) By Lemma \ref{lem:crit} (i), $\eta_1+2\pi a=-\arg(1+W_1)>0$, and $2\eta_1+2\pi a=\arg W_1-\arg(1+W_1)<0$, because adding $1$ to a point of the lower half-plane increases its argument.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:integrals} (i)]
+\emph{The contour.} We move the contour of \eqref{eq:Iw} from the image of $L$ to the line $\Gamma=\{r+i\eta_1\}$. The zeros of $\Phi_b$ are the points $w=-i\pi(1+x)-2\pi ixk-2\pi in$, $k,n\ge0$, with $\im w\le-\pi(1+\re x)<-\pi$; they lie below $L$ (Section \ref{sec:kernel}) and below $\Gamma$, so the integrand is analytic between $L$ and $\Gamma$. For $x\in\HH$ the two right ends, and the two left ends, lie in one sector of Gaussian decay of Section \ref{sec:kernel} (in the variable $y$ the directions are $-\delta$ and $-\arg b$ on the right, $\pi-\delta$ and $\pi-\arg b$ on the left). For real $x$ we close by the segments $\re w=\mp R$. On the left one, $\eta_1\le\im w\le R\tan\delta$, and by Lemma \ref{lem:outside} (i) the integrand is at most $C\,2^N\exp(-\im V(w)/|t|)$ with $V=Q+\Li(-e^w)$ and
+\[
+\im V(-R+i\eta)\ge R\,(\eta+2\pi a)-\frac{\pi^2}6\ge R\,(\eta_1+2\pi a)+R\,(\eta-\eta_1)-\frac{\pi^2}6 ,
+\]
+where $\eta_1+2\pi a>0$ by Lemma \ref{lem:decline} (iii); since $2^N\le4\cdot2^{(\eta-\eta_1)/(2\pi)}$, the integrand is at most $C'e^{-R(\eta_1+2\pi a)/|t|}$ for $R\ge|t|$, and the integral over the segment tends to $0$. On the right one, $-R\tan\delta\le\im w\le\eta_1$, and by Lemma \ref{lem:outside} (ii) the integrand is at most $C\,2^M\exp(-\im(Q+\mathcal L)(w)/|t|)$ with $\im(Q+\mathcal L)(R+i\eta)\ge-R\,(2\eta+2\pi a)-C=R\,(-2\eta_1-2\pi a)+2R\,(\eta_1-\eta)-C$, where $-2\eta_1-2\pi a>0$; it tends to $0$ in the same way. Hence $I(a/b)=\frac1{2\pi b}\int_\Gamma e^{Q(w)/t}/\Phi_b(w)\,dw$ for every $x$ in the range.
+
+\emph{Laplace's method.} We apply Lemma \ref{lem:laplace} to $\Gamma$, $w^*=w_1$, $d=1$, $E_t=e^{Q/t}/\Phi_b$ and all $t$ with $x$ in the range. (L1): by Lemma \ref{lem:decline} (i), (ii), for every $\tau\ge0$,
+\begin{align*}
+H_\tau(w)-H_\tau(w_1)&=-(\im V(w)-\im V(w_1))+\tau\,(\re V(w)-\re V(w_1))\\
+&\le-c\,\min\bigl((r-r_1)^2,|r-r_1|\bigr).
+\end{align*}
+(L2): $\Gamma$ lies in the strip at distance $\pi-|\eta_1|$ from its edges, so Lemma \ref{lem:strip} (iii) gives $|E_t|\le C|e^{V/t}|$ on $\Gamma$ and Lemma \ref{lem:strip} (ii) gives $E_t=e^{V/t}(1+O(|t|))$ on all of $\Gamma$. With $-V''(w_1)=(1+2W_1)/(1+W_1)$ the lemma gives the formula of the theorem, with the principal square root (its quotient by $d=1$ has positive real part). By Lemma \ref{lem:crit} (ii), $|e^{V_0(w_1)/t}|=e^{-\Vol(z)/|t|}$ for real $x$. All constants are locally uniform in $a$.
+\end{proof}
+
+\section{The growing state integral}\label{sec:grow}
+
+In this section $0<a<1$, $a'=a-1$ in \eqref{eq:Iw}, $V=V_{-1}$, $\eta^*=2\pi(1-a)\in(0,2\pi)$, and $w_0=r_0+i\eta_0$ with $0<\eta_0<\pi$. So $\im Q(r+i\eta)=r\,(\eta^*-\eta)$, and $\eta_0+\arg(1+W)=\eta^*$ by Lemma \ref{lem:crit} (i).
+
+\subsection{The contour at real \texorpdfstring{$x$}{x}}
+Let $\mathsf C=\mathsf C_1\cup\dots\cup\mathsf C_5$, from left to right:
+\begin{itemize}
+\item[$\mathsf C_1$:] $w=r+2\pi i$, $r$ from $-\infty$ to $0$;
+\item[$\mathsf C_2$:] $w=i\eta$, $\eta$ from $2\pi$ down to $\pi$;
+\item[$\mathsf C_3$:] $w=r+i\pi$, $r$ from $0$ to $r_0$;
+\item[$\mathsf C_4$:] $w=r_0+i\eta$, $\eta$ from $\pi$ down to $0$;
+\item[$\mathsf C_5$:] $w=r$, $r$ from $r_0$ to $+\infty$.
+\end{itemize}
+On $\mathsf C_1$ and $\mathsf C_2$, where $\re w\le0$, the dilogarithm in $V$ is the periodic power series; on $\mathsf C_3$, $\mathsf C_4$, $\mathsf C_5$ it is the principal value in the closed strip. The two agree at $i\pi$, so $V$ is continuous on $\mathsf C$.
+
+\begin{lemma}\label{lem:heights}
+\begin{itemize}
+\item[(i)] On $\mathsf C_1$: $\im V=2\pi a\,|r|\ge0$.
+\item[(ii)] On $\mathsf C_2$: $\im V=\mathrm{Cl}_2(\eta-\pi)\ge0$, where $\mathrm{Cl}_2(\theta)=\sum_{n\ge1}\sin(n\theta)/n^2$.
+\item[(iii)] On $\mathsf C_3$: $\im V=(\eta^*-\pi)\,r$ for $r\le0$ and $\im V=-2\pi a\,r$ for $r\ge0$; it is linear between its value $0$ at $i\pi$ and its value at the corner $r_0+i\pi$.
+\item[(iv)] On $\mathsf C_4$: $\im V$ decreases strictly for $\eta$ in $(0,\eta_0]$ and increases strictly on $[\eta_0,\pi)$, with a non-degenerate minimum $-\Vol(z)$ at $w_0$.
+\item[(v)] On $\mathsf C_5$: $\im V=\eta^*r$.
+\end{itemize}
+Hence there is $c>0$, locally uniform in $a$, with $\im V(w)-\im V(w_0)\ge c\,\min(|w-w_0|^2,|w-w_0|)$ on $\mathsf C$.
+\end{lemma}
+
+\begin{proof}
+(i) $e^w=e^r$ is real, so the dilogarithm is real, and $\im Q=r(\eta^*-2\pi)=-2\pi ar$. (ii) $Q(i\eta)$ is real, and $\im\Li(-e^{i\eta})=\im\Li(e^{i(\eta-\pi)})=\mathrm{Cl}_2(\eta-\pi)$, which is non-negative for $0\le\eta-\pi\le\pi$. (iii) $\im Q=r(\eta^*-\pi)$ and $-e^w=e^r$. For $r\le0$ the dilogarithm is real. For $r\ge0$ the boundary value from inside the strip is $\Li(e^r-i0)$, with imaginary part $-\pi r$, and $\eta^*-2\pi=-2\pi a$. On $\mathsf C_3$ the sign of $r$ does not change. (iv) $\frac d{d\eta}\im V(r_0+i\eta)=\re V'=-r_0-\log|1+e^{r_0+i\eta}|=:f(\eta)$. Since $|1+e^{r_0}e^{i\eta}|^2=1+2e^{r_0}\cos\eta+e^{2r_0}$ decreases strictly on $(0,\pi)$, $f$ increases strictly, and $f(\eta_0)=-\log|W(1+W)|=0$ with $f'(\eta_0)>0$. The value at $w_0$ is $-\Vol(z)$ by Lemma \ref{lem:crit} (ii). (v) The dilogarithm is real and $\im Q=\eta^*r$.
+
+By (iv) the values of $\im V$ at the two ends of $\mathsf C_4$ exceed $\im V(w_0)$. So on $\mathsf C_3$, $\im V\ge\min(0,\im V(r_0+i\pi))>\im V(w_0)$; on $\mathsf C_5$, $\im V\ge\eta^*r_0>\im V(w_0)$, and it grows linearly; on $\mathsf C_1$, $\mathsf C_2$, $\im V\ge0>-\Vol(z)$, with linear growth on $\mathsf C_1$. Together with the non-degenerate minimum this gives the last statement.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:integrals} (ii) for real $x$]
+\emph{The contour.} Let $x$ be real and in the range. The zeros of $\Phi_b$ lie on the negative imaginary axis below $-i\pi$, outside the two regions between the image of $L$ and $\mathsf C$. In the left region $\re w\le0$ and $\im w\ge0$, and by Lemma \ref{lem:outside} (i) the integrand is at most $C\,2^N\exp(-\im V/|t|)$ with $\im V(-R+i\eta)\ge R\,(\eta-\eta^*)-\pi^2/6$; on the closing segment $\re w=-R$ we have $2\pi\le\eta\le R\tan\delta$ and $\eta-\eta^*\ge2\pi a$. In the right region, for $\re w=R\ge x\log2$, we have $-R\tan\delta\le\im w\le0$, and by Lemma \ref{lem:outside} (ii) the integrand is at most $C\,2^M\exp(-\im(Q+\mathcal L)/|t|)$ with $\im(Q+\mathcal L)(R+i\eta)\ge R\,(\eta^*-2\eta)-C\ge R\,\eta^*+2R|\eta|-C$. As in Section \ref{sec:dec} the integrals over the closing segments tend to $0$, and $I((a-1)/b)=\frac1{2\pi b}\int_{\mathsf C}e^{Q/t}/\Phi_b\,dw$.
+
+\emph{Laplace's method.} We apply Lemma \ref{lem:laplace} to $\Gamma=\mathsf C$, $w^*=w_0$ on $\mathsf C_4$, $d=-i$, and real $x$ ($\tau=0$). (L1) is Lemma \ref{lem:heights}. (L2): on $\mathsf C_3$, $\mathsf C_4$, $\mathsf C_5$, which lie in the closed strip, $|E_t|\le C|e^{V/t}|$ by Lemma \ref{lem:strip} (iii); on $\mathsf C_1$, $\mathsf C_2$ the same holds with $2C$ by Lemma \ref{lem:outside} (i), where $N\le1$; and near $w_0$, which has $0<\eta_0<\pi$, Lemma \ref{lem:strip} (ii) applies. ($\mathsf C_2$ runs through poles of $\Phi_b$; these are zeros of the integrand.) With $-V''(w_0)=(1+2W)/(1+W)$ the lemma gives the formula of the theorem, with the square root whose quotient by $-i$ has positive real part, and $|e^{V_{-1}(w_0)/t}|=e^{\Vol(z)/|t|}$.
+\end{proof}
+
+\subsection{A sector}
+For $\arg x=\varphi>0$ the bound of Lemma \ref{lem:outside} is not available on the imaginary axis. We tilt the first two pieces. Fix $\varphi_1>0$ with
+\begin{equation}\label{eq:phi1}
+\tfrac32\,\pi^2\tan\varphi_1<\tfrac12\Vol(z),
+\end{equation}
+let $\delta_1=\pi/2-\varphi_1$ and $\mathsf P=-\pi\tan\varphi_1+2\pi i$, and let
+\begin{itemize}
+\item[$\mathsf C_1'$:] $w=r+2\pi i$, $r$ from $-\infty$ to $-\pi\tan\varphi_1$;
+\item[$\mathsf C_2'$:] the segment from $\mathsf P$ to $i\pi$, that is $w=i\pi-\rho\,e^{-i\delta_1}$, $0\le\rho\le\pi/\cos\varphi_1$,
+\end{itemize}
+and $\mathsf C'=\mathsf C_1'\cup\mathsf C_2'\cup\mathsf C_3\cup\mathsf C_4\cup\mathsf C_5$.
+
+\begin{proof}[Proof of Theorem \ref{thm:integrals} (ii) in a sector]
+\emph{Heights at $\tau=0$.} On $\mathsf C_1'$ still $\im V=2\pi a|r|\ge0$. On $\mathsf C_2'$ write $w=r+i\eta$ with $|r|=(\eta-\pi)\tan\varphi_1$ and $\theta=\eta-\pi\in[0,\pi]$. Then $\im V=|r|\,(\eta-\eta^*)+\im\Li(e^{-|r|}e^{i\theta})$, and since $\frac\partial{\partial\log\varrho}\im\Li(\varrho e^{i\theta})=-\arg(1-\varrho e^{i\theta})\in[0,(\pi-\theta)/2]$ for $0<\varrho\le1$, we get $\im\Li(e^{-|r|}e^{i\theta})\ge\mathrm{Cl}_2(\theta)-|r|(\pi-\theta)/2$. Hence $\im V\ge-|r|\,(\eta^*-\eta)_+-|r|\,(2\pi-\eta)/2\ge-\frac32\pi^2\tan\varphi_1>-\frac12\Vol(z)$ by \eqref{eq:phi1}. With Lemma \ref{lem:heights} for the other pieces, $\im V(w)-\im V(w_0)\ge c\,\min(|w-w_0|^2,|w-w_0|)$ on $\mathsf C'$.
+
+\emph{$\tau>0$.} $\re V$ is continuous on $\mathsf C'$, it tends to $-\infty$ on $\mathsf C_1'$ and on $\mathsf C_5$, and $V'(w_0)=0$; so $\re V(w)-\re V(w_0)\le M\min(|w-w_0|^2,|w-w_0|)$ on $\mathsf C'$ for some $M$. Hence (L1) holds for $0\le\tau\le c/(2M)$, with $c/2$ in place of $c$.
+
+\emph{Bounds.} Let $0\le\arg x\le\varphi_1$. On $\mathsf C_3$, $\mathsf C_4$, $\mathsf C_5$ Lemma \ref{lem:strip} (iii) applies, and on $\mathsf C_2'$ and $\mathsf C_1'$ Lemma \ref{lem:outside} (iii), with $N\le2$. So (L2) holds as before.
+
+\emph{The contour.} For $x\in\HH$ the ends of $\mathsf C'$ and of the image of $L$ lie in the sectors of Gaussian decay of Section \ref{sec:kernel}, and the zeros of $\Phi_b$ lie below both; so the contour may be moved from $L$ to $\mathsf C'$. For real $x$ the argument is that of the first part.
+
+Lemma \ref{lem:laplace} now gives (ii) for $0\le\arg x\le\varepsilon(a):=\min(\varphi_1,\arctan(c/(2M)))$.
+\end{proof}
+
+\begin{remark}\label{rem:sector}
+The proof does not give a value for $\varepsilon(a)$, and \eqref{eq:phi1} is crude. For the decaying integral the horizontal line through the critical point is a path of descent in the whole range; for the growing one $\im V$ has a maximum at $w_0$ along the horizontal line through $w_0$, since $\frac d{dr}\im V(r+i\eta_0)=\arg(1+W)-\arg(1+e^{r-r_0}W)$ is positive for $r<r_0$ and negative for $r>r_0$, and at real $x$ the integral over that line does not converge. This is why the contour turns at $w_0$.
+\end{remark}
+
+\section{The kernel integral at real \texorpdfstring{$x$}{x}}\label{sec:J}
+
+\begin{proposition}\label{prop:J}
+Let $x$ be real and in the range, so $0<x\le\frac12$, and $0<a<1$. Then
+\[
+J(a/b)=\int_\R\frac{e^{-\pi iy^2+2\pi ay/b}}{\Phi_b(y)\,(1+e^{2\pi y/b})}\,dy,\qquad|J(a/b)|\le\frac b{2\sin\pi a},\qquad|P\,J(a/b)|\le\frac1{2\sqrt2\,\sin\pi a}.
+\]
+\end{proposition}
+
+\begin{proof}
+\emph{On the real line.} $|e^{-\pi iy^2}|=1$ and $|\Phi_b(y)|=1$ by Lemma \ref{lem:Fad} (iii), so with $s=y/b$ the integrand has modulus $e^{2\pi as}/(1+e^{2\pi s})$, and $\int_\R e^{2\pi as}/(1+e^{2\pi s})\,b\,ds=b/(2\sin\pi a)$. For real $x$, $t$ is purely imaginary, so $|P|=2^{-1/2}/b$ by \eqref{eq:P}.
+
+\emph{Turning the contour.} By Lemma \ref{lem:realconv}, $J(a/b)$ does not depend on $\delta$; choose $\delta$ so small that $b^2\tan\delta\le\pi\min(a,1-a)$. Between $L$ and $\R$ lie the two wedges $\pi-\delta\le\arg y\le\pi$ and $-\delta\le\arg y\le0$. The poles of the kernel are on the imaginary axis and the zeros of $\Phi_b$ on the negative imaginary axis, so the integrand is analytic in the wedges. Let $y=R\,e^{i(\pi-\theta)}$, $0\le\theta\le\delta$, be a point of the left wedge, so $w=2\pi by$ has $\re w=-2\pi bR\cos\theta$ and $\im w=2\pi bR\sin\theta$. By Lemma \ref{lem:outside} (i), $1/|\Phi_b|\le C\,2^{1+bR\sin\theta}e^{\pi^2/(6|t|)}$; $|e^{-\pi iy^2}|\le1$; and $|e^{2\pi as}/(1+e^{2\pi s})|\le e^{-2\pi a(R/b)\cos\theta}$. By the choice of $\delta$, $2^{bR\sin\theta}\le e^{\pi a(R/b)\cos\theta}$, so the integrand is at most $C'e^{-\pi a(R/b)\cos\delta}$ on the arc, whose length is $R\delta$. In the right wedge, for $y=R\,e^{-i\theta}$ and $\re w\ge x\log2$, Lemma \ref{lem:outside} (ii) gives $|e^{Q/t}/\Phi_b|\le C\,2^{1+bR\sin\theta}\exp(-\im(Q+\mathcal L)(w)/|t|)$ with $\im(Q+\mathcal L)\ge-2\pi a\re w-C$, and $|1/(1+e^{w/x})|\le2e^{-\re w/x}=2e^{-2\pi\re w/|t|}$; together the integrand is at most $C'\,2^{bR\sin\theta}e^{-2\pi(1-a)(R/b)\cos\theta}\le C'e^{-\pi(1-a)(R/b)\cos\delta}$. So the arcs contribute nothing as $R\to\infty$.
+\end{proof}
+
+The bound holds for every real $x$ in the range, not only asymptotically, although the constants that justify the turn of the contour depend on $x$.
+
+\todo{To be written: Sections 10 to 12.}
 
 \begin{thebibliography}{99}
 \bibitem{F} L. D. Faddeev, Discrete Heisenberg--Weyl group and modular group, Lett. Math. Phys. 34 (1995), 249--254; arXiv:hep-th/9504111.

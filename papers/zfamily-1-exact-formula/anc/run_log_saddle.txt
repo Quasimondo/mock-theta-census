@@ -1,0 +1,11 @@
+PASS  1. Lemma 5.1: the integral against the products at complex b; |Phi_b| = 1 and the inversion relation at real b  (largest error 3.93e-26)
+PASS  2. Lemma 5.2: (i) the supremum on the grid is bounded; (ii) the remainder divided by |t| is bounded as x -> 0  (sup 0.3580; remainders/|t| 0.0430, 0.0432, 0.0433, 0.0433; numpy against mpmath 4.2e-13)
+PASS  3. Lemma 6.1: arguments, critical points, Im V = -Vol and +Vol, nine values of a  (largest error 2.07e-25)
+PASS  4. Lemma 7.1 on the line (120 points for each a) and Lemma 8.1 on the contour C, nine values of a
+PASS  5. Theorem 2.3 at real x = 1/X: |ratio - 1| for the decaying and the growing integral falls with x; the contours of Sections 7, 8 against L at X = 8; independence of delta  (a = 0.50: X = 8: 5.6e-02, 1.0e-01; X = 16: 3.1e-02, 4.5e-02; X = 32: 1.6e-02, 1.9e-02; X = 64: 8.4e-03, 9.2e-03 | a = 0.30: X = 8: 3.0e-02, 2.2e-01; X = 16: 1.6e-02, 3.0e-02; X = 32: 7.9e-03, 1.4e-02; X = 64: 4.0e-03, 7.0e-03 | a = 0.75: X = 8: 4.3e-02, 2.3e-02; X = 16: 2.2e-02, 1.2e-02; X = 32: 1.1e-02, 6.3e-03; X = 64: 5.7e-03, 3.2e-03 | against L: 3.1e-12; two values of delta: 1.6e-15)
+PASS  6. Proposition 9.1: |P J(a/b)| 2 sqrt2 sin(pi a) <= 1 (four x, four a); J over L equals J over the real line  (largest value 0.9655; relative difference 1.8e-14)
+failures: 0
+
+real	2m47.391s
+user	2m41.841s
+sys	0m5.318s
