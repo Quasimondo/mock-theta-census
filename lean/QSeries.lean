@@ -48,6 +48,7 @@ public import QSeries.Cyclotomic.Transfer
 public import QSeries.Identities.ThetaPartialFractions
 public import QSeries.Analytic.TsumHolo
 public import QSeries.WeightFiltration
+public import QSeries.Analytic.LaurentEval
 
 /-!
 # QSeries

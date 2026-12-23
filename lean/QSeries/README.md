@@ -189,6 +189,9 @@ RogersRamanujan, never `MockTheta`.
   in a normed space over `ℂ` (`norm_fderiv_le_of_ball`), and Weierstrass's theorem in several
   variables: a series of holomorphic functions with a summable bound on each ball is holomorphic
   (`differentiableOn_tsum_of_locally_bounded`).
+- `LaurentEval.lean`: evaluation of formal series at a complex `Q`: `LEv f Q v B` says that
+  `f ∈ 𝕜⸨X⸩` has no negative terms and `Σ coeff_k f·Q^k = v` converges absolutely (norm sum
+  `≤ B`); closed under sums, Cauchy products, powers and `X`-adic sums with summable bounds.
 
 ## Licence
 
