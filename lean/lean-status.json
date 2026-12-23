@@ -844,6 +844,14 @@
    "parts": {},
    "decls": [
     {
+     "name": "MockTheta.V92.corollary1_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V92Cor1.lean",
+     "line": 204,
+     "scope": "**Corollary 1** (v92), unconditional: Observation M2 (i) of v85 is equivalent to (open cone sum) `= −½(𝔐 + 𝔇)`, and M2 is equivalent to `P = −½𝔐`."
+    },
+    {
      "name": "MockTheta.V92.corollary1",
      "part": null,
      "status": "proved",
