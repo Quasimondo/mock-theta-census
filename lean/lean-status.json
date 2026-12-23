@@ -5035,12 +5035,13 @@
    "v": 150,
    "kind": "Corollary",
    "label": "26",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
     "b, (★) for 𝔲±": "proved",
-    "c": "proved"
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
     {
@@ -5074,13 +5075,23 @@
      "file": "lean/MockTheta/K150W.lean",
      "line": 218,
      "scope": "**Corollary 26 (b)** (v150): (★) of v104, `𝔲₊ = −z₁₀𝒩⁻_{(5,3)} − z₀₁𝒩⁻_{(5,1)}`, `𝔲₋ = −Q·z₁₁𝒩⁻_{(5,3)} − z₀₀𝒩⁻_{(5,1)}`, and its analogues: (★₃) of v105, `𝔴₊ = −Q·z₁₁𝒩⁻_{(3,3)} − z₀₀𝒩⁻_{(3,1)}`, `𝔴₋ = −Q·z₁₀𝒩⁻_{(3,3)} − Q·z₀₁𝒩⁻_{(3,1)}`, and for `𝔳_±`: `𝔳₊ = −Q²z₁₀𝒩⁻_{(1,3)} − Q²z₀₁𝒩⁻_{(1,1)}`, `𝔳₋ = −Q³z₁₁𝒩⁻_{(1,3)} − Q²z₀₀𝒩⁻_{(1,1)}` (the rules of `F₃(2, ℓ)` of Theorem 111 solved for `𝔳_±`)."
+    },
+    {
+     "name": "MockTheta.M6.corollary26_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/M6Cor26.lean",
+     "line": 168,
+     "scope": "**Corollary 26 (d)** (v150): the relation (†) of v108,"
+    },
+    {
+     "name": "MockTheta.M6.corollary26",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/M6Cor26.lean",
+     "line": 199,
+     "scope": "**Corollary 26** (v150), (a) to (d): for `k = 2`, `ℓ = 1, 2`, `β = 5 − 2ℓ`, (a) Observation M11: `R_{2,ℓ} = −𝒩⁻_{(5,β)}`, `R^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}`; (b) (★) of v104 and its analogues: `𝔲_±`, `𝔴_±`, `𝔳_±` through the cone sums; (c) Observation M30 (a) of v144: `Σ_ρ C_{ℓ,ρ}𝔑_{r,ρ} = −Q^{(r−1)/2}𝒩⁻_{(7−2r,β)}`, `r = 1, 2, 3`; (d) the relation (†) of v108 for all `z` in the upper half plane."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
