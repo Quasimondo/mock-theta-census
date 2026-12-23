@@ -226,6 +226,13 @@ RogersRamanujan, never `MockTheta`.
   `η²`, bounds for `Θ` at scaled arguments and for `‖η(γτ)²‖`; a function multiplied by roots of
   unity of bounded order under a finite-index subgroup is invariant under a smaller finite-index
   subgroup (`exists_finiteIndex_invariant`).
+- `ThetaGauss.lean`: quadratic Gauss sums `g(a, c) = Σ_{r<c} e^{πiar²/c}` (multiplicativity,
+  periodicity, the quadratic-character twist at odd primes) and the transformation
+  `θ((aτ+b)/(cτ+d)) = (−i(cτ+d)/c)^{1/2} g(a, c) θ(τ)` by Poisson summation in residue classes; the
+  multipliers of `Θ_{(r/L,s/L)}(Mγτ)` on `Γ(8ML²)` as Gauss sums.
+- `ThetaCongruence.lean`: weight-0 quotients `Θ(M₁τ)Θ(M₂τ)/(Θ(M₃τ)Θ(M₄τ))` are invariant under a
+  principal congruence subgroup (Dirichlet's theorem and the twisted Gauss sums);
+  `η(τ) = −iΘ_{(−2/3,0)}(3τ)`.
 
 ## Licence
 

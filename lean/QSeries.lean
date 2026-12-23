@@ -60,6 +60,8 @@ public import QSeries.Analytic.Recurrence
 public import QSeries.Analytic.LaurentEvalInv
 public import QSeries.Modular.ThetaMixed
 public import QSeries.Identities.QHermiteConnection
+public import QSeries.Modular.ThetaGauss
+public import QSeries.Modular.ThetaCongruence
 
 /-!
 # QSeries
