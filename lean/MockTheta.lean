@@ -353,3 +353,5 @@ public import MockTheta.G3BoundaryTail
 public import MockTheta.G3BoundaryLimit
 public import MockTheta.G3BoundaryThm
 public import MockTheta.R163F
+public import MockTheta.G3BoundaryShift
+public import MockTheta.G3BoundaryRate

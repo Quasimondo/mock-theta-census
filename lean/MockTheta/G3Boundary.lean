@@ -606,12 +606,10 @@ lemma g3_orig_hyps_le {a : ℤ} {b : ℕ} (hb : 0 < b) (hab : IsCoprime a b) (A 
 `|AL_ε(X, Q)| ≤ C t^{1/2}` for `0 < t ≤ t₀`; in particular `AL_ε(X, Q) → 0` as `t → 0⁺`.
 
 Scope: `a, A, h ∈ ℤ`, `b, B, k ∈ ℕ` positive, `(a, b) = 1`, `(h, k) = 1`, `B ∤ A` if `b = 1`,
-`ε = (−1)^{hB′−1}`; `AL_ε` is `g3_AL`. The addendum's rate `O(exp(−π²/(18k′²Bt)))` (Poisson
-summation and a contour shift) is **not** proved: only the limit `0` with the rate `O(t^{1/2})`.
-The proof: the theta prefactor is `O(t^{1/2})` (exponent `0` at `‖α‖ = 1/6`), and the sum is
-`O(1)` by the shift `n ↦ n + k′`, which multiplies the phase by `X₀^{k′} = e(±1/6) ≠ 1`.
-
-[formalises: v242 Lemma P327 (limit 0 with rate O(t^{1/2}), not the exponential rate)] -/
+`ε = (−1)^{hB′−1}`; `AL_ε` is `g3_AL`. The addendum's rate `O(exp(−π²/(18k′²Bt)))` is proved in
+`lemmaP327` (`MockTheta.G3BoundaryRate`); this weaker form has an elementary proof: the theta
+prefactor is `O(t^{1/2})` (exponent `0` at `‖α‖ = 1/6`), and the sum is `O(1)` by the shift
+`n ↦ n + k′`, which multiplies the phase by `X₀^{k′} = e(±1/6) ≠ 1`. -/
 theorem lemmaP327_weak {a : ℤ} {b : ℕ} (hb : 0 < b) (hab : IsCoprime a b)
     (A : ℤ) {B : ℕ} (hB : 0 < B) (hBA : b = 1 → ¬ (B : ℤ) ∣ A) {h : ℤ} {k : ℕ} (hk : 0 < k)
     (hhk : IsCoprime h k) (hα : g3_alpha a b A B h k = 1 / 6 ∨ g3_alpha a b A B h k = 5 / 6) :
