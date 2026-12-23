@@ -557,3 +557,11 @@ public import MockTheta.N9T258
 public import MockTheta.N9Theta
 public import MockTheta.N9RR
 public import MockTheta.N9C101b
+public import MockTheta.N10Paths
+public import MockTheta.N10Gordon
+public import MockTheta.N10W5
+public import MockTheta.N10P367
+public import MockTheta.N10P366
+public import MockTheta.N10Cor138
+public import MockTheta.N10P368
+public import MockTheta.N10M113

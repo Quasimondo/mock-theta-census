@@ -12763,6 +12763,120 @@
      "scope": "**Theorem 293** (v261). Let `h ≥ 3` be odd, `ℓ` a prime with `h = ℓ^a r`, `a ≥ 1`, `ℓ ∤ r`, and `ℓ ∤ N_r`. Then for every primitive `h`-th root of unity `p` there is no pair `T, T′` with `𝒲_{[h]}(T; p) = 0`, `𝒲_{[h]}(T′; p⁻¹) = 0` and `T T′ = 1`. In particular `𝒲_{[h]}(T; p) ≠ 0` for `|T| = 1`."
     }
    ]
+  },
+  {
+   "id": "Corollary 138",
+   "v": 271,
+   "kind": "Corollary",
+   "label": "138",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N10.n10_corollary138",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N10Cor138.lean",
+     "line": 349,
+     "scope": "**Corollary 138** (v271). For `n, P ≥ 0` let `g_n(P; Q)` be the generating function, by size, of the partitions with parts at most `2n`, exactly `P` parts, at most `ℓ − 1` parts equal to `1`, at most `k − 1` parts equal to `2n`, and `f_j + f_{j+1} ≤ k − 1`, and put `c = 2(k − 1)n + ℓ − 1 − 2P`. If `c < 0` then `g_n(P) = 0`, and if `c ≥ 0`:"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P366",
+   "v": 271,
+   "kind": "Lemma",
+   "label": "P366",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N10.n10_lemmaP366",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N10P366.lean",
+     "line": 358,
+     "scope": "**Lemma P366** (v271), the dictionary: for a tuple `n₁ ≤ ⋯ ≤ n_{k−1} ≤ n_k = n` with the increments `e` (`n_i = nS e i`, `c_i = cS ℓ b e i`), `N_t = n − n_t` and `ν_j = n_{j+1} − n_j` (`v r = e (r + 1)`): the term of the tuple in `H_n(k, ℓ; b; 1/Q)` is `Q^{(k−1)bn−(k−1)n(n+1)}` times the term of `ν` in (W5) for `K = k − 1`, `i = ℓ`, `i′ = k`, `L = 2n − b + 1`; `c_j = m_j` for `1 ≤ j ≤ k − 1` (the binomial coefficients are the same); `c_{k−1} = (k − 1)(2n − b) + ℓ − 1 − 2(N₁ + ⋯ + N_{k−1})`; and `H_n(k, ℓ; b; 1/Q) = Q^{(k−1)bn−(k−1)n(n+1)}·Σ_ν (term of ν in (W5))`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P367",
+   "v": 271,
+   "kind": "Lemma",
+   "label": "P367",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N10.n10_lemmaP367",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N10P367.lean",
+     "line": 698,
+     "scope": "**Lemma P367** (v271): the terms of Warnaar's fermionic sum (W5) for `G_{K,i,i′;L}` with `N₁ + ⋯ + N_K = P` add up to the generating function of the partitions `Σ_{j<L} j·f_j` (`f₁ ≤ i − 1`, `f_{L−1} ≤ i′ − 1`, `f_j + f_{j+1} ≤ K`) with exactly `P` parts."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P368",
+   "v": 271,
+   "kind": "Lemma",
+   "label": "P368",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N10.n10_lemmaP368",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N10P368.lean",
+     "line": 191,
+     "scope": "**Lemma P368** (v271): for `k ≥ 2`, `1 ≤ ℓ ≤ k`, `s, κ ≥ 0`, `c = s + κ`, `ν = k − 1`,"
+    }
+   ]
+  },
+  {
+   "id": "Observation M112",
+   "v": 271,
+   "kind": "Observation",
+   "label": "M112",
+   "status": "partial",
+   "parts": {
+    "a, for s = ν and h = 0": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N10.n10_M112_zero",
+     "part": "a, for s = ν and h = 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N10M113.lean",
+     "line": 229,
+     "scope": "**Observation M112 (a) for the first index `ν` and `h = 0`** (v271): the summands of `F̃_{ν,b}(L; q)` of Berkovich and Paule with `m_ν = 0` add up to the generating function of the Bressoud paths from `(0, 0)` to `(L, ν − b)` without horizontal steps, that is of the paths with steps `±1` and heights in `[0, ν]`, by the sum of the `x`-coordinates of the peaks."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "id": "Observation M113",
+   "v": 271,
+   "kind": "Observation",
+   "label": "M113",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N10.n10_observationM113",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N10M113.lean",
+     "line": 202,
+     "scope": "**Observation M113** (v271), (a) and (b): for the paths with steps `±1` in a strip of `k` heights and the weight `w(p)` = sum of the `x`-coordinates of the peaks, `D_{0,L}(h, a; q)` the sum of `q^{w(p)}` over the paths from `(0, h)` to `(L, a)`:"
+    }
+   ]
   }
  ]
 }
