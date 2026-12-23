@@ -9046,6 +9046,26 @@
    ]
   },
   {
+   "id": "Corollary 104",
+   "v": 242,
+   "kind": "Corollary",
+   "label": "104",
+   "status": "partial",
+   "parts": {
+    "limits; modularity of M^± cited, not formalised": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.G3.corollary104",
+     "part": "limits; modularity of M^± cited, not formalised",
+     "status": "proved",
+     "file": "lean/MockTheta/G3BoundaryThm.lean",
+     "line": 335,
+     "scope": "**v242 Corollary 104.** Given the cited results `g3_JL7` and `g3_JL25` of Jang–Löbrich: for every `a, b, A, B` as in Theorem 251 and **every** cusp `h/k` there is `M` in the fixed set `{0, M⁺, M⁻, M⁺/2, M⁻/2}` with: `M = 0` for `1/6 < α < 5/6`, `M = M^ε` for `‖α‖ < 1/6`, `M = M^ε/2` for `‖α‖ = 1/6` (`ε = (−1)^{hB′−1}`), and the radial limit of `g₃(ζ_b^a q^A, q^B) − M(q)` is `F^{Sch}_{k′}(X₀; Q₀)` for `‖α‖ ≠ 1/6` (`= G_{k′}(X₀; Q₀)` if moreover `α ≠ 1/2`) and `C₀ + 3(1/2 − A/B)R` for `‖α‖ = 1/6`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P326",
    "v": 242,
    "kind": "Lemma",
@@ -9117,6 +9137,24 @@
      "file": "lean/MockTheta/G3Boundary.lean",
      "line": 615,
      "scope": "**Lemma P327**, in the weak form proved here: at `α ∈ {1/6, 5/6}` there are `C, t₀ > 0` with `|AL_ε(X, Q)| ≤ C t^{1/2}` for `0 < t ≤ t₀`; in particular `AL_ε(X, Q) → 0` as `t → 0⁺`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 260",
+   "v": 242,
+   "kind": "Theorem",
+   "label": "260",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.G3.theorem260",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/G3BoundaryThm.lean",
+     "line": 183,
+     "scope": "**v242 Theorem 260**, the limit: given the cited identity `g3_JL7`, at `α = {k′(a/b + Ah/k)} ∈ {1/6, 5/6}` the Laurent expansion `G_{k′}(X₀e^u; Q₀) = R/u + C₀ + o(1)` exists, and for every such `R, C₀`: `g₃(ζ_b^a q^A, q^B) − M^ε(q)/2 → C₀ + 3(1/2 − A/B)R` as `t → 0⁺` (`q = ζ_k^h e^{−t}`, `ε = (−1)^{hB′−1}`), and `C₀ + 3(1/2 − A/B)R` is the constant term of `e^{3(1/2 − A/B)u} G_{k′}(X₀e^u; Q₀)`, i.e. `[u⁰](e^{3(1/2 − A/B)u} G_{k′}(X₀e^u; Q₀))`."
     }
    ]
   },
