@@ -29,6 +29,7 @@ public import QSeries.Identities.Expand
 public import QSeries.Identities.FalseTheta
 public import QSeries.Identities.SeriesInT
 public import QSeries.Identities.JacobiTheta
+public import QSeries.Analytic.PeriodicAnnulus
 
 /-!
 # QSeries

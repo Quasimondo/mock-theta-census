@@ -133,6 +133,10 @@ RogersRamanujan, never `MockTheta`.
   absolutely to `Σ_i p_i(Q)`; also for `ℤ[X]`, `ℤ⟦X⟧`, and for sums over the even numbers.
 - `RealBounds.lean`: `1/(1 − e^{−s}) ≤ 1 + 1/s`, `(1/t)^N e^{−a/t} → 0`, `t^ρ(A − log t) → 0`
   as `t → 0⁺`, and `Σ_{i,j≥0} e^{−l(i+1)(j+1)} ≤ (1 + log(1 + 1/l))/l`.
+- `PeriodicAnnulus.lean`: for `0 < ‖q‖ < 1`, a function holomorphic on the annulus
+  `‖q‖ < ‖x‖ < ‖q‖⁻¹` with `E(xq) = E(x)` is constant there
+  (`eqOn_const_of_mul_periodic_annulus`), by the maximum principle on a compact sub-annulus; the
+  annulus is open and preconnected.
 
 ## Licence
 
