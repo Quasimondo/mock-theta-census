@@ -1,0 +1,25 @@
+ok   1 the three-term relation from (Q)_n = (Q)_{n-1}(1 - Q^n) and n -> n+1 (partial sums, exact)
+ok   2 Lemma 4.1: the two quotients are q-binomial times (Q)
+ok   2 Lemma 4.1: u_j in (1/2)Z[[Q]] (-59 <= j <= 39) and ord u_{-kappa} >= kappa
+ok   2 u_0 = Q/2 + Q^2 + Q^3/2 + ...  [[(1, Fraction(1, 2)), (2, Fraction(1, 1)), (3, Fraction(1, 2)), (4, Fraction(1, 1)), (5, Fraction(-1, 2))]]
+ok   2 Theorem 2.2 (first part): N^-_{(3,1)} = -u_0, N^-_{(1,1)} = -u_{-1}/Q
+ok   2 the recurrence of y_kappa quoted after Theorem 2.2
+ok   3 Lemma 3.2 (i) j = -1..3, r = 1..4 (j = -1 with 1/(1-q^r)); (ii) j = 0..3, r = 0..4
+ok   3 Lemma 3.2 (i), j = -1 AS PRINTED (q^r/(1-q^r)) must be wrong: fails for all r  [4 of 4 r]
+ok   4 Lemma 3.4: (W1) for j <= 7 and (W2) for m <= 8, exact
+ok   4 the three-term Pascal rule for 2 <= N <= 12, all K
+ok   4 phi_3 = 1, psi_1 = 1, psi_2 = 1 + x^{-1}
+ok   5 Proposition 3.6 (Hecke forms) and Theorem 2.1 (A), k <= 3, 20 components x 2 series, to q^22
+ok   6 Lemma 4.2: term at q = 1/Q = Q^{-n(n+1)}(Q)_n R(Q^n) resp. Q^{-n^2}(Q)_{n-1} R(Q^n), k <= 3, n <= 5
+ok   6 Lemma 4.2: R(Q^n) = 0 for mu - c <= n < mu
+ok   6 Lemma 4.3: (4.5), integrality, E >= 0 for j >= 0, and the lower bound
+ok   7 Theorem 2.6 (C) from Definition 2.3: k <= 3, 20 components x 2, to Q^18
+ok   7 k = 1: rule(F_1(1,1)) = u_0, rule(F_3(1,1)) = -u_{-1}/Q
+ok   8 2F_2(1,1;q) = sigma(q^2) (averaged partial sums)
+ok   8 F_4(1,1;q) = -sigma*(-q)
+ok   8 sigma(-Q) and sigma*(Q^2) as the two Hecke-type sums after Theorem 2.7
+ok   8 N^-_{(0,1)} = sigma(-Q), N^-_{(2,1)} = sigma*(Q^2) (p = 4, p' = 3)
+ok   8 Proposition 2.9 for k = 1: N^+_{(2,1)} = 2F_2(1,1;q), N^+_{(0,1)} = -F_4(1,1;q)
+ok   8 the relation of V_j for -14 <= j <= 15 consistent
+ok   8 Theorem 2.7 (D) for k = 1, 2 from the definition of the rule (my reading of R for F_2, F_4)
+ALL PASS

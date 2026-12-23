@@ -34,7 +34,7 @@
 \title[Negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen]{The negative coefficients of the $q$-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for every $k$}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 23 December 2026. Sections 1 and 2 are written; the proofs (Sections 3 to 10) are not yet in this file.}
+\date{Draft in preparation, 23 December 2026. Sections 1 to 5 are written; Sections 6 to 10 are not yet in this file.}
 \subjclass[2020]{Primary 11F27; Secondary 11F37, 33D15, 05A30}
 \keywords{Maass forms, $q$-hypergeometric series, indefinite theta series, Hecke-type double sums, Bailey pairs, $q$-Hermite polynomials}
 
@@ -276,7 +276,7 @@ H_n(k,\ell;0;q)&=\sum_{r=0}^{n}\frac{a'_r}{(q)_{n-r}(q^2)_{n+r}},& a'_r&=\frac{1
 \end{align}
 \end{lemma}
 
-In the language of Bailey pairs, \eqref{eq:pair1} says that $(a_r,H_r(k,\ell;1;q))$, with both entries $0$ at $r=0$, is a Bailey pair relative to $1$, and \eqref{eq:pair2} that $(a'_r,H_r(k,\ell;0;q))$ is one relative to $q$. In \cite{BLR} the first is taken from Hikami and Lovejoy \cite{HL} and the second from Lovejoy \cite{Lo}. Lemma \ref{lem:pairs} is the only statement of this paper that we do not prove; everything below is proved from it. The orders in $q$ satisfy
+In the language of Bailey pairs, \eqref{eq:pair1} says that $(a_r,H_r(k,\ell;1;q))$, with both entries put equal to $0$ at $r=0$ ($H_0(k,\ell;1;q)$ itself is $1$ for $\ell=k$ and $0$ otherwise), is a Bailey pair relative to $1$, and \eqref{eq:pair2} that $(a'_r,H_r(k,\ell;0;q))$ is one relative to $q$. In \cite{BLR} the first is taken from Hikami and Lovejoy \cite{HL} and the second from Lovejoy \cite{Lo}. Lemma \ref{lem:pairs} is the only statement of this paper that we do not prove; everything below is proved from it. The orders in $q$ satisfy
 \begin{equation}\label{eq:orders}
 \operatorname{ord}a_r\ge\tfrac12r(r-1),\qquad \operatorname{ord}\,(1-q)a'_r\ge\tfrac12r(r+1),
 \end{equation}
@@ -288,7 +288,7 @@ since the largest value of $(p'\nu^2+\beta\nu)/2$ on the range of $\nu$ is $(p'r
 \textup{(i)} For integers $j\ge-1$ and $r\ge1$,
 \[
 \sum_{n\ge r}\frac{(-1)^nq^{n(n-1)/2-jn}\,(q)_{n+j}}{(q)_{n-r}(q)_{n+r}}=(-1)^rq^{r(r-1)/2-jr}\cdot
-\begin{cases}(q^{r-j})_{2j+1},&j\ge0,\\[2pt] q^{r}/(1-q^r),&j=-1.\end{cases}
+\begin{cases}(q^{r-j})_{2j+1},&j\ge0,\\[2pt] 1/(1-q^r),&j=-1.\end{cases}
 \]
 \textup{(ii)} For integers $j\ge0$ and $r\ge0$,
 \[
@@ -734,7 +734,7 @@ and $(\ell-\rho)(\ell-\rho+1)-(\rho-k)(\rho-k+1)=\ell^2-2\ell\rho+\ell+2(k-1)\rh
 \begin{remark}\label{rem:lit}
 \textup{(a)} By \cite[(1.3)]{BLR}, $H_n(k,\ell;b;1/Q)$ is a power of $Q$ times a finite Andrews--Gordon sum of Warnaar \cite{Wa}, the generating function of certain partitions into parts at most $2n-b$ with bounded frequencies. In terms of the tuples of \eqref{eq:H} the number of parts of such a partition is $\sum_{t<k}(n-n_t)$ (compare \cite[(3.1)]{BP2}), and $c=(k-1)(2n-b)+\ell-1-2\sum_{t<k}(n-n_t)$. So the index $c=s+\kappa$ of this section sorts these partitions by their number of parts.
 
-\textup{(b)} Berkovich and Paule \cite[(3.19)]{BP1} put a linear term into the exponent of the finite Andrews--Gordon sums and obtain one sum of products of two finitized characters of $M(2,2k+1)$, one at $q$ and one at $1/q$. The sum \eqref{eq:N} for $b=0$ is a power of $Q$ times a part of their sum at $q=1/Q$, namely the summands in which the last of their summation indices is zero; in the language of paths these are the paths without horizontal steps, which are the paths of Lemma \ref{lem:paths}. Proposition \ref{prop:collapse} is their argument for this part. For $k=2$ compare also \cite{AKP,GIS}.
+\textup{(b)} Berkovich and Paule \cite[(3.19)]{BP1} put a linear term into the exponent of the finite Andrews--Gordon sums and obtain one sum of products of two finitized characters of $M(2,2k+1)$, one at $q$ and one at $1/q$. The sum \eqref{eq:N} for $b=0$ is a power of $Q$ times a part of their sum at $q=1/Q$, namely the summands with $m_\nu=0$ in the notation of \cite[(3.6)]{BP1} ($\nu=k-1$; $m_\nu$ is the quantity defined there, not a summation index); in the language of paths these are the paths without horizontal steps, which are the paths of Lemma \ref{lem:paths}. Proposition \ref{prop:collapse} is their argument for this part. For $k=2$ compare also \cite{AKP,GIS}.
 \todo{Before submission: compare the two statements of this remark once more with the page images of \cite{Wa}, \cite{BP1}, \cite{BP2} (they are Lemmas P366 to P368 of addendum v271 of the project, checked there numerically); \cite{AKP} and \cite{GIS} are cited from \cite{BP1} and have not been read.}
 \end{remark}
 

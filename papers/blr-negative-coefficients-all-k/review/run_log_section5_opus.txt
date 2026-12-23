@@ -1,0 +1,12 @@
+ok   1 the recurrence of X_L(r,s) (all r in [-3,k+2]), X_L(0,s) = 0, X_0(r,s) = delta, k <= 5, L <= 9
+ok   2 Lemma (paths with a tail), k <= 5, L <= 9
+ok   3 form (F)
+ok   3 form (B)
+ok   3 form (B')
+ok   4 Lemma (cuttings): direct enumeration, words of length 1..7, R <= 9
+ok   5 Lemma (contraction) (i)-(iii), bijection checked both ways, w <= 4 (1478 paths)
+ok   6 Lemma (the tuples are paths), both b, k <= 5, N <= 11
+ok   7 Proposition (collapse), both formulas, k <= 5, s, kappa <= 7 (842 non-zero)
+ok   7 control: with a term of the exponent dropped the identity fails (except where that term is 0)  [706 of 842 fail]
+ok   8 Remark (a): the formula for c
+ALL PASS

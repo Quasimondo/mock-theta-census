@@ -3444,7 +3444,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v105, v128, v143: 
 
       −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α] = +𝒩⁻ − Σ_{i=1}^{d−1} Q^{i(d−i)},   Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] = −𝒩⁻ + Σ_{i=0}^{e} Q^{i(e−i)}.
 
-- (c) *k = 5, the rule itself.* Σ_{s≤26, κ≤30} T_ℓ[s, κ]·u_{−κ} = −𝒩⁻_{(11,β)} + O(Q⁷⁶) and Σ_{s≤26, 1≤κ≤30} T³_ℓ[s, κ]·u_{−κ} = +𝒩⁻_{(1,β)} + O(Q⁵⁶), with the terms summed from the tuples of v101. With the cut s ≤ 18, κ ≤ 16 the agreement ends at Q²⁷ and Q¹⁶, so the first differences come from the cut.
+- (c) *k = 5, the rule itself.* Σ_{s≤26, κ≤30} T_ℓ[s, κ]·u_{−κ} = −𝒩⁻_{(11,β)} + O(Q⁷⁶) and Σ_{s≤26, 1≤κ≤30} T³_ℓ[s, κ]·u_{−κ} = +𝒩⁻_{(1,β)} + O(Q⁵⁶), with the terms summed from the tuples of v101. With the cut s ≤ 18, κ ≤ 16 the agreement ends at Q²⁷ (ℓ = 1, 2), Q²⁸ (ℓ = 3, 4), Q²⁹ (ℓ = 5) and at Q¹⁶, so the first differences come from the cut (corrected 23 Dec 2026 from the Lean statement; the text had Q²⁷ for all ℓ).
 
 | k | components | (a): identities | (b): identities | order |
 | --- | --- | --- | --- | --- |
