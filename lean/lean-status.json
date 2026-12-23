@@ -10851,6 +10851,24 @@
    ]
   },
   {
+   "id": "Lemma P354",
+   "v": 261,
+   "kind": "Lemma",
+   "label": "P354",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Z2.lemmaP354",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Reduce.lean",
+     "line": 227,
+     "scope": "**Lemma P354** (v261). `ℓ` prime, `h = ℓ^a r` odd, `ℓ ∤ r`, `p = p_r p_ℓ` with `p_r` of order `r` and `p_ℓ^{ℓ^a} = 1`, `𝔓` a prime ideal of `ℤ̄` containing `ℓ`. Then (i) `p ≡ p_r (mod 𝔓)`, and `p_r` has order exactly `r` modulo `𝔓`; (ii) `c_n(p) ∈ 𝔓` for `n > (r − 1)/2`; (iii) `c_n(p) ≡ c_n(p_r) (mod 𝔓)` for every `n`. So `𝒲_{[h]}(T; p) ≡ 𝒲_{[r]}(T; p_r)` coefficient by coefficient; the same for `p⁻¹ = p_r⁻¹p_ℓ⁻¹` (apply the lemma to it)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P355",
    "v": 261,
    "kind": "Lemma",
