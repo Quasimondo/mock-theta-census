@@ -94,6 +94,7 @@ public import QSeries.Analytic.ThetaOddRoot
 public import QSeries.Analytic.RogersRamanujanEval
 public import QSeries.Analytic.RootOfUnityLower
 public import QSeries.Analytic.EulerSwap
+public import QSeries.Identities.MultisetSeries
 
 /-!
 # QSeries

@@ -12868,7 +12868,7 @@
    "v": 271,
    "kind": "Observation",
    "label": "M112",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, for s = ν and h = 0": "proved"
    },
@@ -12880,11 +12880,15 @@
      "file": "lean/MockTheta/N10M113.lean",
      "line": 229,
      "scope": "**Observation M112 (a) for the first index `ν` and `h = 0`** (v271): the summands of `F̃_{ν,b}(L; q)` of Berkovich and Paule with `m_ν = 0` add up to the generating function of the Bressoud paths from `(0, 0)` to `(L, ν − b)` without horizontal steps, that is of the paths with steps `±1` and heights in `[0, ν]`, by the sum of the `x`-coordinates of the peaks."
+    },
+    {
+     "name": "MockTheta.N13.n13_observationM112",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N13M112.lean",
+     "line": 519,
+     "scope": "**Observation M112** (v271), for all parameters. Let `ν ≥ 1`, `0 ≤ s, b ≤ ν`, and for `n = (n₁, …, n_ν)` with `n_i ≥ 0` (`i < ν`) and `n_ν ≥ −1` let `q^{N₁²+⋯+N_ν²+N_{s+1}+⋯+N_ν}·Π_i [n_i + m_i; n_i]` be the summand of `F̃_{s,b}(L; q)` of Berkovich and Paule, `N_i = n_i + ⋯ + n_ν`, `m_i = L − 2(N₁ + ⋯ + N_i) − max(0, i − s) − max(0, i − b)`. A Bressoud path has steps NE, SE (only from a height `> 0`) and horizontal (only on the axis) and heights `≤ ν`; a peak is a vertex after a NE and before a SE step, the weight `w(p)` is the sum of the `x`-coordinates of the peaks."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {

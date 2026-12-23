@@ -188,6 +188,9 @@ RogersRamanujan, never `MockTheta`.
   fifth-order mock theta functions); `(a; q)_∞ = (a; q²)_∞(aq; q²)_∞`,
   `(a; q)_∞(−a; q)_∞ = (a²; q²)_∞`, `(q; q)_∞ ≠ 0`, `(−q; q)_∞ ≠ 0` for `‖q‖ < 1`; Gauss's
   `1 + 2Σ_{n≥1}(−1)ⁿq^{n²} = (q; q)_∞/(−q; q)_∞` over `ℂ` (`theta4_eq_qPochhammerInf_div`).
+- `MultisetSeries.lean`: the generating function of the multisets in `{0, …, c − 1}` by size
+  and sum, `multisetSeries q c = Σ_j [j + c − 1; j]_q zʲ` in `R⟦X⟧` (any commutative ring; `1`
+  for `c = 0`), with `(1 − z)·M_{c+1}(z) = M_c(qz)` (`one_sub_X_mul_multisetSeries`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
