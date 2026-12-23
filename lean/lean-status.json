@@ -9088,7 +9088,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Z2Cyclic.lean",
-     "line": 521,
+     "line": 522,
      "scope": "**Lemma P308** (v234): the cyclic system. With `m` odd, `ζ` a primitive `m`-th root of unity, `z ≠ 0`, `x = 1/z`, `w² + w = z^{−m}`, `y^m = w`: (a) `c_{r+m} = c_r`; (b) `W_j = zyζ^{j+1}W_{j+1} + zy²ζ^{j+2}W_{j+2}`, `W ≠ 0`; (c) `V_j = V_{j+1} + xζ^{−(j+1)}V_{j+2}`, `V_{j+m} = μV_j`, `μ = z^m w = 1/(1 + w)`, `(V₀, V₁) ≠ (0, 0)`; (d) `U_j = U_{j+1} + xζ^{j+1}U_{j+2}`, `U_{j+m} = z^m w′ U_j`."
     }
    ]
@@ -9134,7 +9134,7 @@
    "v": 234,
    "kind": "Theorem",
    "label": "245",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "b, c and e": "proved"
    },
@@ -9144,16 +9144,17 @@
      "part": "b, c and e",
      "status": "proved",
      "file": "lean/MockTheta/Z2Cyclic.lean",
-     "line": 552,
+     "line": 553,
      "scope": "**Theorem 245 (b), (c), (e)** (v234). `N = (S_m T_m; S_{m−1} T_{m−1})` at `q = ζ`, `x = 1/z`. (b) `tr N = 1`, `det N = −z^{−m}`, the eigenvalues `1 + w`, `−w` are the roots of the characteristic polynomial `λ² − λ − z^{−m}`, and `N(V₀, V₁)ᵀ = (1 + w)(V₀, V₁)ᵀ`. (c) For `w ≠ −1/2`: `W₀ = 0` iff `T_m(1/z; ζ) = 0` and `S_m(1/z; ζ) = −w`; `T_m(x; ζ)/x` is a polynomial of degree `(m − 1)/2` with constant term `1`. (e) For `w ≠ −1/2`: `W₁` formed with `(ζ, w)` vanishes iff `W₀` formed with `(ζ⁻¹, w′)` vanishes, for any `m`-th roots `y`, `y′` of `w`, `w′`."
+    },
+    {
+     "name": "MockTheta.Z2.theorem245",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2Cyclic.lean",
+     "line": 1002,
+     "scope": "**Theorem 245** (v234). `m` odd, `ζ` a primitive `m`-th root of unity, `z ≠ 0`, `w² + w = z^{−m}`, `y^m = w`, `x = 1/z`, `N = (S_m T_m; S_{m−1} T_{m−1})` at `q = ζ`. (a) `𝒜^m = 1`, and the solutions of `𝒜f = f` form the line `ℂ·W`. (b) `tr N = 1`, `det N = −z^{−m}`, the eigenvalues are `1 + w`, `−w`, and `N(V₀, V₁)ᵀ = (1 + w)(V₀, V₁)ᵀ`. (c) For `z^m ≠ −4` (`w ≠ −1/2`): `W₀ = 0` iff `T_m(1/z; ζ) = 0` and `S_m(1/z; ζ) = −w`; `T_m(x; ζ)/x` is a polynomial of degree `(m − 1)/2` with constant term `1`. (d) `W₀ W̃₀ = m (w + S_m(1/z; ζ))/((1 + w) z y (1 + y))`. (e) For `w ≠ −1/2`: `W₁(ζ, w) = 0` iff `W₀(ζ⁻¹, w′) = 0`, for any `m`-th roots `y`, `y′`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d",
-    "e"
    ]
   },
   {
