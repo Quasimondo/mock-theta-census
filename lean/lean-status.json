@@ -2330,6 +2330,7 @@
    "parts": {
     "i": "proved",
     "i, the identity for every Y": "proved",
+    "ii, given Theorem 120": "proved",
     "iii": "proved"
    },
    "decls": [
@@ -2356,6 +2357,14 @@
      "file": "lean/MockTheta/V119P100.lean",
      "line": 544,
      "scope": "Lemma P99 (i) of v118: `ω₀(Y)·ω₀(−pY) + ω₀(−Y)·ω₀(pY) = 2` for every `Y`."
+    },
+    {
+     "name": "MockTheta.Z7.lemmaP99_ii",
+     "part": "ii, given Theorem 120",
+     "status": "proved",
+     "file": "lean/MockTheta/Z7P99.lean",
+     "line": 140,
+     "scope": "**Lemma P99 (ii)** of v118, given Theorem 120 of v110."
     }
    ],
    "parts_stated": [
@@ -6908,6 +6917,8 @@
    "label": "P194",
    "status": "partial",
    "parts": {
+    "a for ray contours, b and c": "proved",
+    "a, for ray contours joined by a C¹ path": "proved",
     "b": "proved",
     "c": "proved"
    },
@@ -6927,6 +6938,22 @@
      "file": "lean/MockTheta/LemmaP194.lean",
      "line": 252,
      "scope": "**Lemma P194 (c)** of v190."
+    },
+    {
+     "name": "MockTheta.Z7.lemmaP194_a",
+     "part": "a, for ray contours joined by a C¹ path",
+     "status": "proved",
+     "file": "lean/MockTheta/Z7P194.lean",
+     "line": 214,
+     "scope": "**Lemma P194 (a)** of v190."
+    },
+    {
+     "name": "MockTheta.Z7.lemmaP194",
+     "part": "a for ray contours, b and c",
+     "status": "proved",
+     "file": "lean/MockTheta/Z7P194.lean",
+     "line": 247,
+     "scope": "**Lemma P194** of v190, the whole lemma."
     }
    ],
    "parts_stated": [
@@ -9968,7 +9995,8 @@
    "label": "99",
    "status": "partial",
    "parts": {
-    "a, b, c and d": "proved"
+    "a, b, c and d": "proved",
+    "e, given Theorem 241 (a) at z = 1": "proved"
    },
    "decls": [
     {
@@ -9978,6 +10006,14 @@
      "file": "lean/MockTheta/Z2Cor99.lean",
      "line": 375,
      "scope": "**Corollary 99 (a)–(d)** (v234). `m` odd, `ζ = e^{2πih/m}`, `gcd(h, m) = 1`, `z = 1`, `w = 1/φ`, `y = φ^{−1/m}`, `A = A(h/m; 1) = W₀`, `𝔤 = 𝔤(y)`. (a) `|A|² = m w (w + S_m(1; ζ))/(y(1 + y))`, and `w(w + S_m) = 1, w², √5 w, 0` in the four cases `m ≡ ±1`; `m ≡ ±2`; `5 ∣ m, h ≡ ±1`; `5 ∣ m, h ≡ ±2 (mod 5)`. (b) `|𝔤|² = y(1 + y)/2`, so `|𝔤A| = (m/2)^{1/2}·(1, 1/φ, (√5/φ)^{1/2}, 0)` in these cases. (c) `A(h/m; 1) = 0` iff `5 ∣ m` and `h ≡ ±2`; `A(h/m; ζ) = W₁ = 0` iff `5 ∣ m` and `h ≡ ±1`; for `5 ∣ m` the matrix `N` is diagonal (`T_m = S_{m−1} = 0`). (d) For `5 ∤ m`: `V₁/V₀ = (1 + w − S_m)/T_m`, of absolute value `1/φ` for `m ≡ ±1` and `φ` for `m ≡ ±2 (mod 5)`."
+    },
+    {
+     "name": "MockTheta.Z7.corollary99_e",
+     "part": "e, given Theorem 241 (a) at z = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/Z7Cor99e.lean",
+     "line": 151,
+     "scope": "**Corollary 99 (e)** of v234, given Theorem 241 (a) of v231 at `z = 1`."
     }
    ],
    "parts_stated": [
