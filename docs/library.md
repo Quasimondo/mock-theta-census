@@ -60,6 +60,7 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `Ramanujans Lost Notebook Part I- Pt. 1 -- George E. Andrews Bruce C. Berndt.pdf` | Andrews–Berndt, *Ramanujan's Lost Notebook, Part I* | §1 |
 | `Wheeler_thesis_Bonn_2023.pdf` | C. Wheeler, *Modular q-difference equations and quantum invariants of hyperbolic three-manifolds*, dissertation, Bonn 2023 (461 pages; from bonndoc.ulb.uni-bonn.de) | §1 and B38 (downloaded 23 Dec; §6.4, §7.10 not read) |
 | `GasperRahman_BasicHypergeometricSeries_2ed.pdf` | G. Gasper, M. Rahman, *Basic hypergeometric series*, 2nd ed. (Cambridge, 2004), the whole book (added 23 Dec 2026) | the whole book; Appendix II (summation and transformation formulas) on PDF pages 382 ff. (book p. 354 ff.); (II.5) read for reading request L4 |
+| `AndrewsKnopfmacherPaule_AdvApplMath25_2000.pdf` | G. E. Andrews, A. Knopfmacher, P. Paule, *An infinite family of Engel expansions of Rogers–Ramanujan type*, Adv. Appl. Math. 25 (2000) 2–11 (added 23 Dec 2026) | all 10 pages; pp. 2–7 read from the page images for reading request L5 (Proposition 1 (13) = BP I (1.13) after an index shift; (8) = GIS (3.5) as quoted) |
 | `zagier_topology.pdf` | Zagier, *Vassiliev invariants and a strange identity related to the Dedekind eta-function*, Topology 40 (2001) 945–960 | not yet in §1 |
 
 | *From Mario's phone (copied 23 Dec 2026; papers he shared with sessions between 26 Nov and 23 Dec):* | | |

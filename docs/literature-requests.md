@@ -190,11 +190,21 @@ If a formula disagrees with ours, do not change our document: say so here and in
   1. Which formula of each paper is the case ν = 1 of BP I (3.19)? Quote it.
   2. Is the case m_ν = 0 (our k = 2 collapse, Theorem 140 (a) of v143) visible in either?
 - **What depends on it.** The citation in Remark 5.7 (b), and the claim of the note that both are cited unread.
-- **Status (23 Dec 2026, research session): open, waiting for the papers.** Neither paper is local; Mario has been asked for them. What can be said meanwhile is **only what BP I says about them** (page image of p. 2, and the reference list from the text layer). It is secondary and must not be cited as a reading of AKP or GIS:
-  - [14] of BP I = Garrett, Ismail, Stanton, *Variants of the Rogers–Ramanujan identities*, Adv. Appl. Math. 23 (1999) 274–299. BP I attribute to them (1.11): Σ_{t≥0} q^{t²+mt}/(q)_t = (−1)^m q^{−\binom{m}{2}} d_{m−1}(q)/((q, q⁴; q⁵)_∞) + (−1)^{m+1} q^{−\binom{m}{2}} e_{m−1}(q)/((q², q³; q⁵)_∞), m ≥ 0. Their (1.12) is its extension to −M.
-  - [5] of BP I = Andrews, Knopfmacher, Paule, *An infinite family of Engel expansions of Rogers–Ramanujan type*, Adv. Appl. Math. 25 (2000) 2–11. BP I: "identity (1.12) appeared as a limiting case of the much stronger identity (1.13)", Σ_{t≥0} q^{t²+mt}[L−t; t] = (−1)^m q^{−\binom{m}{2}} d_{m−1}(q) e_{L+m}(q) + (−1)^{m+1} q^{−\binom{m}{2}} e_{m−1}(q) d_{L+m}(q) (L, m ≥ 0). Then (1.14) is its form for −M: Σ_t q^{t²−Mt}[L−t; t] = e_M(1/q) e_{L−M}(q) + d_M(1/q) d_{L−M}(q).
-  - BP I §2 proves (1.14) by the path argument and calls (2.11) (= (3.19) for ν = 1, s = b = 0) its source. So, per BP I, **the case ν = 1 of (3.19) is (1.13) of AKP, rewritten as (1.14)**, and its limit L → ∞ is the GIS identity. This is to be confirmed in the papers themselves.
-  - Question 2 (the part m₁ = 0) cannot be answered without the papers. For ν = 1, s = b = 0, m₁ = L − 2t, so the part m₁ = 0 is the single term t = L/2 of (1.14).
+- **Answer, part AKP (23 Dec 2026, research session, Claude Opus 5.5). GIS still open: the paper is not local (Mario has been asked).** Local copy `papers/AndrewsKnopfmacherPaule_AdvApplMath25_2000.pdf`, read **from the page images** pp. 2–7 (200 dpi). Checked with `psi_star/literature/check_akp_image.py` (seconds; all pass).
+  1. **What AKP contain.**
+     - The Schur polynomials (3), (4) (p. 4–5), d_m = Σ_k (−1)^k q^{k(5k−3)/2}[m − 1; ⌊(m+1−5k)/2⌋] and e_m = Σ_k (−1)^k q^{k(5k+1)/2}[m − 1; ⌊(m−1−5k)/2⌋], "where the initial values are defined as d₀ = 1 and e₀ = 0", with (5) c_{m+2} = c_{m+1} + q^m c_m (m ≥ 0).
+     - (8) (p. 5), "the elegant Rogers–Ramanujan generalization found by Garrett et al. [5, (3.5)]: For m ≥ 0, Σ_{n≥0} q^{n²+mn}/(q; q)_n = (−1)^m q^{−\binom{m}{2}} d_m/((q; q⁵)_∞(q⁴; q⁵)_∞) − (−1)^m q^{−\binom{m}{2}} e_m/((q²; q⁵)_∞(q³; q⁵)_∞)."
+     - Theorem 3 (p. 6): the Engel sequence a_n = q^{−(2n+m−1)} − q^{−(n+m−1)}.
+     - **§2.1, "A Finite Version of the MacMahon–Schur Identity", Proposition 1 (p. 6): "For integers m ≥ 0 and k ≥ 1, (13) d_m e_{m+k} − d_{m+k} e_m = (−1)^m q^{\binom{m}{2}} Σ_{j≥0} [k − 1 − j; j] q^{j²+mj}."** It is proved by the recurrence (15), (16) with initial values (14), (17)–(19) (p. 7). The abstract calls it "a finite version of it, which finds an elementary proof … a by-product of the Engel approach".
+  2. **Which formula is the case ν = 1 of BP I (3.19)? AKP Proposition 1, (13).**
+     - BP I's polynomials (p. 2: d₀ = 0, e₀ = e₁ = d₁ = 1, c_L = c_{L−1} + q^{L−1}c_{L−2}) are AKP's shifted by one: e_L^{BP} = e_{L+1}^{AKP}, d_L^{BP} = d_{L+1}^{AKP}.
+     - With this, BP I (1.13), Σ_t q^{t²+mt}[L − t; t] = (−1)^m q^{−\binom{m}{2}} d_{m−1}e_{L+m} + (−1)^{m+1} q^{−\binom{m}{2}} e_{m−1}d_{L+m}, **is AKP (13) with k = L + 1**. Verified: 84 cases. AKP (13) as printed: 99 cases.
+     - BP I (1.14) is (1.13) extended to −M by BP's (1.10) (not in AKP), and BP I (2.11) with s = b = 0 is (1.14). So "(3.19) for ν = 1" is AKP's Proposition 1 in BP's normalisation **plus** BP's extension to negative m. AKP state only m ≥ 0.
+     - AKP (8) is verified as printed (m ≤ 5, to q⁶⁰). It is GIS (3.5) **as quoted by AKP**; GIS itself is unread.
+  3. **Is the part m₁ = 0 (our k = 2 collapse) visible?**
+     - Not as a statement. For ν = 1, s = b = 0, m₁ = L − 2t, so the part m₁ = 0 is the single term t = L/2 of (1.14). In AKP's (13) this is the term j = (k − 1)/2, where [(k−1)/2; (k−1)/2] = 1.
+     - AKP do not single it out. For k = 2 our collapse (Theorem 140 (a) of v143) has characters of M(2, 3), which are monomials, so there is nothing more to see.
+  - **For Remark 5.7 (b):** "[AKP]" can stay, now read. A more exact pointer is "[AKP, Proposition 1]" (with BP's index shift). "[GIS]" is still cited unread (through AKP's and BP's quotations of its (3.5)), and the draft note should keep saying so until GIS is read.
 
 ### L6 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Fable). Bringmann–Lovejoy–Rolen, Proposition 3.2 and the proof of Theorem 1.1 for F₂, F₄ (stage 5 of the all-k paper)
 
