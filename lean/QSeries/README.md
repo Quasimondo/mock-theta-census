@@ -150,6 +150,8 @@ RogersRamanujan, never `MockTheta`.
   `Σ yⁿ/(q; q)_n = 1/(y; q)∞` for `‖y‖ < 1` (`hasSum_inv_qPochhammerInf`) and
   `Σ (−1)ᵏq^{k(k−1)/2}aᵏ/(q; q)_k = (a; q)∞` for every `a` (`hasSum_qPochhammerInf_euler`);
   `(q; q)_n ≠ 0`.
+- `QPochhammerZeros.lean`: `(a; q)∞ = (1 − aqⁱ)(a; q)_i(aq^{i+1}; q)∞`, and over `ℂ` with
+  `0 < ‖q‖ < 1` the zeros `a = q^{−i}` of `a ↦ (a; q)∞` are simple (`deriv_qPochhammerInf_ne_zero`).
 
 ## Licence
 
