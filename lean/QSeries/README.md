@@ -153,6 +153,10 @@ RogersRamanujan, never `MockTheta`.
   (`LEv.expandL_iff`: `LEv (expandL N f) s v B ↔ LEv f (s ^ N) v B`).
 - `OneSubExp.lean`: `|1 − e^ξ| ≥ e⁻¹·min(1, |ξ − 2πik|)` for a suitable `k ∈ ℤ`, i.e. a lower
   bound by the distance of `ξ` to `2πiℤ`.
+- `SqEval.lean`: `SqEv f Q v` for a power series `f` in `s = Q^{1/2}`: the odd coefficients
+  vanish and `Σ_k [s^{2k}]f·Q^k = v`, the value of `f` as a series in `Q = s²` (no square root
+  chosen); closed under sums, differences, scalars and the multiplication by `s^{2j}`, holds for
+  polynomials in `s²` (`SqEv.eval₂`), unique values, and the evaluation at `s` (`SqEv.hasSum_sq`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 

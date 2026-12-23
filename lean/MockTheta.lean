@@ -542,3 +542,4 @@ public import MockTheta.N6C101
 public import MockTheta.N6V170P164
 public import MockTheta.N6V170T164
 public import MockTheta.N6V251T278
+public import MockTheta.N8Lattice
