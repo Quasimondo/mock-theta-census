@@ -76,9 +76,10 @@ theorem summable_prod_of_valuation_le {f : ℕ × ℕ → K⸨X⸩} (c : ℤ)
   omega
 
 /-- Regrouping a double sum along `k = i + c·j`. -/
-theorem hasSum_regroup (c : ℕ) (hc : 0 < c) {f : ℕ × ℕ → K⸨X⸩} {a : K⸨X⸩} (hf : HasSum f a) :
+theorem hasSum_regroup {α : Type*} [AddCommMonoid α] [TopologicalSpace α] [ContinuousAdd α]
+    [RegularSpace α] (c : ℕ) (hc : 0 < c) {f : ℕ × ℕ → α} {a : α} (hf : HasSum f a) :
     HasSum (fun k : ℕ ↦ ∑ j ∈ Finset.range (k / c + 1), f (k - c * j, j)) a := by
-  set F' : ℕ × ℕ → K⸨X⸩ := fun y ↦ if c * y.2 ≤ y.1 then f (y.1 - c * y.2, y.2) else 0
+  set F' : ℕ × ℕ → α := fun y ↦ if c * y.2 ≤ y.1 then f (y.1 - c * y.2, y.2) else 0
     with hF'
   set ψ : ℕ × ℕ → ℕ × ℕ := fun x ↦ (x.1 + c * x.2, x.2) with hψ
   have hinj : Function.Injective ψ := fun x y h ↦ by
