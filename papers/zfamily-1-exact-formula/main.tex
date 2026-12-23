@@ -1,0 +1,460 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\Li}{\operatorname{Li}_2}
+\newcommand{\Vol}{\operatorname{Vol}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\tv}{\tilde v}
+\newcommand{\todo}[1]{\par\smallskip\noindent\textsl{[Draft note: #1]}\par\smallskip}
+
+\title[A two-variable family containing the fifth-order mock theta functions, I]{A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{Draft in preparation, 23 December 2026. Sections 1 to 4 are written; the later sections are not yet in this file.}
+\subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 57K32, 41A60}
+\keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, Nahm sums, ideal tetrahedron, Bloch--Wigner dilogarithm, Mordell integrals, roots of unity}
+
+\begin{document}
+
+\begin{abstract}
+The series $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ contains Ramanujan's fifth-order mock theta functions $\psi_1$ ($z=1$) and $\psi_0$ ($z=q$). We prove an exact formula for it, for every $z$ and every $q$ in the unit disc: $F(z;q)$ is a state integral of Faddeev's quantum dilogarithm with a kernel, plus two state integrals without kernel times the series of the same kind at the dual nome. The state integrals without kernel are bilinear in a Nahm sum of rank one with a Jacobi variable. From the formula we derive the behaviour of $F(z;q)$ at the roots of unity $q=e^{2\pi i/X}$ with $X$ even, where the series is a finite sum: for $|z|=1$, $z\ne1$, it grows like $e^{X\Vol(z)/2\pi}$, where $\Vol(z)$ is the volume of the ideal hyperbolic tetrahedron with shape $W$, $W^2+W=1/z$, with an explicit leading term. The proof is a saddle-point analysis on explicit contours, without computer assistance. At $z=1$ and $z=q$ the volume is $0$, the state integrals become entries of the $S$-matrix of the Rogers--Ramanujan functions, the kernel integral becomes a Mordell integral, and the formula becomes the transformation laws of the fifth-order mock theta functions of Zwegers and of Gordon and McIntosh. This is the first part of a series; the later parts treat the modular group, the continuation across the real axis, and all roots of unity.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{The family}
+For $|q|<1$ and $z\in\C$ let
+\begin{equation}\label{eq:F}
+F(z;q)=\sum_{n\ge0}z^n\,q^{n(n+1)/2}\,(-q;q)_n,\qquad \check F(v;q)=\sum_{n\ge0}\frac{v^n\,q^{n^2+n}}{(-q;q)_n}.
+\end{equation}
+Both are entire functions of the first variable. Ramanujan's fifth-order mock theta functions $\psi_1,\psi_0,f_1,f_0$ are
+\[
+\psi_1(q)=F(1;q),\qquad\psi_0(q)=q\,F(q;q),\qquad f_1(q)=\check F(1;q),\qquad f_0(q)=\check F(1/q;q).
+\]
+At $z=-1$ the series $F(-1;q)=\sum_n(-1)^nq^{n(n+1)/2}(-q;q)_n$ is of a different kind: its coefficients grow, and it is not a mock theta function (Remark \ref{rem:minus}). The variable $z$ joins the two. With a second parameter, $\mathfrak F(z,y;q)=\sum_nz^nq^{n(n+1)/2}(y;q)_n$, the family also contains the fifth-order functions $\varphi_0,\varphi_1$; this paper keeps $y=-q$, and the second variable is the subject of Part II.
+
+\subsection{Results}
+Write $q=e^{2\pi ix}$ with $\im x>0$, and $p=e^{-\pi i/x}$ for the dual nome. Theorem \ref{thm:exact} is an exact formula
+\[
+F(z;q)=i\,P\,e^{-\pi ia}\Bigl[J(a/b)-I\bigl((a-1)/b\bigr)\,\cW(T;p)+p\,T\,I(a/b)\,\cW(p^2T;p)\Bigr],\qquad z=e^{2\pi ia},
+\]
+for every $a\in\C$. Here $I$ and $J$ are integrals over a line of a Gaussian divided by Faddeev's quantum dilogarithm, $J$ with the additional kernel $1/(1+e^{2\pi y/b})$, the factor $P$ is elementary, $T=e^{\pi i(2a-1)/x}$, and $\cW(T;p)=\sum_k(-T)^kp^{k^2+k}(p;p^2)_k$ is a series of the same shape as $F$ at the dual nome. Theorem \ref{thm:bilinear} evaluates $I$ as a bilinear expression in the series $H(y;q)=\sum_my^mq^{m^2/4}/(q;q)_m$ at $q$ and at $p^2$.
+
+For $0<a<1$ the three terms behave differently as $x\to0$: the integral with the kernel stays bounded on the real axis, $I((a-1)/b)$ grows and $I(a/b)$ decays, both with the exponential rate $\Vol(z)/|t|$, $t=-2\pi ix$, where $\Vol(z)$ is the volume of an ideal tetrahedron (Theorem \ref{thm:integrals}). At $x=1/X$ with $X$ even the series $F$ terminates and the dual series are trivial, and the formula holds on the real axis with Faddeev's function at real $b$ (Theorem \ref{thm:even}). Together these give the volume rule (Theorem \ref{thm:volume}):
+\[
+\lim_{X\to\infty,\ X\ \mathrm{even}}\frac1X\log\bigl|F(z;e^{2\pi i/X})\bigr|=\frac{\Vol(z)}{2\pi}\qquad(|z|=1,\ z\ne1),
+\]
+with an explicit leading term and bounds for the three errors. At $z=-1$ the tetrahedron is the regular one, and $\Vol(z)\to0$ as $z\to1$.
+
+At $z=1$ and $z=q$ (Theorem \ref{thm:classical}) the four state integrals that occur are powers of $q$ and $p$ times $\frac2{\sqrt5}\sin\frac\pi5$ and $\frac2{\sqrt5}\sin\frac{2\pi}5$, the dual series are again fifth-order mock theta functions, and the kernel integrals are Mordell integrals; the exact formula is then the set of transformation laws of $\psi_1,\psi_0,f_1,f_0$ due to Zwegers \cite{Zw} and to Gordon and McIntosh \cite{GM}. So along the family one kernel integral passes from a Mordell integral at $z=1$ to the Borel sum of a divergent series at $z=-1$, and the state integrals pass from being $S$-matrix entries to carrying a hyperbolic volume.
+
+\subsection{Context, and what is not claimed}
+The structure of the formula (a row with a trivial entry, a state integral with a kernel of $\tanh$ type, factorisation into $q$-series and dual series) is the one found by Garoufalidis, Gu, Mari\~no and Wheeler \cite{GGMW} for the figure-eight knot, and state integrals that are bilinear in Nahm sums are treated by Garoufalidis and Kashaev \cite{GK}, Garoufalidis and Zagier \cite{GZ} and Wheeler \cite{W}. The family treated here does not come from a knot, has a continuous Jacobi variable, and ends in Ramanujan's functions. The laws at $z=1$ are not new. We did not find the family, its exact formula or the volume rule for it in the literature; the search is recorded in the project repository and is partial, and nothing here is a claim of priority.
+\todo{This subsection is to be completed from \texttt{docs/novelty-markers.md} and \texttt{docs/related-ggmw.md} after a search request to the local research session; the statements about \cite{GGMW}, \cite{GK}, \cite{GZ}, \cite{W} are those of the announcement and have to be compared with the page images before submission.}
+
+\subsection{Status of the claims}
+Every proof in this paper was written by an AI system and checked by a second one with programs of its own; none has been read by a mathematician. The proofs are complete arguments in the sense of the text: where a classical fact is used it is named, and Theorem \ref{thm:classical} is proved given the classical identities and the known laws that are listed in Section 2. Nothing in this paper is formalised in a proof assistant.
+
+\section{Setting and statements}\label{sec:setting}
+
+\subsection{Variables}
+Throughout, $x$ is a point of the upper half-plane $\HH$ or, where this is said, a positive real number; $b=\sqrt x$ with $0\le\arg b<\pi/2$, and
+\[
+q=e^{2\pi ix},\qquad p=e^{-\pi i/x},\qquad t=-2\pi ix,\qquad c_b=\tfrac i2\,(b+1/b).
+\]
+So $q=e^{-t}$ and $p=e^{-2\pi^2/t}$, and $|q|,|p|<1$ for $x\in\HH$. Fractional powers are defined through $x$: $q^\alpha=e^{2\pi ix\alpha}$ and $p^\alpha=e^{-\pi i\alpha/x}$. For $a\in\C$ we write
+\[
+z=e^{2\pi ia},\qquad\zeta=e^{\pi ia},\qquad\tilde\zeta=e^{\pi ia/x},\qquad T=p\,\tilde\zeta^{\,2}=e^{\pi i(2a-1)/x}.
+\]
+Replacing $a$ by $a\pm1$ leaves $z$ unchanged and replaces $(\zeta,\tilde\zeta,T)$ by $(-\zeta,\ \tilde\zeta p^{\mp1},\ Tp^{\mp2})$.
+
+\subsection{Faddeev's quantum dilogarithm and the integrals}
+For $x\in\HH$ and $y\in\C$ let
+\begin{equation}\label{eq:Phi}
+\Phi_b(y)=\frac{(-q^{1/2}e^{2\pi by};q)_\infty}{(-p\,e^{2\pi y/b};p^2)_\infty}.
+\end{equation}
+This is Faddeev's function \cite{F}; for real $x>0$ it is defined by Faddeev's integral (Section 5), which agrees with \eqref{eq:Phi} for $x\in\HH$. Fix $\delta$ with $0<\delta<\pi/2-\arg b$, let $L=e^{-i\delta}\R$, oriented by increasing real parameter, and for $u\in\C$ let
+\begin{equation}\label{eq:IJ}
+I(u)=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)}\,dy,\qquad
+J(u)=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)\,\bigl(1+e^{2\pi y/b}\bigr)}\,dy .
+\end{equation}
+Both integrals converge absolutely and do not depend on $\delta$ (Section \ref{sec:kernel}). We call $I(u)$ a state integral and $J(u)$ the kernel integral. Let
+\begin{equation}\label{eq:P}
+P=\frac{(-q;q)_\infty}{b\,q^{1/8}\,(p;p^2)_\infty}=\frac{e^{\pi^2/(12t)+t/6}}{\sqrt2\;b},\qquad c=\frac{e^{-\pi i/4}}{\sqrt2}\;q^{-1/24}\,p^{1/12};
+\end{equation}
+the two forms of $P$ agree by the transformation law of the Dedekind eta function, since $(-q;q)_\infty=q^{-1/24}\eta(2x)/\eta(x)$ and $(p;p^2)_\infty=p^{1/24}\eta(-1/(2x))/\eta(-1/x)$. The second form defines $P$ for real $x>0$.
+
+The dual series are
+\begin{equation}\label{eq:W}
+\begin{gathered}
+\cW(T;p)=\sum_{k\ge0}(-T)^k\,p^{k^2+k}\,(p;p^2)_k,\\
+\cG_0(T;p)=\sum_{k\ge0}\frac{T^{-k}\,p^{2k^2+k}}{(p;p^2)_k},\qquad \cG_1(T;p)=\sum_{k\ge0}\frac{T^{-k}\,p^{2k^2+3k}}{(p;p^2)_{k+1}} .
+\end{gathered}
+\end{equation}
+With $\mathfrak F(z,y;q)=\sum_nz^nq^{n(n+1)/2}(y;q)_n$ we have $F(z;q)=\mathfrak F(z,-q;q)$ and $\cW(T;p)=\mathfrak F(-T,p;p^2)$: the dual series is the same function at the dual point, where the second argument $-q=q\,e^{\pi i}$ has become $p=(p^2)^{1/2}$.
+
+\subsection{The exact formula}
+
+\begin{theorem}\label{thm:exact}
+Let $x\in\HH$ and $a\in\C$. Then
+\begin{equation}\label{eq:exact}
+F(z;q)=i\,P\,e^{-\pi ia}\Bigl[J(a/b)-I\bigl((a-1)/b\bigr)\,\cW(T;p)+p\,T\,I(a/b)\,\cW(p^2T;p)\Bigr],
+\end{equation}
+and
+\begin{equation}\label{eq:exactcheck}
+\check F(1/z;q)=-2i\,P\,e^{\pi ia}\Bigl[J(a/b)-I(a/b)\,\cG_0(T;p)+I\bigl((a+1)/b\bigr)\,\cG_1(T;p)\Bigr].
+\end{equation}
+\end{theorem}
+
+\begin{theorem}\label{thm:bilinear}
+Let $x\in\HH$ and $u\in\C$. Then $I(u)=c\,e^{-\pi iu^2/2}\,D(u)$ with
+\begin{equation}\label{eq:D}
+D(u)=\sum_{k,n\ge0}(-1)^{kn+n}\,e^{\pi iu(bk+n/b)}\,\frac{q^{k^2/4}\,p^{n^2/2+n}}{(q;q)_k\,(p^2;p^2)_n} .
+\end{equation}
+In terms of $H(y;q)=\sum_{m\ge0}y^mq^{m^2/4}/(q;q)_m$ and its even and odd parts $H_e$, $H_o$ in $y$,
+\[
+I(a/b)=c\,e^{-\pi ia^2/(2x)}\Bigl[H_e(\zeta;q)\,H(-\tilde\zeta p;p^2)+H_o(\zeta;q)\,H(\tilde\zeta p;p^2)\Bigr].
+\]
+\end{theorem}
+
+Every $a$ with $e^{2\pi ia}=z$ gives a formula \eqref{eq:exact} for the same $F(z;q)$; two of them are related by the three-term relation of the state integrals (Proposition \ref{prop:rec}). For real $a$ we have $|T|=|p|^{1-2a}$, and for $0<a<1$ the terms of $\cW(T;p)$ and of $\cW(p^2T;p)$ after the first are small as $x\to0$. In this range the three terms of \eqref{eq:exact} are of three kinds: $J(a/b)$, whose kernel $e^{2\pi as}/(1+e^{2\pi s})$ in the variable $s=y/b$ decays on both sides; the state integral $I((a-1)/b)$, which grows as $x\to0$; and $I(a/b)$, which decays.
+
+\subsection{The shape, the volume and the two state integrals}
+Let $0<a<1$, so that $z$ lies on the unit circle and $z\ne1$. The equation
+\begin{equation}\label{eq:shape}
+W^2+W=\frac1z
+\end{equation}
+has no real root (a real root would make $z$ real, so $z=-1$, and $W^2+W+1$ has no real root), and its roots have the sum $-1$. Let $W$ be the root with $\im W>0$ and $W_1=-1-W$ the other one, and let $w_0=\operatorname{Log}W$, $w_1=\operatorname{Log}W_1$ with the principal logarithm, so $0<\im w_0<\pi$ and $-\pi<\im w_1<0$. With the Bloch--Wigner function $D_{BW}(\xi)=\im\Li(\xi)+\arg(1-\xi)\log|\xi|$ put
+\[
+\Vol(z)=\bigl|D_{BW}(-W)\bigr| .
+\]
+This is the volume of the ideal hyperbolic tetrahedron with shape parameter $-W$, up to orientation; at $z=-1$, where $-W=e^{-\pi i/3}$, it is the regular one, of volume $1.0149416\ldots$ For $k\in\Z$ let
+\begin{equation}\label{eq:V}
+V_k(w)=-\frac{w^2}2-2\pi i\,(a+k)\,w+\Li(-e^w).
+\end{equation}
+Its critical points are logarithms of the roots of \eqref{eq:shape}, and at every critical point $\im V_k=\pm\Vol(z)$ (Section 6).
+
+\begin{theorem}\label{thm:integrals}
+Let $0<a<1$.
+\begin{itemize}
+\item[(i)] As $x\to0$ with $0\le\arg x\le\pi/3$,
+\[
+I(a/b)=\frac1{2\pi b}\Bigl(\frac{2\pi t\,(1+W_1)}{1+2W_1}\Bigr)^{1/2}e^{V_0(w_1)/t}\,\bigl(1+O(t)\bigr).
+\]
+\item[(ii)] There is $\varepsilon(a)>0$ such that, as $x\to0$ with $0\le\arg x\le\varepsilon(a)$,
+\[
+I\bigl((a-1)/b\bigr)=\frac1{2\pi b}\Bigl(\frac{2\pi t\,(1+W)}{1+2W}\Bigr)^{1/2}e^{V_{-1}(w_0)/t}\,\bigl(1+O(t)\bigr).
+\]
+\end{itemize}
+For real $x$ the integrals are those with Faddeev's function at real $b$, and $|e^{V_0(w_1)/t}|=e^{-\Vol(z)/|t|}$, $|e^{V_{-1}(w_0)/t}|=e^{\Vol(z)/|t|}$. The constants in the error terms are locally uniform in $a$.
+\end{theorem}
+\todo{The branches of the square roots and of $\Li(-e^w)$ at $w_0$, $w_1$ are to be stated here exactly as in the proofs (Sections 7 and 8) when those sections are written.}
+
+\subsection{Even roots of unity and the volume rule}
+For an even integer $X\ge2$ and $q_0=e^{2\pi i/X}$ we have $(-q_0;q_0)_n=0$ for $n\ge X/2$, so $F(z;q_0)$ is the finite sum $\sum_{n<X/2}z^nq_0^{n(n+1)/2}(-q_0;q_0)_n$, and it is the limit of $F(z;q)$ as $q\to q_0$ radially.
+
+\begin{theorem}\label{thm:even}
+Let $X\ge2$ be even, $x=1/X$, $q_0=e^{2\pi i/X}$ and $0<a<1$. With the integrals \eqref{eq:IJ} taken with Faddeev's function at real $b=X^{-1/2}$,
+\[
+\sum_{n<X/2}z^n\,q_0^{n(n+1)/2}\,(-q_0;q_0)_n=i\,P\,e^{-\pi ia}\Bigl[J(a/b)-I\bigl((a-1)/b\bigr)+z^X\,I(a/b)\Bigr].
+\]
+\end{theorem}
+
+Let
+\[
+\Pi=(1+W)\,W^{1/2}\Bigl(\frac{\pi}{t\,(1+2W)}\Bigr)^{1/2}e^{(V_{-1}(w_0)+\pi^2/12)/t},\qquad\kappa=\frac{X\,\Vol(z)}{2\pi},
+\]
+with $W^{1/2}=e^{w_0/2}$ and principal roots. At $t=-2\pi i/X$ one has $|\Pi|=(X/2)^{1/2}\,|(1+W)/(1+2W)|^{1/2}\,e^{\kappa}$.
+
+\begin{theorem}\label{thm:volume}
+Let $0<a<1$. For even $X$,
+\[
+F(z;e^{2\pi i/X})=\Pi\,(1+\rho_1)+E_J+E_{\mathrm{dec}},
+\]
+where $|\rho_1|\le C(a)/X$, $|E_J|\le1/(2\sqrt2\,\sin\pi a)$ and $|E_{\mathrm{dec}}|=(X/2)^{1/2}\,(|W|/|1+2W|)^{1/2}\,e^{-\kappa}\,(1+\rho_2)$ with $|\rho_2|\le C'(a)/X$. Hence
+\[
+\lim_{X\to\infty,\ X\ \mathrm{even}}\frac1X\,\log\bigl|F(z;e^{2\pi i/X})\bigr|=\frac{\Vol(z)}{2\pi}.
+\]
+\end{theorem}
+
+The constants $C(a)$, $C'(a)$ are locally bounded on $0<a<1$; the proofs do not control them as $a\to0$ or $a\to1$, where $\Vol(z)\to0$. Bounds that are uniform in $z$, the odd orders, and the other roots of unity are the subject of Part IV.
+
+\subsection{The classical points}
+
+\begin{theorem}\label{thm:classical}
+Let $x\in\HH$.
+\begin{itemize}
+\item[(i)] $I(0)$, $I(1/b)$, $I(b)$ and $I(b+1/b)$ are powers of $q$ and of $p$ times $\frac2{\sqrt5}\sin\frac\pi5$ or $\frac2{\sqrt5}\sin\frac{2\pi}5$, the entries of the $S$-matrix of the Rogers--Ramanujan functions.
+\item[(ii)] At $a=0$ and at $a=x$, that is at $z=1$ and $z=q$, the formulas \eqref{eq:exact}, \eqref{eq:exactcheck} become four transformation laws, for $\psi_1$, $f_1$, $\psi_0$, $f_0$, in which the dual series are fifth-order mock theta functions of the nome $-p$ and the kernel integrals are $M_1=2i\,q^{11/60}P\,J(1/b)$ and $M_0=2i\,q^{29/60}P\,J(b+1/b)$.
+\item[(iii)] $M_1=(60t/\pi)^{1/2}L(\tfrac25,10t)$ and $M_0=(60t/\pi)^{1/2}L(\tfrac15,10t)$, where $L(r,\alpha)$ is the Mordell integral of the fifth-order laws; with this the four laws of (ii) are those of \cite{Zw} and \cite{GM}.
+\end{itemize}
+Parts (i) and (ii) are proved given classical identities of Rogers--Ramanujan type, and part (iii) given, in addition, the known transformation law of the fifth-order functions $\chi_0$, $\chi_1$; all of them are listed in Section 11.
+\end{theorem}
+\todo{The exact exponents in (i), the four laws in (ii), the definition of $L(r,\alpha)$ and the list of inputs are to be written with Section 11 (stage 5), after the reading request for the literature inputs.}
+
+\begin{remark}\label{rem:minus}
+At $z=-1$ ($a=\frac12$, $T=1$) formula \eqref{eq:exact} is $F(-1;q)=P\,[J(\frac1{2b})+I(\frac1{2b})\,p\,\cW(p^2;p)-I(-\frac1{2b})\,\cW(1;p)]$. There the kernel integral is the Borel sum of a divergent power series in $t$, and $F(-1;q)$ is not a modular form, a mock modular form or a false theta function; this is proved in the project repository and will be the subject of another part. It is not used here.
+\end{remark}
+
+\subsection{Plan of the paper}
+Section \ref{sec:kernel}: the kernel integral as a one-sided sum plus a dual sum of state integrals, the three-term relation, and the proof of Theorem \ref{thm:exact}. Section \ref{sec:bilinear}: the Fourier transform of Faddeev's function and the proof of Theorem \ref{thm:bilinear}. Sections 5 to 9: Faddeev's function near the real axis, Laplace's method, the two state integrals (Theorem \ref{thm:integrals}) and the kernel integral at real $x$. Section 10: Theorems \ref{thm:even} and \ref{thm:volume}. Section 11: Theorem \ref{thm:classical}. Section 12: computations and concordance with the project repository.
+
+\section{The kernel identity and the proof of Theorem \ref{thm:exact}}\label{sec:kernel}
+
+In this section $x\in\HH$, and $\beta=\arg b\in(0,\pi/2)$. For a point $y$ we write
+\[
+\xi=y/b,\qquad v=e^{2\pi by}=e^{2\pi x\xi},\qquad\tv=e^{2\pi y/b}=e^{2\pi\xi},
+\]
+so that $\Phi_b(y)=(-q^{1/2}v;q)_\infty/(-p\,\tv;p^2)_\infty$, and $g_u(y)=e^{-\pi iy^2+2\pi uy}/\Phi_b(y)$ for the integrand of $I(u)$.
+
+\subsection{Bounds, poles and convergence}
+
+\begin{lemma}\label{lem:bounds}
+\begin{itemize}
+\item[(i)] $\Phi_b(y)\,\Phi_b(-y)=\Phi_b(0)^2\,e^{\pi iy^2}$ and $\Phi_b(0)^2=q^{1/24}p^{-1/12}$.
+\item[(ii)] Where $|\tv|\le R$ and $|q^{1/2}v|\le r<1$: $|1/\Phi_b(y)|\le(-|p|R;|p|^2)_\infty/(r;|q|)_\infty$. Where $|1/v|\le R$ and $|p/\tv|\le r<1$: $|\Phi_b(-y)|\le(-|q|^{1/2}R;|q|)_\infty/(r;|p|^2)_\infty$.
+\item[(iii)] The function $1/(1+\tv)$ has simple poles at $y_n=ib(n+\frac12)$, $n\in\Z$, with residue $-b/(2\pi)$. The poles of $1/\Phi_b$ are the points $-c_b-ibk-in/b$ with $k,n\ge0$, and the poles of $\Phi_b$ are the points $c_b+ibk+in/b$ with $k,n\ge0$; they are simple, and
+\begin{align*}
+\Res_{y=c_b+ibk+in/b}\ \Phi_b&=-\frac b{2\pi}\,\frac{(-1)^np^{n(n+1)}\,(q;q)_\infty}{(q;q)_k\,(p^2;p^2)_n\,(p^2;p^2)_\infty},\\
+\Res_{y=-c_b-ibk-in/b}\ \frac1{\Phi_b}&=-\frac1{2\pi b}\,\frac{(-1)^kq^{k(k+1)/2}\,(p^2;p^2)_\infty}{(q;q)_k\,(p^2;p^2)_n\,(q;q)_\infty}.
+\end{align*}
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) By Jacobi's triple product, $(-q^{1/2}v;q)_\infty(-q^{1/2}/v;q)_\infty=\theta(v;q)/(q;q)_\infty$ with $\theta(v;q)=\sum_{n\in\Z}q^{n^2/2}v^n=\sum_ne^{\pi ixn^2+2\pi byn}$, and the transformation formula of the theta function gives $\theta(v;q)=(-ix)^{-1/2}e^{\pi iy^2}\theta(\tv;p^2)$. Hence $\Phi_b(y)\Phi_b(-y)=e^{\pi iy^2}(-ix)^{-1/2}(p^2;p^2)_\infty/(q;q)_\infty$, and $(q;q)_\infty/(p^2;p^2)_\infty=q^{-1/24}p^{1/12}\eta(x)/\eta(-1/x)=q^{-1/24}p^{1/12}(-ix)^{-1/2}$.
+
+(ii) $|(-p\tv;p^2)_\infty|\le(-|p|R;|p|^2)_\infty$ and $|(-q^{1/2}v;q)_\infty|\ge(r;|q|)_\infty$; the second statement is the same for $\Phi_b(-y)=(-q^{1/2}/v;q)_\infty/(-p/\tv;p^2)_\infty$.
+
+(iii) $1+\tv=0$ at $2\pi y/b=\pi i(2n+1)$, and the derivative of $1+\tv$ there is $-2\pi/b$. The denominator of $\Phi_b$ vanishes where $\tv=-p^{-2n-1}$ with $n\ge0$, that is at $y=ib(k+\frac12)+i(n+\frac12)/b$ with $k\in\Z$. There $-q^{1/2}v=q^{k+1}$, so the numerator is $(q^{k+1};q)_\infty$, which is $0$ for $k\le-1$ and $(q;q)_\infty/(q;q)_k$ for $k\ge0$. The factor $1+p^{2n+1}\tv$ of the denominator has the derivative $-2\pi/b$, and the other factors give $\prod_{j\ne n}(1-p^{2j-2n})=(-1)^np^{-n(n+1)}(p^2;p^2)_n(p^2;p^2)_\infty$. This is the first residue; the second is found in the same way, with the two products exchanged.
+\end{proof}
+
+Since $|e^{-\pi iy^2}|=\exp(\pi|y|^2\sin(2\arg y))$, the lemma gives two regions of Gaussian decay. In the left sector $\{\re(by)\le0,\ \re(y/b)\le0\}$, where $\arg y$ runs from $\pi/2+\beta$ to $3\pi/2-\beta$, we have $|v|,|\tv|\le1$, so $1/\Phi_b$ is bounded and $g_u=O(|e^{-\pi iy^2+2\pi uy}|)$. In the right sector $\{\re(by)\ge0,\ \re(y/b)\ge0\}$, where $\arg y$ runs from $-\pi/2+\beta$ to $\pi/2-\beta$, part (i) gives $1/\Phi_b(y)=e^{-\pi iy^2}\Phi_b(-y)/\Phi_b(0)^2$ with $\Phi_b(-y)$ bounded, so $g_u=O(|e^{-2\pi iy^2+2\pi uy}|)$. The left ray of $L$ has the direction $\pi-\delta$ and lies in the left sector, the right ray has the direction $-\delta$ and lies in the right sector, and $\sin(2\pi-2\delta)<0$, $\sin(-2\delta)<0$. So $I(u)$ and $J(u)$ converge absolutely for every $u\in\C$ (on $L$ the kernel $1/(1+\tv)$ is bounded, because $L$ passes between the poles $y_{-1}$ and $y_0$ and $|\tv|\to0,\infty$ at its ends). The poles of $1/\Phi_b$ lie below $L$, the poles $y_n$ with $n\ge0$ above $L$ and those with $n<0$ below; turning $L$ within $0<\delta<\pi/2-\beta$ crosses no pole and keeps both ends in directions of decay, so the integrals do not depend on $\delta$.
+
+\subsection{The kernel integral as a one-sided sum and a dual sum}
+
+\begin{proposition}\label{prop:A}
+For every $u\in\C$, with both sums over $m$ absolutely convergent,
+\begin{align}
+J(u)&=-\frac iP\,e^{\pi iub}\,F(e^{2\pi iub};q)-\sum_{m\ge1}(-1)^m\,I(u-m/b),\label{eq:Aup}\\
+J(u)&=+\frac i{2P}\,e^{-\pi iub}\,\check F(e^{-2\pi iub};q)+\sum_{m\ge0}(-1)^m\,I(u+m/b).\label{eq:Adown}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+\emph{The upper route.} Choose $\varepsilon>0$ with $e^{2\pi|\re x|\varepsilon}|q|^{1/2}<1$, and let $L'$ be the path that comes down the line $\xi=\varepsilon+i\tau$ ($\tau$ from $+\infty$ to $0$) and continues along $b\varepsilon+e^{-i\delta}s$, $s\ge0$. On the half-strip $0\le\re\xi\le\varepsilon$, $\im\xi\ge0$ we have $|\tv|\le e^{2\pi\varepsilon}$ and $|q^{1/2}v|\le e^{2\pi|\re x|\varepsilon}|q|^{1/2}<1$, so Lemma \ref{lem:bounds} (ii) bounds $1/\Phi_b$ there, as in the left sector. Close the region between the left ray of $L$ and $L'$ by the segment $\im\xi=N$, $N$ a positive integer. On that segment $\tv=e^{2\pi\re\xi}>0$, so $|1/(1+\tv)|\le1$, and $\arg y$ stays in $[\pi/2+\beta-o(1),\pi-\delta]$, so $|g_u|\le Ce^{-cN^2}$. Between the two right rays there is no pole, and the decay is Gaussian. The poles enclosed are the $y_n$ with $n\ge0$, and
+\[
+J(u)=2\pi i\sum_{n\ge0}\Res_{y=y_n}\frac{g_u}{1+\tv}+\int_{L'}\frac{g_u}{1+\tv}\,dy .
+\]
+At $y_n$ we have $\tv=-1$ and $v=q^{n+1/2}$, so $1/\Phi_b(y_n)=(p;p^2)_\infty(-q;q)_n/(-q;q)_\infty$, and $e^{-\pi iy_n^2+2\pi uy_n}=q^{(n+1/2)^2/2}e^{2\pi iub(n+1/2)}$. With the residue $-b/(2\pi)$ of the kernel and $(n+\frac12)^2/2=n(n+1)/2+\frac18$, the sum of the residues times $2\pi i$ is
+\[
+-ib\,q^{1/8}e^{\pi iub}\,\frac{(p;p^2)_\infty}{(-q;q)_\infty}\sum_{n\ge0}q^{n(n+1)/2}e^{2\pi iubn}(-q;q)_n=-\frac iP\,e^{\pi iub}\,F(e^{2\pi iub};q).
+\]
+On $L'$ we have $\re\xi\ge\varepsilon$, so $1/(1+\tv)=\sum_{m\ge1}(-1)^{m-1}\tv^{-m}$ with $\sum_m|\tv|^{-m}\le1/(e^{2\pi\varepsilon}-1)$. Since $\int_{L'}|g_u|\,|dy|<\infty$, dominated convergence gives $\int_{L'}g_u/(1+\tv)=\sum_{m\ge1}(-1)^{m-1}\int_{L'}g_u\tv^{-m}$, and the series converges absolutely. Finally $g_u\tv^{-m}=g_{u-m/b}$ has no pole between $L'$ and $L$, and the same bounds move the contour back: $\int_{L'}g_{u-m/b}=I(u-m/b)$. This is \eqref{eq:Aup}.
+
+\emph{The lower route} is the mirror image. Choose $0<\varepsilon<\im x/(2|x|^2)$, so that the half-strip $-\varepsilon\le\re\xi\le0$, $\im\xi\le0$ contains no pole of $1/\Phi_b$ (these have $\re\xi\le-\im x/(2|x|^2)$), and $|p/\tv|\le|p|e^{2\pi\varepsilon}<1$, $|1/v|\le e^{2\pi|\re x|\varepsilon}$ there; Lemma \ref{lem:bounds} (i), (ii) apply in the half-strip and in the right sector. Let $L''$ run along $-b\varepsilon+e^{i(\pi-\delta)}s$ from $s=\infty$ to $0$ and then down the line $\xi=-\varepsilon-i\tau$, $\tau\ge0$. On the closing segments $\im\xi=-N$ again $\tv>0$. The contour is moved clockwise, so $J(u)=-2\pi i\sum_{n<0}\Res_{y_n}+\int_{L''}g_u/(1+\tv)$. At $y=-ib(j+\frac12)$, $j\ge0$, we have $v=q^{-j-1/2}$ and $(-q^{-j};q)_\infty=2\,q^{-j(j+1)/2}(-q;q)_j(-q;q)_\infty$, which gives the terms $q^{j^2+j}/(-q;q)_j$ of $\check F$ and the factor $\frac12$. On $L''$, $|\tv|\le e^{-2\pi\varepsilon}$ and $1/(1+\tv)=\sum_{m\ge0}(-1)^m\tv^m$. This is \eqref{eq:Adown}.
+\end{proof}
+
+Subtracting the two formulas shows that neither one-sided sum alone is the integral: the two sums of residues add up to the bilateral sum $\sum_{m\in\Z}(-1)^mI(u+m/b)$, that is
+\begin{equation}\label{eq:bilateral}
+F(z;q)+\frac{\check F(1/z;q)}{2z}=i\,P\,e^{-\pi ia}\sum_{m\in\Z}(-1)^m\,I\bigl((a+m)/b\bigr).
+\end{equation}
+
+\subsection{The three-term relation and the dual sums}
+
+\begin{proposition}\label{prop:rec}
+For every $u\in\C$,
+\[
+I(u)=p^{-1}e^{2\pi iu/b}\bigl[I(u+1/b)+p^{-1}I(u+2/b)\bigr],\qquad
+I(u)=q^{1/2}e^{2\pi iub}\bigl[I(u+b)+q^{1/2}I(u+2b)\bigr].
+\]
+\end{proposition}
+
+\begin{proof}
+From $\Phi_b(y+i/b)=\Phi_b(y)/(1+p^{-1}\tv)$ one gets $g_u(y+i/b)=p^{-1}e^{2\pi iu/b}\,\tv\,(1+p^{-1}\tv)\,g_u(y)$. There is no pole of $g_u$ between $L$ and $L+i/b$, and the decay is Gaussian in the strip between them, so $\int_Lg_u(y+i/b)\,dy=I(u)$; and $\tv^mg_u=g_{u+m/b}$. The second relation follows in the same way from $\Phi_b(y+ib)=\Phi_b(y)/(1+q^{1/2}v)$.
+\end{proof}
+
+\begin{proposition}\label{prop:dual}
+For every $u\in\C$, with $T=p\,e^{2\pi iu/b}$,
+\begin{align}
+\sum_{m\ge1}(-1)^m\,I(u-m/b)&=I(u)\,\bigl[\cW(T/p^2;p)-1\bigr]-\frac Tp\,I(u+1/b)\,\cW(T;p),\label{eq:dual1}\\
+\sum_{m\ge0}(-1)^m\,I(u+m/b)&=I(u)\,\cG_0(T;p)-I(u+1/b)\,\cG_1(T;p).\label{eq:dual2}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+Put $a_m=I(u-m/b)$, $m\in\Z$. Proposition \ref{prop:rec} at $u-m/b$, where $e^{2\pi i(u-m/b)/b}=(T/p)\,p^{2m}$, reads
+\[
+a_m=T\,p^{2m-2}\,a_{m-1}+T\,p^{2m-3}\,a_{m-2}\qquad(m\in\Z).
+\]
+By Proposition \ref{prop:A}, $\sum_{m\ge1}|a_m|<\infty$, so $\widetilde A(\lambda)=a_0+\sum_{m\ge1}a_m\lambda^m$ is continuous on $|\lambda|\le1$, and the recursion gives
+\[
+\widetilde A(\lambda)=T\lambda\,(1+p\lambda)\,\widetilde A(p^2\lambda)+a_0+T\,p^{-1}\lambda\,a_{-1}.
+\]
+Iterating (the remainder $T^K\lambda^Kp^{K(K-1)}(-p\lambda;p^2)_K\widetilde A(p^{2K}\lambda)$ tends to $0$, because $\widetilde A$ is bounded on the disc):
+\[
+\widetilde A(\lambda)=\sum_{k\ge0}T^k\lambda^kp^{k(k-1)}\,(-p\lambda;p^2)_k\,\bigl[a_0+T\,p^{2k-1}\lambda\,a_{-1}\bigr].
+\]
+At $\lambda=-1$ this is $a_0\,\cW(T/p^2;p)-(T/p)\,a_{-1}\,\cW(T;p)$, which is \eqref{eq:dual1}. For \eqref{eq:dual2} put $b_j=I(u+j/b)=a_{-j}$, with $\sum_{j\ge0}|b_j|<\infty$ again by Proposition \ref{prop:A}. The recursion, solved for the highest index, is $b_j=-p\,b_{j-1}+T^{-1}p^{2j-1}b_{j-2}$, so $B(\lambda)=\sum_{j\ge0}b_j\lambda^j$ satisfies
+\[
+B(\lambda)=b_0+\frac{b_1\lambda}{1+p\lambda}+\frac{T^{-1}p^3\lambda^2}{1+p\lambda}\,B(p^2\lambda),
+\]
+and the iteration at $\lambda=-1$ gives $b_0\,\cG_0(T;p)-b_1\,\cG_1(T;p)$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:exact}}
+Let $u=a/b$, so that $e^{2\pi iub}=z$, $e^{\pi iub}=e^{\pi ia}$ and $p\,e^{2\pi iu/b}=T$. Put $u'=u-1/b=(a-1)/b$; then $p\,e^{2\pi iu'/b}=p^2T$, and
+\[
+\sum_{m\ge1}(-1)^mI(u-m/b)=-I(u')-\sum_{m\ge1}(-1)^mI(u'-m/b)=-I(u')\,\cW(T;p)+p\,T\,I(u)\,\cW(p^2T;p)
+\]
+by \eqref{eq:dual1} at $u'$. Inserting this into \eqref{eq:Aup} and solving for $F$ gives \eqref{eq:exact}. Formula \eqref{eq:exactcheck} is \eqref{eq:Adown} with \eqref{eq:dual2}, solved for $\check F$. \qed
+
+\begin{remark}\label{rem:forms}
+Using \eqref{eq:dual1} at $u$ itself gives another form, $F(z;q)=iPe^{-\pi ia}[J(a/b)+I(a/b)(\cW(T/p^2;p)-1)-(T/p)I((a+1)/b)\cW(T;p)]$. It is \eqref{eq:exact} with $a+1$ in place of $a$, rewritten with $J(u)+J(u+1/b)=I(u)$ (the two kernels add up to $1$).
+\end{remark}
+
+\section{The state integral as a bilinear form: proof of Theorem \ref{thm:bilinear}}\label{sec:bilinear}
+
+The integral $I(u)$ cannot be evaluated by closing the contour in either half-plane (Remark \ref{rem:noclose}). We evaluate a companion integral by residues and reach $I(u)$ from it by Fourier transforms. Throughout, $x\in\HH$.
+
+\subsection{A closing lemma}
+Let $C$ be the contour from $\infty\cdot e^{i(\pi-\delta)}$ through $0$ to $\infty\cdot e^{i\delta}$.
+
+\begin{lemma}\label{lem:closing}
+Let either $A=\frac12$ and $\lambda\in\C$, or $A=0$ and $\lambda=i\varrho$ with $\im(\varrho e^{-i\delta})<0$ and $\re(\varrho b)>0$. Then
+\[
+\int_C\Phi_b(y)\,e^{-A\pi iy^2+2\pi\lambda y}\,dy=2\pi i\sum_{n\ge0}\sum_{k\ge0}\Res_{y=c_b+ibk+in/b}\ \Phi_b(y)\,e^{-A\pi iy^2+2\pi\lambda y},
+\]
+the sum being taken first over $k$ and then over $n$.
+\end{lemma}
+
+\begin{proof}
+In the variable $\xi=\sigma+i\tau$ the poles are at $\sigma=(n+\frac12)\im x/|x|^2$, $\tau=k+\frac12+(n+\frac12)\re x/|x|^2$. Close $C$ by the vertical line $\sigma=\sigma_N:=N\,\im x/|x|^2$, which runs between the columns $n=N-1$ and $n=N$ of poles, and by a horizontal line $\tau=\tau_0+K$, with an integer $K$ and $\tau_0$ fixed so that the line meets no pole with $n<N$. We use three bounds.
+\begin{itemize}
+\item On $\sigma=\sigma_N$ we have $|\tv|=|p|^{-2N}$, and $|(-p\tv;p^2)_\infty|\ge\prod_j\bigl|1-|p|^{2j+1-2N}\bigr|=|p|^{-N^2}(|p|;|p|^2)_N(|p|;|p|^2)_\infty$. So $|1/(-p\tv;p^2)_\infty|\le C|p|^{N^2}=C\exp(-\pi\sigma_N^2|x|^2/\im x)$ on the whole line.
+\item For all $y$: $|(-q^{1/2}v;q)_\infty|\le C\exp\bigl(\pi(\sigma\re x-\tau\im x)_+^2/\im x\bigr)$, by the triple product in the form $(-ar^{1/2};r)_\infty\le C_r\exp((\log a)^2/(2\log(1/r)))$ for $a\ge1$, $0<r<1$.
+\item $|e^{-A\pi iy^2}|=\exp\bigl(A\pi\,[\im x\,(\sigma^2-\tau^2)+2\sigma\tau\re x]\bigr)$.
+\end{itemize}
+Add the exponents on the vertical line, with $\tau^*=\sigma_N\re x/\im x$. For $\tau\ge\tau^*$ the total is at most $-\pi(1-A)\,\sigma_N^2|x|^2/\im x-\pi A\,\im x\,(\tau-\tau^*)^2$. For $\tau\le\tau^*$, down to the point where the line meets $C$, it is $-\pi(1-A)\im(y^2)$; there $\arg y\in[\delta,\pi/2-\beta]$, and $\im(y^2)=\im(x\xi^2)$ is concave in $\tau$, so its minimum is taken at an end of the segment, and the total is at most $-c\,\sigma_N^2$ with $c=\pi(1-A)\min\bigl(|x|^2/\im x,\ |x|\sin2\delta/\cos^2(\delta-\beta)\bigr)$. The linear factor $e^{2\pi\lambda y}$ costs $e^{O(\sigma_N+|\tau|)}$ for $A=\frac12$; for $A=0$ it is bounded by $e^{O(\sigma_N)}$ and supplies the decay $e^{-2\pi\tau\re(\varrho b)}$ as $\tau\to\infty$. So the integral over the vertical line tends to $0$ as $N\to\infty$. On the horizontal line, with $N$ fixed, $1/(-p\tv;p^2)_\infty$ is bounded, because it is periodic under $\xi\to\xi+i$; $|v|$ is bounded; and the integrand is $O(e^{-cK^2})$ for $A=\frac12$ and $O(e^{-cK})$ for $A=0$. Let $K\to\infty$ and then $N\to\infty$.
+\end{proof}
+
+\begin{lemma}\label{lem:fourier}
+\begin{itemize}
+\item[(i)] For every $\lambda\in\C$,
+\begin{align*}
+I_{1/2}(\lambda)&:=\int_C\Phi_b(y)\,e^{-\pi iy^2/2+2\pi\lambda y}\,dy\\
+&=-ib\,\frac{(q;q)_\infty}{(p^2;p^2)_\infty}\,e^{-\pi ic_b^2/2+2\pi\lambda c_b}\sum_{k,n\ge0}(-1)^{kn}\,\frac{Y^kq^{k^2/4}}{(q;q)_k}\,\frac{\widetilde Y^np^{n^2/2}}{(p^2;p^2)_n},
+\end{align*}
+with $Y=i\,e^{2\pi i\lambda b}q^{1/4}$ and $\widetilde Y=-i\,e^{2\pi i\lambda/b}p^{1/2}$.
+\item[(ii)] On the half-plane $\mathcal H=\{\varrho:\ \im(\varrho e^{-i\delta})<0\}$,
+\begin{align*}
+\int_C\Phi_b(y)\,e^{2\pi i\varrho y}\,dy&=-ib\,\frac{(q;q)_\infty}{(p^2;p^2)_\infty}\,\frac{e^{2\pi ic_b\varrho}}{\Phi_b(-\varrho-c_b)},\\
+\int_L\frac{e^{2\pi i\varrho y}}{\Phi_b(y)}\,dy&=\frac ib\,\frac{(p^2;p^2)_\infty}{(q;q)_\infty}\,e^{-2\pi ic_b\varrho}\,\Phi_b(\varrho+c_b).
+\end{align*}
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) By Lemma \ref{lem:closing} with $A=\frac12$ and the residues of Lemma \ref{lem:bounds} (iii). At $y=c_b+i(bk+n/b)$,
+\[
+-\frac{\pi i}2\,y^2=-\frac{\pi i}2\,c_b^2+\frac{\pi i}2\Bigl(xk+k+n+\frac nx\Bigr)+\frac{\pi i}2\Bigl(xk^2+2kn+\frac{n^2}x\Bigr),
+\]
+so $e^{-\pi iy^2/2}=e^{-\pi ic_b^2/2}\,(-1)^{kn}\,q^{k^2/4}(iq^{1/4})^k\,p^{-n^2/2}(ip^{-1/2})^n$, and $e^{2\pi\lambda y}=e^{2\pi\lambda c_b}e^{2\pi i\lambda bk}e^{2\pi i\lambda n/b}$. With the factor $(-1)^np^{n(n+1)}$ of the residue the powers of $p$ combine to $p^{n^2/2}\,(-i\,e^{2\pi i\lambda/b}p^{1/2})^n$.
+
+(ii) For $\re(\varrho b)>0$, Lemma \ref{lem:closing} with $A=0$ gives
+\[
+-ib\,\frac{(q;q)_\infty}{(p^2;p^2)_\infty}\,e^{2\pi ic_b\varrho}\sum_{k\ge0}\frac{e^{-2\pi\varrho bk}}{(q;q)_k}\sum_{n\ge0}\frac{(-1)^np^{n(n+1)}e^{-2\pi\varrho n/b}}{(p^2;p^2)_n},
+\]
+and by Euler's two series the double sum is $(p^2e^{-2\pi\varrho/b};p^2)_\infty/(e^{-2\pi\varrho b};q)_\infty$. This is $1/\Phi_b(-\varrho-c_b)$, because $e^{-2\pi bc_b}=-q^{-1/2}$ and $e^{-2\pi c_b/b}=-p$. Both sides are analytic in $\varrho$ on $\mathcal H$, where the integral converges (on the left ray of $C$ the function $\Phi_b$ is bounded, on the right ray it decays like a Gaussian by Lemma \ref{lem:bounds} (i)), so the formula holds on $\mathcal H$. The second formula is proved in the same way with the roles of the two products exchanged: the contour $L$ is closed downwards by the lines $\re(by)=N\im x$, which run between the columns of poles of $1/\Phi_b$ and on which $|1/(-q^{1/2}v;q)_\infty|\le C|q|^{N^2/2}$; the residues are those of Lemma \ref{lem:bounds} (iii), the contour is traversed clockwise, and for $\re(\varrho/b)<0$ the sum is
+\[
+\sum_{k\ge0}\frac{(-1)^kq^{k(k+1)/2}e^{2\pi\varrho bk}}{(q;q)_k}\ \sum_{n\ge0}\frac{e^{2\pi\varrho n/b}}{(p^2;p^2)_n}=\frac{(qe^{2\pi\varrho b};q)_\infty}{(e^{2\pi\varrho/b};p^2)_\infty}=\Phi_b(\varrho+c_b),
+\]
+because $e^{2\pi bc_b}=-q^{1/2}$ and $e^{2\pi c_b/b}=-p^{-1}$.
+\end{proof}
+
+The formulas of (ii) are the Fourier transforms of the quantum dilogarithm of Faddeev, Kashaev and Volkov. We have not compared the normalisation with the literature; the proof is included so that complex $b$ is covered.
+\todo{Reading request: the Fourier transform formula in the literature (Faddeev--Kashaev--Volkov; Garoufalidis--Kashaev \cite{GK}), for the citation and the comparison of the normalisation.}
+
+\begin{remark}\label{rem:noclose}
+The estimate in the proof of Lemma \ref{lem:closing} needs $A<1$ for $\Phi_b\,e^{-A\pi iy^2}$. By Lemma \ref{lem:bounds} (i), $I(u)$ is an integral of $\Phi_b(-y)\,e^{-2\pi iy^2}$, that is $A=2$, and its contour cannot be closed.
+\end{remark}
+
+\subsection{Two Gaussian linearisations}
+Let $\Sigma_\eta=\{e^{i\delta}(\rho-i\eta):\rho\in\R\}$ with $\eta>0$, and for $\lambda\in\C$ let
+\[
+K(\lambda)=\int\Phi_b(y)\,e^{\pi iy^2+2\pi\lambda y}\,dy
+\]
+over a line of direction $e^{i\delta}$ below all poles of $\Phi_b$. Its left end has the direction $\pi+\delta$ in the left sector, where $\Phi_b$ is bounded, and its right end the direction $\delta$, where $\Phi_b(y)e^{\pi iy^2}=O(|e^{2\pi iy^2}|)$; both are directions of Gaussian decay, and $K(\lambda)$ does not depend on the line.
+
+\begin{lemma}\label{lem:gauss}
+For every $u\in\C$ and every $\lambda\in\C$,
+\begin{align*}
+I(u)&=e^{-\pi i/4}\,\frac ib\,\frac{(p^2;p^2)_\infty}{(q;q)_\infty}\;e^{\pi i(iu-c_b)^2+2\pi ic_b^2}\;K(-u-2ic_b),\\
+I_{1/2}(\lambda)&=\sqrt2\,e^{-\pi i/4}\,(-ib)\,\frac{(q;q)_\infty}{(p^2;p^2)_\infty}\,\Phi_b(0)^{-2}\;e^{2\pi i(i\lambda-c_b)^2-2\pi ic_b^2}\;K(-2\lambda-ic_b).
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+For all $y$, $e^{-\pi iy^2}=e^{-\pi i/4}\int_{\Sigma_\eta}e^{\pi i\mu^2+2\pi i\mu y}\,d\mu$. Insert this into $I(u)$. For $\mu\in\Sigma_\eta$ and $y=re^{-i\delta}\in L$ we have $|e^{2\pi i(\mu-iu)y}|=e^{2\pi r(\eta+\re(ue^{-i\delta}))}$, independently of $\rho$; $|e^{\pi i\mu^2}|\le Ce^{-\pi\sin2\delta\,\rho^2+2\pi\eta|\rho|}$; and $|1/\Phi_b|$ is bounded on the left ray of $L$ and $O(e^{-\pi\sin2\delta\,r^2})$ on the right ray. For $\eta>-\re(ue^{-i\delta})$ the double integral converges absolutely, and $\mu-iu\in\mathcal H$. By Fubini's theorem and Lemma \ref{lem:fourier} (ii),
+\[
+I(u)=e^{-\pi i/4}\int_{\Sigma_\eta}e^{\pi i\mu^2}\,\frac ib\,\frac{(p^2;p^2)_\infty}{(q;q)_\infty}\,e^{-2\pi ic_b(\mu-iu)}\,\Phi_b(\mu-iu+c_b)\,d\mu,
+\]
+and the substitution $y=\mu-iu+c_b$ gives the first formula: the exponent $\pi i\mu^2-2\pi ic_b(\mu-iu)$ becomes $\pi iy^2+2\pi y(-u-2ic_b)+\pi i(iu-c_b)^2+2\pi ic_b^2$, and the line $\Sigma_\eta-iu+c_b$ lies below the poles of $\Phi_b$ when $\eta$ is large.
+
+For all $s$, $e^{-\pi is^2/2}=\sqrt2\,e^{-\pi i/4}\int_{\Sigma_\eta}e^{2\pi i\mu^2+2\pi i\mu s}\,d\mu$. Insert this into $I_{1/2}(\lambda)$. On the left ray of $C$ the factor $|e^{2\pi i(\mu-i\lambda)s}|$ decays, independently of $\rho$, when $\eta$ is large; on the right ray $s=re^{i\delta}$ the three Gaussian exponents add up to $-\pi\sin2\delta\,[\rho^2+(|\rho|-r)^2]$ plus linear terms. Again Fubini's theorem applies, and Lemma \ref{lem:fourier} (ii) with $1/\Phi_b(-\varrho-c_b)=\Phi_b(\varrho+c_b)\,e^{-\pi i(\varrho+c_b)^2}/\Phi_b(0)^2$ (Lemma \ref{lem:bounds} (i)) and the substitution $y=\mu-i\lambda+c_b$ gives the second formula.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:bilinear}}
+The two integrals $K$ in Lemma \ref{lem:gauss} coincide for $\lambda=u/2+ic_b/2$. Dividing the two formulas, the exponentials combine to
+\[
+\pi i(iu-c_b)^2+2\pi ic_b^2-2\pi i(i\lambda-c_b)^2+2\pi ic_b^2=-\frac{\pi i}2\,u^2-\pi uc_b+\frac{\pi i}2\,c_b^2,
+\]
+and with Lemma \ref{lem:fourier} (i), where $2\pi\lambda c_b=\pi uc_b+\pi ic_b^2$,
+\[
+I(u)=\frac i{\sqrt2\,b}\;\frac{(p^2;p^2)_\infty}{(q;q)_\infty}\;\Phi_b(0)^2\,e^{\pi ic_b^2}\;e^{-\pi iu^2/2}\sum_{k,n\ge0}(-1)^{kn}\,\frac{Y^kq^{k^2/4}}{(q;q)_k}\,\frac{\widetilde Y^np^{n^2/2}}{(p^2;p^2)_n}.
+\]
+For $\lambda=u/2+ic_b/2$ we have $e^{2\pi i\lambda b}=-i\,q^{-1/4}e^{\pi iub}$ and $e^{2\pi i\lambda/b}=-i\,p^{1/2}e^{\pi iu/b}$, so $Y=e^{\pi iub}$ and $\widetilde Y=-p\,e^{\pi iu/b}$, and the double sum is $D(u)$. Finally $(p^2;p^2)_\infty/(q;q)_\infty=q^{1/24}p^{-1/12}e^{-\pi i/4}b$ (the transformation of $\eta$; $\sqrt{-ix}=e^{-\pi i/4}b$), $\Phi_b(0)^2=q^{1/24}p^{-1/12}$ and $e^{\pi ic_b^2}=e^{-\pi i(x+2+1/x)/4}=-i\,q^{-1/8}p^{1/4}$, so the constant is $2^{-1/2}e^{-\pi i/4}q^{-1/24}p^{1/12}=c$. The form with $H$ is \eqref{eq:D} at $u=a/b$, split by the parity of $k$: the sum over $n$ is $H((-1)^{k+1}\tilde\zeta p;p^2)$. \qed
+
+\todo{To be written: Sections 5 to 12.}
+
+\begin{thebibliography}{99}
+\bibitem{F} L. D. Faddeev, Discrete Heisenberg--Weyl group and modular group, Lett. Math. Phys. 34 (1995), 249--254; arXiv:hep-th/9504111.
+\bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, arXiv:2111.04763.
+\bibitem{GK} S. Garoufalidis, R. Kashaev, From state integrals to $q$-series, Math. Res. Lett. 24 (2017), 781--801; arXiv:1304.2705.
+\bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-Series, and Modular Forms, Dev. Math. 23, Springer, 2012.
+\bibitem{GZ} S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055; arXiv:2111.06645.
+\bibitem{W} C. Wheeler, Modular $q$-difference equations and quantum invariants of hyperbolic three-manifolds, dissertation, Universit\"at Bonn, 2023.
+\bibitem{Zw} S. Zwegers, Mock theta functions, PhD thesis, Universiteit Utrecht, 2002; arXiv:0807.4834.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,9 @@
+python3 verify_exact.py
+PASS  1. Lemma 3.1: inversion relation, the two forms of P, the residues of Phi_b and of 1/Phi_b  (largest error 3.98e-31)
+PASS  2. Theorem 2.2: I(u) by quadrature against c e^(-pi i u^2/2) D(u), two x, three u; the form with H  (largest error 8.02e-30)
+PASS  3. Propositions 3.3 and 3.4: the three-term relations and the two dual sums  (largest error 2.37e-22)
+PASS  4. Proposition 3.2: both formulas for J(u), two x, five a  (largest error 1.38e-30)
+PASS  5. Theorem 2.1: (2.5) and (2.6), two x, five a (real and complex); independence of delta  (largest error 2.47e-30)
+PASS  6. Lemma 4.2 (ii): the Fourier transforms of Phi_b and of 1/Phi_b, two x, two points  (largest error 3.06e-27)
+failures: 0
+(2 min 34 s)

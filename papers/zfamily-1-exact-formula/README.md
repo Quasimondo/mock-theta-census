@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule (in preparation)
 
-**Status (23 Dec 2026, 22:10): plan and inventory; nothing of `main.tex` written yet.** Started at Mario's request
+**Status (23 Dec 2026, 21:59): stages 1 and 2 are written. `main.tex` (11 pages) has Sections 1 to 4: introduction, setting and the statements of Theorems 2.1 to 2.6, the kernel identity with the proof of Theorem 2.1 (the exact formula), and the proof of Theorem 2.2 (the state integral as a bilinear form). `anc/verify_exact.py` tests Sections 2 to 4 from the definitions (quadrature along L, 30 digits; 6 groups, all pass to 10⁻²² or better, 2.5 minutes; log `anc/run_log_exact.txt`). Four draft notes in the text (§1.3, after Theorem 2.3, after Theorem 2.6, after Lemma 4.2). Reading request L9 and search request S7 are filed. Not yet read by a second instance. Next: stage 3.** First status: Started at Mario's request
 ("okay, get started"), after the all-k BLR paper was submitted (hexagon:2612.06736). Written by Claude Fable 5.2.
 
 ## 0. One work in parts (proposed to Mario, 23 Dec; his decision is open)
@@ -77,7 +77,16 @@ independent checks of each addendum. None of Part I is in Lean (analytic).
 integrals, the kernel bound. 4. Even roots of unity and the volume rule. 5. The classical points (after the reading
 requests). 6. `anc/` (check programs with logs), computations and concordance, proofreading by Opus, metadata, ZIP.
 
-## 5. Literature: requests to file (`docs/literature-requests.md`)
+## 4a. What Sections 3 and 4 do differently from the addenda (23 Dec)
+
+Sections 3, 4 are v12 §2 to §4 and v18 §1, with these differences:
+
+- **Names:** ṽ = e^{2πy/b} for the w of v12 (w is the rescaled variable from Section 5 on); T for the dual variable (t in v12); λ for the variable of the generating functions; ϱ for the Fourier variable; μ for the Gaussian variable; I_{1/2}(λ), Y, Ỹ for I_½(v), Z, Z̃ of v7, v12; Propositions 3.2, 3.3, 3.4 are Theorems A, (B1), (B2) of v12; Lemma 4.1 is the closing lemma of v12 §4.1; Theorem 2.1 is Theorem Z (strip form and (Z↓)); Theorem 2.2 is Theorem C.
+- **Written out in the paper, quoted in the addenda:** the inversion relation of Φ_b (Lemma 3.1 (i), from the triple product and the theta transformation); the residues of Φ_b and of 1/Φ_b (Lemma 3.1 (iii); v12 takes them from v7); the residue sum behind I_{1/2} (proof of Lemma 4.2 (i)); the second Fourier transform (the sum is written, the estimate is 'in the same way').
+- **Left out:** (B3), the special values 𝓑₁ to 𝓑₄, the corollary for ψ₁*, f₁*, ψ₀*, f₀* of v12 §5 (only Remark 2.7 mentions z = −1); the remark on J(u) under u ↦ u + b.
+- **Where the proof is thin and a reader should look:** the proof of the second formula of Lemma 4.2 (ii) (closing downwards; 'in the same way'), and the two uses of Fubini's theorem in Lemma 4.4. Both formulas are tested by quadrature in group 6 of the script.
+
+## 5. Literature: requests (`docs/literature-requests.md` L9, `docs/search-requests.md` S7; filed 23 Dec)
 
 Before stage 5: one request for the inputs of item 10 above. Before submission: a search request on the family itself
 (state integrals with a Jacobi variable; the volume of the tetrahedron with shape W² + W = 1/z in q-series asymptotics),
