@@ -53,6 +53,17 @@ of addenda (v105, v128, v143 to v154, v195 to v204). Expected length of the pape
 - **`anc/verify_paper.py`:** every displayed identity checked from the definitions for small k (as for the k = 1 paper).
 - **A section "Computations and formalisation"** naming the Lean declarations of each theorem.
 
+## 3b. Literature state on 23 Dec, evening (all in `docs/library.md`)
+
+In hand and read where the paper needs them: Bringmann–Lovejoy–Rolen (full), Andrews–Dyson–Hickerson (part), Cohen (full),
+Andrews–Baxter–Forrester (Theorem 2.3.1, Lemma 2.6.1), Foda–Welsh (full), Warnaar q-alg/9601012 (Theorem 5 from the page;
+the rest from the text layer). `anc/check_literature.py` checks Warnaar's Theorem 5 and (1.3) of Bringmann–Lovejoy–Rolen.
+**A question this raises for Section 5 (the collapse), to be settled in stage 3 before anything is called new there:** by (1.3)
+of [BLR], H_n at 1/Q is a finitized Andrews–Gordon generating function, which has known bosonic forms (Warnaar's Theorem 6
+with q-multinomials; Date–Jimbo–Kuniba–Miwa–Okado with q-binomials). Compare our collapsed form with both.
+Still wanted: one page of Gasper–Rahman (Appendix II); Date, Jimbo, Kuniba, Miwa, Okado, Nucl. Phys. B 290 (1987) 231–273;
+the list of papers citing [BLR].
+
 ## 3a. What Section 3 does differently from the addenda (stage 2, 23 Dec)
 
 - No continuation in ρ₁ (detail (D1) of v105): the unit sums are stated directly at ρ₁ = q^{1+j} (Lemma 3.2) and follow from the
