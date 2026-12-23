@@ -2590,7 +2590,8 @@
    "label": "M26",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "d": "proved"
    },
    "decls": [
     {
@@ -2600,6 +2601,14 @@
      "file": "lean/MockTheta/K131T126.lean",
      "line": 543,
      "scope": "**Observation M26 (a)** (v125): `det 𝐙 = −1`."
+    },
+    {
+     "name": "MockTheta.N3.n3_m26d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N3M26dFinal.lean",
+     "line": 442,
+     "scope": "**Observation M26 (d)** (v125): for `k = 2, 3, 4, 5` and `Q = 1/7`, `Q = −3/11` (any `s` with `s² = Q`), the coefficients `h_κ(ℓ)` of `u_{−κ}` in `R_{k,ℓ}` converge absolutely at `Q`, and the matrix `(h_κ(ℓ)(Q))`, `1 ≤ ℓ ≤ k`, has rank `⌈k/2⌉` on the even `κ ≤ 22`, rank `⌊k/2⌋` on the odd `κ ≤ 21` and rank `k` on all `κ ≤ 22`; for the matrices normalised as in `rank.py` (each row `κ` divided by `max_ℓ |h_κ(ℓ)|`) the next singular value is below `10⁻⁴⁰` (it is `0`) while the last nonzero one is above `0.8`."
     }
    ],
    "parts_stated": [
@@ -4192,7 +4201,8 @@
    "label": "M30",
    "status": "partial",
    "parts": {
-    "a, b": "proved"
+    "a, b": "proved",
+    "c, the bounds": "proved"
    },
    "decls": [
     {
@@ -4202,6 +4212,14 @@
      "file": "lean/MockTheta/Corollary28.lean",
      "line": 80,
      "scope": "**Corollary 28** (v153). For every `k ≥ 2`, Observation M15 of v105 holds for all `2k(k+1)` series `A_α(k, ℓ)`, `B_α(k, ℓ)`, and Observation M30 (a), (b) of v144 holds for every component: (a) `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, β)}` for `1 ≤ r ≤ k + 1`; (b) the collapsed forms `Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]` and `−Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` are the right sides of Observation M15."
+    },
+    {
+     "name": "MockTheta.N3.n3_m30c_bounds",
+     "part": "c, the bounds",
+     "status": "proved",
+     "file": "lean/MockTheta/N3M30c.lean",
+     "line": 301,
+     "scope": "**Observation M30 (c)** (v144), the bounds: for `k = 5` and every `1 ≤ ℓ ≤ 5` (`β = 11 − 2ℓ`), in `K((s))`, `Q = s²`, `Σ_{s ≤ 26, κ ≤ 30} T_ℓ[s, κ]·u_{−κ} = −𝒩⁻_{(11,β)} + O(Q⁷⁶)` and `Σ_{s ≤ 26, 1 ≤ κ ≤ 30} T³_ℓ[s, κ]·u_{−κ} = +𝒩⁻_{(1,β)} + O(Q⁵⁶)`; with the cut `s ≤ 18`, `κ ≤ 16` the agreement holds below `Q²⁷` and `Q¹⁶`."
     }
    ],
    "parts_stated": [
