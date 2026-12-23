@@ -6599,6 +6599,79 @@
    ]
   },
   {
+   "id": "Observation M46",
+   "v": 169,
+   "kind": "Observation",
+   "label": "M46",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_v170_observationM46",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N6V170T164.lean",
+     "line": 492,
+     "scope": "**Observation M46** (v169)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P164",
+   "v": 170,
+   "kind": "Lemma",
+   "label": "P164",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_v170_lemmaP164",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N6V170P164.lean",
+     "line": 483,
+     "scope": "**Lemma P164** (v170), whole."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 164",
+   "v": 170,
+   "kind": "Theorem",
+   "label": "164",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_v170_theorem164_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V170T164.lean",
+     "line": 316,
+     "scope": "**Theorem 164 (i)** (v170)."
+    },
+    {
+     "name": "MockTheta.N6.n6_v170_theorem164_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V170T164.lean",
+     "line": 420,
+     "scope": "**Theorem 164 (ii)** (v170)."
+    },
+    {
+     "name": "MockTheta.N6.n6_v170_theorem164",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N6V170T164.lean",
+     "line": 456,
+     "scope": "**Theorem 164** (v170), whole: (i) and (ii)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P169",
    "v": 175,
    "kind": "Lemma",
@@ -9867,6 +9940,24 @@
    ]
   },
   {
+   "id": "Corollary 74",
+   "v": 213,
+   "kind": "Corollary",
+   "label": "74",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_corollary74",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N6Cor74.lean",
+     "line": 230,
+     "scope": "**Corollary 74** (v213): for `e_j(s)` defined by `Σ_j e_j(s)h^j = exp(Σ_{k≥1} B_{2k}h^{2k−1}Li_{2−2k}(s)/(2k)!)`, `a_j(0, 0; (1 − s)/s) = e_j(s)` for every `j`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 75",
    "v": 213,
    "kind": "Corollary",
@@ -10473,6 +10564,39 @@
      "line": 1002,
      "scope": "**Theorem 245** (v234). `m` odd, `ζ` a primitive `m`-th root of unity, `z ≠ 0`, `w² + w = z^{−m}`, `y^m = w`, `x = 1/z`, `N = (S_m T_m; S_{m−1} T_{m−1})` at `q = ζ`. (a) `𝒜^m = 1`, and the solutions of `𝒜f = f` form the line `ℂ·W`. (b) `tr N = 1`, `det N = −z^{−m}`, the eigenvalues are `1 + w`, `−w`, and `N(V₀, V₁)ᵀ = (1 + w)(V₀, V₁)ᵀ`. (c) For `z^m ≠ −4` (`w ≠ −1/2`): `W₀ = 0` iff `T_m(1/z; ζ) = 0` and `S_m(1/z; ζ) = −w`; `T_m(x; ζ)/x` is a polynomial of degree `(m − 1)/2` with constant term `1`. (d) `W₀ W̃₀ = m (w + S_m(1/z; ζ))/((1 + w) z y (1 + y))`. (e) For `w ≠ −1/2`: `W₁(ζ, w) = 0` iff `W₀(ζ⁻¹, w′) = 0`, for any `m`-th roots `y`, `y′`."
     }
+   ]
+  },
+  {
+   "id": "Corollary 101",
+   "v": 236,
+   "kind": "Corollary",
+   "label": "101",
+   "status": "partial",
+   "parts": {
+    "a, given Lemma P314": "proved",
+    "b, given Lemma P314 and Theorem 248": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_c101_a",
+     "part": "a, given Lemma P314",
+     "status": "proved",
+     "file": "lean/MockTheta/N6C101.lean",
+     "line": 244,
+     "scope": "**Corollary 101 (a)** (v236): at every primitive root of unity `ζ = e(h/m)` of odd order `m`, `φ₀(−ζ²)` and `φ₁(−ζ²)` terminate at `n = (m − 1)/2` and `φ₀(−ζ²) = ½f₀(ζ) = (ψ₀)_{[m]}(ζ)`, `φ₁(−ζ²) = −(ζ/2)f₁(ζ) = −ζ(ψ₁)_{[m]}(ζ)`."
+    },
+    {
+     "name": "MockTheta.N6.n6_c101_b",
+     "part": "b, given Lemma P314 and Theorem 248",
+     "status": "proved",
+     "file": "lean/MockTheta/N6C101.lean",
+     "line": 317,
+     "scope": "**Corollary 101 (b)** (v236): for `5 | m`, `ζ = e(h/m)`, `ω = ζ²`: if `h ≡ ±1 (mod 5)`, `F₀(rω) → 1 − (ψ₀)_{[m]}(ζ) = 1 − φ₀(−ω)` and `χ₀(rω) → 2 − 3(ψ₀)_{[m]}(ζ) = 2 − 3φ₀(−ω)`; if `h ≡ ±2 (mod 5)`, `F₁(rω) → −ζ⁻¹(ψ₁)_{[m]}(ζ) = ω⁻¹φ₁(−ω)` and `χ₁(rω) → −3ζ⁻¹(ψ₁)_{[m]}(ζ) = 3ω⁻¹φ₁(−ω)`, as `r → 1⁻`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -11161,6 +11285,48 @@
      "line": 583,
      "scope": "**Lemma P325** (v241): (a) the ordered sums `Σ_{4 ≥ j₁ > ⋯ > j_k ≥ 0} Π jᵢ^{aᵢ}` vanish in `𝔽₅` when `k + Σ aᵢ ≤ 4`; (b) `N_{5r}(1; q) = 3I + π² D_r + O(π³)`, `N′_{5r}(1; q) = π K_r + O(π²)`; (c) for every `a ≥ 1`, with `d_a = 2·5^{a−1}`, `N_{5^a r}(1; q) = 3I + π^{d_a} D_r + O(π^{d_a+1})`, `N′_{5^a r}(1; q) = π^{d_a−1} K_r + O(π^{d_a})`. Notation as in `lemmaP325_b` and `lemmaP325_c`; (a) is `V241.lemmaP325_a`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 258",
+   "v": 241,
+   "kind": "Theorem",
+   "label": "258",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "a and b, given Theorem 249": "proved",
+    "b, given Theorem 249": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_t258_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N6T258.lean",
+     "line": 208,
+     "scope": "**Theorem 258 (a)** (v241). Let `m = 5^a r`, `a ≥ 1`, `r` odd, `5 ∤ r`. (1) For every number field `K = ℚ(ζ_m)` (`IsCyclotomicExtension {m} ℚ K`), every primitive `m`-th root of unity `ζ ∈ 𝓞 K = ℤ[ζ_m]` and every prime ideal `𝔭 ∋ 5` of `𝓞 K`: `v_𝔭(S′_{m−1}(1; ζ)) = v_𝔭(T′_m(1; ζ)) = 2·5^{a−1} − 1`; in particular both are non-zero. (2) For `ζ = e(h/m) ∈ ℂ`, `gcd(h, m) = 1`, `m` odd with `5 ∣ m`: `S′_{m−1}(1; ζ) ≠ 0`, `T′_m(1; ζ) ≠ 0`, `T_m(1; ζ) = T_m(ζ⁻¹; ζ) = 0` and `T′_m(ζ⁻¹; ζ) = S′_{m−1}(1; ζ)`, so `x = 1` and `x = ζ⁻¹` are simple roots of `T_m(x; ζ)`."
+    },
+    {
+     "name": "MockTheta.N6.n6_t258_b",
+     "part": "b, given Theorem 249",
+     "status": "proved",
+     "file": "lean/MockTheta/N6T258.lean",
+     "line": 237,
+     "scope": "**Theorem 258 (b)** (v241), given Theorem 249 of v237. For odd `m` with `5 ∣ m`, `gcd(h, m) = 1`, `h ≡ ±1 (mod 5)`, `ζ = e(h/m)`: if the radial asymptotic of Theorem 249 holds, `|F(ζ; ζe^{−t})| = (πt/(5m))^{1/2} φ^{1/m} |S′_{m−1}(1; ζ)| e^{π²/(60m²t)} + O(t e^{π²/(60m²t)})` (`n6_t258_asym m ζ`), then `S′_{m−1}(1; ζ) ≠ 0`, the asymptotic holds, and `|F(ζ; ζe^{−t})| → ∞` as `t → 0⁺` (so `F(ζ; ζe^{−t})` is unbounded)."
+    },
+    {
+     "name": "MockTheta.N6.n6_t258",
+     "part": "a and b, given Theorem 249",
+     "status": "proved",
+     "file": "lean/MockTheta/N6T258.lean",
+     "line": 252,
+     "scope": "**Theorem 258** (v241), (a) and (b) given Theorem 249 of v237: the statements of `n6_t258_a` and `n6_t258_b`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -12146,6 +12312,138 @@
      "file": "lean/MockTheta/T251.lean",
      "line": 203,
      "scope": "**Lemma P340** (v251), both parts: (1) `v_κ^{(M)}(x) ≡ π_κ(x) + x^κ Σ_{n<M} (q)_n q^{−n(n+1)−κn} xⁿ (mod (q)_M)` for every `κ`, `M`; (2) `π_κ(1; q) = π_κ^{v154}(q)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P341",
+   "v": 251,
+   "kind": "Lemma",
+   "label": "P341",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "2, without the x-family": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_lemmaP341_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251A.lean",
+     "line": 111,
+     "scope": "**Lemma P341 (1)** (v251)."
+    },
+    {
+     "name": "MockTheta.N6.n6_lemmaP341_2",
+     "part": "2, without the x-family",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251B.lean",
+     "line": 567,
+     "scope": "**Lemma P341 (2)**, except the uniform `x`-family limit."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 276",
+   "v": 251,
+   "kind": "Theorem",
+   "label": "276",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "3, given Corollary 29": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_theorem276_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251A.lean",
+     "line": 189,
+     "scope": "**Theorem 276 (1)** (v251): `2u_{−κ}^{(M)}(q) = v_κ^{(M)}(1; q) − π_κ(q) ≡ 𝒢_κ^{(M)}(q) (mod (q)_M)`; at a primitive `m`-th root of unity, `2u_{−κ}^{term}(ζ) = 𝒢_κ^{(m)}(ζ)`."
+    },
+    {
+     "name": "MockTheta.N6.n6_theorem276_3",
+     "part": "3, given Corollary 29",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251B.lean",
+     "line": 759,
+     "scope": "**Theorem 276 (3)**, given the analytic form of v154 Corollary 29 / Lemma P146 (ii): for every `κ ≥ 0` and primitive `m`-th root `ζ`, `u_{−κ}(ζe^{−t}) → 𝒢(−ζ^{−κ}; ζ^{−1}) = 2u_{−κ}^{term}(ζ)` as `t → 0⁺`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 277",
+   "v": 251,
+   "kind": "Theorem",
+   "label": "277",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_theorem277_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251A.lean",
+     "line": 335,
+     "scope": "**Theorem 277 (1)** (v251): `2V_{−κ}^{(M)}(q) ≡ 2𝓕_{−κ}^{(M)}(q) (mod (q²; q²)_M)`, hence modulo `(q)_M`; in particular (`k = 1`) `−½σ*^{(M)}(q²) ≡ F₂^{(M)}(1, 1; q⁻¹)` and `σ^{(2M)}(−q) ≡ F₄^{(M)}(1, 1; q⁻¹)` modulo `(q²; q²)_M`."
+    },
+    {
+     "name": "MockTheta.N6.n6_theorem277_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251B.lean",
+     "line": 667,
+     "scope": "**Theorem 277 (2)**: for every `κ ≥ 0` and primitive `m`-th root `ζ`, `V_{−κ}(ζe^{−t}) → 𝓕_{−κ}^{(m)}(ζ) = V_{−κ}^{term}(ζ)` as `t → 0⁺`."
+    },
+    {
+     "name": "MockTheta.N6.n6_theorem277",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251B.lean",
+     "line": 705,
+     "scope": "**Theorem 277**, both parts: (1) the congruences `2V_{−κ}^{(M)} ≡ 2𝓕_{−κ}^{(M)}` modulo `(q²; q²)_M` and `(q)_M` with the `k = 1` cases (`n6_theorem277_1`), and (2) the factor-1 radial limits `V_{−κ}(ζe^{−t}) → 𝓕_{−κ}^{(m)}(ζ) = V_{−κ}^{term}(ζ)` (`n6_theorem277_2`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 278",
+   "v": 251,
+   "kind": "Theorem",
+   "label": "278",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N6.n6_t278_part1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251T278.lean",
+     "line": 770,
+     "scope": "**Theorem 278 (1)** (v251), first BLR family `F₁`, `F₃`, all `k ≥ 1`, `1 ≤ ℓ ≤ k`, `M ≥ 1`: the inner `j`-sum numerators are divisible by `(q)_c` (explicit quotient), each quotient is congruent to its tuple's contribution modulo `(q)_M`, and `2R_{k,ℓ}^{(M)} ≡ F₁^{(M)}(k, ℓ; q⁻¹)`, `2R_{k,ℓ}^{(3),(M)} ≡ F₃^{(M)}(k, ℓ; q⁻¹) (mod (q)_M)`; at a root of unity `ζ` of order `≤ M` the rule sums equal the terminating `F₁, F₃` at `ζ⁻¹`."
+    },
+    {
+     "name": "MockTheta.N6.n6_t278_part2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251T278.lean",
+     "line": 838,
+     "scope": "**Theorem 278 (2)** (v251), second BLR family `F₂`, `F₄`, all `k ≥ 1`, `1 ≤ ℓ ≤ k`, `M ≥ 1`: the inner numerators (lattice values `2V_{j−c}^{(M+c)}`, `2V_{j−c−1}^{(M+c)}`) are divisible by `(q)_c`, and `2 rule^{(M)}(F₂(k, ℓ)) ≡ 2F₂^{(M)}(k, ℓ; q⁻¹)`, `rule^{(M)}(F₄(k, ℓ)) ≡ F₄^{(M)}(k, ℓ; q⁻¹)` modulo `(q²; q²)_M`, hence modulo `(q)_M`."
+    },
+    {
+     "name": "MockTheta.N6.n6_t278_theorem278",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N6V251T278.lean",
+     "line": 906,
+     "scope": "**Theorem 278** (v251): both BLR families, all `k ≥ 1`, `1 ≤ ℓ ≤ k`, `M ≥ 1` — the inner `j`-sum numerators of the rules of v101 §1 and v196 §4 are divisible by `(q)_c`, the rule sums lie in `ℤ[q, q⁻¹]`, `2R_{k,ℓ}^{(M)} ≡ F₁^{(M)}(k, ℓ; q⁻¹)`, `2R_{k,ℓ}^{(3),(M)} ≡ F₃^{(M)}` modulo `(q)_M`, with the specialisation at roots of unity, and `2 rule^{(M)}(F₂) ≡ 2F₂^{(M)}`, `rule^{(M)}(F₄) ≡ F₄^{(M)}` modulo `(q²; q²)_M` and `(q)_M`. The conjunction of `n6_t278_part1` and `n6_t278_part2`."
     }
    ]
   },
