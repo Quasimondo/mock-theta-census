@@ -172,6 +172,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
 - **Questions.**
   1. Is it (II.5)? Quote the line, from the page image.
 - **What depends on it.** The draft note after Lemma 3.2.
+- **Status (23 Dec 2026, research session): open, waiting for the page.** Gasper–Rahman is not among the local PDFs (`docs/library.md`, local copies). Mario has been asked for a scan or photo of Appendix II (the page with (II.5)). Nothing is said here from memory.
 
 ### L5 (23 Dec 2026, Opus). Andrews–Knopfmacher–Paule and Garrett–Ismail–Stanton, as cited for k = 2
 
@@ -184,6 +185,11 @@ If a formula disagrees with ours, do not change our document: say so here and in
   1. Which formula of each paper is the case ν = 1 of BP I (3.19)? Quote it.
   2. Is the case m_ν = 0 (our k = 2 collapse, Theorem 140 (a) of v143) visible in either?
 - **What depends on it.** The citation in Remark 5.7 (b), and the claim of the note that both are cited unread.
+- **Status (23 Dec 2026, research session): open, waiting for the papers.** Neither paper is local; Mario has been asked for them. What can be said meanwhile is **only what BP I says about them** (page image of p. 2, and the reference list from the text layer). It is secondary and must not be cited as a reading of AKP or GIS:
+  - [14] of BP I = Garrett, Ismail, Stanton, *Variants of the Rogers–Ramanujan identities*, Adv. Appl. Math. 23 (1999) 274–299. BP I attribute to them (1.11): Σ_{t≥0} q^{t²+mt}/(q)_t = (−1)^m q^{−\binom{m}{2}} d_{m−1}(q)/((q, q⁴; q⁵)_∞) + (−1)^{m+1} q^{−\binom{m}{2}} e_{m−1}(q)/((q², q³; q⁵)_∞), m ≥ 0. Their (1.12) is its extension to −M.
+  - [5] of BP I = Andrews, Knopfmacher, Paule, *An infinite family of Engel expansions of Rogers–Ramanujan type*, Adv. Appl. Math. 25 (2000) 2–11. BP I: "identity (1.12) appeared as a limiting case of the much stronger identity (1.13)", Σ_{t≥0} q^{t²+mt}[L−t; t] = (−1)^m q^{−\binom{m}{2}} d_{m−1}(q) e_{L+m}(q) + (−1)^{m+1} q^{−\binom{m}{2}} e_{m−1}(q) d_{L+m}(q) (L, m ≥ 0). Then (1.14) is its form for −M: Σ_t q^{t²−Mt}[L−t; t] = e_M(1/q) e_{L−M}(q) + d_M(1/q) d_{L−M}(q).
+  - BP I §2 proves (1.14) by the path argument and calls (2.11) (= (3.19) for ν = 1, s = b = 0) its source. So, per BP I, **the case ν = 1 of (3.19) is (1.13) of AKP, rewritten as (1.14)**, and its limit L → ∞ is the GIS identity. This is to be confirmed in the papers themselves.
+  - Question 2 (the part m₁ = 0) cannot be answered without the papers. For ν = 1, s = b = 0, m₁ = L − 2t, so the part m₁ = 0 is the single term t = L/2 of (1.14).
 
 ### L6 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Fable). Bringmann–Lovejoy–Rolen, Proposition 3.2 and the proof of Theorem 1.1 for F₂, F₄ (stage 5 of the all-k paper)
 
