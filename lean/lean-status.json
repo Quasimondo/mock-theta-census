@@ -812,7 +812,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/V90P64.lean",
-     "line": 439,
+     "line": 364,
      "scope": "Lemma P64: `R_μ(z) = −μ·Ψ(μ, μz)/(θ₁(μz)·(μ; Q)∞)`, with `R_μ = K(z; μ, −1)/J` and `K(z; μ, E) = z⁻¹Σ_n φ̂_E(μQ^{−n})/θ₁(μQ^{−n}z)` as defined in v89."
     }
    ]
@@ -830,7 +830,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/V90P65.lean",
-     "line": 367,
+     "line": 371,
      "scope": "**v90 Lemma P65** (the connection formula at `μ = r = Q^{1/2}`): `R_r(z) = ½J·[Hi(−ζ)/j_r(−ζQ^{−1/4}) + Hi(ζ)/j_r(ζQ^{−1/4})]`, `z = −ζ²`."
     }
    ]
@@ -1764,7 +1764,7 @@
      "part": "i",
      "status": "proved",
      "file": "lean/MockTheta/V117P98.lean",
-     "line": 344,
+     "line": 340,
      "scope": "Lemma P98 (i): for `|Tp| < 1` (here `v(T) ≤ 1`) and every `Y`, the series `F(T, Y) = Σ_{n≥0} (−T)ⁿpⁿ(p; q)_n·ω₀(Ypⁿ) = Σ_{s≥0} p^{s(s+1)/2}Y^s/(q; q)_s·f(−Tp^{s+1})` converges, `G′(ε) = −ε(1 − p)·F(ε, p)`, and `F` satisfies (A) and (B). A power series `Σ_n c_n(Y)Tⁿ` satisfying (B) has `c_n(Y) = (−1)ⁿpⁿ(p; q)_n·ω₀(pⁿY)`."
     },
     {
@@ -1772,7 +1772,7 @@
      "part": "ii",
      "status": "proved",
      "file": "lean/MockTheta/V117P98.lean",
-     "line": 367,
+     "line": 363,
      "scope": "Lemma P98 (ii): (C), (D), (E) and (F) for `F_m(T) = F(T, p^m)`; with `a_n = X_n·a₀ + Y_n·a_{−1}`, `F₁ = Ω₁·U + Ω₀·V`, `L·U = 1` and `L·V = (p² − p)T`."
     },
     {
@@ -1780,7 +1780,7 @@
      "part": "iii, identities and convergence of (H)",
      "status": "proved",
      "file": "lean/MockTheta/V117P98.lean",
-     "line": 736,
+     "line": 675,
      "scope": "Lemma P98 (iii): (G), (H) with `C_r(Y) = (p; q)∞·Σ_{s+2j+1=r} p^{s(s+1)/2+j}Y^s/((q; q)_s(q; q)_j)`, (I), the convergence of (H) away from `T = −p^{−r}`, and for `ℋ = (−Tp; p)∞·F`: (J), (K) and the Taylor coefficients `h_N(Y) = p^{N(N+1)/2}/(p; p)_N·Σ_{n=0}^{N} (p^{−N}; p)_n(p; q)_n pⁿ·ω₀(Ypⁿ)`."
     },
     {
@@ -1788,7 +1788,7 @@
      "part": "iv, identities and pole expansions",
      "status": "proved",
      "file": "lean/MockTheta/V117P98.lean",
-     "line": 1306,
+     "line": 1170,
      "scope": "Lemma P98 (iv): with `ω_e`, `ω_o` the even and odd parts of `ω₀` in `Y` and `F_e`, `F_o` the sums of (i) with `ω_e`, `ω_o`: `F = F_e + F_o`; `F_e = Σ_k χ_e(k)·C_{k+1}/(1 + Tp^{k+1})` and `F_o = Σ_k χ_o(k)·C_{k+1}/(1 + Tp^{k+1})` (so `F_e` has only the terms `1/(1 + Tp^r)` with `r` odd and `F_o` only those with `r` even); for `ℋ_e = (−pT; q)∞F_e`, `ℋ_o = (−qT; q)∞F_o`: `ℋ = (−qT; q)∞ℋ_e + (−pT; q)∞ℋ_o`, the system of two equations, the Taylor coefficients `e_N`, `o_N`, and `e_N(Y) − e_N(qY) = p^{N+1}Y·[o_N(pY) + o_{N−1}(pY)]`, `o_N(Y) − o_N(qY) = p^{N+1}Y·e_N(pY)`."
     },
     {
@@ -1796,7 +1796,7 @@
      "part": "formal identities",
      "status": "proved",
      "file": "lean/MockTheta/V117P98.lean",
-     "line": 1334,
+     "line": 1198,
      "scope": "Lemma P98: parts (i)–(iv) (see `lemmaP98_i` … `lemmaP98_iv`)."
     }
    ],
@@ -1822,7 +1822,7 @@
      "part": "i, the identity for every Y",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 553,
+     "line": 543,
      "scope": "Lemma P99 (i) of v118: `ω₀(Y)·ω₀(−pY) + ω₀(−Y)·ω₀(pY) = 2` for every `Y`."
     }
    ],
@@ -1851,7 +1851,7 @@
      "part": "i",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 566,
+     "line": 556,
      "scope": "Lemma P100 (i): `F(−T, −p) = Σ_n (−T)ⁿpⁿ(p; q)_n·ã_n` with `ã_n = (−1)ⁿω₀(−p^{n+1})`, a solution of the recurrence of the `a_n`; `F(T, p) = ω₀(p)·U + ω₀(1)·V`, `F(−T, −p) = ω₀(−p)·U − ω₀(−1)·V`, the determinant of this system is `−2`, and `U = ½·[ω₀(−1)F(T, p) + ω₀(1)F(−T, −p)]`, `V = ½·[ω₀(−p)F(T, p) − ω₀(p)F(−T, −p)]`."
     },
     {
@@ -1859,7 +1859,7 @@
      "part": "ii",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 589,
+     "line": 579,
      "scope": "Lemma P100 (ii): `X_n = (−1)ⁿ·Σ_{m=0}^{⌊n/2⌋} p^{(n−2m)(n−2m+1)/2}·[n−m, m]` for `n ≥ 0`, `Y_n = (−1)^{n−1}·Σ_{m=0}^{⌊(n−1)/2⌋} p^{(n−2m)(n−2m+1)/2−1}·[n−1−m, m]` for `n ≥ 1`, and the double sums for `U(T)` and `V(T)`."
     },
     {
@@ -1867,7 +1867,7 @@
      "part": "iii",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 612,
+     "line": 602,
      "scope": "Lemma P100 (iii): `X(z) = Σ X_n zⁿ`, `Y(z) = Σ Y_n zⁿ` satisfy `(1 − z²)X(z) + pz·X(pz) = 1` and `(1 − z²)Y(z) + pz·Y(pz) = z`, and `U(T)`, `V(T)` are the constant terms in `z` of `X(z)·f(−pT/z)`, `Y(z)·f(−pT/z)`."
     },
     {
@@ -1875,7 +1875,7 @@
      "part": "iv, coefficients, Newton polygon and characteristic equations",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 636,
+     "line": 626,
      "scope": "Lemma P100 (iv): `L = Σ_{k=0}^{4} a_k(T)σ^k` with `a₀ = 1 − p²T²`, `a₁ = −p²T`, `a₂ = p³(1 + p²)T²`, `a₃ = p³T`, `a₄ = −p⁶T²`; the orders of vanishing at `T = 0` are `0, 1, 2, 1, 2`; the lower Newton polygon has the edge of slope `1/3` from `k = 0` to `k = 3` and the edge of slope `1` from `k = 3` to `k = 4`; and the characteristic equations: the lowest terms of `a₀`, `a₃` with `σ³h/h = λ³p^{−1}T^{−1}` give `1 + p²λ³`, those of `a₃`, `a₄` with `σ^k h/h = μ^k p^{−k(k−1)/2}T^{−k}` give `μ³ − μ⁴`."
     },
     {
@@ -1883,7 +1883,7 @@
      "part": "formal content",
      "status": "proved",
      "file": "lean/MockTheta/V119P100.lean",
-     "line": 663,
+     "line": 653,
      "scope": "Lemma P100: parts (i)–(iv) (see `lemmaP100_i` … `lemmaP100_iv`)."
     }
    ],
