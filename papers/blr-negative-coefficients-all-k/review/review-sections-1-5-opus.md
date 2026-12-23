@@ -173,3 +173,49 @@ Theorem 2.7 itself from the rule (2.11) was already tested for k = 1, 2 in `chec
 **No gap.** Two minor points:
 - (15) Letters are reused across the two sections. The proof of Lemma 8.2 (ii) has S(z), a_l and t_l. Section 9 has S(i), a^±(N) and a_κ. Each use is local, so this is cosmetic.
 - (16) Section 2 says right after (2.11) that "these families are summable". The proof comes only in Section 8, after Corollary 8.3. A forward reference there would help.
+
+## Follow-up: Section 10 (23 Dec 2026, evening, Claude Opus 5.5)
+
+The edits for points 15 and 16 are read: the letters in the proof of Lemma 8.2 (ii) are now g, d_l and g_l, and a forward reference follows (2.11). Both are fine.
+
+**Section 10** (the rule of T_r, Lemma 10.1, Lemma 10.2, the proof of Theorem 2.8, Remark 10.3, the proof of Proposition 2.9). I read all of it and redid the following by hand:
+- the exponent t² in Lemma 10.1 (i);
+- the coefficient bookkeeping and the Gaussian-binomial identity in Lemma 10.1 (ii);
+- in Lemma 10.1 (iii): the functional equation of Ψ(x, y) from (ii), the factors at x = Q^{−i}, the telescoping T_n(y) − QyT_{n−1}(Qy) = t_n − t_{n+1}, T₀ + t₁ = 1/(1 − y), and the equation for Σγ̃_r y^{r−1};
+- Lemma 10.2 (i) from (10.3), and the recurrence of c_r in (ii) with c₀ = c₁ = 0;
+- the proof of Theorem 2.8:
+  - the factor q^{1−r} against Theorem 9.7;
+  - in the second part, that only i = r − ℓ contributes and that its value is γ̃_{r−ℓ}: b_β(ℓ − 1) − b_β(−ℓ − 1) = 2b_β(ℓ − 1), and the exponents add up to (ℓ − 1)/2;
+  - the case k = 1;
+- in Proposition 2.9:
+  - the quadratic form;
+  - e^{2πiB(λ, b)};
+  - the two cones and the signs of Q on them;
+  - no point on an edge, and Q ≠ 0;
+  - γ_M on a, a*, b, b*;
+  - a₁ ± a₂ not integral;
+  - λ ↦ λ*;
+  - the exponents and the cones in the rewriting of the two sums of [BLR, Prop. 3.2].
+
+**Not checked by me:** what the proof quotes from [BLR, §3.1] and the proof of [BLR, Thm 1.2]: the vectors c₁, c₂, the weights of Zwegers' two sums, and 2Φ̂ = Φ_{a,b} + Φ_{a*,b*}. The local research session read those pages (L6, L7), and I take its reading.
+
+My script `check_section_10_opus.py` takes nothing from `anc/verify_second.py`. It runs 14 tests, all pass, in about 30 s; log in `run_log_section10_opus.txt`. Ranges are given where the test does not cover everything:
+- Lemma 10.1:
+  - (i), with ω_r of Section 2 at q = 1/Q, exact for r ≤ 12;
+  - (ii), exact for r ≤ 11;
+  - (iii) for r ≤ 14;
+  - the examples ω̃₂, ω̃₃ and ω₂^∨ = (1 + Q)x.
+- (10.3) and Lemma 10.2 (i) on random Laurent polynomials, with the V_j of (2.11).
+- Lemma 10.2 (ii) for r ≤ 6, with f = H_κ (κ ≤ 4) and two other f. τ, 𝒰_r and Γ̃_r are built from the definitions of Section 7.
+- **Theorem 2.8 from the definition of the rule** (the sum over the tuples of Λ₂[ω_r^∨R_n]) **for k ≤ 3, all ℓ and r ≤ k + 1**, against the cone sums.
+- Remark 10.3:
+  - (a) for k ≤ 2;
+  - (c): r = k + 2 also holds for k ≤ 3 and all ℓ;
+  - (c) for k = 1: the left side minus the right side is Q at r = 4 and Q² + Q³ at r = 5, as stated.
+- Proposition 2.9:
+  - the two quoted sums of [BLR, Prop. 3.2] are N⁺_{(2k,β)} and N⁺_{(0,β)} for k ≤ 4;
+  - the vector and lattice arithmetic of the proof for k ≤ 4 and every pair (α, β).
+
+**No gap.** Two cosmetic points:
+- (17) In the proof of Lemma 10.1 (iii) the auxiliary series are called T(y) and T_n(y), in a section whose subject is the series T_r(k, ℓ). The names are taken over from the proof of Lemma 7.2 (ii), where they caused no clash. Another letter here would avoid the clash.
+- (18) In Section 10, M₂[f] (after M[f] of Section 7) and the level M = 4k + 3 in the proof of Proposition 2.9 sit a few paragraphs apart. This is the case of point 14 again.
