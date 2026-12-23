@@ -233,7 +233,7 @@ lemma ve_U_double {T : K⸨X⸩} (hT : Valued.v T ≤ 1) :
         ((pp : K⸨X⸩); pp ^ 2)_(x.1 + 2 * x.2) * ve_gb (x.1 + x.2) x.2) :=
     ve_summable_prod' 0 fun x ↦ by
       simpa using ve_v_dterm hT x.1 x.2 0
-  have h := ve_regroup' 2 two_pos hs.hasSum
+  have h := hasSum_regroup 2 two_pos hs.hasSum
   have e := h.unique ((ve_hasSum_U hT).congr_fun fun k ↦ ?_)
   · rw [← e]; exact hs.hasSum
   rw [ve_Ut, ve_X_Pa, ve_Pa_half, Finset.mul_sum, Finset.mul_sum]
@@ -259,7 +259,7 @@ lemma ve_V_double {T : K⸨X⸩} (hT : Valued.v T ≤ 1) :
     ve_summable_prod' 0 fun x ↦ by
       rw [Valuation.map_neg]
       simpa using ve_v_dterm hT x.1 x.2 1
-  have h := ve_regroup' 2 two_pos hs.hasSum
+  have h := hasSum_regroup 2 two_pos hs.hasSum
   have hV := ve_hasSum_V hT
   rw [← hasSum_nat_add_iff' 1] at hV
   have e0 : ve_seq (K := K) 1 0 1 = 0 := rfl
@@ -280,16 +280,6 @@ lemma ve_V_double {T : K⸨X⸩} (hT : Valued.v T ≤ 1) :
     (pp : K⸨X⸩) ^ ((k - 2 * j) * (k - 2 * j + 1) / 2 + 1 * (k - 2 * j)) * ve_gb (k - j) j) * h2
 
 /-! ### The Wronskian identity of Lemma P99 (i) -/
-
-lemma ve_eq_zero_of_v_le {x : K⸨X⸩} (h : ∀ n : ℕ, Valued.v x ≤ exp (-(n : ℤ))) : x = 0 := by
-  by_contra hx
-  have hz : exp (WithZero.log (Valued.v x)) = Valued.v x :=
-    exp_log ((Valuation.ne_zero_iff _).mpr hx)
-  generalize WithZero.log (Valued.v x) = z at hz
-  have h1 := h (1 - z).toNat
-  rw [← hz, exp_le_exp] at h1
-  have := Int.self_le_toNat (1 - z)
-  omega
 
 lemma ve_v_ω_sub {Z : K⸨X⸩} {n : ℕ} (hZ : Valued.v Z ≤ exp (-(n : ℤ))) :
     Valued.v (ve_ω Z - 1) ≤ exp (-(n : ℤ)) := by
@@ -329,7 +319,7 @@ lemma ve_wronskian (Y : K⸨X⸩) : ve_ω Y * ve_ω (-(pp * Y)) + ve_ω (-Y) * v
     induction k with
     | zero => simp
     | succ k ih => rw [ih, ve_W_shift, pow_succ, mul_assoc]
-  refine ve_eq_zero_of_v_le fun n ↦ ?_
+  refine eq_zero_of_valuation_le_exp_neg fun n ↦ ?_
   rw [hsh (n + m)]
   set Z := Y * (pp : K⸨X⸩) ^ (n + m)
   have hZ : Valued.v Z ≤ exp (-(n : ℤ)) := by

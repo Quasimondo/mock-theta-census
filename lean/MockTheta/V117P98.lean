@@ -2,6 +2,7 @@ module
 
 public import MockTheta.V116P97
 public import QSeries.Identities.QPochhammerSplit
+public import QSeries.Identities.SeriesInT
 import Mathlib.Tactic
 
 /-!
@@ -126,13 +127,8 @@ lemma ve_B {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
     ring
 
 lemma ve_summable_prod' {f : ℕ × ℕ → K⸨X⸩} (c : ℕ)
-    (h : ∀ x, Valued.v (f x) ≤ exp (-((x.1 + x.2 : ℕ) : ℤ) + c)) : Summable f := by
-  have hp := pp_ne_zero (K := K)
-  have hs := ve_summable_prod (f := fun x ↦ (pp : K⸨X⸩) ^ c * f x) fun x ↦ by
-    rw [map_mul, v_pp_pow]
-    calc _ ≤ exp (-(c : ℤ)) * exp (-((x.1 + x.2 : ℕ) : ℤ) + c) := by gcongr; exact h x
-      _ = _ := by rw [← exp_add]; ring_nf
-  exact (hs.mul_left ((pp : K⸨X⸩) ^ c)⁻¹).congr fun x ↦ by field_simp
+    (h : ∀ x, Valued.v (f x) ≤ exp (-((x.1 + x.2 : ℕ) : ℤ) + c)) : Summable f :=
+  summable_prod_of_valuation_le c h
 
 /-- (i), the second form: `F(T, Y) = Σ_s p^{s(s+1)/2}Y^s/(q; q)_s·f(−Tp^{s+1})`. -/
 lemma ve_F_second {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
@@ -444,42 +440,9 @@ noncomputable def ve_Cr (Y : K⸨X⸩) (k : ℕ) : K⸨X⸩ :=
     Y ^ (k - 2 * j) / (((pp : K⸨X⸩) ^ 2; pp ^ 2)_(k - 2 * j) * ((pp : K⸨X⸩) ^ 2; pp ^ 2)_j)
 
 /-- Regrouping a family on `ℕ × ℕ` along `k = s + c·j`. -/
-lemma ve_regroup' (c : ℕ) (hc : 0 < c) {f : ℕ × ℕ → K⸨X⸩} {a : K⸨X⸩} (hf : HasSum f a) :
-    HasSum (fun k : ℕ ↦ ∑ j ∈ Finset.range (k / c + 1), f (k - c * j, j)) a := by
-  set F' : ℕ × ℕ → K⸨X⸩ := fun y ↦ if c * y.2 ≤ y.1 then f (y.1 - c * y.2, y.2) else 0
-    with hF'
-  set ψ : ℕ × ℕ → ℕ × ℕ := fun x ↦ (x.1 + c * x.2, x.2) with hψ
-  have hinj : Function.Injective ψ := fun x y h ↦ by
-    simp only [hψ, Prod.mk.injEq] at h
-    exact Prod.ext (by rw [h.2] at h; omega) h.2
-  have hzero : ∀ y ∉ Set.range ψ, F' y = 0 := fun y hy ↦ by
-    simp only [hF']
-    split_ifs with h
-    · exact absurd ⟨(y.1 - c * y.2, y.2), by simp only [hψ]; ext <;> simp; omega⟩ hy
-    · rfl
-  have hc' : F' ∘ ψ = f := funext fun x ↦ by
-    simp only [Function.comp_apply, hF', hψ, show c * x.2 ≤ x.1 + c * x.2 by omega, ↓reduceIte,
-      Nat.add_sub_cancel]
-  have h1 : HasSum F' a := (hinj.hasSum_iff hzero).mp (hc' ▸ hf)
-  refine h1.prod_fiberwise fun k ↦ ?_
-  have hk : ∀ j, c * j ≤ k ↔ j < k / c + 1 := fun j ↦ by
-    rw [Nat.lt_succ_iff, Nat.le_div_iff_mul_le hc, mul_comm]
-  convert hasSum_sum_of_ne_finset_zero (s := Finset.range (k / c + 1)) (f := fun j ↦ F' (k, j))
-    fun j hj ↦ ?_ using 1
-  · refine Finset.sum_congr rfl fun j hj ↦ ?_
-    simp only [Finset.mem_range, ← hk] at hj
-    rw [hF']
-    dsimp only
-    simp only [hj, ↓reduceIte]
-  · simp only [Finset.mem_range, ← hk] at hj
-    rw [hF']
-    dsimp only
-    simp only [hj, ↓reduceIte]
-  · infer_instance
-
 lemma ve_regroup {f : ℕ × ℕ → K⸨X⸩} {a : K⸨X⸩} (hf : HasSum f a) :
     HasSum (fun k : ℕ ↦ ∑ j ∈ Finset.range (k / 2 + 1), f (k - 2 * j, j)) a :=
-  ve_regroup' 2 two_pos hf
+  hasSum_regroup 2 two_pos hf
 
 /-- (H): `F(T, Y) = Σ_{r≥1} C_r(Y)/(1 + Tp^r)`. -/
 lemma ve_H {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
@@ -651,34 +614,10 @@ lemma ve_hasSum_E (T : K⸨X⸩) : HasSum (fun k ↦ ve_eE k * T ^ k) ((-T * pp;
   rw [ve_eE, ve_tri_ch, pow_add, neg_mul, neg_neg, mul_pow]
   ring
 
-/-- `(Q^{−N}; Q)_b·(Q; Q)_{N−b}·Q^{N(N+1)/2} = (−1)^b Q^{(N−b)(N−b+1)/2}(Q; Q)_N`, with
-`N = M + b`, for any `Q ≠ 0`. -/
-lemma ve_qneg_gen {Q : K⸨X⸩} (hQ : Q ≠ 0) (b : ℕ) : ∀ M : ℕ, ((Q ^ (-((M + b : ℕ) : ℤ))); Q)_b *
-    (Q; Q)_M * Q ^ ((M + b) * (M + b + 1) / 2) =
-      (-1) ^ b * Q ^ (M * (M + 1) / 2) * (Q; Q)_(M + b) := by
-  induction b with
-  | zero => intro M; simp only [pow_zero, one_mul, add_zero, qPochhammer_zero]; ring
-  | succ b ih =>
-    intro M
-    have h := ih (M + 1)
-    rw [show M + 1 + b = M + (b + 1) by ring, ve_tri_succ M, qPochhammer_succ' (n := M)] at h
-    rw [qPochhammer_succ', show M + (b + 1) = M + b + 1 by ring] at *
-    have e : (Q ^ (-((M + b + 1 : ℕ) : ℤ))) * Q ^ b = (Q ^ (M + 1))⁻¹ := by
-      rw [← zpow_natCast Q b, ← zpow_add₀ hQ, ← zpow_natCast, ← zpow_neg]; congr 1; push_cast; ring
-    rw [e]
-    have hM : Q ^ (M + 1) ≠ 0 := pow_ne_zero _ hQ
-    have e2 : (1 - (Q ^ (M + 1))⁻¹) = -(Q ^ (M + 1))⁻¹ * (1 - Q * Q ^ M) := by field_simp; ring
-    rw [e2]
-    have e3 : Q ^ (M * (M + 1) / 2 + (M + 1)) = Q ^ (M * (M + 1) / 2) * Q ^ (M + 1) :=
-      pow_add _ _ _
-    rw [e3] at h
-    field_simp
-    linear_combination (-1 : K⸨X⸩) * h
-
 lemma ve_qneg (b M : ℕ) : (((pp : K⸨X⸩) ^ (-((M + b : ℕ) : ℤ))); (pp : K⸨X⸩))_b *
     ((pp : K⸨X⸩); pp)_M * (pp : K⸨X⸩) ^ ((M + b) * (M + b + 1) / 2) =
       (-1) ^ b * (pp : K⸨X⸩) ^ (M * (M + 1) / 2) * ((pp : K⸨X⸩); pp)_(M + b) :=
-  ve_qneg_gen pp_ne_zero b M
+  qPochhammer_zpow_neg_mul pp_ne_zero b M
 
 /-- The Taylor coefficients of `ℋ`:
 `h_N(Y) = p^{N(N+1)/2}/(p; p)_N·Σ_{n=0}^{N} (p^{−N}; p)_n(p; q)_n pⁿ·ω₀(Ypⁿ)`. -/
@@ -703,7 +642,7 @@ lemma ve_HH_taylor {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
             · exact ve_v_eE x.1
             · exact ve_v_Ft hT hm x.2
         _ = _ := by rw [one_pow, mul_one, ← exp_add]; push_cast; ring_nf
-  have h := ve_regroup' 1 one_pos ((ve_hasSum_E T).mul (ve_hasSum_F hT Y) hs)
+  have h := hasSum_regroup 1 one_pos ((ve_hasSum_E T).mul (ve_hasSum_F hT Y) hs)
   refine h.congr_fun fun N ↦ ?_
   simp only [Nat.div_one, one_mul]
   rw [ve_hN, Finset.mul_sum, Finset.sum_mul]
@@ -1031,22 +970,6 @@ lemma ve_Ho_rec {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
 
 /-! ### (iv): Taylor coefficients of `ℋ_e`, `ℋ_o` -/
 
-lemma ve_cauchy {a u : ℕ → K⸨X⸩} {T A B : K⸨X⸩} (hT : Valued.v T ≤ 1)
-    (ha : ∀ k, Valued.v (a k) ≤ exp (-(k : ℤ))) {c : ℕ}
-    (hu : ∀ n, Valued.v (u n) ≤ exp (-(n : ℤ) + (c : ℤ)))
-    (hA : HasSum (fun k ↦ a k * T ^ k) A) (hB : HasSum u B) :
-    HasSum (fun N ↦ ∑ b ∈ Finset.range (N + 1), a (N - b) * T ^ (N - b) * u b) (A * B) := by
-  have hs : Summable fun x : ℕ × ℕ ↦ a x.1 * T ^ x.1 * u x.2 :=
-    ve_summable_prod' c fun x ↦ by
-      rw [map_mul, map_mul, map_pow]
-      calc _ ≤ exp (-(x.1 : ℤ)) * 1 ^ x.1 * exp (-(x.2 : ℤ) + (c : ℤ)) := by
-            gcongr
-            · exact ha x.1
-            · exact hu x.2
-        _ = _ := by rw [one_pow, mul_one, ← exp_add]; push_cast; ring_nf
-  have h := ve_regroup' 1 one_pos (hA.mul hB hs)
-  simpa only [Nat.div_one, one_mul] using h
-
 /-- Euler at the nome `q = p²`: `(−Tp^c; q)∞ = Σ_k p^{ck}q^{k(k−1)/2}T^k/(q; q)_k`. -/
 lemma ve_hasSum_Eq (c : ℕ) (T : K⸨X⸩) : HasSum (fun k ↦ (pp : K⸨X⸩) ^ (c * k) *
     ((pp : K⸨X⸩) ^ 2) ^ (k.choose 2) / ((pp : K⸨X⸩) ^ 2; pp ^ 2)_k * T ^ k)
@@ -1103,7 +1026,7 @@ lemma ve_He_taylor {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
   obtain ⟨m, hm⟩ := V113.ve_exists_bound Y
   have hA := ve_hasSum_Eq 1 T
   simp only [pow_one] at hA
-  have h := ve_cauchy hT (fun k ↦ (ve_v_Eq 1 k).trans (exp_le_exp.mpr (by
+  have h := hasSum_cauchy_mul_pow hT (fun k ↦ (ve_v_Eq 1 k).trans (exp_le_exp.mpr (by
     have := (ve_choose_le k).1; omega))) (ve_v_Fw hT hm (fun _ h ↦ ve_v_ωe' h)) hA
     (ve_hasSum_Fe hT Y)
   refine h.congr_fun fun N ↦ ?_
@@ -1111,7 +1034,7 @@ lemma ve_He_taylor {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
   refine Finset.sum_congr rfl fun b hb ↦ ?_
   simp only [Finset.mem_range] at hb
   obtain ⟨M, hM⟩ : ∃ M, N = M + b := ⟨N - b, by omega⟩
-  have hq := ve_qneg_gen (pow_ne_zero 2 (pp_ne_zero (K := K))) b M
+  have hq := qPochhammer_zpow_neg_mul (pow_ne_zero 2 (pp_ne_zero (K := K))) b M
   rw [← hM, show M = N - b by omega] at hq
   have h1 := ve_c2_ne (K := K) (N - b)
   have h2 := ve_c2_ne (K := K) N
@@ -1146,7 +1069,7 @@ lemma ve_He_taylor {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
 lemma ve_Ho_taylor {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
     HasSum (fun N ↦ ve_oN Y N * T ^ N) (ve_Ho T Y) := by
   obtain ⟨m, hm⟩ := V113.ve_exists_bound Y
-  have h := ve_cauchy hT (fun k ↦ (ve_v_Eq 2 k).trans (exp_le_exp.mpr (by
+  have h := hasSum_cauchy_mul_pow hT (fun k ↦ (ve_v_Eq 2 k).trans (exp_le_exp.mpr (by
     have := (ve_choose_le k).2; omega))) (ve_v_Fw hT hm (fun _ h ↦ ve_v_ωo' h))
     (ve_hasSum_Eq 2 T) (ve_hasSum_Fo hT Y)
   refine h.congr_fun fun N ↦ ?_
@@ -1154,7 +1077,7 @@ lemma ve_Ho_taylor {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
   refine Finset.sum_congr rfl fun b hb ↦ ?_
   simp only [Finset.mem_range] at hb
   obtain ⟨M, hM⟩ : ∃ M, N = M + b := ⟨N - b, by omega⟩
-  have hq := ve_qneg_gen (pow_ne_zero 2 (pp_ne_zero (K := K))) b M
+  have hq := qPochhammer_zpow_neg_mul (pow_ne_zero 2 (pp_ne_zero (K := K))) b M
   rw [← hM, show M = N - b by omega] at hq
   have h1 := ve_c2_ne (K := K) (N - b)
   have h2 := ve_c2_ne (K := K) N
@@ -1185,65 +1108,6 @@ lemma ve_Ho_taylor {T : K⸨X⸩} (hT : Valued.v T ≤ 1) (Y : K⸨X⸩) :
     (pp : K⸨X⸩) ^ b * ((pp : K⸨X⸩); pp ^ 2)_b * w * T ^ b * T ^ (N - b) * sg *
       ((pp : K⸨X⸩) ^ 2; pp ^ 2)_N * hexp
 
-/-- Taylor coefficients in `T` are unique: if `Σ a_N T^N` and `Σ b_N T^N` have the same sum at
-every `T` with `v(T) ≤ 1`, then `a = b`. -/
-lemma ve_coeff_eq {a b : ℕ → K⸨X⸩} {F : K⸨X⸩ → K⸨X⸩}
-    (ha : ∀ T : K⸨X⸩, Valued.v T ≤ 1 → HasSum (fun N ↦ a N * T ^ N) (F T))
-    (hb : ∀ T : K⸨X⸩, Valued.v T ≤ 1 → HasSum (fun N ↦ b N * T ^ N) (F T)) : a = b := by
-  set g := fun N ↦ a N - b N with hg
-  have h : ∀ T : K⸨X⸩, Valued.v T ≤ 1 → HasSum (fun N ↦ g N * T ^ N) 0 := fun T hT ↦ by
-    have := (ha T hT).sub (hb T hT)
-    rw [sub_self] at this
-    exact this.congr_fun fun N ↦ by simp only [hg]; ring
-  -- a uniform bound `v(g_N) ≤ e^M`
-  have ht : Tendsto g atTop (nhds 0) := by
-    have := (h 1 (by simp)).summable.tendsto_atTop_zero
-    simpa using this
-  obtain ⟨L, hL⟩ := eventually_atTop.mp
-    (ht ((Valued.isOpen_integer K⸨X⸩).mem_nhds (by simp)))
-  choose m hm using fun N ↦ V113.ve_exists_bound (g N)
-  set M := ∑ N ∈ Finset.range L, m N with hM
-  have hbd : ∀ N, Valued.v (g N) ≤ exp (M : ℤ) := fun N ↦ by
-    by_cases hN : N < L
-    · refine (hm N).trans (exp_le_exp.mpr ?_)
-      exact_mod_cast Finset.single_le_sum (fun _ _ ↦ Nat.zero_le _) (Finset.mem_range.mpr hN)
-    · have h1 : Valued.v (g N) ≤ 1 := (Valuation.mem_integer_iff _ _).mp (hL N (by omega))
-      refine h1.trans ?_
-      rw [← exp_zero, exp_le_exp]; positivity
-  -- the first nonzero coefficient
-  classical
-  by_contra hne
-  have hex : ∃ N, g N ≠ 0 := by
-    by_contra h0
-    push Not at h0
-    exact hne (funext fun N ↦ sub_eq_zero.mp (h0 N))
-  set N0 := Nat.find hex
-  have hN0 : g N0 ≠ 0 := Nat.find_spec hex
-  have hlt : ∀ N < N0, g N = 0 := fun N hN ↦ by
-    exact not_not.mp (Nat.find_min hex hN)
-  set z := WithZero.log (Valued.v (g N0))
-  have hz : Valued.v (g N0) = exp z := (exp_log ((Valuation.ne_zero_iff _).mpr hN0)).symm
-  set k := (M - z + 1).toNat
-  have hk : (M : ℤ) - z + 1 ≤ k := Int.self_le_toNat _
-  have hT : Valued.v ((pp : K⸨X⸩) ^ k) ≤ 1 := by
-    rw [v_pp_pow, ← exp_zero, exp_le_exp]; omega
-  have h2 := h _ hT
-  rw [← hasSum_nat_add_iff' N0] at h2
-  have hs0 : ∑ i ∈ Finset.range N0, g i * ((pp : K⸨X⸩) ^ k) ^ i = 0 :=
-    Finset.sum_eq_zero fun i hi ↦ by rw [hlt i (Finset.mem_range.mp hi), zero_mul]
-  rw [hs0, sub_zero, ← hasSum_nat_add_iff' 1] at h2
-  simp only [Finset.range_one, Finset.sum_singleton, zero_add] at h2
-  have h3 := LaurentSeries.valuation_le_of_hasSum h2.neg (M - k * (N0 + 1)) fun N ↦ by
-    rw [Valuation.map_neg, map_mul, ← pow_mul, v_pp_pow]
-    calc _ ≤ exp (M : ℤ) * exp (-((k * (N + 1 + N0) : ℕ) : ℤ)) := by gcongr; exact hbd _
-      _ ≤ _ := by
-        rw [← exp_add, exp_le_exp]; push_cast
-        nlinarith [(Nat.cast_nonneg k : (0 : ℤ) ≤ k), (Nat.cast_nonneg N : (0 : ℤ) ≤ N)]
-  rw [zero_sub, neg_neg, map_mul, ← pow_mul, v_pp_pow, hz, ← exp_add,
-    exp_le_exp] at h3
-  push_cast at h3
-  nlinarith [(Nat.cast_nonneg k : (0 : ℤ) ≤ k)]
-
 /-- `o_{N−1}`, with `o_{−1} = 0`. -/
 noncomputable def ve_oprev (Y : K⸨X⸩) : ℕ → K⸨X⸩
   | 0 => 0
@@ -1255,7 +1119,7 @@ lemma ve_vpT1 {T : K⸨X⸩} (hT : Valued.v T ≤ 1) : Valued.v (pp * T) ≤ 1 :
 /-- `o_N(Y) − o_N(qY) = p^{N+1}Y·e_N(pY)`. -/
 lemma ve_oN_rel (Y : K⸨X⸩) (N : ℕ) :
     ve_oN Y N - ve_oN (pp ^ 2 * Y) N = pp ^ (N + 1) * Y * ve_eN (pp * Y) N := by
-  have := congrFun (ve_coeff_eq (F := fun T ↦ ve_Ho T Y - ve_Ho T (pp ^ 2 * Y))
+  have := congrFun (eq_of_hasSum_mul_pow (F := fun T ↦ ve_Ho T Y - ve_Ho T (pp ^ 2 * Y))
     (a := fun N ↦ ve_oN Y N - ve_oN (pp ^ 2 * Y) N)
     (b := fun N ↦ pp ^ (N + 1) * Y * ve_eN (pp * Y) N)
     (fun T hT ↦ ((ve_Ho_taylor hT Y).sub (ve_Ho_taylor hT (pp ^ 2 * Y))).congr_fun
@@ -1270,7 +1134,7 @@ lemma ve_oN_rel (Y : K⸨X⸩) (N : ℕ) :
 lemma ve_eN_rel (Y : K⸨X⸩) (N : ℕ) :
     ve_eN Y N - ve_eN (pp ^ 2 * Y) N =
       pp ^ (N + 1) * Y * (ve_oN (pp * Y) N + ve_oprev (pp * Y) N) := by
-  have := congrFun (ve_coeff_eq (F := fun T ↦ ve_He T Y - ve_He T (pp ^ 2 * Y))
+  have := congrFun (eq_of_hasSum_mul_pow (F := fun T ↦ ve_He T Y - ve_He T (pp ^ 2 * Y))
     (a := fun N ↦ ve_eN Y N - ve_eN (pp ^ 2 * Y) N)
     (b := fun N ↦ pp ^ (N + 1) * Y * (ve_oN (pp * Y) N + ve_oprev (pp * Y) N))
     (fun T hT ↦ ((ve_He_taylor hT Y).sub (ve_He_taylor hT (pp ^ 2 * Y))).congr_fun

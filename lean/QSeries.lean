@@ -27,6 +27,8 @@ public import QSeries.Identities.QPochhammerSplit
 public import QSeries.Identities.Theta
 public import QSeries.Identities.Expand
 public import QSeries.Identities.FalseTheta
+public import QSeries.Identities.SeriesInT
+public import QSeries.Identities.JacobiTheta
 
 /-!
 # QSeries

@@ -81,6 +81,15 @@ RogersRamanujan, never `MockTheta`.
   `Σ (−1)^m q^{m(m+1)/2}/(−q; q)_m = Σ q^{n(3n+1)/2}(1 − q^{2n+1})` (`falseTheta`), through the
   functional equation `E(w) = 2 − (1 + wq)E(wq)` of both sides; the ultrametric bound
   `valuation_le_of_hasSum_exp` for a convergent series.
+- `SeriesInT.lean`: series in an extra variable `T` over `K⸨X⸩`: uniqueness of coefficients
+  (`eq_of_hasSum_mul_pow`), the Cauchy product (`hasSum_cauchy_mul_pow`), regrouping
+  (`hasSum_regroup`), summability of products (`summable_prod_of_valuation_le`), valuation bounds
+  (`exists_valuation_le_exp`, `eq_zero_of_valuation_le_exp_neg`), and the identity
+  `(Q^{−N};Q)_b(Q;Q)_{N−b}Q^{N(N+1)/2} = (−1)^b Q^{(N−b)(N−b+1)/2}(Q;Q)_N`
+  (`qPochhammer_zpow_neg_mul`).
+- `JacobiTheta.lean`: the bilateral theta function `j(t; q)` (`jacobiJ`) and
+  `θ(x; q) = j(−x; q)` (`jacobiThetaOne`) with quasi-periodicity, and the Jacobi triple product
+  for any topologically nilpotent `q ≠ 0` and `t ≠ 0` (`hasSum_jacobiJ`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
