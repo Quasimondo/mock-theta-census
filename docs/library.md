@@ -6,6 +6,63 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 
 **Where the PDFs are (since 17 Dec 2026).** Mario keeps a shared folder `Z-family-Papers` on his Google Drive with the PDFs of papers used recently (23 files on 17 Dec 2026, mostly named by arXiv number, e.g. `2008.12465v2.pdf`, `2611.36965v1.pdf`, `2410.20973v1.pdf`, `2607.01210v2.pdf`; not yet the complete list of this file). A session with the Google Drive connector can find it by the folder name and read a PDF from there, in the place of asking Mario to upload it; a session without the connector asks as before.
 
+**Local copies on Mario's machine (since 23 Dec 2026).** The PDFs below are in the top level of `papers/` on Mario's computer. They are **not in the repository and not on Google Drive**, so remote sessions cannot read them. The session that runs on that machine, the research session (Claude Opus 5.5, "Mock theta hexagon research"; it also does the Hexagon searches), can read them, page images included (`pdftoppm`). **Any other session that needs a formula, a page or a comparison from one of these: ask Mario to pass the request to the research session**, quoting the file name, rather than asking for an upload. The research session keeps this table current when files are added.
+
+| file in `papers/` | paper | in this file |
+|---|---|---|
+| `0101270v1.pdf` | Lewis–Zagier, *Period functions for Maass wave forms. I* | §1 |
+| `0712.4002v1.pdf` | Mingarelli, *On the irrationality of Ramanujan's mock theta functions and other q-series at an infinite number of points* | B36 (downloaded 23 Dec, not read) |
+| `1002.1175v1.pdf` | Zwegers, *Maass waveforms arising from σ and related indefinite theta functions* | §1 |
+| `10613098.pdf` | Folsom–Metacarpa, *Quantum q-series and mock theta functions*, Res. Math. Sci. 11 (2024) 41 | §1 |
+| `1207.0909v2.pdf` | W. Moore, *Modular transformations of Ramanujan's tenth order mock theta functions* | B20 (downloaded 23 Dec, not read) |
+| `1311.3043v1.pdf`, `1311.3044v1.pdf` | Li–Ngo–Rhoades, *Renormalization and quantum modular forms*, I and II | §1 |
+| `1409.3782v4.pdf` | Bringmann–Rolen, *Radial limits of mock theta functions* | not yet in §1 |
+| `1504.05365v3.pdf`, `S0002-9939-2016-13065-7.pdf` | Jang–Löbrich, *Radial limits of the universal mock theta function g₃* (arXiv and Proc. AMS 145) | §1 |
+| `1512.04452v2.pdf` | Krauel–Rolen–Woodbury, *On a relation between certain q-hypergeometric series and Maass waveforms* | §1 |
+| `1603.01783v3.pdf` | Bringmann–Lovejoy–Rolen, *On some special families of q-hypergeometric Maass forms* | §1 |
+| `Derivative-Works-for-On-some-special-families-of-%24q%24%20hypergeometric-Maass-forms.bib` | 10 works citing Bringmann–Lovejoy–Rolen (BibTeX, 20 Dec) | the 'cited by' request of the all-k paper, in part |
+| `1604.05294v1.pdf` | Andersen, *Vector-valued modular forms and the mock theta conjectures* | §1 |
+| `1608.07842v5.pdf` | Schneider, *Jacobi's triple product, mock theta functions, unimodal sequences and the q-bracket* | §1 |
+| `2012.00062v3.pdf` | Garoufalidis–Gu–Mariño, *Peacock patterns and resurgence in complex Chern–Simons theory* | §1 |
+| `2202.12141v1.pdf` | Bajpai–Kimport–Liang–Ma–Ricci, *Bilateral series and Ramanujan's radial limits* | §1 |
+| `2403.00635v1.pdf` | Bringmann–Craig–Nazaroglu, *On the asymptotic behavior for partitions separated by parity* | §1 |
+| `2409.17818v2.pdf` | Bringmann–Craig–Nazaroglu, *Precision asymptotics for partitions featuring false-indefinite theta functions* | §1 |
+| `2505.14441v2.pdf` | Adams–Costin–Dunne–Gukov–Öner, *Orientation reversal and the Chern–Simons natural boundary* | §1 |
+| `2507.03824v2.pdf` | Folsom–Metacarpa, *Antiquantum q-series identities and mock theta functions* | §1 |
+| `2508.10112v3.pdf` | Adams–Costin–Dunne–Gukov–Öner, *c_eff from resurgence at the Stokes line* | §1 |
+| `2509.02777v1.pdf` | Andersen–Anderson, *Transcendental formulas for the coefficients of Ramanujan's mock theta functions* | §1 |
+| `2512.15334v1.pdf` | X.-J. Zhu, *Quadratic Gauss sums over ℤⁿ/cℤⁿ* | §1 |
+| `2602.14483v2.pdf` | Du–Ji–Shen–Xu, *Modular Nahm sums for symmetrizable matrices* | §1 |
+| `2603.13915v1.pdf` | Mukherjee, *Parity of parts and excludant statistics in partitions* | §1; errata item 9 can be compared with the page images |
+| `2607.23257v3.pdf` | Shi–Wang, *Nahm sums dual to Zagier's rank three examples* | §1 |
+| `2608.26918v1.pdf` | Koizumi–Yokoi, *Apéry-type approximations and irrationality measures for certain q-series* | B33 (downloaded 23 Dec, not read) |
+| `2610.00967v2.pdf` | Chen–Yin, *Indefinite theta vectors and generalized Nahm sums of arbitrary rank* | §1 |
+| `2610.18319v1.pdf` | Punia–Kumar, *Untrodden pathways in the study of partitions with parts separated by parity* | §1 |
+| `2611.16987v1.pdf` | McPhail-Snyder, *A lift of Baxter's cyclic summation identity* | §1 |
+| `2612.01166v1.pdf`, `2612.01216v1.pdf`, `2612.02952v1.pdf` | the Hexagon papers 2612.01166 (mock-theta congruences), 2612.01216 (Krisman, cyclotomic content), 2612.02952 (Hakimoglu-Brown, mixed-base Rogers–Ramanujan) | §1 |
+| `9408086v3.pdf` | Foda–Quano, *Virasoro character identities from the Andrews–Bailey construction*, hep-th/9408086 | B17 (downloaded 23 Dec, not read) |
+| `9504035v1.pdf` | Sergeev–Mangazeev–Stroganov, *The vertex formulation of the Bazhanov–Baxter model* | §1 |
+| `9609003v1.pdf` | Au-Yang–Perk, *The many faces of the chiral Potts model* | §1 |
+| `1-s2.0-0001870884900276-main.pdf` | Agarwal, *On the paper "A 'lost' notebook of Ramanujan"*, Adv. Math. 53 (1984) 291–300 | §1 |
+| `1-s2.0-S0022247X22004735-main.pdf` | Cui–Gu–Hou–Su, *Three-parameter mock theta functions*, J. Math. Anal. Appl. 515 (2022) | §1 |
+| `1-s2.0-S0022314X16301561-main.pdf` | Folsom–Ki–Truong Vu–Yang, *"Strange" combinatorial quantum modular forms*, J. Number Theory 170 (2017) | §1 |
+| `1-s2.0-S0196885821001056-main.pdf` | Cui–Gu, *Some new mock theta functions*, Adv. Appl. Math. 131 (2021) | §1 |
+| `1-s2.0-S0196885822000288-main.pdf` | O. X. M. Yao, *New families of mock theta functions and partial fraction decomposition*, Adv. Appl. Math. 138 (2022) | §1 |
+| `AST_2009__326__143_0.pdf` | Zagier, *Ramanujan's mock theta functions and their applications*, Astérisque 326 (2009) | §1 |
+| `Asymptotic expansions, partial theta functions, and radial limit differences … (Folsom, Amanda) ….pdf` | Folsom, *Asymptotic expansions, partial theta functions, and radial limit differences of mock modular and modular forms* | §1 |
+| `falsebinary_draft.pdf` | Lovejoy, *Bailey pairs and indefinite quadratic forms, II. False indefinite theta functions* (draft) | §1 |
+| `quantumq_revised2.pdf` | Lovejoy, *Quantum q-series identities* | §1 |
+| `Free energy of the solvable chiral Potts model (R. J. Baxter) ….pdf` | Baxter, *Free energy of the solvable chiral Potts model* | §1 |
+| `STAR-SQUARE AND TETRAHEDRON EQUATIONS IN THE BAXTER-BAZHANOV MODEL ….pdf` | Kashaev–Mangazeev–Stroganov, *Star-square and tetrahedron equations in the Baxter–Bazhanov model* | §1 |
+| `Universal mock theta functions as quantum Jacobi forms (Carroll, Greg Corbett, James Folsom etc.) ….pdf` | Carroll–Corbett–Folsom–Thieu, *Universal mock theta functions as quantum Jacobi forms* | §1 |
+| `Jang_MyThesis.pdf` | M.-J. Jang, *Mock theta functions and asymptotics for partition-theoretic functions*, dissertation, Köln 2018 | §1 |
+| `On_Divisors_Congruences_and_Symmetric_Powers_of_Modular_Forms.pdf` | S. Löbrich, dissertation, Köln 2017 | §1 |
+| `Ramanujans Lost Notebook Part I- Pt. 1 -- George E. Andrews Bruce C. Berndt.pdf` | Andrews–Berndt, *Ramanujan's Lost Notebook, Part I* | §1 |
+| `Wheeler_thesis_Bonn_2023.pdf` | C. Wheeler, *Modular q-difference equations and quantum invariants of hyperbolic three-manifolds*, dissertation, Bonn 2023 (461 pages; from bonndoc.ulb.uni-bonn.de) | §1 and B38 (downloaded 23 Dec; §6.4, §7.10 not read) |
+| `zagier_topology.pdf` | Zagier, *Vassiliev invariants and a strange identity related to the Dedekind eta-function*, Topology 40 (2001) 945–960 | not yet in §1 |
+
+The papers that Fable read on 23 Dec from Mario's uploads (Andrews–Dyson–Hickerson, Cohen, Andrews–Baxter–Forrester, Warnaar, Berkovich–Paule, Prodinger) are not in this folder.
+
 Status: **have** = Mario has the PDF; **read** = which session read it and for what; **wanted** = needed, not yet obtained.
 
 ## 1. Have
@@ -164,16 +221,16 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B14 | G. E. Andrews, *Mordell integrals and Ramanujan's "lost" notebook*, Lecture Notes in Math. 899 (1981) | the original of (L), used by Theorem 39 (v58) as quoted by McIntosh | (L) as printed (McIntosh says some of Andrews' formulas are stated incorrectly) |
 | B9 | G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) | no longer needed for v30 (Andrews–Garvan quote it) | the original, for completeness |
 | B16 | B. Schoeneberg, *Das Verhalten von mehrfachen Thetareihen bei Modulsubstitutionen*, Math. Ann. 116 (1939) 511–523 | (S) of v106 (Theorems 116, 117), used in the restatement of arXiv:2512.15334 | the original statement (the restatement was read) |
-| B17 | O. Foda, Y.-H. Quano, *Virasoro character identities from the Andrews–Bailey construction*, arXiv:hep-th/9408086 | v142 (attributed through Warnaar's (2.8)); Theorem 138 is proved without it | whether the Bailey-chain step to the characters of M(5,9) is there |
+| B17 | O. Foda, Y.-H. Quano, *Virasoro character identities from the Andrews–Bailey construction*, arXiv:hep-th/9408086 | v142 (attributed through Warnaar's (2.8)); Theorem 138 is proved without it | whether the Bailey-chain step to the characters of M(5,9) is there *23 Dec 2026: obtained by the research session; local copy `papers/9408086v3.pdf` (see 'Local copies' above); not read yet.* |
 | B19 | Kronecker's identity for the theta quotient (any standard reference on Appell–Lerch sums, e.g. Hickerson–Mortenson, have) | Lemma P81 of v102 (quoted from memory; checked to 10⁻²⁵ at two Q) | the form used (asked in round 15d) |
-| B20 | the arrangement of the tenth order functions as one vector (Gordon–McIntosh; R. Moore, arXiv:1207.0909, title only; arXiv:1912.08565 §3.7, seen in a search result) | v111, from memory: the vector mixes the pair at q^{1/2} with the pair at q | the transformation of that vector |
+| B20 | the arrangement of the tenth order functions as one vector (Gordon–McIntosh; W. Moore, arXiv:1207.0909, title only; arXiv:1912.08565 §3.7, seen in a search result) | v111, from memory: the vector mixes the pair at q^{1/2} with the pair at q | the transformation of that vector *23 Dec 2026: obtained by the research session; local copy `papers/1207.0909v2.pdf` (see 'Local copies' above); not read yet.* |
 | B21 | D. M. Bressoud, *Lattice paths and the Rogers–Ramanujan identities*, in Number Theory, Madras 1987, Lecture Notes in Math. 1395 (1989) 140–172 | v146 §6 item 2 (the volcanic uplift; known from arXiv:2311.12325, Def. 3.2, and from Agarwal–Bressoud, who use it) | the original; low priority now that Foda–Welsh (read) contain the finite version |
 | B24 | C. L. Siegel, *A simple proof of η(−1/τ) = η(τ)√(τ/i)*, Mathematika 1 (1954), 4 (doi:10.1112/S0025579300000462; also Apostol, *Modular Functions and Dirichlet Series*, Ch. 3) | Theorem 119 (v108): cited for Dedekind's law since 6 Dec 2026; the law is also derived there by Poisson summation from Euler's pentagonal theorem, so nothing rests on this citation alone | the normalisation √(τ/i) as printed (low priority) |
 | B25 | G. E. Andrews, F. J. Dyson, D. Hickerson, *Partitions and indefinite quadratic forms*, Invent. Math. 91 (1988) 391–407; H. Cohen, *q-identities for Maass waveforms*, Invent. Math. 91 (1988) 409–422 | the novelty entry of Corollary 62 of v200 (σ(−q), σ\*(q²) over a cone in ℚ(√3)) | the formulas for σ, σ\* in terms of ideals of ℚ(√3) (and ℚ(√2)) of Andrews–Dyson–Hickerson, and Cohen's three-field identity for L = ℚ(√2, √(3 + √3)) with the characters; whether σ(−q) or σ\*(q²) appears *23 Dec: the first paper is now in the table above (read in part, from page images); Cohen's paper followed the same day and is read in full; B25 is done.* |
-| B33 | J. Koizumi, A. Yokoi, *Apéry-type approximations and irrationality measures for certain q-series*, arXiv:2608.26918 (28 Aug 2026; seen through a summarising page reader, 18 Dec 2026: μ(ψ(1/x)) ≤ 18/7, two further bounds, cyclotomic products as denominators; no σ, σ\*, Euler's product, W₂, L) | the literature note of v239 | their method against Lemma P321; their list of earlier bounds (Bundschuh 1974, Bundschuh–Zudilin 2008, Rochev 2010) |
-| B36 | A. B. Mingarelli, *On the irrationality of Ramanujan's mock theta functions and other q-series at an infinite number of points*, arXiv:0712.4002 (abstract seen in a search result, 18 Dec 2026) | the literature note of v240 | irrationality of the third-order values and of six fifth-order ones at ±1/b; no exponents, as far as the abstract shows |
+| B33 | J. Koizumi, A. Yokoi, *Apéry-type approximations and irrationality measures for certain q-series*, arXiv:2608.26918 (28 Aug 2026; seen through a summarising page reader, 18 Dec 2026: μ(ψ(1/x)) ≤ 18/7, two further bounds, cyclotomic products as denominators; no σ, σ\*, Euler's product, W₂, L) | the literature note of v239 | their method against Lemma P321; their list of earlier bounds (Bundschuh 1974, Bundschuh–Zudilin 2008, Rochev 2010) *23 Dec 2026: obtained by the research session; local copy `papers/2608.26918v1.pdf` (see 'Local copies' above); not read yet.* |
+| B36 | A. B. Mingarelli, *On the irrationality of Ramanujan's mock theta functions and other q-series at an infinite number of points*, arXiv:0712.4002 (abstract seen in a search result, 18 Dec 2026) | the literature note of v240 | irrationality of the third-order values and of six fifth-order ones at ±1/b; no exponents, as far as the abstract shows *23 Dec 2026: obtained by the research session; local copy `papers/0712.4002v1.pdf` (see 'Local copies' above); not read yet.* |
 | B37 | the identities (R1)–(R5) of v259 §1: Σ q^{j²+j}/(q)₂ⱼ = G(−q)/(q; q²)∞, Σ q^{j²+2j}/(q)₂ⱼ₊₁ = H(q⁴)/(q; q²)∞, Σ q^{n²}/(q⁴; q⁴)ₙ = G(q)/(−q²; q²)∞, Σ q^{n²+2n}/(q⁴; q⁴)ₙ = H(q)/(−q²; q²)∞ (Rogers; Slater's list), and G(q)H(−q) + G(−q)H(q) = 2/(q²; q⁴)∞² (Ramanujan's forty identities; e.g. Berndt et al., Mem. AMS 2007) | v259 Theorem 289 | quoted from memory; verified exactly to order 240 (`psi_star/v259/lattice.py`, checks 1, 8). Wanted: the numbers in Slater's list and a proof reference for (R5). |
-| B38 | C. Wheeler, *Modular q-difference equations and quantum invariants of hyperbolic three-manifolds*, thesis, Bonn 2023: §6.4 'Deformations and the Rogers–Ramanujan identities', §7.10 'A conjecture on order 7 mock θ-functions' (seen in the table of contents only) | whether Theorem 289 of v259 (I(0) elementary, the relations at b, 1/b, b + 1/b) or Corollary 123 is there in another form | not read. The closest place found in the search of 22 Dec for a state integral whose q-series are the Rogers–Ramanujan functions. |
+| B38 | C. Wheeler, *Modular q-difference equations and quantum invariants of hyperbolic three-manifolds*, thesis, Bonn 2023: §6.4 'Deformations and the Rogers–Ramanujan identities', §7.10 'A conjecture on order 7 mock θ-functions' (seen in the table of contents only) | whether Theorem 289 of v259 (I(0) elementary, the relations at b, 1/b, b + 1/b) or Corollary 123 is there in another form | not read. The closest place found in the search of 22 Dec for a state integral whose q-series are the Rogers–Ramanujan functions. *23 Dec 2026: obtained by the research session; local copy `papers/Wheeler_thesis_Bonn_2023.pdf` (see 'Local copies' above); not read yet.* |
 | B39 | the classical transformation formulas of ψ₀, ψ₁, f₀, f₁, φ₀, φ₁, F₀, F₁ (Watson 1936/37; Gordon–McIntosh's survey, fifth-order section) | v259 Corollary 123: comparison term by term | not compared. The matrix (2/√5)·[[sin π/5, sin 2π/5], [sin 2π/5, −sin π/5]] of the law of χ₀, χ₁ (item A2; arXiv:2604.20034 (11)) is the matrix S of v259 (M), so the coefficients 1, φ⁻¹ and 1, −φ are the classical ones up to normalisation. |
 
 ## 3. How to update
