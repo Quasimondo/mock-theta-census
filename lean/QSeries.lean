@@ -62,6 +62,7 @@ public import QSeries.Modular.ThetaMixed
 public import QSeries.Identities.QHermiteConnection
 public import QSeries.Modular.ThetaGauss
 public import QSeries.Modular.ThetaCongruence
+public import QSeries.Modular.Valence
 
 /-!
 # QSeries

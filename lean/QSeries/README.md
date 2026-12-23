@@ -233,6 +233,9 @@ RogersRamanujan, never `MockTheta`.
 - `ThetaCongruence.lean`: weight-0 quotients `Θ(M₁τ)Θ(M₂τ)/(Θ(M₃τ)Θ(M₄τ))` are invariant under a
   principal congruence subgroup (Dirichlet's theorem and the twisted Gauss sums);
   `η(τ) = −iΘ_{(−2/3,0)}(3τ)`.
+- `Valence.lean`: the valence bound on `Γ(N)` (`N ≥ 3`): `2N·ord_∞ f ≤ ⌊km/12⌋` with
+  `m = [SL₂(ℤ) : Γ(N)] ≤ N³`, by the norm to level one and Mathlib's Sturm bound; a form whose
+  `q_N`-expansion vanishes below `B` with `kN³ < 24B` is zero (`eq_zero_of_qExpansion_coeff'`).
 
 ## Licence
 
