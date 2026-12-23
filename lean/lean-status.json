@@ -6351,6 +6351,42 @@
    ]
   },
   {
+   "id": "Lemma P201",
+   "v": 194,
+   "kind": "Lemma",
+   "label": "P201",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP201",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S194.lean",
+     "line": 479,
+     "scope": "**Lemma P201** (v194): for `z ≠ 0` and `|Q| < 1`, with `ϑ(x) = Σ_{m∈ℤ} Q^{m²}x^m`, `Σ_{m∈ℤ} z^m Q^{m²}/(−Q; Q)_m = (Q; Q²)∞·[ϑ(z)·Σ_{j≥0} Q^{j²+j}z^{−j}/(Q; Q)_{2j} + ϑ(zQ)·Σ_{j≥0} Q^{(j+1)²}z^{−j}/(Q; Q)_{2j+1}]`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 204",
+   "v": 194,
+   "kind": "Theorem",
+   "label": "204",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.theorem204",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S194.lean",
+     "line": 292,
+     "scope": "**Theorem 204** (v194), identity (VII): `𝒥(r) + 𝒦(r) = ψ(r)·(r²; r⁴)∞·𝒪(r)`, with `𝒥 = Σ_{m≥0} r^{2m²+m}/(−r²; r²)_m`, `𝒦 = 2Σ_{n≥0} r^{(n+1)²}(−r²; r²)_n`, `ψ = Σ_{n≥0} r^{n(n+1)/2}`, `𝒪 = Σ_k r^{k(k+1)/2}/(r²; r²)_k`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 55",
    "v": 195,
    "kind": "Corollary",
@@ -6796,6 +6832,24 @@
    ]
   },
   {
+   "id": "Corollary 59",
+   "v": 198,
+   "kind": "Corollary",
+   "label": "59",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary59",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S199.lean",
+     "line": 63,
+     "scope": "**Corollary 59** (v198): Observation M79 holds if and only if (R) and (H) hold."
+    }
+   ]
+  },
+  {
    "id": "Lemma P210",
    "v": 198,
    "kind": "Lemma",
@@ -6842,6 +6896,24 @@
    ]
   },
   {
+   "id": "Observation M79",
+   "v": 198,
+   "kind": "Observation",
+   "label": "M79",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.observationM79",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S199.lean",
+     "line": 101,
+     "scope": "**Observation M79** (v198; proved in v200, Theorem 211 there): `V_{−κ} = −½·ỹ_κ`, `ỹ_κ = Q^{κ/2}·CT[Θ·E·H_κ·L̃(sz)]`, for every `κ ≥ 0`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 208",
    "v": 198,
    "kind": "Theorem",
@@ -6866,6 +6938,42 @@
      "file": "lean/MockTheta/Theorem208.lean",
      "line": 174,
      "scope": "**Theorem 208** (v198), the row sums: for every `k ≥ 1`, `1 ≤ ℓ ≤ k`, `1 ≤ r ≤ k + 1` and `β = 2k + 1 − 2ℓ`, with `(p, P) = (2k + 2, 2k + 1)`: `Σ_{ρ=1}^{k} C_{ℓ,ρ}·𝔑_{r,ρ}[V] = −½·Q^{(r−1)/2}·𝒩⁻_{(2k+2−2r, β)}`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 60",
+   "v": 199,
+   "kind": "Corollary",
+   "label": "60",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary60",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S199.lean",
+     "line": 163,
+     "scope": "**Corollary 60** (v199): with `W₀ = −½𝒩⁻_{(2,1)}`, `W₋₁ = −½Q·𝒩⁻_{(0,1)}` (cone sums of `(4, 3)`) and `W_{−κ−2} = (Q² + Q^{κ+2})·W_{−κ} − Q^{κ+2}`: for every `k ≥ 1`, `1 ≤ ℓ ≤ k`, `1 ≤ r ≤ k + 1`, `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ}[W] = −½·Q^{(r−1)/2}·𝒩⁻_{(2k+2−2r, β)}`, the cone sums of `(2k + 2, 2k + 1)`; and the rows `r = 1`, `r = k + 1` are the rules of `F₂`, `F₄` with `W` in place of the lattice values."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 61",
+   "v": 199,
+   "kind": "Corollary",
+   "label": "61",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary61",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S199.lean",
+     "line": 231,
+     "scope": "**Corollary 61** (v199): (i) (H), (ii) Observation M78 of v196 at `k = 1` and (iii) Observation M79 of v198 are equivalent; each implies Observation M78 for every `k`."
     }
    ]
   },
@@ -8861,6 +8969,43 @@
    "parts_stated": [
     "a",
     "b"
+   ]
+  },
+  {
+   "id": "Lemma P253",
+   "v": 213,
+   "kind": "Lemma",
+   "label": "P253",
+   "status": "proved",
+   "parts": {
+    "the dictionary": "proved",
+    "the map s ↦ y₀": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V213.P253.lemmaP253",
+     "part": "the dictionary",
+     "status": "proved",
+     "file": "lean/MockTheta/S213.lean",
+     "line": 93,
+     "scope": "**Lemma P253** (v213), the dictionary at `A = ½`, `B = ¼`."
+    },
+    {
+     "name": "MockTheta.V213.P253.rk_y253_bij",
+     "part": "the map s ↦ y₀",
+     "status": "proved",
+     "file": "lean/MockTheta/S213.lean",
+     "line": 206,
+     "scope": "**Lemma P253** (v213), last part: `s ↦ y₀` is an increasing bijection from `(0, 1]` onto `(0, φ]`; `w₀` (`rk_w253 s`) is the root in `(0, 1)` of `w₀² = s²(1 − w₀)`, with `s = w₀/√(1 − w₀)` (`sW`), and the inverse is `y ↦ y/√(1 + y)`."
+    },
+    {
+     "name": "MockTheta.V213.P253.lemmaP253_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S213.lean",
+     "line": 235,
+     "scope": "**Lemma P253** (v213), whole: the dictionary (`lemmaP253`) and the map `s ↦ y₀` (`rk_y253_bij`)."
+    }
    ]
   },
   {
