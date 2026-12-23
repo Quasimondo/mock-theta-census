@@ -3,6 +3,7 @@ module
 public import MockTheta.Z2SchurRoot
 public import MockTheta.G3Unify
 public import MockTheta.Z2Gauss
+public import MockTheta.Z2Rogers
 public import Mathlib.Analysis.Complex.Basic
 import Mathlib.Tactic
 
@@ -565,6 +566,463 @@ theorem theorem245_bce (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hw : w ^ 2 +
     (1 + 2 * w ≠ 0 → ∀ y' : ℂ, y' ^ m = -1 - w →
       (zf_Wc m ζ z y 1 = 0 ↔ zf_Wc m ζ⁻¹ z y' 0 = 0)) :=
   ⟨zf_thm245_b hζ hodd hw hz hy, fun h ↦ zf_thm245_c hζ hodd hw hz hy h,
+    fun h _ hy' ↦ zf_thm245_e hζ hodd hw hz hy h hy'⟩
+
+end Thm245
+
+section Thm245d
+
+variable {m : ℕ} {ζ z y w : ℂ}
+
+lemma zf_one_add_ne (hodd : Odd m) (hw : w ^ 2 + w = (z ^ m)⁻¹) (hz : z ≠ 0) (hy : y ^ m = w)
+    (hζm : ζ ^ m = 1) (k : ℕ) : 1 + ζ ^ k * y ≠ 0 := by
+  intro h
+  have : (ζ ^ k * y) ^ m = (-1) ^ m := by rw [show ζ ^ k * y = -1 by linear_combination h]
+  have hk : (ζ ^ k) ^ m = 1 := by rw [← pow_mul, mul_comm, pow_mul, hζm, one_pow]
+  rw [mul_pow, hk, one_mul, hy, hodd.neg_one_pow] at this
+  rw [this] at hw
+  norm_num at hw
+  exact pow_ne_zero m hz hw.symm
+
+lemma zf_cc_ne (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hw : w ^ 2 + w = (z ^ m)⁻¹)
+    (hz : z ≠ 0) (hy : y ^ m = w) (r : ℕ) : zf_cc ζ z y r ≠ 0 := by
+  have h0 := zf_zeta_ne hζ hodd.pos
+  have hy0 := zf_y_ne hodd hw hz hy
+  induction r with
+  | zero => simp [zf_cc]
+  | succ r ih =>
+    rw [zf_cc]
+    exact mul_ne_zero ih (mul_ne_zero (mul_ne_zero (mul_ne_zero hz hy0) (pow_ne_zero _ h0))
+      (zf_one_add_ne hodd hw hz hy hζ.pow_eq_one _))
+
+/-- `c̃_{m−1−s} c_s · zy(1 + y) = 1` for `s < m`, `c̃` formed with `ζ⁻¹`. -/
+lemma zf_cc_inv (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hw : w ^ 2 + w = (z ^ m)⁻¹)
+    (hz : z ≠ 0) (hy : y ^ m = w) :
+    ∀ s : ℕ, s < m → zf_cc ζ⁻¹ z y (m - 1 - s) * zf_cc ζ z y s * (z * y * (1 + y)) = 1 := by
+  have hm := hodd.pos
+  have h0 := zf_zeta_ne hζ hm
+  have hy0 := zf_y_ne hodd hw hz hy
+  have hper := zf_cc_period hζ.inv hodd hw hz hy 0
+  rw [zero_add] at hper
+  intro s
+  induction s with
+  | zero =>
+    intro _
+    obtain ⟨d, hd⟩ : ∃ d, m = d + 1 := ⟨m - 1, by omega⟩
+    rw [hd] at hper
+    simp only [zf_cc] at hper
+    rw [inv_pow, ← hd, hζ.pow_eq_one, inv_one, one_mul] at hper
+    rw [show m - 1 - 0 = d by omega]
+    simp only [zf_cc]
+    linear_combination hper
+  | succ s ih =>
+    intro hs
+    have ih := ih (by omega)
+    rw [show m - 1 - s = (m - 1 - (s + 1)) + 1 by omega, zf_cc] at ih
+    have e : ζ⁻¹ ^ (m - 1 - (s + 1) + 1) = ζ ^ (s + 1) := by
+      rw [inv_pow, inv_eq_iff_eq_inv, ← mul_eq_one_iff_eq_inv₀ (pow_ne_zero _ h0), ← pow_add,
+        show m - 1 - (s + 1) + 1 + (s + 1) = m by omega, hζ.pow_eq_one]
+    rw [e] at ih
+    rw [zf_cc]
+    linear_combination ih
+
+/-- `Σ_{d<m} c_{s+d} = Σ_{r<m} c_r`. -/
+lemma zf_cc_sum_shift (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hw : w ^ 2 + w = (z ^ m)⁻¹)
+    (hz : z ≠ 0) (hy : y ^ m = w) (s : ℕ) :
+    ∑ d ∈ range m, zf_cc ζ z y (s + d) = ∑ r ∈ range m, zf_cc ζ z y r := by
+  induction s with
+  | zero => simp
+  | succ s ih =>
+    rw [← ih]
+    have a := sum_range_succ (fun d ↦ zf_cc ζ z y (s + d)) m
+    have b := sum_range_succ' (fun d ↦ zf_cc ζ z y (s + d)) m
+    simp only [add_zero, zf_cc_period hζ hodd hw hz hy] at a b
+    have e : ∀ d, zf_cc ζ z y (s + (d + 1)) = zf_cc ζ z y (s + 1 + d) := fun d ↦ by
+      rw [add_assoc, add_comm 1 d]
+    simp only [e] at b
+    linear_combination b.symm.trans a
+
+/-- `Σ_{s<m} ζ^{ns} = m [m ∣ n]`. -/
+lemma zf_geom_sum (hζ : IsPrimitiveRoot ζ m) (n : ℕ) :
+    ∑ s ∈ range m, (ζ ^ n) ^ s = if m ∣ n then (m : ℂ) else 0 := by
+  split_ifs with h
+  · obtain ⟨t, rfl⟩ := h
+    simp [pow_mul, hζ.pow_eq_one]
+  · have hne : ζ ^ n ≠ 1 := fun e ↦ h (hζ.dvd_of_pow_eq_one n e)
+    rw [geom_sum_eq hne, ← pow_mul, mul_comm, pow_mul, hζ.pow_eq_one, one_pow, sub_self,
+      zero_div]
+
+/-- `c_{s+d}/c_s` by the `q`-binomial theorem. -/
+lemma zf_ratio (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hw : w ^ 2 + w = (z ^ m)⁻¹)
+    (hz : z ≠ 0) (hy : y ^ m = w) (s d : ℕ) :
+    zf_cc ζ z y (s + d) / zf_cc ζ z y s = ∑ i ∈ range (d + 1), qChoose ζ d i * (z * y) ^ d *
+      y ^ i * ζ ^ (∑ k ∈ range d, (k + 1) + (i + i.choose 2)) * (ζ ^ (d + i)) ^ s := by
+  rw [zf_cc_add, mul_div_cancel_left₀ _ (zf_cc_ne hζ hodd hw hz hy s), prod_mul_distrib,
+    prod_mul_distrib, prod_const, card_range, prod_pow_eq_pow_sum]
+  have hP : ∏ k ∈ range d, (1 + ζ ^ (s + 1 + k) * y) = qPochhammer (-(ζ ^ (s + 1) * y)) ζ d := by
+    rw [qPochhammer]; exact prod_congr rfl fun k _ ↦ by rw [pow_add]; ring
+  rw [hP, qPochhammer_eq_sum_qChoose, mul_sum]
+  refine sum_congr rfl fun i _ ↦ ?_
+  have e : ∑ k ∈ range d, (s + 1 + k) = d * s + ∑ k ∈ range d, (k + 1) := by
+    rw [sum_add_distrib, sum_add_distrib, sum_const, card_range, smul_eq_mul, sum_add_distrib]
+    ring
+  rw [e, neg_neg]
+  simp only [mul_pow, ← pow_mul, pow_add]
+  ring
+
+/-- The average of `c_{s+d}/c_s` over `s`: `1` for `d = 0`, `z^d w ζ^{(m−d)²}[d; m − d]_ζ`
+for `0 < d < m`. -/
+lemma zf_ratio_sum (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hw : w ^ 2 + w = (z ^ m)⁻¹)
+    (hz : z ≠ 0) (hy : y ^ m = w) {d : ℕ} (hd : d < m) :
+    ∑ s ∈ range m, zf_cc ζ z y (s + d) / zf_cc ζ z y s = m * (if d = 0 then 1 else
+      z ^ d * w * ζ ^ ((m - d) ^ 2) * qChoose ζ d (m - d)) := by
+  simp only [zf_ratio hζ hodd hw hz hy]
+  rw [sum_comm]
+  simp only [← mul_sum, zf_geom_sum hζ]
+  split_ifs with hd0
+  · subst hd0
+    simp
+  · have hcases : ∀ i ∈ range (d + 1), i ≠ m - d → ¬ m ∣ d + i := fun i hi hne hdv ↦ by
+      have := mem_range.1 hi
+      obtain ⟨t, ht⟩ := hdv
+      have : t = 1 := by
+        rcases t with _ | _ | t
+        · omega
+        · rfl
+        · nlinarith
+      subst this; omega
+    by_cases hle : m - d ≤ d
+    · rw [sum_eq_single (m - d) (fun i hi hne ↦ by simp [hcases i hi hne])
+        (fun h ↦ absurd (mem_range.2 (by omega)) h)]
+      rw [ite_eq_left_iff.2 (fun h ↦ absurd ⟨1, by omega⟩ h)]
+      -- the exponent
+      obtain ⟨e, he⟩ := hodd
+      set k := m - d with hk
+      have hA : 2 * ∑ j ∈ range d, (j + 1) = d * (d + 1) := by
+        have := sum_range_id_mul_two d
+        rw [sum_add_distrib, sum_const, card_range, smul_eq_mul, mul_one]
+        rcases d with _ | d
+        · simp
+        · simp only [Nat.add_sub_cancel] at this; nlinarith
+      have hB : 2 * k.choose 2 = k * (k - 1) := by
+        rw [Nat.choose_two_right]
+        exact Nat.mul_div_cancel' (even_iff_two_dvd.1 (Nat.even_mul_pred_self k))
+      have hexp : ∑ j ∈ range d, (j + 1) + (k + k.choose 2) + m * k = m * (e + 1) + k ^ 2 := by
+        have hdk : d + k = m := by omega
+        zify [show 1 ≤ k by omega] at hA hB hdk he ⊢
+        nlinarith
+      set A := ∑ j ∈ range d, (j + 1)
+      set B := k + k.choose 2
+      have hz1 : ζ ^ (A + B) = ζ ^ (k ^ 2) := by
+        have := congrArg (ζ ^ ·) hexp
+        rw [pow_add ζ (A + B) (m * k), pow_add ζ (m * (e + 1)) (k ^ 2), pow_mul, pow_mul,
+          hζ.pow_eq_one, one_pow, one_pow, mul_one, one_mul] at this
+        exact this
+      have hyk : y ^ d * y ^ k = w := by rw [← pow_add, show d + k = m by omega, hy]
+      rw [hz1]
+      linear_combination (qChoose ζ d k * z ^ d * ζ ^ (k ^ 2) * m) * hyk
+    · rw [sum_eq_zero (fun i hi ↦ by
+        rw [ite_eq_right_iff.2 (fun h ↦ absurd h
+          (hcases i hi (by have := mem_range.1 hi; omega))), mul_zero])]
+      rw [qChoose_eq_zero_of_lt (by omega)]; ring
+
+/-- `Σ_{d<m} (average of c_{s+d}/c_s) = 1 + μ(S_m(x) − 1)`, `μ = z^m w`, `x = 1/z`. -/
+lemma zf_avg_total (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hz : z ≠ 0) :
+    ∑ d ∈ range m, (if d = 0 then (1 : ℂ) else
+      z ^ d * w * ζ ^ ((m - d) ^ 2) * qChoose ζ d (m - d)) =
+      1 + z ^ m * w * (zf_S ζ z⁻¹ m - 1) := by
+  obtain ⟨n, rfl⟩ : ∃ n, m = n + 1 := ⟨m - 1, by have := hodd.pos; omega⟩
+  rw [sum_range_succ', ite_eq_left_iff.2 (fun h ↦ absurd rfl h)]
+  simp only [Nat.succ_ne_zero, ite_false]
+  rw [zf_S_sum ζ z⁻¹ (n + 1) (n + 2) (by omega), sum_range_succ, sum_range_succ',
+    zf_a_zero]
+  have htop : zf_a ζ z⁻¹ (n + 1) (n + 1) = 0 := by
+    simp [zf_a]
+  rw [htop, add_zero, add_sub_cancel_right, ← sum_range_reflect, mul_sum]
+  rw [add_comm]
+  congr 1
+  refine sum_congr rfl fun i hi ↦ ?_
+  have hi := mem_range.1 hi
+  rw [show n - 1 - i + 1 = n - i by omega, show n + 1 - (n - i) = i + 1 by omega, zf_a,
+    show n + 1 - (i + 1) = n - i by omega]
+  rw [show z ^ (n + 1) = z ^ (n - i) * z ^ (i + 1) by rw [← pow_add]; congr 1; omega, inv_pow]
+  field_simp
+
+/-- **Theorem 245 (d)**: `W₀ W̃₀ = m (w + S_m(1/z; ζ)) / ((1 + w) z y (1 + y))`, `W̃₀` formed with
+`ζ⁻¹` and the same `z`, `w`, `y`. -/
+theorem zf_thm245_d (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hw : w ^ 2 + w = (z ^ m)⁻¹)
+    (hz : z ≠ 0) (hy : y ^ m = w) :
+    zf_Wc m ζ z y 0 * zf_Wc m ζ⁻¹ z y 0 =
+      m * (w + zf_S ζ z⁻¹ m) / ((1 + w) * z * y * (1 + y)) := by
+  have hm := hodd.pos
+  have hy0 := zf_y_ne hodd hw hz hy
+  have h1y : 1 + y ≠ 0 := by
+    have := zf_one_add_ne hodd hw hz hy hζ.pow_eq_one 0; rwa [pow_zero, one_mul] at this
+  set K := z * y * (1 + y) with hKdef
+  have hK : K ≠ 0 := mul_ne_zero (mul_ne_zero hz hy0) h1y
+  have hμ : z ^ m * w * (1 + w) = 1 := (zf_P308_c hζ hodd hw hz hy).2.2.1
+  have h1w : 1 + w ≠ 0 := fun h ↦ by rw [h, mul_zero] at hμ; exact zero_ne_one hμ
+  have hW0 : zf_Wc m ζ z y 0 = ∑ r ∈ range m, zf_cc ζ z y r := by simp [zf_Wc]
+  have hW0' : zf_Wc m ζ⁻¹ z y 0 = ∑ s ∈ range m, (K * zf_cc ζ z y s)⁻¹ := by
+    simp only [zf_Wc, zero_mul, zpow_zero, mul_one]
+    rw [← sum_range_reflect]
+    refine sum_congr rfl fun s hs ↦ ?_
+    have := zf_cc_inv hζ hodd hw hz hy s (mem_range.1 hs)
+    exact eq_inv_of_mul_eq_one_left (by rw [← this]; ring)
+  have hprod : zf_Wc m ζ z y 0 * zf_Wc m ζ⁻¹ z y 0 =
+      K⁻¹ * ∑ d ∈ range m, ∑ s ∈ range m, zf_cc ζ z y (s + d) / zf_cc ζ z y s := by
+    rw [hW0, hW0', mul_sum, sum_comm, mul_sum]
+    refine sum_congr rfl fun s _ ↦ ?_
+    rw [← zf_cc_sum_shift hζ hodd hw hz hy s, sum_mul, mul_sum]
+    refine sum_congr rfl fun d _ ↦ ?_
+    rw [mul_inv]; ring
+  rw [hprod, sum_congr rfl fun d hd ↦ zf_ratio_sum hζ hodd hw hz hy (mem_range.1 hd), ← mul_sum,
+    zf_avg_total hζ hodd hz]
+  set S := zf_S ζ z⁻¹ m
+  have e : 1 + z ^ m * w * (S - 1) = (w + S) / (1 + w) := by
+    rw [eq_div_iff h1w]; linear_combination (S - 1) * hμ
+  rw [e, hKdef]
+  field_simp
+
+end Thm245d
+
+section Thm245a
+
+variable {m : ℕ} {ζ z y w : ℂ}
+
+/-- The operator `𝒜 = X + Y`: `(𝒜f)_j = z y ζ^{j+1} f_{j+1} + z y² ζ^{j+2} f_{j+2}`. -/
+def zf_A (ζ z y : ℂ) (f : ℤ → ℂ) : ℤ → ℂ :=
+  fun j ↦ z * y * ζ ^ (j + 1) * f (j + 1) + z * y ^ 2 * ζ ^ (j + 2) * f (j + 2)
+
+/-- The Fourier coefficients `â_r = Σ_{k<m} f_k ζ^{−kr}`. -/
+def zf_coef (m : ℕ) (ζ : ℂ) (f : ℤ → ℂ) (r : ℤ) : ℂ :=
+  ∑ k ∈ range m, f k * ζ ^ (-((k : ℤ) * r))
+
+lemma zf_per_mul {f : ℤ → ℂ} (hf : ∀ j, f (j + m) = f j) (a t : ℤ) : f (a + m * t) = f a := by
+  induction t using Int.induction_on with
+  | zero => simp
+  | succ t ih => rw [mul_add, mul_one, ← add_assoc, hf, ih]
+  | pred t ih =>
+    rw [← ih, show a + m * (-(t : ℤ) - 1) = a + m * (-t) - m by ring]
+    conv_rhs => rw [show a + m * -(t : ℤ) = (a + m * (-t) - m) + m by ring]
+    rw [hf]
+
+lemma zf_A_per (hζ : IsPrimitiveRoot ζ m) {f : ℤ → ℂ} (hf : ∀ j, f (j + m) = f j) (j : ℤ) :
+    zf_A ζ z y f (j + m) = zf_A ζ z y f j := by
+  have hζm := hζ.pow_eq_one
+  simp only [zf_A]
+  rw [show j + m + 1 = j + 1 + m by ring, show j + m + 2 = j + 2 + m by ring, hf, hf,
+    zf_zpow_congr hζm 1 (show j + 1 + m = (j + 1) + m * 1 by ring),
+    zf_zpow_congr hζm 1 (show j + 2 + m = (j + 2) + m * 1 by ring)]
+
+lemma zf_coef_A (hζ : IsPrimitiveRoot ζ m) (hm : 0 < m) {f : ℤ → ℂ}
+    (hf : ∀ j, f (j + m) = f j) (r : ℤ) :
+    zf_coef m ζ (zf_A ζ z y f) (r + 1) =
+      z * y * ζ ^ (r + 1) * (1 + ζ ^ (r + 1) * y) * zf_coef m ζ f r := by
+  have hζm := hζ.pow_eq_one
+  have h0 := zf_zeta_ne hζ hm
+  set G : ℤ → ℂ := fun k ↦ z * y * ζ ^ k * f k * ζ ^ (-((k - 1) * (r + 1)))
+  set H : ℤ → ℂ := fun k ↦ z * y ^ 2 * ζ ^ k * f k * ζ ^ (-((k - 2) * (r + 1)))
+  have hG : ∀ k, G (k + m) = G k := fun k ↦ by
+    simp only [G]
+    rw [hf, zf_zpow_congr hζm 1 (show k + m = k + m * 1 by ring),
+      zf_zpow_congr hζm (-(r + 1)) (show -((k + m - 1) * (r + 1)) =
+        -((k - 1) * (r + 1)) + m * (-(r + 1)) by ring)]
+  have hH : ∀ k, H (k + m) = H k := fun k ↦ by
+    simp only [H]
+    rw [hf, zf_zpow_congr hζm 1 (show k + m = k + m * 1 by ring),
+      zf_zpow_congr hζm (-(r + 1)) (show -((k + m - 2) * (r + 1)) =
+        -((k - 2) * (r + 1)) + m * (-(r + 1)) by ring)]
+  have e1 := zf_sum_shift G hG 1
+  have e2 := zf_sum_shift H hH 2
+  have hsplit : zf_coef m ζ (zf_A ζ z y f) (r + 1) =
+      ∑ k ∈ range m, G ((1 : ℕ) + k) + ∑ k ∈ range m, H ((2 : ℕ) + k) := by
+    simp only [zf_coef, zf_A, G, H, ← sum_add_distrib]
+    refine sum_congr rfl fun k _ ↦ ?_
+    push_cast
+    rw [show (1 : ℤ) + k - 1 = k by ring, show (2 : ℤ) + k - 2 = k by ring, add_comm (1 : ℤ),
+      add_comm (2 : ℤ)]
+    ring
+  rw [hsplit, e1, e2, zf_coef, mul_sum, ← sum_add_distrib]
+  refine sum_congr rfl fun k _ ↦ ?_
+  simp only [G, H]
+  have a1 : ζ ^ (k : ℤ) * ζ ^ (-(((k : ℤ) - 1) * (r + 1))) =
+      ζ ^ (r + 1) * ζ ^ (-((k : ℤ) * r)) := by
+    rw [← zpow_add₀ h0, ← zpow_add₀ h0]; congr 1; ring
+  have a2 : ζ ^ (k : ℤ) * ζ ^ (-(((k : ℤ) - 2) * (r + 1))) =
+      ζ ^ (r + 1) * ζ ^ (r + 1) * ζ ^ (-((k : ℤ) * r)) := by
+    rw [← zpow_add₀ h0, ← zpow_add₀ h0, ← zpow_add₀ h0]; congr 1; ring
+  linear_combination z * y * f k * a1 + z * y ^ 2 * f k * a2
+
+lemma zf_coef_per (hζ : IsPrimitiveRoot ζ m) (f : ℤ → ℂ) (r : ℤ) :
+    zf_coef m ζ f (r + m) = zf_coef m ζ f r := by
+  refine sum_congr rfl fun k _ ↦ ?_
+  rw [zf_zpow_congr hζ.pow_eq_one (-(k : ℤ)) (show -((k : ℤ) * (r + m)) = -(k * r) + m * (-k) by
+    ring)]
+
+/-- `Σ_{r<m} ζ^{nr} = m [m ∣ n]`, `n ∈ ℤ`. -/
+lemma zf_geom_int (hζ : IsPrimitiveRoot ζ m) (hm : 0 < m) (n : ℤ) :
+    ∑ r ∈ range m, ζ ^ (n * r) = if (m : ℤ) ∣ n then (m : ℂ) else 0 := by
+  have h0 := zf_zeta_ne hζ hm
+  have e : ∀ r : ℕ, ζ ^ (n * r) = (ζ ^ n) ^ r := fun r ↦ by rw [zpow_mul, zpow_natCast]
+  simp only [e]
+  split_ifs with h
+  · rw [(hζ.zpow_eq_one_iff_dvd n).2 h]; simp
+  · have hne : ζ ^ n ≠ 1 := fun e ↦ h ((hζ.zpow_eq_one_iff_dvd n).1 e)
+    rw [geom_sum_eq hne, ← zpow_natCast, ← zpow_mul, mul_comm, zpow_mul, zpow_natCast,
+      hζ.pow_eq_one, one_zpow, sub_self, zero_div]
+
+/-- Fourier inversion for an `m`-periodic `f`. -/
+lemma zf_dft (hζ : IsPrimitiveRoot ζ m) (hm : 0 < m) {f : ℤ → ℂ} (hf : ∀ j, f (j + m) = f j)
+    (j : ℤ) : f j = (m : ℂ)⁻¹ * ∑ r ∈ range m, zf_coef m ζ f r * ζ ^ (j * r) := by
+  have h0 := zf_zeta_ne hζ hm
+  have hm0 : (m : ℂ) ≠ 0 := by exact_mod_cast hm.ne'
+  simp only [zf_coef, sum_mul]
+  rw [sum_comm]
+  have : ∀ k ∈ range m, ∑ r ∈ range m, f k * ζ ^ (-((k : ℤ) * r)) * ζ ^ (j * r) =
+      f k * if (m : ℤ) ∣ j - k then (m : ℂ) else 0 := fun k _ ↦ by
+    rw [← zf_geom_int hζ hm, mul_sum]
+    refine sum_congr rfl fun r _ ↦ ?_
+    rw [mul_assoc, ← zpow_add₀ h0]; congr 2; ring
+  rw [sum_congr rfl this]
+  set k₀ := (j % m).toNat
+  have hk₀ : (k₀ : ℤ) = j % m := Int.toNat_of_nonneg (Int.emod_nonneg _ (by exact_mod_cast hm.ne'))
+  have hk₀m : k₀ < m := by
+    have := Int.emod_lt_of_pos j (by exact_mod_cast hm : (0 : ℤ) < m); omega
+  rw [sum_eq_single k₀ (fun k hk hne ↦ ?_) (fun h ↦ absurd (mem_range.2 hk₀m) h)]
+  · have hdm := Int.mul_ediv_add_emod j m
+    rw [ite_eq_left_iff.2 (fun h ↦ absurd ⟨j / m, by rw [hk₀]; linarith⟩ h)]
+    have : f k₀ = f j := by
+      rw [hk₀]
+      have := zf_per_mul hf (j % m) (j / m)
+      rw [show j % m + m * (j / m) = j by linarith] at this; exact this.symm
+    rw [this]; field_simp
+  · rw [ite_eq_right_iff.2 (fun h ↦ absurd h ?_), mul_zero]
+    rintro ⟨t, ht⟩
+    apply hne
+    have hk := mem_range.1 hk
+    have hj : j = k + m * t := by linarith
+    have : j % m = k := by
+      rw [hj, Int.add_mul_emod_self_left]
+      exact Int.emod_eq_of_lt (by omega) (by exact_mod_cast hk)
+    omega
+
+lemma zf_iter_per (hζ : IsPrimitiveRoot ζ m) {f : ℤ → ℂ} (hf : ∀ j, f (j + m) = f j) (n : ℕ) :
+    ∀ j, (zf_A ζ z y)^[n] f (j + m) = (zf_A ζ z y)^[n] f j := by
+  induction n with
+  | zero => exact hf
+  | succ n ih =>
+    intro j
+    simp only [Function.iterate_succ_apply']
+    exact zf_A_per hζ ih j
+
+lemma zf_coef_iter (hζ : IsPrimitiveRoot ζ m) (hm : 0 < m) {f : ℤ → ℂ}
+    (hf : ∀ j, f (j + m) = f j) (r : ℤ) (n : ℕ) :
+    zf_coef m ζ ((zf_A ζ z y)^[n] f) (r + n) = (∏ k ∈ range n,
+      (z * y * ζ ^ (r + 1 + k) * (1 + ζ ^ (r + 1 + k) * y))) * zf_coef m ζ f r := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    rw [Function.iterate_succ_apply', show r + ((n + 1 : ℕ) : ℤ) = (r + n) + 1 by push_cast; ring,
+      zf_coef_A hζ hm (zf_iter_per hζ hf n), ih, prod_range_succ,
+      show r + (n : ℤ) + 1 = r + 1 + n by ring]
+    ring
+
+/-- **Theorem 245 (a)**: on `m`-periodic functions, `𝒜^m = 1`, `W` solves `𝒜W = W`, and every
+`m`-periodic solution of `𝒜f = f` is a multiple of `W`. -/
+theorem zf_thm245_a (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hw : w ^ 2 + w = (z ^ m)⁻¹)
+    (hz : z ≠ 0) (hy : y ^ m = w) :
+    (∀ f : ℤ → ℂ, (∀ j, f (j + m) = f j) → (zf_A ζ z y)^[m] f = f) ∧
+    (∀ j, zf_Wc m ζ z y (j + m) = zf_Wc m ζ z y j) ∧ zf_A ζ z y (zf_Wc m ζ z y) = zf_Wc m ζ z y ∧
+    ∀ f : ℤ → ℂ, (∀ j, f (j + m) = f j) → zf_A ζ z y f = f →
+      ∃ c : ℂ, ∀ j, f j = c * zf_Wc m ζ z y j := by
+  have hm := hodd.pos
+  have h0 := zf_zeta_ne hζ hm
+  -- the product over a period is `1`
+  have hprod : ∀ r : ℕ, ∏ k ∈ range m, (z * y * ζ ^ ((r : ℤ) + 1 + k) *
+      (1 + ζ ^ ((r : ℤ) + 1 + k) * y)) = 1 := fun r ↦ by
+    have := zf_cc_period hζ hodd hw hz hy r
+    rw [zf_cc_add] at this
+    have hc := zf_cc_ne hζ hodd hw hz hy r
+    have e : ∏ k ∈ range m, (z * y * ζ ^ (r + 1 + k) * (1 + ζ ^ (r + 1 + k) * y)) = 1 := by
+      have := mul_left_cancel₀ hc (this.trans (mul_one _).symm); exact this
+    refine Eq.trans (prod_congr rfl fun k _ ↦ ?_) e
+    rw [show (r : ℤ) + 1 + k = ((r + 1 + k : ℕ) : ℤ) by push_cast; ring, zpow_natCast]
+  refine ⟨fun f hf ↦ ?_, zf_W_period hζ hm, ?_, fun f hf hA ↦ ?_⟩
+  · funext j
+    rw [zf_dft hζ hm (zf_iter_per hζ hf m) j, zf_dft hζ hm hf j]
+    congr 1
+    refine sum_congr rfl fun r _ ↦ ?_
+    rw [← zf_coef_per hζ, zf_coef_iter hζ hm hf, hprod, one_mul]
+  · funext j
+    simp only [zf_A]
+    rw [← zf_W_rec hζ hodd hw hz hy j]
+  · refine ⟨(m : ℂ)⁻¹ * zf_coef m ζ f 0, fun j ↦ ?_⟩
+    have hc : ∀ r : ℕ, zf_coef m ζ f r = zf_cc ζ z y r * zf_coef m ζ f 0 := by
+      intro r
+      induction r with
+      | zero => simp [zf_cc]
+      | succ r ih =>
+        have := zf_coef_A (z := z) (y := y) hζ hm hf r
+        rw [hA] at this
+        push_cast
+        rw [this, ih, zf_cc, show (r : ℤ) + 1 = ((r + 1 : ℕ) : ℤ) by push_cast; ring,
+          zpow_natCast]
+        ring
+    rw [zf_dft hζ hm hf j, zf_Wc, mul_sum, mul_sum]
+    refine sum_congr rfl fun r _ ↦ ?_
+    rw [hc]; ring
+
+end Thm245a
+
+section Thm245
+
+variable {m : ℕ} {ζ z y w : ℂ}
+
+/-- **Theorem 245** (v234). `m` odd, `ζ` a primitive `m`-th root of unity, `z ≠ 0`,
+`w² + w = z^{−m}`, `y^m = w`, `x = 1/z`, `N = (S_m T_m; S_{m−1} T_{m−1})` at `q = ζ`.
+(a) `𝒜^m = 1`, and the solutions of `𝒜f = f` form the line `ℂ·W`.
+(b) `tr N = 1`, `det N = −z^{−m}`, the eigenvalues are `1 + w`, `−w`, and
+`N(V₀, V₁)ᵀ = (1 + w)(V₀, V₁)ᵀ`.
+(c) For `z^m ≠ −4` (`w ≠ −1/2`): `W₀ = 0` iff `T_m(1/z; ζ) = 0` and `S_m(1/z; ζ) = −w`;
+`T_m(x; ζ)/x` is a polynomial of degree `(m − 1)/2` with constant term `1`.
+(d) `W₀ W̃₀ = m (w + S_m(1/z; ζ))/((1 + w) z y (1 + y))`.
+(e) For `w ≠ −1/2`: `W₁(ζ, w) = 0` iff `W₀(ζ⁻¹, w′) = 0`, for any `m`-th roots `y`, `y′`.
+
+Scope: functions on `ℤ/m` are the `m`-periodic `f : ℤ → ℂ`, `𝒜` is `zf_A`. The proofs of
+(a) and (d) are not the addendum's (`q`-binomial theorem for `YX = ζXY` and the projector
+`Π = Σ 𝒜^d`) but the same computation in the Fourier basis: `𝒜` multiplies the Fourier
+coefficients `â_r` by `z y ζ^{r+1}(1 + ζ^{r+1}y)` and shifts `r` by one, the product of these
+factors over a period is `1` (Lemma P308 (a)), and `W₀W̃₀ = (zy(1+y))⁻¹ Σ_{s,d} c_{s+d}/c_s` is
+evaluated with the commutative `q`-binomial theorem. `w ≠ −1/2` is stated as `1 + 2w ≠ 0`;
+the eigenvalue statement is that `1 + w` and `−w` are the roots of `λ² − λ − z^{−m}`; the
+degree statement is given with explicit coefficients. Nothing omitted.
+
+[formalises: v234 Theorem 245] -/
+theorem theorem245 (hζ : IsPrimitiveRoot ζ m) (hodd : Odd m) (hw : w ^ 2 + w = (z ^ m)⁻¹)
+    (hz : z ≠ 0) (hy : y ^ m = w) :
+    ((∀ f : ℤ → ℂ, (∀ j, f (j + m) = f j) → (zf_A ζ z y)^[m] f = f) ∧
+      (∀ j, zf_Wc m ζ z y (j + m) = zf_Wc m ζ z y j) ∧
+      zf_A ζ z y (zf_Wc m ζ z y) = zf_Wc m ζ z y ∧
+      ∀ f : ℤ → ℂ, (∀ j, f (j + m) = f j) → zf_A ζ z y f = f →
+        ∃ c : ℂ, ∀ j, f j = c * zf_Wc m ζ z y j) ∧
+    (zf_S ζ z⁻¹ m + zf_T ζ z⁻¹ (m - 1) = 1 ∧
+      zf_S ζ z⁻¹ m * zf_T ζ z⁻¹ (m - 1) - zf_T ζ z⁻¹ m * zf_S ζ z⁻¹ (m - 1) = -(z ^ m)⁻¹ ∧
+      (∀ l : ℂ, l = 1 + w ∨ l = -w → l ^ 2 - l - (z ^ m)⁻¹ = 0) ∧
+      zf_S ζ z⁻¹ m * zf_Vc m ζ z y 0 + zf_T ζ z⁻¹ m * zf_Vc m ζ z y 1 =
+        (1 + w) * zf_Vc m ζ z y 0 ∧
+      zf_S ζ z⁻¹ (m - 1) * zf_Vc m ζ z y 0 + zf_T ζ z⁻¹ (m - 1) * zf_Vc m ζ z y 1 =
+        (1 + w) * zf_Vc m ζ z y 1) ∧
+    (1 + 2 * w ≠ 0 →
+      (zf_Wc m ζ z y 0 = 0 ↔ zf_T ζ z⁻¹ m = 0 ∧ zf_S ζ z⁻¹ m = -w) ∧
+      ∃ a : ℕ → ℂ, a 0 = 1 ∧ a ((m - 1) / 2) ≠ 0 ∧
+        ∀ x : ℂ, zf_T ζ x m = x * ∑ i ∈ range ((m - 1) / 2 + 1), a i * x ^ i) ∧
+    zf_Wc m ζ z y 0 * zf_Wc m ζ⁻¹ z y 0 =
+      m * (w + zf_S ζ z⁻¹ m) / ((1 + w) * z * y * (1 + y)) ∧
+    (1 + 2 * w ≠ 0 → ∀ y' : ℂ, y' ^ m = -1 - w →
+      (zf_Wc m ζ z y 1 = 0 ↔ zf_Wc m ζ⁻¹ z y' 0 = 0)) :=
+  ⟨zf_thm245_a hζ hodd hw hz hy, zf_thm245_b hζ hodd hw hz hy,
+    fun h ↦ zf_thm245_c hζ hodd hw hz hy h, zf_thm245_d hζ hodd hw hz hy,
     fun h _ hy' ↦ zf_thm245_e hζ hodd hw hz hy h hy'⟩
 
 end Thm245
