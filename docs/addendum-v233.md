@@ -20,7 +20,7 @@ with M₁, M₀ the kernel integrals of Theorems 16, 17 of `docs/zfamily-theorem
 
 ## 0. Summary
 
-1. **Theorem 244** (proved, given Theorems 16, 17 of [Z]; §3). Let m be odd, gcd(h, m) = 1, ζ = e(h/m), let c be even and d such that md + hc = 1, and γ = (−h −d; m −c). As t → 0⁺:
+1. **Theorem 244** (proved, given Theorems 16, 17 of [Z]; §3; *23 Dec 2026: proved in Lean without that given, through the bilateral vector and Lemma P315 of `docs/addendum-v236.md`; `MockTheta.N15.n15_t244`, see `docs/lean-review.md`*). Let m be odd, gcd(h, m) = 1, ζ = e(h/m), let c be even and d such that md + hc = 1, and γ = (−h −d; m −c). As t → 0⁺:
 
        ψ₁(ζe^{−t}) = E₁(t)·ϱ(γ)₁₁ + O(1),    ψ₀(ζe^{−t}) = E₀(t)·ϱ(γ)₂₁ + O(1),
        |E₁(t)| = e^{11t/60}·(π/(mt))^{1/2}·e^{π²/(60m²t)},    |E₀(t)| = e^{−t/60}·(π/(mt))^{1/2}·e^{π²/(60m²t)}.
