@@ -129,6 +129,10 @@ RogersRamanujan, never `MockTheta`.
 - `MultisetSeries.lean`: the generating function of the multisets in `{0, …, c − 1}` by size
   and sum, `multisetSeries q c = Σ_j [j + c − 1; j]_q zʲ` in `R⟦X⟧` (any commutative ring; `1`
   for `c = 0`), with `(1 − z)·M_{c+1}(z) = M_c(qz)` (`one_sub_X_mul_multisetSeries`).
+- `RogersSzegoEval.lean`: the three-term recurrence `H_{n+2}(x) = (1 + x)H_{n+1}(x) −
+  (1 − q^{n+1})xH_n(x)` of the Rogers–Szegő polynomials, Gauss' evaluation
+  `Σ_j (−1)ʲ[2M; j]_q = (q; q²)_M` (odd case `0`), `Σ_j [N; j]_{x²}xʲ = (−x; x)_N`, and the
+  reflection `Σ_j [N; j]_q x^{N−j} = H_N(x)` (`rogersSzego_neg_one`, `rogersSzego_sq`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
@@ -295,6 +299,13 @@ RogersRamanujan, never `MockTheta`.
   (`hasSum_inv_qPochhammerInf_pf`, from `(1 − w)F(w) = F(wq)`, without continuation), the form
   with two Lambert denominators (`hasSum_pf_two`), and `inf_j ‖1 − wqʲ‖ > 0`
   (`exists_le_norm_one_sub_mul_pow`).
+- `RecurrenceSum.lean`: alternating sums of absolutely summable solutions of the `q`-recurrences
+  `b_{j+2} = −p·b_{j+1} + s·p^{2j+3}·b_j` and `b_{m+2} = t·p^{2m+1}(b_m + p·b_{m+1})`:
+  `Σ(−1)ʲb_j = b₀·Σ sᵏp^{2k²+k}/(p; p²)_k − b₁·Σ sᵏp^{2k²+3k}/(p; p²)_{k+1}` and
+  `Σ(−1)ᵐb_m = b₀·Σ(−t)ᵏp^{k(k−1)}(p; p²)_k(1 + tp^{2k}) − b₁·Σ(−t)ᵏp^{k²+k}(p; p²)_k`
+  (`tsum_alt_of_rec_down`, `tsum_alt_of_rec_up`), by iterating the functional equation of the
+  generating function along `z = p^{2k}`; the dual sums of state integrals of Faddeev's
+  quantum dilogarithm are of this form.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -389,6 +400,16 @@ RogersRamanujan, never `MockTheta`.
   for `c ≡ ±1`, exchanged for `c ≡ ±2 (mod 5)` (`rrRho_entries`); `ϱ(Tⁿ)` (`rrRho_T_zpow`);
   the matrices of the words of `OddCuspDescent.lean` for `rrS`, `rrT` are `u·ϱ(γ)`
   (`rrRho_of_mem_closure`).
+- `RogersSlater.lean`: six series of Rogers for `G`, `H` (analytic, `‖q‖ < 1`):
+  `(−q²; q²)_∞Σq^{n²}/(q⁴; q⁴)_n = G(q)`, `(−q²; q²)_∞Σq^{n²+2n}/(q⁴; q⁴)_n = H(q)`,
+  `(q; q²)_∞Σq^{m²}/(q; q)_{2m} = G(q⁴)`, `(q; q²)_∞Σq^{m²+2m}/(q; q)_{2m+1} = H(q⁴)`,
+  `(q; q²)_∞Σq^{m²+m}/(q; q)_{2m} = G(−q)`, `(q; q²)_∞Σq^{m²+m}/(q; q)_{2m+1} = H(−q)`
+  (`rogers_sum_*`), all from one Euler rearrangement (`hasSum_euler_antidiagonal`) and the
+  Rogers–Szegő evaluations of `Identities/RogersSzegoEval.lean`.
+- `RogersRamanujanHalf.lean`: `rrG`, `rrH` at `4x` in terms of `−1/(4x)` (`rrG_four_mul`,
+  `rrH_four_mul`) and at `x + ½` in terms of `−1/(4x) + ½` (`rrG_add_half`, `rrH_add_half`:
+  `g(x + ½) = B·g(σ + ½) + A·e^{−πi/5}·h(σ + ½)`, `h(x + ½) = A·e^{πi/5}·g(σ + ½) − B·h(σ + ½)`),
+  the matrix product `T𝒮T²𝒮` being evaluated in `ℚ(e^{πi/10})`.
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

@@ -121,6 +121,10 @@ public import QSeries.AppellLerch.QuasiPeriodic
 public import QSeries.AppellLerch.Mordell
 public import QSeries.AppellLerch.MordellInt
 public import QSeries.AppellLerch.ThetaCube
+public import QSeries.Analytic.RecurrenceSum
+public import QSeries.Identities.RogersSzegoEval
+public import QSeries.Modular.RogersSlater
+public import QSeries.Modular.RogersRamanujanHalf
 
 /-!
 # QSeries
