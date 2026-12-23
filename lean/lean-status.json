@@ -5870,6 +5870,24 @@
    ]
   },
   {
+   "id": "Lemma P193",
+   "v": 190,
+   "kind": "Lemma",
+   "label": "P193",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP193",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S190.lean",
+     "line": 41,
+     "scope": "**Lemma P193** (v190), whole: (i) `a_j ∈ ℚ(√5)` and `b_j ∈ ℚ(√−3)` for every `j`; (ii) `a_j = α_j` and `b_j = β_j`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P194",
    "v": 190,
    "kind": "Lemma",
@@ -5940,6 +5958,24 @@
    ]
   },
   {
+   "id": "Lemma P200",
+   "v": 193,
+   "kind": "Lemma",
+   "label": "P200",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP200",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S193.lean",
+     "line": 69,
+     "scope": "**Lemma P200** (v193): `Ψ(q) = Σ_{n≥0} q^{n(3n+1)/2}(1 − q^{2n+1}) = Σ_{n∈ℤ} sgn(n + 1/6)·q^{n(3n+1)/2}`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 56",
    "v": 195,
    "kind": "Corollary",
@@ -5954,6 +5990,24 @@
      "file": "lean/MockTheta/Corollary64.lean",
      "line": 161,
      "scope": "**Corollary 56** (v195): `H·A′₀ + G·A′₋₁ = 2𝔇 + 2𝔭 − 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P202",
+   "v": 195,
+   "kind": "Lemma",
+   "label": "P202",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP202",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S195.lean",
+     "line": 130,
+     "scope": "**Lemma P202** (v195): (i) `Ω(M + 1) = Q^{M+1}(Ω(M) + 2)` for every integer `M`; (ii) `Ω(M) = 2S_M` for `M ≥ 1`, `Ω(0) = 0`, and `Ω(M)` has order `M` (`Q^M ∣ Ω(M)`, coefficient `2` at `Q^M`); (iii) `Ω(−r) = −2 − Ω(r − 1)` for `r ≥ 1`."
     }
    ]
   },
@@ -6583,6 +6637,24 @@
      "file": "lean/MockTheta/LemmaP215a.lean",
      "line": 173,
      "scope": "**Lemma P218** (v201): with `φ_L(N) = (Q)∞²·Φ(N)` and `ψ_L(N) = (Q)∞²·Ψ(N)` the normalised Laurent coefficients of `E(z)·L(sz)` at `z^N`, `z^{−N}` (`hasSum_EL`, `Fco`): `φ_L(N) = 2N − 1 + 𝔇 + O(Q^{N−1})` for `N ≥ 1` (here `N = k + 1`) and `ψ_L(N) = 𝔇 + O(Q^{N+2})`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P219",
+   "v": 201,
+   "kind": "Lemma",
+   "label": "P219",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP219",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S201.lean",
+     "line": 202,
+     "scope": "**Lemma P219** (v201): `H·g* − G·h* = −1` exactly."
     }
    ]
   },
