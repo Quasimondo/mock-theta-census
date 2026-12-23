@@ -1637,10 +1637,19 @@
    "label": "8",
    "status": "partial",
    "parts": {
+    "modular functions of finite-index level": "proved",
     "products": "proved",
     "table": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.M2.corollary8_modular",
+     "part": "modular functions of finite-index level",
+     "status": "proved",
+     "file": "lean/MockTheta/M2Cor8Modular.lean",
+     "line": 560,
+     "scope": "**Corollary 8** (v104), \"`𝒜*`, `ℬ*` are modular functions\": for each of the eight series `Y = 𝒜*, ℬ*` (`F₁`, `F₃`, `ℓ = 1, 2`; `R1`, `R3` at `u = a`, `u = b`, as in `corollary8`), the Laurent series `Y ∈ ℂ⸨X⸩` converges absolutely at `q = e^{2πiτ}` for `Im τ > 0`, and `F(τ) = q^c Y(q)` (`c` as listed: `−4/105`, `16/21`, `−5/21`, `59/105`, `41/105`, `25/21`, `4/21`, `104/105`) is holomorphic on `ℍ`, `F²⁴` is invariant under `Γ(N₀)`, `N₀ = 2·210³`, `F` is invariant under a subgroup of finite index of `SL₂(ℤ)` contained in `Γ(N₀)`, and `F(γτ)` is `O(e^{π Im τ/6})` as `Im τ → ∞` for every `γ ∈ SL₂(ℤ)` (`m2_ModFn`)."
+    },
     {
      "name": "MockTheta.V104.corollary8",
      "part": "table",
