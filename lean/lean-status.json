@@ -154,6 +154,24 @@
    ]
   },
   {
+   "id": "Lemma B (v33)",
+   "v": 33,
+   "kind": "Lemma",
+   "label": "B",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.T4.lemmaB",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/T4033.lean",
+     "line": 206,
+     "scope": "**Lemma B** (v33). Let `x₀ = −h/k` with coprime integers `h, k ≥ 1`, `q₀ = e^{2πix₀}`. There is no `B̂ : ℂ → GL₂(ℂ)` with `B̂(a + x₀) = B̂(a)·A(z; q₀)` (`z = e^{2πia}`) and `B̂(a + 1) = C_b(a, x₀)·B̂(a)` for all `a`."
+    }
+   ]
+  },
+  {
    "id": "Lemma W (v33)",
    "v": 33,
    "kind": "Lemma",
@@ -11192,10 +11210,11 @@
    "v": 244,
    "kind": "Lemma",
    "label": "P329",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a and b, without the absolute convergence": "proved",
+    "b": "proved",
     "b, as formal series": "proved"
    },
    "decls": [
@@ -11222,11 +11241,23 @@
      "file": "lean/MockTheta/T4244.lean",
      "line": 597,
      "scope": "**Lemma P329** (v244): (a) `(α^{(1)}, 1)` is a Bailey pair relative to `a = q` and `(α^{(0)}, 𝟏_{n≥1})` one relative to `a = 1`; (b) the four Hecke–Rogers identities for `θ₄ψ₀`, `θ₄ψ₁`, `−F₃(1, 1; q)`, `F₁(1, 1; q)` (`lemmaP329_b`)."
+    },
+    {
+     "name": "MockTheta.T4.lemmaP329_b_full",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/T4244C.lean",
+     "line": 334,
+     "scope": "**Lemma P329 (b)** (v244), with the convergence clause: the four Hecke–Rogers identities `θ₄ψ₀ = Σ_{3|10r+1| > 5|6s+1|} sgn(10r + 1)(−1)^s q^{(5r² + r − 3s² − s)/2}`, `θ₄ψ₁ = Σ_{3|10r+3| > 5|6s+1|} sgn(10r + 3)(−1)^s q^{(5r² + 3r − 3s² − s)/2}`, `−F₃(1, 1; q) = Σ_{3|10r+1| > 5|6s+1|} (−1)^{r+s} q^{(5r² + r − 3s² − s)/2}`, `F₁(1, 1; q) = Σ_{3|10r+3| > 5|6s+1|} (−1)^{r+s} q^{(5r² + 3r − 3s² − s)/2}` hold as formal series (in `K⸨X⸩` for every field `K`, `lemmaP329_b`), and for every `q ∈ ℂ` with `|q| < 1` the cone sums converge absolutely and the identities hold for the values (`t4_P329_b_complex`)."
+    },
+    {
+     "name": "MockTheta.T4.lemmaP329_full",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/T4244C.lean",
+     "line": 362,
+     "scope": "**Lemma P329** (v244): (a) `(α^{(1)}, 1)` is a Bailey pair relative to `a = q` and `(α^{(0)}, 𝟏_{n≥1})` one relative to `a = 1`; (b) the four Hecke–Rogers identities for `θ₄ψ₀`, `θ₄ψ₁`, `−F₃(1, 1; q)`, `F₁(1, 1; q)`, formally and, with absolute convergence of the cone sums, for `q ∈ ℂ`, `|q| < 1` (`lemmaP329_b_full`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
