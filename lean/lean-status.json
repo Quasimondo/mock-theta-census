@@ -699,6 +699,26 @@
    ]
   },
   {
+   "id": "Proposition U (v73)",
+   "v": 73,
+   "kind": "Proposition",
+   "label": "U",
+   "status": "partial",
+   "parts": {
+    "over ℂ, not as series in Q": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V76C.propositionU",
+     "part": "over ℂ, not as series in Q",
+     "status": "proved",
+     "file": "lean/MockTheta/V76T72e.lean",
+     "line": 211,
+     "scope": "**Proposition U** (v73), as Theorem 72 (d) at `i = 0, 1` (v76, Corollary to Theorem 72): `Υ₀ = −(q²;q²)∞·Σ_k (−1)ᵏq^{(k+1)²}/(q;q)_{2k+1}` and `Υ₁ = (q²;q²)∞·Σ_k (−1)ᵏq^{k²}/(q;q)_{2k}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P43",
    "v": 75,
    "kind": "Lemma",
@@ -717,16 +737,42 @@
    ]
   },
   {
+   "id": "Lemma P45",
+   "v": 76,
+   "kind": "Lemma",
+   "label": "P45",
+   "status": "partial",
+   "parts": {
+    "a, on the annulus |q| < |z| < |q|⁻¹": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V76C.lemmaP45_a",
+     "part": "a, on the annulus |q| < |z| < |q|⁻¹",
+     "status": "proved",
+     "file": "lean/MockTheta/V76T72c.lean",
+     "line": 684,
+     "scope": "**Lemma P45 (a)** (v76): `B(z) = (q;q)∞(q²;q²)∞·j(qz²;q²)/j(z;q)`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Theorem 72",
    "v": 76,
    "kind": "Theorem",
    "label": "72",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a, second statement": "proved",
     "b": "proved",
-    "b, for ν": "proved"
+    "b, for ν": "proved",
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
     {
@@ -760,6 +806,22 @@
      "file": "lean/MockTheta/V76T72aC.lean",
      "line": 124,
      "scope": "**Theorem 72 (a)** (v76): the generating function `Σ_{i∈ℤ} zⁱq^{i(i−1)/2}·ν_i = (q/z;q)∞·j(−z; q)` for `z ≠ 0`, and the closed form `ν_i = (q;q²)∞·q^{−i(i−1)/2}·Σ_k (−1)ᵏq^{k²+k}/(q;q)_{i+2k}` for all `i ∈ ℤ`."
+    },
+    {
+     "name": "MockTheta.V76C.theorem72_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/V76T72d.lean",
+     "line": 296,
+     "scope": "**Theorem 72 (c)** (v76): for `|q| < |z| < 1`, `Σ_{i∈ℤ} zⁱq^{i(i−1)/2}Υ_i = z(q/z;q)∞B(z) = (q²;q²)∞·z·j(qz²;q²)/(z;q)∞`."
+    },
+    {
+     "name": "MockTheta.V76C.theorem72_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/V76T72e.lean",
+     "line": 189,
+     "scope": "**Theorem 72 (d)** (v76): for all `i ∈ ℤ`, `Υ_i = (q²;q²)∞·q^{−i(i−1)/2}·Σ_k (−1)ᵏq^{k²}/(q;q)_{i−1+2k}`."
     }
    ],
    "parts_stated": [
