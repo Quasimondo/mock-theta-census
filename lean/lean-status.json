@@ -3182,9 +3182,10 @@
    "v": 141,
    "kind": "Observation",
    "label": "M28",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
     {
@@ -3194,11 +3195,23 @@
      "file": "lean/MockTheta/K142T138.lean",
      "line": 48,
      "scope": "**Theorem 138** (v142): `(q)∞·Λ_{ℓ,j} = η_{ℓ,j}·N(ρ_j, 2ℓ)` for `ℓ, j = 1, …, 4`. This is Observation M28 (a) of v141."
+    },
+    {
+     "name": "MockTheta.K4.kf_theorem139",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K142T139.lean",
+     "line": 135,
+     "scope": "**Theorem 139** (v142): `det(Λ_{ℓ,j})_{ℓ,j=1..4} = Q⁻¹`; equivalently `det(η_{ℓ,j}·N(ρ_j, 2ℓ)) = Q⁻¹·(Q)∞⁴`. This is Observation M28 (b) of v141."
+    },
+    {
+     "name": "MockTheta.K4.kf_observationM28",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K142T139.lean",
+     "line": 208,
+     "scope": "**Observation M28** (v141): (a) `(Q)∞·Λ_{ℓ,j} = η_{ℓ,j}·N(ρ_j, 2ℓ)` for `ℓ, j = 1, …, 4`, and (b) `det Λ = Q⁻¹`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
@@ -3289,6 +3302,24 @@
      "file": "lean/MockTheta/K142T137.lean",
      "line": 291,
      "scope": "**Corollary 18**: for all `i, m ≥ 0`, `J(i, m+1) − J(i, m) = −Q·K(i, m+1) + Q(1 − Q^{2m+1})·K(i, m)` and `J°(i, m+1) − J°(i, m) = −Q·K°(i, m+1) + Q(1 − Q^{2m+2})·K°(i, m)`. Over a field `K` with `Q ≠ 0`; `K, J, K°, J°` are the double sums of v137, v138"
+    }
+   ]
+  },
+  {
+   "id": "Corollary 19",
+   "v": 142,
+   "kind": "Corollary",
+   "label": "19",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_corollary19",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K142T139.lean",
+     "line": 163,
+     "scope": "**Corollary 19** (v142): for `ℓ = 1, …, 4`, `R_{4,ℓ} = (1/(Q)∞)·Σ_j η_{ℓ,j}N(ρ_j, 2ℓ)·𝔏_j`; the matrix `Λ` of the coefficients has determinant `Q⁻¹`; and `(𝔏₁, …, 𝔏₄) = Λ⁻¹·(R_{4,1}, …, R_{4,4})` with `Λ⁻¹ = Q·adj Λ` `= (Q/(Q)∞³)·adj(η_{ℓ,j}N(ρ_j, 2ℓ))`, whose entries are `Q/(Q)∞³` times the `3 × 3` minors, cubic polynomials in the `N(ρ, 2ℓ)`."
     }
    ]
   },
@@ -3451,6 +3482,24 @@
      "file": "lean/MockTheta/K142T138.lean",
      "line": 48,
      "scope": "**Theorem 138** (v142): `(q)∞·Λ_{ℓ,j} = η_{ℓ,j}·N(ρ_j, 2ℓ)` for `ℓ, j = 1, …, 4`. This is Observation M28 (a) of v141."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 139",
+   "v": 142,
+   "kind": "Theorem",
+   "label": "139",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_theorem139",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K142T139.lean",
+     "line": 135,
+     "scope": "**Theorem 139** (v142): `det(Λ_{ℓ,j})_{ℓ,j=1..4} = Q⁻¹`; equivalently `det(η_{ℓ,j}·N(ρ_j, 2ℓ)) = Q⁻¹·(Q)∞⁴`. This is Observation M28 (b) of v141."
     }
    ]
   },
