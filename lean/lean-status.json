@@ -9875,6 +9875,24 @@
    ]
   },
   {
+   "id": "Lemma P316",
+   "v": 237,
+   "kind": "Lemma",
+   "label": "P316",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.T4.lemmaP316",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/T4237.lean",
+     "line": 607,
+     "scope": "**Lemma P316** (v237). Let `m` be odd with `5 ∣ m`, `gcd(h, m) = 1`, `h ≡ ±1 (mod 5)`, `ζ = e(h/m)`, `φ = (1 + √5)/2`; `S_k(x; ζ)`, `T_k(x; ζ)` are Schur's polynomials (`zf_S`, `zf_T`), `N(x; ζ) = (S_m T_m; S_{m−1} T_{m−1})` (`t3_N`), `M_m(1) = (1 ζ⁻¹; 1 0)` (`t4_M`). (a) `N(ζ⁻¹; ζ) = M_m(1)⁻¹ N(1; ζ) M_m(1)`, `N(1; ζ) = diag(φ, −1/φ)`, and the product is `(−1/φ 0; ζ√5 φ)`, so `S_{m−1}(ζ⁻¹; ζ) = ζ√5`. (b) `ζ⁻¹ S′_m(ζ⁻¹; ζ) + m/√5 = S′_{m−1}(1; ζ)` and `S′_{m−1}(1; ζ) = (1/φ) Σ_{j=0}^{m−2} (−1)^j ζ^{−j(j+1)/2} S_j S_{j+1}` (at `x = 1`). (c) With `w = 1/φ`, `y = φ^{−1/m}`, `β = √5/φ` and the amplitude `A(h/m; z) = W₀` (`zf_Wc m ζ z (y(z)) 0`, Theorem 245 of v234): `(z dA/dz)(ζ) = −m S′_{m−1}(1; ζ)/((1 + w) ζ y² (1 + y) conj A(h/m; 1))` and `|(2πm²/β)^{1/2} (𝔤(y)/m²) (z dA/dz)(ζ)| = (π/(5m))^{1/2} φ^{1/m} |S′_{m−1}(1; ζ)|`. (d) For `m = 5`: `S₄(x; ζ) = 1 − x(1 + ζ⁴) + x²ζ⁴`, `S′₄(1; ζ) = ζ⁻¹ − 1`, and `|S′₄(1; ζ)| = 2 sin(π/5) ≠ 0`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 102",
    "v": 238,
    "kind": "Corollary",
@@ -11164,7 +11182,9 @@
    "label": "P329",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "a and b, without the absolute convergence": "proved",
+    "b, as formal series": "proved"
    },
    "decls": [
     {
@@ -11174,6 +11194,22 @@
      "file": "lean/MockTheta/T244.lean",
      "line": 319,
      "scope": "**Lemma P329 (a)** (v244): `(α^{(1)}, 1)` is a Bailey pair relative to `a = q`, and `(α^{(0)}, 𝟏_{n≥1})` is a Bailey pair relative to `a = 1`: for all `n ≥ 0`, `Σ_{r≤n} α^{(1)}_r/((q)_{n−r}(q²;q)_{n+r}) = 1` and `Σ_{r≤n} α^{(0)}_r/((q)_{n−r}(q)_{n+r}) = 0` for `n = 0`, `1` for `n ≥ 1`."
+    },
+    {
+     "name": "MockTheta.T4.lemmaP329_b",
+     "part": "b, as formal series",
+     "status": "proved",
+     "file": "lean/MockTheta/T4244.lean",
+     "line": 580,
+     "scope": "**Lemma P329 (b)** (v244): the four Hecke–Rogers identities, in `K⸨X⸩` with `q = X`: `θ₄ψ₀ = Σ_{3|10r+1| > 5|6s+1|} sgn(10r + 1)(−1)^s q^{(5r² + r − 3s² − s)/2}`, `θ₄ψ₁ = Σ_{3|10r+3| > 5|6s+1|} sgn(10r + 3)(−1)^s q^{(5r² + 3r − 3s² − s)/2}`, `−F₃(1, 1; q) = Σ_{3|10r+1| > 5|6s+1|} (−1)^{r+s} q^{(5r² + r − 3s² − s)/2}`, `F₁(1, 1; q) = Σ_{3|10r+3| > 5|6s+1|} (−1)^{r+s} q^{(5r² + 3r − 3s² − s)/2}`."
+    },
+    {
+     "name": "MockTheta.T4.lemmaP329",
+     "part": "a and b, without the absolute convergence",
+     "status": "proved",
+     "file": "lean/MockTheta/T4244.lean",
+     "line": 597,
+     "scope": "**Lemma P329** (v244): (a) `(α^{(1)}, 1)` is a Bailey pair relative to `a = q` and `(α^{(0)}, 𝟏_{n≥1})` one relative to `a = 1`; (b) the four Hecke–Rogers identities for `θ₄ψ₀`, `θ₄ψ₁`, `−F₃(1, 1; q)`, `F₁(1, 1; q)` (`lemmaP329_b`)."
     }
    ],
    "parts_stated": [
