@@ -322,10 +322,12 @@
    "v": 41,
    "kind": "Theorem",
    "label": "31",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, second equality": "proved",
-    "b": "proved"
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -343,12 +345,31 @@
      "file": "lean/MockTheta/Theorem31.lean",
      "line": 305,
      "scope": "**Theorem 31 (b)** (v41): `G(i·r^J)·G(−i·r^{J+1}) + G(i·r^{J+1})·G(−i·r^J) = 2` for every `J ≥ 0` (here for every `i ∈ K`; the identity does not use `i² = −1`)."
+    },
+    {
+     "name": "MockTheta.Theorem31.theorem31_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V41.lean",
+     "line": 274,
+     "scope": "**Theorem 31 (c)** (v41), as `zf_thm31_c`."
+    },
+    {
+     "name": "MockTheta.Theorem31.theorem31_a_whole",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V41.lean",
+     "line": 291,
+     "scope": "**Theorem 31 (a)** (v41), both equalities: `G(ir)·u − i·r·G(i)·v = Σ_{j≥0} (−i)^j r^{j(j+1)/2} G(i·r^{j+1}) = 𝒯(−i)`."
+    },
+    {
+     "name": "MockTheta.Theorem31.theorem31",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V41.lean",
+     "line": 308,
+     "scope": "**Theorem 31** (v41): (a), (b) and (c)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
