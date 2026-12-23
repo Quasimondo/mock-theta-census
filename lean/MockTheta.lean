@@ -377,3 +377,5 @@ public import MockTheta.S197
 public import MockTheta.S198
 public import MockTheta.V92T96cd
 public import MockTheta.K125Even
+public import MockTheta.Z2GaussCor
+public import MockTheta.Z2Cyclic
