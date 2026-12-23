@@ -1681,6 +1681,32 @@
    ]
   },
   {
+   "id": "Observation M26",
+   "v": 125,
+   "kind": "Observation",
+   "label": "M26",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.K131.observationM26_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K131T126.lean",
+     "line": 546,
+     "scope": "**Observation M26 (a)** (v125): `det 𝐙 = −1`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
    "id": "Lemma P104",
    "v": 128,
    "kind": "Lemma",
@@ -1707,6 +1733,49 @@
      "line": 378,
      "scope": "**Lemma P104** (v128), `φ_α`: `φ_{2a+1}(x) = x + Σ_{r<a} q^{−(r+1)(a−1−r)} [a + r + 1; 2r + 2]x^{−r}(x)_{r+1}` (`φ₁ = x`, `φ_{2j+3}` with `a = j + 1`) has `𝒯₁φ = x^{1−a}(1 + x^{2a+1})/(1 + x)` at every `x = qⁿ`, `n ≥ 1`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 126",
+   "v": 131,
+   "kind": "Theorem",
+   "label": "126",
+   "status": "partial",
+   "parts": {
+    "i, at x = Q^j": "proved",
+    "ii, at x = Q^j": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.K131.theorem126_i",
+     "part": "i, at x = Q^j",
+     "status": "proved",
+     "file": "lean/MockTheta/K131T126.lean",
+     "line": 501,
+     "scope": "**Theorem 126 (i)** (v131), at `x = Q^j`: (e1) `E(x) − O(Qx) − (1 + Qx)·E(Q²x) + O(Q³x) = 0`, (e2) `Q·O(x) − E(Qx) − Q(1 + Qx)·O(Q²x) + E(Q³x) = 0`, (e3) `C(x) − C(Qx) − Q(1 + x)·C(Q²x) + Q·C(Q³x) = 0`."
+    },
+    {
+     "name": "MockTheta.K131.theorem126_ii",
+     "part": "ii, at x = Q^j",
+     "status": "proved",
+     "file": "lean/MockTheta/K131T126.lean",
+     "line": 519,
+     "scope": "**Theorem 126 (ii)** (v131), at `x = Q^j`: `D(x) = −1`, with `D(x) = det [E₀, O₀, C₁; Q·O₋₁, E₋₁, C₀; Q·O₁, E₁, Q·C₂]` (subscript `i`: the argument `Qⁱx`)."
+    },
+    {
+     "name": "MockTheta.K131.theorem126_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/K131T126.lean",
+     "line": 529,
+     "scope": "**Theorem 126 (iii)** (v131): `det 𝐙 = −1`, hence `𝐙⁻¹ = −adj 𝐙`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {
@@ -3073,9 +3142,11 @@
    "v": 145,
    "kind": "Corollary",
    "label": "22",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -3085,12 +3156,31 @@
      "file": "lean/MockTheta/K145T142b.lean",
      "line": 314,
      "scope": "**Corollary 22 (a)** (v145): `(Q)∞·(z₀₀, z₀₁, z₁₀, z₁₁) = N(1, 2), N(2, 2), N(2, 4), N(1, 4)` with `N = N^{(2)}`, `N(ρ, σ) = Σ_n [Q^{n(15n+5ρ−3σ)} − Q^{(3n+ρ)(5n+σ)}]` (`kf_N2`), the numerators of the characters of `M(3, 5)`."
+    },
+    {
+     "name": "MockTheta.V152.corollary22_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K150Bridge.lean",
+     "line": 234,
+     "scope": "**Corollary 22 (b)** (v145): `𝔐₁ = 𝔲₊` and `𝔐₂ = Q^{−1/2}𝔲₋` (the sums of v104), and Theorem 111 of v104 for `F₁` is `R_{2,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ`: the sum `Σ_ρ C_{ℓ,ρ}𝔐_ρ` is `z₀₀𝔲₊ − z₀₁𝔲₋` for `ℓ = 1` and `z₁₀𝔲₋ − Q·z₁₁𝔲₊` for `ℓ = 2`, the right sides of Theorem 111; so `R_{2,ℓ}` equals them."
+    },
+    {
+     "name": "MockTheta.V152.corollary22_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/K150Bridge.lean",
+     "line": 268,
+     "scope": "**Corollary 22 (c)** (v145): for `k = 2`, Observation M30 (a) of v144 for the rows `r = 1, 2, 3` is equivalent to Observation M15 of v105 for the series `B₅` (that is `F₁`), `A₃` and `A₁` (that is `F₃`)."
+    },
+    {
+     "name": "MockTheta.V152.corollary22",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K150Bridge.lean",
+     "line": 357,
+     "scope": "**Corollary 22** (v145), (a), (b) and (c): `corollary22_a`, `corollary22_b`, `corollary22_c`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -3834,6 +3924,7 @@
    "status": "partial",
    "parts": {
     "a": "proved",
+    "b, (★) for 𝔲±": "proved",
     "c": "proved"
    },
    "decls": [
@@ -3852,6 +3943,14 @@
      "file": "lean/MockTheta/K145Misc.lean",
      "line": 105,
      "scope": "**Corollary 26 (c)** (v150): Observation M30 (a) of v144 for `k = 2`: `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(7−2r,β)}` for `r = 1, 2, 3`, `β = 5 − 2ℓ`."
+    },
+    {
+     "name": "MockTheta.V152.corollary26_b",
+     "part": "b, (★) for 𝔲±",
+     "status": "proved",
+     "file": "lean/MockTheta/K150Bridge.lean",
+     "line": 335,
+     "scope": "**Corollary 26 (b)** (v150), the identity (★) of v104: `𝔲₊ = −z₁₀𝒩⁻_{(5,3)} − z₀₁𝒩⁻_{(5,1)}` and `𝔲₋ = −Q·z₁₁𝒩⁻_{(5,3)} − z₀₀𝒩⁻_{(5,1)}`."
     }
    ],
    "parts_stated": [
@@ -3859,6 +3958,42 @@
     "b",
     "c",
     "d"
+   ]
+  },
+  {
+   "id": "Lemma P132",
+   "v": 150,
+   "kind": "Lemma",
+   "label": "P132",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K150.lemmaP132",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K150P132.lean",
+     "line": 344,
+     "scope": "**Lemma P132** (v150): for every integer `m`, `(T₀(m), Q^{1/4}T₁(m))` equals `(−1)^{⌊m/5⌋}Q^{m(m+2)/10}` times `(T₁, Q·T₄)` for `m ≡ 0, 3`, `Q^{1/5}(T₃, T₂)` for `m ≡ 1, 2` and `(0, 0)` for `m ≡ 4 mod 5`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P133",
+   "v": 150,
+   "kind": "Lemma",
+   "label": "P133",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K150.lemmaP133",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K150P132.lean",
+     "line": 385,
+     "scope": "**Lemma P133** (v150): with `P = 5`, for every integer `m`, `T₂·T₀(m) − Q^{1/4}·T₃·T₁(m) = (Q)∞²·b₃(m)` and `Q^{1/4}·T₁·T₁(m) − Q·T₄·T₀(m) = (Q)∞²·b₁(m)`."
+    }
    ]
   },
   {
