@@ -20,7 +20,8 @@ satisfies `qⁱS_i = S_{i+1} − S_{i+2}`, termwise from `1/(q;q)_n − 1/(q;q)_
 consecutive values because `q ≠ 0`.
 
 `q` is a base `Q` of the field `K⸨X⸩` with `v(Q) = exp(−d)`, `d > 0` (`IsBase`). The generating
-function of (a), parts (c), (d) and the statements about `Υ` are not formalised here.
+function of (a) (over `ℂ`) is in `V76T72aC.lean`, (b) for `Υ` in `V76T72U.lean`; parts (c), (d)
+are not formalised here.
 -/
 
 open Finset Filter WithZero
@@ -260,8 +261,8 @@ end
 Scope: Laurent series over a field `K` (`X`-adic topology) in a base `Q` with `v(Q) = exp(−d)`,
 `d > 0` (`IsBase`; `q = Q`); the sum over `k ∈ ℤ` (`SZ`) is an unordered sum, `i(i−1)/2` is
 `tri i`; the proof is by the recurrence (b) and Lemma P37 at `i = 0, 1`, not by the generating
-function; the generating-function statement of (a) for `z ≠ 0` and the analytic statement for
-complex `|q| < 1` are not formalised.
+function; the generating-function statement of (a) for `z ≠ 0` is `V76C.theorem72_a_gen` (over `ℂ`,
+`V76T72aC.lean`).
 
 [formalises: v76 Theorem 72 (a, second statement)] -/
 theorem theorem72_a_nu (hB : IsBase Q d) (i : ℤ) :
@@ -274,8 +275,8 @@ theorem theorem72_a_nu (hB : IsBase Q d) (i : ℤ) :
 `i ∈ ℤ`.
 
 Scope: Laurent series over a field `K` (`X`-adic topology) in a base `Q` with `v(Q) = exp(−d)`,
-`d > 0` (`IsBase`; `q = Q`); the statement for `Υ` (which needs `β_n` for `n < −1`) is not
-formalised; the analytic statement for complex `|q| < 1` is not formalised.
+`d > 0` (`IsBase`; `q = Q`); the statement for `Υ` (which needs `β_n` for `n < −1`) is `V76.theorem72_b`
+(`V76T72U.lean`).
 
 [formalises: v76 Theorem 72 (b, for ν)] -/
 theorem theorem72_b_nu (hB : IsBase Q d) (i : ℤ) :
