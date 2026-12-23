@@ -1236,7 +1236,7 @@
    "v": 102,
    "kind": "Lemma",
    "label": "P80",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "k = 0, −1": "proved"
    },
@@ -1248,6 +1248,14 @@
      "file": "lean/MockTheta/LemmaP80.lean",
      "line": 199,
      "scope": "**Lemma P80** (v102) at `k = 0` and `k = −1`: `2u_k = Q^{−k}A′_k`, that is `u_k = ½Q^{−k}(Q)∞·[Σ_{a,B≥1} − Σ_{a,B≤0}] Q^{aB}/(Q)_{a+B−k−1}`, with `u_k = Ĝ(−Q^k)` the double sums of Theorem 94 (b) of v92."
+    },
+    {
+     "name": "MockTheta.V92.lemmaP80_all",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V102P80.lean",
+     "line": 280,
+     "scope": "**Lemma P80** (v102): for every `k ∈ ℤ`, with `s_k(a, B) = Q^{aB}/(Q)_{a+B−k−1}`, `u_k = ½·Q^{−k}·(Q)∞·[Σ_{a,B≥1} s_k(a, B) − Σ_{a,B≤0} s_k(a, B)]`; both sums converge, and the second has only terms with `1 + k ≤ a + B ≤ 0`, so it is empty for `k ≥ 0` and finite for `k < 0`."
     }
    ]
   },
