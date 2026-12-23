@@ -393,7 +393,7 @@
    "v": 60,
    "kind": "Lemma",
    "label": "P14",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "formal series, bounded coefficients": "proved"
    },
@@ -405,6 +405,14 @@
      "file": "lean/MockTheta/LemmaP14.lean",
      "line": 41,
      "scope": "**Lemma P14** (v60)."
+    },
+    {
+     "name": "MockTheta.V60C.lemmaP14",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V60P14C.lean",
+     "line": 64,
+     "scope": "**Lemma P14** (v60): for `|p| < 1` and `|c_m| ≤ C·Rᵐ`, the series `Σ_m c_m·p^{m(m+1)/2}/(p²;p²)_m` converges, and `(−p;p)∞·Σ_{m≥0} c_m·p^{m(m+1)/2}/(p²;p²)_m = Σ_{N≥0} p^{N(N+1)/2}·G_N/(p;p)_N` with `G_N = Σ_{m=0}^{N} [N; m]·c_m`."
     }
    ]
   },
