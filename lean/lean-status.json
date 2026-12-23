@@ -7258,9 +7258,10 @@
    "v": 196,
    "kind": "Lemma",
    "label": "P208",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
+    "ii": "proved",
     "ii, d_k power series": "proved"
    },
    "decls": [
@@ -7279,11 +7280,23 @@
      "file": "lean/MockTheta/Corollary57.lean",
      "line": 194,
      "scope": "**Lemma P208 (ii)** (v196), in base `Q²` and with `d_k = c_{k+1}Q^{2k(k+1)}`: `Σ_{N≥1} (Q^{2N+2}; Q²)∞·Σ_{k<N} d_k·Q^{2(k+1)(N−k)} = Σ_{n≥0} Q^{2n+2}(Q²; Q²)_n·Σ_{k≤n} d_k[n; k]_{Q²}` for every sequence `d` (over `N = m + 1`)."
+    },
+    {
+     "name": "MockTheta.Z4.lemmaP208_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Z4P208.lean",
+     "line": 67,
+     "scope": "**Lemma P208 (ii)** (v196): for `c₁, c₂, …` in `K((s))` with `v(c_mQ^{mN}) → 0` as `N → ∞` uniformly in `1 ≤ m ≤ N`, `Σ_{N≥1} (Q^{N+1})∞·Σ_{m=1}^{N} c_mQ^{mN}` `= Σ_{n≥0} Q^{n+1}(Q)_n·Σ_{k=0}^{n} c_{k+1}Q^{k(k+1)}[n; k]` (the left side over `N + 1`, with `m = k + 1`)."
+    },
+    {
+     "name": "MockTheta.Z4.lemmaP208",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z4P208.lean",
+     "line": 179,
+     "scope": "**Lemma P208** (v196). (i) For every `k ≥ 0`, `Σ_{N>k} Q^{(k+1)N}(Q^{N+1})∞ = Q^{k(k+1)}Σ_{n≥k} Q^{n+1}(Q)_n[n; k]`; (ii) for `c₁, c₂, …` with the orders of `c_mQ^{mN}`, `m ≤ N`, tending to infinity with `N` uniformly in `m`, `Σ_{N≥1} (Q^{N+1})∞Σ_{m=1}^{N} c_mQ^{mN} = Σ_{n≥0} Q^{n+1}(Q)_nΣ_{k=0}^{n} c_{k+1}Q^{k(k+1)}[n; k]`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
@@ -8221,7 +8234,7 @@
    "v": 205,
    "kind": "Lemma",
    "label": "P226",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "left side as its two q-binomial series": "proved",
     "β = −Q^j, t = s": "proved"
@@ -8242,6 +8255,14 @@
      "file": "lean/MockTheta/Z2V205.lean",
      "line": 485,
      "scope": "**Lemma P226** (v205), for formal `β` and `t`. In `P = K[z, z⁻¹][[s]][β]` (`Q = s²`, `zf_β = β`, `zf_q = Q`, `zf_z n = zⁿ`), as power series in `t` over `P`: `(Σ_a (β)_a zᵃtᵃ/(Q)_a)·(Σ_b (β)_b z⁻ᵇtᵇ/(Q)_b)` `= Σ_N t^N Σ_{κ + 2k = N} (H_κ/(Q)_κ)·(−β)ᵏ Q^{k(k−1)/2} (β)_{κ+k}/(Q)_k`."
+    },
+    {
+     "name": "MockTheta.Z4.lemmaP226",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z4P226.lean",
+     "line": 38,
+     "scope": "**Lemma P226** (v205). For a unit `z = ζ`, any `β`, and `Q`, `tz`, `t/z` topologically nilpotent, with `H_κ = qHermite Q ζ κ`: `(βtz)∞(βt/z)∞/((tz)∞(t/z)∞) = Σ_κ (H_κ(z)/(Q)_κ)·c_κ(β)`, `c_κ(β) = t^κ·Σ_k (−β)ᵏQ^{k(k−1)/2}(β)_{κ+k}t^{2k}/(Q)_k`, the right side summed by the power `t^N` (`N = κ + 2k`)."
     }
    ]
   },
@@ -9347,6 +9368,7 @@
    "label": "P246",
    "status": "partial",
    "parts": {
+    "a and b, with unspecified radii": "proved",
     "b": "proved"
    },
    "decls": [
@@ -9357,6 +9379,14 @@
      "file": "lean/MockTheta/MinusLaplaceB.lean",
      "line": 897,
      "scope": "**Lemma P246 (b)** of v211, a soft form: the constants are not explicit."
+    },
+    {
+     "name": "MockTheta.Z4.lemmaP246",
+     "part": "a and b, with unspecified radii",
+     "status": "proved",
+     "file": "lean/MockTheta/Z4P246.lean",
+     "line": 40,
+     "scope": "**Lemma P246** (v211), soft form. There are `û` (holomorphic on `|𝗌| < R`, `R ≤ 1`, with values in `G`), `0 < r < R` such that for `𝔟_i = e^{−iπ/4}·bB û`: (a) `𝔟_i` is holomorphic on `|σ| < R²/2`, bounded on `|σ| ≤ ρ` for every `ρ < R²/2`, and `𝔟_i(0)·Γ(½)/(2π)^{1/2} = (2/√3)^{1/2}`; (b) there are `t₀, κ₀ > 0` and `C` such that for `τ = t(1 + iσ)`, `0 < t ≤ t₀`, `0 ≤ σ ≤ λ = √15`: `g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}[∫₀^{σ₁} e^{−σ/τ}σ^{−1/2}𝔟_i(σ) dσ + ε]`, `|ε| ≤ C·t^{−1}·e^{−κ₀ϰ}`, `σ₁ = r²/2`, `ϰ = Re(1/τ)`."
     }
    ],
    "parts_stated": [
@@ -9371,6 +9401,7 @@
    "label": "P247",
    "status": "partial",
    "parts": {
+    "a and b, with unspecified radii": "proved",
     "a, soft": "proved",
     "b, soft": "proved"
    },
@@ -9390,6 +9421,14 @@
      "file": "lean/MockTheta/MinusP247.lean",
      "line": 1106,
      "scope": "**Lemma P247 (b)** of v211, a soft form."
+    },
+    {
+     "name": "MockTheta.Z4.lemmaP247",
+     "part": "a and b, with unspecified radii",
+     "status": "proved",
+     "file": "lean/MockTheta/Z4P246.lean",
+     "line": 83,
+     "scope": "**Lemma P247** (v211), soft form, for the `𝔟_i = e^{−iπ/4}·bB û` of `lemmaP246`: with `B : BD` the data `𝔟_i`, `σ₁ = r²/2`, `σ₁ < ρ < ρ′ = R²/2`: (a) `(2/√3)^{1/2}Σ_j b_jτ^j = (2π)^{−1/2}e^{τ/8}Σ_j 𝔟_{i,j}Γ(j + ½)τ^j` coefficientwise (`B.dK j`), and `|b_j| ≤ K·j!·ρ^{−j}` for all `j`; (b) there are `t₀, κ₁ > 0` and `C` such that for `0 < t ≤ t₀`, `0 ≤ σ ≤ λ = √15`, `τ = t(1 + iσ)`, `ϰ = Re(1/τ)` and every `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C·t^{−2}·|e^{A₁/τ}|·(e^{−κ₁ϰ} + J·𝔐_J(ϰ))`."
     }
    ],
    "parts_stated": [
@@ -9474,7 +9513,7 @@
    "v": 213,
    "kind": "Corollary",
    "label": "75",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b, for Theorems 197, 198, 221 and Corollary 73": "proved",
@@ -9531,12 +9570,15 @@
      "file": "lean/MockTheta/Theorem226.lean",
      "line": 339,
      "scope": "**Corollary 75**: the coefficients `a_j` (Lemma P192 (b), `aP`) and `b_j` (Lemma P192 (a), `bP`) of the proved expansions are the coefficients of the note, `α_j = 2^j·a_j(½, ¼; (√5 − 1)/2)` and `β_j = 2^j·a_j(½, ¼; e^{−2πi/3})`."
+    },
+    {
+     "name": "MockTheta.Z4.corollary75_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z4C75.lean",
+     "line": 36,
+     "scope": "**Corollary 75** (v213). (a) `a_j = α_j`, `b_j = β_j` for every `j` (so Lemma P193 (ii) of v190 holds for every `j`); (b) Theorems 197, 198 of v190, Theorem 221 and Corollary 73 of v210, Theorems 222, 223 of v211 and Theorems 224, 225 of v212 with the series `M` and `W` of the note (coefficients `α_j`, `β_j`), including the \"in particular\" for Theorem 225 (`|OE(n) − M_{J(n)}(n) − (−1)ⁿW_{⌊√n/4⌋}(n)| ≤ C·e^{0.994√n}`); (c) Corollary 50 of v190 with `α_j`, `β_j`: the formal expansions of v45 at `q = ±1` are asymptotic to every order."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -11466,7 +11508,7 @@
    "v": 247,
    "kind": "Lemma",
    "label": "P336",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1 and the closed form in 2": "proved"
    },
@@ -11478,6 +11520,14 @@
      "file": "lean/MockTheta/T247.lean",
      "line": 338,
      "scope": "**Lemma P336** (v247), part 1 and the closed form of part 2: (1) `c_n(E_B) = 0` for `n = 0`, `n` even, or `n ≡ 1, 7 (mod 8)`; (2) for `D = 5^a M ≡ 3 (mod 8)`, `5 ∤ M`: `c_D(E_B) = (3 + (−5)^a χ₅(M))/8 · σ₁^{χ₄₀}(M)`, `σ₁^{χ₄₀}(M) = Σ_{d|M} χ₄₀(d)d`."
+    },
+    {
+     "name": "MockTheta.Z4.lemmaP336",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z4P336.lean",
+     "line": 494,
+     "scope": "**Lemma P336** (v247). (1) `c_n(E_B) = 0` for `n = 0`, `n` even, or `n ≡ 1, 7 (mod 8)`; (2) for every `D = 5^aM ≡ 3 (mod 8)`, `5 ∤ M`: `c_D(E_B) = (3 + (−5)^aχ₅(M))/8 · σ₁^{χ₄₀}(M) ∈ ℤ`, and `c_D(E_B) ≡ 3H(D) (mod 2)`."
     }
    ]
   },
