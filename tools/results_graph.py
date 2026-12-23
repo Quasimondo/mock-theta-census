@@ -528,6 +528,22 @@ DRAFTS = [
         'Theorem A': ['Theorem 251', 'Corollary 103', 'Lemma P319'],
         'Theorem B': ['Theorem 260', 'Corollary 104', 'Lemma P326', 'Lemma P327'],
         'Theorem C': ['Lemma P317', 'Lemma P318', 'Theorem 250', 'Corollary 102']}),
+    # The paper for every k (in preparation; draft complete 23 Dec 2026, proofread by Opus). Labels of main.tex; the
+    # concordance is its Section 11 (added by Claude Opus 5.5, 23 Dec 2026). Self-contained like the k = 1 paper: it
+    # cites the Bailey pairs of BLR and the k = 1 paper and proves the rest.
+    dict(key='paper-blrall', selfcontained=True, file='papers/blr-negative-coefficients-all-k/main.pdf', title='PAPER: BLR negative coefficients, every k (in preparation)', stated={
+        'Theorem 2.1': ['Corollary 9'], 'Proposition 3.6': ['Theorem 113'], 'Lemma 3.4': ['Lemma P104'],
+        'Proposition 2.4': ['Theorem 141'],
+        'Section 5 (Proposition 5.6)': ['Lemma P120', 'Lemma P121', 'Lemma P122', 'Theorem 143'],
+        'Section 6 (Proposition 6.3, Theorem 6.8)': ['Lemma P117', 'Corollary 20', 'Lemma P118', 'Corollary 21', 'Lemma P134', 'Lemma P135', 'Lemma P136', 'Lemma P137', 'Theorem 146', 'Corollary 27'],
+        'Proposition 7.4': ['Lemma P138', 'Lemma P139', 'Theorem 147'],
+        'Theorem 2.6': ['Corollary 28', 'Theorem 148', 'Lemma P140', 'Lemma P141', 'Lemma P142', 'Lemma P143', 'Lemma P144'],
+        'Section 8': ['Lemma P204', 'Lemma P208', 'Lemma P209', 'Theorem 206', 'Corollary 57'],
+        'Theorem 9.1': ['Theorem 211', 'Lemma P212', 'Lemma P213', 'Theorem 209', 'Lemma P214', 'Lemma P215', 'Theorem 210'],
+        'Lemma 9.6, Theorem 9.7': ['Lemma P211', 'Theorem 208'],
+        'Theorem 2.7': ['Corollary 63'], 'Corollary 9.8': ['Corollary 62'],
+        'Theorem 2.8': ['Theorem 214', 'Lemma P220', 'Lemma P221', 'Lemma P222', 'Lemma P223'],
+        'Proposition 2.9': ['Lemma P225']}),
     dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],
