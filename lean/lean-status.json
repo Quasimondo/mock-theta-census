@@ -6263,6 +6263,52 @@
    ]
   },
   {
+   "id": "Corollary 55",
+   "v": 195,
+   "kind": "Corollary",
+   "label": "55",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.RK.corollary55_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/S195d.lean",
+     "line": 256,
+     "scope": "**Corollary 55 (c)** (v195): `Σ_{n≥1} (−Q)_{n−1}Qⁿ/(1 − Qⁿ) = −(−Q)∞·σ*(Q)/2`."
+    },
+    {
+     "name": "MockTheta.RK.corollary55_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/S195e.lean",
+     "line": 77,
+     "scope": "**Corollary 55 (a)** (v195): `Σ_{n≥0} [1/(−Q)_n − 1/(−Q)∞] = −σ*(Q) − 𝔇/(−Q)∞`."
+    },
+    {
+     "name": "MockTheta.RK.corollary55_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/S195f.lean",
+     "line": 253,
+     "scope": "**Corollary 55 (b)** (v195): `−σ*(Q)/2 = (Q; Q²)∞·𝔇(Q²) + Σ_{i≥0} [(Q; Q²)_i − (Q; Q²)∞]`."
+    },
+    {
+     "name": "MockTheta.RK.corollary55",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S195f.lean",
+     "line": 292,
+     "scope": "**Corollary 55** (v195), (a), (b) and (c) together."
+    }
+   ]
+  },
+  {
    "id": "Corollary 56",
    "v": 195,
    "kind": "Corollary",
@@ -6295,6 +6341,78 @@
      "file": "lean/MockTheta/S195.lean",
      "line": 130,
      "scope": "**Lemma P202** (v195): (i) `Ω(M + 1) = Q^{M+1}(Ω(M) + 2)` for every integer `M`; (ii) `Ω(M) = 2S_M` for `M ≥ 1`, `Ω(0) = 0`, and `Ω(M)` has order `M` (`Q^M ∣ Ω(M)`, coefficient `2` at `Q^M`); (iii) `Ω(−r) = −2 − Ω(r − 1)` for `r ≥ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P203",
+   "v": 195,
+   "kind": "Lemma",
+   "label": "P203",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP203",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S195b.lean",
+     "line": 103,
+     "scope": "**Lemma P203** (v195): `A_j = (1 + Q^{−j−1})·A_{j+1} − 2` for every integer `j`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P204",
+   "v": 195,
+   "kind": "Lemma",
+   "label": "P204",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP204",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S195c.lean",
+     "line": 58,
+     "scope": "**Lemma P204** (v195): `A_{−κ} = −2κ + 2·Σ_{i≥1} [1 − (Qⁱ)∞] + O(Q^κ)` for `κ ≥ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P205",
+   "v": 195,
+   "kind": "Lemma",
+   "label": "P205",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP205",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S195d.lean",
+     "line": 212,
+     "scope": "**Lemma P205** (v195): `2Y = Σ_{i≥1} [(−Qⁱ)∞ − (Qⁱ)∞]`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P206",
+   "v": 195,
+   "kind": "Lemma",
+   "label": "P206",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP206",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S195d.lean",
+     "line": 243,
+     "scope": "**Lemma P206** (v195): `Y = (−Q)∞·C(Q)`."
     }
    ]
   },
@@ -6332,6 +6450,43 @@
      "file": "lean/MockTheta/Theorem213.lean",
      "line": 137,
      "scope": "**Lemma P207 (ii)** (v195) at `j = −κ − 1`, the form the proof of Theorem 213 uses: `A′_{−κ−2} = A′_{−κ−1} + Q^κ·A′_{−κ} − 2` for every `κ ≥ 0`. By summation by parts and Euler's `Σ_N Q^N/(Q)_N = 1/(Q)∞`, as in v195 (Lemma P203 there)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 205",
+   "v": 195,
+   "kind": "Theorem",
+   "label": "205",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.RK.theorem205_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/S195b.lean",
+     "line": 164,
+     "scope": "**Theorem 205 (b)** (v195, Observation M12 of v101): `(Q)∞·Σ_{c,d≥1} Q^{c(2d−1)}/(Q)_{c+d−1} = Σ_{n≥0} Q^{n+1}(Q²; Q²)_n = −σ*(Q)/2`."
+    },
+    {
+     "name": "MockTheta.RK.theorem205_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/S195d.lean",
+     "line": 122,
+     "scope": "**Theorem 205 (a)** (v195): `(Q)∞·Σ_{c,d≥1} Q^{c(2d−1)}/(Q)_{c+d−1} = (1/(2·(−Q)∞))·Σ_{i≥1} [(−Qⁱ)∞ − (Qⁱ)∞]`."
+    },
+    {
+     "name": "MockTheta.RK.theorem205",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S195d.lean",
+     "line": 137,
+     "scope": "**Theorem 205** (v195), (a) and (b) together."
     }
    ]
   },
@@ -6531,6 +6686,42 @@
      "file": "lean/MockTheta/K197C58.lean",
      "line": 271,
      "scope": "**Corollary 58** (v197), (a), (b) and (c): `A′₀ = 𝔖₀`, `A′₋₁ = 𝔖₁ − 1` and every `A′_j` (so every lattice value) is `a_j𝔖₀ + b_j𝔖₁ + c_j`; `P₁ = −½𝔖₀`, `P₃ = ½ − ½𝔖₁`; every negative cone sum `𝒩⁻_{(2k+1,β)}`, `𝒩⁻_{(3,β)}`, `𝒩⁻_{(1,β)}` is `𝔞𝔖₀ + 𝔟𝔖₁ + 𝔠`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 207",
+   "v": 197,
+   "kind": "Theorem",
+   "label": "207",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.theorem207",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S197.lean",
+     "line": 84,
+     "scope": "**Theorem 207** (v197): for every `j ≥ 0`, `A′_j = Q^j·Σ_{n≥0} Q^{n+1}(Q)_n·h_n(Q^j) + Σ_{i=1}^{j} Q^{i(j+1−i)}(Q)_{j−i}`; equivalently `u_j = ½Q^{−j}A′_j = ½Σ_n Q^{n+1}(Q)_n·h_n(Q^j) + ½Σ_{i=1}^{j} Q^{(i−1)(j−i)}(Q)_{j−i}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P210",
+   "v": 198,
+   "kind": "Lemma",
+   "label": "P210",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP210",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/S198.lean",
+     "line": 133,
+     "scope": "**Lemma P210** (v198): `𝒜_j = (−Q)∞·Σ_{i≥0} (−1)ⁱ·A′_{j+i}/(Q)_i` for every integer `j`."
     }
    ]
   },
