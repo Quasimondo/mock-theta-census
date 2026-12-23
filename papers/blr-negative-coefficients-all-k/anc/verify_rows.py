@@ -6,8 +6,8 @@ Series are dicts (4 * exponent of Q) -> Fraction, truncated above Q^T; s = Q^{1/
  3. Theorem 2.2, second statement, as quoted from [K1]: u_{-kappa} = -(1/2) Q^{kappa/2} CT[Theta E H_kappa L(sz)].
  4. Lemma 6.4: the moments; sum_kappa V_kappa(r, rho) mu_{N,kappa} / (Q)_kappa = coefficient of z^N in G_{r,rho}.
  5. Lemma 6.5: sum_rho C_{l,rho} E G_{r,rho} = (z^{r-1} - z^{-r-1}) B_beta, coefficient by coefficient.
- 6. Lemma 6.7 (the folding) against the cone sums of (2.2).
- 7. Theorem 6.8: sum_rho C_{l,rho} N_{r,rho} = -s^{r-1} N^-_{(2k+3-2r, beta)}, from the lattice values of (2.5), (2.6).
+ 6. Lemma 6.7 (the folding) against the cone sums of (2.4).
+ 7. Theorem 6.8: sum_rho C_{l,rho} N_{r,rho} = -s^{r-1} N^-_{(2k+3-2r, beta)}, from the lattice values of (2.8), (2.9).
  8. Proposition 6.3 for every component: the collapsed sums against the right sides of Theorem 2.6.
 Usage: python3 verify_rows.py [kmax] [T]
 """
@@ -145,7 +145,7 @@ def lattice(J):
                 t = mul(mul(mul(poch(i + j - 1), poch(i + j)), ipoch(i)), ipoch(j))
                 um1 = add(um1, sh(t, 4 * (i + j)))
     W = {0: u0, 1: scal(add(ONE, um1, -1), Fr(-1, 2))}          # W_kappa = Q^{-kappa} u_{-kappa}, to the full order
-    for ka in range(0, J):                                   # (2.6): W_{kappa+2} = W_{kappa+1} + Q^kappa W_kappa - 1
+    for ka in range(0, J):                                   # (2.9): W_{kappa+2} = W_{kappa+1} + Q^kappa W_kappa - 1
         W[ka + 2] = add(add(W[ka + 1], sh(W[ka], 4 * ka)), ONE, -1)
     U = {-ka: sh(W[ka], 4 * ka) for ka in W}
     for j in range(1, 2 * KMAX + 8):                         # u_j = 1 - Q^{j-1} u_{j-1} + Q^{j-2} u_{j-2}

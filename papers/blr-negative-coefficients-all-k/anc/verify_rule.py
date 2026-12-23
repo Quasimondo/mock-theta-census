@@ -1,10 +1,10 @@
 """Checks for Section 4 of the paper and, numerically, for Theorem 2.6 (the rule gives the negative cone sums).
 
-1. The lattice values: u_0, u_{-1} from (2.5), all u_j from (2.6); u_j in (1/2)Z[[Q]], ord u_{-kappa} >= kappa;
+1. The lattice values: u_0, u_{-1} from (2.8), all u_j from (2.9); u_j in (1/2)Z[[Q]], ord u_{-kappa} >= kappa;
    Theorem 2.2, first part: N^-_{(3,1)} = -u_0, N^-_{(1,1)} = -u_{-1}/Q.
 2. Lemma 4.2: the term of B_alpha and of A_alpha at q = 1/Q is Q^{-n(n+1)}(Q)_n R(Q^n), resp. Q^{-n^2}(Q)_{n-1} R(Q^n),
    with the Laurent polynomials R of (4.2), (4.3), summed over the tuples; exact, for small n.
-3. Lemma 4.3: the exponent identity (4.5) for the tuples.
+3. Lemma 4.3: the exponent identity (4.4) for the tuples.
 4. Theorem 2.6 from Definition 2.3, to order Q^M: rule(B_alpha) and rule(A_alpha) against the cone sums.
 Series in Q are lists of integers (twice the series where halves occur). Usage: python3 verify_rule.py [kmax] [M]
 """
@@ -173,7 +173,7 @@ def data(k, l, b, ns):
         pol = new
     return cs, e, pol
 
-# ---- 3. the exponent identity (4.5) -----------------------------------------------------------------
+# ---- 3. the exponent identity (4.4) -----------------------------------------------------------------
 ok, cnt = True, 0
 for k in range(2, KMAX + 2):
     for l in range(1, k + 1):

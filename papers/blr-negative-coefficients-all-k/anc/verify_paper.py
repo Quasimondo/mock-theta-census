@@ -1,7 +1,7 @@
 """Checks of the displayed statements of the paper, from the definitions.
 
 Part 3 (Section 3): Lemma 3.1 (the two expansions of H_n quoted from [BLR]), Lemma 3.2 (unit sums),
-Lemma 3.4 (the weights), Proposition 3.5 (Hecke-type forms), Theorem 2.1.
+Lemma 3.4 (the weights), Proposition 3.6 (Hecke-type forms), Theorem 2.1.
 Exact arithmetic with truncated Laurent series in q (dictionaries exponent -> integer).
 Usage: python3 verify_paper.py [kmax] [N]
 """
@@ -220,7 +220,7 @@ def at(f, n):   # f(q^n)
         c[g] = c.get(g, 0) + v
     return {e: v for e, v in c.items() if v}
 
-# ---- the series A_alpha, B_alpha; Proposition 3.5; Theorem 2.1 --------------------------------
+# ---- the series A_alpha, B_alpha; Proposition 3.6; Theorem 2.1 --------------------------------
 def Aser(k, l, alpha):
     f, tot, j = phi(alpha), {}, (alpha - 3) // 2
     n = 1
@@ -282,7 +282,7 @@ for k in range(1, KMAX + 1):
             okT &= (add(add(A, Np), LA) == {}) and (add(add(B, Np, -1), LB, -1) == {})
             okC &= (add(A, Np, -1) != {})          # control: the other sign fails
             cnt += 1
-report("Proposition 3.5: Hecke-type forms of A_alpha and B_alpha, k <= %d, to q^%d" % (KMAX, N), okH, 2 * cnt)
+report("Proposition 3.6: Hecke-type forms of A_alpha and B_alpha, k <= %d, to q^%d" % (KMAX, N), okH, 2 * cnt)
 report("Theorem 2.1: A_alpha = -N+ - ..., B_alpha = N+ + ..., k <= %d, to q^%d" % (KMAX, N), okT, 2 * cnt)
 report("control: A_alpha = +N+ fails in every case", okC, cnt)
 def F3(k, l):

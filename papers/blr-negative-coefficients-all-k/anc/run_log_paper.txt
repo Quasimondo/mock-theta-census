@@ -1,0 +1,10 @@
+python3 verify_paper.py
+PASS  Lemma 3.1: the two expansions of H_n, n <= 5  (66 cases)
+PASS  Lemma 3.2: the unit sums, j <= 4, r <= 6  (71 cases)
+PASS  Lemma 3.4: the weights, j <= 6, m <= 7 (exact)  (14 cases)
+PASS  phi_3 = 1, psi_1 = 1, psi_2 = 1 + 1/x, phi_5 = 1/x + (1 - x)/q  (4 cases)
+PASS  Proposition 3.6: Hecke-type forms of A_alpha and B_alpha, k <= 3, to q^60  (40 cases)
+PASS  Theorem 2.1: A_alpha = -N+ - ..., B_alpha = N+ + ..., k <= 3, to q^60  (40 cases)
+PASS  control: A_alpha = +N+ fails in every case  (20 cases)
+PASS  A_1 = F_3 and B_{2k+1} = F_1  (12 cases)
+failures: 0

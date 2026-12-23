@@ -1,0 +1,9 @@
+python3 verify_rule.py
+PASS  1a. ord u_{-kappa} >= kappa, kappa <= 96 (to Q^60)  (97)
+PASS  1b. Theorem 2.2 (first part): N^-_(3,1) = -u_0 and N^-_(1,1) = -u_{-1}/Q, to Q^59  (2)
+      2 u_0 = [0, 1, 2, 1, 2, -1, 2, -2]  2 u_{-1} = [0, -1, 2, 3, 2, 2, 0, 1]
+PASS  3. Lemma 4.3: E = sum(n_i^2 - n_i) + m^2/2 - m + (j-m)^2/2 + j/2 + sum chi_i n_i >= 0  (8482)
+PASS  2. Lemma 4.2: the terms of B_alpha, A_alpha at q = 1/Q through R_n(Q^n), k <= 3, n <= 4 (exact)  (162)
+PASS  4a. Theorem 2.6: rule(B_alpha) = -N^- + polynomial, k <= 3, to Q^24  (20)
+PASS  4b. Theorem 2.6: rule(A_alpha) = +N^- - polynomial, k <= 3, to Q^24  (20)
+failures: 0
