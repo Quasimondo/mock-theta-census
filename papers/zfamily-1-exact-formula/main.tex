@@ -38,14 +38,14 @@
 \title[A two-variable family containing the fifth-order mock theta functions, I]{A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 23 December 2026. Sections 1 to 4 are written; the later sections are not yet in this file.}
+\date{Draft in preparation, 24 December 2026. Sections 1 to 10 are written; Sections 11 and 12 are not yet in this file.}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 57K32, 41A60}
 \keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, Nahm sums, ideal tetrahedron, Bloch--Wigner dilogarithm, Mordell integrals, roots of unity}
 
 \begin{document}
 
 \begin{abstract}
-The series $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ contains Ramanujan's fifth-order mock theta functions $\psi_1$ ($z=1$) and $\psi_0$ ($z=q$). We prove an exact formula for it, for every $z$ and every $q$ in the unit disc: $F(z;q)$ is a state integral of Faddeev's quantum dilogarithm with a kernel, plus two state integrals without kernel times the series of the same kind at the dual nome. The state integrals without kernel are bilinear in a Nahm sum of rank one with a Jacobi variable. From the formula we derive the behaviour of $F(z;q)$ at the roots of unity $q=e^{2\pi i/X}$ with $X$ even, where the series is a finite sum: for $|z|=1$, $z\ne1$, it grows like $e^{X\Vol(z)/2\pi}$, where $\Vol(z)$ is the volume of the ideal hyperbolic tetrahedron with shape $W$, $W^2+W=1/z$, with an explicit leading term. The proof is a saddle-point analysis on explicit contours, without computer assistance. At $z=1$ and $z=q$ the volume is $0$, the state integrals become entries of the $S$-matrix of the Rogers--Ramanujan functions, the kernel integral becomes a Mordell integral, and the formula becomes the transformation laws of the fifth-order mock theta functions of Zwegers and of Gordon and McIntosh. This is the first part of a series; the later parts treat the modular group, the continuation across the real axis, and all roots of unity.
+The series $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ contains Ramanujan's fifth-order mock theta functions $\psi_1$ ($z=1$) and $\psi_0$ ($z=q$). We prove an exact formula for it, for every $z$ and every $q$ in the unit disc: $F(z;q)$ is a state integral of Faddeev's quantum dilogarithm with a kernel, plus two state integrals without kernel times the series of the same kind at the dual nome. The state integrals without kernel are bilinear in a Nahm sum of rank one with a Jacobi variable. From the formula we derive the behaviour of $F(z;q)$ at the roots of unity $q=e^{2\pi i/X}$ with $X$ even, where the series is a finite sum: for $|z|=1$, $z\ne1$, it grows like $e^{X\Vol(z)/2\pi}$, where $\Vol(z)$ is the volume of the ideal hyperbolic tetrahedron with shape parameter $-\overline W$, $W^2+W=1/z$, with an explicit leading term. The proof is a saddle-point analysis on explicit contours, without computer assistance. At $z=1$ and $z=q$ the volume is $0$, the state integrals become entries of the $S$-matrix of the Rogers--Ramanujan functions, the kernel integral becomes a Mordell integral, and the formula becomes the transformation laws of the fifth-order mock theta functions of Zwegers and of Gordon and McIntosh. This is the first part of a series; the later parts treat the modular group, the continuation across the real axis, and all roots of unity.
 \end{abstract}
 
 \maketitle
@@ -79,8 +79,9 @@ with an explicit leading term and bounds for the three errors. At $z=-1$ the tet
 At $z=1$ and $z=q$ (Theorem \ref{thm:classical}) the four state integrals that occur are powers of $q$ and $p$ times $\frac2{\sqrt5}\sin\frac\pi5$ and $\frac2{\sqrt5}\sin\frac{2\pi}5$, the dual series are again fifth-order mock theta functions, and the kernel integrals are Mordell integrals; the exact formula is then the set of transformation laws of $\psi_1,\psi_0,f_1,f_0$ due to Zwegers \cite{Zw} and to Gordon and McIntosh \cite{GM}. So along the family one kernel integral passes from a Mordell integral at $z=1$ to the Borel sum of a divergent series at $z=-1$, and the state integrals pass from being $S$-matrix entries to carrying a hyperbolic volume.
 
 \subsection{Context, and what is not claimed}
-The structure of the formula (a row with a trivial entry, a state integral with a kernel of $\tanh$ type, factorisation into $q$-series and dual series) is the one found by Garoufalidis, Gu, Mari\~no and Wheeler \cite{GGMW} for the figure-eight knot, and state integrals that are bilinear in Nahm sums are treated by Garoufalidis and Kashaev \cite{GK}, Garoufalidis and Zagier \cite{GZ} and Wheeler \cite{W}. The family treated here does not come from a knot, has a continuous Jacobi variable, and ends in Ramanujan's functions. The laws at $z=1$ are not new. We did not find the family, its exact formula or the volume rule for it in the literature; the search is recorded in the project repository and is partial, and nothing here is a claim of priority.
-\todo{This subsection is to be completed from \texttt{docs/novelty-markers.md} and \texttt{docs/related-ggmw.md} after a search request to the local research session; the statements about \cite{GGMW}, \cite{GK}, \cite{GZ}, \cite{W} are those of the announcement and have to be compared with the page images before submission.}
+The structure of the formula is the one found by Garoufalidis, Gu, Mari\~no and Wheeler \cite[\S2.2 and Theorem 7]{GGMW} for the figure-eight knot: there the matrix of $q$-series is completed by a trivial column $(1,0,0)^T$, and the new entries are state integrals with the kernel $\tanh(\pi y/b)$ that factorise into a $q$-series plus products of $q$-series and series at the dual nome. Our kernel is $1/(1+e^{2\pi y/b})=\frac12(1-\tanh(\pi y/b))$. State integrals that are bilinear in Nahm sums are treated by Garoufalidis and Kashaev \cite{GK}, Garoufalidis and Zagier \cite{GZ} and Wheeler \cite{W}. The integrals of \cite{GK} are $\int\Phi_b(y)^Be^{-A\pi iy^2}dy$ with natural numbers $B>A>0$; by the inversion relation our $I(u)$ is of this form with $B=1$, $A=2$ and a linear term in the exponent, which is outside that range: the contour of \cite{GK} has to be turned, the contour cannot be closed (Remark \ref{rem:noclose}), and the bilinear formula of Theorem \ref{thm:bilinear} comes from two Gaussian integrals and the Fourier transform of $\Phi_b$ instead of a sum of residues.
+
+The family treated here does not come from a knot, has a continuous Jacobi variable, and ends in Ramanujan's functions. The laws at $z=1$ are not new. We did not find the family with $z$ as a variable, a state integral of Faddeev's function for a mock theta function, or a growth rate at $e^{2\pi i/X}$ given by the volume of a tetrahedron that depends on a parameter. The search behind this sentence went through the papers citing \cite{GGMW}, \cite{GK}, \cite{GZ} and three papers on resurgence and modularity of mock theta functions (266 candidates, most of them judged by title and abstract; the record is in the project repository). It is partial, and nothing here is a claim of priority. The nearest results we know are the asymptotics of Nahm sums at roots of unity of Garoufalidis and Zagier \cite{GZ2}, where twisted Nahm sums occur with a fixed root of unity as twist.
 
 \subsection{Status of the claims}
 Every proof in this paper was written by an AI system and checked by a second one with programs of its own; none has been read by a mathematician. The proofs are complete arguments in the sense of the text: where a classical fact is used it is named, and Theorem \ref{thm:classical} is proved given the classical identities and the known laws that are listed in Section 2. Nothing in this paper is formalised in a proof assistant.
@@ -103,7 +104,7 @@ For $x\in\HH$ and $y\in\C$ let
 \begin{equation}\label{eq:Phi}
 \Phi_b(y)=\frac{(-q^{1/2}e^{2\pi by};q)_\infty}{(-p\,e^{2\pi y/b};p^2)_\infty}.
 \end{equation}
-This is Faddeev's function \cite{F}; for real $x>0$ it is defined by Faddeev's integral (Section \ref{sec:faddeev}), which agrees with \eqref{eq:Phi} for $x\in\HH$. Fix $\delta$ with $0<\delta<\pi/2-\arg b$, let $L=e^{-i\delta}\R$, oriented by increasing real parameter, and for $u\in\C$ let
+This is Faddeev's quantum dilogarithm \cite{F}, in the normalisation of \cite[(21)]{FKV} and \cite[(44)]{AK} (the $q$ and $\bar q$ of these papers are our $q^{1/2}=e^{\pi ix}$ and $p$); for real $x>0$ it is defined by Faddeev's integral (Section \ref{sec:faddeev}), which agrees with \eqref{eq:Phi} for $x\in\HH$. Fix $\delta$ with $0<\delta<\pi/2-\arg b$, let $L=e^{-i\delta}\R$, oriented by increasing real parameter, and for $u\in\C$ let
 \begin{equation}\label{eq:IJ}
 I(u)=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)}\,dy,\qquad
 J(u)=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)\,\bigl(1+e^{2\pi y/b}\bigr)}\,dy .
@@ -158,7 +159,7 @@ has no real root (a real root would make $z$ real, so $z=-1$, and $W^2+W+1$ has 
 \[
 \Vol(z)=\bigl|D_{BW}(-W)\bigr| .
 \]
-This is the volume of the ideal hyperbolic tetrahedron with shape parameter $-W$, up to orientation; at $z=-1$, where $-W=e^{-\pi i/3}$, it is the regular one, of volume $1.0149416\ldots$ For $k\in\Z$ let
+The function $D_{BW}$ is the Bloch--Wigner dilogarithm, and $D_{BW}(\zeta)$ is the signed volume of the ideal hyperbolic tetrahedron with vertices $\infty,0,1,\zeta$ \cite[\S3, \S4, formula (8)]{Za}; it is positive in the upper half-plane and $D_{BW}(\bar\zeta)=-D_{BW}(\zeta)$. Since $\im(-W)<0$, we have $\Vol(z)=-D_{BW}(-W)=D_{BW}(-\overline W)$: the volume of the ideal tetrahedron with shape parameter $-\overline W$. At $z=-1$, where $-\overline W=e^{\pi i/3}$, it is the regular one, of volume $1.0149416\ldots$, the maximum of $D_{BW}$. For $k\in\Z$ let
 \begin{equation}\label{eq:V}
 V_k(w)=-\frac{w^2}2-2\pi i\,(a+k)\,w+\Li(-e^w).
 \end{equation}
@@ -226,7 +227,7 @@ At $z=-1$ ($a=\frac12$, $T=1$) formula \eqref{eq:exact} is $F(-1;q)=P\,[J(\frac1
 \end{remark}
 
 \subsection{Plan of the paper}
-Section \ref{sec:kernel}: the kernel integral as a one-sided sum plus a dual sum of state integrals, the three-term relation, and the proof of Theorem \ref{thm:exact}. Section \ref{sec:bilinear}: the Fourier transform of Faddeev's function and the proof of Theorem \ref{thm:bilinear}. Section \ref{sec:faddeev}: Faddeev's function near the real axis. Section \ref{sec:laplace}: the critical points and Laplace's method. Sections \ref{sec:dec} and \ref{sec:grow}: the two state integrals (Theorem \ref{thm:integrals}). Section \ref{sec:J}: the kernel integral at real $x$. Section 10: Theorems \ref{thm:even} and \ref{thm:volume}. Section 11: Theorem \ref{thm:classical}. Section 12: computations and concordance with the project repository.
+Section \ref{sec:kernel}: the kernel integral as a one-sided sum plus a dual sum of state integrals, the three-term relation, and the proof of Theorem \ref{thm:exact}. Section \ref{sec:bilinear}: the Fourier transform of Faddeev's function and the proof of Theorem \ref{thm:bilinear}. Section \ref{sec:faddeev}: Faddeev's function near the real axis. Section \ref{sec:laplace}: the critical points and Laplace's method. Sections \ref{sec:dec} and \ref{sec:grow}: the two state integrals (Theorem \ref{thm:integrals}). Section \ref{sec:J}: the kernel integral at real $x$. Section \ref{sec:even}: Theorems \ref{thm:even} and \ref{thm:volume}. Section 11: Theorem \ref{thm:classical}. Section 12: computations and concordance with the project repository.
 
 \section{The kernel identity and the proof of Theorem \ref{thm:exact}}\label{sec:kernel}
 
@@ -401,8 +402,7 @@ and by Euler's two series the double sum is $(p^2e^{-2\pi\varrho/b};p^2)_\infty/
 because $e^{2\pi bc_b}=-q^{1/2}$ and $e^{2\pi c_b/b}=-p^{-1}$.
 \end{proof}
 
-The formulas of (ii) are the Fourier transforms of the quantum dilogarithm of Faddeev, Kashaev and Volkov. We have not compared the normalisation with the literature; the proof is included so that complex $b$ is covered.
-\todo{Reading request: the Fourier transform formula in the literature (Faddeev--Kashaev--Volkov; Garoufalidis--Kashaev \cite{GK}), for the citation and the comparison of the normalisation.}
+The formulas of (ii) are the Fourier transformation formulas (30), (31) of Faddeev, Kashaev and Volkov \cite[\S6.4]{FKV} (also \cite[(56), (57)]{AK}), who take $b$ in the first quadrant and integrate over $\R$; their constants $e^{\mp i\pi(1-4c_b^2)/12}$ equal $-ib\,(q;q)_\infty/(p^2;p^2)_\infty$ and $(i/b)\,(p^2;p^2)_\infty/(q;q)_\infty$, and our contours are deformations of the kind described in \cite[(25)]{FKV}. The derivation there is by the residue method and is brief; the proof above is included so that the statement on the contours $C$ and $L$ and for complex $b$ is covered.
 
 \begin{remark}\label{rem:noclose}
 The estimate in the proof of Lemma \ref{lem:closing} needs $A<1$ for $\Phi_b\,e^{-A\pi iy^2}$. By Lemma \ref{lem:bounds} (i), $I(u)$ is an integral of $\Phi_b(-y)\,e^{-2\pi iy^2}$, that is $A=2$, and its contour cannot be closed.
@@ -446,14 +446,14 @@ For $\lambda=u/2+ic_b/2$ we have $e^{2\pi i\lambda b}=-i\,q^{-1/4}e^{\pi iub}$ a
 
 \section{Faddeev's function near the real axis}\label{sec:faddeev}
 
-From here on $x$ may be real. We say that $x$ is \emph{in the range} if $0\le\arg x\le\pi/3$ and $\re(1/x)\ge2$. The range contains the real $x$ with $0<x\le\frac12$ and all $x$ of the sector with $|x|\le\frac14$. Constants called $C$, $c$ do not depend on $x$ in the range unless this is said.
+From here on $x$ may be real. We say that $x$ is \emph{in the range} if $0\le\arg x\le\pi/3$ and $\re(1/x)\ge\frac32$. The range contains the real $x$ with $0<x\le\frac23$, all $x$ of the sector with $|x|\le\frac13$, and for every integer $X\ge2$ the points $1/X+i\epsilon$ with small $\epsilon\ge0$. Constants called $C$, $c$ do not depend on $x$ in the range unless this is said.
 
 \subsection{Faddeev's integral}
 For $\re b>0$ and $|\im y|<\re(b+1/b)/2$ let
 \begin{equation}\label{eq:Fint}
 \Phi_b(y)=\exp\Bigl(\int_{\R+i0}\frac{e^{-2iy\xi}}{4\,\sinh(b\xi)\,\sinh(\xi/b)}\,\frac{d\xi}\xi\Bigr),
 \end{equation}
-the contour passing above the pole at $0$.
+the contour passing above the pole at $0$. This is the definition (15) of \cite{FKV} and (42) of \cite{AK}, with the same argument and the same contour. The statements of the next lemma are printed there (\cite[(16), (18), (21)]{FKV}, \cite[(44), (47), (49)]{AK}); the short proofs are included because the later estimates start from them.
 
 \begin{lemma}\label{lem:Fad}
 \begin{itemize}
@@ -503,6 +503,8 @@ The dilogarithm $\Li(-e^w)$ is taken as follows. In the closed strip $|\im w|\le
 \end{equation}
 In the strip all three agree where they are defined, by the inversion formula of the dilogarithm.
 
+For a fixed argument the expansion of $\Lambda(w)$ in powers of $t$ is \cite[Proposition 6]{AK}, and an estimate that is uniform in a closed substrip $|\im w|\le\pi-\varepsilon_1$ and in $\re x>0$ is \cite[Corollary 1.4]{GK2}; part (ii) of the next lemma is its first case. The contours of Sections \ref{sec:dec} and \ref{sec:grow} run along the edge of the strip and outside it, so we need parts (i) and (iii) and Lemma \ref{lem:outside} as well, and we prove all of them.
+
 \begin{lemma}\label{lem:strip}
 Let $x$ be in the range.
 \begin{itemize}
@@ -519,7 +521,7 @@ We use two integrals: for $|\im w|<\pi$,
 \end{equation}
 (For $\re w<0$ close the contour in the upper half-plane: the residues at $\sigma=in$, $n\ge1$, are $-(-e^w)^n/(4\pi n^2)$ and $(-e^w)^n/(4\pi)$. Both sides are analytic in the strip.) Since $\pi x=it/2$, the first of them shows that $\Lambda(w)+\Li(-e^w)/t$ is \eqref{eq:Lambda} with $1/\sinh(\pi x\sigma)$ replaced by $r_1(\pi x\sigma)$, $r_1(u)=1/\sinh u-1/u$.
 
-(i) The integral $\int_{\R+i0}e^{-iw\sigma}r_1(\pi x\sigma)/(4\sigma\sinh\pi\sigma)\,d\sigma$ converges for $|\im w|\le\pi$ and is continuous there. Move the contour to $\im\sigma=\frac12$: no pole is crossed, since $r_1$ is regular at $0$, the zeros of $\sinh\pi\sigma$ other than $0$ start at $\sigma=i$, and the poles of $r_1(\pi x\sigma)$ are the points $in/x$, $n\ne0$, with $|\im(i/x)|=\re(1/x)\ge2$. On the new line, with $\sigma=s+\frac i2$: $|e^{-iw\sigma}|=e^{\re w/2+s\,\im w}\le e^{\re w/2}e^{\pi|s|}$ and $|\sinh\pi\sigma|=\cosh\pi s$, so $e^{\pi|s|}/\cosh\pi s\le2$; and $|r_1(u)|\le C\min(|u|,1/|u|)$ for $u=\pi x\sigma$ on the line, because $u$ stays at distance at least $1$ from the poles $i\pi n$ of $r_1$ and $|\re u|\ge|u|/3$ for large $|u|$. Hence the integrand is at most $e^{\re w/2}\,C\min(|x|,1/(|x|\,|\sigma|^2))$, and the integral of the minimum over the line is bounded by a constant.
+(i) The integral $\int_{\R+i0}e^{-iw\sigma}r_1(\pi x\sigma)/(4\sigma\sinh\pi\sigma)\,d\sigma$ converges for $|\im w|\le\pi$ and is continuous there. Move the contour to $\im\sigma=\frac12$: no pole is crossed, since $r_1$ is regular at $0$, the zeros of $\sinh\pi\sigma$ other than $0$ start at $\sigma=i$, and the poles of $r_1(\pi x\sigma)$ are the points $in/x$, $n\ne0$, with $|\im(i/x)|=\re(1/x)\ge\frac32$. On the new line, with $\sigma=s+\frac i2$: $|e^{-iw\sigma}|=e^{\re w/2+s\,\im w}\le e^{\re w/2}e^{\pi|s|}$ and $|\sinh\pi\sigma|=\cosh\pi s$, so $e^{\pi|s|}/\cosh\pi s\le2$; and $|r_1(u)|\le C\min(|u|,1/|u|)$ for $u=\pi x\sigma$ on the line, because $u$ stays at distance at least $1$ from the poles $i\pi n$ of $r_1$ (the distance from $i\pi n$ to the line is $\pi\,|n\cos\varphi-|x|/2|$ with $\varphi=\arg x$, and $|x|\le\frac23\cos\varphi$, $\cos\varphi\ge\frac12$) and $|\re u|\ge|u|/3$ for large $|u|$. Hence the integrand is at most $e^{\re w/2}\,C\min(|x|,1/(|x|\,|\sigma|^2))$, and the integral of the minimum over the line is bounded by a constant.
 
 (ii) Let $r_2(u)=r_1(u)+u/6$. On the rays $\arg u=\arg x$ and $\arg x+\pi$ we have $|r_2(u)|\le C|u|^3$: for $|u|\le1$ by the Laurent series, for $|u|\ge1$ because $1/\sinh u$ is bounded there. By \eqref{eq:twoint}, $\Lambda(w)+\Li(-e^w)/t=-\frac t{24}\,e^w/(1+e^w)+\int_\R e^{-iw\sigma}r_2(\pi x\sigma)/(4\sigma\sinh\pi\sigma)\,d\sigma$. The last integral is regular at $0$ and at most $C|x|^3\int_\R|\sigma|^2e^{(\pi-\varepsilon_1)|\sigma|}/(4|\sinh\pi\sigma|)\,d\sigma$, since $|e^{-iw\sigma}|=e^{\sigma\im w}$ on the real line; and $|e^w/(1+e^w)|$ is bounded for $|\im w|\le\pi-\varepsilon_1$.
 
@@ -594,6 +596,7 @@ H_\tau(w)=-\im V(w)+\tau\,\re V(w),\qquad\text{so that}\qquad\bigl|e^{V(w)/t}\bi
 because $1/t=ie^{-i\varepsilon}/|t|$. Here $\varepsilon=\arg x$, and $\tau=0$ for real $x$.
 
 \subsection{Laplace's method}
+Laplace's method for contour integrals is classical \cite[Chapter 4, \S\S6--7]{O}. We need it with constants that are uniform in $\arg t$ and in the function, and with an integrand that is close to $e^{V/t}$ only near the critical point, so we state and prove the version that is used.
 
 \begin{lemma}\label{lem:laplace}
 Let $0\le\varepsilon_1<\pi/2$. Let $\Gamma$ be a contour that consists of finitely many segments, rays and lines, $n$ pieces in all, and let $w^*$ be a point in the interior of one of them, at distance at least $r_1>0$ from its ends, such that no other piece of $\Gamma$ meets the disc $|w-w^*|\le r_1$; let $d$ be the direction of that piece, $|d|=1$. Let $V$ be a continuous function on $\Gamma$ that is analytic in the disc $|w-w^*|<2r_1$, with $V'(w^*)=0$ and $|V''|,|V'''|,|V''''|\le M$ in the disc $|w-w^*|\le r_1$. Let $T$ be a set of numbers $t\ne0$ with $\arg t=\varepsilon-\pi/2$, $0\le\varepsilon\le\varepsilon_1$, and suppose that there are constants $c,C>0$ such that for every $t\in T$, with $\tau=\tan\varepsilon$:
@@ -735,7 +738,7 @@ The proof does not give a value for $\varepsilon(a)$, and \eqref{eq:phi1} is cru
 \section{The kernel integral at real \texorpdfstring{$x$}{x}}\label{sec:J}
 
 \begin{proposition}\label{prop:J}
-Let $x$ be real and in the range, so $0<x\le\frac12$, and $0<a<1$. Then
+Let $x$ be real and in the range, so $0<x\le\frac23$, and $0<a<1$. Then
 \[
 J(a/b)=\int_\R\frac{e^{-\pi iy^2+2\pi ay/b}}{\Phi_b(y)\,(1+e^{2\pi y/b})}\,dy,\qquad|J(a/b)|\le\frac b{2\sin\pi a},\qquad|P\,J(a/b)|\le\frac1{2\sqrt2\,\sin\pi a}.
 \]
@@ -749,15 +752,185 @@ J(a/b)=\int_\R\frac{e^{-\pi iy^2+2\pi ay/b}}{\Phi_b(y)\,(1+e^{2\pi y/b})}\,dy,\q
 
 The bound holds for every real $x$ in the range, not only asymptotically, although the constants that justify the turn of the contour depend on $x$.
 
-\todo{To be written: Sections 10 to 12.}
+\section{Even roots of unity and the volume rule}\label{sec:even}
+
+Throughout this section $X=2M$ is an even integer, $X\ge2$, $q_0=e^{2\pi i/X}$, so that $q_0^M=-1$, and $0<a<1$, $z=e^{2\pi ia}$.
+
+\subsection{The path}
+Let $x=1/X+i\epsilon$ with $\epsilon>0$. Then $q=q_0\,e^{-2\pi\epsilon}$ lies on the radius through $q_0$. Since $-\pi i/x=-\pi iX/(1+\epsilon^2X^2)-\pi\epsilon X^2/(1+\epsilon^2X^2)$ and $X$ is even,
+\[
+|p|=\exp\Bigl(-\frac{\pi\epsilon X^2}{1+\epsilon^2X^2}\Bigr),\qquad\frac p{|p|}=\exp\Bigl(\frac{\pi i\,\epsilon^2X^3}{1+\epsilon^2X^2}\Bigr).
+\]
+So $p\to1$ as $\epsilon\to0$, with $1-|p|=\pi\epsilon X^2\,(1+o(1))$ and $|1-p/|p||\le\pi\epsilon^2X^3$, hence
+\begin{equation}\label{eq:stolz}
+|1-p|\le(1-|p|)+\bigl|1-p/|p|\bigr|\le\tfrac32\,(1-|p|)\qquad\text{for small }\epsilon .
+\end{equation}
+Further $|T|=|p|^{1-2a}$, and $p\,T=e^{2\pi i(a-1)/x}\to e^{2\pi i(a-1)X}=z^X$. For small $\epsilon$ the point $x$ is in the range, because $\arg x\to0$ and $\re(1/x)\to X\ge2$.
+
+\subsection{Three lemmas}
+
+\begin{lemma}\label{lem:radial}
+Let $|z|\le1$. As $\rho\to1^-$,
+\[
+F(z;\rho\,q_0)\ \longrightarrow\ \sum_{n<M}z^n\,q_0^{n(n+1)/2}\,(-q_0;q_0)_n .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $q=\rho q_0$ and $\delta=1-\rho$, with $X\delta\le1$. The terms with $n<M$ are continuous in $q$, so it suffices to show that $\sum_{n\ge M}\rho^{n(n+1)/2}\,|(-q;q)_n|\to0$.
+
+\emph{Blocks.} For $m\ge0$ let $B_m=\prod_{j=1}^X(1+q^{mX+j})=\prod_{j=1}^X(1+c_j\,q_0^j)$ with $c_j=\rho^{mX+j}$, and let $c=\rho^{(m+1)X}$, so $0\le c_j-c\le X\delta$. Since $X$ is even, $\prod_{j=1}^X(1+c\,q_0^j)=1-c^X$. Writing $1+c_jq_0^j=(1+c\,q_0^j)+(c_j-c)\,q_0^j$ and expanding the product,
+\[
+\bigl|B_m-(1-c^X)\bigr|\le(2+X\delta)^X-2^X\le X^2\,3^{X-1}\,\delta,
+\]
+and $0\le1-c^X=1-\rho^{(m+1)X^2}\le\min(1,(m+1)X^2\delta)$. So with $C=X^2(1+3^{X-1})$,
+\[
+|B_m|\le\min\bigl(1+C\delta,\ (m+1)\,C\delta\bigr).
+\]
+
+\emph{The terms with $M\le n<X$.} $(-q;q)_n$ contains the factor $1+q^M=1-\rho^M\le M\delta$, and its other factors are at most $2$. These finitely many terms tend to $0$.
+
+\emph{The terms with $n\ge X$.} Write $n=BX+r$ with $B\ge1$ and $0\le r<X$. Then $|(-q;q)_n|\le2^X\prod_{m<B}|B_m|$. Let $B_1=\lfloor1/(2C\delta)\rfloor$. For $B\le B_1$ every factor $(m+1)C\delta$ with $m<B$ is at most $\frac12$, so the product is at most $\min(C\delta,2^{-B})$, and $\sum_{B\ge1}\min(C\delta,2^{-B})\to0$ as $\delta\to0$. For $B>B_1$ the product is at most $2^{-B_1}(1+C\delta)^{B}\le2^{-B_1}e^{C\delta B}$, and $\rho^{n(n+1)/2}\le e^{-\delta n^2/2}\le e^{-\delta B^2X^2/2}$. The sum over $B$ of $e^{C\delta B-\delta B^2X^2/2}$ is $O(\delta^{-1/2})$, so this part is $O(\delta^{-1/2}\,2^{-1/(2C\delta)})$. Each $B$ stands for $X$ values of $n$, and $|z|^n\le1$.
+\end{proof}
+
+\begin{lemma}\label{lem:dual}
+As $p\to1$ with $|p|<1$ and $|1-p|\le\frac32(1-|p|)$,
+\[
+\sup_{|T|\le1/|p|}\bigl|\cW(T;p)-1\bigr|\ \longrightarrow\ 0 .
+\]
+\end{lemma}
+
+\begin{proof}
+For $|T|\le1/|p|$ the $k$-th term of $\cW(T;p)$ is at most $|p|^{k^2}\,|(p;p^2)_k|$. Let $\delta=1-|p|\le\frac1{100}$ and $j_1=\lfloor1/(3\delta)\rfloor$. We use $|1-p^k|\le k\,|1-p|\le\frac32k\delta$ and $|1-p^k|\le1+|p|^k$.
+
+For $1\le k\le j_1$ each factor of $(p;p^2)_k$ is at most $(2i+1)\cdot\frac32\delta\le(2i+1)/(2j_1)\le1$, so $|(p;p^2)_k|\le\frac32\delta$, and also
+\[
+|(p;p^2)_k|\le\frac{(2k-1)!!}{(2k)^k}=\frac{(2k)!}{k!\,(4k)^k}\le\frac e{\sqrt\pi}\,e^{-k}\le2e^{-k},
+\]
+by the bounds $\sqrt{2\pi}\,n^{n+1/2}e^{-n}\le n!\le e\,n^{n+1/2}e^{-n}$. The sum of $\min(\frac32\delta,2e^{-k})$ over $k\ge1$ tends to $0$ with $\delta$.
+
+For $k>j_1$,
+\[
+|(p;p^2)_k|\le|(p;p^2)_{j_1}|\prod_{i\ge j_1}\bigl(1+|p|^{2i+1}\bigr)\le2e^{-j_1}\exp\Bigl(\frac{|p|^{2j_1+1}}{1-|p|^2}\Bigr)\le2e\,\exp\Bigl(-\frac1\delta\Bigl[\frac13-\frac{e^{-2/3+\delta}}{2-\delta}\Bigr]\Bigr),
+\]
+because $j_1>1/(3\delta)-1$, $|p|^{2j_1+1}\le e^{-\delta(2j_1+1)}\le e^{-2/3+\delta}$ and $1-|p|^2=\delta(2-\delta)$. For $\delta\le\frac1{100}$ the bracket is at least $\frac13-0.2607>0.07$. Since $\sum_{k\ge0}|p|^{k^2}\le1+\int_0^\infty e^{-\delta s^2}ds=O(\delta^{-1/2})$, the sum over $k>j_1$ is $O(\delta^{-1/2}e^{-0.07/\delta})$.
+\end{proof}
+
+\begin{lemma}\label{lem:cont}
+Let $x_0$ be real and in the range, $a'\in\R$, $0\le a\le1$ and $L=e^{-i\delta}\R$ with $0<\delta\le\pi/6$. As $x\to x_0$ inside the range,
+\[
+I(a'/b)\to I(a'/b)\big|_{x=x_0},\qquad J(a/b)\to J(a/b)\big|_{x=x_0},
+\]
+where for $x\in\HH$ the integrals are those of \eqref{eq:IJ} with the products \eqref{eq:Phi} and for $x=x_0$ those with Faddeev's function at real $b$.
+\end{lemma}
+
+\begin{proof}
+By Lemma \ref{lem:Fad}, for $x\in\HH$ the products are Faddeev's function, which is analytic in $b$ on $\re b>0$ and, by its functional equations, continuous in $(b,y)$ away from its zeros and poles. The zeros of $\Phi_b$ are among the points $-c_b-ibk-in/b$; for $\beta=\arg b\ge0$ their arguments lie within $\beta$ of $-\pi/2$ and their moduli are at least $1$, so for small $\beta$ they stay away from $L$. Hence the integrands converge pointwise on $L$, and it suffices to bound them by an integrable function that does not depend on $x$, for $x$ in the range with $|x-x_0|\le x_0/2$ and $\varphi=\arg x\le\pi/6$.
+
+Let $y=r\,e^{-i\delta}$, $r\in\R$. Then $|e^{-\pi iy^2}|=e^{-\pi r^2\sin2\delta}$, which does not depend on $x$, and $|e^{2\pi(a'/b)y}|\le e^{2\pi|a'|\,|r|/|b|}$. In the variable $w=2\pi by$ the line is $w=\pm\rho\,e^{-i\delta'}$ with $\rho=2\pi|b|\,|r|$ and $\delta'=\delta-\beta$; here $\delta'\ge\delta/2>0$ and $\delta'+\varphi=\delta+\beta\le\pi/4$.
+
+\emph{Near the origin}, $\rho\le\pi$: the point $w$ lies in the closed strip, and by Lemma \ref{lem:strip} (iii) $1/|\Phi_b(w)|\le C\,|\exp(\Li(-e^w)/t)|\le C'$, because $\Li(-e^w)$ is bounded for $|w|\le\pi$ and $|t|\ge\pi x_0$.
+
+\emph{Left ray}, $w=-\rho\,e^{-i\delta'}$, $\rho\ge\pi$. Here $\re w\le0$ and $\im w\ge0$. Let $N$ be the least integer with $\im w-2\pi N\le\pi$, so $N\le1+\rho/(2\pi)$. As in the proof of Lemma \ref{lem:outside} (iii), in the first formula there $|p^{2j+1}e^{w/x}|\le|\exp((w-i\pi)/x)|$, and
+\[
+\re\frac{w-i\pi}x=-\frac\rho{|x|}\cos(\delta'+\varphi)-\frac\pi{|x|}\sin\varphi\le0 .
+\]
+So each factor is at most $2$, and Lemma \ref{lem:strip} (iii) at the shifted point gives $1/|\Phi_b(w)|\le C\,2^{1+\rho/(2\pi)}\,e^{\pi^2/(6|t|)}$.
+
+\emph{Right ray}, $w=\rho\,e^{-i\delta'}$, $\rho\ge\pi$. Here $\re(w/x)=(\rho/|x|)\cos(\delta'+\varphi)\ge\pi/(\sqrt2\,|x|)\ge\log2$. Let $M$ be the least integer with $\im w+2\pi M\ge-\pi$, so $M\le1+\rho/(2\pi)$. In the second formula of the proof of Lemma \ref{lem:outside}, $|p^{-(2j+1)}e^{w/x}|\ge|e^{w/x}|\ge2$, so each factor has modulus at least $\frac12|p|^{-(2j+1)}|e^{w/x}|$ and the product at least $2^{-M}\,|p|^{-M^2}\,|e^{Mw/x}|$. By Lemma \ref{lem:strip} (iii) at the point $w+2\pi iM$ of the strip,
+\[
+\frac1{|\Phi_b(w)|}\le C\,2^M\,|p|^{M^2}\,\bigl|e^{-Mw/x}\bigr|\,\bigl|\exp\bigl(\mathcal L(w+2\pi iM)/t\bigr)\bigr| .
+\]
+Now $\mathcal L(w+2\pi iM)-\mathcal L(w)=-2\pi iMw+2\pi^2M^2$, and divided by $t=-2\pi ix$ this is $Mw/x+i\pi M^2/x$, with $e^{i\pi M^2/x}=p^{-M^2}$. The three factors cancel, and
+\[
+\frac1{|\Phi_b(w)|}\le C\,2^M\,\bigl|\exp(\mathcal L(w)/t)\bigr|\le C\,2^{1+\rho/(2\pi)}\,e^{\pi^2/(3|t|)}\,\bigl|e^{-w^2/(2t)}\bigr|,
+\]
+and $e^{-w^2/(2t)}=e^{-\pi iy^2}$ has modulus at most $1$ on $L$.
+
+Together, the integrand of $I(a'/b)$ is at most $C''e^{C''|r|-\pi r^2\sin2\delta}$ with a constant that does not depend on $x$, and the first statement follows by dominated convergence. For $J$ the integrand is that of $I(0)$ times $e^{as}/(1+e^s)$ with $s=2\pi y/b$, a point of the line through $0$ with direction $e^{-i(\delta+\beta)}$, $\delta+\beta\le\pi/4$. For $\re s\ge1$ this factor is at most $e/(e-1)$ (as $a\le1$), for $\re s\le-1$ at most $1/(1-e^{-1})$ (as $a\ge0$), and for $|\re s|\le1$ we have $|\im s|\le1$, a compact set without zeros of $1+e^s$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:even}}
+Let $x=1/X+i\epsilon$ and $L=e^{-i\pi/6}\R$. For $\epsilon>0$ Theorem \ref{thm:exact} holds, and we let $\epsilon\to0$. On the left, $F(z;q)$ tends to the finite sum by Lemma \ref{lem:radial}. On the right, $P$ and $e^{-\pi ia}$ are continuous; $\cW(T;p)\to1$ and $\cW(p^2T;p)\to1$ by \eqref{eq:stolz} and Lemma \ref{lem:dual}, since $|T|=|p|^{1-2a}\le1/|p|$ and $|p^2T|\le1$; $p\,T\to z^X$; and the three integrals tend to the integrals with Faddeev's function at $b=X^{-1/2}$ by Lemma \ref{lem:cont}. At real $x$ the integrals do not depend on $\delta$ (Lemma \ref{lem:realconv}). \qed
+
+\subsection{The leading term}
+
+\begin{lemma}\label{lem:leading}
+Let $x>0$ be real, so $t=-i|t|$, and let $A$ be the square root of $2\pi t(1+W)/(1+2W)$ whose product with $i$ has positive real part. Then $A$ is the principal root, and
+\[
+-i\,P\,e^{-\pi ia}\;\frac{A\,e^{V_{-1}(w_0)/t}}{2\pi b}=\Pi\,e^{t/6},\qquad|\Pi|=\Bigl(\frac\pi{|t|}\Bigr)^{1/2}\Bigl|\frac{1+W}{1+2W}\Bigr|^{1/2}e^{\Vol(z)/|t|}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\theta=\arg(1+W)$, $\eta_0=\arg W$ and $\nu=\arg(1+2W)$, all in $(0,\pi)$; by Lemma \ref{lem:crit} (i), $\theta+\eta_0=2\pi(1-a)$. First, $\re((1+W)/(1+2W))>0$: this quotient is $\frac12+\frac12(1+2W)^{-1}$, and its real part is positive unless $|W+\frac34|\le\frac14$; but then $|W|\le1$ and $|1+W|\le\frac12$, which contradicts $|W(1+W)|=1$. So $|\theta-\nu|<\pi/2$, the number $2\pi t(1+W)/(1+2W)$ has the argument $-\pi/2+\theta-\nu\in(-\pi,0)$, its principal root has the argument $\psi=-\pi/4+(\theta-\nu)/2\in(-\pi/2,0)$, and $i$ times this root has positive real part. So $A$ is the principal root.
+
+Since $2\pi b^2=2\pi x=it=|t|$, we have $P/(2\pi b)=e^{\pi^2/(12t)+t/6}/(\sqrt2\,|t|)$, and the left side is
+\[
+e^{\pi^2/(12t)+t/6}\,e^{V_{-1}(w_0)/t}\Bigl(\frac\pi{|t|}\Bigr)^{1/2}\Bigl|\frac{1+W}{1+2W}\Bigr|^{1/2}\,e^{i(-\pi/2-\pi a+\psi)} .
+\]
+On the right, $\pi/(t(1+2W))$ has the argument $\pi/2-\nu\in(-\pi/2,\pi/2)$, so its principal root has the argument $\pi/4-\nu/2$; and $(1+W)\,W^{1/2}$ has the argument $\theta+\eta_0/2$ and the modulus $|1+W|\,|W|^{1/2}=|1+W|^{1/2}$, because $|W|\,|1+W|=1$. So $\Pi$ has the same modulus as the left side divided by $|e^{t/6}|=1$, and the arguments differ by
+\[
+\Bigl(\theta+\frac{\eta_0}2+\frac\pi4-\frac\nu2\Bigr)-\Bigl(-\frac\pi2-\pi a-\frac\pi4+\frac{\theta-\nu}2\Bigr)=\frac{\theta+\eta_0}2+\pi+\pi a=2\pi .
+\]
+The modulus of $\Pi$: $|e^{\pi^2/(12t)}|=1$ and $|e^{V_{-1}(w_0)/t}|=e^{-\im V_{-1}(w_0)/|t|}=e^{\Vol(z)/|t|}$ by Lemma \ref{lem:crit} (ii).
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:volume}}
+Let $x=1/X$, so $t=-2\pi i/X$, $\pi/|t|=X/2$ and $\Vol(z)/|t|=\kappa$. By Theorem \ref{thm:even},
+\[
+F(z;q_0)=\underbrace{-i\,P\,e^{-\pi ia}\,I\bigl((a-1)/b\bigr)}_{=:\ \Pi(1+\rho_1)}+\underbrace{i\,P\,e^{-\pi ia}\,J(a/b)}_{=:\ E_J}+\underbrace{i\,P\,e^{-\pi ia}\,z^X\,I(a/b)}_{=:\ E_{\mathrm{dec}}} .
+\]
+By Theorem \ref{thm:integrals} (ii) at real $x$ and Lemma \ref{lem:leading}, the first term is $\Pi\,e^{t/6}(1+O(t))$, so $|\rho_1|\le C(a)/X$. By Proposition \ref{prop:J}, $|E_J|\le1/(2\sqrt2\sin\pi a)$ for every $X$, since $|e^{-\pi ia}|=1$. By Theorem \ref{thm:integrals} (i) at real $x$, with $1+W_1=-W$ and $1+2W_1=-(1+2W)$,
+\begin{align*}
+|E_{\mathrm{dec}}|&=\frac{|P|}{2\pi b}\,\Bigl|\frac{2\pi t\,W}{1+2W}\Bigr|^{1/2}e^{-\Vol(z)/|t|}\,(1+\rho_2)\\
+&=\Bigl(\frac X2\Bigr)^{1/2}\Bigl(\frac{|W|}{|1+2W|}\Bigr)^{1/2}e^{-\kappa}\,(1+\rho_2),\qquad|\rho_2|\le\frac{C'(a)}X,
+\end{align*}
+because $|P|/(2\pi b)=1/(\sqrt2\,|t|)$ and $|z^X|=1$. The constants are locally bounded in $a$ because those of Theorem \ref{thm:integrals} are. Finally $|F(z;q_0)|=|\Pi|\,|1+\rho_1+(E_J+E_{\mathrm{dec}})/\Pi|$ with $|\Pi|=(X/2)^{1/2}|(1+W)/(1+2W)|^{1/2}e^\kappa$, and $(E_J+E_{\mathrm{dec}})/\Pi\to0$, so $\log|F(z;q_0)|=\kappa+O(\log X)$. \qed
+
+\begin{corollary}\label{cor:relative}
+In Theorem \ref{thm:volume},
+\[
+\Bigl|\frac{F(z;e^{2\pi i/X})}\Pi-1\Bigr|\le\frac{C(a)}X+T_J+T_{\mathrm{dec}}\Bigl(1+\frac{C'(a)}X\Bigr),
+\]
+where
+\[
+T_J=\frac{e^{-\kappa}}{2\,X^{1/2}\sin\pi a}\,\Bigl|\frac{1+2W}{1+W}\Bigr|^{1/2},\qquad T_{\mathrm{dec}}=|W|\,e^{-2\kappa}.
+\]
+\end{corollary}
+
+\begin{proof}
+$|E_J|/|\Pi|\le T_J$ by the formula for $|\Pi|$, and $|E_{\mathrm{dec}}|/|\Pi|=(|W|/|1+W|)^{1/2}e^{-2\kappa}(1+\rho_2)=|W|\,e^{-2\kappa}(1+\rho_2)$, because $|1+W|=1/|W|$.
+\end{proof}
+
+\begin{remark}[The figure-eight knot]\label{rem:fig8}
+At $z=-1$ we have $W=e^{2\pi i/3}$, $|(1+W)/(1+2W)|=3^{-1/2}$ and $\Vol(-1)=D_{BW}(e^{\pi i/3})=1.0149416\ldots$, so $|F(-1;e^{2\pi i/X})|\sim3^{-1/4}\,(X/2)^{1/2}\,e^{X\Vol(-1)/2\pi}$. Andersen and Hansen \cite[Theorem 1]{AH} prove for the Kashaev invariant of the figure-eight knot, $\langle4_1\rangle_N=\sum_{m<N}\prod_{l\le m}|1-e^{2\pi il/N}|^2$, that $\langle4_1\rangle_N\sim3^{-1/4}N^{3/2}e^{N\Vol(4_1)/2\pi}$, where $\Vol(4_1)=2\Vol(-1)$ is the volume of the complement, which consists of two regular ideal tetrahedra. With $N=X/2$ the two exponents agree, and
+\[
+\bigl|F(-1;e^{2\pi i/X})\bigr|\ \sim\ \frac2X\,\langle4_1\rangle_{X/2}\qquad(X\to\infty,\ X\ \text{even}).
+\]
+For the other $z$ on the unit circle the tetrahedron of shape $-\overline W$ takes the place of the regular one; we do not know a manifold behind it.
+\end{remark}
+
+\begin{remark}[What is not proved]\label{rem:uniform}
+The terms $T_J$ and $T_{\mathrm{dec}}$ are explicit, and $0.618<|W|<1.619$. The constants $C(a)$, $C'(a)$ come from Laplace's method on contours that depend on $a$, and the proofs do not bound them as $a\to0$ or $a\to1$, where the critical points approach the edge of the strip and $\Vol(z)\to0$. In the computations of Section 12, $X|\rho_1|$ is close to $1.6$, $1.45$, $1.19$ at $a=\frac12$, $0.3$, $0.75$ and $X|\rho_2|$ close to $0.2$. For odd $X$ the dual nome tends to $-1$, the dual series do not tend to $1$, and the series $F(z;q)$ has no finite radial limit in general; this case and the other roots of unity are treated in Part IV.
+\end{remark}
+
+\todo{To be written: Sections 11 and 12.}
 
 \begin{thebibliography}{99}
+\bibitem{AH} J. E. Andersen, S. K. Hansen, Asymptotics of the quantum invariants for surgeries on the figure 8 knot, J. Knot Theory Ramifications 15 (2006), 479--548; arXiv:math/0506456.
+\bibitem{AK} J. E. Andersen, R. Kashaev, A TQFT from quantum Teichm\"uller theory, Comm. Math. Phys. 330 (2014), 887--934; arXiv:1109.6295.
 \bibitem{F} L. D. Faddeev, Discrete Heisenberg--Weyl group and modular group, Lett. Math. Phys. 34 (1995), 249--254; arXiv:hep-th/9504111.
+\bibitem{FKV} L. D. Faddeev, R. M. Kashaev, A. Yu. Volkov, Strongly coupled quantum discrete Liouville theory. I: Algebraic approach and duality, Comm. Math. Phys. 219 (2001), 199--219; arXiv:hep-th/0006156.
 \bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, arXiv:2111.04763.
 \bibitem{GK} S. Garoufalidis, R. Kashaev, From state integrals to $q$-series, Math. Res. Lett. 24 (2017), 781--801; arXiv:1304.2705.
+\bibitem{GK2} S. Garoufalidis, R. Kashaev, Resurgence of Faddeev's quantum dilogarithm, arXiv:2008.12465.
 \bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-Series, and Modular Forms, Dev. Math. 23, Springer, 2012.
 \bibitem{GZ} S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055; arXiv:2111.06645.
+\bibitem{GZ2} S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021), 219--238; arXiv:1812.07690.
+\bibitem{O} F. W. J. Olver, Asymptotics and Special Functions, A K Peters, 1997 (reprint of the edition of Academic Press, 1974).
 \bibitem{W} C. Wheeler, Modular $q$-difference equations and quantum invariants of hyperbolic three-manifolds, dissertation, Universit\"at Bonn, 2023.
+\bibitem{Za} D. Zagier, The dilogarithm function, in: Frontiers in Number Theory, Physics, and Geometry II, Springer, 2007, 3--65.
 \bibitem{Zw} S. Zwegers, Mock theta functions, PhD thesis, Universiteit Utrecht, 2002; arXiv:0807.4834.
 \end{thebibliography}
 

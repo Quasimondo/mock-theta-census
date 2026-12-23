@@ -1,0 +1,11 @@
+PASS  1. Lemma 10.1: |F(z; rho q_0) - finite sum| at 1 - rho = 1e-2, 1e-3, 1e-4 falls by more than 5 each time  (a = 0.3: X = 2: 0.02, 0.0019, 0.00019; X = 4: 0.14, 0.017, 0.0017; X = 6: 0.26, 0.038, 0.004)
+PASS  2. Lemma 10.2 on the path: max(|W(T;p) - 1|, |W(p^2 T;p) - 1|, |pT - z^X|) falls; Stolz constant <= 1.5  (a = 0.3: X = 2: 0.043, 0.0044, 0.00044; X = 4: 0.043, 0.0044, 0.00044; X = 10: 0.043, 0.0044, 0.00044)
+PASS  3. Theorem 2.4 at X = 2, 4, 6, 10, 16 (relative error)  (largest 9.9e-12 over L (four a), 1.2e-12 over the contours (a = 0.5, 0.3, 0.75), 1.6e-07 over the contours at a = 0.1; a = 0.1: X = 2: 1.8e-13, X = 4: 8.1e-13, X = 6: 9.9e-12, X = 10: 1.6e-07, X = 16: 3.9e-08)
+PASS  4. Lemma 10.4: the identity of the leading term with its branches, and |Pi|, nine a, four X  (largest error 1.14e-29)
+PASS  5. Theorem 2.5, Corollary 10.5 at X = 16, 32, 64, 128: decomposition, bounds, X |rho_1| and X |rho_2| bounded  (a = 0.50: X = 16: 1.732, 0.167; X = 32: 1.644, 0.182; X = 64: 1.610, 0.191; X = 128: 1.596, 0.196 | a = 0.30: X = 16: 1.532, 0.179; X = 32: 1.455, 0.189; X = 64: 1.449, 0.194; X = 128: 1.450, 0.196 | a = 0.75: X = 16: 1.179, 0.186; X = 32: 1.185, 0.201; X = 64: 1.188, 0.209; X = 128: 1.189, 0.213)
+PASS  6. Remark 10.6: |F(-1; e^(2 pi i/X))| (X/2) / <4_1>_(X/2) at X = 200, 400, 800, 1600  (0.995419, 0.9977214, 0.9988636, 0.9994325)
+failures: 0
+
+real	7m38.110s
+user	7m11.726s
+sys	0m25.674s
