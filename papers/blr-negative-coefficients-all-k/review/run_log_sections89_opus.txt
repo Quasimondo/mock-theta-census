@@ -1,0 +1,21 @@
+ok   1 (8.1) and the closed form of Omega
+ok   2 Lemma 8.1 (i) i <= 5, (ii) for c_m = Q^{-m(m-1)} and 3Q^{1-m(m+1)/2}
+ok   3 Lemma 8.2 (i), |j| <= 10
+ok   3 Lemma 8.2 (ii) A_0 = -sigma*(Q^2), A_{-1} = -sigma(-Q)
+ok   3 Lemma 8.2 (iii) A_{-kappa} = -kappa + 2D(Q^2) + O(Q^kappa), kappa <= 10
+ok   4 Corollary 8.3 V_j = Q^{-j} A_j / 2, |j| <= 10
+ok   5 gamma~_{n+1} = 1 + Q^n gamma~_n, and the double-sum form of L~
+ok   5 Lemma 9.2 (i) from the constant terms, m <= 6
+ok   5 Lemma 9.2 (ii), m <= 5
+ok   5 (P1), (P2) exactly at 30 random rational points
+ok   6 Lemma 9.3 (i), i <= 5
+ok   6 Lemma 9.3 (ii), i <= 4
+ok   6 Lemma 9.3 (iii), kappa <= 5
+ok   6 Theorem 9.1: V_{-kappa} = -y~_kappa / 2, kappa <= 7
+ok   7 Lemma 9.4 (i), N <= 8
+ok   7 Lemma 9.4 (ii) r = D(Q) - D(Q^2)
+ok   7 Proposition 9.5, kappa <= 7
+ok   8 Lemma 9.6 against (2.4) with p = 2k+2, k <= 4, all l, 0 <= j <= k
+ok   9 Theorem 9.7 from the lattice values V_{-kappa}, k <= 3, all r, l
+ok   9 Corollary 9.8
+ALL PASS

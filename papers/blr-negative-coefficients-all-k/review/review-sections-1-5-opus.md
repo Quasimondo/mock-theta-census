@@ -143,3 +143,33 @@ Lemma 7.7 (iii) is not tested on its own. With Lemma 7.8 it is the step between 
 - M as the level 4k + 3 in the note at Proposition 2.9.
 
 Within each proof the meaning is clear, so this is cosmetic.
+
+## Follow-up: Sections 8 and 9 (23 Dec 2026, evening, Claude Opus 5.5)
+
+**Sections 8 and 9** (the second family: Lemmas 8.1, 8.2, Corollary 8.3, the rule (8.4); Theorem 9.1, Lemmas 9.2–9.4, Proposition 9.5, Lemma 9.6, Theorem 9.7, the proof of Theorem 2.7, Corollary 9.8). I read all of it and redid the following by hand:
+- the two relations (8.1) and the symmetry splittings of Ω(2N) and Ω(2N − 1) in Lemma 8.2 (ii), with the choice of c_m and the check of the hypothesis of Lemma 8.1 (ii);
+- the passage Q → −Q and the telescoping that gives σ(Q) at the end of Lemma 8.2 (ii);
+- the bookkeeping of Lemma 8.2 (iii) (the count −2⌈κ/2⌉ + [κ odd] = −κ);
+- in Lemma 9.2 (ii): the three factors of e_{m,j}, e_{m+1,j}, e_{m+2,j} in terms of ε_j, the formula for Φ_{j+1}, what (P1) and (P2) say after division, the telescoping, and the factor −Q^{−2}θ^{−2};
+- the error terms in Lemma 9.4 (i) and the bijection of Lemma 9.4 (ii) (h odd, h < 2n or h > 2n);
+- the order argument at the end of the proof of Theorem 9.1;
+- the exponent, cone, one-to-one and sign paragraphs of Lemma 9.6 (|Y| = 2(m + 1) + p′ + 2p′b in both rows; x₀, y₀ for c = j and c = −j − 2);
+- the proof of Theorem 2.7 from (8.4) and Theorem 9.7 at r = 1 and r = k + 1.
+
+My script `check_sections_8_9_opus.py` takes nothing from `anc/verify_second.py`. It runs 20 tests, all pass, in about 75 s; log in `run_log_sections89_opus.txt`. Ranges are given where the test does not cover everything:
+- (8.1) for |M| ≤ 10 and the closed form of Ω.
+- Lemma 8.1 (i) for i ≤ 5; (ii) for two families c_m.
+- Lemma 8.2 (i) for |j| ≤ 10; (ii) A₀ = −σ*(Q²), A₋₁ = −σ(−Q), with A_j computed from the definition (8.2); (iii) for κ ≤ 10.
+- Corollary 8.3: Q^{−j}A_j/2 against the V_j of (2.11), |j| ≤ 10.
+- γ̃_{n+1} = 1 + Qⁿγ̃_n and the double-sum form of L̃.
+- Lemma 9.2 (i) from the constant-term definition of x̃_m (m ≤ 6) and (ii) (m ≤ 5); (P1) and (P2) exactly at 30 random rational points.
+- Lemma 9.3 (i)–(iii) from the definitions, and **Theorem 9.1 for κ ≤ 7** (V₋κ from (2.11) against the constant terms).
+- Lemma 9.4 (i), (ii) and Proposition 9.5.
+- **Lemma 9.6 against the cone sums (2.4) with p = 2k + 2 for k ≤ 4, all ℓ, 0 ≤ j ≤ k.**
+- **Theorem 9.7 from the lattice values V₋κ for k ≤ 3, all r and ℓ**, and Corollary 9.8.
+
+Theorem 2.7 itself from the rule (2.11) was already tested for k = 1, 2 in `check_sections_1_4_opus.py` (test 8). So the rule (8.4) is covered from both ends but is not tested on its own.
+
+**No gap.** Two minor points:
+- (15) Letters are reused across the two sections. The proof of Lemma 8.2 (ii) has S(z), a_l and t_l. Section 9 has S(i), a^±(N) and a_κ. Each use is local, so this is cosmetic.
+- (16) Section 2 says right after (2.11) that "these families are summable". The proof comes only in Section 8, after Corollary 8.3. A forward reference there would help.
