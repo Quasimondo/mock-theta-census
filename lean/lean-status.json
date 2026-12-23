@@ -79,7 +79,8 @@
    "label": "C2",
    "status": "partial",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "iv": "proved"
    },
    "decls": [
     {
@@ -89,6 +90,14 @@
      "file": "lean/MockTheta/Stage1.lean",
      "line": 214,
      "scope": "**Proposition C2 (i)** (v29): for `B = F + G`, the Casoratian of `B` equals that of `G`, `B·σF − σB·F = G·σF − σG·F`."
+    },
+    {
+     "name": "MockTheta.Z2C2.propositionC2_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V29.lean",
+     "line": 188,
+     "scope": "**Proposition C2 (iv)** (v29). `sₙ = Σ_{j ≤ n} (−1)ʲ(−q; q)ⱼ` with `(−q; q)_{−m} = q^{m(m−1)/2}/(2(−q; q)_{m−1})`. For `n = −N − 1 < 0` the series converges and `sₙ = −½·Σ_{k ≥ −n−1} (−1)ᵏq^{k(k+1)/2}/(−q; q)ₖ`, a tail of `σ₋`; `s₋₁ = −½σ₋` and `σ₋ = Σ_n q^{n(3n+1)/2}(1 − q^{2n+1})` (Rogers' false theta identity, `falseTheta`). For `n → +∞`: `s₂ₘ → L₀`, `s₂ₘ₊₁ → L₁`, `L₀ − L₁ = (−q; q)∞ := lim (−q; q)ₙ ≠ 0`, so `sₙ` does not converge."
     }
    ],
    "parts_stated": [
@@ -9569,9 +9578,10 @@
    "v": 224,
    "kind": "Lemma",
    "label": "P284",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "c": "proved"
    },
    "decls": [
@@ -9590,12 +9600,23 @@
      "file": "lean/MockTheta/LemmaP284.lean",
      "line": 96,
      "scope": "**Lemma P284 (c)**: for `|q| < 1`, `G(−1; −q) = ½(1 − i)·G(i; q) + ½(1 + i)·G(−i; q)` and `𝒪(−q) = ½(1 + i)·G(i; q) + ½(1 − i)·G(−i; q)`."
+    },
+    {
+     "name": "MockTheta.V224.lemmaP284_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V224.lean",
+     "line": 410,
+     "scope": "**Lemma P284 (b)** (v224): `g(n) = E(n) − O(n)`, where `g(n)` is the coefficient of `qⁿ` in `G(−1; q) = Σ_m (−1)^m q^{m(m+1)/2}/(q²; q²)_m` (`zf_hasSum_g`), and `E(n)`, `O(n)` count the partitions of `n` into parts that alternate in parity, with the smallest part odd, with an even and an odd number of parts."
+    },
+    {
+     "name": "MockTheta.V224.lemmaP284",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z2V224.lean",
+     "line": 428,
+     "scope": "**Lemma P284** (v224): (a), (b) and (c)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
