@@ -257,7 +257,7 @@ By the theorem of Zwegers and the criterion of \cite{BLR}, $q^{2c}\Np_{(\alpha,\
 \todo{\cite{BLR} has now been read in full (23 Dec); statement and proof to be written in stage 5 from its Proposition 3.2 and the proof of its Theorem 1.1: $F_2(k,\ell;q^2)=\tfrac12S_{a,b;M}$ with $M=4k+3$, $a=(k/(2(k+1)),\beta/(2(2k+1)))$, and $a=(0,\beta/(2(2k+1)))$ for $F_4$.}
 
 \subsection{Plan of the paper}
-Section \ref{sec:pos}: Theorem \ref{thm:A}. Section \ref{sec:rule}: the lattice values and Proposition \ref{prop:summable}. Section \ref{sec:collapse}: the collapse. Section \ref{sec:rows}: the matrix of the collapse, the moments, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section 7: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
+Section \ref{sec:pos}: Theorem \ref{thm:A}. Section \ref{sec:rule}: the lattice values and Proposition \ref{prop:summable}. Section \ref{sec:collapse}: the collapse. Section \ref{sec:rows}: the matrix of the collapse, the moments, the product of two theta series, and the folding; Theorem \ref{thm:C} for $F_1$, $A_3$, $F_3$. Section \ref{sec:weights}: the weights at $1/Q$; Theorem \ref{thm:C}. Section 8: the lattice values of the second family; Theorem \ref{thm:D}. Section 9: Theorem \ref{thm:E} and Proposition \ref{prop:maass2}. Section 10: computations, formalisation, concordance with the project repository.
 
 \section{The positive coefficients: proof of Theorem \ref{thm:A}}\label{sec:pos}
 
@@ -741,7 +741,7 @@ and $(\ell-\rho)(\ell-\rho+1)-(\rho-k)(\rho-k+1)=\ell^2-2\ell\rho+\ell+2(k-1)\rh
 
 \section{The matrix of the collapse, the moments, and the folding}\label{sec:rows}
 
-In this section we sum the bilinear forms of Proposition \ref{prop:collapse} over $s$, which gives a $k\times k$ matrix $C$ that is the same for all components and both families (Proposition \ref{prop:matrix}), and we evaluate the sums over the lattice values that remain in the three cases $F_1=B_{2k+1}$, $A_3$ and $F_3=A_1$ (Theorem \ref{thm:rows}, Corollary \ref{cor:three}). The other components need the weights and are the subject of Section 7.
+In this section we sum the bilinear forms of Proposition \ref{prop:collapse} over $s$, which gives a $k\times k$ matrix $C$ that is the same for all components and both families (Proposition \ref{prop:matrix}), and we evaluate the sums over the lattice values that remain in the three cases $F_1=B_{2k+1}$, $A_3$ and $F_3=A_1$ (Theorem \ref{thm:rows}, Corollary \ref{cor:three}). The other components need the weights and are the subject of Section \ref{sec:weights}.
 
 \subsection{Notation}
 Let $K=k+1$, so that $p'=2K-1$ and $p=2K+1$. Series are in $\Q((Q^{1/2}))$. Let $\mathcal R=\Q[z,z^{-1}][[Q^{1/2}]]$, and write $\CT$ for the constant term in $z$ and $[z^d]f$ for the coefficient of $z^d$. As in \cite{K1} let, in $\mathcal R$,
@@ -1044,7 +1044,312 @@ Proposition \ref{prop:matrix} and Theorem \ref{thm:rows} with $r=1,k,k+1$: the t
 
 For $k=1$, $C_{1,1}=1$, $\mathfrak N_{1,1}=u_0$ and $\mathfrak N_{2,1}=Q^{-1/2}u_{-1}$, and Theorem \ref{thm:rows} is the first statement of Theorem \ref{thm:B}. So for the forms of \cite{BLR} themselves the chain is complete at this point: the rule is a multiple sum with the lattice values of $k=1$ in place of the divergent sums (Section \ref{sec:rule}); it collapses to the matrix $C$ times $k$ single sums (Section \ref{sec:collapse}, Proposition \ref{prop:matrix}); the lattice values are moments against $\Theta EL$ (Theorem \ref{thm:B}), which turns the single sums into double sums of signed powers of $Q$ (Lemmas \ref{lem:moments} to \ref{lem:double}); and folding along the diagonal gives the cone (Lemma \ref{lem:fold}).
 
-\todo{Sections 7 to 10 are to be written (the second half of stage 4, and stages 5, 6 of the plan in the README of this folder).}
+\section{The weights}\label{sec:weights}
+
+In this section we prove Theorem \ref{thm:C} for all components. By Proposition \ref{prop:matrix} this needs the sums $\mathfrak M_\rho[\psi_m]$ and $\mathfrak M'_\rho[\varphi_\alpha]$. The idea is that, on the lattice values, multiplication by a weight is multiplication by a character of $\mathfrak{sl}_2$ in the variable $z$, up to constants that come from the $1$ in the relation \eqref{eq:three}; the constants add up to the Laurent polynomials of the theorem.
+
+\subsection{Notation}
+Let $k\ge2$, and write $\mathfrak q=Q^{1/2}$ in this section. Let $\mathbb K=\Q[\mathfrak q,\mathfrak q^{-1}]$, let $\mathcal P=\mathbb K[x,x^{-1}]$, and let $\mathrm{Sym}$ be the $\mathbb K$-module of the Laurent polynomials in $z$ over $\mathbb K$ that are invariant under $z\to1/z$; the $H_\kappa$, $\kappa\ge0$, are a basis of it. Put $\zeta=z+z^{-1}$, so that
+\begin{equation}\label{eq:zetaH}
+\zeta\,H_\kappa=H_{\kappa+1}+(1-Q^\kappa)\,H_{\kappa-1}\qquad(\kappa\ge0,\ H_{-1}=0)
+\end{equation}
+(from $\sum_\kappa t^\kappa H_\kappa(z)/(Q)_\kappa=1/((tz)_\infty(t/z)_\infty)$, see \cite[proof of Lemma 4.3]{K1}). Let $U_c(z)=z^c+z^{c-2}+\dots+z^{-c}$ for $c\ge0$, $U_{-1}=0$ and $U_{-c-1}=-U_{c-1}$; then $U_c=\zeta U_{c-1}-U_{c-2}$ for all integers $c$, and $U_c(z)(z^{-1}-z)=z^{-c-1}-z^{c+1}$. For a Laurent polynomial $w$ in $x$ over $\Z[q,q^{-1}]$ let $\widetilde w$ be $w$ with $q$ replaced by $1/Q$, so that $w^\vee(x)=\widetilde w(1/x)$. Let $\Lambda_-$ be the $\mathbb K$-linear map from $\mathcal P$ to $\Q((\mathfrak q))$ with $\Lambda_-[x^e]=u_{-e}$. Then, by Definition \ref{def:rule},
+\begin{equation}\label{eq:Lminus}
+\Lambda\bigl[x^{-\kappa}w^\vee(x)\bigr]=\Lambda_-\bigl[x^{\kappa}\,\widetilde w(x)\bigr],\qquad
+\Lambda'\bigl[x^{1-\kappa}w^\vee(x)\bigr]=\Lambda_-\bigl[(x/Q)^{\kappa}\,\widetilde w(x/Q)\bigr].
+\end{equation}
+For $F,G\in\mathcal P$ let
+\begin{gather*}
+(\eta F)(x)=F(Qx),\qquad \mathcal DG(x)=G(x)+Q^{-1}x(1-x/Q)\,G(x/Q),\\
+\mathbf ZF(x)=\mathfrak q\Bigl(\frac xQ\,F(x)+\frac{F(x)-F(Qx)}{x}\Bigr).
+\end{gather*}
+Let $\tau:\mathrm{Sym}\to\mathcal P$ be the $\mathbb K$-linear map with $\tau(H_\kappa)=\mathfrak q^{-\kappa}x^\kappa$, and $M[f]=\Lambda_-[\tau f]$. So $M[H_\kappa]=\mathfrak q^{-\kappa}u_{-\kappa}$, and by Theorem \ref{thm:B}
+\begin{equation}\label{eq:M}
+M[f]=-\tfrac12\,\CT\bigl[\Theta(z)\,E(z)\,L(\mathfrak qz)\,f(z)\bigr]=-\tfrac12\sum_{n\ge1}\gamma_n\,\mathfrak q^{n}\sum_{i\in\Z}E_i\,\CT\bigl[\Theta\,z^{n+i}f\bigr]\qquad(f\in\mathrm{Sym}).
+\end{equation}
+Finally let, for $m\ge0$,
+\[
+\mathcal U_m=\mathfrak q^{1-m}\,U_{m-1}(z),\qquad \Gamma_m(z)=\sum_{i=1}^{m-1}\gamma_i\;\mathcal U_{m-i}(z)
+\]
+($\mathcal U_0=0$, $\Gamma_0=\Gamma_1=0$).
+
+\begin{lemma}\label{lem:basic}
+\begin{itemize}
+\item[(i)] $\Lambda_-[\mathcal DG]=G(1)$ for every $G\in\mathcal P$.
+\item[(ii)] $\tau(\zeta f)=\mathbf Z\,\tau(f)$ for $f\in\mathrm{Sym}$.
+\item[(iii)] $\CT[\Theta H_\kappa H_\lambda]=2(Q)_\kappa\delta_{\kappa,\lambda}$, and $(\tau f)(Q)=\frac12\CT[\Theta\,E\,f]$ for $f\in\mathrm{Sym}$.
+\item[(iv)] $\gamma_1=1$, $\gamma_2=2$ and $\gamma_{n+2}=Q^n\gamma_n+2$ for $n\ge0$ (with $\gamma_0=0$); equivalently $L(x)=x^2L(Qx)+x(1+x)/(1-x)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) $\mathcal Dx^e=x^e+Q^{-e-1}x^{e+1}-Q^{-e-2}x^{e+2}$, and $\Lambda_-$ of it is $u_{-e}+Q^{-e-1}u_{-e-1}-Q^{-e-2}u_{-e-2}=1$, which is \eqref{eq:three} at $j=-e$. (ii) $\mathbf Z(\mathfrak q^{-\kappa}x^\kappa)=\mathfrak q^{-\kappa-1}x^{\kappa+1}+\mathfrak q^{1-\kappa}(1-Q^\kappa)x^{\kappa-1}$; compare \eqref{eq:zetaH}. (iii) The first statement was shown in the proof of Lemma \ref{lem:moments} (ii). Since $E=\sum_\lambda\mathfrak q^\lambda H_\lambda/(Q)_\lambda$, it gives $\CT[\Theta EH_\kappa]=2\mathfrak q^\kappa=2(\tau H_\kappa)(Q)$. (iv) In $\gamma_{n+2}=\sum_{b=0}^{n+1}Q^{b(n+1-b)}$ the terms $b=0$ and $b=n+1$ are $1$, and the others are $Q^{n}\cdot Q^{(b-1)(n-b)}$.
+\end{proof}
+
+\subsection{The series \texorpdfstring{$B_\alpha$}{B}}
+
+\begin{lemma}\label{lem:psit}
+\begin{itemize}
+\item[(i)] $\widetilde\psi_0=0$, $\widetilde\psi_1=1$, and for $m\ge1$
+\[
+\widetilde\psi_{m+1}(x)=(x^{-1}+x/Q)\,\widetilde\psi_m(x)+(1-x/Q)\,\widetilde\psi_m(x/Q)-Q^{-1}\,\widetilde\psi_{m-1}(x).
+\]
+\item[(ii)] $\widetilde\psi_m(1)=\gamma_m$ for every $m\ge0$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) In the proof of Lemma \ref{lem:weights} we saw that $\psi_m=\sum_rd_{m,r}\,x^{-r}(qx)_r$ with $d_{m,r}=d_{m-1,r-1}+(q^{r+1}+q^{-r})d_{m-1,r}-q\,d_{m-2,r}$ for $m\ge2$. At $q=1/Q$, $x^{-r}(qx)_r$ becomes $e_r(x)=\prod_{i=1}^{r}(x^{-1}-Q^{-i})$, and with $\widetilde d_{m,r}$ for $d_{m,r}$ at $q=1/Q$, since $e_{r+1}=e_r\,(x^{-1}-Q^{-r-1})$,
+\[
+\widetilde\psi_{m+1}=\sum_r\widetilde d_{m,r}\,e_r\,(x^{-1}+Q^{r})-Q^{-1}\widetilde\psi_{m-1}.
+\]
+Now $e_r(x/Q)=Q^{r}e_r(x)\,(x^{-1}-Q^{-r-1})/(x^{-1}-Q^{-1})$ and $1-x/Q=x\,(x^{-1}-Q^{-1})$, so $(1-x/Q)\,e_r(x/Q)=Q^re_r(x)-(x/Q)\,e_r(x)$, that is $Q^re_r=(1-x/Q)\,e_r(x/Q)+(x/Q)\,e_r$. This gives (i).
+
+(ii) Let $\Psi(x,y)=\sum_{m\ge1}\widetilde\psi_m(x)\,y^{m-1}$. By (i), $(1-y/x)(1-yx/Q)\,\Psi(x,y)=1+y\,(1-x/Q)\,\Psi(x/Q,y)$. At $x=Q^{-i}$ the factors are $(1-yQ^i)(1-yQ^{-i-1})$ and $1-Q^{-i-1}$, so, iterating from $x=1$ (the $n$-th term is divisible by $y^n$),
+\[
+T(y):=\Psi(1,y)=\sum_{n\ge0}T_n(y),\qquad T_n(y)=\frac{y^n\,(Q^{-1};Q^{-1})_n}{(y;Q)_{n+1}\,(y/Q;Q^{-1})_{n+1}}.
+\]
+Write $\bar q=1/Q$, $A_n(y)=1-\bar q^n-\bar q^ny$ and $t_n=y^n(\bar q;\bar q)_{n-1}A_n(y)/((y;Q)_n(y\bar q;\bar q)_n)$. For $n\ge1$,
+\[
+T_n(y)-Q\,y^2\,T_{n-1}(Qy)=t_n-t_{n+1}:
+\]
+with the common factor $y^n(\bar q;\bar q)_{n-1}/((y;Q)_{n+1}(y\bar q;\bar q)_{n+1})$ taken out, the left side is $(1-\bar q^n)-y\,\bar q^{-n}(1-y\bar q^n)(1-y\bar q^{n+1})$ and the right side is $A_n(y)(1-y\bar q^{-n})(1-y\bar q^{n+1})-y(1-\bar q^n)A_{n+1}(y)$; both are $1-\bar q^n-\bar q^{-n}y+(1+\bar q)y^2-\bar q^{n+1}y^3$. The $t_n$ tend to $0$ in the $y$-adic sense, so
+\[
+T(y)-Q\,y^2\,T(Qy)=T_0(y)+t_1=\frac{1+y(1-\bar q-\bar qy)}{(1-y)(1-y\bar q)}=\frac{1+y}{1-y}.
+\]
+By Lemma \ref{lem:basic} (iv) the series $\sum_{m\ge1}\gamma_my^{m-1}=L(y)/y$ satisfies the same equation, and the equation determines the coefficients one after the other.
+\end{proof}
+
+\begin{lemma}\label{lem:mult}
+\begin{itemize}
+\item[(i)] For all $\psi,F\in\mathcal P$: $\bigl[(x^{-1}+x/Q)\,\psi+(1-x/Q)\,\psi(x/Q)\bigr]F=\psi\cdot\mathfrak q^{-1}\mathbf ZF+\mathcal D\bigl(x^{-1}\psi\cdot\eta F\bigr)$.
+\item[(ii)] For every $m\ge0$ and every $f\in\mathrm{Sym}$:
+\[
+\Lambda_-\bigl[\widetilde\psi_m\cdot\tau f\bigr]=M\bigl[\mathcal U_m\,f\bigr]+\tfrac12\,\CT\bigl[\Theta\,E\,\Gamma_m\,f\bigr].
+\]
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) $\mathcal D(x^{-1}\psi\cdot\eta F)=x^{-1}\psi\cdot\eta F+(1-x/Q)\,\psi(x/Q)\,F$, and $\psi\cdot\mathfrak q^{-1}\mathbf ZF=(x/Q)\psi F+x^{-1}\psi F-x^{-1}\psi\cdot\eta F$.
+
+(ii) For $f\in\mathrm{Sym}$ put $W_m(f)=\widetilde\psi_m\cdot\tau f-\tau(\mathcal U_mf)\in\mathcal P$. From $U_m=\zeta U_{m-1}-U_{m-2}$, $\mathcal U_{m+1}=\mathfrak q^{-1}\zeta\,\mathcal U_m-Q^{-1}\mathcal U_{m-1}$. By Lemma \ref{lem:psit} (i), by (i) with $\psi=\widetilde\psi_m$, $F=\tau f$, and by Lemma \ref{lem:basic} (ii),
+\[
+\widetilde\psi_{m+1}\,\tau f=\widetilde\psi_m\,\tau(\mathfrak q^{-1}\zeta f)+\mathcal D\bigl(x^{-1}\widetilde\psi_m\cdot\eta\tau f\bigr)-Q^{-1}\widetilde\psi_{m-1}\,\tau f ,
+\]
+so $W_{m+1}(f)=W_m(\mathfrak q^{-1}\zeta f)-Q^{-1}W_{m-1}(f)+\mathcal D(x^{-1}\widetilde\psi_m\cdot\eta\tau f)$, and $W_0=W_1=0$. By induction $W_m(f)=\mathcal D(G_m(f))$ with $G_0=G_1=0$ and $G_{m+1}(f)=G_m(\mathfrak q^{-1}\zeta f)-Q^{-1}G_{m-1}(f)+x^{-1}\widetilde\psi_m\cdot\eta\tau f$. The value at $x=1$ of the last term is $\widetilde\psi_m(1)\,(\tau f)(Q)=\gamma_m\,(\tau f)(Q)$ (Lemma \ref{lem:psit} (ii)). Hence $c_m(f):=G_m(f)(1)$ satisfies
+\[
+c_{m+1}(f)=c_m(\mathfrak q^{-1}\zeta f)-Q^{-1}c_{m-1}(f)+\gamma_m\,(\tau f)(Q),\qquad c_0=c_1=0.
+\]
+The functions $d_m(f)=(\tau(\Gamma_mf))(Q)$ satisfy the same recurrence, because $\Gamma_0=\Gamma_1=0$ and
+\[
+\Gamma_{m+1}-\mathfrak q^{-1}\zeta\,\Gamma_m+Q^{-1}\Gamma_{m-1}=\gamma_m\,\mathcal U_1+\sum_{i=1}^{m-1}\gamma_i\bigl(\mathcal U_{m+1-i}-\mathfrak q^{-1}\zeta\,\mathcal U_{m-i}+Q^{-1}\mathcal U_{m-1-i}\bigr)=\gamma_m .
+\]
+So $c_m=d_m$, and by Lemma \ref{lem:basic} (i), (iii), $\Lambda_-[\widetilde\psi_m\tau f]=\Lambda_-[\tau(\mathcal U_mf)]+\Lambda_-[\mathcal DG_m(f)]=M[\mathcal U_mf]+c_m(f)$ with $c_m(f)=\frac12\CT[\Theta E\,\Gamma_mf]$.
+\end{proof}
+
+\begin{proposition}\label{prop:B}
+Theorem \ref{thm:C} holds for the series $B_\alpha$: for $k\ge2$, $1\le\ell\le k$ and odd $1\le\alpha\le2k+1$, with $e=(\beta-\alpha)/2$,
+\[
+\Rl(B_\alpha(k,\ell))=-\Nm_{(\alpha,\beta)}(Q)+\sum_{i=0}^{e}Q^{i(e-i)} .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $m=(p-\alpha)/2$, so $1\le m\le k+1$, $\alpha=2k+3-2m$ and $e=m-\ell-1$. By Proposition \ref{prop:matrix}, \eqref{eq:Lminus} and $\mathfrak q^{-\kappa}x^\kappa=\tau(H_\kappa)$,
+\[
+\Rl(B_\alpha)=\sum_\rho C_{\ell,\rho}\,\mathfrak M_\rho[\psi_m],\qquad\mathfrak M_\rho[\psi_m]=\sum_{\kappa\ge0}\frac{V_\kappa(1,\rho)}{(Q)_\kappa}\;\Lambda_-\bigl[\widetilde\psi_m\cdot\tau H_\kappa\bigr].
+\]
+By Lemma \ref{lem:mult} (ii), $\Lambda_-[\widetilde\psi_m\cdot\tau H_\kappa]=\mathfrak q^{1-m}M[U_{m-1}H_\kappa]+\frac12\CT[\Theta E\,\Gamma_mH_\kappa]$. By \eqref{eq:zetaH}, $U_{m-1}H_\kappa$ and $\Gamma_mH_\kappa$ are combinations of the $H_\lambda$ with $\lambda\ge\kappa-m+1$, with coefficients of bounded order, and $M[H_\lambda]=\mathfrak q^{-\lambda}u_{-\lambda}$, $\frac12\CT[\Theta EH_\lambda]=\mathfrak q^\lambda$ have order at least $\lambda/2$ in $Q$; so both parts are summable against $V_\kappa(1,\rho)/(Q)_\kappa$.
+
+\emph{The first part.} By \eqref{eq:M} and $\CT[\Theta z^NU_{m-1}H_\kappa]=\sum_{t=0}^{m-1}\mu_{N+m-1-2t,\kappa}$, and as in the proof of Lemma \ref{lem:double} (i), Lemma \ref{lem:moments} (iii) gives
+\begin{align*}
+\sum_\kappa\frac{V_\kappa(1,\rho)}{(Q)_\kappa}M[U_{m-1}H_\kappa]&=-\tfrac12\sum_{n\ge1}\gamma_n\mathfrak q^n\,\CT\bigl[z^nE\,U_{m-1}G_{1,\rho}\bigr]\\
+&=-\tfrac12\sum_{n\ge1}\gamma_n\mathfrak q^n\,\CT\bigl[z^nE\,G_{m,\rho}\bigr]=\mathfrak N_{m,\rho},
+\end{align*}
+because $U_{m-1}(z)(z^{-1}-z)=z^{-m}-z^m$. By Theorem \ref{thm:rows}, $\mathfrak q^{1-m}\sum_\rho C_{\ell,\rho}\mathfrak N_{m,\rho}=-\Nm_{(\alpha,\beta)}$.
+
+\emph{The second part.} In the same way $\sum_\kappa V_\kappa(1,\rho)\cdot\frac12\CT[\Theta E\,\Gamma_mH_\kappa]/(Q)_\kappa=\frac12\CT[\Gamma_m\,E\,G_{1,\rho}]$, and by Lemma \ref{lem:theta2} with $r=1$, $\sum_\rho C_{\ell,\rho}E\,G_{1,\rho}=(1-z^{-2})B_\beta(z)$. For $c\ge0$, $U_c(z)(1-z^{-2})=z^c-z^{-c-2}$, so $\CT[U_c(z)(1-z^{-2})B_\beta(z)]=b_\beta(c)-b_\beta(-c-2)$, and
+\[
+\tfrac12\,\CT\bigl[\Gamma_m(1-z^{-2})B_\beta\bigr]=\tfrac12\sum_{i=1}^{m-1}\gamma_i\,\mathfrak q^{1+i-m}\bigl(b_\beta(m-i-1)-b_\beta(i-m-1)\bigr).
+\]
+Here $1\le m-i\le k$, and $b_\beta(n)\ne0$ only for $n+1\equiv\pm\ell\pmod{p'}$; among the integers $n+1$ of absolute value at most $k$ these are $n+1=\pm\ell$, with $b_\beta(\ell-1)=\mathfrak q^{\ell-1}$ and $b_\beta(-\ell-1)=-\mathfrak q^{\ell-1}$ (proof of Lemma \ref{lem:theta2}). So only $i=m-\ell$ contributes, if $m-\ell\ge1$, and the value is $\frac12\gamma_{m-\ell}\,\mathfrak q^{1-\ell}\cdot2\mathfrak q^{\ell-1}=\gamma_{m-\ell}=\sum_{i=0}^{e}Q^{i(e-i)}$.
+\end{proof}
+
+\subsection{The series \texorpdfstring{$A_\alpha$}{A}: the weights}
+For $j\ge-1$ let $\varphi^*_j(x)=\widetilde\varphi_{2j+3}(x)/x$, and let $\varphi^*_{-2}=1$. So $\varphi^*_{-1}=1$ and $\varphi^*_0=x^{-1}$. Let $\tau':\mathrm{Sym}\to\mathcal P$ be the $\mathbb K$-linear map with $\tau'(H_\lambda)=(x/Q)^{\lambda+1}$, let $M'[f]=\Lambda_-[\tau'f]$, so that $M'[H_\lambda]=Q^{-\lambda-1}u_{-\lambda-1}$, and let $\Sigma(f)$ be the sum of the coefficients of $f\in\mathrm{Sym}$ in the basis $(H_\lambda)$. By \eqref{eq:Lminus}, for $\alpha=2j+3$,
+\begin{equation}\label{eq:LA}
+\Lambda'\bigl[x^{1-\kappa}\varphi_\alpha^\vee(x)\bigr]=\Lambda_-\bigl[\varphi^*_j(x/Q)\cdot\tau'H_\kappa\bigr].
+\end{equation}
+
+\begin{lemma}\label{lem:phit}
+\begin{itemize}
+\item[(i)] For $j\ge0$: $\varphi^*_j(x)=(x^{-1}+x)\,\varphi^*_{j-1}(x)+(1-x)\,\varphi^*_{j-1}(x/Q)-\varphi^*_{j-2}(x)$.
+\item[(ii)] For every $j\ge-1$ and $f\in\mathrm{Sym}$:
+\[
+\Lambda_-\bigl[\varphi^*_j(x/Q)\cdot\tau'f\bigr]=M'\bigl[(U_{j+1}-U_j)\,f\bigr]+\sum_{i=-1}^{j-1}\varphi^*_i(1/Q)\;\Sigma\bigl(U_{j-1-i}\,f\bigr).
+\]
+\item[(iii)] $\varphi^*_n(1/Q)=Q^{n+1}\gamma_{n+1}-Q^n\gamma_n$ for $n\ge0$; so $\sum_{i=-1}^{n}\varphi^*_i(1/Q)=1+Q^{n+1}\gamma_{n+1}$ for $n\ge-1$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) In the proof of Lemma \ref{lem:weights} we saw that $\Phi_j:=\varphi_{2j+3}-x=\sum_rc_{j,r}\nu_r$ with $\nu_r=x^{-r}(x)_{r+1}$ and $c_{j,r}=\delta_{r,0}+c_{j-1,r-1}+(q^{r+1}+q^{-r-1})c_{j-1,r}-c_{j-2,r}$; this holds for $j\ge0$ with $c_{-1,r}=c_{-2,r}=0$. Since $\nu_{r+1}=\nu_r\,(x^{-1}-q^{r+1})$ and $q^{-r-1}\nu_r(x)=q^{-1}(1-x)\,\nu_r(qx)+x\,\nu_r(x)$,
+\[
+\Phi_j=(1-x)+(x^{-1}+x)\,\Phi_{j-1}+q^{-1}(1-x)\,\Phi_{j-1}(qx)-\Phi_{j-2}\qquad(j\ge0,\ \Phi_{-1}=\Phi_{-2}=0).
+\]
+Put $q=1/Q$, divide by $x$ and add $1$: with $\widetilde\Phi_j(x)/x=\varphi^*_j(x)-1$ the terms without $\varphi^*$ are $-1$ on both sides, which gives (i).
+
+(ii) Let $\mathbf Z'F=(x/Q)F+x^{-1}(QF-\eta F)$. As in Lemma \ref{lem:mult} (i), for all $\psi,F\in\mathcal P$,
+\[
+\bigl[(Q/x+x/Q)\,\psi+(1-x/Q)\,\psi(x/Q)\bigr]F=\psi\cdot\mathbf Z'F+\mathcal D\bigl(x^{-1}\psi\cdot\eta F\bigr),
+\]
+and $\mathbf Z'\tau'f=\tau'(\zeta f)$ by \eqref{eq:zetaH}, because $\mathbf Z'(x/Q)^{\lambda+1}=(x/Q)^{\lambda+2}+(1-Q^{\lambda})(x/Q)^{\lambda}$; and $(\tau'f)(Q)=\Sigma(f)$. Put $D_j=U_{j+1}-U_j$; then $D_{-2}=D_{-1}=1$ and $D_j=\zeta D_{j-1}-D_{j-2}$. Let $W_j(f)=\varphi^*_j(x/Q)\cdot\tau'f-\tau'(D_jf)$, so $W_{-2}=W_{-1}=0$. By (i) at $x/Q$ and the identity with $\psi=\varphi^*_{j-1}(x/Q)$, $F=\tau'f$,
+\[
+W_j(f)=W_{j-1}(\zeta f)-W_{j-2}(f)+\mathcal D\bigl(x^{-1}\varphi^*_{j-1}(x/Q)\cdot\eta\tau'f\bigr)\qquad(j\ge0).
+\]
+So $W_j(f)=\mathcal D(G_j(f))$, and $c_j(f):=G_j(f)(1)$ satisfies $c_j(f)=c_{j-1}(\zeta f)-c_{j-2}(f)+\varphi^*_{j-1}(1/Q)\,\Sigma(f)$ with $c_{-2}=c_{-1}=0$. The sum in (ii) satisfies the same recurrence, by $\zeta U_c-U_{c-1}=U_{c+1}$ and $U_1=\zeta$, $U_0=1$. With Lemma \ref{lem:basic} (i), $\Lambda_-[\varphi^*_j(x/Q)\tau'f]=M'[D_jf]+c_j(f)$.
+
+(iii) Let $\mathfrak m(x,y)=\sum_{j\ge-1}\varphi^*_j(x)\,y^{j+1}$. By (i), $(1-y/x)(1-yx)\,\mathfrak m(x,y)=1-y+y(1-x)\,\mathfrak m(x/Q,y)$. Iterating from $x=1/Q$,
+\[
+\mathfrak m(1/Q,y)=(1-y)\sum_{n\ge0}S_n(y),\qquad S_n(y)=\frac{y^n\,(Q^{-1};Q^{-1})_n}{\prod_{i=1}^{n+1}(1-yQ^i)(1-yQ^{-i})}.
+\]
+Write $\bar q=1/Q$, $A_n(y)=1-\bar q^n-\bar q^{-1}y+\bar q^{n-1}y^2$ and $t_n=y^n(\bar q;\bar q)_{n-1}A_n(y)/\bigl(\prod_{i=1}^{n}(1-y\bar q^{-i})\prod_{i=0}^{n}(1-y\bar q^{i})\bigr)$. For $n\ge1$, $S_n(y)-Q^2y^2S_{n-1}(Qy)=t_n-t_{n+1}$: over the common denominator this is
+\begin{multline*}
+(1-\bar q^n)(1-y)-y\,\bar q^{-n-1}(1-y\bar q^{-1})(1-y\bar q^n)(1-y\bar q^{n+1})\\
+=A_n(y)(1-y\bar q^{-n-1})(1-y\bar q^{n+1})-y(1-\bar q^n)A_{n+1}(y),
+\end{multline*}
+both sides being $(1-\bar q^n)-(1-\bar q^n+\bar q^{-n-1})y+(1+\bar q^{-1}+\bar q^{-n-2})y^2-(\bar q^{-2}+\bar q^{-1}+\bar q^n)y^3+\bar q^{n-1}y^4$. So $S=\sum_nS_n$ satisfies
+\[
+S(y)-Q^2y^2S(Qy)=S_0(y)+t_1=\frac{1-Qy^2}{(1-y)(1-Qy)} .
+\]
+By Lemma \ref{lem:basic} (iv), $1/(1-y)+L(Qy)$ satisfies the same equation, and the equation determines the coefficients. So $\mathfrak m(1/Q,y)=1+(1-y)L(Qy)$, which is (iii).
+\end{proof}
+
+\subsection{Raising the index}
+Let $\mathbf T$ be the $\mathbb K$-linear map on $\mathrm{Sym}$ with $\mathbf TH_\lambda=\mathfrak q^{-\lambda-1}H_{\lambda+1}$. Then $M'[f]=M[\mathbf Tf]$.
+
+\begin{lemma}\label{lem:raise}
+\begin{itemize}
+\item[(i)] For $\kappa\ge0$: $H_\kappa(z/\mathfrak q)-H_\kappa(\mathfrak qz)=(z-z^{-1})\,\mathfrak q^{-\kappa}(1-Q^\kappa)\,H_{\kappa-1}(z)$.
+\item[(ii)] For $f\in\mathrm{Sym}$ and every integer $N$: $\CT[\Theta\,z^N\,\mathbf Tf]=\frac12(\mathfrak q^{-N}-\mathfrak q^{N})\,\CT[\Theta\,U_{N-1}\,f]$.
+\item[(iii)] $\Sigma(f)=\frac12\CT[\Theta\,E\,\mathbf Tf]$ for $f\in\mathrm{Sym}$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) Let $K_t(z)=\sum_\kappa t^\kappa H_\kappa(z)/(Q)_\kappa=1/((tz)_\infty(t/z)_\infty)$. Since $(a)_\infty=(1-a)(aQ)_\infty$, $K_t(z/\mathfrak q)=(1-t/(\mathfrak qz))\,K_{t/\mathfrak q}(z)$ and $K_t(\mathfrak qz)=(1-tz/\mathfrak q)\,K_{t/\mathfrak q}(z)$. So $K_t(z/\mathfrak q)-K_t(\mathfrak qz)=(t/\mathfrak q)(z-z^{-1})K_{t/\mathfrak q}(z)$; the coefficient of $t^\kappa$ is (i).
+
+(ii) Let $N\ge0$. By Lemma \ref{lem:moments} (ii), $z^N+z^{-N}=\sum_\kappa\mu_{N,\kappa}H_\kappa/(Q)_\kappa$. Apply $g\mapsto g(z/\mathfrak q)-g(\mathfrak qz)$: the left side becomes $(\mathfrak q^{-N}-\mathfrak q^N)(z^N-z^{-N})=(\mathfrak q^{-N}-\mathfrak q^N)(z-z^{-1})U_{N-1}$, the right side $(z-z^{-1})\sum_\lambda\mathfrak q^{-\lambda-1}\mu_{N,\lambda+1}H_\lambda/(Q)_\lambda$ by (i). Divide by $z-z^{-1}$ and pair with $\Theta H_\lambda$ (Lemma \ref{lem:basic} (iii)): $(\mathfrak q^{-N}-\mathfrak q^N)\CT[\Theta U_{N-1}H_\lambda]=2\mathfrak q^{-\lambda-1}\mu_{N,\lambda+1}=2\,\CT[\Theta z^N\,\mathbf TH_\lambda]$. Both sides are even in $N$.
+
+(iii) By Lemma \ref{lem:basic} (iii), $\frac12\CT[\Theta E\,\mathbf TH_\lambda]=\mathfrak q^{-\lambda-1}\mathfrak q^{\lambda+1}=1$.
+\end{proof}
+
+\subsection{The row sums with the raised index}
+For $1\le\rho\le k$ write $\rho'=k+1-\rho$. For $c\ge0$ and integers $n$ let
+\begin{gather*}
+R_c(\rho')=\sum_{\kappa\ge0}\frac{V_\kappa(1,\rho')}{(Q)_\kappa}\,M'[U_cH_\kappa],\qquad S_c(\rho')=\sum_{\kappa\ge0}\frac{V_\kappa(1,\rho')}{(Q)_\kappa}\,\Sigma(U_cH_\kappa),\\
+w_c(n)=\mathfrak q^{-k-1}\sum_{i=0}^{c}\Bigl(\mathfrak q^{c-2i}\,b_\beta(n+k-c+2i)-\mathfrak q^{2i-c}\,b_\beta(n-k-2-c+2i)\Bigr),
+\end{gather*}
+and $R_{-1}=0$, $w_{-1}=0$. The sum $S_c(\rho')$ converges by Lemma \ref{lem:V} (iv), since $\Sigma(U_cH_\kappa)$ is a polynomial in $Q$ with at most $c+1$ terms $H_\lambda$; for $R_c(\rho')$ see the proof below. In this subsection we compute in the ring $\Q[z,z^{-1}]((\mathfrak q))$; the substitutions $z\to\mathfrak q^{\pm1}z$ are applied to Laurent polynomials and to series whose coefficient of $z^d$ has an order that grows quadratically with $|d|$.
+
+\begin{lemma}\label{lem:raised}
+\begin{itemize}
+\item[(i)] $b_\beta(-m-2)=-b_\beta(m)$ and $b_\beta(m+p')=-Q^{m+p'/2+1}\,b_\beta(m)$ for all integers $m$.
+\item[(ii)] $\mathfrak q^{-\rho}\bigl(\vartheta_{\rho'}(z)-\vartheta_{-\rho'}(z)\bigr)=-z^{-k-1}\bigl(\vartheta_\rho-\vartheta_{-\rho}\bigr)(z/\mathfrak q)$.
+\item[(iii)] For every $c\ge0$:
+\[
+\sum_{\rho=1}^{k}C_{\ell,\rho}\,\mathfrak q^{-\rho}\,R_c(\rho')=-\tfrac12\sum_{n\ge1}\gamma_n\,\mathfrak q^n\,w_c(n),\qquad\sum_{\rho=1}^{k}C_{\ell,\rho}\,\mathfrak q^{-\rho}\,S_c(\rho')=\tfrac12\,w_c(0).
+\]
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) With $M=m+1$, $b_\beta(m)=\varepsilon(-1)^tQ^{(M^2-\ell^2)/(2p')+(\ell-1)/2}$ for $M=p't+\varepsilon\ell$, and $0$ otherwise (proof of Lemma \ref{lem:theta2}). $M\to-M$ changes $\varepsilon$; $M\to M+p'$ changes $t$ by $1$ and the exponent by $M+p'/2$.
+
+(ii) The coefficient of $z^{K-\rho-2Ki}$ in $\vartheta_{K-\rho}$ is $Q^{Ki^2-(K-\rho)i}$, and in $\mathfrak q^\rho z^{-K}\vartheta_{-\rho}(z/\mathfrak q)$ the term $j=i-1$ has the same power of $z$ and the coefficient $\mathfrak q^\rho\,Q^{Kj^2+\rho j}\,\mathfrak q^{\rho+2Kj}=Q^{Kj^2+Kj+\rho j+\rho}$, which is the same. In the same way $\vartheta_{-(K-\rho)}(z)=\mathfrak q^\rho z^{-K}\vartheta_\rho(z/\mathfrak q)$ (term by term in $j$: $Q^{Kj^2-\rho j}\,\mathfrak q^{-\rho+2Kj}\,\mathfrak q^\rho=Q^{Kj^2+(K-\rho)j}$).
+
+(iii) \emph{Step 1.} Let $a_{c,\rho'}(N)=\CT[U_{N-1}\,G_{c+1,\rho'}]$. We claim
+\[
+R_c(\rho')=-\tfrac14\sum_{n\ge1}\gamma_n\mathfrak q^n\sum_{i\in\Z}E_i\,(\mathfrak q^{-(n+i)}-\mathfrak q^{n+i})\,a_{c,\rho'}(n+i),\qquad
+S_c(\rho')=\tfrac14\sum_{i\in\Z}E_i\,(\mathfrak q^{-i}-\mathfrak q^{i})\,a_{c,\rho'}(i).
+\]
+By \eqref{eq:M}, $M'[g]=M[\mathbf Tg]=-\frac12\sum_{n\ge1}\gamma_n\mathfrak q^n\sum_iE_i\,\CT[\Theta z^{n+i}\,\mathbf Tg]$. For $g=H_\lambda$ the constant term is $\mathfrak q^{-\lambda-1}\mu_{n+i,\lambda+1}$, which vanishes for $|n+i|\le\lambda$ and has order at least $-(\lambda+1)/2$ in $Q$; and $U_cH_\kappa$ is a combination of the $H_\lambda$ with $\kappa-c\le\lambda\le\kappa+c$, with coefficients in $\Z[Q]$. So the member $(\kappa,n,i)$ of the family $V_\kappa(1,\rho')\,\gamma_n\mathfrak q^nE_i\,\CT[\Theta z^{n+i}\mathbf T(U_cH_\kappa)]/(Q)_\kappa$ vanishes unless $\kappa<|n+i|+c$, and by Lemma \ref{lem:V} (iv) its order is at least $\frac14(\kappa-k)+\frac12(n+|i|)-\frac12(\kappa+c+1)\ge\frac14(n+|i|)-c'$ with a constant $c'$: the family is summable, and its sum is $-2R_c(\rho')$. Summing over $\kappa$ first, by Lemma \ref{lem:raise} (ii) and Lemma \ref{lem:moments} (iii) (applied to each monomial of $U_{N-1}U_c$),
+\[
+\sum_\kappa\frac{V_\kappa(1,\rho')}{(Q)_\kappa}\,\CT\bigl[\Theta z^N\,\mathbf T(U_cH_\kappa)\bigr]=\tfrac12(\mathfrak q^{-N}-\mathfrak q^N)\,\CT\bigl[U_{N-1}U_c\,G_{1,\rho'}\bigr]=\tfrac12(\mathfrak q^{-N}-\mathfrak q^N)\,a_{c,\rho'}(N),
+\]
+since $U_cG_{1,\rho'}=G_{c+1,\rho'}$. For $S_c$ use Lemma \ref{lem:raise} (iii), $\Sigma(U_cH_\kappa)=\frac12\sum_iE_i\CT[\Theta z^i\,\mathbf T(U_cH_\kappa)]$, and the same computation.
+
+\emph{Step 2.} Put $\Delta_{\rho'}=\vartheta_{\rho'}-\vartheta_{-\rho'}$; it changes sign under $z\to1/z$. Since $U_{N-1}(z)(z^{-c-1}-z^{c+1})=-(z^N-z^{-N})U_c(z)$, $a_{c,\rho'}(N)=2\,[z^N]\,(U_c\Delta_{\rho'})$. By (ii) and Lemma \ref{lem:theta2}, with $J(x)/\Qi=(\mathfrak qx)_\infty(\mathfrak q/x)_\infty$ at $x=z/\mathfrak q$,
+\[
+\mathfrak H_c(z):=\sum_\rho C_{\ell,\rho}\,\mathfrak q^{-\rho}\,U_c(z)\,\Delta_{\rho'}(z)=\mathfrak q\,z^{-k-2}\,U_c(z)\,(z)_\infty(Q/z)_\infty\,B_\beta(z/\mathfrak q).
+\]
+So $\frac12\sum_\rho C_{\ell,\rho}\mathfrak q^{-\rho}\sum_iE_i(\mathfrak q^{-(n+i)}-\mathfrak q^{n+i})\,a_{c,\rho'}(n+i)=\sum_iE_i(\mathfrak q^{-(n+i)}-\mathfrak q^{n+i})\,[z^{n+i}]\mathfrak H_c$, which is the coefficient of $z^n$ in $E(z)\bigl(\mathfrak H_c(z/\mathfrak q)-\mathfrak H_c(\mathfrak qz)\bigr)$, because $E_{-i}=E_i$.
+
+\emph{Step 3.} $E(z)\,(\mathfrak qz)_\infty(\mathfrak q/z)_\infty=1$ gives $E(z)\,\mathfrak H_c(\mathfrak qz)=\mathfrak q^{-k-1}z^{-k-2}\,U_c(\mathfrak qz)\,B_\beta(z)$. Next $(z/\mathfrak q)_\infty(Q\mathfrak q/z)_\infty\,(1-\mathfrak q/z)=(1-z/\mathfrak q)\,(\mathfrak qz)_\infty(\mathfrak q/z)_\infty$, so $E(z)\,(z/\mathfrak q)_\infty(Q\mathfrak q/z)_\infty=(1-z/\mathfrak q)/(1-\mathfrak q/z)=-z/\mathfrak q$ and
+\[
+E(z)\,\mathfrak H_c(z/\mathfrak q)=-\mathfrak q^{k+2}\,z^{-k-1}\,U_c(z/\mathfrak q)\,B_\beta(z/Q)=\mathfrak q^{-k-1}\,z^{k}\,U_c(z/\mathfrak q)\,B_\beta(z),
+\]
+because $B_\beta(z/Q)=-Q^{-p'/2-1}z^{p'}B_\beta(z)$ by the second formula of (i). The coefficient of $z^n$ in $z^eB_\beta(z)$ is $b_\beta(e-n)$, so the coefficient of $z^n$ in $E(z)(\mathfrak H_c(z/\mathfrak q)-\mathfrak H_c(\mathfrak qz))$ is
+\[
+\mathfrak q^{-k-1}\sum_{i=0}^{c}\Bigl(\mathfrak q^{2i-c}\,b_\beta(k+c-2i-n)-\mathfrak q^{c-2i}\,b_\beta(-k-2+c-2i-n)\Bigr),
+\]
+and with $b_\beta(-m-2)=-b_\beta(m)$ this is $w_c(n)$. With Step 1 this gives both formulas of (iii).
+\end{proof}
+
+\subsection{The double sums for \texorpdfstring{$a$}{a} and for \texorpdfstring{$p'-a$}{p'-a}}
+For integers $m$ and $a$ let
+\[
+\bar b(m)=\mathfrak q^{-m}\,b_\beta(m),\qquad\mathcal A(a)=\sum_{n\ge1}\gamma_n\,\mathfrak q^{n-a}\,b_\beta(n+a),\qquad\mathcal W(a)=\mathcal A(a)-Q^{-a-1}\mathcal A(-a-2).
+\]
+
+\begin{lemma}\label{lem:pairs2}
+\begin{itemize}
+\item[(i)] $\bar b(p'-2-m)=\bar b(m)$ for all $m$, and for $0\le m\le p'-2$: $\bar b(m)=1$ if $m=\ell-1$ or $m=p'-\ell-1$, and $\bar b(m)=0$ otherwise.
+\item[(ii)] $\mathcal W(a)=2\,\Nm_{(p'-2a,\beta)}$ for $0\le a\le k$.
+\item[(iii)] For $1\le a\le k$: $\mathcal W(p'-a)=\mathcal W(a)+2\bigl([\ell\ge a+1]+[\ell\ge a]\bigr)$.
+\item[(iv)] For $c\ge0$: $\sum_{n\ge1}\gamma_n\mathfrak q^n\,w_c(n)=\mathfrak q^{-1}\sum_{i=0}^{c}\mathcal W(k-c+2i)$. For $0\le c\le k-1$: $w_c(0)=2\,\mathfrak q^{-1}\,[c\ge k-\ell]$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) By Lemma \ref{lem:raised} (i), $b_\beta(p'-2-m)=-Q^{-m-1+p'/2}\,b_\beta(-m-2)=Q^{-m-1+p'/2}\,b_\beta(m)$, and $\mathfrak q^{-(p'-2-m)}Q^{-m-1+p'/2}=\mathfrak q^{-m}$. For $0\le m\le p'-2$, $M=m+1$ is $\ell$ or $p'-\ell$ if $b_\beta(m)\ne0$: with $t=0$, $\varepsilon=1$ and exponent $(\ell-1)/2=m/2$, or with $t=1$, $\varepsilon=-1$ and exponent $(p'-2\ell)/2+(\ell-1)/2=m/2$.
+
+(ii) By Lemma \ref{lem:raised} (i), $\mathcal W(a)=\mathfrak q^{-a}\sum_n\gamma_n\mathfrak q^n\bigl(b_\beta(n+a)-b_\beta(n-a-2)\bigr)$, which is $2\Nm_{(p'-2a,\beta)}$ by Lemma \ref{lem:fold} with $j=a$.
+
+(iii) From the formula in (ii) and $b_\beta(n-a-2)=-b_\beta(a-n)$: $\mathcal W(a)=\sum_{n\ge1}\gamma_n\bigl(Q^n\,\bar b(a+n)+\bar b(a-n)\bigr)$ for every integer $a$. For $p'-a$, by the symmetry (i), $\bar b(p'-a+n)=\bar b(a-n-2)$ and $\bar b(p'-a-n)=\bar b(a+n-2)$, so $\mathcal W(p'-a)=\sum_{n\ge1}\gamma_n\bigl(\bar b(a+n-2)+Q^n\,\bar b(a-n-2)\bigr)$. With Lemma \ref{lem:basic} (iv),
+\begin{align*}
+\sum_{n\ge1}\gamma_n\,\bar b(a+n-2)-\sum_{n\ge1}\gamma_nQ^n\,\bar b(a+n)&=\bar b(a-1)+2\sum_{m\ge a}\bar b(m),\\
+\sum_{n\ge1}\gamma_nQ^n\,\bar b(a-n-2)-\sum_{n\ge1}\gamma_n\,\bar b(a-n)&=-\bar b(a-1)-2\sum_{m\le a-2}\bar b(m)
+\end{align*}
+(in the first line shift $n$ by $2$ and use $\gamma_{n+2}=Q^n\gamma_n+2$; in the second, $\sum_{n\ge3}\gamma_{n-2}Q^{n-2}\bar b(a-n)=\sum_{n\ge3}(\gamma_n-2)\bar b(a-n)$). By the symmetry, $\sum_{m\le a-2}\bar b(m)=\sum_{m\ge p'-a}\bar b(m)$. So $\mathcal W(p'-a)-\mathcal W(a)=2\sum_{m=a}^{p'-a-1}\bar b(m)$, and by (i) the two values $1$ lie in this range exactly if $\ell-1\ge a$, respectively if $p'-\ell-1\le p'-a-1$.
+
+(iv) $\sum_n\gamma_n\mathfrak q^n\cdot\mathfrak q^{-k-1}\mathfrak q^{c-2i}\,b_\beta(n+a_i)=\mathfrak q^{-1}\mathcal A(a_i)$ for $a_i=k-c+2i$, and $\sum_n\gamma_n\mathfrak q^n\cdot\mathfrak q^{-k-1}\mathfrak q^{2i-c}\,b_\beta(n-a_{c-i}-2)=\mathfrak q^{-1}Q^{-a_{c-i}-1}\mathcal A(-a_{c-i}-2)$. For $n=0$, with $b_\beta(-k-2-c+2i)=-b_\beta(k+c-2i)$: $w_c(0)=2\mathfrak q^{-k-1}\sum_i\mathfrak q^{c-2i}b_\beta(k-c+2i)=2\mathfrak q^{-1}\sum_{i=0}^{c}\bar b(k-c+2i)$. For $c\le k-1$ the points $k-c+2i$ lie in $[1,p'-2]$; $\ell-1$ is one of them exactly if $c-(k-\ell)$ is odd and at least $1$, and $p'-\ell-1=2k-\ell$ exactly if $c-(k-\ell)$ is even and at least $0$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:C}}
+For the series $B_\alpha$ and $k\ge2$ the theorem is Proposition \ref{prop:B}. Let $k\ge2$ and $\alpha=2j+3$ with $-1\le j\le k-1$; then $d=(\alpha-\beta)/2=\ell-k+j+1$. By Proposition \ref{prop:matrix}, \eqref{eq:LA} and Lemma \ref{lem:phit} (ii) with $f=H_\kappa$,
+\[
+\Rl(A_\alpha)=-\mathfrak q\sum_\rho C_{\ell,\rho}\,\mathfrak q^{-\rho}\Bigl(R_{j+1}(\rho')-R_j(\rho')+\sum_{i=-1}^{j-1}\varphi^*_i(1/Q)\,S_{j-1-i}(\rho')\Bigr),
+\]
+and by Lemma \ref{lem:raised} (iii)
+\[
+\Rl(A_\alpha)=\frac{\mathfrak q}2\sum_{n\ge1}\gamma_n\mathfrak q^n\bigl(w_{j+1}(n)-w_j(n)\bigr)-\frac{\mathfrak q}2\sum_{i=-1}^{j-1}\varphi^*_i(1/Q)\,w_{j-1-i}(0).
+\]
+
+\emph{The first part.} By Lemma \ref{lem:pairs2} (iv), $\sum_n\gamma_n\mathfrak q^n(w_{j+1}(n)-w_j(n))=\mathfrak q^{-1}\sum_{a=k-j-1}^{k+j+1}(-1)^{a-k+j+1}\,\mathcal W(a)$. The term $a=k-j-1$ is $2\Nm_{(\alpha,\beta)}$ by Lemma \ref{lem:pairs2} (ii), as $p'-2(k-j-1)=2j+3$. The others come in the pairs $a=k-t$ and $p'-a=k+1+t$, $0\le t\le j$, with opposite signs, and by Lemma \ref{lem:pairs2} (iii), with $\theta_t=[\ell\ge k-t]$ and $\theta_{-1}=0$,
+\[
+\sum_{t=0}^{j}(-1)^{j+t}\bigl(\mathcal W(k+1+t)-\mathcal W(k-t)\bigr)=2\sum_{t=0}^{j}(-1)^{j+t}(\theta_{t-1}+\theta_t)=2\,\theta_j .
+\]
+So the first part is $\Nm_{(\alpha,\beta)}+\theta_j$, and $\theta_j=[d\ge1]$.
+
+\emph{The second part.} By Lemma \ref{lem:pairs2} (iv), $w_{j-1-i}(0)=2\mathfrak q^{-1}[\,j-1-i\ge k-\ell\,]=2\mathfrak q^{-1}[\,i\le d-2\,]$, so the second part is $-\sum_{i=-1}^{d-2}\varphi^*_i(1/Q)$, which is $0$ for $d\le0$ and $-(1+Q^{d-1}\gamma_{d-1})$ for $d\ge1$ by Lemma \ref{lem:phit} (iii).
+
+\emph{Together.} $\Rl(A_\alpha)=\Nm_{(\alpha,\beta)}-[d\ge1]\,Q^{d-1}\gamma_{d-1}$, and $Q^{d-1}\gamma_{d-1}=\sum_{b=0}^{d-2}Q^{(b+1)(d-1-b)}=\sum_{i=1}^{d-1}Q^{i(d-i)}$. This is the theorem for $A_\alpha$ and $k\ge2$.
+
+\emph{The case $k=1$.} Here $\ell=1$, $\beta=1$, there is one (empty) tuple with $R(x)=\psi_m^\vee(x)$, respectively $-x\,\varphi_\alpha^\vee(x)$ (Lemma \ref{lem:R}), and the four series are $B_3=F_1$, $B_1$, $A_3$ and $A_1=F_3$. By Theorem \ref{thm:B}, $\Rl(B_3)=u_0=-\Nm_{(3,1)}$ and $\Rl(A_1)=-\Lambda'[1]=-Q^{-1}u_{-1}=\Nm_{(1,1)}$. Since $\varphi_3=1$, $\Rl(A_3)=-\Lambda'[x]=-u_0=\Nm_{(3,1)}$, and $d=1$. Since $\psi_2=1+x^{-1}$, $\Rl(B_1)=\Lambda[1+x]=u_0+u_1=1+Q^{-1}u_{-1}=1-\Nm_{(1,1)}$ by \eqref{eq:three} at $j=1$, and $e=0$. \qed
+
+\todo{Sections 8 to 10 are to be written (stages 5, 6 of the plan in the README of this folder).}
 
 \begin{thebibliography}{99}
 \bibitem{ABF} G. E. Andrews, R. J. Baxter, P. J. Forrester, Eight-vertex SOS model and generalized Rogers--Ramanujan-type identities, J. Stat. Phys. 35 (1984), 193--266.

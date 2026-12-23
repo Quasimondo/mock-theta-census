@@ -1,0 +1,13 @@
+python3 verify_weights.py 3 44
+PASS  1. Lemma 7.2: recurrence of the weights psi at 1/Q, their values at x = 1, the identity of the proof  (189)
+PASS  2. Lemma 7.3 (ii): multiplication by the weight psi on the lattice values, m <= 4, kappa <= 5, below Q^18  (30)
+PASS  3. Lemma 7.5: recurrence of phi*, values at 1/Q, the identity of the proof, and (ii) for j <= 3, kappa <= 5  (217)
+PASS  4. Lemma 7.6: the divided difference on the q-Hermite polynomials and its adjoint, exact  (98)
+PASS  5. Lemma 7.7: symmetries of b, and the sums R_c, S_c against w_c, k <= 3, below Q^18  (408)
+PASS  6. Lemma 7.8 (i) to (iv), k <= 3, below Q^18  (212)
+PASS  7. Theorem 2.6 for A_alpha from the sums over w_c, k <= 3, below Q^18  (18)
+PASS  5b. Lemma 7.7 (ii): the theta series at z/q^(1/2), k <= 3, |d| <= 14, exact  (145)
+failures: 0
+real	0m24.412s
+user	0m24.060s
+sys	0m0.258s
