@@ -16,7 +16,7 @@ and for α even in [0, 2k], β odd in [1, 2k − 1]: a = a_{α,β} = (α/(2p), �
 
     𝒩⁺_{(α,β)}(q) = Σ_{p′|X| > p|Y|} (−1)^{n+ν}·q^{(p′X² − pY² − p′α² + pβ²)/(8pp′)},        𝒩⁻_{(α,β)}(Q) = Σ_{|X| < |Y|} (−1)^{n+ν}·Q^{(pY² − p′X² + p′α² − pβ²)/(8pp′)}.
 
-F₂(k, ℓ; q) = Σ_{n≥0} (−1)ⁿ(q²; q²)_n·H_n(k, ℓ; 0; q) (the average of the even and the odd partial sums) and F₄(k, ℓ; q) = 2Σ_{n≥1} (q²; q²)_{n−1}(−q)ⁿ·H_n(k, ℓ; 1; q) (with (q²; q²)_{n−1}; the display (1.4) of the paper has a misprint here, see `psi_star/literature/check_blr_full.py`). β = 2k + 1 − 2ℓ. "rule" is the rule of v196 §4, B²_r(k, ℓ) the series of v202.
+F₂(k, ℓ; q) = Σ_{n≥0} (−1)ⁿ(q²; q²)_n·H_n(k, ℓ; 0; q) (the average of the even and the odd partial sums) and F₄(k, ℓ; q) = 2Σ_{n≥1} (q²; q²)_{n−1}(−q)ⁿ·H_n(k, ℓ; 1; q) (with (q²; q²)_{n−1}; this is the display (1.4) of the paper, whose factor (−1)_n(q)_{n−1} is 2(q²; q²)_{n−1}. *Corrected 23 Dec 2026: an earlier version of this line called (1.4) a misprint; that was our misreading of the q-Pochhammer symbol (−1)_n as (−1)ⁿ, see `docs/errata.md` item 6*). β = 2k + 1 − 2ℓ. "rule" is the rule of v196 §4, B²_r(k, ℓ) the series of v202.
 
 ---
 

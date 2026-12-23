@@ -67,6 +67,7 @@ indefinite quadratic forms I, II; Quantum q-series identities), Agarwal–Andrew
 
 Needed before the paper can cite them properly:
 
+- *Done 23 Dec 2026: [BLR] arXiv:1603.01783v3 read in full (PDF from Mario); notes in `docs/library.md`. Its (1.4) has no misprint (errata item 6 withdrawn). New from it: (1.3) links H_n at 1/q to Gordon-type partitions with bounded parts, so **S. O. Warnaar, The Andrews–Gordon identities and q-multinomial coefficients, Comm. Math. Phys. 184 (1997) 203–232** is now on the list of papers to read for Section 5 (the collapse).* The original request was:
 - **[BLR] arXiv:1603.01783, the latest version, in full.** So far only parts were read (the definitions, Theorem 1.2, Theorem 2.5,
   Proposition 2.6, Lemma 3.1). Needed in full: Section 3 (F₂, F₄, Proposition 3.2) and Section 4 (the questions). If the
   published version (Int. Math. Res. Not.) differs in numbering, that one too.
