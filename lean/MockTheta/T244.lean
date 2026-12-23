@@ -1,19 +1,15 @@
 module
 
 public import MockTheta.LovejoyPairs
+public import QSeries.Identities.BaileyInversion
 import Mathlib.Tactic
 
 /-!
 # v244 Lemma P329 (a): two elementary Bailey pairs
 
-Over a field `F` in which `q ≠ 0` is not a root of unity (`Lovejoy.Gen q`):
+Over a field `F` in which `q ≠ 0` is not a root of unity (`Lovejoy.Gen q`), by Bailey inversion
+(`QSeries.Identities.BaileyInversion.isBaileyPair_alpha`):
 
-* `t2_unit_sum`: the unit Bailey pair relative to any `b` with `(bq; q)_k ≠ 0`,
-  `Σ_{k≤m} (1 − bq^{2k})(b)_k(−1)^k q^{C(k,2)}/((1 − b)(q)_k(q)_{m−k}(bq)_{m+k}) = δ_{m0}`, written
-  with `(bq)_{k−1}` in place of `(b)_k/(1 − b)`, by a telescoping sum;
-* `t2_bailey_inversion`: **Bailey inversion** (Andrews, *Pacific J. Math.* 114 (1984), (2.2)): if
-  `α₀ = β₀` and `α_r = (1 − aq^{2r}) Σ_{j≤r} (aq)_{r+j−1}/(q)_{r−j} (−1)^{r−j} q^{C(r−j,2)} β_j`
-  (`r ≥ 1`), then `(α, β)` is a Bailey pair relative to `a`;
 * `lemmaP329_a`: the two pairs of v244, by the proof there (Bailey inversion and the coupled
   recurrences of `S_r = W(2r, r)` and `T_r = W(2r − 1, r − 1)`).
 -/
@@ -22,177 +18,11 @@ Over a field `F` in which `q ≠ 0` is not a root of unity (`Lovejoy.Gen q`):
 
 open Finset
 open scoped QTheory
+open QSeries.Identities.BaileyInversion
 
 namespace MockTheta.T2
 
 variable {F : Type*} [Field F]
-
-/-! ## The unit Bailey pair relative to `b`, by telescoping -/
-
-/-- The terms of the unit Bailey relation relative to `b`: `1/((q)_m(bq)_m)` at `k = 0`, and
-`(1 − bq^{2k})(bq)_{k−1}(−1)^k q^{C(k,2)}/((q)_k(q)_{m−k}(bq)_{m+k})` for `k ≥ 1`. -/
-noncomputable def t2_u (q b : F) (m k : ℕ) : F :=
-  if k = 0 then 1 / ((q; q)_m * (b * q; q)_m) else
-    (1 - b * q ^ (2 * k)) * (b * q; q)_(k - 1) * (-1) ^ k * q ^ k.choose 2 /
-      ((q; q)_k * (q; q)_(m - k) * (b * q; q)_(m + k))
-
-section unit
-
-variable {q b : F} (hq : ∀ k, (q; q)_k ≠ 0) (hb : ∀ k, (b * q; q)_k ≠ 0)
-include hq hb
-
-omit hb in
-lemma t2_one_sub_ne (n : ℕ) : 1 - q * q ^ n ≠ 0 := by
-  have := hq (n + 1); rw [qPochhammer_succ'] at this; exact right_ne_zero_of_mul this
-
-omit hq in
-lemma t2_one_sub_b_ne (n : ℕ) : 1 - b * q * q ^ n ≠ 0 := by
-  have := hb (n + 1); rw [qPochhammer_succ'] at this; exact right_ne_zero_of_mul this
-
-/-- The partial sums: for `m = K + 1 + p`,
-`Σ_{k≤K} u_k = (−1)^K q^{C(K+1,2)}(bq)_K/((q)_K(q)_p(bq)_{m+K}(1 − q^m))`. -/
-lemma t2_u_partial (K p : ℕ) :
-    ∑ k ∈ range (K + 1), t2_u q b (K + 1 + p) k =
-      (-1) ^ K * q ^ (K + 1).choose 2 * (b * q; q)_K /
-        ((q; q)_K * (q; q)_p * (b * q; q)_(K + 1 + p + K) * (1 - q * q ^ (K + p))) := by
-  induction K generalizing p with
-  | zero =>
-    have h1 := t2_one_sub_ne hq p
-    have e : (q; q)_(0 + 1 + p) = (q; q)_p * (1 - q * q ^ (0 + p)) := by
-      rw [show 0 + 1 + p = p + 1 by ring, qPochhammer_succ', zero_add]
-    simp only [t2_u, e]
-    rw [show 0 + 1 + p + 0 = 0 + 1 + p by ring]
-    field_simp
-    simp
-  | succ K ih =>
-    rw [sum_range_succ, show K + 1 + 1 + p = K + 1 + (p + 1) by ring, ih (p + 1)]
-    have hK := hq K
-    have hp := hq p
-    have hbK := hb K
-    have hb2 := hb (K + 1 + (p + 1) + K)
-    have n1 := t2_one_sub_ne hq (K + (p + 1))
-    have n2 := t2_one_sub_ne hq K
-    have n3 := t2_one_sub_ne hq p
-    have n4 := t2_one_sub_b_ne hb (K + 1 + (p + 1) + K)
-    have e1 : (q; q)_(K + 1) = (q; q)_K * (1 - q * q ^ K) := qPochhammer_succ'
-    have e2 : (q; q)_(p + 1) = (q; q)_p * (1 - q * q ^ p) := qPochhammer_succ'
-    have e3 : (b * q; q)_(K + 1 + (p + 1) + (K + 1)) =
-        (b * q; q)_(K + 1 + (p + 1) + K) * (1 - b * q * q ^ (K + 1 + (p + 1) + K)) := by
-      rw [show K + 1 + (p + 1) + (K + 1) = K + 1 + (p + 1) + K + 1 by ring, qPochhammer_succ']
-    have e4 : (b * q; q)_(K + 1) = (b * q; q)_K * (1 - b * q * q ^ K) := qPochhammer_succ'
-    have e5 : (K + 1 + 1).choose 2 = (K + 1).choose 2 + (K + 1) := by
-      rw [Nat.choose_succ_succ', Nat.choose_one_right]; ring
-    have e6 : K + 1 + (p + 1) - (K + 1) = p + 1 := by omega
-    simp only [t2_u, show K + 1 ≠ 0 by omega, ite_false, Nat.add_sub_cancel, e6, e1, e2, e3,
-      e4, e5]
-    rw [show K + 1 + p = K + (p + 1) by ring]
-    field_simp
-    ring
-
-/-- **The unit Bailey pair relative to `b`**: `Σ_{k≤m} u_k = δ_{m0}`. -/
-theorem t2_unit_sum (m : ℕ) : ∑ k ∈ range (m + 1), t2_u q b m k = if m = 0 then 1 else 0 := by
-  rcases m with _ | K
-  · simp [t2_u]
-  rw [sum_range_succ, show K + 1 = K + 1 + 0 by ring, t2_u_partial hq hb K 0]
-  have hK := hq K
-  have hb2 := hb (K + 1 + 0 + K)
-  have n1 := t2_one_sub_ne hq (K + 0)
-  have n4 := t2_one_sub_b_ne hb (K + 1 + 0 + K)
-  have e1 : (q; q)_(K + 1) = (q; q)_K * (1 - q * q ^ K) := qPochhammer_succ'
-  have e3 : (b * q; q)_(K + 1 + 0 + (K + 1 + 0)) =
-      (b * q; q)_(K + 1 + 0 + K) * (1 - b * q * q ^ (K + 1 + 0 + K)) := by
-    rw [show K + 1 + 0 + (K + 1 + 0) = K + 1 + 0 + K + 1 by ring, qPochhammer_succ']
-  simp only [t2_u, show K + 1 + 0 ≠ 0 by omega, ite_false, Nat.add_sub_cancel, Nat.sub_self,
-    qPochhammer_zero, e3, add_zero] at *
-  rw [e1]
-  field_simp
-  ring
-
-end unit
-
-/-! ## Bailey inversion -/
-
-/-- The coefficients of Bailey inversion: `G(0, 0) = 1`, and for `r ≥ 1`
-`G(r, j) = (1 − aq^{2r})(aq)_{r+j−1}/(q)_{r−j} · (−1)^{r−j} q^{C(r−j,2)}`. -/
-noncomputable def t2_G (a q : F) (r j : ℕ) : F :=
-  if r = 0 then (if j = 0 then 1 else 0) else
-    (1 - a * q ^ (2 * r)) * (a * q; q)_(r + j - 1) / (q; q)_(r - j) * (-1) ^ (r - j) *
-      q ^ (r - j).choose 2
-
-/-- The `α` of Bailey inversion: `α_r = Σ_{j≤r} G(r, j) β_j`. -/
-noncomputable def t2_inv (a q : F) (β : ℕ → F) (r : ℕ) : F :=
-  ∑ j ∈ range (r + 1), t2_G a q r j * β j
-
-lemma t2_poch_split (a q : F) (j k : ℕ) :
-    (a * q; q)_(2 * j + k) = (a * q; q)_(2 * j) * (a * q ^ (2 * j) * q; q)_k := by
-  rw [add_comm, qPochhammer_add]; congr 2; ring
-
-lemma t2_G_mul (a q : F) (hq : ∀ k, (q; q)_k ≠ 0) (ha : ∀ k, (a * q; q)_k ≠ 0) (j m k : ℕ)
-    (hk : k ≤ m) :
-    t2_G a q (j + k) j / ((q; q)_(j + m - (j + k)) * (a * q; q)_(j + m + (j + k))) =
-      t2_u q (a * q ^ (2 * j)) m k := by
-  have hA := ha (2 * j)
-  have hS : ∀ i, (a * q; q)_(2 * j + i) = (a * q; q)_(2 * j) * (a * q ^ (2 * j) * q; q)_i :=
-    t2_poch_split a q j
-  have hbi : ∀ i, (a * q ^ (2 * j) * q; q)_i ≠ 0 := fun i h ↦
-    ha (2 * j + i) (by rw [hS, h, mul_zero])
-  rw [show j + m - (j + k) = m - k by omega, show j + m + (j + k) = 2 * j + (m + k) by ring, hS]
-  rcases Nat.eq_zero_or_pos k with rfl | hk0
-  · rcases Nat.eq_zero_or_pos j with rfl | hj0
-    · simp [t2_G, t2_u]
-    · have e : (a * q; q)_(2 * j) = (a * q; q)_(2 * j - 1) * (1 - a * q ^ (2 * j)) := by
-        rw [show 2 * j = 2 * j - 1 + 1 by omega, qPochhammer_succ', mul_assoc, ← pow_succ']
-        rw [show 2 * j - 1 + 1 = 2 * j by omega]
-      simp only [t2_G, t2_u, add_zero, Nat.sub_self, qPochhammer_zero, pow_zero,
-        Nat.choose_zero_succ,
-        show j ≠ 0 by omega, ite_false, ite_true, Nat.sub_zero, Nat.choose, one_mul, mul_one,
-        div_one, show j + j - 1 = 2 * j - 1 by omega]
-      rw [e] at hA ⊢
-      have := hbi m
-      have := hq m
-      have := left_ne_zero_of_mul hA
-      have := right_ne_zero_of_mul hA
-      field_simp
-  · have e : (a * q; q)_(j + k + j - 1) =
-        (a * q; q)_(2 * j) * (a * q ^ (2 * j) * q; q)_(k - 1) := by
-      rw [← hS]; congr 1; omega
-    simp only [t2_G, t2_u, show j + k ≠ 0 by omega, show k ≠ 0 by omega, ite_false,
-      show j + k - j = k by omega, e]
-    have := hbi (m + k)
-    have := hq (m - k)
-    have := hq k
-    rw [show a * q ^ (2 * j) * q ^ (2 * k) = a * q ^ (2 * (j + k)) by ring]
-    field_simp
-
-/-- **Bailey inversion** (Andrews 1984, (2.2), the direction used in v244): with `α₀ = β₀` and
-`α_r = (1 − aq^{2r}) Σ_{j≤r} (aq)_{r+j−1}/(q)_{r−j} (−1)^{r−j} q^{C(r−j,2)} β_j` for `r ≥ 1`,
-`(α, β)` is a Bailey pair relative to `a`. -/
-theorem t2_bailey_inversion {a q : F} (hq : Lovejoy.Gen q) (ha : ∀ k, (a * q; q)_k ≠ 0)
-    (β : ℕ → F) : Bailey.IsBaileyPair a q (t2_inv a q β) β := by
-  rw [Lovejoy.isBaileyPair_iff hq ha]
-  intro n
-  have hq' : ∀ k, (q; q)_k ≠ 0 := hq.poch_q
-  simp only [t2_inv, sum_div]
-  simp only [range_eq_Ico]
-  rw [← sum_Ico_Ico_comm]
-  have hin : ∀ j ∈ Ico 0 (n + 1), ∑ r ∈ Ico j (n + 1),
-      t2_G a q r j * β j / ((q; q)_(n - r) * (a * q; q)_(n + r)) =
-        β j * (if n - j = 0 then 1 else 0) := by
-    intro j hj
-    obtain ⟨m, rfl⟩ : ∃ m, n = j + m := ⟨n - j, by have := (mem_Ico.1 hj).2; omega⟩
-    have hb : ∀ k, (a * q ^ (2 * j) * q; q)_k ≠ 0 := fun k h ↦
-      ha (2 * j + k) (by rw [t2_poch_split, h, mul_zero])
-    rw [sum_Ico_eq_sum_range, show j + m + 1 - j = m + 1 by omega, Nat.add_sub_cancel_left,
-      ← t2_unit_sum hq' hb m, mul_sum]
-    refine sum_congr rfl fun k hk ↦ ?_
-    rw [← t2_G_mul a q hq' ha j m k (by have := mem_range.1 hk; omega)]
-    ring
-  rw [sum_congr rfl hin, sum_eq_single n]
-  · simp
-  · intro j hj hjn
-    have := (mem_Ico.1 hj).2
-    simp only [show n - j ≠ 0 by omega, ite_false, mul_zero]
-  · intro h; exact absurd (mem_Ico.2 ⟨Nat.zero_le _, Nat.lt_succ_self n⟩) h
 
 /-! ## The sums `W(N, M)` and the coupled recurrences -/
 
@@ -229,7 +59,7 @@ lemma t2_W_rec (N M : ℕ) (hM : M ≤ N) :
       ring
     · obtain ⟨p, rfl⟩ : ∃ p, N = m + p := ⟨N - m, by omega⟩
       have hm := hq m
-      have n1 := t2_one_sub_ne hq m
+      have n1 := one_sub_ne hq m
       have e1 : (q; q)_(m + 1) = (q; q)_m * (1 - q * q ^ m) := qPochhammer_succ'
       have e2 : (q; q)_(m + p + 2 - (m + 1)) = (q; q)_p * (1 - q * q ^ p) := by
         rw [show m + p + 2 - (m + 1) = p + 1 by omega, qPochhammer_succ']
@@ -427,7 +257,7 @@ section pairs
 variable {q : F} (hq : Lovejoy.Gen q)
 include hq
 
-lemma t2_α1_eq (r : ℕ) : t2_α1 q r = t2_inv q q (fun _ ↦ 1) r := by
+lemma t2_α1_eq (r : ℕ) : t2_α1 q r = alpha q q (fun _ ↦ 1) r := by
   have hq' : ∀ k, (q; q)_k ≠ 0 := hq.poch_q
   have h1 : 1 - q ≠ 0 := by simpa using hq' 1
   have hR : t2_α1 q r = (1 - q ^ (2 * r + 1)) / (1 - q) * t2_R1 q r := by
@@ -435,23 +265,23 @@ lemma t2_α1_eq (r : ℕ) : t2_α1 q r = t2_inv q q (fun _ ↦ 1) r := by
       by push_cast; ring, zpow_natCast]; ring
   rw [hR, ← (t2_W_eq_R hq' hq.ne_zero r).1]
   rcases Nat.eq_zero_or_pos r with rfl | hr
-  · simp [t2_W, t2_inv, t2_G, h1]
-  simp only [t2_inv, t2_W, mul_one, mul_sum]
+  · simp [t2_W, alpha, coeff, h1]
+  simp only [alpha, t2_W, mul_one, mul_sum]
   rw [← sum_range_reflect]
   refine sum_congr rfl fun k hk ↦ ?_
   have hk' := mem_range.1 hk
   have hk0 := hq' k
   have hk1 := hq' (r - k)
-  simp only [t2_G, show r ≠ 0 by omega, ite_false, Nat.add_sub_cancel]
+  simp only [coeff, show r ≠ 0 by omega, ite_false, Nat.add_sub_cancel]
   rw [show 2 * r - (r - k) = r + k - 1 + 1 by omega, qPochhammer_succ]
   field_simp
   ring
 
 lemma t2_α0_eq (r : ℕ) :
-    t2_α0 q r = t2_inv 1 q (fun n ↦ if n = 0 then 0 else 1) r := by
+    t2_α0 q r = alpha 1 q (fun n ↦ if n = 0 then 0 else 1) r := by
   have hq' : ∀ k, (q; q)_k ≠ 0 := hq.poch_q
   rcases r with _ | s
-  · simp [t2_α0, t2_inv, t2_G]
+  · simp [t2_α0, alpha, coeff]
   have hR : t2_α0 q (s + 1) = (1 - q ^ (2 * (s + 1))) * t2_R0 q s := by
     simp only [t2_α0, show s + 1 ≠ 0 by omega, ite_false]
     rw [t2_R0, t2_sum_f hq.ne_zero]
@@ -459,7 +289,7 @@ lemma t2_α0_eq (r : ℕ) :
     rw [show ((s : ℤ) + 1 - 1) = s by ring]
     ring
   rw [hR, ← (t2_W_eq_R hq' hq.ne_zero s).2]
-  simp only [t2_inv, t2_W, mul_sum]
+  simp only [alpha, t2_W, mul_sum]
   rw [sum_range_succ' _ (s + 1)]
   simp only [Nat.add_eq_zero_iff, one_ne_zero, and_false, ite_false, ite_true, mul_zero,
     add_zero, mul_one]
@@ -467,7 +297,7 @@ lemma t2_α0_eq (r : ℕ) :
   refine sum_congr rfl fun k hk ↦ ?_
   have hk' := mem_range.1 hk
   have hk1 := hq' (s - k)
-  simp only [t2_G, show s + 1 ≠ 0 by omega, ite_false, Nat.add_sub_cancel, one_mul,
+  simp only [coeff, show s + 1 ≠ 0 by omega, ite_false, Nat.add_sub_cancel, one_mul,
     show s + 1 - (k + 1) = s - k by omega, show s + 1 + (k + 1) - 1 = s + k + 1 by omega,
     show 2 * s + 1 - (s - k) = s + k + 1 by omega]
   field_simp
@@ -483,18 +313,18 @@ Scope: over any field `F` with `q ≠ 0` not a root of unity (`Lovejoy.Gen q`; e
 `K⸨X⸩`), Bailey pairs as `Bailey.IsBaileyPair` of the RogersRamanujan library (spelled out with
 field division in `Lovejoy.isBaileyPair_iff`); `α^{(1)}`, `α^{(0)}` as `t2_α1`, `t2_α0`, with the
 exponents `−s(3s+1)/2` as integer powers. The proof is that of v244: Bailey inversion (cited there
-from Andrews 1984; proved here, `t2_bailey_inversion`, from the unit pair relative to `aq^{2j}`,
-`t2_unit_sum`) and the coupled recurrences of `S_r`, `T_r` from (†) (`t2_W_rec`, `t2_ST_rec`,
+from Andrews 1984; proved here, `isBaileyPair_alpha`, from the unit pair relative to `aq^{2j}`,
+`unitTerm_sum`) and the coupled recurrences of `S_r`, `T_r` from (†) (`t2_W_rec`, `t2_ST_rec`,
 `t2_R_rec`, `t2_W_eq_R`). Part (b) (the Hecke–Rogers identities) is not formalised here. -/
 theorem lemmaP329_a :
     Bailey.IsBaileyPair q q (t2_α1 q) (fun _ ↦ 1) ∧
     Bailey.IsBaileyPair 1 q (t2_α0 q) (fun n ↦ if n = 0 then 0 else 1) := by
   constructor
-  · have h := t2_bailey_inversion hq hq.poch_qq (fun _ ↦ 1)
-    rwa [show t2_inv q q (fun _ ↦ 1) = t2_α1 q from funext fun r ↦ (t2_α1_eq hq r).symm] at h
-  · have h := t2_bailey_inversion (a := 1) hq (by simpa using hq.poch_q)
+  · have h := isBaileyPair_alpha hq.poch_q hq.poch_qq (fun _ ↦ 1)
+    rwa [show alpha q q (fun _ ↦ 1) = t2_α1 q from funext fun r ↦ (t2_α1_eq hq r).symm] at h
+  · have h := isBaileyPair_alpha (a := 1) hq.poch_q (by simpa using hq.poch_q)
       (fun n ↦ if n = 0 then 0 else 1)
-    rwa [show t2_inv 1 q (fun n ↦ if n = 0 then 0 else 1) = t2_α0 q from
+    rwa [show alpha 1 q (fun n ↦ if n = 0 then 0 else 1) = t2_α0 q from
       funext fun r ↦ (t2_α0_eq hq r).symm] at h
 
 end pairs

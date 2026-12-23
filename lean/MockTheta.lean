@@ -402,3 +402,5 @@ public import MockTheta.T244
 public import MockTheta.V76T72U
 public import MockTheta.V76T72aC
 public import MockTheta.K143Spec
+public import MockTheta.T2V38
+public import MockTheta.T2V76

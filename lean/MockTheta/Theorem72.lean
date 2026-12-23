@@ -275,8 +275,8 @@ theorem theorem72_a_nu (hB : IsBase Q d) (i : ℤ) :
 `i ∈ ℤ`.
 
 Scope: Laurent series over a field `K` (`X`-adic topology) in a base `Q` with `v(Q) = exp(−d)`,
-`d > 0` (`IsBase`; `q = Q`); the statement for `Υ` (which needs `β_n` for `n < −1`) is `V76.theorem72_b`
-(`V76T72U.lean`).
+`d > 0` (`IsBase`; `q = Q`); the statement for `Υ` (which needs `β_n` for `n < −1`) is
+`V76.theorem72_b` (`V76T72U.lean`).
 
 [formalises: v76 Theorem 72 (b, for ν)] -/
 theorem theorem72_b_nu (hB : IsBase Q d) (i : ℤ) :

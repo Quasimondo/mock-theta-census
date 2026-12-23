@@ -110,6 +110,8 @@ RogersRamanujan, never `MockTheta`.
   (`macdonald_Cn_of_root`), the constant by evaluation at `x_i = ζ^i`;
   `MacdonaldBase.lean`: over every field of characteristic 0 (`macdonald_Cn`, by base change to
   the algebraic closure) and in the form of Rosengren–Schlosser (`macdonald_Cn_RS`).
+- `BaileyInversion.lean`: **Bailey inversion**: for any `β`, `(alpha a q β, β)` is a Bailey pair
+  relative to `a` when `(q; q)_k ≠ 0` and `(aq; q)_k ≠ 0` for all `k` (`isBaileyPair_alpha`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

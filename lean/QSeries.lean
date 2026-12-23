@@ -41,6 +41,7 @@ public import QSeries.Identities.MacdonaldRoots
 public import QSeries.Analytic.JacobiTripleProduct
 public import QSeries.Identities.MacdonaldEval
 public import QSeries.Identities.MacdonaldBase
+public import QSeries.Identities.BaileyInversion
 
 /-!
 # QSeries
