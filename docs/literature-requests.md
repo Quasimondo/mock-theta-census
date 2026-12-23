@@ -278,7 +278,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
   - The 𝒩⁻ half rests on Zwegers through ρ^⊥, as in Section 2.1 for the first family.
   - Lemma P225 of v204 is not needed for 𝒩⁺.
 
-### L7 (23 Dec 2026, Fable). Zwegers' theorem and the negative halves: the sentence of §2.2 and Proposition 2.9 of the all-k paper
+### L7 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Fable). Zwegers' theorem and the negative halves: the sentence of §2.2 and Proposition 2.9 of the all-k paper
 
 - **Papers.** `papers/1002.1175v1.pdf` (Zwegers, *Maass waveforms arising from σ and related indefinite theta functions*); `papers/1603.01783v3.pdf` (Bringmann–Lovejoy–Rolen), §2.3 (p. 8), Theorem 1.2, Theorem 2.5, Proposition 2.6, and the proof of Theorem 1.1 (pp. 16–17). Looked first: the row of Zwegers in `library.md` says it was read in full by Fable (for v95), from the text layer; the answer to L6, item 6, says that the line for 𝒩⁻ was not written out against Zwegers' text.
 - **Our statement.** `papers/blr-negative-coefficients-all-k/main.tex`, §2.2 (after (2.1), (2.2)): "By a theorem of Zwegers and the criterion of [BLR], q^c·𝒩⁺_{(α,β)} and Q^{−c}·𝒩⁻_{(α,β)} are the series of positive and of negative Fourier coefficients of one Maass form u_{α,β} of eigenvalue 1/4, and the vector of the k(k+1) forms u_{α,β} is mapped to itself by τ ↦ −1/τ." Here X = 2pn + α, Y = 2p′ν + β, p = 2k + 3, p′ = 2k + 1, c = α²/(8p) − β²/(8p′); 𝒩⁺ is the sum of (−1)^{n+ν}q^{X²/(8p)−Y²/(8p′)−c} over p′|X| > p|Y|, and 𝒩⁻ the sum of w·(−1)^{n+ν}Q^{Y²/(8p′)−X²/(8p)+c} over |X| ≤ |Y| with w = ½ on |X| = |Y| and w = 1 otherwise. The same sentence is used for the second family in Proposition 2.9 (p = 2k + 2, α even, no points on the edge).
@@ -290,6 +290,76 @@ If a formula disagrees with ours, do not change our document: say so here and in
   5. "The vector of the k(k+1) forms is mapped to itself by τ ↦ −1/τ": which statement of Zwegers (the transformation of Φ_{a,b} under S) gives this, and is the set of our components closed under it? Quote the transformation formula. (In the repository this is in `docs/blr-components-theorems-v1.md` §0 and v95; Observation M82 of v204 is the numerical test.)
   6. The same as Question 2 for the second family (the data of L6): confirm that the complementary cone has no points on its edge and that the negative half is Q^{−2c}·𝒩⁻(Q²).
 - **What depends on it.** The sentence of §2.2, on which the reading of Theorems 2.1, 2.6, 2.7 as statements about Maass forms rests (the theorems themselves are identities of series and do not depend on it), and Proposition 2.9. If the weight on the edge or the relative constant differs from ours, the sentence and the abstract have to say so.
+
+- **Answer (23 Dec 2026, research session, Claude Opus 5.5).** Read **from the page images**: Zwegers, `papers/1002.1175v1.pdf`, pp. 2–6, 9–11, 13–14 (150 dpi); BLR, `papers/1603.01783v3.pdf`, pp. 4, 8–10, 13–14, 16–17 (150 dpi; (1.14) and the series of §4 also at 450–500 dpi). Checked with `psi_star/literature/check_zwegers_blr_l7.py` (parts `f1a`, `f1b`, `f2` in parallel, 10 s; all pass).
+  1. **Zwegers' statements, and the edge.**
+     - There is no single theorem "Φ_{a,b} is a Maass waveform" in Zwegers. The pieces are as follows.
+       - **Definition 2.1** (p. 3). For c₁, c₂ ∈ C_Q and a, b ∈ ℝ²: Φ_{a,b}^{c₁,c₂}(τ) := sgn(t₂ − t₁) y^{1/2} Σ_{ν∈a+ℤ²} ½[1 − sgn(B(ν,c₁)B(ν,c₂))] e^{2πiQ(ν)x} e^{2πiB(ν,b)} K₀(2πQ(ν)y) + sgn(t₂ − t₁) y^{1/2} Σ_{ν∈a+ℤ²} ½[1 − sgn(B(ν,c₁^⊥)B(ν,c₂^⊥))] e^{2πiQ(ν)x} e^{2πiB(ν,b)} K₀(−2πQ(ν)y).
+       - The setting (p. 3): Q(ν) = ½νᵗAν of signature (1, 1), "Throughout we assume that A has integer coefficients". C_Q is one component of {Q(c) = −1}. c(t) = P⁻¹(eᵗ, −e^{−t})ᵀ, c^⊥(t) = P⁻¹(eᵗ, e^{−t})ᵀ, and c_i = c(t_i).
+       - p. 4: "From the differential equation satisfied by K₀ we immediately get Δ₀Φ_{a,b} = ¼Φ_{a,b}. However, in general this function does not transform like a modular function."
+       - **Theorem 2.4** (p. 4): the completion Φ̂_{a,b} (Definition 2.3) transforms like a modular function (elliptic and S, T formulas; quoted under 5).
+       - **Theorem 2.6** (p. 4): "Let c₁, c₂ ∈ C_Q, b ∈ ℝ² and let a ∈ ℝ² be such that Q is non-zero on a + ℤ². Then Φ̂_{a,b}^{c₁,c₂} = Φ_{a,b}^{c₁,c₂} + φ_{a,b}^{c₁} − φ_{a,b}^{c₂}". The φ^{c} are defined with α_{t₀}, which is 0 "if B(ν,c₀)B(ν,c₀^⊥) = 0".
+       - The conclusion is drawn in words (p. 5): "For certain special choices of a, b and c₁, c₂ we can have that φ_{a,b}^{c₁} = φ_{a,b}^{c₂} and so Φ̂ = Φ is both an eigenfunction of the Laplace operator and modular". It is done in §6 (Cohen's φ₀, via Lemma 5.1) and §7 (**Theorem 7.2**, a family with periodic functions m).
+       - The packaged statement for our use is BLR's **Proposition 2.6** (p. 10): "If a, b are chosen so that (γa, γb) ∼ (a, b) for some γ ∈ Aut⁺(Q, ℤ) with γc₁ = c₂, then Φ̂_{a,b}^{c₁,c₂} = Φ_{a,b}^{c₁,c₂}. In particular, it is a Maass form (with a multiplier) on a congruence subgroup." It rests on BLR's Lemma 2.4 (φ^{γc}_{γa,γb} = φ^{c}_{a,b}, Zwegers Lemma 5.1).
+     - **ρ_A, ρ_A^⊥ are BLR's notation** (p. 8), not Zwegers'. ρ_A(r) := ρ_A^{c₁,c₂}(r) := ½(1 − sgn(B(r,c₁)B(r,c₂))) (with the ½), and "for convenience, let ρ_A^⊥ := ρ_A^{c₁^⊥,c₂^⊥}". BLR's Φ_{a,b} (p. 8) is Definition 2.1 with these, and "Φ⁺_{a,b}(τ) = sgn(t₂ − t₁) Σ_{r∈a+ℤ²} ρ_A(r) e(B(r,b)) q^{Q(r)}".
+     - **sgn(0): neither paper defines it in a display, but Zwegers' proof forces sgn(0) = 0, hence weight ½ on the edge.**
+       - p. 6: "1 − sgn(B(ν,c₁)B(ν,c₂)) is only non-zero if B(ν,c₁)B(ν,c₂) ≤ 0".
+       - p. 9, (4.3): "if B(ν,c₀)B(ν,c₀^⊥) = 0 then ∫_{t₀}^∞ e^{−πB(ν,c(t))²}dt = ½e^{2πQ(ν)}K₀(2π|Q(ν)|)".
+       - p. 10: with (4.2), (4.3), "α_{t₀}(ν) = ∫_{t₀}^∞ … dt − ½[1 − sgn(B(ν,c₀)B(ν,c₀^⊥))] e^{2πQ(ν)}K₀(2π|Q(ν)|)". Here α_{t₀} = 0 on B(ν,c₀)B(ν,c₀^⊥) = 0 by definition, and the integral is ½e^{2πQ}K₀ there. So this line holds only with sgn(0) = 0.
+       - The key identity (4.5) is then verified "for the case that B(ν,c₁), B(ν,c₁^⊥) ≥ 0 (not both with equality)", i.e. **edge points are included in Theorem 2.6**.
+       - So an edge point of the ρ^⊥-cone (one factor B(ν,c_i^⊥) = 0) gets ½[1 − 0] = **½**.
+  2. **The negative half for F₁, F₃: yes, it is Q^{−c}·𝒩⁻, with the same constant, the cone |X| ≤ |Y|, the sign (−1)^{n+ν} and weight ½ on |X| = |Y|.**
+     - BLR's data for F₁ (p. 16): M = 2k + 2, a = ((2k+1)/(2(2k+3)), (2k−2ℓ+1)/(2(2k+1)))ᵀ, b = (1/(2(2k+3)), 1/(2(2k+1)))ᵀ, and "q^{(2k+1)²/(8(2k+3)) − (2k−2ℓ+1)²/(8(2k+1))}F₁(k, ℓ; q)" = the cone sum = S_{a,b;M}.
+     - F₃ has the same M and b, with a = (−1/(2(2k+3)), (2k−2ℓ+1)/(2(2k+1)))ᵀ.
+     - §3.1 (p. 13): A = diag(M+1, 1−M), c_ℓ = ((−1)^ℓ(M−1), M+1)ᵀ/√(M²−1), B(r,c₁)B(r,c₂) = (M²−1)(ν−n)(ν+n), and "Φ⁺_{a,b} = sgn(t₂ − t₁) e((M+1)a₁b₁ − (M−1)a₂b₂) S_{a,b;M}".
+     - BLR give P, c(t) = (√(2/(M+1)) sinh t, √(2/(M−1)) cosh t)ᵀ and t_ℓ = (−1)^{ℓ+1} arcsinh(−√((M−1)/2)). From these, **c_ℓ^⊥ = (1, (−1)^ℓ)ᵀ** (computed; checked numerically against BLR's formulas). Hence B(r,c₁^⊥)B(r,c₂^⊥) = ((M+1)x)² − ((M−1)y)² for r = (x, y).
+     - In our variables (M + 1 = p, M − 1 = p′, x = X/(2p), y = Y/(2p′)): (M+1)x = X/2 and (M−1)y = Y/2. So:
+       - **ρ_A = 1 exactly on p′|X| > p|Y|**, never ½ there;
+       - **ρ_A^⊥ = 1 on |X| < |Y| and ½ on |X| = |Y|** (check 1, k ≤ 8, all components).
+     - The second sum of Φ carries the same sgn(t₂ − t₁) and the same e(B(r,b)) as the first. With e(B(r,b)) = e((M+1)a₁b₁ − (M−1)a₂b₂)·(−1)^{n+ν} ((M+1)b₁ = (M−1)b₂ = ½) and Q(r) = X²/(8p) − Y²/(8p′), the negative-coefficient series is sgn(t₂ − t₁) e((M+1)a₁b₁ − (M−1)a₂b₂)·Q^{−c}𝒩⁻. This is **the same constant as in front of q^c𝒩⁺**, so the relative sign of the two halves is the one of our theorems.
+     - **Edge points |X| = |Y| occur for every component of the first family** (α odd, β odd: X = ±Y ⇔ (2k+3)n − (2k+1)ν = (±β − α)/2, always solvable). That includes α = 2k + 1 (F₁) and α = 1 (F₃). Counts: check 2.
+     - **Caution, BLR §4, question 1) (p. 17).** "For example, one such series has the shape Σ_{n,ν∈ℤ, |(M+1)n+M−1| < 2|(M−1)ν+M−1−2ℓ|} (−1)^{n+ν} q^{−(1/(8(M+1)(M−1)))((M−1)(2(M+1)n+M−1)² − (M+1)(2(M−1)ν+M−1−2ℓ)²)}" (500 dpi crop).
+       - The exponent is −Q(r) with X = 2(M+1)n + M − 1 and Y = 2(M−1)ν + M − 1 − 2ℓ (the F₁ data).
+       - But the printed range is not |X| < |Y|. It differs from it in about 28% of the terms, and it contains infinitely many terms with **negative** exponent (check 3: e.g. 431 of 1922 in a window, k = 2). So as printed it is not a q-series.
+       - Evidently the factor 2 is misplaced: the intended range is |2(M+1)n + M − 1| < |2(M−1)ν + M − 1 − 2ℓ|, i.e. |X| < |Y|.
+       - Even so corrected, the strict "<" **omits the edge terms**, which by Zwegers carry weight ½. This is an illustrative "shape" in a list of open questions, so not an erratum worth a mail. **Our 𝒩⁻ (with w = ½ on the edge) is the right object, and the all-k paper should not cite BLR §4 for the shape of the negative half.**
+  3. **"The criterion of [BLR]" is Theorem 1.2 (p. 4)**, proved in §3.1 from Proposition 2.6.
+     - Quote: "Suppose that a, b ∈ ℚ² with a ≠ 0, a₁ ± a₂ ∉ ℤ, M ∈ ℕ_{≥2}, and (γ_M a, γ_M b) ∼ (a, b) or both (γ_M a, γ_M b) ∼ (a*, b*) and (γ_M a*, γ_M b*) ∼ (a, b) hold. Then S_{a,b;M} = F⁺ for a Maass waveform F of eigenvalue 1/4 on a congruence subgroup of SL₂(ℤ)."
+     - γ_M = ((M, M−1), (M+1, M)) is (2.8). x* = (−x₁, x₂). (a, b) ∼ (α, β) "if a ± α ∈ ℤ² and b ± β =: μ ∈ ℤ² with B(a, μ) ∈ ℤ (the two ± … the same sign)" (p. 10).
+     - What it gives: a **Maass waveform, not a cusp form**. The remark after it: "for a general Maass form F in Theorem 1.2 this is not always true", e.g. W₁. Cuspidality is proved only for the F_j, in the proof of Theorem 1.1 via Theorems 2.8, 1.3.
+     - It does not state the negative half. That comes from F being Φ_{a,b} itself:
+       - In the first alternative, Proposition 2.6 gives Φ̂ = Φ.
+       - In the second, §3.1 gives 2Φ̂_{a,b} = Φ_{a,b} + Φ_{a*,b*}, and Φ_{a*,b*} = Φ_{a,b} term by term. That is our one-line check, not in BLR: r ↦ r*, c₁* = c₂, (c₁^⊥)* = −c₂^⊥, B(r*,b*) = B(r,b).
+       - So the negative coefficients of F are the ρ^⊥-sum of Definition 2.1.
+     - **Suggested wording for §2.2:** "by [Zw, Theorems 2.4 and 2.6] and [BLR, Theorem 1.2 and Proposition 2.6]".
+  4. **Yes, for every component.** For odd α ≤ 2k + 1, odd β ≤ 2k − 1 and the b of F₁ (check 4, k ≤ 8, all components):
+     - a₁ ± a₂ ∉ ℤ, since |αp′ ± βp| < 2pp′, and αp′ = ±βp is impossible because p ∤ α;
+     - Q ≠ 0 on a + ℤ², since pp′ = (2k+2)² − 1 is not a square (BLR's own argument, p. 14);
+     - the hypothesis of Theorem 1.2 holds as printed.
+     - The same holds for the second family with M = 4k + 3, the b of L6 and every even α ≤ 2k, k ≤ 6.
+     - So the sentence holds for each of the k(k+1) components, not only for α ∈ {1, 2k+1}.
+  5. **The S-transformation: Zwegers Theorem 2.4** (p. 4; restated as BLR Theorem 2.5, p. 9):
+     - "Φ̂_{a,b}(−1/τ) = (e^{2πiB(a,b)}/√(−det A)) Σ_{p∈A⁻¹ℤ² mod ℤ²} Φ̂_{−b+p,a}(τ)".
+     - Together with "Φ̂_{a+λ,b+μ} = e^{2πiB(a,μ)}Φ̂_{a,b} for all λ ∈ ℤ² and μ ∈ A⁻¹ℤ²" and "Φ̂_{−a,−b} = Φ̂_{a,b}".
+     - Why our set is closed:
+       - With b₀ = (1/(2p), 1/(2p′)) and A⁻¹ℤ² = (1/p)ℤ × (1/p′)ℤ, the new first index −b₀ + μ has odd numerators over (2p, 2p′).
+       - The new second index is a. Since a − b₀ ∈ A⁻¹ℤ² (α, β odd), the elliptic relation turns Φ̂_{a′,a} into a root of unity times Φ̂_{a′,b₀}.
+       - Up to ℤ², a ↦ −a (with −b₀ ≡ b₀ mod A⁻¹ℤ²) and BLR's involution * (Φ̂_{a*,b*} = Φ̂_{a,b}, §3.1), every odd class is one of our k(k+1) components or has α = p or β = p′.
+       - On those last classes Φ̂ = −Φ̂, hence 0 (the elliptic relation with phase e(−½)).
+       - Every component occurs as an image (check 5, k ≤ 8).
+     - So the span of the u_{α,β} is mapped to itself, by a matrix whose entries are roots of unity divided by √(pp′).
+     - This uses Φ̂ = Φ for every component (question 4). Zwegers does not state the closure for this set; it is our two-line argument from his Theorem 2.4 and BLR's involution.
+  6. **Second family (data of L6): confirmed.**
+     - M = 4k + 3, A = diag(4k+4, −(4k+2)), x = X/(4(k+1)), y = Y/(2(2k+1)). So (M+1)x = X and (M−1)y = Y, and ρ^⊥ = 1 exactly on |X| < |Y|.
+     - **No edge**, since X = 4(k+1)n + α is even and Y is odd. Check 1, family 2: 0 edge points, k ≤ 6.
+     - Q(r) = 2(X²/(8p) − Y²/(8p′)) with p = 2k + 2, and (M+1)b₁ = (M−1)b₂ = ½ gives (−1)^{n+ν}. So the negative half is **Q^{−2c}𝒩⁻(Q²)**, with the same constant sgn(t₂ − t₁)e((M+1)a₁b₁ − (M−1)a₂b₂) as Φ⁺ = …·S_{a,b;M} = …·q^{2c}𝒩⁺(q²).
+  - **For the all-k paper (recommendation, not applied):**
+    - The sentence of §2.2 is right as it stands, including the weight ½ on |X| = |Y| and the relative constant.
+    - Cite "[Zw, Definition 2.1, Theorems 2.4, 2.6]" and "[BLR, Theorem 1.2, Proposition 2.6]".
+    - Say "Maass form" (not cusp form) for a general component.
+    - "Mapped to itself" is our consequence of [Zw, Theorem 2.4] with BLR's involution, not a quoted statement.
+    - Optionally, a footnote that sgn(0) = 0 is forced by [Zw, p. 10].
+    - Do not use BLR §4 for the shape of 𝒩⁻ (misplaced factor 2, edge omitted).
 
 ### L8 (23 Dec 2026, Fable). Related work, for §1.1 and §1.4 of the all-k paper
 
@@ -306,6 +376,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
 
 ## Done
 
+- L7 (23 Dec 2026): answered under the request above.
 - L5 (23 Dec 2026): answered under the request above (AKP and GIS both read).
 - L4 (23 Dec 2026): answered under the request above.
 - L3 (23 Dec 2026): answered under the request above.
