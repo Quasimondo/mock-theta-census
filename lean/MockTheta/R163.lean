@@ -79,10 +79,10 @@ lemma rk_P158_ii (k : ℤ) :
 satisfies `π_{k−1} = 2 − (1 + q^{k−1})·π_k`.
 
 Scope: in `K((q))`, `K` any field; `Φ_{c,s}(e) = rk_Φ c s e` (v161), `r = k + 1` in (i);
-`q^{k−1}` a `zpow`. Part (iii) (Rogers' false theta series for `π`, classical, from memory)
-is not formalised, nor the remark on `σ = 1 + Σ (−1)^n q^{n+1}(q)_n`.
+`q^{k−1}` a `zpow`. Part (iii) (Rogers' false theta series for `π`) is in `R163F.lean`, with
+the whole lemma as `lemmaP158_whole`.
 
-[formalises: v163 Lemma P158 (i and ii, not iii)] -/
+[formalises: v163 Lemma P158 (i and ii)] -/
 theorem lemmaP158 :
     (∀ k : ℕ, rk_Φ 1 1 (2 * k + 1) = (-1) ^ k * (rk_σ - 2 * rk_Q k) / rk_qq (K := K) k) ∧
     ∀ k : ℤ, rk_Φ 1 (-1) (2 * (k - 1) - 1) =

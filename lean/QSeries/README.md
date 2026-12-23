@@ -77,6 +77,10 @@ RogersRamanujan, never `MockTheta`.
   (`N ≥ 1`, any field `K`): its coefficients, `X ↦ X^N`, `C a ↦ C a`, injectivity, the valuation
   `v(f(X^N)) = v(f)^N`, continuity for the `X`-adic topology, so it preserves `HasSum`/`tsum` and
   `(a; q)_∞` (`q` topologically nilpotent); on power series it is Mathlib's `PowerSeries.expand`.
+- `FalseTheta.lean`: in `K⸨X⸩` (any field `K`), `v(q) < 1`, **Rogers' false theta identity**
+  `Σ (−1)^m q^{m(m+1)/2}/(−q; q)_m = Σ q^{n(3n+1)/2}(1 − q^{2n+1})` (`falseTheta`), through the
+  functional equation `E(w) = 2 − (1 + wq)E(wq)` of both sides; the ultrametric bound
+  `valuation_le_of_hasSum_exp` for a convergent series.
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
