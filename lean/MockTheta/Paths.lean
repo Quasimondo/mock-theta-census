@@ -375,8 +375,8 @@ lemma qChoose_gG (q : F) (C : ℕ) (d : ℤ) (hd : 0 ≤ d) :
 
 Scope: over any field, `Q = t²`; every word `h` (the empty one included) and every `R`, `𝔡` with
 `R − 1 − E(h) = 2𝔡` (`[C + 𝔡; C] = 0` for `𝔡 < 0`); the cuttings are the lists of block lengths
-(`cnt`, first block of the letter `p`). The bijection `r ↦ d` of the statement is not formalised
-as such; the proof is an induction on `h`.
+(`cnt`, first block of the letter `p`). The bijection `r ↦ d` of the statement is
+`K3.k3_cutEquiv` (`K3P121.lean`); the proof here is an induction on `h`.
 
 [formalises: v146 Lemma P121 (the generating function of the cuttings)] -/
 theorem cnt_eq (t : F) (h : List Bool) :
@@ -663,7 +663,7 @@ Scope: over any field, `Q = t²`; `w ≥ 1`, `σ ∈ {0, 1}`, `1 ≤ a ≤ w`, `
 `β′ = E` of `h` with `1 ≤ E ≤ w` and the end `β` of `g` equal to `E` or `E + 1` by the parity of
 `R` (`off`, `nxt`; the text has `E = 1` and `E = w`). Lemma P122 (ii) and
 (iii) in summed form: the weighted count over `𝒢` equals the weighted count over the pairs
-`(h, r)`; the bijection and (i) are not stated separately.
+`(h, r)`; the bijection and (i) are `K3.k3_conEquiv` and `K3.lemmaP122` (`K3P121.lean`).
 
 [formalises: v146 Lemma P122 (ii and iii, summed over the paths)] -/
 theorem contraction (t : F) (w a E : ℤ) (σ R' C : ℕ) (ha : 1 ≤ a ∧ a ≤ w) (hσ1 : σ ≤ 1)
