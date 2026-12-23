@@ -708,4 +708,94 @@ theorem lemmaP45_a (hq0 : q ≠ 0) (hq : ‖q‖ < 1) {z : ℂ} (hz : z ∈ annu
   apply mul_right_cancel₀ hne
   linear_combination -h
 
+/-! ### Lemma P45 (a) on `ℂ ∖ {0}` -/
+
+lemma hasSum_cALt_mul_q_iff (hq0 : q ≠ 0) {z : ℂ} (hz0 : z ≠ 0) (T : ℂ) :
+    HasSum (cALt q (q * z)) T ↔ HasSum (cALt q z) (T * (q * z)) := by
+  have hqz : q * z ≠ 0 := mul_ne_zero hq0 hz0
+  have e : cALt q (q * z) = fun r ↦ cALt q z (r + 1) / (q * z) :=
+    funext fun r ↦ cALt_shift hq0 hz0 r
+  rw [e]
+  constructor
+  · intro h
+    have h2 := (h.mul_right (q * z))
+    simp only [div_mul_cancel₀ _ hqz] at h2
+    exact (Equiv.addRight (1 : ℤ)).hasSum_iff.mp h2
+  · intro h
+    have h2 := ((Equiv.addRight (1 : ℤ)).hasSum_iff.mpr h).div_const (q * z)
+    rw [mul_div_cancel_right₀ _ hqz] at h2
+    exact h2
+
+/-- `(q;q)∞(q²;q²)∞·j(qz²;q²)/j(z;q)`. -/
+noncomputable def cBprod (q z : ℂ) : ℂ :=
+  qPochhammerInf q q * qPochhammerInf (q ^ 2) (q ^ 2) * cg q z / cj q z
+
+lemma cBprod_mul_q (hq0 : q ≠ 0) (hq : ‖q‖ < 1) {z : ℂ} (hz0 : z ≠ 0) :
+    cBprod q (q * z) = cBprod q z / (q * z) := by
+  rw [cBprod, cBprod, cg_mul_q hq hz0 hq0, cj_mul_q hq hz0 hq0]
+  rcases eq_or_ne (cj q z) 0 with h | h
+  · rw [h]; simp
+  · field_simp
+
+lemma cj_mul_q_ne (hq0 : q ≠ 0) (hq : ‖q‖ < 1) {z : ℂ} (hz0 : z ≠ 0) :
+    cj q (q * z) ≠ 0 ↔ cj q z ≠ 0 := by
+  rw [cj_mul_q hq hz0 hq0, neg_ne_zero, div_ne_zero_iff]
+  exact ⟨fun h ↦ h.1, fun h ↦ ⟨h, hz0⟩⟩
+
+/-- **Lemma P45 (a)** (v76) on `ℂ ∖ {0}`: `B(z) = (q;q)∞(q²;q²)∞·j(qz²;q²)/j(z;q)`.
+
+Scope: `q ∈ ℂ`, `0 < |q| < 1`; "as meromorphic functions on `ℂ ∖ {0}`" is: for every `z ≠ 0`
+off the poles `q^ℤ` the series `B(z) = Σ_{r∈ℤ} zʳq^{r(r+1)/2}/(1 − zqʳ)` converges (`HasSum`
+over `ℤ`) to the right side, and `j(z;q) ≠ 0` there; `j(z;q) = (z;q)∞(q/z;q)∞(q;q)∞` (`cj`),
+`j(qz²;q²)` is `cg q z`.
+[formalises: v76 Lemma P45 (a)] -/
+theorem lemmaP45_a_whole (hq0 : q ≠ 0) (hq : ‖q‖ < 1) {z : ℂ} (hz0 : z ≠ 0)
+    (hz : ∀ k : ℤ, z ≠ q ^ k) :
+    HasSum (cALt q z) (cBprod q z) ∧ cj q z ≠ 0 := by
+  have hr := norm_pos_iff.mpr hq0
+  have hb : 1 < ‖q‖⁻¹ := one_lt_inv₀ hr |>.mpr hq
+  obtain ⟨n, hn1, hn2⟩ := exists_mem_Ioc_zpow (norm_pos_iff.mpr hz0) hb
+  set w := q ^ (n + 1) * z with hw
+  have hw' : z = q ^ (-(n + 1)) * w := by
+    rw [hw, ← mul_assoc, ← zpow_add₀ hq0, neg_add_cancel, zpow_zero, one_mul]
+  have hwn : ‖w‖ = ‖q‖ ^ (n + 1) * ‖z‖ := by rw [hw, norm_mul, norm_zpow]
+  have hpos : 0 < ‖q‖ ^ (n + 1) := zpow_pos hr _
+  have hw1 : ‖q‖ < ‖w‖ := by
+    rw [hwn]
+    have : ‖q‖⁻¹ ^ n * ‖q‖ ^ (n + 1) = ‖q‖ := by
+      rw [inv_zpow', ← zpow_add₀ hr.ne', show -n + (n + 1) = 1 by ring, zpow_one]
+    calc ‖q‖ = ‖q‖⁻¹ ^ n * ‖q‖ ^ (n + 1) := this.symm
+      _ < ‖z‖ * ‖q‖ ^ (n + 1) := by gcongr
+      _ = _ := by ring
+  have hw2 : ‖w‖ ≤ 1 := by
+    rw [hwn]
+    calc ‖q‖ ^ (n + 1) * ‖z‖ ≤ ‖q‖ ^ (n + 1) * ‖q‖⁻¹ ^ (n + 1) := by gcongr
+      _ = 1 := by rw [inv_zpow', ← zpow_add₀ hr.ne', add_neg_cancel, zpow_zero]
+  have hwA : w ∈ annulusQ q := ⟨hw1, hw2.trans_lt hb⟩
+  have hw0 : w ≠ 0 := ne_zero_of_mem hwA
+  have hw1' : w ≠ 1 := fun h ↦ hz (-(n + 1)) (by rw [hw', h, mul_one])
+  -- the statement at `w`, then shift
+  have base := lemmaP45_a hq0 hq hwA hw1'
+  have P : ∀ k : ℤ, HasSum (cALt q (q ^ k * w)) (cBprod q (q ^ k * w)) ∧
+      cj q (q ^ k * w) ≠ 0 := by
+    intro k
+    induction k using Int.induction_on with
+    | zero => simpa [cBprod] using base
+    | succ k ih =>
+      have hk0 : q ^ (k : ℤ) * w ≠ 0 := mul_ne_zero (zpow_ne_zero _ hq0) hw0
+      have e : q ^ ((k : ℤ) + 1) * w = q * (q ^ (k : ℤ) * w) := by
+        rw [zpow_add_one₀ hq0]; ring
+      rw [e, cBprod_mul_q hq0 hq hk0, hasSum_cALt_mul_q_iff hq0 hk0,
+        div_mul_cancel₀ _ (mul_ne_zero hq0 hk0), cj_mul_q_ne hq0 hq hk0]
+      exact ih
+    | pred k ih =>
+      have hk0 : q ^ (-(k : ℤ) - 1) * w ≠ 0 := mul_ne_zero (zpow_ne_zero _ hq0) hw0
+      have e : q ^ (-(k : ℤ)) * w = q * (q ^ (-(k : ℤ) - 1) * w) := by
+        rw [zpow_sub_one₀ hq0]; field_simp
+      rw [e, cBprod_mul_q hq0 hq hk0, hasSum_cALt_mul_q_iff hq0 hk0,
+        div_mul_cancel₀ _ (mul_ne_zero hq0 hk0), cj_mul_q_ne hq0 hq hk0] at ih
+      exact ih
+  rw [hw']
+  exact P _
+
 end MockTheta.V76C
