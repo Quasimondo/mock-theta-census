@@ -1,0 +1,44 @@
+PASS Lemma 11.2: sqrt5 = 4 s1 s2 squares to 5 in Q(omega)
+PASS Lemma 11.2: T S T^2 S = (2/sqrt5)[[s1, s2 w^-6],[s2 w^6, -s1]] exactly
+PASS Lemma 11.2: S^2 = 1
+== x = (0.1499999999999999944488849 + 0.3499999999999999777955395j)
+PASS c+ = (pi/t)^1/2 (2/sqrt5) s2, c- = ... s1
+PASS (11.1) special values of the dual series
+PASS (11.2)-(11.4): the six Rogers identities
+PASS Lemma 11.1 (Casoratian = 2)
+PASS (11.5) both rules of (Q1)
+PASS Lemma 11.2: the four lines  6.6e-26
+PASS Lemma 11.3: the four values of D  2.7e-26
+PASS (q;q^2)(p;p^2) = sqrt2 q^{1/24} p^{1/24}
+PASS Theorem 2.6 (i) against quadrature  1.7e-25
+PASS P first form = second form
+PASS P = 2^{-1/2} q^{-1/6} p^{-1/24}/b and 1/b = e^{-pi i/4}(2pi/t)^{1/2}
+PASS Theorem 2.6 (ii): the four laws with M from quadrature  5.0e-26
+PASS Theorem 2.6 (iii): M1, M0 = Mordell integrals  4.0e-26 5.4e-26
+PASS Watson's relations (four)
+PASS Andrews-Garvan: right column equals theta4*G, theta4*H
+PASS (11.R34)
+PASS the chi-law as written in the proof of (iii)  2.6e-26 5.5e-27
+PASS proof of (iii): the two subtracted laws  6.1e-26 5.6e-26
+PASS J(0) + J(1/b) = I(0)
+== x = (-0.2999999999999999888977698 + 0.5j)
+PASS c+ = (pi/t)^1/2 (2/sqrt5) s2, c- = ... s1
+PASS (11.1) special values of the dual series
+PASS (11.2)-(11.4): the six Rogers identities
+PASS Lemma 11.1 (Casoratian = 2)
+PASS (11.5) both rules of (Q1)
+PASS Lemma 11.2: the four lines  6.5e-26
+PASS Lemma 11.3: the four values of D  5.2e-26
+PASS (q;q^2)(p;p^2) = sqrt2 q^{1/24} p^{1/24}
+PASS Theorem 2.6 (i) against quadrature  6.8e-26
+PASS P first form = second form
+PASS P = 2^{-1/2} q^{-1/6} p^{-1/24}/b and 1/b = e^{-pi i/4}(2pi/t)^{1/2}
+PASS Theorem 2.6 (ii): the four laws with M from quadrature  6.5e-26
+PASS Theorem 2.6 (iii): M1, M0 = Mordell integrals  2.6e-26 1.5e-26
+PASS Watson's relations (four)
+PASS Andrews-Garvan: right column equals theta4*G, theta4*H
+PASS (11.R34)
+PASS the chi-law as written in the proof of (iii)  2.6e-26 2.3e-26
+PASS proof of (iii): the two subtracted laws  3.2e-26 2.8e-26
+PASS J(0) + J(1/b) = I(0)
+ALL PASS

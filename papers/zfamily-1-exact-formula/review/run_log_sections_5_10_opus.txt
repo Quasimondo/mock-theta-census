@@ -1,0 +1,79 @@
+== Section 5: Faddeev's function
+PASS Lemma 5.1 (i): integral (5.1)/(5.6) = product (2.2) at x=0.3e^{0.35i}  max rel 4.6e-14
+PASS Lemma 5.1 (ii) / (5.7): inversion relation at complex x  5.5e-14
+PASS Lemma 5.1 (ii),(iii) at real x=0.5: inversion, |Phi|=1 on R  4.2e-14 5.6e-15
+PASS Lemma 5.1 (ii),(iii) at real x=0.2: inversion, |Phi|=1 on R  8.3e-14 2.4e-14
+PASS Lemma 5.1 (ii): Phi(w+2 pi i) = Phi(w)/(1+p^{-1}e^{w/x}) (x=1/2, from the integral)  5.3e-14
+PASS Lemma 5.1 (ii): Phi(y+ib) = Phi(y)/(1+q^{1/2}e^{2 pi b y}) (product)
+PASS lam(): shifted integral = product outside the strip  2.1e-14
+PASS (5.2) Fourier integral at u=(-1.3+0.5j)
+PASS (5.8) both integrals at u=(-1.3+0.5j)
+PASS (5.2) Fourier integral at u=(0.4-2j)
+PASS (5.8) both integrals at u=(0.4-2j)
+PASS (5.2) Fourier integral at u=(1.1+2.7j)
+PASS (5.8) both integrals at u=(1.1+2.7j)
+PASS Lemma 5.2 (i) and (ii) at x=0.5  C1~0.353  max|err|/|t|=0.054  |O(x^3) rem|/|x|^3=0.75
+PASS Lemma 5.2 (i) and (ii) at x=0.1  C1~0.347  max|err|/|t|=0.073  |O(x^3) rem|/|x|^3=2.87
+PASS Lemma 5.2 (i) and (ii) at x=0.03  C1~0.347  max|err|/|t|=0.077  |O(x^3) rem|/|x|^3=3.66
+PASS Lemma 5.2 (i) and (ii) at x=(0.05+0.087j)  C1~0.358  max|err|/|t|=0.077  |O(x^3) rem|/|x|^3=3.75
+PASS Lemma 5.2 (i) and (ii) at x=(0.019+0.023j)  C1~0.350  max|err|/|t|=0.078  |O(x^3) rem|/|x|^3=3.82
+PASS Lemma 5.3 (i) at x=0.4: 1/|Phi| <= C 2^N |exp(Li/t)|  max ratio 1.103
+PASS Lemma 5.3 (ii) at x=0.4: 1/|Phi| <= C 2^M |exp(L/t)|  max ratio 1.225
+PASS Lemma 5.3 (i) at x=0.1: 1/|Phi| <= C 2^N |exp(Li/t)|  max ratio 1.032
+PASS Lemma 5.3 (ii) at x=0.1: 1/|Phi| <= C 2^M |exp(L/t)|  max ratio 1.225
+== Sections 6, 7, 8: critical points and heights
+PASS Lemma 6.1 (i),(ii) and Lemma 7.1 (iii) on 49 values of a
+PASS 0.618 < |W| < 1.619 (Remark 10.7)  range [0.6185, 1.6169]
+PASS Vol(-1) = 1.0149416...
+PASS Lemma 7.1 (i),(ii): Im V min, Re V max at w1; g=1 once; g(lambda_-)<0.16  max g(lambda_-)=0.0833
+PASS Lemma 8.1 (i)-(v): heights on C1..C5, minimum -Vol at w0  min margin off C4 1.998e-04
+PASS Section 8 (sector): Im V >= -3/2 pi^2 tan(phi1) on C2', endpoint P
+PASS Remark 8.2: Im V has a maximum at w0 on the horizontal line
+== Theorems 2.3, 2.4 from the integrals at real b
+PASS Theorem 2.4 X=2 a=0.13  lhs=(1+0j)  |diff|=1.3e-13
+PASS Theorem 2.4 X=2 a=0.50  lhs=(1+0j)  |diff|=1.4e-13
+PASS Theorem 2.4 X=2 a=0.77  lhs=(1+0j)  |diff|=1.6e-13
+PASS Theorem 2.4 X=4 a=0.13  lhs=(-0.413516-0.044422j)  |diff|=5.4e-13
+PASS Theorem 2.4 X=4 a=0.50  lhs=(2-1j)  |diff|=1.3e-12
+PASS Theorem 2.4 X=4 a=0.77  lhs=(1.866781+1.117448j)  |diff|=1.3e-12
+PASS Theorem 2.4 X=6 a=0.13  lhs=(1.466022+1.294427j)  |diff|=3.9e-13
+PASS Theorem 2.4 X=6 a=0.50  lhs=(1-3.464102j)  |diff|=4.1e-13
+PASS Theorem 2.4 X=6 a=0.77  lhs=(2.28765+1.894719j)  |diff|=4.5e-13
+PASS Theorem 2.4 X=8 a=0.13  lhs=(-0.601887-0.850822j)  |diff|=1.2e-12
+PASS Theorem 2.4 X=8 a=0.50  lhs=(-3.535534-4.12132j)  |diff|=9.7e-13
+PASS Theorem 2.4 X=8 a=0.77  lhs=(3.036437+1.875696j)  |diff|=8.3e-13
+PASS Theorem 2.4 X=10 a=0.13  lhs=(1.196858+2.672049j)  |diff|=3.8e-13
+PASS Theorem 2.4 X=10 a=0.50  lhs=(-8.208204+1.538842j)  |diff|=1.8e-13
+PASS Theorem 2.4 X=10 a=0.77  lhs=(4.678732+1.317534j)  |diff|=2.5e-13
+PASS Lemma 5.4: I, J independent of delta (X=10)
+PASS Sections 7, 8: I(a/b) on Gamma and I((a-1)/b) on C equal the integrals on L (X=6,a=0.3)  2.4e-11 4.0e-13
+PASS Sections 7, 8: I(a/b) on Gamma and I((a-1)/b) on C equal the integrals on L (X=8,a=0.5)  1.8e-12 8.1e-13
+PASS Sections 7, 8: I(a/b) on Gamma and I((a-1)/b) on C equal the integrals on L (X=8,a=0.8)  1.9e-12 7.7e-13
+PASS Proposition 9.1: J on R = J on L; |J| <= b/(2 sin pi a); |PJ| <= 1/(2 sqrt2 sin pi a)  |J|/bound in [0.255, 0.930]
+== Theorem 2.3, Lemma 10.4, Theorem 2.5, Corollary 10.5
+PASS Lemma 10.4 and |Pi| at X=10 a=0.50
+PASS Corollary 10.5 terms at X=10 a=0.50  X|rho1|=1.771 X|rho2|=0.153 (X|I/pred-1|=0.462) |F/Pi-1|=1.84e-01
+PASS Lemma 10.4 and |Pi| at X=20 a=0.50
+PASS Corollary 10.5 terms at X=20 a=0.50  X|rho1|=1.698 X|rho2|=0.172 (X|I/pred-1|=0.502) |F/Pi-1|=8.03e-02
+PASS Lemma 10.4 and |Pi| at X=40 a=0.50
+PASS Corollary 10.5 terms at X=40 a=0.50  X|rho1|=1.629 X|rho2|=0.185 (X|I/pred-1|=0.528) |F/Pi-1|=4.08e-02
+PASS Theorem 2.3 (i),(ii): X*relative error stays bounded, a=0.50  X*err dec [0.462 0.502 0.528], grow [0.798 0.681 0.606]
+PASS Lemma 10.4 and |Pi| at X=10 a=0.30
+PASS Corollary 10.5 terms at X=10 a=0.30  X|rho1|=1.101 X|rho2|=0.168 (X|I/pred-1|=0.245) |F/Pi-1|=5.97e-02
+PASS Lemma 10.4 and |Pi| at X=20 a=0.30
+PASS Corollary 10.5 terms at X=20 a=0.30  X|rho1|=1.592 X|rho2|=0.183 (X|I/pred-1|=0.251) |F/Pi-1|=8.40e-02
+PASS Lemma 10.4 and |Pi| at X=40 a=0.30
+PASS Corollary 10.5 terms at X=40 a=0.30  X|rho1|=1.445 X|rho2|=0.191 (X|I/pred-1|=0.254) |F/Pi-1|=3.58e-02
+PASS Theorem 2.3 (i),(ii): X*relative error stays bounded, a=0.30  X*err dec [0.245 0.251 0.254], grow [1.071 0.614 0.448]
+PASS Lemma 10.4 and |Pi| at X=10 a=0.75
+PASS Corollary 10.5 terms at X=10 a=0.75  X|rho1|=1.172 X|rho2|=0.170 (X|I/pred-1|=0.352) |F/Pi-1|=1.58e-01
+PASS Lemma 10.4 and |Pi| at X=20 a=0.75
+PASS Corollary 10.5 terms at X=20 a=0.75  X|rho1|=1.182 X|rho2|=0.192 (X|I/pred-1|=0.361) |F/Pi-1|=6.02e-02
+PASS Lemma 10.4 and |Pi| at X=40 a=0.75
+PASS Corollary 10.5 terms at X=40 a=0.75  X|rho1|=1.186 X|rho2|=0.204 (X|I/pred-1|=0.365) |F/Pi-1|=2.83e-02
+PASS Theorem 2.3 (i),(ii): X*relative error stays bounded, a=0.75  X*err dec [0.352 0.361 0.365], grow [0.191 0.198 0.201]
+PASS Theorem 2.3 (i) at arg x = 0.6 (product formula): err/|t| bounded  [0.055 0.059 0.062]
+PASS Remark 10.6: |F(-1;e^{2 pi i/X})| / ((2/X)<4_1>_{X/2}) -> 1  ratios [0.99074 0.99772 0.99943 0.99972]; AH ratios [1.00279 1.00069 1.00035]
+PASS Lemma 10.1: F(z; rho q0) -> finite sum (X=4)  [0.0987  0.01154 0.00117 0.17225 0.02088 0.00213]
+PASS (10.1) Stolz condition and Lemma 10.2 (sup |W-1| small)  [0.1339 0.0128 0.2834 0.0535]
+ALL PASS
