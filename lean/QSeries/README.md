@@ -138,6 +138,9 @@ RogersRamanujan, never `MockTheta`.
   normed field (`norm_qPochhammerInf_ge`), and the derivative of `(z; q)_∞` at `0`.
 - `RectSum.lean`: sums of holomorphic functions as shifted contour integrals with the kernel
   `(e^{2πix} − 1)⁻¹` on rectangles, plus error terms (`sum_eq_shifted_contour`).
+- `HankelLift.lean`: continuous logarithms along paths in `ℂ∖{0}` (`exists_continuous_log`, via
+  the covering map `exp`), and path integrals of `g` through a primitive of `g(e^w)e^w` along such
+  a logarithm; Hankel contours that cross the negative real axis.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 

@@ -76,6 +76,7 @@ public import QSeries.Analytic.HankelPath
 public import QSeries.Analytic.QuadCauchy
 public import QSeries.Analytic.QPochhammerLower
 public import QSeries.Analytic.RectSum
+public import QSeries.Analytic.HankelLift
 
 /-!
 # QSeries
