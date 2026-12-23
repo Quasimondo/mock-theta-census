@@ -4322,11 +4322,12 @@
    "v": 145,
    "kind": "Theorem",
    "label": "142",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a, b, and the collapse in c": "proved",
     "b": "proved",
+    "c": "proved",
     "c, the collapse": "proved"
    },
    "decls": [
@@ -4361,12 +4362,23 @@
      "file": "lean/MockTheta/K145T142b.lean",
      "line": 354,
      "scope": "**Theorem 142** (v145), whole: (a) the finitized characters of `M(3, 4)` are finite products (`theorem142_a`); (b) `(Q)∞Z_ℓ` and `(Q)∞ζ_ℓ` are characters of `M(4, 7)` (`theorem142_b`); (c) the collapse `R_{3,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ`, `R^{(3)}_{3,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ` (`theorem142_c`)."
+    },
+    {
+     "name": "MockTheta.N2.theorem142_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N2T142c.lean",
+     "line": 372,
+     "scope": "**Theorem 142 (c)** (v145): `𝔘 = 𝔐₁ + r·𝔐₃`, `𝔘° = r·𝔐₂`, `𝔙 = r⁴·𝔐³₁ + r⁵·𝔐³₃`, `𝔙° = Q·𝔐³₂`, for every sequence `x` in place of the lattice values (`𝔘 = 𝔘[x]` etc. of v135, `bp_U`, `bp_Uo`, `bp_Vs`, `bp_Vo`; `𝔐_ρ = 𝔐_ρ[x]`, `𝔐³_ρ = 𝔐³_ρ[x]` of v143 with `x_κ` for `u_{−κ}`, `n2_M`, `n2_M3`); and for `ℓ = 1, 2, 3` the collapse `R_{3,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ`, `R^{(3)}_{3,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ` at the lattice values `x_κ = u_{−κ}` (`n2_u`)."
+    },
+    {
+     "name": "MockTheta.N2.theorem142",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N2T142c.lean",
+     "line": 397,
+     "scope": "**Theorem 142** (v145), whole: (a) the finitized characters of `M(3, 4)` are finite products (`MockTheta.Paths.theorem142_a`); (b) `(Q)∞Z_ℓ` and `(Q)∞ζ_ℓ` are characters of `M(4, 7)` (`MockTheta.Bailey13.theorem142_b`); (c) `𝔘 = 𝔐₁ + r·𝔐₃`, `𝔘° = r·𝔐₂`, `𝔙 = r⁴·𝔐³₁ + r⁵·𝔐³₃`, `𝔙° = Q·𝔐³₂` and the collapse `R_{3,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ`, `R^{(3)}_{3,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ` (`theorem142_c`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -7038,8 +7050,9 @@
    "v": 190,
    "kind": "Lemma",
    "label": "P194",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a for ray contours, b and c": "proved",
     "a in the slit plane, b and c": "proved",
     "a, for contours in the slit plane": "proved",
@@ -7081,6 +7094,22 @@
      "scope": "**Lemma P194** of v190, the whole lemma."
     },
     {
+     "name": "MockTheta.N2.lemmaP194_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N2P194.lean",
+     "line": 350,
+     "scope": "**Lemma P194 (a)** of v190."
+    },
+    {
+     "name": "MockTheta.N2.lemmaP194",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N2P194.lean",
+     "line": 365,
+     "scope": "**Lemma P194** of v190, the whole lemma."
+    },
+    {
      "name": "MockTheta.Z7.lemmaP194_a",
      "part": "a, for ray contours joined by a C¹ path",
      "status": "proved",
@@ -7096,11 +7125,6 @@
      "line": 247,
      "scope": "**Lemma P194** of v190, the whole lemma."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -10145,11 +10169,12 @@
    "v": 231,
    "kind": "Theorem",
    "label": "241",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a at z = 1": "proved",
     "a, and b with A ≠ 0 read as |𝔏| ≠ 0": "proved",
+    "b": "proved",
     "b, with A ≠ 0 read as |𝔏| ≠ 0": "proved"
    },
    "decls": [
@@ -10178,6 +10203,22 @@
      "scope": "**Theorem 241** of v231: parts (a) (`theorem241_a`) and (b) (`theorem241_b`)."
     },
     {
+     "name": "MockTheta.Z10.theorem241_b_text",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/Z10Thm241c.lean",
+     "line": 74,
+     "scope": "**Theorem 241 (b)** of v231 with the hypothesis `A ≠ 0`: as `theorem241_b`, with `z10_cL ≠ 0` replaced by `A ≠ 0` (`A = zf_Wc m ζ z y 0`, `y = e^{−X*/m}`)."
+    },
+    {
+     "name": "MockTheta.Z10.theorem241_text",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Z10Thm241c.lean",
+     "line": 111,
+     "scope": "**Theorem 241** of v231 with the hypothesis `A ≠ 0`: parts (a) (`theorem241_a`) and (b) (`theorem241_b_text`)."
+    },
+    {
      "name": "MockTheta.Z8.theorem241_a_one",
      "part": "a at z = 1",
      "status": "proved",
@@ -10185,10 +10226,6 @@
      "line": 223,
      "scope": "**Theorem 241 (a)** of v231 at `z = 1`: for odd `m`, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, as `t → 0⁺`, `F(1; ζe^{−t}) = (2π/(m²tβ))^{1/2}e^{π²/(60m²t)}(𝔤(y)A + O(t)) + O(1)`, stated as `|F(1; ζe^{−t}) − (2π/(m²tβ))^{1/2}e^{π²/(60m²t)}𝔤(y)A| ≤ C(t^{1/2}e^{π²/(60m²t)} + 1)` for `0 < t ≤ t₀`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
