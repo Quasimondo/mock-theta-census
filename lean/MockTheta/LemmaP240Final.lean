@@ -71,9 +71,11 @@ maps into `G = {|Re u| < 0.8, 0.005 < Im u < 1.3}`, satisfies `Φ(u(𝗌)) = A�
 `|𝗌|²/2 ≤ ρ = 0.26`: `|𝗌|²/2 + π|u(𝗌)| > ρ` (the fields of `Hyp240`, which is what Lemma P242
 uses). The proof is not that of the addendum: `u` is constructed directly as the limit of a
 contraction (`LemmaP240`), whose conditions are certified in ball arithmetic on a circle
-`|𝗌| = R > (2ρ_G)^{1/2}` and on the box near `u = 0` of (c). Not formalised: (a); the injectivity
-of `𝗌` on a subdomain of `G` and the sign of `Re u(𝗌)` for real `𝗌` in (b); the second
-sentence of (c). -/
+`|𝗌| = R > (2ρ_G)^{1/2}` and on the box near `u = 0` of (c). The clauses not here (the function
+`𝗌` on `G` and its injectivity on a subdomain, the symmetry on the whole disc and the sign of
+`Re u(𝗌)` for real `𝗌` in (b); the second sentence of (c)) are in `Z6.lemmaP240bc`
+(`MockTheta/Z6P240bc.lean`); (a) is `Z6.lemmaP240a` (`MockTheta/Z6P240a.lean`); the whole lemma
+is `Z6.lemmaP240_whole`. -/
 theorem lemmaP240 : ∃ u : ℂ → ℂ, Hyp240 u := ⟨_, hyp240_of p240Data⟩
 
 end MockTheta.V210

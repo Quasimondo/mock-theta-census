@@ -474,3 +474,4 @@ public import MockTheta.M4K11
 public import MockTheta.M4K12
 public import MockTheta.M4Formal
 public import MockTheta.M4Theorem116
+public import MockTheta.Z6P240bc
