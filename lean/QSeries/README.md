@@ -171,6 +171,8 @@ RogersRamanujan, never `MockTheta`.
 - `JacobiTripleProduct.lean`: in a complete normed field with `0 < ‖q‖ < 1`, Cauchy's identity
   `Σ q^{n(n+N)}/((q)ₙ(q)_{n+N}) = 1/(q)∞` (`hasSum_cauchy`) and the **Jacobi triple product**
   `Σ_{n∈ℤ} (−1)ⁿq^{n(n−1)/2}tⁿ = (q; q)∞(t; q)∞(q/t; q)∞` for `t ≠ 0` (`hasSum_jacobi_triple`).
+- `LaurentUnique.lean`: uniqueness of Laurent coefficients: two absolutely convergent Laurent
+  series that agree on a circle `|z| = R` have the same coefficients (`laurent_coeff_eq`).
 
 ## Licence
 
