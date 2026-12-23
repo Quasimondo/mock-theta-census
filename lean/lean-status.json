@@ -4340,9 +4340,18 @@
    "label": "P124",
    "status": "partial",
    "parts": {
+    "i, and ii at x = sz times z⁻¹ − z": "proved",
     "i, recurrence": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K2P124.lemmaP124",
+     "part": "i, and ii at x = sz times z⁻¹ − z",
+     "status": "proved",
+     "file": "lean/MockTheta/K2P124.lean",
+     "line": 67,
+     "scope": "**Lemma P124** (v148), whole: (i) `γ₁ = 1`, `γ₂ = 2`, `γ_{n+2} = Qⁿγ_n + 2`, equivalently `L(x) = x²L(Qx) + x(1 + x)/(1 − x)`; (ii) `L(sz) − L(s/z) = s(Q)∞Θ(z)E(z)²/(z⁻¹ − z)`."
+    },
     {
      "name": "MockTheta.ZS.lemmaP124_i",
      "part": "i, recurrence",
@@ -6087,11 +6096,19 @@
    "v": 163,
    "kind": "Theorem",
    "label": "155",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "except the value of C₀": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K2T155.theorem155_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K2T155.lean",
+     "line": 60,
+     "scope": "**Theorem 155** (v163), whole: `𝔉_A(1, e) = C_e·π + Σ_{n≥1} q^{n(n+1+e)/2}·ρ̃_n/(−q)_n` with `C_e = 1 + 2·Σ_{n≥1} (−1)ⁿ q^{n(n+1+e)/2}/(1 + qⁿ)` and the polynomials `ρ̃_n`, and `C₀ = (1 + θ₄(q)²)/2` with `θ₄(q) = Σ (−1)ⁿ q^{n²} = (q; q)∞/(−q; q)∞`."
+    },
     {
      "name": "MockTheta.RK.theorem155",
      "part": "except the value of C₀",
