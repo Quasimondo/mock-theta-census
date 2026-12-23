@@ -6959,8 +6959,9 @@
    "v": 190,
    "kind": "Lemma",
    "label": "P194",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a for ray contours, b and c": "proved",
     "a, for ray contours joined by a C¹ path": "proved",
     "b": "proved",
@@ -6984,6 +6985,22 @@
      "scope": "**Lemma P194 (c)** of v190."
     },
     {
+     "name": "MockTheta.N1.lemmaP194_a_gen",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N1P194.lean",
+     "line": 369,
+     "scope": "**Lemma P194 (a)** of v190."
+    },
+    {
+     "name": "MockTheta.N1.lemmaP194",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N1P194.lean",
+     "line": 384,
+     "scope": "**Lemma P194** of v190, the whole lemma."
+    },
+    {
      "name": "MockTheta.Z7.lemmaP194_a",
      "part": "a, for ray contours joined by a C¹ path",
      "status": "proved",
@@ -6999,11 +7016,6 @@
      "line": 247,
      "scope": "**Lemma P194** of v190, the whole lemma."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -11930,9 +11942,18 @@
    "label": "125",
    "status": "partial",
    "parts": {
-    "1 and 2": "proved"
+    "1 and 2": "proved",
+    "3": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N1.corollary125_3",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N1Cor125.lean",
+     "line": 185,
+     "scope": "**Corollary 125 (3)** (v261): `𝒲_{[h]}(T; p) ≠ 0` for `|T| = 1` and every primitive `h`-th root of unity `p`, when `h = 5ℓ^a` with `ℓ ≠ 29`, or `h = 7ℓ^a` with `ℓ ≠ 338687` (and `ℓ ≠ 2`, as `h` is odd), `ℓ` prime."
+    },
     {
      "name": "MockTheta.Z2.corollary125_1_2",
      "part": "1 and 2",
@@ -11950,9 +11971,18 @@
    "label": "127",
    "status": "partial",
    "parts": {
-    "1 and 2": "proved"
+    "1 and 2": "proved",
+    "3": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N1.corollary127_3",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N1Cor125.lean",
+     "line": 207,
+     "scope": "**Corollary 127** (v261) for the range of Corollary 125 (3): `φ₀(−ζ) ≠ 0` and `φ₁(−ζ) ≠ 0` for every primitive root of unity `ζ` of order `h = 5ℓ^a` (`ℓ ≠ 29`) or `h = 7ℓ^a` (`ℓ ∉ {2, 338687}`), `ℓ` prime."
+    },
     {
      "name": "MockTheta.Z2.corollary127_1_2",
      "part": "1 and 2",
