@@ -361,7 +361,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
     - Optionally, a footnote that sgn(0) = 0 is forced by [Zw, p. 10].
     - Do not use BLR §4 for the shape of 𝒩⁻ (misplaced factor 2, edge omitted).
 
-### L8 (23 Dec 2026, Fable). Related work, for §1.1 and §1.4 of the all-k paper
+### L8 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Fable). Related work, for §1.1 and §1.4 of the all-k paper
 
 - **Papers (all local).** `1311.3043v1.pdf`, `1311.3044v1.pdf` (Li–Ngo–Rhoades I, II); `1512.04452v2.pdf` (Krauel–Rolen–Woodbury); `generalU_accepted.pdf` (Hikami–Lovejoy); `quantumq_revised2.pdf` (Lovejoy, *Quantum q-series identities*); `1603.01783v3.pdf` (Bringmann–Lovejoy–Rolen), §4. All were read before by Fable or Opus from uploads (rows in `library.md`); what is asked here is the exact wording that the paragraph may rest on.
 - **Our statement.** `papers/blr-negative-coefficients-all-k/main.tex`, §1.1: "In the last section of their paper they ask for q-hypergeometric interpretations of the negative coefficients of their forms, whether these are related to the series by q ↦ 1/q as σ and σ* are, and for interpretations of the coefficients of the other components"; and the draft note of §1.4: "Li, Ngo and Rhoades (renormalisation; needs convergent terms at 1/q and does not apply to the series of [BLR])".
@@ -374,8 +374,73 @@ If a formula disagrees with ours, do not change our document: say so here and in
   6. For each paper: is there a place where a divergent sum at 1/q is replaced by a power series through a recurrence, as our rule does? (Yes or no, with the place.)
 - **What depends on it.** The paragraph §1.4 (related work), not yet written, and the sentence of §1.1. With the answers it can be written without a statement from memory; the search request S6 covers the other half (the collapse).
 
+- **Answer (23 Dec 2026, research session, Claude Opus 5.5).** Read **from the page images** (130 dpi unless stated):
+  - BLR pp. 1–2, 4, 17–18 (150 dpi);
+  - Li–Ngo–Rhoades I (`1311.3043v1.pdf`) pp. 1–8;
+  - LNR II (`1311.3044v1.pdf`) pp. 4–6, 8, 10;
+  - Krauel–Rolen–Woodbury (`1512.04452v2.pdf`) pp. 1–4;
+  - Hikami–Lovejoy (`generalU_accepted.pdf`) pp. 1–3, 12;
+  - Lovejoy (`quantumq_revised2.pdf`) pp. 1–12, every page.
+
+  A text-layer search over all six papers (for "recurr", "q ↦ q⁻¹", "|q| > 1") was used only to find pages. Question 2 is checked by `psi_star/literature/check_l8_renorm.py` (exact, sympy, seconds).
+  1. **BLR §4 (pp. 17–18), "five interesting directions":**
+     - **1)** "As the example of σ, σ* indicates, it is worthwhile to look at the negative coefficients of the related Maass form. Thus, it is natural to ask: are there nice hypergeometric representations for the q-series formed by the negative coefficients of the Maass forms G_{j,k,ℓ} in Theorem 1.2? For example, one such series has the shape [the series quoted under L7, 2]. If so, do they have relations to the q-hypergeometric series defining the F_j-functions, as σ and σ* satisfy? Such a connection could help explain relationships between passing from positive to negative coefficients of Maass waveforms and letting q ↦ q⁻¹ in q-hypergeometric series. Examples of such relationships were observed by Li, Ngo, and Rhoades [12], and further commented on in [9]. However, the authors were unable to identify suitable Bailey pairs to make this idea work in our case." ("Theorem 1.2" is as printed; the G_{j,k,ℓ} are those of Theorem 1.1.)
+     - **2)** "… we may also think of the Maass forms corresponding to the F_j-functions as components of vector-valued Maass waveforms … Is it possible to find nice q-hypergeometric interpretations for the corresponding positive (or negative) coefficients of the other components of such vectors as well? That is, are the q-series associated to the expansions of the Maass waveforms at other cusps than i∞ interesting from a q-series or combinatorial point of view?"
+     - **3)** They define 𝒰_k^{(ℓ)}(x; q) := Σ_{n≥0} qⁿ(−x)_n(−q/x)_n H_n(k, ℓ; 0; q), "analogous to" Hikami–Lovejoy's U_k^{(ℓ)}, with "F_k^{(ℓ)}(ζ_N) = U_k^{(ℓ)}(−1; ζ_N⁻¹)". They ask: "Are the 𝒰_k^{(ℓ)}(−1; q) also quantum modular forms like the U_k^{(ℓ)}(−1; q)? Are they related at roots of unity to some sort of Kontsevich–Zagier type series?"
+     - **4)** Hecke-type expansions of 𝒰_k^{(ℓ)}(−x; q) and U_k^{(ℓ)}(−x; q): "What sort of modular behavior is implied by these expansions?"
+     - **5)** Hecke characters or multiplicative q-series ("as per the discussion in [12]").
+     - **Our paraphrase in §1.1 is fair.** Two refinements:
+       - (a) In 1), the relation q ↦ q⁻¹ is the motivation of the second question ("do they have relations to the q-hypergeometric series defining the F_j"), and the paper says it could not find suitable Bailey pairs. Worth quoting in §1.4.
+       - (b) In 2), "the other components" are glossed by BLR as the expansions "at other cusps than i∞". By L7, 5, our k(k+1) components are exactly the S-images, so the paraphrase holds for the vector of the first family.
+     - **What a theorem "the rule applied to F_j gives the negative coefficients" answers:**
+       - The second half of 1) (a relation to the defining series under q ↦ 1/q), fully.
+       - The first half of 1) (hypergeometric representations of the negative coefficients), in the form "multiple sum with the rule's functional". That is a representation, but not a closed q-hypergeometric series of the classical kind.
+       - 2), for the vector of the first family: positive and negative coefficients of every component.
+       - **Not** 3), 4), 5) (quantum modularity of 𝒰, modular meaning of the Hecke-type expansions, Hecke characters).
+  2. **Li–Ngo–Rhoades.**
+     - **Part I, Definition 1.2 (p. 2):** "(Renormalization) Let φ(z) = Σ_{n∈ℚ} h_n K₀(2πλ|n|y)e^{2πiλnx} for some λ ∈ ℚ⁺. Consider a q-hypergeometric series H(q) = Σ_{n=0}^∞ H_n(q) that converges for |q| < 1 such that H(q) = Σ_{n∈ℚ^±} h_n q^{λ|n|+α} for some α ∈ ℚ. When lim_{n→∞} H_n(q⁻¹) converges as a power series in q with |q| < 1, define … (1.2) 𝒮[H](q) := Σ_{n=0}^∞ (H_n(q⁻¹) − H_∞(q⁻¹)) − 𝒢[H](q), where H_∞(q⁻¹) := lim_{n→∞} H_n(q⁻¹) such that (1) 𝒢[H](q) vanishes to infinite order at every root of unity q where H(q⁻¹) converges. (2) 𝒮[H](q) converges for |q| < 1 and 𝒮[H](q) = −Σ_{n∈ℚ^∓} h_n q^{λ|n|−α}."
+       - Definition 1.1 (p. 2): q-hypergeometric means H_{n+1}/H_n = R(q, qⁿ).
+       - Remark (p. 3): "In certain cases, the construction in (1.2) is known as the 'sums of tails'."
+       - It is a definition with a hypothesis, not a theorem: nothing in it guarantees that 𝒮[H] is the other half. That is shown example by example (σ in Example 1.3; W in Theorem 2.2).
+     - **Part II** repeats it as Definition 1.4 (p. 5) for mock theta functions (condition (2) with the Zagier shadow).
+     - **The exact condition** is that the terms H_n(q⁻¹), read as power series in q, converge to a power series H_∞(q⁻¹) as n → ∞. It is not convergence of the sum at 1/q, which the construction replaces by the sum of tails.
+     - **It fails for F₁, …, F₄ for every k, including k = 1, in BLR's form (1.4).** Exact computation from BLR (1.1), (1.4), n ≤ 5, k ≤ 3, all ℓ: the n-th summand at q = 1/Q is a Laurent polynomial with lowest exponent −k·n(n+1) for F₁ and F₂, and −k·n² for F₃ and F₄. This agrees with BLR (1.3), H_n(k, ℓ; b; q⁻¹) = q^{(k−1)bn − 2(k−1)\binom{n+1}{2}}G_{k−1,ℓ,k,2n−b+1}(q) (p. 2, page image). So no limit H_∞ exists.
+     - For k = 1, σ(q²) = 2F₂(1, 1; q) is renormalisable only after rewriting it in Ramanujan's form Σ q^{n(n+1)/2}/(−q)_n, where σ_n(q⁻¹) = 1/(−q; q)_n (LNR I, (1.4)).
+     - **Our sentence is right but should be sharpened:** "needs the terms of the series, read at 1/q, to tend to a power series; for the series of [BLR] in the form (1.4) their lowest order is −k n(n+1) (resp. −k n²), for every k".
+     - **Which series they treat:**
+       - Part I treats σ and σ* (§1: Example 1.3, 𝒮[σ] = −σ*; Remark p. 6, 𝒮[𝒮[σ]] = σ).
+       - Part I also treats W(q) = Σ_{n≥1}(−1; q²)_n(−1)ⁿqⁿ/(q; q²)_n (2.3), which is Corson–Favero–Liesinger–Zubairy's W₂ (KRW p. 2). Theorem 2.2: W = Σ_{n>0} T_W(8n−1)qⁿ and 𝒮[W] = −Σ_{n<0} T_W(8n+1)qⁿ = −Σ_{n≥0}(q; q²)_n(−1)ⁿqⁿ/(−q²; q²)_n; "the renormalization construction is an involution".
+       - W₁ does not appear under that name in Part I (text search). KRW p. 2 say LNR "studied the functions W₁(q) and W₂(q)".
+       - LNR II (p. 8) has its own series called F₁, …, F₄ ((2.3)–(2.6)), unrelated to BLR's. **Beware the clash of names.**
+  3. **Krauel–Rolen–Woodbury, Theorem 1.1 (p. 3):** "Let g be any of the series f₁, f₂, …, f₈, L, LL. Then there is a component F_g of a vector-valued Maass waveform on SL₂(ℤ) of eigenvalue 1/4 such that F_g⁺ = C + q^α g for constants α and C given in … Table 1." This answers LNR's open problem.
+     - **On negative coefficients and q ↦ q⁻¹** (Remarks (1), p. 4): they recall LNR's root-of-unity relations f₃(q⁻¹) = f₃(q), f₄(q⁻¹) = −f₄(q), f₅(q⁻¹) = −f₆(q), f₇(q⁻¹) = −f₈(q), L(q⁻¹) = LL(q), and write: "Indeed, after checking with a computer we suspect it can be shown that F⁻_{f₃}(q⁻¹) = −F⁺_{f₃}(q), F⁻_{f₄}(q⁻¹) = F⁺_{f₄}(q), F⁻_{f₅}(q⁻¹) = F⁺_{f₆}(q), F⁻_{f₆}(q⁻¹) = F⁺_{f₅}(q), and F⁻_{f₇}(q⁻¹) = e(−1/3)F⁺_{f₈}(q) … The general phenomenon behind these relations remains a mysterious direction meriting further investigation." These are conjectural, computer-suggested, about the Fourier halves.
+     - Remark (3): "identify the other components of the vector-valued Maass waveforms … as q-hypergeometric series" (the same as BLR's 2)).
+  4. **Hikami–Lovejoy, Theorem 1.2 (p. 3):** "F_t(ζ_N⁻¹) = U_t(−1; ζ_N)" (1.11).
+     - F_t(q) := q^t Σ_{k_t≥…≥k₁≥0}(q)_{k_t}Π_{i=1}^{t−1}q^{k_i(k_i+1)}[k_{i+1}; k_i]_q (1.8), Hikami's generalised Kontsevich–Zagier series.
+     - U_t is Definition 1.1 (1.10).
+     - The vector-valued version is Theorem 5.5 (p. 12), F_t^{(m)}(ζ_N⁻¹) = U_t^{(m)}(−1; ζ_N) (5.20), with U_t^{(m)} from Definition 5.4.
+     - **Only at roots of unity.** Of F(q) they write (p. 1): "F(q) does not converge on any open subset of ℂ, but it is well-defined at any roots of unity".
+     - For |q| < 1 they have only the Hecke-type expansions of U_t, Theorem 1.3 ((1.12), (1.13)) and Theorem 5.6. No statement relates F_t to U_t off the unit circle.
+  5. **Lovejoy, *Quantum q-series identities*.** Abstract: "an identity which does not hold as an equality between power series inside the unit disk in the classical sense, but does hold on a dense subset of the boundary – namely, at roots of unity."
+     - Notation (1.22), (1.23) (p. 4): f =_q g and f =_{q⁻¹} g. The mechanism is truncation at a root of unity of terminating classical identities: (1.21), q-Pfaff–Saalschütz, Jackson, Sears, Jain, Singh, Watson.
+     - **Roots of unity only.**
+     - **None of the examples is one of our A_α, B_α.** By inspection of every displayed series, pp. 1–12: our series have the shape (−1)ⁿq^{n(n±1)/2}(q)_{n(−1)}·(polynomial in qⁿ)·H_n. Lovejoy's are single sums with linear exponents or with denominators such as (−q)_n.
+     - The closest ones:
+       - (1.10) σ = 1 + Σ(−1)ⁿq^{n+1}(q)_n = 2Σ(−1)ⁿ(q)_n;
+       - (4.32)–(4.34) (p. 12), where the left side of (4.34) is Σ(q)_n(−1)ⁿq^{\binom{n+1}{2}}/(−q)_n, "a q-series with similar properties to σ(q) studied by Corson, Favero, Liesinger, and Zubairy" (KRW's W₁);
+       - (5.1) (p. 12), the Hikami–Lovejoy duality for T(2, 2t+1) written with =_{q⁻¹}. Its right side is Hikami's F_t, a relative of H_n(k, ℓ; 1; q) through Hikami–Lovejoy, but not one of our series.
+  6. **A divergent sum at 1/q replaced by a power series through a recurrence?**
+     - **BLR: no.** Footnote 1 (p. 2): "F₂(k, ℓ; q) has a convergence issue, which we overcome by averaging over the even and odd partial sums with respect to n". This is at q inside the disc, by averaging, not at 1/q.
+     - **LNR I: no.** Sums of tails plus a ghost, (1.2).
+     - **LNR II: not at 1/q, but the closest precedent.** Remarks p. 6 (on M₁) and p. 8 (on their F₂): "The series defining … does not technically converge for |q| < 1. However, standard recurrence relations for the series extend converge into this domain. See (3.2) and the discussion thereafter." (3.2) (p. 10) is Fine's (2.4): "when |t| = 1, but t ≠ 1 and |q| < 1 the series converges via the recurrence F(a, b; t) = (1−b)/(1−t) + ((b − atq)/(1−t)) F(a, b; tq)". So a recurrence in t gives a value to a series whose terms do not tend to 0. That happens inside the disc, at |t| = 1, and not at 1/q or for the last index of a multiple sum. **Worth a "compare" in §1.4.**
+     - **KRW: no** (only the computer-suggested formal relations above).
+     - **Hikami–Lovejoy: no** (roots of unity).
+     - **Lovejoy: no** (roots of unity, truncation).
+  - **Side check, main.tex line 280** ("In [BLR] the first is taken from Hikami and Lovejoy [HL] and the second from Lovejoy [Lo]"): **right**. BLR Lemma 3.1, proof (p. 14, page image): "The Bailey pair relative to 1 was established in [7, Section 5]", with [7] = Hikami–Lovejoy; the pair relative to q comes from "part (i) of Theorem 1.1 of [13]" with K → k, ℓ → k − ℓ, where [13] = Lovejoy, *Bailey pairs and indefinite quadratic forms*, JMAA 410 (2014).
+
 ## Done
 
+- L8 (23 Dec 2026): answered under the request above.
 - L7 (23 Dec 2026): answered under the request above.
 - L5 (23 Dec 2026): answered under the request above (AKP and GIS both read).
 - L4 (23 Dec 2026): answered under the request above.

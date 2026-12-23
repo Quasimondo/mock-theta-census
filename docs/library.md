@@ -15,10 +15,10 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `1002.1175v1.pdf` | Zwegers, *Maass waveforms arising from σ and related indefinite theta functions* | §1 |
 | `10613098.pdf` | Folsom–Metacarpa, *Quantum q-series and mock theta functions*, Res. Math. Sci. 11 (2024) 41 | §1 |
 | `1207.0909v2.pdf` | W. Moore, *Modular transformations of Ramanujan's tenth order mock theta functions* | B20 (downloaded 23 Dec, not read) |
-| `1311.3043v1.pdf`, `1311.3044v1.pdf` | Li–Ngo–Rhoades, *Renormalization and quantum modular forms*, I and II | §1 |
+| `1311.3043v1.pdf`, `1311.3044v1.pdf` | Li–Ngo–Rhoades, *Renormalization and quantum modular forms*, I and II | §1 L8 (23 Dec): I pp. 1–8, II pp. 4–6, 8, 10 from page images. |
 | `1409.3782v4.pdf` | Bringmann–Rolen, *Radial limits of mock theta functions* | not yet in §1 |
 | `1504.05365v3.pdf`, `S0002-9939-2016-13065-7.pdf` | Jang–Löbrich, *Radial limits of the universal mock theta function g₃* (arXiv and Proc. AMS 145) | §1 |
-| `1512.04452v2.pdf` | Krauel–Rolen–Woodbury, *On a relation between certain q-hypergeometric series and Maass waveforms* | §1 |
+| `1512.04452v2.pdf` | Krauel–Rolen–Woodbury, *On a relation between certain q-hypergeometric series and Maass waveforms* | §1 L8 (23 Dec): pp. 1–4 from page images. |
 | `1603.01783v3.pdf` | Bringmann–Lovejoy–Rolen, *On some special families of q-hypergeometric Maass forms* | §1 |
 | `Derivative-Works-for-On-some-special-families-of-%24q%24%20hypergeometric-Maass-forms.bib` | 10 works citing Bringmann–Lovejoy–Rolen (BibTeX, 20 Dec) | the 'cited by' request of the all-k paper, in part |
 | `1604.05294v1.pdf` | Andersen, *Vector-valued modular forms and the mock theta conjectures* | §1 |
@@ -51,7 +51,7 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `AST_2009__326__143_0.pdf` | Zagier, *Ramanujan's mock theta functions and their applications*, Astérisque 326 (2009) | §1 |
 | `Asymptotic expansions, partial theta functions, and radial limit differences … (Folsom, Amanda) ….pdf` | Folsom, *Asymptotic expansions, partial theta functions, and radial limit differences of mock modular and modular forms* | §1 |
 | `falsebinary_draft.pdf` | Lovejoy, *Bailey pairs and indefinite quadratic forms, II. False indefinite theta functions* (draft) | §1 |
-| `quantumq_revised2.pdf` | Lovejoy, *Quantum q-series identities* | §1 |
+| `quantumq_revised2.pdf` | Lovejoy, *Quantum q-series identities* | §1 L8 (23 Dec): all 12 pages from page images. |
 | `Free energy of the solvable chiral Potts model (R. J. Baxter) ….pdf` | Baxter, *Free energy of the solvable chiral Potts model* | §1 |
 | `STAR-SQUARE AND TETRAHEDRON EQUATIONS IN THE BAXTER-BAZHANOV MODEL ….pdf` | Kashaev–Mangazeev–Stroganov, *Star-square and tetrahedron equations in the Baxter–Bazhanov model* | §1 |
 | `Universal mock theta functions as quantum Jacobi forms (Carroll, Greg Corbett, James Folsom etc.) ….pdf` | Carroll–Corbett–Folsom–Thieu, *Universal mock theta functions as quantum Jacobi forms* | §1 |
@@ -79,7 +79,7 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `pjm-v136-n2-p01-s.pdf` | Agarwal–Bressoud, *Lattice paths and multiple basic hypergeometric series*, Pacific J. Math. 136 (1989) | §1 |
 | `2403.11608v2.pdf` | Ding–Sun, *Truncated theta series from the Bailey lattice* | §1; errata item 3 |
 | `Baileyindef4.pdf` | Lovejoy, *Bailey pairs and indefinite quadratic forms* (I) | §1 |
-| `generalU_accepted.pdf`, `1409.6243v1.pdf` | Hikami–Lovejoy, *Torus knots and quantum modular forms* (accepted version and arXiv) | §1 |
+| `generalU_accepted.pdf`, `1409.6243v1.pdf` | Hikami–Lovejoy, *Torus knots and quantum modular forms* (accepted version and arXiv) | §1 L8 (23 Dec): pp. 1–3, 12 from page images. |
 | `1502.01109v2.pdf` | Lovejoy–Osburn, *Real quadratic double sums* | |
 | `2508.12152v2.pdf` | Perryman-Deskins, *An explicit Cohen-style threefield identity* | §1 |
 | `2106.12953v1.pdf`, `2604.08013v1.pdf` | El Bachraoui, *On the vanishing of some mock theta functions at odd roots of unity*; El Bachraoui, arXiv:2604.08013 | §1; errata item 13 |
