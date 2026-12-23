@@ -68,4 +68,4 @@ Proof. (i) Theorem 298 holds for 0 < a ≤ 1. Part (a) with θ_s = 84.5°, θ = 
 - **F uniformly up to z = 1 for arg x < 40°**: a bound for K = i·P·e^{−πia}·I(a/b) uniform in a → 1. In Theorem 298 the lines are restricted to θ ≤ 45° (Lemmas P357, P360), which gives 40°; a contour for the decaying integral near its saddle log φ − iπ would give the rest.
 - **arg x → 0 together with a → 1**: there the decaying saddle is of the same size as the others (the layers of v258, v263), so no statement of the form of Corollary 137 (i) can hold uniformly down to arg x = 0.
 - a < 0.05 and 60° < arg x < 90°, as in v269 §4.
-- The z-family draft (§9, Theorem 14) still states part (a) for a ≤ 0.99; to be updated after the check of this addendum.
+- The z-family draft (§9, Theorem 14) was updated on 23 Dec 2026 after the check: part (a) up to a = 1, part (b) for a ≤ a₂ < 1, new part (c) = Corollary 137 (i).
