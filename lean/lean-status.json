@@ -1746,6 +1746,68 @@
    ]
   },
   {
+   "id": "Lemma P98",
+   "v": 117,
+   "kind": "Lemma",
+   "label": "P98",
+   "status": "partial",
+   "parts": {
+    "formal identities": "proved",
+    "i": "proved",
+    "ii": "proved",
+    "iii, identities and convergence of (H)": "proved",
+    "iv, identities and pole expansions": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V117.lemmaP98_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/V117P98.lean",
+     "line": 344,
+     "scope": "Lemma P98 (i): for `|Tp| < 1` (here `v(T) ≤ 1`) and every `Y`, the series `F(T, Y) = Σ_{n≥0} (−T)ⁿpⁿ(p; q)_n·ω₀(Ypⁿ) = Σ_{s≥0} p^{s(s+1)/2}Y^s/(q; q)_s·f(−Tp^{s+1})` converges, `G′(ε) = −ε(1 − p)·F(ε, p)`, and `F` satisfies (A) and (B). A power series `Σ_n c_n(Y)Tⁿ` satisfying (B) has `c_n(Y) = (−1)ⁿpⁿ(p; q)_n·ω₀(pⁿY)`."
+    },
+    {
+     "name": "MockTheta.V117.lemmaP98_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/V117P98.lean",
+     "line": 367,
+     "scope": "Lemma P98 (ii): (C), (D), (E) and (F) for `F_m(T) = F(T, p^m)`; with `a_n = X_n·a₀ + Y_n·a_{−1}`, `F₁ = Ω₁·U + Ω₀·V`, `L·U = 1` and `L·V = (p² − p)T`."
+    },
+    {
+     "name": "MockTheta.V117.lemmaP98_iii",
+     "part": "iii, identities and convergence of (H)",
+     "status": "proved",
+     "file": "lean/MockTheta/V117P98.lean",
+     "line": 736,
+     "scope": "Lemma P98 (iii): (G), (H) with `C_r(Y) = (p; q)∞·Σ_{s+2j+1=r} p^{s(s+1)/2+j}Y^s/((q; q)_s(q; q)_j)`, (I), the convergence of (H) away from `T = −p^{−r}`, and for `ℋ = (−Tp; p)∞·F`: (J), (K) and the Taylor coefficients `h_N(Y) = p^{N(N+1)/2}/(p; p)_N·Σ_{n=0}^{N} (p^{−N}; p)_n(p; q)_n pⁿ·ω₀(Ypⁿ)`."
+    },
+    {
+     "name": "MockTheta.V117.lemmaP98_iv",
+     "part": "iv, identities and pole expansions",
+     "status": "proved",
+     "file": "lean/MockTheta/V117P98.lean",
+     "line": 1306,
+     "scope": "Lemma P98 (iv): with `ω_e`, `ω_o` the even and odd parts of `ω₀` in `Y` and `F_e`, `F_o` the sums of (i) with `ω_e`, `ω_o`: `F = F_e + F_o`; `F_e = Σ_k χ_e(k)·C_{k+1}/(1 + Tp^{k+1})` and `F_o = Σ_k χ_o(k)·C_{k+1}/(1 + Tp^{k+1})` (so `F_e` has only the terms `1/(1 + Tp^r)` with `r` odd and `F_o` only those with `r` even); for `ℋ_e = (−pT; q)∞F_e`, `ℋ_o = (−qT; q)∞F_o`: `ℋ = (−qT; q)∞ℋ_e + (−pT; q)∞ℋ_o`, the system of two equations, the Taylor coefficients `e_N`, `o_N`, and `e_N(Y) − e_N(qY) = p^{N+1}Y·[o_N(pY) + o_{N−1}(pY)]`, `o_N(Y) − o_N(qY) = p^{N+1}Y·e_N(pY)`."
+    },
+    {
+     "name": "MockTheta.V117.lemmaP98",
+     "part": "formal identities",
+     "status": "proved",
+     "file": "lean/MockTheta/V117P98.lean",
+     "line": 1334,
+     "scope": "Lemma P98: parts (i)–(iv) (see `lemmaP98_i` … `lemmaP98_iv`)."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
+   ]
+  },
+  {
    "id": "Observation M26",
    "v": 125,
    "kind": "Observation",
