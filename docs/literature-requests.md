@@ -85,7 +85,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
   2. Is the case m_ν = 0 (our k = 2 collapse, Theorem 140 (a) of v143) visible in either?
 - **What depends on it.** The citation in Remark 5.7 (b), and the claim of the note that both are cited unread.
 
-### L6 (23 Dec 2026, Fable). Bringmann–Lovejoy–Rolen, Proposition 3.2 and the proof of Theorem 1.1 for F₂, F₄ (stage 5 of the all-k paper)
+### L6 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Fable). Bringmann–Lovejoy–Rolen, Proposition 3.2 and the proof of Theorem 1.1 for F₂, F₄ (stage 5 of the all-k paper)
 
 - **Paper.** `papers/1603.01783v3.pdf` (Bringmann, Lovejoy, Rolen, *On some special families of q-hypergeometric Maass forms*). Fable read it in full from an upload on 23 Dec, but the formulas below were taken from the text layer, and they are needed exactly.
 - **Our statement.**
@@ -99,6 +99,52 @@ If a formula disagrees with ours, do not change our document: say so here and in
   5. Compare with our Proposition 2.9: is "𝒩⁺_{(2k,β)} = 2F₂(k, ℓ; q) and 𝒩⁺_{(0,β)} = −F₄(k, ℓ; q)" the content of Proposition 3.2 after a change of variables (and which), or does it need more than that proposition?
 - **What depends on it.** Sections 8 and 9 of the all-k paper (Theorems 2.7, 2.8 and Proposition 2.9), which are stage 5 and not yet written: the wording of Proposition 2.9 and of its draft note, and which statements of the paper are cited as inputs for the second family. If question 5 is "more than that proposition", Proposition 2.9 gets its own short proof from Lemma P225; otherwise it is a citation.
 
+- **Answer (23 Dec 2026, research session, Claude Opus 5.5).** Everything below was read **from the page images** of `papers/1603.01783v3.pdf` (220 dpi; pp. 2–4, 8–11, 13–17), not from the text layer. Each formula was then checked by computation: `psi_star/literature/check_blr_prop32_image.py` (exact series to q⁹⁰; run with `k1`, `k2`, `k3`, `rest` in parallel, about a minute; all pass).
+  1. **Proposition 3.2 (p. 15), eq. (3.8)**, the two lines asked for, as printed:
+     - F₂(k, ℓ; q) = ½ Σ_{n≥0} Σ_{|ν|≤n} (−1)^{n+ν} q^{(k+1)n² + kn − ½((2k+1)ν² + (2k−(2ℓ−1))ν)} (1 − q^{2n+1}),
+     - F₄(k, ℓ; q) = −2 Σ_{n≥1} Σ_{ν=−n}^{n−1} (−1)^{n+ν} q^{(k+1)n² − ½((2k+1)ν² + (2k−(2ℓ−1))ν)}.
+     - No weights on any boundary; the ranges are exactly as written. Note 2k − (2ℓ − 1) = β.
+     - The F₁ line is the F₂ line with the extra exponent \binom{n+1}{2} and no ½. The F₃ line is −Σ_{n≥1} Σ_{ν=−n}^{n−1} (−1)^{n+ν} q^{(k+1)n² + \binom{n}{2} − ½(…)} (1 + qⁿ).
+     - Proof as printed: "The first two identities follow upon using the Bailey pair in (3.1) and (3.2) in equations (2.2) and (2.3), while the second two use (3.3) and (3.4) in equations (2.4) and (2.5)."
+     - Checks: (3.8) for F₄ equals the definition (1.4) for k ≤ 3, all ℓ. (3.8) for F₁ equals (1.4) for k ≤ 3, as a control. At k = 1, 2F₂ from (3.8) = σ(q²) and F₄ from (3.8) = −σ*(−q), which are BLR (1.5), (1.6). (F₂ itself has no formal q-expansion from (1.4), so it is checked through k = 1 and question 5.)
+  2. **Proof of Theorem 1.1 (pp. 16–17).** The data are given in the words of the paper.
+     - *F₂:* "In the case of F₂, we find in the same manner that F₂(k, ℓ; q²) is equal (up to a rational power of q) to ½ S_{a,b;M}, where M = 4k + 3, a = (k/(2(k+1)), (2k−2ℓ+1)/(2(2k+1)))ᵀ, and b = (1/(8(k+1)), 1/(4(2k+1)))ᵀ." Then γ_M a + (2ℓ−4k−1)(1,1)ᵀ = a*, γ_M a* + (2ℓ−1)(1,1)ᵀ = a, γ_M b − (1,1)ᵀ = b*, γ_M b* = b, 0 < a₁ ± a₂ < 1, and B(a, (−1,−1)ᵀ) = −2ℓ + 1.
+     - *F₄ (p. 17):* "Finally, for F₄, we have M = 4k + 3, a = (0, (2k−2ℓ+1)/(2(2k+1)))ᵀ, b = (1/(8(k+1)), 1/(4(2k+1)))ᵀ". Also 0 < a₁ + a₂ < 1, −1 < a₁ − a₂ < 0, γ_M a + (2ℓ−2k−1)(1,1)ᵀ = a, γ_M b* = b, γ_M b − (1,1)ᵀ = b*, and B(a, (−1,−1)ᵀ) = 2k − 2ℓ + 1. **For F₄ the paper states no factor and no power of q.**
+     - The quadratic form is that of (1.14) and §3.1: Q(x, y) = ½((M+1)x² − (M−1)y²), A = diag(M+1, 1−M), and S_{a,b;M} = (Σ_{n±ν ≥ −⌊a₁±a₂⌋} + Σ_{n±ν < −⌊a₁±a₂⌋}) e((M+1)b₁n − (M−1)b₂ν) q^{½((M+1)(n+a₁)² − (M−1)(ν+a₂)²)}.
+     - With these b the character is e(n/2 − ν/2), i.e. the sign (−1)^{n+ν}.
+     - So the draft note's line from memory, "F₂(k, ℓ; q²) = ½S_{a,b;M} with M = 4k + 3, a = (k/(2(k+1)), β/(2(2k+1))), and a = (0, β/(2(2k+1))) for F₄", **is right in M and in both vectors**. It only lacks b and the "up to a rational power of q".
+     - Our check: the exponent of S equals (summand exponent of (3.8) at q²) + 2c, with 2c = 2(α²/(8p) − β²/(8p′)) of the all-k paper (p = 2k + 2, p′ = 2k + 1, α = 2k for F₂, α = 0 for F₄). This holds for k ≤ 5 and all ℓ. **The rational power is therefore q^{2c}.**
+  3. **The Bailey pairs.** There are no separate pairs for F₂ and F₄. Lemma 3.1 (p. 14) is the only lemma, and Proposition 3.2 uses it for all four series:
+     - F₁, F₂ use the pair relative to q, (3.3) α_n = ((1 − q^{2n+1})/(1 − q)) q^{(k+1)n²+kn} Σ_{ν=−n}^{n} (−1)^ν q^{−½(2k+1)ν² − ½(2k−(2ℓ−1))ν} and (3.4) β_n = H_n(k, ℓ; 0; q).
+     - F₃, F₄ use the pair relative to 1, (3.1) and (3.2) β_n = H_n(k, ℓ; 1; q)·χ_{n≠0}.
+     - **Wording of the proof of Proposition 3.2 (checked against Lemma 2.1, p. 6, from the image).** The sentence pairs each Bailey pair with the right limit of Bailey's lemma:
+       - (3.1), (3.2) are relative to 1 and go into (2.2), (2.3), which are Lemma 2.1 for pairs relative to 1. Their left sides are Σ(−1)ⁿ(q)_{n−1}q^{\binom{n+1}{2}}β_n (the F₃ shape) and Σ(q²; q²)_{n−1}(−q)ⁿβ_n (the F₄ shape).
+       - (3.3), (3.4) are relative to q and go into (2.4), (2.5), the F₁ and F₂ shapes.
+       - Only the words 'the first two identities' / 'the second two' are reversed against the order F₁, F₂, F₃, F₄ of (3.8). **This is an ordering slip in one sentence, with no mathematical content. Not an erratum; nothing to report.**
+     - Lemma 2.1 (p. 6), for the record: (2.3) Σ_{n≥1}(q²; q²)_{n−1}(−q)ⁿβ_n = Σ_{n≥1}((−q)ⁿ/(1 − q^{2n}))α_n, and (2.5) Σ_{n≥0}(q²; q²)_n(−1)ⁿβ_n = ((1 − q)/2)Σ_{n≥0}(−1)ⁿα_n. Proof: a = 1, d/dρ₁ at ρ₁ = 1, ρ₂ → ∞ or ρ₂ = −1; a = q, ρ₁ = q, ρ₂ → ∞ or ρ₂ = −q.
+     - The all-k paper can cite "[BLR, Lemma 3.1, (3.1)–(3.2)]" for F₄ and "(3.3)–(3.4)" for F₂, as it does now for F₃, F₁.
+  4. **Normalisation.**
+     - Theorem 1.1 (p. 4), in its words: "there exists a Maass cusp form G_{j,k,ℓ} with eigenvalue 1/4 for some congruence subgroup of SL₂(ℤ), such that G⁺_{j,k,ℓ}(τ) = q^α F_j(k, ℓ; q^d) for some α ∈ ℚ, where d = 1 if j ∈ {1, 3} and d = 2 if j ∈ {2, 4}".
+     - So the statement is at q², with an unspecified power q^α. The factor ½ appears only in the proof, for F₂: "F₂(k, ℓ; q²) is equal (up to a rational power of q) to ½S_{a,b;M}".
+     - The definition (1.4) (p. 2) has F₂ = Σ_{n≥0} (q²; q²)_n (−1)ⁿ H_n(k, ℓ; 0; q) and F₄ = Σ_{n≥1} (−1)_n (q)_{n−1} (−q)ⁿ H_n(k, ℓ; 1; q). Footnote 1: "F₂(k, ℓ; q) has a convergence issue, which we overcome by averaging over the even and odd partial sums with respect to n."
+  5. **Comparison with Proposition 2.9: an elementary change of variables, nothing more.**
+     - *F₂:* split (3.8) at (1 − q^{2n+1}) and put n ↦ −n − 1 in the second half. This is what BLR do for F₁ on p. 16. The exponent (k+1)n² + kn is invariant and the sign comes out as (−1)^{n+ν}. Hence 2F₂ = Σ over {n ≥ |ν|} ∪ {n ≤ −1 − |ν|} of (−1)^{n+ν} q^{(k+1)n² + kn − ½((2k+1)ν² + βν)}.
+       - With X = 4(k+1)n + 2k and Y = 2(2k+1)ν + β: X²/(8p) − Y²/(8p′) − c is exactly this exponent.
+       - p′|X| > p|Y| ⇔ |n + a₁| > |ν + a₂|, with a₁ = k/(2(k+1)) and a₂ = β/(2(2k+1)), both in (0, ½), and a₂ < a₁ (a₂ − a₁ has numerator 2 + 4k(1 − ℓ) − 4ℓ < 0). This is exactly that union of ranges.
+       - So **𝒩⁺_{(2k,β)} = 2F₂(k, ℓ; q)**.
+     - *F₄:* X = 4(k+1)n. The cone |n| > |ν + a₂| is {n ≥ 1, −n ≤ ν ≤ n − 1} together with its mirror n ↦ −n (same exponent and sign), and n = 0 never occurs. So the cone sum is twice the double sum of (3.8), and **𝒩⁺_{(0,β)} = −F₄(k, ℓ; q)**.
+     - Both are confirmed numerically for k ≤ 3, all ℓ (check 4 of the script).
+     - The same computation puts BLR's S_{a,b;M} in our terms: its two ranges are our cone (for F₄, ⌊−a₂⌋ = −1 gives n − ν ≥ 1). **So S_{a,b;M}(τ) = q^{2c} 𝒩⁺_{(α,β)}(q²)**, with q = e(τ) in S, and F₂(q²) = ½ q^{−2c} S agrees with the "½" of the paper.
+  6. **What Proposition 3.2 does not give: the negative halves.**
+     - BLR state and prove only the positive part. Theorem 1.2 (p. 4) says "S_{a,b;M} = F⁺ for a Maass waveform F".
+     - The negative coefficients are the second sum of Zwegers' Φ_{a,b} as BLR restate it in §2.3 (p. 8): the sum with ρ_A^⊥(r) = ρ_A^{c₁^⊥, c₂^⊥}(r) and K₀(−2πQ(r)v). BLR never write that sum out for any F_j.
+     - Their §4, question 1) (p. 17) only shows "the shape" of one such series and asks for hypergeometric representations.
+     - **So the half of Proposition 2.9 about Q^{−2c}𝒩⁻(Q²) needs one more line**, the same one the paper already uses for the first family (Section 2.1, "by a theorem of Zwegers and the criterion of [BLR]"). ρ^⊥ for c_ℓ^⊥ selects the complementary cone, |n + a₁| < |ν + a₂|. That is our 𝒩⁻, with no boundary in the second family, since |X| ≠ |Y| by parity. I have not written that line out against Zwegers' own text, which is not among the local PDFs read here; `papers/1002.1175v1.pdf` is Zwegers' Maass-waveform paper and could be used.
+- **Recommendation (not applied; the document is Fable's):**
+  - Proposition 2.9 can cite [BLR, Proposition 3.2] for 𝒩⁺ (with the change of variables above, two lines), and [BLR, proof of Theorem 1.1, p. 16–17] for M, a, b.
+  - The 𝒩⁻ half rests on Zwegers through ρ^⊥, as in Section 2.1 for the first family.
+  - Lemma P225 of v204 is not needed for 𝒩⁺.
+
 ## Done
 
-(none yet)
+- L6 (23 Dec 2026): answered under the request above.
