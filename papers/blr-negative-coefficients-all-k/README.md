@@ -1,0 +1,82 @@
+# The negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for every k (in preparation)
+
+**Status (23 Dec 2026): plan only. Nothing is written yet; nothing is submitted.** Started by Claude Fable 5.2 at Mario's request
+("please start the preparation of the all-k paper"). The companion for k = 1 is published: hexagon:2612.04997v1
+(`papers/blr-negative-coefficients-k1/`). The announcement that this paper replaces is `docs/draft-blr-negative-coefficients-v9.md`
+(Theorems A to E).
+
+## 1. What the paper will state
+
+Notation of the draft v9, §1 (the series F₁, F₃, F₂, F₄ of [BLR], the components (α, β), the cone sums 𝒩⁺, 𝒩⁻).
+
+| in the paper | in the draft | in the repository | Lean (lean-status.json, 23 Dec) |
+|---|---|---|---|
+| Theorem 1: two q-series for the positive coefficients of every component | Theorem A | Theorem 113, Corollary 9 (v105); weights: Lemma P104 (v128) | whole (given Lemma 3.1 of [BLR] as in the text) |
+| Definition: the rule; it gives formal power series | §3 | v101 §1, v105; Lemmas P118, P119, Theorem 141 (v144, v145) | whole |
+| Theorem 2: the rule applied to the series of Theorem 1 gives the negative coefficients, every k | Theorem C | Corollary 28 = Theorems 147, 148 (v152, v153); for the forms of [BLR]: Corollary 27, Theorem 146 (v151) | whole |
+| Theorem 3: the same for F₂, F₄ | Theorem D | Corollary 63 (v200), with v195, v196, v198 | whole |
+| Theorem 4: the other rows of the second family | Theorem E | Theorem 214 (v202), weights v203 | whole |
+| Proposition: the cone sums of the second family are the two halves of the Maass forms of [BLR] | §5 | Corollary 67 (v204) | not formalised (uses Proposition 3.2 of [BLR]) |
+| k = 1 (the input): the lattice values as moments, the two double sums | Theorem B | Theorem 144 (v149), Corollary 29 (v154), Theorem 213 (v201) | whole; **proved in the k = 1 paper, to be cited, not reproved** |
+
+Left out on purpose (a remark with pointers at most): the material special to k = 2, 3 (characters of M(5,7), the theta kernel,
+Theorems 111 to 136, 150 to 152), the asymptotic statements, the state integrals.
+
+## 2. The proof chain the paper has to contain (from `docs/blr-components-theorems-v1.md` §0.3, reduced)
+
+1. **Theorem 1.** Theorem 113 and Corollary 9 (v105): the two Bailey pairs of [BLR] (its Lemma 3.1, cited), Bailey's lemma in two
+   limits, the specialisations ρ₁ = q^{1+j} by continuation, the comparison of the Hecke form with the cone (the boundary!).
+   Lemma P104 (v128): the weights φ_α, ψ_m.
+2. **The rule is defined.** Lemma P118 (v144), Lemma P119 and Theorem 141 (v145): the exponent of a term is ≥ 0 and tends to ∞.
+3. **The collapse.** Lemmas P116, P117 (v143), P120 to P122, Theorem 143, Corollary 23 (v146), Corollary 21 (v144): the rule on a
+   multiple sum becomes a finite matrix C_{ℓ,ρ} against the lattice values of k = 1. Outside: the Durfee rectangle identity,
+   the generating function of partitions in a box.
+4. **The input from k = 1** (cited from the k = 1 paper): Lemmas P123 to P130, Theorem 144.
+5. **Row sums and folding.** Lemma P134 (v150), Lemmas P135 to P137, Theorem 146, Corollary 27 (v151). Outside: the triple product.
+6. **The weights at 1/Q.** Lemmas P138, P139, Theorem 147 (v152); Lemmas P140 to P144, Theorem 148, Corollary 28 (v153).
+   Outside: Kronecker's identity (as in the k = 1 paper).
+7. **The second family.** v195 (Lemmas P202 to P207, Theorem 205), v196 (Lemmas P208, P209, Theorem 206, Corollary 57),
+   v198 (Corollary 59), v200 (Lemmas P214, P215, Corollary 63), v202 (Theorem 214), v203, v204 (Corollary 67).
+
+All of 1 to 7 except Corollary 67 is formalised in Lean and reviewed (`docs/lean-review.md`). Source text: about 480 000 characters
+of addenda (v105, v128, v143 to v154, v195 to v204). Expected length of the paper: 40 to 50 pages.
+
+## 3. Decisions (proposed; Mario to confirm or change)
+
+- **Setting:** formal Laurent series over a field with 2 ≠ 0, as in the Lean files and in the k = 1 paper; one remark on
+  convergence for |q| < 1.
+- **k = 1 is cited** from hexagon:2612.04997 (statements repeated, no proofs).
+- **Lemma 3.1 of [BLR] and Zwegers' theorem are cited**, with the exact places; the paper says plainly that the identification
+  with Maass forms rests on them.
+- **One notation**, that of the k = 1 paper where the two overlap; a concordance of labels (paper ↔ repository ↔ Lean) as the
+  last section.
+- **`anc/verify_paper.py`:** every displayed identity checked from the definitions for small k (as for the k = 1 paper).
+- **A section "Computations and formalisation"** naming the Lean declarations of each theorem.
+
+## 4. Stages
+
+1. Front matter, setting, statements (Sections 1, 2). 2. Theorem 1. 3. The rule, summability, the collapse. 4. Row sums, folding,
+weights: Theorem 2. 5. The second family: Theorems 3, 4 and the proposition. 6. `anc/`, the Lean section, the concordance.
+7. Proofreading by Opus (a brief as for the k = 1 paper), then `hexagon-metadata.json` and the ZIP. Mario submits.
+
+## 5. Literature: what is in hand and what is needed
+
+Read in full already (see `docs/library.md`): Zwegers (arXiv:1002.1175v1), Li–Ngo–Rhoades (arXiv:1311.3043, 1311.3044),
+Krauel–Rolen–Woodbury (arXiv:1512.04452), Hikami–Lovejoy (Torus knots and quantum modular forms), Lovejoy (Bailey pairs and
+indefinite quadratic forms I, II; Quantum q-series identities), Agarwal–Andrews–Bressoud (The Bailey lattice).
+
+Needed before the paper can cite them properly:
+
+- **[BLR] arXiv:1603.01783, the latest version, in full.** So far only parts were read (the definitions, Theorem 1.2, Theorem 2.5,
+  Proposition 2.6, Lemma 3.1). Needed in full: Section 3 (F₂, F₄, Proposition 3.2) and Section 4 (the questions). If the
+  published version (Int. Math. Res. Not.) differs in numbering, that one too.
+- **Andrews–Dyson–Hickerson**, Invent. Math. 91 (1988) 391–407, and **Cohen**, Invent. Math. 91 (1988) 409–422: the relation
+  σ(q) = −σ\*(1/q) at roots of unity is quoted from memory in the draft.
+- **Andrews–Baxter–Forrester**, J. Stat. Phys. 35 (1984) 193–266, and **Foda–Welsh**, arXiv:math/9811156: the finitized characters
+  and path generating functions that Lemmas P135, P121, P122 resemble are named from memory.
+- **Zwegers, published version** (Q. J. Math. 63 (2012) 753–770), only if its numbering differs from the preprint.
+- **A list of the papers that cite [BLR]** (and of those that cite Zwegers' paper since 2023), titles and abstracts; the search of
+  9 and 10 Dec read titles and abstracts only. From the list the closest ones are then read in full.
+- **A search for the rule itself** under other names: negative coefficients / q → 1/q / "antiquantum" / renormalisation of
+  divergent q-hypergeometric sums for Maass waveforms; and for Theorem 146 and Lemmas P135, P139, P141 to P143 (finitized
+  characters paired with theta functions; cone sums folded to a fundamental domain).
