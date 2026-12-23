@@ -71,6 +71,7 @@ public import QSeries.Modular.ValenceIndex
 public import QSeries.Modular.Index840
 public import QSeries.Modular.ThetaCount
 public import QSeries.Modular.ThetaKron
+public import QSeries.Analytic.MidpointCauchy
 
 /-!
 # QSeries

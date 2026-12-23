@@ -475,3 +475,13 @@ public import MockTheta.M4K12
 public import MockTheta.M4Formal
 public import MockTheta.M4Theorem116
 public import MockTheta.Z6P240bc
+public import MockTheta.Z8U
+public import MockTheta.Z8P300a
+public import MockTheta.Z8P300b
+public import MockTheta.Z8P300c
+public import MockTheta.Z8P300d
+public import MockTheta.Z8Amp
+public import MockTheta.Z8Sum
+public import MockTheta.Z8Lap
+public import MockTheta.Z8Est
+public import MockTheta.Z8Thm241

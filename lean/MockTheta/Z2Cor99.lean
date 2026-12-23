@@ -368,8 +368,8 @@ for `m ≡ ±2 (mod 5)`.
 
 Scope: `y` is any real `y > 0` with `y^m = 1/φ` (that is `φ^{−1/m}`); the powers in `𝔤` are
 principal powers with real exponents (`zf_g`); `1/φ = (√5 − 1)/2` and `(√5/φ)^{1/2}` is written
-`√(√5 w)`. Lemma P88 of v107 enters through Lemma P310 (`lemmaP310`). Not formalised: (e),
-which rests on the asymptotics of Theorem 241 (v231).
+`√(√5 w)`. Lemma P88 of v107 enters through Lemma P310 (`lemmaP310`). Part (e), which rests on
+Theorem 241 (v231), is `Z8.corollary99_e`, and the whole is `Z8.corollary99` (`Z8Thm241.lean`).
 
 [formalises: v234 Corollary 99 (a, b, c and d)] -/
 theorem corollary99_abcd (hodd : Odd m) (hcop : h.Coprime m)
