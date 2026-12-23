@@ -200,10 +200,10 @@ q^{−n(n+1)−κn} xⁿ (mod (q)_M)` for every `κ`, `M`; (2) `π_κ(1; q) = π
 Scope: (1) is `lemmaP340_1` (`MockTheta/S251.lean`): any commutative ring with `q·qi = 1`, the
 congruence as `∃ c, v = π + 𝒢 + (q)_M·c`; (2) is `lemmaP340_2`: any commutative ring, `π^{v154}` as
 `t2_πv` (equal to `km_π` of v154 at `q = X²`, `lemmaP340_2_km`). -/
-theorem lemmaP340.{u} :
-    (∀ (S : Type u) [CommRing S] (q qi : S), q * qi = 1 → ∀ (κ M : ℕ) (x : S), ∃ c : S,
+theorem lemmaP340 :
+    (∀ (S : Type) [CommRing S] (q qi : S), q * qi = 1 → ∀ (κ M : ℕ) (x : S), ∃ c : S,
       rk_v340 q κ M x = rk_π340 q κ x + rk_G340 q qi κ M x + (q; q)_M * c) ∧
-    ∀ (S : Type u) [CommRing S] (q : S) (κ : ℕ), rk_π340 q κ 1 = t2_πv q κ :=
+    ∀ (S : Type) [CommRing S] (q : S) (κ : ℕ), rk_π340 q κ 1 = t2_πv q κ :=
   ⟨fun _ _ _ _ hq κ M x ↦ lemmaP340_1 hq κ M x, fun _ _ q κ ↦ lemmaP340_2 q κ⟩
 
 end MockTheta.T2
