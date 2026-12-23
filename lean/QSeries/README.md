@@ -90,6 +90,12 @@ RogersRamanujan, never `MockTheta`.
 - `JacobiTheta.lean`: the bilateral theta function `j(t; q)` (`jacobiJ`) and
   `θ(x; q) = j(−x; q)` (`jacobiThetaOne`) with quasi-periodicity, and the Jacobi triple product
   for any topologically nilpotent `q ≠ 0` and `t ≠ 0` (`hasSum_jacobiJ`).
+- `QuintupleProduct.lean`: in a complete strong non-archimedean ring, `q` topologically
+  nilpotent, `z` a unit, the **quintuple product identity**
+  `Σ q^{n(3n+1)/2}(z^{3n} − z^{−3n−1}) = (q, zq, z⁻¹; q)∞(z²q, qz⁻²; q²)∞` (`hasSum_quintuple`),
+  from the Jacobi triple product and the pentagonal number theorem only: the coefficient of `z^N`
+  in the product of two theta series is evaluated by a shift (`N ≡ 0, 2 mod 3`) or cancels in
+  pairs (`N ≡ 1`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
