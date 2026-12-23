@@ -110,6 +110,8 @@ public import QSeries.AppellLerch.WeierstrassP
 public import QSeries.AppellLerch.HalfPeriod
 public import QSeries.AppellLerch.ThetaQuotient
 public import QSeries.Analytic.MordellBound
+public import QSeries.Arithmetic.Kronecker
+public import QSeries.Cyclotomic.ReduceModPrime
 
 /-!
 # QSeries

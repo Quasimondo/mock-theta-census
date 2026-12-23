@@ -135,6 +135,13 @@ RogersRamanujan, never `MockTheta`.
 - `GoldenInt.lean`: `ℤ[φ]` as `QuadraticAlgebra ℤ 1 1`: norm-Euclidean, hence a PID; `absNorm` of
   principal ideals; primes `p ≡ ±2 (mod 5)` are inert, `p ≡ ±1 (mod 5)` split (quadratic
   reciprocity), `√5` is prime; the number of ideals of norm `M` is `Σ_{d∣M} χ₅(d)` (`rI_eq_rD`).
+- `Kronecker.lean`: Kronecker substitution, for checking polynomial identities over
+  `𝔽_ℓ[x]/(g)` by a few operations on large natural numbers: the digit polynomial `up B N`;
+  an identity between numbers is an identity between digit polynomials when no coefficient
+  reaches `B` (`eq_of_eval_eq`, `coeff_mul_le`); digit bounds for all digits from one `and` with a
+  mask (`mask_spec`, `mask2_spec`); two variables packed in rows (`sig`, `sig_mul`, `asm_spec`);
+  `sig_identity`: `a₁b₁ + a₂b₂ + GQ = c + ℓW` in `ℕ` gives the identity between the values in
+  every commutative semiring.
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
@@ -165,6 +172,10 @@ RogersRamanujan, never `MockTheta`.
 - `Transfer.lean`: identities at primitive `m`-th roots of unity transfer through `Φ_m`: a
   polynomial vanishing at one complex primitive root is divisible by `Φ_m` and so vanishes at every
   root of `Φ_m` in any commutative ring (`aeval_eq_zero_of_cyclotomic`).
+- `ReduceModPrime.lean`: reduction of a primitive `rℓ^a`-th root of unity `p` modulo a chosen
+  prime above `ℓ`: for a primitive `r`-th root `x₀` in a field `k` of characteristic `ℓ` there
+  is a ring map `f` from the algebraic integers to a domain of characteristic `ℓ` such that
+  `q(f(p)) = 0` for every `q ∈ ℤ[X]` with `q(x₀) = 0` (`exists_reduction_of_primitiveRoot`).
 
 ### Analytic q-series (`QSeries/Analytic/`)
 
