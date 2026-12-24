@@ -976,6 +976,10 @@ RogersRamanujan, never `MockTheta`.
 - `EichlerCusp.lean`: the period relation `Q(x₀, u) = c(u)ρQ(−1/x₀, −1/u) + N(u)` from a real
   cusp `x₀ ≠ 0` where `h` is sector-bounded (`eichler_above_cusp`), `c(u)c(−1/u) = 1` above the
   axis (`eichlerC_mul_neg_inv_up`) and `N(u) = −c(u)ρN(−1/u)` for `ρ² = 1` (`eichlerN_above_law`).
+- `ResidueProjection.lean`: projection of a q-series onto residue classes of the exponent:
+  orthogonality of roots of unity (`sum_range_cexp_int_mul`), `projCoef M S j = (1/M)Σ_{s∈S}
+  e(−sj/M)` with `Σ_{j<M} projCoef M S j·e(nj/M) = [n mod M ∈ S]` (`sum_projCoef_mul_cexp`), and
+  `Σ_{j<M} projCoef M S j·qser a (τ + j/M) = qser (residueProj M S a) τ` (`qser_residueProj`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

@@ -21372,6 +21372,7 @@
    "label": "P330",
    "status": "partial",
    "parts": {
+    "given the odd Kronecker–Hurwitz relation": "proved",
     "proof Step 3": "proved",
     "the finite check for D < 600": "proved"
    },
@@ -21383,6 +21384,14 @@
      "file": "lean/MockTheta/N72Check330.lean",
      "line": 353,
      "scope": "**v244 Lemma P330 for `D < 600`**: for `D ≡ 3 (mod 4)` with `D ≡ ±1 (mod 5)` and `D < 600`, `Σ_y (−1)^y H(D − 15y²) = Σ_{𝓕(D)} (−1)^{y−1}(3y − x)` (kernel evaluation). [formalises: v244 Lemma P330 (the finite check for D < 600)]"
+    },
+    {
+     "name": "MockTheta.N72.n72_P330_of_KHOdd",
+     "part": "given the odd Kronecker–Hurwitz relation",
+     "status": "proved",
+     "file": "lean/MockTheta/N72P330.lean",
+     "line": 406,
+     "scope": "**v244 Lemma P330, given the odd Kronecker–Hurwitz relation**: for `D ≡ 3 (mod 4)` and `D ≡ ±1 (mod 5)`, `Σ_y (−1)^y H(D − 15y²) = Σ_{𝓕(D)} (−1)^{y−1}(3y − x)` (`n25_HypP330`)."
     },
     {
      "name": "MockTheta.N72.n72_step3_P330",

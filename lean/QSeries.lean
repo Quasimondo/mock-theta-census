@@ -341,6 +341,7 @@ public import QSeries.IndefTwo.MoebiusGauss
 public import QSeries.Analytic.PeriodRationalLimits
 public import QSeries.Analytic.DiscTaylorBound
 public import QSeries.Analytic.PeriodRationalExpansions
+public import QSeries.Modular.ResidueProjection
 
 /-!
 # QSeries
