@@ -968,7 +968,8 @@
    "label": "21",
    "status": "partial",
    "parts": {
-    "T, γ and continuation": "proved"
+    "T, γ and continuation": "proved",
+    "group": "proved"
    },
    "decls": [
     {
@@ -978,6 +979,14 @@
      "file": "lean/MockTheta/N54FThm21.lean",
      "line": 246,
      "scope": "**Theorem 21** of v30. Let `Im x > 0`, `a ∈ ℂ`. (T) `𝐉(a; x + 1) = C_T·𝐉(a; x)`, `C_T = [1, 0, 0; 0, (1+i)/2, (1−i)/2; 0, (1−i)/2, (1+i)/2]`. (γ) With `x′ = x/(1 + 2x)`, `a′ = a/(1 + 2x)`: `𝐉(a′; x′) = Λ(a, x)·𝐉(a; x)·Ω_γ(a, x)`, `Ω_γ = 𝐒(a, x)⁻¹·𝐒(a′, x′)`, `Λ = diag(1, λ, −λ)`, `λ = δ(a, x)/δ(a′, x′) = (1 + 2x)^{−1/2}·e^{πi/12}·e^{−5πixx′/6}·e^{−πi(a − a′)}·e^{−πiaa′}`. (continuation) `Ω_γ(a, x)` is holomorphic in `(a, x)` for `x ∈ ℂ \\ (−∞, 0]`."
+    },
+    {
+     "name": "MockTheta.N61.n61_thm21_group",
+     "part": "group",
+     "status": "proved",
+     "file": "lean/MockTheta/N61G.lean",
+     "line": 367,
+     "scope": "**Theorem 21 (group)** of v30, for words. (a) Every `g ∈ Γ₀(2)` is the matrix of a word in `T^{±1}`, `γ^{±1}`; `−1` is one, `(γT⁻¹)²`, and acts by `(x, a) ↦ (x, −a)`. (b) Along every word `w`, for `Im x > 0`: `𝐉(w·P) = Λ_w(P)·𝐉(P)·Ω_w(P)` with `Λ_w` of block form `diag(1, 2 × 2)`; `Ω_w` is holomorphic on `Im x > 0`; `Ω_T = 1`, `Ω_γ(P) = 𝐒(P)⁻¹·𝐒(γ·P)`; and `Ω_{w₁w₂}(P) = Ω_{w₂}(P)·Ω_{w₁}(w₂·P)`."
     }
    ]
   },
@@ -1743,6 +1752,24 @@
      "file": "lean/MockTheta/Law.lean",
      "line": 151,
      "scope": "**Proposition H** (v39), (i)–(iv) together, for a law `G = N + M·G′` under an involution."
+    }
+   ]
+  },
+  {
+   "id": "Proposition S (v39)",
+   "v": 39,
+   "kind": "Proposition",
+   "label": "S",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N61.n61_s_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N61S.lean",
+     "line": 251,
+     "scope": "**Proposition S** of v39. For `Im τ > 0`, with `M` the matrix of v39 §1 (`n54_d_M`), `E = M·M′`, `w = (u, v)`, `N` and the law `w = N + M·w′`: (i) `E` has trace `0`, determinant `−1`, `E² = 1`, eigenvectors `D̂₊` (`+1`) and `D̂₋` (`−1`); (ii) `D₊ = M·D₊′` spans the `(+1)`-eigenspace; (iii) `(1 − E)·w = N + M·N′`, the `(−1)`-component; (iv) `w = w_c + f·D₊`, `f(−1/τ) = f(τ)`."
     }
    ]
   },

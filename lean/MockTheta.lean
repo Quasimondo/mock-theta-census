@@ -1058,3 +1058,5 @@ public import MockTheta.N58CUnique
 public import MockTheta.N58CThm30
 public import MockTheta.N58YW
 public import MockTheta.N58YT29
+public import MockTheta.N61S
+public import MockTheta.N61G

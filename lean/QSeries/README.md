@@ -707,6 +707,8 @@ RogersRamanujan, never `MockTheta`.
 - `GramCert.lean`: certificates for lower bounds of singular values of complex matrices: rows
   `z_κ·B_κ` with `|z_κ| ≥ 1`, a real approximation `B₀` of `B` with entrywise errors, test
   vectors `V` and the strict diagonal dominance of `VᵀB₀ᵀB₀V − c²VᵀV`.
+- `Fin2Reflection.lean`: a `2 × 2` matrix with linearly independent eigenvectors for `+1` and
+  `−1` has trace `0`, determinant `−1`, square `1`, and these eigenspaces are the two lines.
 
 ### Appell–Lerch (`QSeries/AppellLerch/`)
 
