@@ -53,7 +53,7 @@ lo = abs(2*math.sin(0.0754))*math.exp(-0.5); hi = 2*math.sqrt(math.sin(1.0604)**
 bnd = math.hypot(1.42, 1.1) + 0.5*math.hypot(max(abs(math.log(lo)), abs(math.log(hi))), math.pi)
 smp = max(abs(mp.mpc(x, yv) + 0.5j*mp.log(1 - 1j*mp.expj(mp.mpc(x, yv)))) for x in np.linspace(-1.42, 0.55, 60) for yv in np.linspace(-1.1, 1.0, 60))
 report(f'P248 (a): 0.091 <= |1 - e^(i u-hat)| <= 3.7 ({lo:.3f}, {hi:.3f}); |f_i\'| <= {bnd:.3f} < 6 (sampled max {mp.nstr(smp, 4)})', lo >= 0.091 and hi <= 3.7 and bnd < 6 and smp < bnd)
-report('P248 (c): pi/2 - 1.42 = %.4f >= 0.1508, pi*0.1508 = %.4f > 0.4' % (math.pi/2 - 1.42, math.pi*0.1508), math.pi/2 - 1.42 > 0.1507 and math.pi*0.1508 > 0.4)
+report('P248 (c): pi/2 - 1.42 = %.6f >= 0.1507, pi*0.1507 = %.4f > 0.4' % (math.pi/2 - 1.42, math.pi*0.1507), math.pi/2 - 1.42 > 0.1507 and math.pi*0.1507 > 0.4)
 ok = abs(f_i(x0)) < 1e-25 and abs(mp.diff(f_i, x0)) < 1e-20 and abs(mp.diff(f_i, x0, 2) - mp.sqrt(3)/2*mp.expj(mp.pi/6)) < 1e-18
 report('P248 (a): x0 a double zero, f_i\'\'(x0) = (sqrt3/2) e^{i pi/6}', ok)
 

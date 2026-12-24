@@ -2,7 +2,7 @@ Part 1. Lemma P248
 OK   P248: arb and mpmath agree on f_i (principal Li2) at four points of G_i, two with |z| > 1
 OK   P248 (a): min |f_i| on the boundary of G_i at 40700 points = 0.3866; minus 6d/2 > 0.30; winding number [2.0000000 +/- 3e-12] (rad 3e-19)
 OK   P248 (a): 0.091 <= |1 - e^(i u-hat)| <= 3.7 (0.091, 3.628); |f_i'| <= 3.771 < 6 (sampled max 1.58)
-OK   P248 (c): pi/2 - 1.42 = 0.1508 >= 0.1508, pi*0.1508 = 0.4738 > 0.4
+OK   P248 (c): pi/2 - 1.42 = 0.150796 >= 0.1507, pi*0.1507 = 0.4734 > 0.4
 OK   P248 (a): x0 a double zero, f_i''(x0) = (sqrt3/2) e^{i pi/6}
 Part 2. Lemma P249
     x- = -1.170830807, x+ = 0.172992335 (brackets 3e-14); 2alpha- = 0.667365, 2alpha+ = 0.427938; delta = 0.647232; kappa0 = 0.157091
