@@ -29,16 +29,15 @@ lemma n50_P358_T {x : ℂ} (a : ℝ) (hx0 : x ≠ 0) :
     n21_p x * cexp (2 * π * I * a / x) = cexp (π * I * (2 * a - 1) / x) := by
   rw [n21_p_eq, ← Complex.exp_add]; congr 1; field_simp; ring
 
-/-- [formalises: v264 Lemma P358]
-
-`|p| = e^{−π sin ε/|x|} ≤ e^{−π}`, `|T||p|² = e^{−π(3−2a) sin ε/|x|}`,
+/-- `|p| = e^{−π sin ε/|x|} ≤ e^{−π}`, `|T||p|² = e^{−π(3−2a) sin ε/|x|}`,
 `|𝒲(T; p) − 1| ≤ 2|T||p|² ≤ 2e^{−π sin ε/|x|}`, `|𝒲(p²T; p) − 1| ≤ 2|T||p|⁴`, and hence
 `F(z; q) = iPe^{−πia}[J(a/b) − I((a−1)/b)(1 + δ₁) + pT·I(a/b)(1 + δ₂)]` with
 `|δ_j| ≤ 2e^{−π sin ε/|x|}` and `|pT| = e^{−2π(1−a) sin ε/|x|}`.
 
 Scope: `F = n21_F (qOf x)`, `z = e^{2πia}`, `P = n21_P x`, `I = n21_I x δ`, `J = n21_J x δ` for any
 `0 < δ < π/2 − arg b` (as in `N21.n21_thmZ`), `p = n21_p x`, `𝒲 = n21_W`; `δ₁ = 𝒲(T; p) − 1`,
-`δ₂ = 𝒲(p²T; p) − 1`. The first five clauses are `N45.n45_lemmaP358`. -/
+`δ₂ = 𝒲(p²T; p) − 1`. The first five clauses are `N45.n45_lemmaP358`.
+[formalises: v264 Lemma P358] -/
 theorem n50_lemmaP358 {x : ℂ} {a δ : ℝ} (hx : 0 < x.im) (ha0 : 0 < a) (ha1 : a < 1)
     (hsmall : ‖x‖ ≤ Real.sin (arg x)) (hδ : 0 < δ) (hδ' : δ < π / 2 - arg (z9_b x)) :
     (‖n21_p x‖ = Real.exp (-(π * Real.sin (arg x) / ‖x‖)) ∧

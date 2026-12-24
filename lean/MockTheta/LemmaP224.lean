@@ -352,15 +352,15 @@ lemma Tb_Zy (q : F) (hq : q ≠ 0) (h : ∀ n : ℕ, 1 + q ^ (n + 1) ≠ 0) (p :
   simp only [LinearMap.comp_assoc, Ωc_Φc, LinearMap.comp_id] at this
   exact LinearMap.congr_fun this p
 
-/-- [formalises: v203 Lemma P224]
-(i) `𝒯W_{j,j′} = I_{j,j′}` for all `j, j′`, and `𝒯` is the only linear map with `𝒯W_{J,0} =
+/-- (i) `𝒯W_{j,j′} = I_{j,j′}` for all `j, j′`, and `𝒯` is the only linear map with `𝒯W_{J,0} =
 I_{J,0}`; (ii) `𝒯(𝒵_qψ) = (1/x + qx)·𝒯ψ`.
 
 Scope: over a field `F` with `q ≠ 0` and `1 + q^{n+1} ≠ 0` for all `n` (so that `c_J` is
 defined); the Laurent polynomials in `1/x` are written as polynomials in `y = 1/x`, so `𝒯` is a
 linear map `F[y] → F[x, 1/x]`. Uniqueness is stated for maps fixed on the basis `W_{J,0}`, which
 (i) shows is the same as being fixed on all `W_{j,j′}`. (ii) is proved on the basis `W_{J,0}`
-with `Zy_Wy` instead of the two-sided form with `u + v` of v203. -/
+with `Zy_Wy` instead of the two-sided form with `u + v` of v203.
+[formalises: v203 Lemma P224] -/
 theorem lemmaP224 (q : F) (hq : q ≠ 0) (h : ∀ n : ℕ, 1 + q ^ (n + 1) ≠ 0) :
     ((∀ j j', Tb q (Wy q j j') = Ix q j j') ∧
       ∀ L : Polynomial F →ₗ[F] F[T;T⁻¹], (∀ j j', L (Wy q j j') = Ix q j j') → L = Tb q) ∧
@@ -374,11 +374,11 @@ noncomputable def psiY (q : F) : ℕ → Polynomial F
   | 1 => 1
   | r + 2 => Zy q (psiY q (r + 1)) - Polynomial.C q * psiY q r
 
-/-- [formalises: v203 Corollary 65]
-`𝒯ψ_r = D_r = x^{1−r}(1 − q^r x^{2r})/(1 − qx²)` for every `r` (Observation M80 of v202).
+/-- `𝒯ψ_r = D_r = x^{1−r}(1 − q^r x^{2r})/(1 − qx²)` for every `r` (Observation M80 of v202).
 
 Scope: as Lemma P224; `ψ_r` is defined by the recurrence of v203 (in `q`, in the variable
-`y = 1/x`), and `D_r` by its sum `x^{1−r}·Σ_{t<r}(qx²)ᵗ`. -/
+`y = 1/x`), and `D_r` by its sum `x^{1−r}·Σ_{t<r}(qx²)ᵗ`.
+[formalises: v203 Corollary 65] -/
 theorem corollary65 (q : F) (hq : q ≠ 0) (h : ∀ n : ℕ, 1 + q ^ (n + 1) ≠ 0) (r : ℕ) :
     Tb q (psiY q r) = Dx q r := by
   have key : ∀ r, Tb q (psiY q r) = Dx q r ∧ Tb q (psiY q (r + 1)) = Dx q (r + 1) := by

@@ -190,8 +190,7 @@ lemma n55c_H_le {a b U V : ℝ} (ha : 1 ≤ a) (hb : -1 ≤ b) (hU : 0 ≤ U) (h
   simp only [n55c_H, n55c_D]
   nlinarith
 
-/-- [formalises: v174 Lemma P168]
-
+/--
 For `a ≥ 1`, `b ≥ −1`: there is a function `D`, strictly increasing on `[0, ∞)`, with `D(0) = 0`,
 `D(U) > 0` and `D(U) ≥ U·log(1/U)` for `U > 0`, such that `H_even(U, V) ≤ π²/15 − D(U)` for all
 `U, V ≥ 0`; `H_even(log φ) = π²/15` at `(0, log φ)`; and `H_even(U, V) < π²/15` for every other
@@ -200,7 +199,8 @@ For `a ≥ 1`, `b ≥ −1`: there is a function `D`, strictly increasing on `[0
 Scope: `a`, `b` real (the text: integers); `A(V)` is `π²/6 − Li₂(e^{−V})` (`V189.Li2R`), which is
 `∫₀^V −log(1 − e^{−s}) ds` (only its derivative `−log(1 − e^{−V})` and `A(0) = 0` are used); the
 `D` given is `A(U) + U²/4 − U·log φ` (not the text's `∫₀^U (w − v)`), independent of `a`, `b`.
-The consequence `κ_term = 1/60` is not formalised. -/
+The consequence `κ_term = 1/60` is not formalised.
+[formalises: v174 Lemma P168] -/
 theorem n55c_lemmaP168 :
     StrictMonoOn n55c_D (Ici 0) ∧ n55c_D 0 = 0 ∧
     (∀ U, 0 < U → 0 < n55c_D U ∧ U * log (1 / U) ≤ n55c_D U) ∧

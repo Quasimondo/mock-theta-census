@@ -32,16 +32,15 @@ namespace MockTheta.N53
 
 open MockTheta.V189 MockTheta.N29 MockTheta.N46 MockTheta.N51 MockTheta.Z9
 
-/-- [formalises: v258 Lemma P351 (1)]
-
-Scope: the compact set `K` is a closed interval `[a₁, a₂]` with `0 < a₁`, `a₂ < 1` (every
+/-- Scope: the compact set `K` is a closed interval `[a₁, a₂]` with `0 < a₁`, `a₂ < 1` (every
 compact `K ⊂ (0, 1)` lies in one, so this is equivalent); real `x` only, as in the text.
 `I(u) = n29_FI δ x u` along `e^{−iδ}ℝ`; the constants `x_K`, `C_K` do not depend on `δ` either.
 `b = z9_b x = √x`, `t = −2πix`, `V = n53_Va a` (so `α = a`), `W₁ = n46_W1 a`, `w₁ = n53_w1 a`,
 principal square root, `Li₂ = V189.Li2c`. Proof as in v258 (reading v19 §4 for uniformity): the
 fixed-`a` proof of v19 Theorem 7 (`N51.n51_dec_gen`) redone with constants given by hypotheses
 (`n53_l_core`), and those constants bounded on `[a₁, a₂]` (`n53_l_unif`, `n53_l_eta_le`,
-`n53_l_L1`, `n53_l_taylor`, `n53_l_Bunif`). -/
+`n53_l_L1`, `n53_l_taylor`, `n53_l_Bunif`).
+[formalises: v258 Lemma P351 (1)] -/
 theorem n53_lemmaP351_one {a₁ a₂ : ℝ} (h0 : 0 < a₁) (h1 : a₂ < 1) :
     ∃ xK : ℝ, 0 < xK ∧ ∃ CK : ℝ, ∀ a ∈ Icc a₁ a₂, ∀ x : ℝ, 0 < x → x ≤ xK →
       ∀ δ : ℝ, 0 < δ → δ < π / 2 → ∃ r₁ : ℂ, ‖r₁‖ ≤ CK * ‖(-2 * π * I * x : ℂ)‖ ∧

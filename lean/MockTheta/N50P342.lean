@@ -29,13 +29,12 @@ lemma n50_exp_even {X : ℕ} (hX : Even X) : cexp (π * I * X) = 1 := by
   rw [show (π : ℂ) * I * ((k + k : ℕ) : ℂ) = (k : ℂ) * (2 * π * I) by push_cast; ring,
     Complex.exp_nat_mul_two_pi_mul_I]
 
-/-- [formalises: v252 Lemma P342 (2, the shift identity)]
-
-Scope: the integrals are `n29_FI δ x`, `x = 1/X = n46_xX X`, along `e^{−iδ}ℝ` with any
+/-- Scope: the integrals are `n29_FI δ x`, `x = 1/X = n46_xX X`, along `e^{−iδ}ℝ` with any
 `0 < δ < π/2` (the text: `δ = 10°`), `b = √x = z9_b x`, `z^X = e^{2πiaX}`, and `a` is any real
 number (the text: `0 < a < 1`); `X ≥ 2` even (`X = 0` is excluded by `0 < X`). Not formalised:
 the consequence `F(z; e^{2πi/X}) = iPe^{−πia}[J(a/b) − z^X·I((a + 1)/b)]`, which combines the
-identity with v22 Theorem 14 (not in Lean). -/
+identity with v22 Theorem 14 (not in Lean).
+[formalises: v252 Lemma P342 (2, the shift identity)] -/
 theorem n50_lemmaP342_two {X : ℕ} (hX : Even X) (hX0 : 0 < X) {δ : ℝ} (hδ0 : 0 < δ)
     (hδ : δ < π / 2) (a : ℝ) :
     n29_FI δ (n46_xX X) ((a - 1) / z9_b (n46_xX X)) -

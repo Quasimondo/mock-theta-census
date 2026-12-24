@@ -54,13 +54,12 @@ lemma n56_norm_W_le_gold (a : ℝ) : ‖n46_W a‖ ≤ φ := by
   have hg1 := Real.one_lt_goldenRatio
   nlinarith [norm_nonneg (n46_W a)]
 
-/-- [formalises: v258 Theorem 288]
-
-Scope: `K` is a closed interval `[a₁, a₂]` with `0 < a₁ ≤ a₂ < 1` (every compact `K ⊂ (0, 1)`
+/-- Scope: `K` is a closed interval `[a₁, a₂]` with `0 < a₁ ≤ a₂ < 1` (every compact `K ⊂ (0, 1)`
 lies in one; `m_K` is the minimum of `Vol = n53_Vol` on it, attained at some `a₀`); the state
 integrals are `n29_FI δ x` at `x = 1/X`, any `0 < δ < π/2` (one `X₀` for all `δ`), `b = z9_b x`,
 `z^X = e^{2πiaX}`, `θ = arg z^X`, `Y₊ = n45_Yp θ`, `c_X = n56_cX δ X a`, `φ` the golden ratio.
-`X₀` is not explicit, as in the text. Oddness of `X` is not used in the proof. -/
+`X₀` is not explicit, as in the text. Oddness of `X` is not used in the proof.
+[formalises: v258 Theorem 288] -/
 theorem n56_thm288 {a₁ a₂ : ℝ} (h0 : 0 < a₁) (h1 : a₂ < 1) (h12 : a₁ ≤ a₂) :
     ∃ mK : ℝ, 0 < mK ∧ (∃ a₀ ∈ Icc a₁ a₂, n53_Vol a₀ = mK) ∧
       (∀ a ∈ Icc a₁ a₂, mK ≤ n53_Vol a) ∧

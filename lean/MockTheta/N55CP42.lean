@@ -168,14 +168,13 @@ lemma n55c_log_qPoch {w ε : ℝ} (hw : 0 ≤ w) (hε : 0 < ε) :
   have hP2 := hasProd_of_hasSum_log (fun k ↦ n55c_one_add_pos hw _) hsum.hasSum
   rw [hP.unique hP2, Real.log_exp]
 
-/-- [formalises: v74 Lemma P42]
-
-`Li₂(−w)/(2ε) ≤ −log(−Pw; P²)_∞ ≤ Li₂(−w)/(2ε) + (ε/2)·w/(1 + w)` for `w > 0`, `ε > 0`,
+/-- `Li₂(−w)/(2ε) ≤ −log(−Pw; P²)_∞ ≤ Li₂(−w)/(2ε) + (ε/2)·w/(1 + w)` for `w > 0`, `ε > 0`,
 `P = e^{−ε}`.
 
 Scope: `Li₂(−w)` is `Re Li2c(−w)`, the real part of the principal dilogarithm `V189.Li2c` on
 `ℂ ∖ [1, ∞)` (`Li₂(−w)` is real for `w > 0`; only the real part is used); `(−Pw; P²)_∞` is
-RogersRamanujan's `qPochhammerInf (−Pw) (P²)` over `ℝ`. Also holds for `w = 0`. -/
+RogersRamanujan's `qPochhammerInf (−Pw) (P²)` over `ℝ`. Also holds for `w = 0`.
+[formalises: v74 Lemma P42] -/
 theorem n55c_lemmaP42 {w ε : ℝ} (hw : 0 ≤ w) (hε : 0 < ε) :
     (Li2c (-(w : ℂ))).re / (2 * ε) ≤
         -Real.log (qPochhammerInf (-(rexp (-ε) * w)) (rexp (-ε) ^ 2)) ∧

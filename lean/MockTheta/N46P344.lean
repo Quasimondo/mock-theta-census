@@ -548,12 +548,11 @@ lemma n46_exp_odd {X : ℕ} (hX : Odd X) : cexp (π * I * X) = -1 := by
 /-- `x = 1/X`. -/
 abbrev n46_xX (X : ℕ) : ℝ := (X : ℝ)⁻¹
 
-/-- [formalises: v254 Lemma P344]
-
-Scope: the integrals are `n29_FI δ x`, `x = 1/X`, along `e^{−iδ}ℝ` with any `0 < δ < π/2`
+/-- Scope: the integrals are `n29_FI δ x`, `x = 1/X`, along `e^{−iδ}ℝ` with any `0 < δ < π/2`
 (the text's contour `L`), `b = √x = z9_b x`, `z^X = e^{2πiaX}`, and `a` is real (the text:
 every `a` with no zero of `Φ_b` between the contours). The general form at real `x` and real
-`u` is `n46_I_shift`. -/
+`u` is `n46_I_shift`.
+[formalises: v254 Lemma P344] -/
 theorem n46_lemmaP344 {X : ℕ} (hX : Odd X) {δ : ℝ} (hδ0 : 0 < δ) (hδ : δ < π / 2) (a : ℝ) :
     n29_FI δ (n46_xX X) ((a - 1) / z9_b (n46_xX X)) +
         cexp (2 * π * a * X * I) * n29_FI δ (n46_xX X) (a / z9_b (n46_xX X)) =
@@ -585,11 +584,10 @@ theorem n46_lemmaP344 {X : ℕ} (hX : Odd X) {δ : ℝ} (hδ0 : 0 < δ) (hδ : �
   rw [e1, e2, hK, e3, hP] at h
   rw [h]; ring
 
-/-- [formalises: v258 Lemma P350]
-
-Scope: `I_n = n29_FI δ x ((a + n)/b)`, `x = 1/X`, `X` odd, `a` real, `0 < δ < π/2`; `θ` is any
+/-- Scope: `I_n = n29_FI δ x ((a + n)/b)`, `x = 1/X`, `X` odd, `a` real, `0 < δ < π/2`; `θ` is any
 real number with `|θ| ≤ π` and `e^{iθ} = z^X = e^{2πiaX}`; `Y₊ = N45.n45_Yp θ` (v257 Lemma P347
-(c)). The statement is that of `N45.n45_lemmaP350`, whose hypothesis is `n46_lemmaP344`. -/
+(c)). The statement is that of `N45.n45_lemmaP350`, whose hypothesis is `n46_lemmaP344`.
+[formalises: v258 Lemma P350] -/
 theorem n46_lemmaP350 {X : ℕ} (hX : Odd X) {δ : ℝ} (hδ0 : 0 < δ) (hδ : δ < π / 2) (a θ : ℝ)
     (hθ : |θ| ≤ π) (hθa : cexp (θ * I) = cexp (2 * π * a * X * I)) (Is : ℤ → ℂ)
     (hIs : ∀ n : ℤ, Is n = n29_FI δ (n46_xX X) ((a + n) / z9_b (n46_xX X))) :

@@ -95,11 +95,10 @@ lemma n56_Pi_ge_one {h : ℕ} (hh : 0 < h) {a : ℝ} (h0 : 0 < a) (h1 : a < 1) :
     positivity
   nlinarith
 
-/-- [formalises: v260 Corollary 124 (1)]
-
-Scope: `limsup_{k→∞} (1/k)·log|F_k(z)| ≤ Vol(z)/(2πh)` is written as: for every `ε > 0`,
+/-- Scope: `limsup_{k→∞} (1/k)·log|F_k(z)| ≤ Vol(z)/(2πh)` is written as: for every `ε > 0`,
 `(1/k)·log|F_k(z)| ≤ Vol/(2πh) + ε` for all even `k ≥ k₁` prime to `h` (with `log 0 = 0`).
-`F_k = n50_t291_Fk h k`, `Vol = n53_Vol a`. -/
+`F_k = n50_t291_Fk h k`, `Vol = n53_Vol a`.
+[formalises: v260 Corollary 124 (1)] -/
 theorem n56_cor124_one {h : ℕ} (hodd : Odd h) {a : ℝ} (h0 : 0 < a) (h1 : a < 1) {ε : ℝ}
     (hε : 0 < ε) : ∃ k₁ : ℕ, ∀ k : ℕ, Even k → h.Coprime k → k₁ ≤ k →
       Real.log ‖n50_t291_Fk h k (cexp (2 * π * I * a))‖ / k ≤ n53_Vol a / (2 * π * h) + ε := by
@@ -162,15 +161,14 @@ theorem n56_cor124_one {h : ℕ} (hodd : Odd h) {a : ℝ} (h0 : 0 < a) (h1 : a <
   rw [← add_div, div_lt_iff₀ hkr] at this
   linarith
 
-/-- [formalises: v260 Corollary 124 (2)]
-
-Scope: "along any sequence of even `k` prime to `h` with `|𝒲_{[h]}(T₀; p₀)| ≥ e^{−o(k)}`" is a
+/-- Scope: "along any sequence of even `k` prime to `h` with `|𝒲_{[h]}(T₀; p₀)| ≥ e^{−o(k)}`" is a
 sequence `kₙ → ∞` of such `k` with `|𝒲_{kₙ}| ≥ e^{−ε·kₙ}` eventually, for every `ε > 0`; the
 second statement: for every `d > 0` there are `k₀`, `C` with
 `|F_k − 𝒲_kΠ_k| ≤ C·h/(dk)·|𝒲_kΠ_k|` for all even `k ≥ k₀` prime to `h` with `|𝒲_k| ≥ d`.
 `F_k = n50_t291_Fk h k`, `𝒲_k = zf_W h (n50_t291_p0 h k) (n50_t291_T0 h k a)`,
 `Π_k = n53_Pi a (k/h)`, `Vol = n53_Vol a`. The first statement uses the finer error of the proof
-of Theorem 292 (`n56_thm292_both`), see the module note. -/
+of Theorem 292 (`n56_thm292_both`), see the module note.
+[formalises: v260 Corollary 124 (2)] -/
 theorem n56_cor124_two {h : ℕ} (hodd : Odd h) {a : ℝ} (h0 : 0 < a) (h1 : a < 1) :
     (∀ ks : ℕ → ℕ, (∀ n, Even (ks n) ∧ h.Coprime (ks n)) → Tendsto ks atTop atTop →
       (∀ ε > 0, ∀ᶠ n in atTop, Real.exp (-(ε * ks n)) ≤
@@ -317,12 +315,12 @@ theorem n56_cor124_two {h : ℕ} (hodd : Odd h) {a : ℝ} (h0 : 0 < a) (h1 : a <
       _ ≤ |C| * (h / (d * k)) * (Wn * P) :=
           mul_le_mul_of_nonneg_left (mul_le_mul_of_nonneg_right hdW hP) hq
 
-/-- [formalises: v260 Corollary 124 (3)]
-
+/--
 Scope: `h = 3`, `0 < a < 1` (`z ≠ 1` on the circle), `k` even prime to 3. "`F_k = 𝒲Π(1 + O(1/k))`"
 is `|F_k − 𝒲_kΠ_k| ≤ (C/k)|𝒲_kΠ_k|` for `k ≥ k₀`; the limit is along every sequence of even
 `k → ∞` prime to 3. The amplitude bounds `√3 − 1 ≤ |𝒲_{[3]}| ≤ √3 + 1` are
-`N45.n45_corollary124_three`. -/
+`N45.n45_corollary124_three`.
+[formalises: v260 Corollary 124 (3)] -/
 theorem n56_cor124_three {a : ℝ} (h0 : 0 < a) (h1 : a < 1) :
     (∃ k₀ : ℕ, ∃ C : ℝ, ∀ k : ℕ, Even k → (3 : ℕ).Coprime k → k₀ ≤ k →
       ‖n50_t291_Fk 3 k (cexp (2 * π * I * a)) -
@@ -363,11 +361,10 @@ theorem n56_cor124_three {a : ℝ} (h0 : 0 < a) (h1 : a < 1) :
     rw [← Real.exp_log hs3]
     exact Real.exp_le_exp.2 (by linarith)
 
-/-- [formalises: v260 Corollary 124]
-
-Scope: as in `n56_cor124_one`, `n56_cor124_two`, `n56_cor124_three` (the amplitude bounds of (3)
+/-- Scope: as in `n56_cor124_one`, `n56_cor124_two`, `n56_cor124_three` (the amplitude bounds of (3)
 are `N45.n45_corollary124_three`, the case `h = 3` of `|𝒲_{[3]}|` for both primitive cube roots
-and `|T| = 1`); `0 < a < 1`, `h` odd, `k` even prime to `h`. -/
+and `|T| = 1`); `0 < a < 1`, `h` odd, `k` even prime to `h`.
+[formalises: v260 Corollary 124] -/
 theorem n56_cor124 {h : ℕ} (hodd : Odd h) {a : ℝ} (h0 : 0 < a) (h1 : a < 1) :
     (∀ ε > 0, ∃ k₁ : ℕ, ∀ k : ℕ, Even k → h.Coprime k → k₁ ≤ k →
       Real.log ‖n50_t291_Fk h k (cexp (2 * π * I * a))‖ / k ≤ n53_Vol a / (2 * π * h) + ε) ∧

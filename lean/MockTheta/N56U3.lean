@@ -71,16 +71,15 @@ lemma n56_re_Q_pos {a : ℝ} {W : ℂ} (hW : W ^ 2 + W = cexp (-(2 * π * a * I)
   rw [e1, e2]
   linarith
 
-/-- [formalises: v258 Lemma P351 (2)]
-
-Scope: the compact set `K` is a closed interval `[a₁, a₂]` with `0 < a₁`, `a₂ < 1` (every
+/-- Scope: the compact set `K` is a closed interval `[a₁, a₂]` with `0 < a₁`, `a₂ < 1` (every
 compact `K ⊂ (0, 1)` lies in one, so this is equivalent); real `x` only, as in the text.
 `I(u) = n29_FI δ x u` along `e^{−iδ}ℝ`; `x_K`, `C_K` do not depend on `δ ∈ (0, π/2)` either.
 `b = z9_b x = √x`, `t = −2πix`, `V = n53_V a` (`α = a − 1`), `W₀ = n46_W a`, `w₀ = n53_w0 a`,
 principal square root (`Re((1 + W₀)/(1 + 2W₀)) > 0`, `n56_re_Q_pos`, so it is the root of v22
 Theorem 13 (a)), `Li₂ = V189.Li2c`. Proof as in v258 (reading v22 §2 for uniformity): the
 fixed-`a` proof (`N51.n51_grow_thm13`) redone with constants given by hypotheses (`n56_core`),
-those constants bounded on `[a₁, a₂]` (`n56_thm13_unif`). -/
+those constants bounded on `[a₁, a₂]` (`n56_thm13_unif`).
+[formalises: v258 Lemma P351 (2)] -/
 theorem n56_lemmaP351_two {a₁ a₂ : ℝ} (h0 : 0 < a₁) (h1 : a₂ < 1) :
     ∃ xK : ℝ, 0 < xK ∧ ∃ CK : ℝ, ∀ a ∈ Icc a₁ a₂, ∀ x : ℝ, 0 < x → x ≤ xK →
       ∀ δ : ℝ, 0 < δ → δ < π / 2 → ∃ r₀ : ℂ, ‖r₀‖ ≤ CK * ‖(-2 * π * I * x : ℂ)‖ ∧
@@ -141,14 +140,13 @@ theorem n56_lemmaP351_two {a₁ a₂ : ℝ} (h0 : 0 < a₁) (h1 : a₂ < 1) :
     field_simp
     ring
 
-/-- [formalises: v258 Lemma P351]
-
-Scope: as in `n56_lemmaP351_two` and `N53.n53_lemmaP351_one`: `K = [a₁, a₂]` with `0 < a₁`,
+/-- Scope: as in `n56_lemmaP351_two` and `N53.n53_lemmaP351_one`: `K = [a₁, a₂]` with `0 < a₁`,
 `a₂ < 1`, real `x`, `I = n29_FI δ x` (any `0 < δ < π/2`), `b = z9_b x`, `t = −2πix`,
 `W₀ = n46_W a`, `W₁ = n46_W1 a`, `w₀ = n53_w0 a`, `w₁ = n53_w1 a`, `V(w₁)` with `α = a`
 (`n53_Va a`), `V(w₀)` with `α = a − 1` (`n53_V a`), `Vol = n53_Vol a`, principal roots. One
 `C_K` serves for (1), (2) and (3), with `|r| ≤ 3C_K|t|` in (3); `r` is real (a quotient of
-moduli). Proof: (2) is `n56_lemmaP351_two`, inserted into `N53.n53_lemmaP351_three`. -/
+moduli). Proof: (2) is `n56_lemmaP351_two`, inserted into `N53.n53_lemmaP351_three`.
+[formalises: v258 Lemma P351] -/
 theorem n56_lemmaP351 {a₁ a₂ : ℝ} (h0 : 0 < a₁) (h1 : a₂ < 1) :
     ∃ xK : ℝ, 0 < xK ∧ ∃ CK : ℝ, ∀ a ∈ Icc a₁ a₂, ∀ x : ℝ, 0 < x → x ≤ xK →
       ∀ δ : ℝ, 0 < δ → δ < π / 2 → ∃ (r₁ r₀ : ℂ) (r : ℝ),

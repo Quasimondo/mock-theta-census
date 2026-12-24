@@ -354,14 +354,13 @@ theorem n56_thm292_both {h : ℕ} (hodd : Odd h) {a₁ a₂ : ℝ} (h0 : 0 < a�
         add_le_add (add_le_add n1 n2) n3
     _ = C * x * ‖Pm‖ := by rw [hC]; ring
 
-/-- [formalises: v260 Theorem 292]
-
-Scope: `K` is a closed interval `[a₁, a₂]` with `0 < a₁`, `a₂ < 1` (every compact `K ⊂ (0, 1)`
+/-- Scope: `K` is a closed interval `[a₁, a₂]` with `0 < a₁`, `a₂ < 1` (every compact `K ⊂ (0, 1)`
 lies in one). `F_k = n50_t291_Fk h k`, `𝒲_{[h]} = zf_W h`, `p₀ = n50_t291_p0 h k`,
 `T₀ = n50_t291_T0 h k a`, `Π(z; h/k) = n53_Pi a (k/h)`; `k` runs over the even numbers prime to
 `h` with `k ≥ k₀`. The constants `k₀`, `C` depend on `h`, `a₁`, `a₂`. Proof as in v260: Theorem
 291 (`N50.n50_t291`), v22 Theorem 13 (a) uniformly on `K` (`n56_thm13_unif`), Lemma P351 (3)
-(`n56_lemmaP351`), Lemma J of v23, and `|𝒲_{[h]}| ≤ 2^{(h−1)/2+1}` on the unit circle. -/
+(`n56_lemmaP351`), Lemma J of v23, and `|𝒲_{[h]}| ≤ 2^{(h−1)/2+1}` on the unit circle.
+[formalises: v260 Theorem 292] -/
 theorem n56_thm292 {h : ℕ} (hodd : Odd h) {a₁ a₂ : ℝ} (h0 : 0 < a₁) (h1 : a₂ < 1) :
     ∃ k₀ : ℕ, ∃ C : ℝ, ∀ k : ℕ, Even k → h.Coprime k → k₀ ≤ k → ∀ a ∈ Icc a₁ a₂,
       ‖n50_t291_Fk h k (cexp (2 * π * I * a)) -

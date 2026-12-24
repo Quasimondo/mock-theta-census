@@ -216,9 +216,7 @@ lemma n55c_sqrt_mir {ℓ : ℂ} (h : n55c_inR ℓ) :
   rw [n55c_sqrt, n55c_sqrt, n55c_log_one_add_mir h, ← Complex.exp_add]
   congr 1; ring
 
-/-- [formalises: v185 Lemma P179]
-
-The mirror of a saddle of the odd form: for a saddle `σ = (ℓ₁, ℓ₂; m, n)` of the odd form,
+/-- The mirror of a saddle of the odd form: for a saddle `σ = (ℓ₁, ℓ₂; m, n)` of the odd form,
 `ρ_i = n55c_rho ℓ_i`, `ρ̄ = 1 − ρ`, `ℓ′ = −ℓ − 2πi`, `(m′, n′) = −(m, n) − Aρ − (A − 1)ρ̄`:
 (a) `ℓ′_i` is in the range and `ρ′ = ρ̄`; (b) `(ℓ′; m′, n′)` is a saddle of the even form;
 (c) `λ − λ♭ = −πi·K`, `K = a + 2b + c + 2m + 2n − ρ̄₁ − ρ̄₂`; (d) `G = 4·(−1)^{ρ₁+ρ₂}·G♭` for odd
@@ -227,7 +225,8 @@ The mirror of a saddle of the odd form: for a saddle `σ = (ℓ₁, ℓ₂; m, n
 Scope: `Li₂` is the principal `V189.Li2c`, `Log` the principal `Complex.log`, `√z = e^{Log z/2}`,
 `x^{d/2} = e^{dℓ/2}` with the saddle's own `ℓ`; `s_i = ±1`. The common factor `√μ₁√μ₂` of `G` and
 `G♭` (the eigenvalues of `iH`, the same `H` for both by Lemma P178 (ii)) is an arbitrary
-parameter `S`. `K ∈ ℤ` is not restated (`2m`, `2n` are integers by `n55c_cls`). -/
+parameter `S`. `K ∈ ℤ` is not restated (`2m`, `2n` are integers by `n55c_cls`).
+[formalises: v185 Lemma P179] -/
 theorem n55c_lemmaP179 {a b c s₁ s₂ : ℤ} (hs₁ : s₁ = 1 ∨ s₁ = -1) (hs₂ : s₂ = 1 ∨ s₂ = -1)
     {ℓ₁ ℓ₂ m n : ℂ} (hσ : n55c_oddS a b c s₁ s₂ ℓ₁ ℓ₂ m n) :
     let ρ₁ := n55c_rho ℓ₁
@@ -293,9 +292,7 @@ lemma n55c_exp_mir_inv (ℓ : ℂ) : cexp (n55c_mir ℓ) = (cexp ℓ)⁻¹ := by
   rw [n55c_mir, sub_eq_add_neg, Complex.exp_add, Complex.exp_neg, Complex.exp_neg,
     Complex.exp_two_pi_mul_I, inv_one, mul_one]
 
-/-- [formalises: v184 Lemma P178]
-
-The saddles of the two forms (`a, b, c` integers, `s_i = ±1`): (i) `ℓ ↦ ℓ′ = −ℓ − 2πi`
+/-- The saddles of the two forms (`a, b, c` integers, `s_i = ±1`): (i) `ℓ ↦ ℓ′ = −ℓ − 2πi`
 (`x ↦ 1/x`) maps the saddles of the odd form into those of the even form, and every saddle of
 the even form is the image of one of the odd form; (ii) the two have the same matrix `H`:
 `a − 1 + x′/(1 + x′) = a − x/(1 + x)` on the diagonal (the off-diagonal entry is `b` in both);
@@ -305,7 +302,8 @@ the even form is the image of one of the odd form; (ii) the two have the same ma
 Scope: as in `n55c_lemmaP179` (principal `Li₂`, `Log`, `√`; `x^{d/2} = e^{dℓ/2}`; `d`, `e` odd;
 the common factor `√μ₁√μ₂` is a parameter `S`). In (i) the mirror saddle's `(m′, n′)` is the
 explicit `n55c_mp` of Lemma P179 (b); (iii) is derived from (iv) (Lemma P179 (d)), not by the
-text's direct computation. -/
+text's direct computation.
+[formalises: v184 Lemma P178] -/
 theorem n55c_lemmaP178 {a b c s₁ s₂ : ℤ} (hs₁ : s₁ = 1 ∨ s₁ = -1) (hs₂ : s₂ = 1 ∨ s₂ = -1) :
     (∀ ℓ₁ ℓ₂ m n : ℂ, n55c_oddS a b c s₁ s₂ ℓ₁ ℓ₂ m n →
       n55c_evenS a b c s₁ s₂ (n55c_mir ℓ₁) (n55c_mir ℓ₂)

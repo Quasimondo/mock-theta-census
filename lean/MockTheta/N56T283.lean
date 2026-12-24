@@ -167,15 +167,14 @@ theorem n56_thm283_bound {a : ℝ} (ha0 : 0 < a) (ha1 : a < 1) :
         exact norm_add_le _ _
     _ ≤ _ := by rw [n2, n4]; nlinarith
 
-/-- [formalises: v254 Theorem 283]
-
-Scope: the first statement `S_X = Π(1 + O(1/X)) + E`, `|E| ≤ 3/(2√2 sin πa) +
+/-- Scope: the first statement `S_X = Π(1 + O(1/X)) + E`, `|E| ≤ 3/(2√2 sin πa) +
 O(X^{1/2}e^{−Vol·X/2π})`, is written as one bound
 `|S_X − Π| ≤ (K/X)|Π| + 3/(2√2 sin πa) + K·X^{1/2}·e^{−Vol·X/2π}` for odd `X ≥ X₀`; the limit
 is along odd `X = 2k + 1`. `S_X = n50_t282_S X`, `Π = n53_Pi a X`, `Vol = n53_Vol a`,
 `W = n46_W a`, principal roots (`W^{1/2} = e^{w₀/2}`), `Li₂ = V189.Li2c`. Proof as in the text:
 v254 Theorem 282 multiplied by `1 − 2z^X` (`N53.n53_t284_one`), v22 Theorem 13 (a)
-(`N51.n51_I13_bound`), Lemma J of v23 (`|1 − 2z^X| ≤ 3`), v19 Theorem 7 (`N51.n51_PI_bound`). -/
+(`N51.n51_I13_bound`), Lemma J of v23 (`|1 − 2z^X| ≤ 3`), v19 Theorem 7 (`N51.n51_PI_bound`).
+[formalises: v254 Theorem 283] -/
 theorem n56_thm283 {a : ℝ} (ha0 : 0 < a) (ha1 : a < 1) :
     (∃ K : ℝ, ∃ X₀ : ℕ, ∀ X : ℕ, Odd X → X₀ ≤ X →
       ‖n50_t282_S X (cexp (2 * π * I * a)) - n53_Pi a X‖ ≤

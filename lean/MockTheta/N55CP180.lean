@@ -84,9 +84,7 @@ lemma n55c_Mp_eq (a b M : ℤ) (m : ℂ) (hM : (M : ℂ) = 2 * m) (ρ₁ ρ₂ :
 lemma n55c_neg_one_zpow_eq {x y : ℤ} (h : Even (x - y)) : (-1 : F) ^ x = (-1) ^ y := by
   rw [show x = y + (x - y) by ring, zpow_add₀ (by norm_num), h.neg_one_zpow, mul_one]
 
-/-- [formalises: v185 Lemma P180 (a)]
-
-Term by term: `T_σ(−1 − n₁, −1 − n₂) = (−1)^{ρ₁+ρ₂}·q^K·(summand of Ω♭_σ at (n₁, n₂))`, with
+/-- Term by term: `T_σ(−1 − n₁, −1 − n₂) = (−1)^{ρ₁+ρ₂}·q^K·(summand of Ω♭_σ at (n₁, n₂))`, with
 `ρ′ = ρ̄`, `2m′`, `2n′` from Lemma P179 (b) (`n55c_Mp`, equal to `2·n55c_mp` by `n55c_Mp_eq`)
 and `K = a + 2b + c + 2m + 2n − ρ̄₁ − ρ̄₂`; so `N_σ(q) = (−1)^{ρ₁+ρ₂}q^K·Ω♭_σ(q)` term by term.
 
@@ -94,7 +92,8 @@ Scope: an identity of the summands in any field with `q ≠ 0`, for any integers
 `d, e`, `ρ_i ∈ {0, 1}`, and `M = 2m`, `N = 2n ∈ ℤ` (the saddle equations are not needed); the
 continuation of `1/(q; q²)_u` is the text's formula (`n55c_iP`, with its recursion
 `n55c_iP_succ`). Not formalised: the sums `N_σ`, `Ω♭_σ` themselves, the finiteness at roots of
-odd order, and part (b). -/
+odd order, and part (b).
+[formalises: v185 Lemma P180 (a)] -/
 theorem n55c_lemmaP180a {q : F} (hq : q ≠ 0) (a b c d e M N : ℤ) (hd : Odd d) (he : Odd e)
     {ρ₁ ρ₂ : ℕ} (hρ₁ : ρ₁ ≤ 1) (hρ₂ : ρ₂ ≤ 1) (n₁ n₂ : ℕ) :
     n55c_T q a b c d e M N ρ₁ ρ₂ (-1 - n₁) (-1 - n₂) =

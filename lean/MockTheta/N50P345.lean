@@ -29,14 +29,13 @@ lemma n50_gI_integrable {x δ : ℝ} (hx : 0 < x) (hδ0 : 0 < δ) (hδ : δ < π
   refine (n46_integrable hx hδ0 hδ u).congr (Eventually.of_forall fun r ↦ ?_)
   simp only [n46_f, n46_g, n29_gI, ofReal_zero, zero_mul, add_zero, mul_comm (r : ℂ)]
 
-/-- [formalises: v256 Lemma P345 (the identity along L)]
-
-`J(u) − I(u) = −∫_L g_u(y)·e^{2πy/b}/(1 + e^{2πy/b}) dy` at real `x > 0`.
+/-- `J(u) − I(u) = −∫_L g_u(y)·e^{2πy/b}/(1 + e^{2πy/b}) dy` at real `x > 0`.
 
 Scope: `I = n29_FI δ x`, `J = n29_FJ δ x` along `y = r·e^{−iδ}`, any `0 < δ < π/2`; every real
 `u` (the text: `u = a/b`, `0 < a < 1`); the weight is written `σ(2πy/b)`. Not formalised: the
 rewriting in `w = 2πby` with `f(w) = (2πb)^{−1}e^{Q_a(w)/t − Λ(w)}` (a change of variables, with
-`Ψ = e^{−Λ}`). -/
+`Ψ = e^{−Λ}`).
+[formalises: v256 Lemma P345 (the identity along L)] -/
 theorem n50_lemmaP345 {x δ : ℝ} (hx : 0 < x) (hδ0 : 0 < δ) (hδ : δ < π / 2) (u : ℝ) :
     n29_FJ δ x u - n29_FI δ x u = -∫ r : ℝ, n29_gI x (n29_c x) δ u r *
       N45.n45_sigma (2 * π * (r * cexp (-(δ * I))) / z9_b x) := by

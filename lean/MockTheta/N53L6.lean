@@ -102,14 +102,13 @@ lemma n53_l_norm_P {x : ℝ} (hx : 0 < x) (W V : ℂ) :
   · rw [norm_div, norm_mul, norm_mul, norm_mul, n51_dec_norm_t hx, Complex.norm_ofNat,
       Complex.norm_real, Real.norm_of_nonneg hpi.le]
 
-/-- [formalises: v258 Lemma P351 (3 given 2)]
-
-Scope: (2) of P351 (the growing integral `I((a − 1)/b)`, v22 Theorem 13 (a), not in Lean) is a
+/-- Scope: (2) of P351 (the growing integral `I((a − 1)/b)`, v22 Theorem 13 (a), not in Lean) is a
 hypothesis, with `V_{a−1} = n53_V a` and `w₀ = n53_w0 a`; (1) is `n53_lemmaP351_one`. As in
 P351, `K = [a₁, a₂] ⊂ (0, 1)`, real `x`, `I = n29_FI δ x` (any `0 < δ < π/2`), `b = z9_b x`,
 `t = −2πix`, `W₀ = n46_W a`, `Vol = n53_Vol a`. The conclusion gives one `C_K` for (1), (2)
 and (3) together, with `|r| ≤ 3C_K|t|` in (3); `r` is real (a quotient of moduli). The
-identity `Re(V(w₁)/t) = −Vol/(2πx)` used in (3) is `n53_l_im_Vw1`. -/
+identity `Re(V(w₁)/t) = −Vol/(2πx)` used in (3) is `n53_l_im_Vw1`.
+[formalises: v258 Lemma P351 (3 given 2)] -/
 theorem n53_lemmaP351_three {a₁ a₂ : ℝ} (h0 : 0 < a₁) (h1 : a₂ < 1)
     (h2 : ∃ xK : ℝ, 0 < xK ∧ ∃ CK : ℝ, ∀ a ∈ Icc a₁ a₂, ∀ x : ℝ, 0 < x → x ≤ xK →
       ∀ δ : ℝ, 0 < δ → δ < π / 2 → ∃ r₀ : ℂ, ‖r₀‖ ≤ CK * ‖(-2 * π * I * x : ℂ)‖ ∧

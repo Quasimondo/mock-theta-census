@@ -248,14 +248,13 @@ lemma n55c_b_bounds (d : ℝ) {t : ℝ} (ht : 0 < t) (m : ℕ) :
     have : S ≤ (n55c_G (m * t) - n55c_G 0) / t := by rw [le_div_iff₀ ht]; linarith
     linarith
 
-/-- [formalises: v169 Theorem 163 (the bounds for ψ_d)]
-
-For `d > 0` there are `c, C > 0` with `c·e^{π²/(60t)} ≤ ψ_d(e^{−t}) ≤ (C/t)·e^{π²/(60t)}` for
+/-- For `d > 0` there are `c, C > 0` with `c·e^{π²/(60t)} ≤ ψ_d(e^{−t}) ≤ (C/t)·e^{π²/(60t)}` for
 `0 < t ≤ 1`, where `ψ_d(q) = Σ_{m≥0} q^{m(m+d)/2}(−q)_m`.
 
 Scope: `d` is any real `d > 0` (the text: odd `d ≥ 1`), and the bounds hold for all `0 < t ≤ 1`
 (the text: as `t → 0`); `ψ_d` is the real series `n55c_psi d t` (summable, by the proof).
-Not formalised: the limit `𝔉_C(d, e)/ψ_d → 2φ/√5` and its consequence `t·log 𝔉_C → π²/60`. -/
+Not formalised: the limit `𝔉_C(d, e)/ψ_d → 2φ/√5` and its consequence `t·log 𝔉_C → π²/60`.
+[formalises: v169 Theorem 163 (the bounds for ψ_d)] -/
 theorem n55c_theorem163_bounds {d : ℝ} (hd : 0 < d) :
     ∃ c C : ℝ, 0 < c ∧ 0 < C ∧ ∀ t : ℝ, 0 < t → t ≤ 1 →
       Summable (n55c_b d t) ∧ c * rexp (π ^ 2 / (60 * t)) ≤ n55c_psi d t ∧

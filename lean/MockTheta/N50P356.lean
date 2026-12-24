@@ -68,9 +68,7 @@ theorem n50_P356_value {a : ℝ} (h0 : -1 + n45_gamma < a) (h1 : a < n45_gamma) 
   simp only [n50_P356_integrand]
   exact ⟨hi, hv⟩
 
-/-- [formalises: v262 Lemma P356]
-
-With `γ = log 2/(2π)`, `ℓ = e^{−iπ/4}ℝ`, `σ(s) = e^s/(1 + e^s)` and `−1 + γ < a < γ`: (i) `A_a`
+/-- With `γ = log 2/(2π)`, `ℓ = e^{−iπ/4}ℝ`, `σ(s) = e^s/(1 + e^s)` and `−1 + γ < a < γ`: (i) `A_a`
 converges absolutely and `A_a = π/sin(π(1 + a − iγ)) = −π/sin(π(a − iγ))`; (ii) for
 `a ≤ a₁ < γ`, `η = (γ − a₁)/√2`: `|e^{(a − iγ)s}σ(s)| ≤ 1.075·e^{−η|s|}` on the right half of
 `ℓ`, and for `0 ≤ a`: `≤ 1.075·e^{−|s|/(2√2)}` on the left half; (iii)
@@ -78,7 +76,8 @@ converges absolutely and `A_a = π/sin(π(1 + a − iγ)) = −π/sin(π(a − i
 
 Scope: `A_a = ∫ e^{(a − iγ)s}σ(s)·e^{−iπ/4} dr` at `s = r·e^{−iπ/4}`, `r ∈ ℝ` increasing (the
 orientation of the text); in (ii) `r ≥ 0` (right half) or `r ≤ 0` (left half), `|s| = |r|`, and
-(ii), (iii) hold for every real `a` with the stated side conditions. -/
+(ii), (iii) hold for every real `a` with the stated side conditions.
+[formalises: v262 Lemma P356] -/
 theorem n50_lemmaP356 {a : ℝ} (h0 : -1 + n45_gamma < a) (h1 : a < n45_gamma) :
     (Integrable (fun r : ℝ ↦ cexp ((a - n45_gamma * I) * (r * cexp (-(π / 4 * I)))) *
         n45_sigma (r * cexp (-(π / 4 * I))) * cexp (-(π / 4 * I))) ∧

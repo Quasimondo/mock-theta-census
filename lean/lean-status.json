@@ -1018,7 +1018,7 @@
    ]
   },
   {
-   "id": "Proposition 1",
+   "id": "Proposition 1 (v31)",
    "v": 31,
    "kind": "Proposition",
    "label": "1",
@@ -3018,8 +3018,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N55CP42.lean",
-     "line": 179,
-     "scope": "[formalises: v74 Lemma P42]"
+     "line": 178,
+     "scope": "`Li₂(−w)/(2ε) ≤ −log(−Pw; P²)_∞ ≤ Li₂(−w)/(2ε) + (ε/2)·w/(1 + w)` for `w > 0`, `ε > 0`, `P = e^{−ε}`."
     }
    ]
   },
@@ -9951,8 +9951,8 @@
      "part": "the bounds for ψ_d",
      "status": "proved",
      "file": "lean/MockTheta/N55CT163.lean",
-     "line": 259,
-     "scope": "[formalises: v169 Theorem 163 (the bounds for ψ_d)]"
+     "line": 258,
+     "scope": "For `d > 0` there are `c, C > 0` with `c·e^{π²/(60t)} ≤ ψ_d(e^{−t}) ≤ (C/t)·e^{π²/(60t)}` for `0 < t ≤ 1`, where `ψ_d(q) = Σ_{m≥0} q^{m(m+d)/2}(−q)_m`."
     },
     {
      "name": "MockTheta.N57.n57d_theorem163_limit",
@@ -10041,7 +10041,7 @@
      "status": "proved",
      "file": "lean/MockTheta/N55CP168.lean",
      "line": 204,
-     "scope": "[formalises: v174 Lemma P168]"
+     "scope": "For `a ≥ 1`, `b ≥ −1`: there is a function `D`, strictly increasing on `[0, ∞)`, with `D(0) = 0`, `D(U) > 0` and `D(U) ≥ U·log(1/U)` for `U > 0`, such that `H_even(U, V) ≤ π²/15 − D(U)` for all `U, V ≥ 0`; `H_even(log φ) = π²/15` at `(0, log φ)`; and `H_even(U, V) < π²/15` for every other `(U, V)` with `U, V ≥ 0` (in particular `H_even(0, V) < π²/15` for `V ≠ log φ`)."
     }
    ]
   },
@@ -10200,8 +10200,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N55CP179.lean",
-     "line": 309,
-     "scope": "[formalises: v184 Lemma P178]"
+     "line": 307,
+     "scope": "The saddles of the two forms (`a, b, c` integers, `s_i = ±1`): (i) `ℓ ↦ ℓ′ = −ℓ − 2πi` (`x ↦ 1/x`) maps the saddles of the odd form into those of the even form, and every saddle of the even form is the image of one of the odd form; (ii) the two have the same matrix `H`: `a − 1 + x′/(1 + x′) = a − x/(1 + x)` on the diagonal (the off-diagonal entry is `b` in both); (iii) `G² = 16·G♭²`; (iv) `λ − λ♭ = −πi(a + 2b + c + 2m + 2n + ρ₁ + ρ₂ − 2)` and `G = 4(−1)^{ρ₁+ρ₂}G♭`."
     }
    ]
   },
@@ -10218,8 +10218,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N55CP179.lean",
-     "line": 231,
-     "scope": "[formalises: v185 Lemma P179]"
+     "line": 230,
+     "scope": "The mirror of a saddle of the odd form: for a saddle `σ = (ℓ₁, ℓ₂; m, n)` of the odd form, `ρ_i = n55c_rho ℓ_i`, `ρ̄ = 1 − ρ`, `ℓ′ = −ℓ − 2πi`, `(m′, n′) = −(m, n) − Aρ − (A − 1)ρ̄`: (a) `ℓ′_i` is in the range and `ρ′ = ρ̄`; (b) `(ℓ′; m′, n′)` is a saddle of the even form; (c) `λ − λ♭ = −πi·K`, `K = a + 2b + c + 2m + 2n − ρ̄₁ − ρ̄₂`; (d) `G = 4·(−1)^{ρ₁+ρ₂}·G♭` for odd `d`, `e`; and for `ρ = (1, 1)`: `λ − λ♭ = −πi(a + 2b + c + 2m + 2n)` and `G = 4G♭`."
     }
    ]
   },
@@ -10238,8 +10238,8 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/N55CP180.lean",
-     "line": 98,
-     "scope": "[formalises: v185 Lemma P180 (a)]"
+     "line": 97,
+     "scope": "Term by term: `T_σ(−1 − n₁, −1 − n₂) = (−1)^{ρ₁+ρ₂}·q^K·(summand of Ω♭_σ at (n₁, n₂))`, with `ρ′ = ρ̄`, `2m′`, `2n′` from Lemma P179 (b) (`n55c_Mp`, equal to `2·n55c_mp` by `n55c_Mp_eq`) and `K = a + 2b + c + 2m + 2n − ρ̄₁ − ρ̄₂`; so `N_σ(q) = (−1)^{ρ₁+ρ₂}q^K·Ω♭_σ(q)` term by term."
     }
    ]
   },
@@ -12110,7 +12110,7 @@
      "status": "proved",
      "file": "lean/MockTheta/LemmaP224.lean",
      "line": 382,
-     "scope": "[formalises: v203 Corollary 65] `𝒯ψ_r = D_r = x^{1−r}(1 − q^r x^{2r})/(1 − qx²)` for every `r` (Observation M80 of v202)."
+     "scope": "`𝒯ψ_r = D_r = x^{1−r}(1 − q^r x^{2r})/(1 − qx²)` for every `r` (Observation M80 of v202)."
     }
    ]
   },
@@ -12164,7 +12164,7 @@
      "status": "proved",
      "file": "lean/MockTheta/LemmaP224.lean",
      "line": 364,
-     "scope": "[formalises: v203 Lemma P224] (i) `𝒯W_{j,j′} = I_{j,j′}` for all `j, j′`, and `𝒯` is the only linear map with `𝒯W_{J,0} = I_{J,0}`; (ii) `𝒯(𝒵_qψ) = (1/x + qx)·𝒯ψ`."
+     "scope": "(i) `𝒯W_{j,j′} = I_{j,j′}` for all `j, j′`, and `𝒯` is the only linear map with `𝒯W_{J,0} = I_{J,0}`; (ii) `𝒯(𝒵_qψ) = (1/x + qx)·𝒯ψ`."
     }
    ]
   },
@@ -17979,8 +17979,8 @@
      "part": "2, the shift identity",
      "status": "proved",
      "file": "lean/MockTheta/N50P342.lean",
-     "line": 39,
-     "scope": "[formalises: v252 Lemma P342 (2, the shift identity)]"
+     "line": 38,
+     "scope": "Scope: the integrals are `n29_FI δ x`, `x = 1/X = n46_xX X`, along `e^{−iδ}ℝ` with any `0 < δ < π/2` (the text: `δ = 10°`), `b = √x = z9_b x`, `z^X = e^{2πiaX}`, and `a` is any real number (the text: `0 < a < 1`); `X ≥ 2` even (`X = 0` is excluded by `0 < X`). Not formalised: the consequence `F(z; e^{2πi/X}) = iPe^{−πia}[J(a/b) − z^X·I((a + 1)/b)]`, which combines the identity with v22 Theorem 14 (not in Lean). [formalises: v252 Lemma P342 (2, the shift identity)]"
     },
     {
      "name": "MockTheta.N53.n53_p342_two",
@@ -18157,8 +18157,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N46P344.lean",
-     "line": 557,
-     "scope": "[formalises: v254 Lemma P344]"
+     "line": 556,
+     "scope": "Scope: the integrals are `n29_FI δ x`, `x = 1/X`, along `e^{−iδ}ℝ` with any `0 < δ < π/2` (the text's contour `L`), `b = √x = z9_b x`, `z^X = e^{2πiaX}`, and `a` is real (the text: every `a` with no zero of `Φ_b` between the contours). The general form at real `x` and real `u` is `n46_I_shift`. [formalises: v254 Lemma P344]"
     }
    ]
   },
@@ -18193,8 +18193,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N56T283.lean",
-     "line": 179,
-     "scope": "[formalises: v254 Theorem 283]"
+     "line": 178,
+     "scope": "Scope: the first statement `S_X = Π(1 + O(1/X)) + E`, `|E| ≤ 3/(2√2 sin πa) + O(X^{1/2}e^{−Vol·X/2π})`, is written as one bound `|S_X − Π| ≤ (K/X)|Π| + 3/(2√2 sin πa) + K·X^{1/2}·e^{−Vol·X/2π}` for odd `X ≥ X₀`; the limit is along odd `X = 2k + 1`. `S_X = n50_t282_S X`, `Π = n53_Pi a X`, `Vol = n53_Vol a`, `W = n46_W a`, principal roots (`W^{1/2} = e^{w₀/2}`), `Li₂ = V189.Li2c`. Proof as in the text: v254 Theorem 282 multiplied by `1 − 2z^X` (`N53.n53_t284_one`), v22 Theorem 13 (a) (`N51.n51_I13_bound`), Lemma J of v23 (`|1 − 2z^X| ≤ 3`), v19 Theorem 7 (`N51.n51_PI_bound`). [formalises: v254 Theorem 283]"
     }
    ]
   },
@@ -18242,8 +18242,8 @@
      "part": "the identity along L",
      "status": "proved",
      "file": "lean/MockTheta/N50P345.lean",
-     "line": 40,
-     "scope": "[formalises: v256 Lemma P345 (the identity along L)]"
+     "line": 39,
+     "scope": "`J(u) − I(u) = −∫_L g_u(y)·e^{2πy/b}/(1 + e^{2πy/b}) dy` at real `x > 0`."
     },
     {
      "name": "MockTheta.N53.n53_p345",
@@ -18417,8 +18417,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N46P344.lean",
-     "line": 593,
-     "scope": "[formalises: v258 Lemma P350]"
+     "line": 591,
+     "scope": "Scope: `I_n = n29_FI δ x ((a + n)/b)`, `x = 1/X`, `X` odd, `a` real, `0 < δ < π/2`; `θ` is any real number with `|θ| ≤ π` and `e^{iθ} = z^X = e^{2πiaX}`; `Y₊ = N45.n45_Yp θ` (v257 Lemma P347 (c)). The statement is that of `N45.n45_lemmaP350`, whose hypothesis is `n46_lemmaP344`. [formalises: v258 Lemma P350]"
     }
    ]
   },
@@ -18439,32 +18439,32 @@
      "part": "1",
      "status": "proved",
      "file": "lean/MockTheta/N53L5.lean",
-     "line": 45,
-     "scope": "[formalises: v258 Lemma P351 (1)]"
+     "line": 44,
+     "scope": "Scope: the compact set `K` is a closed interval `[a₁, a₂]` with `0 < a₁`, `a₂ < 1` (every compact `K ⊂ (0, 1)` lies in one, so this is equivalent); real `x` only, as in the text. `I(u) = n29_FI δ x u` along `e^{−iδ}ℝ`; the constants `x_K`, `C_K` do not depend on `δ` either. `b = z9_b x = √x`, `t = −2πix`, `V = n53_Va a` (so `α = a`), `W₁ = n46_W1 a`, `w₁ = n53_w1 a`, principal square root, `Li₂ = V189.Li2c`. Proof as in v258 (reading v19 §4 for uniformity): the fixed-`a` proof of v19 Theorem 7 (`N51.n51_dec_gen`) redone with constants given by hypotheses (`n53_l_core`), and those constants bounded on `[a₁, a₂]` (`n53_l_unif`, `n53_l_eta_le`, `n53_l_L1`, `n53_l_taylor`, `n53_l_Bunif`). [formalises: v258 Lemma P351 (1)]"
     },
     {
      "name": "MockTheta.N53.n53_lemmaP351_three",
      "part": "3 given 2",
      "status": "proved",
      "file": "lean/MockTheta/N53L6.lean",
-     "line": 113,
-     "scope": "[formalises: v258 Lemma P351 (3 given 2)]"
+     "line": 112,
+     "scope": "Scope: (2) of P351 (the growing integral `I((a − 1)/b)`, v22 Theorem 13 (a), not in Lean) is a hypothesis, with `V_{a−1} = n53_V a` and `w₀ = n53_w0 a`; (1) is `n53_lemmaP351_one`. As in P351, `K = [a₁, a₂] ⊂ (0, 1)`, real `x`, `I = n29_FI δ x` (any `0 < δ < π/2`), `b = z9_b x`, `t = −2πix`, `W₀ = n46_W a`, `Vol = n53_Vol a`. The conclusion gives one `C_K` for (1), (2) and (3) together, with `|r| ≤ 3C_K|t|` in (3); `r` is real (a quotient of moduli). The identity `Re(V(w₁)/t) = −Vol/(2πx)` used in (3) is `n53_l_im_Vw1`. [formalises: v258 Lemma P351 (3 given 2)]"
     },
     {
      "name": "MockTheta.N56.n56_lemmaP351_two",
      "part": "2",
      "status": "proved",
      "file": "lean/MockTheta/N56U3.lean",
-     "line": 84,
-     "scope": "[formalises: v258 Lemma P351 (2)]"
+     "line": 83,
+     "scope": "Scope: the compact set `K` is a closed interval `[a₁, a₂]` with `0 < a₁`, `a₂ < 1` (every compact `K ⊂ (0, 1)` lies in one, so this is equivalent); real `x` only, as in the text. `I(u) = n29_FI δ x u` along `e^{−iδ}ℝ`; `x_K`, `C_K` do not depend on `δ ∈ (0, π/2)` either. `b = z9_b x = √x`, `t = −2πix`, `V = n53_V a` (`α = a − 1`), `W₀ = n46_W a`, `w₀ = n53_w0 a`, principal square root (`Re((1 + W₀)/(1 + 2W₀)) > 0`, `n56_re_Q_pos`, so it is the root of v22 Theorem 13 (a)), `Li₂ = V189.Li2c`. Proof as in v258 (reading v22 §2 for uniformity): the fixed-`a` proof (`N51.n51_grow_thm13`) redone with constants given by hypotheses (`n56_core`), those constants bounded on `[a₁, a₂]` (`n56_thm13_unif`). [formalises: v258 Lemma P351 (2)]"
     },
     {
      "name": "MockTheta.N56.n56_lemmaP351",
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N56U3.lean",
-     "line": 152,
-     "scope": "[formalises: v258 Lemma P351]"
+     "line": 150,
+     "scope": "Scope: as in `n56_lemmaP351_two` and `N53.n53_lemmaP351_one`: `K = [a₁, a₂]` with `0 < a₁`, `a₂ < 1`, real `x`, `I = n29_FI δ x` (any `0 < δ < π/2`), `b = z9_b x`, `t = −2πix`, `W₀ = n46_W a`, `W₁ = n46_W1 a`, `w₀ = n53_w0 a`, `w₁ = n53_w1 a`, `V(w₁)` with `α = a` (`n53_Va a`), `V(w₀)` with `α = a − 1` (`n53_V a`), `Vol = n53_Vol a`, principal roots. One `C_K` serves for (1), (2) and (3), with `|r| ≤ 3C_K|t|` in (3); `r` is real (a quotient of moduli). Proof: (2) is `n56_lemmaP351_two`, inserted into `N53.n53_lemmaP351_three`. [formalises: v258 Lemma P351]"
     }
    ]
   },
@@ -18481,8 +18481,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N56T288.lean",
-     "line": 64,
-     "scope": "[formalises: v258 Theorem 288]"
+     "line": 63,
+     "scope": "Scope: `K` is a closed interval `[a₁, a₂]` with `0 < a₁ ≤ a₂ < 1` (every compact `K ⊂ (0, 1)` lies in one; `m_K` is the minimum of `Vol = n53_Vol` on it, attained at some `a₀`); the state integrals are `n29_FI δ x` at `x = 1/X`, any `0 < δ < π/2` (one `X₀` for all `δ`), `b = z9_b x`, `z^X = e^{2πiaX}`, `θ = arg z^X`, `Y₊ = n45_Yp θ`, `c_X = n56_cX δ X a`, `φ` the golden ratio. `X₀` is not explicit, as in the text. Oddness of `X` is not used in the proof. [formalises: v258 Theorem 288]"
     }
    ]
   },
@@ -18650,32 +18650,32 @@
      "part": "1",
      "status": "proved",
      "file": "lean/MockTheta/N56C124.lean",
-     "line": 103,
-     "scope": "[formalises: v260 Corollary 124 (1)]"
+     "line": 102,
+     "scope": "Scope: `limsup_{k→∞} (1/k)·log|F_k(z)| ≤ Vol(z)/(2πh)` is written as: for every `ε > 0`, `(1/k)·log|F_k(z)| ≤ Vol/(2πh) + ε` for all even `k ≥ k₁` prime to `h` (with `log 0 = 0`). `F_k = n50_t291_Fk h k`, `Vol = n53_Vol a`. [formalises: v260 Corollary 124 (1)]"
     },
     {
      "name": "MockTheta.N56.n56_cor124_two",
      "part": "2",
      "status": "proved",
      "file": "lean/MockTheta/N56C124.lean",
-     "line": 174,
-     "scope": "[formalises: v260 Corollary 124 (2)]"
+     "line": 172,
+     "scope": "Scope: \"along any sequence of even `k` prime to `h` with `|𝒲_{[h]}(T₀; p₀)| ≥ e^{−o(k)}`\" is a sequence `kₙ → ∞` of such `k` with `|𝒲_{kₙ}| ≥ e^{−ε·kₙ}` eventually, for every `ε > 0`; the second statement: for every `d > 0` there are `k₀`, `C` with `|F_k − 𝒲_kΠ_k| ≤ C·h/(dk)·|𝒲_kΠ_k|` for all even `k ≥ k₀` prime to `h` with `|𝒲_k| ≥ d`. `F_k = n50_t291_Fk h k`, `𝒲_k = zf_W h (n50_t291_p0 h k) (n50_t291_T0 h k a)`, `Π_k = n53_Pi a (k/h)`, `Vol = n53_Vol a`. The first statement uses the finer error of the proof of Theorem 292 (`n56_thm292_both`), see the module note. [formalises: v260 Corollary 124 (2)]"
     },
     {
      "name": "MockTheta.N56.n56_cor124_three",
      "part": "3",
      "status": "proved",
      "file": "lean/MockTheta/N56C124.lean",
-     "line": 326,
-     "scope": "[formalises: v260 Corollary 124 (3)]"
+     "line": 324,
+     "scope": "Scope: `h = 3`, `0 < a < 1` (`z ≠ 1` on the circle), `k` even prime to 3. \"`F_k = 𝒲Π(1 + O(1/k))`\" is `|F_k − 𝒲_kΠ_k| ≤ (C/k)|𝒲_kΠ_k|` for `k ≥ k₀`; the limit is along every sequence of even `k → ∞` prime to 3. The amplitude bounds `√3 − 1 ≤ |𝒲_{[3]}| ≤ √3 + 1` are `N45.n45_corollary124_three`. [formalises: v260 Corollary 124 (3)]"
     },
     {
      "name": "MockTheta.N56.n56_cor124",
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N56C124.lean",
-     "line": 371,
-     "scope": "[formalises: v260 Corollary 124]"
+     "line": 368,
+     "scope": "Scope: as in `n56_cor124_one`, `n56_cor124_two`, `n56_cor124_three` (the amplitude bounds of (3) are `N45.n45_corollary124_three`, the case `h = 3` of `|𝒲_{[3]}|` for both primitive cube roots and `|T| = 1`); `0 < a < 1`, `h` odd, `k` even prime to `h`. [formalises: v260 Corollary 124]"
     }
    ]
   },
@@ -18728,8 +18728,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N56T292.lean",
-     "line": 365,
-     "scope": "[formalises: v260 Theorem 292]"
+     "line": 364,
+     "scope": "Scope: `K` is a closed interval `[a₁, a₂]` with `0 < a₁`, `a₂ < 1` (every compact `K ⊂ (0, 1)` lies in one). `F_k = n50_t291_Fk h k`, `𝒲_{[h]} = zf_W h`, `p₀ = n50_t291_p0 h k`, `T₀ = n50_t291_T0 h k a`, `Π(z; h/k) = n53_Pi a (k/h)`; `k` runs over the even numbers prime to `h` with `k ≥ k₀`. The constants `k₀`, `C` depend on `h`, `a₁`, `a₂`. Proof as in v260: Theorem 291 (`N50.n50_t291`), v22 Theorem 13 (a) uniformly on `K` (`n56_thm13_unif`), Lemma P351 (3) (`n56_lemmaP351`), Lemma J of v23, and `|𝒲_{[h]}| ≤ 2^{(h−1)/2+1}` on the unit circle. [formalises: v260 Theorem 292]"
     }
    ]
   },
@@ -18893,8 +18893,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N50P356.lean",
-     "line": 82,
-     "scope": "[formalises: v262 Lemma P356]"
+     "line": 81,
+     "scope": "With `γ = log 2/(2π)`, `ℓ = e^{−iπ/4}ℝ`, `σ(s) = e^s/(1 + e^s)` and `−1 + γ < a < γ`: (i) `A_a` converges absolutely and `A_a = π/sin(π(1 + a − iγ)) = −π/sin(π(a − iγ))`; (ii) for `a ≤ a₁ < γ`, `η = (γ − a₁)/√2`: `|e^{(a − iγ)s}σ(s)| ≤ 1.075·e^{−η|s|}` on the right half of `ℓ`, and for `0 ≤ a`: `≤ 1.075·e^{−|s|/(2√2)}` on the left half; (iii) `2√2·sin(π(a − iγ)) = 3·sin πa − i·cos πa` and `i·e^{−πia}/(2√2·sin(π(a − iγ))) = 1/(1 − 2z)`."
     }
    ]
   },
@@ -18967,8 +18967,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N50P358.lean",
-     "line": 42,
-     "scope": "[formalises: v264 Lemma P358]"
+     "line": 41,
+     "scope": "`|p| = e^{−π sin ε/|x|} ≤ e^{−π}`, `|T||p|² = e^{−π(3−2a) sin ε/|x|}`, `|𝒲(T; p) − 1| ≤ 2|T||p|² ≤ 2e^{−π sin ε/|x|}`, `|𝒲(p²T; p) − 1| ≤ 2|T||p|⁴`, and hence `F(z; q) = iPe^{−πia}[J(a/b) − I((a−1)/b)(1 + δ₁) + pT·I(a/b)(1 + δ₂)]` with `|δ_j| ≤ 2e^{−π sin ε/|x|}` and `|pT| = e^{−2π(1−a) sin ε/|x|}`."
     }
    ]
   },
