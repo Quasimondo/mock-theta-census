@@ -779,6 +779,9 @@ RogersRamanujan, never `MockTheta`.
 - `DiscTaylorBound.lean`: for `F` holomorphic on the unit disc, `|F(s) − F(0)| ≤ B|s|` and, if
   `F′(0) = 0` (e.g. `F` even, `deriv_zero_of_even`), `≤ B|s|²` on `|s| ≤ ρ < 1`; `‖xⁿ − 1‖ ≤
   (1 + ‖x − 1‖)ⁿ − 1`; a positive lower bound for a zero-free continuous function on a compact set.
+- `PeriodRationalExpansions.lean`: the same with asymptotic expansions to all orders: if `Ψ` is
+  analytic on the positive reals and has expansions at `0` inside the cones, `F` has expansions
+  inside every double cone at every rational point (`HasPolyExp`, `NTE`, `ntexp_rational`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

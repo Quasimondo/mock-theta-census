@@ -6916,6 +6916,31 @@
    ]
   },
   {
+   "id": "Theorem 106",
+   "v": 98,
+   "kind": "Theorem",
+   "label": "106",
+   "status": "partial",
+   "parts": {
+    "a and b at 0, for vectors as in Lemma P71, given the decay of F": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem106_a",
+     "part": "a and b at 0, for vectors as in Lemma P71, given the decay of F",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT106.lean",
+     "line": 63,
+     "scope": "**v98 Theorem 106 (a)**, and (b) at `x₀ = 0`, for every vector as in Lemma P71 with `s = ½`. Let `F = n65fF` (positive half above, negative half below the axis), `Ψ = Φ` as in Lemma P71, and suppose `F(z) = O(e^{−c|Im z|})` for `|Im z| ≥ 1`. Then:"
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P79",
    "v": 99,
    "kind": "Lemma",

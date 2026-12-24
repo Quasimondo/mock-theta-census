@@ -1511,3 +1511,4 @@ public import MockTheta.N74AC35
 public import MockTheta.N74AC34
 public import MockTheta.N74AObs
 public import MockTheta.N74AT156
+public import MockTheta.N73FT106
