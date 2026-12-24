@@ -1807,3 +1807,14 @@ public import MockTheta.N74JAlphaP
 public import MockTheta.N74JM21
 public import MockTheta.N73ET91c
 public import MockTheta.N73EM4
+public import MockTheta.N75KGenA
+public import MockTheta.N75KGenB
+public import MockTheta.N75KGenC
+public import MockTheta.N75KGenD
+public import MockTheta.N75KGenE
+public import MockTheta.N75KZLine
+public import MockTheta.N75KZData
+public import MockTheta.N75KZKer
+public import MockTheta.N75KZFar
+public import MockTheta.N75KZLap
+public import MockTheta.N75KP273

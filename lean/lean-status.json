@@ -20931,6 +20931,7 @@
    "label": "84",
    "status": "partial",
    "parts": {
+    "given L1": "proved",
     "given L1 and Lemma P273": "proved",
     "given L1 and Lemma P273 a and b": "proved",
     "given Theorem 232": "proved"
@@ -20959,6 +20960,14 @@
      "file": "lean/MockTheta/N75IC84.lean",
      "line": 34,
      "scope": "**Corollary 84** of v219, given (L1) and Lemma P273 (a), (b): for every `c′ ≥ 0.4999`, `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{c′√n})` if and only if `−2p(n) = C_{J(n)}(n) + O(e^{c′√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_k_C84",
+     "part": "given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75KP273.lean",
+     "line": 105,
+     "scope": "**Corollary 84** of v219, given (L1): for every `c′ ≥ 0.4999`, `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{c′√n})` if and only if `−2p(n) = C_{J(n)}(n) + O(e^{c′√n})`."
     }
    ]
   },
@@ -21004,8 +21013,9 @@
    "v": 219,
    "kind": "Lemma",
    "label": "P273",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a and b": "proved",
     "c, given a and b": "proved"
    },
    "decls": [
@@ -21016,12 +21026,23 @@
      "file": "lean/MockTheta/N75IH273.lean",
      "line": 158,
      "scope": "**Lemma P273 (c)** of v219 from (a), (b): `n75_i_H273b → n75_g_H273c`."
+    },
+    {
+     "name": "MockTheta.N75.n75_k_P273ab",
+     "part": "a and b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75KP273.lean",
+     "line": 55,
+     "scope": "**Lemma P273 (a), (b)** of v219 for `c = ±z`: functions `𝔟_±` holomorphic and bounded on `|ξ| ≤ ρ⁽⁴⁾ = 0.096` with `𝔟_±(0)Γ(½)/(2π)^{1/2} = 𝔠_±`, and the Laplace form `G_{±z}(τ) = (2πτ)^{−1/2}e^{τ/8}e^{iV/(8τ)}(∫₀^{0.05} e^{−ξ/τ}ξ^{−1/2}𝔟_±(ξ)dξ + ε)`, `|ε| ≤ C·t^{−1}e^{−0.0392ϰ}`, for `0 < t ≤ t₀`, `0 ≤ σ ≤ √15`."
+    },
+    {
+     "name": "MockTheta.N75.n75_k_P273",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75KP273.lean",
+     "line": 81,
+     "scope": "**Lemma P273** of v219: (a), (b) as in `n75_k_P273ab`, and (c) (`n75_g_H273c`: the factorial bounds for `b^±_j`, `d^±_j` and the remainder bound of the expansion of `G_{±z}`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -21029,7 +21050,7 @@
    "v": 219,
    "kind": "Theorem",
    "label": "232",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P273": "proved",
     "given Lemma P273 a and b": "proved"
@@ -21050,6 +21071,14 @@
      "file": "lean/MockTheta/N75IC84.lean",
      "line": 27,
      "scope": "**Theorem 232** of v219, given Lemma P273 (a), (b): with `J = ⌊√n/2⌋`, `J₄ = ⌊√n/8⌋`, `c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_k_T232",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75KP273.lean",
+     "line": 98,
+     "scope": "**Theorem 232** of v219: with `J = ⌊√n/2⌋`, `J₄ = ⌊√n/8⌋`, `c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})`."
     }
    ]
   },
@@ -21062,9 +21091,11 @@
    "parts": {
     "a, given L1": "proved",
     "a, given Theorem 233": "proved",
+    "b, given L1": "proved",
     "b, given L1 and Lemma P273": "proved",
     "b, given L1 and Lemma P273 a and b": "proved",
     "b, given Theorems 232 and 233": "proved",
+    "given L1": "proved",
     "given L1 and Lemma P273": "proved",
     "given L1 and Lemma P273 a and b": "proved",
     "given Theorems 232 and 233": "proved"
@@ -21133,6 +21164,22 @@
      "file": "lean/MockTheta/N75IC84.lean",
      "line": 57,
      "scope": "**Corollary 85** of v220, both parts, given (L1) and Lemma P273 (a), (b)."
+    },
+    {
+     "name": "MockTheta.N75.n75_k_C85b",
+     "part": "b, given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75KP273.lean",
+     "line": 116,
+     "scope": "**Corollary 85 (b)** of v220, given (L1): `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_k_C85",
+     "part": "given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75KP273.lean",
+     "line": 126,
+     "scope": "**Corollary 85** of v220, both parts, given (L1)."
     }
    ],
    "parts_stated": [
