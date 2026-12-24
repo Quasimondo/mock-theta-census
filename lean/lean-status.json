@@ -81,11 +81,47 @@
    ]
   },
   {
+   "id": "Proposition 1",
+   "v": 15,
+   "kind": "Proposition",
+   "label": "1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N49.n49_prop1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N49Prop1.lean",
+     "line": 561,
+     "scope": "**Proposition 1** of v15 (the descent inequality). For admissible `β, δ` (`0 < δ`, `|β| + δ < π/2`), `θ = 2β − π/2`, `α = β − δ`, `γ = β + δ` and `ρ ≥ 0`, on the left half `w = −ρe^{iα}` and on the right half `w = ρe^{iα}`, with `ℓ = X + iY`: (i) `G(w) = −w²/2 − wℓ`, `ψ = ρ(−(π + Y)cos γ + X sin γ − (ρ/2) sin 2δ)` (left) and `G(w) = −w² − wℓ`, `ψ = ρ(−(π − Y)cos γ − X sin γ − ρ sin 2δ)` (right); (ii) `|Y| ≤ π/2`, `λ_α ≤ X ≤ ln 2` on both halves; (iii) `ψ ≤ −κρ − ½ρ² sin 2δ` (left), `ψ ≤ −κρ − ρ² sin 2δ` (right); (iv) `κ ≥ 0.185` for `δ = π/18` and `−π/3 ≤ β ≤ 5π/18`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma D (v16)",
+   "v": 16,
+   "kind": "Lemma",
+   "label": "D",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N49.n49_D_lemmaD",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N49D.lean",
+     "line": 303,
+     "scope": "**Lemma D** of v16 §3. For `0 < |x| ≤ ¼`, `|arg x| ≤ 60°`, `α = arg x/2 − 10°`, on the left half `w = −ρe^{iα}` (`ρ ≥ 0`) of the contour, with `N = n29_N w` the integer nearest to `Im w/(2π)` (`−π ≤ Im w − 2πN < π`):"
+    }
+   ]
+  },
+  {
    "id": "Lemma F (v16)",
    "v": 16,
    "kind": "Lemma",
    "label": "F",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "at real x": "proved"
    },
@@ -97,6 +133,14 @@
      "file": "lean/MockTheta/N47F.lean",
      "line": 109,
      "scope": "**Lemma F** of v16 at real `x`: for real `0 < x ≤ ¼`, `Re w ≤ 0` and `|Im w| ≤ π`, `|Λ(w) + Li₂(−e^w)/t| ≤ C₁·e^{Re w/2}` with `C₁ = 5π`, `t = −2πix`."
+    },
+    {
+     "name": "MockTheta.N49.n49_lemmaF",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N49F.lean",
+     "line": 138,
+     "scope": "**Lemma F** of v16: for `0 < |x| ≤ ¼` with `|arg x| ≤ 60°`, `Re w ≤ 0` and `|Im w| ≤ π`, `|Λ(w) + Li₂(−e^w)/t| ≤ C₁·e^{Re w/2}` with `C₁ = 21π`, `t = −2πix`."
     }
    ]
   },
@@ -232,7 +276,7 @@
    "v": 19,
    "kind": "Lemma",
    "label": "B",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i for Re w ≤ 0 at real x": "proved"
    },
@@ -244,12 +288,15 @@
      "file": "lean/MockTheta/N47F.lean",
      "line": 165,
      "scope": "**Lemma B (i)** of v19 for `Re w ≤ 0` at real `x`: with `Φ_b = exp Λ`, `1/|Φ_b| ≤ C·|exp(Li₂(−e^w)/t)|` for `Re w ≤ 0`, `|Im w| ≤ π`, real `0 < x ≤ ¼`, with `C = e^{5π}` independent of `x`."
+    },
+    {
+     "name": "MockTheta.N49.n49_lemmaB",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N49B.lean",
+     "line": 585,
+     "scope": "**Lemma B** of v19: for `0 < |x| ≤ ¼` with `|arg x| ≤ 60°`, `t = −2πix`, constants independent of `x`:"
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {

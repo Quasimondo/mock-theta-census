@@ -462,6 +462,11 @@ RogersRamanujan, never `MockTheta`.
   `Λ → 0` along `w → −∞` (`tendsto_fadLi_atBot`), and
   `‖F(x, w) − Λ(w)/(πx)‖ ≤ 5πe^{Re w/2}` for `0 < x ≤ ¼`, `|Im w| ≤ π`
   (`norm_fadInt_sub_fadLi_le`).
+- `FaddeevCone.lean`: the same for complex `x` with `‖x‖ ≤ ¼`, `‖x‖ ≤ 2·Re x` (`|arg x| ≤ 60°`):
+  `|1/sinh u − 1/u| ≤ 42|u|/(1 + |u|²)` on the line `u = πx(t + i/2)` (`cone_line`,
+  `norm_inv_sinh_sub_inv_le_cone`), `‖F(x, w) − Λ(w)/(πx)‖ ≤ 21πe^{Re w/2}` for `|Im w| ≤ π`
+  (`norm_fadInt_sub_fadLi_le_cone`) and `≤ 42π‖x‖e^{Re w/2}/ε` for `|Im w| ≤ π − ε`
+  (`norm_fadInt_sub_fadLi_le_small`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

@@ -159,7 +159,7 @@ theorem n47_lemmaF {x : ℝ} (hx0 : 0 < x) (hx : x ≤ 1 / 4) {w : ℂ} (hre : w
 `C = e^{5π}` independent of `x`.
 
 Scope: real `x` and `Re w ≤ 0` only (the text: `0 ≤ arg x ≤ 60°`, `|x| ≤ ¼`, and every `Re w`,
-the half `Re w ≥ 0` by the inversion relation, which is not formalised for `fadInt`);
+the half `Re w ≥ 0` by the inversion relation; the whole lemma is `N49.n49_lemmaB`);
 `1/Φ_b = exp(−fadInt x w (1/2))`. This half is Lemma F of v16, as the text says.
 [formalises: v19 Lemma B (i for Re w ≤ 0 at real x)] -/
 theorem n47_lemmaB_i {x : ℝ} (hx0 : 0 < x) (hx : x ≤ 1 / 4) {w : ℂ} (hre : w.re ≤ 0)

@@ -875,3 +875,8 @@ public import MockTheta.N46G0
 public import MockTheta.N46P357
 public import MockTheta.N46P342
 public import MockTheta.N46P344
+public import MockTheta.N49Li2
+public import MockTheta.N49F
+public import MockTheta.N49B
+public import MockTheta.N49Prop1
+public import MockTheta.N49D
