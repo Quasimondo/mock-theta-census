@@ -604,6 +604,17 @@ RogersRamanujan, never `MockTheta`.
 - `AltSumRate.lean`: error bounds for alternating sums by two Euler transformations:
   `‖Σ(−1)^j W(x₀+hj) − W(x₀)/2‖ ≤ h·sup|W′|/4 + h²·Σ_j sup_{[x₀+hj,∞)}|W″|/4`
   (`norm_alt_tsum_sample_sub_le`), and `Σ_j e^{−aj²} ≤ e(1 + 1/(2√a))` (`tsum_exp_neg_mul_sq_le`).
+- `ThetaFunctionalEq.lean`: a function holomorphic on `ℂ ∖ {0}` with `D(y) = qy·D(qy)`
+  (`0 < |q| < 1`) is `c·(q;q)∞(−qy;q)∞(−1/y;q)∞` (`eq_mul_jacobi_of_functionalEq`), via the Laurent
+  expansion of `w ↦ D(e^{2πiw})` (`laurentCoeffPunct`, `hasSum_laurentCoeffPunct`), the recursion
+  `c_n = qⁿc_{n−1}` and Jacobi's triple product.
+- `CircleCountableVanish.lean`: a function holomorphic on `ℂ ∖ C` (`C` countable, closed) vanishing
+  on a circle `|z| = R > 0` outside `C` vanishes on `ℂ ∖ C` (`eqOn_zero_of_circle_compl_countable`,
+  from `exists_frequently_circle_compl` and the identity theorem).
+- `CoshMomentODE.lean`: `coshMoment j t = ∫₀^∞ coshʲs·e^{−t cosh s} ds` (`K₀`, `K₁` for `j = 0, 1`):
+  integrability, `d/dt coshMoment j = −coshMoment (j+1)` (`hasDerivAt_coshMoment`), Bessel's equation
+  `t(coshMoment 2 − coshMoment 0) = coshMoment 1` (`coshMoment_ode`), `coshMoment_le_exp`; for
+  `√y·K₀(αy)` (`sqrtK0`) the second derivative `(α² − 1/(4y²))·√y·K₀(αy)` (`hasDerivAt_sqrtK0D`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

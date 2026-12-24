@@ -5016,7 +5016,7 @@
    "v": 95,
    "kind": "Lemma",
    "label": "P74",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "i, ii, iii, iv and v without the eigenvalue equation": "proved",
@@ -5024,6 +5024,7 @@
     "ii": "proved",
     "iii": "proved",
     "iv": "proved",
+    "v": "proved",
     "v, without the eigenvalue equation": "proved"
    },
    "decls": [
@@ -5082,14 +5083,23 @@
      "file": "lean/MockTheta/N64EP74iii.lean",
      "line": 184,
      "scope": "**Lemma P74** (v95), parts (i)–(iv), and (v) without the eigenvalue equation."
+    },
+    {
+     "name": "MockTheta.N65.n65e_lemmaP74_v",
+     "part": "v",
+     "status": "proved",
+     "file": "lean/MockTheta/N65EP74.lean",
+     "line": 407,
+     "scope": "**Lemma P74 (v)** of v95, all of it: absolute and locally uniform convergence, the `T`-relation, the decay, the number of terms of a frequency (`N60.n60_lemmaP74_v`), and the eigenvalue equation `Δu_j = ¼u_j` (`n65e_lemmaP74_v_eigen`)."
+    },
+    {
+     "name": "MockTheta.N65.n65e_lemmaP74",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65EP74.lean",
+     "line": 417,
+     "scope": "**Lemma P74** of v95: parts (i)–(iv) (`N64.n64_lemmaP74`, `N60.n60_lemmaP74`) and all of (v), including the eigenvalue equation `Δu_j = ¼u_j`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv",
-    "v"
    ]
   },
   {
@@ -6034,9 +6044,11 @@
    "v": 114,
    "kind": "Lemma",
    "label": "P95",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "i": "proved",
     "ii": "proved",
+    "iii": "proved",
     "iv": "proved"
    },
    "decls": [
@@ -6055,13 +6067,31 @@
      "file": "lean/MockTheta/N60EP95.lean",
      "line": 159,
      "scope": "**Lemma P95 (iv)** of v114: for `ε = ±1`, with `ℋ = ℱ − ℱ̃`, `G(ε) = α_ε·ℋ(ε) + β_ε·ℋ(ε/p) + G′(ε)` as formal power series in `p`, where `G′(ε) = Σ_s w_s·ℱ̃(εp^{−s})` `= −(1 − p)·Σ_{s≥0,k≥1} ε^k p^{s(s+1)/2+sk+k(k−1)}/((p²; p²)_s(−εp^{s+1}; p²)_k)`."
+    },
+    {
+     "name": "MockTheta.N65.n65e_lemmaP95_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N65EP95i.lean",
+     "line": 207,
+     "scope": "**Lemma P95 (i)** of v114, analytically: for `0 < |p| < 1`, `ℱ̃` converges for `y ≠ 0` outside the points `−p^{2i+1}` (`i ≥ 0`, the zeros of `P(y) = (−p/y; p²)∞`) and is holomorphic there, it has at most simple poles at these points, it satisfies `ℱ̃(y) = (1 − p) + p(1 + yp)·ℱ̃(p²y)` (where both sides are defined: `y`, `p²y` not poles), and `ℱ̃(y) → 0` as `y → ∞`."
+    },
+    {
+     "name": "MockTheta.N65.n65e_lemmaP95_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N65EP95i.lean",
+     "line": 368,
+     "scope": "**Lemma P95 (iii)** of v114, analytically: for `0 < |p| < 1` and `y ≠ 0` off the poles `−p^{2i+1}` of `ℱ̃`, `ℱ(y) − ℱ̃(y) = (1 − p)·j(−yp²; p²)/((p; p²)∞(−p/y; p²)∞)`; and `ℱ̃` is the only solution of the recurrence `g(y) = (1 − p) + p(1 + yp)·g(p²y)` that is holomorphic on `y ≠ 0` outside a set `Z` of singularities as below and tends to `0` along the circles `|y| = R|p|^{−2n}`."
+    },
+    {
+     "name": "MockTheta.N65.n65e_lemmaP95",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65EP95w.lean",
+     "line": 39,
+     "scope": "**Lemma P95** of v114: (i) the convergence, holomorphy, simple poles at `−p^{2i+1}`, recurrence and decay at `∞` of `ℱ̃`; (ii) its four special values; (iii) the theta quotient `ℱ − ℱ̃ = (1 − p)·j(−yp²; p²)/((p; p²)∞(−p/y; p²)∞)` and the uniqueness of `ℱ̃`; (iv) the decomposition `G(ε) = α_εℋ(ε) + β_εℋ(ε/p) + G′(ε)` with the double sum `G′`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv"
    ]
   },
   {
