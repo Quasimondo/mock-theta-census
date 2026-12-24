@@ -622,6 +622,11 @@ RogersRamanujan, never `MockTheta`.
   `|1 + e^z| ≥ c_μ = min(1, 1 − e^{−μπ/2})` and `|1/(2cosh z)| ≤ c_μ⁻¹·e^{−|Re z|}`.
 - `LaplaceInvSqrt.lean`: for `A, B > 0`, `∫₀^∞ y^{−3/2}e^{−A/y−By} dy = √(π/A)·e^{−2√(AB)}`
   (`integral_rpow_exp_inv_add`) and integrability (`integrableOn_rpow_exp_inv_add`).
+- `CircleTsumBound.lean`: termwise circle integration of a countable sum of functions continuous
+  on the circle with a summable uniform bound (`hasSum_circleIntegral_of_bound`, M-test for `∮`).
+- `SlitPrimitive.lean`: a primitive on the slit plane of any `f` with `f(z)·z = G(log z)`, `G` entire
+  (`exists_slit_primitive`), and the fundamental theorem along any path in the slit plane that is
+  continuous and differentiable off a countable set (`integral_slit_eq_prim_sub_of_countable`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

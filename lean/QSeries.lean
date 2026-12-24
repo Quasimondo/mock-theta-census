@@ -251,6 +251,8 @@ public import QSeries.Analytic.MidpointSum
 public import QSeries.Analytic.CoshSectorMu
 public import QSeries.Analytic.LaplaceInvSqrt
 public import QSeries.Modular.MordellPeriod
+public import QSeries.Analytic.CircleTsumBound
+public import QSeries.Analytic.SlitPrimitive
 
 /-!
 # QSeries

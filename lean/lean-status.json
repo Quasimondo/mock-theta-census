@@ -5407,6 +5407,24 @@
    ]
   },
   {
+   "id": "Lemma P81",
+   "v": 102,
+   "kind": "Lemma",
+   "label": "P81",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N65.n65d_lemmaP81",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65DT110.lean",
+     "line": 36,
+     "scope": "**Lemma P81** of v102: for `|Q| < r < 1` and every `g` continuous on `|t| = r`, `L[g] = −(Q)∞²·(1/2πi)∮_{|t|=r} θ(t²)/θ(t)²·g(t) dt`, where `L[g] = Σ_{a,B≥1} Q^{aB}g_{a+B−1} − Σ_{a,B≤0} Q^{aB}g_{a+B−1}`."
+    }
+   ]
+  },
+  {
    "id": "Observation M13",
    "v": 102,
    "kind": "Observation",
@@ -5429,7 +5447,7 @@
    "v": 102,
    "kind": "Theorem",
    "label": "110",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and the first statement of b": "proved"
    },
@@ -5441,12 +5459,15 @@
      "file": "lean/MockTheta/N60GT110.lean",
      "line": 613,
      "scope": "**Theorem 110 (a and the first statement of b)** of v102: (a) for `|Q| < r < 1` and `j ∈ ℤ`, `u_j = (1/2πi)∮_{|t|=r} Φ_j(t) dt` with `Φ_j(t) = −½Q^{−j}(Q)∞³tʲθ(t²)/(θ(t)²(t; Q)∞)`; `Φ_j` is meromorphic on `ℂ ∖ {0}` with poles only at `t = Qⁱ`, simple for `i ≥ 1` with `Res_{t=Q^{n+1}} Φ_j = Q^{jn}Q^{−n(n+1)}(Q; Q)ₙ` (`≠ 0`), and of order at most `2` for `i ≤ 0`; (b) for a polynomial `p` and `Φ_p(t) = −½(Q)∞³θ(t²)/(θ(t)²(t; Q)∞)·p(Q/t)`, `Res_{t=Q^{n+1}} Φ_p = p(Q^{−n})Q^{−n(n+1)}(Q)ₙ`, and the value `Σ_κ p_κ u_{−κ}` of the rule is `(1/2πi)∮_{|t|=r} Φ_p dt`."
+    },
+    {
+     "name": "MockTheta.N65.n65d_theorem110",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65DT110.lean",
+     "line": 69,
+     "scope": "**Theorem 110** of v102. (a) and the first statement of (b) as in `n60_theorem110`: `u_j = (1/2πi)∮_{|t|=r} Φ_j(t) dt`, the poles and residues of `Φ_j`, and for a polynomial `p` the residues of `Φ_p` and `Σ_κ p_κu_{−κ} = (1/2πi)∮ Φ_p dt`. (b) for `|Q| < r < 1`: `(1/(Q)_c)Σ_{j≤c}(−1)ʲ[c; j]Q^{j(j−1)/2+(1−m)j}u_{j−c} = ½(Q)∞(Q^c/(Q)_c)L[t^{−c}(tQ^{−m}; Q)_m/(tQ^{c−m}; Q)∞]` for `c ≥ m ≥ 0`, and `(1/(Q)_c)Σ_{j≤c}(−1)ʲ[c; j]Q^{j(j−1)/2+(1−m)j+j−c−1}u_{j−c−1} = ½(Q)∞(1/(Q)_c)L[t^{−c−1}(tQ^{1−m}; Q)_c/(t; Q)∞]`. (c) Term by term in the sums over the tuples of v101 §1, `R_{k,ℓ} = ½(Q)∞Σ Q^{e₀+c}Π[…](1/(Q)_c)L[…]` and `R^{(3)}_{k,ℓ} = −½(Q)∞Σ Q^{e₀′}Π[…](1/(Q)_c)L[…]`; for `k = 2` the series `𝒦_{2,ℓ}` converges uniformly on the circle and `R_{2,ℓ} = ½(Q)∞L[𝒦_{2,ℓ}] = −½(Q)∞³(1/2πi)∮ θ(t²)/θ(t)²𝒦_{2,ℓ}(t)dt`; so Observation M11 for `k = 2` (`R_{2,ℓ} = T` with `T = −Q^{Q(a)}N_a^−`) is equivalent to the statement that this integral is `T`; and the residue of the integrand at `t = Q^{n+1}` is `Q^{−n(n+1)}(Q)ₙH_n(2, ℓ; 0; 1/Q)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -11761,6 +11782,7 @@
    "label": "P199",
    "status": "partial",
    "parts": {
+    "a for contours with horizontal end rays, b and c": "proved",
     "a for three-piece contours, b, c for j = 0": "proved"
    },
    "decls": [
@@ -11771,6 +11793,14 @@
      "file": "lean/MockTheta/N60DP199.lean",
      "line": 425,
      "scope": "**Lemma P199** of v192: (a) `(1/2πi)∫_H e^{A/τ+nτ}τ^{j−1/2}dτ = 𝔅^{½}_j(A, n)` for every complex `A`, `n > 0`, `j ≥ 0`; (b) `(1/2πi)∫_{Γ⁺} e^{A₁/τ+nτ}τ^{j−1/2}dτ = 𝔅^{½}_j(A₁, n) + O(e^{0.7422√(Vn)})`, `Γ⁺` the segment from `t_n` to `t_n(1 + iλ)`; (c) `𝔅^{½}_0(A, n) = cosh(2√(An))/√(πn)`."
+    },
+    {
+     "name": "MockTheta.N65.n65d_lemmaP199",
+     "part": "a for contours with horizontal end rays, b and c",
+     "status": "proved",
+     "file": "lean/MockTheta/N65DP199.lean",
+     "line": 40,
+     "scope": "**Lemma P199.** (a) For `A ∈ ℂ`, `n > 0`: `(1/2πi)∫_H e^{A/τ+nτ}τ^{j−1/2}dτ = 𝔅^{½}_j(A, n)` for `H` = ray `Im τ = −a` from `−∞` to `x₁ − ia`, a path `z` in the slit plane to `x₂ + ib` and the ray `Im τ = b` back to `−∞`. (b) `t_n/(2π)·∫_0^λ e^{A₁/τ+nτ}τ^{j−1/2}dσ` at `τ = t_n(1 + iσ)` is `𝔅^{½}_j(A₁, n) + O(e^{0.7422√(Vn)})`. (c) `𝔅^{½}_0(A, n) = cosh(2√(An))/√(πn)`; for `A ≠ 0`, `𝔅^{½}_j − (A/n)^{(2j+1)/4}I_{j+1/2}(2√(An)) = (2/π)(−1)^j(A/n)^{(2j+1)/4}K_{j+1/2}(2√(An))`, and this is `O(e^{−√(Vn)})` at `A = A₁`."
     }
    ],
    "parts_stated": [
