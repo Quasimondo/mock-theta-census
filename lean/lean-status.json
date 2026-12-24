@@ -4190,6 +4190,43 @@
    ]
   },
   {
+   "id": "Corollary K (v70)",
+   "v": 70,
+   "kind": "Corollary",
+   "label": "K",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_corollaryK_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CK.lean",
+     "line": 119,
+     "scope": "**Corollary K** (a) of v70: `diag(1, −1)·B_h(σ) = (1/12)·D₀·u(σ + 1)` with `D₀ = diag(e^{πi/120}, e^{49πi/120})`, and `B^φ(σ) = D₀·Φ̃(σ + 1)`."
+    },
+    {
+     "name": "MockTheta.N73.n73c_corollaryK_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CKb.lean",
+     "line": 203,
+     "scope": "**Corollary K** (b) of v70 (given Theorem 57 of v69 and Theorem 16 of v24, both proved). Let `v = Φ̃ + E₁(Z)u + E₂(Z)Zũ` with `E₁`, `E₂` entire. There is an `A` of the shape such that `(A, D₀·v(σ + 1))` satisfies `(Ψ)` if and only if `E₁` is constant and `E₂ = 0`."
+    },
+    {
+     "name": "MockTheta.N73.n73c_corollaryK",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CKb.lean",
+     "line": 248,
+     "scope": "**Corollary K** of v70, whole: (a) `diag(1, −1)·B_h(σ) = (1/12)·D₀·u(σ + 1)` and `B^φ(σ) = D₀·Φ̃(σ + 1)`; (b) for `v = Φ̃ + E₁(Z)u + E₂(Z)Zũ` with `E₁`, `E₂` entire, a partner `A` of the shape with `(A, D₀·v(σ + 1))` satisfying `(Ψ)` exists if and only if `E₁` is constant and `E₂ = 0`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P31",
    "v": 70,
    "kind": "Lemma",

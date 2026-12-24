@@ -1605,3 +1605,6 @@ public import MockTheta.N76CCor126
 public import MockTheta.N76CCor108
 public import MockTheta.N76FLemP298
 public import MockTheta.N76DP359
+public import MockTheta.N73CKa
+public import MockTheta.N73CK
+public import MockTheta.N73CKb
