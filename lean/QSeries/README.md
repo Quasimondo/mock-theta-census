@@ -797,6 +797,8 @@ RogersRamanujan, never `MockTheta`.
 - `ErfcxDawson.lean`: `erfcx w = (2/√π)∫₀^∞e^{−t²−2wt}dt` over `ℂ` (`erfcx_eq`,
   `continuous_erfcx`, shifted half-line integral `integral_exp_neg_sq_add`), Dawson's function via
   `erfcx` (`dawson_eq_erfcx`), `‖erfcx w − 1/(√π w)‖ ≤ C/‖w‖²` for `Re w ≥ 0` (`norm_erfcx_sub_le`).
+- `MaassLValuesFE.lean`: `D⁺(−k) = (−1)^{k+1}(2k!²/(2π)^{2k+2})·W·L_{k+1}(k + 1)` for `k ≥ 0` from
+  the functional equation (`maassDPlus_neg_nat`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

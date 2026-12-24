@@ -6968,11 +6968,12 @@
    "v": 98,
    "kind": "Lemma",
    "label": "P77",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "i and ii": "proved",
-    "ii": "proved"
+    "ii": "proved",
+    "iii": "proved"
    },
    "decls": [
     {
@@ -6998,12 +6999,23 @@
      "file": "lean/MockTheta/N73FP75.lean",
      "line": 297,
      "scope": "**v98 Lemma P77 (i) and (ii).** The complete expansion of `Ψ` at `0` and the values of its coefficients."
+    },
+    {
+     "name": "MockTheta.N73.n73f_lemmaP77_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP77iii.lean",
+     "line": 38,
+     "scope": "**v98 Lemma P77 (iii).** In the setting of Lemma P71 with `s = ½`, for every `k ≥ 0`: `D⁺(−k) = (−1)^{k+1}·(2·k!²/(2π)^{2k+2})·Σ_j W_{ij} L_{k+1, j}(k + 1)`, with `L_ε = n73fL` and `D⁺ = n73fDPlus` as in `n73f_lemmaP77_ii`."
+    },
+    {
+     "name": "MockTheta.N73.n73f_lemmaP77_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP77iii.lean",
+     "line": 51,
+     "scope": "**v98 Lemma P77**, all three parts: the expansion (i) of `Ψ` at `0` with the coefficients `C_k = n73fC`, the values (ii) and the functional-equation formula (iii) for `D⁺(−k)`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
