@@ -895,6 +895,9 @@ RogersRamanujan, never `MockTheta`.
   `‖f(s) − Σ_{k<n} (sᵏ/k!)f⁽ᵏ⁾(0)‖ ≤ C|s|ⁿ` for `|s| ≤ r` (`contDiff_taylor_local`).
 - `PolyMulTrunc.lean`: the product of two polynomials of degree `< N` truncated at degree `N`,
   error `≤ (Σ‖p_i‖)(Σ‖q_j‖)‖x‖ᴺ` for `‖x‖ ≤ 1` (`poly_mul_trunc_norm_le`, `polyMulCoeff`).
+- `LaplaceMonomial.lean`: the Laplace transform of a monomial with a complex parameter: for
+  `Re ξ > 0`, `x^k e^{−ξx}` is integrable on `(0, ∞)` (`integrableOn_pow_mul_cexp_neg_Ioi`) and
+  `∫₀^∞ x^k e^{−ξx} dx = k!/ξ^{k+1}` (`integral_pow_mul_cexp_neg_Ioi`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

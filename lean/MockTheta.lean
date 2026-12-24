@@ -1918,3 +1918,6 @@ public import MockTheta.N75NKernel1
 public import MockTheta.N75NPair1
 public import MockTheta.N75NCor67
 public import MockTheta.N73DT69c
+public import MockTheta.N76JP292a
+public import MockTheta.N76JP292b
+public import MockTheta.N76JP292d

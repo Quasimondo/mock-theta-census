@@ -22612,9 +22612,12 @@
    "v": 228,
    "kind": "Lemma",
    "label": "P292",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "c": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
     {
@@ -22624,13 +22627,39 @@
      "file": "lean/MockTheta/N76EP292.lean",
      "line": 73,
      "scope": "**Lemma P292 (c)** of v228 (any `τ`, any direction `θ` with `a = Re(e^{iθ}/τ) > 0`): if the line `û + e^{iθ}ℝ` keeps the distance `ℓ > 0` from `2πℤ`, then `|E(û, re^{iθ})| ≤ c_ℓe^{2(c_ℓr)^{1/2}}` for `r ≥ 0` and `|𝔅_θ(û) − 1| ≤ (2c_ℓ/a)e^{2c_ℓ/a}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_jr_P292a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N76JP292a.lean",
+     "line": 472,
+     "scope": "**Lemma P292 (a)** of v228: `τ = ρe^{iφ}`, `0 < θ ≤ φ < π/2`, `Im û > 0`, `arg(û − 2πk) ≠ θ` for all `k ∈ ℤ`, `K_θ = {k : 0 < arg(û − 2πk) < θ}`. Then `|z̃_k| < 1` for `k ∈ K_θ` and `∫₀^∞ e^{−s/τ}ρ̂(z, s) ds = ∫₀^{∞e^{iθ}} e^{−s/τ}ρ̂(z, s) ds − Σ_{k∈K_θ} log(1 − z̃_k)`."
+    },
+    {
+     "name": "MockTheta.N76.n76_jb_P292b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76JP292b.lean",
+     "line": 291,
+     "scope": "**Lemma P292 (b)** of v228: for `τ = ρe^{iφ}`, `0 < θ ≤ φ < π/2`, `𝔅_θ` is analytic on `S^θ`; with the continuations of `Li₂(e^{iû})` and `(1 − e^{iû})^{−1/2}` from `(0, 2π)` to `S^θ` (principal values for `Im û ≥ 0`, the inversion formulas for `Im û < 0`): `(z̃₀; p²)_∞ = (z; Q)_∞(1 − z)^{−1/2}e^{Li₂(z)/(2τ)}𝔅_θ(û)` on `S^θ`, and `𝔐(u) = e^{iu/2}(1 − z)^{−1/2}𝔅_θ(û)e^{Φ(u)/τ}` for `û ∈ S^θ`."
+    },
+    {
+     "name": "MockTheta.N76.n76_jd_P292d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N76JP292d.lean",
+     "line": 260,
+     "scope": "**Lemma P292 (d)** of v228: with `E(û, s) = Σ_{k≥0} E_k(û)s^k`, the `E_k` holomorphic on `|û − π/3| < 0.54`, for `û = π/3 + λe^{iθ}` with `|λ| ≤ 1/2`, `a = Re(e^{iθ}/τ) ≥ a₀ > 0` and every `K ≥ 1`: `𝔅_θ(û) = 1 + Σ_{k=1}^{K−1} (k − 1)!·E_{k−1}(û)·τ^k + R_K`, `|R_K| ≤ C(K, a₀, θ)·a^{−K}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_jd_P292_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76JP292d.lean",
+     "line": 445,
+     "scope": "**Lemma P292** of v228 (the dual factor with a ray in another direction): parts (a), (b), (c) and (d)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {

@@ -390,6 +390,7 @@ public import QSeries.Analytic.PochPowerSeries
 public import QSeries.Analytic.PolylineShift
 public import QSeries.Analytic.LocalTaylorBound
 public import QSeries.Analytic.PolyMulTrunc
+public import QSeries.Analytic.LaplaceMonomial
 
 /-!
 # QSeries
