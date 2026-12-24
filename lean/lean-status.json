@@ -4108,6 +4108,24 @@
    ]
   },
   {
+   "id": "Lemma P30",
+   "v": 69,
+   "kind": "Lemma",
+   "label": "P30",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_lemmaP30",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CP30.lean",
+     "line": 690,
+     "scope": "**Lemma P30** of v69 (proved, given (RR), (W)). Let `τ = 1 − 1/w`, `Im w = Y ≥ 1`, `q_w = e^{2πiw}`, `κ̂ = e^{−3πi/8}(−iw)^{1/2}√2`, `𝒰 = −diag(e^{22πi/60}, e^{−2πi/60})·𝒮` (unitary). Then `u = κ̂·𝒰·(−18q_w^{11/60}(1 + O(q_w)), −6q_w^{−1/60}(1 + O(q_w)))ᵀ`, `ũ = κ̂·𝒰·(−24q_w^{11/60}(1 + O(q_w)), O(q_w^{59/60}))ᵀ`, `|v⁽⁰⁾|, |v⁽¹⁾| ≤ C|w|^{1/2}e^{πY/30}` and `|det(v⁽⁰⁾, v⁽¹⁾)| ≥ c|w|e^{−πY/3}`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 57",
    "v": 69,
    "kind": "Theorem",
@@ -4130,9 +4148,11 @@
    "v": 69,
    "kind": "Theorem",
    "label": "58",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -4142,12 +4162,31 @@
      "file": "lean/MockTheta/N73CBound.lean",
      "line": 60,
      "scope": "**Theorem 58 (a)** of v69. For `|r| < 1` and `ε = log(1/|r|)`: `|φ₀(r)| ≤ (1 + √(π/ε))·e^{(log 2)²/(4ε)}` and `|φ₁(r)/r| ≤ (1 + √(π/ε))·e^{(log 2)²/(4ε)}`."
+    },
+    {
+     "name": "MockTheta.N73.n73c_theorem58_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CT58.lean",
+     "line": 241,
+     "scope": "**Theorem 58 (b)** of v69. Let `v` have the shape of `Φ̃`, satisfy (H), and `|r^{1/120}v₁| + |r^{−71/120}v₂| ≤ C·e^{κ/ε}` with `κ ≤ π²/30` (`r = e^{πiτ}`, `ε = π·Im τ`). Then `v = 0`."
+    },
+    {
+     "name": "MockTheta.N73.n73c_theorem58_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CT58c.lean",
+     "line": 149,
+     "scope": "**Theorem 58 (c)** of v69. `Φ̃` has the shape of `Φ̃`, satisfies the law of Theorem 28 and the bound of (b) with `κ = π²/30`; it is the only pair of its shape that satisfies the law of Theorem 28 and the bound of (b) with some `κ ≤ π²/30`."
+    },
+    {
+     "name": "MockTheta.N73.n73c_theorem58",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CT58c.lean",
+     "line": 211,
+     "scope": "**Theorem 58** of v69, all parts: (a) `|φ₀(r)|, |φ₁(r)/r| ≤ (1 + √(π/ε))e^{(log 2)²/(4ε)}`; (b) a solution of (H) of the shape of `Φ̃` with `|r^{1/120}v₁| + |r^{−71/120}v₂| ≤ Ce^{κ/ε}`, `κ ≤ π²/30`, is `0`; (c) `Φ̃` is the only pair of its shape with the law of Theorem 28 and such a bound."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {

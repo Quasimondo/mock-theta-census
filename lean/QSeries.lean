@@ -339,6 +339,7 @@ public import QSeries.Analytic.MaassLValues
 public import QSeries.IndefTwo.Moebius
 public import QSeries.IndefTwo.MoebiusGauss
 public import QSeries.Analytic.PeriodRationalLimits
+public import QSeries.Analytic.DiscTaylorBound
 
 /-!
 # QSeries

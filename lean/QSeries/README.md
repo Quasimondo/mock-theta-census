@@ -776,6 +776,9 @@ RogersRamanujan, never `MockTheta`.
 - `PeriodRationalLimits.lean`: from `F(z) = Ψ(z) + z⁻¹NF(−1/z)` (`N² = 1`), `F(z + 1) = DF(z)`,
   exponential decay and a limit of `Ψ` at `0`, `F` has limits inside every double cone
   `|Re z − x₀| ≤ K|Im z|` at every rational `x₀` (`ntCone`, `HasNTLimit`, `ntlim_rational`).
+- `DiscTaylorBound.lean`: for `F` holomorphic on the unit disc, `|F(s) − F(0)| ≤ B|s|` and, if
+  `F′(0) = 0` (e.g. `F` even, `deriv_zero_of_even`), `≤ B|s|²` on `|s| ≤ ρ < 1`; `‖xⁿ − 1‖ ≤
+  (1 + ‖x − 1‖)ⁿ − 1`; a positive lower bound for a zero-free continuous function on a compact set.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
