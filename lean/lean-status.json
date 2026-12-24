@@ -5096,6 +5096,30 @@
    ]
   },
   {
+   "id": "Theorem 69",
+   "v": 74,
+   "kind": "Theorem",
+   "label": "69",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem69a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT69b.lean",
+     "line": 375,
+     "scope": "**Theorem 69 (a)** (v74): `W(−e^{−ε}) = C₀e^{π²/(20ε)}(1 + O(ε))` as `ε → 0⁺`, with `C₀ = √2·ϕ/5^{1/4}`, `ϕ = φ⁻¹ = (√5 − 1)/2`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Lemma P43",
    "v": 75,
    "kind": "Lemma",

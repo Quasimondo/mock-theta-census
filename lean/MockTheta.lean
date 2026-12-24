@@ -1898,3 +1898,5 @@ public import MockTheta.N76IT237c
 public import MockTheta.N76IT237
 public import MockTheta.N76ICor92
 public import MockTheta.N76ICor92d
+public import MockTheta.N73DT69a
+public import MockTheta.N73DT69b

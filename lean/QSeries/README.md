@@ -879,6 +879,11 @@ RogersRamanujan, never `MockTheta`.
   zeros of `h` (`removableQuot`) is holomorphic at every simple zero of `h` where `g` vanishes
   (`analyticAt_removableQuot`); simple zeros are isolated; `g/h` has order `−1` at a simple zero of
   `h` with `g ≠ 0` (`meromorphicOrderAt_div_eq_neg_one`) and order `≥ 0` elsewhere.
+- `RealTaylorBound.lean`: Taylor's theorem with a uniform remainder bound over `ℝ`,
+  `|F₀(a + s) − Σ_{k<n} F_k(a)s^k/k!| ≤ M|s|^n` for a chain `F_k′ = F_{k+1}` with `|F_n| ≤ M`
+  (`real_taylor_abs_le`), and `R ≤ 0` from `R(0) = R′(0) = 0`, `R″ ≤ 0`.
+- `QPochhammerSelfLower.lean`: `1 − 2r ≤ (r; r)_n` for `0 ≤ r ≤ 1/2`, hence
+  `1 − 2‖q‖ ≤ ‖(q; q)_n‖` for `‖q‖ ≤ 1/2` over any normed field.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
