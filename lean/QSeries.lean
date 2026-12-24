@@ -222,6 +222,18 @@ public import QSeries.Analytic.CubeRootPochhammer
 public import QSeries.Analytic.LocMer
 public import QSeries.LinearAlgebra.Fin2Reflection
 public import QSeries.Analytic.TaylorTwoLittleO
+public import QSeries.Analytic.DecreasingLaplaceSum
+public import QSeries.Analytic.HankelGamma
+public import QSeries.Analytic.CircleLaurentRadius
+public import QSeries.Analytic.CoshRatioCos
+public import QSeries.Analytic.WronskianZero
+public import QSeries.Analytic.AntitoneSum
+public import QSeries.Analytic.OddRootLogDeriv
+public import QSeries.Analytic.AltSumLimit
+public import QSeries.Modular.OddCharCusp
+public import QSeries.Modular.EichlerPeriod
+public import QSeries.Modular.ThetaEichler
+public import QSeries.Modular.ProjLevelOne
 
 /-!
 # QSeries

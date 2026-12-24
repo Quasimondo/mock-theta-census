@@ -562,6 +562,26 @@ RogersRamanujan, never `MockTheta`.
 - `TaylorTwoLittleO.lean`: second-order Taylor expansion with little-o remainder for complex
   functions: if `f′ = f₁` on a ball and `f₁′(z₀) = f₂`, then for every `ε > 0` there is `δ > 0`
   with `‖f(z₀ + w) − f(z₀) − f₁(z₀)w − f₂w²/2‖ ≤ ε‖w‖²` for `‖w‖ < δ` (`norm_sub_taylor_two_le`).
+- `DecreasingLaplaceSum.lean`: Laplace-type sums `Σ_n exp(−aεn² − bεn + Σ_{k<n+m} g((α + kβ)ε))`
+  for a decreasing integrable `g > 0` with a logarithmic singularity at `0`: the maximum `Φ*` of
+  `Φ(ξ) = −aξ² + G(βξ)/β` exists (`laplaceSum_exists_max`) and the largest term and the sum are
+  `ε^{±κ}e^{Φ*/ε}` (`laplaceSum_bounds`; Lemma P34 of v71).
+- `HankelGamma.lean`: Hankel's formula for `1/Γ(s)`, all complex `s`, on the contour
+  ray–segment–ray (`hankel_gamma`, `tendsto_hankelV`), and its termwise form with `e^{A/τ}`
+  (`hankel_exp_series`).
+- `CircleLaurentRadius.lean`: if `f(z) = Σ_i c_i z^{e_i}` on `|z| = R` with `Σ‖c_i‖R^{e_i} < ∞`,
+  then `∮_{|z|=R} f = 2πi·Σ_{e_i=−1} c_i` (`hasSum_circleIntegral_of_laurent_radius`).
+- `CoshRatioCos.lean`: `∫₀^∞ cos(xy)·cosh y/cosh 2y dy = π/(2√2)·cosh(πx/4)/cosh(πx/2)`
+  (`integral_Ioi_cos_mul_cosh_div_cosh_two`).
+- `WronskianZero.lean`: a vanishing Wronskian `fg′ − gf′ = 0` on a connected open set with
+  `g(z₀) ≠ 0` forces `f = (f(z₀)/g(z₀))·g` (`eq_const_mul_of_wronskian_eq_zero`).
+- `AntitoneSum.lean`: sums of an antitone derivative compared with its primitive, by the mean
+  value theorem (`antitoneDeriv_sum_le`, `antitoneDeriv_le_sum`).
+- `OddRootLogDeriv.lean`: for `η` a primitive `m`-th root of unity, `m` odd:
+  `Σ_{l<m} xη^l/(1 + xη^l) = m·x^m/(1 + x^m)` (`sum_mul_div_one_add_mul_pow`).
+- `AltSumLimit.lean`: `Σ(−1)^j g_j = g₀/2 + (g₀ − g₁)/4 + ¼Σ(−1)^jΔ²g_j` (`alt_tsum_eq`), the
+  limit `Σ(−1)^j g_s(j) → L/2` by Tannery's theorem (`tendsto_alt_tsum`), and
+  `|W(x+2h) − 2W(x+h) + W(x)| ≤ h²·sup|W″|` (`norm_second_diff_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -700,6 +720,19 @@ RogersRamanujan, never `MockTheta`.
 - `ProjValenceSet.lean`: the same with any finite set `S` of matrices, pairwise inequivalent mod
   `Γ(N)`, on which `f` is projectively invariant: `k·[SL₂(ℤ) : Γ(N)] < 12|S|B`
   (`eq_zero_of_projInvariant_set`, rows form); `#unimodRows(40) = 1152`.
+- `OddCharCusp.lean`: twists of `oddCharTheta` by `e^{πin²w/M}` (`oddCharTheta_add`), and the
+  cusp bound `oddCharTheta_cusp_le`: `|F_c(z)| ≤ C|z|^{−3/2}e^{−π Im(−1/z)/M}` in sectors.
+- `EichlerPeriod.lean`: Eichler and period integrals of a weight-`3/2` theta vector `h` with
+  `h(−1/w) = −(−iw)^{3/2}ρh(w)` and decay at `i∞` (`EichlerHyp`): the laws
+  `G(u) = c(u)ρG(−1/u) + N(u)` below the axis (`eichler_below`, uniqueness `eichler_unique` for
+  `ρ² = 1`) and `R(u) = c(u)ρR(−1/u) + N(u)` above it (`eichler_above`); the lower-limit
+  derivative `hasDerivAt_eichlerQ`; `c(u)c(−1/u) = −1` (`eichlerC_mul_neg_inv`).
+- `ThetaEichler.lean`: holomorphy of `Σ n·a(n)e^{πin²z/M}` (`differentiableOn_theta`) and the
+  termwise Eichler integral `integral_theta_vert` (from `−τ`, `Im τ < 0`, it is
+  `e^{πi/4}√M·Σ a(n)e^{−πin²τ/M}`).
+- `ProjLevelOne.lean`: projective invariance under `S`, `T` extends to `SL(2, ℤ)`
+  (`projInv_SL2Z_of_generators`); a holomorphic projectively invariant `F` of weight `w` with
+  `F = O(e^{−2πB·Im τ})` and `w < 12B` is `0` (`eq_zero_of_projInv_levelOne`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

@@ -1994,6 +1994,62 @@
    ]
   },
   {
+   "id": "Corollary C (v51)",
+   "v": 51,
+   "kind": "Corollary",
+   "label": "C",
+   "status": "partial",
+   "parts": {
+    "finite identities": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_corollaryC",
+     "part": "finite identities",
+     "status": "proved",
+     "file": "lean/MockTheta/N60ACorC.lean",
+     "line": 218,
+     "scope": "**Corollary C** of v51 (the finite identities): `D₁⁻¹·e^{πin²/120}·χ̂(n) = χ^{AB}(n)` for all `n`, and (FB) reads `v(n) = (√15/2)·𝒮·χ^{AB}(n)` for odd `n`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P1",
+   "v": 51,
+   "kind": "Lemma",
+   "label": "P1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_lemmaP1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60ALemmaP1.lean",
+     "line": 559,
+     "scope": "**Lemma P1** of v51: (i) for an odd `120`-periodic `c`, `F_c(z) = (−iz)^{−3/2}·F_ĉ(−1/z)` for `Im z > 0`, where `F_c(z) = Σ_{n≥1} n·c(n)·e^{πin²z/120}` and `ĉ(m) = (−i/√120)·Σ_{a mod 120} c(a)·e^{2πima/120}`; (ii) `ĝ(−1/z) = −(−iz)^{3/2}·𝒮·ĝ(z)` and `ĝ(z − 2) = diag(e^{−πi/60}, e^{−49πi/60})·ĝ(z)`; (iii) `ĝ` is exponentially small at the cusps `0` and `−1`: in every sector `δ ≤ arg z ≤ π − δ`, `|ĝ(z)| ≤ C_δ·|z|^{−3/2}·e^{−π·Im(−1/z)/120}` for `|z| ≤ 1`, and the same with `z + 1` in place of `z` near `−1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P3",
+   "v": 51,
+   "kind": "Lemma",
+   "label": "P3",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_lemmaP3",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60ALemmaP3.lean",
+     "line": 124,
+     "scope": "**Lemma P3** of v51: for `Im τ < 0`, (i) `½·Θ̂(τ) = κ·∫_{−τ}^{−τ+i∞} ĝ(z)(z + τ)^{−1/2} dz`; (ii) `Θ̂(τ) − c(τ)·𝒮·Θ̂(−1/τ) = 2P(τ)`, `P(τ) = κ·∫₀^{i∞} ĝ(z)(z + τ)^{−1/2} dz`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P4",
    "v": 52,
    "kind": "Lemma",
@@ -2008,6 +2064,24 @@
      "file": "lean/MockTheta/N26P4.lean",
      "line": 643,
      "scope": "**Lemma P4** (v52): for `Im z > 0`: `g^{AB}(z) = (−iz/2)^{−3/2}·𝒮J₀·g^{AB}(−4/z)`, where `g^{AB}(z) = Σ_{n≥1} n·χ^{AB}(n)·e^{πin²z/120}`, `χ^{AB} = (χ_A, −χ_B)ᵀ` with the characters modulo 60 of v38, `𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]`, `s_j = sin(jπ/5)`, `J₀ = [0, −1; 1, 0]`. In particular `g^{AB}` is exponentially small at the cusp `0` in every sector `δ ≤ arg z ≤ π − δ`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition P7",
+   "v": 53,
+   "kind": "Proposition",
+   "label": "P7",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_propP7",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60ALemmaP3.lean",
+     "line": 150,
+     "scope": "**Proposition P7** of v53: let `h` be holomorphic on `ℍ` with values in `ℂᵈ`, `ρ` a `d × d` matrix, (a) `h(−1/w) = −(−iw)^{3/2}·ρ·h(w)`, (b) `|h(w)| ≤ C·e^{−δ·Im w}` for `Im w ≥ 1`; `N(u) = k·∫₀^{i∞} h(w)(w + u)^{−1/2} dw`, `G(u) = k·∫_{−u}^{−u+i∞}`, `R(u) = k·∫_{−ū}^{i∞}`, `c(u) = e^{πi/4}·u^{−1/2}`. (i) Below the axis `G(u) = c(u)·ρ·G(−1/u) + N(u)`, and `G` is the only function there with this law. (ii) Above the axis `R(u) = c(u)·ρ·R(−1/u) + N(u)`; if `H(u) = c(u)·ρ·H(−1/u) + N(u)` then `H − R` satisfies the homogeneous law, and `∂(H − R)/∂ū = −k·(2i·Im u)^{−1/2}·h(−ū)` for holomorphic `H`. (iii) If `k = 0` the only solution below the axis is `0`."
     }
    ]
   },
@@ -2142,7 +2216,7 @@
    "v": 58,
    "kind": "Lemma",
    "label": "P11",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "ii": "proved"
    },
@@ -2154,12 +2228,15 @@
      "file": "lean/MockTheta/N55BLemmaP11.lean",
      "line": 64,
      "scope": "**Lemma P11 (ii)** (v58): `N₂(u) = c(u)·N₂(−1/u)` for `Im u > 0`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP11",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60ELemmaP11.lean",
+     "line": 214,
+     "scope": "**Lemma P11** of v58: with the period integral `N₂(u) = k₂·∫₀^{i∞} g₂(w)(w + u)^{−1/2} dw` (`Im u > 0`): (i) `N₂(u) = √2·∫₀^∞ e^{πiuw²/2}·cosh(πw/2)/cosh(πw) dw`; (ii) `N₂(u) = c(u)·N₂(−1/u)`; (iii) `√(α/(2π))·K(α) = ½·N₂(u)` for McIntosh's `K(α) = ∫₀^∞ e^{−αx²/2}·cosh(αx/2)/cosh(αx) dx`, `Re α > 0`, `u = iα/π`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
@@ -2761,6 +2838,42 @@
    ]
   },
   {
+   "id": "Lemma P27",
+   "v": 67,
+   "kind": "Lemma",
+   "label": "P27",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_lemmaP27",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60BLemmaP27.lean",
+     "line": 292,
+     "scope": "**Lemma P27** of v67: for `|R| < 1`, with `ϱ = |R|`, `ε = log(1/ϱ)`: `|s₀(R)| ≤ e^{2/ε}` and `|(−R; R²)∞·𝔪(−R)| ≤ (5/4)·(1 − ϱ)^{−2}·e^{(1+π²/12)/ε}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 56",
+   "v": 68,
+   "kind": "Theorem",
+   "label": "56",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_theorem56",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60ETheorem56.lean",
+     "line": 112,
+     "scope": "**Theorem 56** of v68 (laws without freedom), with `q = e^{2πiτ}`, `Im τ > 0`: (i) if `y` has the shape `q^{−1/8}·ps(q)` and `y(τ) = −(−iτ)^{−1/2}·y(−1/τ)`, then `y = 0`; (ii) if `v₁` has the shape `q^{−1/24}·ps(q)`, `v₂` the shape `q^{1/3}·ps(q^{1/2})` and `v₁(τ) = (−iτ)^{−1/2}·v₂(−1/τ)`, then `v₁ = v₂ = 0`; (iii) if `v₁`, `v₂` have the shapes `q^{71/120}·ps(q)`, `q^{−1/120}·ps(q)` and `v(τ) = (−iτ)^{−1/2}·𝒮J₀·v(−1/τ)`, `𝒮J₀ = (2/√5)·[s₁, −s₂; −s₂, −s₁]`, then `v = 0`. So in each case at most one function (pair, vector) of these shapes satisfies a law with given inhomogeneous term."
+    }
+   ]
+  },
+  {
    "id": "Lemma P33",
    "v": 70,
    "kind": "Lemma",
@@ -2775,6 +2888,24 @@
      "file": "lean/MockTheta/N57AP33.lean",
      "line": 71,
      "scope": "**Lemma P33** of v70: for `Re α > 0` and `r = 1/5, 2/5`, `α·L(r, α) = ∫₀^∞ e^{−3y²/(2α)}·[cosh((3r − 2)y) + cosh((3r − 1)y)]/cosh(3y/2) dy`, so `|α·L(r, α)| ≤ C_r` and `α·L(r, α) → C_r` as `|α| → ∞`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P34",
+   "v": 71,
+   "kind": "Lemma",
+   "label": "P34",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_lemmaP34",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60BLemmaP34.lean",
+     "line": 38,
+     "scope": "**Lemma P34** of v71: let `a > 0`, `b` real, `β > 0`, `0 < α ≤ β`, `m ∈ {0, 1}`, and let `g : (0, ∞) → (0, ∞)` be decreasing with `∫₀^∞ g < ∞` and `g(s) ≤ C₀(1 + log(1/s))` for `s ≤ 1`. Put `G(ξ) = ∫₀^ξ g`, `Φ(ξ) = −aξ² + G(βξ)/β`, and let `Φ* = Φ(ξ*)` be the maximum of `Φ` on `ξ ≥ 0`. For `0 < ε ≤ ε₀` and `n ≥ 0` let `T_n = exp(−aεn² − bεn + Σ_{k=0}^{n−1+m} g((α + kβ)ε))`. Then `c·ε^κ·e^{Φ*/ε} ≤ T_{n*} ≤ Σ_n T_n ≤ C·ε^{−κ}·e^{Φ*/ε}`, where `n* = ⌊ξ*/ε⌋`."
     }
    ]
   },
@@ -4651,6 +4782,69 @@
    ]
   },
   {
+   "id": "Lemma P74",
+   "v": 95,
+   "kind": "Lemma",
+   "label": "P74",
+   "status": "partial",
+   "parts": {
+    "i": "proved",
+    "i, ii, iv and v without the eigenvalue equation": "proved",
+    "ii": "proved",
+    "iv": "proved",
+    "v, without the eigenvalue equation": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_lemmaP74_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N60FLemmaP74.lean",
+     "line": 106,
+     "scope": "**Lemma P74 (i)** of v95: `c₁^⊥ = (1, −1)`, `c₂^⊥ = (1, 1)`; `ρ_A(r) = 1, 0` for `|r₁| >, < |r₂|`; `ρ_A^⊥(r) = 1, ½, 0` for `|5r₁| <, =, > |3r₂|`; `e(B(r, b)) = (−1)^{n+ν}·e((a₁ − a₂)/2)`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP74_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N60FLemmaP74.lean",
+     "line": 134,
+     "scope": "**Lemma P74 (ii)** of v95: for `a = (3/10, 1/6)`, `(−1/10, 1/6)`, if `Φ̂_{a,b} = Φ_{a,b}` then `u_j = û_a = √v·Σ w(r)(−1)^{n+ν}K₀(2π|Q(r)|v)e(Q(r)u)` with `w = ρ_A` for `Q > 0`, `ρ_A^⊥` for `Q < 0`; with `X = 10n + 3` resp. `10n − 1`, `Y = 6ν + 1`: `Q(r) = (3X² − 5Y²)/120`, in `11/60 + ℤ` resp. `59/60 + ℤ`; the weights are those of `|X| > (5/3)|Y|` and `|X| ≤ |Y|`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP74_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N60FLemmaP74.lean",
+     "line": 238,
+     "scope": "**Lemma P74 (iv)** of v95: `Σ_{Q(r)<0} w(r)(−1)^{n+ν}Q^{|Q(r)|} = Q^{−11/60}·P₁(Q)` for `j = 1` and `Q^{1/60}·P₃(Q)` for `j = 3`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP74_v",
+     "part": "v, without the eigenvalue equation",
+     "status": "proved",
+     "file": "lean/MockTheta/N60FLemmaP74.lean",
+     "line": 279,
+     "scope": "**Lemma P74 (v)** of v95, except the Laplace equation: the series converge absolutely and uniformly on `Im τ ≥ v₀ > 0`; `u_j(τ + 1) = e(κ_j)u_j(τ)`, `κ = (11/60, 59/60)`; `u_j = O(e^{−πv/30})` as `v → ∞`; the coefficients of `e(mu)` are `O(√|m|)`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP74",
+     "part": "i, ii, iv and v without the eigenvalue equation",
+     "status": "proved",
+     "file": "lean/MockTheta/N60FLemmaP74.lean",
+     "line": 320,
+     "scope": "**Lemma P74** of v95, parts (i), (ii), (iv), and (v) without the eigenvalue equation."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv",
+    "v"
+   ]
+  },
+  {
    "id": "Theorem 103",
    "v": 96,
    "kind": "Theorem",
@@ -4711,6 +4905,52 @@
      "file": "lean/MockTheta/N55DP76.lean",
      "line": 398,
      "scope": "**v98 Lemma P78**, the vanishing order and the tail bound: let `ξ` be a primitive `k`-th root of unity, `j ≥ 0`, and `t_n(q) = (−qʲ)ⁿq^{n(n+1)/2}(q;q)ₙ`. Then `t_n` vanishes at `q = ξ` to the order `⌊n/k⌋` at least, and for every `M` the tail `Σ_{n≥Mk} |t_n(rξ)|` is `O((1 − r)^M)`; hence `𝒢(−qʲ; rξ) = Σ_{n<Mk} t_n(rξ) + O((1 − r)^M)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P79",
+   "v": 99,
+   "kind": "Lemma",
+   "label": "P79",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_lemmaP79_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N60FLemmaP79.lean",
+     "line": 219,
+     "scope": "**Lemma P79 (i)** of v99: for `A = diag(p, −p′)`, `c_ℓ = ((−1)^ℓ p′, p)/√(pp′)`: `Q(c_ℓ) = −1`, `B(c₁, c₂) < 0`, `c₁^⊥ = (1, −1)`, `c₂^⊥ = (1, 1)` (`B(c_ℓ, c_ℓ^⊥) = 0`, `Q(c_ℓ^⊥) = 1`); `ρ_A(r) = 1, ½, 0` for `|r₁| >, =, < |r₂|`; `ρ_A^⊥(r) = 1, ½, 0` for `|p r₁| <, =, > |p′ r₂|`; `e(B(r, b)) = (−1)^{n+ν}e((a₁ − a₂)/2)` for `r = a + (n, ν)`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP79_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N60FLemmaP79.lean",
+     "line": 361,
+     "scope": "**Lemma P79 (ii)** of v99: for `û_a = e(−(a₁ − a₂)/2)·Φ̂_{a,b}`: `û_{a+λ} = (−1)^{λ₁+λ₂}û_a` (`λ ∈ ℤ²`), `û_{−a} = û_a`, `û_{a*} = û_a`, so `û` is even in `a₁` and in `a₂`, and `û_a = 0` if `a₁ ∈ ½ + ℤ` or `a₂ ∈ ½ + ℤ`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP79_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N60FLemmaP79.lean",
+     "line": 840,
+     "scope": "**Lemma P79 (iii)** of v99: for `a = (α/(2p), β/(2p′))`, if `Φ̂_{a,b} = Φ_{a,b}` then `û_a = u_{α,β} = √v·Σ w(r)(−1)^{n+ν}K₀(2π|Q(r)|v)e(Q(r)u)` with `w` as in §0 item 1; all `Q(r)` lie in `Q(a) + ℤ`, `Q(a) = α²/(8p) − β²/(8p′)`, and are not `0`; the series converges absolutely, the coefficient of `e(mu)` is `O(√|m|)`, and `u_{α,β}` decays exponentially."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP79",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60FLemmaP79.lean",
+     "line": 887,
+     "scope": "**Lemma P79** of v99, (i)–(iii)."
     }
    ]
   },
@@ -4776,6 +5016,31 @@
      "line": 56,
      "scope": "**Observation M13** (v102): `R_{k,ℓ} = T_{k,ℓ}` and `R^{(3)}_{k,ℓ} = T^{(3)}_{k,ℓ}` for `k = 4, 5` and `1 ≤ ℓ ≤ k`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 110",
+   "v": 102,
+   "kind": "Theorem",
+   "label": "110",
+   "status": "partial",
+   "parts": {
+    "a and the first statement of b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_theorem110",
+     "part": "a and the first statement of b",
+     "status": "proved",
+     "file": "lean/MockTheta/N60GT110.lean",
+     "line": 613,
+     "scope": "**Theorem 110 (a and the first statement of b)** of v102: (a) for `|Q| < r < 1` and `j ∈ ℤ`, `u_j = (1/2πi)∮_{|t|=r} Φ_j(t) dt` with `Φ_j(t) = −½Q^{−j}(Q)∞³tʲθ(t²)/(θ(t)²(t; Q)∞)`; `Φ_j` is meromorphic on `ℂ ∖ {0}` with poles only at `t = Qⁱ`, simple for `i ≥ 1` with `Res_{t=Q^{n+1}} Φ_j = Q^{jn}Q^{−n(n+1)}(Q; Q)ₙ` (`≠ 0`), and of order at most `2` for `i ≤ 0`; (b) for a polynomial `p` and `Φ_p(t) = −½(Q)∞³θ(t²)/(θ(t)²(t; Q)∞)·p(Q/t)`, `Res_{t=Q^{n+1}} Φ_p = p(Q^{−n})Q^{−n(n+1)}(Q)ₙ`, and the value `Σ_κ p_κ u_{−κ}` of the rule is `(1/2πi)∮_{|t|=r} Φ_p dt`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -5347,10 +5612,11 @@
    "v": 111,
    "kind": "Lemma",
    "label": "P92",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
-    "ii": "proved"
+    "ii": "proved",
+    "iii and iv": "proved"
    },
    "decls": [
     {
@@ -5368,13 +5634,23 @@
      "file": "lean/MockTheta/N55EP92.lean",
      "line": 223,
      "scope": "**Lemma P92 (ii)** (v111): for `a₀ = εQ^{1/2}`, `a₁ = εQ^{−1/2}`: `ω(a₀)ω(−a₁) − ω(−a₀)ω(a₁) = −2εQ^{−1/4}`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP92_iii_iv",
+     "part": "iii and iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N60GP92.lean",
+     "line": 366,
+     "scope": "**Lemma P92 (iii and iv)** of v111: (iii) at `u = u_{j,N}`, `Y = i·Q^{1/4}e^{−2πub} = Q^{−j/2}` and `Ỹ = −i·Q̃^{1/4}e^{−2πu/b} = (−1)^{j+1}Q̃^{1/2−N}`, and for every `u`, `ℛ(u)/pref(u) = 𝔈·ω̃(Ỹ) + 𝔒·ω̃(−Ỹ)`, `𝔈 = Λ[E(Yx)]`, `𝔒 = Λ[O(Yx)]`; (iv) with `r_N = ℛ(u_{j,N})/pref(u_{j,N})`, `ε = (−1)^{j+1}`, `a₀ = εQ̃^{1/2}`, `a₁ = εQ̃^{−1/2}`: `𝔈(Q^{−j/2}) = −ε(Q̃^{1/4}/2)·[ω̃(−a₁)r₀ − ω̃(−a₀)r₁]`, `𝔒(Q^{−j/2}) = −ε(Q̃^{1/4}/2)·[−ω̃(a₁)r₀ + ω̃(a₀)r₁]`; and `𝔈(Q^{−1/2}) = 𝔲₊`, `𝔒(Q^{−1/2}) = Q^{−1/4}𝔲₋`, `𝔈(Q⁻¹) = 𝔴₊`, `𝔒(Q⁻¹) = Q^{−3/4}𝔴₋`, `Q^{1/4}𝔳₊ = Q^{9/4}[𝔈(Q^{−3/2}) − 𝔈(Q^{−1/2})]`, `𝔳₋ = Q^{9/4}[𝔒(Q^{−3/2}) − 𝔒(Q^{−1/2})]`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP92",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60GP92.lean",
+     "line": 413,
+     "scope": "**Lemma P92** of v111, all four parts: (i) the functional equation of `ω` and the reduction of `ω(±Q^{k/2})` to Rogers' series; (ii) `ω(a₀)ω(−a₁) − ω(−a₀)ω(a₁) = −2εQ^{−1/4}`; (iii) the special points and `ℛ(u)/pref(u) = 𝔈·ω̃(Ỹ) + 𝔒·ω̃(−Ỹ)`; (iv) `𝔈, 𝔒` at `Y = Q^{−j/2}` from `ℛ(u_{j,0})`, `ℛ(u_{j,1})`, and the identifications with `𝔲_±, 𝔴_±, 𝔳_±`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv"
    ]
   },
   {
@@ -5512,7 +5788,8 @@
    "label": "P95",
    "status": "partial",
    "parts": {
-    "ii": "proved"
+    "ii": "proved",
+    "iv": "proved"
    },
    "decls": [
     {
@@ -5522,6 +5799,14 @@
      "file": "lean/MockTheta/N55EP95.lean",
      "line": 124,
      "scope": "**Lemma P95 (ii)** (v114): `ℱ̃(1) = −(1 − p)·ν(p)`, `ℱ̃(1/p) = −(1 − p)·(φ(p) − 1)`, `ℱ̃(p) = −(1 − p)·φ(p)/(2p)`, `ℱ̃(−1/p) = −(1 − p)·((p; p²)∞ − 1)`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP95_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N60EP95.lean",
+     "line": 159,
+     "scope": "**Lemma P95 (iv)** of v114: for `ε = ±1`, with `ℋ = ℱ − ℱ̃`, `G(ε) = α_ε·ℋ(ε) + β_ε·ℋ(ε/p) + G′(ε)` as formal power series in `p`, where `G′(ε) = Σ_s w_s·ℱ̃(εp^{−s})` `= −(1 − p)·Σ_{s≥0,k≥1} ε^k p^{s(s+1)/2+sk+k(k−1)}/((p²; p²)_s(−εp^{s+1}; p²)_k)`."
     }
    ],
    "parts_stated": [
@@ -10123,9 +10408,10 @@
    "v": 176,
    "kind": "Lemma",
    "label": "P170",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a and d": "proved"
+    "a and d": "proved",
+    "b and c": "proved"
    },
    "decls": [
     {
@@ -10135,6 +10421,22 @@
      "file": "lean/MockTheta/N57AP170.lean",
      "line": 81,
      "scope": "**Lemma P170 (a and d)** of v176: (a) `P(s) = (−q; q)_∞/(−q^{s+1}; q)_∞` is analytic in `Re s > −1`; (d) `½∫_ℝ r^{−½+iτ}/cosh(πτ) dτ = 1/(1 + r)` for `r > 0`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP170_bc",
+     "part": "b and c",
+     "status": "proved",
+     "file": "lean/MockTheta/N60CP170.lean",
+     "line": 713,
+     "scope": "**Lemma P170 (b and c)** of v176: (b) for `s = σ + iτ` with `σ ≥ −½` and `θ = t|τ| ≤ θ₁ < π`: `|P(s)| ≤ C·e^{(B(u⁺)+θ²/4)/t}`, `u = tσ`, `u⁺ = max(u, 0)`, with `C` depending on `θ₁` only; (c) for `|s| ≤ S`: `log P(s) = s·log 2 + O(t)`, uniformly."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP170",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60CP170.lean",
+     "line": 735,
+     "scope": "**Lemma P170** of v176: (a) `P(s) = (−q; q)_∞/(−q^{s+1}; q)_∞` is analytic in `Re s > −1`; (b) `|P(s)| ≤ C·e^{(B(u⁺)+θ²/4)/t}` for `σ ≥ −½`, `θ = t|τ| ≤ θ₁ < π`, `C = C(θ₁)`; (c) `log P(s) = s·log 2 + O(t)` uniformly for `|s| ≤ S`; (d) `½∫_ℝ r^{−½+iτ}/cosh(πτ) dτ = 1/(1 + r)` for `r > 0`."
     }
    ]
   },
@@ -10143,9 +10445,10 @@
    "v": 177,
    "kind": "Lemma",
    "label": "P171",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b and c": "proved"
    },
    "decls": [
     {
@@ -10155,6 +10458,22 @@
      "file": "lean/MockTheta/N57AP171.lean",
      "line": 94,
      "scope": "**Lemma P171 (a)** of v177: `P_r` has no pole with `|Im k| < π/(N²t)`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP171_bc",
+     "part": "b and c",
+     "status": "proved",
+     "file": "lean/MockTheta/N60CP171c.lean",
+     "line": 555,
+     "scope": "**Lemma P171 (b and c)** of v177: (b) for `k = κ + iτ` with `κ ≥ −½` and `Θ = N²t|τ| ≤ Θ₁ < π`: `|P_r(k)| ≤ C·e^{(B(U⁺)+Θ²/4)/(N²t)}`, `U = N²tκ`; (c) for `|k| ≤ S`: `P_r(k) = (−ζ; ζ)_r·2^k·(1 + O(t))`; `C` depends on `N`, `Θ₁` and `S`."
+    },
+    {
+     "name": "MockTheta.N60.n60_lemmaP171",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60CP171c.lean",
+     "line": 575,
+     "scope": "**Lemma P171** of v177: (a) `P_r` has no pole with `|Im k| < π/(N²t)`; (b) for `κ ≥ −½` and `Θ = N²t|τ| ≤ Θ₁ < π`: `|P_r(k)| ≤ C·e^{(B(U⁺)+Θ²/4)/(N²t)}`, `U = N²tκ`; (c) for `|k| ≤ S`: `P_r(k) = (−ζ; ζ)_r·2^k·(1 + O(t))`."
     }
    ]
   },
@@ -10927,11 +11246,31 @@
    ]
   },
   {
+   "id": "Lemma P197",
+   "v": 191,
+   "kind": "Lemma",
+   "label": "P197",
+   "status": "partial",
+   "parts": {
+    "the limit, without the rate": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_lemmaP197",
+     "part": "the limit, without the rate",
+     "status": "proved",
+     "file": "lean/MockTheta/N60CP197.lean",
+     "line": 523,
+     "scope": "**Lemma P197 (the limit)** of v191: for `N` odd, `ζ` a primitive `N`-th root of unity and `e` odd, `V_e(ζe^{−t}) = 1 + 2·Σ_{n≥1} c_n(ζe^{−t})` tends to `V_e°(ζ) = 1 + Σ_{r=1}^{N} c_r(ζ)` as `t → 0+`, `c_n(q) = (−1)^n q^{n² + (e+1)n/2}/(1 + q^n)`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 52",
    "v": 192,
    "kind": "Corollary",
    "label": "52",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and b, given Theorem 201 for J = 1": "proved"
    },
@@ -10943,6 +11282,14 @@
      "file": "lean/MockTheta/N55ACor52.lean",
      "line": 269,
      "scope": "**Corollary 52** of v192, given Theorem 201 with `J = 1`."
+    },
+    {
+     "name": "MockTheta.N60.n60_corollary52",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N60DThm201.lean",
+     "line": 671,
+     "scope": "**Corollary 52** of v192: (a) `limsup_{n→∞} log|c(n)|/√n = √V = Cl₂(π/3)^{1/2}`; (b) `(−1)ⁿc(n)` changes its sign infinitely often, with the frequency `√V/(2π)` in `√n`."
     }
    ]
   },
@@ -10961,6 +11308,51 @@
      "file": "lean/MockTheta/N26P198.lean",
      "line": 215,
      "scope": "**Lemma P198** (v192): for `Re τ > 0`, with the principal root, `θ₃(e^{−τ}) = (π/τ)^{1/2}·Σ_{k∈ℤ} e^{−π²k²/τ}`, `θ₄(e^{−τ}) = (π/τ)^{1/2}·Σ_{k∈ℤ} e^{−π²(k+½)²/τ}`. Hence, with `y = Re(1/τ) ≥ 1`: `θ₃(e^{−τ}) = (π/τ)^{1/2}·(1 + ϑ)` with `|ϑ| ≤ 3e^{−π²y}`, and `|θ₄(e^{−τ})| ≤ 3·|π/τ|^{1/2}·e^{−π²y/4}`. For `τ = t(1 + iσ)`: `y = 1/(t(1 + σ²))`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P199",
+   "v": 192,
+   "kind": "Lemma",
+   "label": "P199",
+   "status": "partial",
+   "parts": {
+    "a for three-piece contours, b, c for j = 0": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_lemmaP199",
+     "part": "a for three-piece contours, b, c for j = 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N60DP199.lean",
+     "line": 425,
+     "scope": "**Lemma P199** of v192: (a) `(1/2πi)∫_H e^{A/τ+nτ}τ^{j−1/2}dτ = 𝔅^{½}_j(A, n)` for every complex `A`, `n > 0`, `j ≥ 0`; (b) `(1/2πi)∫_{Γ⁺} e^{A₁/τ+nτ}τ^{j−1/2}dτ = 𝔅^{½}_j(A₁, n) + O(e^{0.7422√(Vn)})`, `Γ⁺` the segment from `t_n` to `t_n(1 + iλ)`; (c) `𝔅^{½}_0(A, n) = cosh(2√(An))/√(πn)`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Theorem 201",
+   "v": 192,
+   "kind": "Theorem",
+   "label": "201",
+   "status": "partial",
+   "parts": {
+    "the two asymptotic formulas": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N60.n60_theorem201",
+     "part": "the two asymptotic formulas",
+     "status": "proved",
+     "file": "lean/MockTheta/N60DThm201.lean",
+     "line": 652,
+     "scope": "**Theorem 201** of v192: for every `J ≥ 1`, as `n → ∞`, `c(n) = (−1)ⁿ√π·Re[(1 + i)·(2/√3)^{1/2}· Σ_{j<J} b_j𝔅^{½}_j(A₁, n)] + O(n^{−(J+1)/2}e^{√(Vn)})`; for `J = 1`, `c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}[cos(√(Vn) + π/4) + O(n^{−1/2})]`."
     }
    ]
   },
