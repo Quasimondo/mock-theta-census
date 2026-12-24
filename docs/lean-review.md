@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-- **v98 Lemma P77 (iii)** (24 Dec 2026, `1f39f22`). The text has three parts; `n73f_lemmaP77` ("both parts") covers (i) and (ii) only. Part (iii), D⁺(−k) = (−1)^{k+1}·(2·k!²/(2π)^{2k+2})·W·L_{k+1}(k + 1) for k ≥ 0 (the functional equation evaluated at the coefficients; for k = 0 the series converges only conditionally, if at all), is missing, but the status is proved. Either add (iii) (for k ≥ 1, where the series converges absolutely, would be a fair scope) or set the status to partial with the part named.
+None at present.
 
 **Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S5 are done (9 and 14 Dec 2026; lists in `psi_star/literature/candidates-2026-12-*-S*.md`), none open.
 
@@ -29,6 +29,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Done
 
+- (24 Dec 2026) v98 Lemma P77 (iii) (`3dbc21e`): the combined theorem is now tagged (i and ii), status partial, (iii) named as not yet formalised.
 - (24 Dec 2026) The coefficients of Φ (`d1e041e`): `n67_c_phi` (the closed formula of v13) and the proof that it equals v17's ã_k; v14 Theorem 1, v15 Theorem 2, v16 Theorem 3, v17 Theorems 4, 5 and v19 Theorem 8 restated with them.
 - (24 Dec 2026) The requests of 24 Dec (`5791b6f`): v31 Proposition 1 now has the id `Proposition 1 (v31)`; the tag lines of 18 docstrings (v260 Corollary 124, v74 P42, v174 P168, v169 Theorem 163, v254 Theorem 283, v258 Theorem 288, v260 Theorem 292 and others) moved to the end, so that the statement or the Scope line comes first.
 - **v236 Corollary 101** (23 Dec 2026, `435e0d5`): `n6_c101_a`, `n6_c101_b` take as hypotheses Watson's relations of v30 §1 (named in the label) and the bounds |θ₄(0, ζe^{−t})| ≤ Ct^{−1/2}e^{−π²/(4m²t)}, |G|, |H| ≤ Ce^{π²/(60m²t)} (called standard in the proof); the tags say only "given Lemma P314" (and Theorem 248). Either name all givens in the tags, or prove the bounds (the θ₄ bound is the S-transformation of θ₄; the G, H bounds follow from the modular law (Q1) of Rogers–Ramanujan). **Done** (`5bb7042`, 23 Dec 2026): the tags name all hypotheses.
@@ -5907,6 +5908,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 - **Statement:** (i) the complete expansion Ψ(z) = Σ_{k<K}C_kz^k + O(|z|^K) with the C_k of (i); (ii) L_ε(−k) = 0 for k ≡ ε mod 2 and C_k = ½((2πi)^k/k!)L_{k+1}(−k) = ((2πi)^k/k!)D⁺(−k).
 - **Scope:** (i), (ii) as in the text; **(iii)**, D⁺(−k) = (−1)^{k+1}(2k!²/(2π)^{2k+2})·W·L_{k+1}(k + 1), is not stated, although the status is proved (request below).
 - **Verdict:** matches (i), (ii); status should be partial unless (iii) is added.
+- **Re-review (24 Dec 2026, `3dbc21e`):** status now partial, (i), (ii) stated, (iii) named as missing; the request is done. Matches.
 
 ## v69 Lemma P30
 
