@@ -15793,7 +15793,7 @@
    "v": 217,
    "kind": "Corollary",
    "label": "81",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P267": "proved"
    },
@@ -15805,6 +15805,14 @@
      "file": "lean/MockTheta/N71DC81.lean",
      "line": 85,
      "scope": "**Corollary 81** of v217 (`θ₄·𝒪` on the circle), given Lemma P267 (c): there are `t₀`, `C` such that for `0 < t ≤ t₀` and `q = e^{−t+iθ}` with `θ` at the distance at least `Λt` from `π` and at least `λt` from `±π/2` (modulo `2π`): `|θ₄(q)·𝒪(q)| ≤ exp(π²/(180t) + C·t^{−1/2}·log(1/t))`."
+    },
+    {
+     "name": "MockTheta.N71.n71_g_C81",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N71GT230.lean",
+     "line": 79,
+     "scope": "**Corollary 81** of v217: there are `t₀`, `C` such that for `0 < t ≤ t₀` and `q = e^{−t+iθ}` with `θ` at the distance at least `Λt` from `π` and at least `λt` from `±π/2` (modulo `2π`): `|θ₄(q)·𝒪(q)| ≤ exp(π²/(180t) + C·t^{−1/2}·log(1/t))`."
     }
    ]
   },
@@ -15845,15 +15853,114 @@
    ]
   },
   {
+   "id": "Lemma P267",
+   "v": 217,
+   "kind": "Lemma",
+   "label": "P267",
+   "status": "partial",
+   "parts": {
+    "a, for Lemma P185 part b": "proved",
+    "a, for Lemma P185 part b and Lemma P191": "proved",
+    "a, for Lemma P191": "proved",
+    "b": "proved",
+    "b, for 0 ≤ σ ≤ Λ": "proved",
+    "b, for −Λ ≤ σ ≤ 0": "proved",
+    "c": "proved",
+    "c, first sentence": "proved",
+    "c, second sentence": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_a_P185b",
+     "part": "a, for Lemma P185 part b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71A185.lean",
+     "line": 459,
+     "scope": "**Lemma P185 (b)** of v189 in the sector `𝒮_Λ` (Lemma P267 (a) of v217, first half)."
+    },
+    {
+     "name": "MockTheta.N71.n71_a_P191",
+     "part": "a, for Lemma P191",
+     "status": "proved",
+     "file": "lean/MockTheta/N71A191.lean",
+     "line": 486,
+     "scope": "**Lemma P191** of v190 in the sector `𝒮_Λ` (Lemma P267 (a) of v217, second half)."
+    },
+    {
+     "name": "MockTheta.N71.n71_a2_P267b2",
+     "part": "b, for −Λ ≤ σ ≤ 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N71A2P267.lean",
+     "line": 200,
+     "scope": "Scope: `τ = t(1 + iσ)` (`n71_tau`), `g_i = gc i` the series, any real `Λ`, `t₀ = 1/2` and the power `t^{−2}` (the text has `t^{−C}`): `|g_i(τ)| ≤ C·t^{−2}·e^{0.035/t}` for `0 < t ≤ 1/2`, `−Λ ≤ σ ≤ 0`. From the bound (★) in `𝒮_Λ` (`n71_a2_star_bound`), Lemma P266 (`N48.n48_eP266`) with `s = −σ`, and Lemma P187 (a) for the Gaussian decay. The first case of (b) (the expansion for `0 ≤ σ ≤ Λ`) is not formalised here. [formalises: v217 Lemma P267 (b, for −Λ ≤ σ ≤ 0)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_a2_P267c1",
+     "part": "c, first sentence",
+     "status": "proved",
+     "file": "lean/MockTheta/N71A2P267.lean",
+     "line": 287,
+     "scope": "Scope: `Φ₁(u) = −u²/2 + Li₂(e^{iu})/2` with the series of `Li₂` (`V210.Phi`), for all real `u` and `s`: `Re Φ₁(u) − s·Im Φ₁(u) ≤ π²/12 + (π/6)|s|e^{−π/(2|s|)}`; at `s = 0` Lean's `π/(2·0) = 0` makes the right side `π²/12 + 0`, as in the text. Nothing is left out. [formalises: v217 Lemma P267 (c, first sentence)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_a2_P267c2",
+     "part": "c, second sentence",
+     "status": "proved",
+     "file": "lean/MockTheta/N71A2P267.lean",
+     "line": 304,
+     "scope": "Scope: `τ = t(1 + iσ)` (`n71_tau`), `g₁ = gc 1` the series, any real `Λ`, `t₀ = 1/2` and the power `t^{−2}` (the text has `t^{−C}`): `|g₁(τ)| ≤ C·t^{−2}·e^{b(σ)/t}` for `0 < t ≤ 1/2`, `|σ| ≤ Λ`, with `b = n71_a2_b`. From the bound (★) in `𝒮_Λ` (`n71_a2_star_bound`) and the first sentence (`n71_a2_P267c1`) with `s = −σ`; the Gaussian decay from `Re Φ₁(u) ≤ −u²/2 + π²/12` and `|Im Φ₁| ≤ V/2`. Nothing is left out. [formalises: v217 Lemma P267 (c, second sentence)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_a2_P267c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N71A2P267.lean",
+     "line": 343,
+     "scope": "Scope: the conjunction of `n71_a2_P267c1` (all real `u`, `s`) and `n71_a2_P267c2` (any real `Λ`, `t₀ = 1/2`, power `t^{−2}` in the place of `t^{−C}`); see their scope lines. [formalises: v217 Lemma P267 (c)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_a_P267a",
+     "part": "a, for Lemma P185 part b and Lemma P191",
+     "status": "proved",
+     "file": "lean/MockTheta/N71AP267.lean",
+     "line": 32,
+     "scope": "**Lemma P267 (a)** of v217 for Lemmas P185 (b) and P191: the conjunction of `n71_a_P185b` and `n71_a_P191`."
+    },
+    {
+     "name": "MockTheta.N71.n71_a_P267b1",
+     "part": "b, for 0 ≤ σ ≤ Λ",
+     "status": "proved",
+     "file": "lean/MockTheta/N71AP267.lean",
+     "line": 46,
+     "scope": "**Lemma P267 (b)**, first case (`q = −1`, `0 ≤ σ ≤ Λ`): `g_i` to every order."
+    },
+    {
+     "name": "MockTheta.N71.n71_a_P267b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71AP267.lean",
+     "line": 59,
+     "scope": "**Lemma P267 (b)** of v217, both cases."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Theorem 230",
    "v": 217,
    "kind": "Theorem",
    "label": "230",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
+    "c": "proved",
     "c, given Lemma P267": "proved",
+    "d": "proved",
     "d, given Lemma P267": "proved",
     "given Lemma P267": "proved"
    },
@@ -15897,13 +16004,31 @@
      "file": "lean/MockTheta/N71DT230cd.lean",
      "line": 139,
      "scope": "**Theorem 230 (d)** of v217 (near `q = 1`), given Lemma P267 (c): for `|σ| ≤ 1`, `𝒪(e^{−τ}) = (2/√5)^{1/2}·e^{π²/(20τ)}·(Σ_{j<J} α_jτ^j + ε)` with `|ε| ≤ C·t^J` (`≤ C|τ|^J`), where `α_j = 2^j·a_j(½, ¼; (√5 − 1)/2)` (Theorem 226 of v213); for `1 ≤ |σ| ≤ Λ`, `|𝒪(e^{−τ})| ≤ C·t^{−k}·e^{b(σ)/t}`."
+    },
+    {
+     "name": "MockTheta.N71.n71_g_T230c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N71GT230.lean",
+     "line": 50,
+     "scope": "**Theorem 230 (c)** of v217 (`𝒪` near `q = −1`): the statement of `n71_d_T230c` with its two hypotheses discharged."
+    },
+    {
+     "name": "MockTheta.N71.n71_g_T230d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N71GT230.lean",
+     "line": 58,
+     "scope": "**Theorem 230 (d)** of v217 (`𝒪` near `q = 1`): the statement of `n71_d_T230d` with its hypothesis discharged."
+    },
+    {
+     "name": "MockTheta.N71.n71_g_T230",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N71GT230.lean",
+     "line": 66,
+     "scope": "**Theorem 230** of v217, all four parts: (a) `n71_d_T230a`, (b) `n71_d_T230b`, (c) `n71_g_T230c`, (d) `n71_g_T230d`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {

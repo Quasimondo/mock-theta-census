@@ -1263,3 +1263,9 @@ public import MockTheta.N71DT230a
 public import MockTheta.N71DT230b
 public import MockTheta.N71DT230cd
 public import MockTheta.N71DC81
+public import MockTheta.N71A185
+public import MockTheta.N71A191
+public import MockTheta.N71A192
+public import MockTheta.N71A2P267
+public import MockTheta.N71AP267
+public import MockTheta.N71GT230
