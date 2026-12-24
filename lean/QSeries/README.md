@@ -884,6 +884,9 @@ RogersRamanujan, never `MockTheta`.
   (`real_taylor_abs_le`), and `R ≤ 0` from `R(0) = R′(0) = 0`, `R″ ≤ 0`.
 - `QPochhammerSelfLower.lean`: `1 − 2r ≤ (r; r)_n` for `0 ≤ r ≤ 1/2`, hence
   `1 − 2‖q‖ ≤ ‖(q; q)_n‖` for `‖q‖ ≤ 1/2` over any normed field.
+- `PochPowerSeries.lean`: `Σ_n (a; q)_n zⁿ = Σ_k (−az)^k q^{k(k−1)/2}/(z; q)_{k+1}` for
+  `|q|, |z| < 1` over `ℂ` (`pochPow_hasSum`), with `|(a; q)_n| ≤ e^{|a|/(1−|q|)}` and a lower bound
+  for `|(w; q)_n|` on `|w| ≤ r < 1`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

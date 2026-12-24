@@ -9511,6 +9511,7 @@
    "parts": {
     "a on the rays 1.107 ≤ α < π/2": "proved",
     "a on the rays 1.107 ≤ α < π/2, given Theorems 122, 123": "proved",
+    "b and c on the ray α = 1.107 with o(1)": "proved",
     "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved",
     "c on the ray α = 1.107 with o(1)": "proved"
    },
@@ -9546,6 +9547,14 @@
      "file": "lean/MockTheta/N74MCor.lean",
      "line": 59,
      "scope": "**v116 Observation M23 (c) on the ray `α = 1.107` with `o(1)`.** On the ray `arg x = arctan ½` (`α = arctan 2 = 1.107`, `σ = −1`, `𝔄_ε^σ = 𝔄_ε`), for `ε = ±1`: `G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) → 1`."
+    },
+    {
+     "name": "MockTheta.N74.n74_n_M23bc",
+     "part": "b and c on the ray α = 1.107 with o(1)",
+     "status": "proved",
+     "file": "lean/MockTheta/N74NT124.lean",
+     "line": 219,
+     "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.107` with `o(1)`.** On the ray `arg x = arctan ½` (`α = arctan 2`, `σ = −1`), for `ε = ±1`: `G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) → 1` and `G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) → 1`."
     }
    ],
    "parts_stated": [
@@ -9864,6 +9873,7 @@
    "label": "14",
    "status": "partial",
    "parts": {
+    "the growth statement": "proved",
     "the growth statement for S₊ and S₋": "proved",
     "the growth statement, given Theorem 124": "proved"
    },
@@ -9883,6 +9893,14 @@
      "file": "lean/MockTheta/N74MCor.lean",
      "line": 45,
      "scope": "**v121 Corollary 14 for `S₊` and `S₋`.** The functions `S₊ = G(1)` and `S₋ = −G(−1)` of `p` on the unit disc do not have modular growth at the cusp `p = −1`."
+    },
+    {
+     "name": "MockTheta.N74.n74_n_cor14",
+     "part": "the growth statement",
+     "status": "proved",
+     "file": "lean/MockTheta/N74NT124.lean",
+     "line": 204,
+     "scope": "**v121 Corollary 14 (the growth statement).** The functions `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` of `p` on the unit disc do not have modular growth at the cusp `p = −1`."
     }
    ]
   },
@@ -9962,7 +9980,7 @@
    "v": 121,
    "kind": "Theorem",
    "label": "124",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "for G": "proved"
    },
@@ -9974,6 +9992,14 @@
      "file": "lean/MockTheta/N74MT124.lean",
      "line": 183,
      "scope": "**v121 Theorem 124 for `G`**: on the ray `arg x = arctan ½`, for `ε = ±1`, `G(ε) = 𝔄_ε·exp(−i·Cl₂/t)·(1 + o(1))`, i.e. `G(ε)·exp(i·Cl₂/t) → 𝔄_ε` as `x → 0`."
+    },
+    {
+     "name": "MockTheta.N74.n74_n_thm124",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74NT124.lean",
+     "line": 195,
+     "scope": "**v121 Theorem 124.** Let `x → 0` on the ray `arg x = arctan ½` and `ε = ±1`. Then `G(ε) = 𝔄_ε·exp(−i·Cl₂/t)·(1 + o(1))` and `G′(ε) = 𝔄_ε·exp(−i·Cl₂/t)·(1 + o(1))`, i.e. `G(ε)·exp(i·Cl₂/t) → 𝔄_ε` and `G′(ε)·exp(i·Cl₂/t) → 𝔄_ε`."
     }
    ]
   },

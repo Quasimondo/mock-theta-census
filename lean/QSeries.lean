@@ -386,6 +386,7 @@ public import QSeries.Analytic.BaileyOneLimit
 public import QSeries.Analytic.RemovableQuot
 public import QSeries.Analytic.RealTaylorBound
 public import QSeries.Analytic.QPochhammerSelfLower
+public import QSeries.Analytic.PochPowerSeries
 
 /-!
 # QSeries

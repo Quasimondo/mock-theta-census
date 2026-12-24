@@ -1900,3 +1900,7 @@ public import MockTheta.N76ICor92
 public import MockTheta.N76ICor92d
 public import MockTheta.N73DT69a
 public import MockTheta.N73DT69b
+public import MockTheta.N74NP95
+public import MockTheta.N74NH
+public import MockTheta.N74NAB
+public import MockTheta.N74NT124
