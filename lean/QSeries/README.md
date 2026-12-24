@@ -1207,6 +1207,19 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   for `n ≥ 1` (`classSum_four_mul`) and `Σ_{t²<4n} H(4n − t²) = Σ_{d∣n} max(d, n/d) + [n = □]/6`
   (`sum_traceSet_hurwitzH`), via reduced versus half-reduced matrices (`sum_redW_eq`). The odd
   relation (`M` odd) is not proved here.
+- `WeightTwo.lean`: weight-2 laws `f(γτ) = (cτ+d)²f(τ)` on SL₂(ℤ) (`IsWtTwo`) and Γ₀(4)
+  (`IsWtTwoG4`, also via Mathlib's `Gamma0 4`, `isWtTwoG4_iff_Gamma0`); S and T give all of
+  SL₂(ℤ) (`isWtTwo_of_S_T`); `f(τ+½)`, `f(4τ)` are Γ₀(4)-laws by conjugation; `E₂* = E₂ − 3/(πv)`
+  and `Ψ̂` have weight 2 on SL₂(ℤ) (`isWtTwo_e2Star`, `isWtTwo_psiHat`).
+- `ZagierLevel4.lean`: `Λ̂₁ = −E₂*/24 − Ψ̂/2` (weight 2 on SL₂(ℤ)); `Λ̂ = (Λ̂₁(τ) − Λ̂₁(τ+½))/4 +
+  Λ̂₁(4τ)` and `Ê = (E₂*(τ+½) − E₂*(τ))/144 − E₂*(4τ)/12` (weight 2 on Γ₀(4)).
+- `ZagierProduct.lean`: `θĤ = Ê − Λ̂` on ℍ given the odd Kronecker–Hurwitz relation `KHOdd`
+  (`zagierHat_mul_th3`): holomorphic parts by coefficients (Lambert regrouping, E₂ expansion),
+  non-holomorphic parts by the reindexing `(x, k) ↦ (k + x, k − x)`.
+- `ZagierModular.lean`: `θ⁴` has weight 2 with trivial character on Γ₀(4) (`th3_pow_four_G4`);
+  **Zagier's theorem** under `KHOdd`: `Ĥ(γτ)θ(τ)³ = θ(γτ)³Ĥ(τ)` for γ ∈ Γ₀(4) (`zagierHat_G4`,
+  `zagierHat_div_th3_G4`), multiplier `((−i(cτ+d)/(2k))^{1/2} g(a, 2k))³` for `c = 4k > 0`
+  (`zagierHat_moebius_G4`).
 
 ## Licence
 

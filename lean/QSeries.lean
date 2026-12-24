@@ -325,6 +325,10 @@ public import QSeries.Analytic.TwoSidedGeom
 public import QSeries.Analytic.SectorPL
 public import QSeries.Modular.EichlerCont
 public import QSeries.Modular.EichlerCusp
+public import QSeries.ClassNumber.WeightTwo
+public import QSeries.ClassNumber.ZagierLevel4
+public import QSeries.ClassNumber.ZagierProduct
+public import QSeries.ClassNumber.ZagierModular
 
 /-!
 # QSeries
