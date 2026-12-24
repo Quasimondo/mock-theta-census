@@ -324,9 +324,9 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 252 | v239 | proved, given | proved, given Lemmas P320, P321 | Lemma P320 (v239), Lemma P321 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrSigma.lean#L288); [review](../docs/lean-review.md#v239-theorem-252)) |
 | Theorem 253 | v239 | proved, given | proved, given Lemmas P320, P321 | Lemma P320 (v239), Lemma P321 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrEuler.lean#L379); [review](../docs/lean-review.md#v239-theorem-253)) |
 | Theorem 254 | v239 | proved, given | proved, given Lemmas P320, P321, P322 | Lemma P320 (v239), Lemma P321 (v239), Lemma P322 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrMaass.lean#L501); [review](../docs/lean-review.md#v239-theorem-254)) |
-| Theorem 255 | v240 | proved, given | proved, given Lemma P323, and Lemma P321 of v239 | Lemma P323 (v240), Lemma P321 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrMockThm255.lean#L68); [review](../docs/lean-review.md#v240-theorem-255)) |
-| Theorem 256 | v240 | proved, given | proved, given Lemma P323, and Lemma P321 of v239 | Lemma P323 (v240), Lemma P321 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrMockThm.lean#L132); [review](../docs/lean-review.md#v240-theorem-256)) |
-| Theorem 257 | v240 | proved, given | proved, given Lemma P324, and Lemmas P320, P321, P322 of v239 | Lemma P324 (v240), Lemma P320 (v239), Lemma P321 (v239), Lemma P322 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrMaassSharpThm.lean#L46); [review](../docs/lean-review.md#v240-theorem-257)) |
+| Theorem 255 | v240 | proved, given | proved, given Lemma P323, and Lemma P321 of v239 | Lemma P323 (v240), Lemma P321 (v239) | a note at the top of v240 | Lean: proved ([file](../lean/MockTheta/IrrMockThm255.lean#L68); [review](../docs/lean-review.md#v240-theorem-255)) |
+| Theorem 256 | v240 | proved, given | proved, given Lemma P323, and Lemma P321 of v239 | Lemma P323 (v240), Lemma P321 (v239) | a note at the top of v240 | Lean: proved ([file](../lean/MockTheta/IrrMockThm.lean#L132); [review](../docs/lean-review.md#v240-theorem-256)) |
+| Theorem 257 | v240 | proved, given | proved, given Lemma P324, and Lemmas P320, P321, P322 of v239 | Lemma P324 (v240), Lemma P320 (v239), Lemma P321 (v239), Lemma P322 (v239) | a note at the top of v240 | Lean: proved ([file](../lean/MockTheta/IrrMaassSharpThm.lean#L46); [review](../docs/lean-review.md#v240-theorem-257)) |
 | Theorem 258 | v241 | proved, given | proved, given Lemma P325, Lemma P316, and Theorem 249 of v237 | Lemma P325 (v241), Lemma P316 (v237), Theorem 249 (v237) |  | Lean: proved ([file](../lean/MockTheta/N11Growth.lean#L114); [review](../docs/lean-review.md#v241-theorem-258)) |
 | Theorem 259 | v241 | proved, given | proved, given Lemmas P300–P302 and Theorems 241–242 of v231, Theorem 245 and Corollary 99 of v234, and Theorem 248 of v236 | Lemma P300 (v231), Lemma P301 (v231), Lemma P302 (v231), Theorem 241 (v231), Theorem 242 (v231), Theorem 245 (v234), Theorem 248 (v236) |  | — |
 | Theorem 260 | v242 | proved, given | proved, given Lemmas P326–P327 and Lemma P319, Theorem 250 of v238 | Lemma P326 (v242), Lemma P327 (v242), Lemma P319 (v238), Theorem 250 (v238) |  | Lean: proved, given the cited eq ([file](../lean/MockTheta/G3BoundaryThm.lean#L183); [review](../docs/lean-review.md#v242-theorem-260)) |
@@ -2905,15 +2905,15 @@ Check: check note, `psi_star/v239/check_v239.py`. In the consolidated documents:
 
 ### v240. addendum v240 (quasi-periodic rationality congruence modulo Φ_d^N: irrationality exponents μ ≤ 3 for Ramanujan's third-order mock theta values ψ(±1/b), φ(±1/b), ν(±1/b), μ ≤ 7/3 for the false theta value Ψ₃(1/b), and sharpened window bound 6.5585… for W₂(1/b) and L(1/b))
 
-Check: check note, `psi_star/v240/check_v240.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v240/check_v240.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 255 | proved, given | proved, given Lemma P323, and Lemma P321 of v239 | Lemma P323 (v240), Lemma P321 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrMockThm255.lean#L68); [review](../docs/lean-review.md#v240-theorem-255)) |
-| Theorem 256 | proved, given | proved, given Lemma P323, and Lemma P321 of v239 | Lemma P323 (v240), Lemma P321 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrMockThm.lean#L132); [review](../docs/lean-review.md#v240-theorem-256)) |
-| Theorem 257 | proved, given | proved, given Lemma P324, and Lemmas P320, P321, P322 of v239 | Lemma P324 (v240), Lemma P320 (v239), Lemma P321 (v239), Lemma P322 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrMaassSharpThm.lean#L46); [review](../docs/lean-review.md#v240-theorem-257)) |
+| Theorem 255 | proved, given | proved, given Lemma P323, and Lemma P321 of v239 | Lemma P323 (v240), Lemma P321 (v239) | a note at the top of v240 | Lean: proved ([file](../lean/MockTheta/IrrMockThm255.lean#L68); [review](../docs/lean-review.md#v240-theorem-255)) |
+| Theorem 256 | proved, given | proved, given Lemma P323, and Lemma P321 of v239 | Lemma P323 (v240), Lemma P321 (v239) | a note at the top of v240 | Lean: proved ([file](../lean/MockTheta/IrrMockThm.lean#L132); [review](../docs/lean-review.md#v240-theorem-256)) |
+| Theorem 257 | proved, given | proved, given Lemma P324, and Lemmas P320, P321, P322 of v239 | Lemma P324 (v240), Lemma P320 (v239), Lemma P321 (v239), Lemma P322 (v239) | a note at the top of v240 | Lean: proved ([file](../lean/MockTheta/IrrMaassSharpThm.lean#L46); [review](../docs/lean-review.md#v240-theorem-257)) |
 | Lemma P323 | proved | proved |  |  | Lean: proved ([file](../lean/MockTheta/IrrMockB2.lean#L282); [review](../docs/lean-review.md#v240-lemma-p323)) |
-| Lemma P324 | proved, given | proved, given Lemma P320 of v239 | Lemma P320 (v239) |  | Lean: proved ([file](../lean/MockTheta/IrrMaassSharp.lean#L326); [review](../docs/lean-review.md#v240-lemma-p324)) |
+| Lemma P324 | proved, given | proved, given Lemma P320 of v239 | Lemma P320 (v239) | a note at the top of v240 | Lean: proved ([file](../lean/MockTheta/IrrMaassSharp.lean#L326); [review](../docs/lean-review.md#v240-lemma-p324)) |
 
 ### v241. addendum v241 (characteristic-5 proof of S'_{m-1}(1; ζ) ≠ 0 for all odd 5 | m, making v237 Theorem 249 unconditional, and complete radial asymptotic of Ramanujan's ψ₀(q) = q F(q; q) at every root of unity)
 
