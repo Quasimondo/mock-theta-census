@@ -799,3 +799,5 @@ public import MockTheta.N33MBound
 public import MockTheta.N33MAdm
 public import MockTheta.N33MLine
 public import MockTheta.N33PropM
+public import MockTheta.N32HolCone
+public import MockTheta.N32Delta

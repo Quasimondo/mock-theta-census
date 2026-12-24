@@ -156,6 +156,11 @@ public import QSeries.Analytic.Faddeev
 public import QSeries.Analytic.FaddeevProduct
 public import QSeries.Analytic.GaussLine
 public import QSeries.Analytic.QPochhammerExpLower
+public import QSeries.Indefinite.ThetaHol
+public import QSeries.Indefinite.ShadowTen
+public import QSeries.Indefinite.ShadowFive
+public import QSeries.Indefinite.ShadowCancel
+public import QSeries.Indefinite.HolCone
 
 /-!
 # QSeries

@@ -644,6 +644,20 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   with `c = (±3/20, 1/4)`: the cones `|5y| < x`, `|10y| < 3x` of `ℚ(√5)`, `ℚ(√10)` in the
   coordinates `r = (x/10, y/2)`, `(x/20, y/4)` (`cone5_iff`, `cone10_iff`), and their S-, T- and
   `SL₂(ℤ)`-laws.
+- `ThetaHol.lean`: the holomorphic sign sum `ϑ^{c₁,c₂}_{a,b} = Σ (sgn B(c₁,r) − sgn B(c₂,r))
+  q^{Q(r)} e(B(r,b))` (`thetaHol`, `summable_thetaHolTerm`) and `ϑ̂ = ϑ + ϑ_corr(c₁) − ϑ_corr(c₂)`
+  with the absolutely convergent correction series `Σ (ρ^c − sgn B(c,r)) q^{Q(r)} e(B(r,b))`
+  (`thetaHat_eq_hol_add`); summation tools `tsum_even_sub_odd`, `tsum_mul_shift`.
+- `ShadowTen.lean`: on `diag(20, −8)`, `F̂_u = (ϑ̂_{(u/10,0),0} − ϑ̂_{(u/10,1/2),0})/2` and its
+  holomorphic part `F_u`: `F̂_u − F_u = θ₄·G_{u₀}` with the unary erfc series `G_{u₀}`
+  (`shadowTen_phi`, `shadowTen_psi`).
+- `ShadowFive.lean`: on `diag(10, −2)`, `Θ̂_u − Θ_u = θ₄·H_{w₀}` (`shadowFive_phi`,
+  `shadowFive_psi`).
+- `ShadowCancel.lean`: `θ₃θ₄ = θ₄(2τ)²` (`th3_mul_th4`), the dissection `U_{2,0}H_{w₀} = G_{w₀}`
+  (`H5_dissect`), and the cancellation of the non-holomorphic parts in
+  `½(θ₃Θ̂_u(τ/2) + e(−ε/10)θ₃Θ̂_u((τ+1)/2)) − θ₄F̂_{u′}` (`shadow_cancel_phi`, `shadow_cancel_psi`).
+- `HolCone.lean`: `F_u`, `Θ_u` as explicit two-sided sign sums (`F10hol_eq`, `Th5hol_eq`) and the
+  regrouping tools `tsum_progression`, `tsum_symm`, `tsum_fiber`.
 
 ## Licence
 
