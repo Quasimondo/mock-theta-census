@@ -155,7 +155,8 @@
    "label": "3′",
    "status": "partial",
    "parts": {
-    "for Re x > 0": "proved"
+    "for Re x > 0": "proved",
+    "the bound C·e^{−κ|s|} only": "proved"
    },
    "decls": [
     {
@@ -165,6 +166,14 @@
      "file": "lean/MockTheta/N66DThm.lean",
      "line": 49,
      "scope": "**v15 Lemma 3′ (uniform bound)** on `Re x > 0`: there is `C` with `|H(r·e^{−iγ})| ≤ C·e^{−0.185|r|}` for all `x ∈ n66_S` and all real `r` (`γ = arg x/2 + 10°`, `|s| = |r|`)."
+    },
+    {
+     "name": "MockTheta.N67.n67_a_lemma3",
+     "part": "the bound C·e^{−κ|s|} only",
+     "status": "proved",
+     "file": "lean/MockTheta/N67AThm.lean",
+     "line": 366,
+     "scope": "**v15 Lemma 3′ (the uniform bound)** on the whole sector: there is `C` with `|H(r·e^{−iγ})| ≤ C·e^{−0.185|r|}` for all `x ∈ 𝕊` and all real `r` (`γ = arg x/2 + 10°`, `|s| = |r|`)."
     }
    ]
   },
@@ -387,7 +396,7 @@
    "v": 17,
    "kind": "Corollary",
    "label": "R",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "for Re x > 0": "proved",
     "for |arg x| ≤ 60°": "proved"
@@ -408,6 +417,14 @@
      "file": "lean/MockTheta/N66DThm.lean",
      "line": 59,
      "scope": "**v17 Corollary R** on `Re x > 0`: there is `C₂` with `|P·J − Σ_{n<N} (−1)ⁿτₙ(t)| ≤ C₂e^{−νN}` and the same for `P·q^{1/2}·J(b + 1/(2b))` and `τ⁰ₙ`, for all `x ∈ n66_S` and `N|t| ≤ c₁ = 0.04`."
+    },
+    {
+     "name": "MockTheta.N67.n67_a_corR",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N67AThm.lean",
+     "line": 377,
+     "scope": "**v17 Corollary R** on the whole sector: there is `C₂` with `|P·J − Σ_{n<N} (−1)ⁿτₙ(t)| ≤ C₂·e^{−νN}` and the same for `P·q^{1/2}·J(b + 1/(2b))` and `τ⁰ₙ`, for all `x ∈ 𝕊` and all `N` with `N|t| ≤ c₁ = 0.04`."
     }
    ]
   },
@@ -454,6 +471,7 @@
    "label": "2",
    "status": "partial",
    "parts": {
+    "N|t| ≤ 1": "proved",
     "for Re x > 0 and N|t| ≤ 1": "proved"
    },
    "decls": [
@@ -464,6 +482,14 @@
      "file": "lean/MockTheta/N62SThm4.lean",
      "line": 272,
      "scope": "**v17 Proposition 2 (the shift identity)**, both versions: for `n62_s_adm x δ` and `N|t| ≤ 1`, `P·J(1/(2b)) = Σ_{n<N} (−1)ⁿτₙ(t) + (−1)^N·e^{t/8}·∫_Γ H(s)·D_N(w) ds` and `P·q^{1/2}·J(b + 1/(2b)) = Σ_{n<N} (−1)ⁿτ⁰ₙ(t) + (−1)^N·e^{t/8 − t/2}·q^{−N}·∫_Γ H₀(s)·D_N(w) ds`, `Γ: s = r·e^{−iγ}`, `w = i·t·s`."
+    },
+    {
+     "name": "MockTheta.N67.n67_a_prop2_whole",
+     "part": "N|t| ≤ 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N67AThm.lean",
+     "line": 322,
+     "scope": "**v17 Proposition 2 (the shift identity)** on the whole cut plane, both versions: for `x ∈ ℂ \\ (−∞, 0]`, `|x| ≤ ¼`, an admissible contour angle `δ` with `|α| ≤ 70°` and `N|t| ≤ 1`, `P·J(1/(2b)) = Σ_{n<N} (−1)ⁿτₙ(t) + (−1)^N·e^{t/8}·∫_Γ H(s)·D_N(w) ds` and `P·q^{1/2}·J(b + 1/(2b)) = Σ_{n<N} (−1)ⁿτ⁰ₙ(t) + (−1)^N·e^{t/8 − t/2}·q^{−N}·∫_Γ H₀(s)·D_N(w) ds`, `Γ: s = r·e^{−iγ}`, `w = i·t·s`."
     }
    ]
   },

@@ -1164,3 +1164,8 @@ public import MockTheta.N67UL1
 public import MockTheta.N67UMain
 public import MockTheta.N67CCoef
 public import MockTheta.N67CThm
+public import MockTheta.N67APsi
+public import MockTheta.N67AShift
+public import MockTheta.N67AProp2
+public import MockTheta.N67ABound
+public import MockTheta.N67AThm
