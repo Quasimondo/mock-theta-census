@@ -898,6 +898,10 @@ RogersRamanujan, never `MockTheta`.
 - `LaplaceMonomial.lean`: the Laplace transform of a monomial with a complex parameter: for
   `Re ξ > 0`, `x^k e^{−ξx}` is integrable on `(0, ∞)` (`integrableOn_pow_mul_cexp_neg_Ioi`) and
   `∫₀^∞ x^k e^{−ξx} dx = k!/ξ^{k+1}` (`integral_pow_mul_cexp_neg_Ioi`).
+- `RootOfUnityDilog.lean`: at a primitive `m`-th root of unity `ζ`, `q = ζe^{−t}`:
+  `|log|(a; q)_∞| + Re Li₂(a^m)/(m²t)| ≤ (1 + C_m)·log(1/(1 − |a|))`
+  (`abs_log_norm_qPochhammerInf_add_li2_le`); `0 ≤ 1/(1 − e^{−x}) − 1/x ≤ 1`
+  (`inv_one_sub_exp_neg_sub_inv`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
