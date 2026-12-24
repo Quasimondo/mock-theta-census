@@ -5381,6 +5381,24 @@
    ]
   },
   {
+   "id": "Lemma P49",
+   "v": 83,
+   "kind": "Lemma",
+   "label": "P49",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_lemmaP49",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DP49.lean",
+     "line": 119,
+     "scope": "**Lemma P49** (v83). Let `Im x < 0`, `L·y = y(a) − (z/Q)·y(a + x) − (z/Q²)·y(a + 2x)`, and `j₀, i₀, i₁` the integrals of `y = −q`, `j₀` along a line admissible for the strip `0`. Then (a) `L·j₀ = 1`, `L·i₀ = L·i₁ = 0`; (b) `j₀(a + 1) + i₀(a + 1) = j₀(a)`, `−T·i₀(a + 1) + i₁(a + 1) = i₀(a)`, `(T/P)·i₀(a + 1) = i₁(a)`; (c) if `g(w) = 1 + (w/B)g(w/B) + R·(w/B²)g(w/B²)` (`B = P²`, `R = −P`), then `Φ[g]` has period `1` in `a` and `L·Φ[g] = 1`; if `n` solves the same equation without the `1`, then `𝒦[n]` has period `1` and `L·𝒦[n] = 0`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P51",
    "v": 83,
    "kind": "Lemma",
@@ -5834,6 +5852,26 @@
      "file": "lean/MockTheta/N55EP60.lean",
      "line": 174,
      "scope": "**Lemma P60** (v88): no solution without poles. Let `0 < |Q| < 1`, `−E ∉ Q^ℤ`, `γ ∈ ℂ`. If `u` is holomorphic on `ℂ ∖ {0}` and `u(z) − (z/Q)·u(z/Q) − E·(z/Q²)·u(z/Q²) = γ` for all `z ≠ 0`, then `γ = 0` and `u = 0` on `ℂ ∖ {0}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 89",
+   "v": 88,
+   "kind": "Theorem",
+   "label": "89",
+   "status": "partial",
+   "parts": {
+    "given Lemma P59": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem89",
+     "part": "given Lemma P59",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT89.lean",
+     "line": 546,
+     "scope": "**Theorem 89** (v88), given Lemma P59. Let `Im x < 0`, `κ̂ > −½` and `y ∉ q^ℕ`, where `y = −E·q`, `q = e^{2πix}` (so the condition is `−E ∉ q^ℕ₀`). Take an admissible line of the strip `0` (one exists: `n73e_adm_of_kh`). Suppose `𝒦_y[n_P] = κ·n_Q` off `½ + ℤ + xℤ` and `c₀ + ½ + ℤ + xℤ` (Lemma P59). Then for every direction `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`, and every `a ∉ ½ − α + ℤ + xℤ`:"
     }
    ]
   },

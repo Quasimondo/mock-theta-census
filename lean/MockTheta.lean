@@ -1539,3 +1539,7 @@ public import MockTheta.N75AThm203
 public import MockTheta.N75ACor54
 public import MockTheta.N75AObs
 public import MockTheta.N72Whole330
+public import MockTheta.N73DP49
+public import MockTheta.N73DTheta
+public import MockTheta.N73DT89a
+public import MockTheta.N73DT89
