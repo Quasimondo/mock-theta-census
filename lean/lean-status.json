@@ -2365,11 +2365,28 @@
    "v": 38,
    "kind": "Observation",
    "label": "F1",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "G and the first two equivalent forms": "proved"
+    "G and the first two equivalent forms": "proved",
+    "third form": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73a_obsF1_third",
+     "part": "third form",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AObsF1.lean",
+     "line": 173,
+     "scope": "**Observation F1** of v38, third form: below the axis the unique solution `G = ½·(N + c·𝒮·N′)` of the continued law is `G(τ) = (r^{−1/120}·½A(−1/r), r^{−49/120}·(−½B(−1/r)))ᵀ`, `r = e^{πiτ}`: in the form `Φ̃ = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ`, the other side of `φ₀(r)` is `½A(−1/r)` and that of `φ₁(r)` is `−½B(−1/r)`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_obsF1_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AObsF1.lean",
+     "line": 190,
+     "scope": "**Observation F1** of v38 (whole): for `Im τ < 0` the unique solution `G = ½·(N + c·𝒮·N′)` of the continued law is `½·(Θ₁, −Θ₇)`; equivalently `N(τ) + c(τ)·𝒮·N(−1/τ) = (Θ₁, −Θ₇)(τ)` (`= 0` above the axis), `N(τ) = ½·[Θ̂(τ) − c(τ)·𝒮·Θ̂(−1/τ)]`, and in the original functions the other sides of `φ₀(r)`, `φ₁(r)` are `½A(−1/r)`, `−½B(−1/r)`."
+    },
     {
      "name": "MockTheta.N73.n73a_obsF1",
      "part": "G and the first two equivalent forms",
