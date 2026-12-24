@@ -281,6 +281,7 @@ public import QSeries.Analytic.MaassLineIntegral
 public import QSeries.Analytic.MaassPeriodMellin
 public import QSeries.Analytic.MaassPeriod
 public import QSeries.Analytic.EulerianSigmoid
+public import QSeries.Analytic.LeftLimitPrimitive
 
 /-!
 # QSeries

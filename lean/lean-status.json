@@ -12143,7 +12143,7 @@
    "v": 192,
    "kind": "Lemma",
    "label": "P199",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a for contours with horizontal end rays, b and c": "proved",
     "a for three-piece contours, b, c for j = 0": "proved"
@@ -12164,12 +12164,15 @@
      "file": "lean/MockTheta/N65DP199.lean",
      "line": 40,
      "scope": "**Lemma P199.** (a) For `A ∈ ℂ`, `n > 0`: `(1/2πi)∫_H e^{A/τ+nτ}τ^{j−1/2}dτ = 𝔅^{½}_j(A, n)` for `H` = ray `Im τ = −a` from `−∞` to `x₁ − ia`, a path `z` in the slit plane to `x₂ + ib` and the ray `Im τ = b` back to `−∞`. (b) `t_n/(2π)·∫_0^λ e^{A₁/τ+nτ}τ^{j−1/2}dσ` at `τ = t_n(1 + iσ)` is `𝔅^{½}_j(A₁, n) + O(e^{0.7422√(Vn)})`. (c) `𝔅^{½}_0(A, n) = cosh(2√(An))/√(πn)`; for `A ≠ 0`, `𝔅^{½}_j − (A/n)^{(2j+1)/4}I_{j+1/2}(2√(An)) = (2/π)(−1)^j(A/n)^{(2j+1)/4}K_{j+1/2}(2√(An))`, and this is `O(e^{−√(Vn)})` at `A = A₁`."
+    },
+    {
+     "name": "MockTheta.N69.n69_e_lemmaP199",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69EP199.lean",
+     "line": 289,
+     "scope": "**Lemma P199** of v192. (a) For `A ∈ ℂ`, `n > 0`, `j ≥ 0` and every contour `H` from `−∞` to `−∞` once around `0` in the positive sense, in the slit plane, with absolutely convergent integral: `(1/2πi)∫_H e^{A/τ+nτ}τ^{j−1/2}dτ = 𝔅^{½}_j(A, n)`. (b) `t_n/(2π)·∫_0^λ e^{A₁/τ+nτ}τ^{j−1/2}dσ` at `τ = t_n(1 + iσ)` is `𝔅^{½}_j(A₁, n) + O(e^{0.7422√(Vn)})`. (c) `𝔅^{½}_0(A, n) = cosh(2√(An))/√(πn)`; for `A ≠ 0`, `𝔅^{½}_j − (A/n)^{(2j+1)/4}I_{j+1/2}(2√(An)) = (2/π)(−1)^j(A/n)^{(2j+1)/4}K_{j+1/2}(2√(An))`, and this is `O(e^{−√(Vn)})` at `A = A₁`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -12177,7 +12180,7 @@
    "v": 192,
    "kind": "Theorem",
    "label": "201",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the two asymptotic formulas": "proved"
    },
@@ -12189,6 +12192,14 @@
      "file": "lean/MockTheta/N60DThm201.lean",
      "line": 652,
      "scope": "**Theorem 201** of v192: for every `J ≥ 1`, as `n → ∞`, `c(n) = (−1)ⁿ√π·Re[(1 + i)·(2/√3)^{1/2}· Σ_{j<J} b_j𝔅^{½}_j(A₁, n)] + O(n^{−(J+1)/2}e^{√(Vn)})`; for `J = 1`, `c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}[cos(√(Vn) + π/4) + O(n^{−1/2})]`."
+    },
+    {
+     "name": "MockTheta.N69.n69_e_theorem201",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69EThm201.lean",
+     "line": 144,
+     "scope": "**Theorem 201** of v192: for every `J ≥ 1`, as `n → ∞`, `c(n) = (−1)ⁿ√π·Re[(1 + i)· (2/√3)^{1/2}·Σ_{j<J} b_j𝔅^{½}_j(A₁, n)] + O(n^{−(J+1)/2}e^{√(Vn)})`; for `J = 1`, `c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}[cos(√(Vn) + π/4) + O(n^{−1/2})]`; and the terms are those of the series `C(n)` of Conjecture 2: `b_k = β_k`, and `𝔅^{½}_k(A₁, n)` differs from `(A₁/n)^{(2k+1)/4}I_{k+1/2}(2√(A₁n))` by `O(e^{−√(Vn)})`, so that `c(n) = C_J(n) + O(n^{−(J+1)/2}e^{√(Vn)})` with `C_J` the first `J` terms of `C(n)`."
     }
    ]
   },

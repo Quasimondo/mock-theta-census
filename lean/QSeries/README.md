@@ -694,6 +694,11 @@ RogersRamanujan, never `MockTheta`.
   (`eul_P`); iterated derivatives of `e^{r(w − a)}Q(σ(w))`, `σ = e^w/(1 + e^w)`
   (`eul_iteratedDeriv_exp`, `eul_iteratedDeriv`); `lao_coeff` lies in every `ℚ`-subalgebra of
   `ι → ℂ` containing its data (`eul_lao_coeff_mem`).
+- `LeftLimitPrimitive.lean`: limits of primitives towards `Re w → −∞`: if `F′ = g` on a convex
+  set `S ⊆ {Re w ≤ −1}` stable under `w ↦ w − u` (`u ≥ 0`), `g` continuous,
+  `‖g(w)‖ ≤ K·e^{n·Re w}‖w‖^p`, then `F(w − X) → L` and `‖F(w) − L‖ ≤ K′e^{n·Re w}‖w‖^p` on `S`
+  (`exists_left_limit_of_deriv_bound`); a path differentiable off a countable set with derivative
+  integrable on `(a, ∞)` converges (`exists_tendsto_of_integrableOn_deriv`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
