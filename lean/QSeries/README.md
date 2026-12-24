@@ -534,6 +534,11 @@ RogersRamanujan, never `MockTheta`.
 - `ConjConjHolo.lean`: `z ↦ conj(g(conj z))` is holomorphic on `ℂ²` when `g` is
   (`differentiableOn_conj_conj_prod`), and the entries of `M(p)⁻¹` for a holomorphic `3 × 3`
   matrix `M` are holomorphic where `det M ≠ 0` (`differentiableOn_inv_fin_three`).
+- `SechFourier.lean`: the Fourier transform of `1/cosh`: `∫_ℝ e^{−iwt}/cosh(πt) dt = 1/cosh(w/2)`
+  for `|Im w| < π` (`integral_cexp_div_cosh`, from `sinhK_mul_one_add_exp`), and the consequences
+  `∫_ℝ e^{κt}/cosh(πt) dt = 1/cos(κ/2)`, `∫₀^∞ cosh(by)/cosh(cy) dy = (π/(2c))/cos(πb/(2c))` for
+  `|b| < c` (`integral_Ioi_cosh_div_cosh`) and `½∫_ℝ r^{−½+iτ}/cosh(πτ) dτ = 1/(1 + r)`
+  (`integral_cpow_div_cosh`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -771,6 +776,12 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   `one_add_four_mul_tsum_lambert_alt`).
 - `PhiDissection.lean`: over `ℂ`, in product form, the 2-dissection `φ(q) = φ(q⁴) + 2qψ(q⁸)`
   (`qPochhammerInf_phi_dissection`) and `φ(q)² + φ(−q)² = 2φ(q²)²` (`qPochhammerInf_phi_sq_add_sq`).
+- `MordellIntLimit.lean`: for `|a| < 1`, `Re α > 0`: the turned ray
+  `α·L_a(α) = ∫₀^∞ e^{−3y²/(2α)}K_a(y) dy` with the positive kernel
+  `K_a(y) = [cosh((a + ½)y) + cosh((a − ½)y)]/cosh(3y/2)` (`mul_mordellInt_eq`),
+  `∫₀^∞ K_a = C_a = (π/3)[sec((2a + 1)π/6) + sec((2a − 1)π/6)]` (`integral_mordellKerR`),
+  `|α·L_a(α)| ≤ C_a` (`norm_mul_mordellInt_le`) and `α·L_a(α) → C_a` as `|α| → ∞`
+  (`tendsto_mul_mordellInt`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

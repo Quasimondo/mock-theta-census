@@ -2561,6 +2561,24 @@
    ]
   },
   {
+   "id": "Lemma P33",
+   "v": 70,
+   "kind": "Lemma",
+   "label": "P33",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N57.n57_lemmaP33",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N57AP33.lean",
+     "line": 71,
+     "scope": "**Lemma P33** of v70: for `Re α > 0` and `r = 1/5, 2/5`, `α·L(r, α) = ∫₀^∞ e^{−3y²/(2α)}·[cosh((3r − 2)y) + cosh((3r − 1)y)]/cosh(3y/2) dy`, so `|α·L(r, α)| ≤ C_r` and `α·L(r, α) → C_r` as `|α| → ∞`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P36",
    "v": 72,
    "kind": "Lemma",
@@ -9599,10 +9617,11 @@
    "v": 166,
    "kind": "Lemma",
    "label": "P160",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "b": "proved"
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -9620,6 +9639,14 @@
      "file": "lean/MockTheta/N55DP160b.lean",
      "line": 189,
      "scope": "**v166 Lemma P160 (b)**: let `q = −e^{−t}`, `J ≥ 0` and `0 < δ ≤ 1`. There are `C₁, C₂, c, t₀ > 0` such that for `0 < t ≤ t₀` and real `z` with `δ ≤ |z| ≤ 1`: `|τ^{(J)}(z)| ≤ C₁·|(−q; q)_J| + C₂·t^{−1}e^{−c/t}`, `τ^{(J)} = G − P^{(J)}`. And `|(−q; q)_J| ≤ 2^J·J!·t^{⌈J/2⌉}`."
+    },
+    {
+     "name": "MockTheta.N57.n57b_lemmaP160c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N57BP160.lean",
+     "line": 636,
+     "scope": "**Lemma P160 (c)** of v166."
     }
    ],
    "parts_stated": [
@@ -9647,13 +9674,32 @@
    ]
   },
   {
+   "id": "Lemma P161",
+   "v": 167,
+   "kind": "Lemma",
+   "label": "P161",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N57.n57b_lemmaP161",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N57BP161.lean",
+     "line": 245,
+     "scope": "**Lemma P161** of v167."
+    }
+   ]
+  },
+  {
    "id": "Lemma P162",
    "v": 168,
    "kind": "Lemma",
    "label": "P162",
    "status": "partial",
    "parts": {
-    "a and b and c": "proved"
+    "a and b and c": "proved",
+    "d": "proved"
    },
    "decls": [
     {
@@ -9663,6 +9709,14 @@
      "file": "lean/MockTheta/N55DP162.lean",
      "line": 238,
      "scope": "**v168 Lemma P162**, parts (a), (b), (c), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `C₀ = 2^N e^{2^N N²}`, `𝓡 = {z : z^N ∈ [0, 1]}`. (a) `|(z; q)_i| ≤ C₀` for `z ∈ 𝓡`, `i ≥ 0`, and `|G(z)| ≤ (1 + 2C₀)/t` for `z ∈ 𝓡`. (b) `|(−q)_J| ≤ 2^J (Jt)^{ν(J)}`, `ν(J) = ⌊(J + M)/N⌋`, and `|(−q)_j| ≤ C₀|(−q)_J|` for `j ≥ J`. (c) For `J ≥ 0`, `0 < δ ≤ 1` there are `C₁, C₂` and `c, t₀ > 0` with `|τ^{(J)}(z)| ≤ C₁|(−q)_J| + C₂t^{−1}e^{−c/t}` for `0 < t ≤ t₀`, `z ∈ 𝓡`, `|z| ≥ δ`."
+    },
+    {
+     "name": "MockTheta.N57.n57c_lemmaP162d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N57CP162d.lean",
+     "line": 248,
+     "scope": "**Lemma P162 (d)** of v168: at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, there is `C_N` with `|log|(−q)_n| − (1/(Nt))∫₀^{nt} log(1 − e^{−Ns}) ds| ≤ C_N + log(1/t)` for all `n`; so `e^{−C_N}·t·e^{h_N(nt)/t} ≤ |T_n(0)| ≤ (e^{C_N}/t)·e^{h_N(nt)/t}` and `|T_n(e)| ≤ |T_n(0)|` for even `e ≥ 0`; and `h_N″ ≤ −2`, `h_N′(u_N) = 0`, `h_N(u_N) = π²/(15N²)`, `h_N(u) ≤ π²/(6N²) − u²`."
     }
    ],
    "parts_stated": [
@@ -9713,9 +9767,10 @@
    "v": 169,
    "kind": "Theorem",
    "label": "163",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "the bounds for ψ_d": "proved"
+    "the bounds for ψ_d": "proved",
+    "the limit of 𝔉_C/ψ_d": "proved"
    },
    "decls": [
     {
@@ -9725,6 +9780,22 @@
      "file": "lean/MockTheta/N55CT163.lean",
      "line": 259,
      "scope": "[formalises: v169 Theorem 163 (the bounds for ψ_d)]"
+    },
+    {
+     "name": "MockTheta.N57.n57d_theorem163_limit",
+     "part": "the limit of 𝔉_C/ψ_d",
+     "status": "proved",
+     "file": "lean/MockTheta/N57DT163.lean",
+     "line": 284,
+     "scope": "**Theorem 163 (the limit)** of v169: at `q = e^{−t}`, `t → 0⁺`, `𝔉_C(d, e)/ψ_d → 2φ/√5`, where `𝔉_C(d, e) = Σ_{m,n≥0} q^{(m²+2mn+2n²+dm+en)/2}(−q)_m/(−q)_n = Σ_m q^{m(m+d)/2}(−q)_m·Φ(e + 2m)`, `Φ(e) = Σ_n q^{n²+en/2}/(−q)_n` and `ψ_d = Σ_m q^{m(m+d)/2}(−q)_m`."
+    },
+    {
+     "name": "MockTheta.N57.n57d_theorem163",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N57DT163.lean",
+     "line": 441,
+     "scope": "**Theorem 163** of v169: at `q = e^{−t}`, `t → 0⁺`: `c·e^{π²/(60t)} ≤ ψ_d ≤ (C/t)·e^{π²/(60t)}`, and `𝔉_C(d, e)/ψ_d → 2φ/√5`; so `t·log 𝔉_C(d, e) → π²/60`. Here `𝔉_C(d, e) = Σ_{m,n≥0} q^{(m²+2mn+2n²+dm+en)/2}(−q)_m/(−q)_n` and `ψ_d = Σ_m q^{m(m+d)/2}(−q)_m`."
     }
    ]
   },
@@ -9848,12 +9919,53 @@
    ]
   },
   {
+   "id": "Lemma P170",
+   "v": 176,
+   "kind": "Lemma",
+   "label": "P170",
+   "status": "partial",
+   "parts": {
+    "a and d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N57.n57_lemmaP170_ad",
+     "part": "a and d",
+     "status": "proved",
+     "file": "lean/MockTheta/N57AP170.lean",
+     "line": 81,
+     "scope": "**Lemma P170 (a and d)** of v176: (a) `P(s) = (−q; q)_∞/(−q^{s+1}; q)_∞` is analytic in `Re s > −1`; (d) `½∫_ℝ r^{−½+iτ}/cosh(πτ) dτ = 1/(1 + r)` for `r > 0`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P171",
+   "v": 177,
+   "kind": "Lemma",
+   "label": "P171",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N57.n57_lemmaP171_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N57AP171.lean",
+     "line": 94,
+     "scope": "**Lemma P171 (a)** of v177: `P_r` has no pole with `|Im k| < π/(N²t)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P174",
    "v": 180,
    "kind": "Lemma",
    "label": "P174",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "b": "proved",
     "b and c": "proved"
    },
@@ -9873,6 +9985,14 @@
      "file": "lean/MockTheta/N55DP195.lean",
      "line": 395,
      "scope": "**v180 Lemma P174**, parts (b) and (c), at `q = ζe^{−t}`, `ζ` a primitive root of unity of order `N = 2M`. (b) `|(−q)_g| ≤ C·t^{⌊(g+M)/N⌋}` with `C = 2^g g^{⌊(g+M)/N⌋}`, and `(−ζ; ζ)_g = 0` exactly for `g ≥ M`. (c) For real `a > 0`, `C₁` and an integer `G ≥ 0`: `Σ_{g≥G} e^{−atg²/2+C₁tg}·|(−q)_g| ≤ C·t^{G/N−1/2}` for `0 < t ≤ 1`."
+    },
+    {
+     "name": "MockTheta.N57.n57c_lemmaP174a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N57CP174a.lean",
+     "line": 141,
+     "scope": "**Lemma P174 (a)** of v180: at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, there is `C` with `|(−q)_g| ≤ C·t^{−1/2}·exp(−A(Ntg)/(N²t))` for all `g ≥ 0` and `0 < t ≤ 1`, where `A(V) = π²/6 − Li₂(e^{−V}) = ∫₀^V −log(1 − e^{−s}) ds`."
     }
    ]
   },

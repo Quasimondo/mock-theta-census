@@ -1032,3 +1032,12 @@ public import MockTheta.N56T288
 public import MockTheta.N56T283
 public import MockTheta.N56T292
 public import MockTheta.N56C124
+public import MockTheta.N57AP33
+public import MockTheta.N57AP170
+public import MockTheta.N57AP171
+public import MockTheta.N57BP160
+public import MockTheta.N57BP161
+public import MockTheta.N57DT163
+public import MockTheta.N57CSum
+public import MockTheta.N57CP174a
+public import MockTheta.N57CP162d
