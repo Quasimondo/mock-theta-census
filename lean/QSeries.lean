@@ -318,6 +318,8 @@ public import QSeries.ClassNumber.LambdaHatLimit
 public import QSeries.ClassNumber.LambdaHatS
 public import QSeries.ClassNumber.HurwitzFast
 public import QSeries.Modular.E2Transform
+public import QSeries.ClassNumber.ConeCount
+public import QSeries.ClassNumber.KroneckerHurwitz
 
 /-!
 # QSeries

@@ -1182,6 +1182,15 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   line limit `−1/12 − 1/(4πv)`), hence the `S`-law `Ψ̂(−1/τ) = τ²Ψ̂(τ)` (`psiHat_S`).
 - `HurwitzFast.lean`: `H(N)` as a sum over pairs `(a, b)`, `1 ≤ a ≤ √N`, `|b| ≤ √N`, with
   `c = (b² + N)/(4a)` (`redAB`, `red_eq_image`, `hurwitzH_eq_fast`), for kernel evaluation.
+- `ConeCount.lean`: elementary count of half-reduced integer matrices of determinant `n` (form
+  `[c, d − a, −b]`, `0 ≤ d − a ≤ c ≤ −b`, angle weights): `hrSum n = Σ_{qp=n, q<p} p +
+  [n = m²](m/2 + 1/12)` (`hrSum_eq`), from the local identity
+  `κ(N) = w(N) + w(NS) + κ(NL) + κ(NR)` (`coneW_rec`) by telescoping over the Stern–Brocot
+  children (`sum_tw_posSet`); Popa–Zagier's tessellation proof without geometry.
+- `KroneckerHurwitz.lean`: the Kronecker–Hurwitz relation `Σ_{t∈ℤ} H(4n − t²) = 2σ(n) − λ(n)`
+  for `n ≥ 1` (`classSum_four_mul`) and `Σ_{t²<4n} H(4n − t²) = Σ_{d∣n} max(d, n/d) + [n = □]/6`
+  (`sum_traceSet_hurwitzH`), via reduced versus half-reduced matrices (`sum_redW_eq`). The odd
+  relation (`M` odd) is not proved here.
 
 ## Licence
 

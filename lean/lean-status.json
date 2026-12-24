@@ -20104,9 +20104,18 @@
    "label": "P330",
    "status": "partial",
    "parts": {
-    "proof Step 3": "proved"
+    "proof Step 3": "proved",
+    "the finite check for D < 600": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N72.n72_P330_lt",
+     "part": "the finite check for D < 600",
+     "status": "proved",
+     "file": "lean/MockTheta/N72Check330.lean",
+     "line": 353,
+     "scope": "**v244 Lemma P330 for `D < 600`**: for `D ≡ 3 (mod 4)` with `D ≡ ±1 (mod 5)` and `D < 600`, `Σ_y (−1)^y H(D − 15y²) = Σ_{𝓕(D)} (−1)^{y−1}(3y − x)` (kernel evaluation). [formalises: v244 Lemma P330 (the finite check for D < 600)]"
+    },
     {
      "name": "MockTheta.N72.n72_step3_P330",
      "part": "proof Step 3",
