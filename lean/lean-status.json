@@ -3091,6 +3091,61 @@
    ]
   },
   {
+   "id": "Theorem 35",
+   "v": 53,
+   "kind": "Theorem",
+   "label": "35",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved",
+    "iv": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_thm35_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm35.lean",
+     "line": 195,
+     "scope": "**Theorem 35 (i)** of v53. Below the axis the continued law `G(u) = c(u)·𝒮J₀·G(−1/u) + N_χ(u)` has the solution `Ξ°(u) = −(3/2)·J₀·Θ^{AB}(2u)`, and it is the only one; `Ξ°(u) = −(3/2)·(𝔔^{49/120}B(𝔔), 𝔔^{1/120}A(𝔔))ᵀ`, `𝔔 = e^{−2πiu}`, that is `(χ₀ − 2)° = −(3/2)A(𝔔)`, `χ₁° = −(3/2)𝔔B(𝔔)`. Above the axis, given the law (Q2) of `Ξ = (𝔮^{71/120}χ₁(𝔮), 𝔮^{−1/120}(χ₀(𝔮) − 2))ᵀ`, the difference `Ξ − k·∫_{−ū}^{i∞} h(w)(w + u)^{−1/2} dw` satisfies the homogeneous law."
+    },
+    {
+     "name": "MockTheta.N73.n73a_thm35_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm35.lean",
+     "line": 234,
+     "scope": "**Theorem 35 (iii)** of v53. Below the axis the formula of the family for `f₁`, `f₀`, `f̂ = M + 2c₀·𝒮·F̂`, with `M` continued and `F̂` replaced by its other side `F̂° = −½Θ^{AB}(−1/x)` (Theorem 35 (ii)), is `f̂°(x) = J₀·Θ^{AB}(4x) = (Θ_B(4x), Θ_A(4x))ᵀ`: `f₀° = A(Q²)`, `f₁° = Q·B(Q²)`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_thm35_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm35.lean",
+     "line": 250,
+     "scope": "**Theorem 35 (ii)** of v53 (a definition): with the other sides `(χ₀ − 2)° = −(3/2)A`, `χ₁° = −(3/2)𝔔B` of (i) and `½A`, `−½B` of `φ₀(−𝔮)`, `φ₁(−𝔮)`, the relations `χ₀ − 2 = 2(F₀ − 1) − φ₀(−q)` and `𝔮χ₁ = 2𝔮F₁ + φ₁(−𝔮)` (`𝔮 = 1/𝔔`) determine `(F₀ − 1)° = −½A` and `F₁° = −½𝔔B`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_thm35_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm35.lean",
+     "line": 272,
+     "scope": "**Theorem 35 (iv)** of v53, vector form: below the axis `ψ̂° − f̂° = Ξ°(2x)`, where `ψ̂° = ½Ψ̂°` is the other side of `(q^{11/60}ψ₁, q^{−1/60}ψ₀)ᵀ` (Theorem 34), `f̂°` that of `(q^{11/60}f₁, q^{−1/60}f₀)ᵀ` ((iii)) and `Ξ°` that of `(𝔮^{71/120}χ₁, 𝔮^{−1/120}(χ₀ − 2))ᵀ` ((i)); in components these are (R3) `ψ₁ − f₁ = q·χ₁(q²)` and (R4) `ψ₀ − f₀ + 2 = χ₀(q²)` for the other sides."
+    },
+    {
+     "name": "MockTheta.N73.n73a_thm35",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm35.lean",
+     "line": 283,
+     "scope": "**Theorem 35** of v53: (i)–(iv) together. [formalises: v53 Theorem 35]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P8",
    "v": 54,
    "kind": "Lemma",
