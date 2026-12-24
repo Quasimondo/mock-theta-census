@@ -19222,6 +19222,43 @@
    ]
   },
   {
+   "id": "Observation M84",
+   "v": 209,
+   "kind": "Observation",
+   "label": "M84",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_q_obsM84_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75QM84aD.lean",
+     "line": 177,
+     "scope": "**v209 Observation M84 (a).** For `1 ≤ k ≤ 4` the 6k(k + 1) functions of the three blocks, `u_{α,β}` (`0 ≤ α ≤ 2k + 1`, `β = 2b + 1 ≤ 2k − 1`), `𝔳_{j,l}` and `𝔴_{j,l}` (`j = 2i + 1 ≤ 4k + 3`, `l = 2t + 1 ≤ 2k − 1`), are linearly independent over `ℂ`."
+    },
+    {
+     "name": "MockTheta.N75.n75_q_obsM84",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75QM84aD.lean",
+     "line": 191,
+     "scope": "**v209 Observation M84**, both parts: (a) for `1 ≤ k ≤ 4` the 6k(k + 1) functions `u`, `𝔳`, `𝔴` are linearly independent; (b) for `k = 1` and `|n| ≤ 960`, `u_{(2,1)}` has the coefficient `T(n)` at `n/6`, and `u_{(1,1)}`, `u_{(3,1)}` have `½χ(n)T(n)` at `−n/48` (`n ≡ 1`, `25 mod 48`)."
+    },
+    {
+     "name": "MockTheta.N75.n75_q_obsM84_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75QM84b.lean",
+     "line": 237,
+     "scope": "**v209 Observation M84 (b)** (`k = 1`). With Cohen's `T(n)` (`n75_q_T`: `T(n)` the coefficient of `q^{(n−1)/24}` in `σ(q)` for `n > 0`, of `q^{(1−n)/24}` in `σ*(q)` for `n < 0`, `n ≡ 1 mod 24`; `0` otherwise), for `|n| ≤ 960`:"
+    }
+   ]
+  },
+  {
    "id": "Theorem 219",
    "v": 209,
    "kind": "Theorem",
@@ -19336,6 +19373,24 @@
      "file": "lean/MockTheta/Theorem219Analytic.lean",
      "line": 1056,
      "scope": "**Theorem 219 (d), for `Û`, `V̂`**: `u_{α,β}(τ + 1) = e(α²/(4p) − β²/(4p′))·u_{α,β}(τ)`, `𝔳_{j,l}(τ + 1) = e(j²/(16p) − l²/(16p′))·𝔴_{j,l}(τ)` and `𝔴_{j,l}(τ + 1) = e(j²/(16p) − l²/(16p′))·𝔳_{j,l}(τ)`; so `𝔳 ± 𝔴` are multiplied by `±e(…)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 220",
+   "v": 209,
+   "kind": "Theorem",
+   "label": "220",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_q_theorem220",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75QT220.lean",
+     "line": 328,
+     "scope": "**v209 Theorem 220.** For every `k` and each of the 6k(k + 1) functions `g = G_p` of the vector `G = (u_{α,β}, 𝔳_{j,l} + 𝔴_{j,l}, 𝔳_{j,l} − 𝔴_{j,l})` (`n75_q_G`): `g` has the expansion `g(x + iy) = √y·Σ_m A_m K₀(2π|m + κ|y)e((m + κ)x)` of the setting of Lemma P71 (first conjunct), and `F_g = n65fF` (the series of the coefficients of positive frequency above the axis, minus that of the negative frequencies below) has at every rational `x₀` one complete asymptotic expansion in powers of `z − x₀` inside every double cone `|Re z − x₀| ≤ K|Im z|`, `Im z ≠ 0`, i.e. from above and from below, and they coincide (second conjunct); in particular the limits from above and below exist and are equal (third conjunct)."
     }
    ]
   },

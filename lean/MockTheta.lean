@@ -1975,3 +1975,12 @@ public import MockTheta.N76NT239a
 public import MockTheta.N76NT239b
 public import MockTheta.N76NT239c
 public import MockTheta.N76NC94
+public import MockTheta.N75QK0
+public import MockTheta.N75QVec
+public import MockTheta.N75QT220
+public import MockTheta.N75QFour
+public import MockTheta.N75QRow
+public import MockTheta.N75QM84a
+public import MockTheta.N75QSigma
+public import MockTheta.N75QM84b
+public import MockTheta.N75QM84aD
