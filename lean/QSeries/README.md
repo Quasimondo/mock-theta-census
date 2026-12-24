@@ -209,6 +209,10 @@ RogersRamanujan, never `MockTheta`.
   a square, `Σ_{d∣N} f(d) ≡ 2#{d ∣ N : d² < N} (mod 4)` (`sum_divisors_modEq_four`); the integer
   solutions of `s² + ck² = M` are `4` times the positive ones if none has a zero coordinate
   (`card_quadrants`).
+- `KronInt.lean`: Kronecker substitution over `ℤ`: the coefficients of `f ∈ ℤ[X]` below `L` are
+  the balanced base-`2^B` digits of any `w ≡ f(2^B) mod 2^{BL}` when `2|fᵢ| < 2^B`
+  (`coeff_eq_digit`, `coeff_eq_zero_of_dvd`); the truncated `ℓ¹` norm `tl L f = Σ_{i<L}|fᵢ|`,
+  subadditive, submultiplicative (`tl_mul`), `tl L [n; k]_X ≤ C(n, k)` (`tl_qChoose`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

@@ -1627,3 +1627,10 @@ public import MockTheta.N73DNuOne
 public import MockTheta.N73DKappa
 public import MockTheta.N73DWhole
 public import MockTheta.N73DL1
+public import MockTheta.N74EDual
+public import MockTheta.N74ECert
+public import MockTheta.N74EM32
+public import MockTheta.N74EM32c
+public import MockTheta.N74EM32b
+public import MockTheta.N74EM35
+public import MockTheta.N74EM35b

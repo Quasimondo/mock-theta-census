@@ -11132,6 +11132,52 @@
    ]
   },
   {
+   "id": "Observation M32",
+   "v": 147,
+   "kind": "Observation",
+   "label": "M32",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_e_observationM32_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N74EM32.lean",
+     "line": 211,
+     "scope": "**Observation M32 (a)** (v147): for `12 ≤ r ≤ 121` and `0 ≤ J ≤ ⌊(2r − 7)/10⌋ − 1`, `ĉ_r ≡ A_r(J)` modulo `Q^{⌈r/2⌉−1+b_r(J+1)}`, i.e. their coefficients below that power agree."
+    },
+    {
+     "name": "MockTheta.N74.n74_e_observationM32_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N74EM32b.lean",
+     "line": 223,
+     "scope": "**Observation M32 (b)** (v147): for `12 ≤ r ≤ 40` and `0 ≤ J ≤ ⌊(2r − 7)/10⌋ − 1`, `û_r ≡ A_r(J)` modulo `Q^{⌈r/2⌉−1+b_r(J+1)}`."
+    },
+    {
+     "name": "MockTheta.N74.n74_e_observationM32",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74EM32b.lean",
+     "line": 258,
+     "scope": "**Observation M32** (v147), all three parts: (a) for `ĉ_r`, `12 ≤ r ≤ 121`, (b) for `û_r`, `12 ≤ r ≤ 40`, (c) degree and leading coefficient of `ĉ_r` for `r ≡ 0 mod 6`, `6 ≤ r ≤ 120`."
+    },
+    {
+     "name": "MockTheta.N74.n74_e_observationM32_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N74EM32c.lean",
+     "line": 298,
+     "scope": "**Observation M32 (c)** (v147): `ĉ_r` is a polynomial, and for `r ≡ 0 mod 6`, `6 ≤ r ≤ 120`, its degree is `r/2 + n(3n + 1)/2` with `n = r/3 − 1` and its leading coefficient is `2(−1)^{n+1}`."
+    }
+   ]
+  },
+  {
    "id": "Observation M33",
    "v": 147,
    "kind": "Observation",
@@ -11318,6 +11364,43 @@
      "file": "lean/MockTheta/K148M34.lean",
      "line": 146,
      "scope": "**Observation M34** (v148), (a) and (b): (a) both forms of `u_{−κ}`, with `L(sz)` and with `g = −(L(sz) + L(s/z))`; (b) `Π(z) = E(z)·(S(z) + L(sz) + L(s/z)) = E(z)·(S(z) − g(z))`, and the coefficients `g_r` of `g`."
+    }
+   ]
+  },
+  {
+   "id": "Observation M35",
+   "v": 148,
+   "kind": "Observation",
+   "label": "M35",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_e_observationM35_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N74EM35.lean",
+     "line": 160,
+     "scope": "**Observation M35 (a)** (v148): for `12 ≤ r ≤ 82` and `0 ≤ J ≤ ⌊(2r − 7)/10⌋ − 1`, `π̃̂_r ≡ −2Q^{⌈r/2⌉−1}Σ_{j=0}^{J}(−1)ʲQ^{b_r(j)}(1 − Q^{2j+1})Σ_{|n|≤j}(−1)ⁿQ^{n(3n−1)/2}` modulo `Q^{⌈r/2⌉−1+b_r(J+1)}`; and, with Observation M32 (a), the dual sequence of `π = π̃ − c` is `−2Q^{⌈r/2⌉−1}Σ_j(−1)ʲQ^{b_r(j)}(1 − Q^{2j+1})((Q)∞ + Σ_{|n|≤j}(−1)ⁿQ^{n(3n−1)/2})` there."
+    },
+    {
+     "name": "MockTheta.N74.n74_e_observationM35_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N74EM35b.lean",
+     "line": 432,
+     "scope": "**Observation M35 (b)** (v148): for `k = 2` and `x = c, π, π̃`, the six series `𝔲₊[x] = Σ_i Q^{i²−i}x_{2i}/(Q)_{2i}`, `𝔲₋[x] = Σ_i Q^{i²}x_{2i+1}/(Q)_{2i+1}` have, below `Q¹²⁰`, coefficients of absolute value `< 4.75·10⁹`, one of them (in `𝔲₊[π]`) `≥ 4.7·10⁹`; times `(Q)∞` their coefficients have absolute value at most 6, 6, 11, 11, 7, 7, and between 81 and 105 of the 120 are not zero."
+    },
+    {
+     "name": "MockTheta.N74.n74_e_observationM35",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74EM35b.lean",
+     "line": 463,
+     "scope": "**Observation M35** (v148), both parts."
     }
    ]
   },
