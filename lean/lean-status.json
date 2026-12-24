@@ -15702,6 +15702,41 @@
    ]
   },
   {
+   "id": "Lemma P342",
+   "v": 252,
+   "kind": "Lemma",
+   "label": "P342",
+   "status": "partial",
+   "parts": {
+    "1a, without the volume": "proved",
+    "1b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N46.n46_lemmaP342_1a",
+     "part": "1a, without the volume",
+     "status": "proved",
+     "file": "lean/MockTheta/N46P342.lean",
+     "line": 138,
+     "scope": "**v252 Lemma P342 (1a)**, without the volume. For `0 < a < 1`: `W(1 − a) = −1 − conj W(a)` `= conj W₁(a)`, `|W(1 − a)| = |W(a)|⁻¹`, `r₀(1 − a) = −r₀(a)`, `w₁(a) = conj w₀(1 − a)`, `r₁(a) = −r₀(a)`, `η₁(a) = −η₀(1 − a)`."
+    },
+    {
+     "name": "MockTheta.N46.n46_lemmaP342_1b",
+     "part": "1b",
+     "status": "proved",
+     "file": "lean/MockTheta/N46P342.lean",
+     "line": 429,
+     "scope": "**v252 Lemma P342 (1b).** For `0 < a < 1`: `√3 ≤ |1 + 2W(a)| ≤ √5`, `r₀′(a) = −2π·Im W/|1 + 2W|² < 0`, `η₀′(a) = −2π(3/2·|W|⁻² + ½|W|² − ½)/|1 + 2W|² < 0`; `r₀` and `η₀` decrease strictly on `(0, 1)`, `r₀` from `log φ` (`a → 0⁺`) to `−log φ` (`a → 1⁻`) with `r₀(½) = 0`, `η₀` from `π` to `0` with `η₀(½) = 2π/3`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
    "id": "Corollary 114",
    "v": 253,
    "kind": "Corollary",
@@ -15738,12 +15773,31 @@
    ]
   },
   {
+   "id": "Lemma P344",
+   "v": 254,
+   "kind": "Lemma",
+   "label": "P344",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N46.n46_lemmaP344",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N46P344.lean",
+     "line": 557,
+     "scope": "[formalises: v254 Lemma P344]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P346",
    "v": 256,
    "kind": "Lemma",
    "label": "P346",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
     "2": "proved"
    },
    "decls": [
@@ -15754,6 +15808,22 @@
      "file": "lean/MockTheta/N45Kernel.lean",
      "line": 213,
      "scope": "**v256 Lemma P346 (2).** For `s ∈ ℓ = e^{−iπ/4}ℝ`: `|σ(s)| ≤ 1.075·e^{min(Re s, 0)}`."
+    },
+    {
+     "name": "MockTheta.N46.n46_lemmaP346_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N46P357.lean",
+     "line": 233,
+     "scope": "**v256 Lemma P346 (1).** On `ℓ = e^{−iπ/4}ℝ`, with `ψ(w) = −Im G₀(w)/(2π) + min(Re w, 0)` and `β = log 2/(2π√2)`: `ψ(w) ≤ −β·|w|`."
+    },
+    {
+     "name": "MockTheta.N46.n46_lemmaP346",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N46P357.lean",
+     "line": 279,
+     "scope": "**v256 Lemma P346**, both parts: (1) `ψ(w) ≤ −β|w|` on `ℓ = e^{−iπ/4}ℝ` and (2) `|σ(s)| ≤ 1.075·e^{min(Re s, 0)}` for `s ∈ ℓ`."
     }
    ]
   },
@@ -15788,7 +15858,7 @@
    "v": 258,
    "kind": "Lemma",
    "label": "P350",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P344": "proved"
    },
@@ -15800,6 +15870,14 @@
      "file": "lean/MockTheta/N45P350.lean",
      "line": 214,
      "scope": "**v258 Lemma P350**, given v254 Lemma P344 as the hypothesis `hP344` on the sequence `I n = I((a + n)/b)`. With `Z = z^X = e^{iθ}`, `θ = arg z^X`, `c = c_X(a) = −I₋₁ + Z·I₀/Y₊`: (1) `c = Y₊I₀ − ZI₁`; (2) `I_{n+1} = I_n + Z⁻¹I_{n−1}`; `λ₊ = Y₊/Z` and `λ₋ = −1/Y₊` are the two different roots of `λ² = λ + Z⁻¹`, `|λ₊| ≥ 1 ≥ |λ₋|`, and `I_n = A·λ₊ⁿ + B·λ₋ⁿ` for all `n ∈ ℤ`; (3) for these `A, B`: `c = Z(λ₊ − λ₋)B`, and `c = 0` iff `I_n = λ₊ⁿ·I₀` for all `n`."
+    },
+    {
+     "name": "MockTheta.N46.n46_lemmaP350",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N46P344.lean",
+     "line": 593,
+     "scope": "[formalises: v258 Lemma P350]"
     }
    ]
   },
@@ -16003,8 +16081,10 @@
    "v": 263,
    "kind": "Lemma",
    "label": "P357",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
+    "2": "proved",
     "3": "proved"
    },
    "decls": [
@@ -16015,6 +16095,30 @@
      "file": "lean/MockTheta/N45Kernel.lean",
      "line": 203,
      "scope": "**v263 Lemma P357 (3).** For `0 < θ ≤ 45°` and `s ∈ ℓ_θ = e^{−iθ}ℝ`: `|1/(1 + e^s)| ≤ 1.075·e^{−max(Re s, 0)}`."
+    },
+    {
+     "name": "MockTheta.N46.n46_lemmaP357_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N46P357.lean",
+     "line": 86,
+     "scope": "**v263 Lemma P357 (1)**, the right half. For `0 < θ ≤ 45°`, `r ≥ 0`, `w = r·e^{−iθ}`, `r_θ = (π/2 − θ)/sin θ`, `γ = log 2/(2π)`: `Im G₀(w) ≥ ½r²·sin 2θ + log 2·sin θ·min(r, r_θ)` for `r ≤ π/sin θ`; `Im G₀(w) ≥ r²·sin 2θ − π²/6 ≥ 4r` for `r ≥ π/sin θ`; and `ψ₀(w) ≤ −γ·sin θ·|w|`."
+    },
+    {
+     "name": "MockTheta.N46.n46_lemmaP357_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N46P357.lean",
+     "line": 154,
+     "scope": "**v263 Lemma P357 (2)**, the left half. For `0 < θ ≤ 45°`, `ρ ≥ 0`, `w = −ρ·e^{−iθ}`: `Im G₀(w) ≥ ½ρ²·sin 2θ − log 2·sin θ·ρ` for `ρ ≤ π/sin θ`, `Im G₀(w) ≥ ½ρ²·sin 2θ − π²/6` for all `ρ`; and for every real `a` with `η := a·cos θ − γ·sin θ > 0`: `a·Re w + ψ₀(w) ≤ −η·|w|`."
+    },
+    {
+     "name": "MockTheta.N46.n46_lemmaP357",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N46P357.lean",
+     "line": 206,
+     "scope": "**v263 Lemma P357**, all three parts: (1) and (2) as in `n46_lemmaP357_one`, `n46_lemmaP357_two`; (3) `|1/(1 + e^s)| ≤ 1.075·e^{−max(Re s, 0)}` for `s ∈ ℓ_θ`."
     }
    ]
   },
@@ -16035,6 +16139,24 @@
      "file": "lean/MockTheta/N45P358.lean",
      "line": 89,
      "scope": "**v264 Lemma P358.** Let `Im x > 0`, `0 < a < 1`, `p = e^{−πi/x}`, `T = e^{πi(2a−1)/x}`, `ε = arg x`, and `|x| ≤ sin ε`. Then `|p| = e^{−π·sin ε/|x|} ≤ e^{−π}`, `|T|·|p|² = e^{−π(3−2a)·sin ε/|x|}`, `|𝒲(T; p) − 1| ≤ 2|T||p|² ≤ 2e^{−π·sin ε/|x|}` and `|𝒲(p²T; p) − 1| ≤ 2|T||p|⁴`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P360",
+   "v": 265,
+   "kind": "Lemma",
+   "label": "P360",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N46.n46_lemmaP360",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N46P357.lean",
+     "line": 377,
+     "scope": "**v265 Lemma P360.** Let `0 ≤ ε ≤ 60°`, `0 < θ ≤ 45°`, `θ_s = θ + ε ≤ 85°`, `φ = θ + θ_s`, `r_θ = (π/2 − θ)/sin θ`, `B = log 2·sin θ_s`, `Φ(w) = Re(i·e^{−iε}(G₀(w) − G₀(0)))`, and for real `c`, `A_c = 2πc·cos θ_s`. (1) For `w = r·e^{−iθ}`, `r ≥ 0`: in the strip (`r ≤ π/sin θ`) `Φ(w) ≤ −B·min(r, r_θ) − ½r²·sin φ`; outside `Φ(w) ≤ −r²·sin φ + π²/4`; and `2πc·Re(e^{−iε}w) + Φ(w) ≤ −(B − A_c)·r/4` if `0 ≤ A_c < B`, `≤ −B·r/4` if `c ≤ 0`. (2) For `w = −ρ·e^{−iθ}`, `ρ ≥ 0`: in the strip `Φ(w) ≤ B·ρ − ½ρ²·sin φ`; outside `Φ(w) ≤ −½ρ²·sin φ + π²/4`; and `2πc·Re(e^{−iε}w) + Φ(w) ≤ −min(A_c − B, 1)·ρ` if `A_c > B`."
     }
    ]
   },
