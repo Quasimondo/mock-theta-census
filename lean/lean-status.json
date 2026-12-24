@@ -8127,6 +8127,26 @@
    ]
   },
   {
+   "id": "Corollary 11",
+   "v": 115,
+   "kind": "Corollary",
+   "label": "11",
+   "status": "partial",
+   "parts": {
+    "the growth statement, given Observation M22": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_d_cor11",
+     "part": "the growth statement, given Observation M22",
+     "status": "proved",
+     "file": "lean/MockTheta/N74DC14.lean",
+     "line": 388,
+     "scope": "**v115 Corollary 11, given the law of Observation M22.** If the law of Observation M22 (iv), (v) holds on the rays `0.9 ≤ α < π/2`, then none of `G(1)`, `G(−1)`, `G′(1)`, `G′(−1)` (as functions of `x`, `p = −e^{πix}` the nome) has modular growth at the cusp `p = −1`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P96",
    "v": 115,
    "kind": "Lemma",
@@ -8228,6 +8248,40 @@
    ]
   },
   {
+   "id": "Observation M23",
+   "v": 116,
+   "kind": "Observation",
+   "label": "M23",
+   "status": "partial",
+   "parts": {
+    "a on the rays 1.107 ≤ α < π/2, given Theorems 122, 123": "proved",
+    "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_d_M23a",
+     "part": "a on the rays 1.107 ≤ α < π/2, given Theorems 122, 123",
+     "status": "proved",
+     "file": "lean/MockTheta/N74DM23.lean",
+     "line": 127,
+     "scope": "**v116 Observation M23 (a) on the rays `1.107 ≤ α < π/2`, given Theorems 122 and 123.** For real `c` and `x → 0` with `0 < arg x ≤ arctan ½` (`α = π/2 − arg x ∈ [1.107, π/2)`): the block with `σ = −sign α = −1` satisfies `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/T)·(1 + O(|t|))`, and the decaying block (`σ = +1`) satisfies `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/T)·(1 + O(|t|))` on the rays with `tan(arg x) > Cl₂/π²` (`α < 1.468`, the range of the correction of v118)."
+    },
+    {
+     "name": "MockTheta.N74.n74_d_M23bc",
+     "part": "b and c on the ray α = 1.107 with o(1), given Theorem 124",
+     "status": "proved",
+     "file": "lean/MockTheta/N74DM23.lean",
+     "line": 155,
+     "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.107` with `o(1)`, given Theorem 124.** On the ray `arg x = arctan ½` (`α = arctan 2 = 1.107`, `σ = −sign α = −1`, `𝔄_ε^σ = 𝔄_ε`), for `ε = ±1`: `G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) → 1` and `G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) → 1`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P98",
    "v": 117,
    "kind": "Lemma",
@@ -8307,6 +8361,31 @@
      "line": 834,
      "scope": "Lemma P98: the formal identities of (i)–(iv) (`MockTheta.V117.lemmaP98`) and the analytic statements of (iii) and (iv) over `ℂ` (`lemmaP98_iii_analytic`, `lemmaP98_iv_analytic`)."
     }
+   ]
+  },
+  {
+   "id": "Corollary 12",
+   "v": 118,
+   "kind": "Corollary",
+   "label": "12",
+   "status": "partial",
+   "parts": {
+    "i, ii and the growth statement of iii, given Theorem 122": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_d_cor12",
+     "part": "i, ii and the growth statement of iii, given Theorem 122",
+     "status": "proved",
+     "file": "lean/MockTheta/N74DC12.lean",
+     "line": 631,
+     "scope": "**v118 Corollary 12, given Theorem 122.** Let `n` be an integer. (i) On every sector `ε₁ ≤ arg x ≤ arctan ½`: `max(|B_n|, |B_{n+1}|) ≥ κ⁻¹·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`, and the sum of the moduli of `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` at `p = −e^{−t/2}` is at least `(2√2/κ)·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`. (ii) At `p = −p₀`: `|B_n| ≤ (|ω₀(p^{n+1})| + |ω₀(−p^{n+1})|)/√2`. (iii) The four functions `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` of `x` (`p = −e^{πix}`) do not all have modular growth at the cusp `p = −1`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {
@@ -8429,6 +8508,49 @@
    ]
   },
   {
+   "id": "Corollary 13",
+   "v": 120,
+   "kind": "Corollary",
+   "label": "13",
+   "status": "partial",
+   "parts": {
+    "i, ii and the growth statement of iii, given Theorems 122, 123": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_d_cor13",
+     "part": "i, ii and the growth statement of iii, given Theorems 122, 123",
+     "status": "proved",
+     "file": "lean/MockTheta/N74DC13.lean",
+     "line": 662,
+     "scope": "**v120 Corollary 13, given Theorems 122 and 123.** Let `0 < ε₁ ≤ arg x ≤ arctan ½`, `x → 0`, `c` real and `n` an integer. Then (i) `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/t)· (1 + O(|t|))`; (ii) `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/t)·(1 + O(|t|)) + i·κ·e^{7πic/3}·Q̃^{1/2}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (iii) at `p = −e^{−t/2}`, `ω₀(±p^{n+1}) = ½(1 ∓ si)·κ·e^{iπ(n+1)/6}·exp(−i·Cl₂/t)·(1 + O(|t|))` with `s = (−1)^{n+1}`, and each of `ω₀(p^{n+1})`, `ω₀(−p^{n+1})` lacks modular growth at `p = −1`. The errors are uniform for `ε₁ ≤ arg x ≤ arctan ½`."
+    }
+   ],
+   "parts_stated": [
+    "iii"
+   ]
+  },
+  {
+   "id": "Corollary 14",
+   "v": 121,
+   "kind": "Corollary",
+   "label": "14",
+   "status": "partial",
+   "parts": {
+    "the growth statement, given Theorem 124": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_d_cor14",
+     "part": "the growth statement, given Theorem 124",
+     "status": "proved",
+     "file": "lean/MockTheta/N74DC14.lean",
+     "line": 312,
+     "scope": "**v121 Corollary 14, given Theorem 124.** The functions `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` of `p` on the unit disc do not have modular growth at the cusp `p = −1`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P101",
    "v": 121,
    "kind": "Lemma",
@@ -8444,6 +8566,41 @@
      "line": 165,
      "scope": "**v121 Lemma P101.** Let `f` be holomorphic for `Im x > 0`, `|x| < r₀`, with modular growth at the cusp, and let `|f(x)| ≤ C·|x|^{−B}·exp(K/|t|)` on the ray `arg x = π/2`. Then for every `ε₁ ∈ (0, π/2)`: `limsup_{x→0, arg x = ε₁} |t|·log|f(x)| ≤ K·sin ε₁`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P102",
+   "v": 121,
+   "kind": "Lemma",
+   "label": "P102",
+   "status": "partial",
+   "parts": {
+    "iii, the bound for G": "proved",
+    "iv": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_d_lemmaP102_iii_G",
+     "part": "iii, the bound for G",
+     "status": "proved",
+     "file": "lean/MockTheta/N74DP102iii.lean",
+     "line": 123,
+     "scope": "**v121 Lemma P102 (iii) for `G`**: on the radius `arg x = π/2` (`p = −p₀`, `p₀ = e^{−|t|/2}`), for `ε = ±1`, `|G(ε)| ≤ C·|t|^{−1}·e^{π²/(6|t|)}`."
+    },
+    {
+     "name": "MockTheta.N74.n74_d_lemmaP102_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N74DP102iv.lean",
+     "line": 55,
+     "scope": "**v121 Lemma P102 (iv)**: `Ẽ(Y)·Ẽ(Q̃^{1/2}Y) − Õ(Y)·Õ(Q̃^{1/2}Y) = 1` for every `Y`; hence `A_c = Ẽ(Q̃^{1/2}Ỹ_c)·M_c − Õ(Ỹ_c)·N_c` and `B_c = Ẽ(Ỹ_c)·N_c − Õ(Q̃^{1/2}Ỹ_c)·M_c` exactly."
+    }
+   ],
+   "parts_stated": [
+    "ii",
+    "i",
+    "iii",
+    "iv"
    ]
   },
   {
@@ -12831,6 +12988,26 @@
    ]
   },
   {
+   "id": "Corollary 36",
+   "v": 169,
+   "kind": "Corollary",
+   "label": "36",
+   "status": "partial",
+   "parts": {
+    "the decomposition and the limit": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_corollary36",
+     "part": "the decomposition and the limit",
+     "status": "proved",
+     "file": "lean/MockTheta/N74BC36.lean",
+     "line": 34,
+     "scope": "**v169 Corollary 36** (the decomposition and the limit). For odd `d ≥ 1` and even `e = 2l ≥ 0`: `𝔉_C(d, e) = Σ_m q^{m(m+d)/2}(−q)_m·Φ(e + 2m)`, and at `q = ζe^{−t}`, `ζ` primitive of even order `N = 2M`, `𝔉_C(d, e)/E → Σ_{m<M} ζ^{m(m+d)/2}(−ζ; ζ)_m·Λ_{e+2m}(ζ)`; at `q = −1`, `𝔉_C(d, e)/f₀ → Λ_e/Λ₀ = 1, −φ, 1/φ` for `e = 0, 2, 4`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P163",
    "v": 169,
    "kind": "Lemma",
@@ -12863,6 +13040,26 @@
      "file": "lean/MockTheta/N6V170T164.lean",
      "line": 492,
      "scope": "**Observation M46** (v169)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 162",
+   "v": 169,
+   "kind": "Theorem",
+   "label": "162",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_theorem162_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N74BT162.lean",
+     "line": 47,
+     "scope": "**v169 Theorem 162 (i).** Let `5 ∤ N`, `ζ` a primitive root of unity of even order `N = 2M`. Then `Λ₀(ζ) ≠ 0` and `Λ₂(ζ) ≠ 0`; so at `q = ζe^{−t}` both `|f₀|` and `|f₁|` are at least `c·t·e^{π²/(15N²t)}` for small `t`, and `f₁/f₀ → ρ(ζ) = Λ₂/Λ₀ ≠ 0`."
     }
    ]
   },
@@ -12959,11 +13156,29 @@
    ]
   },
   {
+   "id": "Corollary 38",
+   "v": 171,
+   "kind": "Corollary",
+   "label": "38",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_corollary38",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BC38b.lean",
+     "line": 113,
+     "scope": "**v171 Corollary 38.** (i) Where `Ξ_{d,e}(ζ) ≠ 0` (`ζ` a primitive root of unity of even order `N`), `t·log|𝔉(d, e)| → π²/(6N²)`. (ii) At `ζ = −1`, with `r = 1 + √2` and `ε_d = (−1)^{d/2}`: `Ξ_{d,e} = 1 − (ε_d + ε_e)r − ε_dε_e r²`, which is `−4r, 2 + 2r, −4r, 0, 2 + 2r, −4r` for `𝔉(d, e)` = d1151, d1176, d1201, d1243, d1268, d1328 (`(d, e) = (0, 0), (0, 2), (0, 4), (2, 2), (2, 4), (4, 4)`); so at `q = −1` `d1176/d1151 → −1/2`, `d1201/d1151 → 1/2`, `d1243/d1151 → 0`, `d1268/d1151 → −1/4`, `d1328/d1151 → 1/4`, and the exponent `1/24` (`t·log|f| → π²/24`) holds for the five functions other than d1243."
+    }
+   ]
+  },
+  {
    "id": "Lemma P165",
    "v": 171,
    "kind": "Lemma",
    "label": "P165",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and b": "proved"
    },
@@ -12975,6 +13190,32 @@
      "file": "lean/MockTheta/N74BP165.lean",
      "line": 261,
      "scope": "**Lemma P165 (a), (b)** of v171: at `q = ζe^{−t}`, `ζ` primitive of even order `N`: (a) `C⁻¹t²e^{H_N(mt,nt)/t} ≤ |τ_{m,n}| ≤ (C/t²)e^{H_N(mt,nt)/t}`; (b) `H_N(u, v) ≤ π²/(6N²) − ½((u − u°)² + (v − u°)²)`, with equality at `u = v = u°`."
+    },
+    {
+     "name": "MockTheta.N74.n74_b_lemmaP165",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BP165c.lean",
+     "line": 246,
+     "scope": "**v171 Lemma P165.** At `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N`: (a) `C⁻¹t²e^{H_N(mt,nt)/t} ≤ |τ_{m,n}| ≤ (C/t²)e^{H_N(mt,nt)/t}`; (b) `H_N(u, v) ≤ π²/(6N²) − ½((u − u°)² + (v − u°)²)`, with equality at `u = v = u°`; (c) for `0 < ε ≤ 1` the terms with `|mt − u°| > ε` or `|nt − u°| > ε` add up to at most `(C/(εt³))·e^{(π²/(6N²) − ε²/2)/t}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 165",
+   "v": 171,
+   "kind": "Theorem",
+   "label": "165",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_theorem165",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BT165.lean",
+     "line": 99,
+     "scope": "**v171 Theorem 165.** For even `d = 2k, e = 2l ≥ 0`, at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `t → 0`: `c·t²·e^{π²/(6N²t)} ≤ |E₂|`, `|𝔉(d, e)| ≤ (C/t⁴)·e^{π²/(6N²t)}`, and `𝔉(d, e)/E₂ → 2^{−(d+e)/(2N)}·Ξ_{d,e}(ζ)`."
     }
    ]
   },
@@ -12993,6 +13234,24 @@
      "file": "lean/MockTheta/N74BP166b.lean",
      "line": 317,
      "scope": "**Lemma P166** of v172: at `q = ζe^{−t}`, `ζ` a primitive root of unity of odd order `N`: (a) `|log|(−q)_m| − (1/(Nt))∫₀^{mt} log(1 + e^{−Ns}) ds| ≤ C_N` for all `m`; (b) `e^{−C}e^{k_N(mt)/t − dmt/2} ≤ |b_m| ≤ e^{C}e^{k_N(mt)/t − dmt/2}` for odd `d`, with `k_N′(u) = −u + log(1 + e^{−Nu})/N`, `k_N″ = −1 − e^{−Nu}/(1 + e^{−Nu}) ≤ −1`, and the maximum `k_N(u₁) = π²/(60N²)`, `k_N(u) ≤ π²/(60N²) − (u − u₁)²/2`; (c) `|T_n(e)| ≤ Cθ₀ⁿ` with `θ₀ < 1`, uniformly in `t`, and `T_n(e) → ζ^{n²+en/2}/(−ζ; ζ)_n`; (d) `P_e(w) = (Σ_{r<N} ζ^{r²+er/2}w^r/(−ζ; ζ)_r)/(1 − w^N/2)` for `|w| < 2^{1/N}`, and `P_e(xζ^c) = (2φ/√5)·Σ_{r<N} ζ^{r²+er/2+cr}x^r/(−ζ; ζ)_r` for `x = φ^{−1/N}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 166",
+   "v": 172,
+   "kind": "Theorem",
+   "label": "166",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_theorem166",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BT166.lean",
+     "line": 82,
+     "scope": "**Theorem 166 (v172).** At `q = ζe^{−t}`, `ζ` primitive of odd order `N`, `d` odd and `e = 2k`: `c·e^{π²/(60N²t)} ≤ |E_C|` for small `t`, `|𝔉_C(d, e)| ≤ (C/t)·e^{π²/(60N²t)}` for `0 < t ≤ 1`, `𝔉_C(d, e)/E_C → Ω_{d,e}(ζ)` as `t → 0⁺`, and where `Ω_{d,e}(ζ) ≠ 0`, `t·log|𝔉_C(d, e)| → π²/(60N²)`."
     }
    ]
   },
@@ -13065,6 +13324,60 @@
      "file": "lean/MockTheta/N55CP168.lean",
      "line": 204,
      "scope": "For `a ≥ 1`, `b ≥ −1`: there is a function `D`, strictly increasing on `[0, ∞)`, with `D(0) = 0`, `D(U) > 0` and `D(U) ≥ U·log(1/U)` for `U > 0`, such that `H_even(U, V) ≤ π²/15 − D(U)` for all `U, V ≥ 0`; `H_even(log φ) = π²/15` at `(0, log φ)`; and `H_even(U, V) < π²/15` for every other `(U, V)` with `U, V ≥ 0` (in particular `H_even(0, V) < π²/15` for `V ≠ log φ`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 169",
+   "v": 174,
+   "kind": "Theorem",
+   "label": "169",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_theorem169",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BT169.lean",
+     "line": 39,
+     "scope": "**v174 Theorem 169.** Let `F₁ = 1/(−q)_m`, `F₂ = (−q)_n`, `s₂ = +1`, `s₁ = ±1` and `q = e^{−t}`. Suppose `b ≥ 0`, or `b < 0` with `(a − ½)c ≥ b²` and `|b|·v_c < log 2`. Then `(0, v_c)` is the only maximiser of `H_odd`, `c₁e^{k_c(v_c)/t} ≤ ψ^{(c,e)} ≤ (C/√t)e^{k_c(v_c)/t}`, `f/ψ^{(c,e)} → 1/(1 − s₁y_c^b/2)` (`y_c = e^{−v_c}`), and `t·log|f| → k_c(v_c) = max H_odd`, so `κ(1) = κ_term`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 170",
+   "v": 174,
+   "kind": "Theorem",
+   "label": "170",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_theorem170",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BT170.lean",
+     "line": 73,
+     "scope": "**v174 Theorem 170.** Let `F₁ = F₂ = 1/(−q)`, `d = 2k`, `e = 2l` even, `N = 2M` even, `ζ` a primitive root of unity of order `N`, `q = ζe^{−t}`. Then: `H_even` has a maximiser `(U*, V*)` in the open quadrant with `H_even(U, V) ≤ H_even(U*, V*) − Q(U − U*, V − V*)` (so it is the only one), and `μ = H_even(U*, V*) = max H_even = 4π²κ_term`; `c·t²·e^{μ/(N²t)} ≤ |E₂|` for small `t`; `f/E₂ → x₁^{d/2}x₂^{e/2}·Ξ_f(ζ)` with `x₁ = e^{−U*/N}`, `x₂ = e^{−V*/N}`; where `Ξ_f(ζ) ≠ 0`, `t·log|f| → μ/N²`; and at `ζ = −1` (`N = 2`): `Ξ_f(−1) = 1 + σ₁r₁ + σ₂r₂ + (−1)^b σ₁σ₂r₁r₂` with `r_i = ((1 + x_i)/(1 − x_i))^{1/2} > 1`, `σ₁ = s₁(−1)^{(a+d)/2}`, `σ₂ = s₂(−1)^{(c+e)/2}`, and this is `0` exactly when `b` is odd, `σ₁ = σ₂ = 1` and `(r₁ − 1)(r₂ − 1) = 2`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 171",
+   "v": 174,
+   "kind": "Theorem",
+   "label": "171",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_theorem171",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BT171.lean",
+     "line": 94,
+     "scope": "**v174 Theorem 171.** Let `F₁ = (−q)_m`, `F₂ = 1/(−q)_n`, `c = 2`, `s₂ = +1`, `s₁ = ±1`, `a ≥ 1`, `b ≥ −1`, `e` even. Then `f = Σ_m s₁^m q^{(am²+dm)/2}(−q)_m·Φ(e + 2bm)`, and at `q = ζe^{−t}`, `N = 2M`: `f/E → Σ_{m<M} s₁^m ζ^{(am²+dm)/2}(−ζ; ζ)_m λ_{e+2bm}(ζ)`. Where the limit is not `0`, `t·log|f| → π²/(15N²)` (and `max H_even = π²/15`, so `κ(ζ) = 1/60 = κ_term`). At `q = −1` the limit is `λ_e(−1)` for every `a, b, d, s₁`, so `f/f₀ → 1, −φ, 1/φ` for `e = 0, 2, 4`."
     }
    ]
   },
