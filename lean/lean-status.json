@@ -3164,6 +3164,34 @@
    ]
   },
   {
+   "id": "Theorem 36",
+   "v": 54,
+   "kind": "Theorem",
+   "label": "36",
+   "status": "proved",
+   "parts": {
+    "vector form": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_thm36",
+     "part": "vector form",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm36.lean",
+     "line": 330,
+     "scope": "**Theorem 36** of v54. For `Im τ < 0` the law `G(τ) = c(τ)·ρ₃·G(−1/τ) + N₃(τ)`, with `N₃(τ) = k₃·∫₀^{i∞} h₃(z)(z + τ)^{−1/2} dz` continued to the cut plane, has exactly one solution, `G(τ) = ( 2Σ_{n∈ℤ} sgn(6n + 1)Q^{(6n+1)²/24}, −2Σ_{n∈ℤ} (−1)ⁿ sgn(3n + 1)Q^{(3n+1)²/6}, 2Σ_{n∈ℤ} sgn(3n + 1)Q^{(3n+1)²/6} )ᵀ`, `Q = e^{−2πiτ}`. Above the axis, given (W3), `F₃ − k₃·∫_{−τ̄}^{i∞} h₃(z)(z + τ)^{−1/2} dz` satisfies the homogeneous law."
+    },
+    {
+     "name": "MockTheta.N73.n73a_thm36_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm36.lean",
+     "line": 499,
+     "scope": "**Theorem 36** of v54. For `Im τ < 0` the law `G(τ) = c(τ)·ρ₃·G(−1/τ) + N₃(τ)`, with `N₃` continued to the cut plane, has exactly one solution, `G(τ) = (2Q^{1/24}ψ(Q), −2Σ_{n∈ℤ}(−1)ⁿ sgn(3n + 1)Q^{(3n+1)²/6}, 2Σ_{n∈ℤ} sgn(3n + 1)Q^{(3n+1)²/6})ᵀ`; in the functions, `f° = 2ψ(Q)` and `ω° = −Q·W(Q)` in the nome of `ω` (the third component is the same statement at `−q^{1/2}`). Above the axis, given (W3), `F₃ − k₃·∫_{−τ̄}^{i∞} h₃(z)(z + τ)^{−1/2} dz` satisfies the homogeneous law (Proposition P7)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P10",
    "v": 55,
    "kind": "Lemma",
