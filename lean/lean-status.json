@@ -18141,12 +18141,13 @@
    "v": 204,
    "kind": "Corollary",
    "label": "67",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Proposition 3.2 of the paper": "proved",
     "given the pair relative to 1 of BLR Lemma 3.1": "proved",
     "negative halves": "proved",
     "positive half of a": "proved",
+    "positive halves": "proved",
     "positive halves, given Proposition 3.2 of the paper": "proved",
     "positive halves, given the pair relative to 1 of BLR Lemma 3.1": "proved"
    },
@@ -18198,12 +18199,23 @@
      "file": "lean/MockTheta/N75LCor67.lean",
      "line": 81,
      "scope": "**Corollary 67** (v204), given the Bailey pair relative to `1` of Lemma 3.1 of the paper: the negative halves (`N64.n64_corollary67`) and the positive halves (`n75_l_cor67_pos`)."
+    },
+    {
+     "name": "MockTheta.N75.n75_n_cor67_pos",
+     "part": "positive halves",
+     "status": "proved",
+     "file": "lean/MockTheta/N75NCor67.lean",
+     "line": 35,
+     "scope": "**Corollary 67** (v204), the positive halves: for `1 ≤ ℓ ≤ k`, `β = 2k + 1 − 2ℓ`, `Im τ > 0`, `q = e(τ)`, the positive half of `u_{(2k,β)}` is `2q^{Q(a)}F₂(k, ℓ; q²)` and that of `u_{(0,β)}` is `−q^{Q(a)}F₄(k, ℓ; q²)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_n_cor67",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75NCor67.lean",
+     "line": 53,
+     "scope": "**Corollary 67** (v204): the negative halves (`N64.n64_corollary67`: `Φ_{a,b} = e(B(a, b))·u`, the negative halves of `u_{(2k,β)}`, `u_{(0,β)}`, `u_{(2k+2−2r,β)}` as rules) and the positive halves (`n75_n_cor67_pos`), for every `k ≥ 1` and `1 ≤ ℓ ≤ k`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {

@@ -1914,3 +1914,6 @@ public import MockTheta.N76HZ1
 public import MockTheta.N76HCor
 public import MockTheta.N76HCorMain
 public import MockTheta.N76HCor136
+public import MockTheta.N75NKernel1
+public import MockTheta.N75NPair1
+public import MockTheta.N75NCor67
