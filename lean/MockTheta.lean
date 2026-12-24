@@ -1612,3 +1612,4 @@ public import MockTheta.N73DP59
 public import MockTheta.N73DP50a
 public import MockTheta.N73DP50b
 public import MockTheta.N73DP50
+public import MockTheta.N73DCor

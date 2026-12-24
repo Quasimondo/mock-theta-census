@@ -265,8 +265,8 @@ theorem n73d_theorem89_full (hx : x.im < 0) {c₀ : ℂ} (hk : -(1 / 2) < n28_kh
 /-- **Lemma P59** (v88), the proportionality: `𝒦_y[n_P] = κ_y·n_Q` off `½ + ℤ + xℤ` and
 `c₀ + ½ + ℤ + xℤ`, for every `c₀` and `Im x < 0`, with `κ_y = Φ_b(s₀)·κ₀`.
 Scope: the value of `κ_y` in the form of v88 is not stated; the first two clauses are
-`n73d_LE_nQ` and `n73d_nP_eq`.
-[formalises: v88 Lemma P59 (proportionality)] -/
+`n73d_LE_nQ` and `n73d_nP_eq`. The tagged form, off `½ + ℤ + xℤ` only and with the first two
+clauses, is `n73d_lemmaP59_main` (`MockTheta.N73DCor`). -/
 theorem n73d_lemmaP59_full (hx : x.im < 0) {c₀ : ℂ} :
     ∃ κ : ℂ, ∀ a, a ∉ n73d_L x (1 / 2) → a ∉ n73d_L x (c₀ + 1 / 2) →
       n73e_K x c₀ (n73d_nP x c₀) a = κ * n73d_nQ x c₀ (cexp (2 * π * I * a)) :=

@@ -5361,6 +5361,26 @@
    ]
   },
   {
+   "id": "Observation D2",
+   "v": 81,
+   "kind": "Observation",
+   "label": "D2",
+   "status": "partial",
+   "parts": {
+    "with ν_{−q} in place of c_a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_observationD2",
+     "part": "with ν_{−q} in place of c_a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DCor.lean",
+     "line": 159,
+     "scope": "**Observation D2** (v81, the duality at the three points of order two): the statement of Theorem 82 of v83 (`n73d_theorem82`), for general `a` off the poles. Same scope. [formalises: v81 Observation D2 (with ν_{−q} in place of c_a)]"
+    }
+   ]
+  },
+  {
    "id": "Theorem 78",
    "v": 81,
    "kind": "Theorem",
@@ -5472,6 +5492,26 @@
    ]
   },
   {
+   "id": "Theorem 81",
+   "v": 82,
+   "kind": "Theorem",
+   "label": "81",
+   "status": "partial",
+   "parts": {
+    "with ν_{−q} in place of c_a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem81",
+     "part": "with ν_{−q} in place of c_a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DCor.lean",
+     "line": 177,
+     "scope": "**Theorem 81** (v82): Observation D2 at `z = −1`, `z = −q` (`a = ½`, `½ + x`, where `T = 1`, `n73d_T_half`, `n73d_T_halfx`) for the three pairs `α = −x/2, ½ − x/2, ½`. Scope: as in `n73d_theorem83` (`ν_{−q}` in place of `c_a`); the right side is `n73e_Phi` at `c₀ = 0`, whose arguments `−T`, `−T/P²` are `−1`, `−1/P²` at these points. [formalises: v82 Theorem 81 (with ν_{−q} in place of c_a)]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P49",
    "v": 83,
    "kind": "Lemma",
@@ -5534,6 +5574,26 @@
      "file": "lean/MockTheta/N23P51.lean",
      "line": 245,
      "scope": "**Lemma P51** (v83, classical). (i) For `z₀, z₁, xz₀, xz₁ ∉ q^ℤ`: `m(x, q, z₁) − m(x, q, z₀) = z₀·J³·j(z₁/z₀)·j(xz₀z₁)/(j(z₀)·j(z₁)·j(xz₀)·j(xz₁))` (`j = j(·; q)`, `J = (q; q)∞`). (ii) Hence, for directions `μ ≠ μ′` (mod `Q^ℤ`) and `ν ≠ ν′` (mod `B^ℤ`): `f_μ(z) − f_μ′(z) = e_Q(z)·n_Q(z)` and `g_ν(w) − g_ν′(w) = e_P(w)·n_P(w)`, with the theta quotients `e_Q` (`n23_eQ`), `e_P` (`n23_eP`), and `n_Q(z) = ρ(1/z)/j(−z; Q)`, `ρ(y) = Σ_j Q^{j²}yʲ/(Q; Q)_j`, `n_P(w) = ρ_R(1/w)/j(−w; B)`, `ρ_R(y) = Σ_j RʲB^{j²}yʲ/(B; B)_j`, `B = R²`. `e_Q` is invariant under `z → Qz` and `e_P` under `w → Bw`; each has simple poles at the two points given by the directions, a zero on `−Q^ℤ` (on `−B^ℤ`), and one further zero."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 82",
+   "v": 83,
+   "kind": "Theorem",
+   "label": "82",
+   "status": "partial",
+   "parts": {
+    "with ν_{−q} in place of c_a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem82",
+     "part": "with ν_{−q} in place of c_a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DCor.lean",
+     "line": 131,
+     "scope": "**Theorem 82** (v83): the three pairs `(μ_k, ν_k) = (Q^{1/2}, −1), (−Q^{1/2}, −P), (−1, P)` (`α = −x/2, ½ − x/2, ½`) and the means `F° = ½(f_{μ₁} + f_{μ₂})`, `U° = ½(g_{ν₁} + g_{ν₂})`: for `Im x < 0`, `k = 1, 2, 3` and all `a` off the poles, `f_{μ_k}(e^{2πia}) = Φ[g_{ν_k}](a)`, and `F°(z) = Φ[U°](a)` off the poles of both pairs. Scope: as in `n73d_theorem83` (`ν_{−q}` in place of `c_a`; the pole points are left out). [formalises: v83 Theorem 82 (with ν_{−q} in place of c_a)]"
     }
    ]
   },
@@ -5616,6 +5676,26 @@
      "file": "lean/MockTheta/N26P53.lean",
      "line": 478,
      "scope": "**Lemma P53** (v84): let `u = 1 − 1/w`, `p = e^{πiw}`. Then `Π⁶J_B/s^h = 𝔣(u)⁸/(𝔣₁(u)⁸ − 𝔣₂(u)⁸) = 𝔣₂(w)⁸/(𝔣(w)⁸ + 𝔣₁(w)⁸) = 8p·(1 − 20p² + O(p⁴))` and `s^h = R^{1/6}·e^{−πi/6}·(−iw)^{1/2}·p^{−5/12}·(1 + O(p²))`, where the O-terms are power series in `p²` (convergent near `p = 0`; the second for `|p| < 1`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 83",
+   "v": 84,
+   "kind": "Theorem",
+   "label": "83",
+   "status": "partial",
+   "parts": {
+    "with ν_{−q} in place of c_a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem83",
+     "part": "with ν_{−q} in place of c_a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DCor.lean",
+     "line": 116,
+     "scope": "**Theorem 83** (v84), the case `y = −q` of Theorem 89: for `Im x < 0`, a line admissible for the strip `0` at `c₀ = 0`, every `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}` and every `a ∉ ½ − α + ℤ + xℤ`: `f_μ(e^{2πia}) = ν(a)·[J(a/b) − I((a−1)/b)·g_ν(−T) + P⁻¹T·I(a/b)·g_ν(−T/P²)]`, with `f_μ` the sums of `(E_{Q,1})` and `g_ν` those of `(E_{P²,−P})` (`n20_g`). Scope: `ν(a) = ν_{−q}(a) = n39_nu x a 0` in place of `c_a`; they differ by the constant factor `Φ_b(s₀)/(b·e^{2πix/8}·P₀)` (`n73d_nu_eq`), which v88 identifies as `1` (not formalised); `I = n33_FI` (`= n27_I x 0`, `n73d_FI_eq`), `J` along the given line; the pole points are left out. [formalises: v84 Theorem 83 (with ν_{−q} in place of c_a)]"
     }
    ]
   },
@@ -5876,6 +5956,80 @@
    ]
   },
   {
+   "id": "Lemma P55",
+   "v": 87,
+   "kind": "Lemma",
+   "label": "P55",
+   "status": "partial",
+   "parts": {
+    "proportionality": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_lemmaP55",
+     "part": "proportionality",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DCor.lean",
+     "line": 369,
+     "scope": "**Lemma P55** (v87), the proportionality: for `Im x < 0`, with `n_R(z) = ρ_R(1/z)/j(−z; Q)`, `ρ_R(y) = Σ_j RʲQ^{j²}yʲ/(Q;Q)_j` (`n73d_nQ x (−x/2)`) and `n_P(w) = ρ_P(1/w)/j(−w; P²)` (`n73d_nP x (−x/2)`): `n_R` solves `L_R·n_R = 0` (in `a`), `n_P` solves `(E_{P², P})` without the `1`, and `𝒦♮[n_P] = κ♮·n_R` off `½ + ℤ + xℤ` for a constant `κ♮`. Scope: `𝒦♮ = n73e_K x (−x/2)`; the value of `κ♮` is not stated; the proof is Lemma P59 of v88 at `c₀ = −x/2` (from Lemma P50 of v83), not the proof of v87 through `M·V₊(P) = ρ₊·V₊(R)`. [formalises: v87 Lemma P55 (proportionality)]"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 88",
+   "v": 87,
+   "kind": "Theorem",
+   "label": "88",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem88",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DCor.lean",
+     "line": 238,
+     "scope": "**Theorem 88** (v87): for `Im x < 0`, a line admissible for the strip `0` at `c₀ = −x/2`, every `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}` and every `a ∉ ½ − α + ℤ + xℤ`: `g^R_μ(e^{2πia}) = ν_c·[J(a₁/b; −1) + I((a₁−1)/b)·g^P_ν(−T) − P⁻¹T·I(a₁/b)·g^P_ν(−T/P²)]`, with `g^R_μ` the sums of the pair `(Q, R)`, `R = e^{−πix}`, and `g^P_ν` those of `(P², P)`. Scope: the right side is `n73e_Phi` at `c₀ = −x/2` (`Φ♮` of v87, `n73e_i0_half`, `n73e_i1_half`); `I = n33_FI`, `J` along the given line; the pole points are left out. The proof is Theorem 89 of v88 (no lattice points, no Theorems 50, 80, 84). [formalises: v87 Theorem 88]"
+    }
+   ]
+  },
+  {
+   "id": "Corollary 2",
+   "v": 88,
+   "kind": "Corollary",
+   "label": "2",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_corollary2",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DCor.lean",
+     "line": 252,
+     "scope": "**Corollary 2** (v88): Theorem 89 at `c₀ = −x/2` (`y = −q^{1/2}`) is Theorem 88 of v87 (`n73d_theorem88`), here without Theorems 50, 80, 84. Same statement and scope. [formalises: v88 Corollary 2]"
+    }
+   ]
+  },
+  {
+   "id": "Corollary 3",
+   "v": 88,
+   "kind": "Corollary",
+   "label": "3",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_corollary3",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DCor.lean",
+     "line": 279,
+     "scope": "**Corollary 3** (v88, the third point of order two): at `c₀ = ½ − x/2` (`y = q^{1/2}`, the member `(Q, −Q^{1/2})`, `κ̂ = 0`, `w̃ = −P`, dual member `(P², P²)`), for `Im x < 0`, a line admissible for the strip `0`, every `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}` and every `a ∉ ½ − α + ℤ + xℤ`: `f_μ(e^{2πia}) = Φ_y[g_ν](a)` with `f_μ` the sums of `(Q, −Q^{1/2})` and `g_ν` those of `(P², P²)`. Scope: `Q^{1/2} = e^{−πix}`; the right side is `n73e_Phi` at `c₀ = ½ − x/2`; the pole points are left out. [formalises: v88 Corollary 3]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P56",
    "v": 88,
    "kind": "Lemma",
@@ -5959,12 +6113,12 @@
    },
    "decls": [
     {
-     "name": "MockTheta.N73.n73d_lemmaP59_full",
+     "name": "MockTheta.N73.n73d_lemmaP59_main",
      "part": "proportionality",
      "status": "proved",
-     "file": "lean/MockTheta/N73DP50.lean",
-     "line": 270,
-     "scope": "**Lemma P59** (v88), the proportionality: `𝒦_y[n_P] = κ_y·n_Q` off `½ + ℤ + xℤ` and `c₀ + ½ + ℤ + xℤ`, for every `c₀` and `Im x < 0`, with `κ_y = Φ_b(s₀)·κ₀`. Scope: the value of `κ_y` in the form of v88 is not stated; the first two clauses are `n73d_LE_nQ` and `n73d_nP_eq`. [formalises: v88 Lemma P59 (proportionality)]"
+     "file": "lean/MockTheta/N73DCor.lean",
+     "line": 353,
+     "scope": "**Lemma P59** (v88), the image of the flat solution: for `Im x < 0` and every `c₀`, `n_Q` solves `L_E·n_Q = 0` (in `a`), `n_P` solves `(E_{P², −w̃P})` without the `1`, and `𝒦_y[n_P] = κ_y·n_Q` off `½ + ℤ + xℤ` for a constant `κ_y`. Scope: the value of `κ_y` (through `κ₀` of Lemma P50) is not stated; `n_Q = n73d_nQ`, `n_P = n73d_nP`, `𝒦_y = n73e_K`; the conditions `κ̂ > −½`, `y ∉ q^ℕ` of v88 are not needed. [formalises: v88 Lemma P59 (proportionality)]"
     }
    ]
   },
