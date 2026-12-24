@@ -1951,3 +1951,17 @@ public import MockTheta.N75OR1
 public import MockTheta.N75OT173
 public import MockTheta.N75OT173b
 public import MockTheta.N75OT174
+public import MockTheta.N76KFt
+public import MockTheta.N76KBall
+public import MockTheta.N76KCert1
+public import MockTheta.N76KCert2
+public import MockTheta.N76KCert3
+public import MockTheta.N76KCert4
+public import MockTheta.N76KCert5
+public import MockTheta.N76KCert6
+public import MockTheta.N76KZeros
+public import MockTheta.N76KMorse
+public import MockTheta.N76KP299
+public import MockTheta.N76KP285Bot
+public import MockTheta.N76KP285
+public import MockTheta.N76KP285b

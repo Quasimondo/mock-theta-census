@@ -22471,6 +22471,43 @@
    ]
   },
   {
+   "id": "Lemma P285",
+   "v": 225,
+   "kind": "Lemma",
+   "label": "P285",
+   "status": "partial",
+   "parts": {
+    "a, with the winding number replaced by the zero count": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_lemP285_a",
+     "part": "a, with the winding number replaced by the zero count",
+     "status": "proved",
+     "file": "lean/MockTheta/N76KP285.lean",
+     "line": 119,
+     "scope": "**Lemma P285 (a)** of v225: `|f| ≥ ρ′ = 0.482` on the boundary of `G″`; `f` has in `Ḡ″` only the zero `x₀`; the lifts `u(𝗌)`, `|𝗌|²/2 < ρ′`, lie in `G″`, and `𝗌` takes each value of this disc exactly once in `G″`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP285_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76KP285b.lean",
+     "line": 159,
+     "scope": "**Lemma P285 (b)** of v225: `x_♭ = −1.47` (`x̂_♭ = x_♭ + π/2 ≈ 0.1008`) has `Re f(x_♭) > 0`, `Im f(x_♭) > 0`, `|f(x_♭)| ≤ 0.4790`; `p = 0.475371213849 + 0.347123554234·i` lies in `G″`, `Ξ* = f(p) = ρ*e^{iθ*}` with `|ρ* − 0.47| < 10⁻⁹`, `|θ* − π/3| < 10⁻⁹`, `Im p > 0.3` and `Re p̂ > π/3`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ]
+  },
+  {
    "id": "Corollary 92",
    "v": 227,
    "kind": "Corollary",
@@ -22936,8 +22973,12 @@
    "v": 230,
    "kind": "Lemma",
    "label": "P299",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved",
     "d, given Lemma P299 (b)": "proved"
    },
    "decls": [
@@ -22948,13 +22989,47 @@
      "file": "lean/MockTheta/N76FP299d.lean",
      "line": 302,
      "scope": "**Lemma P299 (d)** of v230: `𝔟^σ = bB u` is analytic and bounded on `|σ| ≤ 1.95`, and `|𝔟^σ_j| ≤ K_σ·1.95^{−j}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP299_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N76KP299.lean",
+     "line": 52,
+     "scope": "**Lemma P299 (a)** of v230."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP299_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76KP299.lean",
+     "line": 77,
+     "scope": "**Lemma P299 (b)** of v230: `𝗌` on `G̃` with `𝗌²/2 = f̃`, `𝗌(û^σ) = 0`, one-to-one from the subdomain `E = {w ∈ G̃ : |f̃| < 2}` onto `|𝗌|²/2 < 2.0` (the disc `|𝗌| < 2`), with the analytic inverse `u(𝗌)` (`u(0) = û^σ`) with values in `E ⊆ G̃`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP299_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N76KP299.lean",
+     "line": 107,
+     "scope": "**Lemma P299 (c)** of v230: `dist(G̃, 2πℤ) ≥ π − 2.45`, `π(π − 2.45) > 2.0`, and for an inverse `u` as in (b) the pairs `(u(±(2ϑσ)^{1/2}), (1 − ϑ)σ)`, `|σ| ≤ 1.95`, `0 ≤ ϑ ≤ 1`, lie in a compact subset of `Ω`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP299_d_full",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N76KP299.lean",
+     "line": 156,
+     "scope": "**Lemma P299 (d)** of v230: `𝔟^σ = bB u` for the inverse `u = n76_kk_U` of (b) is analytic and bounded on `|σ| ≤ 1.95`, and `|𝔟^σ_j| ≤ K_σ·1.95^{−j}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP299",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76KP299.lean",
+     "line": 166,
+     "scope": "**Lemma P299** of v230: (a), (b), (c) and (d) together (as in `n76_lemP299_a`, `n76_lemP299_b`, `n76_lemP299_c`, `n76_lemP299_d_full`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -22967,6 +23042,7 @@
     "a, given Lemma P298 (a) at the conjugate saddle": "proved",
     "b, given Lemmas P298 (a) at the conjugate saddle, P299 (d)": "proved",
     "c, given Lemmas P298 (a) at the conjugate saddle, P299 (d)": "proved",
+    "given Lemma P298 (a) at the conjugate saddle": "proved",
     "given Lemmas P298 (a) at the conjugate saddle, P299 (b)": "proved",
     "given Lemmas P298 (a) at the conjugate saddle, P299 (d)": "proved"
    },
@@ -23010,6 +23086,14 @@
      "file": "lean/MockTheta/N76FThm240.lean",
      "line": 372,
      "scope": "**Theorem 240** of v230, (a), (b) and (c) together (see `n76_thm240_a`, `n76_thm240_b`, `n76_thm240_c` for the scope)."
+    },
+    {
+     "name": "MockTheta.N76.n76_thm240_of_P298",
+     "part": "given Lemma P298 (a) at the conjugate saddle",
+     "status": "proved",
+     "file": "lean/MockTheta/N76KP299.lean",
+     "line": 199,
+     "scope": "**Theorem 240** of v230 given only Lemma P298 (a) at the conjugate saddle: for the inverse `uσ = n76_kk_U` of `𝗌` at `û^σ` (Lemma P299 (b), now constructed), `T^σ_j = ϱ_j(−1/φ)` gives (a), (b), (c) as in `n76_thm240`."
     }
    ],
    "parts_stated": [
