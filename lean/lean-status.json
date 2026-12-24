@@ -12537,6 +12537,7 @@
    "label": "100",
    "status": "partial",
    "parts": {
+    "given Lemma P330": "proved",
     "given Lemma P330 and H modulo 4": "proved",
     "given Theorem 246": "proved"
    },
@@ -12556,6 +12557,14 @@
      "file": "lean/MockTheta/N25Main2.lean",
      "line": 116,
      "scope": "**v235 Corollary 100**, given v244 Lemma P330 and `H(D)` modulo 4: with `D(n) = 60n − 1` (for `ψ₀`, and `f₀` at odd `n`) or `60n + 11` (for `ψ₁`, and `f₁` at even `n`) and a prime `p ≥ 7` with `p ∥ D(n)`: `c(n) ≡ 0 (mod 4)` if (a) `p ≡ ±7, ±17 (mod 60)` and `(D(n)/p | p) = −1`; (b) `p ≡ 1, 13, 19, 23, 29, 31, 37, 41, 47, 49 (mod 60)` and `(D(n)/p | p) = +1`; (c) `p ≡ 11, 59 (mod 60)`, `D(n)/p` not a square and `(D(n)/p | p) = +1`; and (d) if `ω(D₀) ≥ 3` or `v_p(D(n)) ≡ 3 (mod 4)` for some prime `p`."
+    },
+    {
+     "name": "MockTheta.N38.n38_corollary100",
+     "part": "given Lemma P330",
+     "status": "proved",
+     "file": "lean/MockTheta/N38Main.lean",
+     "line": 124,
+     "scope": "**v235 Corollary 100**, given v244 Lemma P330: with `D(n) = 60n − 1` (for `ψ₀`, and `f₀` at odd `n`) or `60n + 11` (for `ψ₁`, and `f₁` at even `n`) and a prime `p ≥ 7` with `p ∥ D(n)`: `c(n) ≡ 0 (mod 4)` if (a) `p ≡ ±7, ±17 (mod 60)` and `(D(n)/p | p) = −1`; (b) `p ≡ 1, 13, 19, 23, 29, 31, 37, 41, 47, 49 (mod 60)` and `(D(n)/p | p) = +1`; (c) `p ≡ 11, 59 (mod 60)`, `D(n)/p` not a square and `(D(n)/p | p) = +1`; and (d) if `ω(D₀) ≥ 3` or `v_p(D(n)) ≡ 3 (mod 4)` for some prime `p`."
     }
    ],
    "parts_stated": [
@@ -12721,6 +12730,7 @@
    "parts": {
     "1": "proved",
     "2, given Lemma P330 and H modulo 4": "proved",
+    "given Lemma P330": "proved",
     "given Lemma P330 and H modulo 4": "proved"
    },
    "decls": [
@@ -12747,6 +12757,14 @@
      "file": "lean/MockTheta/N25T246A.lean",
      "line": 141,
      "scope": "**Theorem 246, part 1** (v235 §5; v244 Corollary 106 (1)): let `D = 60n − 1`, `c(n) = c(ψ₀; n)` (`n ≥ 1`; also `c(f₀; n)` for odd `n`), or `D = 60n + 11`, `c(n) = c(ψ₁; n)` (`n ≥ 0`; also `c(f₁; n)` for even `n`), and write `D = D₀f²` with `D₀` squarefree. Then `c(n)` is odd if and only if `D₀ = p` is prime (necessarily `p ≡ 11, 59 (mod 60)`) and `v_p(D) ≡ 1 (mod 4)`."
+    },
+    {
+     "name": "MockTheta.N38.n38_theorem246",
+     "part": "given Lemma P330",
+     "status": "proved",
+     "file": "lean/MockTheta/N38Main.lean",
+     "line": 105,
+     "scope": "**v235 Theorem 246**, given v244 Lemma P330: for `D = 60n − 1`, `c(n) = c(ψ₀; n)` (`n ≥ 1`; also `c(f₀; n)` for odd `n`), and for `D = 60n + 11`, `c(n) = c(ψ₁; n)` (`n ≥ 0`; also `c(f₁; n)` for even `n`), with `D = D₀f²`, `D₀` squarefree: (1) `c(n)` is odd iff `D₀ = p` is prime (necessarily `p ≡ 11, 59 (mod 60)`) and `v_p(D) ≡ 1 (mod 4)`; (2) in every other case `c(n)` is even, `c(n) ≡ 2 (mod 4)` iff `D₀ = pq` with `v_p(D) ≡ v_q(D) ≡ 1 (mod 4)` and either `p, q ≡ ±7, ±17 (mod 60)`, `(p/q) = +1`, or `p, q ≢ ±7, ±17 (mod 60)`, `(p/q) = −1`, and `c(n) ≡ 0 (mod 4)` otherwise."
     }
    ]
   },
@@ -14413,6 +14431,7 @@
    "label": "106",
    "status": "partial",
    "parts": {
+    "given Lemma P330": "proved",
     "given Lemma P330 and H modulo 4": "proved"
    },
    "decls": [
@@ -14423,6 +14442,14 @@
      "file": "lean/MockTheta/N25Main2.lean",
      "line": 137,
      "scope": "**v244 Corollary 106**, given Lemma P330 and `H(D)` modulo 4: Theorem 246 and Corollary 100 of v235 hold without the numerical Observation M98; for each of `c(ψ₀; n)` (`n ≥ 1`), `c(ψ₁; n)`, `c(f₀; n)` (`n` odd), `c(f₁; n)` (`n` even), with `D = 60n − 1`, resp. `60n + 11`: (1) `c(n)` is odd iff `D₀ = p` is prime and `v_p(D) ≡ 1 (mod 4)`; (2) the law of Theorem 246 (2) modulo `4`; and Corollary 100."
+    },
+    {
+     "name": "MockTheta.N38.n38_corollary106",
+     "part": "given Lemma P330",
+     "status": "proved",
+     "file": "lean/MockTheta/N38Main.lean",
+     "line": 144,
+     "scope": "**v244 Corollary 106**, given Lemma P330: Theorem 246 and Corollary 100 of v235 hold without the numerical Observation M98; for each of `c(ψ₀; n)` (`n ≥ 1`), `c(ψ₁; n)`, `c(f₀; n)` (`n` odd), `c(f₁; n)` (`n` even), with `D = 60n − 1`, resp. `60n + 11`: (1) `c(n)` is odd iff `D₀ = p` is prime and `v_p(D) ≡ 1 (mod 4)`; (2) the law of Theorem 246 (2) modulo `4`; and Corollary 100."
     }
    ]
   },

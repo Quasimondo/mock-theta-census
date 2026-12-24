@@ -180,6 +180,10 @@ public import QSeries.Modular.GaussSquare
 public import QSeries.Modular.ThetaResUnit
 public import QSeries.Modular.ProjValenceSet
 public import QSeries.Indefinite.ShadowModesEight
+public import QSeries.Arithmetic.BinQuadForm
+public import QSeries.Arithmetic.BinQuadHecke
+public import QSeries.Arithmetic.BinQuadGenusPsi
+public import QSeries.Arithmetic.BinQuadGenus
 
 /-!
 # QSeries

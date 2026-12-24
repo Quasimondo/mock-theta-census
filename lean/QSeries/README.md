@@ -173,6 +173,20 @@ RogersRamanujan, never `MockTheta`.
   `y > 0`, `−3y < x < 3y` (`domEquiv`, `domEquiv_neg`, `sum_ideals_eq_sum_dom`, `sum_dom`), hence
   `2·#{15y² − x² = D, y > 0, 0 < x < 3y} = Σ_{d∣D} (15/d)` for `D ≡ 11, 59 (mod 60)`
   (`card_fundDomain`).
+- `BinQuadForm.lean`: binary quadratic forms `[a, b, c]` and the right action of integer matrices
+  (`act`, `act_mul`, `disc_act`); Gauss's reduction theory: every positive definite form is
+  `SL₂(ℤ)`-equivalent to a reduced one (`exists_red`), equivalent reduced forms are equal
+  (`red_unique`), the automorphisms are `±1` for `b ≠ 0`, not `[a, a, a]` (`red_stab`); the
+  reduced representative `rd`.
+- `BinQuadHecke.lean`: the recursion `H(Np²) = (p + 1 − (−N/p))H(N) − pH(N/p²)` for the number of
+  reduced forms (`card_red_mul_sq`, `N ≡ 3 (mod 4)`, `3 ∤ N`, `p ≠ 2, 3`), by double counting
+  the sublattices of index `p` (`exists_coset`, `coset_unique`, `sum_card_V`, `card_roots`).
+- `BinQuadGenusPsi.lean`: genus characters `chi` (`chi_val`, `chi_act`) and the bijection `Ψ` of
+  the reduced forms given by the sublattices of index `ℓ` for a split prime `ℓ` (`Ψ_inv`,
+  `chi_Ψ`; `ℓ` from Dirichlet's theorem, `exists_good`).
+- `BinQuadGenus.lean`: for squarefree `D ≡ 3 (mod 4)`, `4 ∣ h(−D)` if `ω(D) ≥ 3`
+  (`four_dvd_card_red`) and Rédei's `h(−pq) ≡ 2` or `0 (mod 4)` as `(p/q) = −1` or `+1`
+  (`card_red_mul_mod_four`); ambiguous forms (`card_amb`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
