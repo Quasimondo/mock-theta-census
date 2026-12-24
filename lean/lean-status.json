@@ -6066,6 +6066,30 @@
    ]
   },
   {
+   "id": "Observation M2",
+   "v": 85,
+   "kind": "Observation",
+   "label": "M2",
+   "status": "partial",
+   "parts": {
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_obsM2_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AObsM2.lean",
+     "line": 154,
+     "scope": "**Observation M2 (ii)** of v85: `(Q;Q)∞·Σ_{k≥1} Q^{k²}/(Q;Q)_{2k−1} = Q·(Q²;Q²)∞/(Q⁸, Q¹²; Q²⁰)∞ = Q·Σ_{m∈ℤ} (Q^{15m²+7m} − Q^{15m²+13m+2})`, and Rogers' identity `Σ_{n≥0} Q^{n²+2n}/(Q)_{2n+1} = 1/((Q;Q²)∞(Q⁸, Q¹²; Q²⁰)∞)`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
    "id": "Observation M3",
    "v": 85,
    "kind": "Observation",
