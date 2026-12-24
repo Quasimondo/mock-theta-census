@@ -170,6 +170,11 @@ public import QSeries.Indefinite.DeltaLevel
 public import QSeries.Indefinite.DeltaVanish
 public import QSeries.Modular.QSeriesBounds
 public import QSeries.Modular.ProjValence
+public import QSeries.Analytic.StripShift
+public import QSeries.Analytic.FaddeevB
+public import QSeries.Analytic.QPochhammerJoint
+public import QSeries.Analytic.LineStrip
+public import QSeries.Analytic.LineHolo
 
 /-!
 # QSeries

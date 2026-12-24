@@ -85,9 +85,11 @@
    "v": 16,
    "kind": "Lemma",
    "label": "Φ",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "i": "proved",
     "i, Re b² > 0": "proved",
+    "ii": "proved",
     "ii, Re b² > 0, analyticity and the functional equations": "proved"
    },
    "decls": [
@@ -106,11 +108,31 @@
      "file": "lean/MockTheta/N33Phi.lean",
      "line": 97,
      "scope": "**Lemma Φ (ii)** of v16 for `Re b² > 0`, without the inversion relation: Faddeev's integral `Λ(w)` is holomorphic in `(x, w)` (`x = b²`), and `e^{Λ}` satisfies the two functional equations `Φ_b(z − ib^{±1}/2) = (1 + e^{2πb^{±1}z})·Φ_b(z + ib^{±1}/2)`, which in the variable `w = 2πbz` read `e^{Λ(w − πix)} = (1 + e^w)·e^{Λ(w + πix)}` and `e^{Λ(w − πi)} = (1 + e^{w/x})·e^{Λ(w + πi)}`."
+    },
+    {
+     "name": "MockTheta.N34.n34_lemmaPhi_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N34PhiA.lean",
+     "line": 351,
+     "scope": "**Lemma Φ (i)** of v16: for `Re b > 0`, `0 < ε < π·min(Re b, Re(1/b))` (the line `ℝ + i0`) and `|Im z| < Re(b + 1/b)/2`, Faddeev's integral `Φ_b(z) = e^{n34_fad b z ε}` is, for `Im b² > 0`, the product formula of v12 at the modulus `x = b²` (`(−q^{1/2}e^{2πbz}; q)_∞/(−p·e^{2πz/b}; p²)_∞`, `z9_Phi (b²)`), and for `Im b² < 0` the product formula at the modulus `1/b²`, that is `Φ_{1/b}`."
+    },
+    {
+     "name": "MockTheta.N34.n34_lemmaPhi_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N34PhiLemma.lean",
+     "line": 58,
+     "scope": "**Lemma Φ (ii)** of v16: for a fixed height `ε > 0` of the line `ℝ + i0`,"
+    },
+    {
+     "name": "MockTheta.N34.n34_lemmaPhi",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N34PhiLemma.lean",
+     "line": 94,
+     "scope": "**Lemma Φ** of v16, (i) and (ii): Faddeev's integral `Φ_b(z) = e^{n34_fad b z ε}` (`Re b > 0`, the line `ℝ + i0` at height `0 < ε < π·min(Re b, Re(1/b))`, `|Im z| < Re(b + 1/b)/2`) is the product formula of v12 for `Im b² > 0` and `Φ_{1/b}` for `Im b² < 0`; it is analytic in `b`, satisfies both functional equations and the inversion relation with `Φ_b(0)² = e^{−t/24 + π²/(6t)}` for all `Re b > 0`, and continues meromorphically in `z`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
@@ -447,7 +469,7 @@
    "v": 35,
    "kind": "Lemma",
    "label": "E′",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "near the positive real axis": "proved"
    },
@@ -459,10 +481,70 @@
      "file": "lean/MockTheta/N33MLine.lean",
      "line": 398,
      "scope": "**Lemma E′ of v35 near a point `a > 0` of the positive real axis.** Let `0 < δ < π/2`, `y₀ ∈ ℂ`, and suppose that the line `L = y₀ + e^{−iδ}ℝ` contains no zero of `Φ_b` (no pole of the continuation `Ψ` of `1/Φ_b`, `n29_Psi`) for all `x` near `a`, and no pole of the kernel `1/(1 + e^{2πy/b}/w̃)`, `w̃ = e^{2πic₀/x}`, for all `(x, c₀)` near `(a, c₀*)`. Then there is `C` with `|1/Φ_b(y)| ≤ C` for `s ≤ 0`, `|e^{πiy²}/Φ_b(y)| ≤ C` for `s ≥ 0` and `|1/(1 + e^{2πy/b}/w̃)| ≤ C` on `L`, `y = y₀ + s·e^{−iδ}`, for all `(x, c₀)` near `(a, c₀*)`."
+    },
+    {
+     "name": "MockTheta.N34.n34_lemmaE",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N34ELemma.lean",
+     "line": 376,
+     "scope": "**Lemma E′ of v35 (bounds on a shifted line).** Let `𝒦` be a compact set of triples `(x, δ, y₀)` with `x ∈ ℂ \\ (−∞, 0]`, `0 < δ < π/2 − |arg b|` (`b = √x`) and `y₀ ∈ ℂ`, such that for every triple the line `L = y₀ + e^{−iδ}ℝ` contains no zero `−i((m + ½)/b + (n + ½)b)` of `Φ_b`. Write `y = y₀ + s·e^{−iδ}`. Then there is `C` with `|1/Φ_b(y)| ≤ C` for `s ≤ 0` and `|e^{πiy²}/Φ_b(y)| ≤ C` for `s ≥ 0`, for all triples in `𝒦`. If in addition `W` is a compact set of `(x, δ, y₀, w̃)` with `(x, δ, y₀) ∈ 𝒦`, `w̃ ≠ 0`, and `L` contains no point with `e^{2πy/b} = −w̃`, then also `|1/(1 + e^{2πy/b}/w̃)| ≤ C` on `L` for all of `W`."
     }
-   ],
-   "parts_stated": [
-    "a"
+   ]
+  },
+  {
+   "id": "Lemma L (v35)",
+   "v": 35,
+   "kind": "Lemma",
+   "label": "L",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved",
+    "iv": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N34.n34_l_lemmaL_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N34LGeom.lean",
+     "line": 282,
+     "scope": "**Lemma L (i) of v35.** Let `Im x > 0`, `κ = c₀ + x/2` and `k ∈ ℤ`. A line `e^{−iδ}(ih₀ + ℝ)` admissible for the strip `k` (`0 < δ < π/2 − |arg b|` and `max(h_δ(s_{k−1}), h_δ(−c_b)) < h₀ < h_δ(s_k)`) exists if and only if `κ + kx ∉ Σ(x)`, where `Σ(x) = −(x + 1)/2 + cone(ib, −1, −x)`, that is iff `κ ∈ 𝒜_k`."
+    },
+    {
+     "name": "MockTheta.N34.n34_l_lemmaL_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N34LGeom.lean",
+     "line": 386,
+     "scope": "**Lemma L (ii) of v35.** Let `Im x > 0`. (a) A direction `δ` admissible for the strip `k` (with some height `h₀`) is admissible for the strip `k + 1` (with some height `h₁`); (b) hence the sets `𝒜_k = {κ : κ + kx ∉ Σ(x)}` increase with `k`; (c) every `κ` lies in `𝒜_k` for all large `k`."
+    },
+    {
+     "name": "MockTheta.N34.n34_l_lemmaL_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N34LIndep.lean",
+     "line": 367,
+     "scope": "**Lemma L (iii) of v35.** For `Im x > 0`, any two lines `e^{−iδ}(ih₀ + ℝ)` admissible for the strip `k` (same or different directions) give the same kernel integral `J_k(v)`."
+    },
+    {
+     "name": "MockTheta.N34.n34_l_lemmaL_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N34LRes.lean",
+     "line": 366,
+     "scope": "**Lemma L (iv) of v35.** Let `Im x > 0`, `k ≤ k′`, and let the lines `e^{−iδ}(ih₀ + ℝ)` and `e^{−iδ}(ih₀′ + ℝ)` of a common direction be admissible for the strips `k` and `k′`. Then (a) for `k ≤ n < k′` the integrand has at `s_n` the residue `Res_{s_n} = −(b/2π)·e^{−πis_n² + 2πvs_n}/Φ_b(s_n)` (`n34_l_R`, a limit of `(y − s_n)f(y)`); (b) `J_k(v) − J_{k′}(v) = 2πi·Σ_{k≤n<k′} Res_{s_n}`; (c) if `v = a₁/b` and `(pw̃; p²)_∞ = D(s₀) ≠ 0`, then `2πi·ν(a)·Res_{s_n} = t_n` for these `n`, hence `ν(a)·(J_k(a₁/b) − J_{k′}(a₁/b)) = Σ_{k≤n<k′} t_n`, with `t_n = zⁿq^{n(n+1)/2}(y; q)_n` and `(y; q)_n = (y; q)_∞/(yqⁿ; q)_∞` for all `n ∈ ℤ`."
+    },
+    {
+     "name": "MockTheta.N34.n34_l_lemmaL",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N34LRes.lean",
+     "line": 408,
+     "scope": "**Lemma L of v35** (all parts). For `Im x > 0` and `κ = c₀ + x/2`: (i) a line admissible for the strip `k` exists iff `κ + kx ∉ Σ(x)`, i.e. `κ ∈ 𝒜_k`; (ii) admissibility for `k` gives admissibility for `k + 1` in the same direction, `𝒜_k ⊆ 𝒜_{k+1}`, and every `κ` lies in all `𝒜_k`, `k ≥ K`; (iii) `J_k(v)` does not depend on the admissible line; (iv) for `k ≤ k′`, `J_k(v) − J_{k′}(v) = 2πi·Σ_{k≤n<k′} Res_{s_n}`, and for `v = a₁/b`, `(pw̃; p²)_∞ ≠ 0` this is `ν(a)·(J_k − J_{k′}) = Σ_{k≤n<k′} t_n`."
+    }
    ]
   },
   {
@@ -472,6 +554,7 @@
    "label": "M",
    "status": "partial",
    "parts": {
+    "i, 𝒥 without W": "proved",
     "iii, J₀ across the positive real axis": "proved"
    },
    "decls": [
@@ -482,6 +565,14 @@
      "file": "lean/MockTheta/N33PropM.lean",
      "line": 279,
      "scope": "**Proposition M (iii) of v35 across the positive real axis, for `J₀` on a shifted line.** For fixed `δ` and `h₀` there is an open set `U ⊆ ℂ²` that contains every `(a, c₀)` with `a > 0` at which the line `e^{−iδ}(ih₀ + ℝ)` is admissible for the strip `0` (`n28_adm`), on which the line stays admissible, and such that the kernel integral `J₀(v)` along this line — `n33_m_Jup x c₀ δ h₀ v` for `Im x > 0` and `n28_Jline x (e^{2πic₀/x}) δ h₀ v` for `Im x < 0` — is the restriction of a function holomorphic in `(x, c₀, v)` on `U × ℂ`."
+    },
+    {
+     "name": "MockTheta.N34.n34_mc_propM_i",
+     "part": "i, 𝒥 without W",
+     "status": "proved",
+     "file": "lean/MockTheta/N34LMCont.lean",
+     "line": 573,
+     "scope": "**Proposition M (i) of v35 for `𝒥`.** Let `Im x > 0`, `κ = c₀ + x/2`, `a₁ = a − c₀`, `P = {(m + ½)x + n + ½ : m, n ≥ 0}`, and `𝒥(a, κ)` (`n34_mc_cJ`) the value of `ν(a)·J_k(a₁/b) + Σ_{0≤n<k} t_n` for some admissible line of some strip `k` (one exists for every `κ`, Lemma L). Then (a) off `P` this value does not depend on `k ∈ ℤ` (for `k < 0` the sum is `−Σ_{k≤n<0} t_n`) nor on the admissible line; (b) `𝒥 = ν·J₀` on `𝒜₀ \\ P` (`J₀` on any line admissible in the sense of v34); (c) `𝒥` is holomorphic in `(a, c₀)` on `ℂ × (ℂ \\ P)`; (d) `𝒥` is meromorphic on `ℂ²` with poles at most on `P`: `(pw̃; p²)_∞·𝒥` (`p = e^{−πi/x}`, `w̃ = e^{2πic₀/x}`) extends to an entire function `H` of `(a, c₀)`, and `(pw̃; p²)_∞` is entire in `c₀` with isolated zeros."
     }
    ],
    "parts_stated": [

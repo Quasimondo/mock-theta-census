@@ -392,6 +392,25 @@ RogersRamanujan, never `MockTheta`.
 - `QPochhammerExpLower.lean`: for `‖a‖ ≤ α < 1` and `‖q‖ ≤ ρ < 1`,
   `exp(−α/((1 − α)(1 − ρ))) ≤ ‖(a; q)∞‖ ≤ exp(α/(1 − ρ))`
   (`norm_qPochhammerInf_ge_exp_of_le`, `norm_qPochhammerInf_le_exp_of_le`).
+- `StripShift.lean`: if `f` is holomorphic on the closed strip between `Im z = c₁` and
+  `Im z = c₂` and `‖f(t + is)‖ ≤ Ce^{−κ|t|}` there, then `∫ f(t + ic₁) dt = ∫ f(t + ic₂) dt`
+  (`integral_horizontal_eq`).
+- `FaddeevB.lean`: Faddeev's integral in the symmetric form
+  `F_b(u) = ∫_{Im σ = c} e^{−iuσ}/(4σ sinh(πbσ) sinh(πσ/b)) dσ` (`fadB`) for every `b` with
+  `Re b > 0`, `0 < c < min(Re b, Re(1/b))`, `|Im u| < π(Re b + Re(1/b))`: holomorphy in `(b, u)`
+  (`differentiableOn_fadB`), independence of `c` (`fadB_height`), `F_{1/b} = F_b` (`fadB_inv`),
+  `F_β(u) = F(β², βu)` at height `c/β` for real `β > 0` (`fadB_real`), and the functional
+  equations `e^{F(u − πib^{±1})} = (1 + e^{ub^{±1}})e^{F(u + πib^{±1})}` (`fadB_exp_shift`,
+  `fadB_exp_shift_inv`).
+- `QPochhammerJoint.lean`: `(a, q) ↦ (a; q)_∞` is jointly continuous on `ℂ × {‖q‖ < 1}`
+  (`continuousAt_qPochhammerInf`, and `continuousAt_qPochhammerInf_comp` for
+  `p ↦ (a(p); q(p))_∞` on any topological space).
+- `LineStrip.lean`: integrals over slanted lines as differences of rays, independence of the
+  base point, the residue theorem for one simple pole on a parallelogram, and shifting a line
+  across a strip with or without a pole (`integral_line_sub_strip`, `integral_line_eq_strip`).
+- `LineHolo.lean`: holomorphy of parametric line integrals under locally uniform Gaussian bounds
+  (`differentiableOn_integral_of_gauss_bound`), and one integrable Gaussian dominating function
+  on compact parameter sets (`exists_gauss_dom`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

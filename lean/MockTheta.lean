@@ -804,3 +804,16 @@ public import MockTheta.N32Delta
 public import MockTheta.N35Step
 public import MockTheta.N35Check
 public import MockTheta.N35T269
+public import MockTheta.N34PhiA
+public import MockTheta.N34PhiB
+public import MockTheta.N34PhiC
+public import MockTheta.N34PhiLemma
+public import MockTheta.N34EDef
+public import MockTheta.N34EFar
+public import MockTheta.N34ELemma
+public import MockTheta.N34LDefs
+public import MockTheta.N34LGeom
+public import MockTheta.N34LPsi
+public import MockTheta.N34LIndep
+public import MockTheta.N34LRes
+public import MockTheta.N34LMCont
