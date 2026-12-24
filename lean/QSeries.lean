@@ -282,6 +282,8 @@ public import QSeries.Analytic.MaassPeriodMellin
 public import QSeries.Analytic.MaassPeriod
 public import QSeries.Analytic.EulerianSigmoid
 public import QSeries.Analytic.LeftLimitPrimitive
+public import QSeries.Ball.RatPoly
+public import QSeries.Analytic.AsymptoticPolyUnique
 
 /-!
 # QSeries

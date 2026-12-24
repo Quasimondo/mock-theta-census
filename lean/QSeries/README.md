@@ -47,6 +47,9 @@ RogersRamanujan, never `MockTheta`.
   `decide +kernel` proves a numerical statement without `native_decide`.
 - `Series.lean`: `e^z` (`expB`, `expB8`), the series `Σ z^{j+1}/(j+1)^e` with the geometric tail
   (`polylogSeries`: `Li₂`, `−log(1 − z)`), polynomials; two worked examples.
+- `RatPoly.lean`: positivity of a polynomial with rational coefficients on an interval `[l, r]`
+  (`check`, sound by `check_spec`): exact rational Taylor shifts at both ends, a lower bound on
+  each piece, bisection; evaluated by `decide +kernel`.
 
 ### Classical q-series identities (`QSeries/Identities/`)
 
@@ -699,6 +702,9 @@ RogersRamanujan, never `MockTheta`.
   `‖g(w)‖ ≤ K·e^{n·Re w}‖w‖^p`, then `F(w − X) → L` and `‖F(w) − L‖ ≤ K′e^{n·Re w}‖w‖^p` on `S`
   (`exists_left_limit_of_deriv_bound`); a path differentiable off a countable set with derivative
   integrable on `(a, ∞)` converges (`exists_tendsto_of_integrableOn_deriv`).
+- `AsymptoticPolyUnique.lean`: a polynomial in `ux` that is `O(x^n)` as `x → 0⁺` has no
+  coefficients below `n` (`apu_coeff_zero`); uniqueness of finite asymptotic expansions
+  (`apu_coeff_eq`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

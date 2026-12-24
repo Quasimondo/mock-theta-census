@@ -27,8 +27,9 @@ open MockTheta.N47
 their scopes: (1) at `X = 2M`, (2) for every natural `X ≥ 1` (both parities) with the `Θ` stated
 as an upper bound for all `X` and a lower bound at some even `X`, (3) with the limit along
 `X = 2M` and continuity on `(0, 1)` plus the one-sided end limits; the numerical remarks of (3)
-(maximum `1.6327` at `a ≈ 0.441`, `|K(½)| = 1.5837`) are not formalised.
-[formalises: v252 Theorem 279] -/
+(maximum `1.6327` at `a ≈ 0.441`, `|K(½)| = 1.5837`) are not formalised here; they are
+certified in `N68.n68_k_thm279_three`, and the whole theorem is `N68.n68_k_t279`.
+[formalises: v252 Theorem 279 (without the numerical remarks of 3)] -/
 theorem n63_d_t279 :
     (∃ C C' : ℝ, 0 < C ∧ 0 < C' ∧ ∀ M : ℕ, 0 < M → ∀ a : ℝ, 0 < a → a < 1 →
       ‖(∑ n ∈ range M, n47_q0 (2 * M) ^ (n * (n + 1) / 2) * cexp (2 * π * I * a) ^ n *

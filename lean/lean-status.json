@@ -19527,7 +19527,8 @@
    "parts": {
     "1": "proved",
     "2": "proved",
-    "3": "proved"
+    "3": "proved",
+    "without the numerical remarks of 3": "proved"
    },
    "decls": [
     {
@@ -19548,11 +19549,11 @@
     },
     {
      "name": "MockTheta.N63.n63_d_t279",
-     "part": null,
+     "part": "without the numerical remarks of 3",
      "status": "proved",
      "file": "lean/MockTheta/N63D5.lean",
-     "line": 32,
-     "scope": "Scope: the conjunction of `n63_c_t279_one`, `n63_c_t279_two` and `n63_g_thm279_three`, with their scopes: (1) at `X = 2M`, (2) for every natural `X ≥ 1` (both parities) with the `Θ` stated as an upper bound for all `X` and a lower bound at some even `X`, (3) with the limit along `X = 2M` and continuity on `(0, 1)` plus the one-sided end limits; the numerical remarks of (3) (maximum `1.6327` at `a ≈ 0.441`, `|K(½)| = 1.5837`) are not formalised. [formalises: v252 Theorem 279]"
+     "line": 33,
+     "scope": "Scope: the conjunction of `n63_c_t279_one`, `n63_c_t279_two` and `n63_g_thm279_three`, with their scopes: (1) at `X = 2M`, (2) for every natural `X ≥ 1` (both parities) with the `Θ` stated as an upper bound for all `X` and a lower bound at some even `X`, (3) with the limit along `X = 2M` and continuity on `(0, 1)` plus the one-sided end limits; the numerical remarks of (3) (maximum `1.6327` at `a ≈ 0.441`, `|K(½)| = 1.5837`) are not formalised here; they are certified in `N68.n68_k_thm279_three`, and the whole theorem is `N68.n68_k_t279`. [formalises: v252 Theorem 279 (without the numerical remarks of 3)]"
     },
     {
      "name": "MockTheta.N63.n63_g_thm279_three",
@@ -19561,6 +19562,22 @@
      "file": "lean/MockTheta/N63GCor2.lean",
      "line": 244,
      "scope": "**v252 Theorem 279 (3).** For every `0 < a < 1`, `K(a) := lim_{X→∞, X even} X·(F(e^{2πia}; e^{2πi/X})/Π(a, X) − 1) = −πi(W + 1)(20W² + 9W + 2)/(6(2W + 1)³)`; `K` is continuous on `(0, 1)` with `K(0⁺) = K(1⁻) = −11πi/30`, and `|K(a)| ≤ 1.633`."
+    },
+    {
+     "name": "MockTheta.N68.n68_k_thm279_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N68K.lean",
+     "line": 145,
+     "scope": "Scope: `n63_g_thm279_three` (for every `0 < a < 1`) together with the numerical remarks of (3), stated as certified bounds: `|K| ≤ 1.63275` on `(0, 1)` and `|K(0.441)| ≥ 1.63265` (maximum `1.6327` to four decimals), `|K(a)| < |K(0.441)|` whenever `|a − 0.441| ≥ 0.00005` (the maximum is at `a ≈ 0.441`), and `1.58365 ≤ |K(½)| ≤ 1.58375` (`|K(½)| = 1.5837`). [formalises: v252 Theorem 279 (3)]"
+    },
+    {
+     "name": "MockTheta.N68.n68_k_t279",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N68K.lean",
+     "line": 167,
+     "scope": "Scope: the conjunction of `n63_c_t279_one`, `n63_c_t279_two` and `n68_k_thm279_three`, with their scopes: (1) at `X = 2M`, (2) for every natural `X ≥ 1` (both parities) with the `Θ` stated as an upper bound for all `X` and a lower bound at some even `X`, (3) with the limit along `X = 2M` and continuity on `(0, 1)` plus the one-sided end limits, and the numerical remarks as certified bounds (`|K| ≤ 1.63275`, `|K(0.441)| ≥ 1.63265`, `|K(a)| < |K(0.441)|` for `|a − 0.441| ≥ 0.00005`, `1.58365 ≤ |K(½)| ≤ 1.58375`). [formalises: v252 Theorem 279]"
     }
    ]
   },

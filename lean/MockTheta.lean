@@ -1230,3 +1230,7 @@ public import MockTheta.N69CP162
 public import MockTheta.N69CP174
 public import MockTheta.N69EP199
 public import MockTheta.N69EThm201
+public import MockTheta.N68KNum
+public import MockTheta.N68K
+public import MockTheta.N68CIndep
+public import MockTheta.N68SDec
