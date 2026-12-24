@@ -18320,6 +18320,52 @@
    ]
   },
   {
+   "id": "Corollary 119",
+   "v": 257,
+   "kind": "Corollary",
+   "label": "119",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N59.n59_c119_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N59G.lean",
+     "line": 316,
+     "scope": "Scope: `X` odd, `a ∈ ℝ`, `θ = arg z^X`, along `s → 0⁺`. `𝒲(T; p) = 𝔖(θ, 2 − 2a; τ)(1 + o(1))` is written with an explicit `ε₁ → 0`; `|𝒲(T; p)| = (πX²ε)^{−1/2}e^{σ/(πX²ε)}e^{O(1)}` (with `s = 2πε`) is written as `log|𝒲| = 2σ(|θ|)/(X²s) + ½·log(1/s) + O(1)`; `σ(θ)` is used at `|θ|` (`σ` is even). For `θ_c < |θ| ≤ π` both series tend to `1/(1 − 2z^X)`."
+    },
+    {
+     "name": "MockTheta.N59.n59_c119_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N59G.lean",
+     "line": 481,
+     "scope": "Scope: `X` odd, `a ∈ ℝ`, `|θ| < θ_c` with `θ = arg z^X`, along `s → 0⁺`; `c_X(a)` is `N56.n56_cX (π/18) X a` (`= −I((a−1)/b) + z^X·I(a/b)/Y₊(θ)` at `x = 1/X`). The `o(1)` is an explicit `o(s) → 0`, the `O(1)` a constant bound; `P` is taken at `x = 1/X` (the text leaves open whether at `x` or at `1/X`; the difference is in `o(1)`). \"No radial limit\" is `¬∃ L, F → L`."
+    },
+    {
+     "name": "MockTheta.N59.n59_c119_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N59G.lean",
+     "line": 559,
+     "scope": "Scope: as stated, `c_X(a) = N56.n56_cX (π/18) X a`; it is `N56.n56_thm288` with `K = {a}`."
+    },
+    {
+     "name": "MockTheta.N59.n59_c119",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N59G.lean",
+     "line": 572,
+     "scope": "Scope: the conjunction of `n59_c119_a`, `n59_c119_b` (for `|θ| < θ_c`) and `n59_c119_c`, with the scope notes there."
+    }
+   ]
+  },
+  {
    "id": "Lemma P347",
    "v": 257,
    "kind": "Lemma",
@@ -18388,9 +18434,11 @@
    "v": 257,
    "kind": "Theorem",
    "label": "286",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "1": "proved"
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
    },
    "decls": [
     {
@@ -18400,6 +18448,30 @@
      "file": "lean/MockTheta/N53H286C.lean",
      "line": 466,
      "scope": "**Theorem 286 (1)**: `H(θ, c; τ) → 1/(1 − 2e^{iθ})` as `τ → 0` in `𝒯_K`, for `θ_c < |θ| ≤ π`."
+    },
+    {
+     "name": "MockTheta.N59.n59_h286_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N59F.lean",
+     "line": 151,
+     "scope": "**Theorem 286 (2)**: for `|θ| < π`, `H(θ, c; τ) = 1/(1 − 2e^{iθ}) + 𝔖(θ, c; τ)·(1 + o(1)) + o(1)` as `τ → 0` in `𝒯_K`."
+    },
+    {
+     "name": "MockTheta.N59.n59_h286_3",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N59F.lean",
+     "line": 221,
+     "scope": "**Theorem 286 (3)**: if `|θ| < θ_c`, then `H = 𝔖·(1 + o(1))` and `|H| → ∞`; if `|θ| = θ_c`, then `|H − 1/(1 − 2e^{iθ})| ≍ |τ|^{−1/2}` and `H` has no limit."
+    },
+    {
+     "name": "MockTheta.N59.n59_h286",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N59F.lean",
+     "line": 360,
+     "scope": "**Theorem 286**: as `τ → 0` in `𝒯_K`: (1) `H → 1/(1 − 2e^{iθ})` for `θ_c < |θ| ≤ π`; (2) `H = 1/(1 − 2e^{iθ}) + 𝔖·(1 + o(1)) + o(1)` for `|θ| < π`; (3) for `|θ| < θ_c`, `H = 𝔖·(1 + o(1))` and `|H| → ∞`, and for `|θ| = θ_c`, `|H − 1/(1 − 2e^{iθ})| ≍ |τ|^{−1/2}` and `H` has no limit."
     }
    ]
   },
@@ -18418,6 +18490,24 @@
      "file": "lean/MockTheta/N53H287.lean",
      "line": 151,
      "scope": "**Theorem 287**: for `X` odd, `a ∈ ℝ`, `z = e^{2πia}`, `θ = arg z^X` with `θ_c < |θ|`, `F(z; ζe^{−s}) → S_X(z)/(1 − 2z^X)` as `s → 0⁺`, and this limit equals `iPe^{−πia}[J(a/b) − (I((a−1)/b) − z^X I(a/b))/(1 − 2z^X)]` at `x = 1/X`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 120",
+   "v": 258,
+   "kind": "Corollary",
+   "label": "120",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N59.n59_c120",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N59I.lean",
+     "line": 35,
+     "scope": "Scope: `K = [a₁, a₂]` with `0 < a₁ ≤ a₂ < 1`; `θ = arg z^X` (`n59_th X a`), `|θ| < θ_c`; `s → 0⁺` with `X`, `a` fixed. The `o(1)` is an explicit `o(s) → 0`, the `O(1)` terms are constant bounds (depending on `X`, `a`), `ε_X(a) = e` with `|e| ≤ C/X`, `C` depending only on `K`; `σ(θ)` is used at `|θ|`. \"No radial limit\" is `¬∃ L, F → L`."
     }
    ]
   },

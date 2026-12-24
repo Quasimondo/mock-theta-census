@@ -221,6 +221,7 @@ public import QSeries.Analytic.LaurentEvalPoch
 public import QSeries.Analytic.CubeRootPochhammer
 public import QSeries.Analytic.LocMer
 public import QSeries.LinearAlgebra.Fin2Reflection
+public import QSeries.Analytic.TaylorTwoLittleO
 
 /-!
 # QSeries

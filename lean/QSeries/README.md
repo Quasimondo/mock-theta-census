@@ -559,6 +559,9 @@ RogersRamanujan, never `MockTheta`.
   set `Z` (near each point of `U` a holomorphic `g`, nonzero off `Z`, with `g·f` holomorphic off
   `Z ∪ E`); closed under sums, products, finite sums and products, pull-back along holomorphic
   maps, matrix products, `det`, `adjugate`; holomorphic representatives off `Z` (`diffAt`).
+- `TaylorTwoLittleO.lean`: second-order Taylor expansion with little-o remainder for complex
+  functions: if `f′ = f₁` on a ball and `f₁′(z₀) = f₂`, then for every `ε > 0` there is `δ > 0`
+  with `‖f(z₀ + w) − f(z₀) − f₁(z₀)w − f₂w²/2‖ ≤ ε‖w‖²` for `‖w‖ < δ` (`norm_sub_taylor_two_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

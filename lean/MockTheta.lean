@@ -1060,3 +1060,12 @@ public import MockTheta.N58YW
 public import MockTheta.N58YT29
 public import MockTheta.N61S
 public import MockTheta.N61G
+public import MockTheta.N59A
+public import MockTheta.N59B
+public import MockTheta.N59C
+public import MockTheta.N59D
+public import MockTheta.N59E
+public import MockTheta.N59F
+public import MockTheta.N59G
+public import MockTheta.N59H
+public import MockTheta.N59I
