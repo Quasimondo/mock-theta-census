@@ -1,0 +1,99 @@
+######## p1_thm64.py
+x = (0.3 - 0.8j):
+  Lemma W: h_e h'_e + h_o h'_o = 1                                                                3.5e-41
+  Lemma W: g+ h- + g- h+ = 2                                                                      0.0e+00
+  Step 2: M~ M~^{-1} = I                                                                          2.4e-41
+  Step 2: det M~^{-1} = i Q^{1/4}                                                                 8.1e-42
+  Step 3: A1(-P) = h+, B1(-P) = h-, A0(-P) = g+, B0(-P) = g-                                      4.6e-41
+  Step 3: h sigma V+(-P) = (0, 2)                                                                 1.2e-41
+  Step 3: h sigma V-(-P) = (2, 0)                                                                 8.6e-41
+  Step 4: diag(1,Q^{1/2}) Pi' (2nd column of M~) = -i Q^{-1/4} U+                                 4.0e-43
+  Step 4: diag(1,Q^{1/2}) Pi' (1st column of M~) = Q^{-1/2} U-                                    1.4e-42
+  Step 2: zeta = e^{pi i a} = -P^{-1/2}                                                           1.8e-40
+  Step 2: mu = (P^2)^{-3/4}/zeta = -P^{-1}                                                        3.7e-40
+  Step 2: zeta~ = e^{pi i a x} = -i Q^{-1/2}                                                      2.1e-40
+  Step 1: e^{-pi i (alpha+1)} = -P^{1/2}, e^{-pi i (alpha+1+x*)} = -P^{-1/2}                      1.8e-40
+  Step 5: e^{-pi i (alpha+1)^2 x/2} = i Q^{1/4} P^{-1/8}                                          1.8e-41
+  Step 5: K = -i c* Q^{1/4} P^{-1/8} = -i 2^{-1/2} e^{-pi i/4} Q^{7/24} P^{-5/24}                 1.8e-41
+  Step 5: -2i Q^{-1/4} P0 K = kappa+ = -(ix)^{-1/2} Q^{5/24} P^{-1/6}                             2.6e-41
+  Step 5: 2 Q^{-1/2} P0 K = kappa- = i Q^{-1/4} kappa+                                            1.0e-40
+  (ix)^{1/2} = e^{pi i/4} b                                                                       1.1e-41
+  c_{1/2+x} = i P0 e^{-pi i (1/2 + x)} = P0 Q^{1/2}                                               0.0e+00
+x = (-0.45 - 0.6j):
+  Lemma W: h_e h'_e + h_o h'_o = 1                                                                1.2e-41
+  Lemma W: g+ h- + g- h+ = 2                                                                      7.2e-43
+  Step 2: M~ M~^{-1} = I                                                                          3.3e-41
+  Step 2: det M~^{-1} = i Q^{1/4}                                                                 5.7e-42
+  Step 3: A1(-P) = h+, B1(-P) = h-, A0(-P) = g+, B0(-P) = g-                                      2.3e-41
+  Step 3: h sigma V+(-P) = (0, 2)                                                                 4.8e-41
+  Step 3: h sigma V-(-P) = (2, 0)                                                                 3.5e-41
+  Step 4: diag(1,Q^{1/2}) Pi' (2nd column of M~) = -i Q^{-1/4} U+                                 2.3e-42
+  Step 4: diag(1,Q^{1/2}) Pi' (1st column of M~) = Q^{-1/2} U-                                    3.3e-42
+  Step 2: zeta = e^{pi i a} = -P^{-1/2}                                                           2.3e-40
+  Step 2: mu = (P^2)^{-3/4}/zeta = -P^{-1}                                                        3.7e-40
+  Step 2: zeta~ = e^{pi i a x} = -i Q^{-1/2}                                                      2.2e-40
+  Step 1: e^{-pi i (alpha+1)} = -P^{1/2}, e^{-pi i (alpha+1+x*)} = -P^{-1/2}                      8.4e-42
+  Step 5: e^{-pi i (alpha+1)^2 x/2} = i Q^{1/4} P^{-1/8}                                          4.1e-41
+  Step 5: K = -i c* Q^{1/4} P^{-1/8} = -i 2^{-1/2} e^{-pi i/4} Q^{7/24} P^{-5/24}                 1.7e-41
+  Step 5: -2i Q^{-1/4} P0 K = kappa+ = -(ix)^{-1/2} Q^{5/24} P^{-1/6}                             5.6e-41
+  Step 5: 2 Q^{-1/2} P0 K = kappa- = i Q^{-1/4} kappa+                                            1.2e-40
+  (ix)^{1/2} = e^{pi i/4} b                                                                       1.3e-41
+  c_{1/2+x} = i P0 e^{-pi i (1/2 + x)} = P0 Q^{1/2}                                               5.4e-43
+x = (0.1 - 0.35j):
+  Lemma W: h_e h'_e + h_o h'_o = 1                                                                1.7e-41
+  Lemma W: g+ h- + g- h+ = 2                                                                      2.8e-45
+  Step 2: M~ M~^{-1} = I                                                                          1.9e-41
+  Step 2: det M~^{-1} = i Q^{1/4}                                                                 1.4e-41
+  Step 3: A1(-P) = h+, B1(-P) = h-, A0(-P) = g+, B0(-P) = g-                                      2.3e-41
+  Step 3: h sigma V+(-P) = (0, 2)                                                                 4.6e-41
+  Step 3: h sigma V-(-P) = (2, 0)                                                                 4.9e-41
+  Step 4: diag(1,Q^{1/2}) Pi' (2nd column of M~) = -i Q^{-1/4} U+                                 1.4e-42
+  Step 4: diag(1,Q^{1/2}) Pi' (1st column of M~) = Q^{-1/2} U-                                    5.7e-42
+  Step 2: zeta = e^{pi i a} = -P^{-1/2}                                                           0.0e+00
+  Step 2: mu = (P^2)^{-3/4}/zeta = -P^{-1}                                                        1.3e-37
+  Step 2: zeta~ = e^{pi i a x} = -i Q^{-1/2}                                                      0.0e+00
+  Step 1: e^{-pi i (alpha+1)} = -P^{1/2}, e^{-pi i (alpha+1+x*)} = -P^{-1/2}                      0.0e+00
+  Step 5: e^{-pi i (alpha+1)^2 x/2} = i Q^{1/4} P^{-1/8}                                          2.6e-41
+  Step 5: K = -i c* Q^{1/4} P^{-1/8} = -i 2^{-1/2} e^{-pi i/4} Q^{7/24} P^{-5/24}                 9.2e-41
+  Step 5: -2i Q^{-1/4} P0 K = kappa+ = -(ix)^{-1/2} Q^{5/24} P^{-1/6}                             4.6e-41
+  Step 5: 2 Q^{-1/2} P0 K = kappa- = i Q^{-1/4} kappa+                                            1.0e-40
+  (ix)^{1/2} = e^{pi i/4} b                                                                       1.4e-42
+  c_{1/2+x} = i P0 e^{-pi i (1/2 + x)} = P0 Q^{1/2}                                               0.0e+00
+######## p1_thm77.py
+theta1(x) = j(-x) at x = 0.6+0.3i: 4.7e-41
+theta1(y/Q) = (y/Q) theta1(y): 2.8e-40;  theta1(Q^{-n} y) = Q^{-n(n+1)/2} y^n theta1(y), n = 3: 2.9e-39
+formal equation of h: h_0 = -1/2 and h_n = h_{n+1}(Q^{n+1} + Q^{2n+2}), n < 6: True
+Borel transform: closed form against the series at |xi| < |Q|: 5.4e-43
+  xi phi(Q xi) = 1 + phi(Q xi) + phi(Q^2 xi) at xi = (0.7 - 0.4j): 2.0e-42
+  xi phi(Q xi) = 1 + phi(Q xi) + phi(Q^2 xi) at xi = (-2.1 + 0.5j): 7.6e-42
+  poles of phi at Q^{1-j}: (1 - xi Q^{j-1}) phi(xi) finite near xi = Q^{-1} (j = 2): (0.0096350625 - 0.020337831j)
+L[phi(Q.)](x) = L[phi](Qx): 0.0e+00
+L[xi phi(Q xi)](x) = x L[phi](x): 2.9e-42
+L[1] = 1: 3.1e-41
+Theorem 77 (a): f(z) = 1 + (z/Q) f(z/Q) + (z/Q^2) f(z/Q^2) at z = (0.4 + 0.9j), mu = (0.53 + 0.31j): 3.5e-41
+Theorem 77 (a): f(z) = 1 + (z/Q) f(z/Q) + (z/Q^2) f(z/Q^2) at z = (-1.3 + 0.2j), mu = (0.53 + 0.31j): 4.3e-40
+Theorem 77 (a): f(z) = 1 + (z/Q) f(z/Q) + (z/Q^2) f(z/Q^2) at z = (2.2 - 1.7j), mu = (0.53 + 0.31j): 2.9e-42
+  pole at z = -Q^0/mu: eps f(z_k + eps) at eps = 1e-10, 1e-14: (-1.045566802 - 2.137009729j), (-1.045566802 - 2.137009729j) (simple pole: equal)
+  pole at z = -Q^1/mu: eps f(z_k + eps) at eps = 1e-10, 1e-14: (0.7925644931 + 0.473204901j), (0.792564493 + 0.4732049013j) (simple pole: equal)
+  pole at z = -Q^-1/mu: eps f(z_k + eps) at eps = 1e-10, 1e-14: (-0.4304008658 + 1.470794085j), (-0.4304008658 + 1.470794085j) (simple pole: equal)
+  near z = -mu Q (not a pole set unless mu^2 in Q^Z): |eps f| at eps = 1e-12: 2.7e-12
+######## p1_thm77.py b
+Theorem 77 (b) at mu = (-0.37 + 0.62j), z = (0.55 + 0.12j): re-indexing against the definition of H_mu (n = 0, +-2): 4.3e-41; generating function against the product form: 2.2e-13
+Theorem 77 (b) at mu = (1.9 + 0.4j), z = (0.55 + 0.12j): re-indexing against the definition of H_mu (n = 0, +-2): 2.1e-40; generating function against the product form: 8.8e-16
+######## p1_cor5.py
+(a) D_j^+(-k) from the generating functions = the table of v98 for k = 1..5: True; D^+(0) = (1, 1)
+    60^k D_j^+(-k) integers for k <= 10: True
+    k = 6: D1 = 238164398137087921/46656000000, D2 = 385358002658567281/46656000000
+    k = 7: D1 = 1064181260798036251991/2799360000000, D2 = 1721881486085155733639/2799360000000
+    k = 8: D1 = 6210668547635974551754561/167961600000000, D2 = 10049072783875644763064641/167961600000000
+    k = 9: D1 = 45873949759813312141328602631/10077696000000000, D2 = 74225609922381006546272621879/10077696000000000
+    k = 10: D1 = 418320259978144077143401284133201/604661760000000000, D2 = 676856398816720032723762407062801/604661760000000000
+(b) k = 1, s = 2: rhs = (922.13939512, 1545.55757774); T=1e+04: N L = (922.13939506, 1545.55757769); T=1e+05: N L = (922.13939512, 1545.55757774); T=1e+06: N L = (922.13939512, 1545.55757774) [0 s]
+(b) k = 2, s = 3: rhs = (-56916.37668009, -91782.75810042); T=1e+04: N L = (-56916.37668009, -91782.75810042); T=1e+05: N L = (-56916.37668009, -91782.75810042); T=1e+06: N L = (-56916.37668009, -91782.75810042) [1 s]
+(b) k = 3, s = 4: rhs = (3405986.06883930, 5512681.73623434); T=1e+04: N L = (3405986.06883930, 5512681.73623434); T=1e+05: N L = (3405986.06883930, 5512681.73623434); T=1e+06: N L = (3405986.06883930, 5512681.73623434) [1 s]
+(b) k = 4, s = 5: rhs = (-204408363.36483666, -330730493.62255287); T=1e+04: N L = (-204408363.36483699, -330730493.62255335); T=1e+05: N L = (-204408363.36483699, -330730493.62255335); T=1e+06: N L = (-204408363.36483699, -330730493.62255335) [1 s]
+(b) k = 5, s = 6: rhs = (12264232982.54612160, 19843995902.00292587); T=1e+04: N L = (12264232982.54614258, 19843995902.00296021); T=1e+05: N L = (12264232982.54614258, 19843995902.00296021); T=1e+06: N L = (12264232982.54614258, 19843995902.00296021) [2 s]
+######## p2_v128.py
+Lemma P104, phi_{2j+3}: T1(closed form) = target for j = 0..40; failures: [] [29 s]
+Lemma P104, psi_m: T2(closed form) = target for m = 1..40; failures: [] [52 s]
+control (one power of q changed at j = 5, r = 2) fails: True
