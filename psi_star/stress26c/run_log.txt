@@ -1,0 +1,169 @@
+######## p0_fad26.py
+X =    4: max |Re L| on R 1.2e-16; inversion 1.2e-13; series vs integral nan; Phi(w)/Phi(w + 2 pi i x) = 1 + e^{w + pi i x}: 4.7e-16
+X =   10: max |Re L| on R 3.1e-16; inversion 3.4e-13; series vs integral 2.3e-14; Phi(w)/Phi(w + 2 pi i x) = 1 + e^{w + pi i x}: 4.9e-16
+X =  100: max |Re L| on R 1.8e-15; inversion 3.2e-12; series vs integral 1.9e-14; Phi(w)/Phi(w + 2 pi i x) = 1 + e^{w + pi i x}: 5.3e-15
+X = 1000: max |Re L| on R 4.5e-14; inversion 2.9e-11; series vs integral 2.5e-13; Phi(w)/Phi(w + 2 pi i x) = 1 + e^{w + pi i x}: 8.3e-14
+X = 4000: max |Re L| on R 1.0e-13; inversion 1.3e-10; series vs integral 1.1e-12; Phi(w)/Phi(w + 2 pi i x) = 1 + e^{w + pi i x}: 6.5e-13
+######## p0_thm24.py
+a = 0.30 X =  10: Theorem 2.4 with these integrals: rel. diff 7.0e-14;  J at delta = pi/12 vs pi/8: 1.1e-15 [0 s]
+a = 0.30 X =  20: Theorem 2.4 with these integrals: rel. diff 1.4e-13;  J at delta = pi/12 vs pi/8: 1.0e-15 [1 s]
+a = 0.30 X =  40: Theorem 2.4 with these integrals: rel. diff 2.7e-13;  J at delta = pi/12 vs pi/8: 1.9e-15 [1 s]
+a = 0.30 X =  80: Theorem 2.4 with these integrals: rel. diff 5.3e-13;  J at delta = pi/12 vs pi/8: 2.4e-15 [1 s]
+a = 0.50 X =  10: Theorem 2.4 with these integrals: rel. diff 5.1e-14;  J at delta = pi/12 vs pi/8: 1.9e-16 [2 s]
+a = 0.50 X =  20: Theorem 2.4 with these integrals: rel. diff 1.0e-13;  J at delta = pi/12 vs pi/8: 5.9e-16 [2 s]
+a = 0.50 X =  40: Theorem 2.4 with these integrals: rel. diff 2.0e-13;  J at delta = pi/12 vs pi/8: 6.0e-16 [2 s]
+a = 0.50 X =  80: Theorem 2.4 with these integrals: rel. diff 4.0e-13;  J at delta = pi/12 vs pi/8: 1.9e-15 [3 s]
+a = 0.95 X =  10: Theorem 2.4 with these integrals: rel. diff 4.2e-14;  J at delta = pi/12 vs pi/8: 7.5e-15 [3 s]
+a = 0.95 X =  20: Theorem 2.4 with these integrals: rel. diff 8.3e-14;  J at delta = pi/12 vs pi/8: 7.5e-15 [3 s]
+a = 0.95 X =  40: Theorem 2.4 with these integrals: rel. diff 1.1e-13;  J at delta = pi/12 vs pi/8: 5.8e-15 [4 s]
+a = 0.95 X =  80: Theorem 2.4 with these integrals: rel. diff 2.6e-13;  J at delta = pi/12 vs pi/8: 4.8e-15 [4 s]
+a = 0.05 X =  10: Theorem 2.4 with these integrals: rel. diff 4.9e-14;  J at delta = pi/12 vs pi/8: 2.8e-15 [5 s]
+a = 0.05 X =  20: Theorem 2.4 with these integrals: rel. diff 1.4e-13;  J at delta = pi/12 vs pi/8: 3.8e-15 [5 s]
+a = 0.05 X =  40: Theorem 2.4 with these integrals: rel. diff 3.1e-13;  J at delta = pi/12 vs pi/8: 5.4e-15 [5 s]
+a = 0.05 X =  80: Theorem 2.4 with these integrals: rel. diff 1.6e-10;  J at delta = pi/12 vs pi/8: 9.1e-15 [6 s]
+######## p1_thm262.py
+  f     M =  6: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 99, deg A = 99 (5 delta/2 M^2 = 90); deg g/M^2 = 0.1944 [0 s]
+  f     M = 12: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 378, deg A = 378 (5 delta/2 M^2 = 360); deg g/M^2 = 0.1944 [0 s]
+  f     M = 18: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 837, deg A = 837 (5 delta/2 M^2 = 810); deg g/M^2 = 0.1821 [0 s]
+  f     M = 24: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 1476, deg A = 1476 (5 delta/2 M^2 = 1440); deg g/M^2 = 0.1840 [0 s]
+  f     M = 30: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 2295, deg A = 2295 (5 delta/2 M^2 = 2250); deg g/M^2 = 0.1722 [1 s]
+  f     M = 36: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 3294, deg A = 3294 (5 delta/2 M^2 = 3240); deg g/M^2 = 0.1775 [2 s]
+  omega M =  6: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 204, deg A = 204 (5 delta/2 M^2 = 180); deg g/M^2 = 0.3889 [2 s]
+  omega M = 12: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 768, deg A = 768 (5 delta/2 M^2 = 720); deg g/M^2 = 0.3472 [2 s]
+  omega M = 18: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 1692, deg A = 1692 (5 delta/2 M^2 = 1620); deg g/M^2 = 0.3457 [2 s]
+  omega M = 24: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 2976, deg A = 2976 (5 delta/2 M^2 = 2880); deg g/M^2 = 0.3368 [2 s]
+  omega M = 30: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 4620, deg A = 4620 (5 delta/2 M^2 = 4500); deg g/M^2 = 0.3444 [3 s]
+  omega M = 36: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 6624, deg A = 6624 (5 delta/2 M^2 = 6480); deg g/M^2 = 0.3364 [5 s]
+  chi   M =  6: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 99, deg A = 99 (5 delta/2 M^2 = 90); deg g/M^2 = 0.1389; P328 (c): 4 valuations, 0 below the bound, 4 equal to it [5 s]
+  chi   M = 12: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 378, deg A = 378 (5 delta/2 M^2 = 360); deg g/M^2 = 0.1250; P328 (c): 8 valuations, 0 below the bound, 8 equal to it [5 s]
+  chi   M = 18: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 837, deg A = 837 (5 delta/2 M^2 = 810); deg g/M^2 = 0.1080; P328 (c): 12 valuations, 0 below the bound, 12 equal to it [5 s]
+  chi   M = 24: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 1476, deg A = 1476 (5 delta/2 M^2 = 1440); deg g/M^2 = 0.1146; P328 (c): 16 valuations, 0 below the bound, 16 equal to it [6 s]
+  chi   M = 30: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 2295, deg A = 2295 (5 delta/2 M^2 = 2250); deg g/M^2 = 0.1122; P328 (c): 20 valuations, 0 below the bound, 20 equal to it [6 s]
+  chi   M = 36: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 3294, deg A = 3294 (5 delta/2 M^2 = 3240); deg g/M^2 = 0.1111; P328 (c): 24 valuations, 0 below the bound, 24 equal to it [8 s]
+  rho   M =  6: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 204, deg A = 204 (5 delta/2 M^2 = 180); deg g/M^2 = 0.2500; P328 (c): 4 valuations, 0 below the bound, 4 equal to it [8 s]
+  rho   M = 12: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 768, deg A = 768 (5 delta/2 M^2 = 720); deg g/M^2 = 0.2361; P328 (c): 8 valuations, 0 below the bound, 8 equal to it [8 s]
+  rho   M = 18: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 1692, deg A = 1692 (5 delta/2 M^2 = 1620); deg g/M^2 = 0.2315; P328 (c): 12 valuations, 0 below the bound, 12 equal to it [8 s]
+  rho   M = 24: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 2976, deg A = 2976 (5 delta/2 M^2 = 2880); deg g/M^2 = 0.2153; P328 (c): 16 valuations, 0 below the bound, 16 equal to it [9 s]
+  rho   M = 30: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 4620, deg A = 4620 (5 delta/2 M^2 = 4500); deg g/M^2 = 0.2211; P328 (c): 20 valuations, 0 below the bound, 20 equal to it [11 s]
+  rho   M = 36: g | B: True, g | A: True; gcd(B, A)/g has degree 0; deg B = 6624, deg A = 6624 (5 delta/2 M^2 = 6480); deg g/M^2 = 0.2160; P328 (c): 24 valuations, 0 below the bound, 24 equal to it [15 s]
+  control, chi with z_0 = -q (no resonance), M = 20: v_Phi5(Q_M) = 0 (bound with resonance 2), v_Phi7(Q_M) = 0 (1)
+  control, chi with z_0 = -q (no resonance), M = 24: v_Phi5(Q_M) = 0 (bound with resonance 2), v_Phi7(Q_M) = 0 (2)
+[16 s]
+######## p1_forms262.py
+  Rogers-Fine form of f at q = 1/2 against its definition: 6.2e-61
+  Rogers-Fine form of f at q = 1/-3 against its definition: 1.9e-61
+  Rogers-Fine form of omega at q = 1/2 against its definition: 0.0e+00
+  Rogers-Fine form of omega at q = 1/-3 against its definition: 1.6e-61
+  Rogers-Fine form of chi at q = 1/2 against its definition: 1.6e-60
+  Rogers-Fine form of chi at q = 1/-3 against its definition: 1.7e-61
+  Rogers-Fine form of rho at q = 1/2 against its definition: 3.4e-61
+  Rogers-Fine form of rho at q = 1/-3 against its definition: 1.0e-60
+== f (delta = 1; limit of the exponent 3) ==
+  M =  6: b=2: 2.51 -23.8 2.5611 | b=-2: -1.63 -21.7 2.7131 | b=3: 0.82 -22.5 2.6118 | b=-3: -0.60 -21.8 2.6698 | b=-5: -0.24 -21.9 2.6536 | b=-7: -0.14 -21.9 2.6492 [0 s]
+  M = 12: b=2: 2.51 -44.8 2.7335 | b=-2: -1.63 -42.7 2.8091 | b=3: 0.82 -43.5 2.7612 | b=-3: -0.60 -42.8 2.7891 | b=-5: -0.24 -42.9 2.7816 | b=-7: -0.14 -42.9 2.7796 [0 s]
+  M = 18: b=2: 2.51 -65.8 2.8243 | b=-2: -1.63 -63.7 2.8721 | b=3: 0.82 -64.5 2.8423 | b=-3: -0.60 -63.8 2.8602 | b=-5: -0.24 -63.9 2.8556 | b=-7: -0.14 -63.9 2.8543 [1 s]
+  M = 24: b=2: 2.51 -86.8 2.8568 | b=-2: -1.63 -84.7 2.8864 | b=3: 0.82 -85.5 2.8682 | b=-3: -0.60 -84.8 2.8788 | b=-5: -0.24 -84.9 2.8760 | b=-7: -0.14 -84.9 2.8752 [3 s]
+  M = 30: b=2: 2.51 -107.8 2.9059 | b=-2: -1.63 -105.7 2.9258 | b=3: 0.82 -106.5 2.9136 | b=-3: -0.60 -105.8 2.9207 | b=-5: -0.24 -105.9 2.9188 | b=-7: -0.14 -105.9 2.9183 [11 s]
+== omega (delta = 2; limit of the exponent 3) ==
+  M =  6: b=2: -1.51 -43.5 2.8796 | b=-2: 1.04 -43.5 2.7544 | b=3: -0.45 -43.1 2.8350 | b=-3: 0.34 -43.1 2.7880 | b=-5: 0.12 -43.0 2.8009 | b=-7: 0.07 -43.0 2.8044 [11 s]
+  M = 12: b=2: -1.51 -85.5 2.9446 | b=-2: 1.04 -85.5 2.8920 | b=3: -0.45 -85.1 2.9252 | b=-3: 0.34 -85.1 2.9060 | b=-5: 0.12 -85.0 2.9112 | b=-7: 0.07 -85.0 2.9126 [11 s]
+  M = 18: b=2: -1.51 -127.5 2.9562 | b=-2: 1.04 -127.5 2.9259 | b=3: -0.45 -127.1 2.9449 | b=-3: 0.34 -127.1 2.9337 | b=-5: 0.12 -127.0 2.9366 | b=-7: 0.07 -127.0 2.9375 [15 s]
+  M = 24: b=2: -1.51 -169.5 2.9712 | b=-2: 1.04 -169.5 2.9527 | b=3: -0.45 -169.1 2.9642 | b=-3: 0.34 -169.1 2.9576 | b=-5: 0.12 -169.0 2.9594 | b=-7: 0.07 -169.0 2.9598 [28 s]
+  M = 30: b=2: -1.51 -211.5 2.9651 | b=-2: 1.04 -211.5 2.9531 | b=3: -0.45 -211.1 2.9606 | b=-3: 0.34 -211.1 2.9563 | b=-5: 0.12 -211.0 2.9574 | b=-7: 0.07 -211.0 2.9578 [71 s]
+== chi (delta = 1; limit of the exponent 3.16981) ==
+  M =  6: b=2: -1.06 -23.7 2.8413 | b=-2: 0.64 -21.7 2.6355 | b=3: -0.37 -22.5 2.7853 | b=-3: 0.27 -21.8 2.6954 | b=-5: 0.11 -21.9 2.7219 | b=-7: 0.07 -21.9 2.7296 [71 s]
+  M = 12: b=2: -1.06 -44.8 2.9994 | b=-2: 0.64 -42.7 2.8657 | b=3: -0.37 -43.5 2.9556 | b=-3: 0.27 -42.8 2.8991 | b=-5: 0.11 -42.9 2.9141 | b=-7: 0.07 -42.9 2.9185 [71 s]
+  M = 18: b=2: -1.06 -65.8 3.0814 | b=-2: 0.64 -63.7 2.9796 | b=3: -0.37 -64.5 3.0478 | b=-3: 0.27 -63.8 3.0057 | b=-5: 0.11 -63.9 3.0171 | b=-7: 0.07 -63.9 3.0204 [72 s]
+  M = 24: b=2: -1.06 -86.8 3.0809 | b=-2: 0.64 -84.7 3.0095 | b=3: -0.37 -85.5 3.0566 | b=-3: 0.27 -84.8 3.0271 | b=-5: 0.11 -84.9 3.0348 | b=-7: 0.07 -84.9 3.0371 [77 s]
+  M = 30: b=2: -1.06 -107.8 3.0926 | b=-2: 0.64 -105.7 3.0452 | b=3: -0.37 -106.5 3.0765 | b=-3: 0.27 -105.8 3.0571 | b=-5: 0.11 -105.9 3.0622 | b=-7: 0.07 -105.9 3.0637 [91 s]
+== rho (delta = 2; limit of the exponent 3.16981) ==
+  M =  6: b=2: 0.65 -43.5 2.8417 | b=-2: -0.43 -43.5 3.0414 | b=3: 0.21 -43.1 2.9047 | b=-3: -0.15 -43.1 2.9900 | b=-5: -0.06 -43.0 2.9669 | b=-7: -0.04 -43.0 2.9601 [91 s]
+  M = 12: b=2: 0.65 -85.5 2.9816 | b=-2: -0.43 -85.5 3.0903 | b=3: 0.21 -85.1 3.0194 | b=-3: -0.15 -85.1 3.0648 | b=-5: -0.06 -85.0 3.0532 | b=-7: -0.04 -85.0 3.0498 [92 s]
+  M = 18: b=2: 0.65 -127.5 3.0385 | b=-2: -0.43 -127.5 3.1085 | b=3: 0.21 -127.1 3.0626 | b=-3: -0.15 -127.1 3.0914 | b=-5: -0.06 -127.0 3.0839 | b=-7: -0.04 -127.0 3.0817 [99 s]
+  M = 24: b=2: 0.65 -169.5 3.0865 | b=-2: -0.43 -169.5 3.1341 | b=3: 0.21 -169.1 3.1033 | b=-3: -0.15 -169.1 3.1229 | b=-5: -0.06 -169.0 3.1179 | b=-7: -0.04 -169.0 3.1164 [125 s]
+  M = 30: b=2: 0.65 -211.5 3.0958 | b=-2: -0.43 -211.5 3.1292 | b=3: 0.21 -211.1 3.1077 | b=-3: -0.15 -211.1 3.1213 | b=-5: -0.06 -211.0 3.1179 | b=-7: -0.04 -211.0 3.1169 [219 s]
+(columns per b: log_|b| |B(1/b)|, log_|b| |L_M| + E M^2, 1 + alpha_M/beta_M)
+######## p1_cert261.py
+(a) mu* = [2.28280445094 +/- 3.19e-12] at kappa* = 1.50000000000
+    exact piece [1.000000, 1.500000]: min of mu = [2.28280445094318 +/- 1.10e-15] at kappa = 1.50000000000 (0 interior critical points); min - mu* = [+/- 3.00e-59]
+    exact piece [1.500000, 1.666667]: min of mu = [2.28280445094318 +/- 1.10e-15] at kappa = 1.50000000000 (0 interior critical points); min - mu* = [+/- 3.13e-59]
+    elsewhere on [0.02, 60] (12823 intervals): mu >= [2.2906593964073032505084533358253660829517372978022689362147 +/- 4.17e-60] (at [1.6670, 1.6675]), i.e. mu - mu* >= [0.0078549454641221585880447485317149661657085570706363357053209 +/- 4.74e-62]; on (0, 0.02]: mu >= [49.504950495049503909762996473085070406914565463332085019941 +/- 3.20e-58]; beyond 60: mu >= E/(E-D+C_max) grows like kappa
+    [0 s]
+(b) mu* = [2.84203519117 +/- 3.56e-12] at kappa* = 1.50000000000
+    exact piece [1.250000, 1.500000]: min of mu = [2.84203519117355 +/- 1.45e-15] at kappa = 1.50000000000 (0 interior critical points); min - mu* = [+/- 3.82e-59]
+    exact piece [1.500000, 1.625000]: min of mu = [2.84203519117355 +/- 1.45e-15] at kappa = 1.50000000000 (0 interior critical points); min - mu* = [+/- 4.19e-59]
+    elsewhere on [0.02, 60] (13406 intervals): mu >= [2.8543892314674056952587880623279464113560005723064222417887 +/- 1.97e-59] (at [1.2495, 1.2500]), i.e. mu - mu* >= [0.012354040293854247636287962213732587869475072323083902454983 +/- 1.78e-61]; on (0, 0.02]: mu >= [49.504950495049503909762996473085070406914565463332085019941 +/- 3.20e-58]; beyond 60: mu >= E/(E-D+C_max) grows like kappa
+    [0 s]
+(d) mu* = [2.33333333333 +/- 3.34e-12] at kappa* = 1.00000000000
+    exact piece [0.500000, 1.000000]: min of mu = [2.33333333333333 +/- 3.34e-15] at kappa = 1.00000000000 (0 interior critical points); min - mu* = [+/- 1.33e-59]
+    exact piece [1.000000, 1.500000]: min of mu = [2.33333333333333 +/- 3.34e-15] at kappa = 1.00000000000 (0 interior critical points); min - mu* = [+/- 1.49e-59]
+    elsewhere on [0.02, 60] (12155 intervals): mu >= [2.4187995638284265565464732984608341398357603517679311976699 +/- 3.45e-59] (at [1.5005, 1.5010]), i.e. mu - mu* >= [0.085466230495093223213139965127500806502427018434597864336533 +/- 1.37e-61]; on (0, 0.02]: mu >= [49.504950495049503909762996473085070406914565463332085019941 +/- 3.20e-58]; beyond 60: mu >= E/(E-D+C_max) grows like kappa
+    [0 s]
+(e) mu* = [6.50379809012 +/- 9.06e-13] at kappa* = [0.934781795126 +/- 2.34e-13]
+    exact piece [0.500000, 1.000000]: min of mu = [6.50379809011909 +/- 4.92e-15] at kappa = [0.934781795126 +/- 2.34e-13] (1 interior critical points); min - mu* = [+/- 1.92e-57]
+    elsewhere on [0.02, 60] (1357 intervals): mu >= [6.5580178525614050762276853721621381353001265760169305469354 +/- 4.12e-59] (at [1.0005, 1.0010]), i.e. mu - mu* >= [0.054219762442310158854241050401601882885155852162512655347176 +/- 4.28e-61]; on (0, 0.02]: mu >= beta <= 0; beyond 60: mu >= E/(E-D+C_max) grows like kappa
+    [0 s]
+(c) psi, phi, nu: min over a grid of 20000 points in (0, 20] of mu = [3.000000000 +/- 1e-14] at kappa = 1.000 (claimed 3 at 1)
+C(kappa) against deg g_M/M^2 at M = 4000 (a): k=0.8: C = 0.32000, direct 0.32010; k=1.2: C = 0.58626, direct 0.58661; k=1.5: C = 0.74505, direct 0.74546; k=1.8: C = 0.89896, direct 0.89943; k=2.5: C = 1.00000, direct 1.00050
+C(kappa) against deg g_M/M^2 at M = 4000 (b): k=0.4: C = 0.16000, direct 0.16000; k=1.0: C = 0.39207, direct 0.39221; k=1.3: C = 0.51865, direct 0.51882; k=1.5: C = 0.60657, direct 0.60675; k=1.9: C = 0.66398, direct 0.66420; k=2.5: C = 0.66667, direct 0.66692
+######## p1_neg261.py
+== (a) Euler, delta = 1, k = floor(3M/2); limit 2.282804 ==
+  M =  6: g_M | B, A: True; b=2: -1.79 2.1389 | b=3: -0.53 2.1476 | b=-2: 0.28 2.1537 | b=-3: 0.18 2.1539 | b=-5: 0.09 2.1533 | b=-7: 0.06 2.1530 [0 s]
+  M = 12: g_M | B, A: True; b=2: -1.79 2.1839 | b=3: -0.53 2.1893 | b=-2: 0.28 2.1991 | b=-3: 0.18 2.1952 | b=-5: 0.09 2.1936 | b=-7: 0.06 2.1932 [0 s]
+  M = 18: g_M | B, A: True; b=2: -1.79 2.2223 | b=3: -0.53 2.2263 | b=-2: 0.28 2.2330 | b=-3: 0.18 2.2307 | b=-5: 0.09 2.2296 | b=-7: 0.06 2.2292 [0 s]
+  M = 24: g_M | B, A: True; b=2: -1.79 2.2300 | b=3: -0.53 2.2319 | b=-2: 0.28 2.2343 | b=-3: 0.18 2.2336 | b=-5: 0.09 2.2332 | b=-7: 0.06 2.2331 [0 s]
+  M = 30: g_M | B, A: True; b=2: -1.79 2.2474 | b=3: -0.53 2.2487 | b=-2: 0.28 2.2501 | b=-3: 0.18 2.2498 | b=-5: 0.09 2.2496 | b=-7: 0.06 2.2495 [1 s]
+== (b) sigma*, delta = 2, k = floor(3M/2); limit 2.842035 ==
+  M =  6: g_M | B, A: True; b=2: -1.25 2.6966 | b=3: -0.41 2.6694 | b=-2: 0.81 2.6105 | b=-3: 0.30 2.6392 | b=-5: 0.12 2.6487 | b=-7: 0.07 2.6511 [1 s]
+  M = 12: g_M | B, A: True; b=2: -1.25 2.7527 | b=3: -0.41 2.7438 | b=-2: 0.81 2.7251 | b=-3: 0.30 2.7347 | b=-5: 0.12 2.7376 | b=-7: 0.07 2.7383 [4 s]
+  M = 18: g_M | B, A: True; b=2: -1.25 2.7834 | b=3: -0.41 2.7779 | b=-2: 0.81 2.7671 | b=-3: 0.30 2.7722 | b=-5: 0.12 2.7739 | b=-7: 0.07 2.7744 [24 s]
+  M = 24: g_M | B, A: True; b=2: -1.25 2.8083 | b=3: -0.41 2.8043 | b=-2: 0.81 2.7967 | b=-3: 0.30 2.8002 | b=-5: 0.12 2.8014 | b=-7: 0.07 2.8017 [118 s]
+  M = 30: g_M | B, A: True; b=2: -1.25 2.8084 | b=3: -0.41 2.8062 | b=-2: 0.81 2.8019 | b=-3: 0.30 2.8040 | b=-5: 0.12 2.8047 | b=-7: 0.07 2.8048 [425 s]
+(columns per b: log_|b| |B(1/b)|, 1 + alpha_M/beta_M)
+######## p1_edge26.py 0.002,0.005
+== a = 0.002: W = (-1.61801 + 0.00561981j), Vol = 0.0060471, predicted peak of X|rho1|: |W| pi/(e Vol) = 309.24 at X = pi/Vol = 520; 0.62/a = 310.0 ==
+  X =  100: chk 1.5e-04 | X rho1 = +108.6939  +76.2957i, |X rho1| = 132.7983 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.1139 | kappa =   0.096 | |R| = 0.9995, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.0020 [0 s]
+  X =  260: chk 5.4e+12 | X rho1 =  -15.2344 +253.4341i, |X rho1| = 253.8916 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.1298 | kappa =   0.250 | |R| = 0.9996, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.0001 [1 s]
+  X =  400: chk 4.5e-01 | X rho1 = -242.0451 +175.5600i, |X rho1| = 299.0102 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.1425 | kappa =   0.385 | |R| = 0.9998, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.0005 [2 s]
+  X =  520: chk - | X rho1 = -306.8939  -39.1957i, |X rho1| = 309.3867 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.1529 | kappa =   0.500 | |R| = 1.0000, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.0005 [2 s]
+  X =  702: chk - | X rho1 =  -93.6172 +277.6453i, |X rho1| = 293.0035 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.1273 | kappa =   0.676 | |R| = 0.9997, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.0003 [3 s]
+  X = 1004: chk - | X rho1 =  +67.9289 +224.0188i, |X rho1| = 234.0913 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.1361 | kappa =   0.966 | |R| = 0.9996, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.0002 [4 s]
+  X = 1506: chk - | X rho1 =  -45.4569 +125.1557i, |X rho1| = 133.1551 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.1122 | kappa =   1.449 | |R| = 0.9993, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.0008 [8 s]
+  X = 2000: chk - | X rho1 =  +68.8792   -1.7723i, |X rho1| =  68.9020 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.0870 | kappa =   1.925 | |R| = 1.0000, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.0022 [14 s]
+  X = 3002: chk - | X rho1 =  -12.1764   -9.9620i, |X rho1| =  15.7323 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.0465 | kappa =   2.889 | |R| = 1.0042, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.0017 [31 s]
+  X = 4000: chk - | X rho1 =   +2.9297   -1.2105i, |X rho1| =   3.1699 | X rho2 = -0.0010 | |E_J| 2sqrt2 sin = 0.0200 | kappa =   3.850 | |R| = 1.0006, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.0166 [72 s]
+== a = 0.005: W = (-1.6179 + 0.014049j), Vol = 0.0151173, predicted peak of X|rho1|: |W| pi/(e Vol) = 123.69 at X = pi/Vol = 208; 0.62/a = 124.0 ==
+  X =   50: chk 1.2e-10 | X rho1 =  +45.7421  +43.0110i, |X rho1| =  62.7876 | X rho2 = -0.0025 | |E_J| 2sqrt2 sin = 0.1831 | kappa =   0.120 | |R| = 0.9987, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.0032 [72 s]
+  X =  100: chk 2.9e-06 | X rho1 =   +0.7886  +98.8396i, |X rho1| =  98.8427 | X rho2 = -0.0025 | |E_J| 2sqrt2 sin = 0.2522 | kappa =   0.241 | |R| = 0.9989, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.0002 [72 s]
+  X =  208: chk 1.7e+07 | X rho1 = +108.0359  -61.3713i, |X rho1| = 124.2505 | X rho2 = -0.0025 | |E_J| 2sqrt2 sin = 0.1901 | kappa =   0.500 | |R| = 1.0004, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.0007 [73 s]
+  X =  300: chk 1.2e+16 | X rho1 =   -0.8501 -115.7377i, |X rho1| = 115.7408 | X rho2 = -0.0025 | |E_J| 2sqrt2 sin = 0.2571 | kappa =   0.722 | |R| = 1.0009, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.0004 [74 s]
+  X =  502: chk - | X rho1 =  +43.7110  -59.0395i, |X rho1| =  73.4596 | X rho2 = -0.0025 | |E_J| 2sqrt2 sin = 0.1743 | kappa =   1.208 | |R| = 1.0011, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.0016 [74 s]
+  X = 1004: chk - | X rho1 =   -3.5959  -13.6025i, |X rho1| =  14.0698 | X rho2 = -0.0025 | |E_J| 2sqrt2 sin = 0.0996 | kappa =   2.416 | |R| = 1.0079, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.0060 [76 s]
+  X = 2002: chk - | X rho1 =   -0.1813   -1.2710i, |X rho1| =   1.2839 | X rho2 = -0.0025 | |E_J| 2sqrt2 sin = 0.0538 | kappa =   4.817 | |R| = 1.3571, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.0763 [82 s]
+  X = 4000: chk - | X rho1 =   -0.0056   -1.1520i, |X rho1| =   1.1520 | X rho2 = -0.0025 | |E_J| 2sqrt2 sin = 0.0444 | kappa =   9.624 | |R| = 3707.8273, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.5137 [123 s]
+######## p1_edge26.py 0.95,0.98
+== a = 0.95: W = (0.604814 + 0.13985j), Vol = 0.1507145, predicted peak of X|rho1|: |W| pi/(e Vol) = 4.76 at X = pi/Vol = 21; 0.62/a = 0.7 ==
+  X =  100: chk 3.3e-13 | X rho1 =   +0.0184   -1.1524i, |X rho1| =   1.1525 | X rho2 = +0.0538 | |E_J| 2sqrt2 sin = 0.3636 | kappa =   2.399 | |R| = 0.2106, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = -0.5014 [0 s]
+  X =  400: chk 1.3e-12 | X rho1 =   +0.0233   -1.1524i, |X rho1| =   1.1526 | X rho2 = +0.0539 | |E_J| 2sqrt2 sin = 0.3928 | kappa =   9.595 | |R| = 93899.0547, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.5011 [1 s]
+  X =  800: chk - | X rho1 =   +0.0242   -1.1524i, |X rho1| =   1.1527 | X rho2 = +0.0539 | |E_J| 2sqrt2 sin = 0.3986 | kappa =  19.190 | |R| = 10132060320289.7578, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.5015 [2 s]
+  X = 1600: chk - | X rho1 =   +0.0246   -1.1524i, |X rho1| =   1.1527 | X rho2 = +0.0539 | |E_J| 2sqrt2 sin = 0.4016 | kappa =  38.379 | |R| = 235821571378620709931950538752.0000, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.5017 [7 s]
+== a = 0.98: W = (0.615916 + 0.0561571j), Vol = 0.0604413, predicted peak of X|rho1|: |W| pi/(e Vol) = 11.83 at X = pi/Vol = 52; 0.62/a = 0.6 ==
+  X =  100: chk 3.0e-13 | X rho1 =   +0.0033   -1.1520i, |X rho1| =   1.1520 | X rho2 = +0.0216 | |E_J| 2sqrt2 sin = 0.1599 | kappa =   0.962 | |R| = 0.0116, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.4976 [7 s]
+  X =  400: chk 1.3e-12 | X rho1 =   +0.0083   -1.1520i, |X rho1| =   1.1520 | X rho2 = +0.0217 | |E_J| 2sqrt2 sin = 0.1714 | kappa =   3.848 | |R| = 0.9353, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.5002 [8 s]
+  X =  800: chk - | X rho1 =   +0.0091   -1.1520i, |X rho1| =   1.1520 | X rho2 = +0.0217 | |E_J| 2sqrt2 sin = 0.1733 | kappa =   7.696 | |R| = 1028.3772, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.5007 [9 s]
+  X = 1600: chk - | X rho1 =   +0.0095   -1.1520i, |X rho1| =   1.1520 | X rho2 = +0.0217 | |E_J| 2sqrt2 sin = 0.1741 | kappa =  15.391 | |R| = 2485908323.7627, (arg R/pi - (aX - 1 + 3X/5)) mod 2 = +0.5009 [14 s]
+######## p1_thm23.py
+Theorem 2.2: H form against the double series D(u) at x = 0.2 e^{i pi/6}, a = 0.37: 8.7e-41
+(ratio - 1)/|t| for |x| = 0.02, 0.01, 0.005, 0.002 (the first two for comparison with 25d)
+  a = 0.02, arg x = 0.0833 pi: (0.0009576 - 0.01708j) | (0.0009925 - 0.01712j) | (0.001011 - 0.01714j) | (0.001022 - 0.01715j) [1 s]
+  a = 0.02, arg x = 0.167 pi: (0.005329 - 0.01627j) | (0.005383 - 0.01629j) | (0.00541 - 0.0163j) | (0.005426 - 0.01631j) [1 s]
+  a = 0.02, arg x = 0.333 pi: (0.01278 - 0.01148j) | (0.01282 - 0.01145j) | (0.01284 - 0.01143j) | (0.01286 - 0.01141j) [1 s]
+  a = 0.05, arg x = 0.0833 pi: (-0.003874 - 0.01918j) | (-0.003782 - 0.01929j) | (-0.003735 - 0.01934j) | (-0.003706 - 0.01937j) [1 s]
+  a = 0.05, arg x = 0.167 pi: (0.001186 - 0.0196j) | (0.001323 - 0.01965j) | (0.001391 - 0.01967j) | (0.001431 - 0.01968j) [2 s]
+  a = 0.05, arg x = 0.333 pi: (0.01089 - 0.01652j) | (0.011 - 0.01642j) | (0.01106 - 0.01637j) | (0.01109 - 0.01634j) [2 s]
+  a = 0.95, arg x = 0.0833 pi: (0.008116 - 0.01508j) | (0.008147 - 0.01511j) | (0.008161 - 0.01513j) | (0.008169 - 0.01514j) [2 s]
+  a = 0.95, arg x = 0.167 pi: (0.01173 - 0.01248j) | (0.01177 - 0.0125j) | (0.0118 - 0.01251j) | (0.01181 - 0.01251j) [2 s]
+  a = 0.95, arg x = 0.333 pi: (0.01642 - 0.004985j) | (0.01646 - 0.004958j) | (0.01647 - 0.004944j) | (0.01648 - 0.004936j) [3 s]
+  a = 0.98, arg x = 0.0833 pi: (0.005808 - 0.01568j) | (0.005825 - 0.01569j) | (0.005834 - 0.0157j) | (0.005839 - 0.0157j) [3 s]
+  a = 0.98, arg x = 0.167 pi: (0.009668 - 0.01365j) | (0.009687 - 0.01365j) | (0.009697 - 0.01365j) | (0.009703 - 0.01365j) [3 s]
+  a = 0.98, arg x = 0.333 pi: (0.01521 - 0.007004j) | (0.01522 - 0.006988j) | (0.01523 - 0.00698j) | (0.01523 - 0.006975j) [3 s]
