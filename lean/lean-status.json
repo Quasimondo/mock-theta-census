@@ -6914,9 +6914,10 @@
    "v": 98,
    "kind": "Lemma",
    "label": "P77",
-   "status": "proved",
+   "status": "partial",
    "parts": {
     "i": "proved",
+    "i and ii": "proved",
     "ii": "proved"
    },
    "decls": [
@@ -6938,12 +6939,17 @@
     },
     {
      "name": "MockTheta.N73.n73f_lemmaP77",
-     "part": null,
+     "part": "i and ii",
      "status": "proved",
      "file": "lean/MockTheta/N73FP75.lean",
-     "line": 296,
-     "scope": "**v98 Lemma P77.** Both parts: the complete expansion of `Ψ` at `0` and the values of its coefficients."
+     "line": 297,
+     "scope": "**v98 Lemma P77 (i) and (ii).** The complete expansion of `Ψ` at `0` and the values of its coefficients."
     }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {

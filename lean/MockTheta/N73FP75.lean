@@ -288,11 +288,12 @@ theorem n73f_lemmaP77_ii (hS : n73f_Setting κ A W U) :
     exact ⟨hasSum_maassLD_zero (n73fD hS) k (by linarith) (by linarith),
       hasSum_maassLD_one (n73fD hS) k (by linarith) (by linarith)⟩
 
-/-- **v98 Lemma P77.** Both parts: the complete expansion of `Ψ` at `0` and the values of its
+/-- **v98 Lemma P77 (i) and (ii).** The complete expansion of `Ψ` at `0` and the values of its
 coefficients.
 
-Scope: as in `n73f_lemmaP77_i` and `n73f_lemmaP77_ii`.
-[formalises: v98 Lemma P77] -/
+Scope: as in `n73f_lemmaP77_i` and `n73f_lemmaP77_ii`. Part (iii) (the values `D⁺(−k)` through
+the functional equation) is not formalised here.
+[formalises: v98 Lemma P77 (i and ii)] -/
 theorem n73f_lemmaP77 (hS : n73f_Setting κ A W U) {Φ : ι → ℂ → ℂ}
     (hd : ∀ k, DifferentiableOn ℂ (Φ k) slitPlane)
     (he : ∀ k z, z.im ≠ 0 →
