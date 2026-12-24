@@ -2306,6 +2306,24 @@
    ]
   },
   {
+   "id": "Observation T (v39)",
+   "v": 39,
+   "kind": "Observation",
+   "label": "T",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_observationT",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BObsT.lean",
+     "line": 59,
+     "scope": "**Observation T** (v39): for `Im τ < 0`, `(1 + E)(N + M·N′) = 0`, and `w_c = ¾N + ¼E·N + ½M·N′` satisfies the continued law `w_c = N + M·w_c′`. Hence (by the structure of the law) its solutions are exactly `G = w_c + s·V₊(R)` with `s(τ) = ρ₊(τ)·s(−1/τ)`."
+    }
+   ]
+  },
+  {
    "id": "Proposition H (v39)",
    "v": 39,
    "kind": "Proposition",
@@ -2429,6 +2447,24 @@
      "file": "lean/MockTheta/N54DGp.lean",
      "line": 582,
      "scope": "**Lemma L** of v40 (the explicit covector). For `Im τ > 0`, `r = e^{πiτ}`, `r^{1/12} = e^{πiτ/12}`, `E = M(τ)·M(−1/τ)` and `D₊ = r^{−1/12}(r²;r²)∞·(A₁, −A₂/r)ᵀ`, the row `ℓ = ½·r^{1/12}·(A₃, −r·B₁)/(r²;r²)∞` satisfies `ℓ·E = ℓ` and `ℓ·D₊ = 1`, and it is the only row vector with these two properties."
+    }
+   ]
+  },
+  {
+   "id": "Proposition G (v40)",
+   "v": 40,
+   "kind": "Proposition",
+   "label": "G",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_propositionG",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BPropG.lean",
+     "line": 165,
+     "scope": "**Proposition G** (v40). For `Im τ > 0`, with `ℓ` the covector of Lemma L, `g = ℓ·w` and `n = ℓ·N`: (i) `ℓ·M = ℓ′`; (ii) `g(τ) = g(−1/τ) + n(τ)`; (iii) `n(−1/τ) = −n(τ)`; (iv) `w = ½(N + M·N′) + g·D₊`; (v) `f = g − ½n = ½(g + g′)`, with `f` the scalar of v39 (`w = w_c + f·D₊`); (vi) `g = ½·r^{1/12}·σ(r)`, and `g(τ + 2) = e^{πi/6}·g(τ)`."
     }
    ]
   },
@@ -2603,6 +2639,42 @@
      "file": "lean/MockTheta/N54DJ.lean",
      "line": 96,
      "scope": "**Proposition J** of v43. For `Im x > 0` and `k ∈ ℤ`, with `u_k = b/2 + k/(2b)`, `q = e^{πix}`, `p = e^{−πi/x}` and `G(s; q) = Σ_m sᵐq^{m(m+1)/2}/(q²; q²)_m`: `e^{πiu_k²/2}·I(u_k)/c = Σ_{n≥0} (−1)ⁿ·iⁿ·p^{n²/2+n−kn/2}/(p²; p²)_n·G((−1)ⁿ·iᵏ; q)`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition K (v48)",
+   "v": 48,
+   "kind": "Proposition",
+   "label": "K",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_propositionK",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BPropK.lean",
+     "line": 148,
+     "scope": "**Proposition K** (v48). For `Im x > 0`, `q = e^{πix}`, `p = e^{−πi/x}`: `𝒪(−q) = ½(1 + i)·J₁·A₃(p) + ½(1 − i)·J₋₁·B₁(p)`, with `A₃(p) = Σ ε_n p^{n(n+3)/2}/(p²; p²)_n`, `ε = (+, +, −, −)`, and `B₁(p) = Σ ε′_n p^{n(n+1)/2}/(p²; p²)_n`, `ε′ = (+, −, −, +)`. Moreover `B₁(p) = 𝒪(−p)`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition K′ (v49)",
+   "v": 49,
+   "kind": "Proposition",
+   "label": "K′",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_propositionK2",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BPropK.lean",
+     "line": 336,
+     "scope": "**Proposition K′** (v49). For `Im x > 0`, `q = e^{πix}`, `p = e^{−πi/x}`, with `E₂`, `O₂`, `E₀`, `O₀` the even and odd parts of `Σ iⁿp^{n²/2}/(p²; p²)_n` and of `Σ iⁿp^{n(n+2)/2}/(p²; p²)_n`: `𝒪(q) = E₂·J₀ + O₀·J₂` and `Σ_m (−1)ᵐq^{m(m+1)/2}/(q²; q²)_m = O₂·J₀ + E₀·J₂`. In the variable `P = p²`: `E₂ = A(P) = Σ_k (−1)ᵏP^{k²}/(P; P)_{2k}` and `O₀ = i·P^{3/4}·B(P)`, `B(P) = Σ_k (−1)ᵏP^{k(k+2)}/(P; P)_{2k+1}`."
     }
    ]
   },
@@ -2847,6 +2919,42 @@
      "file": "lean/MockTheta/N27T38.lean",
      "line": 45,
      "scope": "**Theorem 38** (v56): let `Im x < 0`, `c₀ ∈ ℂ`, `w̃ = e^{2πic₀/x}` with `w̃·P^{2k+1} ≠ 1` for all `k ≥ 0`, and `κ̂ = Im(c₀ + x/2)/Im x`. For every `a₁ ∈ ℂ` (the text's `a` is `a₁ + c₀`) and every `η` with `max(κ̂ − 1, −½) < η < min(κ̂, ½)`, `J(a₁/b; w̃) = b·{N_Q(1/z₁)·[r̂₀·μ(a) + C_{w̃}(a₁)·μ(a₁ − ½) + E_{w̃}(a₁)] + r̂₀·𝒬₀^{c₀}(a) + C_{w̃}(a₁)·𝒬₁(a₁)}`, `r̂₀ = e^{πic₀²/x+2πia₁c₀/x}/(Pw̃; P²)_∞`."
+    }
+   ]
+  },
+  {
+   "id": "Observation S1",
+   "v": 57,
+   "kind": "Observation",
+   "label": "S1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_observationS1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BObsT.lean",
+     "line": 100,
+     "scope": "**Observation S1** (v57): for `Im τ < 0`, `n₋ + ρ₋·n₋′ = 𝔱(R)`, that is `N + M·N′ = 𝔱(R)·V₋(R)`; and the rigid component of every solution of the continued law `G = N + M·G′` is `g₋ = ½𝔱(R)`."
+    }
+   ]
+  },
+  {
+   "id": "Observation S2",
+   "v": 57,
+   "kind": "Observation",
+   "label": "S2",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_observationS2",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT52.lean",
+     "line": 242,
+     "scope": "**Observation S2** (v57): for `Im τ < 0`, `n₊ = ½·s₀(R) − ρ₊·½·s₀(R̃) + ½·R^{1/8}·(−R; R²)∞·k₂·Π₂(τ)`; this is Theorem 52 of v66."
     }
    ]
   },
@@ -3477,6 +3585,24 @@
    ]
   },
   {
+   "id": "Theorem 52",
+   "v": 66,
+   "kind": "Theorem",
+   "label": "52",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_theorem52",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT52.lean",
+     "line": 227,
+     "scope": "**Theorem 52** (v66): for `Im τ < 0`, `u = −τ`, the `V₊(R)`-coordinate of `N` is `n₊ = ½s₀(R) − ½ρ₊·s₀(P) + ½R^{1/8}(−R; R²)∞·N₂(u)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P25",
    "v": 67,
    "kind": "Lemma",
@@ -3654,6 +3780,24 @@
      "file": "lean/MockTheta/N60BLemmaP34.lean",
      "line": 38,
      "scope": "**Lemma P34** of v71: let `a > 0`, `b` real, `β > 0`, `0 < α ≤ β`, `m ∈ {0, 1}`, and let `g : (0, ∞) → (0, ∞)` be decreasing with `∫₀^∞ g < ∞` and `g(s) ≤ C₀(1 + log(1/s))` for `s ≤ 1`. Put `G(ξ) = ∫₀^ξ g`, `Φ(ξ) = −aξ² + G(βξ)/β`, and let `Φ* = Φ(ξ*)` be the maximum of `Φ` on `ξ ≥ 0`. For `0 < ε ≤ ε₀` and `n ≥ 0` let `T_n = exp(−aεn² − bεn + Σ_{k=0}^{n−1+m} g((α + kβ)ε))`. Then `c·ε^κ·e^{Φ*/ε} ≤ T_{n*} ≤ Σ_n T_n ≤ C·ε^{−κ}·e^{Φ*/ε}`, where `n* = ⌊ξ*/ε⌋`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P35",
+   "v": 71,
+   "kind": "Lemma",
+   "label": "P35",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_lemmaP35",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT52.lean",
+     "line": 196,
+     "scope": "**Lemma P35** (v71): for `Im u > 0`, `R = e^{πiu}`, `P = e^{−πi/u}`: (i) `|N₂(u)| ≤ 1`; (ii) `𝔪(−R) = R^{1/8}·N₂(u) − c(u)·(R/P)^{1/8}·𝔪(−P)`; (iii) `W(R) = ρ₊·(−P; P²)∞·𝔪(−P) + s₀(R) + (−R; R²)∞·R^{1/8}·N₂(u)`."
     }
    ]
   },
