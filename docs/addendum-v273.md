@@ -17,7 +17,7 @@ Notation of v261, v272: for odd r ≥ 3 and a primitive r-th root of unity ρ, R
 1. **Lemma P369 (proved).** For a prime ℓ ∤ r: ℓ | R_r in ℤ[ρ] exactly if ℓ divides g_r := gcd of the r integers Tr(R_r·ρ^{−i}), 0 ≤ i < r.
 2. **Theorem 304 (proved with an exact computation).** For every odd r with 3 ≤ r ≤ 99 no odd prime ℓ ∤ r divides R_r in ℤ[ρ]: g_r is 1 for 38 of the 49 values, 2 for r = 3 and r = 7, and a power of the prime of r for r = 9, 25, 27, 45, 49, 63, 75, 81, 99.
 3. **Corollary 140 (proved, given Theorem 303 of v272).** 𝒲_{[h]}(T; p) has no zero on |T| = 1, for every primitive h-th root of unity p, for every odd h that has a prime ℓ with ℓ^a ∥ h and h/ℓ^a ≤ 99. This contains every h = r·ℓ^a with r ≤ 99 (Corollary 139 (a) of v272 had r ≤ 15) and every odd h < 10⁴ with at most two prime factors. The same for φ₀(−ζ) ≠ 0, φ₁(−ζ) ≠ 0 (v261 §3c).
-4. **What is left of "all odd h" (§3).** A zero on the circle at h forces ℓ | R_{h/ℓ^a} for every prime ℓ | h. So the statement for all odd h follows from: *no odd prime ℓ ∤ r divides R_r, for every odd r.* This is true for r ≤ 99; it is not proved. Sizes cannot decide it: the largest conjugate of R_r is about 10^{0.037·r²}.
+4. **What is left of "all odd h" (§3).** A zero on the circle at h forces ℓ | R_{h/ℓ^a} for every prime ℓ | h. So the statement for all odd h follows from: *no odd prime ℓ ∤ r divides R_r, for every odd r.* This is true for r ≤ 99 here, and for every odd r ≤ 221 by the exact multi-modular computation of stress test 23d (24 Dec 2026); it is not proved. Sizes cannot decide it: the largest conjugate of R_r is about 10^{0.037·r²} near r = 100 (the coefficient falls slowly: 0.046 at r = 31, 0.0353 at r = 151, 0.0340 at r = 221; 23d).
 
 ## 1. The test
 
@@ -75,7 +75,7 @@ So the result of this addendum is the range (Corollary 140) and the form of the 
 
 ## 4. Open
 
-1. No odd prime ℓ ∤ r divides R_r, for every odd r (true for r ≤ 99). Equivalently: the content of R_r in ℤ[ρ] is supported on 2 and the primes of r.
-2. When is 2 | R_r? (r = 3, 7 among r ≤ 99.) Not needed for odd h.
+1. No odd prime ℓ ∤ r divides R_r, for every odd r (true for r ≤ 99; extended to every odd r ≤ 221 by stress test 23d, so Corollary 140 holds for every odd h with a prime power ℓ^a ∥ h and h/ℓ^a ≤ 221). Equivalently: the content of R_r in ℤ[ρ] is supported on 2 and the primes of r. 23d also found, for all odd r ≤ 221, that the odd part of g_r is exactly Π_{p|r} p^{v_p(r)−1}, the gcd of all traces of ℤ[ρ] (the Ramanujan sums): the prime-power entries of Theorem 304 are this trivial factor and nothing more.
+2. When is 2 | R_r? (r = 3, 7 among r ≤ 99, and still only these among odd r ≤ 221: stress test 23d.) Not needed for odd h.
 3. The range can be extended with the same script; the time grows roughly like r⁶ (35 to 50 seconds per r near 99).
 4. The check by the second instance.

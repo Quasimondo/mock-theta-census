@@ -45,7 +45,7 @@ Notation of v267. E_ε(w) = Re(i·e^{−iε}·D(w)) = −Im(e^{−iε}·D(w)) is
 
 Consequences used below: H_τ(w) − H_τ(w₀) = E_ε/cos ε ≤ −c·m (condition (L1)); at the saddle the admissible directions s are those with ε″ < arg(V″(w₀)·s²) < 180° + ε′, a sector of opening (180° − (ε″ − ε′))/2.
 
-**Lemma P364 (b) (proved, given the certificate `certify_window.py`).** For a in a box of width 0.01 and a window [ε′, ε″], C_a is the contour of v268 §1 with e = i·e^{iε″}: left ray | ray of zeros from the height η_L down to Y = iπ + 0.15·e | Y → X = iπ + 0.04·e^{190°·i} | X → M(a) = w₀ + s₂d | core w₀ + s·d, −0.25 ≤ s ≤ s₂ | K(a) = w₀ − 0.25·d → R | real axis from R, with d the direction from w₀ (middle of the box) to X in all 50 boxes (`windows.json`). For 0.05 ≤ a ≤ 0.30 and both windows:
+**Lemma P364 (b) (proved, given the certificate `certify_window.py`).** For a in a box of width 0.01 and a window [ε′, ε″], C_a is the contour of v268 §1 with e = i·e^{iε″}: left ray | ray of zeros from the height η_L down to Y = iπ + 0.15·e | Y → X = iπ + 0.04·e^{190°·i} | X → M(a) = w₀ + s₂d | core w₀ + s·d, −0.25 ≤ s ≤ s₂ | K(a) = w₀ − 0.25·d → R | real axis from R, with d the direction from w₀ (middle of the box) to X in all 50 boxes (`windows.json`). For 0.05 ≤ a ≤ 0.30 and both windows: *(Stress test 23b, 24 Dec 2026, a documentation gap without consequence: for a ≥ 0.25 the certificate data `windows.json` cap s₂ at 0.3, while the contour of v268 §1 has s₂ = half the distance to X (0.3016 … 0.3198 there). The independent rebuild certifies both versions.)*
 
 - (i) Im(e^{−iε′}·D) and Im(e^{−iε″}·D) are ≥ 0.05·min(d², d) on C_a;
 - (ii) the geometric facts of Lemma P363 (ii) with ε_m = ε″.

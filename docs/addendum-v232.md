@@ -36,7 +36,7 @@ Notation. As in v210, v218 and v230. 𝒪(q) = Σ_m q^{m(m+1)/2}/(q²; q²)_m = 
 
    in the place of the gain ¼, the tails e^{0.2445/t} and |σ| ≤ √15 of Lemma P242 of v210. Hence |g₁(τ)| ≤ C·t^{−1/2}·(e^{A₀ϰ} + e^{0.032/t}) for all |σ| ≤ Λ (v217 had the exponent b(σ), above V/16 for |σ| < 8.3), and the cut series with the rate 1.95 of v230.
 5. **What changed against the plan of v230 §5.** Steps 1 and 2 there (certified lifts of the arcs up to 0.45, certified tails) are replaced by Lemma P303, which needs no certificate and gives the whole arcs. The other steps are carried out as planned; the sectors at q = −1 and q = ±i are those of Theorem 231 of v218 without the theta function.
-6. **Numerics (§6).** At 14 values of n from 400 to 6403: |OE(n) − M_J − (−1)ⁿW_J − F₄|·n^{5/4}·e^{−√(Vn)/2} ≤ 3.3, with a pattern of period 4 in n; it does not depend on the cut between 20 and 60 terms at n = 6400. |g₁(τ)| is 0.94 to 0.95 times e^{A₀ϰ} at 12 points with 3 ≤ σ ≤ 14.9.
+6. **Numerics (§6).** At 14 values of n from 400 to 6403: |OE(n) − M_J − (−1)ⁿW_J − F₄|·n^{5/4}·e^{−√(Vn)/2} ≤ 3.3, with a pattern of period 3 in n (corrected 24 Dec 2026 from "period 4", after stress test 23c: at n ≈ 1000 … 4000 the remainder repeats −0.5, −2.9, +3.4, the contribution of the third roots of unity, of size n^{−3/4}e^{2√(A₀n)/3}; it sets the O-constant at moderate n); it does not depend on the cut between 20 and 60 terms at n = 6400. |g₁(τ)| is 0.94 to 0.95 times e^{A₀ϰ} at 12 points with 3 ≤ σ ≤ 14.9.
 7. **Not proved.** The remainder below e^{(√V/2)√n} (it needs the series at q = ±i cut as well, as v219 does for θ₄·𝒪, and then the roots of orders 3 and 6). Convergence of the full series W (it needs |β_j| ≤ K·j!·ρ^{−j} with ρ > V/2 = 0.507; proved: 0.385; numerical: 1.015).
 
 ---
@@ -207,7 +207,7 @@ In B1 the remainder is far below the bound of Lemma P305 (a) (which is of the si
 
 2. **Where the margin is small.** As in v218: the arc 8 ≤ σ ≤ Λ at q = −1 (0.12589 against 0.12687). At q = 1 the largest exponent is 0.11278.
 
-3. **The next term (numerical).** The values of C1 repeat with the period 4 in n and are bounded by 3.3 for the n tested; this is the term with d^±₁ of Theorem 227 of v215 and the next term of I₁. Not evaluated.
+3. **The next term (numerical).** The values of C1 repeat with the period 3 in n and are bounded by 3.3 for the n tested (corrected 24 Dec 2026 from "period 4"; stress test 23c). At these n the pattern is the term of the third roots of unity (Theorem 228 of v216), of relative size n^{1/2}e^{−0.0357√n} against the bound, which peaks near n = 800 and decays slowly; the term with d^±₁ at q = ±i of Theorem 227 and the next term of I₁ are smaller there. Not evaluated.
 
 4. **What did not work.**
 

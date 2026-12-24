@@ -17,7 +17,7 @@ Read:
 Tested:
 1. The product formula for Φ_b at complex b, both functional equations.
 2. **Theorem 298 at four new points**: case (a) at (a, ε, θ_s) = (0.03, 40°, 70°/78°) and (0.3, 60°, 80°/84°); case (b) at (0.5, 30°, 50°/42°) and (0.9, 55°, 70°/65°). |x| = 1/40, 1/80, 1/160, and 1/320 at a = 0.03. In every case the two lines agree (≤ 5·10⁻¹¹). D := (left side) − 1/(1 − 2z) equals c₁·t as a complex number, with a relative distance that falls with |x|: 0.045, 0.022, 0.011 at a = 0.5; 0.62, 0.44, 0.28, 0.16 at a = 0.03, where the next order is large.
-3. **Corollary 133** on a finer grid (a step 0.002, ε step 0.25°; 111071 points with tan ε < a/γ): r_k ≤ −0.003, with r_k computed from its definition as 2π|x|·Re((V_a(w₁) + π²/12)/t).
+3. **Corollary 133** on a finer grid (a step 0.002, ε step 0.25°; 111071 points with tan ε < a/γ): r_k ≤ −0.003 on this grid, with r_k computed from its definition as 2π|x|·Re((V_a(w₁) + π²/12)/t). *(Stress test 23b, 24 Dec 2026: the bound −0.003 depends on the grid. The supremum of r_k is −Vol(z), approached as ε → 0, and tends to 0⁻ as a → 0 or 1: −1.5·10⁻⁴ at a = 10⁻⁴, −0.003 at a = 0.999. Corollary 133 claims r_k ≤ 0, which holds.)*
 4. r_k > 0 occurs (3477 grid points), always with a < γ·tan ε, so the condition is sharp in kind. At a = 0.5, ε = 45°, where both cases apply, K is the difference of the two kernel integrals: |K|/|x| ≤ 5·10⁻⁷.
 
 Script and output: `psi_star/v265/kernel_angle.py` (6 checks, all pass, 63 seconds; Faddeev's function from its product formula, which converges for Im x > 0; no code of other addenda), `run_log.txt`.
