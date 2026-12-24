@@ -4197,6 +4197,24 @@
    ]
   },
   {
+   "id": "Proposition W (v68)",
+   "v": 68,
+   "kind": "Proposition",
+   "label": "W",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_propW",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AWronskianW.lean",
+     "line": 37,
+     "scope": "**Proposition W** (the Wronskian bound). Let `v = (v₁, …, v_d)ᵀ` be holomorphic on the half-plane with linearly independent components, `v_j` of the shape `q^{λ_j}·ps(q)`, and `v(−1/τ) = (−iτ)^k·ρ·v(τ)` with a constant matrix `ρ`. Then `λ₁ + … + λ_d ≤ d(k + d − 1)/12`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 55",
    "v": 68,
    "kind": "Theorem",

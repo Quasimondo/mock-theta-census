@@ -830,6 +830,11 @@ RogersRamanujan, never `MockTheta`.
 - `SegmentInvExp.lean`: `∫₀¹ (1 − t)^{−1/2}t^{−3/2}e^{−b/t} dt = e^{−b}(π/b)^{1/2}` for
   `Re b > 0` (substitution `t = 1/(1 + s²)` to the complex Gaussian), integrability, the norm of
   the integrand and its integral `e^{−Re b}(π/Re b)^{1/2}`.
+- `WronskianDet.lean`: the Wronskian `det(v_i^{(m)})` of `d` holomorphic functions
+  (`wronskian`): `W(f·(v∘s)) = f^d·(s′)^{d(d−1)/2}·W(v)∘s` (`wronskian_mul_comp`, via
+  `iteratedDeriv_mul_comp`), `W(ρv) = det ρ·W(v)` (`wronskian_linear`), and on a connected open
+  set `W ≡ 0` forces linear dependence (`exists_dep_of_wronskian_eq_zero`,
+  `exists_wronskian_ne_zero`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -1044,6 +1049,11 @@ RogersRamanujan, never `MockTheta`.
   `Q(a, u) = Q(a₀, u) + (a − a₀)∫₀¹ ∂_aQ(a₀ + t(a − a₀), u) dt`); `u ↦ eichlerQ h k a u`
   holomorphic; the real derivative of `R(u) = eichlerQ h k (−ū) u` with Wirtinger derivative
   `∂R/∂ū = k(2i·Im u)^{−1/2}h(−ū)` (`hasFDerivAt_eichlerQ_conj_real`).
+- `NormValence.lean`: the valence bound in real weight: `W = e^{2πiΛτ}·h(q)` with
+  `|W(−1/τ)| = |τ|^K·|W(τ)|` and `Λ > K/12` vanishes (`eq_zero_of_norm_neg_inv`,
+  `le_of_norm_neg_inv`); maximum principle for `|W|/|η|^{2K}` on the fundamental domain.
+- `WronskianBound.lean`: the Wronskian bound: independent `v_j = e^{2πiλ_jτ}·h_j(q)` with
+  `v(−1/τ) = (−iτ)^k·ρ·v(τ)` have `Σλ_j ≤ d(k + d − 1)/12` (`wronskian_bound`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

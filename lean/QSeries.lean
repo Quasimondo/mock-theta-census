@@ -369,6 +369,9 @@ public import QSeries.Analytic.LaplaceAllOrdersEval
 public import QSeries.Analytic.EntireApproxExpansion
 public import QSeries.Analytic.SegmentInvExp
 public import QSeries.Modular.EichlerJoint
+public import QSeries.Analytic.WronskianDet
+public import QSeries.Modular.NormValence
+public import QSeries.Modular.WronskianBound
 
 /-!
 # QSeries
