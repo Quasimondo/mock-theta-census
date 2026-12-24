@@ -362,6 +362,7 @@ public import QSeries.ClassNumber.OddThetaProduct
 public import QSeries.Modular.ValenceThreeTwenty
 public import QSeries.Arithmetic.KronInt
 public import QSeries.Analytic.SeriesExpansion
+public import QSeries.Cyclotomic.SqrtFive
 
 /-!
 # QSeries

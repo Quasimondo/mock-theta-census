@@ -247,6 +247,9 @@ RogersRamanujan, never `MockTheta`.
   prime above `ℓ`: for a primitive `r`-th root `x₀` in a field `k` of characteristic `ℓ` there
   is a ring map `f` from the algebraic integers to a domain of characteristic `ℓ` such that
   `q(f(p)) = 0` for every `q ∈ ℤ[X]` with `q(x₀) = 0` (`exists_reduction_of_primitiveRoot`).
+- `SqrtFive.lean`: `√5 ∉ ℚ(ζ_N)` and `φ ∉ ℚ(ζ_N)` for `5 ∤ N` (by degrees: `ζ_N ζ_5` has degree
+  `4φ(N)`, while `ζ_5` would be quadratic over `ℚ(ζ_N)`), and the conjugation `√5 ↦ −√5` as an
+  `F`-algebra map `F(√5) → ℂ` whenever `√5 ∉ F` (`exists_sqrt_five_conj`).
 
 ### Analytic q-series (`QSeries/Analytic/`)
 

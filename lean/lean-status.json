@@ -13518,6 +13518,29 @@
    ]
   },
   {
+   "id": "Observation M45",
+   "v": 168,
+   "kind": "Observation",
+   "label": "M45",
+   "status": "proved",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_g_observationM45_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N74GM45.lean",
+     "line": 34,
+     "scope": "**v168 Observation M45 (a).** For the primitive roots `ζ` of even order `N = 2M`: `Λ₀Λ₂ = 0` exactly when `5 ∣ N`, and then exactly one of the two is `0`; otherwise `|Λ₂/Λ₀|` is `φ` or `1/φ`. `Λ₂/Λ₀ = −φ` at `ζ = −1` and `i/φ` at `ζ = i`."
+    }
+   ],
+   "parts_stated": [
+    "a"
+   ]
+  },
+  {
    "id": "Theorem 160",
    "v": 168,
    "kind": "Theorem",
@@ -13614,9 +13637,11 @@
    "v": 169,
    "kind": "Theorem",
    "label": "162",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
    },
    "decls": [
     {
@@ -13626,6 +13651,30 @@
      "file": "lean/MockTheta/N74BT162.lean",
      "line": 47,
      "scope": "**v169 Theorem 162 (i).** Let `5 ∤ N`, `ζ` a primitive root of unity of even order `N = 2M`. Then `Λ₀(ζ) ≠ 0` and `Λ₂(ζ) ≠ 0`; so at `q = ζe^{−t}` both `|f₀|` and `|f₁|` are at least `c·t·e^{π²/(15N²t)}` for small `t`, and `f₁/f₀ → ρ(ζ) = Λ₂/Λ₀ ≠ 0`."
+    },
+    {
+     "name": "MockTheta.N74.n74_g_theorem162_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N74GT162.lean",
+     "line": 111,
+     "scope": "**v169 Theorem 162 (ii).** Let `5 ∤ N`, `ζ` a primitive root of unity of even order `N = 2M`. Then `ρ(ζ) = Λ₂/Λ₀ = (1/φ − 𝑴₁₁)/𝑴₁₂` with `𝑴₁₂ ≠ 0`, a number of `ℚ(ζ, √5)`."
+    },
+    {
+     "name": "MockTheta.N74.n74_g_theorem162_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N74GT162.lean",
+     "line": 161,
+     "scope": "**v169 Theorem 162 (iii).** Let `5 ∤ N`, `ζ` a primitive root of unity of even order `N = 2M`, `ρ = Λ₂/Λ₀`. The conjugation `σ` of `ℚ(ζ, √5)` over `ℚ(ζ)` with `σ(√5) = −√5` exists, `ρ̄` lies in `ℚ(ζ, √5)`, and `ρ·σ(ρ̄) = −1`."
+    },
+    {
+     "name": "MockTheta.N74.n74_g_theorem162",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74GT162.lean",
+     "line": 231,
+     "scope": "**v169 Theorem 162**, whole: (i), (ii) and (iii). Let `5 ∤ N`, `ζ` a primitive root of unity of even order `N = 2M`. (i) `Λ₀(ζ), Λ₂(ζ) ≠ 0`, at `q = ζe^{−t}` both `|f₀|` and `|f₁|` are at least `c·t·e^{π²/(15N²t)}`, and `f₁/f₀ → ρ(ζ) = Λ₂/Λ₀ ≠ 0`. (ii) `ρ = (1/φ − 𝑴₁₁)/𝑴₁₂`, a number of `ℚ(ζ, √5)`. (iii) `ρ·σ(ρ̄) = −1`, `σ` the conjugation `√5 ↦ −√5` over `ℚ(ζ)`."
     }
    ]
   },
@@ -13663,6 +13712,43 @@
      "file": "lean/MockTheta/N57DT163.lean",
      "line": 441,
      "scope": "**Theorem 163** of v169: at `q = e^{−t}`, `t → 0⁺`: `c·e^{π²/(60t)} ≤ ψ_d ≤ (C/t)·e^{π²/(60t)}`, and `𝔉_C(d, e)/ψ_d → 2φ/√5`; so `t·log 𝔉_C(d, e) → π²/60`. Here `𝔉_C(d, e) = Σ_{m,n≥0} q^{(m²+2mn+2n²+dm+en)/2}(−q)_m/(−q)_n` and `ψ_d = Σ_m q^{m(m+d)/2}(−q)_m`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 37",
+   "v": 170,
+   "kind": "Corollary",
+   "label": "37",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_g_corollary37_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N74GC37.lean",
+     "line": 213,
+     "scope": "**v170 Corollary 37 (i).** For `5 ∤ N` the continued fraction `K(ζ)` converges, and `K(ζ) = −1/ρ(ζ) = (D_{N+1} + 1/φ)/e_{N+1}`, with the four closed forms and Schur's formula."
+    },
+    {
+     "name": "MockTheta.N74.n74_g_corollary37_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N74GC37.lean",
+     "line": 318,
+     "scope": "**v170 Corollary 37 (ii).** For `5 ∣ N` the continued fraction `K(ζ)` diverges: `f_{n+N} = −φ^{±2} f_n`, while `f_{N−2} = 0` (`h ≡ ±1 mod 5`) or `f_{N−1} = ∞` (`h ≡ ±2 mod 5`)."
+    },
+    {
+     "name": "MockTheta.N74.n74_g_corollary37",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74GC37.lean",
+     "line": 404,
+     "scope": "**v170 Corollary 37**, whole: (i) and (ii)."
     }
    ]
   },

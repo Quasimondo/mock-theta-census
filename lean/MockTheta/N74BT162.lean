@@ -41,8 +41,8 @@ Then `Λ₀(ζ) ≠ 0` and `Λ₂(ζ) ≠ 0`; so at `q = ζe^{−t}` both `|f₀
 `c·t·e^{π²/(15N²t)}` for small `t`, and `f₁/f₀ → ρ(ζ) = Λ₂/Λ₀ ≠ 0`.
 
 Scope: `Λ_{2k} = n74_a_Lam M ζ k`, `f₀ = Φ(0)`, `f₁ = Φ(2)` (`n74_a_Phi`) as in Theorem 161;
-the lower bounds hold for `0 < t < t₀`. Not formalised: (ii) `ρ = (1/φ − 𝑴₁₁)/𝑴₁₂` and
-(iii) `ρ·σ(ρ̄) = −1` (they need `√5 ∉ ℚ(ζ)` and the Galois conjugation `σ`).
+the lower bounds hold for `0 < t < t₀`. Parts (ii) and (iii) and the whole theorem are in
+`N74GT162.lean` (`n74_g_theorem162`).
 [formalises: v169 Theorem 162 (i)] -/
 theorem n74_b_theorem162_i {M : ℕ} {ζ : ℂ} (hζ : IsPrimitiveRoot ζ (2 * M)) (hM : 0 < M)
     (h5 : ¬ 5 ∣ 2 * M) :
