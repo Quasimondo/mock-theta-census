@@ -14179,6 +14179,31 @@
    ]
   },
   {
+   "id": "Observation M51",
+   "v": 175,
+   "kind": "Observation",
+   "label": "M51",
+   "status": "partial",
+   "parts": {
+    "a for N = 2 and N = 4": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_d_obsM51",
+     "part": "a for N = 2 and N = 4",
+     "status": "proved",
+     "file": "lean/MockTheta/N75DM51.lean",
+     "line": 150,
+     "scope": "**Observation M51** (a) of v175 for `N = 2` and `N = 4`: at a primitive root of unity `p` of order `N` (so at `ζ̄` for every primitive `ζ` of that order), for `0 ≤ s < N`, `T_s(k; p) = 0` exactly in the cases of Theorem 173 (iv): `s = 0` with `k` odd, and for `N = 4` also `s = 3` with `k ≡ 1, 2 mod 4`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Theorem 172",
    "v": 175,
    "kind": "Theorem",
@@ -14203,6 +14228,35 @@
      "file": "lean/MockTheta/R175T.lean",
      "line": 599,
      "scope": "**Theorem 172** (v175), for the class of d1151, `𝔉 = rk_G`, `Φ = rk_P`: (a) for every integer `k`, `𝔉(−2k, 2k) + q^{1+k}·𝔉(−2k − 4, 2k + 4) = 2Φ(−2k) + 2q^{1+k}·Φ(2k + 4)`; (b) for integers `i, j` with `s = −(i + j) ≥ 0`, `𝔉(2i, 2j) = (−1)^s·T_s(−i; 1/q)·𝔉(0, 0)` plus an element of `𝒮`; (c) for every integer `i`, `𝔉(2i, 2i + 4) = (q^{1+i} − 1)·𝔉(2i + 2, 2i + 4) + 2Φ(2i + 4)`, and `𝔉(2, 2) = q²(q³ − 1)(q² − 1)·𝔉(4, 6) − (1 + q³)·𝔉(2, 4) + 2Φ(2) + 2q³Φ(4) + 2q⁵Φ(6)`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 41",
+   "v": 176,
+   "kind": "Corollary",
+   "label": "41",
+   "status": "partial",
+   "parts": {
+    "the hypotheses of Theorems 176 and 177": "proved",
+    "the limits at q = 1 for the 19 forms": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_d_cor41_hyp",
+     "part": "the hypotheses of Theorems 176 and 177",
+     "status": "proved",
+     "file": "lean/MockTheta/N75DC41.lean",
+     "line": 54,
+     "scope": "**Corollary 41** of v176, the analytic part: both hypotheses hold for the 19 forms."
+    },
+    {
+     "name": "MockTheta.N75.n75_d_cor41_lim",
+     "part": "the limits at q = 1 for the 19 forms",
+     "status": "proved",
+     "file": "lean/MockTheta/N75DC42.lean",
+     "line": 68,
+     "scope": "**Corollary 41** of v176, the limits: for each of the 19 forms and all `d`, `e`, the functions `(−, +; (−q)_m, 1/(−q)_n)` tend to `2/3` at `q = 1`, and the functions `(−, +; (−q)_m, (−q)_n)` satisfy `f/ψ → 1/(1 + 2e^{−b v_c})` and `t·log|f| → k_c(v_c)`."
     }
    ]
   },
@@ -14244,6 +14298,80 @@
    ]
   },
   {
+   "id": "Theorem 175",
+   "v": 176,
+   "kind": "Theorem",
+   "label": "175",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_d_thm175",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75DT175b.lean",
+     "line": 267,
+     "scope": "**Theorem 175** of v176 (the sum over `m`): for `a ≥ 1` and all `n ≥ 0`, with `v = nt`, `I_n = L_n + T_n` where `|L_n| ≤ C·e^{bv/2}`, `L_n − 1/(1 + 2e^{−bv}) → 0` uniformly for `v ≤ V`, and `|T_n| ≤ (C/t)·e^{C₁v}·e^{(M(v) − π²/(2a+1))/t}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 176",
+   "v": 176,
+   "kind": "Theorem",
+   "label": "176",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_d_thm176",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75DT176.lean",
+     "line": 677,
+     "scope": "**Theorem 176** of v176: if `log²2·(a + c − 2b)/(2(ac − b²)) < π²/(2a + 1)`, then `f/ψ^{(c,e)} → 1/(1 + 2y_c^b)` and `t·log|f| → k_c(v_c)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 177",
+   "v": 176,
+   "kind": "Theorem",
+   "label": "177",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_d_thm177",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75DT177.lean",
+     "line": 315,
+     "scope": "**Theorem 177** of v176: if `log²2·c/(2(ac − b²)) < π²/(2a + 1)`, then `f(e^{−t}) → (1/3)·1/(1 − s₂/2)`, i.e. `2/3` for `s₂ = +1`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 42",
+   "v": 177,
+   "kind": "Corollary",
+   "label": "42",
+   "status": "partial",
+   "parts": {
+    "the analytic parts of i and iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_d_cor42",
+     "part": "the analytic parts of i and iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N75DC42.lean",
+     "line": 131,
+     "scope": "**Corollary 42** of v177, the analytic parts of (i) and (iii): for each of the 19 census forms `(a, b, c)` and all `d`, `e` with `a + d`, `c + e` even, at every root of unity `ζ` of odd order `N`: (i) the functions `(−, +; (−q)_m, 1/(−q)_n)` (`s₂ = ±1`) have the radial limit `f(ζe^{−t}) → f°(ζ)`, so they are bounded on the radius; (iii) the functions `(−, +; (−q)_m, (−q)_n)` satisfy `f/E_β → Ω⁻(ζ)`, and `t·log|f| → k_c(v_c)/N²` where `Ω⁻(ζ) ≠ 0`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P171",
    "v": 177,
    "kind": "Lemma",
@@ -14277,6 +14405,62 @@
      "file": "lean/MockTheta/N60CP171c.lean",
      "line": 575,
      "scope": "**Lemma P171** of v177: (a) `P_r` has no pole with `|Im k| < π/(N²t)`; (b) for `κ ≥ −½` and `Θ = N²t|τ| ≤ Θ₁ < π`: `|P_r(k)| ≤ C·e^{(B(U⁺)+Θ²/4)/(N²t)}`, `U = N²tκ`; (c) for `|k| ≤ S`: `P_r(k) = (−ζ; ζ)_r·2^k·(1 + O(t))`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 178",
+   "v": 177,
+   "kind": "Theorem",
+   "label": "178",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_d_thm178",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75DT178b.lean",
+     "line": 142,
+     "scope": "**Theorem 178** of v177: for `a ≥ 1` and all `n ≥ 0`, with `v = nt`: `I_n = L_n + T_n` where `|L_n| ≤ C·e^{C₁v}`, `L_n − A_n(v)/(1 + 2e^{−bNv}) → 0` uniformly for `v ≤ V₀`, and `|T_n| ≤ (C/t)·e^{C₁v}·e^{(M(Nv) − π²/(2a+1))/(N²t)}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 179",
+   "v": 177,
+   "kind": "Theorem",
+   "label": "179",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_d_thm179",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75DT179.lean",
+     "line": 496,
+     "scope": "**Theorem 179** of v177: if `log²2·c/(2(ac − b²)) < π²/(2a + 1)`, then at every root of unity `ζ` of odd order `N`, `f(ζe^{−t}) → f°(ζ) = (1/3)·(1/(1 − s₂/2))·Σ_{0≤r,s<N} (−1)^r s₂^s ζ^{E(r,s)}(−ζ; ζ)_r/(−ζ; ζ)_s`; in particular `f` is bounded on the radius."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 180",
+   "v": 177,
+   "kind": "Theorem",
+   "label": "180",
+   "status": "partial",
+   "parts": {
+    "with C/t in place of C/√t in the upper bound": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_d_thm180",
+     "part": "with C/t in place of C/√t in the upper bound",
+     "status": "proved",
+     "file": "lean/MockTheta/N75DT180.lean",
+     "line": 421,
+     "scope": "**Theorem 180** of v177: let `F₂ = (−q)_n`, `s₂ = +1`, `log²2·(a + c − 2b)/(2(ac − b²)) < π²/(2a + 1)`, `β_n = q^{E₂(n)}(−q)_n` and `E_β = Σ_k β_{Nk}`. Then `c₁·e^{k_c(v_c)/(N²t)} ≤ |E_β| ≤ (C/t)·e^{k_c(v_c)/(N²t)}`, `f/E_β → Ω⁻(ζ)`, and where `Ω⁻(ζ) ≠ 0`, `t·log|f| → k_c(v_c)/N²`."
     }
    ]
   },

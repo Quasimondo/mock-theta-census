@@ -818,6 +818,8 @@ RogersRamanujan, never `MockTheta`.
   (Cauchy product), entire functions (Taylor series), `w ↦ −w` (`rescale (−1)`), uniqueness along
   a vertical ray and passage from the ray to a cone (`HasSerExp.of_ray`, `HasSerExp.unique_ray`);
   `taylorSer_comp_neg`.
+- `AltRectSum.lean`: alternating sums `Σ(−1)^m g(m)` over a rectangle written as boundary contour
+  integrals of `g(s)/sin(πs)` (the contour step of Theorem 175 of v176).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
