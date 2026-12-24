@@ -81,6 +81,26 @@
    ]
   },
   {
+   "id": "Lemma F (v16)",
+   "v": 16,
+   "kind": "Lemma",
+   "label": "F",
+   "status": "partial",
+   "parts": {
+    "at real x": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N47.n47_lemmaF",
+     "part": "at real x",
+     "status": "proved",
+     "file": "lean/MockTheta/N47F.lean",
+     "line": 109,
+     "scope": "**Lemma F** of v16 at real `x`: for real `0 < x ≤ ¼`, `Re w ≤ 0` and `|Im w| ≤ π`, `|Λ(w) + Li₂(−e^w)/t| ≤ C₁·e^{Re w/2}` with `C₁ = 5π`, `t = −2πix`."
+    }
+   ]
+  },
+  {
    "id": "Lemma Φ (v16)",
    "v": 16,
    "kind": "Lemma",
@@ -204,6 +224,103 @@
      "file": "lean/MockTheta/N21Z.lean",
      "line": 314,
      "scope": "**Theorem Z** of v18 (the exact formula for `F(z)`, `z = e^{2πia}`, `u = a/b`). With `ζ = e^{πia}`, `ζ̃ = e^{πia/x}`, `z̃ = ζ̃²`, `T = p·z̃`, for every `a ∈ ℂ`: (Z↑) `F(z) = i·P·e^{−πia}·[J(a/b) + I(a/b)·(𝒲(T/p²) − 1) − (T/p)·I((a+1)/b)·𝒲(T)]`; (Z↓) `F̌(1/z) = −2i·P·e^{πia}·[J(a/b) − I(a/b)·𝒢₀(T) + I((a+1)/b)·𝒢₁(T)]`; (strip form) `F(z) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)·𝒲(T) + p·T·I(a/b)·𝒲(p²T)]`; `I(a/b) = c·e^{−πia²/(2x)}·D(a/b)` with `D(a/b) = H_e(ζ; q)·H(−ζ̃p; p²) + H_o(ζ; q)·H(ζ̃p; p²)`, where `H(y; q) = Σ yᵐq^{m²/4}/(q; q)_m` and `H_e`, `H_o` are its even and odd parts in `y`. Replacing `a` by `a ± 1` replaces `(ζ, ζ̃)` by `(−ζ, ζ̃·p^{∓1})`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma B (v19)",
+   "v": 19,
+   "kind": "Lemma",
+   "label": "B",
+   "status": "partial",
+   "parts": {
+    "i for Re w ≤ 0 at real x": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N47.n47_lemmaB_i",
+     "part": "i for Re w ≤ 0 at real x",
+     "status": "proved",
+     "file": "lean/MockTheta/N47F.lean",
+     "line": 165,
+     "scope": "**Lemma B (i)** of v19 for `Re w ≤ 0` at real `x`: with `Φ_b = exp Λ`, `1/|Φ_b| ≤ C·|exp(Li₂(−e^w)/t)|` for `Re w ≤ 0`, `|Im w| ≤ π`, real `0 < x ≤ ¼`, with `C = e^{5π}` independent of `x`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
+   ]
+  },
+  {
+   "id": "Lemma R1",
+   "v": 20,
+   "kind": "Lemma",
+   "label": "R1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N47.n47_lemmaR1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N47R.lean",
+     "line": 81,
+     "scope": "**Lemma R1** of v20: let `X = 2M` be even, `X ≥ 2`, and `q₀ = e^{2πi/X}`. As `ρ → 1⁻`, `ψ₁*(ρq₀) → Σ_{n<M} (−1)ⁿq₀^{n(n+1)/2}(−q₀; q₀)_n` and `ψ₀*(ρq₀) → Σ_{n<M} (−1)ⁿq₀^{(n+1)(n+2)/2}(−q₀; q₀)_n`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma R2",
+   "v": 20,
+   "kind": "Lemma",
+   "label": "R2",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N47.n47_lemmaR2",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N47R.lean",
+     "line": 121,
+     "scope": "**Lemma R2** of v20: as `p → 1` with `‖p‖ < 1` and `‖1 − p‖ ≤ (3/2)(1 − ‖p‖)`, `W(p) → 1` and `W₃(p) → 1`, hence also `p·W₃(p) → 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma R3",
+   "v": 20,
+   "kind": "Lemma",
+   "label": "R3",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N47.n47_lemmaR3",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N47T9.lean",
+     "line": 61,
+     "scope": "**Lemma R3** of v20: for real `x₀ > 0` the integrals `I(u)`, `J(u)` of v12 over `L = e^{−10°·i}ℝ`, with Faddeev's `Φ_b` at real `x`, are continuous in `x` at `x₀` for every `u` continuous at `x₀`, in particular for `u ∈ {±1/(2b), b ± 1/(2b)}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 9",
+   "v": 20,
+   "kind": "Theorem",
+   "label": "9",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N47.n47_thm9",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N47T9.lean",
+     "line": 330,
+     "scope": "**Theorem 9** of v20 (ψ₁\\*, ψ₀\\* at even roots of unity as three integrals). For every even `X = 2M ≥ 2`, with `x₀ = 1/X`, `q₀ = e^{2πi/X}`, `b = x₀^{1/2}`, `δ = 10°`: `Σ_{n<X/2} (−1)ⁿq₀^{n(n+1)/2}(−q₀; q₀)_n = P·[J(1/(2b)) + I(1/(2b)) − I(−1/(2b))]` and `Σ_{n<X/2} (−1)ⁿq₀^{(n+1)(n+2)/2}(−q₀; q₀)_n = e^{πi/X}·P·[J(b + 1/(2b)) + I(b + 1/(2b)) − I(b − 1/(2b))]`."
     }
    ]
   },

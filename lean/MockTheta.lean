@@ -868,3 +868,6 @@ public import MockTheta.N44T227
 public import MockTheta.N44T228
 public import MockTheta.N44T229
 public import MockTheta.N44C83
+public import MockTheta.N47R
+public import MockTheta.N47F
+public import MockTheta.N47T9

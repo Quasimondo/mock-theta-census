@@ -450,6 +450,18 @@ RogersRamanujan, never `MockTheta`.
 - `LogisticIntegral.lean`: `∫_ℝ e^{2πas}/(1 + e^{2πs}) ds = 1/(2 sin πa)` for `0 < a < 1`
   (`integral_exp_mul_div_one_add_exp`, and the scaled form with `y = βs`), via the real Beta
   integral `∫₀¹ x^{α−1}(1 − x)^{β−1} dx = B(α, β)` and the logistic substitution.
+- `RadialBlocks.lean`: radial limits at a primitive even root of unity `ζ` of order `X`: for
+  coefficients `‖c_n(q)‖ ≤ 1` continuous at `ζ`,
+  `Σ c_n(ρζ)(ρζ)^{n(n+1)/2}(−ρζ; ρζ)_n → Σ_{n<X/2} c_n(ζ)ζ^{n(n+1)/2}(−ζ; ζ)_n` as `ρ → 1⁻`
+  (`tendsto_radial_sum`), from a geometric bound uniform in `ρ` (`norm_radial_term_le`).
+- `StolzDual.lean`: Stolz-angle limit at `1`: for `‖c_k(p)‖ ≤ 1` continuous at `1`, `c_0 = 1`,
+  `Σ c_k(p)p^{k²+k}(p; p²)_k → 1` as `p → 1` in `‖1 − p‖ ≤ (3/2)(1 − ‖p‖)` (`tendsto_stolz_sum`).
+- `FaddeevLeading.lean`: the leading term of Faddeev's integral at height `½` for small real `x`:
+  `Λ(w) = ∫_ℝ e^{−iwσ}/(4σ² sinh(πσ)) dt`, `σ = t + i/2` (`fadLi`), with
+  `Λ' = (i/2)·log(1 + e^w)` for `|Im w| < π` (`hasDerivAt_fadLi`, `sinhG_one_eq_log`),
+  `Λ → 0` along `w → −∞` (`tendsto_fadLi_atBot`), and
+  `‖F(x, w) − Λ(w)/(πx)‖ ≤ 5πe^{Re w/2}` for `0 < x ≤ ¼`, `|Im w| ≤ π`
+  (`norm_fadInt_sub_fadLi_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

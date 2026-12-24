@@ -190,6 +190,9 @@ public import QSeries.Analytic.IdentityPreconnected
 public import QSeries.Analytic.QPochhammerJointHolo
 public import QSeries.Analytic.RaySectorExp
 public import QSeries.Analytic.LogisticIntegral
+public import QSeries.Analytic.RadialBlocks
+public import QSeries.Analytic.StolzDual
+public import QSeries.Analytic.FaddeevLeading
 
 /-!
 # QSeries
