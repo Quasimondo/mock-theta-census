@@ -1020,6 +1020,9 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `Sokal.lean`: the Nevanlinna–Sokal theorem: Gevrey-1 asymptotics on `C_R` give a Borel transform
   holomorphic on a strip with explicit exponential bound and `f = 𝒮B` (`nevanlinna_sokal`, rotated
   version), and uniqueness (`GevreyAsymp.eqOn`).
+- `SokalSector.lean`: the Nevanlinna–Sokal theorem in a family of directions: one Borel transform,
+  holomorphic on the union of the rotated strips with a uniform exponential bound, whose Borel sum
+  in every direction is `f` (`nevanlinna_sokal_sector`).
 
 ## Licence
 

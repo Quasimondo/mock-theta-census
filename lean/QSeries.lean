@@ -270,6 +270,7 @@ public import QSeries.Analytic.LaplaceAllOrders
 public import QSeries.Analytic.LineRotate45
 public import QSeries.Analytic.SinBernoulli
 public import QSeries.Analytic.SinhMoment
+public import QSeries.Borel.SokalSector
 
 /-!
 # QSeries
