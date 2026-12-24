@@ -181,6 +181,16 @@ Theorem 18 (c) of v25 for X = 2, Lemma R3′ of v25). It is consistent.
 14. **[CDS] has an incomplete author list.** "O. Costin, G. V. Dunne, and Saraeb" is already flagged (L11). Nothing to add.
 15. **Use of AI tools.** The Lean session's model is not named (README status, item (4), for Mario). Nothing for me.
 
+## The formalisation paragraphs after `7e9e4d5` (24 Dec, morning)
+
+Fable asked for a confirmation of the new list "Of the analytic sections the following are formalised" (Section 12) and of the sentence in §1.4. I checked every declaration named against `lean/` and `lean/lean-status.json` and against the paper's statements. It is accurate, with one point:
+
+16. **Lemmas 10.1 and 10.2: the declarations named are the ψ\* special cases.** `N47.n47_lemmaR1` is the radial limit of ψ₁\*, ψ₀\* only (coefficients (−1)ⁿ), and `n47_lemmaR2` is 𝒲(p; 1), 𝒲₃ = 𝒲(p; p²) only. What Theorem 2.4 for general z uses are two untagged lemmas in `MockTheta/N51T14.lean`:
+    - `N51.n51_R1`: the radial limit with coefficients zⁿ, |z| = 1. This is Lemma 10.1.
+    - `N51.n51_W_T_tendsto`: 𝒲(T) → 1, 𝒲(p²T) → 1 and pT → z^X along the path x = 1/X + iε. This is Lemma 10.2 in the form needed.
+
+    Suggestion: name these two in place of (or next to) `n47_lemmaR1`, `n47_lemmaR2`. Everything else in the paragraph and in §1.4 matches: Lemma 5.1, Lemmas 5.2 (i)–(iii) and 5.3 (iii) for 0 < |x| ≤ ¼, |arg x| ≤ π/3, Proposition 9.1 for real x > 0, Lemma 6.2 (`n51_lemmaL`), Theorem 2.3 at real x (`n51_dec_thm7`, `n51_grow_thm13`), Theorem 2.4 (`n51_thm14`, every even X ≥ 2, real a ≤ 1), and Theorem 2.5 in the form stated (`n51_thm15`; its Main is the paper's Π). All are status proved, without hypotheses, and Theorem 2.3 for complex x is correctly listed as not formalised.
+
 ## Still to read
 
 The whole text once more at stage 6 (after L11 and Mario's decisions), together with the ZIP run.
