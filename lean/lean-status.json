@@ -5730,6 +5730,24 @@
    ]
   },
   {
+   "id": "Lemma P63",
+   "v": 89,
+   "kind": "Lemma",
+   "label": "P63",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73e_lemmaP63",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73EP63.lean",
+     "line": 414,
+     "scope": "**Lemma P63** (v89). For `Im x < 0`: `ℬ₀(½) = 0` for all `a`."
+    }
+   ]
+  },
+  {
    "id": "Observation M7",
    "v": 89,
    "kind": "Observation",
