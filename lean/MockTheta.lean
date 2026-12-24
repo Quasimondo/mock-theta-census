@@ -835,3 +835,6 @@ public import MockTheta.N36Vanish
 public import MockTheta.N36T265
 public import MockTheta.N38HLaw
 public import MockTheta.N38Main
+public import MockTheta.N40Par
+public import MockTheta.N40T263
+public import MockTheta.N40T266
