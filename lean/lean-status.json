@@ -2350,7 +2350,7 @@
    "v": 51,
    "kind": "Corollary",
    "label": "C",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "finite identities": "proved"
    },
@@ -2362,6 +2362,14 @@
      "file": "lean/MockTheta/N60ACorC.lean",
      "line": 218,
      "scope": "**Corollary C** of v51 (the finite identities): `D₁⁻¹·e^{πin²/120}·χ̂(n) = χ^{AB}(n)` for all `n`, and (FB) reads `v(n) = (√15/2)·𝒮·χ^{AB}(n)` for odd `n`."
+    },
+    {
+     "name": "MockTheta.N65.n65b_corollaryC",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65BCorC.lean",
+     "line": 310,
+     "scope": "**Corollary C** of v51: `D₁⁻¹·e^{πin²/120}·χ̂(n) = χ^{AB}(n)`, so (FB) reads `v(n) = (√15/2)·𝒮·χ^{AB}(n)`, and for `Re α > 0` `𝐋(α) = (π e^{−πi/4}/(6√2 α))·𝒮·∫₀^{i∞} g^{AB}(z)·(z + 20πi/α)^{−1/2} dz`."
     }
    ]
   },
@@ -2380,6 +2388,24 @@
      "file": "lean/MockTheta/N60ALemmaP1.lean",
      "line": 559,
      "scope": "**Lemma P1** of v51: (i) for an odd `120`-periodic `c`, `F_c(z) = (−iz)^{−3/2}·F_ĉ(−1/z)` for `Im z > 0`, where `F_c(z) = Σ_{n≥1} n·c(n)·e^{πin²z/120}` and `ĉ(m) = (−i/√120)·Σ_{a mod 120} c(a)·e^{2πima/120}`; (ii) `ĝ(−1/z) = −(−iz)^{3/2}·𝒮·ĝ(z)` and `ĝ(z − 2) = diag(e^{−πi/60}, e^{−49πi/60})·ĝ(z)`; (iii) `ĝ` is exponentially small at the cusps `0` and `−1`: in every sector `δ ≤ arg z ≤ π − δ`, `|ĝ(z)| ≤ C_δ·|z|^{−3/2}·e^{−π·Im(−1/z)/120}` for `|z| ≤ 1`, and the same with `z + 1` in place of `z` near `−1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P2",
+   "v": 51,
+   "kind": "Lemma",
+   "label": "P2",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N65.n65b_lemmaP2",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65BLemmaP2.lean",
+     "line": 37,
+     "scope": "**Lemma P2** of v51: for `Im σ > 0` and `|c| < ½`, `∫_ℝ e^{πiσw²}·cosh(2πcw)/cosh(πw) dw = 2e^{−πi/4}·∫₀^{i∞} ϑ_c(z)·(z + σ)^{−1/2} dz`."
     }
    ]
   },

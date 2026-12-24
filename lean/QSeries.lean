@@ -249,6 +249,8 @@ public import QSeries.Analytic.CircleCountableVanish
 public import QSeries.Analytic.CoshMomentODE
 public import QSeries.Analytic.MidpointSum
 public import QSeries.Analytic.CoshSectorMu
+public import QSeries.Analytic.LaplaceInvSqrt
+public import QSeries.Modular.MordellPeriod
 
 /-!
 # QSeries

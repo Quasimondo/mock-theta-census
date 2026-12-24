@@ -1147,3 +1147,5 @@ public import MockTheta.N66AEM
 public import MockTheta.N66BWedge
 public import MockTheta.N66CBound
 public import MockTheta.N66DThm
+public import MockTheta.N65BLemmaP2
+public import MockTheta.N65BCorC

@@ -620,6 +620,8 @@ RogersRamanujan, never `MockTheta`.
   `|E| ≤ A/(2(1 − e^{−λ}))`), with the product version for `F = log g`.
 - `CoshSectorMu.lean`: on the wider double sector `μ|Im z| ≤ |Re z|` (`μ > 0`),
   `|1 + e^z| ≥ c_μ = min(1, 1 − e^{−μπ/2})` and `|1/(2cosh z)| ≤ c_μ⁻¹·e^{−|Re z|}`.
+- `LaplaceInvSqrt.lean`: for `A, B > 0`, `∫₀^∞ y^{−3/2}e^{−A/y−By} dy = √(π/A)·e^{−2√(AB)}`
+  (`integral_rpow_exp_inv_add`) and integrability (`integrableOn_rpow_exp_inv_add`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -771,6 +773,11 @@ RogersRamanujan, never `MockTheta`.
 - `ProjLevelOne.lean`: projective invariance under `S`, `T` extends to `SL(2, ℤ)`
   (`projInv_SL2Z_of_generators`); a holomorphic projectively invariant `F` of weight `w` with
   `F = O(e^{−2πB·Im τ})` and `w < 12B` is `0` (`eq_zero_of_projInv_levelOne`).
+- `MordellPeriod.lean`: `ϑ_c(z) = Σ_{n≥0}(−1)ⁿ(n+½)cos(2πc(n+½))e^{πi(n+½)²z}` (`mordellTheta`), its
+  transformation on the imaginary axis (`hasSum_mordellDual`), the Mordell integral as a period
+  integral `∫_ℝ e^{πiσw²}cosh(2πcw)/cosh(πw)dw = 2e^{−πi/4}∫₀^{i∞}ϑ_c(z)(z+σ)^{−1/2}dz` for
+  `Im σ > 0`, `|c| < ½` (`mordell_eq_period`), the version for `L_a(α)` (`mordellInt_eq_period`) and
+  the Gaussian `∫_ℝe^{πiζw²} = e^{πi/4}ζ^{−1/2}` (`integral_cexp_pi_I_mul_sq`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
