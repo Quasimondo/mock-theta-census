@@ -699,6 +699,35 @@ If a formula disagrees with ours, do not change our document: say so here and in
     - **[Zw] 2002 is right.** The title page of arXiv:0807.4834v1 reads "Proefschrift … Universiteit Utrecht … openbaar te verdedigen op woensdag 30 oktober 2002"; ISBN 90-393-3155-3.
   - **Authors and initials** agree with the publisher's records in every entry. FKV: L. D. Faddeev, R. M. Kashaev, A. Yu. Volkov. AH: Jørgen Ellegaard Andersen, Søren Kold Hansen. GGMW: Stavros Garoufalidis, Jie Gu, Marcos Mariño, Campbell Wheeler.
 
+### L12 — (24 Dec 2026, Opus; for stress round 26d). Schoeneberg's theorem and Serre's valence formula, as used in v106
+
+- **Filed early** for `docs/psi-star-stress-test-brief-v26d.md` (round 26d, Priority 2). Rounds 15d and 16c could not reach these sources; the tester of 26d is told not to read them and to use this answer.
+- **Papers.**
+  - J.-P. Serre, *A Course in Arithmetic*, Ch. VII §3 (the valence formula for SL₂(ℤ)): `papers/Serre-Course in Arithmetic.pdf`.
+  - X.-J. Zhu, *Quadratic Gauss sums over ℤⁿ/cℤⁿ …*, arXiv:2512.15334v1, Theorem 7.2 with (1.6) and Remark 7.3: `papers/2512.15334v1.pdf` (read in full by Opus on 6 Dec; only the points below are needed).
+  - B. Schoeneberg, *Das Verhalten von mehrfachen Thetareihen bei Modulsubstitutionen*, Math. Ann. 116 (1939) 511–523, equation (16): **not in `papers/`** (wishlist B16 in `library.md`); answer from it only if Mario gets it.
+- **Our statements.** `docs/addendum-v106.md` §2: (S) (theta series of cosets of a positive definite even lattice of even rank 2k are modular forms of weight k on Γ(N), trivial multiplier, holomorphic at the cusps) and (V) through Lemma P86 (for N ≥ 3 the least exponent of Q in f is at most kμ/(12N), μ = [PSL₂(ℤ) : Γ(N)]). Both are inputs of Theorems 116, 117 of v106.
+- **Questions.**
+  1. Serre Ch. VII: quote the valence formula (Theorem 3 of §3 in the English edition, or its number in this scan) from the page image, with its hypotheses. Is the derivation of Lemma P86 in v106 (from the formula for SL₂(ℤ) applied to the norm Π_δ f|_kδ over the cosets of Γ(N)) consistent with it — in particular the weight kμ of the norm and the counting of the order at ∞ in the parameter e^{2πiτ/N}?
+  2. Zhu Theorem 7.2 with (1.6): for A ∈ Γ(N) (so a ≡ d ≡ 1, b ≡ c ≡ 0 mod N), does the formula give ρ(A)_{w,v} = δ_{w,v} with no character, for an even lattice of even rank, as v106 §2 uses it? Quote the line from the page image.
+  3. Remark 7.3: what exactly does it attribute to Schoeneberg (equation number, statement)?
+  4. If B16 is available: quote Schoeneberg's (16) and say whether (S) as stated in v106 is his statement (rank, level, multiplier, holomorphy at the cusps).
+- **What depends on it.** The label of v106 (S) and (V) ("taken from a source that was read") and the entry of round 26d. If (V) or (S) differs from the sources, the proofs of Theorems 116, 117 need a note; nothing else in the repository uses them (Lean has its own valence lemmas).
+
+### L13 — (24 Dec 2026, Opus; for stress round 26d). Lewis–Zagier: the constants of the period-function expansion, against v97 Lemma P75 and v98 Lemma P77, Corollary 5
+
+- **Filed early** for `docs/psi-star-stress-test-brief-v26d.md` (round 26d, Priority 1). Rounds 14b, 15a and 16a did not compare the constants.
+- **Paper.** J. Lewis, D. Zagier, *Period functions for Maass wave forms. I*, Ann. of Math. 153 (2001), arXiv:math/0101270: `papers/0101270v1.pdf`.
+- **Our statements.**
+  - `docs/addendum-v97.md` Lemma P75: Ψ(z) = 2L\*₁(0) + O(|z|^c) at s = ½ (residue of Γ(ρ/2) at ρ = 0 in the Mellin–Barnes integral after their (1.17)).
+  - `docs/addendum-v98.md` Lemma P77: (i) C_{2m} = (2(−1)^m Γ(m+½)/(√π m!))·L\*₁(−2m), C_{2m+1} = (2i(−1)^m Γ(m+3/2)/(π^{3/2} m!))·L\*₀(−2m−1); (ii) C_k = ((2πi)^k/k!)·D⁺(−k); (iii) D⁺(−k) = (−1)^{k+1}(2·k!²/(2π)^{2k+2})·W·L_{k+1}(k + 1). Corollary 5 of v98 (the L-values as lattice sums) rests on these.
+  - Normalisation of v94 §1 (Lemma P71): F(z) = Σ A_{k,m} K-Bessel expansions, Ψ(z) = F(z) − z^{−2s}WF(−1/z), L\*_ε the completed L-series.
+- **Questions.**
+  1. Quote from the page images the Mellin–Barnes formula for ψ after (1.17) (Introduction) and the expansion (1.8), and Ch. II (2.33) with the constants of the coefficients C\*_m (the Γ-factors, the powers of 2π and of i, and the L-value they involve).
+  2. Ch. III §3 (if that is where the values at negative integers or the functional equation for L(ρ) are): quote the functional equation of the L-series of an even and of an odd Maass form, with its Γ-factors.
+  3. Specialise to s = ½ (eigenvalue ¼) and to our normalisation (vector-valued, W the matrix of the S-law): do the constants of (i)–(iii) of Lemma P77 and the leading term 2L\*₁(0) of Lemma P75 follow? If a factor differs (2, π, i, a sign, ½ from the two halves), say which and where.
+- **What depends on it.** The labels of P75, P77 ("the statement is in Lewis–Zagier, read") and of Corollary 5 of v98; the entry of round 26d. Lean proves P75, P77 (i)–(iii) from its own definitions (`docs/lean-review.md`), so a mismatch would be one of normalisation against Lewis–Zagier, not of the proof.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
