@@ -3463,6 +3463,24 @@
    ]
   },
   {
+   "id": "Lemma P13",
+   "v": 59,
+   "kind": "Lemma",
+   "label": "P13",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_lemmaP13",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BP13.lean",
+     "line": 81,
+     "scope": "**Lemma P13** (v59): for `Im τ < 0`, `μ(½; τ) = H₀(τ) − i·c(τ)·H₀(−1/τ)` with `H₀(τ) = ⅛·R^{−1/4}·[μ(R²) − 4A(−R²) − 4R·B_o(R)]`."
+    }
+   ]
+  },
+  {
    "id": "Proposition T′ (v59)",
    "v": 59,
    "kind": "Proposition",
