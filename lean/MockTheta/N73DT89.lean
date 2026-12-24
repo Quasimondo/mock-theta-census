@@ -542,7 +542,7 @@ strip `0` (one exists: `n73e_adm_of_kh`). Suppose `𝒦_y[n_P] = κ·n_Q` off `�
   `f_μ(e^{2πia}) = ν_y(a)·[J₀ − w̃·I((a₁−1)/b)·g_ν(−T) + w̃P⁻¹T·I(a₁/b)·g_ν(−T/P²)]`
 
 (`n73e_Phi`). Scope: the points `a ∈ ½ − α + ℤ + xℤ`, where both sides have poles, are left out.
-[formalises: v88 Theorem 89 (given Lemma P59)] -/
+The tagged form, with Lemma P59 derived from Lemma P50, is `n73d_theorem89_of_P50`. -/
 theorem n73d_theorem89 (hx : x.im < 0) (hk : -(1 / 2) < n28_kh x c₀)
     (hy : ∀ k : ℕ, -n73e_E c₀ ≠ cexp (2 * π * I * x) ^ k) (ha : n34_l_adm x c₀ 0 δ h₀)
     (hK : ∃ κ : ℂ, ∀ a, a ∉ n73d_L x (1 / 2) → a ∉ n73d_L x (c₀ + 1 / 2) →

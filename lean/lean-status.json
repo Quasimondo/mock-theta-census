@@ -5490,6 +5490,26 @@
    ]
   },
   {
+   "id": "Lemma P50",
+   "v": 83,
+   "kind": "Lemma",
+   "label": "P50",
+   "status": "partial",
+   "parts": {
+    "proportionality": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_lemmaP50",
+     "part": "proportionality",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DP50.lean",
+     "line": 132,
+     "scope": "**Lemma P50** (v83), in the normalisation `𝒦ᴱ`: for `Im x < 0` there is `κ₀` with `𝒦ᴱ_0[n⁰_P] = κ₀·n⁰_Q` off `½ + ℤ + xℤ`, where `𝒦ᴱ_0[n] = i₀ᴱ·n(−T) + i₁ᴱ·n(−T/P²)` and `i₀ᴱ, i₁ᴱ` are the integrals `i₀, i₁` of v83 with `c_a` replaced by `ν°(a) = c_a/(b·e^{2πix/8}·P₀)` (`n73d_nuE_zero`), `n⁰_P(w) = ρ_{P²}(P/w)/j(−w; P²)`, `n⁰_Q(z) = ρ_Q(−1/z)/j(−z; Q)`. Scope: the normalisation differs from v83's `𝒦[n_P] = κ·n_Q` by the constant factor `b·e^{2πix/8}·P₀ ≠ 0`, so the two statements are equivalent; the value of `κ` and the first two clauses (`n_Q`, `n_P` solve the homogeneous equations: `n73d_LE_nQ`, `n73d_nP_eq`) are not part of this statement. The proof uses Theorem 64 of v73 (`n27_theorem64`), as in v83. [formalises: v83 Lemma P50 (proportionality)]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P51",
    "v": 83,
    "kind": "Lemma",
@@ -5929,6 +5949,26 @@
    ]
   },
   {
+   "id": "Lemma P59",
+   "v": 88,
+   "kind": "Lemma",
+   "label": "P59",
+   "status": "partial",
+   "parts": {
+    "proportionality": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_lemmaP59_full",
+     "part": "proportionality",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DP50.lean",
+     "line": 270,
+     "scope": "**Lemma P59** (v88), the proportionality: `𝒦_y[n_P] = κ_y·n_Q` off `½ + ℤ + xℤ` and `c₀ + ½ + ℤ + xℤ`, for every `c₀` and `Im x < 0`, with `κ_y = Φ_b(s₀)·κ₀`. Scope: the value of `κ_y` in the form of v88 is not stated; the first two clauses are `n73d_LE_nQ` and `n73d_nP_eq`. [formalises: v88 Lemma P59 (proportionality)]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P60",
    "v": 88,
    "kind": "Lemma",
@@ -5951,18 +5991,16 @@
    "v": 88,
    "kind": "Theorem",
    "label": "89",
-   "status": "partial",
-   "parts": {
-    "given Lemma P59": "proved"
-   },
+   "status": "proved",
+   "parts": {},
    "decls": [
     {
-     "name": "MockTheta.N73.n73d_theorem89",
-     "part": "given Lemma P59",
+     "name": "MockTheta.N73.n73d_theorem89_full",
+     "part": null,
      "status": "proved",
-     "file": "lean/MockTheta/N73DT89.lean",
-     "line": 546,
-     "scope": "**Theorem 89** (v88), given Lemma P59. Let `Im x < 0`, `κ̂ > −½` and `y ∉ q^ℕ`, where `y = −E·q`, `q = e^{2πix}` (so the condition is `−E ∉ q^ℕ₀`). Take an admissible line of the strip `0` (one exists: `n73e_adm_of_kh`). Suppose `𝒦_y[n_P] = κ·n_Q` off `½ + ℤ + xℤ` and `c₀ + ½ + ℤ + xℤ` (Lemma P59). Then for every direction `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`, and every `a ∉ ½ − α + ℤ + xℤ`:"
+     "file": "lean/MockTheta/N73DP50.lean",
+     "line": 257,
+     "scope": "**Theorem 89** (v88), given Theorem 64 of v73 only through Lemma P50 (`n73d_lemmaP50`, which uses `n27_theorem64`): no hypothesis beyond the statement of v88. Let `Im x < 0`, `κ̂ > −½`, `y ∉ q^ℕ` (`y = −E·q`, `q = e^{2πix}`: the condition is `−E ∉ q^ℕ₀`), and a line admissible for the strip `0` (one exists by `n73e_adm_of_kh`). For every direction `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`, and every `a ∉ ½ − α + ℤ + xℤ`:"
     }
    ]
   },
