@@ -1623,3 +1623,6 @@ public import MockTheta.N73FU
 public import MockTheta.N73FUH
 public import MockTheta.N73FT104W
 public import MockTheta.N73FT109
+public import MockTheta.N73DNuOne
+public import MockTheta.N73DKappa
+public import MockTheta.N73DWhole

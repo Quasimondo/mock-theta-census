@@ -5365,7 +5365,7 @@
    "v": 81,
    "kind": "Observation",
    "label": "D2",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "with ν_{−q} in place of c_a": "proved"
    },
@@ -5377,6 +5377,14 @@
      "file": "lean/MockTheta/N73DCor.lean",
      "line": 159,
      "scope": "**Observation D2** (v81, the duality at the three points of order two): the statement of Theorem 82 of v83 (`n73d_theorem82`), for general `a` off the poles. Same scope. [formalises: v81 Observation D2 (with ν_{−q} in place of c_a)]"
+    },
+    {
+     "name": "MockTheta.N73.n73d_observationD2_ca",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DWhole.lean",
+     "line": 85,
+     "scope": "**Observation D2** (v81, the duality at the three points of order two): the statement of Theorem 82 of v83 (`n73d_theorem82_ca`), with `c_a`. Same scope. [formalises: v81 Observation D2]"
     }
    ]
   },
@@ -5496,7 +5504,7 @@
    "v": 82,
    "kind": "Theorem",
    "label": "81",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "with ν_{−q} in place of c_a": "proved"
    },
@@ -5508,6 +5516,14 @@
      "file": "lean/MockTheta/N73DCor.lean",
      "line": 177,
      "scope": "**Theorem 81** (v82): Observation D2 at `z = −1`, `z = −q` (`a = ½`, `½ + x`, where `T = 1`, `n73d_T_half`, `n73d_T_halfx`) for the three pairs `α = −x/2, ½ − x/2, ½`. Scope: as in `n73d_theorem83` (`ν_{−q}` in place of `c_a`); the right side is `n73e_Phi` at `c₀ = 0`, whose arguments `−T`, `−T/P²` are `−1`, `−1/P²` at these points. [formalises: v82 Theorem 81 (with ν_{−q} in place of c_a)]"
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem81_ca",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DWhole.lean",
+     "line": 107,
+     "scope": "**Theorem 81** (v82): for `a = ½` (`z = −1`) and `a = ½ + x` (`z = −q`), and `(μ, ν)` one of `(Q^{1/2}, −1), (−Q^{1/2}, R), (−1, −R)` (`α = −x/2, ½ − x/2, ½`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`, `R = −P`): `f_μ(z) = c_a·[J(a/b) − I((a−1)/b)·g_ν(−1) + P⁻¹·I(a/b)·g_ν(−1/P²)]`. Scope: as in `n73d_theorem83_ca`; `T = 1` at both points (`n73d_T_half`, `n73d_T_halfx`). [formalises: v82 Theorem 81]"
     }
    ]
   },
@@ -5534,7 +5550,7 @@
    "v": 83,
    "kind": "Lemma",
    "label": "P50",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "proportionality": "proved"
    },
@@ -5546,6 +5562,14 @@
      "file": "lean/MockTheta/N73DP50.lean",
      "line": 132,
      "scope": "**Lemma P50** (v83), in the normalisation `𝒦ᴱ`: for `Im x < 0` there is `κ₀` with `𝒦ᴱ_0[n⁰_P] = κ₀·n⁰_Q` off `½ + ℤ + xℤ`, where `𝒦ᴱ_0[n] = i₀ᴱ·n(−T) + i₁ᴱ·n(−T/P²)` and `i₀ᴱ, i₁ᴱ` are the integrals `i₀, i₁` of v83 with `c_a` replaced by `ν°(a) = c_a/(b·e^{2πix/8}·P₀)` (`n73d_nuE_zero`), `n⁰_P(w) = ρ_{P²}(P/w)/j(−w; P²)`, `n⁰_Q(z) = ρ_Q(−1/z)/j(−z; Q)`. Scope: the normalisation differs from v83's `𝒦[n_P] = κ·n_Q` by the constant factor `b·e^{2πix/8}·P₀ ≠ 0`, so the two statements are equivalent; the value of `κ` and the first two clauses (`n_Q`, `n_P` solve the homogeneous equations: `n73d_LE_nQ`, `n73d_nP_eq`) are not part of this statement. The proof uses Theorem 64 of v73 (`n27_theorem64`), as in v83. [formalises: v83 Lemma P50 (proportionality)]"
+    },
+    {
+     "name": "MockTheta.N73.n73d_lemmaP50_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DWhole.lean",
+     "line": 134,
+     "scope": "**Lemma P50** (v83): for `Im x < 0`, `n_Q(z) = ρ(1/z)/j(−z; Q)` (`n73d_nQ x 0`, `ρ(y) = Σ_j Q^{j²}yʲ/(Q;Q)_j`) solves `(E_{Q,1})` without the `1` (in the variable `a`, `z = e^{2πia}`), `n_P(w) = ρ_R(1/w)/j(−w; P²)` (`n73d_nP x 0`) solves the equation `(E_{P²,−P})` of the pair without the `1`, and `𝒦[n_P] = κ·n_Q` with `κ = x·κ₊·(−Q;Q)∞·J_Q³/(Π·J_B³)`, `J_Q = (Q;Q)∞`, `J_B = (P²;P²)∞`, `Π = (P;P²)∞`. Scope: `𝒦 = n73e_K x 0` (with `ν_{−q} = c_a`, `n73d_nu_eq_ca`), `κ₊ = n27_kapP`; the identity is stated off the poles `½ + ℤ + xℤ`. The proof is not v83's residue comparison: `κ` comes from step 4 of the proof of Theorem 89 (`λ = 1`, `n73d_kappa_y`) and Jacobi's transformation. [formalises: v83 Lemma P50]"
     }
    ]
   },
@@ -5582,7 +5606,7 @@
    "v": 83,
    "kind": "Theorem",
    "label": "82",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "with ν_{−q} in place of c_a": "proved"
    },
@@ -5594,6 +5618,14 @@
      "file": "lean/MockTheta/N73DCor.lean",
      "line": 131,
      "scope": "**Theorem 82** (v83): the three pairs `(μ_k, ν_k) = (Q^{1/2}, −1), (−Q^{1/2}, −P), (−1, P)` (`α = −x/2, ½ − x/2, ½`) and the means `F° = ½(f_{μ₁} + f_{μ₂})`, `U° = ½(g_{ν₁} + g_{ν₂})`: for `Im x < 0`, `k = 1, 2, 3` and all `a` off the poles, `f_{μ_k}(e^{2πia}) = Φ[g_{ν_k}](a)`, and `F°(z) = Φ[U°](a)` off the poles of both pairs. Scope: as in `n73d_theorem83` (`ν_{−q}` in place of `c_a`; the pole points are left out). [formalises: v83 Theorem 82 (with ν_{−q} in place of c_a)]"
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem82_ca",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DWhole.lean",
+     "line": 66,
+     "scope": "**Theorem 82** (v83): the three pairs `(μ_k, ν_k) = (Q^{1/2}, −1), (−Q^{1/2}, −P), (−1, P)` (`α = −x/2, ½ − x/2, ½`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`) and the means `F° = ½(f_{μ₁} + f_{μ₂})`, `U° = ½(g_{ν₁} + g_{ν₂})`: for `Im x < 0`, `k = 1, 2, 3` and all `a` off the poles, `f_{μ_k}(z) = Φ[g_{ν_k}](a)` and `F°(z) = Φ[U°](a)`, where `Φ[g](a) = c_a·[J(a/b) − I((a−1)/b)·g(−T) + P⁻¹T·I(a/b)·g(−T/P²)]`. Scope: as in `n73d_theorem83_ca`; `Φ[g] = n73e_Phi x 0`, which is this expression (`n73d_Phi0_ca`); the pole points are left out. [formalises: v83 Theorem 82]"
     }
    ]
   },
@@ -5684,7 +5716,7 @@
    "v": 84,
    "kind": "Theorem",
    "label": "83",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "with ν_{−q} in place of c_a": "proved"
    },
@@ -5696,6 +5728,14 @@
      "file": "lean/MockTheta/N73DCor.lean",
      "line": 116,
      "scope": "**Theorem 83** (v84), the case `y = −q` of Theorem 89: for `Im x < 0`, a line admissible for the strip `0` at `c₀ = 0`, every `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}` and every `a ∉ ½ − α + ℤ + xℤ`: `f_μ(e^{2πia}) = ν(a)·[J(a/b) − I((a−1)/b)·g_ν(−T) + P⁻¹T·I(a/b)·g_ν(−T/P²)]`, with `f_μ` the sums of `(E_{Q,1})` and `g_ν` those of `(E_{P²,−P})` (`n20_g`). Scope: `ν(a) = ν_{−q}(a) = n39_nu x a 0` in place of `c_a`; they differ by the constant factor `Φ_b(s₀)/(b·e^{2πix/8}·P₀)` (`n73d_nu_eq`), which v88 identifies as `1` (not formalised); `I = n33_FI` (`= n27_I x 0`, `n73d_FI_eq`), `J` along the given line; the pole points are left out. [formalises: v84 Theorem 83 (with ν_{−q} in place of c_a)]"
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem83_ca",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DWhole.lean",
+     "line": 47,
+     "scope": "**Theorem 83** (v84), the case `y = −q` of Theorem 89: for `Im x < 0`, a line admissible for the strip `0` at `c₀ = 0`, every `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}` and every `a ∉ ½ − α + ℤ + xℤ`: `f_μ(e^{2πia}) = c_a·[J(a/b) − I((a−1)/b)·g_ν(−T) + P⁻¹T·I(a/b)·g_ν(−T/P²)]`, with `f_μ` the sums of `(E_{Q,1})` and `g_ν` those of `(E_{P²,−P})` (`n20_g`). Scope: `c_a = n27_ca x a`, `I = n33_FI` (`= n27_I x 0`, `n73d_FI_eq`), `J = n39_J` along the given line (one exists: `n73d_adm_zero`); the pole points `a ∈ ½ − α + ℤ + xℤ` are left out. [formalises: v84 Theorem 83]"
     }
    ]
   },
@@ -5987,7 +6027,7 @@
    "v": 87,
    "kind": "Lemma",
    "label": "P55",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "proportionality": "proved"
    },
@@ -5999,6 +6039,14 @@
      "file": "lean/MockTheta/N73DCor.lean",
      "line": 369,
      "scope": "**Lemma P55** (v87), the proportionality: for `Im x < 0`, with `n_R(z) = ρ_R(1/z)/j(−z; Q)`, `ρ_R(y) = Σ_j RʲQ^{j²}yʲ/(Q;Q)_j` (`n73d_nQ x (−x/2)`) and `n_P(w) = ρ_P(1/w)/j(−w; P²)` (`n73d_nP x (−x/2)`): `n_R` solves `L_R·n_R = 0` (in `a`), `n_P` solves `(E_{P², P})` without the `1`, and `𝒦♮[n_P] = κ♮·n_R` off `½ + ℤ + xℤ` for a constant `κ♮`. Scope: `𝒦♮ = n73e_K x (−x/2)`; the value of `κ♮` is not stated; the proof is Lemma P59 of v88 at `c₀ = −x/2` (from Lemma P50 of v83), not the proof of v87 through `M·V₊(P) = ρ₊·V₊(R)`. [formalises: v87 Lemma P55 (proportionality)]"
+    },
+    {
+     "name": "MockTheta.N73.n73d_lemmaP55_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DWhole.lean",
+     "line": 218,
+     "scope": "**Lemma P55** (v87): for `Im x < 0`, with `n_R(z) = ρ_R(1/z)/j(−z; Q)`, `ρ_R(y) = Σ_j RʲQ^{j²}yʲ/(Q;Q)_j` (`n73d_nQ x (−x/2)`, `R = e^{−πix}`) and `n_P(w) = ρ_P(1/w)/j(−w; P²)` (`n73d_nP x (−x/2)`): `n_R` solves `L_R·n_R = 0` (in `a`), `n_P` solves `(E_{P², P})` without the `1`, and `𝒦♮[n_P] = κ♮·n_R` with `κ♮ = x·ρ₊·Π_R·J_Q³/(Π_P·J_{P²}³)`, `Π_t = (−t;t²)∞`, `ρ₊ = −(ix)^{−1/2}(R/P)^{1/6}`. Scope: `𝒦♮ = n73e_K x (−x/2)`, `ρ₊ = n26_t84_rho (−x)`; the identity is stated off `½ + ℤ + xℤ`. The proof is not v87's (through `M·V₊(P) = ρ₊·V₊(R)`): `κ♮` comes from Lemma P59 at `c₀ = −x/2` (`n73d_kappa_y`, `κ♮ = (−P;P²)∞/(x(−R;Q)∞)`) and Jacobi's transformation. [formalises: v87 Lemma P55]"
     }
    ]
   },
@@ -6134,7 +6182,7 @@
    "v": 88,
    "kind": "Lemma",
    "label": "P59",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "proportionality": "proved"
    },
@@ -6146,6 +6194,14 @@
      "file": "lean/MockTheta/N73DCor.lean",
      "line": 353,
      "scope": "**Lemma P59** (v88), the image of the flat solution: for `Im x < 0` and every `c₀`, `n_Q` solves `L_E·n_Q = 0` (in `a`), `n_P` solves `(E_{P², −w̃P})` without the `1`, and `𝒦_y[n_P] = κ_y·n_Q` off `½ + ℤ + xℤ` for a constant `κ_y`. Scope: the value of `κ_y` (through `κ₀` of Lemma P50) is not stated; `n_Q = n73d_nQ`, `n_P = n73d_nP`, `𝒦_y = n73e_K`; the conditions `κ̂ > −½`, `y ∉ q^ℕ` of v88 are not needed. [formalises: v88 Lemma P59 (proportionality)]"
+    },
+    {
+     "name": "MockTheta.N73.n73d_lemmaP59_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DWhole.lean",
+     "line": 157,
+     "scope": "**Lemma P59** (v88), the image of the flat solution: for `Im x < 0`, `κ̂ > −½` and `y ∉ q^ℕ`: `n_Q` solves `L_E·n_Q = 0` (in `a`), `n_P` solves `(E_{P², −w̃P})` without the `1`, and `𝒦_y[n_P] = κ_y·n_Q` with `κ_y = κ₀·(Pw̃;P²)∞·(−1;Q)∞/((P;P²)∞·(−E;Q)∞)`, `κ₀` the constant of Lemma P50 (`x·κ₊·(−Q;Q)∞·J_Q³/(Π·J_B³)`), and `κ_y = (w̃P;P²)∞/(x·(−E;Q)∞)` (v91). Scope: `n_Q = n73d_nQ`, `n_P = n73d_nP`, `𝒦_y = n73e_K`; the identity is stated off `½ + ℤ + xℤ`; `y ∉ q^ℕ` is written `−E ≠ q^k` (`k ∈ ℕ`); the first two clauses hold for every `c₀`. [formalises: v88 Lemma P59]"
     }
    ]
   },
