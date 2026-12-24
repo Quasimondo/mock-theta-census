@@ -622,9 +622,10 @@
    "v": 22,
    "kind": "Theorem",
    "label": "13",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
     {
@@ -634,6 +635,14 @@
      "file": "lean/MockTheta/N51GrowThm.lean",
      "line": 56,
      "scope": "**Theorem 13 (a)** of v22: for real `x → 0⁺`, `b = √x`, `t = −2πix`, `0 < a < 1`, `W` the root of `W² + W = e^{−2πia}` with `Im W > 0`, `w₀ = Log W`, `V(w) = −w²/2 − 2πi(a − 1)w + Li₂(−e^w)` and `V″(w₀) = −(1 + 2W)/(1 + W)`:"
+    },
+    {
+     "name": "MockTheta.N62.n62_v_thm13b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N62VMain.lean",
+     "line": 275,
+     "scope": "**Theorem 13 (b)** of v22: for `0 < a < 1` there is `ε(a) > 0` such that Theorem 13 (a) holds uniformly for `0 ≤ arg x ≤ ε(a)`: with `b = √x`, `t = −2πix`, `W` the root of `W² + W = e^{−2πia}` with `Im W > 0`, `w₀ = Log W`, `V(w) = −w²/2 − 2πi(a − 1)w + Li₂(−e^w)`, `V″(w₀) = −(1 + 2W)/(1 + W)`:"
     }
    ],
    "parts_stated": [
@@ -11489,9 +11498,10 @@
    "v": 191,
    "kind": "Lemma",
    "label": "P197",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "the limit, without the rate": "proved"
+    "the limit, without the rate": "proved",
+    "the rate": "proved"
    },
    "decls": [
     {
@@ -11501,6 +11511,22 @@
      "file": "lean/MockTheta/N60CP197.lean",
      "line": 523,
      "scope": "**Lemma P197 (the limit)** of v191: for `N` odd, `ζ` a primitive `N`-th root of unity and `e` odd, `V_e(ζe^{−t}) = 1 + 2·Σ_{n≥1} c_n(ζe^{−t})` tends to `V_e°(ζ) = 1 + Σ_{r=1}^{N} c_r(ζ)` as `t → 0+`, `c_n(q) = (−1)^n q^{n² + (e+1)n/2}/(1 + q^n)`."
+    },
+    {
+     "name": "MockTheta.N65.n65c_lemmaP197_rate",
+     "part": "the rate",
+     "status": "proved",
+     "file": "lean/MockTheta/N65CP197Rate.lean",
+     "line": 266,
+     "scope": "**Lemma P197 (the rate)** of v191: for `N` odd, `ζ` a primitive `N`-th root of unity and `e` odd, `‖V_e(ζe^{−t}) − V_e°(ζ)‖ ≤ C·t^{1/2}` for `0 < t ≤ 1`, where `V_e(q) = 1 + 2·Σ_{n≥1} c_n(q)`, `c_n(q) = (−1)^n q^{n² + (e+1)n/2}/(1 + q^n)`, `V_e°(ζ) = 1 + Σ_{r=1}^{N} c_r(ζ)`."
+    },
+    {
+     "name": "MockTheta.N65.n65c_lemmaP197",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65CP197Rate.lean",
+     "line": 296,
+     "scope": "**Lemma P197** of v191: for `N` odd, `ζ` a primitive `N`-th root of unity and `e` odd, `V_e(ζe^{−t}) = V_e°(ζ) + O(t^{1/2})` as `t → 0+`: the limit is `V_e°(ζ) = 1 + Σ_{r=1}^{N} c_r(ζ)` (`n60_lemmaP197`) and `‖V_e(ζe^{−t}) − V_e°(ζ)‖ ≤ C·t^{1/2}` for `0 < t ≤ 1`."
     }
    ]
   },

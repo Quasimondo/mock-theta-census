@@ -1133,3 +1133,9 @@ public import MockTheta.N64EP74iii
 public import MockTheta.N62URay
 public import MockTheta.N62UScheme
 public import MockTheta.N62UThm19
+public import MockTheta.N62VDefs
+public import MockTheta.N62VHeight
+public import MockTheta.N62VBound
+public import MockTheta.N62VContour
+public import MockTheta.N62VMain
+public import MockTheta.N65CP197Rate

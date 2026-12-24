@@ -601,6 +601,9 @@ RogersRamanujan, never `MockTheta`.
 - `PsiNegExp.lean`: `2ψ(−e^{−w}) = θ(τ/2, τ)` with `τ = ½ + iw/(2π)`
   (`two_mul_tsum_psi_neg_exp_eq_jacobiTheta₂`) and, by the theta functional equation twice,
   `|ψ(−e^{−w})| ≤ K(Re w)^{−1/2}e^{−π² Re w/(8|w|²)}` near `0` (`exists_norm_psi_neg_exp_le`).
+- `AltSumRate.lean`: error bounds for alternating sums by two Euler transformations:
+  `‖Σ(−1)^j W(x₀+hj) − W(x₀)/2‖ ≤ h·sup|W′|/4 + h²·Σ_j sup_{[x₀+hj,∞)}|W″|/4`
+  (`norm_alt_tsum_sample_sub_le`), and `Σ_j e^{−aj²} ≤ e(1 + 1/(2√a))` (`tsum_exp_neg_mul_sq_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

@@ -243,6 +243,7 @@ public import QSeries.Analytic.GevreyTail
 public import QSeries.Analytic.CoshSectorBound
 public import QSeries.Analytic.RayShiftNonneg
 public import QSeries.Analytic.PsiNegExp
+public import QSeries.Analytic.AltSumRate
 
 /-!
 # QSeries
