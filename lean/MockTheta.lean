@@ -1818,3 +1818,13 @@ public import MockTheta.N75KZKer
 public import MockTheta.N75KZFar
 public import MockTheta.N75KZLap
 public import MockTheta.N75KP273
+public import MockTheta.N75JT189a
+public import MockTheta.N75JT189b
+public import MockTheta.N75JT189c
+public import MockTheta.N75JT189d
+public import MockTheta.N75JT189
+public import MockTheta.N75JC47
+public import MockTheta.N75JP172a
+public import MockTheta.N75JP172
+public import MockTheta.N75JT187a
+public import MockTheta.N75JT187

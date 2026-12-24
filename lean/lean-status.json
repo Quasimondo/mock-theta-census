@@ -14889,6 +14889,26 @@
    ]
   },
   {
+   "id": "Lemma P172",
+   "v": 178,
+   "kind": "Lemma",
+   "label": "P172",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_j_P172a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75JP172.lean",
+     "line": 147,
+     "scope": "**v178 Lemma P172 (a).** At `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, with `Φ⁻(ε) = Σ_n (−1)^n q^{n²+εn/2}/(−q)_n` and `E` of Theorem 161: `Φ⁻(ε)/E → λ⁻_ε(ζ) = φ^{1/2}·λ_{ε+N}(ζ)` for every even `ε`, and `|Φ⁻(ε)| ≤ (C/t²)·e^{π²/(15N²t)}`; for `ε ≥ 0` the limit is `Λ⁻_ε = Σ_{c<N} (−1)^c ζ^{c²+εc/2}x_N^{2c+ε/2}/(−ζx_N; ζ)_c = φ^{1/2}Λ_{ε+N}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P173",
    "v": 179,
    "kind": "Lemma",
@@ -15053,6 +15073,44 @@
    ]
   },
   {
+   "id": "Theorem 187",
+   "v": 180,
+   "kind": "Theorem",
+   "label": "187",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_j_theorem187",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75JT187.lean",
+     "line": 101,
+     "scope": "**v180 Theorem 187.** Let `F₁ = (−q)_m`, `F₂ = 1/(−q)_n`, `c = 2`, `s₂ = σ′ = −1`, `s₁ = ±1`, `a ≥ 1`, `b ≥ −1`, `e` even. Then `f = Σ_m s₁^m q^{(am²+dm)/2}(−q)_m·Φ⁻(e + 2bm)`, and at `q = ζe^{−t}`, `N = 2M`: `f/E → Σ_{m<M} s₁^m ζ^{(am²+dm)/2}(−ζ; ζ)_m λ⁻_{e+2bm}(ζ)` with `λ⁻_ε = φ^{1/2}λ_{ε+N}`. Where the limit is not `0`, `t·log|f| → π²/(15N²)`, so `κ(ζ) = 1/60`. At `ζ = −1` the limit is `λ⁻_e(−1) = φ^{1/2}λ_{e+2}(−1)`, and `f/f₀ → −φ^{3/2}, φ^{−1/2}, −φ^{1/2}` for `e = 0, 2, 4`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 47",
+   "v": 181,
+   "kind": "Corollary",
+   "label": "47",
+   "status": "partial",
+   "parts": {
+    "the hypotheses of Theorems 188 and 189": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_j_cor47",
+     "part": "the hypotheses of Theorems 188 and 189",
+     "status": "proved",
+     "file": "lean/MockTheta/N75JC47.lean",
+     "line": 67,
+     "scope": "**Corollary 47** of v181, the analytic part: the hypothesis of Theorem 188 holds for the 19 census forms, and Theorem 189 applies to the form `(2, −1, 2)` with `μ = π²/30`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 188",
    "v": 181,
    "kind": "Theorem",
@@ -15086,6 +15144,24 @@
      "file": "lean/MockTheta/N75HT188n.lean",
      "line": 122,
      "scope": "**Theorem 188** of v181 (a factor `(−q)` without a sign and a factor `1/(−q)`): suppose `b ≥ 0`, or `b < 0` with `(a − ½)c ≥ b²` and `|b|·v_c < log 2`. Then `c₁·e^{k_c(v_c)/(N²t)} ≤ |E_β| ≤ (C/√t)·e^{k_c(v_c)/(N²t)}` and `f/E_β → Ω⁺(ζ)`; where `Ω⁺(ζ) ≠ 0`, `N²t·log|f| → k_c(v_c)` (so `κ(ζ) = k_c(v_c)/(4π²)`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 189",
+   "v": 181,
+   "kind": "Theorem",
+   "label": "189",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_j_thm189",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75JT189.lean",
+     "line": 72,
+     "scope": "**v181 Theorem 189.** Two factors `(−q)` without signs, `ζ` a primitive root of unity of odd order `N`, `q = ζe^{−t}`, `τ_{m,n} = q^{E(m,n)}(−q)_m(−q)_n`, `f = Σ τ_{m,n}`, `E_τ = Σ_{k,l} τ_{Nk,Nl}`. `H_odd` is strictly concave with one maximiser `(U*, V*)` on the closed quadrant (`H_odd(U, V) ≤ μ − Q(U − U*, V − V*)`, `μ = max H_odd`); for `b ≤ 0` it is interior. If it is interior: `x₁^{aN}x₂^{bN}(1 + x₁^N) = 1`, `x₁^{bN}x₂^{cN}(1 + x₂^N) = 1`; `c₁e^{μ/(N²t)} ≤ |E_τ|` for small `t`; `Σ|τ_{m,n}| ≤ (C/t)e^{μ/(N²t)}` (so `|E_τ|` and `|f|` are at most this); `f/E_τ → Ξ⁺(ζ)`; and where `Ξ⁺(ζ) ≠ 0`, `N²t·log|f| → μ`. For `(2, −1, 2)`: `U* = V* = log φ`, `μ = π²/30`, `x₁ = x₂ = φ^{−1/N}`, `μ/(4π²) = 1/120`. For `N = 1`: `E_τ = f` and `Ξ⁺ = 1`."
     }
    ]
   },
