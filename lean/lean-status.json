@@ -3999,6 +3999,24 @@
    ]
   },
   {
+   "id": "Corollary J (v68)",
+   "v": 68,
+   "kind": "Corollary",
+   "label": "J",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_corollaryJ",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BCorJ.lean",
+     "line": 282,
+     "scope": "**Corollary J** of v68 (order 3). Let `ω(q) = Σ q^{2n(n+1)}/(q; q²)²_{n+1}`, `F₃₃(τ) = 2R^{2/3}ω(−R)`, `R = e^{πiτ}`, `c(τ) = (−iτ)^{−1/2}`, and let `N₃₃` be a function with `F₃₃(τ) = −c(τ)F₃₃(−1/τ) + N₃₃(τ)` (the third line of (W3) of v54). Then (i) the functions `y` of the shape `R^{2/3}·ps(R)` with the law `y = −c·y(−1/·) + N₃₃` are exactly `F₃₃ + E(Z)·θ₃χ₀𝔣^{−16}`, `E` entire (and `F₃₃` has this shape); (ii) `|ω(−R)| ≤ (1 − |R|)^{−1}e^{2/ε}`, `ε = log(1/|R|)`; (iii) `F₃₃` is the only solution with `|R^{−2/3}y| ≤ C·e^{κ/ε}` for some `κ ≤ 25π²/12` (and `F₃₃` has this property: `|R^{−2/3}F₃₃| ≤ 2e^{3/ε}`, `3 ≤ 25π²/12`)."
+    }
+   ]
+  },
+  {
    "id": "Theorem 55",
    "v": 68,
    "kind": "Theorem",
@@ -16420,13 +16438,67 @@
    ]
   },
   {
+   "id": "Lemma P249",
+   "v": 212,
+   "kind": "Lemma",
+   "label": "P249",
+   "status": "partial",
+   "parts": {
+    "a and b and c, x⁺ and α^± coarsely enclosed": "proved",
+    "a, with x⁺ and the angles α^± coarsely enclosed": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_h_P249_a",
+     "part": "a, with x⁺ and the angles α^± coarsely enclosed",
+     "status": "proved",
+     "file": "lean/MockTheta/N71HP249.lean",
+     "line": 373,
+     "scope": "**Lemma P249 (a)** of v212: the two real points `x⁻ < x₀ < x⁺` of `(−π/2, 7π/6)` with `|f_i(x^±)| = σ₁ = 0.2`, in `G_i`; `2α^± = arg f_i(x^±)`; `𝗌(x⁺) = 𝗌₁e^{iα⁺}`, `𝗌(x⁻) = −𝗌₁e^{iα⁻}`; `δ = x₀ − x⁻ < x⁺ − x₀`; `κ₀ = (3/8)δ² = σ₁cos(2α⁻)`."
+    },
+    {
+     "name": "MockTheta.N71.n71_h_P249_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71HP249.lean",
+     "line": 441,
+     "scope": "**Lemma P249 (b)** of v212: for `𝗌 = ±𝗌₁e^{iα}` with `0 ≤ α ≤ α^±` and `σ ≥ 0`: `Re((Φ_i(u(𝗌)) − A₁)/τ) ≤ −κ₀ϰ`."
+    },
+    {
+     "name": "MockTheta.N71.n71_h_P249_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N71HP249.lean",
+     "line": 467,
+     "scope": "**Lemma P249 (c)** of v212: for real `x` outside `(x⁻, x⁺)` and `σ ≥ 0`: `Re(Φ_i(x)/τ) ≤ Re(A₁/τ) − κ₀ϰ`."
+    },
+    {
+     "name": "MockTheta.N71.n71_h_P249",
+     "part": "a and b and c, x⁺ and α^± coarsely enclosed",
+     "status": "proved",
+     "file": "lean/MockTheta/N71HP249.lean",
+     "line": 497,
+     "scope": "**Lemma P249** of v212 (parts (a), (b), (c)), with the scope notes of `n71_h_P249_a`, `n71_h_P249_b`, `n71_h_P249_c` (enclosures coarser than the text's digits in (a); all `σ ≥ 0`)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P250",
    "v": 212,
    "kind": "Lemma",
    "label": "P250",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -16436,12 +16508,31 @@
      "file": "lean/MockTheta/N71BP248.lean",
      "line": 171,
      "scope": "**Lemma P250 (a)** of v212."
+    },
+    {
+     "name": "MockTheta.N71.n71_h_P250_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71HP250.lean",
+     "line": 71,
+     "scope": "**Lemma P250 (b)** of v212: for `0 < t ≤ t₀` and `0 ≤ σ ≤ λ = √15`, `g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}·[∫₀^{σ₁} e^{−σ/τ}σ^{−1/2}𝔟_i(σ) dσ + ε]`, `|ε| ≤ C·t^{−1}·e^{−κ₀ϰ}`, `σ₁ = 0.2`, `ϰ = Re(1/τ) = 1/(t(1 + σ²))`."
+    },
+    {
+     "name": "MockTheta.N71.n71_h_P250_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N71HP250.lean",
+     "line": 92,
+     "scope": "**Lemma P250 (c)** of v212: `|b_j| ≤ K·j!·ρ_i^{−j}` for all `j`, and for `0 ≤ σ ≤ λ` and all `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C·t^{−2}·|e^{A₁/τ}|·(e^{−κ₀ϰ} + J·𝔐_J(ϰ))`."
+    },
+    {
+     "name": "MockTheta.N71.n71_h_P250",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N71HP250.lean",
+     "line": 106,
+     "scope": "**Lemma P250** of v212 (parts (a), (b), (c))."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -17471,6 +17562,7 @@
    "label": "82",
    "status": "partial",
    "parts": {
+    "b": "proved",
     "b, given Lemma P250": "proved",
     "b, given Lemmas P271 and P250": "proved"
    },
@@ -17490,6 +17582,14 @@
      "file": "lean/MockTheta/N71ZFinal.lean",
      "line": 71,
      "scope": "**Corollary 82 (b)** of v218 given Lemma P250 (c) of v212: under `(L1)`, `−2p(n) = C_J(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`."
+    },
+    {
+     "name": "MockTheta.N71.n71_z_C82b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZT231.lean",
+     "line": 39,
+     "scope": "**Corollary 82 (b)** of v218: under Ramanujan's identity `(L1)` `−2p(n) = c(n) − (−1)ⁿV₁(n)`, `−2p(n) = C_J(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`."
     }
    ],
    "parts_stated": [
@@ -17704,7 +17804,7 @@
    "v": 218,
    "kind": "Theorem",
    "label": "231",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P250": "proved",
     "given Lemmas P271 and P250": "proved"
@@ -17725,6 +17825,14 @@
      "file": "lean/MockTheta/N71ZFinal.lean",
      "line": 60,
      "scope": "**Theorem 231** of v218 given Lemma P250 (c) of v212: with `J = ⌊√n/2⌋`, `|c(n) − C_J(n) − F₄(n)| ≤ K·n^{−1}e^{(√V/2)√n}` for `n ≥ 1`."
+    },
+    {
+     "name": "MockTheta.N71.n71_z_T231",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZT231.lean",
+     "line": 28,
+     "scope": "**Theorem 231** of v218 (the coefficients of `θ₄·𝒪` down to the fourth roots of unity): with `J(n) = ⌊√n/2⌋`, `c(n) = (−1)ⁿ√π·Re[(1 + i)(2/√3)^{1/2}Σ_{j<J} β_j𝔅^{½}_j(A₁, n)] + F₄(n) + O(n^{−1}e^{(√V/2)√n})`, as `|c(n) − C(n) − F₄(n)| ≤ K·n^{−1}e^{w}` for all `n ≥ 1`."
     }
    ]
   },
@@ -17733,9 +17841,10 @@
    "v": 219,
    "kind": "Corollary",
    "label": "83",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "b, given Theorem 231": "proved",
     "given Lemma P250": "proved",
     "given Lemmas P271 and P250": "proved",
@@ -17781,11 +17890,23 @@
      "file": "lean/MockTheta/N71ZFinal.lean",
      "line": 85,
      "scope": "**Corollary 83** of v219 given Lemma P250 (c) of v212: (a) `(−1)ⁿM(n) = F₄(n)`; (b) `−2p(n) = C_J(n) + O(n^{−1}e^{w})` under `(L1)` and the theorem of Folsom, Males, Rolen and Storzer."
+    },
+    {
+     "name": "MockTheta.N71.n71_z_C83b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZT231.lean",
+     "line": 52,
+     "scope": "**Corollary 83 (b)** of v219: under `(L1)` and the theorem of Folsom, Males, Rolen and Storzer, `−2p(n) = C_{J(n)}(n) + O(n^{−1}e^{(√V/2)√n})`."
+    },
+    {
+     "name": "MockTheta.N71.n71_z_C83",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZT231.lean",
+     "line": 64,
+     "scope": "**Corollary 83** of v219, both parts: (a) `(−1)ⁿM(n) = F₄(n)` (`N44.n44_C83a`); (b) `n71_z_C83b`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {

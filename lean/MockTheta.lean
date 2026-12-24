@@ -1479,3 +1479,11 @@ public import MockTheta.N71GP2ENear
 public import MockTheta.N71GP2FLow
 public import MockTheta.N71ZFinal
 public import MockTheta.N73GLemmaE
+public import MockTheta.N71HNum
+public import MockTheta.N71HLapA
+public import MockTheta.N71HLapB
+public import MockTheta.N71HLapC
+public import MockTheta.N71HP250
+public import MockTheta.N71HP249
+public import MockTheta.N71ZT231
+public import MockTheta.N73BCorJ
