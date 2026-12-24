@@ -10,7 +10,7 @@ Notation. As in v210 and v213. V = Cl₂(π/3) = 1.01494, A₀ = π²/20 = 0.493
 
     Φ⁽⁻¹⁾(û) = Φ(û) + π·û − π²/2 = −(û − π)²/2 + Li₂(e^{iû})/2    on 𝕊    (the phase on the sheet −1; it is the phase of g₋₁ in the variable û − π),
     û^σ = π − i·log φ    (z = −φ, y = −1/φ, the conjugate of φ in ℚ(√5)),    f̃ = −A₀ − Φ⁽⁻¹⁾,
-    G̃ = {û: π − 2.45 < Re û < π + 2.45, −3.2 < Im û < 2.2} ⊂ 𝕊,    R = 1.95.
+    G̃ = {û: π − 2.45 < Re û < π + 2.45, −3.2 < Im û < 2.2} ⊂ 𝕊,    R = 1.95. *(Stress test 24a, 24 Dec 2026: the nearest singularity of the Borel function of α_j is at −3.94781 (Domb–Sykes), i.e. 2π²/5, the true rate of the text; R = 1.95 is 49% of it. The parity α_j ∈ ℚ (j even), ∈ ℚ√5 (j odd) implied by Theorem 240 (a) and Lemma P298 (b) is confirmed by PSLQ for j ≤ 18.)*
 
 ---
 
