@@ -4168,7 +4168,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/N73CT58.lean",
-     "line": 241,
+     "line": 374,
      "scope": "**Theorem 58 (b)** of v69. Let `v` have the shape of `Φ̃`, satisfy (H), and `|r^{1/120}v₁| + |r^{−71/120}v₂| ≤ C·e^{κ/ε}` with `κ ≤ π²/30` (`r = e^{πiτ}`, `ε = π·Im τ`). Then `v = 0`."
     },
     {
@@ -4237,9 +4237,11 @@
    "v": 70,
    "kind": "Theorem",
    "label": "61",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -4249,12 +4251,31 @@
      "file": "lean/MockTheta/N73CBound.lean",
      "line": 166,
      "scope": "**Theorem 61 (a)** of v70. `φ₀(r) → 1` and `φ₁(r) → −1` as `r → −1` along the radius: `φ₀(−ϱ) → 1`, `φ₁(−ϱ) → −1` as `ϱ → 1⁻`."
+    },
+    {
+     "name": "MockTheta.N73.n73c_theorem61_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CT61.lean",
+     "line": 582,
+     "scope": "**Theorem 61 (b)** of v70. For `r = e^{πiτ′}`, `τ′ = 1 − 1/w`, the values `φ₀(r)`, `φ₁(r)` are bounded on `|Re w| ≤ c₀`, `Im w ≥ 1`, and tend to `1`, `−1` as `Im w → ∞` there."
+    },
+    {
+     "name": "MockTheta.N73.n73c_theorem61_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CT61.lean",
+     "line": 688,
+     "scope": "**Theorem 61 (c)** of v70. `Φ̃` is the only pair `v` of the shape of Theorem 58 with the law of Theorem 28 such that `r^{1/120}v₁` and `r^{−71/120}v₂` are bounded on `|Re w| ≤ ½`, `Im w ≥ 1` (`τ′ = 1 − 1/w`, `r = e^{πiτ′}`)."
+    },
+    {
+     "name": "MockTheta.N73.n73c_theorem61",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CT61.lean",
+     "line": 736,
+     "scope": "**Theorem 61** of v70, (a)–(c) combined: `φ₀(r) → 1`, `φ₁(r) → −1` as `r → −1` radially; boundedness and the same limits from the cusp `1`; uniqueness of `Φ̃` under that boundedness."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {

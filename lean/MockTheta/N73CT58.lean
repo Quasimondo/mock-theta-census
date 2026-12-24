@@ -230,21 +230,13 @@ lemma n73c_coef_bound {E D N P B : ℝ} (hE : 0 ≤ E) (hP : 0 < P) (hD : P ≤ 
   have h1 : E * P ≤ B * P := le_trans (mul_le_mul_of_nonneg_left hD hE) (hED.trans hNB)
   exact le_of_mul_le_mul_right h1 hP
 
-/-- **Theorem 58 (b)** of v69. Let `v` have the shape of `Φ̃`, satisfy (H), and
-`|r^{1/120}v₁| + |r^{−71/120}v₂| ≤ C·e^{κ/ε}` with `κ ≤ π²/30` (`r = e^{πiτ}`, `ε = π·Im τ`).
-Then `v = 0`.
-
-Scope: the shape is `n73c_PhiShape`; the bound is assumed for all `τ` in the half-plane (the
-text's "for all `|r| < 1`", with `|r| = e^{−ε}`). (RR), (W), (Γ) are proved in the library, not
-assumed.
-[formalises: v69 Theorem 58 (b)] -/
-theorem n73c_theorem58_b {v : ℂ → Fin 2 → ℂ} (hs : n73c_PhiShape v) (hv : n73c_HLaw v)
-    {C κ : ℝ} (hκ : κ ≤ π ^ 2 / 30)
-    (hb : ∀ τ : ℂ, 0 < τ.im → ‖cexp (π * I * (1 / 120 : ℝ) * τ) * v τ 0‖ +
-      ‖cexp (π * I * (-71 / 120 : ℝ) * τ) * v τ 1‖ ≤ C * Real.exp (κ / (π * τ.im))) :
+/-- The core of Theorem 58 (b): a pair of the shape with law (H) bounded at the cusp `1` by
+`K·e^{πY/30}` (`τ = 1 − 1/w`, `|Re w| ≤ ½`, `Y = Im w ≥ 1`) vanishes. -/
+lemma n73c_zero_of_cusp_bound {v : ℂ → Fin 2 → ℂ} (hs : n73c_PhiShape v) (hv : n73c_HLaw v)
+    {K₀' : ℝ} (hK₀' : ∀ w : ℂ, |w.re| ≤ 1 / 2 → 1 ≤ w.im →
+      ‖v (1 - 1 / w)‖ ≤ K₀' * Real.exp (π * w.im / 30)) :
     ∀ τ : ℂ, 0 < τ.im → v τ = 0 := by
   obtain ⟨E₁, E₂, hE₁, hE₂, hrep⟩ := n73c_theorem57_mp hs hv
-  obtain ⟨K₀', hK₀'⟩ := n73c_v_cusp_bound hκ hb
   obtain ⟨-, Cp', c, hc, hP⟩ := n73c_lemmaP30
   set K₀ := max K₀' 0
   set Cp := max Cp' 0
@@ -370,5 +362,21 @@ theorem n73c_theorem58_b {v : ℂ → Fin 2 → ℂ} (hs : n73c_PhiShape v) (hv 
     nlinarith
   intro τ hτ
   rw [hrep2 τ hτ, hE0, zero_smul]
+
+/-- **Theorem 58 (b)** of v69. Let `v` have the shape of `Φ̃`, satisfy (H), and
+`|r^{1/120}v₁| + |r^{−71/120}v₂| ≤ C·e^{κ/ε}` with `κ ≤ π²/30` (`r = e^{πiτ}`, `ε = π·Im τ`).
+Then `v = 0`.
+
+Scope: the shape is `n73c_PhiShape`; the bound is assumed for all `τ` in the half-plane (the
+text's "for all `|r| < 1`", with `|r| = e^{−ε}`). (RR), (W), (Γ) are proved in the library, not
+assumed.
+[formalises: v69 Theorem 58 (b)] -/
+theorem n73c_theorem58_b {v : ℂ → Fin 2 → ℂ} (hs : n73c_PhiShape v) (hv : n73c_HLaw v)
+    {C κ : ℝ} (hκ : κ ≤ π ^ 2 / 30)
+    (hb : ∀ τ : ℂ, 0 < τ.im → ‖cexp (π * I * (1 / 120 : ℝ) * τ) * v τ 0‖ +
+      ‖cexp (π * I * (-71 / 120 : ℝ) * τ) * v τ 1‖ ≤ C * Real.exp (κ / (π * τ.im))) :
+    ∀ τ : ℂ, 0 < τ.im → v τ = 0 := by
+  obtain ⟨K₀', hK₀'⟩ := n73c_v_cusp_bound hκ hb
+  exact n73c_zero_of_cusp_bound hs hv hK₀'
 
 end MockTheta.N73
