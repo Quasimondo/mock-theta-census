@@ -1,0 +1,117 @@
+######## p1_thm278.py 4 6
+Theorem 276 (1): 2u^{(M)}_{-kappa} = G^{(M)}_kappa mod (q)_M, kappa < 12, M < 8: failures []
+Theorem 277 (1): 2V^{(M)}_{-kappa} = 2F^{(M)}_{-kappa} mod (q^2;q^2)_M, kappa < 12, M < 8: failures []
+  family F1 done (k <= 4, M <= 6) [13 s]
+  family F3 done (k <= 4, M <= 6) [22 s]
+  family F2 done (k <= 4, M <= 6) [24 s]
+  family F4 done (k <= 4, M <= 6) [27 s]
+Theorem 278: 240 cases (4 families x (k, l) x M), failures: []
+controls with the wrong factor 2 (must fail): F1: 12 of 12 fail, F4: 12 of 12 fail
+[28 s]
+######## p1_thm278.py 5 4
+Theorem 276 (1): 2u^{(M)}_{-kappa} = G^{(M)}_kappa mod (q)_M, kappa < 12, M < 8: failures []
+Theorem 277 (1): 2V^{(M)}_{-kappa} = 2F^{(M)}_{-kappa} mod (q^2;q^2)_M, kappa < 12, M < 8: failures []
+  family F1 done (k <= 5, M <= 4) [5 s]
+  family F3 done (k <= 5, M <= 4) [10 s]
+  family F2 done (k <= 5, M <= 4) [11 s]
+  family F4 done (k <= 5, M <= 4) [13 s]
+Theorem 278: 240 cases (4 families x (k, l) x M), failures: []
+controls with the wrong factor 2 (must fail): F1: 12 of 12 fail, F4: 12 of 12 fail
+[13 s]
+######## p1_v271.py
+(1) Lemma P366, (1.3) of BLR against a direct count: 208 cases (k = 2..6, all l, b, n <= 5, k = 6: n <= 4), failures 0 [0 s]
+(2) Lemma P367, (W5) by N_1+..+N_K against partitions by number of parts: 4491 (K, i, i', L, P) cases (K <= 5; L <= 10 for K <= 3, 8 for K = 4, 6 for K = 5), failures 0 [3 s]
+(3) Corollary 138: 1602 (k, l, n, P) cases (k = 2..6, n <= 4, k = 6: n <= 3), 674 with g_n(P) != 0, failures 0 [5 s]
+    (the parity condition on rho is automatic here: X_s(l, rho) X~_kappa(1, rho) vanishes unless s = l - rho, kappa = 1 - rho mod 2, and s + kappa = c = l - 1 mod 2, so rho = kappa + 1 mod 2 follows; no control is possible on it)
+[5 s]
+######## p1_v271b.py
+M112 (a): 1632 (nu, s, b, L, h) cases (nu <= 4; L <= 14, 12, 10 for nu <= 2, 3, 4), failures 0
+M112 (b): 1472 (nu, s, b, L, h, t) cases with one end on the axis, failures 0 [0 s]
+   both ends above the axis ((nu, s, b, L) counted by (fails?, has a summand with n_nu = -1?)): {(True, True): 4, (False, False): 198, (False, True): 166}  (the text: (b) fails where n_nu = -1 occurs)
+M113 (a): 1350 (k, L, h, a) cases (k = 2..6, L <= 14), failures 0 [1 s]
+M113 (b) and Lemma P368: 1565 (k, l, s, kappa) cases (k = 2..5; s, kappa <= 12, 12, 9, 7), 772 non-zero; failures M113 (b) 0, P368 0 [1 s]
+######## p1_M11.py 1200 0 1
+primes used: [4611686018427387847]
+cone enumeration against a brute-force box count (exponents <= 60), k = 2..5, alpha = 1, 2k+1, all beta: True
+N = 1200, k in (2, 3): u_0 by v154 Corollary 29 = the double sum (to the working precision): [True]
+  M11/M13 F1 k = 2, l = 1: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 49) [2031 s]
+  M11/M13 F3 k = 2, l = 1: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 50) [2031 s]
+  M11/M13 F1 k = 2, l = 2: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 48) [2031 s]
+  M11/M13 F3 k = 2, l = 2: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 49) [2031 s]
+  M11/M13 F1 k = 3, l = 1: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 49) [2031 s]
+  M11/M13 F3 k = 3, l = 1: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 50) [2031 s]
+  M11/M13 F1 k = 3, l = 2: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 49) [2031 s]
+  M11/M13 F3 k = 3, l = 2: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 50) [2031 s]
+  M11/M13 F1 k = 3, l = 3: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 48) [2031 s]
+  M11/M13 F3 k = 3, l = 3: 2R = 2T mod the primes to Q^1200: True (tuples up to n_{k-1} = 49) [2031 s]
+M12: sigma* = -2 (q)_inf sum q^{c(2d-1)}/(q)_{c+d-1} exactly to q^1200: True [2033 s]
+######## p1_M11.py 0 300 1 noM12
+primes used: [4611686018427387847]
+cone enumeration against a brute-force box count (exponents <= 60), k = 2..5, alpha = 1, 2k+1, all beta: True
+N = 300, k in (4, 5): u_0 by v154 Corollary 29 = the double sum (to the working precision): [True]
+  M11/M13 F1 k = 4, l = 1: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 25) [577 s]
+  M11/M13 F3 k = 4, l = 1: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 26) [577 s]
+  M11/M13 F1 k = 4, l = 2: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 25) [577 s]
+  M11/M13 F3 k = 4, l = 2: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 26) [577 s]
+  M11/M13 F1 k = 4, l = 3: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 25) [577 s]
+  M11/M13 F3 k = 4, l = 3: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 26) [577 s]
+  M11/M13 F1 k = 4, l = 4: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 24) [577 s]
+  M11/M13 F3 k = 4, l = 4: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 25) [577 s]
+  M11/M13 F1 k = 5, l = 1: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 25) [577 s]
+  M11/M13 F3 k = 5, l = 1: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 26) [577 s]
+  M11/M13 F1 k = 5, l = 2: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 25) [577 s]
+  M11/M13 F3 k = 5, l = 2: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 26) [577 s]
+  M11/M13 F1 k = 5, l = 3: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 25) [577 s]
+  M11/M13 F3 k = 5, l = 3: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 26) [577 s]
+  M11/M13 F1 k = 5, l = 4: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 25) [577 s]
+  M11/M13 F3 k = 5, l = 4: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 26) [577 s]
+  M11/M13 F1 k = 5, l = 5: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 24) [577 s]
+  M11/M13 F3 k = 5, l = 5: 2R = 2T mod the primes to Q^300: True (tuples up to n_{k-1} = 25) [577 s]
+######## p1_M11.py 400 150 2 noM12
+primes used: [4611686018427387847, 4611686018427387817]
+cone enumeration against a brute-force box count (exponents <= 60), k = 2..5, alpha = 1, 2k+1, all beta: True
+N = 400, k in (2, 3): u_0 by v154 Corollary 29 = the double sum (to the working precision): [True, True]
+  M11/M13 F1 k = 2, l = 1: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 28) [135 s]
+  M11/M13 F3 k = 2, l = 1: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 29) [135 s]
+  M11/M13 F1 k = 2, l = 2: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 27) [135 s]
+  M11/M13 F3 k = 2, l = 2: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 28) [135 s]
+  M11/M13 F1 k = 3, l = 1: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 28) [135 s]
+  M11/M13 F3 k = 3, l = 1: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 29) [135 s]
+  M11/M13 F1 k = 3, l = 2: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 28) [135 s]
+  M11/M13 F3 k = 3, l = 2: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 29) [135 s]
+  M11/M13 F1 k = 3, l = 3: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 27) [135 s]
+  M11/M13 F3 k = 3, l = 3: 2R = 2T mod the primes to Q^400: True (tuples up to n_{k-1} = 28) [135 s]
+N = 150, k in (4, 5): u_0 by v154 Corollary 29 = the double sum (to the working precision): [True, True]
+  M11/M13 F1 k = 4, l = 1: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 17) [225 s]
+  M11/M13 F3 k = 4, l = 1: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 19) [225 s]
+  M11/M13 F1 k = 4, l = 2: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 17) [225 s]
+  M11/M13 F3 k = 4, l = 2: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 19) [225 s]
+  M11/M13 F1 k = 4, l = 3: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 17) [225 s]
+  M11/M13 F3 k = 4, l = 3: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 19) [225 s]
+  M11/M13 F1 k = 4, l = 4: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 16) [225 s]
+  M11/M13 F3 k = 4, l = 4: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 18) [225 s]
+  M11/M13 F1 k = 5, l = 1: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 17) [225 s]
+  M11/M13 F3 k = 5, l = 1: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 19) [225 s]
+  M11/M13 F1 k = 5, l = 2: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 17) [225 s]
+  M11/M13 F3 k = 5, l = 2: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 19) [225 s]
+  M11/M13 F1 k = 5, l = 3: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 17) [225 s]
+  M11/M13 F3 k = 5, l = 3: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 19) [225 s]
+  M11/M13 F1 k = 5, l = 4: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 17) [225 s]
+  M11/M13 F3 k = 5, l = 4: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 19) [225 s]
+  M11/M13 F1 k = 5, l = 5: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 16) [225 s]
+  M11/M13 F3 k = 5, l = 5: 2R = 2T mod the primes to Q^150: True (tuples up to n_{k-1} = 18) [225 s]
+######## p1_M14.py 1205
+M14 control l = 1: (Q)_inf A* against f(1) alone (must be False) = the theta series of the table, to Q^1200, both primes: False
+M14 F1 l = 1: (Q)_inf A* = the theta series of the table, to Q^1200, both primes: True
+M14 F1 l = 1: (Q)_inf B* = the theta series of the table, to Q^1200, both primes: True
+M14 F1 l = 2: (Q)_inf A* = the theta series of the table, to Q^1200, both primes: True
+M14 F1 l = 2: (Q)_inf B* = the theta series of the table, to Q^1200, both primes: True
+M14 F3 l = 1: (Q)_inf A* = the theta series of the table, to Q^1200, both primes: True
+M14 F3 l = 1: (Q)_inf B* = the theta series of the table, to Q^1200, both primes: True
+M14 F3 l = 2: (Q)_inf A* = the theta series of the table, to Q^1200, both primes: True
+M14 F3 l = 2: (Q)_inf B* = the theta series of the table, to Q^1200, both primes: True
+[26 s]
+######## p2_v128.py
+Lemma P104, phi_{2j+3}: T1(closed form) = target for j = 0..30; failures: [] [7 s]
+Lemma P104, psi_m: T2(closed form) = target for m = 1..30; failures: [] [11 s]
+control (one power of q changed at j = 5, r = 2) fails: True
