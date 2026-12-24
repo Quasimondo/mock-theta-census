@@ -136,6 +136,60 @@
    ]
   },
   {
+   "id": "Corollary G (v17)",
+   "v": 17,
+   "kind": "Corollary",
+   "label": "G",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N43.n43_corG",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N43G.lean",
+     "line": 357,
+     "scope": "**Corollary G** of v17: let `c₁ = 0.04`, `ν = ln 2 − L·c₁`, `N·|t| ≤ c₁`, and `w = ρe^{iα}` on a line with `|α| ≤ 70°`. Then `|D_N(w)| ≤ e^{−νN + L·c₁·|s|}` with `|s| = |w|/|t|` (`w = i·t·s`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma G (v17)",
+   "v": 17,
+   "kind": "Lemma",
+   "label": "G",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N43.n43_lemmaG",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N43G.lean",
+     "line": 265,
+     "scope": "**Lemma G** of v17: if every point of the segment `[0, ω]` has distance `≥ 1` from all points `iπ(2m + 1)`, then `|g(e^{−ω})| ≤ ½·e^{L|ω|}`, `g(ζ) = ζ²/(1 + ζ)`, `L = 2 + 1/c₃`, `c₃ = 2e^{−1/2}·sin(½)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma T (v17)",
+   "v": 17,
+   "kind": "Lemma",
+   "label": "T",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N43.n43_lemmaT",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N43T.lean",
+     "line": 162,
+     "scope": "**Lemma T** of v17: let `c = 0.3`, `m_c = 1 + e^{−c}·cos c`, `λ = e^{c}/m_c`. For `n ≥ 1`, `τₙ(t) = q^{n²+n}/(2(−q; q)ₙ)` (`q = e^{−t}`) is holomorphic for `|t| < π/n`, `|τₙ(t)| ≤ (e^{c}/2)·λⁿ` for `|t| ≤ c/n`, and hence the Taylor coefficients `τ_{n,k} = [tᵏ]τₙ = τₙ^{(k)}(0)/k!` satisfy `|τ_{n,k}| ≤ (e^{c}/2)·λⁿ·(n/c)ᵏ`. The same holds for the `ψ₀*` version `τ⁰ₙ(t) = q^{n²}/(2(−q; q)ₙ)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem Z (v18)",
    "v": 18,
    "kind": "Theorem",
@@ -150,6 +204,42 @@
      "file": "lean/MockTheta/N21Z.lean",
      "line": 314,
      "scope": "**Theorem Z** of v18 (the exact formula for `F(z)`, `z = e^{2πia}`, `u = a/b`). With `ζ = e^{πia}`, `ζ̃ = e^{πia/x}`, `z̃ = ζ̃²`, `T = p·z̃`, for every `a ∈ ℂ`: (Z↑) `F(z) = i·P·e^{−πia}·[J(a/b) + I(a/b)·(𝒲(T/p²) − 1) − (T/p)·I((a+1)/b)·𝒲(T)]`; (Z↓) `F̌(1/z) = −2i·P·e^{πia}·[J(a/b) − I(a/b)·𝒢₀(T) + I((a+1)/b)·𝒢₁(T)]`; (strip form) `F(z) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)·𝒲(T) + p·T·I(a/b)·𝒲(p²T)]`; `I(a/b) = c·e^{−πia²/(2x)}·D(a/b)` with `D(a/b) = H_e(ζ; q)·H(−ζ̃p; p²) + H_o(ζ; q)·H(ζ̃p; p²)`, where `H(y; q) = Σ yᵐq^{m²/4}/(q; q)_m` and `H_e`, `H_o` are its even and odd parts in `y`. Replacing `a` by `a ± 1` replaces `(ζ, ζ̃)` by `(−ζ, ζ̃·p^{∓1})`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma J (v23)",
+   "v": 23,
+   "kind": "Lemma",
+   "label": "J",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N43.n43_lemmaJ",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N43J.lean",
+     "line": 145,
+     "scope": "**Lemma J** of v23: for real `x > 0` (`b = √x`), `0 < a < 1` and the kernel integral `J(a/b)` of v12 along `L = e^{−iδ}ℝ`, `0 < δ < 90°`, with Faddeev's `Φ_b`: `J(a/b) = ∫_ℝ e^{−πiy² + 2πay/b}/(Φ_b(y)(1 + e^{2πy/b})) dy`, `|J(a/b)| ≤ b/(2 sin πa)` and `|P·J(a/b)| ≤ 1/(2√2·sin πa)`, `P = 2^{−1/2}e^{π²/(12t) + t/6}/b`, `t = −2πix`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma U (v23)",
+   "v": 23,
+   "kind": "Lemma",
+   "label": "U",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N43.n43_lemmaU",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N43U.lean",
+     "line": 74,
+     "scope": "**Lemma U** of v23: for real `b > 0` and real `y`, `|Φ_b(y)| = 1`, where `Φ_b(y) = exp ∫_{ℝ+i0} e^{−2iyξ}/(4ξ·sinh(bξ)·sinh(ξ/b)) dξ` (v16 §1); `log Φ_b(y)` is purely imaginary."
     }
    ]
   },

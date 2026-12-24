@@ -188,6 +188,8 @@ public import QSeries.Arithmetic.SqrtNegTen
 public import QSeries.Arithmetic.DivisorPairing
 public import QSeries.Analytic.IdentityPreconnected
 public import QSeries.Analytic.QPochhammerJointHolo
+public import QSeries.Analytic.RaySectorExp
+public import QSeries.Analytic.LogisticIntegral
 
 /-!
 # QSeries

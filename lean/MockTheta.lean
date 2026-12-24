@@ -854,3 +854,8 @@ public import MockTheta.N45P358
 public import MockTheta.N45C124
 public import MockTheta.N45Kernel
 public import MockTheta.N45P347
+public import MockTheta.N43U
+public import MockTheta.N43G
+public import MockTheta.N43T
+public import MockTheta.N43JBound
+public import MockTheta.N43J

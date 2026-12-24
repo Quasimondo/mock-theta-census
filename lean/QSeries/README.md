@@ -443,6 +443,13 @@ RogersRamanujan, never `MockTheta`.
   countable set is preconnected (`isPreconnected_slitPlane_diff_countable`).
 - `QPochhammerJointHolo.lean`: `(a, q) ↦ (a; q)_∞` is jointly holomorphic on `ℂ × {‖q‖ < 1}`
   (`differentiableAt_qPochhammerInf_prod`).
+- `RaySectorExp.lean`: the same with an exponential bound `Ce^{−κ(a+c)}` on the sector
+  (`ray_rotate_of_sector_bound_exp`), absolute convergence of ray integrals with such a bound, and
+  integrability of a continuous `g : ℝ → ℂ` with `‖g(r)‖ ≤ Ce^{−κ|r|}` far out
+  (`integrable_of_bound_exp_abs`).
+- `LogisticIntegral.lean`: `∫_ℝ e^{2πas}/(1 + e^{2πs}) ds = 1/(2 sin πa)` for `0 < a < 1`
+  (`integral_exp_mul_div_one_add_exp`, and the scaled form with `y = βs`), via the real Beta
+  integral `∫₀¹ x^{α−1}(1 − x)^{β−1} dx = B(α, β)` and the logistic substitution.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
