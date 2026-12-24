@@ -208,6 +208,9 @@ public import QSeries.Analytic.LaplaceMethod
 public import QSeries.Analytic.LaplaceAmp
 public import QSeries.Analytic.SegPrimitiveRay
 public import QSeries.Analytic.StolzDualPow
+public import QSeries.Analytic.FreqDisjoint
+public import QSeries.Analytic.ConvexMidpoint
+public import QSeries.Analytic.PeriodicFourier
 
 /-!
 # QSeries

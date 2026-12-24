@@ -516,6 +516,18 @@ RogersRamanujan, never `MockTheta`.
   ray integral along the ray (`ray_integral_shift`).
 - `StolzDualPow.lean`: `Σ_k c_k(p)p^{k²+k}(p; p²)_k → 1` as `p → 1` in a Stolz angle when
   `‖c_k(p)‖·‖p‖^k ≤ 1`, `c_0 = 1`, `c_k` continuous at `1` (`tendsto_stolz_sum_pow`).
+- `FreqDisjoint.lean`: absolutely convergent trigonometric series `Σ c_i e^{2πiz_iu/L}` with
+  integer frequencies: the coefficient of frequency `m` as `(1/L)∫₀^L` (`fourier_fiber_eq`), and
+  two such series that agree everywhere with disjoint frequency sets vanish
+  (`tsum_freq_eq_zero_of_disjoint`).
+- `ConvexMidpoint.lean`: midpoint and trapezoid bounds for convex functions (`F′ = g`, `g′`
+  monotone): `2s·g(m) ≤ F(m+s) − F(m−s) ≤ s(g(m−s) + g(m+s)) ≤ 2s·g(m) + s²(g′(m+s) − g′(m−s))`,
+  the telescoped midpoint-sum bounds (`convex_midpoint_sum_bounds`), and MVT helpers
+  `le_of_hasDerivAt_nonneg(_Ioo)`, `lt_of_hasDerivAt_pos_Ioo`.
+- `PeriodicFourier.lean`: Fourier expansion of a periodic entire function `g(w+T) = g(w)` with
+  `c_m = (1/T)∫₀^T g(t)e^{−2πimt/T}dt` (`periodicFourierCoeff`): contour shift to any horizontal
+  line, `|c_m| ≤ B_y e^{2πmy/T}`, decay `c_m = O(e^{−Km})` for every `K`, and
+  `g(w) = Σ_m c_m e^{2πimw/T}` on `ℂ` (`hasSum_periodicFourier`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

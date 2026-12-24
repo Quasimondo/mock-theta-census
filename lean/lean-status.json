@@ -1421,6 +1421,42 @@
    ]
   },
   {
+   "id": "Corollary E (v56)",
+   "v": 56,
+   "kind": "Corollary",
+   "label": "E",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55_corollaryE",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55ACorEF.lean",
+     "line": 74,
+     "scope": "**Corollary E** of v56."
+    }
+   ]
+  },
+  {
+   "id": "Corollary F (v56)",
+   "v": 56,
+   "kind": "Corollary",
+   "label": "F",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55_corollaryF",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55ACorEF.lean",
+     "line": 122,
+     "scope": "**Corollary F** of v56."
+    }
+   ]
+  },
+  {
    "id": "Theorem 38",
    "v": 56,
    "kind": "Theorem",
@@ -1436,6 +1472,31 @@
      "line": 45,
      "scope": "**Theorem 38** (v56): let `Im x < 0`, `c₀ ∈ ℂ`, `w̃ = e^{2πic₀/x}` with `w̃·P^{2k+1} ≠ 1` for all `k ≥ 0`, and `κ̂ = Im(c₀ + x/2)/Im x`. For every `a₁ ∈ ℂ` (the text's `a` is `a₁ + c₀`) and every `η` with `max(κ̂ − 1, −½) < η < min(κ̂, ½)`, `J(a₁/b; w̃) = b·{N_Q(1/z₁)·[r̂₀·μ(a) + C_{w̃}(a₁)·μ(a₁ − ½) + E_{w̃}(a₁)] + r̂₀·𝒬₀^{c₀}(a) + C_{w̃}(a₁)·𝒬₁(a₁)}`, `r̂₀ = e^{πic₀²/x+2πia₁c₀/x}/(Pw̃; P²)_∞`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P11",
+   "v": 58,
+   "kind": "Lemma",
+   "label": "P11",
+   "status": "partial",
+   "parts": {
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55b_lemmaP11_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N55BLemmaP11.lean",
+     "line": 64,
+     "scope": "**Lemma P11 (ii)** (v58): `N₂(u) = c(u)·N₂(−1/u)` for `Im u > 0`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {
@@ -1983,6 +2044,60 @@
    ]
   },
   {
+   "id": "Lemma P23",
+   "v": 66,
+   "kind": "Lemma",
+   "label": "P23",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55b_lemmaP23",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55BLemmaP23.lean",
+     "line": 252,
+     "scope": "**Lemma P23** (v66 §1): for `Im u > 0`, `R = e^{πiu}`, (a) `K(w) + K(w + 1) = (−2iu)^{−1/2}·[e^{2πi(w+¼)²/u} + e^{2πi(w+¾)²/u}]`; (b) `K(w) + e^{−4πiw}R^{−2}·K(w + u) = 2^{−1/2}·[R^{−1/8}e^{−πiw} + R^{−9/8}e^{−3πiw}]`; (c) an entire `d` with `d(w + 1) = −d(w)` and `d(w + u) = −e^{4πiw}R²·d(w)` vanishes."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P24",
+   "v": 66,
+   "kind": "Lemma",
+   "label": "P24",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55b_lemmaP24",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55BLemmaP24.lean",
+     "line": 235,
+     "scope": "**Lemma P24** (v66 §2): for `q = e^{2πis}`, `Im s > 0`, `Θ(q) = Σ_{n∈ℤ} q^{n(n−1)/2}`, (i) `a(v + 1) = −a(v)`, `a(v + s) = q^{1/2}e^{πiv}·Θ(q) − q^{1/2}e^{2πiv}·a(v)`; (ii) `a(v + 2s) = q·e^{πiv}·Θ(q) − q²e^{3πiv}·Θ(q) + q²e^{4πiv}·a(v)`; (iii) `a(v − 2s) = q²e^{−4πiv}·a(v) − q²e^{−3πiv}·Θ(q) + q·e^{−πiv}·Θ(q)`; (iv) `Res_{v=½} a = −i/(2πi)`, `Res_{v=½+s} a = Res_{v=½−s} a = −i·q^{1/2}/(2πi)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 51",
+   "v": 66,
+   "kind": "Theorem",
+   "label": "51",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55b_theorem51",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55BPropM2.lean",
+     "line": 837,
+     "scope": "**Theorem 51** (v66 §4): for `Im u > 0`, `R = e^{πiu}`, `P = e^{−πi/u}`, `R^{−1/8}·𝔪(−R) + c(u)·P^{−1/8}·𝔪(−P) = N₂(u)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P36",
    "v": 72,
    "kind": "Lemma",
@@ -2025,6 +2140,24 @@
      "file": "lean/MockTheta/LemmaP36.lean",
      "line": 525,
      "scope": "**Lemma P36** (v72): (i), (ii), (iii)."
+    }
+   ]
+  },
+  {
+   "id": "Proposition L (v72)",
+   "v": 72,
+   "kind": "Proposition",
+   "label": "L",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55b_propositionL",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55BPropL.lean",
+     "line": 39,
+     "scope": "**Proposition L** (v72 §4, proved in v73 §4): for `Im τ > 0`, `q = e^{2πiτ}`, `X = e^{−πi/τ}`, `q^{−1/8}·𝔪(q) + (−iτ)^{−1/2}·X^{−1/4}·𝔐(X) = ½·∫_ℝ e^{πiτy²}/cosh(πy) dy`."
     }
    ]
   },
@@ -2215,6 +2348,24 @@
      "file": "lean/MockTheta/N27T67.lean",
      "line": 115,
      "scope": "**Theorem 67** (v73, Observation S3 of v72): `n₊ = X − ½κ₊·W(−P)`, and `Ψ = 𝒩 + ℳ·G(−P) = X·U₊ + Y·U₋`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P42",
+   "v": 74,
+   "kind": "Lemma",
+   "label": "P42",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55c_lemmaP42",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55CP42.lean",
+     "line": 179,
+     "scope": "[formalises: v74 Lemma P42]"
     }
    ]
   },
@@ -3058,6 +3209,24 @@
    ]
   },
   {
+   "id": "Observation M5",
+   "v": 86,
+   "kind": "Observation",
+   "label": "M5",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55_obsM5",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55AObsM5.lean",
+     "line": 168,
+     "scope": "**Observation M5** of v86."
+    }
+   ]
+  },
+  {
    "id": "Theorem 87",
    "v": 86,
    "kind": "Theorem",
@@ -3137,6 +3306,24 @@
      "file": "lean/MockTheta/N28P58.lean",
      "line": 429,
      "scope": "**Lemma P58** (v88, the turn of the line), both parts: for `Im x < 0` the integrals along the lines `b·(L* + iη)` of v55, v56 are the integrals `I` (v30) and `J₀` (v35)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P60",
+   "v": 88,
+   "kind": "Lemma",
+   "label": "P60",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55e_lemmaP60",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55EP60.lean",
+     "line": 174,
+     "scope": "**Lemma P60** (v88): no solution without poles. Let `0 < |Q| < 1`, `−E ∉ Q^ℤ`, `γ ∈ ℂ`. If `u` is holomorphic on `ℂ ∖ {0}` and `u(z) − (z/Q)·u(z/Q) − E·(z/Q²)·u(z/Q²) = γ` for all `z ≠ 0`, then `γ = 0` and `u = 0` on `ℂ ∖ {0}`."
     }
    ]
   },
@@ -3362,6 +3549,42 @@
      "file": "lean/MockTheta/N23T92.lean",
      "line": 126,
      "scope": "**Theorem 92 of v90** (Observation M7 of v89): for `d ∉ r^ℤ` with `μ = d²r ∉ Q^ℤ`, `Ĝ_d(z) = 𝒰_μ(z) + τ(d)·R_μ(z)`, `τ(d) = λ_r(d) − ½ − λ(μ)`; equivalently `Ĝ_d = K₁ − (z∂_z + λ(−μz) − λ_r(d) + 1)·R_μ`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P67",
+   "v": 91,
+   "kind": "Lemma",
+   "label": "P67",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55e_lemmaP67",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55EP67.lean",
+     "line": 117,
+     "scope": "**Lemma P67** (v91, two variables, for the family): let `Im x < 0`, `Q = e^{−2πix}`, and let `D(α, a)` be holomorphic off the set `α + a ∈ ½ + ℤ + xℤ`, elliptic in `α` for the lattice `ℤ + xℤ`, of period `1` in `a`, with `L_E·D = 0` in `a`, where `L_E·u = u(a) − (z/Q)·u(a + x) − E·(z/Q²)·u(a + 2x)`, `z = e^{2πia}`. Then `D = 0`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition W (v91)",
+   "v": 91,
+   "kind": "Proposition",
+   "label": "W",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55e_propositionW",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55EW.lean",
+     "line": 549,
+     "scope": "**Proposition W** (v91): let `0 < |Q| < 1`, `|E| > 1`, `C ≠ 0`, `z_k = C·Qᵏ`. The sequences with `r_k = z_k·(r_{k−1} + E·r_{k−2})` form a space of dimension `2`, each of them is absolutely summable; for each of them with `Σ r_k = 0` the function `U(z) = Σ_k r_k/(z − z_k)` is holomorphic at every `z ≠ 0` off `C·Q^ℤ`, has at most simple poles at the points `z_j` (`U(z) = r_j/(z − z_j) + V(z)` near `z_j` with `V` analytic at `z_j`), and solves `L_E·U = U(z) − (z/Q)·U(z/Q) − E·(z/Q²)·U(z/Q²) = 0` off `{0} ∪ C·Q^ℤ`. There is a solution `r ≠ 0` with `Σ r_k = 0` whose `U` is not identically `0`."
     }
    ]
   },
@@ -3710,6 +3933,43 @@
    ]
   },
   {
+   "id": "Lemma P72",
+   "v": 94,
+   "kind": "Lemma",
+   "label": "P72",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55e_lemmaP72_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N55EP72.lean",
+     "line": 235,
+     "scope": "**Lemma P72 (ii)**: if moreover `k(z) = O(|z|^{−C})` on `Re z ≥ 0`, `0 < |z| ≤ 1`, with `C < 1`, then `h = 0`."
+    },
+    {
+     "name": "MockTheta.N55.n55e_lemmaP72_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N55EP72.lean",
+     "line": 311,
+     "scope": "**Lemma P72 (i)**: `h` continues to an entire `M`-periodic function `g`, which is the sum of its Fourier series `Σ_{m ∈ ℤ} c_m e^{2πimw/M}` on all of `ℂ`, with `c_m = O(e^{−Km})` as `m → +∞` for every `K`."
+    },
+    {
+     "name": "MockTheta.N55.n55e_lemmaP72",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55EP72.lean",
+     "line": 334,
+     "scope": "**Lemma P72** (v94), both parts."
+    }
+   ]
+  },
+  {
    "id": "Theorem 103",
    "v": 96,
    "kind": "Theorem",
@@ -3732,6 +3992,44 @@
      "file": "lean/MockTheta/Theorem103.lean",
      "line": 61,
      "scope": "**Theorem 103** (v96): `P₁ = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1}` and `P₃ = −½A′₋₁`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P76",
+   "v": 97,
+   "kind": "Lemma",
+   "label": "P76",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55d_lemmaP76",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55DP76.lean",
+     "line": 232,
+     "scope": "**v97 Lemma P76**: let `ξ` be a primitive `k`-th root of unity and `j ≥ 0`. The series `𝒢(−qʲ; q) = Σ_n (−qʲ)ⁿq^{n(n+1)/2}(q;q)ₙ` converges uniformly on the segment `q = ρξ`, `0 < ρ < 1`, and its limit for `ρ → 1` is the finite sum `𝒢(−ξʲ; ξ) = Σ_{n<k} t_n(ξ)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P78",
+   "v": 98,
+   "kind": "Lemma",
+   "label": "P78",
+   "status": "partial",
+   "parts": {
+    "the vanishing order and the tail bound": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55d_lemmaP78",
+     "part": "the vanishing order and the tail bound",
+     "status": "proved",
+     "file": "lean/MockTheta/N55DP76.lean",
+     "line": 398,
+     "scope": "**v98 Lemma P78**, the vanishing order and the tail bound: let `ξ` be a primitive `k`-th root of unity, `j ≥ 0`, and `t_n(q) = (−qʲ)ⁿq^{n(n+1)/2}(q;q)ₙ`. Then `t_n` vanishes at `q = ξ` to the order `⌊n/k⌋` at least, and for every `M` the tail `Σ_{n≥Mk} |t_n(rξ)|` is `O((1 − r)^M)`; hence `𝒢(−qʲ; rξ) = Σ_{n<Mk} t_n(rξ) + O((1 − r)^M)`."
     }
    ]
   },
@@ -4364,6 +4662,41 @@
    ]
   },
   {
+   "id": "Lemma P92",
+   "v": 111,
+   "kind": "Lemma",
+   "label": "P92",
+   "status": "partial",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55e_lemmaP92_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N55EP92.lean",
+     "line": 159,
+     "scope": "**Lemma P92 (i)** (v111): the functional equation `ω(Y) = ω(YQ) + Q^{1/4}Y·ω(YQ^{1/2})`, and the consequence that all `ω(±Q^{k/2})` are combinations of `ω(±1)`, `ω(±Q^{1/2})` with coefficients in `ℤ[Q^{±1/4}]`."
+    },
+    {
+     "name": "MockTheta.N55.n55e_lemmaP92_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N55EP92.lean",
+     "line": 223,
+     "scope": "**Lemma P92 (ii)** (v111): for `a₀ = εQ^{1/2}`, `a₁ = εQ^{−1/2}`: `ω(a₀)ω(−a₁) − ω(−a₀)ω(a₁) = −2εQ^{−1/4}`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
+   ]
+  },
+  {
    "id": "Lemma P93",
    "v": 111,
    "kind": "Lemma",
@@ -4489,6 +4822,32 @@
      "line": 425,
      "scope": "Lemma P94, all of (i)–(iv), with the convergence of every series in them."
     }
+   ]
+  },
+  {
+   "id": "Lemma P95",
+   "v": 114,
+   "kind": "Lemma",
+   "label": "P95",
+   "status": "partial",
+   "parts": {
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55e_lemmaP95_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N55EP95.lean",
+     "line": 124,
+     "scope": "**Lemma P95 (ii)** (v114): `ℱ̃(1) = −(1 − p)·ν(p)`, `ℱ̃(1/p) = −(1 − p)·(φ(p) − 1)`, `ℱ̃(p) = −(1 − p)·φ(p)/(2p)`, `ℱ̃(−1/p) = −(1 − p)·((p; p²)∞ − 1)`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
    ]
   },
   {
@@ -8773,6 +9132,40 @@
    ]
   },
   {
+   "id": "Lemma P160",
+   "v": 166,
+   "kind": "Lemma",
+   "label": "P160",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55d_lemmaP160_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N55DP160.lean",
+     "line": 340,
+     "scope": "**v166 Lemma P160 (a)**: at `q = −e^{−t}`, `0 < t ≤ 1`: `G(z) = 1 + z·Σ_{i≥0} (−q)^i(z; q)_i` for all complex `z`, and `|G(z)| ≤ 9/t` for real `z` with `|z| ≤ 1`, where `G(z) = Σ_{m≥0} z^m q^{m(m−1)/2}/(−q)_m`."
+    },
+    {
+     "name": "MockTheta.N55.n55d_lemmaP160_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N55DP160b.lean",
+     "line": 189,
+     "scope": "**v166 Lemma P160 (b)**: let `q = −e^{−t}`, `J ≥ 0` and `0 < δ ≤ 1`. There are `C₁, C₂, c, t₀ > 0` such that for `0 < t ≤ t₀` and real `z` with `δ ≤ |z| ≤ 1`: `|τ^{(J)}(z)| ≤ C₁·|(−q; q)_J| + C₂·t^{−1}e^{−c/t}`, `τ^{(J)} = G − P^{(J)}`. And `|(−q; q)_J| ≤ 2^J·J!·t^{⌈J/2⌉}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Theorem 157",
    "v": 166,
    "kind": "Theorem",
@@ -8788,6 +9181,32 @@
      "line": 467,
      "scope": "**Theorem 157** (v166): for odd `d = 2k₀ − 1` and even `e`, `𝔉_A(d, e) = Σ_{0≤n<k₀} T_n(e)·π_{k₀−n} + 2·Σ_{j≥1} (−1)^{j−1}(−q)_{j−1} q^{j(1−k₀)}·Φ^{≥k₀}(e + 2j)`; for `d = −1`, `𝔉_A(−1, e) = 2·Σ_j (−1)^{j−1} q^j (−q)_{j−1} Φ(e + 2j)`, and for `d = 1`, `𝔉_A(1, e) = π + 2·Σ_j (−1)^{j−1}(−q)_{j−1}(Φ(e + 2j) − 1)`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P162",
+   "v": 168,
+   "kind": "Lemma",
+   "label": "P162",
+   "status": "partial",
+   "parts": {
+    "a and b and c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55d_lemmaP162_abc",
+     "part": "a and b and c",
+     "status": "proved",
+     "file": "lean/MockTheta/N55DP162.lean",
+     "line": 238,
+     "scope": "**v168 Lemma P162**, parts (a), (b), (c), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `C₀ = 2^N e^{2^N N²}`, `𝓡 = {z : z^N ∈ [0, 1]}`. (a) `|(z; q)_i| ≤ C₀` for `z ∈ 𝓡`, `i ≥ 0`, and `|G(z)| ≤ (1 + 2C₀)/t` for `z ∈ 𝓡`. (b) `|(−q)_J| ≤ 2^J (Jt)^{ν(J)}`, `ν(J) = ⌊(J + M)/N⌋`, and `|(−q)_j| ≤ C₀|(−q)_J|` for `j ≥ J`. (c) For `J ≥ 0`, `0 < δ ≤ 1` there are `C₁, C₂` and `c, t₀ > 0` with `|τ^{(J)}(z)| ≤ C₁|(−q)_J| + C₂t^{−1}e^{−c/t}` for `0 < t ≤ t₀`, `z ∈ 𝓡`, `|z| ≥ δ`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
    ]
   },
   {
@@ -8823,6 +9242,26 @@
      "file": "lean/MockTheta/N6V170T164.lean",
      "line": 492,
      "scope": "**Observation M46** (v169)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 163",
+   "v": 169,
+   "kind": "Theorem",
+   "label": "163",
+   "status": "partial",
+   "parts": {
+    "the bounds for ψ_d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55c_theorem163_bounds",
+     "part": "the bounds for ψ_d",
+     "status": "proved",
+     "file": "lean/MockTheta/N55CT163.lean",
+     "line": 259,
+     "scope": "[formalises: v169 Theorem 163 (the bounds for ψ_d)]"
     }
    ]
   },
@@ -8882,6 +9321,24 @@
    ]
   },
   {
+   "id": "Lemma P168",
+   "v": 174,
+   "kind": "Lemma",
+   "label": "P168",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55c_lemmaP168",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55CP168.lean",
+     "line": 204,
+     "scope": "[formalises: v174 Lemma P168]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P169",
    "v": 175,
    "kind": "Lemma",
@@ -8928,6 +9385,35 @@
    ]
   },
   {
+   "id": "Lemma P174",
+   "v": 180,
+   "kind": "Lemma",
+   "label": "P174",
+   "status": "partial",
+   "parts": {
+    "b": "proved",
+    "b and c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55d_lemmaP174_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N55DP195.lean",
+     "line": 210,
+     "scope": "**v180 Lemma P174 (b)**: `|(−q)_g| ≤ C·t^{⌊(g+M)/N⌋}` (with `C = 2^g g^{⌊(g+M)/N⌋}`), and `(−ζ; ζ)_g = 0` exactly for `g ≥ M`."
+    },
+    {
+     "name": "MockTheta.N55.n55d_lemmaP174_bc",
+     "part": "b and c",
+     "status": "proved",
+     "file": "lean/MockTheta/N55DP195.lean",
+     "line": 395,
+     "scope": "**v180 Lemma P174**, parts (b) and (c), at `q = ζe^{−t}`, `ζ` a primitive root of unity of order `N = 2M`. (b) `|(−q)_g| ≤ C·t^{⌊(g+M)/N⌋}` with `C = 2^g g^{⌊(g+M)/N⌋}`, and `(−ζ; ζ)_g = 0` exactly for `g ≥ M`. (c) For real `a > 0`, `C₁` and an integer `G ≥ 0`: `Σ_{g≥G} e^{−atg²/2+C₁tg}·|(−q)_g| ≤ C·t^{G/N−1/2}` for `0 < t ≤ 1`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P176",
    "v": 182,
    "kind": "Lemma",
@@ -8942,6 +9428,62 @@
      "file": "lean/MockTheta/R182.lean",
      "line": 402,
      "scope": "**Lemma P176** (v182), relations in the class of d1152, `𝔊(d, e) = Σ_{m,n≥0} q^{m²−mn+n²+(dm+en)/2}(−q)_m(−q)_n`, `Ψ(e) = Σ_n q^{n²+en/2}(−q)_n`: (a) `𝔊(d, e) = Ψ(e) + q^{1+d/2}·𝔊(d + 4, e − 2) + q^{2+d/2}·𝔊(d + 6, e − 2)`; (b) `𝔊(d, e) = Ψ(d) + Ψ(e) − 1 + q^{1+(d+e)/2}·(𝔊(d+2, e+2) + q𝔊(d+4, e+2) + q𝔊(d+2, e+4) + q²𝔊(d+4, e+4))`, and `d1152 = q·d1244 + 2q²·d1269 + q³·d1329 + 2Ψ(0) − 1`; (c) `Ψ(e) = 1 + q^{1+e/2}Ψ(e + 4) + q^{2+e/2}Ψ(e + 6)`; (d) `𝔊(0, 0) = S₀ + 2Σ_{d≥1} q^{d²}S_d`, `A_{d+1}(j) = A_d(j + 1) + q^{d+1}A_d(j + 2)`, `A_d(j) = (−q)_d + q^{1+d+j}(A_d(j + 2) + (q + q^{d+1})A_d(j + 3) + q^{d+2}A_d(j + 4))`, and every `A_d(j)` (so every `S_d = A_d(0)`) is a combination of `1, A₀(0), …, A₀(3)` with coefficients in `ℚ(q)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P178",
+   "v": 184,
+   "kind": "Lemma",
+   "label": "P178",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55c_lemmaP178",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55CP179.lean",
+     "line": 309,
+     "scope": "[formalises: v184 Lemma P178]"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P179",
+   "v": 185,
+   "kind": "Lemma",
+   "label": "P179",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55c_lemmaP179",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55CP179.lean",
+     "line": 231,
+     "scope": "[formalises: v185 Lemma P179]"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P180",
+   "v": 185,
+   "kind": "Lemma",
+   "label": "P180",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55c_lemmaP180a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N55CP180.lean",
+     "line": 98,
+     "scope": "[formalises: v185 Lemma P180 (a)]"
     }
    ]
   },
@@ -9034,6 +9576,24 @@
      "file": "lean/MockTheta/R187C.lean",
      "line": 156,
      "scope": "**Lemma P183** (v187), whole: parts (a) and (b) and the first claim of (c) as in `lemmaP183_ab` (over any field `F`), and the rest of (c) over `ℂ`: at a primitive root `ζ` of even order `N = 2M`, `|(−ζ; ζ)_{M−1}|² = M`, and for `ζ = e(−1/N)`, `(−ζ; ζ)_{M−1} = M^{1/2}·e(−(M−1)/8)`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 49",
+   "v": 189,
+   "kind": "Corollary",
+   "label": "49",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55_corollary49",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55ACor49.lean",
+     "line": 96,
+     "scope": "**Corollary 49** of v189."
     }
    ]
   },
@@ -9544,6 +10104,62 @@
      "file": "lean/MockTheta/Theorem198.lean",
      "line": 240,
      "scope": "**Theorem 198** of v190."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P195",
+   "v": 191,
+   "kind": "Lemma",
+   "label": "P195",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55d_lemmaP195",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55DP195.lean",
+     "line": 315,
+     "scope": "**v191 Lemma P195**: let `N = 2M`, `ζ` a primitive `N`-th root of unity, `q = ζe^{−t}`, `0 < t ≤ 1`, and `G ≥ 0` an integer. Then `Σ_{g≥G} e^{−tg}·|(−q)_g| ≤ C·t^{G/N−1/2}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P196",
+   "v": 191,
+   "kind": "Lemma",
+   "label": "P196",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55d_lemmaP196",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55DP196.lean",
+     "line": 173,
+     "scope": "**Lemma P196** (v191): let `N` be odd and `ζ` a primitive `N`-th root of unity. There are `t₀ > 0` and `C` such that `|a_m(ζe^{−t})| ≤ C·1.3^{−⌊m/N⌋}` for all `m ≥ 0` and `0 < t ≤ t₀`, where `a_m(q) = (−1)^m q^{m(m+1)/2}/(−q; q)_m`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 52",
+   "v": 192,
+   "kind": "Corollary",
+   "label": "52",
+   "status": "partial",
+   "parts": {
+    "a and b, given Theorem 201 for J = 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55_corollary52",
+     "part": "a and b, given Theorem 201 for J = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N55ACor52.lean",
+     "line": 269,
+     "scope": "**Corollary 52** of v192, given Theorem 201 with `J = 1`."
     }
    ]
   },
@@ -10815,6 +11431,24 @@
    ]
   },
   {
+   "id": "Observation M82",
+   "v": 204,
+   "kind": "Observation",
+   "label": "M82",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55_obsM82",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N55ACor72.lean",
+     "line": 109,
+     "scope": "**Observation M82** of v204: `Φ_{a,b}(−1/τ) = (e(B(a, b))/√(4pp′))·Σ_{a′} Φ_{a′,a}(τ)`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 68",
    "v": 205,
    "kind": "Corollary",
@@ -11482,6 +12116,39 @@
      "line": 1790,
      "scope": "**Theorem 218**: `G₂`, `G₁`, `G₀` as sums with `U_n` and as double sums with the quadratic form `5n² − b²`."
     }
+   ]
+  },
+  {
+   "id": "Corollary 72",
+   "v": 209,
+   "kind": "Corollary",
+   "label": "72",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b, without the non-vanishing of u for k ≤ 5": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N55.n55_corollary72_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N55ACor72.lean",
+     "line": 78,
+     "scope": "**Corollary 72 (a)** of v209 (Observation M82 of v204)."
+    },
+    {
+     "name": "MockTheta.N55.n55_corollary72_b",
+     "part": "b, without the non-vanishing of u for k ≤ 5",
+     "status": "proved",
+     "file": "lean/MockTheta/N55ACor72b.lean",
+     "line": 191,
+     "scope": "**Corollary 72 (b)** of v209, without the non-vanishing for `k ≤ 5`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
