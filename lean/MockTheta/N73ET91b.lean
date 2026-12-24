@@ -722,7 +722,11 @@ and `z = e^{2πia}`: `𝒰^Q_μ(z) = L[𝒰^P_ν](a)` and `𝒢̃^Q_μ(z) = L[�
 Scope: the conjunction of `n73e_theorem91_b_U` and `n73e_theorem91_b_Gt` (see there): `L` is
 `n73e_L91` along a line admissible for the strip `0` at `c₀ = ½`; the points `a ∈ ½ − α + ℤ + xℤ`
 are left out, and for `𝒢̃` also the lattice `a ∈ ½ + ℤ + xℤ`, where `𝒢̃^Q_μ` has its poles.
-[formalises: v89 Theorem 91 (b, for the second identity off the lattice a ∈ ½ + ℤ + xℤ)] -/
+Scope: the text's "for all a" is an identity of meromorphic functions; at the lattice
+`a ∈ ½ + ℤ + xℤ` both sides of the second identity have poles (Theorem 90 (c)), so it is
+stated off that lattice.
+
+[formalises: v89 Theorem 91 (b)] -/
 theorem n73e_theorem91_b (hx : x.im < 0) {δ h₀ : ℝ} (hadm : n34_l_adm x (1 / 2) 0 δ h₀)
     {α : ℂ} (hα : α ∉ n73d_L x 0) {a : ℂ} (haα : a ∉ n73d_L x (1 / 2 - α)) :
     n20_U (n73e_Q x) (cexp (2 * π * I * α)) (cexp (2 * π * I * a)) =

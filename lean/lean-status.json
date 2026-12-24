@@ -6670,7 +6670,7 @@
    "status": "partial",
    "parts": {
     "a": "proved",
-    "b, for the second identity off the lattice a ∈ ½ + ℤ + xℤ": "proved"
+    "b": "proved"
    },
    "decls": [
     {
@@ -6683,10 +6683,10 @@
     },
     {
      "name": "MockTheta.N73.n73e_theorem91_b",
-     "part": "b, for the second identity off the lattice a ∈ ½ + ℤ + xℤ",
+     "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/N73ET91b.lean",
-     "line": 726,
+     "line": 730,
      "scope": "**Theorem 91 (b)** (v89): for `Im x < 0`, `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}` and `z = e^{2πia}`: `𝒰^Q_μ(z) = L[𝒰^P_ν](a)` and `𝒢̃^Q_μ(z) = L[𝒢̃^P_ν](a)`."
     }
    ]
