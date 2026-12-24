@@ -6621,6 +6621,26 @@
    ]
   },
   {
+   "id": "Theorem 91",
+   "v": 89,
+   "kind": "Theorem",
+   "label": "91",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73e_theorem91_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73ET91a.lean",
+     "line": 421,
+     "scope": "**Theorem 91 (a)** (v89). Let `Im x < 0`, `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`. Then for `z = e^{2πia}`: `R^Q_μ(z) = x·L_h[R^P_ν](a)`, where `R^Q`, `R^P` are the residues `R_μ` of v89 at the bases `Q = e^{−2πix}` and `P² = e^{2πi/x}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P64",
    "v": 90,
    "kind": "Lemma",
