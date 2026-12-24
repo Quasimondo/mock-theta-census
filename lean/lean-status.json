@@ -4215,6 +4215,24 @@
    ]
   },
   {
+   "id": "Lemma P32",
+   "v": 70,
+   "kind": "Lemma",
+   "label": "P32",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_lemmaP32",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CT59d.lean",
+     "line": 77,
+     "scope": "**Lemma P32** of v70. Let `(A, B)` have the shape and satisfy `(H_F)`. Then `A = α₀(−𝔥, 𝔤)ᵀ + α₁D(−𝔥, 𝔤)ᵀ` (at `τ`) and `B = β₀(𝔥, 𝔤)ᵀ + β₁D(𝔥, 𝔤)ᵀ` (at `σ`) with `α₀`, `α₁` holomorphic and power series in `q`, `β₀ = p^{−3/8}ps(p)`, `β₁ = p^{−3/8}ps(p)` with leading coefficients `b/12` and `5b` where `B₁ = p^{−1/120}(b + …)`, and `α₀(τ) = √2(−iτ)^{−1/2}β₀(σ)`, `α₁(τ) = √2(−iτ)^{−1/2}τ²β₁(σ)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P33",
    "v": 70,
    "kind": "Lemma",
@@ -4229,6 +4247,42 @@
      "file": "lean/MockTheta/N57AP33.lean",
      "line": 71,
      "scope": "**Lemma P33** of v70: for `Re α > 0` and `r = 1/5, 2/5`, `α·L(r, α) = ∫₀^∞ e^{−3y²/(2α)}·[cosh((3r − 2)y) + cosh((3r − 1)y)]/cosh(3y/2) dy`, so `|α·L(r, α)| ≤ C_r` and `α·L(r, α) → C_r` as `|α| → ∞`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 59",
+   "v": 70,
+   "kind": "Theorem",
+   "label": "59",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_theorem59",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CT59d.lean",
+     "line": 138,
+     "scope": "**Theorem 59** of v70. With `A_h = ⅔·h₁·[ℰ·(−𝔥, 𝔤) − 30·D(−𝔥, 𝔤)](τ)` and `B_h = (1/12)·h̃₁·[ℰ̃·(𝔥, 𝔤) + 60·D(𝔥, 𝔤)](σ)`: the pairs of the shape that satisfy `(H_F)` are `c·(A_h, B_h)`, and those that satisfy `(H_Ψ)` are `c·(A_h, diag(1, −1)·B_h)`, `c` a constant; `A_h = (3q^{11/60}(1 + …), q^{−1/60}(1 + …))`, `B_h = (p^{−1/120}(1 + …), 2p^{71/120}(1 + …))`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 60",
+   "v": 70,
+   "kind": "Theorem",
+   "label": "60",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_theorem60",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CT60.lean",
+     "line": 236,
+     "scope": "**Theorem 60** of v70 (given Theorem 16 of v24, which is proved: `N19.n19_thm16`). The pairs of the shape that satisfy `(F)` are `(A^f + c·A_h, B^F + c·B_h)`; those that satisfy `(Ψ)` are `(A^ψ + c·A_h, B^φ + c·diag(1, −1)·B_h)`. The leading coefficients (of `q^{11/60}`, `q^{−1/60}`, `p^{−1/120}`, `p^{71/120}`) are `(1 + 3c, 1 + c, c, 1 + 2c)` for `(F)` and `(2 + 3c, c, 1 + c, −1 − 2c)` for `(Ψ)`; so each of the four constant terms determines `c`."
     }
    ]
   },

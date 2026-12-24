@@ -352,6 +352,7 @@ public import QSeries.ClassNumber.HeckeElement
 public import QSeries.ClassNumber.HeckeTrace
 public import QSeries.ClassNumber.KroneckerHurwitzOdd
 public import QSeries.ClassNumber.ZagierTheorem
+public import QSeries.Modular.Gamma0TwoVanish
 
 /-!
 # QSeries

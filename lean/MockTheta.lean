@@ -1543,3 +1543,10 @@ public import MockTheta.N73DP49
 public import MockTheta.N73DTheta
 public import MockTheta.N73DT89a
 public import MockTheta.N73DT89
+public import MockTheta.N73CShape
+public import MockTheta.N73CT59a
+public import MockTheta.N73CT59b
+public import MockTheta.N73CT59c
+public import MockTheta.N73CT59d
+public import MockTheta.N73CT60a
+public import MockTheta.N73CT60

@@ -995,6 +995,9 @@ RogersRamanujan, never `MockTheta`.
   orthogonality of roots of unity (`sum_range_cexp_int_mul`), `projCoef M S j = (1/M)Σ_{s∈S}
   e(−sj/M)` with `Σ_{j<M} projCoef M S j·e(nj/M) = [n mod M ∈ S]` (`sum_projCoef_mul_cexp`), and
   `Σ_{j<M} projCoef M S j·qser a (τ + j/M) = qser (residueProj M S a) τ` (`qser_residueProj`).
+- `Gamma0TwoVanish.lean`: a holomorphic `G` on `ℍ` of even weight `k` for `τ ↦ τ + 1` and
+  `τ ↦ τ/(1 − 2τ)`, `O(e^{−2πB·Im τ})` at `∞` and with `τ^{−k}G(−1/τ)` bounded at `∞`, vanishes if
+  `3k < 12B` (`eq_zero_of_gamma0Two`; the product over `Γ₀(2)\SL₂(ℤ)` is of level one).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
