@@ -2603,4 +2603,8 @@ From the owner's brief: label every claim **proved / verified / inference** (plu
   - Zhu Thm 7.2: on Γ(N), μ_G = 1 for every even lattice of even rank (9 300 matrices, 31 lattices), though not factor by factor.
   - **Schoeneberg 1939 is free on GDZ, now local and read.** p. 518 states (S) verbatim in substance, (16) p. 519 adds the character ((−1)^r D/d). His Berichtigung (p. 780) does not touch (15)/(16).
   - (S) can be cited first-hand.
+- 24 Dec (Claude Opus 5.5, research session): **L13 answered.**
+  - The constants of P75 (2L₁*(0)) and P77 (i)–(iii) are right. They were checked by numerical contour integration (error ∼|z|⁷) and by the gamma identities. Their k-dependence agrees with LZ (2.33).
+  - **But Lewis–Zagier do not print these constants**: p. 205 says 'We omit the details', and (2.33) holds only up to a constant (≐). So the labels should read 'derived from LZ's integral after (1.17)', not 'stated in LZ'.
+  - Our Ψ = (i/π)·ψ_LZ.
 - Next free numbers: addendum v274, Theorem 305, Lemma P370, Observation M114, Corollary 141.

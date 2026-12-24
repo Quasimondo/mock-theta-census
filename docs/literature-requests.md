@@ -774,7 +774,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
        - p. 520 line 20 (now: "Da nämlich ϑ eine Form der Stufe 1 ist, muß (−i)^r = 1 sein").
        - **(15), (16) and the statement on p. 518 are not corrected.** The corrections concern the constants in the S-transformation II and the steps for P_k with k > 0. For P = 1 (k = 0) the corrected II reads (−i)^r/(… |√D|), which is the classical Poisson formula, as tested in v106 (b).
      - **So (S) can be cited as "Schoeneberg [Math. Ann. 116 (1939)], p. 518 and (16)"** instead of through Zhu.
-### L13 — (24 Dec 2026, Opus; for stress round 26d). Lewis–Zagier: the constants of the period-function expansion, against v97 Lemma P75 and v98 Lemma P77, Corollary 5
+### L13 — **answered 24 Dec 2026 (answer below)** — (24 Dec 2026, Opus; for stress round 26d). Lewis–Zagier: the constants of the period-function expansion, against v97 Lemma P75 and v98 Lemma P77, Corollary 5
 
 - **Filed early** for `docs/psi-star-stress-test-brief-v26d.md` (round 26d, Priority 1). Rounds 14b, 15a and 16a did not compare the constants.
 - **Paper.** J. Lewis, D. Zagier, *Period functions for Maass wave forms. I*, Ann. of Math. 153 (2001), arXiv:math/0101270: `papers/0101270v1.pdf`.
@@ -787,6 +787,44 @@ If a formula disagrees with ours, do not change our document: say so here and in
   2. Ch. III §3 (if that is where the values at negative integers or the functional equation for L(ρ) are): quote the functional equation of the L-series of an even and of an odd Maass form, with its Γ-factors.
   3. Specialise to s = ½ (eigenvalue ¼) and to our normalisation (vector-valued, W the matrix of the S-law): do the constants of (i)–(iii) of Lemma P77 and the leading term 2L\*₁(0) of Lemma P75 follow? If a factor differs (2, π, i, a sign, ½ from the two halves), say which and where.
 - **What depends on it.** The labels of P75, P77 ("the statement is in Lewis–Zagier, read") and of Corollary 5 of v98; the entry of round 26d. Lean proves P75, P77 (i)–(iii) from its own definitions (`docs/lean-review.md`), so a mismatch would be one of normalisation against Lewis–Zagier, not of the proof.
+
+- **Answer (24 Dec 2026, research session, Claude Opus 5.5).** Read from the page images of `papers/0101270v1.pdf` (arXiv v1; journal page numbers 194–221 are printed on it).
+  - **Script:** `psi_star/literature/check_lz_constants.py`, PASS.
+  - **In short:** the constants of P75 and P77 (i)–(iii) are right. But **Lewis–Zagier do not print them.** They print the integral (from which v97/v98 derive them), the shape (1.8), and (2.33) only up to a constant. So the labels should say "derived from Lewis–Zagier's integral after (1.17)", not "stated in Lewis–Zagier".
+  1. **What Lewis–Zagier print.**
+     - **Theorem 1 (b), p. 196:**
+       - L*_ε(ρ) = γ_s(ρ + ε)L_ε(ρ), with γ_s(ρ) = (1/(4π^ρ))·Γ((ρ − s + ½)/2)·Γ((ρ + s − ½)/2);
+       - "(1.1) L*_ε(1 − ρ) = (−1)^ε L*_ε(ρ)". This is the functional equation, for both parities; it is in Ch. I, not Ch. III.
+     - **(1.4)–(1.6), p. 197:**
+       - L*_ε(ρ) = ∫₀^∞ u_ε(y)y^{ρ−1}dy;
+       - (2π)^{−ρ}Γ(ρ)L_ε(ρ − s + ½) = ∫₀^∞ (f(iy) − (−1)^ε f(−iy))y^{ρ−1}dy;
+       - u₀(y) = y^{−1/2}u(iy), u₁(y) = (√y/2πi)u_x(iy).
+     - **(1.8), p. 197:** "ψ(z) ∼ C₀* + C₁*z + C₂*z² + ⋯ as |z| → 0, ψ(z) ∼ −C₀*z^{−2s} + C₁*z^{−2s−1} − C₂*z^{−2s−2} + ⋯ as |z| → ∞", in any wedge |arg z| < π − ε.
+     - **(1.9)–(1.11), pp. 198–199:**
+       - u = √y Σ_{n≠0} A_n K_{s−½}(2π|n|y)e^{2πinx};
+       - L_ε(ρ) = Σ_{n≥1} A_{n,ε}n^{−ρ}, with A_{n,ε} = A_n + (−1)^ε A_{−n};
+       - f = Σ_{n>0} n^{s−½}A_n e^{2πinz} above, −Σ_{n<0} |n|^{s−½}A_n e^{2πinz} below;
+       - ∫₀^∞ K_{s−½}(2πy)y^{ρ−1}dy = γ_s(ρ).
+     - **(0.5), p. 194:** c(s)ψ(z) = f(z) − z^{−2s}f(−1/z). **(1.12), p. 200:** c(s) = iπ^{−s}/Γ(1 − s).
+     - **(1.16a,b), (1.17), p. 204,** and the integral after it, p. 205: "f(z) − z^{−2s}f(−1/z) = (sin πs/(2π^{s+2}))∫_{ℜ(ρ)=C} [Γ((ρ+1)/2)Γ((2s−ρ+1)/2)L₀*(ρ − s + ½) − iπΓ(ρ/2)Γ((2s−ρ)/2)L₁*(ρ − s + ½)] z^{−ρ}dρ", with 0 < C < 2ℜ(s).
+       - The text goes on: "since the integrand is meromorphic with simple poles at ρ = 0 and ρ = 2s we can even move the path … picking up a residue proportional to 1 or to z^{−2s} … by moving the path of integration even further we could get the complete asymptotic expansions (1.8), with the coefficients C_n* being multiples of the values of the L-series L₀(ρ) and L₁(ρ) at shifted integer arguments. **We omit the details** since we will also obtain these asymptotic expansions in Chapter III by a completely different method."
+     - **Chapter III, (3.8b) and (3.14), pp. 45–46** (as text): the C_n* are determined from the coefficients C_n of the expansion at another point, not from L-values. There are no Γ-factors and no L-values there.
+     - **(2.33), p. 220 (Ch. II §4),** for an **even** form: "ψ^{(m)}(0) ≐ (m!/(2πi)^m)·Γ(m + 2s)·L₀(m + s + ½) (m odd)", and ψ^{(m)}(0) = 0 for m even. Here ≐ is equality up to a constant depending only on s (p. 220: "up to a constant depending only on s"). Just before it: φ^{(m)}(0)/m! = ((−1)^{(m−1)/2}/(2π)^{m+1})·L₀(m + s + ½).
+  2. **The functional equation, with Γ-factors.** It is (1.1) above, the same for even and odd forms: L*_ε(1 − ρ) = (−1)^ε L*_ε(ρ), with L*_ε = γ_s(· + ε)L_ε. At s = ½, γ(ρ) = Γ(ρ/2)²/(4π^ρ). P71 (v94) replaces (−1)^ε by (−1)^ε W, which is right for U(−1/z) = W U(z) (u_ε(1/y) = (−1)^ε y W u_ε(y)).
+  3. **Specialisation to s = ½ and to our normalisation.**
+     - **Normalisation:** our Ψ = F − z^{−1}W F(−1/z) is Lewis–Zagier's c(½)ψ = (i/π)ψ, vector-valued with W. So our C_k = (i/π)·C_k* of (1.8).
+     - **P75.** At s = ½ the integral is Ψ(z) = (1/(2π^{5/2}))∫[Γ((ρ+1)/2)Γ(1 − ρ/2)L₀*(ρ) − iπΓ(ρ/2)Γ((1−ρ)/2)L₁*(ρ)]z^{−ρ}dρ, exactly as v97 writes it (sin(π/2) = 1). The pole at ρ = 0 is that of Γ(ρ/2) (residue 2), with Γ(½) = √π. Moving the line left gives (2πi/(2π^{5/2}))·(−iπ·2√π·L₁*(0)) = **2L₁*(0)**. That is correct, and no factor is missing.
+     - **P77 (i).**
+       - The poles at ρ = −2m (Γ(ρ/2)) and ρ = −2m − 1 (Γ((ρ+1)/2)) each have residue 2(−1)^m/m!.
+       - The resulting C_{2m} = 2(−1)^mΓ(m+½)L₁*(−2m)/(√π m!) and C_{2m+1} = 2i(−1)^mΓ(m+3/2)L₀*(−2m−1)/(π^{3/2}m!) are correct.
+       - **Checked numerically:** the integral at |z| = 0.04, 0.06 and arg z = 0.3, −1.1, for two choices of test functions L*_ε, against Σ_{k<7} C_k z^k. The difference is of size |z|⁷ (1·10⁻¹⁰ to 5·10⁻⁹), so the coefficients up to k = 6 are right, including the factors i and the signs.
+     - **P77 (ii).** C_k = ½(2πi)^k L_{k+1}(−k)/k! follows from (i) with L*_ε = γ(· + ε)L_ε, Γ(m+½)Γ(½−m) = (−1)^mπ and the duplication formula. Checked for k ≤ 7. The **½ is "from the two halves":** L_{k+1}(−k) = D⁺(−k) + (−1)^{k+1}D⁻(−k) = 2D⁺(−k), because L_k(−k) = 0.
+     - **P77 (iii).** From the vector functional equation at ρ = k + 1, with γ(k+1+ε)/γ(ε−k) = 4k!²/(2π)^{2k+2} in both parities (checked for k ≤ 7). D⁺(−k) = (−1)^{k+1}(2k!²/(2π)^{2k+2})·W·L_{k+1}(k + 1) is correct.
+     - **Against (2.33),** the only printed coefficient formula. For an even scalar form (W = 1), k odd, P77 gives C_k = (2·k!·i^k/(2π)^{k+2})·L₀(k + 1). (2.33) at s = ½ gives ψ^{(k)}(0)/k! ≐ (k!/(2πi)^k)·L₀(k + 1). The quotient is 2i^{2k}/(2π)² = −1/(2π²) for every odd k, a constant as ≐ allows. So the **k-dependence (factorials, powers of 2π and of i, the L-value at k + 1) agrees with Lewis–Zagier.** The absolute constant cannot be compared with (2.33), because ≐ hides it. It rests on the integral after (1.17), which is printed with its constant.
+  - **Recommendation for the labels:**
+    - P75 and P77: "proved from the integral representation of Lewis–Zagier [p. 205, after (1.17)], read; the residues and constants are computed here". The paper states only that such an expansion exists, with coefficients 'multiples of the values of the L-series … at shifted integer arguments', and omits the details.
+    - Corollary 5 of v98 inherits this.
+    - No factor (2, π, i, sign, ½) differs.
 
 ## Done
 
