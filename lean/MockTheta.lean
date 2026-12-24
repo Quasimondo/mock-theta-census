@@ -846,3 +846,5 @@ public import MockTheta.N39Line
 public import MockTheta.N39Res
 public import MockTheta.N39Path
 public import MockTheta.N39Glue
+public import MockTheta.N42Par
+public import MockTheta.N42T246
