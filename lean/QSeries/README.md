@@ -615,6 +615,11 @@ RogersRamanujan, never `MockTheta`.
   integrability, `d/dt coshMoment j = −coshMoment (j+1)` (`hasDerivAt_coshMoment`), Bessel's equation
   `t(coshMoment 2 − coshMoment 0) = coshMoment 1` (`coshMoment_ode`), `coshMoment_le_exp`; for
   `√y·K₀(αy)` (`sqrtK0`) the second derivative `(α² − 1/(4y²))·√y·K₀(αy)` (`hasDerivAt_sqrtK0D`).
+- `MidpointSum.lean`: Euler–Maclaurin to first order: the midpoint rule on `[a, a + 1]`, and
+  `Σ_{n<N} F(n + ½) → L − Φ(0) + E` (`Φ' = F → L`, `|F'(y)| ≤ Ae^{−λy}`,
+  `|E| ≤ A/(2(1 − e^{−λ}))`), with the product version for `F = log g`.
+- `CoshSectorMu.lean`: on the wider double sector `μ|Im z| ≤ |Re z|` (`μ > 0`),
+  `|1 + e^z| ≥ c_μ = min(1, 1 − e^{−μπ/2})` and `|1/(2cosh z)| ≤ c_μ⁻¹·e^{−|Re z|}`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

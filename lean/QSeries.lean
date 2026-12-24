@@ -247,6 +247,8 @@ public import QSeries.Analytic.AltSumRate
 public import QSeries.Analytic.ThetaFunctionalEq
 public import QSeries.Analytic.CircleCountableVanish
 public import QSeries.Analytic.CoshMomentODE
+public import QSeries.Analytic.MidpointSum
+public import QSeries.Analytic.CoshSectorMu
 
 /-!
 # QSeries

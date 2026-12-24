@@ -1143,3 +1143,7 @@ public import MockTheta.N65EP95w
 public import MockTheta.N65EP95i
 public import MockTheta.N65EP95
 public import MockTheta.N65EP74
+public import MockTheta.N66AEM
+public import MockTheta.N66BWedge
+public import MockTheta.N66CBound
+public import MockTheta.N66DThm

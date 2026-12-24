@@ -81,6 +81,66 @@
    ]
   },
   {
+   "id": "Lemma 1′",
+   "v": 15,
+   "kind": "Lemma",
+   "label": "1′",
+   "status": "partial",
+   "parts": {
+    "K = 1 and a = ½": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N66.n66_lemma1",
+     "part": "K = 1 and a = ½",
+     "status": "proved",
+     "file": "lean/MockTheta/N66AEM.lean",
+     "line": 135,
+     "scope": "**v15 Lemma 1′ for `K = 1`, `a = ½`**: if the path `ζ₀ − t₁y` (`y ≥ 0`, `Re t₁ > 0`) stays in the cone `μ|Im ζ| ≤ −Re ζ`, then there is `ρ₁` with `|ρ₁| ≤ |t₁|/(2c_μ(1 − e^{−Re t₁}))` such that `Σ_{n<N} log(1 + e^{ζ₀ − t₁(n + ½)}) → −Li₂(−e^{ζ₀})/t₁ + ρ₁` and `(−e^{ζ₀ − t₁/2}; e^{−t₁})_∞ = Π_{n≥0} (1 + e^{ζ₀ − t₁(n + ½)}) = e^{−Li₂(−e^{ζ₀})/t₁ + ρ₁}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma 3′",
+   "v": 15,
+   "kind": "Lemma",
+   "label": "3′",
+   "status": "partial",
+   "parts": {
+    "for Re x > 0": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N66.n66_lemma3",
+     "part": "for Re x > 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N66DThm.lean",
+     "line": 49,
+     "scope": "**v15 Lemma 3′ (uniform bound)** on `Re x > 0`: there is `C` with `|H(r·e^{−iγ})| ≤ C·e^{−0.185|r|}` for all `x ∈ n66_S` and all real `r` (`γ = arg x/2 + 10°`, `|s| = |r|`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma A (v15)",
+   "v": 15,
+   "kind": "Lemma",
+   "label": "A",
+   "status": "partial",
+   "parts": {
+    "left and right halves, in cone form": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N66.n66_lemmaA",
+     "part": "left and right halves, in cone form",
+     "status": "proved",
+     "file": "lean/MockTheta/N66AEM.lean",
+     "line": 177,
+     "scope": "**v15 Lemma A (in cone form)**: for `ρ ≥ 0`, `cos α > 0` and `Re t₁ > 0`, the path `−ρe^{iα} − t₁y`, `y ≥ 0`, stays in the cone `μ|Im ζ| ≤ −Re ζ` with `μ = min(cos α, Re t₁/|t₁|)`, `Re t₁/|t₁| = cos(arg t₁)`."
+    }
+   ]
+  },
+  {
    "id": "Proposition 1",
    "v": 15,
    "kind": "Proposition",
@@ -95,6 +155,26 @@
      "file": "lean/MockTheta/N49Prop1.lean",
      "line": 561,
      "scope": "**Proposition 1** of v15 (the descent inequality). For admissible `β, δ` (`0 < δ`, `|β| + δ < π/2`), `θ = 2β − π/2`, `α = β − δ`, `γ = β + δ` and `ρ ≥ 0`, on the left half `w = −ρe^{iα}` and on the right half `w = ρe^{iα}`, with `ℓ = X + iY`: (i) `G(w) = −w²/2 − wℓ`, `ψ = ρ(−(π + Y)cos γ + X sin γ − (ρ/2) sin 2δ)` (left) and `G(w) = −w² − wℓ`, `ψ = ρ(−(π − Y)cos γ − X sin γ − ρ sin 2δ)` (right); (ii) `|Y| ≤ π/2`, `λ_α ≤ X ≤ ln 2` on both halves; (iii) `ψ ≤ −κρ − ½ρ² sin 2δ` (left), `ψ ≤ −κρ − ρ² sin 2δ` (right); (iv) `κ ≥ 0.185` for `δ = π/18` and `−π/3 ≤ β ≤ 5π/18`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 2",
+   "v": 15,
+   "kind": "Theorem",
+   "label": "2",
+   "status": "partial",
+   "parts": {
+    "for Re x > 0, with aₖ := Σ (−1)ⁿ[tᵏ]τₙ": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N66.n66_thm2",
+     "part": "for Re x > 0, with aₖ := Σ (−1)ⁿ[tᵏ]τₙ",
+     "status": "proved",
+     "file": "lean/MockTheta/N66DThm.lean",
+     "line": 119,
+     "scope": "**v15 Theorem 2** on `Re x > 0`: for every `K` there is `C` with `|P·J − Σ_{k<K} aₖtᵏ| ≤ C·|t|ᴷ` for all `x ∈ n66_S`, for `ψ₁*` and `ψ₀*`."
     }
    ]
   },
@@ -244,6 +324,7 @@
    "label": "R",
    "status": "partial",
    "parts": {
+    "for Re x > 0": "proved",
     "for |arg x| ≤ 60°": "proved"
    },
    "decls": [
@@ -254,6 +335,14 @@
      "file": "lean/MockTheta/N62SThm4.lean",
      "line": 293,
      "scope": "**v17 Corollary R** on the cone: there is `C₂` with `|P·J − Σ_{n<N} (−1)ⁿτₙ(t)| ≤ C₂·e^{−νN}` and the same for `P·q^{1/2}·J(b + 1/(2b))` and `τ⁰ₙ`, for all `x` in the cone and all `N` with `N|t| ≤ c₁ = 0.04`."
+    },
+    {
+     "name": "MockTheta.N66.n66_corR",
+     "part": "for Re x > 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N66DThm.lean",
+     "line": 59,
+     "scope": "**v17 Corollary R** on `Re x > 0`: there is `C₂` with `|P·J − Σ_{n<N} (−1)ⁿτₙ(t)| ≤ C₂e^{−νN}` and the same for `P·q^{1/2}·J(b + 1/(2b))` and `τ⁰ₙ`, for all `x ∈ n66_S` and `N|t| ≤ c₁ = 0.04`."
     }
    ]
   },
@@ -320,6 +409,7 @@
    "label": "4",
    "status": "partial",
    "parts": {
+    "for Re x > 0": "proved",
     "for |arg x| ≤ 60°": "proved"
    },
    "decls": [
@@ -330,7 +420,39 @@
      "file": "lean/MockTheta/N62SThm4.lean",
      "line": 336,
      "scope": "**v17 Theorem 4** on the cone: there is `A` such that for all `x` in the cone and all `K ≥ 0`, `|P·J − Σ_{k<K} ãₖtᵏ| ≤ A·K!·(240|t|)ᴷ`, for the `ψ₁*` and the `ψ₀*` integral, with `ãₖ = Σ_{n≥0} (−1)ⁿ[tᵏ]τₙ` (resp. `τ⁰ₙ`)."
+    },
+    {
+     "name": "MockTheta.N66.n66_thm4",
+     "part": "for Re x > 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N66DThm.lean",
+     "line": 101,
+     "scope": "**v17 Theorem 4** on `Re x > 0`: there is `A` such that for all `x ∈ n66_S` and all `K ≥ 0`, `|P·J − Σ_{k<K} ãₖtᵏ| ≤ A·K!·(240|t|)ᴷ`, for the `ψ₁*` and the `ψ₀*` integral."
     }
+   ]
+  },
+  {
+   "id": "Theorem 5",
+   "v": 17,
+   "kind": "Theorem",
+   "label": "5",
+   "status": "partial",
+   "parts": {
+    "θ₀ = −90°": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N66.n66_thm5",
+     "part": "θ₀ = −90°",
+     "status": "proved",
+     "file": "lean/MockTheta/N66DThm.lean",
+     "line": 254,
+     "scope": "**v17 Theorem 5 in the direction `θ₀ = −90°`**: with `R = 1/100` there are functions `B`, `B⁰`, the Borel transforms of `Σ ãₖtᵏ` and `Σ ã⁰ₖtᵏ` (`B(ξ) = Σ ãₖξᵏ/k!` on `|ξ| < 1/240`), holomorphic on the strip `{ξ : dist(iξ, [0, ∞)) < 1/240}` around the ray `−i[0, ∞)`, bounded there by `K·e^{|ξ|/R}` on every narrower strip, such that `P·J(1/(2b)) = 𝒮_{−90°}[Φ](t) = (1/t)∫₀^{−i∞} e^{−ξ/t}B(ξ) dξ` and `P·q^{1/2}·J(b + 1/(2b)) = 𝒮_{−90°}[Φ⁰](t)` for every `x` with `Re(1/(2πx)) > 1/R` (`t = −2πix`, so `Re(e^{iθ₀}/t) > 1/R` with `θ₀ = −90°`)."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
    ]
   },
   {
