@@ -539,7 +539,8 @@ state integral of v12 (`n21_I τ δ` on the line `e^{−iδ}ℝ`, `δ = (π/2 �
 the same object at `−1/τ`, `r̃ = e^{πi(−1/τ)}`; `τ^{−1/2}` is principal and `(r̃/r)^{1/6}` is
 `e^{−πi(τ + 1/τ)/6}`. (i) is proved from Theorem C of v12 and Lemma W of v30 in the base `r̃`,
 not from Theorem 26 of v34; (v) is proved for every `w ∈ ℂ²`. Not included: (ii) and (iv),
-which need the law `w = N + M·w′` (Theorem Y′ of v35 at the fixed point), not formalised.
+which need the law `w = N + M·w′` (Theorem Y′ of v35 at the fixed point); they are
+`N58.n58_gp_ii`, `N58.n58_gp_iv`.
 [formalises: v41 Proposition G′ (i, iii and v)] -/
 theorem n54_d_propGp_whole :
     (∀ τ : ℂ, 0 < τ.im →

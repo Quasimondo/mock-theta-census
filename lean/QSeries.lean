@@ -215,6 +215,11 @@ public import QSeries.Analytic.PrincipalSqrt
 public import QSeries.Analytic.ConjConjHolo
 public import QSeries.Analytic.SechFourier
 public import QSeries.AppellLerch.MordellIntLimit
+public import QSeries.Analytic.PeriodicLaurent
+public import QSeries.Analytic.BoundaryTaylor
+public import QSeries.Analytic.LaurentEvalPoch
+public import QSeries.Analytic.CubeRootPochhammer
+public import QSeries.Analytic.LocMer
 
 /-!
 # QSeries

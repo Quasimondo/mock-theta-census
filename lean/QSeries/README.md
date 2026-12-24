@@ -539,6 +539,26 @@ RogersRamanujan, never `MockTheta`.
   `∫_ℝ e^{κt}/cosh(πt) dt = 1/cos(κ/2)`, `∫₀^∞ cosh(by)/cosh(cy) dy = (π/(2c))/cos(πb/(2c))` for
   `|b| < c` (`integral_Ioi_cosh_div_cosh`) and `½∫_ℝ r^{−½+iτ}/cosh(πτ) dτ = 1/(1 + r)`
   (`integral_cpow_div_cosh`).
+- `PeriodicLaurent.lean`: an entire function of period `1` is a Laurent series in `z = e^{2πiw}`
+  on `ℂ \ {0}`: `Σ_{n∈ℤ} |c_n|rⁿ < ∞` for every `r > 0` (`periodicLaurent_summable`) and
+  `g(w) = Σ_n c_n(e^{2πiw})ⁿ` (`periodicLaurent_hasSum`).
+- `BoundaryTaylor.lean`: derivatives of a series of holomorphic functions up to the boundary: if
+  each term is bounded by `Mₙ` on discs of radius `ρₙ` about the points of `K` and
+  `Σ Mₙ/ρₙᵏ < ∞` for every `k`, the series of `k`-th derivatives is continuous on `K`, termwise
+  differentiation holds on open `V ⊆ K` (`iteratedDeriv_tsum_of_bound`) and the derivatives have
+  boundary limits (`tendsto_iteratedDeriv_tsum_of_bound`); comparison of Taylor series through
+  boundary limits for `L = O₀ + F₁O₁ + F₂O₂` (`powerSeries_eq_of_boundary_limits`).
+- `LaurentEvalPoch.lean`: `LEv` evaluation of `(cx; x)_n`, `1/(cx; x)_n` (`‖c‖ ≤ 1`) and
+  `(cx; x)_∞` (Euler's expansion) at `‖Q‖ < 1` (`LEv.qPochhammer_C`, `LEv.inv_qPochhammer_C`,
+  `LEv.qPochhammerInf_C`).
+- `CubeRootPochhammer.lean`: `Q^{J²}/(Q;Q)_J ≤ (Q/(1−Q))^J/J!`; `‖1 − wa‖² = 1 + a + a²` for
+  `w² + w + 1 = 0`; `(r⁹;r⁹)_{⌊n/3⌋} ≤ ‖(ζr;ζr)_n‖` at a primitive cube root
+  (`qPochhammer_le_norm_cubeRoot`); `‖Σ d_n q^{e_n}/(q;q)_n‖ ≤ m·exp(Q/(1−Q))` under a block
+  bound (`norm_tsum_div_qPochhammer_le`).
+- `LocMer.lean`: `LocMer U Z E f`, local meromorphy in several variables with a prescribed pole
+  set `Z` (near each point of `U` a holomorphic `g`, nonzero off `Z`, with `g·f` holomorphic off
+  `Z ∪ E`); closed under sums, products, finite sums and products, pull-back along holomorphic
+  maps, matrix products, `det`, `adjugate`; holomorphic representatives off `Z` (`diffAt`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
