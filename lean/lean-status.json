@@ -15229,6 +15229,24 @@
    ]
   },
   {
+   "id": "Observation M80",
+   "v": 202,
+   "kind": "Observation",
+   "label": "M80",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c1_obsM80",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1M80.lean",
+     "line": 123,
+     "scope": "**Observation M80** (v202): let `𝒯` be the linear map on the Laurent polynomials in `x⁻¹` with `𝒯[x^{−J}(xq; q)_j(−xq; q)_{j′}] = (q^{J(J+1)/2}/(−q; q)_J)·x^{−J}·(xq^{1−j}; q)_{2j}· (−xq^{1−j′}; q)_{2j′}`, `J = j + j′`. Then `𝒯ψ_r = x^{1−r}(1 − q^r x^{2r})/(1 − qx²)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 214",
    "v": 202,
    "kind": "Theorem",
@@ -15362,7 +15380,9 @@
    "label": "67",
    "status": "partial",
    "parts": {
-    "negative halves": "proved"
+    "given Proposition 3.2 of the paper": "proved",
+    "negative halves": "proved",
+    "positive halves, given Proposition 3.2 of the paper": "proved"
    },
    "decls": [
     {
@@ -15372,6 +15392,22 @@
      "file": "lean/MockTheta/N64BCor67.lean",
      "line": 84,
      "scope": "**Corollary 67** (v204) for the negative halves: `Φ_{a,b} = e(B(a, b))·u_{α,β}` for the pairs `a = a_{α,β}`; the negative half of `u_{(2k,β)}` is `−2·rule(F₂(k, ℓ))`, that of `u_{(0,β)}` is `rule(F₄(k, ℓ))`, and for `2 ≤ r ≤ k` the function `u_{(2k+2−2r,β)}` has `Φ̂ = Φ` and negative half `−2·[rule(B²_r(k, ℓ)) − γ̃_{r−ℓ}]`; `1 ≤ ℓ ≤ k`, `β = 2k + 1 − 2ℓ`."
+    },
+    {
+     "name": "MockTheta.N75.n75_c1_cor67_pos",
+     "part": "positive halves, given Proposition 3.2 of the paper",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1Cor67.lean",
+     "line": 78,
+     "scope": "**Corollary 67** (v204), the positive halves, given Proposition 3.2 of the paper: for `1 ≤ ℓ ≤ k`, `β = 2k + 1 − 2ℓ`, `Im τ > 0`, `q = e(τ)`, the positive half of `u_{(2k,β)}` is `2q^{Q(a)}F₂(k, ℓ; q²)` and that of `u_{(0,β)}` is `−q^{Q(a)}F₄(k, ℓ; q²)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_c1_cor67",
+     "part": "given Proposition 3.2 of the paper",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1Cor67.lean",
+     "line": 104,
+     "scope": "**Corollary 67** (v204), given Proposition 3.2 of the paper: the negative halves (`N64.n64_corollary67`, including `Φ_{a,b} = e(B(a, b))·u_{α,β}`) and the positive halves (`n75_c1_cor67_pos`)."
     }
    ],
    "parts_stated": [
@@ -15614,6 +15650,24 @@
      "file": "lean/MockTheta/Theorem216.lean",
      "line": 836,
      "scope": "**Lemma P230** (v206): for every integer `j`, (I) `B_j + B_{j+1} = A_j`; (II) `A_{j+1} = Q^{j+1}·(2 + B_j − B_{j+1})`."
+    }
+   ]
+  },
+  {
+   "id": "Observation M83",
+   "v": 206,
+   "kind": "Observation",
+   "label": "M83",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c1_obsM83",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1M83.lean",
+     "line": 34,
+     "scope": "**Observation M83** (v206): with `N₃(Q) = Σ_{n≥1} Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n}`, `N₃(Q) = ½·[Σ_{|j|>3|n|} + ½·Σ_{|j|=3|n|, n≠0}] (−1)^{n+j+1}·Q^{j²−3n²}` over `(n, j) ∈ ℤ²`."
     }
    ]
   },
@@ -16661,6 +16715,43 @@
    ]
   },
   {
+   "id": "Lemma P244",
+   "v": 211,
+   "kind": "Lemma",
+   "label": "P244",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c1_P244_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1P244.lean",
+     "line": 92,
+     "scope": "**Lemma P244 (a)** of v211: `ρ̂_i` and `E_i` are analytic on a neighbourhood of `U × {|s| ≤ 1}` and bounded there."
+    },
+    {
+     "name": "MockTheta.N75.n75_c1_P244_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1P244.lean",
+     "line": 216,
+     "scope": "**Lemma P244 (b)** of v211: for `0 < t ≤ ½`, `|σ| ≤ λ`, `u ∈ U` with `Im u = t/2`, `τ = t(1 + iσ)`, `Q = e^{−2τ}`, `z = i·e^{iu}`, `ϰ = 1/(t(1 + σ²))`: `1/(z; Q)_∞ = (1 − z)^{−1/2}e^{Li₂(z)/(2τ)}[1 + ∫₀¹ e^{−s/τ}E_i(u, s) ds + η]` with `|η| ≤ C·e^{−ϰ}` and `|1 + ∫₀¹ e^{−s/τ}E_i ds| ≤ C`, `C` depending only on `λ`."
+    },
+    {
+     "name": "MockTheta.N75.n75_c1_P244",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1P244.lean",
+     "line": 429,
+     "scope": "**Lemma P244** of v211, (a) and (b)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P245",
    "v": 211,
    "kind": "Lemma",
@@ -16985,6 +17076,24 @@
    ]
   },
   {
+   "id": "Observation M85",
+   "v": 212,
+   "kind": "Observation",
+   "label": "M85",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c1_obsM85",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1M85.lean",
+     "line": 61,
+     "scope": "**Observation M85** (v212): for `A = 0` and `B = 0` the coefficients `a₁, a₂, …` of the recipe of v45 are those of `exp(Σ_{k≥1} B_{2k}·h^{2k−1}·Li_{2−2k}(s)/(2k)!)`; at `s = 1/3`, `a₁ = 1/24`, `a₂ = 1/1152`, `a₃ = −859/414720`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 224",
    "v": 212,
    "kind": "Theorem",
@@ -17268,6 +17377,52 @@
    ]
   },
   {
+   "id": "Lemma P255",
+   "v": 214,
+   "kind": "Lemma",
+   "label": "P255",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c1_P255_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1P255.lean",
+     "line": 594,
+     "scope": "**Lemma P255 (c)** of v214: the smallest non-zero distance of a value from `A₀ = π²/20` is `2π²/5` (attained), the next one `8π²/5` (attained); from `A₁ = iV/2` it is `V` (attained), the next one `π²` (attained)."
+    },
+    {
+     "name": "MockTheta.N75.n75_c1_P255_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1P255.lean",
+     "line": 715,
+     "scope": "**Lemma P255 (a)** of v214 (`q = 1`): for every `(a, b)` the function `Φ₁^{(a,b)}` has exactly one saddle with `w ∉ [1, ∞)`: for even `a` at `u = −πa + i·log φ`, `w = 1/φ`, with the value `A₀ + π²a²/2 + 2π²b`; for odd `a` at `u = −πa − i·log φ`, `w = −φ`, with the value `−A₀ + π²a²/2 + 2π²b`. The set of the values is `(A₀ + 2π²ℤ) ∪ (9π²/20 + 2π²ℤ)`, `A₀ = π²/20`."
+    },
+    {
+     "name": "MockTheta.N75.n75_c1_P255_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1P255.lean",
+     "line": 737,
+     "scope": "**Lemma P255 (b)** of v214 (`q = −1`): for even `a` the only saddle with `w ∉ [1, ∞)` is at `u = −πa − π/6`, `w = e^{iπ/3}`, with the value `A₁ + π²·a(a − 1)/2 + 2π²b`; for odd `a` at `u = −πa + π/6`, `w = e^{−iπ/3}`, with the value `Ā₁ + π²·a(a − 1)/2 + 2π²b`. The set of the values is `(A₁ + π²ℤ) ∪ (Ā₁ + π²ℤ)`, `A₁ = iV/2`."
+    },
+    {
+     "name": "MockTheta.N75.n75_c1_P255",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1P255.lean",
+     "line": 756,
+     "scope": "**Lemma P255** of v214, (a)–(c)."
+    }
+   ]
+  },
+  {
    "id": "Corollary 77",
    "v": 215,
    "kind": "Corollary",
@@ -17346,6 +17501,24 @@
     "b",
     "c",
     "d"
+   ]
+  },
+  {
+   "id": "Lemma P257",
+   "v": 215,
+   "kind": "Lemma",
+   "label": "P257",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c1_P257",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1P257.lean",
+     "line": 315,
+     "scope": "**Lemma P257** of v215, (a)–(d)."
+    }
    ]
   },
   {
@@ -17447,6 +17620,26 @@
      "file": "lean/MockTheta/N48T227.lean",
      "line": 140,
      "scope": "**Theorem 227** of v215: for every `J ≥ 1` there are `t₀`, `C` such that for `τ = t(1 + iσ)`, `0 < t ≤ t₀`: (a) for `0 ≤ σ ≤ λ`: `𝒪(i·e^{−τ}) = e^{iV/(8τ)}(Σ_{j<J} d⁺_jτ^j + ε) + 𝔈`, `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{V/(32t)}`; (b) for `−λ ≤ σ ≤ 0` the same with `e^{−iV/(8τ)}` and `d⁻_j`; (c) `𝒪(−i·e^{−τ}) = conj 𝒪(i·e^{−τ̄})`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 78",
+   "v": 216,
+   "kind": "Corollary",
+   "label": "78",
+   "status": "partial",
+   "parts": {
+    "the closed forms of d₀², d₁/d₀ and d₂/d₀": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c1_cor78",
+     "part": "the closed forms of d₀², d₁/d₀ and d₂/d₀",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C1Cor78.lean",
+     "line": 608,
+     "scope": "**Corollary 78** (v216): the constants at the order 3."
     }
    ]
   },
