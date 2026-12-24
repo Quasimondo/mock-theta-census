@@ -2026,3 +2026,7 @@ public import MockTheta.N75SP173
 public import MockTheta.N75SLem
 public import MockTheta.N75SCor
 public import MockTheta.N75ST194
+public import MockTheta.N76PEOm
+public import MockTheta.N76PU
+public import MockTheta.N76PGam
+public import MockTheta.N76PP304

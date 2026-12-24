@@ -24001,11 +24001,48 @@
    ]
   },
   {
+   "id": "Lemma P304",
+   "v": 232,
+   "kind": "Lemma",
+   "label": "P304",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_lemP304_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76PP304.lean",
+     "line": 378,
+     "scope": "**Lemma P304 (b)** (v232): for every `Λ` there are `t₀`, `C` with, for `τ = t(1 + iσ)`, `0 < t ≤ t₀`, `|σ| ≤ Λ`, `g(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₀/τ}[∫₀^{γ₀} e^{−σ/τ}σ^{−1/2}𝔟(σ) dσ + ε₁] + ε₂`, `|ε₁| ≤ C·t·e^{−A₀ϰ}`, `|ε₂| ≤ C·t^{−1/2}·e^{0.032/t}` (`n76_HypP304 Λ`)."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP304_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N76PP304.lean",
+     "line": 466,
+     "scope": "**Lemma P304 (a)** (v232): `𝔟` of Lemma P304, defined by the formula of Lemma P242 with the path `u` of Lemma P303 (extended holomorphically to a neighbourhood of `[−𝗌₀, 𝗌₀]`, `n76_qd_U`), is on `[0, γ₀]` the analytic continuation `n76_fB = Σ_j 𝔟_jσ^j` of `𝔟` of Lemma P242 (b) (which is `bB uL` on `B(0, ρ_B)`), and `|𝔟_j| ≤ K_b·ρ₁^{−j}`, `ρ₁ = 1.95`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP304",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76PP304.lean",
+     "line": 478,
+     "scope": "**Lemma P304** (v232): parts (a) (`n76_lemP304_a`) and (b) (`n76_lemP304_b`, every `Λ`); see those for the scope. [formalises: v232 Lemma P304]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P305",
    "v": 232,
    "kind": "Lemma",
    "label": "P305",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, given Lemma P304 (b), Theorem 240 (b)": "proved",
     "b, given Lemma P304 (b), Theorem 240 (b)": "proved",
@@ -24044,11 +24081,15 @@
      "file": "lean/MockTheta/N76MP305.lean",
      "line": 28,
      "scope": "**Lemma P305** of v232, (a) and (b), with Theorem 240 (b) of v230 proved (`n76_thm240_full`); the scope is that of `n76_lemP305`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP305_full",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76PP304.lean",
+     "line": 488,
+     "scope": "**Lemma P305** of v232, (a) and (b), for every `Λ`: `n76_lemP305_of_P304` with Lemma P304 (b) proved (`n76_lemP304_b`); the scope is that of `n76_lemP305`. [formalises: v232 Lemma P305]"
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {

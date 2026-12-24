@@ -922,6 +922,13 @@ RogersRamanujan, never `MockTheta`.
   `c = cos Θ`): positivity of the argument for `c < 1`, the derivative `X(X − c)/m_c` (`X = e^{−s}`),
   `g_c(s) ≤ g_c(0) + s/2` for `s ≥ 0`, `g_c ≤ −½ log(1 − c²)` for `|c| < 1`; integrated forms
   (`le_of_hasDerivAt_logCosG`, `le_add_mul_of_hasDerivAt_le`).
+- `ConvExpReal.lean`: holomorphy of the convolution exponential on an open set that is only
+  star-shaped under real factors `s ↦ ts`, `t ∈ [0, 1]` (`IsStarR`,
+  `convExp_differentiableOn_of_isStarR`).
+- `RealAnalyticExt.lean`: a function real-analytic at every point of `[a, b]` is the restriction
+  of a function holomorphic on a convex `δ`-neighbourhood of `[a, b]` (`exists_holo_ext_Icc`,
+  local version `exists_local_holo_ext`), and the identity theorem from a real interval
+  (`eqOn_of_eq_real`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

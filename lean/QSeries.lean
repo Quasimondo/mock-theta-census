@@ -398,6 +398,8 @@ public import QSeries.Analytic.GaussCotPV
 public import QSeries.Analytic.GaussCotPVLimit
 public import QSeries.Analytic.ErfcxExpansion
 public import QSeries.Analytic.LogCosBound
+public import QSeries.Analytic.ConvExpReal
+public import QSeries.Analytic.RealAnalyticExt
 
 /-!
 # QSeries
