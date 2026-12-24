@@ -22802,6 +22802,29 @@
    ]
   },
   {
+   "id": "Observation M97",
+   "v": 234,
+   "kind": "Observation",
+   "label": "M97",
+   "status": "partial",
+   "parts": {
+    "a and b, without the zero counts": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_cm97",
+     "part": "a and b, without the zero counts",
+     "status": "proved",
+     "file": "lean/MockTheta/N76CCor109Z.lean",
+     "line": 191,
+     "scope": "**Observation M97** of v234. Let `m ≥ 3` be odd, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, and `A(h/m; z) = W₀` at the cyclic data `w² + w = z^{−m}`, `y^m = w`. (a) For odd `3 ≤ m ≤ 27` (and more generally for odd `m ≤ 501`, odd prime powers, and `m = 5p^a`, `3p^a` with `p ≥ 7` prime): on `|z| = 1` with `|w| < 1`, `A(h/m; z) = 0` iff `5 ∣ m` and (`z = 1`, `h ≡ ±2`) or (`z = ζ`, `h ≡ ±1 (mod 5)`). (b) For odd `3 ≤ m ≤ 99` (and more generally for `m` as in (a) or `5 ∤ m`): `W_j = A(h/m; ζ^j)` (with `|w| < 1`) vanishes iff `5 ∣ m` and (`j ≡ 0`, `h ≡ ±2`) or (`j ≡ 1 (mod m)`, `h ≡ ±1 (mod 5)`), the zeros of Corollary 99 (c)."
+    }
+   ],
+   "parts_stated": [
+    "a"
+   ]
+  },
+  {
    "id": "Theorem 245",
    "v": 234,
    "kind": "Theorem",
@@ -25209,6 +25232,24 @@
    ]
   },
   {
+   "id": "Corollary 109",
+   "v": 246,
+   "kind": "Corollary",
+   "label": "109",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_corollary109",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76CCor109Z.lean",
+     "line": 146,
+     "scope": "**Corollary 109** (v246). For every odd `3 ≤ m ≤ 501` and every primitive `m`-th root of unity `ζ`, `(★)` holds: `gcd(Q_m, Q*_m) = u + 1` for `m = 3`, `(u − η)(u − η^{−1})` for `5 ∣ m` (`η = ζ^{(m+1)/2}`), and `1` otherwise. In particular Observation M97 (a) and (b) of v234 hold for all odd `3 ≤ m ≤ 501`: for `ζ = e^{2πih/m}`, `gcd(h, m) = 1`, on `|z| = 1` with `|w| < 1`, `A(h/m; z) = 0` iff `5 ∣ m` and (`z = 1`, `h ≡ ±2`) or (`z = ζ`, `h ≡ ±1 (mod 5)`), and `W_j = A(h/m; ζ^j) = 0` iff `5 ∣ m` and (`j ≡ 0`, `h ≡ ±2`) or (`j ≡ 1 (mod m)`, `h ≡ ±1`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P334",
    "v": 246,
    "kind": "Lemma",
@@ -27340,6 +27381,31 @@
      "line": 42,
      "scope": "**v261 Observation M106**, its consequence (proved). For distinct odd primes `ℓ₁`, `ℓ₂` and `a, b ≥ 1`, the two conditions `ℓ₁ ≡ ±1 (mod ℓ₂^b)` and `ℓ₂ ≡ ±1 (mod ℓ₁^a)` do not hold together."
     }
+   ]
+  },
+  {
+   "id": "Observation M107",
+   "v": 261,
+   "kind": "Observation",
+   "label": "M107",
+   "status": "partial",
+   "parts": {
+    "a for Q = e^{2πi/h} and h ≤ 81": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_m107_a",
+     "part": "a for Q = e^{2πi/h} and h ≤ 81",
+     "status": "proved",
+     "file": "lean/MockTheta/N76CM107a.lean",
+     "line": 498,
+     "scope": "**Observation M107 (a)** of v261, for `Q = e^{2πi/h}` and odd `5 ≤ h ≤ 71`, `h = 81`: the number of zeros of `P_{h,Q}(x) = Σ_{m ≤ d} Q^{m²} x^m / (Q; Q)_m` (`d = (h − 1)/2`, with multiplicity) in `|x| < 1` is `⌊h/5⌋`, except `h = 39, 49, 59, 69`, where it is `⌊h/5⌋ + 1`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {

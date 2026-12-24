@@ -1829,3 +1829,12 @@ public import MockTheta.N75JP172
 public import MockTheta.N75JT187a
 public import MockTheta.N75JT187
 public import MockTheta.N73AObsM2i
+public import MockTheta.N76CCor109a
+public import MockTheta.N76CCor109b
+public import MockTheta.N76CCor109c
+public import MockTheta.N76CCor109d
+public import MockTheta.N76CCor109e
+public import MockTheta.N76CCor109Z
+public import MockTheta.N76CCor109
+public import MockTheta.N76CM107a
+public import MockTheta.N76CM107
