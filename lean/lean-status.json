@@ -5792,15 +5792,42 @@
    ]
   },
   {
+   "id": "Observation M1",
+   "v": 85,
+   "kind": "Observation",
+   "label": "M1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_obsM1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT104W.lean",
+     "line": 341,
+     "scope": "**v85 Observation M1**: for `ζ = e(w₀)` a root of unity (`w₀` rational, `ζ` of order `m`), `lim_{ε→0+} P₁(ζe^{−ε}) = −𝒢(−1; 1/ζ)`, the finite sum `Σ_{n<m} (−1)ⁿζ^{−n(n+1)/2}(ζ⁻¹; ζ⁻¹)ₙ`; here `ζe^{−ε} = e(w₀ + iε/(2π))`. The same holds non-tangentially (Theorem 104 (c))."
+    }
+   ]
+  },
+  {
    "id": "Observation M3",
    "v": 85,
    "kind": "Observation",
    "label": "M3",
    "status": "partial",
    "parts": {
+    "given Theorem 103": "proved",
     "given Theorem 103 and Theorem 104 (c)": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73f_obsM3_full",
+     "part": "given Theorem 103",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT104W.lean",
+     "line": 453,
+     "scope": "**v85 Observation M3**: for every `k` the non-tangential (in particular radial) limits of `Ĝ(−Qᵏ)` at a root of unity `ζ` are the member at `q = 1/ζ`, `z = −q^{−k}`, a finite sum; this is `n73f_theorem105_full`."
+    },
     {
      "name": "MockTheta.N73.n73f_obsM3",
      "part": "given Theorem 103 and Theorem 104 (c)",
@@ -7152,7 +7179,7 @@
    "v": 97,
    "kind": "Theorem",
    "label": "104",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a for vectors as in Lemma P71, given the decay of F": "proved"
    },
@@ -7164,12 +7191,15 @@
      "file": "lean/MockTheta/N73FT104.lean",
      "line": 135,
      "scope": "**v97 Theorem 104 (a)**, for every vector as in Lemma P71 with `s = ½`. Let `F = n65fF` (positive half above, negative half below the axis), `Ψ = Φ` as in Lemma P71, and suppose `F(z) = O(e^{−c|Im z|})` for `|Im z| ≥ 1`. Then at every rational `x₀` there is a vector `ℓ` with `F(z) → ℓ` as `z → x₀` inside every double cone `|Re z − x₀| ≤ K|Im z|`, `Im z ≠ 0`: the non-tangential limits from above and from below exist and are equal. At `x₀ = 0` the limit is `Ψ(0) = 2L*₁(0)`."
+    },
+    {
+     "name": "MockTheta.N73.n73f_theorem104",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT104W.lean",
+     "line": 327,
+     "scope": "**v97 Theorem 104.** Let `F = (F₁, F₃)` be the halves of `U = (u₁, u₃)` (`n73f_F1`, `n73f_F3`): above the axis `F₁ = q^{11/60}𝒢(−1; q)`, `F₃ = q^{59/60}𝒢(−q; q)`, below the axis `F₁ = −Q^{−11/60}P₁(Q)`, `F₃ = −Q^{1/60}P₃(Q)` (`q = e(z)`, `Q = 1/q`; the first conjunct)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -7179,9 +7209,18 @@
    "label": "105",
    "status": "partial",
    "parts": {
+    "given Theorem 103": "proved",
     "given Theorem 103 and Theorem 104 (c)": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem105_full",
+     "part": "given Theorem 103",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT104W.lean",
+     "line": 418,
+     "scope": "**v97 Theorem 105**, given Theorem 103 in analytic form. Let `ζ = e(w₀)` be a root of unity (`w₀` rational, `ζ` of order `m`), `K ≥ 0`, `l` the approach `w → w₀` inside the cone `|Re w − w₀| ≤ K Im w` in the upper half-plane, `Q = e(w)`, and `u_k` (`k ∈ ℤ`) functions with `u_k = 1 − Q^{k−1}u_{k−1} + Q^{k−2}u_{k−2}` near `w₀` in the cone (the rule of v85 for `u_k = Ĝ(−Qᵏ)`), `u₀ = −P₁` and `u₋₁ = −Q·P₃` (Theorem 103: `Ĝ(−1) = −P₁`, `Ĝ(−1/Q) = −QP₃`). Then `u_k → 𝒢(−ζᵏ; ζ⁻¹)` for every `k ∈ ℤ`, the finite sum of the member at `q = ζ⁻¹`, `z = −q^{−k}`."
+    },
     {
      "name": "MockTheta.N73.n73f_theorem105",
      "part": "given Theorem 103 and Theorem 104 (c)",
@@ -7301,6 +7340,26 @@
    ]
   },
   {
+   "id": "Corollary 6",
+   "v": 99,
+   "kind": "Corollary",
+   "label": "6",
+   "status": "partial",
+   "parts": {
+    "given P and R": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_corollary6",
+     "part": "given P and R",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT109.lean",
+     "line": 96,
+     "scope": "**v99 Corollary 6**, given (P) and (R). Let `x ∈ 𝒜_k` (class `a`, `κ = Q(a)`), `s = ±1`, and `f`, `c` functions with (P) `N_a^+(q) = s·q^{Q(a)}f(q)` (`Im z > 0`, `q = e(z)`; the text: `f = F₁(k, ℓ; ·)`, `s = 1`, or `f = F₃(k, ℓ; ·)`, `s = −1`) and (R) `f(ρξ) → c(ξ)` as `ρ → 1⁻` for every root of unity `ξ` (the finite sums). Then for every root of unity `ζ = e(w₀)`, as `Q = e(w) → ζ` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −s·c(ζ⁻¹)`, i.e. `−F₁(k, ℓ; ζ⁻¹)` resp. `+F₃(k, ℓ; ζ⁻¹)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P79",
    "v": 99,
    "kind": "Lemma",
@@ -7389,6 +7448,24 @@
      "file": "lean/MockTheta/N73FT98.lean",
      "line": 101,
      "scope": "**Theorem 108** of v99: (a) `Φ̂_{a,b} = Φ_{a,b}` along Zwegers' hyperbola, so `û_a = u_a`; (b) `U_k(τ + 1) = D_k·U_k(τ)`, `U_k(−1/τ) = W_k·U_k(τ)`; (c) `W_k` is symmetric and `W_k² = 1`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 109",
+   "v": 99,
+   "kind": "Theorem",
+   "label": "109",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem109",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT109.lean",
+     "line": 38,
+     "scope": "**v99 Theorem 109.** For every `k` and every `(α, β) ∈ 𝒜_k` (index `x = (i, t)`, `α = 2i + 1`, `β = 2t + 1`), let `F_a` be the half of `u_a` (`n65fF` for `U_k`, `s = ½`): `F_a(z) = Σ_{Q(r)>0} w(r)(−1)^{n+ν}e(Q(r)z)` above and `−Σ_{Q(r)<0} w(r)(−1)^{n+ν}e(Q(r)z)` below the axis. At every rational `x₀` the function `F_a` has complete asymptotic expansions in powers of `z − x₀` inside every double cone `|Re z − x₀| ≤ K|Im z|`, from above and from below, and they coincide (`NTE`); in particular the two limits exist and are equal."
     }
    ]
   },
