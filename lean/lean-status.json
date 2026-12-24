@@ -1505,6 +1505,24 @@
    ]
   },
   {
+   "id": "Lemma E (v30)",
+   "v": 30,
+   "kind": "Lemma",
+   "label": "E",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73g_lemmaE",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73GLemmaE.lean",
+     "line": 48,
+     "scope": "**v30 Lemma E (bounds on the line).** Let `0 < δ₀` and let `K` be a compact subset of `{x ∈ ℂ ∖ (−∞, 0] : |arg b| < π/2 − δ₀}`. There is `C` with `|1/Φ_b(y)| ≤ C` for `y = s·e^{−iδ₀}`, `s ≤ 0`, `|e^{πiy²}/Φ_b(y)| ≤ C` for `s ≥ 0`, and `|1/(1 + e^{2πy/b})| ≤ C`, for all `x ∈ K`."
+    }
+   ]
+  },
+  {
    "id": "Lemma W (v30)",
    "v": 30,
    "kind": "Lemma",
