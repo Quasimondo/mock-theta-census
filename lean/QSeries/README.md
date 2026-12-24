@@ -807,6 +807,10 @@ RogersRamanujan, never `MockTheta`.
   `Σ_{j≥1} f(j) = ∫_{Γ(η₀)} f + ∫_{Γ(η₊)} f·e^{2πix}/(1 − e^{2πix}) + ∫_{Γ(−η₋)} f·e^{−2πix}/(1 − e^{−2πix})`
   for `f` holomorphic near `{Re x ≥ ½, |Im x| ≤ η}` with `|f| ≤ C/(1 + |x|²)` (`sumPath_hasSum`);
   `Γ(c)` runs from `½` to `½ + ic` and then to `+∞ + ic`.
+- `SeriesExpansion.lean`: expansions with a prescribed formal power series (`HasSerExp`): products
+  (Cauchy product), entire functions (Taylor series), `w ↦ −w` (`rescale (−1)`), uniqueness along
+  a vertical ray and passage from the ray to a cone (`HasSerExp.of_ray`, `HasSerExp.unique_ray`);
+  `taylorSer_comp_neg`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

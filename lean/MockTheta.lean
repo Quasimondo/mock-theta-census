@@ -1634,3 +1634,4 @@ public import MockTheta.N74EM32c
 public import MockTheta.N74EM32b
 public import MockTheta.N74EM35
 public import MockTheta.N74EM35b
+public import MockTheta.N73FT106W

@@ -7306,6 +7306,30 @@
    ]
   },
   {
+   "id": "Corollary 5",
+   "v": 98,
+   "kind": "Corollary",
+   "label": "5",
+   "status": "partial",
+   "parts": {
+    "a without the rationality and b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_corollary5",
+     "part": "a without the rationality and b",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT106W.lean",
+     "line": 308,
+     "scope": "**v98 Corollary 5**, both parts, without the rationality of `D_j⁺(−k)`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Lemma P77",
    "v": 98,
    "kind": "Lemma",
@@ -7393,7 +7417,7 @@
    "v": 98,
    "kind": "Theorem",
    "label": "106",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and b at 0, for vectors as in Lemma P71, given the decay of F": "proved"
    },
@@ -7405,12 +7429,15 @@
      "file": "lean/MockTheta/N73FT106.lean",
      "line": 63,
      "scope": "**v98 Theorem 106 (a)**, and (b) at `x₀ = 0`, for every vector as in Lemma P71 with `s = ½`. Let `F = n65fF` (positive half above, negative half below the axis), `Ψ = Φ` as in Lemma P71, and suppose `F(z) = O(e^{−c|Im z|})` for `|Im z| ≥ 1`. Then:"
+    },
+    {
+     "name": "MockTheta.N73.n73f_theorem106",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT106W.lean",
+     "line": 202,
+     "scope": "**v98 Theorem 106.** For `F = (F₁, F₃)` (the halves of `U = (u₁, u₃)`, `F₁ = q^{11/60}𝒢(−1; q)`, `F₃ = q^{59/60}𝒢(−q; q)` above the axis, `−Q^{−11/60}P₁(Q)`, `−Q^{1/60}P₃(Q)` below; `n73f_F_eq`):"
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
