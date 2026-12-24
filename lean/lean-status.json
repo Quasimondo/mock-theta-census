@@ -15289,6 +15289,110 @@
    ]
   },
   {
+   "id": "Lemma P346",
+   "v": 256,
+   "kind": "Lemma",
+   "label": "P346",
+   "status": "partial",
+   "parts": {
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N45.n45_lemmaP346_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N45Kernel.lean",
+     "line": 213,
+     "scope": "**v256 Lemma P346 (2).** For `s ∈ ℓ = e^{−iπ/4}ℝ`: `|σ(s)| ≤ 1.075·e^{min(Re s, 0)}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P347",
+   "v": 257,
+   "kind": "Lemma",
+   "label": "P347",
+   "status": "partial",
+   "parts": {
+    "a, b, and of c the equation and the modulus of the root": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N45.n45_lemmaP347",
+     "part": "a, b, and of c the equation and the modulus of the root",
+     "status": "proved",
+     "file": "lean/MockTheta/N45P347.lean",
+     "line": 208,
+     "scope": "**v257 Lemma P347**, parts (a), (b) and of (c) the root `Y₊`. Let `0 ≤ θ ≤ π`. (a) `Re S_θ(±iv) = (3/2)v² ∓ θv` for `0 ≤ v ≤ π/2`. (b) For `|v| ≤ 1.25` and `r > 0`: `ρ_v′(r) = −2r + ½·log(1 + 2e^{−2r}cos 2v + e^{−4r})`, which does not depend on `θ`, and `ρ_v″(r) ≤ −0.13`; for `|v| = π/3`: `ρ_v′(r) ≤ 0`. (c) `Y₊² = e^{iθ}(Y₊ + 1)`, `|Y₊| ≥ 1` with equality only for `θ = π`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "Lemma P350",
+   "v": 258,
+   "kind": "Lemma",
+   "label": "P350",
+   "status": "partial",
+   "parts": {
+    "given Lemma P344": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N45.n45_lemmaP350",
+     "part": "given Lemma P344",
+     "status": "proved",
+     "file": "lean/MockTheta/N45P350.lean",
+     "line": 214,
+     "scope": "**v258 Lemma P350**, given v254 Lemma P344 as the hypothesis `hP344` on the sequence `I n = I((a + n)/b)`. With `Z = z^X = e^{iθ}`, `θ = arg z^X`, `c = c_X(a) = −I₋₁ + Z·I₀/Y₊`: (1) `c = Y₊I₀ − ZI₁`; (2) `I_{n+1} = I_n + Z⁻¹I_{n−1}`; `λ₊ = Y₊/Z` and `λ₋ = −1/Y₊` are the two different roots of `λ² = λ + Z⁻¹`, `|λ₊| ≥ 1 ≥ |λ₋|`, and `I_n = A·λ₊ⁿ + B·λ₋ⁿ` for all `n ∈ ℤ`; (3) for these `A, B`: `c = Z(λ₊ − λ₋)B`, and `c = 0` iff `I_n = λ₊ⁿ·I₀` for all `n`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 289",
+   "v": 259,
+   "kind": "Theorem",
+   "label": "289",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N45.n45_theorem289",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N45T289.lean",
+     "line": 56,
+     "scope": "**v259 Theorem 289.** For `Im x > 0`: `I(0) = e^{−πi/4}·e^{−πi(x + 1/x)/30}/(2·sin(π/5))`, `I(1/b) = φ⁻¹·e^{−3πi/(5x)}·I(0)`, `I(b) = φ⁻¹·e^{−3πix/5}·I(0)`, `I(b + 1/b) = −e^{−3πi(x + 1/x)/5}·I(0)`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 124",
+   "v": 260,
+   "kind": "Corollary",
+   "label": "124",
+   "status": "partial",
+   "parts": {
+    "3, the bounds on the amplitude": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N45.n45_corollary124_three",
+     "part": "3, the bounds on the amplitude",
+     "status": "proved",
+     "file": "lean/MockTheta/N45C124.lean",
+     "line": 62,
+     "scope": "**v260 Corollary 124 (3)**, the part about the amplitude: `𝒲_{[3]}(T; p) = 1 − T·p²(1 − p)`, `|p²(1 − p)| = √3` for both primitive cube roots `p`, and `√3 − 1 ≤ |𝒲_{[3]}(T; p)| ≤ √3 + 1` for `|T| = 1`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 125",
    "v": 261,
    "kind": "Corollary",
@@ -15422,6 +15526,66 @@
      "file": "lean/MockTheta/Z2Reduce.lean",
      "line": 539,
      "scope": "**Theorem 293** (v261). Let `h ≥ 3` be odd, `ℓ` a prime with `h = ℓ^a r`, `a ≥ 1`, `ℓ ∤ r`, and `ℓ ∤ N_r`. Then for every primitive `h`-th root of unity `p` there is no pair `T, T′` with `𝒲_{[h]}(T; p) = 0`, `𝒲_{[h]}(T′; p⁻¹) = 0` and `T T′ = 1`. In particular `𝒲_{[h]}(T; p) ≠ 0` for `|T| = 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P356",
+   "v": 262,
+   "kind": "Lemma",
+   "label": "P356",
+   "status": "partial",
+   "parts": {
+    "the two identities and the bounds of the integrand": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N45.n45_lemmaP356",
+     "part": "the two identities and the bounds of the integrand",
+     "status": "proved",
+     "file": "lean/MockTheta/N45Kernel.lean",
+     "line": 319,
+     "scope": "**v262 Lemma P356**, without the value of the integral. With `γ = log 2/(2π)`, `ℓ = e^{−iπ/4}ℝ` and `σ(s) = e^s/(1 + e^s)`: (i) `2√2·sin(π(a − iγ)) = 3·sin πa − i·cos πa` and `i·e^{−πia}/(2√2·sin(π(a − iγ))) = 1/(1 − 2z)`, `z = e^{2πia}`; (ii) for `a ≤ a₁ < γ`, `η = (γ − a₁)/√2`: `|e^{(a − iγ)s}σ(s)| ≤ 1.075·e^{−η|s|}` on the right half of `ℓ`, and for `0 ≤ a`: `≤ 1.075·e^{−|s|/(2√2)}` on the left half."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P357",
+   "v": 263,
+   "kind": "Lemma",
+   "label": "P357",
+   "status": "partial",
+   "parts": {
+    "3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N45.n45_lemmaP357_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N45Kernel.lean",
+     "line": 203,
+     "scope": "**v263 Lemma P357 (3).** For `0 < θ ≤ 45°` and `s ∈ ℓ_θ = e^{−iθ}ℝ`: `|1/(1 + e^s)| ≤ 1.075·e^{−max(Re s, 0)}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P358",
+   "v": 264,
+   "kind": "Lemma",
+   "label": "P358",
+   "status": "partial",
+   "parts": {
+    "without the remark on Theorem Z": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N45.n45_lemmaP358",
+     "part": "without the remark on Theorem Z",
+     "status": "proved",
+     "file": "lean/MockTheta/N45P358.lean",
+     "line": 89,
+     "scope": "**v264 Lemma P358.** Let `Im x > 0`, `0 < a < 1`, `p = e^{−πi/x}`, `T = e^{πi(2a−1)/x}`, `ε = arg x`, and `|x| ≤ sin ε`. Then `|p| = e^{−π·sin ε/|x|} ≤ e^{−π}`, `|T|·|p|² = e^{−π(3−2a)·sin ε/|x|}`, `|𝒲(T; p) − 1| ≤ 2|T||p|² ≤ 2e^{−π·sin ε/|x|}` and `|𝒲(p²T; p) − 1| ≤ 2|T||p|⁴`."
     }
    ]
   },

@@ -848,3 +848,9 @@ public import MockTheta.N39Path
 public import MockTheta.N39Glue
 public import MockTheta.N42Par
 public import MockTheta.N42T246
+public import MockTheta.N45T289
+public import MockTheta.N45P350
+public import MockTheta.N45P358
+public import MockTheta.N45C124
+public import MockTheta.N45Kernel
+public import MockTheta.N45P347
