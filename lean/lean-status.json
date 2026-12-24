@@ -8607,6 +8607,26 @@
    ]
   },
   {
+   "id": "Observation M21",
+   "v": 113,
+   "kind": "Observation",
+   "label": "M21",
+   "status": "partial",
+   "parts": {
+    "ℱ(−1) formula and α₋(p) = α₊(−p)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_h_obsM21_part",
+     "part": "ℱ(−1) formula and α₋(p) = α₊(−p)",
+     "status": "proved",
+     "file": "lean/MockTheta/N74HM21.lean",
+     "line": 126,
+     "scope": "Observation M21 (v113), the formula for `ℱ(−1)` and `α₋(p) = α₊(−p)`: `ℱ(−1) = (1 − p)·Σ_{j≥0} (−1)ʲ p^{j(3j+2)}(1 + p^{2j+1})` (the series converging), and the terms of `α₋` are those of `α₊` with `p` replaced by `−p`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P95",
    "v": 114,
    "kind": "Lemma",

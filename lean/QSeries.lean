@@ -363,6 +363,7 @@ public import QSeries.Modular.ValenceThreeTwenty
 public import QSeries.Arithmetic.KronInt
 public import QSeries.Analytic.SeriesExpansion
 public import QSeries.Cyclotomic.SqrtFive
+public import QSeries.Identities.FalseThetaFine
 
 /-!
 # QSeries

@@ -150,6 +150,10 @@ RogersRamanujan, never `MockTheta`.
   (`sum_inv_qPochhammer_pf`, `sum_pow_div_qPochhammer_pf`), and two Bailey pairs: `β_n = 1/(−q;
   q)_n²` relative to `a = 1` (`bailey_pair_neg_one`) and `β_n = 1/(q; q²)_{n+1}²` relative to `a =
   q²` in base `q²` (`bailey_pair_odd`).
+- `FalseThetaFine.lean`: in `K⸨X⸩`, `v(q) < 1`, `v(b), v(c) ≤ 1`, the **Rogers–Fine identity in
+  the limit `a → ∞`** with general `b`: `Σ (−c)^m q^{m(m+1)/2}/(bq; q)_m =
+  Σ (−c)ⁿ q^{n(3n+1)/2} ∏_{i<n}(b − cq^{i+1})(1 − cq^{2n+1})/(bq; q)_n` (`hasSum_falseThetaFine`;
+  `b = −1` is `falseTheta`), by the functional equation `E(c) = (1 − b) + (b − cq)E(cq)`.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
