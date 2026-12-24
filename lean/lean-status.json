@@ -144,9 +144,11 @@
    "status": "partial",
    "parts": {
     "K = 1, as bounds on the wedge": "proved",
+    "for Im x < 0 given that the dual product D does not vanish": "proved",
     "left form near 0, on the sector of Theorem 2": "proved",
     "left form on the left half, sector of Theorem 2": "proved",
-    "left form, general K, on the wedge": "proved"
+    "left form, general K, on the wedge": "proved",
+    "right form on the right half, sector of Theorem 2": "proved"
    },
    "decls": [
     {
@@ -180,6 +182,22 @@
      "file": "lean/MockTheta/N73GLemma2L.lean",
      "line": 131,
      "scope": "**v15 Lemma 2′, left form (2.1′), on the left half of the sector of Theorem 2.** For `ε > 0` and `K ≥ 1` there is `C` such that for all `x ∈ n73g_Sec ε` and `w = −ρe^{iα}` (`ρ ≥ 0`, `α = arg x/2 − 10°`): `C₀·e^{−w²/(2t)}/Φ_b(bs) = e^{G(w)/t − ½ ln 2 + t/24 − S + E}·D`, `S = Σ_{k=2}^{K} B_k(½)(−t)^{k−1}Li_{2−k}(−e^w)/k!`, `|E| ≤ C|t|^K`, `D = (−p₁w′; p₁²)_∞^{±1}`."
+    },
+    {
+     "name": "MockTheta.N73.n73g_lemma2_right",
+     "part": "right form on the right half, sector of Theorem 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N73GLemma2R.lean",
+     "line": 277,
+     "scope": "**v15 Lemma 2′, right form, on the right half of the sector of Theorem 2**: for `ε > 0` there is `C` such that for `x ∈ n73g_Sec ε` and `w = ρe^{iα}` (`ρ ≥ 0`, `α = arg x/2 − 10°`) `C₀·e^{−w²/(2t)}/Φ_b(bs) = e^{G(w)/t + R}·D′` with `|R| ≤ C`, `D′ = (−p₁/w′; p₁²)_∞^{∓1}`."
+    },
+    {
+     "name": "MockTheta.N73.n73g_lemma2",
+     "part": "for Im x < 0 given that the dual product D does not vanish",
+     "status": "proved",
+     "file": "lean/MockTheta/N73GLemma2R.lean",
+     "line": 320,
+     "scope": "**v15 Lemma 2′ (two forms).** On the sector of Theorem 2 (`ε > 0`, `K ≥ 1`): (1) the left form (2.1′) for `|w| ≤ η_ε/4` (`n73g_lemma2_disc`); (2) the left form on the left half (`n73g_lemma2_left`); (3) the right form on the right half, exactly with the error of the left form at `−w` (`n73g_lemma2_right_exact`), and (4) with `O(1)` (`n73g_lemma2_right`)."
     }
    ]
   },
