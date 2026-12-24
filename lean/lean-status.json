@@ -21653,6 +21653,58 @@
    ]
   },
   {
+   "id": "Corollary 95",
+   "v": 230,
+   "kind": "Corollary",
+   "label": "95",
+   "status": "partial",
+   "parts": {
+    "a, given Theorem 240 (c)": "proved",
+    "b, given Theorem 240 (c)": "proved",
+    "c, given Theorem 240 (b)": "proved",
+    "given Theorem 240": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_cor95_a",
+     "part": "a, given Theorem 240 (c)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FCor95.lean",
+     "line": 100,
+     "scope": "**Corollary 95 (a)** of v230: for `n ≥ 0` the series `M(n)` converges absolutely and `|M(n) − M_J(n)| ≤ C·(A₀/1.95)^J·e^{2√(A₀n)}` for all `J ≥ 0`."
+    },
+    {
+     "name": "MockTheta.N76.n76_cor95_b",
+     "part": "b, given Theorem 240 (c)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FCor95.lean",
+     "line": 202,
+     "scope": "**Corollary 95 (b)** of v230: `OE(n) = M(n) + (−1)ⁿW_{⌊√n/4⌋}(n) + O(e^{0.994√n})` with the full series `M(n)`."
+    },
+    {
+     "name": "MockTheta.N76.n76_cor95_c",
+     "part": "c, given Theorem 240 (b)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FCor95c.lean",
+     "line": 552,
+     "scope": "**Corollary 95 (c)** of v230: for `0 < t ≤ 1/2`, `|σ| ≤ λ = √15`, `τ = t(1 + iσ)`, `ϰ = Re(1/τ)` and every `J ≥ 1`: `|g₁(τ) − (2/√5)^{1/2}e^{A₀/τ}Σ_{j<J} α_jτ^j| ≤ C·t^{−1/2}e^{0.2445/t} + C·e^{A₀ϰ}(e^{−ϰ/4} + J·max{Γ(x + ½)(1.95ϰ)^{−x} : min(J, 0.225ϰ) ≤ x ≤ J})`."
+    },
+    {
+     "name": "MockTheta.N76.n76_cor95",
+     "part": "given Theorem 240",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FCor95c.lean",
+     "line": 568,
+     "scope": "**Corollary 95** of v230, (a), (b) and (c) (see `n76_cor95_a`, `n76_cor95_b`, `n76_cor95_c` for the scope), from the coefficient bound `|𝔟_j| ≤ K·1.95^{−j}` of Theorem 240 (b) (which gives Theorem 240 (c) by Lemma P243 (a) of v210, `n76_aP_bound`)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P298",
    "v": 230,
    "kind": "Lemma",
@@ -21678,6 +21730,93 @@
      "file": "lean/MockTheta/N76FLemP298.lean",
      "line": 119,
      "scope": "**Lemma P298 (c)** of v230: `Σ_j ϱ_j(−1/φ)τ^j = e^{−τ/4}·Σ_j ϱ_j(φ)(−τ)^j`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Lemma P299",
+   "v": 230,
+   "kind": "Lemma",
+   "label": "P299",
+   "status": "partial",
+   "parts": {
+    "d, given Lemma P299 (b)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_lemP299_d",
+     "part": "d, given Lemma P299 (b)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FP299d.lean",
+     "line": 302,
+     "scope": "**Lemma P299 (d)** of v230: `𝔟^σ = bB u` is analytic and bounded on `|σ| ≤ 1.95`, and `|𝔟^σ_j| ≤ K_σ·1.95^{−j}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "Theorem 240",
+   "v": 230,
+   "kind": "Theorem",
+   "label": "240",
+   "status": "partial",
+   "parts": {
+    "a, given Lemma P298 (a) at the conjugate saddle": "proved",
+    "b, given Lemmas P298 (a) at the conjugate saddle, P299 (d)": "proved",
+    "c, given Lemmas P298 (a) at the conjugate saddle, P299 (d)": "proved",
+    "given Lemmas P298 (a) at the conjugate saddle, P299 (b)": "proved",
+    "given Lemmas P298 (a) at the conjugate saddle, P299 (d)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_thm240_of_P299b",
+     "part": "given Lemmas P298 (a) at the conjugate saddle, P299 (b)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FP299d.lean",
+     "line": 318,
+     "scope": "**Theorem 240** of v230 from Lemma P298 (a) at the conjugate saddle and Lemma P299 (b) (the inverse `u` on `|𝗌| < 2` with values in `G̃`): (a), (b), (c) as in `n76_thm240`."
+    },
+    {
+     "name": "MockTheta.N76.n76_thm240_a",
+     "part": "a, given Lemma P298 (a) at the conjugate saddle",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FThm240.lean",
+     "line": 109,
+     "scope": "**Theorem 240 (a)** of v230: `Σ_j 𝔟^σ_jΓ(j + ½)τ^j/𝔟^σ₀ = e^{−τ/4}·Σ_j 𝔟_jΓ(j + ½)(−τ)^j/𝔟₀` as formal series."
+    },
+    {
+     "name": "MockTheta.N76.n76_thm240_b",
+     "part": "b, given Lemmas P298 (a) at the conjugate saddle, P299 (d)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FThm240.lean",
+     "line": 269,
+     "scope": "**Theorem 240 (b)** of v230: `|𝔟_j| ≤ K·1.95^{−j}`, and `Σ_j 𝔟_jσ^j` continues `𝔟` analytically to `|σ| < 1.95` with the two bounds of the text."
+    },
+    {
+     "name": "MockTheta.N76.n76_thm240_c",
+     "part": "c, given Lemmas P298 (a) at the conjugate saddle, P299 (d)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FThm240.lean",
+     "line": 359,
+     "scope": "**Theorem 240 (c)** of v230: `|α_j| ≤ K′·j!·1.95^{−j}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_thm240",
+     "part": "given Lemmas P298 (a) at the conjugate saddle, P299 (d)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FThm240.lean",
+     "line": 372,
+     "scope": "**Theorem 240** of v230, (a), (b) and (c) together (see `n76_thm240_a`, `n76_thm240_b`, `n76_thm240_c` for the scope)."
     }
    ],
    "parts_stated": [
@@ -21972,6 +22111,48 @@
      "line": 623,
      "scope": "**Lemma P303** of v232, whole: (a) `N48.n48_eP303_a`, (b) `n52_ift_P303_b`, (c) `n52_ift_P303_c`, (d) `n52_ift_P303_d`, and (e) `N48.n48_eP303_e` at `y₃ = y(14/5)`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P305",
+   "v": 232,
+   "kind": "Lemma",
+   "label": "P305",
+   "status": "partial",
+   "parts": {
+    "a, given Lemma P304 (b), Theorem 240 (b)": "proved",
+    "b, given Lemma P304 (b), Theorem 240 (b)": "proved",
+    "given Lemma P304 (b), Theorem 240 (b)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_lemP305_a",
+     "part": "a, given Lemma P304 (b), Theorem 240 (b)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FP305.lean",
+     "line": 602,
+     "scope": "**Lemma P305 (a)** of v232: for every `Λ > 0` there are `t₀`, `C` such that for `0 < t ≤ t₀`, `|σ| ≤ Λ`, `τ = t(1 + iσ)`, `ϰ = Re(1/τ)` and every `J ≥ 1`: `|g₁(τ) − (2/√5)^{1/2}e^{A₀/τ}Σ_{j<J} α_jτ^j| ≤ C·t^{−1/2}e^{0.032/t} + C·(1 + e^{A₀ϰ}·J·𝔐_J(ϰ))`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP305_b",
+     "part": "b, given Lemma P304 (b), Theorem 240 (b)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FP305.lean",
+     "line": 787,
+     "scope": "**Lemma P305 (b)** of v232: `|g₁(τ)| ≤ C·t^{−1/2}(e^{A₀ϰ} + e^{0.032/t})`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP305",
+     "part": "given Lemma P304 (b), Theorem 240 (b)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FP305.lean",
+     "line": 896,
+     "scope": "**Lemma P305** of v232, (a) and (b) (see `n76_lemP305_a`, `n76_lemP305_b` for the scope)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
