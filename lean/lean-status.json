@@ -2218,8 +2218,9 @@
    "v": 36,
    "kind": "Theorem",
    "label": "28",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "i": "proved",
     "ii": "proved"
    },
    "decls": [
@@ -2230,6 +2231,22 @@
      "file": "lean/MockTheta/N73AThm28.lean",
      "line": 205,
      "scope": "**Theorem 28 (ii)** of v36: for `Im τ > 0`, `Φ̃(τ) = (−iτ)^{−1/2}·𝒮·Φ̃(−1/τ) + N(τ)` with `N(τ) = (√15·t/π)·𝒮D₁𝒮·[e^{πi/4}·D·𝐋(10t) − i·(−iτ)^{1/2}·𝐋(10τt)]`, `t = 2πi/(τ − 1)`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_thm28_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm28i.lean",
+     "line": 246,
+     "scope": "**Theorem 28 (i)** of v36: for `Im τ > 0`, `r^{−1/120}φ₀(r) = (−iτ)^{−1/2}(2/√5)[s₂·r̃^{−1/120}φ₀(r̃) + s₁·r̃^{−49/120}φ₁(r̃)] + N₀`, `r^{−49/120}φ₁(r) = (−iτ)^{−1/2}(2/√5)[s₁·r̃^{−1/120}φ₀(r̃) − s₂·r̃^{−49/120}φ₁(r̃)] + N₁`, `N₀ = (i/b)q^{1/60}p^{−1/24}J(1/b; −1)`, `N₁ = (i/b)q^{19/60}p^{−1/24}J(b + 1/b; −1)`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_thm28",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm28i.lean",
+     "line": 255,
+     "scope": "**Theorem 28** of v36: for `Im τ > 0`, `Φ̃(τ) = (−iτ)^{−1/2}·𝒮·Φ̃(−1/τ) + N(τ)` with `N` in the kernel-integral form (i) (`n73a_N1`) and in the Mordell-integral form (ii) (`n73a_N2`)."
     }
    ]
   },
