@@ -360,6 +360,29 @@ RogersRamanujan, never `MockTheta`.
 - `RaySector.lean`: rotating a ray across a sector `g + ℝ₊v + ℝ₊w` on which `f` is holomorphic
   and bounded by `Ce^{−κ(a+c)² + L(a+c)}` at `g + av + cw` far out: both ray integrals converge
   absolutely and agree (`ray_rotate_of_sector_bound`).
+- `ParamHolo.lean`: in a finite-dimensional normed space over `ℂ`, a parametric integral
+  `∫ F z t dμ(t)` of holomorphic functions (each `F z` a.e. strongly measurable) with an integrable
+  bound on a ball around each point of `U` is holomorphic on `U`
+  (`differentiableOn_integral_of_locally_bounded`, one variable
+  `differentiableOn_integral_of_locally_bounded_complex`); `t ↦ D(F · t)(z₀)` is a.e. strongly
+  measurable (`aestronglyMeasurable_fderiv_of_differentiableOn`).
+- `SinhFourier.lean`: for `Re a > 0`, `0 < c < Re(1/a)`, `|Im w| < π Re a` and `σ = t + ic`, the
+  integrals `K_a(w) = ∫_ℝ e^{−iwσ}/sinh(πaσ) dt` (`sinhK`) and
+  `G_a(w) = ∫_ℝ e^{−iwσ}/(σ sinh(πaσ)) dt` (`sinhG`) converge absolutely and satisfy
+  `K_a(w)(1 + e^{w/a}) = −2ie^{w/a}/a` (`sinhK_mul_one_add_exp`, residue theorem on a
+  parallelogram), `G_a' = −iK_a` (`hasDerivAt_sinhG`) and `exp(−G_a(w)/2) = 1 + e^{w/a}`
+  (`exp_neg_sinhG_half`).
+- `Faddeev.lean`: Faddeev's integral `F(x, w) = ∫_{Im σ = c} e^{−iwσ}/(4σ sinh(πσ) sinh(πxσ)) dσ`
+  (`fadInt`) for `Re x > 0`, `0 < c < min(1, Re(1/x))`, `|Im w| < π(1 + Re x)`: a lower bound for
+  the denominator locally uniform in `x` (`fadDen_lower`), the bound
+  `|F| ≤ e^{c Re w}·2/(κ(l − |Im w|))` (`fadInt_bound`) and holomorphy in `(x, w)`
+  (`differentiableOn_fadInt`).
+- `FaddeevProduct.lean`: the two functional equations
+  `e^{F(w − πix)} = (1 + e^w)e^{F(w + πix)}` and `e^{F(w − πi)} = (1 + e^{w/x})e^{F(w + πi)}`
+  (`fadInt_exp_shift_x`, `fadInt_exp_shift_one`), and Faddeev's integral as the product formula:
+  `e^{F(w)}·(−e^{−πi/x}e^{w/x}; e^{−2πi/x})∞ = (−e^{πix}e^w; e^{2πix})∞` for `Im x > 0`
+  (`fad_product_upper`) and `e^{F(w)}·(−e^{−πix}e^w; e^{−2πix})∞ = (−e^{πi/x}e^{w/x}; e^{2πi/x})∞`
+  for `Im x < 0` (`fad_product_lower`), both for `Re x > 0`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

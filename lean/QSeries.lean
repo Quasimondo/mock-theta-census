@@ -150,6 +150,10 @@ public import QSeries.Indefinite.SiegelLinear
 public import QSeries.Indefinite.ThetaHat
 public import QSeries.Indefinite.ThetaHatSL2
 public import QSeries.Indefinite.ThetaHatInstances
+public import QSeries.Analytic.ParamHolo
+public import QSeries.Analytic.SinhFourier
+public import QSeries.Analytic.Faddeev
+public import QSeries.Analytic.FaddeevProduct
 
 /-!
 # QSeries

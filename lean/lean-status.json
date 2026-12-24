@@ -309,6 +309,26 @@
    ]
   },
   {
+   "id": "Proposition E (v30)",
+   "v": 30,
+   "kind": "Proposition",
+   "label": "E",
+   "status": "partial",
+   "parts": {
+    "across the positive real axis": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N29.n29_propE",
+     "part": "across the positive real axis",
+     "status": "proved",
+     "file": "lean/MockTheta/N29PropE.lean",
+     "line": 435,
+     "scope": "**Proposition E of v30 across the positive real axis.** For `0 < δ < π/2` there is an open neighbourhood `U` of `(0, ∞)` on which `I(u)` and `J(u)` along `e^{−iδ}ℝ` — `n21_I x δ u`, `n21_J x δ u` for `Im x > 0` and `n21_I x⁻¹ δ u`, `n28_Jline x 1 δ 0 u` for `Im x < 0` — are restrictions of functions holomorphic in `(x, u)` on `U × ℂ`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 20",
    "v": 30,
    "kind": "Theorem",

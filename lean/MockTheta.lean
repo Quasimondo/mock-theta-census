@@ -783,3 +783,7 @@ public import MockTheta.N25JSeries
 public import MockTheta.N25JCone
 public import MockTheta.N25JMock
 public import MockTheta.N25JMain
+public import MockTheta.N29Psi
+public import MockTheta.N29Glue
+public import MockTheta.N29Bound
+public import MockTheta.N29PropE
