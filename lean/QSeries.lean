@@ -366,6 +366,7 @@ public import QSeries.Cyclotomic.SqrtFive
 public import QSeries.Identities.FalseThetaFine
 public import QSeries.Analytic.AltRectSum
 public import QSeries.Analytic.LaplaceAllOrdersEval
+public import QSeries.Analytic.EntireApproxExpansion
 
 /-!
 # QSeries

@@ -14525,6 +14525,66 @@
    ]
   },
   {
+   "id": "Lemma P173",
+   "v": 179,
+   "kind": "Lemma",
+   "label": "P173",
+   "status": "partial",
+   "parts": {
+    "the monotonicity and W(1)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_lemmaP173",
+     "part": "the monotonicity and W(1)",
+     "status": "proved",
+     "file": "lean/MockTheta/N75EP173.lean",
+     "line": 161,
+     "scope": "**v179 Lemma P173, the analytic part**: (i) `∂R/∂U = −log|1 − e^{−U−iΘ}|` for `U > 0`; (ii) `R(·; Θ)` increases on `[0, ∞)` if `cos Θ ≥ 1/2` (so for `|Θ| ≤ π/3`) and decreases if `cos Θ ≤ 0`; (iii) `R(0; Θ) = πΘ/2 − Θ²/4` for `0 ≤ Θ ≤ 2π`; (iv) `R(U; Θ) → π²/6`; (v) `W(1) = −π²/4`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 183",
+   "v": 179,
+   "kind": "Theorem",
+   "label": "183",
+   "status": "partial",
+   "parts": {
+    "the bounds on the terms": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm183_bounds",
+     "part": "the bounds on the terms",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ET184.lean",
+     "line": 66,
+     "scope": "**v179 Theorem 183, the bounds on the terms**: at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`: `|c_j| ≤ C·t^{⌊(j−1+M)/N⌋}` and `|c_{j,j′}| ≤ C·t^{⌊(j−1+M)/N⌋+⌊(j′−1+M)/N⌋}` for `0 < t ≤ 1`, `C` depending on `j, j′`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 184",
+   "v": 179,
+   "kind": "Theorem",
+   "label": "184",
+   "status": "partial",
+   "parts": {
+    "given Theorem 183": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm184",
+     "part": "given Theorem 183",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ET184.lean",
+     "line": 212,
+     "scope": "**v179 Theorem 184** (radial limits and expansions), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, given Theorem 183 of v179 (`n75_H183b` for two variables, `n75_H183a` for one): (1) `f` is bounded on the radius; (2) `f(ζe^{−t}) → f^♭(ζ) = Σ_{j,j′=1}^{M} c_{j,j′}(ζ)`; (3) `f(ζe^{−t})` has an asymptotic expansion `Σ_n a_n t^n` to all orders; (4) at `ζ = −1`: `f^♭(−1) = 4σσ′(−1)^{(α−δ)/2+b+(γ−ε)/2}`; (5) one variable: `I → −2·Σ_{j=1}^{M} σ^j ζ^{((α−1)j²−(δ−1)j)/2}(−ζ; ζ)_{j−1}`, with an expansion to all orders."
+    }
+   ]
+  },
+  {
    "id": "Lemma P174",
    "v": 180,
    "kind": "Lemma",
@@ -14571,6 +14631,64 @@
    ]
   },
   {
+   "id": "Lemma P175",
+   "v": 180,
+   "kind": "Lemma",
+   "label": "P175",
+   "status": "partial",
+   "parts": {
+    "the cases b ≥ 0 and α = 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_lemmaP175",
+     "part": "the cases b ≥ 0 and α = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75EP173.lean",
+     "line": 204,
+     "scope": "**v180 Lemma P175, the cases `b ≥ 0` and `α = 1`**: (a) if `b ≥ 0`, `a_g ≥ 0` and `α ≥ 0`: `S_F = W(α)`; (b) if `α = 1` and `a_g ≥ b²`: `S_F ≤ −π²/4`, and the pointwise form of `S_F < 0` used in Theorem 185 holds (`n75_SFneg a_g 1 b`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 185",
+   "v": 180,
+   "kind": "Theorem",
+   "label": "185",
+   "status": "partial",
+   "parts": {
+    "given Theorem 181": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm185",
+     "part": "given Theorem 181",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ET185b.lean",
+     "line": 567,
+     "scope": "**v180 Theorem 185** (case A: a factor `(−q)` and an alternating variable), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `f = Σ_g T_g·I_g`, `T_g = s_g^g q^{(a_g g²+d_g g)/2}(−q)_g`, `I_g = Σ_h σ^h q^{(αh²+δh)/2+bgh}/(−q)_h`, `c_j(g) = 2σ^j q^{((α−1)j²−(δ−1)j)/2−bjg}(−q)_{j−1}`, given Theorem 181 of v178 (`n75_H181`) and `S_F < 0` (`n75_SFneg`): (1) for every `J`, `f = −Σ_{g<NJ} Σ_{j=1}^{NJ} T_g c_j(g) + O(t^J)` (for `J = 0`: `f` is bounded), the series over `g` converging absolutely; (2) `f(ζe^{−t}) → f^♮(ζ) = −2·Σ_{g<M} Σ_{j=1}^{M} s_g^g σ^j ζ^{…}(−ζ; ζ)_g(−ζ; ζ)_{j−1}`; (3) `f(ζe^{−t})` has an asymptotic expansion `Σ_k A_k t^k` to all orders; (4) at `ζ = −1`: `f^♮(−1) = −2σ(−1)^{(α−δ)/2}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 186",
+   "v": 180,
+   "kind": "Theorem",
+   "label": "186",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm186",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75ET186.lean",
+     "line": 491,
+     "scope": "**v180 Theorem 186** (case B: two factors `(−q)`), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `f = Σ_{m,n≥0} s₁^m s₂^n q^{E(m,n)}(−q)_m(−q)_n` with `E(m, n) = (am² + dm)/2 + bmn + (cn² + en)/2`, `a, c > 0`, `ac > b²`: (1) for every `J`, `f = Σ_{m,n<NJ} s₁^m s₂^n q^{E(m,n)}(−q)_m(−q)_n + O(t^J)` (for `J = 0`: `f` is bounded on the radius), the double series converging absolutely; (2) at `q = ζ` the terms with `m ≥ M` or `n ≥ M` are `0`, so `f(ζ) = Σ_{m,n<M} …` is the terminating series; (3) `f(ζe^{−t}) → f(ζ)`; (4) `f(ζe^{−t})` has an asymptotic expansion `Σ_k A_k t^k` to all orders; (5) `f(−1) = 1`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P176",
    "v": 182,
    "kind": "Lemma",
@@ -14605,6 +14723,53 @@
      "file": "lean/MockTheta/N75FObs.lean",
      "line": 61,
      "scope": "Scope: the exact algebra of (d): `C/π = 2φ/√(50 − 14√5)` and the norm `1520 = 16·95` of `50 − 14√5`, neither a rational square nor `5` times one. Not formalised: the asymptotic expansion, the numerical values of `C, a₁, a₂`, the Galois-theoretic conclusion (non-normal quartic field) and the heuristic argument against modularity. [formalises: v182 Observation M58 (the algebra of d)]"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 190",
+   "v": 182,
+   "kind": "Theorem",
+   "label": "190",
+   "status": "partial",
+   "parts": {
+    "a, given Theorem 181": "proved",
+    "b, given Theorems 181 and 183": "proved",
+    "c, given Theorems 181 and 183": "proved",
+    "given Theorems 181 and 183": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm190a",
+     "part": "a, given Theorem 181",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ET190.lean",
+     "line": 99,
+     "scope": "**v182 Theorem 190 (a)** (the mirror of a function of case A), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`: for `f = Σ_g T_g I_g` of case A (`T_g = s_g^g q^{(a_g g²+d_g g)/2}(−q)_g`, `I_g = Σ_h σ^h q^{(αh²+δh)/2+bgh}/(−q)_h`) with `S_F < 0` and the mirror `𝔪_h f = Σ_{g,h≥0} s_g^g σ^h q^{E(g,h)}(−q)_g(−q)_h`, `E(g, h) = (a_g g² + (d_g − 2b)g)/2 − bgh + ((α − 1)h² + (2α − 1 − δ)h)/2`, with a positive definite form: for every `J`, `f(ζe^{−t}) + 2σ·q^{(α−δ)/2}·𝔪_h f(ζe^{−t}) = O(t^J)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_thm190b",
+     "part": "b, given Theorems 181 and 183",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ET190b.lean",
+     "line": 93,
+     "scope": "**v182 Theorem 190 (b)**: for `f` with two factors `1/(−q)`, `α` odd and `S° < 0` (through Theorem 183 (b) of v179, the hypothesis `n75_H183b`), and its mirror `𝔪_h f` of case A (the factor `(−q)_h` with `(α − 1, 2α − 1 − δ)`, the alternating variable with `(γ, ε − 2b)`, the coupling `−b`), with `S_F < 0` for `𝔪_h f` and Theorem 181 of v178 for it (`n75_H181`), the form of `𝔪_h f` positive definite: `f(ζe^{−t}) + 2σq^{(α−δ)/2}·𝔪_h f(ζe^{−t}) = O(t^J)` for every `J`."
+    },
+    {
+     "name": "MockTheta.N75.n75_thm190c",
+     "part": "c, given Theorems 181 and 183",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ET190b.lean",
+     "line": 134,
+     "scope": "**v182 Theorem 190 (c)**: both variables alternating (`α, γ ≥ 3` odd) and (a), (b) apply: `f − 4σσ′·q^{(α−δ)/2+(γ−ε)/2+b}·𝔪_g𝔪_h f = O(t^J)` for every `J`, where `𝔪_g𝔪_h f` is the mirror (`n75_mirA`) of the case-A function `𝔪_h f`: two factors `(−q)`, the form `(α − 1, b, γ − 1)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_thm190",
+     "part": "given Theorems 181 and 183",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ET190b.lean",
+     "line": 185,
+     "scope": "**v182 Theorem 190** (the mirror, bounded functions), the three parts together at a primitive root of unity `ζ` of even order `N = 2M`, `q = ζe^{−t}`: (a) case A, `f + 2σq^{(α−δ)/2}𝔪_h f = O(t^J)`; (b) two factors `1/(−q)`, `f + 2σq^{(α−δ)/2}𝔪_h f = O(t^J)`; (c) both variables alternating, `f − 4σσ′q^{(α−δ)/2+(γ−ε)/2+b}𝔪_g𝔪_h f = O(t^J)`."
     }
    ]
   },
@@ -14897,6 +15062,26 @@
      "file": "lean/MockTheta/N75ACor51.lean",
      "line": 47,
      "scope": "**Theorem 193** (v187): for a primitive root `ζ` of odd order `N` and `e = 2k − 1`, `φ(ζ) = 2·Σ_{0≤m<N} a_m V_e^{(m)} − 2Ψ°V_e° = Σ_{−N≤m<0} a_m V_e^{(m)} + 4Ψ°V_e°` (all at `q = ζ`), where `φ(ζ) = lim_{t→0+} f_e(ζe^{−t})`; the sum in the second form is `2·Σ_{0≤i<N} (−1)^i (−ζ; ζ)_i·(V_{−e}^{(i)} − 1)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 194",
+   "v": 187,
+   "kind": "Theorem",
+   "label": "194",
+   "status": "partial",
+   "parts": {
+    "given Theorem 184": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm194",
+     "part": "given Theorem 184",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ET194.lean",
+     "line": 318,
+     "scope": "**v187 Theorem 194** (the roots of even order), at a primitive root of unity `ζ` of even order `N = 2M`, `e = 2k + 1`, `P(i) = (−ζ; ζ)_i`, `Δ_e = 4(−1)^{M+(e−1)/2} P(M−1) Σ_{i<M} P(i)`: (1) `φ = −Σ_{−M≤m<0} a_m V_e^{(m)} + Δ_e`, where `a_m`, `V_e^{(m)}` are continued below `0` by their recurrences `a_m(1 + ζ^m) = −a_{m−1}ζ^m`, `V^{(m)} − V^{(m−1)} = 2c_m(e)`; (2) the sum is `−2·Σ_{i<M} (−1)^i P(i)(V_{−e}^{(i)} − 1) = −4·Σ_{i<M} (−1)^i P(i) Σ_{n=1}^{i} c_n(−e)`; (3) `Δ_{−e} = −Δ_e`."
     }
    ]
   },

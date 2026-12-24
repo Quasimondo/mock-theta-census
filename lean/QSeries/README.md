@@ -824,6 +824,9 @@ RogersRamanujan, never `MockTheta`.
   weighted sums `lao_wsum n p w c s = Σ_{f : Fin p → Fin n} [Σ w(fᵢ) = s]∏ c(fᵢ)` with their
   recursion (`lao_wsum_succ`, `lao_wsum_succ_le`) and `c_k` as a finite sum over `(m, l, p)` of
   `B_{m,l}/p!·lao_wsum(…)·(2(k + p − m) − 1)!!·(−1/A₂)^{k+p−m}` (`lao_coeff_eq_wsum`).
+- `EntireApproxExpansion.lean`: if `‖f(t) − P_J(t)‖ ≤ C_J t^J` on `(0, 1]` for every `J` with
+  entire `P_J`, then `f` has an expansion `Σ_{k<J} a_k t^k + O(t^J)` to all orders with coefficients
+  independent of `J` (`expansion_of_entire_approx`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

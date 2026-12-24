@@ -1733,3 +1733,11 @@ public import MockTheta.N75C2Morse
 public import MockTheta.N75C2P281
 public import MockTheta.N75C2P282
 public import MockTheta.N75C2T235
+public import MockTheta.N75ET186
+public import MockTheta.N75ET185
+public import MockTheta.N75ET185b
+public import MockTheta.N75ET184
+public import MockTheta.N75ET190
+public import MockTheta.N75ET190b
+public import MockTheta.N75EP173
+public import MockTheta.N75ET194
