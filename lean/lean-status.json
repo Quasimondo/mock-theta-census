@@ -11358,7 +11358,7 @@
    "v": 185,
    "kind": "Lemma",
    "label": "P180",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved"
    },
@@ -11370,6 +11370,14 @@
      "file": "lean/MockTheta/N55CP180.lean",
      "line": 97,
      "scope": "Term by term: `T_σ(−1 − n₁, −1 − n₂) = (−1)^{ρ₁+ρ₂}·q^K·(summand of Ω♭_σ at (n₁, n₂))`, with `ρ′ = ρ̄`, `2m′`, `2n′` from Lemma P179 (b) (`n55c_Mp`, equal to `2·n55c_mp` by `n55c_Mp_eq`) and `K = a + 2b + c + 2m + 2n − ρ̄₁ − ρ̄₂`; so `N_σ(q) = (−1)^{ρ₁+ρ₂}q^K·Ω♭_σ(q)` term by term."
+    },
+    {
+     "name": "MockTheta.N69.n69_d_lemmaP180",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69DP180.lean",
+     "line": 123,
+     "scope": "**v185 Lemma P180 (the negative quadrant).** Let `σ = (ℓ₁, ℓ₂; m, n)` be a saddle of the odd form, `ρ_i = n55c_rho ℓ_i`, `ρ̄ = 1 − ρ`, `M = 2m`, `N = 2n`, `d`, `e` odd, `K = a + 2b + c + 2m + 2n − ρ̄₁ − ρ̄₂`. (a) Term by term `T_σ(−1 − n₁, −1 − n₂) = (−1)^{ρ₁+ρ₂}q^K·(summand of Ω♭_σ at (n₁, n₂))`, hence `N_σ(q) = (−1)^{ρ₁+ρ₂}q^K·Ω♭_σ(q)`; the summand is that of the mirror saddle (`ρ′ = ρ̄`, `2m′`, `2n′` of Lemma P179 (b)); at a root `η` of odd order `2k + 1` both are finite sums over `n₁, n₂ ≤ k`. (b) `4X·e^{λ♭X}·G♭·Ω♭_σ(η) = X·e^{λX}·G·N_σ(η)` for `η = e(X/2) = e^{πiX}`."
     }
    ]
   },
@@ -15374,7 +15382,7 @@
    "v": 216,
    "kind": "Corollary",
    "label": "79",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the cancellation Σ a′_k T_k = 0 of the proof": "proved"
    },
@@ -15386,6 +15394,14 @@
      "file": "lean/MockTheta/N44C79.lean",
      "line": 109,
      "scope": "**Corollary 79** of v216, the cancellation of its proof: `Σ_k a′_k·T_k = 0`, where `T_k = u_{k+1}u_{k+2}²`, `u_j = (1 − w_j)^{1/3}`, `w_j = e^{−5πi/9}ω^j`, `a′₀ = a′₂ = (2 + ω²)/3`, `a′₁ = (1 + 2ω)/3`."
+    },
+    {
+     "name": "MockTheta.N69.n69_d_C79",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69DC79.lean",
+     "line": 105,
+     "scope": "**v216 Corollary 79 (the vanishing constant).** `d⁺₀ = 0`. So for `0 ≤ σ ≤ λ`: `𝒪(ζ·e^{−τ}) = τ·e^{iV/(18τ)}·(d⁺₁ + O(|τ|)) + O(t^{−C}e^{V/(72t)})`, `ζ = e^{iπ/3}`, `τ = t(1 + iσ)`: there are `t₀`, `C` such that for `0 < t ≤ t₀`, `0 ≤ σ ≤ λ` one has `𝒪(ζe^{−τ}) = τ·e^{iV/(18τ)}(d⁺₁ + ε) + 𝔈` with `|ε| ≤ C|τ|`, `|𝔈| ≤ C·t^{−C}·e^{V/(72t)}`."
     }
    ]
   },
