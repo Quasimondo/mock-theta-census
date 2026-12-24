@@ -2036,3 +2036,11 @@ public import MockTheta.N75UM51a
 public import MockTheta.N75UM51b
 public import MockTheta.N75UM51c
 public import MockTheta.N75UM51d
+public import MockTheta.N76QBall
+public import MockTheta.N76QReal
+public import MockTheta.N76QRoot
+public import MockTheta.N76QPts
+public import MockTheta.N76QLift
+public import MockTheta.N76QRay
+public import MockTheta.N76QRayC
+public import MockTheta.N76QP296

@@ -23357,7 +23357,7 @@
    "v": 229,
    "kind": "Corollary",
    "label": "94",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, given Lemma P297": "proved",
     "b, given Lemma P297": "proved",
@@ -23405,6 +23405,34 @@
      "file": "lean/MockTheta/N76OP297.lean",
      "line": 83,
      "scope": "**Corollary 94** of v229, given Lemma P296: (a), (b) and (c)."
+    },
+    {
+     "name": "MockTheta.N76.n76_q_C94",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76QP296.lean",
+     "line": 265,
+     "scope": "**Corollary 94** of v229: (a), (b) and (c)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P296",
+   "v": 229,
+   "kind": "Lemma",
+   "label": "P296",
+   "status": "partial",
+   "parts": {
+    "with P̂± to 3·10⁻¹⁰ instead of 12 digits": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_q_P296",
+     "part": "with P̂± to 3·10⁻¹⁰ instead of 12 digits",
+     "status": "proved",
+     "file": "lean/MockTheta/N76QP296.lean",
+     "line": 227,
+     "scope": "**Lemma P296** of v229: (a) the lifts `u(yε)`, `|y| ≤ r₀`, lie in `G′` at the distance `≥ 0.004` from `e^{iψ₀}ℝ` and `≥ 0.17` from `2π + e^{iψ₀}ℝ`, with `Im u` of the sign of `y`; (b) `P̂_±` and the distances of `Γ_±`; (c) the ray inequality for `ψ₀ ≤ φ ≤ π/2`."
     }
    ],
    "parts_stated": [
@@ -23418,7 +23446,7 @@
    "v": 229,
    "kind": "Lemma",
    "label": "P297",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P296": "proved"
    },
@@ -23430,6 +23458,14 @@
      "file": "lean/MockTheta/N76OP297.lean",
      "line": 39,
      "scope": "**Lemma P297** of v229, given Lemma P296: for `τ ∈ 𝒰₀`, `K₊ + i·K₋ = c₀e^{iV/(2τ)}[∫₀^{v₀} e^{−ξ/τ}ξ^{−1/2}𝔟_i(ξ) dξ + ε]`, `|ε| ≤ C|τ|e^{−γ₀𝗄}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_q_P297",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76QP296.lean",
+     "line": 251,
+     "scope": "**Lemma P297** of v229: for `τ ∈ 𝒰₀`, `K₊ + i·K₋ = c₀e^{iV/(2τ)}[∫₀^{v₀} e^{−ξ/τ}ξ^{−1/2}𝔟_i(ξ) dξ + ε]`, `|ε| ≤ C|τ|e^{−γ₀𝗄}`."
     }
    ]
   },
@@ -23438,7 +23474,7 @@
    "v": 229,
    "kind": "Theorem",
    "label": "239",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, given Lemma P297": "proved",
     "b, given Lemma P297": "proved",
@@ -23486,12 +23522,15 @@
      "file": "lean/MockTheta/N76OP297.lean",
      "line": 74,
      "scope": "**Theorem 239** of v229, given Lemma P296: (a), (b) and (c)."
+    },
+    {
+     "name": "MockTheta.N76.n76_q_T239",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76QP296.lean",
+     "line": 258,
+     "scope": "**Theorem 239** of v229: (a), (b) and (c)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {

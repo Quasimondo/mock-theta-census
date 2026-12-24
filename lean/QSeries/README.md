@@ -933,6 +933,10 @@ RogersRamanujan, never `MockTheta`.
   `(0, 1]` with `P` entire, then `a_k = P⁽ᵏ⁾(0)/k!` (`expansion_coeff_eq_taylor`); an entire `P` with
   `‖P(t)‖ ≤ C·t^J` on `(0, 1]` has `P⁽ᵏ⁾(0) = 0` for `k < J` (`taylor_coeff_eq_zero_of_bound`);
   `iteratedDeriv_finset_sum`.
+- `RootBall.lean`: a root of `f(z) = v` in `|z − c| ≤ r` from `|f(c + r) − f(c)|`, `|v − f(c)|`
+  and a bound `M` on `f″` (`exists_root_of_ball`, open mapping theorem; Taylor bound
+  `norm_sub_taylor_le`), and `k ≥ 0` on `[a, b]` from `k″ ≤ 0`, `k(a), k(b) ≥ 0`
+  (`nonneg_of_concave_ends`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
