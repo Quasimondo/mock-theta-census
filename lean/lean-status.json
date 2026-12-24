@@ -4429,9 +4429,10 @@
    "v": 70,
    "kind": "Lemma",
    "label": "P31",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a and c": "proved"
+    "a and c": "proved",
+    "b": "proved"
    },
    "decls": [
     {
@@ -4441,12 +4442,23 @@
      "file": "lean/MockTheta/N73CP31.lean",
      "line": 137,
      "scope": "**Lemma P31 (a), (c)** of v70. With `σ = −1/τ`, `Im τ > 0`: (a) `ℰ(τ) = −½σ²·ℰ̃(σ)` and `h₁(τ) = 2^{−3/2}(−iσ)^{−3/2}·h̃₁(σ)`; (c) `K·(𝔥, 𝔤)ᵀ(σ) = (−𝔥, 𝔤)ᵀ(τ)` and `K·(D(𝔥, 𝔤)ᵀ)(σ) = τ²·(D(−𝔥, 𝔤)ᵀ)(τ)`."
+    },
+    {
+     "name": "MockTheta.N73.n73c_lemmaP31_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CP31b.lean",
+     "line": 403,
+     "scope": "**Lemma P31 (b)** of v70: `ℰ = 1 + 24q + …`, `ℰ̃ = 1 + 24p + …`, `h₁ = 1 + 6q + …`, `h̃₁ = p^{−3/8}(1 − 3p + …)`; `h₁` has no zeros; `ℰ` has simple zeros at the points of `Γ₀(2)·τ₀`, `τ₀ = (−1 + i)/2`, and no others."
+    },
+    {
+     "name": "MockTheta.N73.n73c_lemmaP31",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CP31b.lean",
+     "line": 418,
+     "scope": "**Lemma P31** of v70, all parts: (a) and (c) for every `τ` with `Im τ > 0` (`n73c_lemmaP31_ac`) and (b) (`n73c_lemmaP31_b`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
