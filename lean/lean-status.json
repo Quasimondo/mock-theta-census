@@ -200,6 +200,26 @@
    ]
   },
   {
+   "id": "Theorem 3",
+   "v": 16,
+   "kind": "Theorem",
+   "label": "3",
+   "status": "partial",
+   "parts": {
+    "with aₖ := Σ (−1)ⁿ[tᵏ]τₙ": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N62.n62_s_thm3",
+     "part": "with aₖ := Σ (−1)ⁿ[tᵏ]τₙ",
+     "status": "proved",
+     "file": "lean/MockTheta/N62SThm4.lean",
+     "line": 353,
+     "scope": "**v16 Theorem 3**: for every `K` there is `C` with `|P·J − Σ_{k<K} aₖtᵏ| ≤ C·|t|ᴷ` for `−150° ≤ arg t ≤ −30°` (`|arg x| ≤ 60°`), `|t| ≤ t₀ = 0.01`, both versions."
+    }
+   ]
+  },
+  {
    "id": "Corollary G (v17)",
    "v": 17,
    "kind": "Corollary",
@@ -214,6 +234,26 @@
      "file": "lean/MockTheta/N43G.lean",
      "line": 357,
      "scope": "**Corollary G** of v17: let `c₁ = 0.04`, `ν = ln 2 − L·c₁`, `N·|t| ≤ c₁`, and `w = ρe^{iα}` on a line with `|α| ≤ 70°`. Then `|D_N(w)| ≤ e^{−νN + L·c₁·|s|}` with `|s| = |w|/|t|` (`w = i·t·s`)."
+    }
+   ]
+  },
+  {
+   "id": "Corollary R (v17)",
+   "v": 17,
+   "kind": "Corollary",
+   "label": "R",
+   "status": "partial",
+   "parts": {
+    "for |arg x| ≤ 60°": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N62.n62_s_corR",
+     "part": "for |arg x| ≤ 60°",
+     "status": "proved",
+     "file": "lean/MockTheta/N62SThm4.lean",
+     "line": 293,
+     "scope": "**v17 Corollary R** on the cone: there is `C₂` with `|P·J − Σ_{n<N} (−1)ⁿτₙ(t)| ≤ C₂·e^{−νN}` and the same for `P·q^{1/2}·J(b + 1/(2b))` and `τ⁰ₙ`, for all `x` in the cone and all `N` with `N|t| ≤ c₁ = 0.04`."
     }
    ]
   },
@@ -250,6 +290,46 @@
      "file": "lean/MockTheta/N43T.lean",
      "line": 162,
      "scope": "**Lemma T** of v17: let `c = 0.3`, `m_c = 1 + e^{−c}·cos c`, `λ = e^{c}/m_c`. For `n ≥ 1`, `τₙ(t) = q^{n²+n}/(2(−q; q)ₙ)` (`q = e^{−t}`) is holomorphic for `|t| < π/n`, `|τₙ(t)| ≤ (e^{c}/2)·λⁿ` for `|t| ≤ c/n`, and hence the Taylor coefficients `τ_{n,k} = [tᵏ]τₙ = τₙ^{(k)}(0)/k!` satisfy `|τ_{n,k}| ≤ (e^{c}/2)·λⁿ·(n/c)ᵏ`. The same holds for the `ψ₀*` version `τ⁰ₙ(t) = q^{n²}/(2(−q; q)ₙ)`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition 2",
+   "v": 17,
+   "kind": "Proposition",
+   "label": "2",
+   "status": "partial",
+   "parts": {
+    "for Re x > 0 and N|t| ≤ 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N62.n62_s_prop2_whole",
+     "part": "for Re x > 0 and N|t| ≤ 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N62SThm4.lean",
+     "line": 272,
+     "scope": "**v17 Proposition 2 (the shift identity)**, both versions: for `n62_s_adm x δ` and `N|t| ≤ 1`, `P·J(1/(2b)) = Σ_{n<N} (−1)ⁿτₙ(t) + (−1)^N·e^{t/8}·∫_Γ H(s)·D_N(w) ds` and `P·q^{1/2}·J(b + 1/(2b)) = Σ_{n<N} (−1)ⁿτ⁰ₙ(t) + (−1)^N·e^{t/8 − t/2}·q^{−N}·∫_Γ H₀(s)·D_N(w) ds`, `Γ: s = r·e^{−iγ}`, `w = i·t·s`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 4",
+   "v": 17,
+   "kind": "Theorem",
+   "label": "4",
+   "status": "partial",
+   "parts": {
+    "for |arg x| ≤ 60°": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N62.n62_s_thm4",
+     "part": "for |arg x| ≤ 60°",
+     "status": "proved",
+     "file": "lean/MockTheta/N62SThm4.lean",
+     "line": 336,
+     "scope": "**v17 Theorem 4** on the cone: there is `A` such that for all `x` in the cone and all `K ≥ 0`, `|P·J − Σ_{k<K} ãₖtᵏ| ≤ A·K!·(240|t|)ᴷ`, for the `ψ₁*` and the `ψ₀*` integral, with `ãₖ = Σ_{n≥0} (−1)ⁿ[tᵏ]τₙ` (resp. `τ⁰ₙ`)."
     }
    ]
   },
@@ -322,7 +402,7 @@
    "v": 19,
    "kind": "Theorem",
    "label": "6",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "at real x": "proved"
    },
@@ -334,6 +414,14 @@
      "file": "lean/MockTheta/N51T10Fin.lean",
      "line": 55,
      "scope": "**Theorem 6** of v19 at real `x`: with `t = −2πix`, `b = √x`, `Cl = Cl₂(π/3)`, the state integrals `I(u)` along `L = e^{−iδ}ℝ` satisfy, for real `x → 0⁺`, `I(−1/(2b)) = Mg·(1 + O(t))`, `I(b − 1/(2b)) = e^{2πi/3}·Mg·(1 + O(t))` (growing) and `I(1/(2b)) = Md·(1 + O(t))`, `I(b + 1/(2b)) = e^{−2πi/3}·Md·(1 + O(t))` (decaying), where `Mg, Md = (t/2π)^{1/2}·3^{−1/4}·e^{∓iπ/12}·b^{−1}·exp((−5π²/12 ∓ i·Cl)/t)`."
+    },
+    {
+     "name": "MockTheta.N62.n62_thm6",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N62FThm.lean",
+     "line": 37,
+     "scope": "**v19 Theorem 6 at complex `x`.** Scope: `I(u) = n29_FI δ x u` (the state integral along `e^{−iδ}ℝ` for `Im x > 0`, its continuation at real `x`) for any fixed `0 < δ < π/3`, with `O(t)` written as `C·|x|` and the uniformity as `|x| ≤ x₁`. The hypotheses are those of the text. The normalised functions `𝓑ⱼ` of the remark after the theorem are not restated. [formalises: v19 Theorem 6]"
     }
    ]
   },
@@ -362,6 +450,26 @@
      "file": "lean/MockTheta/N62DThm.lean",
      "line": 112,
      "scope": "**Theorem 7** of v19. Let `0 < a < 1`, `W` the root of `W² + W = e^{−2πia}` with `Im W < 0`, `w₁ = Log W`, `V(w) = −w²/2 − 2πiaw + Li₂(−e^w)`. There is `ε(a) > 0` (here `ε = 60°` for every `a`) such that, uniformly for `0 ≤ arg x ≤ ε(a)`, `x → 0`, `I(a/b) = (1/(2πb))·(2πt(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}·(1 + O(t))` with the principal root, and `−Im V(w₁) = −Vol(z) < 0`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 8",
+   "v": 19,
+   "kind": "Theorem",
+   "label": "8",
+   "status": "partial",
+   "parts": {
+    "with P·J in place of the Borel sum": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N62.n62_thm8",
+     "part": "with P·J in place of the Borel sum",
+     "status": "proved",
+     "file": "lean/MockTheta/N62FThm.lean",
+     "line": 94,
+     "scope": "**v19 Theorem 8: the forward laws.** For `0 < arg x ≤ 10°` and `|x| ≤ x₁`, with `A = (π/√3)^{1/2}`, `S = π²/3 − i·Cl₂(π/3)`, `p` the dual nome, `q^{1/2} = e(x/2)`: `ψ₁* = P·J(1/(2b)) + A·t^{−1/2}·[e^{5πi/12}e^{−S̄/t}W(p)(1 + e₁)e^{t/6} + e^{−5πi/12}e^{−S/t}pW₃(p)(1 + e₃)e^{t/6}]`, the same for `ψ₀*`, `f₁*`, `f₀*` (signs and phases as in the text), with `|eⱼ| ≤ C|x|`."
     }
    ]
   },
@@ -452,6 +560,60 @@
      "file": "lean/MockTheta/N47T9.lean",
      "line": 330,
      "scope": "**Theorem 9** of v20 (ψ₁\\*, ψ₀\\* at even roots of unity as three integrals). For every even `X = 2M ≥ 2`, with `x₀ = 1/X`, `q₀ = e^{2πi/X}`, `b = x₀^{1/2}`, `δ = 10°`: `Σ_{n<X/2} (−1)ⁿq₀^{n(n+1)/2}(−q₀; q₀)_n = P·[J(1/(2b)) + I(1/(2b)) − I(−1/(2b))]` and `Σ_{n<X/2} (−1)ⁿq₀^{(n+1)(n+2)/2}(−q₀; q₀)_n = e^{πi/X}·P·[J(b + 1/(2b)) + I(b + 1/(2b)) − I(b − 1/(2b))]`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma R2′",
+   "v": 21,
+   "kind": "Lemma",
+   "label": "R2′",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N62.n62_o_lemmaR2b",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N62OR2.lean",
+     "line": 80,
+     "scope": "**Lemma R2′** of v21: let `X ≥ 1` be odd and `p = e^{−πi/x}` on the path `x = 1/X + iε`. As `ε → 0⁺`: `F_a(p) → −⅓`, `F_b(p) → ⅓`, `ψ(p)·P_±(p) → 0`; hence `W(p) → ⅓` and `p·W₃(p) → −⅓`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 11",
+   "v": 21,
+   "kind": "Theorem",
+   "label": "11",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N62.n62_o_thm11",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N62OT11.lean",
+     "line": 179,
+     "scope": "**Theorem 11** of v21 (ψ₁\\*, ψ₀\\* at odd roots of unity). Let `X ≥ 1` be odd, `q₀ = e^{2πi/X}`, `x₀ = 1/X`, `b = x₀^{1/2}`, `A = Σ_{n<X} (−1)ⁿq₀^{n(n+1)/2}(−q₀; q₀)_n`, `A₀ = Σ_{n<X} (−1)ⁿq₀^{(n+1)(n+2)/2}(−q₀; q₀)_n`. Then `lim_{r→1⁻} ψ₁*(rq₀) = A/3 = P·[J(1/(2b)) − ⅓I(1/(2b)) − ⅓I(−1/(2b))]` and `lim_{r→1⁻} ψ₀*(rq₀) = A₀/3 = e^{πi/X}·P·[J(b + 1/(2b)) − ⅓I(b + 1/(2b)) − ⅓I(b − 1/(2b))]`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 12",
+   "v": 21,
+   "kind": "Theorem",
+   "label": "12",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N62.n62_o_thm12",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N62OT11.lean",
+     "line": 207,
+     "scope": "**Theorem 12** of v21: as `X → ∞` through odd integers, the radial limits `lim_{r→1⁻} ψ₁*(rq₀) = A/3` and `lim_{r→1⁻} ψ₀*(rq₀) = A₀/3` satisfy `A/3 = ⅓·3^{−1/4}(X/2)^{1/2}e^{Cl·X/2π}e^{2πi/3 − iπX/6}·(1 + O(1/X))` and `A₀/3 = e^{2πi/3}·(the same)`, `Cl = Cl₂(π/3)`."
     }
    ]
   },
@@ -1053,7 +1215,7 @@
    ]
   },
   {
-   "id": "Proposition 2",
+   "id": "Proposition 2 (v31)",
    "v": 31,
    "kind": "Proposition",
    "label": "2",

@@ -591,6 +591,16 @@ RogersRamanujan, never `MockTheta`.
 - `PolyGrowthPowerSeries.lean`: power series with coefficients bounded by `C(n+1)^p`
   (`PolyGrowth`): summability on the unit disc, closure lemmas, the shift `u·Σbₙuⁿ` and termwise
   `θ = u·d/du` (`PolyGrowth.theta`).
+- `GevreyTail.lean`: elementary bounds for factorial remainders: `Σ nᴷrⁿ ≤ K!/(1 − r)^{K+1}`,
+  `e^{−a/x} ≤ K!(x/a)ᴷ`, tails of geometrically bounded series, and
+  `Σ_{k<K} uᵏ ≤ (u/u₀)ᴷ/(1 − u₀)`.
+- `CoshSectorBound.lean`: `e^{|Re z|} ≤ e·|2cosh z|` and `|1/(2cosh z)| ≤ e·e^{−|Re z|}` on the
+  double sector `|Im z| ≤ |Re z|`.
+- `RayShiftNonneg.lean`: moving the base point of a ray integral forward by `t ≥ 0`, with
+  continuity needed only on the ray (`ray_integral_shift_of_nonneg`).
+- `PsiNegExp.lean`: `2ψ(−e^{−w}) = θ(τ/2, τ)` with `τ = ½ + iw/(2π)`
+  (`two_mul_tsum_psi_neg_exp_eq_jacobiTheta₂`) and, by the theta functional equation twice,
+  `|ψ(−e^{−w})| ≤ K(Re w)^{−1/2}e^{−π² Re w/(8|w|²)}` near `0` (`exists_norm_psi_neg_exp_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

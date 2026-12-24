@@ -239,6 +239,10 @@ public import QSeries.Analytic.ParamTaylorCoeff
 public import QSeries.Analytic.PolyGrowthPowerSeries
 public import QSeries.Borel.Watson
 public import QSeries.Borel.Sokal
+public import QSeries.Analytic.GevreyTail
+public import QSeries.Analytic.CoshSectorBound
+public import QSeries.Analytic.RayShiftNonneg
+public import QSeries.Analytic.PsiNegExp
 
 /-!
 # QSeries
