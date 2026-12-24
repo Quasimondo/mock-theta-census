@@ -23183,7 +23183,7 @@
    "v": 230,
    "kind": "Corollary",
    "label": "95",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, given Theorem 240 (c)": "proved",
     "b, given Theorem 240 (c)": "proved",
@@ -23222,12 +23222,15 @@
      "file": "lean/MockTheta/N76FCor95c.lean",
      "line": 568,
      "scope": "**Corollary 95** of v230, (a), (b) and (c) (see `n76_cor95_a`, `n76_cor95_b`, `n76_cor95_c` for the scope), from the coefficient bound `|𝔟_j| ≤ K·1.95^{−j}` of Theorem 240 (b) (which gives Theorem 240 (c) by Lemma P243 (a) of v210, `n76_aP_bound`)."
+    },
+    {
+     "name": "MockTheta.N76.n76_cor95_full",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76MP298.lean",
+     "line": 254,
+     "scope": "**Corollary 95** of v230, (a), (b) and (c), without hypotheses (see `n76_cor95` for the scope; Theorem 240 (b) is `n76_thm240_full`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -23237,6 +23240,7 @@
    "label": "P298",
    "status": "partial",
    "parts": {
+    "a, at the conjugate saddle": "proved",
     "b": "proved",
     "c": "proved"
    },
@@ -23256,6 +23260,14 @@
      "file": "lean/MockTheta/N76FLemP298.lean",
      "line": 119,
      "scope": "**Lemma P298 (c)** of v230: `Σ_j ϱ_j(−1/φ)τ^j = e^{−τ/4}·Σ_j ϱ_j(φ)(−τ)^j`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP298_a_conj",
+     "part": "a, at the conjugate saddle",
+     "status": "proved",
+     "file": "lean/MockTheta/N76MP298.lean",
+     "line": 200,
+     "scope": "**Lemma P298 (a)** of v230 at the conjugate saddle: `T^σ_j = ϱ_j(−1/φ)`."
     }
    ],
    "parts_stated": [
@@ -23333,7 +23345,7 @@
    "v": 230,
    "kind": "Theorem",
    "label": "240",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, given Lemma P298 (a) at the conjugate saddle": "proved",
     "b, given Lemmas P298 (a) at the conjugate saddle, P299 (d)": "proved",
@@ -23390,12 +23402,15 @@
      "file": "lean/MockTheta/N76KP299.lean",
      "line": 199,
      "scope": "**Theorem 240** of v230 given only Lemma P298 (a) at the conjugate saddle: for the inverse `uσ = n76_kk_U` of `𝗌` at `û^σ` (Lemma P299 (b), now constructed), `T^σ_j = ϱ_j(−1/φ)` gives (a), (b), (c) as in `n76_thm240`."
+    },
+    {
+     "name": "MockTheta.N76.n76_thm240_full",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76MP298.lean",
+     "line": 237,
+     "scope": "**Theorem 240** of v230, (a), (b) and (c) together, without hypotheses (see `n76_thm240` for the scope): Lemma P298 (a) at the conjugate saddle is `n76_lemP298_a_conj`, the inverse is that of Lemma P299 (b)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -23695,6 +23710,7 @@
    "parts": {
     "a, given Lemma P304 (b), Theorem 240 (b)": "proved",
     "b, given Lemma P304 (b), Theorem 240 (b)": "proved",
+    "given Lemma P304 (b)": "proved",
     "given Lemma P304 (b), Theorem 240 (b)": "proved"
    },
    "decls": [
@@ -23721,6 +23737,14 @@
      "file": "lean/MockTheta/N76FP305.lean",
      "line": 896,
      "scope": "**Lemma P305** of v232, (a) and (b) (see `n76_lemP305_a`, `n76_lemP305_b` for the scope)."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP305_of_P304",
+     "part": "given Lemma P304 (b)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76MP305.lean",
+     "line": 28,
+     "scope": "**Lemma P305** of v232, (a) and (b), with Theorem 240 (b) of v230 proved (`n76_thm240_full`); the scope is that of `n76_lemP305`."
     }
    ],
    "parts_stated": [

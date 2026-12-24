@@ -1984,3 +1984,12 @@ public import MockTheta.N75QM84a
 public import MockTheta.N75QSigma
 public import MockTheta.N75QM84b
 public import MockTheta.N75QM84aD
+public import MockTheta.N76MWatson
+public import MockTheta.N76MDJ
+public import MockTheta.N76MBorel
+public import MockTheta.N76MLocal
+public import MockTheta.N76MContour
+public import MockTheta.N76MPhase
+public import MockTheta.N76MLaplace
+public import MockTheta.N76MP298
+public import MockTheta.N76MP305
