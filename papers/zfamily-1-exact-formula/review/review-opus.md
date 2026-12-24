@@ -201,6 +201,15 @@ No statement is violated; the numbers of Section 12 are confirmed (0.9653 agains
 20. **Theorem 2.3 (line ~168).** One clause "(then x is in the range of Section 5)" would tie "0 ≤ arg x ≤ π/3, x → 0" to the range defined only in Section 5.
 21. **Optional, Remark 8.2.** Numerically (ii) holds in the whole range at a = 0.3, 0.5, 0.8 (at arg x = π/3 with (ratio − 1)/|t| ≤ 0.18), so ε(a) ≈ 0.6°–2° is an artefact of the proof.
 
+## From stress test 25d (24 Dec 2026; report `docs/psi-star-stress-test-v25d.md`)
+
+No statement is violated. With the contour 𝖢 the edge values reproduce the finite sum of Theorem 2.4 to 7·10⁻¹² up to X = 1600 (24d's failure near a = 0 was the line L, not the theorem); Theorem 2.3 (ii) holds at complex x near a = 0 and 1; Section 11 read line by line, no gap; Theorems 2.1, 2.2, 2.6 recomputed at three new complex points (to 10⁻¹³; one case 3·10⁻¹⁰); the concordance of §12 is correct. Points 17, 18 above are now quantified:
+
+22. **Remark 10.7 (line ~938), replacing "larger at a = 0.01".** Numerically ρ₁ = e^{t/6} − 1 − W·z^{X/2}·e^{−2κ} + O(1/X), with an O(1/X) part that does not grow as a → 0 (X|ρ₁| → about 1.15 at every a). The middle term has the size of T_dec (Corollary 10.5); X times it peaks near X = π/Vol(z) at |W|π/(e·Vol(z)), which is about φ/(2e·log φ·a) ≈ 0.62/a as a → 0 (61.9 at a = 0.01, 30.9 at 0.02, 12.4 at 0.05, matching the computed maxima). Near a = 1 the term is absent: X|ρ₁| = 1.15 for every X from 10 to 400. Suggested sentence: "Numerically ρ₁ = e^{t/6} − 1 − Wz^{X/2}e^{−2κ} + O(1/X) with an O(1/X) term bounded in a; the middle term makes sup_X X|ρ₁| ≈ |W|π/(e·Vol(z)), about 0.62/a as a → 0, while near a = 1 it is absent and X|ρ₁| ≈ 1.15 for all X." This answers point 18 (the asymmetry).
+23. **Remark after Theorem 2.5** ("the proofs do not control them as a → 0 or a → 1"): one clause, "numerically C(a) ≍ 1/a as a → 0 and C(a) stays bounded as a → 1 (Remark 10.7)".
+24. **Optional, Theorem 2.5.** The data suggest the sharper shape |ρ₁| ≤ C₀(a)/X + |W|e^{−2κ}(1 + o(1)) with C₀ bounded near a = 0. Observation only; if a statement uniform near a = 0 is wanted, this is its shape.
+25. **Section 12, Computations.** If edge computations go into the ancillary files: near a = 0 and beyond X ≈ 100 the contour 𝖢 is needed, not L.
+
 ## Still to read
 
 The whole text once more at stage 6 (after L11 and Mario's decisions), together with the ZIP run.
