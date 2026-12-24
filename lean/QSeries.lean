@@ -377,6 +377,7 @@ public import QSeries.Analytic.TaylorExpPolyRat
 public import QSeries.Ball.Dilog
 public import QSeries.Analytic.SectorStripPL
 public import QSeries.Analytic.QPochhammerUpperLog
+public import QSeries.Analytic.PgramSimplePole
 
 /-!
 # QSeries

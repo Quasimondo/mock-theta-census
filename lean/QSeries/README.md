@@ -855,6 +855,9 @@ RogersRamanujan, never `MockTheta`.
   (½ + log 2/𝖫)·log‖v‖)` for `‖v‖ ≥ 1`, `𝖫 = log(1/‖q‖)` (`norm_qPochhammerInf_le_log`), from the
   same bound for `∏_{j<n}(1 + X·rʲ)` (`prod_one_add_le_log`); for every `v` with `log⁺‖v‖`
   (`norm_qPochhammerInf_le_logPos`).
+- `PgramSimplePole.lean`: the residue theorem on a parallelogram for functions with at most
+  simple poles, residues given as limits of `(w − p)f(w)` (`pgramInt_eq_sum_residues_of_tendsto`);
+  `(z − y)f(z)` has a limit at points of order `≥ −1`; bounds on compacts from local bounds.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

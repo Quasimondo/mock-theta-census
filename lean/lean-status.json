@@ -8812,6 +8812,61 @@
    ]
   },
   {
+   "id": "Lemma P91",
+   "v": 110,
+   "kind": "Lemma",
+   "label": "P91",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved",
+    "iv": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_l_lemmaP91_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N74LP91.lean",
+     "line": 518,
+     "scope": "**Lemma P91 (i)** of v110: `G_k` is meromorphic, `G_k(y + i/b) = G_k(y)`, and `G_k(y) = 1 + (z(y)/Q)·G_k(y + ib) − (z(y)/Q²)·G_k(y + 2ib)`."
+    },
+    {
+     "name": "MockTheta.N74.n74_l_lemmaP91_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N74LP91.lean",
+     "line": 535,
+     "scope": "**Lemma P91 (ii)** of v110: the poles of `G_k` are at most simple and lie in `P_k = c_b + ω_k + Λ`, `ω₁ = i(b + 1/b)/2`, `ω₂ = ib/2`, `ω₃ = i/(2b)`."
+    },
+    {
+     "name": "MockTheta.N74.n74_l_lemmaP91_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N74LP91.lean",
+     "line": 549,
+     "scope": "**Lemma P91 (iii)** of v110: `G_k(c_b + i(mb + n/b)) = u_{−m}` for all `m, n ∈ ℤ`."
+    },
+    {
+     "name": "MockTheta.N74.n74_l_lemmaP91_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N74LP91iv.lean",
+     "line": 307,
+     "scope": "**Lemma P91 (iv)** of v110: `|G_k(y)| ≤ C·3^{|μ(y)|}/d(y)`, `d(y) = min(1, dist(y, P_k))`."
+    },
+    {
+     "name": "MockTheta.N74.n74_l_lemmaP91",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74LP91iv.lean",
+     "line": 330,
+     "scope": "**Lemma P91** of v110, all four parts: (i) `n74_l_lemmaP91_i`, (ii) `n74_l_lemmaP91_ii`, (iii) `n74_l_lemmaP91_iii`, (iv) `n74_l_lemmaP91_iv`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 120",
    "v": 110,
    "kind": "Theorem",
@@ -8845,6 +8900,24 @@
      "file": "lean/MockTheta/Z9T120.lean",
      "line": 342,
      "scope": "**Theorem 120 of v110** for the contours `Γ(δ₁, δ₂)`, `0 < δ₁, δ₂ ≤ ½`: `∫_{Γ(δ₁,δ₂)} F(y) dy = 𝓡(u)`, the closed form `−ib·e^{−πic_b²/2 + 2πiuc_b}·((Q)∞/(Q̃)∞)·[EẼ + EÕ + OẼ − OÕ]` (`z7_R120`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 121",
+   "v": 110,
+   "kind": "Theorem",
+   "label": "121",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_l_theorem121",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74LT121.lean",
+     "line": 255,
+     "scope": "**Theorem 121 of v110**: for `k = 1, 2, 3` and `0 < δ₁, δ₂ < ½`, `∫_{Γ(δ₁,δ₂)} F(y)·G_k(y) dy = ℛ(u) + 𝒞_k(u)`; the integral and both sums converge absolutely."
     }
    ]
   },
