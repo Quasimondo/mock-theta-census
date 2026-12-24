@@ -1271,3 +1271,15 @@ public import MockTheta.N71AP267
 public import MockTheta.N71GT230
 public import MockTheta.N72Step3
 public import MockTheta.N74P105
+public import MockTheta.N71EP271a
+public import MockTheta.N71EP271b
+public import MockTheta.N71EP270
+public import MockTheta.N71EP270s2
+public import MockTheta.N71EP270s4
+public import MockTheta.N71EP270c
+public import MockTheta.N71E2Meas
+public import MockTheta.N71E2Near
+public import MockTheta.N71E2Piece
+public import MockTheta.N71E2Geo
+public import MockTheta.N71E2Data
+public import MockTheta.N71E2S6

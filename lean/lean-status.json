@@ -16095,6 +16095,39 @@
    ]
   },
   {
+   "id": "Lemma P271",
+   "v": 218,
+   "kind": "Lemma",
+   "label": "P271",
+   "status": "partial",
+   "parts": {
+    "a, given Lemma P269": "proved",
+    "b, given Lemmas P269 and P270": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_e_P271_a",
+     "part": "a, given Lemma P269",
+     "status": "proved",
+     "file": "lean/MockTheta/N71EP271a.lean",
+     "line": 191,
+     "scope": "**Lemma P271 (a)** of v218: `|b_j| ≤ K·j!·R^{−j}` with `R = 0.385`."
+    },
+    {
+     "name": "MockTheta.N71.n71_e_P271_b",
+     "part": "b, given Lemmas P269 and P270",
+     "status": "proved",
+     "file": "lean/MockTheta/N71EP271b.lean",
+     "line": 214,
+     "scope": "**Lemma P271 (b)** of v218: for `0 < t ≤ t₀`, `0.4 ≤ σ ≤ 8`, `τ = t(1 + iσ)` and `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C·t^{−k}·|e^{A₁/τ}|·(e^{−γ/|τ|} + J·𝔐_J)`, `𝔐_J = max{Γ(x + ½)(|τ|/R)^x : min(J, 0.9γ/|τ|) ≤ x ≤ J}`, `R = 0.385` (`n71_MJ`)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Corollary 83",
    "v": 219,
    "kind": "Corollary",
