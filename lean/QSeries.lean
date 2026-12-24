@@ -348,6 +348,10 @@ public import QSeries.Analytic.ThetaDerivSin
 public import QSeries.Analytic.DawsonAux
 public import QSeries.Analytic.PeriodicGaussLimit
 public import QSeries.Analytic.ErfcxDawson
+public import QSeries.ClassNumber.HeckeElement
+public import QSeries.ClassNumber.HeckeTrace
+public import QSeries.ClassNumber.KroneckerHurwitzOdd
+public import QSeries.ClassNumber.ZagierTheorem
 
 /-!
 # QSeries

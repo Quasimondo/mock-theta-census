@@ -1276,6 +1276,19 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   **Zagier's theorem** under `KHOdd`: `Ĥ(γτ)θ(τ)³ = θ(γτ)³Ĥ(τ)` for γ ∈ Γ₀(4) (`zagierHat_G4`,
   `zagierHat_div_th3_G4`), multiplier `((−i(cτ+d)/(2k))^{1/2} g(a, 2k))³` for `c = 4k > 0`
   (`zagierHat_moebius_G4`).
+- `HeckeElement.lean`: Popa–Zagier's Hecke element `T̃` (`heckeW`) on integer quadruples and its
+  pointwise identities (14), (16) (`heckeW_eq_E`, `heckeW_eq_F`, `heckeW_eq_G`, `heckeW_axis`),
+  by sign-case splitting.
+- `HeckeTrace.lean`: finite sums over matrices of determinant `n` (`detSum`) and Popa–Zagier's
+  relation (A): for odd `n`, `Σ_{c even}(T̃(N) − T̃(S⁻¹N)) = 2σ(n)` (`detSum_zeta_even`,
+  `detSum_hk_even`), via bottom-row sums and descent.
+- `KroneckerHurwitzOdd.lean`: the Kronecker–Hurwitz relation for odd `M`:
+  `Σ_{s²<M} H(M − s²) = σ(M)/3 − λ(M)/2 + [M = □]/6` (`sum_oddTraceSet_hurwitzH`), i.e.
+  `classSum M = σ(M)/3 − λ(M)/2` (`classSum_odd`), from residue sums over the six classes of
+  `SL₂(F₂)` and the bijection `N = [[s − B, −2C], [2A, s + B]] ≡ I`.
+- `ZagierTheorem.lean`: **Zagier's theorem** without hypotheses: `Ĥ(γτ)θ(τ)³ = θ(γτ)³Ĥ(τ)` for
+  `γ ∈ Γ₀(4)` (`zagierHat_Gamma0_four`) and the explicit multiplier (`zagierHat_moebius_four`);
+  `khOdd`.
 
 ## Licence
 

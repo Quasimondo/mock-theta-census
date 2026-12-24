@@ -19835,7 +19835,7 @@
    "v": 235,
    "kind": "Corollary",
    "label": "100",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P330": "proved",
     "given Lemma P330 and H modulo 4": "proved",
@@ -19865,13 +19865,15 @@
      "file": "lean/MockTheta/N38Main.lean",
      "line": 124,
      "scope": "**v235 Corollary 100**, given v244 Lemma P330: with `D(n) = 60n − 1` (for `ψ₀`, and `f₀` at odd `n`) or `60n + 11` (for `ψ₁`, and `f₁` at even `n`) and a prime `p ≥ 7` with `p ∥ D(n)`: `c(n) ≡ 0 (mod 4)` if (a) `p ≡ ±7, ±17 (mod 60)` and `(D(n)/p | p) = −1`; (b) `p ≡ 1, 13, 19, 23, 29, 31, 37, 41, 47, 49 (mod 60)` and `(D(n)/p | p) = +1`; (c) `p ≡ 11, 59 (mod 60)`, `D(n)/p` not a square and `(D(n)/p | p) = +1`; and (d) if `ω(D₀) ≥ 3` or `v_p(D(n)) ≡ 3 (mod 4)` for some prime `p`."
+    },
+    {
+     "name": "MockTheta.N72.n72_corollary100",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N72Whole330.lean",
+     "line": 71,
+     "scope": "**v235 Corollary 100**: the statement of `n42_corollary100`, without hypotheses."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -20026,7 +20028,7 @@
    "v": 235,
    "kind": "Theorem",
    "label": "246",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "2, given Lemma P330 and H modulo 4": "proved",
@@ -20065,6 +20067,14 @@
      "file": "lean/MockTheta/N38Main.lean",
      "line": 105,
      "scope": "**v235 Theorem 246**, given v244 Lemma P330: for `D = 60n − 1`, `c(n) = c(ψ₀; n)` (`n ≥ 1`; also `c(f₀; n)` for odd `n`), and for `D = 60n + 11`, `c(n) = c(ψ₁; n)` (`n ≥ 0`; also `c(f₁; n)` for even `n`), with `D = D₀f²`, `D₀` squarefree: (1) `c(n)` is odd iff `D₀ = p` is prime (necessarily `p ≡ 11, 59 (mod 60)`) and `v_p(D) ≡ 1 (mod 4)`; (2) in every other case `c(n)` is even, `c(n) ≡ 2 (mod 4)` iff `D₀ = pq` with `v_p(D) ≡ v_q(D) ≡ 1 (mod 4)` and either `p, q ≡ ±7, ±17 (mod 60)`, `(p/q) = +1`, or `p, q ≢ ±7, ±17 (mod 60)`, `(p/q) = −1`, and `c(n) ≡ 0 (mod 4)` otherwise."
+    },
+    {
+     "name": "MockTheta.N72.n72_theorem246",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N72Whole330.lean",
+     "line": 60,
+     "scope": "**v235 Theorem 246**: the statement of `n42_theorem246` (both parts, four sequences), without hypotheses."
     }
    ]
   },
@@ -21729,7 +21739,7 @@
    "v": 244,
    "kind": "Corollary",
    "label": "106",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P330": "proved",
     "given Lemma P330 and H modulo 4": "proved"
@@ -21750,6 +21760,14 @@
      "file": "lean/MockTheta/N38Main.lean",
      "line": 144,
      "scope": "**v244 Corollary 106**, given Lemma P330: Theorem 246 and Corollary 100 of v235 hold without the numerical Observation M98; for each of `c(ψ₀; n)` (`n ≥ 1`), `c(ψ₁; n)`, `c(f₀; n)` (`n` odd), `c(f₁; n)` (`n` even), with `D = 60n − 1`, resp. `60n + 11`: (1) `c(n)` is odd iff `D₀ = p` is prime and `v_p(D) ≡ 1 (mod 4)`; (2) the law of Theorem 246 (2) modulo `4`; and Corollary 100."
+    },
+    {
+     "name": "MockTheta.N72.n72_corollary106",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N72Whole330.lean",
+     "line": 82,
+     "scope": "**v244 Corollary 106**: the statement of `n42_corollary106`, without hypotheses."
     }
    ]
   },
@@ -21813,7 +21831,7 @@
    "v": 244,
    "kind": "Lemma",
    "label": "P330",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given the odd Kronecker–Hurwitz relation": "proved",
     "proof Step 3": "proved",
@@ -21843,6 +21861,14 @@
      "file": "lean/MockTheta/N72Step3.lean",
      "line": 114,
      "scope": "**Step 3 of v244 Lemma P330.** For `D ≡ 3 (mod 4)` with `5 ∤ D`, the `D`-th coefficient of the holomorphic projection of `R = θ₄(15τ)·(ℋ̂ − ℋ)`, `(D/4) Σ_{15y² − x² = D} (−1)^y ∫₀^∞ v^{−1/2}β(4πx²v)e^{−4πDv} dv`, converges absolutely and equals `−Σ_{(x,y) ∈ 𝓕(D)} (−1)^{y−1}(3y − x)`."
+    },
+    {
+     "name": "MockTheta.N72.n72_P330",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N72Whole330.lean",
+     "line": 35,
+     "scope": "**v244 Lemma P330**: for every `D ≡ 3 (mod 4)` with `(D/5) = +1`, `Σ_y (−1)^y H(D − 15y²) = Σ_{15y² − x² = D, y > 0, 0 < x < 3y} (−1)^{y−1}(3y − x)` (`n25_HypP330`)."
     }
    ]
   },
@@ -21869,7 +21895,7 @@
    "v": 244,
    "kind": "Theorem",
    "label": "263",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P330": "proved"
    },
@@ -21881,6 +21907,14 @@
      "file": "lean/MockTheta/N25T263.lean",
      "line": 251,
      "scope": "**Theorem 263** (v244; Observation M98 of v235), given Lemma P330: for `n ≥ 1`, (M0) `c(ψ₀; n) ≡ H(60n − 1) + 2A₀(60n − 1) (mod 4)` and (M0′) `c(ψ₀; n) + c(F₃(1, 1); n) ≡ H(60n − 1) + R₀(60n − 1) (mod 4)`; for `n ≥ 0`, (M1) `c(ψ₁; n) ≡ H(60n + 11) + 2B₁(60n + 11) (mod 4)` and (M1′) `c(ψ₁; n) + c(F₁(1, 1); n) ≡ H(60n + 11) + R₁(60n + 11) (mod 4)`."
+    },
+    {
+     "name": "MockTheta.N72.n72_theorem263",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N72Whole330.lean",
+     "line": 42,
+     "scope": "**v244 Theorem 263**: (M0), (M0′) for `n ≥ 1` and (M1), (M1′) for `n ≥ 0`, as in `n25_theorem263`, without hypotheses."
     }
    ]
   },
