@@ -918,6 +918,10 @@ RogersRamanujan, never `MockTheta`.
 - `ErfcxExpansion.lean`: `|e^{−s} − Σ_{m<J}(−s)^m/m!| ≤ s^J/J!`; the asymptotic expansion of `erfcx`
   with explicit remainder for `Re w > 0` (`norm_erfcx_sub_sum_le`); `erfcx` is entire
   (`differentiable_erfcx`).
+- `LogCosBound.lean`: `g_c(s) = −½ log(1 − 2c·e^{−s} + e^{−2s})` (`= −log|1 − e^{−s−iΘ}|` for
+  `c = cos Θ`): positivity of the argument for `c < 1`, the derivative `X(X − c)/m_c` (`X = e^{−s}`),
+  `g_c(s) ≤ g_c(0) + s/2` for `s ≥ 0`, `g_c ≤ −½ log(1 − c²)` for `|c| < 1`; integrated forms
+  (`le_of_hasDerivAt_logCosG`, `le_add_mul_of_hasDerivAt_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

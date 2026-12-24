@@ -2020,3 +2020,9 @@ public import MockTheta.N75RLamA
 public import MockTheta.N75RLamB
 public import MockTheta.N75RLamC
 public import MockTheta.N75RThm203
+public import MockTheta.N75SR
+public import MockTheta.N75SA
+public import MockTheta.N75SP173
+public import MockTheta.N75SLem
+public import MockTheta.N75SCor
+public import MockTheta.N75ST194

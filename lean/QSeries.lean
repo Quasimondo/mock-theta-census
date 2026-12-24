@@ -397,6 +397,7 @@ public import QSeries.Analytic.SectorPLExp
 public import QSeries.Analytic.GaussCotPV
 public import QSeries.Analytic.GaussCotPVLimit
 public import QSeries.Analytic.ErfcxExpansion
+public import QSeries.Analytic.LogCosBound
 
 /-!
 # QSeries

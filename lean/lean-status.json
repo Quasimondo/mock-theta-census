@@ -15443,6 +15443,7 @@
    "label": "44",
    "status": "partial",
    "parts": {
+    "the analytic part": "proved",
     "the analytic part, given Lemma P173 a": "proved"
    },
    "decls": [
@@ -15453,6 +15454,14 @@
      "file": "lean/MockTheta/N75PM.lean",
      "line": 53,
      "scope": "**v179 Corollary 44, the analytic part**: for the functions with two factors `1/(−q)`, no coupling factor, both quadratic coefficients odd and the forms `(α, b, γ)` of Lemma P173 (a), given `S° < 0` for these forms (Lemma P173 (a)): at every primitive root of unity `ζ` of even order `N = 2M`, `f` is bounded on the radius, `f(ζe^{−t}) → f^♭(ζ)`, and `f(ζe^{−t})` has an asymptotic expansion to all orders (Theorem 184); at every primitive root of odd order the terms are bounded uniformly on the radius and `f(ρζ) → f°(ζ)` (Theorem 156 of v165)."
+    },
+    {
+     "name": "MockTheta.N75.n75_s_cor44",
+     "part": "the analytic part",
+     "status": "proved",
+     "file": "lean/MockTheta/N75SCor.lean",
+     "line": 37,
+     "scope": "**v179 Corollary 44, the analytic part, without hypotheses**: for the functions with two factors `1/(−q)`, no coupling factor, both quadratic coefficients odd and the seven forms `(α, b, γ)` of Lemma P173 (a): at every primitive root `ζ` of even order `N = 2M`, `f` is bounded on the radius, `f(ζe^{−t}) → f^♭(ζ)`, with an asymptotic expansion to all orders (Theorem 184); at every primitive root of odd order the terms are bounded uniformly on the radius and `f(ρζ) → f°(ζ)` (Theorem 156 of v165)."
     }
    ]
   },
@@ -15463,6 +15472,7 @@
    "label": "45",
    "status": "partial",
    "parts": {
+    "the analytic part": "proved",
     "the analytic part, given Lemma P173 b": "proved"
    },
    "decls": [
@@ -15473,6 +15483,14 @@
      "file": "lean/MockTheta/N75PM.lean",
      "line": 95,
      "scope": "**v179 Corollary 45, the analytic part**: given the inequality `S < π²/15` for `α = 3` and `b = −1, 1, 2` (Lemma P173 (b)), Theorem 182 of v178 applies to these forms: `f/E → C_f(ζ)`, `t·log|f| → π²/(15N²)` where `C_f(ζ) ≠ 0`, and `C_f(−1) ≠ 0`."
+    },
+    {
+     "name": "MockTheta.N75.n75_s_cor45",
+     "part": "the analytic part",
+     "status": "proved",
+     "file": "lean/MockTheta/N75SCor.lean",
+     "line": 67,
+     "scope": "**v179 Corollary 45, the analytic part, without hypotheses**: Theorem 182 of v178 applies to the forms `α = 3`, `b = −1, 1, 2`: `f/E → C_f(ζ)`, `t·log|f| → π²/(15N²)` where `C_f(ζ) ≠ 0`, and `C_f(−1) ≠ 0`."
     }
    ]
   },
@@ -15481,7 +15499,7 @@
    "v": 179,
    "kind": "Lemma",
    "label": "P173",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the monotonicity and W(1)": "proved"
    },
@@ -15493,6 +15511,14 @@
      "file": "lean/MockTheta/N75EP173.lean",
      "line": 161,
      "scope": "**v179 Lemma P173, the analytic part**: (i) `∂R/∂U = −log|1 − e^{−U−iΘ}|` for `U > 0`; (ii) `R(·; Θ)` increases on `[0, ∞)` if `cos Θ ≥ 1/2` (so for `|Θ| ≤ π/3`) and decreases if `cos Θ ≤ 0`; (iii) `R(0; Θ) = πΘ/2 − Θ²/4` for `0 ≤ Θ ≤ 2π`; (iv) `R(U; Θ) → π²/6`; (v) `W(1) = −π²/4`."
+    },
+    {
+     "name": "MockTheta.N75.n75_s_lemmaP173",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75SLem.lean",
+     "line": 122,
+     "scope": "**v179 Lemma P173.** The monotonicity part (`n75_lemmaP173`: `∂R/∂U`, `R(·; Θ)` increasing for `cos Θ ≥ 1/2` and decreasing for `cos Θ ≤ 0`, `R(0; Θ)`, `R → π²/6`, `W(1) = −π²/4`) and the inequalities: (a) `W(3) ≤ −0.447`; `S_HH ≤ −0.940` for `(1, ±1, 3)` and `(3, ±1, 1)`, `S_HH ≤ −0.451`, `−0.523`, `−0.142` for `(3, −1, 3)`, `(3, 1, 3)`, `(3, 2, 3)`; so `S° < 0` for the seven forms; (b) the `S` of v178 for `α = 3`: `S ≤ 0.359` for `b = −1`, `S ≤ 0.171` for `b = 1, 2`, and `0.359 < π²/15`."
     }
    ]
   },
@@ -15587,6 +15613,7 @@
    "label": "46",
    "status": "partial",
    "parts": {
+    "the analytic part": "proved",
     "the analytic part, given Lemma P175": "proved"
    },
    "decls": [
@@ -15597,6 +15624,14 @@
      "file": "lean/MockTheta/N75PM.lean",
      "line": 124,
      "scope": "**v180 Corollary 46, the analytic part**: at every primitive root of unity `ζ` of even order `N = 2M`: case A (a factor `(−q)` and an alternating variable, given `S_F < 0`, Lemma P175): `f(ζe^{−t}) → f^♮(ζ)`; case B (two factors `(−q)`): `f(ζe^{−t}) → f(ζ)`; case C (factors `(−q)_m`, `1/(−q)_n` with `c = 2`, `a ≥ 1`, `b ≥ −1`): `f/E` converges, to `Σ_{m<M} s₁^m ζ^{(am²+dm)/2}(−ζ; ζ)_m λ_{e+2bm}(ζ)` without a sign on the growing variable (Theorem 171) and with `φ^{1/2}λ_{e+2bm+N}` with the sign `−` (Theorem 187), and `t·log|f| → π²/(15N²)` where the limit is not `0`."
+    },
+    {
+     "name": "MockTheta.N75.n75_s_cor46",
+     "part": "the analytic part",
+     "status": "proved",
+     "file": "lean/MockTheta/N75SCor.lean",
+     "line": 91,
+     "scope": "**v180 Corollary 46, the analytic part, without hypotheses**: at every primitive root `ζ` of even order `N = 2M`: case A with the twelve forms `(a_g, b, α)` of the census: `f(ζe^{−t}) → f^♮(ζ)`; case B: `f(ζe^{−t}) → f(ζ)`; case C: `f/E` converges (Theorems 171, 187) and `t·log|f| → π²/(15N²)` where the limit is not `0`."
     }
    ]
   },
@@ -15651,7 +15686,7 @@
    "v": 180,
    "kind": "Lemma",
    "label": "P175",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the cases b ≥ 0 and α = 1": "proved"
    },
@@ -15663,6 +15698,14 @@
      "file": "lean/MockTheta/N75EP173.lean",
      "line": 204,
      "scope": "**v180 Lemma P175, the cases `b ≥ 0` and `α = 1`**: (a) if `b ≥ 0`, `a_g ≥ 0` and `α ≥ 0`: `S_F = W(α)`; (b) if `α = 1` and `a_g ≥ b²`: `S_F ≤ −π²/4`, and the pointwise form of `S_F < 0` used in Theorem 185 holds (`n75_SFneg a_g 1 b`)."
+    },
+    {
+     "name": "MockTheta.N75.n75_s_lemmaP175",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75SLem.lean",
+     "line": 153,
+     "scope": "**v180 Lemma P175.** (a) If `b ≥ 0` (and `a_g, α ≥ 0`): `S_F = W(α)`; (b) if `α = 1` and `a_g ≥ b²`: `S_F ≤ −π²/4`; (c) if `α = 3`, `b = −1` and `a_g ≥ 1` (the text: `a_g = 1, 2, 3`): `S_F ≤ −0.446`; (d) `S_F < 0` in the pointwise form `n75_SFneg` for the twelve forms `(a_g, b, α)` of case A of the census."
     }
    ]
   },
@@ -15812,6 +15855,7 @@
    "label": "48",
    "status": "partial",
    "parts": {
+    "the analytic part": "proved",
     "the analytic part, given Lemmas P173 and P175": "proved"
    },
    "decls": [
@@ -15822,6 +15866,14 @@
      "file": "lean/MockTheta/N75PM.lean",
      "line": 166,
      "scope": "**v182 Corollary 48, the analytic part**: at every primitive root of unity `ζ` of even order `N = 2M`, the pairs `(f, 𝔪_h f)` of the census are related to all orders: with the other factor `(−q)` by Theorem 190 (a) (given `S_F < 0`, Lemma P175), with `1/(−q)` and an odd coefficient by Theorem 190 (b) (given `S° < 0` for `f`, Lemma P173 (a), and `S_F < 0` for `𝔪_h f`), with `1/(−q)` and the coefficient `2` by Theorem 191 (given `S < π²/15`, Lemma P173 (b)); the double mirrors of the class `(3, −1, 3; +, +)`: `f − 4q^{2−(δ+ε)/2}𝔪_g𝔪_h f = O(t^J)`, where `𝔪_g𝔪_h f` has the form `(2, 1, 2)` and the linear coefficients `3 − δ`, `3 − ε` (the class of d1152)."
+    },
+    {
+     "name": "MockTheta.N75.n75_s_cor48",
+     "part": "the analytic part",
+     "status": "proved",
+     "file": "lean/MockTheta/N75SCor.lean",
+     "line": 142,
+     "scope": "**v182 Corollary 48, the analytic part, without hypotheses**: at every primitive root `ζ` of even order `N = 2M`, the pairs `(f, 𝔪_h f)` of the census are related to all orders: with the other factor `(−q)` (Theorem 190 (a), the forms of case A), with `1/(−q)` and an odd coefficient (Theorem 190 (b), the forms of Lemma P173 (a) with `α > 1`), with `1/(−q)` and the coefficient `2` (Theorem 191, `α = 3`, `b = ±1`); the double mirrors of the class `(3, −1, 3; +, +)`: `f − 4q^{2−(δ+ε)/2}𝔪_g𝔪_h f = O(t^J)`."
     }
    ]
   },
@@ -16267,7 +16319,7 @@
    "v": 187,
    "kind": "Theorem",
    "label": "194",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorem 184": "proved"
    },
@@ -16279,6 +16331,14 @@
      "file": "lean/MockTheta/N75ET194.lean",
      "line": 318,
      "scope": "**v187 Theorem 194** (the roots of even order), at a primitive root of unity `ζ` of even order `N = 2M`, `e = 2k + 1`, `P(i) = (−ζ; ζ)_i`, `Δ_e = 4(−1)^{M+(e−1)/2} P(M−1) Σ_{i<M} P(i)`: (1) `φ = −Σ_{−M≤m<0} a_m V_e^{(m)} + Δ_e`, where `a_m`, `V_e^{(m)}` are continued below `0` by their recurrences `a_m(1 + ζ^m) = −a_{m−1}ζ^m`, `V^{(m)} − V^{(m−1)} = 2c_m(e)`; (2) the sum is `−2·Σ_{i<M} (−1)^i P(i)(V_{−e}^{(i)} − 1) = −4·Σ_{i<M} (−1)^i P(i) Σ_{n=1}^{i} c_n(−e)`; (3) `Δ_{−e} = −Δ_e`."
+    },
+    {
+     "name": "MockTheta.N75.n75_s_thm194",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75ST194.lean",
+     "line": 63,
+     "scope": "**v187 Theorem 194** (the roots of even order), at a primitive root `ζ` of even order `N = 2M`, `e = 2k + 1`, `P(i) = (−ζ; ζ)_i`, `Δ_e = 4(−1)^{M+(e−1)/2} P(M−1) Σ_{i<M} P(i)`: `φ(ζ) = lim_{t→0+} f_e(ζe^{−t})` exists and equals the finite double sum `n75_e_phi`, and (1) `φ = −Σ_{−M≤m<0} a_m V_e^{(m)} + Δ_e` (with `a_m`, `V_e^{(m)}` continued below `0` by their recurrences); (2) the sum is `−4·Σ_{i<M} (−1)^i P(i) Σ_{n=1}^{i} c_n(−e)`; (3) `Δ_{−e} = −Δ_e`."
     }
    ]
   },
