@@ -22845,7 +22845,10 @@
    "status": "partial",
    "parts": {
     "a, with the winding number replaced by the zero count": "proved",
-    "b": "proved"
+    "b": "proved",
+    "c": "proved",
+    "d": "proved",
+    "f, with 0.0101 for the text's 0.0102": "proved"
    },
    "decls": [
     {
@@ -22863,6 +22866,30 @@
      "file": "lean/MockTheta/N76KP285b.lean",
      "line": 159,
      "scope": "**Lemma P285 (b)** of v225: `x_♭ = −1.47` (`x̂_♭ = x_♭ + π/2 ≈ 0.1008`) has `Re f(x_♭) > 0`, `Im f(x_♭) > 0`, `|f(x_♭)| ≤ 0.4790`; `p = 0.475371213849 + 0.347123554234·i` lies in `G″`, `Ξ* = f(p) = ρ*e^{iθ*}` with `|ρ* − 0.47| < 10⁻⁹`, `|θ* − π/3| < 10⁻⁹`, `Im p > 0.3` and `Re p̂ > π/3`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP285_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N76SK.lean",
+     "line": 33,
+     "scope": "**Lemma P285 (d)** of v225, the statement (K): for `0.35 ≤ σ ≤ 20` and every `u` in the closed `G″` with `Im û ≥ 0` and `ℓ_φ(u) ≤ ℓ₀ = 0.004`: `f(u) ∉ Y⁽¹⁾_φ ∪ Y⁽²⁾_φ`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP285_f",
+     "part": "f, with 0.0101 for the text's 0.0102",
+     "status": "proved",
+     "file": "lean/MockTheta/N76SK.lean",
+     "line": 58,
+     "scope": "**Lemma P285 (f)** of v225: `γ < 0.3975` (for `0.35 ≤ σ ≤ 20`); the sets `Y⁽¹⁾_φ`, `Y⁽²⁾_φ` lie in `|Ξ| ≤ 0.46`; on `Ḡ″` and for `σ ≥ 0.35`, `Im((û − 2π)e^{−iφ}) ≥ 0.17`; `ℓ_φ(u) ≥ 0.0101` for `u ∈ Ḡ″` with `Im û ≤ 0`."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP285_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N76SRay.lean",
+     "line": 150,
+     "scope": "**Lemma P285 (c)** of v225: on the ray `Γ_R = {p + re^{iπ/6} : r ≥ 0}`, `|f| ≥ 0.468` and `59.7° ≤ arg f ≤ 66.0°`; for `r ≥ 16`, `f = (r²/2)e^{iπ/3}(1 + δ)` with `|δ| ≤ 0.08`."
     }
    ],
    "parts_stated": [

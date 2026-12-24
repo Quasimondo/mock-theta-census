@@ -2055,3 +2055,9 @@ public import MockTheta.N75TP172b
 public import MockTheta.N75TP172c
 public import MockTheta.N75TP172d
 public import MockTheta.N75TP172e
+public import MockTheta.N76SDefs
+public import MockTheta.N76SKCheck
+public import MockTheta.N76SKCert
+public import MockTheta.N76SK
+public import MockTheta.N76SRayCheck
+public import MockTheta.N76SRay
