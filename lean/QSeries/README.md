@@ -639,6 +639,36 @@ RogersRamanujan, never `MockTheta`.
   (`exists_log_of_ne_zero`, via Morera).
 - `PolyGrowth.lean`: an entire `E` with `|E(z)| ≤ C|z|^β` for large `|z|` has `E⁽ⁿ⁾(0) = 0` for
   `n > β` (`iteratedDeriv_eq_zero_of_growth`) and is a polynomial (`exists_polynomial_of_growth`).
+- `InvSinhComplex.lean`: the Laurent expansion of `1/sinh u` with remainder for complex `u`:
+  `|1/sinh u − Σ_{j<K} B_{2j}(½)4^j/(2j)!·u^{2j−1}| ≤ C_{K,L}|u|^{2K−1}` for `u ≠ 0` with
+  `|u| ≤ 1` or `|u| ≤ L|Re u|` (`n63_f_inv_sinh`); complex Taylor bounds for `sinh`
+  (`n63_f_sinh_taylor`) and `u/sinh u` (`n63_f_u_div_sinh`).
+- `LaplaceAllOrdersData.lean`: inputs for the all-orders Laplace method: Taylor polynomials along
+  a direction with Cauchy-bounded coefficients (`n63_g_taylor_dir`, `n63_g_coef_le`), rotation
+  invariance of `lao_coeff` (`n63_g_lao_coeff_rotate`), the exponential of an odd power series to
+  order `N` with uniform remainder (`n63_g_exp_ampc`).
+- `LaplaceAllOrdersGauss.lean`: the coefficients of the all-orders Laplace expansion:
+  `lao_coeff N A₂ A B k`, the formal Gaussian expectation
+  `[t^k]E[P(αu√t, t)exp(Σ_j A_jα^j t^{j/2−1}u^j)]` (`α² = −1/A₂`) as an explicit finite sum (no
+  square roots); complex Gaussian moments; the exact Gaussian integral of the comparison
+  polynomial (`lao_integral_gauss`), its truncation (`lao_trunc`); `c₀ = B₀₀` (`lao_coeff_zero`)
+  and the closed form of `c₁` (`lao_coeff_one`).
+- `LaplaceAllOrders.lean`: Laplace's method with complex `t` to all orders
+  (`lao_laplace_all_orders`): under a Taylor bound of order `2N + 1` for the exponent, (L1), a
+  global bound and a local amplitude expansion `Σ_{m<N, l<2N} B_{m,l}s^l t^m` with error
+  `C(|t| + s²)^N`, `∫ f = (2πt/(−A₂))^{1/2}e^{V₀/t}(Σ_{k<N} c_k t^k + O(|t|^N))` uniformly.
+- `LineRotate45.lean`: rotating the integration line `ℝv` (direction angle in `(−45°, 0)`) onto a
+  `−45°` line `w₀ + ℝd`, given holomorphy on the region between them and a Gaussian-type bound
+  `Ce^{C|w| + μ·Re w·Im w}` there: both line integrals converge and agree (`lr45_rotate`).
+- `SinBernoulli.lean`: Bernoulli expansions with remainder:
+  `θ/sin θ = Σ_{j<K} B_{2j}(½)(−4)^jθ^{2j}/(2j)! + O(θ^{2K})` on `0 < |θ| ≤ π/2`
+  (`sb_theta_div_sin`) and `1/sinh u = Σ_{j<K} B_{2j}(½)4^j u^{2j−1}/(2j)! + O(|u|^{2K−1})` on
+  all real `u ≠ 0` (`sb_inv_sinh`), from the generating function of the Bernoulli polynomials.
+- `SinhMoment.lean`: the moments `J_m(w) = ∫_{Im σ=½} e^{−iwσ}σ^m/sinh(πσ)` (`n63_f_J`): integrable
+  for `|Im w| < π`, `J_m′ = −iJ_{m+1}` (`n63_f_hasDerivAt_J`), `J_0 = 2iL₀`,
+  `L₀(w) = −e^w/(1 + e^w)` (`n63_f_J_zero`), `L₀^{(n)} = (−i)^n J_n/(2i)` on the strip
+  (`n63_f_iteratedDeriv_L0_eq_J`), `L₀^{(n)}(w) = Σ_{k≥1} k^n(−e^w)^k` for `Re w < 0`
+  (`n63_f_iteratedDeriv_L0_eq_T`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

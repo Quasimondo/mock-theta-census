@@ -291,6 +291,24 @@
    ]
   },
   {
+   "id": "Lemma S (v16)",
+   "v": 16,
+   "kind": "Lemma",
+   "label": "S",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_f_lemmaS",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63FLemmaS.lean",
+     "line": 410,
+     "scope": "**v16 Lemma S**: for every `K ≥ 2` and `ε₁ > 0` there is `C > 0` such that for all `0 < |x| ≤ ¼` with `|arg x| ≤ 60°`, `t = −2πix`, and every `w` with `|Im w| ≤ π − ε₁` (any `Re w`), `‖−Λ(w) − Σ_{j<K} B_{2j}(½)/(2j)!·t^{2j}/t·Li_{2−2j}(−e^w)‖ ≤ C‖t‖^{2K−1}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma Φ (v16)",
    "v": 16,
    "kind": "Lemma",
@@ -18814,6 +18832,71 @@
    ]
   },
   {
+   "id": "Corollary 112",
+   "v": 248,
+   "kind": "Corollary",
+   "label": "112",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_g_cor112",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63GCor2.lean",
+     "line": 223,
+     "scope": "**v248 Corollary 112** at real `x = 1/X`. For `0 < a < 1`, every `N ≥ 1` and even `X = 2M`: `F(z; e^{2πi/X}) = Π(a, X)·(Σ_{k<N} s_k(W)(−2πi/X)^k + O(X^{−N}))` with `Π = (1 + W)W^{1/2}(π/(t(1 + 2W)))^{1/2}e^{(V(w₀) + π²/12)/t}` (`n53_Pi`) and `s(W; t) = e^{t/6}Σ_k c_k^{int}(W; 0)t^k`; the first correction is `s₁(W) = (W + 1)(20W² + 9W + 2)/(12(2W + 1)³)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P337",
+   "v": 248,
+   "kind": "Lemma",
+   "label": "P337",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_a_lemmaP337",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63ALemmaP337.lean",
+     "line": 65,
+     "scope": "**Lemma P337** of v248 (all-orders Laplace's method with a `t`-dependent amplitude): with `M = (2πt/(−A₂))^{1/2}e^{V₀/t}`, `∫ E ds = M·(Σ_{k<N} c_k t^k + O(|t|^N))` uniformly, where `c_k = lao_coeff N A₂ A B k` is the formal Gaussian expectation of the text written out as a finite sum of products of the Taylor coefficients (independent of `t`, `d` and `arg x`); `c₀ = B₀₀`; for `N ≥ 2`, `c₁` is given by `lao_coeff_one` and its quotient by `c₀` by `n63_a_c1_closed`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 271",
+   "v": 248,
+   "kind": "Theorem",
+   "label": "271",
+   "status": "partial",
+   "parts": {
+    "1 at real x, growing and decaying": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_g_thm271_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N63GCoef.lean",
+     "line": 143,
+     "scope": "**v248 Theorem 271 (2)**: for `N ≥ 2` and `W` off the half-line `(−∞, 0]` with `W ≠ −½`, `c₁^{int}(W; 0) = W(4W² + 5W − 1)/(12(2W + 1)³)` and `c₁^{int}(W; 1) = (4W + 3)(7W² + 5W + 2)/(12(2W + 1)³)`."
+    },
+    {
+     "name": "MockTheta.N63.n63_g_thm271_one",
+     "part": "1 at real x, growing and decaying",
+     "status": "proved",
+     "file": "lean/MockTheta/N63GCor2.lean",
+     "line": 92,
+     "scope": "**v248 Theorem 271 (1), first two bullets, at real `x`**: for `0 < a < 1`, `N ≥ 1`, with `t = −2πix`, `b = √x`, `I = n29_FI δ x`: (decaying) `I(a/b) = M₁(x)·(Σ_{k<N} c_k^{int}(W₁; 0)t^k + O(x^N))`, `W₁` the root of `W² + W = e^{−2πia}` with `Im W₁ < 0`, `M₁ = n51_dM a W₁ x` `= (1/(2πb))(2πt(1 + W₁)/(1 + 2W₁))^{1/2}e^{V(w₁)/t}`; (growing) `I((a−1)/b) = M₀(x)·(Σ_{k<N} c_k^{int}(W₀; 0)t^k + O(x^N))`, `W₀` the root with `Im W₀ > 0`, `M₀ = n63_g_Mgrow a W₀ x` (the root with positive real part after division by `−i`)."
+    }
+   ]
+  },
+  {
    "id": "Corollary 113",
    "v": 249,
    "kind": "Corollary",
@@ -19248,10 +19331,12 @@
    "v": 252,
    "kind": "Lemma",
    "label": "P343",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
     "1 for K ≤ 2": "proved",
     "1 for K ≤ 2 and |Im u| ≤ π": "proved",
+    "2": "proved",
     "2 for K ≤ 2": "proved",
     "K ≤ 2": "proved"
    },
@@ -19287,6 +19372,76 @@
      "file": "lean/MockTheta/N53P343.lean",
      "line": 375,
      "scope": "**v252 Lemma P343 for `K ≤ 2`**, both parts: (1) `n53_p343_one` on `Re u ≤ −δ`, `|Im u| ≤ 3π`, and (2) `n53_p343_two` on `Re w ≥ δ`, `|Im w| ≤ 3π`, with one constant `C_δ`."
+    },
+    {
+     "name": "MockTheta.N63.n63_b_p343_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N63BP343.lean",
+     "line": 412,
+     "scope": "**v252 Lemma P343 (1)** for every `K ≥ 1`: for every `δ > 0` there is `C_{K,δ} > 0` such that for every real `X ≥ 2`, `x = 1/X`, `t = −2πix`, `b = √x`, and every `u` with `Re u ≤ −δ`, `|Im u| ≤ 3π`: `Ψ(u/(2πb)) = exp(Σ_{j<K} B_{2j}(½)/(2j)!·t^{2j−1}·Li_{2−2j}(−e^u) + E_K)` with `|E_K| ≤ C_{K,δ}|t|^{2K−1}`; i.e. `−Λ(u) = Σ_{j<K} B_{2j}(½)/(2j)!·t^{2j−1}Li_{2−2j}(−e^u) + E_K`."
+    },
+    {
+     "name": "MockTheta.N63.n63_b_p343_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N63BP343.lean",
+     "line": 541,
+     "scope": "**v252 Lemma P343 (2)** for every `K ≥ 1`: for every `δ > 0` there is `C_{K,δ} > 0` such that for every real `X ≥ 2`, `x = 1/X`, `t = −2πix`, `b = √x`, and every `w` with `Re w ≥ δ`, `|Im w| ≤ 3π`: `Ψ(w/(2πb)) = exp(t/24 − π²/(6t) − w²/(2t) − Σ_{j<K} B_{2j}(½)/(2j)!·t^{2j−1}Li_{2−2j}(−e^{−w}) − E_K)`, `|E_K| ≤ C_{K,δ}|t|^{2K−1}` (the `E_K(−w; x)` of (1))."
+    },
+    {
+     "name": "MockTheta.N63.n63_b_p343",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63BP343.lean",
+     "line": 565,
+     "scope": "**v252 Lemma P343** for every `K ≥ 1` and `δ > 0`, both parts with one constant `C_{K,δ}`: (1) `n63_b_p343_one` on `Re u ≤ −δ`, `|Im u| ≤ 3π`; (2) `n63_b_p343_two` on `Re w ≥ δ`, `|Im w| ≤ 3π`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 279",
+   "v": 252,
+   "kind": "Theorem",
+   "label": "279",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_c_t279_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N63CT279.lean",
+     "line": 117,
+     "scope": "Scope: `X` is any natural number `≥ 1` (the text: even `X ≥ 2`; the estimates do not use the parity, and the relation `Π(1 + ρ₁) = Π(1 + ρ₊) − e^{−πiX}E₀` holds at both parities, with `e^{−πiX} = 1` for even `X` as in Lemma P342 (2)). `Π(1 + ρ₁) = n63_c_R1 a X`; `ρ₂` is `|E₀|/(|Π|T_dec) − 1` (modulus form) and `ρ₂ᶜ` the complex remainder `E₀ = L₀(1 + ρ₂ᶜ)`. \"`sup_{X even} X|ρ₁(a, X)| = Θ(1/Vol(a))`\" is stated as: `X|ρ₁| ≤ C/Vol(a)` for all `X` and `a ∈ (0, 1)`, and for `0 < a < a₁` some even `X ≥ 2` has `X|ρ₁| ≥ c/Vol(a)`; with `1/Vol(a) → ∞` as `a → 0⁺`. [formalises: v252 Theorem 279 (2)]"
+    },
+    {
+     "name": "MockTheta.N63.n63_c_t279_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N63CT279One.lean",
+     "line": 63,
+     "scope": "Scope: `X = 2M` with `M ≥ 1`, `F` the finite sum of v22 Theorem 14 (as in `N53.n53_p342_two`), `Π = n53_Pi a X`, `T_J = n53_TJ a X`, `T_dec = n53_Tdec a X`, the state integrals at `x = 1/X`; `C`, `C′` absolute (`C′ = C`). Proof as in the text: `F = Π(1 + ρ₊) + E_J` (Lemma P342 (2)), `|E_J| ≤ T_J|Π|` (v23 Lemma J), `|ρ₊| ≤ C₀/X` on `(0, 0.15]` and `|ρ₊| ≤ |ρ₁| + (1 + C₀/X)T_dec` on `[0.15, 1)` (Theorem 279 (2) and its proof). [formalises: v252 Theorem 279 (1)]"
+    },
+    {
+     "name": "MockTheta.N63.n63_d_t279",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63D5.lean",
+     "line": 32,
+     "scope": "Scope: the conjunction of `n63_c_t279_one`, `n63_c_t279_two` and `n63_g_thm279_three`, with their scopes: (1) at `X = 2M`, (2) for every natural `X ≥ 1` (both parities) with the `Θ` stated as an upper bound for all `X` and a lower bound at some even `X`, (3) with the limit along `X = 2M` and continuity on `(0, 1)` plus the one-sided end limits; the numerical remarks of (3) (maximum `1.6327` at `a ≈ 0.441`, `|K(½)| = 1.5837`) are not formalised. [formalises: v252 Theorem 279]"
+    },
+    {
+     "name": "MockTheta.N63.n63_g_thm279_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N63GCor2.lean",
+     "line": 244,
+     "scope": "**v252 Theorem 279 (3).** For every `0 < a < 1`, `K(a) := lim_{X→∞, X even} X·(F(e^{2πia}; e^{2πi/X})/Π(a, X) − 1) = −πi(W + 1)(20W² + 9W + 2)/(6(2W + 1)³)`; `K` is continuous on `(0, 1)` with `K(0⁺) = K(1⁻) = −11πi/30`, and `|K(a)| ≤ 1.633`."
     }
    ]
   },
@@ -19410,13 +19565,50 @@
    ]
   },
   {
+   "id": "Corollary 115",
+   "v": 255,
+   "kind": "Corollary",
+   "label": "115",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_g_cor115",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63GCor2.lean",
+     "line": 120,
+     "scope": "**v255 Corollary 115.** For fixed `0 < a < 1` and every `N ≥ 1`, along odd `X`: `S_X(e^{2πia}) = Π(a, X)·(Σ_{k<N} s_k(W)(−2πi/X)^k + O(X^{−N}))`, with `s(W; t) = e^{t/6}Σ_k c_k^{int}(W; 0)t^k` (`n63_g_s`); in particular `X(S_X/Π − 1) → K(a)` along `X = 2k + 1`, `K(a) = −πi(W + 1)(20W² + 9W + 2)/(6(2W + 1)³)`, `|K(a)| ≤ 1.633` and `K(0⁺) = K(1⁻) = −11πi/30`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 116",
+   "v": 255,
+   "kind": "Corollary",
+   "label": "116",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_d_c116",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63D4.lean",
+     "line": 43,
+     "scope": "For `C > 0` there are `K`, `X₀` with `|‖E₀/Π‖ − φ^{1−2c}| ≤ K/X` for all `0 < c ≤ C` and odd `X ≥ X₀` (`a = c/X`); hence for fixed `c`, with `m = 2` (the term `2E₀` of the second decomposition of Theorem 284 (1)) and `m = 1`: `m|E₀| > |Π|` for all large odd `X` if `m·φ^{1−2c} > 1`, and `m|E₀| < |Π|` if `m·φ^{1−2c} < 1`; `2φ^{1−2c} > 1` exactly when `c < (1 + log_φ 2)/2`, and `φ^{1−2c} > 1` exactly when `c < ½`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 284",
    "v": 255,
    "kind": "Theorem",
    "label": "284",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
+    "2": "proved",
     "3 and 4, given 2": "proved"
    },
    "decls": [
@@ -19435,6 +19627,58 @@
      "file": "lean/MockTheta/N53T284B.lean",
      "line": 63,
      "scope": "**v255 Theorem 284 (3), (4)**, given (2). For odd `X` and `0 < a < 1`, assume the estimates of (2): `|ρ₁| ≤ C₀/X` on `[0.15, 1)`, `|ρ₊| ≤ C₀/X` on `(0, 0.15]`, and `|E₀| ≤ |Π|·T_dec·(1 + C₀/X)` (i.e. `ρ₂ ≤ C₀/X`). Then `|S_X/Π − 1| ≤ C₀/X + |1 − 2z^X|·T_J + (1 + C₀/X)·T_dec` on `[0.15, 1)`, `≤ C₀/X + |1 − 2z^X|·T_J + 2(1 + C₀/X)·T_dec` on `(0, 0.15]`, `≤ C₀/X + |1 − 2z^X|·T_J + C′·T_dec` with `C′ = 2(1 + C₀)` on `(0, 1)`, and `|ρ₁| ≤ C₀/X + (1 + C₀/X)·T_dec` on `(0, 0.15]`."
+    },
+    {
+     "name": "MockTheta.N63.n63_c_t284_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N63CThm.lean",
+     "line": 86,
+     "scope": "Scope: `X` is any natural number `≥ 1` (the text: odd `X ≥ 3`; the proof does not use the parity, as v255 §1 notes). `ρ₁`, `ρ₊` are defined through the products `n63_c_R1 = Π(1 + ρ₁)`, `n63_c_Rp = Π(1 + ρ₊)`; `ρ₂ᶜ` is the complex relative remainder `E₀ = L₀(1 + ρ₂ᶜ)` with `L₀ = n63_c_L0 a X`, and `ρ₂ = |E₀|/(|Π|T_dec) − 1`. The integrals are the state integrals `n29_FI (π/18)` at `x = 1/X`; the estimates are proved by v252 Theorem 279, Steps 1–3 (Cases A–D on the `−45°` lines for `a ∈ (0, 0.01] ∪ [0.99, 1)`, `N56.n56_thm13_unif` and `N53.n53_lemmaP351_one` on the middle interval, boundedness for small `X`). [formalises: v255 Theorem 284 (2)]"
+    },
+    {
+     "name": "MockTheta.N63.n63_c_t284",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63CThm.lean",
+     "line": 122,
+     "scope": "Scope: as in `n63_c_t284_two` for (2) and in `N53.n53_t284_one`, `N53.n53_t284_three_four` for (1), (3), (4): odd `X ≥ 1` (the text: odd `X ≥ 3`), `0 < a < 1`, `S_X = n50_t282_S X`, `T_J = n53_TJ a X`; (2) holds for every `X ≥ 1`. One absolute `C₀` serves (2)–(4). [formalises: v255 Theorem 284]"
+    }
+   ]
+  },
+  {
+   "id": "Corollary 117",
+   "v": 256,
+   "kind": "Corollary",
+   "label": "117",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_h_cor117",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63HC118.lean",
+     "line": 183,
+     "scope": "**v256 Corollary 117**: for `C > 0` there are `X₀`, `K` with `| |P·(J(a/b) − I(a/b))|/|Π| − κ_e·φ^{1−c}·X^{−1/2} | ≤ (K/X)·κ_e·φ^{1−c}·X^{−1/2}`, `κ_e = (2√5/φ)^{1/2}`, for all natural `X ≥ X₀` and `0 < c ≤ C`, `a = c/X`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 118",
+   "v": 256,
+   "kind": "Corollary",
+   "label": "118",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_h_cor118",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63HC118.lean",
+     "line": 280,
+     "scope": "**v256 Corollary 118**: for `C > 0` there are `X₀`, `K` such that, with `a = c/X`, `0 < c ≤ C`, `δ = J(a/b)/I(a/b) − 1` (Theorem 285 (3)) and `ρ₊ = Π(1 + ρ₊)/Π − 1`: (1) for odd `X ≥ X₀`: `I(a/b) ≠ 0` and `S_X/Π − 1 = (E₀/Π)·[e^{−2πic} + (e^{−2πic} − 2)·δ] + ρ₊`, `|ρ₊| ≤ K/X`; (2) for even `X = 2M ≥ X₀`: `I(a/b) ≠ 0` and `F/Π − 1 = (E₀/Π)·e^{−2πic}·(1 + δ) + ρ₊`, `|ρ₊| ≤ K/X`; (3) in both cases `| |Y/Π − 1| − φ^{1−2c} | ≤ K·X^{−1/2}` (`Y = S_X`, resp. `F`)."
     }
    ]
   },
@@ -19500,6 +19744,52 @@
      "file": "lean/MockTheta/N46P357.lean",
      "line": 279,
      "scope": "**v256 Lemma P346**, both parts: (1) `ψ(w) ≤ −β|w|` on `ℓ = e^{−iπ/4}ℝ` and (2) `|σ(s)| ≤ 1.075·e^{min(Re s, 0)}` for `s ∈ ℓ`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 285",
+   "v": 256,
+   "kind": "Theorem",
+   "label": "285",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_e_thm285_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N63EThm.lean",
+     "line": 326,
+     "scope": "**v256 Theorem 285 (1)**: for `C₀ > 0` there are `X₀`, `K` with `|J(a/b) − I(a/b) − L₁| ≤ (K/X)·|L₁|`, `L₁ = (2πb)^{−1}·e^{−iπX/24}·(2√2πi/X)`, for all real `X ≥ X₀` and `0 < c ≤ C₀`, `a = c/X`; that is `J − I = L₁·(1 + O_{C₀}(1/X))`."
+    },
+    {
+     "name": "MockTheta.N63.n63_h_thm285_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N63HThm285.lean",
+     "line": 169,
+     "scope": "**v256 Theorem 285 (2)**: for `C > 0` there are `X₀`, `K` with `|I(a/b) − M₂| ≤ (K/X)|M₂|`, `M₂ = (2πb)^{−1}·φ^{−c}·e^{−iπX/30}·e^{−iπ/4}·(2π/√X)·(φ/√5)^{1/2}`, for all natural `X ≥ X₀` and `0 < c ≤ C`, `a = c/X`."
+    },
+    {
+     "name": "MockTheta.N63.n63_h_thm285_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N63HThm285.lean",
+     "line": 207,
+     "scope": "**v256 Theorem 285 (3)**: for `C > 0` there are `X₀`, `K` with `I(a/b) ≠ 0` and `|J(a/b)/I(a/b) − 1 − K₃| ≤ (K/X)|K₃|`, `K₃ = κ_e·φ^c·e^{i(3π/4 − πX/120)}·X^{−1/2}`, `κ_e = (2√5/φ)^{1/2}`, for all natural `X ≥ X₀` and `0 < c ≤ C`, `a = c/X`."
+    },
+    {
+     "name": "MockTheta.N63.n63_h_thm285",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63HThm285.lean",
+     "line": 243,
+     "scope": "**v256 Theorem 285**: for every `C > 0` there are `X₀`, `K` such that for all natural `X ≥ X₀` and `0 < c ≤ C`, `a = c/X`: (1) `|J(a/b) − I(a/b) − L₁| ≤ (K/X)|L₁|`, `L₁ = (2πb)^{−1}·e^{−iπX/24}·(2√2πi/X)`; (2) `|I(a/b) − M₂| ≤ (K/X)|M₂|`, `M₂ = (2πb)^{−1}·φ^{−c}·e^{−iπX/30}·e^{−iπ/4}·(2π/√X)·(φ/√5)^{1/2}`; (3) `I(a/b) ≠ 0` and `|J/I − 1 − K₃| ≤ (K/X)|K₃|`, `K₃ = κ_e·φ^c·e^{i(3π/4 − πX/120)}·X^{−1/2}`."
     }
    ]
   },
@@ -20172,6 +20462,42 @@
    ]
   },
   {
+   "id": "Corollary 128",
+   "v": 262,
+   "kind": "Corollary",
+   "label": "128",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_h_cor128",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63HCross.lean",
+     "line": 141,
+     "scope": "**v262 Corollary 128**: (1) for `a₁ < γ` there are `X₀`, `C` with `|iPe^{−πia}J(a/b) − 1/(1 − 2z) − z^{−X}E₀| ≤ C/X` and `| |E₀| − |Π|T_dec | ≤ (C/X)|Π|T_dec` (`T_dec = |W|e^{−2κ}`) for all natural `X ≥ X₀` and `0 < a ≤ a₁`; (2) for fixed `0 < a < γ`: `|iPe^{−πia}J(a/b) − 1/(1 − 2z)| ≤ C/X` for all natural `X ≥ X₀`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 129",
+   "v": 262,
+   "kind": "Corollary",
+   "label": "129",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_h_cor129",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63HCross.lean",
+     "line": 671,
+     "scope": "**v262 Corollary 129**: for `0 < a₁ < γ` there are `X₀`, `C` such that, with `Y = F` at even `X = 2M ≥ X₀` (`τ = 1/(1 − 2z)`) and `Y = S_X` at odd `X ≥ X₀` (`τ = (1 − 2z^X)/(1 − 2z)`), for all `0 < a ≤ a₁`: (1) `|Y/Π − 1 − ρ₊ − z^{−X}E₀/Π − τ/Π| ≤ C·e^{−κ}/(X·√X)`; (2) `|Y/Π − 1| ≤ C·(1/X + |W|e^{−2κ} + e^{−κ}/√X)`; (3) at `a = c/X`, `c = log X/(2·log φ) + u` (`n63_h_ac u X`): for `|u| ≤ U` and `X ≥ X₁(U)`, `a ∈ (0, a₁]` and `|ρ₊|`, `|z^{−X}E₀/Π|`, `3/|Π|` are `≤ K/X`, with `| |z^{−X}E₀/Π| − |W|e^{−2κ} | ≤ (K/X)|W|e^{−2κ}`; and for fixed `u`, `X·|W|e^{−2κ} → φ^{1−2u}`, `X/|Π| → κ_e·φ^{1−u}`, `κ_e = (2√5/φ)^{1/2}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P356",
    "v": 262,
    "kind": "Lemma",
@@ -20196,6 +20522,78 @@
      "file": "lean/MockTheta/N50P356.lean",
      "line": 81,
      "scope": "With `γ = log 2/(2π)`, `ℓ = e^{−iπ/4}ℝ`, `σ(s) = e^s/(1 + e^s)` and `−1 + γ < a < γ`: (i) `A_a` converges absolutely and `A_a = π/sin(π(1 + a − iγ)) = −π/sin(π(a − iγ))`; (ii) for `a ≤ a₁ < γ`, `η = (γ − a₁)/√2`: `|e^{(a − iγ)s}σ(s)| ≤ 1.075·e^{−η|s|}` on the right half of `ℓ`, and for `0 ≤ a`: `≤ 1.075·e^{−|s|/(2√2)}` on the left half; (iii) `2√2·sin(π(a − iγ)) = 3·sin πa − i·cos πa` and `i·e^{−πia}/(2√2·sin(π(a − iγ))) = 1/(1 − 2z)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 294",
+   "v": 262,
+   "kind": "Theorem",
+   "label": "294",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_e_thm294",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63EThm.lean",
+     "line": 214,
+     "scope": "**v262 Theorem 294**: for `a₁ < γ = log 2/(2π)` there are `X₀`, `C` with `|i·P·e^{−πia}·(J(a/b) − I(a/b)) − 1/(1 − 2z)| ≤ C/X` for all real `X ≥ X₀` and `0 ≤ a ≤ a₁`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 295",
+   "v": 262,
+   "kind": "Theorem",
+   "label": "295",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_h_thm295",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63HCross.lean",
+     "line": 238,
+     "scope": "**v262 Theorem 295**: for `a₁ < γ` there are `X₀`, `C` such that for `0 < a ≤ a₁`: (1) even `X = 2M ≥ X₀`: `|F − Π(1 + ρ₊) − z^{−X}E₀ − 1/(1 − 2z)| ≤ C/X`; (2) odd `X ≥ X₀`: `|S_X − Π(1 + ρ₊) − z^{−X}E₀ − (1 − 2z^X)/(1 − 2z)| ≤ C/X`; and for all natural `X ≥ X₀`: `|ρ₊| ≤ C/X`, `| |E₀| − |Π|T_dec | ≤ (C/X)|Π|T_dec`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 130",
+   "v": 263,
+   "kind": "Corollary",
+   "label": "130",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_h_cor130",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63HCircle.lean",
+     "line": 180,
+     "scope": "**v263 Corollary 130**: there are absolute `C`, `X₀` with `|Y/Π − 1| ≤ C·(1/X + |W|e^{−2κ} + X^{−1/2}e^{−κ})` for all `0 < a < 1`, with `Y = F` at even `X = 2M ≥ X₀` and `Y = S_X` at odd `X ≥ X₀`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 131",
+   "v": 263,
+   "kind": "Corollary",
+   "label": "131",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_h_cor131",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63HCircle.lean",
+     "line": 284,
+     "scope": "**v263 Corollary 131**: for `C > 0` there are `X₀`, `K` such that at `a = 1 − c/X`, `0 < c ≤ C`: `| |E/Π| − φ^{−1−2c} | ≤ K/X` for all natural `X ≥ X₀`, and `| |Y/Π − 1| − φ^{−1−2c} | ≤ K·X^{−1/2}` with `Y = S_X` at odd `X ≥ X₀` and `Y = F` at even `X = 2M ≥ X₀`."
     }
    ]
   },
@@ -20242,6 +20640,42 @@
      "file": "lean/MockTheta/N46P357.lean",
      "line": 206,
      "scope": "**v263 Lemma P357**, all three parts: (1) and (2) as in `n46_lemmaP357_one`, `n46_lemmaP357_two`; (3) `|1/(1 + e^s)| ≤ 1.075·e^{−max(Re s, 0)}` for `s ∈ ℓ_θ`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 296",
+   "v": 263,
+   "kind": "Theorem",
+   "label": "296",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_e_thm296",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63EThm.lean",
+     "line": 168,
+     "scope": "**v263 Theorem 296**: for every `0 < a₁` there are `X₀`, `C` with `|i·P·e^{−πia}·J(a/b) − 1/(1 − 2z)| ≤ C/X` for all real `X ≥ X₀` and `a₁ ≤ a ≤ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 297",
+   "v": 263,
+   "kind": "Theorem",
+   "label": "297",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N63.n63_h_thm297",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N63HCircle.lean",
+     "line": 55,
+     "scope": "**v263 Theorem 297**: there are `X₀`, `C` such that for `0.15 ≤ a < 1`: (1) even `X = 2M ≥ X₀`: `|F − Π(1 + ρ₁) − E − 1/(1 − 2z)| ≤ C/X`; (2) odd `X ≥ X₀`: `|S_X − Π(1 + ρ₁) − E − (1 − 2z^X)/(1 − 2z)| ≤ C/X`; and for all natural `X ≥ X₀`: `|ρ₁| ≤ C/X`, `| |E| − |Π|T_dec | ≤ (C/X)|Π|T_dec`."
     }
    ]
   },

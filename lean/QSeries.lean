@@ -263,6 +263,13 @@ public import QSeries.Analytic.FactorThrough
 public import QSeries.Analytic.LocalDegree
 public import QSeries.Analytic.DiscLog
 public import QSeries.Analytic.PolyGrowth
+public import QSeries.Analytic.InvSinhComplex
+public import QSeries.Analytic.LaplaceAllOrdersData
+public import QSeries.Analytic.LaplaceAllOrdersGauss
+public import QSeries.Analytic.LaplaceAllOrders
+public import QSeries.Analytic.LineRotate45
+public import QSeries.Analytic.SinBernoulli
+public import QSeries.Analytic.SinhMoment
 
 /-!
 # QSeries
