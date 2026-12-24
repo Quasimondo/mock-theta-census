@@ -7276,6 +7276,24 @@
    ]
   },
   {
+   "id": "Observation M10",
+   "v": 93,
+   "kind": "Observation",
+   "label": "M10",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_obsM10",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT102B.lean",
+     "line": 216,
+     "scope": "**Observation M10** of v93, whole: below the axis the coefficients of the law at `a = ½`, `½ + x` are `x·A = N_{j1}Q^{e_j}Q̃^{−e₁}`, `x·B = N_{j2}Q^{e_j}Q̃^{−e₂}`; hence the period relation `g(x) = x⁻¹N·g(−1/x) + ψ(x)`; and at `a = ½ − x` the lattice value is `u₁ = 1 − u₀ + u₋₁/Q`."
+    }
+   ]
+  },
+  {
    "id": "Observation M9",
    "v": 93,
    "kind": "Observation",
@@ -7614,7 +7632,8 @@
    "label": "102",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
     {
@@ -7624,6 +7643,14 @@
      "file": "lean/MockTheta/N73FT102.lean",
      "line": 126,
      "scope": "**v96 Theorem 102 (a)** (the period relation above the axis). For `Im x > 0`, with `G⁺(x) = (q^{e₁}𝒢(−1; q), q^{e₂}𝒢(−q; q))`, `e₁ = 11/60`, `e₂ = 59/60`, `N = (2/√5)·[−s₂, s₁; s₁, s₂]`, `s_j = sin(jπ/5)`, and `ψ_j(x) = e^{2πix·e_j}·ν₀^{el}(a_j, x)·{ℬ₀′(½) − (2πi/x)·I((a_j − ½)/b)}`, `a₁ = ½`, `a₂ = ½ + x` (`ℬ₀` of Theorem 100 at `a = a_j`, where `T = 1`): `G⁺(x) = x⁻¹N·G⁺(−1/x) + ψ(x)`."
+    },
+    {
+     "name": "MockTheta.N73.n73f_theorem102b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT102B.lean",
+     "line": 122,
+     "scope": "**v96 Theorem 102 (b)** (the period relation below the axis): for `Im x < 0`, `g(x) = x⁻¹N·g(−1/x) + ψ(x)`, `N = (2/√5)·[−s₂, s₁; s₁, s₂]`, `s_j = sin(jπ/5)`."
     }
    ],
    "parts_stated": [
