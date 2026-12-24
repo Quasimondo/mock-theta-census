@@ -859,3 +859,12 @@ public import MockTheta.N43G
 public import MockTheta.N43T
 public import MockTheta.N43JBound
 public import MockTheta.N43J
+public import MockTheta.N44P302
+public import MockTheta.N44P265
+public import MockTheta.N44C80
+public import MockTheta.N44C77
+public import MockTheta.N44C79
+public import MockTheta.N44T227
+public import MockTheta.N44T228
+public import MockTheta.N44T229
+public import MockTheta.N44C83

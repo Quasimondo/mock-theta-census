@@ -12115,6 +12115,26 @@
    ]
   },
   {
+   "id": "Corollary 77",
+   "v": 215,
+   "kind": "Corollary",
+   "label": "77",
+   "status": "partial",
+   "parts": {
+    "given Lemma P259 (a)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N44.n44_C77",
+     "part": "given Lemma P259 (a)",
+     "status": "proved",
+     "file": "lean/MockTheta/N44C77.lean",
+     "line": 277,
+     "scope": "**Corollary 77** of v215, given Lemma P259 (a): for every `J ≥ 1`, as `t → 0⁺`, `𝒪(i·e^{−t}) = e^{iV/(8t)}Σ_{j<J} d⁺_j t^j + e^{−iV/(8t)}Σ_{j<J} d⁻_j t^j + O(t^J)`, with `d⁺₀ = i(3(2 + √3))^{−1/4}` and `d⁻₀ = (3(2 − √3))^{−1/4}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P256",
    "v": 215,
    "kind": "Lemma",
@@ -12168,6 +12188,71 @@
    ]
   },
   {
+   "id": "Theorem 227",
+   "v": 215,
+   "kind": "Theorem",
+   "label": "227",
+   "status": "partial",
+   "parts": {
+    "given Lemma P259": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N44.n44_T227",
+     "part": "given Lemma P259",
+     "status": "proved",
+     "file": "lean/MockTheta/N44T227.lean",
+     "line": 85,
+     "scope": "**Theorem 227** of v215, given Lemma P259: for every `J ≥ 1` there are `t₀`, `C` such that for `τ = t(1 + iσ)`, `0 < t ≤ t₀`: (a) for `0 ≤ σ ≤ λ`: `𝒪(i·e^{−τ}) = e^{iV/(8τ)}(Σ_{j<J} d⁺_jτ^j + ε) + 𝔈`, `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{V/(32t)}`; (b) for `−λ ≤ σ ≤ 0` the same with `e^{−iV/(8τ)}` and `d⁻_j`; (c) `𝒪(−i·e^{−τ}) = conj 𝒪(i·e^{−τ̄})`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Corollary 79",
+   "v": 216,
+   "kind": "Corollary",
+   "label": "79",
+   "status": "partial",
+   "parts": {
+    "the cancellation Σ a′_k T_k = 0 of the proof": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N44.n44_C79",
+     "part": "the cancellation Σ a′_k T_k = 0 of the proof",
+     "status": "proved",
+     "file": "lean/MockTheta/N44C79.lean",
+     "line": 109,
+     "scope": "**Corollary 79** of v216, the cancellation of its proof: `Σ_k a′_k·T_k = 0`, where `T_k = u_{k+1}u_{k+2}²`, `u_j = (1 − w_j)^{1/3}`, `w_j = e^{−5πi/9}ω^j`, `a′₀ = a′₂ = (2 + ω²)/3`, `a′₁ = (1 + 2ω)/3`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 80",
+   "v": 216,
+   "kind": "Corollary",
+   "label": "80",
+   "status": "partial",
+   "parts": {
+    "given Theorems 228 and 229": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N44.n44_C80",
+     "part": "given Theorems 228 and 229",
+     "status": "proved",
+     "file": "lean/MockTheta/N44C80.lean",
+     "line": 234,
+     "scope": "**Corollary 80** of v216, given Theorems 228 and 229: there are `t₀`, `C` such that for `0 < t ≤ t₀` and `|σ| ≤ λ = √15`, `τ = t(1 + iσ)`: `|𝒪(ζe^{−τ})| ≤ C·t^{−C}·e^{π²/(180t)}` for `ζ = ω, ω²` and `|𝒪(ζe^{−τ})| ≤ C·t^{−C}·e^{V/(36t)}` for `ζ = e^{±iπ/3}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P261",
    "v": 216,
    "kind": "Lemma",
@@ -12218,6 +12303,99 @@
     "b",
     "c",
     "d"
+   ]
+  },
+  {
+   "id": "Theorem 228",
+   "v": 216,
+   "kind": "Theorem",
+   "label": "228",
+   "status": "partial",
+   "parts": {
+    "given Lemma P264": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N44.n44_T228",
+     "part": "given Lemma P264",
+     "status": "proved",
+     "file": "lean/MockTheta/N44T228.lean",
+     "line": 78,
+     "scope": "**Theorem 228** of v216, given Lemma P264: for every `J ≥ 1` there are `t₀`, `C` such that for `0 < t ≤ t₀`: (a) for `|σ| ≤ 1`: `𝒪(ω·e^{−τ}) = e^{π²/(180τ)}(Σ_{j<J} d_jτ^j + ε)`, `|ε| ≤ C|τ|^J`; (b) for `1 ≤ |σ| ≤ λ`: `|𝒪(ω·e^{−τ})| ≤ C·t^{−C}·e^{0.0537/t}`; (c) `𝒪(ω²·e^{−τ}) = conj 𝒪(ω·e^{−τ̄})`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Theorem 229",
+   "v": 216,
+   "kind": "Theorem",
+   "label": "229",
+   "status": "partial",
+   "parts": {
+    "given Lemma P263": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N44.n44_T229",
+     "part": "given Lemma P263",
+     "status": "proved",
+     "file": "lean/MockTheta/N44T229.lean",
+     "line": 111,
+     "scope": "**Theorem 229** of v216, given Lemma P263: with `ζ = e^{iπ/3}`, for every `J ≥ 1` there are `t₀`, `C` such that for `0 < t ≤ t₀`: (a) for `0 ≤ σ ≤ λ`: `𝒪(ζe^{−τ}) = e^{iV/(18τ)}(Σ_{j<J} d⁺_jτ^j + ε) + 𝔈`, `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{V/(72t)}`; (b) for `−λ ≤ σ ≤ 0` the same with `e^{−iV/(18τ)}` and `d⁻_j`; (c) `𝒪(ζe^{−t}) = e^{iV/(18t)}Σ_{j<J} d⁺_jt^j + e^{−iV/(18t)}Σ_{j<J} d⁻_jt^j + O(t^J)`; (d) `𝒪(ζ̄e^{−τ}) = conj 𝒪(ζe^{−τ̄})`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "Lemma P265",
+   "v": 217,
+   "kind": "Lemma",
+   "label": "P265",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N44.n44_P265",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N44P265.lean",
+     "line": 82,
+     "scope": "**Lemma P265** of v217: for `0 < t ≤ 1/4`, `N = ⌊t^{−1/2}⌋`, coprime `h`, `k` with `1 ≤ k ≤ N` and `|β/(2π) − h/k| ≤ 1/(kN)`, `β₀ = β − 2πh/k`, `y = 2t − iβ₀`: `S(t, β) ≤ π²/(6k²|y|) + C·t^{−1/2}·log(1/t)`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 83",
+   "v": 219,
+   "kind": "Corollary",
+   "label": "83",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N44.n44_C83a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N44C83.lean",
+     "line": 90,
+     "scope": "**Corollary 83 (a)** of v219: `(−1)ⁿM(n) = F₄(n)` for every `n ≥ 1`, where `M(n)` is the main term of Theorem 1.3 of Folsom, Males, Rolen and Storzer (as recorded in v47) and `F₄(n)` the term of v218."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -12281,6 +12459,70 @@
      "file": "lean/MockTheta/Z2V224.lean",
      "line": 428,
      "scope": "**Lemma P284** (v224): (a), (b) and (c)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P302",
+   "v": 231,
+   "kind": "Lemma",
+   "label": "P302",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved",
+    "e": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N44.n44_P302_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N44P302.lean",
+     "line": 75,
+     "scope": "**Lemma P302 (a)** of v231: for `0 ≤ α < ½` the root `w` of `w² + w = e^{−2πiα}` with `|w| < 1` exists and is unique; `X* = −log w = s* + iy*` has `s* > 0`, `0 ≤ y* < 2π/3`, `y* > 0` for `α > 0`, `V_α′(X*) = 0` and `V_α″(X*) = −(1 + 2w)/(1 + w)`; at `α = 0`, `w = 1/φ` and `X* = log φ`; at `α = ½`, `w = e^{−2πi/3}` gives `X* = 2πi/3` and `V_{1/2}′(X*) = 0`."
+    },
+    {
+     "name": "MockTheta.N44.n44_P302_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N44P302.lean",
+     "line": 260,
+     "scope": "**Lemma P302 (b)** of v231: `Φ*(α) = Re V_α(X*)` is continuous and strictly decreasing on `[0, ½]`, `Φ*(0) = π²/60`, `Φ*(½) = −π²/3`, and it has exactly one zero `a₀` in `(0, ½)`."
+    },
+    {
+     "name": "MockTheta.N44.n44_P302_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N44P302.lean",
+     "line": 336,
+     "scope": "**Lemma P302 (c)** of v231: for `s ≥ 0`, `|y| ≤ 2π/3`: `∂²Φ/∂s² = Re V_α″(s + iy) ≤ −2 + 2/√3 < −4/5`, `Φ(X) = Re V_α(X)`."
+    },
+    {
+     "name": "MockTheta.N44.n44_P302_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N44P302.lean",
+     "line": 359,
+     "scope": "**Lemma P302 (d)** of v231: for `s ≥ 0`, `|y| < π`: `Φ(s + iy) ≤ U(s) − 2παy + 3y²/4`, with equality at `s = 0`, where `U(0) = 0`."
+    },
+    {
+     "name": "MockTheta.N44.n44_P302_e",
+     "part": "e",
+     "status": "proved",
+     "file": "lean/MockTheta/N44P302.lean",
+     "line": 390,
+     "scope": "**Lemma P302 (e)** of v231: for real `s ≥ 0`: `U(s) ≤ π²/60`, `U(s) ≤ s·log 2` and `U(s) ≤ π²/12 − s²/2`."
+    },
+    {
+     "name": "MockTheta.N44.n44_P302",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N44P302.lean",
+     "line": 441,
+     "scope": "**Lemma P302** of v231, all five parts: (a) `n44_P302_a`, (b) `n44_P302_b`, (c) `n44_P302_c`, (d) `n44_P302_d`, (e) `n44_P302_e`."
     }
    ]
   },
