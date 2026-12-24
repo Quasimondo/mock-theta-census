@@ -17562,9 +17562,14 @@
    "label": "82",
    "status": "partial",
    "parts": {
+    "a, given Lemmas P271 and P250": "proved",
+    "a, given Theorem 231": "proved",
     "b": "proved",
     "b, given Lemma P250": "proved",
-    "b, given Lemmas P271 and P250": "proved"
+    "b, given Lemmas P271 and P250": "proved",
+    "b, given Theorem 231": "proved",
+    "given Lemmas P271 and P250": "proved",
+    "given Theorem 231": "proved"
    },
    "decls": [
     {
@@ -17590,6 +17595,46 @@
      "file": "lean/MockTheta/N71ZT231.lean",
      "line": 39,
      "scope": "**Corollary 82 (b)** of v218: under Ramanujan's identity `(L1)` `−2p(n) = c(n) − (−1)ⁿV₁(n)`, `−2p(n) = C_J(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C82a",
+     "part": "a, given Theorem 231",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C82.lean",
+     "line": 163,
+     "scope": "**Corollary 82 (a)** of v218, given Theorem 231: `c(n) = C_{J(n)}(n) + O(n^{−1/2}e^{w})` and `limsup_{n→∞} |c(n) − C_{J(n)}(n)|·√n·e^{−w} = (a₊ + a₋)/√2`, `w = √(Vn)/2`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C82b",
+     "part": "b, given Theorem 231",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C82.lean",
+     "line": 283,
+     "scope": "**Corollary 82 (b)** of v218, given Theorem 231 and (L1): for real sequences `V₁`, `p` with `c(n) = (−1)ⁿV₁(n) − 2p(n)`, `−2p(n) = C_{J(n)}(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C82",
+     "part": "given Theorem 231",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C82.lean",
+     "line": 299,
+     "scope": "**Corollary 82** of v218, both parts, given Theorem 231 (and (L1) for (b)): (a) `c(n) = C_{J(n)}(n) + O(n^{−1/2}e^{w})` with `limsup |c(n) − C_{J(n)}(n)|·√n·e^{−w} = (a₊ + a₋)/√2`; (b) `−2p(n) = C_{J(n)}(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C82a_P",
+     "part": "a, given Lemmas P271 and P250",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C82F.lean",
+     "line": 37,
+     "scope": "**Corollary 82 (a)** of v218: `c(n) = C_{J(n)}(n) + O(n^{−1/2}e^{w})` and `limsup |c(n) − C_{J(n)}(n)|·√n·e^{−w} = (a₊ + a₋)/√2`, `w = √(Vn)/2`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C82_P",
+     "part": "given Lemmas P271 and P250",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C82F.lean",
+     "line": 50,
+     "scope": "**Corollary 82** of v218, both parts: (a) as in `n75_b2_C82a_P`; (b) under (L1), `−2p(n) = C_{J(n)}(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`."
     }
    ],
    "parts_stated": [
@@ -17910,6 +17955,26 @@
    ]
   },
   {
+   "id": "Corollary 84",
+   "v": 219,
+   "kind": "Corollary",
+   "label": "84",
+   "status": "partial",
+   "parts": {
+    "given Theorem 232": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b2_C84",
+     "part": "given Theorem 232",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C84.lean",
+     "line": 87,
+     "scope": "**Corollary 84** of v219, given Theorem 232 and (L1): for every `c′ ≥ 0.4999`, `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{c′√n})` if and only if `−2p(n) = C_{J(n)}(n) + O(e^{c′√n})`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P272",
    "v": 219,
    "kind": "Lemma",
@@ -17944,6 +18009,48 @@
      "line": 349,
      "scope": "**Lemma P272** of v219: parts (a) and (b)."
     }
+   ]
+  },
+  {
+   "id": "Corollary 85",
+   "v": 220,
+   "kind": "Corollary",
+   "label": "85",
+   "status": "partial",
+   "parts": {
+    "a, given Theorem 233": "proved",
+    "b, given Theorems 232 and 233": "proved",
+    "given Theorems 232 and 233": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b2_C85a",
+     "part": "a, given Theorem 233",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C84.lean",
+     "line": 115,
+     "scope": "**Corollary 85 (a)** of v220, given Theorem 233 and (L1): `c(n) = C_{J(n)}(n) + (−1)ⁿV₁(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C85b",
+     "part": "b, given Theorems 232 and 233",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C84.lean",
+     "line": 129,
+     "scope": "**Corollary 85 (b)** of v220, given Theorems 232, 233 and (L1): `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C85",
+     "part": "given Theorems 232 and 233",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C84.lean",
+     "line": 140,
+     "scope": "**Corollary 85** of v220, both parts, given Theorems 232, 233 and (L1): (a) `c(n) = C_J(n) + (−1)ⁿV₁(n) + O(e^{0.4999√n})`; (b) `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})`."
+    }
+   ],
+   "parts_stated": [
+    "b",
+    "a"
    ]
   },
   {
@@ -18030,6 +18137,30 @@
    ]
   },
   {
+   "id": "Corollary 88",
+   "v": 221,
+   "kind": "Corollary",
+   "label": "88",
+   "status": "partial",
+   "parts": {
+    "given Theorem 234": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b2_C88",
+     "part": "given Theorem 234",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C84.lean",
+     "line": 203,
+     "scope": "**Corollary 88** of v221, given Theorem 234 (with `J = 1`) and (L1): for `20 ≤ Σ ≤ 70`, (i) `−2p(n) = C_J(n) + S₆(n) + O(n^{−1}e^{x})` and (ii) `𝔄_Σ(n) = C_J(n) + O(n^{−1}e^{x})` are equivalent (`x = √(Vn)/3`, `J = ⌊√n/2⌋`); (ii) for one `Σ` in the range is (ii) for all; the same equivalence holds with `o(n^{−1/2}e^{x})` in both; and by (L1), (i) is `c(n) − (−1)ⁿV₁(n) = C_J(n) + S₆(n) + O(n^{−1}e^{x})`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
    "id": "Lemma P277",
    "v": 221,
    "kind": "Lemma",
@@ -18080,6 +18211,35 @@
      "file": "lean/MockTheta/N52CBP283.lean",
      "line": 316,
      "scope": "**Lemma P283** of v223: for all real `u` and all `s ≥ 0`, `Re Φ_i(u) − s·Im Φ_i(u) ≤ 0.0265·(1 + s²)`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 90",
+   "v": 224,
+   "kind": "Corollary",
+   "label": "90",
+   "status": "partial",
+   "parts": {
+    "given the identity L1 and the bound of FMRS": "proved",
+    "the formula for c of n": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b2_C90c",
+     "part": "the formula for c of n",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C90.lean",
+     "line": 361,
+     "scope": "**Corollary 90** for `c(n)`: `c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}· [(1 + κ/√n)cos(√(Vn) + π/4) + (κ/√n)sin(√(Vn) + π/4) + O(1/n)]`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C90",
+     "part": "given the identity L1 and the bound of FMRS",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C90.lean",
+     "line": 563,
+     "scope": "**Corollary 90** of v224: with `κ = 17√(3V)/432`, `c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}·[(1 + κ/√n)cos(√(Vn) + π/4) + (κ/√n)sin(√(Vn) + π/4) + O(1/n)]`, and the same for `−2p(n) = 2V₄(n)` and for `−V₃(n)`; the bracket is `(1 + κ/√n)cos(√(Vn) + π/4 − κ/√n) + O(1/n)`."
     }
    ]
   },
