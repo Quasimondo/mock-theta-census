@@ -729,6 +729,21 @@ RogersRamanujan, never `MockTheta`.
   (`abs_bernoulliFun_two_mul_le`, from the Fourier series); Euler–Maclaurin on `[0, ∞)` with
   offset `a ∈ [0, 1]` and an `L¹` remainder `‖ρ‖ ≤ (M/K!)·∫₀^∞ ‖f^{(K)}‖` for integrable
   `f^{(K)}` (`tendsto_eulerMaclaurin_sum_L1`).
+- `LaplaceLocal.lean`: Laplace's method to all orders for a holomorphic exponent and amplitude
+  near a nondegenerate critical point: `f(0) = f′(0) = 0`, `f″(0) = β ≠ 0`, a continuous amplitude
+  `A` with `|A(l) − Σ_{k<K} a_k(l)τ^k| ≤ C₀|τ|^K`, the `a_k` holomorphic, and a descent bound
+  `Re(f(l)/τ) ≥ κl²/|τ|` on `|l| ≤ δ`: `∫_{−δ}^{δ} A(l)e^{−f(l)/τ}dl = (2πτ/β)^{1/2}(Σ_{j<K} γ_jτ^j
+  + O(|τ|^K))` with `γ₀ = a₀(0)` (`laplace_local_all_orders`), reduced to `lao_laplace_all_orders`.
+- `GaussSumBound.lean`: `Σ_{n≥0} e^{−εn² + an} ≤ (1 + √(π/ε))·e^{a²/(4ε)}` for `ε > 0`, with
+  summability (`tsum_exp_quad_le`; a unimodal sum is at most its maximum plus its integral).
+- `QuotientLaw.lean`: if `N = Φ·D` on a connected open `U` with `Φ` holomorphic, and `N`, `D`
+  have the same multiplier `m ≠ 0` under a holomorphic self-map `g` of `U`, `D ≢ 0` continuous,
+  then `Φ ∘ g = Φ` (`comp_eq_of_quotient_law`).
+- `ProperLocalInverse.lean`: a holomorphic `σ` on an open `E` with `σ′ ≠ 0`, mapping `E` properly
+  into `ball 0 R` (`E ∩ σ⁻¹(closedBall 0 r)` compact for `r < R`), is a covering map onto the disc,
+  so it has a holomorphic section `u` with `σ ∘ u = id` and `u 0 = x₀` for any `x₀ ∈ σ⁻¹(0)`
+  (`pli_exists_inverse`); if `E` is preconnected, also `u ∘ σ = id` on `E`
+  (`pli_exists_inverse_conn`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -909,6 +924,10 @@ RogersRamanujan, never `MockTheta`.
   (`eq_zero_of_projInvariant_subgroup`; `Γ₀(N)` versions `eq_zero_of_projInvariant_Gamma0_index`,
   `eq_zero_of_projInvariant_Gamma0`); `[SL₂(ℤ) : Γ₀(N)]·φ(N) ≤ #unimodRows N`, hence
   `[SL₂(ℤ) : Γ₀(N)] ≤ 144, 288, 576, 2880` for `N = 80, 160, 240, 1200` (kernel counts).
+- `RogersRamanujanWronskian.lean`: the Wronskian of the Rogers–Ramanujan functions,
+  `𝔤·𝔥′ − 𝔥·𝔤′ = (2πi/5)·η⁴` (`rr_wronskian`, i.e. `𝔤D𝔥 − 𝔥D𝔤 = η⁴/5`), via invariance of
+  `W/η⁴` under `T` and `S` and the expansion at `q = 0`; holomorphy of `rrSer a q =
+  Σ q^{j²+aj}/(q;q)_j` on the unit disc and the derivatives of `rrG`, `rrH`.
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

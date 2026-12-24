@@ -306,6 +306,11 @@ public import QSeries.Analytic.EulerMaclaurinL1
 public import QSeries.ClassNumber.BetaErfc
 public import QSeries.ClassNumber.ZagierHat
 public import QSeries.AppellLerch.ThetaPairProduct
+public import QSeries.Analytic.LaplaceLocal
+public import QSeries.Analytic.GaussSumBound
+public import QSeries.Analytic.QuotientLaw
+public import QSeries.Modular.RogersRamanujanWronskian
+public import QSeries.Analytic.ProperLocalInverse
 
 /-!
 # QSeries

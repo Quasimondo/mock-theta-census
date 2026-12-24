@@ -3784,6 +3784,67 @@
    ]
   },
   {
+   "id": "Lemma P29",
+   "v": 69,
+   "kind": "Lemma",
+   "label": "P29",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_lemmaP29",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CP29.lean",
+     "line": 407,
+     "scope": "**Lemma P29** of v69 (proved, given (RR), (W)). With `r = e^{πiτ}`, on `Im τ > 0`: (a) `v⁽⁰⁾ = θ₃χ₀𝔣⁹·g̃` and `v⁽¹⁾ = θ₃⁻³𝔣⁹·Dg̃` satisfy (H): `v(τ) = (−iτ)^{−1/2}·𝒮·v(−1/τ)`; (b) `v⁽⁰⁾ = (r^{−1/120}a₁, r^{−49/120}a₂)`, `v⁽¹⁾ = (r^{−1/120}b₁, r^{−49/120}b₂)` with `a_j`, `b_j` holomorphic on `|r| < 1`, `a₁(0) = 1`, `a₂(0) = −1`, `b₁(0) = 11/60`, `b₂(0) = 1/60`; (c) `det(v⁽⁰⁾, v⁽¹⁾) = θ₃⁻²·χ₀·𝔣¹⁸·η⁴/5`; it vanishes exactly at the points of `Γ_θ·i`, to first order."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 57",
+   "v": 69,
+   "kind": "Theorem",
+   "label": "57",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_theorem57",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73CTheorem57.lean",
+     "line": 514,
+     "scope": "**Theorem 57.** A pair `v` of the shape of `Φ̃` satisfies (H) if and only if `v = E₁(Z)·u + E₂(Z)·Z·ũ` with entire functions `E₁`, `E₂`; here `v⁽⁰⁾ = θ₃χ₀𝔣⁹g̃`, `v⁽¹⁾ = θ₃⁻³𝔣⁹Dg̃`, `u = v⁽⁰⁾ + 60v⁽¹⁾`, `ũ = −½v⁽⁰⁾ + 60v⁽¹⁾`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 58",
+   "v": 69,
+   "kind": "Theorem",
+   "label": "58",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_theorem58_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CBound.lean",
+     "line": 60,
+     "scope": "**Theorem 58 (a)** of v69. For `|r| < 1` and `ε = log(1/|r|)`: `|φ₀(r)| ≤ (1 + √(π/ε))·e^{(log 2)²/(4ε)}` and `|φ₁(r)/r| ≤ (1 + √(π/ε))·e^{(log 2)²/(4ε)}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P33",
    "v": 70,
    "kind": "Lemma",
@@ -3799,6 +3860,31 @@
      "line": 71,
      "scope": "**Lemma P33** of v70: for `Re α > 0` and `r = 1/5, 2/5`, `α·L(r, α) = ∫₀^∞ e^{−3y²/(2α)}·[cosh((3r − 2)y) + cosh((3r − 1)y)]/cosh(3y/2) dy`, so `|α·L(r, α)| ≤ C_r` and `α·L(r, α) → C_r` as `|α| → ∞`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 61",
+   "v": 70,
+   "kind": "Theorem",
+   "label": "61",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_theorem61_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CBound.lean",
+     "line": 166,
+     "scope": "**Theorem 61 (a)** of v70. `φ₀(r) → 1` and `φ₁(r) → −1` as `r → −1` along the radius: `φ₀(−ϱ) → 1`, `φ₁(−ϱ) → −1` as `ϱ → 1⁻`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -5965,6 +6051,52 @@
      "file": "lean/MockTheta/N55EP72.lean",
      "line": 334,
      "scope": "**Lemma P72** (v94), both parts."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P73",
+   "v": 94,
+   "kind": "Lemma",
+   "label": "P73",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_lemmaP73_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP73.lean",
+     "line": 125,
+     "scope": "**Lemma P73 (i)** of v94: if `c·F⁺` is a finite sum of exponentials `e^{2πinz}`, then `(cW)·F⁺ = 0`."
+    },
+    {
+     "name": "MockTheta.N73.n73f_lemmaP73_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP73.lean",
+     "line": 178,
+     "scope": "**Lemma P73 (ii)** of v94: `𝒵·W = 𝒵` (`c·F⁺ = 0` if and only if `(cW)·F⁺ = 0`), and `c·F⁺` is a finite sum of exponentials only if it is `0`."
+    },
+    {
+     "name": "MockTheta.N73.n73f_lemmaP73_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP73.lean",
+     "line": 197,
+     "scope": "**Lemma P73 (iii)** of v94: `c·F⁻ = 0` for every `c ∈ 𝒵`."
+    },
+    {
+     "name": "MockTheta.N73.n73f_lemmaP73",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP73.lean",
+     "line": 252,
+     "scope": "**Lemma P73** of v94: (i), (ii), (iii) together."
     }
    ]
   },
@@ -15744,6 +15876,74 @@
    ]
   },
   {
+   "id": "Lemma P248",
+   "v": 212,
+   "kind": "Lemma",
+   "label": "P248",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_b_P248_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N71BP248.lean",
+     "line": 53,
+     "scope": "**Lemma P248 (a)** of v212."
+    },
+    {
+     "name": "MockTheta.N71.n71_b_P248_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71BP248.lean",
+     "line": 77,
+     "scope": "**Lemma P248 (b)** of v212, for every `0 < ρ_G ≤ 0.3855` (v212: `ρ_G = 0.30`)."
+    },
+    {
+     "name": "MockTheta.N71.n71_b_P248_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N71BP248.lean",
+     "line": 121,
+     "scope": "**Lemma P248 (c)** of v212, first sentence, with `0.1507` in place of `0.1508`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Lemma P250",
+   "v": 212,
+   "kind": "Lemma",
+   "label": "P250",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_b_P250_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N71BP248.lean",
+     "line": 171,
+     "scope": "**Lemma P250 (a)** of v212."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Theorem 224",
    "v": 212,
    "kind": "Theorem",
@@ -16834,6 +17034,33 @@
    ]
   },
   {
+   "id": "Lemma P269",
+   "v": 218,
+   "kind": "Lemma",
+   "label": "P269",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_b_P269_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N71BP248.lean",
+     "line": 150,
+     "scope": "**Lemma P269 (a)** of v218."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ]
+  },
+  {
    "id": "Lemma P271",
    "v": 218,
    "kind": "Lemma",
@@ -17158,6 +17385,58 @@
    ]
   },
   {
+   "id": "Lemma P288",
+   "v": 227,
+   "kind": "Lemma",
+   "label": "P288",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_P288",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76EP288.lean",
+     "line": 598,
+     "scope": "**Lemma P288** of v227 (the integral forms of `K₊`, `K₋`, `K₊ + i·K₋`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P289",
+   "v": 227,
+   "kind": "Lemma",
+   "label": "P289",
+   "status": "partial",
+   "parts": {
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_P289b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76EP289.lean",
+     "line": 327,
+     "scope": "**Lemma P289 (b)** of v227: for `τ = ρe^{iφ}`, `0 < φ < π/2`, `𝔅_φ` is analytic on the strip `S_φ`; `Li₂(e^{iû})` and `(1 − e^{iû})^{−1/2}` continue analytically from `D_φ` to `S_φ`, are the principal values for `Im û ≥ 0` and given by the inversion formulas for `Im û < 0`; with them `(z̃₀; p²)_∞ = (z; Q)_∞(1 − z)^{−1/2}e^{Li₂(z)/(2τ)}𝔅_φ(û)` on `S_φ`, hence `𝔑(u) = e^{iu/2}(1 − z)^{−1/2}𝔅_φ(û)e^{Ψ(u)/τ}`, and `Ψ″(u) = −1/2 − (1/2)(1 − e^{iû})^{−1}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_P289c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N76EP292.lean",
+     "line": 170,
+     "scope": "**Lemma P289 (c)** of v227: for `û ∈ ℒ′` and `τ = |τ|e^{iφ}`, `|τ| ≤ 1/2`: `|𝔅_φ(û) − 1| ≤ C_ℓ|τ|` and `|e^{iu/2}(1 − z)^{−1/2}| ≤ C_ℓ`, for every `0 < ℓ₀ ≤ ℓ`, `ℓ = (π/3)·sin φ`, with `C_{ℓ₀} = n76_Cl ℓ₀` depending on `ℓ₀` only."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P290",
    "v": 227,
    "kind": "Lemma",
@@ -17218,6 +17497,50 @@
      "file": "lean/MockTheta/N69FP290.lean",
      "line": 512,
      "scope": "**Lemma P290** of v227 (`ℒ′` is a line of descent), all four parts, for `h(λ) = Re[e^{−iφ}(Ψ(u_s) − Ψ(u_s + λe^{iφ}))]`, `π/12 ≤ φ ≤ π/2`: (a) as in `n69_f_P290a`; (b) `h″(λ) ≥ 0.3·e^{−|λ|}` for `|λ| ≤ 20`; (c) `h″(λ) ≥ −e^{−|Y|}/(2(1 − e^{−|Y|})²)` for `|Y| ≥ 0.7`; (d) `h(λ) ≥ 0.1·min(λ², |λ|)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P292",
+   "v": 228,
+   "kind": "Lemma",
+   "label": "P292",
+   "status": "partial",
+   "parts": {
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_P292c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N76EP292.lean",
+     "line": 73,
+     "scope": "**Lemma P292 (c)** of v228 (any `τ`, any direction `θ` with `a = Re(e^{iθ}/τ) > 0`): if the line `û + e^{iθ}ℝ` keeps the distance `ℓ > 0` from `2πℤ`, then `|E(û, re^{iθ})| ≤ c_ℓe^{2(c_ℓr)^{1/2}}` for `r ≥ 0` and `|𝔅_θ(û) − 1| ≤ (2c_ℓ/a)e^{2c_ℓ/a}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "Lemma P295",
+   "v": 228,
+   "kind": "Lemma",
+   "label": "P295",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_P295",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76EP295.lean",
+     "line": 35,
+     "scope": "**Lemma P295** of v228 (classical; Laplace's method on `[−δ, δ]` to all orders). Let `𝔣, a₀, …, a_{K−1}` be holomorphic on the closed disc `|λ| ≤ δ₁`, `𝔣(0) = 𝔣′(0) = 0`, `𝔣″(0) = β ≠ 0`. There are `δ* = δ₁/2` and numbers `γ₀ = a₀(0), γ₁, …` depending on `𝔣` and the `a_k` only such that for `0 < δ ≤ δ*`, `κ > 0`, `C₀ ≥ 0` there is `C` with: if `0 < |τ| ≤ 1`, `Re(𝔣(λ)/τ) ≥ κλ²/|τ|` for real `|λ| ≤ δ`, and `𝒜` is continuous on `[−δ, δ]` with `|𝒜(λ) − Σ_{k<K} a_k(λ)τ^k| ≤ C₀|τ|^K` there, then `∫_{−δ}^{δ} 𝒜·e^{−𝔣/τ} dλ = (2πτ/β)^{1/2}(Σ_{j<K} γ_jτ^j + r)` with `|r| ≤ C|τ|^K`."
     }
    ]
   },
