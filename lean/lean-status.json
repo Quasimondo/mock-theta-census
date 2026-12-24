@@ -6120,8 +6120,9 @@
    "v": 85,
    "kind": "Observation",
    "label": "M2",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "i": "proved",
     "ii": "proved"
    },
    "decls": [
@@ -6132,11 +6133,23 @@
      "file": "lean/MockTheta/N73AObsM2.lean",
      "line": 154,
      "scope": "**Observation M2 (ii)** of v85: `(Q;Q)∞·Σ_{k≥1} Q^{k²}/(Q;Q)_{2k−1} = Q·(Q²;Q²)∞/(Q⁸, Q¹²; Q²⁰)∞ = Q·Σ_{m∈ℤ} (Q^{15m²+7m} − Q^{15m²+13m+2})`, and Rogers' identity `Σ_{n≥0} Q^{n²+2n}/(Q)_{2n+1} = 1/((Q;Q²)∞(Q⁸, Q¹²; Q²⁰)∞)`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_obsM2_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AObsM2i.lean",
+     "line": 424,
+     "scope": "**Observation M2 (i)** of v85: `½[Hi(−1)·Tt(1) + Hi(1)·Tt(−1)]` is the sum over the open cone, `Σ_{|10n+3| < |6ν+1|} (−1)^{n+ν}Q^{(3ν²+ν)/2 − (5n²+3n)/2}`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_obsM2",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AObsM2i.lean",
+     "line": 449,
+     "scope": "**Observation M2** of v85: (i) `½[Hi(−1)Tt(1) + Hi(1)Tt(−1)]` is the open cone sum, and (ii) `(Q)∞·Σ_{k≥1} Q^{k²}/(Q)_{2k−1} = Q(Q²;Q²)∞/(Q⁸,Q¹²;Q²⁰)∞ = Q·Σ_m (Q^{15m²+7m} − Q^{15m²+13m+2})`, with Rogers' identity `Σ q^{n²+2n}/(q)_{2n+1} = 1/((q;q²)∞(q⁸,q¹²;q²⁰)∞)`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
