@@ -4967,8 +4967,10 @@
    "status": "partial",
    "parts": {
     "i": "proved",
+    "i, ii, iii, iv and v without the eigenvalue equation": "proved",
     "i, ii, iv and v without the eigenvalue equation": "proved",
     "ii": "proved",
+    "iii": "proved",
     "iv": "proved",
     "v, without the eigenvalue equation": "proved"
    },
@@ -5012,6 +5014,22 @@
      "file": "lean/MockTheta/N60FLemmaP74.lean",
      "line": 320,
      "scope": "**Lemma P74** of v95, parts (i), (ii), (iv), and (v) without the eigenvalue equation."
+    },
+    {
+     "name": "MockTheta.N64.n64_lemmaP74_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N64EP74iii.lean",
+     "line": 124,
+     "scope": "**Lemma P74 (iii)** (v95): `Σ_{Q(r)>0} w(r)(−1)^{n+ν}q^{Q(r)} = q^{11/60}·𝒢(−1; q)` for `j = 1` and `q^{59/60}·𝒢(−q; q)` for `j = 3`."
+    },
+    {
+     "name": "MockTheta.N64.n64_lemmaP74",
+     "part": "i, ii, iii, iv and v without the eigenvalue equation",
+     "status": "proved",
+     "file": "lean/MockTheta/N64EP74iii.lean",
+     "line": 184,
+     "scope": "**Lemma P74** (v95), parts (i)–(iv), and (v) without the eigenvalue equation."
     }
    ],
    "parts_stated": [
@@ -12784,6 +12802,49 @@
    ]
   },
   {
+   "id": "Corollary 67",
+   "v": 204,
+   "kind": "Corollary",
+   "label": "67",
+   "status": "partial",
+   "parts": {
+    "negative halves": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N64.n64_corollary67",
+     "part": "negative halves",
+     "status": "proved",
+     "file": "lean/MockTheta/N64BCor67.lean",
+     "line": 84,
+     "scope": "**Corollary 67** (v204) for the negative halves: `Φ_{a,b} = e(B(a, b))·u_{α,β}` for the pairs `a = a_{α,β}`; the negative half of `u_{(2k,β)}` is `−2·rule(F₂(k, ℓ))`, that of `u_{(0,β)}` is `rule(F₄(k, ℓ))`, and for `2 ≤ r ≤ k` the function `u_{(2k+2−2r,β)}` has `Φ̂ = Φ` and negative half `−2·[rule(B²_r(k, ℓ)) − γ̃_{r−ℓ}]`; `1 ≤ ℓ ≤ k`, `β = 2k + 1 − 2ℓ`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Lemma P225",
+   "v": 204,
+   "kind": "Lemma",
+   "label": "P225",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N64.n64_lemmaP225",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N64ALemmaP225.lean",
+     "line": 470,
+     "scope": "**Lemma P225** (v204): for the pairs `a = (α/(2p), β/(2p′))`, `α` even in `[0, 2k]`, `β` odd in `[1, 2k − 1]`, `b = (1/(4p), 1/(4p′))`, `r = a + (n, ν)`, `X = 2pn + α`, `Y = 2p′ν + β`: (i) `c₁^⊥ = (1, −1)`, `c₂^⊥ = (1, 1)` (`B(c(±T), c^⊥) = 0`, `Q(c^⊥) = 1`); `ρ_A(r) = [p′|X| > p|Y|]`, `ρ_A^⊥(r) = [|X| < |Y|]`, no edge points, `Q(r) = (p′X² − pY²)/(4pp′) ≠ 0`, `e(B(r, b)) = (−1)^{n+ν}e(B(a, b))`; (ii) `u_{α,β} = e(−B(a, b))Φ_{a,b}` is the signed `K₀`-series, `Q(r) = Q(a) + 2e` with `8pp′e = p′X² − pY² − p′α² + pβ²`, absolute convergence, and the two halves are `q^{Q(a)}𝒩⁺(q²)` and `𝔔^{−Q(a)}𝒩⁻(𝔔²)`; (iii) the hypotheses of the criterion and `Φ̂ = Φ`."
+    }
+   ]
+  },
+  {
    "id": "Observation M82",
    "v": 204,
    "kind": "Observation",
@@ -13476,9 +13537,10 @@
    "v": 209,
    "kind": "Corollary",
    "label": "72",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "b, without the non-vanishing of u for k ≤ 5": "proved"
    },
    "decls": [
@@ -13497,11 +13559,23 @@
      "file": "lean/MockTheta/N55ACor72b.lean",
      "line": 191,
      "scope": "**Corollary 72 (b)** of v209, without the non-vanishing for `k ≤ 5`."
+    },
+    {
+     "name": "MockTheta.N64.n64_corollary72_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N64DCor72b.lean",
+     "line": 267,
+     "scope": "**Corollary 72 (b)** (v209): a function that is a combination of block I and of block II is `0`; if `u_{α,β}(−1/τ)` is a combination of block I then `u_{α,β} = 0`; and for `k ≤ 5` no `u_{α,β}` vanishes."
+    },
+    {
+     "name": "MockTheta.N64.n64_corollary72",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N64DCor72b.lean",
+     "line": 277,
+     "scope": "**Corollary 72** (v209), (a) and (b)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {

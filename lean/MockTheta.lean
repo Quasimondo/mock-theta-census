@@ -1125,3 +1125,8 @@ public import MockTheta.N62SProp2
 public import MockTheta.N62SPsi
 public import MockTheta.N62SShift
 public import MockTheta.N62SThm4
+public import MockTheta.N64ALemmaP225
+public import MockTheta.N64BCor67
+public import MockTheta.N64CFourier
+public import MockTheta.N64DCor72b
+public import MockTheta.N64EP74iii
