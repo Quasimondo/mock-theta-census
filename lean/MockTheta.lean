@@ -1501,3 +1501,13 @@ public import MockTheta.N73FT105
 public import MockTheta.N73CP30
 public import MockTheta.N73CT58
 public import MockTheta.N73CT58c
+public import MockTheta.N74AT160B
+public import MockTheta.N74AP159
+public import MockTheta.N74AT160
+public import MockTheta.N74AT158
+public import MockTheta.N74AT159
+public import MockTheta.N74AC33
+public import MockTheta.N74AC35
+public import MockTheta.N74AC34
+public import MockTheta.N74AObs
+public import MockTheta.N74AT156

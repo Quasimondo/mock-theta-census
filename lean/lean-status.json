@@ -12163,6 +12163,26 @@
    ]
   },
   {
+   "id": "Observation M39",
+   "v": 159,
+   "kind": "Observation",
+   "label": "M39",
+   "status": "partial",
+   "parts": {
+    "two factors 1/(−q)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_M39",
+     "part": "two factors 1/(−q)",
+     "status": "proved",
+     "file": "lean/MockTheta/N74AT156.lean",
+     "line": 479,
+     "scope": "**v159 Observation M39, for two factors `1/(−q)`.** At a root `ζ` of odd order, `lim_{ρ→1} f(ρζ) = f°(ζ)`, and `f` is bounded on the radius."
+    }
+   ]
+  },
+  {
    "id": "Corollary 32",
    "v": 161,
    "kind": "Corollary",
@@ -12319,6 +12339,86 @@
    ]
   },
   {
+   "id": "Observation M42",
+   "v": 164,
+   "kind": "Observation",
+   "label": "M42",
+   "status": "partial",
+   "parts": {
+    "c exponent and d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_M42",
+     "part": "c exponent and d",
+     "status": "proved",
+     "file": "lean/MockTheta/N74AObs.lean",
+     "line": 45,
+     "scope": "**v164 Observation M42, the proved part.** At `q = −e^{−t}`, `t → 0+`: `X = d259` has the exponent `π²/60`, i.e. `t·log|X| → π²/60` (part of (c)), and `X/f₀ → 3 + √5` (d)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "Observation M43",
+   "v": 165,
+   "kind": "Observation",
+   "label": "M43",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_M43",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74AObs.lean",
+     "line": 30,
+     "scope": "**v165 Observation M43.** At `q = −e^{−t}`, `t → 0+`: `f₁/f₀ → −φ`, and `(X − 2f₀ + 2f₁)/f₀ → 0` like `(6φ + 4)·t`, i.e. `(X − 2f₀ + 2f₁)/(t·f₀) → 6φ + 4`; so `X = 2(f₀ − f₁)(1 + O(t))` and `X/f₀ → 3 + √5 = 2(1 + φ)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 156",
+   "v": 165,
+   "kind": "Theorem",
+   "label": "156",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_T156",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74AT156.lean",
+     "line": 384,
+     "scope": "**v165 Theorem 156.** Let `N` be odd and `ζ` a primitive `N`-th root of unity. For two factors `1/(−q; q)` and a positive definite form, the terms of `f(ρζ)` are bounded, for `ρ₀ ≤ ρ < 1`, by `C·θ^{⌊m/N⌋+⌊n/N⌋}` with constants `C` and `θ < 1` that do not depend on `ρ`. Hence `f` is bounded on the radius and `lim_{ρ→1} f(ρζ) = f°(ζ)`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 33",
+   "v": 166,
+   "kind": "Corollary",
+   "label": "33",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_C33",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74AC33.lean",
+     "line": 186,
+     "scope": "**v166 Corollary 33.** Let (H) hold at `q = −e^{−t}`: there are `a, c > 0` with `|f₀| ≥ c·t^a·e^{π²/(60t)}` for small `t`, and `ρ = f₁/f₀` is bounded there. Then `d259/f₀ = 2 − 2ρ + (4 − 6ρ)·t + O(t²)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P159",
    "v": 166,
    "kind": "Lemma",
@@ -12380,6 +12480,30 @@
    ]
   },
   {
+   "id": "Observation M44",
+   "v": 166,
+   "kind": "Observation",
+   "label": "M44",
+   "status": "partial",
+   "parts": {
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_M44",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N74AObs.lean",
+     "line": 59,
+     "scope": "**v166 Observation M44 (b).** At every root of unity `ζ` of even order `2M` (in particular at `q = i`, `M = 2`), the expansion of Theorem 158 for `d259 = 𝔉_B(1, 0)` holds: with `q = ζe^{−t}`, `|d259 + 2Σ_{j=1}^{J}(−q; q)_{j−1}Φ(−2j)| ≤ C t^{⌊(J+M)/(2M)⌋ − 2} e^{π²/(15(2M)²t)}`."
+    }
+   ],
+   "parts_stated": [
+    "b",
+    "a"
+   ]
+  },
+  {
    "id": "Theorem 157",
    "v": 166,
    "kind": "Theorem",
@@ -12398,6 +12522,44 @@
    ]
   },
   {
+   "id": "Theorem 158",
+   "v": 166,
+   "kind": "Theorem",
+   "label": "158",
+   "status": "partial",
+   "parts": {
+    "the error bounds": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_T158",
+     "part": "the error bounds",
+     "status": "proved",
+     "file": "lean/MockTheta/N74AT158.lean",
+     "line": 41,
+     "scope": "**v166 Theorem 158** (the error bounds). At `q = −e^{−t}`, for even `e = 2k ≥ 0` and `J ≥ 0` there are `C, t₀ > 0` with, for `0 < t ≤ t₀`: for `r ≥ 1`, `|𝔉_B(2r − 1, e) + 2Σ_{j=1}^{J}(−q)_{j−1}q^{j(1−r)}Φ(e − 2j)| ≤ C·t^{⌈J/2⌉−2}e^{π²/(60t)}`; for odd `d = 2k₀ − 1`, `|𝔉_A(d, e) − Σ_{0≤n<k₀}T_n(e)π_{k₀−n} − 2Σ_{j=1}^{J}(−1)^{j−1}(−q)_{j−1}q^{j(1−k₀)}Φ^{≥k₀}(e + 2j)| ≤ C·t^{⌈J/2⌉−3}e^{π²/(60t)}`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 34",
+   "v": 167,
+   "kind": "Corollary",
+   "label": "34",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_C34",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74AC34.lean",
+     "line": 116,
+     "scope": "**v167 Corollary 34.** At `q = −e^{−t}`, `t → 0+`: (i) `d259/f₀ → 3 + √5`, and `(d259 − 2f₀ + 2f₁)/(t·f₀) → 6φ + 4`; (ii) with `λ(e) = lim Φ(e)/f₀` (which exists for every even `e`, so `Φ(e)/f₀` is bounded near `q = −1`): `λ(−2) = −φ²`, `λ(0) = 1`, `λ(2) = −φ`, `λ(4) = 1/φ`, `λ(6) = −1`, and `𝔉_B(2r − 1, e)/f₀ → 2(−1)^r λ(e − 2)` (`r ≥ 1`, `e ≥ 0`), `𝔉_A(2k₀ − 1, e)/f₀ → 2(−1)^{k₀−1}λ(e + 2)` (`e ≥ 0`); for the census: d259, d287, d316 → `2φ², −2, 2φ`; d346, d376, d404 → `−2φ², 2, −2φ`; d61, d81, d101 → `−2φ, 2/φ, −2`; d124, d147, d170 → `2φ, −2/φ, 2`; (iii) `t·log|𝔉| → π²/60` for these twelve functions."
+    }
+   ]
+  },
+  {
    "id": "Lemma P161",
    "v": 167,
    "kind": "Lemma",
@@ -12412,6 +12574,42 @@
      "file": "lean/MockTheta/N57BP161.lean",
      "line": 245,
      "scope": "**Lemma P161** of v167."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 159",
+   "v": 167,
+   "kind": "Theorem",
+   "label": "159",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_T159",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74AT159.lean",
+     "line": 200,
+     "scope": "**v167 Theorem 159.** At `q = −e^{−t}`, `t → 0+`: (i) `f₁/f₀ → −φ`; (ii) `f₀ < 0` for small `t`, and `c·t^{1/2}e^{π²/(60t)} ≤ |f₀| ≤ (13/t²)e^{π²/(60t)}`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 35",
+   "v": 168,
+   "kind": "Corollary",
+   "label": "35",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_C35",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74AC35.lean",
+     "line": 398,
+     "scope": "**v168 Corollary 35.** `ζ` a primitive root of unity of even order `N = 2M`, `q = ζe^{−t}`, `t → 0+`, `E = Σ_b T_{Nb}(0)`. For `r ≥ 1`, any integer `k₀` and even `e = 2k ≥ 0`: `𝔉_B(2r − 1, e)/E → −2Σ_{j=1}^{M}(−ζ; ζ)_{j−1}ζ^{j(1−r)}λ_{e−2j}` and `𝔉_A(2k₀ − 1, e)/E → 2Σ_{j=1}^{M}(−1)^{j−1}(−ζ; ζ)_{j−1}ζ^{j(1−k₀)}λ_{e+2j}`. Where the limit is not `0`, `t·log|𝔉| → π²/(15N²)`. Also `Λ_e + Λ_{e+2} = ζ^{1+e/2}Λ_{e+4}` for `e ≥ 0`."
     }
    ]
   },
@@ -12449,6 +12647,24 @@
      "file": "lean/MockTheta/N69CP162.lean",
      "line": 305,
      "scope": "**v168 Lemma P162**, at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `K = 2^{N−1}N²`, `C₀ = 2^N e^{2K/N}`, `𝓡 = {z : z^N ∈ [0, 1]}`, `ν(J) = ⌊(J + M)/N⌋`. (a) For `0 < Nt ≤ 1`: `|(z; q)_i| ≤ C₀` for `z ∈ 𝓡`, `i ≥ 0`, and `|G(z)| ≤ (1 + 2C₀)/t`. (b) `|(−q)_J| ≤ 2^J (Jt)^{ν(J)}`, and `|(−q)_j| ≤ C₀|(−q)_J|` for `j ≥ J` and `0 < Nt ≤ 1`. (c) For `J ≥ 0`, `0 < δ ≤ 1` there are `C₁, C₂, c, t₀ > 0` with `|τ^{(J)}(z)| ≤ C₁|(−q)_J| + C₂t^{−1}e^{−c/t}` for `0 < t ≤ t₀`, `z ∈ 𝓡`, `|z| ≥ δ`. (d) There is `C_N` with `|log|(−q)_n| − (1/(Nt))∫₀^{nt} log(1 − e^{−Ns}) ds| ≤ C_N + log(1/t)`, so `e^{−C_N}t e^{h_N(nt)/t} ≤ |T_n(0)| ≤ (e^{C_N}/t)e^{h_N(nt)/t}`, `|T_n(e)| ≤ |T_n(0)|` (`e ≥ 0` even), for all `n` and `0 < t ≤ 1`; `h_N″ ≤ −2`, `h_N′(u_N) = 0`, `h_N(u_N) = π²/(15N²)`, `h_N(u) ≤ π²/(6N²) − u²`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 160",
+   "v": 168,
+   "kind": "Theorem",
+   "label": "160",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_T160",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74AT160.lean",
+     "line": 243,
+     "scope": "**v168 Theorem 160.** `ζ` a primitive root of unity of even order `N = 2M`, `q = ζe^{−t}`, `ν(J) = ⌊(J + M)/N⌋` (the number of `1 ≤ i ≤ J` with `i ≡ M mod N`). For even `e = 2k ≥ 0` and `J ≥ 0` there are `C, t₀ > 0` with, for `0 < t ≤ t₀`: (B) for `r ≥ 1`: `|𝔉_B(2r − 1, e) + 2Σ_{j=1}^{J}(−q)_{j−1}q^{j(1−r)}Φ(e − 2j)| ≤ C·t^{ν(J)−2}e^{π²/(15N²t)}`; (A) for every integer `k₀`: `|𝔉_A(2k₀ − 1, e) − Σ_{0≤n<k₀}T_n(e)π_{k₀−n} − 2Σ_{j=1}^{J}(−1)^{j−1}(−q)_{j−1}q^{j(1−k₀)}Φ^{≥k₀}(e + 2j)| ≤ C·t^{ν(J)−3}e^{π²/(15N²t)}`."
     }
    ]
   },
