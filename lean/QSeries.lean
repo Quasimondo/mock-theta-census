@@ -332,6 +332,7 @@ public import QSeries.ClassNumber.ZagierModular
 public import QSeries.Analytic.WeightedPolyTail
 public import QSeries.Analytic.SignPersist
 public import QSeries.Analytic.StarPrimitive
+public import QSeries.Analytic.GaussHalfSum
 
 /-!
 # QSeries

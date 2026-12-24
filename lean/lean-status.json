@@ -4255,6 +4255,34 @@
    ]
   },
   {
+   "id": "Theorem 62",
+   "v": 71,
+   "kind": "Theorem",
+   "label": "62",
+   "status": "partial",
+   "parts": {
+    "second parts of c and d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_theorem62_cd",
+     "part": "second parts of c and d",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62.lean",
+     "line": 122,
+     "scope": "**Theorem 62 (c) and (d), second parts** of v71: `0 < 𝔪(q) < 1` for `0 < q < 1`, and `0 < ω(−e^{−ε}) ≤ 1 + (π/(8ε))^{1/2}` for `ε > 0`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ]
+  },
+  {
    "id": "Lemma P36",
    "v": 72,
    "kind": "Lemma",

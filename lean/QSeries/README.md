@@ -760,6 +760,8 @@ RogersRamanujan, never `MockTheta`.
 - `StarPrimitive.lean`: holomorphic functions on star-convex or convex open sets have a
   primitive (`exists_primitive_of_starConvex`, `exists_primitive_of_convex`); the fundamental
   theorem along paths differentiable off a countable set, and a length bound for it.
+- `GaussHalfSum.lean`: `Σ_{n≥0} e^{−an²} ≤ 1 + ½√(π/a)` for `a > 0`, with convergence
+  (`tsum_exp_neg_mul_sq_le_sharp`; the terms `n ≥ 1` against `∫₀^∞ e^{−ax²}`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
