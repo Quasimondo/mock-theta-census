@@ -673,6 +673,23 @@ RogersRamanujan, never `MockTheta`.
   `Σ_{n≥0} (n+1)^A e^{−cy(n+1)} ≤ C·y^{−(A+1)}` (`tsum_rpow_mul_exp_le`), and the upper
   incomplete gamma function `upperGamma s u = Γ(s, u)` with `0 ≤ Γ(s, u) ≤ C(1 + u^{s−1})e^{−u}`
   (`upperGamma_le`).
+- `BesselKMellin.lean`: `K_ν(x) = ½∫e^{−x cosh u+νu}du` (`besselK`): bounds, holomorphy in `x`, Mellin
+  transform `2^{ρ−2}Γ((ρ+ν)/2)Γ((ρ−ν)/2)`.
+- `MellinSector.lean`: rotation of Mellin contours, exponential decay of Mellin transforms in
+  vertical strips, Gamma bounds, open sectors `sectorSet`.
+- `MaassBessel.lean`: coefficient data `MaassCoeffs` and K-Bessel sums `besselSum`; a functional
+  equation `φ(1/y) = ±yWφ(y)` makes the Mellin transforms entire and decaying.
+- `MaassLFunction.lean`: `φ₀`, `φ₁` of a K-Bessel Fourier series (`maassPhi0`, `maassPhi1`) and their
+  Mellin transforms (Dirichlet series times Bessel–Mellin factors).
+- `MaassGammaFactors.lean`: the Lewis–Zagier gamma factors (`maassAlpha`, `maassBeta`, …):
+  duplication identities, `sin`/`cos` product formulas, decay `e^{−(π/2−1/16)|Im ρ|}`.
+- `MaassLineIntegral.lean`: line integrals `∫h(c+iτ)w^{−c−iτ}dτ` (`lineInt`): holomorphy on sectors,
+  contour shift, the Cahen–Mellin formula.
+- `MaassPeriodMellin.lean`: L-functions `maassL0`, `maassL1` of vectors of Maass forms, their
+  functional equations (`MaassFE`), the kernel `maassG` and its decay.
+- `MaassPeriod.lean`: period functions of vectors of Maass forms (Lewis–Zagier I §4, vector form):
+  `F(z) − z^{−2s}WF(−1/z)` continues to `ℂ∖(−∞,0]` and is `O(|z|^{−C})` on `Re z ≥ 0`, `0 < C < 2 Re s`
+  (`maass_period_function`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

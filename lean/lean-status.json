@@ -5442,6 +5442,24 @@
    ]
   },
   {
+   "id": "Lemma P71",
+   "v": 94,
+   "kind": "Lemma",
+   "label": "P71",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N65.n65f_lemmaP71",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65FLemmaP71.lean",
+     "line": 193,
+     "scope": "**v94 Lemma P71.** Let `Re s > 0`, `W² = 1`, and let `U = (u_k)` (`k ∈ ι`, `ι` finite) be ℝ-differentiable on the upper half-plane with `u_k(x + iy) = √y Σ_{m ∈ ℤ} A_{k,m} K_{s−1/2}(2π|m + κ_k|y) e^{2πi(m+κ_k)x}`, `A_{k,m} = 0` if `m + κ_k = 0`, `|A_{k,m}| ≤ B|m + κ_k|^c`, and `U(−1/z) = W U(z)`. Then `Ψ(z) = F(z) − z^{−2s} W F(−1/z)` (`F = n65fF`, on `Im z ≠ 0`) extends to a holomorphic function on `ℂ ∖ (−∞, 0]` which is `O(|z|^{−C})` uniformly on `Re z ≥ 0` for every `0 < C < 2 Re s`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P72",
    "v": 94,
    "kind": "Lemma",

@@ -272,6 +272,14 @@ public import QSeries.Analytic.SinBernoulli
 public import QSeries.Analytic.SinhMoment
 public import QSeries.Borel.SokalSector
 public import QSeries.Analytic.ExpSumBound
+public import QSeries.Analytic.BesselKMellin
+public import QSeries.Analytic.MellinSector
+public import QSeries.Analytic.MaassBessel
+public import QSeries.Analytic.MaassLFunction
+public import QSeries.Analytic.MaassGammaFactors
+public import QSeries.Analytic.MaassLineIntegral
+public import QSeries.Analytic.MaassPeriodMellin
+public import QSeries.Analytic.MaassPeriod
 
 /-!
 # QSeries
