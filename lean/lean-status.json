@@ -5343,6 +5343,24 @@
    ]
   },
   {
+   "id": "Observation L1",
+   "v": 80,
+   "kind": "Observation",
+   "label": "L1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_observationL1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DL1.lean",
+     "line": 83,
+     "scope": "**Observation L1** (v80): for `Im x < 0`, a line admissible for the strip `0` at `c₀ = 0` and every `k ∈ ℤ`, with `a = ½ + kx`: `Ψ°_k = c_a·J(a/b) − c_a·I((a−1)/b)·G₁ + c_a·P⁻¹·I(a/b)·G₂ = F°(−q^k) = −(−1)ᵏQ^{k(k+1)/2}·Ψ̂_k/(2(−Q;Q)∞)`, `F° = ½(f_{Q^{1/2}} + f_{−Q^{1/2}})` (sums of `(E_{Q,1})`), `−q^k = −Q^{−k}`. Scope: `Q^{1/2} = e^{−πix}`; `G = (G₁, G₂) = n20_G (−P)` (`½𝔱V₋ + ½WV₊` at the nome `−P`); `c_a = n27_ca`, `J = n39_J` along the given line, `I = n33_FI`; `Ψ̂_k = n26_t75_PsiHat`; `k(k+1)/2 = zTri k`. Proved for all `k`, as in the text (not only `k = −3, …, 4`). [formalises: v80 Observation L1]"
+    }
+   ]
+  },
+  {
    "id": "Observation D1",
    "v": 81,
    "kind": "Observation",
