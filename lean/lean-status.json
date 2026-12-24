@@ -795,7 +795,9 @@
    "status": "proved",
    "parts": {
     "a": "proved",
-    "b": "proved"
+    "a, locally uniform in a": "proved",
+    "b": "proved",
+    "b, locally uniform in a": "proved"
    },
    "decls": [
     {
@@ -813,11 +815,31 @@
      "file": "lean/MockTheta/N62VMain.lean",
      "line": 275,
      "scope": "**Theorem 13 (b)** of v22: for `0 < a < 1` there is `ε(a) > 0` such that Theorem 13 (a) holds uniformly for `0 ≤ arg x ≤ ε(a)`: with `b = √x`, `t = −2πix`, `W` the root of `W² + W = e^{−2πia}` with `Im W > 0`, `w₀ = Log W`, `V(w) = −w²/2 − 2πi(a − 1)w + Li₂(−e^w)`, `V″(w₀) = −(1 + 2W)/(1 + W)`:"
+    },
+    {
+     "name": "MockTheta.N67.n67_u_thm13b_unif",
+     "part": "b, locally uniform in a",
+     "status": "proved",
+     "file": "lean/MockTheta/N67UMain.lean",
+     "line": 322,
+     "scope": "**v22 Theorem 13 (b) locally uniformly in `a`**: for `[a₁, a₂] ⊂ (0, 1)` there are one `ε > 0`, one `C` and one `x₁ > 0` such that for all `a ∈ [a₁, a₂]`, `W` the root of `W² + W = e^{−2πia}` with `Im W > 0`, `w₀ = Log W`, `b = √x`, `t = −2πix`: `|I((a−1)/b) − M(x)| ≤ C·|x|·|M(x)|` for `0 < |x| ≤ x₁`, `0 ≤ arg x ≤ ε`, `M(x) = (1/(2πb))·(−i)·(2πt/V″(w₀))^{1/2}·e^{V(w₀)/t}`."
+    },
+    {
+     "name": "MockTheta.N67.n67_u_thm13a_unif",
+     "part": "a, locally uniform in a",
+     "status": "proved",
+     "file": "lean/MockTheta/N67UMain.lean",
+     "line": 366,
+     "scope": "**v22 Theorem 13 (a) locally uniformly in `a`** (`N56.n56_thm13_unif` for every root `W`): for `[a₁, a₂] ⊂ (0, 1)` one `C` and one `x₁ > 0` serve for all `a ∈ [a₁, a₂]` and all `0 < δ < π/2`: `|I((a−1)/b) − M(x)| ≤ C·x·|M(x)|` for real `0 < x ≤ x₁`."
+    },
+    {
+     "name": "MockTheta.N67.n67_u_thm13",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N67UMain.lean",
+     "line": 405,
+     "scope": "**Theorem 13** of v22: with `b = √x`, `t = −2πix`, `W` the root of `W² + W = e^{−2πia}` with `Im W > 0`, `w₀ = Log W`, `V(w) = −w²/2 − 2πi(a − 1)w + Li₂(−e^w)`, `V″(w₀) = −(1 + 2W)/(1 + W)` and `M(x) = n67_u_M a W x = (1/(2πb))·(2πt/(−V″(w₀)))^{1/2}·e^{V(w₀)/t}` (the root as `−i·(2πt/V″(w₀))^{1/2}`, principal root), `I((a−1)/b) = M(x)·(1 + O(t))`: (a) at real `x → 0⁺`; (b) uniformly for `0 ≤ arg x ≤ ε(a)` with some `ε(a) > 0`; and the constants (`C`, `x₁`, and `ε`) are uniform for `a` in compact subsets of `(0, 1)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {

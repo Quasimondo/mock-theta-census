@@ -1160,3 +1160,5 @@ public import MockTheta.N66EThm8
 public import MockTheta.N66FThm19c
 public import MockTheta.N66GThm1
 public import MockTheta.N66HLemma2
+public import MockTheta.N67UL1
+public import MockTheta.N67UMain
