@@ -1946,3 +1946,8 @@ public import MockTheta.N75MT182c
 public import MockTheta.N75MT182d
 public import MockTheta.N75MT182e
 public import MockTheta.N75MT182f
+public import MockTheta.N75OAlg
+public import MockTheta.N75OR1
+public import MockTheta.N75OT173
+public import MockTheta.N75OT173b
+public import MockTheta.N75OT174

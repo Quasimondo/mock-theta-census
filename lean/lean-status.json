@@ -14982,6 +14982,26 @@
    ]
   },
   {
+   "id": "Corollary 40",
+   "v": 175,
+   "kind": "Corollary",
+   "label": "40",
+   "status": "partial",
+   "parts": {
+    "ii and iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_o_corollary40",
+     "part": "ii and iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N75OT174.lean",
+     "line": 305,
+     "scope": "**v175 Corollary 40 (ii), (iii).** (ii) For every primitive root `ζ` of even order `N = 2M`, the zeros of Observation M50 (a) of v174 are zeros: `Ξ_{2i,2j}(ζ) = 0` for `i + j ≡ 0 mod N` with `i` odd, and, if `4 ∣ N`, for `(i, j) ≡ (N/2, N/2 + 1)` or `(N/2 + 1, N/2)`; for the sign twist the same with `i` replaced by `i + N/2` (Theorem 173 (v)). (iii) For odd `k`, `|𝔉(−2k, 2k)| ≤ (C/t²)e^{π²/(15N²t)}` (exponent at most `1/60`), so `𝔉(−2k, 2k)/E₂ → 0`, while `d1243 = 𝔉(2, 2)` has `d1243/(t·d1151) → 1/4` at `q = −1`, where `Ξ_{2,2}(−1) = Ξ_{−2,2}(−1)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P169",
    "v": 175,
    "kind": "Lemma",
@@ -15049,6 +15069,42 @@
      "file": "lean/MockTheta/R175T.lean",
      "line": 599,
      "scope": "**Theorem 172** (v175), for the class of d1151, `𝔉 = rk_G`, `Φ = rk_P`: (a) for every integer `k`, `𝔉(−2k, 2k) + q^{1+k}·𝔉(−2k − 4, 2k + 4) = 2Φ(−2k) + 2q^{1+k}·Φ(2k + 4)`; (b) for integers `i, j` with `s = −(i + j) ≥ 0`, `𝔉(2i, 2j) = (−1)^s·T_s(−i; 1/q)·𝔉(0, 0)` plus an element of `𝒮`; (c) for every integer `i`, `𝔉(2i, 2i + 4) = (q^{1+i} − 1)·𝔉(2i + 2, 2i + 4) + 2Φ(2i + 4)`, and `𝔉(2, 2) = q²(q³ − 1)(q² − 1)·𝔉(4, 6) − (1 + q³)·𝔉(2, 4) + 2Φ(2) + 2q³Φ(4) + 2q⁵Φ(6)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 173",
+   "v": 175,
+   "kind": "Theorem",
+   "label": "173",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_o_theorem173",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75OT173b.lean",
+     "line": 180,
+     "scope": "**v175 Theorem 173.** `ζ` a primitive root of unity of even order `N = 2M`, `ζ̄ = 1/ζ`, `x = 2^{−1/N}`, `Ξ_{2k,2l}(ζ) = n75_o_Xi M ζ k l`. (i) `Ξ_{0,0}(ζ) ≠ 0` and `t·log|d1151(ζe^{−t})| → π²/(6N²)`. (ii) For all integers `i, j` and `s ≡ −(i + j) mod N`: `Ξ_{2i,2j} = (−x)^s T_s(−i; ζ̄) Ξ_{0,0}`. (iii) `Ξ_{0,0}(ζ) = N²/(g(ζ̄)·Σ_{s<N} (−x)^s H_s(ζ̄))`, every `Ξ_{2i,2j}(ζ)` lies in `ℚ(ζ, 2^{1/N})`, and `Ξ_{0,0}(−1) = 4/(1 − √2)`. (iv) `Ξ_{2i,2j} = 0` exactly when `T_s(−i; ζ̄) = 0`; for `i + j ≡ 0 mod N` exactly when `i` is odd; and, if `4 ∣ N`, for `(i, j) ≡ (N/2, N/2 + 1)` or `(N/2 + 1, N/2)` mod `N`. (v) For the sign twist `(−1)^m`: `Ξ⁻_{d,e} = Ξ_{d+N,e}`, and `𝔉⁻(2k, 2l)/E₂ → x^{k+l}Ξ_{2k+N,2l}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 174",
+   "v": 175,
+   "kind": "Theorem",
+   "label": "174",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_o_theorem174",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75OT174.lean",
+     "line": 147,
+     "scope": "**v175 Theorem 174.** At `q = −e^{−t}`, `t → 0⁺`: `d1243/(t·E₂) → −(1 + √2)`, `d1243/(t·d1151) → 1/4`, `t·log|d1243| → π²/24`; and `𝔉(4, 6)/E₂ → r/2`, `𝔉(2, 4)/E₂ → r`."
     }
    ]
   },
