@@ -69,6 +69,12 @@ RogersRamanujan, never `MockTheta`.
   the centre), `mulH`, the reciprocal `invB`, the join `hull`, `e^z` for any `z` (`expA`). The
   agreement with the census's principal `Li2c` (inversion formula, strip) is in
   `MockTheta/N76GLi2.lean`.
+- `SqrtLog.lean`: balls of the principal square root (`sqrtB`, centred at a candidate `s`,
+  `|z^{1/2} − s| ≤ |z − s²|/Re s`, refined to `/(2|s| − r₁)`; `mem_sqrtB`) and of the principal
+  logarithm (`logB`, `log z = l + log(z·e^{−l})` for `|z·e^{−l} − 1| ≤ 1/2`; `mem_logB`), with
+  Newton candidates (`sqrtNewton`, `logNewton`); real intervals as balls (`realB`); `e^z` on wide
+  balls as `e^c·e^h` (`expC`) and the matching `Li₂(e^{iw})` (`li2eC`, geometric tail at
+  `ρ = |centre| + rad`).
 
 ### Classical q-series identities (`QSeries/Identities/`)
 

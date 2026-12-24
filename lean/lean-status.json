@@ -29552,12 +29552,38 @@
    ]
   },
   {
+   "id": "Lemma P365",
+   "v": 270,
+   "kind": "Lemma",
+   "label": "P365",
+   "status": "partial",
+   "parts": {
+    "for a contour of our own, with |s| ≥ 1.98": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_r_P365",
+     "part": "for a contour of our own, with |s| ≥ 1.98",
+     "status": "proved",
+     "file": "lean/MockTheta/N76RP365.lean",
+     "line": 522,
+     "scope": "**Lemma P365** of v270: for every `a ∈ [0.95, 1]` a contour through `w₀ = log W₀(a)` (analytic branch `W₀`) with `Im D ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on it."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
+   ]
+  },
+  {
    "id": "Theorem 302",
    "v": 270,
    "kind": "Theorem",
    "label": "302",
    "status": "partial",
    "parts": {
+    "second form for 0 < arg x": "proved",
     "second form for 0 < arg x, given Lemma P365": "proved"
    },
    "decls": [
@@ -29568,6 +29594,14 @@
      "file": "lean/MockTheta/N76HZ1.lean",
      "line": 94,
      "scope": "**Theorem 302** of v270, given Lemma P365. Uniformly for `0.95 ≤ a ≤ 1` and `0 < arg x ≤ 60°`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))` with the analytic branch `W₀`."
+    },
+    {
+     "name": "MockTheta.N76.n76_r_thm302",
+     "part": "second form for 0 < arg x",
+     "status": "proved",
+     "file": "lean/MockTheta/N76RP365.lean",
+     "line": 530,
+     "scope": "**Theorem 302** of v270. Uniformly for `0.95 ≤ a ≤ 1` and `0 < arg x ≤ 60°`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))` with the analytic branch `W₀`."
     }
    ]
   },

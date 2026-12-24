@@ -2044,3 +2044,6 @@ public import MockTheta.N76QLift
 public import MockTheta.N76QRay
 public import MockTheta.N76QRayC
 public import MockTheta.N76QP296
+public import MockTheta.N76RBall
+public import MockTheta.N76RCert
+public import MockTheta.N76RP365

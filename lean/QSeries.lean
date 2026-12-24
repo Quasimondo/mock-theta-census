@@ -402,6 +402,7 @@ public import QSeries.Analytic.ConvExpReal
 public import QSeries.Analytic.RealAnalyticExt
 public import QSeries.Analytic.EntireApproxCoeff
 public import QSeries.Analytic.RootBall
+public import QSeries.Ball.SqrtLog
 
 /-!
 # QSeries
