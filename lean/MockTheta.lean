@@ -840,3 +840,9 @@ public import MockTheta.N40T263
 public import MockTheta.N40T266
 public import MockTheta.N41Par
 public import MockTheta.N41T270
+public import MockTheta.N39Phi
+public import MockTheta.N39Adm
+public import MockTheta.N39Line
+public import MockTheta.N39Res
+public import MockTheta.N39Path
+public import MockTheta.N39Glue

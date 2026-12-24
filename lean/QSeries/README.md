@@ -438,6 +438,11 @@ RogersRamanujan, never `MockTheta`.
 - `RecurrenceSumW.lean`: the weighted version of the second sum: for `‖p‖ < 1`, `‖w‖ ≤ 1` and
   `b_{m+2} = t·p^{2m+1}(b_m + p·b_{m+1})`, `Σ(−1)ᵐwᵐb_m = b₀·Σ(−tw)ᵏp^{k(k−1)}(wp; p²)_k(1 +
   twp^{2k}) − b₁·w·Σ(−tw)ᵏp^{k(k−1)}(wp; p²)_k·p^{2k}` (`tsum_alt_w_of_rec_up`).
+- `IdentityPreconnected.lean`: the identity theorem along a preconnected set inside the domain of
+  holomorphy, in any normed space (`eventuallyEq_of_isPreconnected`), and the cut plane minus a
+  countable set is preconnected (`isPreconnected_slitPlane_diff_countable`).
+- `QPochhammerJointHolo.lean`: `(a, q) ↦ (a; q)_∞` is jointly holomorphic on `ℂ × {‖q‖ < 1}`
+  (`differentiableAt_qPochhammerInf_prod`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

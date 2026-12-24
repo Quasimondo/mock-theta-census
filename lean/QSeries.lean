@@ -186,6 +186,8 @@ public import QSeries.Arithmetic.BinQuadGenusPsi
 public import QSeries.Arithmetic.BinQuadGenus
 public import QSeries.Arithmetic.SqrtNegTen
 public import QSeries.Arithmetic.DivisorPairing
+public import QSeries.Analytic.IdentityPreconnected
+public import QSeries.Analytic.QPochhammerJointHolo
 
 /-!
 # QSeries

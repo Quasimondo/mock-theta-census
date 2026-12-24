@@ -588,10 +588,11 @@
    "v": 35,
    "kind": "Proposition",
    "label": "M",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i and ii": "proved",
     "i, 𝒥 without W": "proved",
+    "iii": "proved",
     "iii, J₀ across the positive real axis": "proved"
    },
    "decls": [
@@ -618,12 +619,23 @@
      "file": "lean/MockTheta/N37PropM.lean",
      "line": 153,
      "scope": "**Proposition M (i) and (ii)** of v35. Let `Im x > 0`, `κ = c₀ + x/2`, `P = {(m + ½)x + n + ½ : m, n ≥ 0}`. (i) The first row `(1, 𝒥(a), 𝒥(a + x))` of `𝐒_y` continues from `𝒜₀` to a meromorphic function of `(a, κ) ∈ ℂ²`: on `𝒜_k`, `k ≥ 0`, `𝒥(a) = ν(a)·J_k(a₁/b) + Σ_{0≤n<k} t_n`; its poles are at most those of `ν`, on `P`. The same holds for `W = R·𝐒_y`. (ii) (S) `K·𝐉(S·P)·W(P) = Δ_y(P)·𝐉(P)` holds for all `(a, κ)`."
+    },
+    {
+     "name": "MockTheta.N39.n39_propM_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N39Glue.lean",
+     "line": 455,
+     "scope": "**Proposition M (iii) of v35.** The same formula defines the continuation for `x ∈ ℂ \\ (−∞, 0]`: `𝐒_y` is meromorphic in `(a, κ, x)` on `ℂ × ℂ × (ℂ \\ (−∞, 0])` with poles at most at `κ ∈ P = {(m + ½)x + n + ½ : m, n ≥ 0}`."
+    },
+    {
+     "name": "MockTheta.N39.n39_propM",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N39Glue.lean",
+     "line": 479,
+     "scope": "**Proposition M of v35** (meromorphic continuation), all three parts."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
