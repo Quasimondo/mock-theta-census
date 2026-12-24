@@ -5102,7 +5102,9 @@
    "label": "69",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "a, and b for the existence of the expansion": "proved",
+    "b, the existence of the expansion": "proved"
    },
    "decls": [
     {
@@ -5112,6 +5114,22 @@
      "file": "lean/MockTheta/N73DT69b.lean",
      "line": 375,
      "scope": "**Theorem 69 (a)** (v74): `W(−e^{−ε}) = C₀e^{π²/(20ε)}(1 + O(ε))` as `ε → 0⁺`, with `C₀ = √2·ϕ/5^{1/4}`, `ϕ = φ⁻¹ = (√5 − 1)/2`."
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem69b",
+     "part": "b, the existence of the expansion",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT69c.lean",
+     "line": 691,
+     "scope": "**Theorem 69 (b)** (v74): the complete asymptotic expansion `W(−e^{−ε}) = C₀e^{π²/(20ε)}·(Σ_{k=0}^{K} b_kεᵏ + O(ε^{K+1}))` for every `K ≥ 0`, with `b₀ = 1` and coefficients `b_k` that do not depend on `K`."
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem69",
+     "part": "a, and b for the existence of the expansion",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT69c.lean",
+     "line": 734,
+     "scope": "**Theorem 69** (v74), parts (a) and (b)."
     }
    ],
    "parts_stated": [

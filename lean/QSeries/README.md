@@ -891,6 +891,10 @@ RogersRamanujan, never `MockTheta`.
   from `−∞` to `p₀` and one from `p_n` to `+∞`, for `f` holomorphic on `{Im w > c}` (`c < 0`) with
   `‖f(w)‖ ≤ Ce^{−κ|Re w|}` far out in the strips between `ℝ` and the two rays
   (`integral_eq_polyline`, which also gives the integrability of the line and of the two rays).
+- `LocalTaylorBound.lean`: Taylor's theorem with a local remainder for `Cⁿ` maps `ℝ → E`,
+  `‖f(s) − Σ_{k<n} (sᵏ/k!)f⁽ᵏ⁾(0)‖ ≤ C|s|ⁿ` for `|s| ≤ r` (`contDiff_taylor_local`).
+- `PolyMulTrunc.lean`: the product of two polynomials of degree `< N` truncated at degree `N`,
+  error `≤ (Σ‖p_i‖)(Σ‖q_j‖)‖x‖ᴺ` for `‖x‖ ≤ 1` (`poly_mul_trunc_norm_le`, `polyMulCoeff`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
