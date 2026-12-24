@@ -161,6 +161,15 @@ public import QSeries.Indefinite.ShadowTen
 public import QSeries.Indefinite.ShadowFive
 public import QSeries.Indefinite.ShadowCancel
 public import QSeries.Indefinite.HolCone
+public import QSeries.Indefinite.ThetaHatMoebius
+public import QSeries.Indefinite.ThetaLaws
+public import QSeries.Indefinite.ThetaHolDiff
+public import QSeries.Indefinite.ShadowModes
+public import QSeries.Indefinite.DeltaMoebius
+public import QSeries.Indefinite.DeltaLevel
+public import QSeries.Indefinite.DeltaVanish
+public import QSeries.Modular.QSeriesBounds
+public import QSeries.Modular.ProjValence
 
 /-!
 # QSeries

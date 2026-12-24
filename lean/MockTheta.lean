@@ -801,3 +801,6 @@ public import MockTheta.N33MLine
 public import MockTheta.N33PropM
 public import MockTheta.N32HolCone
 public import MockTheta.N32Delta
+public import MockTheta.N35Step
+public import MockTheta.N35Check
+public import MockTheta.N35T269

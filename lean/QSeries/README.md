@@ -516,6 +516,13 @@ RogersRamanujan, never `MockTheta`.
   `𝔣₁ → e^{−πi/24}𝔣`, `𝔣₂ → e^{πi/12}𝔣₂`, `η → e^{πi/12}η`) and `u → −1/u` (`𝔣 → 𝔣`, `𝔣₁ ↔ 𝔣₂`); at
   the cusp `1`, `u = 1 − 1/w`: `𝔣(u) = e^{−πi/24}𝔣₂(w)`, `𝔣₁(u) = e^{−πi/24}𝔣(w)`, `𝔣₂(u) =
   e^{πi/12}𝔣₁(w)`, `η(u) = e^{πi/12}(−iw)^{1/2}η(w)`.
+- `QSeriesBounds.lean`: `qser a τ = Σ a(n)e^{2πiτn}` for polynomially bounded `a` (`PolyBdC`):
+  summability, holomorphy on `ℍ`, polynomial growth `K(1 + Im τ^{−A})`, decay `O(e^{−2πB Im τ})`
+  if `a(n) = 0` for `n < B`, uniqueness of coefficients (`qser_eq_zero`), periodicity.
+- `ProjValence.lean`: the projective valence bound: a holomorphic `f` on `ℍ` with
+  `f(γτ) = C_γ(cτ + d)^k f(τ)` on `Γ(N)`, `N ≥ 3`, polynomial growth and
+  `f = O(e^{−2πB Im τ})` at `i∞` with `k·#unimodRows(N) < 24B` vanishes
+  (`eq_zero_of_projInvariant`, index form `eq_zero_of_projInvariant_index`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
@@ -658,6 +665,25 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   `½(θ₃Θ̂_u(τ/2) + e(−ε/10)θ₃Θ̂_u((τ+1)/2)) − θ₄F̂_{u′}` (`shadow_cancel_phi`, `shadow_cancel_psi`).
 - `HolCone.lean`: `F_u`, `Θ_u` as explicit two-sided sign sums (`F10hol_eq`, `Th5hol_eq`) and the
   regrouping tools `tsum_progression`, `tsum_symm`, `tsum_fiber`.
+- `ThetaHatMoebius.lean`: the Möbius law `ϑ̂_{(k₁/N₁, k₂/N₂),0}(γτ) = (cτ + d)·K_γ·ϑ̂(τ)` for
+  `γ ≡ 1` modulo `(2N₁, 2N₂)` in `b, c` and `(N₁, N₂)` in `d`, `c > 0`, with `K_γ` an explicit
+  product of Gauss sums independent of the characteristic (`thetaHat_moebius`,
+  `thetaHat_moebius_explicit`).
+- `ThetaLaws.lean`: `θ₃(τ) = θ(2τ)`, `θ₄(τ) = θ(2τ + 1)`, `θ₃, θ₄ ≠ 0` on `ℍ`, and the Möbius laws
+  of `θ₃(τ/2)`, `θ₃((τ+1)/2)`, `θ₄(τ)` from `jacobiTheta_moebius`.
+- `ThetaHolDiff.lean`: `ϑ^{c₁,c₂}_{a,b}` is holomorphic on `ℍ` (`thetaHol_differentiableOn`,
+  via `0 ≤ Q(r)` where the signs differ); holomorphy of `θ₃`, `θ₄`, `Θ_u`, `F_u`, `U_u`, `R`, `L`.
+- `ShadowModes.lean`: means over a period of holomorphic periodic functions do not depend on the
+  height (`periodic_integral_eq`); a combination `X·H_{w₀}(τ/2) + Y·H_{w₀}((τ+1)/2)` is
+  holomorphic only if `X = Y = 0` (`H5_modes_holo`).
+- `DeltaMoebius.lean`: if `Û(τ/2)`, `Û((τ+1)/2)`, `R̂(τ)` transform under some `g` with a common
+  factor and constants `C₁, C₂, C_R`, then `C₁ = C₂ = C_R` and `Δ = L̂ − R̂` transforms with
+  `C_R` (`delta_moebius_of`; no Gauss sums needed).
+- `DeltaLevel.lean`: `Δ(γτ) = C_γ(cτ + d)(−i(cτ + d)/c)^{1/2}Δ(τ)` and `Δ(γτ)² =
+  C′_γ(cτ + d)³Δ(τ)²` for `γ ≡ 1 (mod 80)`, `c > 0` (`delta_moebius`, `delta_sq_moebius`);
+  `projInv_of_lev80`: from such laws and period `80` to all of `Γ(80)`.
+- `DeltaVanish.lean`: the valence step: if `Δ = q^{±1/10}Σ a(n)qⁿ` with polynomially bounded
+  `a` and `a(n) = 0` for `n ≤ 288`, then `a = 0` (`delta_vanish`).
 
 ## Licence
 

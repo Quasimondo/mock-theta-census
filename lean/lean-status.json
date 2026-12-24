@@ -14593,7 +14593,7 @@
    "v": 247,
    "kind": "Corollary",
    "label": "110",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorem 269": "proved"
    },
@@ -14605,6 +14605,14 @@
      "file": "lean/MockTheta/N25C110.lean",
      "line": 654,
      "scope": "**v247 Corollary 110**, given Theorem 269. With `a_φ(m)`, `a_ψ(m)` the coefficients of `θ₄(0, q)φ₁₀,even(q)` and `θ₄(0, q)ψ₁₀,even(q)` (`n25_faφ`, `n25_faψ`):"
+    },
+    {
+     "name": "MockTheta.N35.n35_corollary110",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N35T269.lean",
+     "line": 143,
+     "scope": "**v247 Corollary 110**. With `a_φ(m)`, `a_ψ(m)` the coefficients of `θ₄(0, q)φ₁₀,even(q)` and `θ₄(0, q)ψ₁₀,even(q)` (`n25_faφ`, `n25_faψ`):"
     }
    ]
   },
@@ -14661,7 +14669,7 @@
    "v": 247,
    "kind": "Theorem",
    "label": "269",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given the valence formula step": "proved"
    },
@@ -14673,6 +14681,14 @@
      "file": "lean/MockTheta/N25T269.lean",
      "line": 147,
      "scope": "**v247 Theorem 269**, given the modular step: for all `m`, `(θ₄(0, q)φ₁₀,even(q))[m] = Σ_{x² − 10y² = 10m + 1, x > 0, |10y| < 3x} (−1)^y χ₁₀*(x)` and `(θ₄(0, q)ψ₁₀,even(q))[m] = Σ_{x² − 10y² = 10m − 1, x > 0, |10y| < 3x} (−1)^y χ̃₁₀*(x)`."
+    },
+    {
+     "name": "MockTheta.N35.n35_theorem269",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N35T269.lean",
+     "line": 123,
+     "scope": "**v247 Theorem 269**: for all `m`, `(θ₄(0, q)φ₁₀,even(q))[m] = Σ_{x² − 10y² = 10m + 1, x > 0, |10y| < 3x} (−1)^y χ₁₀*(x)` and `(θ₄(0, q)ψ₁₀,even(q))[m] = Σ_{x² − 10y² = 10m − 1, x > 0, |10y| < 3x} (−1)^y χ̃₁₀*(x)`."
     }
    ]
   },
