@@ -7139,9 +7139,10 @@
    "v": 129,
    "kind": "Lemma",
    "label": "P105",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "Im x < 0": "proved"
+    "Im x < 0": "proved",
+    "Im x > 0": "proved"
    },
    "decls": [
     {
@@ -7151,6 +7152,22 @@
      "file": "lean/MockTheta/N69BP105.lean",
      "line": 149,
      "scope": "**Lemma P105** of v129 for `Im x < 0`. `Φ_b(y₀)` (`= Φ_{1/b}(ib/2)`) is finite and not zero, and the residues of `f(y) = e^{−πiy² + 2πuy}/(Φ_b(y)(1 + e^{2πy/b}))` at the poles `y_k = ib(k + ½)` are `C·zᵏq^{k(k+1)/2}(−q; q)_k` (`k ≥ 0`) and `C·z^{−m−1}q^{m²+m}/(2(−q; q)_m)` (`k = −m − 1`), `C = −(b/2π)·e^{πix/4}·z^{1/2}/Φ_b(y₀)`, `z = e^{2πiub}`, `z^{1/2} = e^{πiub}`, `q = e(x)`."
+    },
+    {
+     "name": "MockTheta.N74.n74_P105_upper",
+     "part": "Im x > 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N74P105.lean",
+     "line": 164,
+     "scope": "**Lemma P105** of v129 for `Im x > 0`. `Φ_b(y₀)` (`= Φ_b(ib/2)`) is finite and not zero, and the residues of `f(y) = e^{−πiy² + 2πuy}/(Φ_b(y)(1 + e^{2πy/b}))` at the poles `y_k = ib(k + ½)` are `C·zᵏq^{k(k+1)/2}(−q; q)_k` (`k ≥ 0`) and `C·z^{−m−1}q^{m²+m}/(2(−q; q)_m)` (`k = −m − 1`), `C = −(b/2π)·e^{πix/4}·z^{1/2}/Φ_b(y₀)`, `z = e^{2πiub}`, `z^{1/2} = e^{πiub}`, `q = e(x)`."
+    },
+    {
+     "name": "MockTheta.N74.n74_P105",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74P105.lean",
+     "line": 306,
+     "scope": "**Lemma P105** of v129, both half-planes. For `Im x ≠ 0`, with `Φ_b` the product formula at the modulus `x` (`Im x > 0`) or at `1/x` (`Im x < 0`, `Φ_b = Φ_{1/b}`): `Φ_b(ib/2)` is finite and not zero, the poles `y_k = ib(k + ½)` of the kernel integrand are simple (the limits below are not zero), and the residues are `C·zᵏq^{k(k+1)/2}(−q; q)_k` (`k ≥ 0`) and `C·z^{−m−1}q^{m²+m}/(2(−q; q)_m)` (`k = −m − 1`), `C = −(b/2π)·e^{πix/4}·z^{1/2}/Φ_b(ib/2)`."
     }
    ]
   },
