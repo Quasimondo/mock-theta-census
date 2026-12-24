@@ -374,6 +374,9 @@ public import QSeries.Modular.NormValence
 public import QSeries.Modular.WronskianBound
 public import QSeries.AppellLerch.ThetaLogDeriv
 public import QSeries.Analytic.TaylorExpPolyRat
+public import QSeries.Ball.Dilog
+public import QSeries.Analytic.SectorStripPL
+public import QSeries.Analytic.QPochhammerUpperLog
 
 /-!
 # QSeries

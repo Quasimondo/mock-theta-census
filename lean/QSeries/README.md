@@ -59,6 +59,16 @@ RogersRamanujan, never `MockTheta`.
   recurrences whose radii grow exponentially.
 - `Pi128.lean`: `(c − 1)/2¹²⁸ < π < (c + 1)/2¹²⁸`, `c = ⌊2¹²⁸π⌋` (Mathlib's `pi_lower_bound`,
   `pi_upper_bound` with 72-step witnesses), and the ball `piB128` of `π` at scale `2¹²⁸`.
+- `Dilog.lean`: the dilogarithm `Li₂` (`Analytic.li2`, the series) on balls: geometric tail for
+  `‖z‖ ≤ ρ < 1`; near and on the unit circle (`‖z‖ ≤ 1`, `z ≠ 1`) the tail
+  `2/((N + 1)²|1 − z|)` by summation by parts (`li2_tail_abel`, `li2AbelB`, `li2B`); outside the
+  disc the right side `−Li₂(1/z) − π²/6 − ½ℓ²` of the inversion formula with a caller-supplied
+  ball for `ℓ = log(−z)` (`li2InvB`); and `Li₂(e^{iw})` continued across `(0, 2π)` (`li2e`: the
+  series above the axis, `−Li₂(e^{−iw}) − π²/6 + (w − π)²/2` below) on any ball, also across the
+  axis (`li2eB`, `mem_li2eB`). Helpers: `normLo`/`normHi` (lower/upper bounds for the norm of
+  the centre), `mulH`, the reciprocal `invB`, the join `hull`, `e^z` for any `z` (`expA`). The
+  agreement with the census's principal `Li2c` (inversion formula, strip) is in
+  `MockTheta/N76GLi2.lean`.
 
 ### Classical q-series identities (`QSeries/Identities/`)
 
@@ -838,6 +848,13 @@ RogersRamanujan, never `MockTheta`.
 - `TaylorExpPolyRat.lean`: the subring `ratSer c` of series with `[Xᵐ] ∈ cᵐ·ℚ`; it contains the
   Taylor series of `e^{crw}` (`r ∈ ℚ`) and of `P(e^{cw})` for `P ∈ ℤ[X]`; for `P = Σ a·Xᵐ` the
   coefficient `[wᵏ] T(e^{cκw})·T(P(e^{cw})) = cᵏ/k!·Σ a(κ + m)ᵏ`.
+- `SectorStripPL.lean`: Phragmén–Lindelöf in a closed sector `{z₀ + re^{iθ} : r ≥ 0, α ≤ θ ≤ β}`
+  of any opening `β − α`: growth `A·e^{B·r^c}` with `0 ≤ c < π/(β − α)` and the bound `C` on the two
+  rays give `‖f‖ ≤ C` (`sector_phragmen`; Mathlib's strip version for `f(z₀ + e^w)`).
+- `QPochhammerUpperLog.lean`: `‖(v; q)_∞‖ ≤ 2e^{1/(1−‖q‖)}·exp(𝖫/8 + (log‖v‖)²/(2𝖫) +
+  (½ + log 2/𝖫)·log‖v‖)` for `‖v‖ ≥ 1`, `𝖫 = log(1/‖q‖)` (`norm_qPochhammerInf_le_log`), from the
+  same bound for `∏_{j<n}(1 + X·rʲ)` (`prod_one_add_le_log`); for every `v` with `log⁺‖v‖`
+  (`norm_qPochhammerInf_le_logPos`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

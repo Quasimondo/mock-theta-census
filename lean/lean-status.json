@@ -22104,6 +22104,61 @@
    ]
   },
   {
+   "id": "Lemma P291",
+   "v": 227,
+   "kind": "Lemma",
+   "label": "P291",
+   "status": "partial",
+   "parts": {
+    "given Lemma P289 (a)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_P291",
+     "part": "given Lemma P289 (a)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76GP291.lean",
+     "line": 563,
+     "scope": "**Lemma P291** of v227 (from `H` to `ℒ′`), given part (a) of Lemma P289: for `τ = ρe^{iφ}`, `0 < ρ ≤ 1/2`, `π/12 ≤ φ < π/2`, `𝔑` is integrable on `ℒ′` and `∫_H 𝔑 du = ∫_{ℒ′} 𝔑 du`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 237",
+   "v": 227,
+   "kind": "Theorem",
+   "label": "237",
+   "status": "partial",
+   "parts": {
+    "a, given Lemma P289 (a)": "proved",
+    "b, given Lemma P289 (a)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_T237a",
+     "part": "a, given Lemma P289 (a)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76GT237.lean",
+     "line": 66,
+     "scope": "**Theorem 237 (a)** of v227, given part (a) of Lemma P289: `K₋ = −i·p·c₀·∫_{ℒ′}𝔑 du`, and `K₋ = −i·c₀·e^{−iV/(2τ)}·e^{iφ}·∫_ℝ 𝔞(λ)𝔅_φ(û(λ))e^{−𝔣(λ)/τ} dλ` with `𝔞 = e^{iu/2}(1 − z)^{−1/2}`, `𝔣 = Ψ(u_s) − Ψ(u)`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T237b",
+     "part": "b, given Lemma P289 (a)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76GT237.lean",
+     "line": 174,
+     "scope": "**Theorem 237 (b)** of v227, given part (a) of Lemma P289: `|K₋(τ)| ≤ C·e^{−V sin φ/(2|τ|)}` on `𝒰` with an absolute constant `C`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
    "id": "Lemma P292",
    "v": 228,
    "kind": "Lemma",
@@ -22127,6 +22182,24 @@
     "b",
     "c",
     "d"
+   ]
+  },
+  {
+   "id": "Lemma P293",
+   "v": 228,
+   "kind": "Lemma",
+   "label": "P293",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_gp_P293",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76GP293.lean",
+     "line": 505,
+     "scope": "**v228 Lemma P293** (`𝔏` is a line of descent): for `π/12 ≤ φ ≤ π/2` and all real `λ`, `h_φ(λ) ≥ 0.05·min(λ², |λ|)`, where `h_φ(λ) = Re[e^{−iφ}(Φ(u_s) − Φ(u_s + λe^{iθ}))]`, `θ = π/12`, `u_s = −π/6`, `Φ(u) = −u²/2 + Li₂(e^{iû})/2`, `û = u + π/2`."
+    }
    ]
   },
   {
