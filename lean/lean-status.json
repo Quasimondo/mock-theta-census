@@ -4884,6 +4884,24 @@
    ]
   },
   {
+   "id": "Lemma P44",
+   "v": 75,
+   "kind": "Lemma",
+   "label": "P44",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_lemmaP44",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BP44.lean",
+     "line": 80,
+     "scope": "**Lemma P44** of v75. For `Im x > 0` and `a` with `T = p·e^{2πia/x} = 1`, `z = e^{2πia}`: `−F̌(1/z)/(2z) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)·ǔ(−p) + p·I(a/b)·v̌(−p)]`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 71",
    "v": 75,
    "kind": "Theorem",
