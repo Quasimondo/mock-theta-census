@@ -22792,6 +22792,70 @@
    ]
   },
   {
+   "id": "Corollary 93",
+   "v": 228,
+   "kind": "Corollary",
+   "label": "93",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved",
+    "d, the bound for G(−i; q)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_C93a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N76LC93.lean",
+     "line": 47,
+     "scope": "**Corollary 93 (a)** of v228: for `τ ∈ 𝒰` and `J ≥ 1`, with `𝔰_J` built from the `ε′` of Theorem 238 (c) (`|ε′| ≤ C_J|τ|^J`): `K₊ = 𝔰_J`, `G(i; q) = e₁𝔰_J − o₂K₋`, `G(−i; q) = −o₁𝔰_J + e₂K₋`, `𝒪(−q) = ½(1 + i)𝒪(−p)𝔰_J + ½(1 − i)A₃(p)K₋`, and `K₋ = (2/√3)^{1/2}e^{−iV/(2τ)}(1 + θ₋)`, `|θ₋| ≤ C|τ|`."
+    },
+    {
+     "name": "MockTheta.N76.n76_C93b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76LC93.lean",
+     "line": 158,
+     "scope": "**Corollary 93 (b)** of v228 (horocycles): for `0 < p₀ < 1`, `J ≥ 1` there is `C(J, p₀)` with: for `τ ∈ 𝒰` with `|p| ≤ p₀`, `|𝒪(−e^{−τ})e^{−iV/(2τ)} − ½(1 + i)(2/√3)^{1/2}𝒪(−p)Σ_{j<J} β_jτ^j| ≤ C(J, p₀)|τ|^J`, and the same for `G(i; q)` with `e₁(p)` and for `G(−i; q)` with `−o₁(p)`."
+    },
+    {
+     "name": "MockTheta.N76.n76_C93c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N76LC93.lean",
+     "line": 263,
+     "scope": "**Corollary 93 (c)** of v228 (the lower directions): for `J ≥ 1` there are `C_J`, `C` with: for `τ = ρe^{−iφ}`, `0 < ρ ≤ 1/2`, `π/12 ≤ φ < π/2`, `𝒪(−q) = ½(1 − i)𝒪(−p)(2/√3)^{1/2}e^{−iV/(2τ)}(Σ_{j<J} conj(β_j)τ^j + ε) + ½(1 + i)A₃(p)J₁`, `|ε| ≤ C_J|τ|^J`, with `J₁ = e₁G(i; q) − o₁G(−i; q) = (2/√3)^{1/2}e^{iV/(2τ)}(1 + θ)`, `|θ| ≤ C|τ|`."
+    },
+    {
+     "name": "MockTheta.N76.n76_C93d",
+     "part": "d, the bound for G(−i; q)",
+     "status": "proved",
+     "file": "lean/MockTheta/N76LC93.lean",
+     "line": 311,
+     "scope": "**Corollary 93 (d)** of v228 (the size of the small half): there is `C` with: for `τ = t(1 + iσ)`, `t > 0`, `σ ≥ tan(π/12)`, `|τ| ≤ 1/2`, `|p| ≤ 1/2`: `|G(−i; e^{−τ})| ≤ C(|p|e^{V sin φ/(2|τ|)} + e^{−V sin φ/(2|τ|)}) ≤ Ce^{0.00652/t}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_C93d_full",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N76LC93.lean",
+     "line": 431,
+     "scope": "**Corollary 93 (d)** of v228, with its equivalent form: the bound of `n76_C93d` for `G(−i; e^{−τ})` at `σ ≥ tan(π/12)`, and `|g_i(τ)| ≤ C·e^{0.00652/t}` for `τ = t(1 + iσ)`, `σ ≤ −tan(π/12)`, in the same range (`t√(1 + σ²) ≤ 1/2`, `|p| ≤ 1/2`)."
+    },
+    {
+     "name": "MockTheta.N76.n76_C93",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76LC93.lean",
+     "line": 451,
+     "scope": "**Corollary 93** of v228 (all parts): (a) the dual factor law on `𝒰`, (b) on horocycles, (c) the lower directions, (d) the size of the small half."
+    }
+   ]
+  },
+  {
    "id": "Lemma P292",
    "v": 228,
    "kind": "Lemma",
@@ -22865,6 +22929,24 @@
    ]
   },
   {
+   "id": "Lemma P294",
+   "v": 228,
+   "kind": "Lemma",
+   "label": "P294",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_P294",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76LP294.lean",
+     "line": 359,
+     "scope": "**Lemma P294** of v228 (from `H` to `𝔏`): for `τ = ρe^{iφ}`, `0 < ρ ≤ 1/2`, `π/12 ≤ φ < π/2`, `𝔐` is integrable on `𝔏` and `∫_H 𝔐 du = ∫_𝔏 𝔐 du`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P295",
    "v": 228,
    "kind": "Lemma",
@@ -22879,6 +22961,61 @@
      "file": "lean/MockTheta/N76EP295.lean",
      "line": 35,
      "scope": "**Lemma P295** of v228 (classical; Laplace's method on `[−δ, δ]` to all orders). Let `𝔣, a₀, …, a_{K−1}` be holomorphic on the closed disc `|λ| ≤ δ₁`, `𝔣(0) = 𝔣′(0) = 0`, `𝔣″(0) = β ≠ 0`. There are `δ* = δ₁/2` and numbers `γ₀ = a₀(0), γ₁, …` depending on `𝔣` and the `a_k` only such that for `0 < δ ≤ δ*`, `κ > 0`, `C₀ ≥ 0` there is `C` with: if `0 < |τ| ≤ 1`, `Re(𝔣(λ)/τ) ≥ κλ²/|τ|` for real `|λ| ≤ δ`, and `𝒜` is continuous on `[−δ, δ]` with `|𝒜(λ) − Σ_{k<K} a_k(λ)τ^k| ≤ C₀|τ|^K` there, then `∫_{−δ}^{δ} 𝒜·e^{−𝔣/τ} dλ = (2πτ/β)^{1/2}(Σ_{j<K} γ_jτ^j + r)` with `|r| ≤ C|τ|^K`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 238",
+   "v": 228,
+   "kind": "Theorem",
+   "label": "238",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_T238a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N76LT238a.lean",
+     "line": 58,
+     "scope": "**Theorem 238 (a)** of v228: for `τ ∈ 𝒰`, `K₊ + i·K₋ = c₀·∫_𝔏 𝔐 du` and `K₊ + i·K₋ = c₀·e^{iV/(2τ)}·e^{iθ}·∫_ℝ 𝔞(λ)𝔅_θ(û(λ))e^{−𝔣(λ)/τ} dλ`, `𝔞 = e^{iu/2}(1 − z)^{−1/2}`; and `|𝔞| ≤ C`, `|𝔅_θ − 1| ≤ C|τ|` on `𝔏` with an absolute `C`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T238b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76LT238c.lean",
+     "line": 396,
+     "scope": "**Theorem 238 (b)** of v228: for every `J ≥ 1` there is `C_J` with: for `τ ∈ 𝒰`, `K₊ + i·K₋ = (2/√3)^{1/2}e^{iV/(2τ)}(Σ_{j<J} β_jτ^j + ε)`, `|ε| ≤ C_J|τ|^J`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T238c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N76LT238c.lean",
+     "line": 435,
+     "scope": "**Theorem 238 (c)** of v228: for every `J ≥ 1` there is `C_J` with: for `τ ∈ 𝒰`, `K₊ = (2/√3)^{1/2}e^{iV/(2τ)}(Σ_{j<J} β_jτ^j + ε′)`, `|ε′| ≤ C_J|τ|^J`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T238d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N76LT238c.lean",
+     "line": 516,
+     "scope": "**Theorem 238 (d)** of v228 (the lower directions): for every `J ≥ 1` there is `C_J` with: for `τ = ρe^{−iφ}`, `0 < ρ ≤ 1/2`, `π/12 ≤ φ < π/2`, `J₋₁(τ) = e₂(p)G(−i; q) − o₂(p)G(i; q) = (2/√3)^{1/2}e^{−iV/(2τ)}(Σ_{j<J} conj(β_j)τ^j + ε)`, `|ε| ≤ C_J|τ|^J`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T238",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76LT238c.lean",
+     "line": 544,
+     "scope": "**Theorem 238** of v228 (all parts), for `τ ∈ 𝒰`: (a) the integral over `𝔏` with the bounds for `𝔞` and `𝔅_θ`; (b) the expansion of `K₊ + i·K₋`; (c) that of `K₊`; (d) the lower directions."
     }
    ]
   },

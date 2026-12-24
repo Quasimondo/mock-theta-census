@@ -1965,3 +1965,9 @@ public import MockTheta.N76KP299
 public import MockTheta.N76KP285Bot
 public import MockTheta.N76KP285
 public import MockTheta.N76KP285b
+public import MockTheta.N76LP294a
+public import MockTheta.N76LP294
+public import MockTheta.N76LT238a
+public import MockTheta.N76LT238b
+public import MockTheta.N76LT238c
+public import MockTheta.N76LC93
