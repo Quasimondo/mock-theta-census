@@ -1350,3 +1350,9 @@ public import MockTheta.N71BZeros
 public import MockTheta.N71BMorse
 public import MockTheta.N71BBi
 public import MockTheta.N71BP248
+public import MockTheta.N73BT53
+public import MockTheta.N73BT54
+public import MockTheta.N73BP28
+public import MockTheta.N73CP31
+public import MockTheta.N73AMatrix
+public import MockTheta.N73AThm28

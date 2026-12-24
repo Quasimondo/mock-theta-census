@@ -311,6 +311,13 @@ public import QSeries.Analytic.GaussSumBound
 public import QSeries.Analytic.QuotientLaw
 public import QSeries.Modular.RogersRamanujanWronskian
 public import QSeries.Analytic.ProperLocalInverse
+public import QSeries.ClassNumber.LambdaHat
+public import QSeries.ClassNumber.LambdaHatIso
+public import QSeries.ClassNumber.LambdaHatApprox
+public import QSeries.ClassNumber.LambdaHatLimit
+public import QSeries.ClassNumber.LambdaHatS
+public import QSeries.ClassNumber.HurwitzFast
+public import QSeries.Modular.E2Transform
 
 /-!
 # QSeries

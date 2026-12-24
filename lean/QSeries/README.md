@@ -928,6 +928,8 @@ RogersRamanujan, never `MockTheta`.
   `𝔤·𝔥′ − 𝔥·𝔤′ = (2πi/5)·η⁴` (`rr_wronskian`, i.e. `𝔤D𝔥 − 𝔥D𝔤 = η⁴/5`), via invariance of
   `W/η⁴` under `T` and `S` and the expansion at `q = 0`; holomorphy of `rrSer a q =
   Σ q^{j²+aj}/(q;q)_j` on the unit disc and the derivatives of `rrG`, `rrH`.
+- `E2Transform.lean`: `E₂` as a function on `ℂ` (`e2C`), with `E₂(−1/z) = z²E₂(z) + 6z/(πi)` and
+  `E₂(z + 1) = E₂(z)` (from Mathlib's `EisensteinSeries.E2`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
@@ -1164,6 +1166,22 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   (`zagierHat`); `|H(n)| ≤ 27n³ + 1` (`abs_hurwitzH_le`); absolute convergence; the
   non-holomorphic part is `U₂(0, 0; τ)/8` (`zagierNonHol_eq_unaryU2`, `zagierHat_eq`); regrouping
   a series into finite fibres (`hasSum_fiber_finset`). Modularity of `Ĥ` is not proved here.
+- `LambdaHat.lean`: the completed `|a − b|`-series
+  `Ψ̂ = −1/12 − 1/(4πv) + Σ_{(a,b)∈ℤ²} T(a, b)q^{ab}` (`psiHat`) with holomorphic part
+  `Ψ = Σ_{a,b≥1}|a − b|q^{ab}` (`psiCoef_eq`); absolute convergence (`summable_norm_psiTerm`,
+  gauge `(1+|a|)(1+|b|)e^{−κ(|a|+|b|)}`), `psiHat_add_one`.
+- `LambdaHatIso.lean`: the isotropic line sum `Σ_a [|a|(1 − E(s|a|)) − e^{−πs²a²}/(πs)] =
+  −1/(2πs²) − Σ_{n≥1}(1 − e^{−πn²/s²})/(π²n²)` (`tsum_isoTerm`, derivative trick and Jacobi
+  inversion), its limit `−1/6` as `s → 0⁺` (`tendsto_tsum_isoTerm`, `ζ(2)`).
+- `LambdaHatApprox.lean`: approximants `Ψ̂_ε = −½[Θ̂^{c₀,c_ε}_w(0, 0) + Θ̂^{c₀,c_ε}_w((½, ½), 0)]`
+  (`N₁ = N₂ = 2`, `c_ε = (1 − ε², 1 + ε²)` tending to an isotropic vector; `psiEps_eq_theta`)
+  and their exact `S`-law (`psiEps_S`).
+- `LambdaHatLimit.lean`: splitting off the isotropic line `b = 0` (`tsum_eq_offLine_add`) and
+  the uniform bound off the line (`norm_psiEpsTerm_le`).
+- `LambdaHatS.lean`: `Ψ̂_ε → Ψ̂` (`tendsto_psiEps`: dominated convergence, antisymmetry, the
+  line limit `−1/12 − 1/(4πv)`), hence the `S`-law `Ψ̂(−1/τ) = τ²Ψ̂(τ)` (`psiHat_S`).
+- `HurwitzFast.lean`: `H(N)` as a sum over pairs `(a, b)`, `1 ≤ a ≤ √N`, `|b| ≤ √N`, with
+  `c = (b² + N)/(4a)` (`redAB`, `red_eq_image`, `hurwitzH_eq_fast`), for kernel evaluation.
 
 ## Licence
 

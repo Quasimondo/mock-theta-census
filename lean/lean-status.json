@@ -2132,6 +2132,26 @@
    ]
   },
   {
+   "id": "Theorem 28",
+   "v": 36,
+   "kind": "Theorem",
+   "label": "28",
+   "status": "partial",
+   "parts": {
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_thm28_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm28.lean",
+     "line": 205,
+     "scope": "**Theorem 28 (ii)** of v36: for `Im τ > 0`, `Φ̃(τ) = (−iτ)^{−1/2}·𝒮·Φ̃(−1/τ) + N(τ)` with `N(τ) = (√15·t/π)·𝒮D₁𝒮·[e^{πi/4}·D·𝐋(10t) − i·(−iτ)^{1/2}·𝐋(10τt)]`, `t = 2πi/(τ − 1)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma C (v37)",
    "v": 37,
    "kind": "Lemma",
@@ -3693,6 +3713,60 @@
    ]
   },
   {
+   "id": "Lemma P28",
+   "v": 67,
+   "kind": "Lemma",
+   "label": "P28",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_lemmaP28",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BP28.lean",
+     "line": 174,
+     "scope": "**Lemma P28** (v67). For `u = 1 − 1/w` with `Im w ≥ 1`: `s^h(R) = R^{1/6}·e^{−πi/6}·(−iw)^{1/2}·θ₂(w)·[𝔣(w)⁸ + 𝔣₁(w)⁸]/𝔣₂(w)⁴`, `|s^h(R)| ≥ ½·e^{−π/6}·|w|^{1/2}·e^{5π·Im w/12}`, and `Z = −𝔣₂(w)^{−24} = −2^{−12}e^{−2πiw}·(−q_w; q_w)^{−24}_∞`, `q_w = e^{2πiw}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 53",
+   "v": 67,
+   "kind": "Theorem",
+   "label": "53",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_theorem53",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT53.lean",
+     "line": 267,
+     "scope": "**Theorem 53** (v67). Let `W₁` be holomorphic in `|R| < 1`. Then `½𝔱·V₋ + ½W₁·V₊` solves the continued law if and only if `W₁ = W + E(Z)·s^h` with `E` entire."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 54",
+   "v": 67,
+   "kind": "Theorem",
+   "label": "54",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_theorem54",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT54.lean",
+     "line": 122,
+     "scope": "**Theorem 54** (v67). With `ϱ = |R|`, `ε = log(1/ϱ)`: (a) `|W(R)| ≤ e^{2/ε} + (5/4)(1 − ϱ)^{−2}e^{(1+π²/12)/ε}` for `0 < |R| < 1`; (b) if `E` is entire and `|E(Z)·s^h(R)| ≤ C·e^{κ/ε}` for all `0 < |R| < 1` with `κ ≤ 5π²/12`, then `E = 0`; (c) a function `W₁` holomorphic in `|R| < 1` makes `½𝔱V₋ + ½W₁V₊` a solution of the continued law with `|W₁(R)| ≤ C·e^{κ/ε}` for some `C` and some `κ < 5π²/12` if and only if `W₁ = W` (on `0 < |R| < 1`)."
+    }
+   ]
+  },
+  {
    "id": "Corollary I (v68)",
    "v": 68,
    "kind": "Corollary",
@@ -3836,6 +3910,31 @@
      "file": "lean/MockTheta/N73CBound.lean",
      "line": 60,
      "scope": "**Theorem 58 (a)** of v69. For `|r| < 1` and `ε = log(1/|r|)`: `|φ₀(r)| ≤ (1 + √(π/ε))·e^{(log 2)²/(4ε)}` and `|φ₁(r)/r| ≤ (1 + √(π/ε))·e^{(log 2)²/(4ε)}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Lemma P31",
+   "v": 70,
+   "kind": "Lemma",
+   "label": "P31",
+   "status": "partial",
+   "parts": {
+    "a and c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73c_lemmaP31_ac",
+     "part": "a and c",
+     "status": "proved",
+     "file": "lean/MockTheta/N73CP31.lean",
+     "line": 137,
+     "scope": "**Lemma P31 (a), (c)** of v70. With `σ = −1/τ`, `Im τ > 0`: (a) `ℰ(τ) = −½σ²·ℰ̃(σ)` and `h₁(τ) = 2^{−3/2}(−iσ)^{−3/2}·h̃₁(σ)`; (c) `K·(𝔥, 𝔤)ᵀ(σ) = (−𝔥, 𝔤)ᵀ(τ)` and `K·(D(𝔥, 𝔤)ᵀ)(σ) = τ²·(D(−𝔥, 𝔤)ᵀ)(τ)`."
     }
    ],
    "parts_stated": [
