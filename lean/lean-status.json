@@ -9052,6 +9052,7 @@
    "label": "M23",
    "status": "partial",
    "parts": {
+    "a on the rays 1.107 ≤ α < π/2": "proved",
     "a on the rays 1.107 ≤ α < π/2, given Theorems 122, 123": "proved",
     "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved"
    },
@@ -9071,6 +9072,14 @@
      "file": "lean/MockTheta/N74DM23.lean",
      "line": 155,
      "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.107` with `o(1)`, given Theorem 124.** On the ray `arg x = arctan ½` (`α = arctan 2 = 1.107`, `σ = −sign α = −1`, `𝔄_ε^σ = 𝔄_ε`), for `ε = ±1`: `G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) → 1` and `G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) → 1`."
+    },
+    {
+     "name": "MockTheta.N74.n74_f_M23a",
+     "part": "a on the rays 1.107 ≤ α < π/2",
+     "status": "proved",
+     "file": "lean/MockTheta/N74FCor13.lean",
+     "line": 67,
+     "scope": "**v116 Observation M23 (a) on the rays `1.107 ≤ α < π/2`.** For real `c` and `x → 0` with `0 < arg x ≤ arctan ½` (`α = π/2 − arg x ∈ [1.107, π/2)`): the block with `σ = −1` satisfies `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/T)·(1 + O(|t|))`, and the decaying block (`σ = +1`) satisfies `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/T)·(1 + O(|t|))` on the rays with `tan(arg x) > Cl₂/π²`."
     }
    ],
    "parts_stated": [
@@ -9168,6 +9177,7 @@
    "label": "12",
    "status": "partial",
    "parts": {
+    "i, ii and the growth statement of iii": "proved",
     "i, ii and the growth statement of iii, given Theorem 122": "proved"
    },
    "decls": [
@@ -9178,6 +9188,14 @@
      "file": "lean/MockTheta/N74DC12.lean",
      "line": 631,
      "scope": "**v118 Corollary 12, given Theorem 122.** Let `n` be an integer. (i) On every sector `ε₁ ≤ arg x ≤ arctan ½`: `max(|B_n|, |B_{n+1}|) ≥ κ⁻¹·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`, and the sum of the moduli of `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` at `p = −e^{−t/2}` is at least `(2√2/κ)·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`. (ii) At `p = −p₀`: `|B_n| ≤ (|ω₀(p^{n+1})| + |ω₀(−p^{n+1})|)/√2`. (iii) The four functions `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` of `x` (`p = −e^{πix}`) do not all have modular growth at the cusp `p = −1`."
+    },
+    {
+     "name": "MockTheta.N74.n74_f_cor12",
+     "part": "i, ii and the growth statement of iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N74FC122.lean",
+     "line": 665,
+     "scope": "**v118 Corollary 12.** Let `n` be an integer. (i) On every sector `ε₁ ≤ arg x ≤ arctan ½`: `max(|B_n|, |B_{n+1}|) ≥ κ⁻¹·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`, and the sum of the moduli of `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` at `p = −e^{−t/2}` is at least `(2√2/κ)·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`. (ii) At `p = −p₀`: `|B_n| ≤ (|ω₀(p^{n+1})| + |ω₀(−p^{n+1})|)/√2`. (iii) The four functions `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` of `x` (`p = −e^{πix}`) do not all have modular growth at the cusp `p = −1`."
     }
    ],
    "parts_stated": [
@@ -9251,6 +9269,24 @@
    ]
   },
   {
+   "id": "Theorem 122",
+   "v": 118,
+   "kind": "Theorem",
+   "label": "122",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_f_thm122",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74FC122.lean",
+     "line": 474,
+     "scope": "**v118 Theorem 122**: for every real `c`, uniformly for `0 < arg x ≤ arctan ½`, `M_c = κ·e^{−iπc/3}·exp(i·Cl₂(π/3)/t)·(1 + O(|t|))`, `t = −2πix`, `κ = 2^{1/2}3^{−1/4}`; in the form `n74_d_thm122` of `MockTheta.N74DC12`. [formalises: v118 Theorem 122]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P100",
    "v": 119,
    "kind": "Lemma",
@@ -9312,6 +9348,7 @@
    "label": "13",
    "status": "partial",
    "parts": {
+    "i, ii and the growth statement of iii": "proved",
     "i, ii and the growth statement of iii, given Theorems 122, 123": "proved"
    },
    "decls": [
@@ -9322,10 +9359,36 @@
      "file": "lean/MockTheta/N74DC13.lean",
      "line": 662,
      "scope": "**v120 Corollary 13, given Theorems 122 and 123.** Let `0 < ε₁ ≤ arg x ≤ arctan ½`, `x → 0`, `c` real and `n` an integer. Then (i) `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/t)· (1 + O(|t|))`; (ii) `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/t)·(1 + O(|t|)) + i·κ·e^{7πic/3}·Q̃^{1/2}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (iii) at `p = −e^{−t/2}`, `ω₀(±p^{n+1}) = ½(1 ∓ si)·κ·e^{iπ(n+1)/6}·exp(−i·Cl₂/t)·(1 + O(|t|))` with `s = (−1)^{n+1}`, and each of `ω₀(p^{n+1})`, `ω₀(−p^{n+1})` lacks modular growth at `p = −1`. The errors are uniform for `ε₁ ≤ arg x ≤ arctan ½`."
+    },
+    {
+     "name": "MockTheta.N74.n74_f_cor13",
+     "part": "i, ii and the growth statement of iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N74FCor13.lean",
+     "line": 38,
+     "scope": "**v120 Corollary 13.** Let `0 < ε₁ ≤ arg x ≤ arctan ½`, `x → 0`, `c` real and `n` an integer. Then (i) `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (ii) `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/t)·(1 + O(|t|)) + i·κ·e^{7πic/3}·Q̃^{1/2}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (iii) at `p = −e^{−t/2}`, `ω₀(±p^{n+1}) = ½(1 ∓ si)·κ·e^{iπ(n+1)/6}·exp(−i·Cl₂/t)·(1 + O(|t|))` with `s = (−1)^{n+1}`, and each of `ω₀(p^{n+1})`, `ω₀(−p^{n+1})` lacks modular growth at `p = −1`. The errors are uniform for `ε₁ ≤ arg x ≤ arctan ½`."
     }
    ],
    "parts_stated": [
     "iii"
+   ]
+  },
+  {
+   "id": "Theorem 123",
+   "v": 120,
+   "kind": "Theorem",
+   "label": "123",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_f_thm123",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74FC123.lean",
+     "line": 157,
+     "scope": "**v120 Theorem 123**: for every real `c`, uniformly for `0 < arg x ≤ arctan ½`, `N_c = κ·e^{iπc/3}·exp(−i·Cl₂(π/3)/t)·(1 + O(|t|))`, `t = −2πix`, `κ = 2^{1/2}3^{−1/4}`; in the form `n74_d_thm123` of `MockTheta.N74DC13`. [formalises: v120 Theorem 123]"
+    }
    ]
   },
   {
