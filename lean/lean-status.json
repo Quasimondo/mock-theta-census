@@ -2885,11 +2885,19 @@
    "v": 51,
    "kind": "Corollary",
    "label": "B",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "laws and lower-limit derivative": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73a_corB_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73ACorBW.lean",
+     "line": 81,
+     "scope": "**Corollary B** of v51 (the completion): for `Im τ > 0` let `R(τ) = κ·∫_{−τ̄}^{i∞} ĝ(z)(z + τ)^{−1/2} dz` and `Ĥ = Φ̃ − R`. Then `Ĥ(τ) = (−iτ)^{−1/2}·𝒮·Ĥ(−1/τ)`, `Ĥ(τ + 2) = diag(e^{−πi/60}, e^{−49πi/60})·Ĥ(τ)`, and `∂Ĥ/∂τ̄ = −κ·(2i·Im τ)^{−1/2}·conj ĝ(τ)`."
+    },
     {
      "name": "MockTheta.N73.n73a_corB",
      "part": "laws and lower-limit derivative",

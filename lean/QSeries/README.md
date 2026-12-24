@@ -1039,6 +1039,11 @@ RogersRamanujan, never `MockTheta`.
   count of unimodular rows).
 - `ValenceThreeTwenty.lean`: `[SL₂(ℤ) : Γ₀(320)] ≤ 576` (`index_Gamma0_threeTwenty_le`, kernel
   count of unimodular rows).
+- `EichlerJoint.lean`: joint (complex) differentiability of `(a, u) ↦ Q(a, u)` from a jointly
+  continuous `∂_a Q` and `∂_u Q` at one point (`hasFDerivAt_uncurry_of_hasDerivAt_fst`, via
+  `Q(a, u) = Q(a₀, u) + (a − a₀)∫₀¹ ∂_aQ(a₀ + t(a − a₀), u) dt`); `u ↦ eichlerQ h k a u`
+  holomorphic; the real derivative of `R(u) = eichlerQ h k (−ū) u` with Wirtinger derivative
+  `∂R/∂ū = k(2i·Im u)^{−1/2}h(−ū)` (`hasFDerivAt_eichlerQ_conj_real`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
