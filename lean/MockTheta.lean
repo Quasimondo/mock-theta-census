@@ -2006,3 +2006,10 @@ public import MockTheta.N75PJ
 public import MockTheta.N75PK
 public import MockTheta.N75PL
 public import MockTheta.N75PM
+public import MockTheta.N76ONear
+public import MockTheta.N76OSetup
+public import MockTheta.N76OLift
+public import MockTheta.N76ORay
+public import MockTheta.N76OGeo
+public import MockTheta.N76OMove
+public import MockTheta.N76OP297

@@ -905,6 +905,11 @@ RogersRamanujan, never `MockTheta`.
 - `RectIntSides.lean`: boundary integrals over rectangles: `rectInt_const_mul`, `rectInt_finset_sum`
   (under `RectSidesIntegrable`), `norm_rectInt_le_of_bounds` (the norm is at most the sum of the
   integrals of bounds on the four sides), `intervalIntegrable_sides_mul_altKer`, `continuousAt_altKer`.
+- `SectorPLExp.lean`: exponential decay `‖f(g + ae^{iα} + ce^{i(α+β)})‖ ≤ C·e^{−κ cos(β/2)(a+c)/2}`
+  in a sector of opening `β < π/2` from `‖f‖ ≤ C·e^{−κr}` on its two rays and growth `A·e^{B(1+r)²}`
+  (`sector_exp_of_rays`, via `sector_phragmen`); then the two ray integrals agree
+  (`ray_rotate_of_rays`); polar form of `ae^{iα} + ce^{i(α+β)}` with `r ≥ (a + c)/2`
+  (`sector_coords`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

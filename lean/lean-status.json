@@ -23244,6 +23244,7 @@
     "a, given Lemma P297": "proved",
     "b, given Lemma P297": "proved",
     "c, given Lemma P297": "proved",
+    "given Lemma P296": "proved",
     "given Lemma P297": "proved"
    },
    "decls": [
@@ -23278,12 +23279,40 @@
      "file": "lean/MockTheta/N76NC94.lean",
      "line": 237,
      "scope": "**Corollary 94** of v229, given Lemma P297: (a), (b) and (c)."
+    },
+    {
+     "name": "MockTheta.N76.n76_o_C94",
+     "part": "given Lemma P296",
+     "status": "proved",
+     "file": "lean/MockTheta/N76OP297.lean",
+     "line": 83,
+     "scope": "**Corollary 94** of v229, given Lemma P296: (a), (b) and (c)."
     }
    ],
    "parts_stated": [
     "a",
     "b",
     "c"
+   ]
+  },
+  {
+   "id": "Lemma P297",
+   "v": 229,
+   "kind": "Lemma",
+   "label": "P297",
+   "status": "partial",
+   "parts": {
+    "given Lemma P296": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_o_P297",
+     "part": "given Lemma P296",
+     "status": "proved",
+     "file": "lean/MockTheta/N76OP297.lean",
+     "line": 39,
+     "scope": "**Lemma P297** of v229, given Lemma P296: for `τ ∈ 𝒰₀`, `K₊ + i·K₋ = c₀e^{iV/(2τ)}[∫₀^{v₀} e^{−ξ/τ}ξ^{−1/2}𝔟_i(ξ) dξ + ε]`, `|ε| ≤ C|τ|e^{−γ₀𝗄}`."
+    }
    ]
   },
   {
@@ -23296,6 +23325,7 @@
     "a, given Lemma P297": "proved",
     "b, given Lemma P297": "proved",
     "c, given Lemma P297": "proved",
+    "given Lemma P296": "proved",
     "given Lemma P297": "proved"
    },
    "decls": [
@@ -23330,6 +23360,14 @@
      "file": "lean/MockTheta/N76NT239c.lean",
      "line": 290,
      "scope": "**Theorem 239** of v229, given Lemma P297: (a), (b) and (c)."
+    },
+    {
+     "name": "MockTheta.N76.n76_o_T239",
+     "part": "given Lemma P296",
+     "status": "proved",
+     "file": "lean/MockTheta/N76OP297.lean",
+     "line": 74,
+     "scope": "**Theorem 239** of v229, given Lemma P296: (a), (b) and (c)."
     }
    ],
    "parts_stated": [

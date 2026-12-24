@@ -393,6 +393,7 @@ public import QSeries.Analytic.PolyMulTrunc
 public import QSeries.Analytic.LaplaceMonomial
 public import QSeries.Analytic.RootOfUnityDilog
 public import QSeries.Analytic.RectIntSides
+public import QSeries.Analytic.SectorPLExp
 
 /-!
 # QSeries
