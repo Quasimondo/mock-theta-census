@@ -7564,11 +7564,19 @@
    "v": 96,
    "kind": "Corollary",
    "label": "4",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "above the axis": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73f_corollary4_slit",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FCor4.lean",
+     "line": 159,
+     "scope": "**v96 Corollary 4**: `ψ = Ψ` on `ℂ′`, where `Ψ` is the period function of the Maass vector `U` of v95: `Ψ = G⁺ − x⁻¹N·G⁺(−1/x)` above the axis and `−f + x⁻¹N·f(−1/x)` below."
+    },
     {
      "name": "MockTheta.N73.n73f_corollary4",
      "part": "above the axis",
