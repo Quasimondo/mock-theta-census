@@ -474,6 +474,25 @@ RogersRamanujan, never `MockTheta`.
   `K(u, s)` along segments on a set star-shaped in `s` (`IsStarS`): holomorphy
   (`convExp_differentiableOn`), the bound `‖E‖ ≤ c·e^{2√(c|s|)}` (`norm_convExp_le`) and the
   Laplace transform `∫₀^∞ e^{−ξx}E = exp(∫₀^∞ e^{−ξx}K) − 1` (`laplace_convExp`).
+- `LineStripExp.lean`: shifting a line across a strip with one simple pole under an exponential
+  bound `Ce^{−κ|r|}` in the strip (`integral_line_sub_strip_exp`, `integral_line_sub_of_pgram_exp`).
+- `LogisticLine.lean`: `∫ e^{μre}/(1 + e^{re})·e dr = π/sin πμ` along a tilted line `ℝe`
+  (`Re e > 0`) for complex `μ` with `Re(μe) > 0 > Re((μ − 1)e)`, so also for `Re μ > 1`
+  (`integral_logistic_line`; the line is moved by `2πi` across the pole `iπ`).
+- `SteepestDescent.lean`: Laplace's method along a line with complex quadratic coefficient `β`
+  (`Re β ≥ β₀ > 0`): if `|Ψ(v) + βv²/2 − φ₃v³| ≤ C₄v⁴` and `|g(v) − g₀ − g₁v| ≤ Lv²` on
+  `|v| ≤ δ`, then `∫_{−δ}^{δ} e^{Ψ/T}g = (2πT/β)^{1/2}g₀ + O(T^{3/2})` (`laplace_local`), and
+  over `ℝ` given `|e^{Ψ/T}g| ≤ Ae^{−c₁|v|/T}` for `|v| ≥ δ` (`laplace_line`); the constant is
+  uniform in `β`, `Ψ`, `g` and `T`.
+- `MidpointTaylor.lean`: the midpoint rule on `[a − 1, a + 1]` along a line: if `G′ = G₁`,
+  `G₁′ = G₂` and `‖G₂‖ ≤ M` there, then `‖∫_{a−1}^{a+1} G − 2G(a)‖ ≤ 2M/3`
+  (`norm_integral_sub_two_mul_le_midpoint`).
+- `OddRootPochhammer.lean`: `(p; p²)ₙ = O(|τ|)` for all `n ≥ (h + 1)/2` when `p = ζe^{−τ}`, `ζ`
+  a primitive root of unity of odd order `h`, `Re τ > 0`, `|Im τ| ≤ K|τ|²`, `τ` small
+  (`norm_qPochhammer_near_oddRoot_le`), via `Π_{m<h}(1 − ζ^{2m+1}V) = 1 − V^h`.
+- `FaddeevResidue.lean`: Faddeev's integral at real `x` moved from `Im σ = ½` up across the
+  poles `σ = in`, residues `−i(−e^u)ⁿ/(2n·sin πnx)` (`fadInt_half_eq_sum`), and a bound on the
+  line `Im σ = h` with `sin²(πh) = 1` (`norm_fadInt_le_of_sin`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

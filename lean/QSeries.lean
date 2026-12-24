@@ -196,6 +196,12 @@ public import QSeries.Analytic.FaddeevLeading
 public import QSeries.Analytic.FaddeevCone
 public import QSeries.Analytic.TaylorBall
 public import QSeries.Analytic.ConvExp
+public import QSeries.Analytic.LineStripExp
+public import QSeries.Analytic.LogisticLine
+public import QSeries.Analytic.SteepestDescent
+public import QSeries.Analytic.MidpointTaylor
+public import QSeries.Analytic.OddRootPochhammer
+public import QSeries.Analytic.FaddeevResidue
 
 /-!
 # QSeries

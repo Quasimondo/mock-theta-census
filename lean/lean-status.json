@@ -16209,7 +16209,8 @@
    "status": "partial",
    "parts": {
     "1a, without the volume": "proved",
-    "1b": "proved"
+    "1b": "proved",
+    "2, the shift identity": "proved"
    },
    "decls": [
     {
@@ -16227,6 +16228,14 @@
      "file": "lean/MockTheta/N46P342.lean",
      "line": 429,
      "scope": "**v252 Lemma P342 (1b).** For `0 < a < 1`: `√3 ≤ |1 + 2W(a)| ≤ √5`, `r₀′(a) = −2π·Im W/|1 + 2W|² < 0`, `η₀′(a) = −2π(3/2·|W|⁻² + ½|W|² − ½)/|1 + 2W|² < 0`; `r₀` and `η₀` decrease strictly on `(0, 1)`, `r₀` from `log φ` (`a → 0⁺`) to `−log φ` (`a → 1⁻`) with `r₀(½) = 0`, `η₀` from `π` to `0` with `η₀(½) = 2π/3`."
+    },
+    {
+     "name": "MockTheta.N50.n50_lemmaP342_two",
+     "part": "2, the shift identity",
+     "status": "proved",
+     "file": "lean/MockTheta/N50P342.lean",
+     "line": 39,
+     "scope": "[formalises: v252 Lemma P342 (2, the shift identity)]"
     }
    ],
    "parts_stated": [
@@ -16234,6 +16243,26 @@
     "b",
     "c",
     "d"
+   ]
+  },
+  {
+   "id": "Lemma P343",
+   "v": 252,
+   "kind": "Lemma",
+   "label": "P343",
+   "status": "partial",
+   "parts": {
+    "1 for K ≤ 2 and |Im u| ≤ π": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_p343_one",
+     "part": "1 for K ≤ 2 and |Im u| ≤ π",
+     "status": "proved",
+     "file": "lean/MockTheta/N50P343.lean",
+     "line": 608,
+     "scope": "**v252 Lemma P343 (1) for `K ≤ 2`**: for every `δ > 0` there is `C_δ > 0` such that for every real `x = 1/X` with `X ≥ 2`, `t = −2πix`, and every `u` with `Re u ≤ −δ` and `|Im u| ≤ π`, `−Λ(u) = Li₂(−e^u)/t + E₁` and `−Λ(u) = Li₂(−e^u)/t + (B₂(½)/2!)·t·Li₀(−e^u) + E₂` with `|E₁| ≤ C_δ|t|`, `|E₂| ≤ C_δ|t|³`."
+    }
    ]
   },
   {
@@ -16291,6 +16320,44 @@
    ]
   },
   {
+   "id": "Theorem 282",
+   "v": 254,
+   "kind": "Theorem",
+   "label": "282",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_t282",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50T282.lean",
+     "line": 260,
+     "scope": "**Theorem 282** of v254 (`F(z; q)` at the odd roots of unity: the odd counterpart of Theorem 14 of v22). Let `X ≥ 1` be odd, `x₀ = 1/X`, `b = X^{−1/2}`, `ζ = e^{2πi/X}`, `P = n33_P x₀`, `S_X(z) = Σ_{n<X} zⁿζ^{n(n+1)/2}(−ζ; ζ)_n`. For every `a ∈ ℂ` with `2z^X ≠ 1`, `z = e^{2πia}`: `S_X(z)/(1 − 2z^X) = i·P·e^{−πia}·[J(a/b) − (I((a−1)/b) − z^X·I(a/b))/(1 − 2z^X)]`; and if `|2z^X| < 1`, then `F(z; ζe^{−s}) → S_X(z)/(1 − 2z^X)` as `s → 0⁺`. [formalises: v254 Theorem 282]"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P345",
+   "v": 256,
+   "kind": "Lemma",
+   "label": "P345",
+   "status": "partial",
+   "parts": {
+    "the identity along L": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_lemmaP345",
+     "part": "the identity along L",
+     "status": "proved",
+     "file": "lean/MockTheta/N50P345.lean",
+     "line": 40,
+     "scope": "[formalises: v256 Lemma P345 (the identity along L)]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P346",
    "v": 256,
    "kind": "Lemma",
@@ -16332,7 +16399,7 @@
    "v": 257,
    "kind": "Lemma",
    "label": "P347",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, b, and of c the equation and the modulus of the root": "proved"
    },
@@ -16344,13 +16411,51 @@
      "file": "lean/MockTheta/N45P347.lean",
      "line": 208,
      "scope": "**v257 Lemma P347**, parts (a), (b) and of (c) the root `Y₊`. Let `0 ≤ θ ≤ π`. (a) `Re S_θ(±iv) = (3/2)v² ∓ θv` for `0 ≤ v ≤ π/2`. (b) For `|v| ≤ 1.25` and `r > 0`: `ρ_v′(r) = −2r + ½·log(1 + 2e^{−2r}cos 2v + e^{−4r})`, which does not depend on `θ`, and `ρ_v″(r) ≤ −0.13`; for `|v| = π/3`: `ρ_v′(r) ≤ 0`. (c) `Y₊² = e^{iθ}(Y₊ + 1)`, `|Y₊| ≥ 1` with equality only for `θ = π`."
+    },
+    {
+     "name": "MockTheta.N50.n50_lemmaP347",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50P347.lean",
+     "line": 515,
+     "scope": "**v257 Lemma P347.** For `0 ≤ θ ≤ π`: (a) `Re S_θ(±iv) = (3/2)v² ∓ θv` for `0 ≤ v ≤ π/2`. (b) For `|v| ≤ 1.25`, `r ≥ 0`: `ρ_v′(r) = g_v(r) = −2r + ½·log(1 + 2e^{−2r}cos 2v + e^{−4r})` (independent of `θ`) and `ρ_v″(r) = g_v′(r) ≤ −0.13`; for `|v| = π/3`, `ρ_v′(r) ≤ 0`. (c) `Y₊² = e^{iθ}(Y₊ + 1)`, `|Y₊| ≥ 1` with equality only for `θ = π`, `θ/2 ≤ Arg Y₊ ≤ θ`; `u₊ = ½·Log Y₊ = r* + iv*` has `r* ≥ 0`, `θ/4 ≤ v* ≤ θ/2`, `v* ≤ π/3 < 1.16`, `u₊ ∈ D`, `S_θ′(u₊) = 0`, `S_θ″(u₊) = −2(Y₊ + 2)/(Y₊ + 1)`, and `ρ_{v*}` has its maximum over `r ≥ 0` at `r*`. (d) `σ(θ) = Re S_θ(u₊(θ))` has `σ′ = −v* ≤ −θ/4` (continuous) on `[0, π]`, `σ(0) = π²/120`, `σ(π) = −π²/6`, and exactly one zero `θ_c ∈ (0, π)`, `σ > 0` on `[0, θ_c)`, `σ < 0` on `(θ_c, π]`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
+   ]
+  },
+  {
+   "id": "Lemma P348",
+   "v": 257,
+   "kind": "Lemma",
+   "label": "P348",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_lemmaP348",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50P348.lean",
+     "line": 345,
+     "scope": "**v257 Lemma P348.** Let `K ≥ 0`, `τ ∈ 𝒯_K` (i.e. `Re τ > 0`, `|Im τ| ≤ K|τ|²`) with `|τ| ≤ 1/20` and `K|τ| ≤ 1/20`. For every `κ` with `u = τκ ∈ U = {Re u ≥ −1/20, |Im u| ≤ 1.25} ∪ {Re u ≥ ½}`: `f(κ) = exp(S_θ(u)/τ − c·u + E)` with `|E| ≤ 3|τ|`, and `f` has no pole at `κ`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P349",
+   "v": 257,
+   "kind": "Lemma",
+   "label": "P349",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_lemmaP349",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50P349.lean",
+     "line": 155,
+     "scope": "**v257 Lemma P349** (the Abel–Plana form with base point `−½`). Let `f` be holomorphic on an open set containing the half-strip `{Re κ ≥ −½, |Im κ| ≤ M}`, with `|f(−½ + x + iy)| ≤ B(x)` for `x ≥ 0`, `|y| ≤ M`, where `B` is integrable on `(0, ∞)` and tends to `0`. Then for `0 < η ≤ M` and `|h| ≤ M`: `Σ_{k≥0} f(k) = ∫_{Γ(h)} f + ∫_{Γ(η)} f/(e^{−2πiκ} − 1) + ∫_{Γ(−η)} f/(e^{2πiκ} − 1)`."
+    }
    ]
   },
   {
@@ -16382,6 +16487,108 @@
    ]
   },
   {
+   "id": "Corollary 121",
+   "v": 259,
+   "kind": "Corollary",
+   "label": "121",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_cor121_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N50C121.lean",
+     "line": 85,
+     "scope": "**v259 Corollary 121 (1).** For real `x > 0`, Theorems 289 and 290 hold with `I` the state integral at real `x`: the four base values, `I(m·b + n/b) = λ_{m,n}·I(0)`, and the two recurrences of `λ_{m,n}`."
+    },
+    {
+     "name": "MockTheta.N50.n50_cor121_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N50C121.lean",
+     "line": 175,
+     "scope": "**v259 Corollary 121 (2)** (Observation M104 of v258). For every integer `X ≥ 1`, at `x = 1/X`: `I(b + 1/b) = −φ·e^{−3πiX/5}·I(b)`, that is `φ·I(b) = ω_X·I(b + 1/b)` with `ω_X = e^{3πi(X−5)/5}`; and `I(0) = e^{−πi/4}e^{−πi(X + 1/X)/30}/(2 sin(π/5)) ≠ 0`, so `|I(0)| = 1/(2 sin(π/5))`."
+    },
+    {
+     "name": "MockTheta.N50.n50_cor121_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N50C121.lean",
+     "line": 332,
+     "scope": "**v259 Corollary 121 (3).** For odd `X`, with `c_X(a)` of v257 Corollary 119: `c_X(1/X) = (1 + e^{−3πiX/5})·e^{−3πi/(5X)}·I(0)`, `c_X(0) = (φ − φ⁻¹e^{−3πiX/5})·I(0)`. So `c_X(1/X) = 0` iff `5 ∣ X`; `|c_X(1/X)| = 2|cos(3πX/10)|·|I(0)|`; and `|c_X(0)| ≥ (φ − φ⁻¹)·|I(0)| = |I(0)| > 0`."
+    },
+    {
+     "name": "MockTheta.N50.n50_cor121",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50C121.lean",
+     "line": 399,
+     "scope": "**v259 Corollary 121** (all three parts): `n50_cor121_one` (real `x > 0`), `n50_cor121_two` (Observation M104 at `x = 1/X`), `n50_cor121_three` (`c_X(1/X)`, `c_X(0)`)."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 122",
+   "v": 259,
+   "kind": "Corollary",
+   "label": "122",
+   "status": "partial",
+   "parts": {
+    "without the computed table": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_cor122",
+     "part": "without the computed table",
+     "status": "proved",
+     "file": "lean/MockTheta/N50C121.lean",
+     "line": 501,
+     "scope": "**v259 Corollary 122.** For odd `X`, `ζ = e^{2πi/X}`, the sequences `j_k`, `ℓ_k` defined by `y_{m+2} = ζ^{−1/2}(ζ^{−m−1/2}y_m − y_{m+1})` with `j₀ = 1`, `j₁ = φ⁻¹e^{−3πi/(5X)}`, `ℓ₀ = φ⁻¹e^{−3πiX/5}`, `ℓ₁ = −e^{−3πi(X + 1/X)/5}` give, for every integer `k ≥ 0`, `I(k·b) = j_k·I(0)`, `I(k·b + 1/b) = ℓ_k·I(0)` and `c_X(k/X) = (φ·j_k − ℓ_k)·I(0)`; and `c_X(a + 1) = −c_X(a)/Y₊` for every `a`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 123",
+   "v": 259,
+   "kind": "Corollary",
+   "label": "123",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_cor123",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50C123.lean",
+     "line": 47,
+     "scope": "**v259 Corollary 123.** For `Im x > 0`, with `I(0) = e^{−πi/4}e^{−πi(x+1/x)/30}/(2 sin(π/5))` and `I(b) = φ⁻¹e^{−3πix/5}I(0)`: `ψ₁(q) = iP[J(0) + I(0)(φ₀(−p) − 1 + φ⁻¹e^{2πi/(5x)}φ₁(−p))]`, `f₁(q) = −2iP[J(0) − I(0)(F₀(p) − φ⁻¹e^{−3πi/(5x)}F₁(p))]`, `ψ₀(q)/q = iPe^{−πix}[J(b) + I(b)(φ₀(−p) − 1 − φe^{2πi/(5x)}φ₁(−p))]`, `f₀(q) = −2iPe^{πix}[J(b) − I(b)(F₀(p) + φe^{−3πi/(5x)}F₁(p))]`; and, eliminating `J`, `ψ₁ + f₁/2 = iP·I(0)[φ₀(−p) − 1 + F₀(p) + φ⁻¹(e^{2πi/(5x)}φ₁(−p) − e^{−3πi/(5x)}F₁(p))]`, `q^{−1/2}(ψ₀ + f₀/2) = iP·I(b)[φ₀(−p) − 1 + F₀(p) − φ(e^{2πi/(5x)}φ₁(−p) − e^{−3πi/(5x)}F₁(p))]`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P352",
+   "v": 259,
+   "kind": "Lemma",
+   "label": "P352",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_lemmaP352",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50P352.lean",
+     "line": 232,
+     "scope": "**v259 Lemma P352.** For `Im x > 0`, with `w = −1/(4x)`, `σ = 4x = −1/w`, `τ₁ = x + ½`, `τ₂ = w + ½` (so that `τ₁ = (τ₂ − 1)/(2τ₂ − 1)`, the image of `τ₂` under `γ = S∘T⁻²∘S∘T⁻¹`), `g, h = g(w), h(w)`, `g₂, h₂ = g(τ₂), h(τ₂)`: `g(σ) = c₅(s₂g + s₁h)`, `h(σ) = c₅(s₁g − s₂h)`, `g(τ₁) = c₅(s₁g₂ + s₂e(−1/10)h₂)`, `h(τ₁) = c₅(s₂e(1/10)g₂ − s₁h₂)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 289",
    "v": 259,
    "kind": "Theorem",
@@ -16396,6 +16603,24 @@
      "file": "lean/MockTheta/N45T289.lean",
      "line": 56,
      "scope": "**v259 Theorem 289.** For `Im x > 0`: `I(0) = e^{−πi/4}·e^{−πi(x + 1/x)/30}/(2·sin(π/5))`, `I(1/b) = φ⁻¹·e^{−3πi/(5x)}·I(0)`, `I(b) = φ⁻¹·e^{−3πix/5}·I(0)`, `I(b + 1/b) = −e^{−3πi(x + 1/x)/5}·I(0)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 290",
+   "v": 259,
+   "kind": "Theorem",
+   "label": "290",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_theorem290",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50T290.lean",
+     "line": 491,
+     "scope": "**v259 Theorem 290.** For `Im x > 0` and `m, n ∈ ℤ`: `I(m·b + n/b) = λ_{m,n}·I(0)`, where `λ_{m,n} = λ_{m,n}(x)` are determined by `λ_{0,0} = 1`, `λ_{1,0} = φ⁻¹q^{−3/10}`, `λ_{0,1} = φ⁻¹p^{3/5}`, `λ_{1,1} = −q^{−3/10}p^{3/5}`, `λ_{m,n} = q^{m+1/2}(λ_{m+1,n} + q^{1/2}λ_{m+2,n})`, `λ_{m,n} = p^{−2n−1}(λ_{m,n+1} + p⁻¹λ_{m,n+2})`; each `λ_{m,n}` is a finite sum of terms `κ·e^{πi(αx + β/x)}` with `κ ∈ ℤ[φ]` and `α, β ∈ ℚ`."
     }
    ]
   },
@@ -16416,6 +16641,42 @@
      "file": "lean/MockTheta/N45C124.lean",
      "line": 62,
      "scope": "**v260 Corollary 124 (3)**, the part about the amplitude: `𝒲_{[3]}(T; p) = 1 − T·p²(1 − p)`, `|p²(1 − p)| = √3` for both primitive cube roots `p`, and `√3 − 1 ≤ |𝒲_{[3]}(T; p)| ≤ √3 + 1` for `|T| = 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P353",
+   "v": 260,
+   "kind": "Lemma",
+   "label": "P353",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_p353",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50P353.lean",
+     "line": 99,
+     "scope": "**v260 Lemma P353** (the dual series near a root of unity of odd order). Let `h ≥ 1` be odd, `p₀` a primitive `h`-th root of unity, `K ≥ 0`. There are `τ₀ > 0` and `C`, `C′` depending on `h` and `K` only such that for every `τ` with `Re τ > 0`, `|Im τ| ≤ K|τ|²`, `|τ| ≤ τ₀`, and `p = p₀e^{−τ}`: (a) `|(p; p²)ₙ| ≤ C|τ|` for all `n ≥ (h + 1)/2`; (b) `|𝒲(T; p) − 𝒲_{[h]}(T; p)| ≤ C′|τ|^{1/2}` for all `|T| ≤ e^{Re τ}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 291",
+   "v": 260,
+   "kind": "Theorem",
+   "label": "291",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N50.n50_t291",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50T291.lean",
+     "line": 226,
+     "scope": "**v260 Theorem 291** (the exact formula at `q₀ = e^{2πih/k}`, `h` odd, `k` even). With `x₀ = h/k`, `b = x₀^{1/2}`, `z = e^{2πia}`, `p₀ = e^{−πik/h}`, `T₀ = e^{πi(2a−1)k/h}`: `F_k(z) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)·𝒲_{[h]}(T₀; p₀) + p₀T₀·I(a/b)·𝒲_{[h]}(p₀²T₀; p₀)]`, the state integrals at the real point `x₀`."
     }
    ]
   },
@@ -16561,7 +16822,7 @@
    "v": 262,
    "kind": "Lemma",
    "label": "P356",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the two identities and the bounds of the integrand": "proved"
    },
@@ -16573,6 +16834,14 @@
      "file": "lean/MockTheta/N45Kernel.lean",
      "line": 319,
      "scope": "**v262 Lemma P356**, without the value of the integral. With `γ = log 2/(2π)`, `ℓ = e^{−iπ/4}ℝ` and `σ(s) = e^s/(1 + e^s)`: (i) `2√2·sin(π(a − iγ)) = 3·sin πa − i·cos πa` and `i·e^{−πia}/(2√2·sin(π(a − iγ))) = 1/(1 − 2z)`, `z = e^{2πia}`; (ii) for `a ≤ a₁ < γ`, `η = (γ − a₁)/√2`: `|e^{(a − iγ)s}σ(s)| ≤ 1.075·e^{−η|s|}` on the right half of `ℓ`, and for `0 ≤ a`: `≤ 1.075·e^{−|s|/(2√2)}` on the left half."
+    },
+    {
+     "name": "MockTheta.N50.n50_lemmaP356",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50P356.lean",
+     "line": 82,
+     "scope": "[formalises: v262 Lemma P356]"
     }
    ]
   },
@@ -16627,7 +16896,7 @@
    "v": 264,
    "kind": "Lemma",
    "label": "P358",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "without the remark on Theorem Z": "proved"
    },
@@ -16639,6 +16908,14 @@
      "file": "lean/MockTheta/N45P358.lean",
      "line": 89,
      "scope": "**v264 Lemma P358.** Let `Im x > 0`, `0 < a < 1`, `p = e^{−πi/x}`, `T = e^{πi(2a−1)/x}`, `ε = arg x`, and `|x| ≤ sin ε`. Then `|p| = e^{−π·sin ε/|x|} ≤ e^{−π}`, `|T|·|p|² = e^{−π(3−2a)·sin ε/|x|}`, `|𝒲(T; p) − 1| ≤ 2|T||p|² ≤ 2e^{−π·sin ε/|x|}` and `|𝒲(p²T; p) − 1| ≤ 2|T||p|⁴`."
+    },
+    {
+     "name": "MockTheta.N50.n50_lemmaP358",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N50P358.lean",
+     "line": 42,
+     "scope": "[formalises: v264 Lemma P358]"
     }
    ]
   },
