@@ -14588,7 +14588,7 @@
    "v": 245,
    "kind": "Theorem",
    "label": "265",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given the valence formula step": "proved"
    },
@@ -14600,6 +14600,14 @@
      "file": "lean/MockTheta/N25T265.lean",
      "line": 355,
      "scope": "**v245 Theorem 265**, given the modular step, cleared of the denominator `θ₄²`: in `ℤ[[q]]`, `θ₄²Φ₀ = θ₃²R₁`, `θ₄²Φ₂ = 2ψ(q²)θ₃R₁`, `θ₄²Φ₄ = 4ψ(q²)²R₁`, `θ₄²Φ₁ = 2ψ(q)θ₃(q²)R₁`, `θ₄²Φ₅ = 4ψ(q)ψ(q⁴)R₁` and `θ₄²Ψ₂ = θ₃²R₂`, `θ₄²Ψ₄ = 2ψ(q²)θ₃R₂`, `θ₄²Ψ₆ = 4ψ(q²)²R₂`, `θ₄²Ψ₃ = 2ψ(q)θ₃(q²)R₂`, `θ₄²Ψ₇ = 4ψ(q)ψ(q⁴)R₂`."
+    },
+    {
+     "name": "MockTheta.N36.n36_theorem265",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N36T265.lean",
+     "line": 218,
+     "scope": "**v245 Theorem 265** (`docs/addendum-v245.md` §3): the ten identities `θ₄²·Φ₀ = θ₃²R₁`, `θ₄²·Φ₂ = 2ψ(q²)θ₃R₁`, `θ₄²·Φ₄ = 4ψ(q²)²R₁`, `θ₄²·Φ₁ = 2ψ(q)θ₃(q²)R₁`, `θ₄²·Φ₅ = 4ψ(q)ψ(q⁴)R₁` and the same for `Ψ₂, Ψ₄, Ψ₆, Ψ₃, Ψ₇` with `R₂`, in `ℤ⟦X⟧`, without hypotheses. Scope: all ten identities of the theorem, in the form cleared of the denominator `θ₄²` (`n36_theorem265_quot` gives the quotient form). [formalises: v245 Theorem 265]"
     }
    ]
   },

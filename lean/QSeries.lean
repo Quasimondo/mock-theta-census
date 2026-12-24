@@ -176,6 +176,10 @@ public import QSeries.Analytic.QPochhammerJoint
 public import QSeries.Analytic.LineStrip
 public import QSeries.Analytic.LineHolo
 public import QSeries.Analytic.RecurrenceSumW
+public import QSeries.Modular.GaussSquare
+public import QSeries.Modular.ThetaResUnit
+public import QSeries.Modular.ProjValenceSet
+public import QSeries.Indefinite.ShadowModesEight
 
 /-!
 # QSeries

@@ -825,3 +825,11 @@ public import MockTheta.N37Y
 public import MockTheta.N37SLaw
 public import MockTheta.N37T26
 public import MockTheta.N37PropM
+public import MockTheta.N36Defs
+public import MockTheta.N36Laws
+public import MockTheta.N36Expand
+public import MockTheta.N36Rhs
+public import MockTheta.N36Modes
+public import MockTheta.N36Group
+public import MockTheta.N36Vanish
+public import MockTheta.N36T265

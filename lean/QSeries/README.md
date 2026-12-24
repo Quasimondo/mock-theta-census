@@ -545,6 +545,13 @@ RogersRamanujan, never `MockTheta`.
   `f(γτ) = C_γ(cτ + d)^k f(τ)` on `Γ(N)`, `N ≥ 3`, polynomial growth and
   `f = O(e^{−2πB Im τ})` at `i∞` with `k·#unimodRows(N) < 24B` vanishes
   (`eq_zero_of_projInvariant`, index form `eq_zero_of_projInvariant_index`).
+- `GaussSquare.lean`: `g(a, 4B) = 2g(a, B)`, `g(a, A)² = iAχ₋₄(a)` (Dirichlet + quadratic Gauss
+  sums), `|g(a, A)|² = A`, `moebGauss N a C = g(aN, C)`.
+- `ThetaResUnit.lean`: the law of `θ_{K,ν}` for any `a` prime to `K`: the class `ν` moves to `aν`
+  (`thetaRes_moebius_unit`).
+- `ProjValenceSet.lean`: the same with any finite set `S` of matrices, pairwise inequivalent mod
+  `Γ(N)`, on which `f` is projectively invariant: `k·[SL₂(ℤ) : Γ(N)] < 12|S|B`
+  (`eq_zero_of_projInvariant_set`, rows form); `#unimodRows(40) = 1152`.
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
@@ -706,6 +713,8 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   `projInv_of_lev80`: from such laws and period `80` to all of `Γ(80)`.
 - `DeltaVanish.lean`: the valence step: if `Δ = q^{±1/10}Σ a(n)qⁿ` with polynomially bounded
   `a` and `a(n) = 0` for `n ≤ 288`, then `a = 0` (`delta_vanish`).
+- `ShadowModesEight.lean`: `Σ_n X(n)·H_{w₀}(τ/8)_n` with bounded `X` is holomorphic only if
+  `X = 0` (`H5_modes_eight`; period `40`).
 
 ## Licence
 
