@@ -3884,6 +3884,42 @@
    ]
   },
   {
+   "id": "Observation E (v72)",
+   "v": 72,
+   "kind": "Observation",
+   "label": "E",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_observationE",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DS3E.lean",
+     "line": 45,
+     "scope": "**Observation E** (v72): for `Im x < 0`, `ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q)` and `ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q)`, `κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}`, `κ₋ = i·Q^{−1/4}·κ₊`."
+    }
+   ]
+  },
+  {
+   "id": "Observation S3",
+   "v": 72,
+   "kind": "Observation",
+   "label": "S3",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_observationS3",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DS3E.lean",
+     "line": 35,
+     "scope": "**Observation S3** (v72): for `Im x < 0`, `Ψ = 𝒩 + ℳ·G(−P) = X(Q)·U₊(Q) + Y(Q)·U₋(Q)`, `X = 𝔰 + (−Q; Q)∞·𝔐`, `Y = −𝔨 + ½(−Q; Q)∞`."
+    }
+   ]
+  },
+  {
    "id": "Proposition L (v72)",
    "v": 72,
    "kind": "Proposition",
@@ -3899,6 +3935,40 @@
      "line": 39,
      "scope": "**Proposition L** (v72 §4, proved in v73 §4): for `Im τ > 0`, `q = e^{2πiτ}`, `X = e^{−πi/τ}`, `q^{−1/8}·𝔪(q) + (−iτ)^{−1/2}·X^{−1/4}·𝔐(X) = ½·∫_ℝ e^{πiτy²}/cosh(πy) dy`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 63",
+   "v": 72,
+   "kind": "Theorem",
+   "label": "63",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem63_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DS3E.lean",
+     "line": 56,
+     "scope": "**Theorem 63 (a)** (v72): for `Im x < 0` and `𝒩 = n₊·U₊ + n₋·U₋`: `X(Q) = n₊(x) + ½κ₊(x)·W(−P)` and `Y(Q) = n₋(x) + ½κ₋(x)·𝔱(−P)`."
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem63_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT63b.lean",
+     "line": 68,
+     "scope": "**Theorem 63 (b)** (v72): for `Im x < 0` and `𝒩 = n₊·U₊ + n₋·U₋`, `n₊ = 𝔰(Q) − ½κ₊·s₀(−P) − ¼κ₊·P^{1/8}(P; P²)∞·∫_ℝ e^{πiy²/(2x)}/cosh(πy) dy`."
+    }
+   ],
+   "parts_stated": [
+    "b",
+    "c",
+    "a"
    ]
   },
   {
@@ -4110,6 +4180,24 @@
    ]
   },
   {
+   "id": "Theorem 68",
+   "v": 74,
+   "kind": "Theorem",
+   "label": "68",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem68",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT68.lean",
+     "line": 69,
+     "scope": "**Theorem 68** (v74): for `Im x < 0`, `W(−P) = (2/κ₊)·X(Q) + 𝒞(x)·[h′_e·Σ_{j≥0} c_j·K̃(½ + jx) − Q^{−1/4}h_o·Σ_{j≥0} c_j·K̃(½ + (j+1)x)]` with `𝒞(x) = −2P₀b/κ₊ = √2·(ix)^{1/2}Q^{−1/24}P^{5/24}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P43",
    "v": 75,
    "kind": "Lemma",
@@ -4170,6 +4258,24 @@
      "file": "lean/MockTheta/V76T72c.lean",
      "line": 752,
      "scope": "**Lemma P45 (a)** (v76) on `ℂ ∖ {0}`: `B(z) = (q;q)∞(q²;q²)∞·j(qz²;q²)/j(z;q)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P46",
+   "v": 76,
+   "kind": "Lemma",
+   "label": "P46",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_lemmaP46",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DP46.lean",
+     "line": 31,
+     "scope": "**Lemma P46** (v76): (a) `j(z; q)·j(−z; q) = (q; q)∞(q; q²)∞·j(z²; q²)`; (b) with `q = t²`, `j(−z; q)·j(tz; q) = ϑ(t)·Σ_{N∈ℤ} ε_N·t^{N(N−1)/2}·z^N` and `j(z; q)·j(−tz; q) = ϑ(t)·Σ_{N∈ℤ} ε′_N·t^{N(N−1)/2}·z^N`, `ε_{2M} = ε_{2M+1} = (−1)^M`, `ε′_N = (−1)^N ε_N`, `ϑ(t) = (t; t⁴)∞(t³; t⁴)∞(t⁴; t⁴)∞ = j(t; t⁴)`."
     }
    ]
   },
@@ -4887,6 +4993,49 @@
    ]
   },
   {
+   "id": "Theorem 85",
+   "v": 84,
+   "kind": "Theorem",
+   "label": "85",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b, the cusp 1": "proved",
+    "b, the identities": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem85_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT85.lean",
+     "line": 171,
+     "scope": "**Theorem 85 (a)** (v84): let `Im u > 0`, `R = e^{πiu}`, `R̃ = e^{−πi/u}` and `λ₁ + λ₂ + λ₃ = 1`. Then `λ₁𝐠₋₁ + λ₂𝐠_R + λ₃𝐠_{−R}` solves the law of the pair iff `λ₁ = λ₂`, and then its free component is `W − ¼λ₃·s^h`."
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem85_b_ident",
+     "part": "b, the identities",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT85.lean",
+     "line": 228,
+     "scope": "**Theorem 85 (b)**, the identities (v84): `W_{[½]} − W = ¼Π⁶J_B = −(W_{[u/2]} − W)` and `W_{[½+u/2]} − W = −¼s^h`, at every nome `0 < |t| < 1`."
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem85_b_cusp",
+     "part": "b, the cusp 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT85.lean",
+     "line": 272,
+     "scope": "**Theorem 85 (b)**, the cusp `1` (v84): let `u = 1 − 1/w`, `p = e^{πiw}`, `R = e^{πiu}`. There is `Y₀` such that for `Im w ≥ Y₀`: `W_{[½]} − W = ¼Π⁶J_B = 2p·s^h·A(p)` with `A(p) = 1 + O(p²)`, and `|W_{[½]} − W|`, `|W_{[½+u/2]} − W| = ¼|s^h|` are of the sizes `|w|^{1/2}e^{−(7π/12)Im w}` and `|w|^{1/2}e^{(5π/12)Im w}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Theorem 86",
    "v": 85,
    "kind": "Theorem",
@@ -5009,6 +5158,60 @@
      "file": "lean/MockTheta/N23T87Mero.lean",
      "line": 358,
      "scope": "**Theorem 87** (v86) over `ℂ`, all three parts: (a) `n23_theorem87_a`, (b) `n23_theorem87_b`, (c) `n23_theorem87_c`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P54",
+   "v": 87,
+   "kind": "Lemma",
+   "label": "P54",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73e_lemmaP54",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73EP54.lean",
+     "line": 116,
+     "scope": "**Lemma P54** (v87). Let `x ∈ ℂ ∖ (−∞, 0]`, `R = e^{−πix}`, `L_R·y = y(a) − (z/Q)·y(a + x) − R·(z/Q²)·y(a + 2x)`, and `j₀, i₀, i₁` the integrals of the member `y = −q^{1/2}` (`c₀ = −x/2`), `j₀` along a line admissible for the strip `0`. Then (a) `L_R·j₀ = 1`, `L_R·i₀ = L_R·i₁ = 0`; (b) `j₀(a + 1) + i₀(a + 1) = j₀(a)`, `−T·i₀(a + 1) + i₁(a + 1) = i₀(a)`, `−(T/P)·i₀(a + 1) = i₁(a)`; (c) if `g` solves `(E_{P², P})`, then `Φ♮[g]` has period `1` in `a` and `L_R·Φ♮[g] = 1`; if `n` solves it without the `1`, then `𝒦♮[n]` has period `1` and `L_R·𝒦♮[n] = 0`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P56",
+   "v": 88,
+   "kind": "Lemma",
+   "label": "P56",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73e_lemmaP56",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73EP56.lean",
+     "line": 376,
+     "scope": "**Lemma P56** (v88, the relation of the kernel integral). Let `x ∈ ℂ ∖ (−∞, 0]` and let `L = e^{−iδ}(ih₀ + ℝ)` be a line admissible for the strip `0`. Then `L_E·j₀ = 1` for all `a`, off the poles `κ ∈ P` of `ν_y`. For `Im x > 0` such a line exists iff `κ ∉ Σ(x)`, and for `Im x < 0` it exists for every `κ` with `κ̂ > −½`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P57",
+   "v": 88,
+   "kind": "Lemma",
+   "label": "P57",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73e_lemmaP57",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73EP57.lean",
+     "line": 568,
+     "scope": "**Lemma P57** (v88, the relations of the integrals). For `x ∈ ℂ ∖ (−∞, 0]`, a line admissible for the strip `0` and `κ ∉ P`: (a) `L_E·j₀ = 1`, `L_E·i₀ = L_E·i₁ = 0`; (b) `j₀(a + 1) + i₀(a + 1) = j₀(a)`, `−T·i₀(a + 1) + i₁(a + 1) = i₀(a)`, `(w̃T/P)·i₀(a + 1) = i₁(a)`; (c) if `g` solves `(E_{P², −w̃P})` then `Φ_y[g]` has period `1` and `L_E·Φ_y[g] = 1`; if `n` solves it without the `1`, then `𝒦_y[n]` has period `1` and `L_E·𝒦_y[n] = 0`."
     }
    ]
   },
@@ -5391,6 +5594,24 @@
    ]
   },
   {
+   "id": "Observation M8",
+   "v": 92,
+   "kind": "Observation",
+   "label": "M8",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_observationM8",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FObs.lean",
+     "line": 42,
+     "scope": "**Observation M8** (v92): `P(Q) = −½·(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1}`, equivalently `P = −Ĝ(−1)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 94",
    "v": 92,
    "kind": "Theorem",
@@ -5673,6 +5894,26 @@
    ]
   },
   {
+   "id": "Observation M9",
+   "v": 93,
+   "kind": "Observation",
+   "label": "M9",
+   "status": "partial",
+   "parts": {
+    "the identity": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_observationM9",
+     "part": "the identity",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FObs.lean",
+     "line": 59,
+     "scope": "**Observation M9** (v93), the identity: `P₃(Q) = −Q⁻¹·Ĝ(−1/Q)` with `Ĝ(−1/Q) = (Q)∞·{Σ_{a≥1} Q^{1−a}[½Σ_{b=a}^{a+2} + Σ_{b≥a+3}]Q^{ab}/(Q)_{a+b−1} − ½Q − ½Q/(1 − Q)}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P71",
    "v": 94,
    "kind": "Lemma",
@@ -5724,6 +5965,24 @@
      "file": "lean/MockTheta/N55EP72.lean",
      "line": 334,
      "scope": "**Lemma P72** (v94), both parts."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 97",
+   "v": 94,
+   "kind": "Theorem",
+   "label": "97",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem97",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FObs.lean",
+     "line": 84,
+     "scope": "**Theorem 97** of v94: `g = −f`, that is Observations M8 and M9: `P₁(Q) = −Ĝ(−1)` and `P₃(Q) = −Q⁻¹·Ĝ(−1/Q)`."
     }
    ]
   },
@@ -5815,6 +6074,62 @@
      "file": "lean/MockTheta/N65EP74.lean",
      "line": 417,
      "scope": "**Lemma P74** of v95: parts (i)–(iv) (`N64.n64_lemmaP74`, `N60.n60_lemmaP74`) and all of (v), including the eigenvalue equation `Δu_j = ¼u_j`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 98",
+   "v": 95,
+   "kind": "Theorem",
+   "label": "98",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem98",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT98.lean",
+     "line": 177,
+     "scope": "**Theorem 98** of v95: `U = (u₁, u₃)ᵀ` satisfies `U(τ + 1) = diag(e(11/60), e(59/60))·U(τ)` and `U(−1/τ) = N·U(τ)`, `N = (2/√5)·[−s₂, s₁; s₁, s₂]`, `s_j = sin(jπ/5)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 99",
+   "v": 95,
+   "kind": "Theorem",
+   "label": "99",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem99",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FObs.lean",
+     "line": 72,
+     "scope": "**Theorem 99** of v95: `g = −f`, that is `P₁(Q) = −Ĝ(−1)` and `P₃(Q) = −Q⁻¹·Ĝ(−1/Q)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 101",
+   "v": 96,
+   "kind": "Theorem",
+   "label": "101",
+   "status": "partial",
+   "parts": {
+    "Im x > 0": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem101",
+     "part": "Im x > 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT101.lean",
+     "line": 85,
+     "scope": "**Theorem 101** of v96 (Observation M10 of v93): for `Im x > 0`, with `e₁ = 11/60`, `e₂ = 59/60`, `s_j = sin(jπ/5)`, `N = (2/√5)·[−s₂, s₁; s₁, s₂]`, and for `j = 1` (`a = ½`, `v = 0`), `j = 2` (`a = ½ + x`, `v = b`): `2πi·ν₀^{el}·I(v) = N_{j1}·e^{−2πix·e_j}·e^{−2πi·e₁/x}`, `−2πi·ν₀^{el}·p·I(v + 1/b) = N_{j2}·e^{−2πix·e_j}·e^{−2πi·e₂/x}`, and `2πi·ν₀^{el}·[p²·I(v) − p·I(v − 1/b)]` equals the second expression."
     }
    ]
   },
@@ -5933,6 +6248,52 @@
      "file": "lean/MockTheta/N60FLemmaP79.lean",
      "line": 887,
      "scope": "**Lemma P79** of v99, (i)–(iii)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 108",
+   "v": 99,
+   "kind": "Theorem",
+   "label": "108",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem108_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT108.lean",
+     "line": 231,
+     "scope": "**Theorem 108 (a)** of v99: `Φ̂_{a,b} = Φ_{a,b}` for `a = (α/(2p), β/(2p′))`, `α`, `β` odd."
+    },
+    {
+     "name": "MockTheta.N73.n73f_theorem108_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT108W.lean",
+     "line": 58,
+     "scope": "**Theorem 108 (c)** of v99: `W_k` is symmetric and `W_k² = 1`."
+    },
+    {
+     "name": "MockTheta.N73.n73f_theorem108_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT98.lean",
+     "line": 68,
+     "scope": "**Theorem 108 (b)** of v99: `U_k(τ + 1) = D_k·U_k(τ)` and `U_k(−1/τ) = W_k·U_k(τ)`, with `D_k = diag(e(α²/(8p) − β²/(8p′)))` and `W_k = (4/√(pp′))·[cos(παα′/(2p))·cos(πββ′/(2p′))]`."
+    },
+    {
+     "name": "MockTheta.N73.n73f_theorem108",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT98.lean",
+     "line": 101,
+     "scope": "**Theorem 108** of v99: (a) `Φ̂_{a,b} = Φ_{a,b}` along Zwegers' hyperbola, so `û_a = u_a`; (b) `U_k(τ + 1) = D_k·U_k(τ)`, `U_k(−1/τ) = W_k·U_k(τ)`; (c) `W_k` is symmetric and `W_k² = 1`."
     }
    ]
   },

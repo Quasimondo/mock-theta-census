@@ -1016,6 +1016,9 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   `∫₀^∞ K_a = C_a = (π/3)[sec((2a + 1)π/6) + sec((2a − 1)π/6)]` (`integral_mordellKerR`),
   `|α·L_a(α)| ≤ C_a` (`norm_mul_mordellInt_le`) and `α·L_a(α) → C_a` as `|α| → ∞`
   (`tendsto_mul_mordellInt`).
+- `ThetaPairProduct.lean`: `j(z; q)·j(−z; q) = (q; q)∞(q; q²)∞·j(z²; q²)`, the Laurent series
+  `j(−z; t²)·j(tz; t²) = j(t; t⁴)·Σ_N ε_N·t^{N(N−1)/2}z^N`, `ε_N = (−1)^{⌊N/2⌋}`, and its twin
+  at `−z`; absolute convergence of `Σ_n q^{n(n−1)/2}wⁿ` (`summable_norm_jTheta_term`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
@@ -1135,6 +1138,13 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   determinant `n` with reduced symmetric part (`sum_hurwitzH_eq_sum_redMat`; trace `t = w − u`).
 - `Beta.lean`: `β(t) = ∫₁^∞ w^{−3/2}e^{−tw} dw` (`betaZ`): integrability, `β(0) = 2`,
   `0 < β(t) ≤ 2e^{−t}`, decreasing (the same function as `HolProj.betaInt`).
+- `BetaErfc.lean`: `β(t) = 2e^{−t} − 2√(πt)(1 − E(√(t/π)))` for `t ≥ 0` (`betaZ_eq_erfE`,
+  `betaInt_eq_erfE`); the completion function of `U₂` is `φ(x) = √(2Nv)/(4πv)·β(2πNvx²)`
+  (`phiU_eq_betaZ`), `= 8β(4πvx²)/(16π√v)` for `N = 2` (`phiU_two_eq_betaZ`).
+- `ZagierHat.lean`: Zagier's `Ĥ(τ) = Σ H(n)qⁿ + (1/(16π√v))Σ_x β(4πx²v)q^{−x²}` on ℍ
+  (`zagierHat`); `|H(n)| ≤ 27n³ + 1` (`abs_hurwitzH_le`); absolute convergence; the
+  non-holomorphic part is `U₂(0, 0; τ)/8` (`zagierNonHol_eq_unaryU2`, `zagierHat_eq`); regrouping
+  a series into finite fibres (`hasSum_fiber_finset`). Modularity of `Ĥ` is not proved here.
 
 ## Licence
 
