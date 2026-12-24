@@ -11424,6 +11424,64 @@
    ]
   },
   {
+   "id": "Observation M58",
+   "v": 182,
+   "kind": "Observation",
+   "label": "M58",
+   "status": "partial",
+   "parts": {
+    "the algebra of d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_M58_d",
+     "part": "the algebra of d",
+     "status": "proved",
+     "file": "lean/MockTheta/N75FObs.lean",
+     "line": 61,
+     "scope": "Scope: the exact algebra of (d): `C/π = 2φ/√(50 − 14√5)` and the norm `1520 = 16·95` of `50 − 14√5`, neither a rational square nor `5` times one. Not formalised: the asymptotic expansion, the numerical values of `C, a₁, a₂`, the Galois-theoretic conclusion (non-normal quartic field) and the heuristic argument against modularity. [formalises: v182 Observation M58 (the algebra of d)]"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P177",
+   "v": 183,
+   "kind": "Lemma",
+   "label": "P177",
+   "status": "partial",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_P177_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N75FP177.lean",
+     "line": 183,
+     "scope": "Scope: `Λ²(F^×) ⊗ ℚ` is `⋀[ℚ]^2 (ℚ ⊗[ℤ] Additive Fˣ)`, `F` any field. The signs `s₁, s₂` may be any roots of unity (the text: `±1`), `ε₁, ε₂, a, b, c` any integers. Not formalised: the Bloch group itself (the five-term relations) and the volume as a Bloch–Wigner value (classical). [formalises: v183 Lemma P177 (i)]"
+    },
+    {
+     "name": "MockTheta.N75.n75_P177_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N75FP177.lean",
+     "line": 322,
+     "scope": "Scope: `c ≥ 1` a natural number (the text: `c = 1, 2, 3`), `L(x) = Li₂(x) + ½·log|x|·log(1−x)` with the series `Li₂ = Li2R`; `y_c` is the unique positive root of `y^c(1 + y) = 1`, it lies in `(0, 1)`, and `v_c = −log y_c` maximises `k_c` on `[0, ∞)`. Not formalised: the clause \"the volumes are `|D(−y)|` at the complex roots\" (an interpretation; the field data are numerical). [formalises: v183 Lemma P177 (ii)]"
+    },
+    {
+     "name": "MockTheta.N75.n75_P177_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N75FP177.lean",
+     "line": 386,
+     "scope": "Scope: `F` any field, `σ² = 1` (a sign); the equation `σx^α y^b = 1 + x` of the variable with the factor `1/(−q)` and its mirror `σX^{α−1}y^{−b}(1 + X) = 1`; the other equation contains `x^b = X^{−b}` literally. `ξ = [−x] + ε₂[−y]`, mirror element `ξ′ = −[−X] + ε₂[−y]`; that `ξ′ = ξ` in the Bloch group (`[1/z] = −[z]`, a five-term consequence) is formalised on `δ` and on the Bloch–Wigner function `D`. Not formalised: the Bloch group modulo five-term relations. [formalises: v183 Lemma P177 (iii)]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P178",
    "v": 184,
    "kind": "Lemma",
@@ -11577,6 +11635,32 @@
      "line": 156,
      "scope": "**Lemma P183** (v187), whole: parts (a) and (b) and the first claim of (c) as in `lemmaP183_ab` (over any field `F`), and the rest of (c) over `ℂ`: at a primitive root `ζ` of even order `N = 2M`, `|(−ζ; ζ)_{M−1}|² = M`, and for `ζ = e(−1/N)`, `(−ζ; ζ)_{M−1} = M^{1/2}·e(−(M−1)/8)`."
     }
+   ]
+  },
+  {
+   "id": "Observation M77",
+   "v": 188,
+   "kind": "Observation",
+   "label": "M77",
+   "status": "partial",
+   "parts": {
+    "the identity for G at the golden ratio": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_M77_G",
+     "part": "the identity for G at the golden ratio",
+     "status": "proved",
+     "file": "lean/MockTheta/N75FObs.lean",
+     "line": 80,
+     "scope": "Scope: `G(φ) = −2i/(φ³√((1 + s)(3 + s)))` as in the text, `C` the constant of d1152 at `q = 1` of v182: the identity `2πi·G(φ) = 4C/φ⁴`. Not formalised: the fit of `T₃`, the saddle constants `G(−1/φ)`, `G(φ)` as coefficients of `φ(−1/N)`, and the interpretation. [formalises: v188 Observation M77 (the identity for G at the golden ratio)]"
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
    ]
   },
   {

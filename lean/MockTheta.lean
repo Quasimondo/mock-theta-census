@@ -1283,3 +1283,5 @@ public import MockTheta.N71E2Piece
 public import MockTheta.N71E2Geo
 public import MockTheta.N71E2Data
 public import MockTheta.N71E2S6
+public import MockTheta.N75FP177
+public import MockTheta.N75FObs
