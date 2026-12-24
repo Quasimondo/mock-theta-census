@@ -17588,8 +17588,9 @@
    "v": 218,
    "kind": "Corollary",
    "label": "82",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, given Lemmas P271 and P250": "proved",
     "a, given Theorem 231": "proved",
     "b": "proved",
@@ -17663,11 +17664,23 @@
      "file": "lean/MockTheta/N75B2C82F.lean",
      "line": 50,
      "scope": "**Corollary 82** of v218, both parts: (a) as in `n75_b2_C82a_P`; (b) under (L1), `−2p(n) = C_{J(n)}(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C82a_Z",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C82Z.lean",
+     "line": 35,
+     "scope": "**Corollary 82 (a)** of v218: `c(n) = C_{J(n)}(n) + O(n^{−1/2}e^{(√V/2)√n})` with `J(n) = ⌊√n/2⌋`, and `limsup |c(n) − C_{J(n)}(n)|·√n·e^{−(√V/2)√n} = (a₊ + a₋)/√2`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b2_C82_Z",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75B2C82Z.lean",
+     "line": 48,
+     "scope": "**Corollary 82** of v218: (a) as in `n75_b2_C82a_Z`, and (b) under Ramanujan's identity (L1) `−2p(n) = c(n) − (−1)ⁿV₁(n)`: `−2p(n) = C_J(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{(√V/2)√n})`."
     }
-   ],
-   "parts_stated": [
-    "b",
-    "a"
    ]
   },
   {
