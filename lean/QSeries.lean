@@ -142,6 +142,8 @@ public import QSeries.AppellLerch.InvJTheta
 public import QSeries.AppellLerch.PhiDissection
 public import QSeries.Identities.QBinomialPF
 public import QSeries.Analytic.RaySector
+public import QSeries.Arithmetic.SqrtNegFive
+public import QSeries.Arithmetic.SqrtFifteen
 
 /-!
 # QSeries

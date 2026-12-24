@@ -151,6 +151,28 @@ RogersRamanujan, never `MockTheta`.
   mask (`mask_spec`, `mask2_spec`); two variables packed in rows (`sig`, `sig_mul`, `asm_spec`);
   `sig_identity`: `a₁b₁ + a₂b₂ + GQ = c + ℓW` in `ℕ` gives the identity between the values in
   every commutative semiring.
+- `SqrtNegFive.lean`: `ℤ[√−5]` as `QuadraticAlgebra ℤ (-5) 0`: a Dedekind domain (class number
+  `2`, so the arithmetic is done with ideals); the primes above `p` as kernels of `√−5 ↦ b`,
+  `b² ≡ −5 (mod p)` (`primeAbove`, `eq_primeAbove`), `2` and `5` ramified, `p ≠ 2, 5` split or
+  inert as `(−5/p) = χ₋₄(p)χ₅(p)` is `±1` (`legendreSym_neg_five`); the number of ideals of norm
+  `M` is `Σ_{d∣M} χ₋₄(d)χ₅(d)` (`rI_eq_rD`); ideals of norm `≡ ±1 (mod 5)` are principal
+  (`exists_eq_span`, by pigeonhole and the ideals of norm `≤ 6`); hence
+  `#{(s, k) ∈ ℤ² : s² + 5k² = M} = 2Σ_{d∣M} χ₋₄(d)χ₅(d)` for `M ≡ ±1 (mod 5)`
+  (`card_sq_add_five_sq`), and `(1 + χ₅(M))Σ_{d∣5^a M} χ₋₄(d)χ₅(d)` for all `5^a M`, `5 ∤ M`
+  (`card_rep_pow_mul`).
+- `SqrtFifteen.lean`: `ℤ[√15]` as `QuadraticAlgebra ℤ 15 0` (class number `2`, isomorphic to
+  Mathlib's `ℤ√15` by `toZsqrtd`): a Dedekind domain; the units are `±(4 + √15)^k` (`units_eq`)
+  with the fundamental domain `y > 0`, `−3y < x ≤ 3y` on the elements of negative norm
+  (`exists_unit_mul_inDom`, `inDom_unique`); the primes above `p` (`primeAbove`, `eq_primeAbove`,
+  `span_natCast_eq_mul`, `prime_natCast`); the number of ideals of norm `M` is `Σ_{d∣M} χ₆₀(d)`
+  (`rI_eq_rD`, `chi_eq_jacobiSym`); ideals of norm `≡ ±1 (mod 5)` are principal and those of norm
+  `≡ ±2 (mod 5)` are not (`exists_eq_span`, `ne_span_of_absNorm`); every ideal `I` is principal
+  or `I·(7, 1 + √15)` is (`exists_eq_span_or`, `not_exists_eq_span_iff`, `exists_mul_eq_span`,
+  `primeAbove_principal_iff`); `I · conj(I) = (N(I))` (`mul_map_conj`); for
+  `D ≡ 11, 19 (mod 20)` the ideals of norm `D` correspond to the points of `15y² − x² = D`,
+  `y > 0`, `−3y < x < 3y` (`domEquiv`, `domEquiv_neg`, `sum_ideals_eq_sum_dom`, `sum_dom`), hence
+  `2·#{15y² − x² = D, y > 0, 0 < x < 3y} = Σ_{d∣D} (15/d)` for `D ≡ 11, 59 (mod 60)`
+  (`card_fundDomain`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

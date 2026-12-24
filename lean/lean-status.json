@@ -12286,6 +12286,226 @@
    ]
   },
   {
+   "id": "Corollary 100",
+   "v": 235,
+   "kind": "Corollary",
+   "label": "100",
+   "status": "partial",
+   "parts": {
+    "given Lemma P330 and H modulo 4": "proved",
+    "given Theorem 246": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_k_corollary100",
+     "part": "given Theorem 246",
+     "status": "proved",
+     "file": "lean/MockTheta/N25C100.lean",
+     "line": 183,
+     "scope": "**Corollary 100** (v235 §5): let `D(n) = 60n − 1` (for `ψ₀`, and `f₀` at odd `n`) or `60n + 11` (for `ψ₁`, and `f₁` at even `n`), and `p ≥ 7` prime. (a) If `p ≡ ±7, ±17 (mod 60)`, `p ‖ D(n)` and `(D(n)/p | p) = −1`, then `c(n) ≡ 0 (mod 4)`. (b) If `p ≡ 1, 13, 19, 23, 29, 31, 37, 41, 47, 49 (mod 60)`, `p ‖ D(n)` and `(D(n)/p | p) = +1`, then `c(n) ≡ 0 (mod 4)`. (c) If `p ≡ 11, 59 (mod 60)`, `p ‖ D(n)`, `D(n)/p` is not a square and `(D(n)/p | p) = +1`, then `c(n) ≡ 0 (mod 4)`. (d) If `ω(D₀(n)) ≥ 3`, or if `v_p(D(n)) ≡ 3 (mod 4)` for any prime `p`, then `c(n) ≡ 0 (mod 4)`."
+    },
+    {
+     "name": "MockTheta.N25.n25_corollary100",
+     "part": "given Lemma P330 and H modulo 4",
+     "status": "proved",
+     "file": "lean/MockTheta/N25Main2.lean",
+     "line": 116,
+     "scope": "**v235 Corollary 100**, given v244 Lemma P330 and `H(D)` modulo 4: with `D(n) = 60n − 1` (for `ψ₀`, and `f₀` at odd `n`) or `60n + 11` (for `ψ₁`, and `f₁` at even `n`) and a prime `p ≥ 7` with `p ∥ D(n)`: `c(n) ≡ 0 (mod 4)` if (a) `p ≡ ±7, ±17 (mod 60)` and `(D(n)/p | p) = −1`; (b) `p ≡ 1, 13, 19, 23, 29, 31, 37, 41, 47, 49 (mod 60)` and `(D(n)/p | p) = +1`; (c) `p ≡ 11, 59 (mod 60)`, `D(n)/p` not a square and `(D(n)/p | p) = +1`; and (d) if `ω(D₀) ≥ 3` or `v_p(D(n)) ≡ 3 (mod 4)` for some prime `p`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "Lemma P311",
+   "v": 235,
+   "kind": "Lemma",
+   "label": "P311",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_j_lemmaP311_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N25JMain.lean",
+     "line": 83,
+     "scope": "**v235 Lemma P311 (b)**: `c(ψ₀; 2m) = c(F₀ − 1; m)`, `c(ψ₁; 2m + 1) = c(F₁; m)`, and"
+    },
+    {
+     "name": "MockTheta.N25.n25_j_lemmaP311",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N25JMain.lean",
+     "line": 108,
+     "scope": "**v235 Lemma P311**: (a) `c(f₀; 2m + 1) = c(ψ₀; 2m + 1)`, `c(f₁; 2m) = c(ψ₁; 2m)`, `Σ_m c(ψ₀; 2m + 1) q^m ≡ (q; q)_∞ J_{2,10}(q) θ₄(0, q)`, `Σ_m c(ψ₁; 2m) q^m ≡ (q; q)_∞ J_{4,10}(q) θ₄(0, q) (mod 4)`; (b) `c(ψ₀; 2m) = c(F₀ − 1; m)`, `c(ψ₁; 2m + 1) = c(F₁; m)` and the two Hecke–Rogers double sums of `θ₄(F₀ − 1)`, `θ₄F₁` over the cone of `5a² − 6b²`."
+    },
+    {
+     "name": "MockTheta.N25.n25_lemmaP311_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N25P311.lean",
+     "line": 137,
+     "scope": "**v235 Lemma P311 (a)**: for all `m ≥ 0`, `c(f₀; 2m + 1) = c(ψ₀; 2m + 1)` and `c(f₁; 2m) = c(ψ₁; 2m)` in `ℤ`, and `Σ_m c(ψ₀; 2m + 1) q^m ≡ (q; q)_∞ J_{2,10}(q) θ₄(0, q) (mod 4)`, `Σ_m c(ψ₁; 2m) q^m ≡ (q; q)_∞ J_{4,10}(q) θ₄(0, q) (mod 4)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P312",
+   "v": 235,
+   "kind": "Lemma",
+   "label": "P312",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "c, the congruences with R₀ and R₁": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_lemmaP312_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N25P312.lean",
+     "line": 353,
+     "scope": "**Lemma P312 (a)** (v235): as power series in `ℤ[[q]]`, `−F₃(1, 1; q) = Σ_{n≥1} (A₀(60n − 1) − B₀(60n − 1))qⁿ` and `F₁(1, 1; q) = Σ_{n≥0} (A₁(60n + 11) − B₁(60n + 11))qⁿ`."
+    },
+    {
+     "name": "MockTheta.N25.n25_lemmaP312_c_parity",
+     "part": "c, the congruences with R₀ and R₁",
+     "status": "proved",
+     "file": "lean/MockTheta/N25P312.lean",
+     "line": 419,
+     "scope": "**Lemma P312 (c)** (v235), the congruences with `R₀`, `R₁`: `c(ψ₀; n) ≡ R₀(60n − 1) (mod 2)` for `n ≥ 1` and `c(ψ₁; n) ≡ R₁(60n + 11) (mod 2)` for `n ≥ 0`, where `R₀ = A₀ + B₀`, `R₁ = A₁ + B₁`."
+    },
+    {
+     "name": "MockTheta.N25.n25_lemmaP312_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N25P312B.lean",
+     "line": 121,
+     "scope": "**Lemma P312 (b)** (v235): for `n ≥ 1`, `R₀(60n − 1) = A₀(60n − 1) + B₀(60n − 1) = ½ Σ_{d∣60n−1} (15/d)`, and for `n ≥ 0`, `R₁(60n + 11) = A₁(60n + 11) + B₁(60n + 11) = ½ Σ_{d∣60n+11} (15/d)`."
+    },
+    {
+     "name": "MockTheta.N25.n25_lemmaP312_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N25P312B.lean",
+     "line": 285,
+     "scope": "**Lemma P312 (c)** (v235, Wang's parity theorems): for `n ≥ 1`, `c(ψ₀; n) ≡ R₀(60n − 1) ≡ H(60n − 1) (mod 2)`, and for `n ≥ 0`, `c(ψ₁; n) ≡ R₁(60n + 11) ≡ H(60n + 11) (mod 2)`. In particular `c(ψ₀; n)` is odd iff `60n − 1 = p^{4a+1}m²` with `p ≡ 11, 59 (mod 60)` prime and `p ∤ m`, and `c(ψ₁; n)` is odd iff `60n + 11` is of this form."
+    },
+    {
+     "name": "MockTheta.N25.n25_lemmaP312",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N25P312B.lean",
+     "line": 344,
+     "scope": "**Lemma P312** (v235), the three parts together. (a) `−F₃(1, 1; q) = Σ_{n≥1} (A₀(60n − 1) − B₀(60n − 1))qⁿ` and `F₁(1, 1; q) = Σ_{n≥0} (A₁(60n + 11) − B₁(60n + 11))qⁿ` in `ℤ[[q]]`. (b) `R₀(60n − 1) = A₀ + B₀ = ½ Σ_{d∣60n−1} (15/d)` (`n ≥ 1`) and `R₁(60n + 11) = A₁ + B₁ = ½ Σ_{d∣60n+11} (15/d)` (`n ≥ 0`). (c) `c(ψ₀; n) ≡ R₀(60n − 1) ≡ H(60n − 1) (mod 2)`, `c(ψ₁; n) ≡ R₁(60n + 11) ≡ H(60n + 11) (mod 2)`, and `c(ψ₀; n)`, resp. `c(ψ₁; n)`, is odd iff `60n − 1`, resp. `60n + 11`, is `p^{4a+1}m²` with `p ≡ 11, 59 (mod 60)` prime and `p ∤ m`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P313",
+   "v": 235,
+   "kind": "Lemma",
+   "label": "P313",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_lemmaP313_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N25P313.lean",
+     "line": 260,
+     "scope": "**v235 Lemma P313 (a)**: the map `χ₀(x + y√15) = (−1)^y (x/3) ψ₅(x)` on the elements of `𝒪_K = ℤ[√15]` prime to `30` is multiplicative, trivial on the unit group `𝒪_K^× = ⟨−1, 4 + √15⟩` and invariant under conjugation."
+    },
+    {
+     "name": "MockTheta.N25.n25_l_hypT",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N25P313B.lean",
+     "line": 193,
+     "scope": "**v235 Lemma P313 (d)**: let `T(D) = 2A₀(D)` for `D ≡ 59 (mod 60)` and `T(D) = 2B₁(D)` for `D ≡ 11 (mod 60)`, and `D = D₀f²` with `D₀` squarefree. Whenever `D` is not of the form `p^{4a+1}m²` (`p` prime, `p ∤ m`): if `D₀ = pq` with both `p, q ≡ ±7, ±17 (mod 60)` and `v_p(D) ≡ v_q(D) ≡ 1 (mod 4)`, then `T(D) ≡ 2 (mod 4)`; in every other case `T(D) ≡ 0 (mod 4)`."
+    },
+    {
+     "name": "MockTheta.N25.n25_lemmaP313_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N25P313B.lean",
+     "line": 249,
+     "scope": "**v235 Lemma P313 (b)**: `χ₀` extends to a character `χ` on the ideals of `ℤ[√15]` prime to `30`. For a prime `p ≡ 1, 11, 49, 59 (mod 60)`, `(p) = 𝔭𝔭̄` with `𝔭` principal and `χ(𝔭̄) = χ(𝔭)`; for a prime `p ≡ ±7, ±17 (mod 60)`, `(p) = 𝔭𝔭̄` with `𝔭` not principal and `χ(𝔭̄) = −χ(𝔭)`."
+    },
+    {
+     "name": "MockTheta.N25.n25_lemmaP313_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N25P313B.lean",
+     "line": 297,
+     "scope": "**v235 Lemma P313 (c)**: `S_χ(D) = Σ_{N(𝔞) = D} χ(𝔞)` is multiplicative, and `S_χ(60n − 1) = 2(A₀(60n − 1) − B₀(60n − 1)) = −2c(F₃(1, 1); n)`, `S_χ(60n + 11) = 2i(A₁(60n + 11) − B₁(60n + 11)) = 2i·c(F₁(1, 1); n)`."
+    },
+    {
+     "name": "MockTheta.N25.n25_lemmaP313",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N25P313B.lean",
+     "line": 343,
+     "scope": "**v235 Lemma P313**: (a) `χ₀(x + y√15) = (−1)^y (x/3) ψ₅(x)` is a multiplicative homomorphism on the elements of `ℤ[√15]` prime to `30`, trivial on the units `±(4 + √15)^ℤ` and invariant under conjugation; (b) it extends to a character `χ` on the ideals prime to `30` with `χ(𝔭̄) = χ(𝔭)` for `p ≡ 1, 11, 49, 59` and `χ(𝔭̄) = −χ(𝔭)` for `p ≡ ±7, ±17 (mod 60)`; (c) `S_χ(60n − 1) = 2(A₀ − B₀) = −2c(F₃(1, 1); n)`, `S_χ(60n + 11) = 2i(A₁ − B₁) = 2i·c(F₁(1, 1); n)`; (d) `T(D) ≡ 2 (mod 4)` iff `D₀ = pq` with `p, q ≡ ±7, ±17 (mod 60)` and `v_p(D) ≡ v_q(D) ≡ 1 (mod 4)`, `T(D) ≡ 0 (mod 4)` otherwise, outside `D = p^{4a+1}m²`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 246",
+   "v": 235,
+   "kind": "Theorem",
+   "label": "246",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "2, given Lemma P330 and H modulo 4": "proved",
+    "given Lemma P330 and H modulo 4": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_theorem246_2",
+     "part": "2, given Lemma P330 and H modulo 4",
+     "status": "proved",
+     "file": "lean/MockTheta/N25Main2.lean",
+     "line": 63,
+     "scope": "**v235 Theorem 246, part 2**, given v244 Lemma P330 and `H(D)` modulo 4: let `D = 60n − 1`, `c(n) = c(ψ₀; n)` (`n ≥ 1`; also `c(f₀; n)` for odd `n`), or `D = 60n + 11`, `c(n) = c(ψ₁; n)` (also `c(f₁; n)` for even `n`), `D = D₀f²` with `D₀` squarefree. In every case other than `D₀ = p` prime with `v_p(D) ≡ 1 (mod 4)`, `c(n)` is even, and `c(n) ≡ 2 (mod 4)` iff `D₀ = pq` with `v_p(D) ≡ v_q(D) ≡ 1 (mod 4)` and either `p, q ≡ ±7, ±17 (mod 60)`, `(p/q) = +1`, or `p, q ≢ ±7, ±17 (mod 60)`, `(p/q) = −1`; `c(n) ≡ 0 (mod 4)` in all other even cases."
+    },
+    {
+     "name": "MockTheta.N25.n25_theorem246",
+     "part": "given Lemma P330 and H modulo 4",
+     "status": "proved",
+     "file": "lean/MockTheta/N25Main2.lean",
+     "line": 85,
+     "scope": "**v235 Theorem 246**, given v244 Lemma P330 and `H(D)` modulo 4: for `D = 60n − 1`, `c(n) = c(ψ₀; n)` (`n ≥ 1`; also `c(f₀; n)` for odd `n`), and for `D = 60n + 11`, `c(n) = c(ψ₁; n)` (`n ≥ 0`; also `c(f₁; n)` for even `n`), with `D = D₀f²`, `D₀` squarefree: (1) `c(n)` is odd iff `D₀ = p` is prime (necessarily `p ≡ 11, 59 (mod 60)`) and `v_p(D) ≡ 1 (mod 4)`; (2) in every other case `c(n)` is even, with `c(n)` modulo `4` as in `n25_theorem246_2`."
+    },
+    {
+     "name": "MockTheta.N25.n25_theorem246_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N25T246A.lean",
+     "line": 141,
+     "scope": "**Theorem 246, part 1** (v235 §5; v244 Corollary 106 (1)): let `D = 60n − 1`, `c(n) = c(ψ₀; n)` (`n ≥ 1`; also `c(f₀; n)` for odd `n`), or `D = 60n + 11`, `c(n) = c(ψ₁; n)` (`n ≥ 0`; also `c(f₁; n)` for even `n`), and write `D = D₀f²` with `D₀` squarefree. Then `c(n)` is odd if and only if `D₀ = p` is prime (necessarily `p ≡ 11, 59 (mod 60)`) and `v_p(D) ≡ 1 (mod 4)`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 101",
    "v": 236,
    "kind": "Corollary",
@@ -13942,6 +14162,26 @@
    ]
   },
   {
+   "id": "Corollary 106",
+   "v": 244,
+   "kind": "Corollary",
+   "label": "106",
+   "status": "partial",
+   "parts": {
+    "given Lemma P330 and H modulo 4": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_corollary106",
+     "part": "given Lemma P330 and H modulo 4",
+     "status": "proved",
+     "file": "lean/MockTheta/N25Main2.lean",
+     "line": 137,
+     "scope": "**v244 Corollary 106**, given Lemma P330 and `H(D)` modulo 4: Theorem 246 and Corollary 100 of v235 hold without the numerical Observation M98; for each of `c(ψ₀; n)` (`n ≥ 1`), `c(ψ₁; n)`, `c(f₀; n)` (`n` odd), `c(f₁; n)` (`n` even), with `D = 60n − 1`, resp. `60n + 11`: (1) `c(n)` is odd iff `D₀ = p` is prime and `v_p(D) ≡ 1 (mod 4)`; (2) the law of Theorem 246 (2) modulo `4`; and Corollary 100."
+    }
+   ]
+  },
+  {
    "id": "Lemma P329",
    "v": 244,
    "kind": "Lemma",
@@ -13993,6 +14233,148 @@
      "file": "lean/MockTheta/T4244C.lean",
      "line": 362,
      "scope": "**Lemma P329** (v244): (a) `(α^{(1)}, 1)` is a Bailey pair relative to `a = q` and `(α^{(0)}, 𝟏_{n≥1})` one relative to `a = 1`; (b) the four Hecke–Rogers identities for `θ₄ψ₀`, `θ₄ψ₁`, `−F₃(1, 1; q)`, `F₁(1, 1; q)`, formally and, with absolute convergence of the cone sums, for `q ∈ ℂ`, `|q| < 1` (`lemmaP329_b_full`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P331",
+   "v": 244,
+   "kind": "Lemma",
+   "label": "P331",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_lemmaP331",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N25P331.lean",
+     "line": 509,
+     "scope": "**Lemma P331** (v244): for `D ≡ 11, 59 (mod 60)` and odd `y` with `15y² < D`, `H(D − 15y²)` is an even integer; consequently `Σ_{y∈ℤ} (−1)^y H(D − 15y²) ≡ Σ_{k∈ℤ} (−1)^k H(D − 60k²) (mod 4)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 263",
+   "v": 244,
+   "kind": "Theorem",
+   "label": "263",
+   "status": "partial",
+   "parts": {
+    "given Lemma P330": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_theorem263",
+     "part": "given Lemma P330",
+     "status": "proved",
+     "file": "lean/MockTheta/N25T263.lean",
+     "line": 251,
+     "scope": "**Theorem 263** (v244; Observation M98 of v235), given Lemma P330: for `n ≥ 1`, (M0) `c(ψ₀; n) ≡ H(60n − 1) + 2A₀(60n − 1) (mod 4)` and (M0′) `c(ψ₀; n) + c(F₃(1, 1); n) ≡ H(60n − 1) + R₀(60n − 1) (mod 4)`; for `n ≥ 0`, (M1) `c(ψ₁; n) ≡ H(60n + 11) + 2B₁(60n + 11) (mod 4)` and (M1′) `c(ψ₁; n) + c(F₁(1, 1); n) ≡ H(60n + 11) + R₁(60n + 11) (mod 4)`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 107",
+   "v": 245,
+   "kind": "Corollary",
+   "label": "107",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_corollary107",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N25Main.lean",
+     "line": 91,
+     "scope": "**v245 Corollary 107.** Let `(c, M)` be `(c(φ₁₀; ·), 5n + 1)` or `(c(ψ₁₀; ·), 5n − 1)`. 1. For every prime `p ≡ 1 (mod 4)` and every `n` with `p ∥ M(n)`: `c(n) ≡ 0 (mod 4)`; if `p ∥ M(r)`, then `p ∥ M(p²k + r)` for all `k`, and for `p ≠ 5` there are exactly `p − 1` such residues `r < p²`. 2. For every prime `p ≡ 3 (mod 4)`: `c(n) ≡ 0 (mod 4)` whenever `p³ ∥ M(n)`; and `c(n) ≡ 0 (mod 4)` whenever `M_odd` has two distinct prime factors of odd exponent."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P332",
+   "v": 245,
+   "kind": "Lemma",
+   "label": "P332",
+   "status": "proved",
+   "parts": {
+    "the two Bailey pairs": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_a_baileyPairs",
+     "part": "the two Bailey pairs",
+     "status": "proved",
+     "file": "lean/MockTheta/N25Bailey.lean",
+     "line": 663,
+     "scope": "The two Bailey pairs of v245 Lemma P332 relative to `a = q`: `β^{(φ)}_n = (q; q)_n/(q; q)_{2n+1}`, `(1 − q)α^{(φ)}_r = (−1)^r q^{r(r+1)/2}(U_r + q^r U_{r−1})` and `β^{(ψ)}_n = qⁿβ^{(φ)}_n`, `(1 − q)α^{(ψ)}_r = (−1)^r q^{r(r+1)/2}(q^r U_r + q^{−1}U_{r−1})`, `U_r = Σ_{k=0}^{r} q^{k(r−k)}`, `U_{−1} = 0`."
+    },
+    {
+     "name": "MockTheta.N25.n25_a_lemmaP332",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N25P332.lean",
+     "line": 789,
+     "scope": "**Lemma P332** (v245): in `ℤ[[q]]`,"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 264",
+   "v": 245,
+   "kind": "Theorem",
+   "label": "264",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_theorem264",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N25Main.lean",
+     "line": 63,
+     "scope": "**v245 Theorem 264.** Let `(c, M)` be `(c(φ₁₀; ·), 5n + 1)` or `(c(ψ₁₀; ·), 5n − 1)`, and `M = M(n) > 0`. 1. `c(n)` is odd iff `M` is a square, and if `M = s²`, `s > 0`, then `c(n) ≡ (−1)^{⌊2s/5⌋}χ₋₄(s_odd) (mod 4)`; 2. if `M` is not a square, then `c(n)` is even, `c(n) ≡ 2 (mod 4)` iff `M_odd = p^{4e+1}k²` with a prime `p ≡ 3 (mod 4)`, `e ≥ 0`, `p ∤ k`, and `c(n) ≡ 0 (mod 4)` otherwise."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 265",
+   "v": 245,
+   "kind": "Theorem",
+   "label": "265",
+   "status": "partial",
+   "parts": {
+    "given the valence formula step": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_theorem265",
+     "part": "given the valence formula step",
+     "status": "proved",
+     "file": "lean/MockTheta/N25T265.lean",
+     "line": 355,
+     "scope": "**v245 Theorem 265**, given the modular step, cleared of the denominator `θ₄²`: in `ℤ[[q]]`, `θ₄²Φ₀ = θ₃²R₁`, `θ₄²Φ₂ = 2ψ(q²)θ₃R₁`, `θ₄²Φ₄ = 4ψ(q²)²R₁`, `θ₄²Φ₁ = 2ψ(q)θ₃(q²)R₁`, `θ₄²Φ₅ = 4ψ(q)ψ(q⁴)R₁` and `θ₄²Ψ₂ = θ₃²R₂`, `θ₄²Ψ₄ = 2ψ(q²)θ₃R₂`, `θ₄²Ψ₆ = 4ψ(q²)²R₂`, `θ₄²Ψ₃ = 2ψ(q)θ₃(q²)R₂`, `θ₄²Ψ₇ = 4ψ(q)ψ(q⁴)R₂`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 266",
+   "v": 245,
+   "kind": "Theorem",
+   "label": "266",
+   "status": "partial",
+   "parts": {
+    "given Lemma P333": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_theorem266",
+     "part": "given Lemma P333",
+     "status": "proved",
+     "file": "lean/MockTheta/N25Main.lean",
+     "line": 118,
+     "scope": "**v245 Theorem 266**, given Lemma P333. For `n = 8k + 6`, `D = 5n + 1 = 40k + 31` and `f = φ₁₀` (`k ≥ 0`), and for `n = 8k`, `D = 5n − 1 = 40k − 1` and `f = ψ₁₀` (`k ≥ 1`): `c(f; n) ≡ 2H(D) + ½σ₁^{χ₅}(D) + 2nh₅(D) + (θ₄f)[n] (mod 8)`."
     }
    ]
   },
@@ -14098,6 +14480,46 @@
    ]
   },
   {
+   "id": "Corollary 110",
+   "v": 247,
+   "kind": "Corollary",
+   "label": "110",
+   "status": "partial",
+   "parts": {
+    "given Theorem 269": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_corollary110",
+     "part": "given Theorem 269",
+     "status": "proved",
+     "file": "lean/MockTheta/N25C110.lean",
+     "line": 654,
+     "scope": "**v247 Corollary 110**, given Theorem 269. With `a_φ(m)`, `a_ψ(m)` the coefficients of `θ₄(0, q)φ₁₀,even(q)` and `θ₄(0, q)ψ₁₀,even(q)` (`n25_faφ`, `n25_faψ`):"
+    }
+   ]
+  },
+  {
+   "id": "Corollary 111",
+   "v": 247,
+   "kind": "Corollary",
+   "label": "111",
+   "status": "partial",
+   "parts": {
+    "given Lemma P333 and the congruence of Theorem 270 part 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_corollary111",
+     "part": "given Lemma P333 and the congruence of Theorem 270 part 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N25Main.lean",
+     "line": 152,
+     "scope": "**v247 Corollary 111**, given v245 Lemma P333 and the congruence of v247 Theorem 270 (1). The congruence of v245 Theorem 266 also holds for `n = 8k + 2`, `D = 5n + 1 = 40k + 11` and `f = φ₁₀`, and for `n = 8k + 4`, `D = 5n − 1 = 40k + 19` and `f = ψ₁₀` (`k ≥ 0`): `c(f; n) ≡ 2H(D) + ½σ₁^{χ₅}(D) + 2nh₅(D) + (θ₄f)[n] (mod 8)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P336",
    "v": 247,
    "kind": "Lemma",
@@ -14122,6 +14544,46 @@
      "file": "lean/MockTheta/Z4P336.lean",
      "line": 494,
      "scope": "**Lemma P336** (v247). (1) `c_n(E_B) = 0` for `n = 0`, `n` even, or `n ≡ 1, 7 (mod 8)`; (2) for every `D = 5^aM ≡ 3 (mod 8)`, `5 ∤ M`: `c_D(E_B) = (3 + (−5)^aχ₅(M))/8 · σ₁^{χ₄₀}(M) ∈ ℤ`, and `c_D(E_B) ≡ 3H(D) (mod 2)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 269",
+   "v": 247,
+   "kind": "Theorem",
+   "label": "269",
+   "status": "partial",
+   "parts": {
+    "given the valence formula step": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_theorem269",
+     "part": "given the valence formula step",
+     "status": "proved",
+     "file": "lean/MockTheta/N25T269.lean",
+     "line": 147,
+     "scope": "**v247 Theorem 269**, given the modular step: for all `m`, `(θ₄(0, q)φ₁₀,even(q))[m] = Σ_{x² − 10y² = 10m + 1, x > 0, |10y| < 3x} (−1)^y χ₁₀*(x)` and `(θ₄(0, q)ψ₁₀,even(q))[m] = Σ_{x² − 10y² = 10m − 1, x > 0, |10y| < 3x} (−1)^y χ̃₁₀*(x)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 270",
+   "v": 247,
+   "kind": "Theorem",
+   "label": "270",
+   "status": "partial",
+   "parts": {
+    "2, given the congruence of 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N25.n25_theorem270_two",
+     "part": "2, given the congruence of 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N25T270.lean",
+     "line": 138,
+     "scope": "**v247 Theorem 270 (2).** For every `D ≡ 3 (mod 8)` with `(D/5) = +1`: `5j² − 2m² = D` has no solution, so the second sum of `3c_D(F₁₀)` vanishes; `nh₅(D)` is even; and `Σ_{j≥1 odd, 5j² < D} 3H((D − 5j²)/2) ≡ H(D) + nh₅(D) (mod 2)` (both sides integers)."
     }
    ]
   },
