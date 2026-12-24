@@ -6651,7 +6651,8 @@
    "label": "91",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b, for the second identity off the lattice a ∈ ½ + ℤ + xℤ": "proved"
    },
    "decls": [
     {
@@ -6661,6 +6662,14 @@
      "file": "lean/MockTheta/N73ET91a.lean",
      "line": 421,
      "scope": "**Theorem 91 (a)** (v89). Let `Im x < 0`, `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`. Then for `z = e^{2πia}`: `R^Q_μ(z) = x·L_h[R^P_ν](a)`, where `R^Q`, `R^P` are the residues `R_μ` of v89 at the bases `Q = e^{−2πix}` and `P² = e^{2πi/x}`."
+    },
+    {
+     "name": "MockTheta.N73.n73e_theorem91_b",
+     "part": "b, for the second identity off the lattice a ∈ ½ + ℤ + xℤ",
+     "status": "proved",
+     "file": "lean/MockTheta/N73ET91b.lean",
+     "line": 726,
+     "scope": "**Theorem 91 (b)** (v89): for `Im x < 0`, `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}` and `z = e^{2πia}`: `𝒰^Q_μ(z) = L[𝒰^P_ν](a)` and `𝒢̃^Q_μ(z) = L[𝒢̃^P_ν](a)`."
     }
    ]
   },
@@ -20197,8 +20206,9 @@
    "v": 217,
    "kind": "Lemma",
    "label": "P267",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, for Lemma P185 part b": "proved",
     "a, for Lemma P185 part b and Lemma P191": "proved",
     "a, for Lemma P191": "proved",
@@ -20281,12 +20291,23 @@
      "file": "lean/MockTheta/N71AP267.lean",
      "line": 59,
      "scope": "**Lemma P267 (b)** of v217, both cases."
+    },
+    {
+     "name": "MockTheta.N75.n75_i_P267a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75IP267.lean",
+     "line": 472,
+     "scope": "**Lemma P267 (a)** of v217, whole: Lemma P185 (b) of v189 and Lemma P191 of v190 in `𝒮_Λ` (`N71.n71_a_P267a`), hence Lemma P257 of v215 (`n75_i_P257`) and Lemma P260 of v216 (`n75_i_P260`, for every primitive root of unity `ξ`) in `𝒮_Λ`."
+    },
+    {
+     "name": "MockTheta.N75.n75_i_P267",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75IP267.lean",
+     "line": 484,
+     "scope": "**Lemma P267** of v217, whole: the conjunction of (a) (`n75_i_P267a`), (b) (`N71.n71_a_P267b`, for every `J`) and (c) (`N71.n71_a2_P267c`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -20791,6 +20812,7 @@
    "status": "partial",
    "parts": {
     "given L1 and Lemma P273": "proved",
+    "given L1 and Lemma P273 a and b": "proved",
     "given Theorem 232": "proved"
    },
    "decls": [
@@ -20809,6 +20831,14 @@
      "file": "lean/MockTheta/N75GC84.lean",
      "line": 27,
      "scope": "**Corollary 84** of v219, given (L1) and Lemma P273 (c): for every `c′ ≥ 0.4999`, `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{c′√n})` if and only if `−2p(n) = C_{J(n)}(n) + O(e^{c′√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_i_C84",
+     "part": "given L1 and Lemma P273 a and b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75IC84.lean",
+     "line": 34,
+     "scope": "**Corollary 84** of v219, given (L1) and Lemma P273 (a), (b): for every `c′ ≥ 0.4999`, `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{c′√n})` if and only if `−2p(n) = C_{J(n)}(n) + O(e^{c′√n})`."
     }
    ]
   },
@@ -20850,13 +20880,39 @@
    ]
   },
   {
+   "id": "Lemma P273",
+   "v": 219,
+   "kind": "Lemma",
+   "label": "P273",
+   "status": "partial",
+   "parts": {
+    "c, given a and b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_i_H273c",
+     "part": "c, given a and b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75IH273.lean",
+     "line": 158,
+     "scope": "**Lemma P273 (c)** of v219 from (a), (b): `n75_i_H273b → n75_g_H273c`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Theorem 232",
    "v": 219,
    "kind": "Theorem",
    "label": "232",
    "status": "partial",
    "parts": {
-    "given Lemma P273": "proved"
+    "given Lemma P273": "proved",
+    "given Lemma P273 a and b": "proved"
    },
    "decls": [
     {
@@ -20866,6 +20922,14 @@
      "file": "lean/MockTheta/N75GT232.lean",
      "line": 133,
      "scope": "**Theorem 232** of v219, given Lemma P273 (c) of v219: with `J = ⌊√n/2⌋`, `J₄ = ⌊√n/8⌋`, `c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_i_T232",
+     "part": "given Lemma P273 a and b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75IC84.lean",
+     "line": 27,
+     "scope": "**Theorem 232** of v219, given Lemma P273 (a), (b): with `J = ⌊√n/2⌋`, `J₄ = ⌊√n/8⌋`, `c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})`."
     }
    ]
   },
@@ -20879,8 +20943,10 @@
     "a, given L1": "proved",
     "a, given Theorem 233": "proved",
     "b, given L1 and Lemma P273": "proved",
+    "b, given L1 and Lemma P273 a and b": "proved",
     "b, given Theorems 232 and 233": "proved",
     "given L1 and Lemma P273": "proved",
+    "given L1 and Lemma P273 a and b": "proved",
     "given Theorems 232 and 233": "proved"
    },
    "decls": [
@@ -20931,6 +20997,22 @@
      "file": "lean/MockTheta/N75GC84.lean",
      "line": 54,
      "scope": "**Corollary 85** of v220, both parts, given (L1) and Lemma P273 (c): (a) `c(n) = C_J(n) + (−1)ⁿV₁(n) + O(e^{0.4999√n})`; (b) `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_i_C85b",
+     "part": "b, given L1 and Lemma P273 a and b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75IC84.lean",
+     "line": 47,
+     "scope": "**Corollary 85 (b)** of v220, given (L1) and Lemma P273 (a), (b): `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_i_C85",
+     "part": "given L1 and Lemma P273 a and b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75IC84.lean",
+     "line": 57,
+     "scope": "**Corollary 85** of v220, both parts, given (L1) and Lemma P273 (a), (b)."
     }
    ],
    "parts_stated": [
