@@ -1798,3 +1798,10 @@ public import MockTheta.N75IC84
 public import MockTheta.N73AWronskianW
 public import MockTheta.N73CP31b
 public import MockTheta.N73BT70
+public import MockTheta.N74JFin
+public import MockTheta.N74JPair
+public import MockTheta.N74JBailey
+public import MockTheta.N74JBetaM
+public import MockTheta.N74JBetaP
+public import MockTheta.N74JAlphaP
+public import MockTheta.N74JM21

@@ -8957,8 +8957,11 @@
    "v": 113,
    "kind": "Observation",
    "label": "M21",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "α₊": "proved",
+    "β₊": "proved",
+    "β₋": "proved",
     "ℱ(−1) formula and α₋(p) = α₊(−p)": "proved"
    },
    "decls": [
@@ -8969,6 +8972,38 @@
      "file": "lean/MockTheta/N74HM21.lean",
      "line": 126,
      "scope": "Observation M21 (v113), the formula for `ℱ(−1)` and `α₋(p) = α₊(−p)`: `ℱ(−1) = (1 − p)·Σ_{j≥0} (−1)ʲ p^{j(3j+2)}(1 + p^{2j+1})` (the series converging), and the terms of `α₋` are those of `α₊` with `p` replaced by `−p`."
+    },
+    {
+     "name": "MockTheta.N74.n74_j_alpha_plus",
+     "part": "α₊",
+     "status": "proved",
+     "file": "lean/MockTheta/N74JAlphaP.lean",
+     "line": 142,
+     "scope": "**Observation M21 (v113), `α₊`**: `α₊ · Π_{a ∈ {3,4,5,7,8,9,11,17,19,20,21,23,24,25}} (p^a; p²⁸)_∞ = (p¹⁴; p²⁸)_∞`, i.e. `α₊ = (p¹⁴; p²⁸)_∞/Π_{n ≡ ±3,±4,±5,±7,±8,±9,±11 (mod 28)} (1 − pⁿ)`."
+    },
+    {
+     "name": "MockTheta.N74.n74_j_beta_minus",
+     "part": "β₋",
+     "status": "proved",
+     "file": "lean/MockTheta/N74JBetaM.lean",
+     "line": 147,
+     "scope": "**Observation M21 (v113), `β₋`**: `β₋ = Σ_{j≥0} (−1)ʲ(p^{21j²+11j+1} + p^{21j²+17j+3} + p^{21j²+25j+7} + p^{21j²+31j+11})`, the series converging."
+    },
+    {
+     "name": "MockTheta.N74.n74_j_beta_plus",
+     "part": "β₊",
+     "status": "proved",
+     "file": "lean/MockTheta/N74JBetaP.lean",
+     "line": 190,
+     "scope": "**Observation M21 (v113), `β₊`**: `β₊ · Π_{m ≢ 0, ±4 (mod 14)} (Q^m; Q¹⁴)_∞ · (Q⁵; Q¹⁴)_∞(Q⁹; Q¹⁴)_∞ = Q^{1/2}` with `Q = p²`, i.e. `β₊ = Q^{1/2}/[Π_{m≢0,±4 (14)} (1 − Q^m) · Π_{m≡±5 (14)} (1 − Q^m)]`."
+    },
+    {
+     "name": "MockTheta.N74.n74_j_obsM21",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74JM21.lean",
+     "line": 36,
+     "scope": "**Observation M21 (v113)**, all four formulas: `ℱ(−1) = (1 − p)Σ_j (−1)ʲp^{j(3j+2)}(1 + p^{2j+1})`, `α₋(p) = α₊(−p)` termwise, `α₊ = (p¹⁴; p²⁸)_∞/Π_{n ≡ ±3,±4,±5,±7,±8,±9,±11 (28)} (1 − pⁿ)`, `β₊ = Q^{1/2}/[Π_{m≢0,±4 (14)} (1 − Q^m) · Π_{m≡±5 (14)} (1 − Q^m)]` (`Q = p²`) and `β₋ = Σ_{j≥0} (−1)ʲ(p^{21j²+11j+1} + p^{21j²+17j+3} + p^{21j²+25j+7} + p^{21j²+31j+11})`."
     }
    ]
   },
