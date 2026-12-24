@@ -5052,6 +5052,26 @@
    ]
   },
   {
+   "id": "Theorem 70",
+   "v": 75,
+   "kind": "Theorem",
+   "label": "70",
+   "status": "partial",
+   "parts": {
+    "given the analytic form of Lemma P43": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_theorem70",
+     "part": "given the analytic form of Lemma P43",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT70.lean",
+     "line": 52,
+     "scope": "**Theorem 70** of v75, given the analytic form of Lemma P43. For `Im τ > 0`: `𝔟(τ) = M(τ)·𝔟(−1/τ)`, and `w̌(r) = N(τ) + M(τ)·w̌(r̃)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 71",
    "v": 75,
    "kind": "Theorem",
