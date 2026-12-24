@@ -1306,3 +1306,8 @@ public import MockTheta.N71F2Main
 public import MockTheta.N71F2Side
 public import MockTheta.N71F2Sector
 public import MockTheta.N71F3Hankel
+public import MockTheta.N73BT39
+public import MockTheta.N73BCorH
+public import MockTheta.N74CWrap
+public import MockTheta.N74CCor10
+public import MockTheta.N74CP106

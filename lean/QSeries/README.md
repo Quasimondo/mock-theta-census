@@ -725,6 +725,10 @@ RogersRamanujan, never `MockTheta`.
   (`norm_iteratedDeriv_expRatio_le`).
 - `ExpMulTrunc.lean`: `e^{λt}·Σ_{k<N} c_k t^k` equals its truncated Cauchy product
   `Σ_{k<N} (Σ_{i≤k} λ^i/i!·c_{k−i})t^k` up to `O(|t|^N)` for `|t|, |λ| ≤ 1` (`emt_exp_mul`).
+- `EulerMaclaurinL1.lean`: `|B_{2k}(x)| ≤ |B_{2k}|` on `[0, 1]`
+  (`abs_bernoulliFun_two_mul_le`, from the Fourier series); Euler–Maclaurin on `[0, ∞)` with
+  offset `a ∈ [0, 1]` and an `L¹` remainder `‖ρ‖ ≤ (M/K!)·∫₀^∞ ‖f^{(K)}‖` for integrable
+  `f^{(K)}` (`tendsto_eulerMaclaurin_sum_L1`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

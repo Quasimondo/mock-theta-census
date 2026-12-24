@@ -2959,6 +2959,24 @@
    ]
   },
   {
+   "id": "Corollary H (v58)",
+   "v": 58,
+   "kind": "Corollary",
+   "label": "H",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_corollaryH",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BCorH.lean",
+     "line": 191,
+     "scope": "**Corollary H** (v58). In the continued law `Ĝ(u) + c(u)·Ĝ(−1/u) = N₂(u)`: above the axis the solutions are `Ŷ` plus the solutions of the homogeneous law; below the axis the only solution is `F(u) = k₂·∫_{−u}^{i∞} g₂(w)(w + u)^{−1/2} dw = Σ_{m odd > 0} (−2/m)e^{−πim²u/8} = Q^{1/8}·Σ_{n≥0} ε_n·Q^{n(n+1)/2}`, `Q = e^{−πiu} = 1/R`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P11",
    "v": 58,
    "kind": "Lemma",
@@ -2983,6 +3001,24 @@
      "file": "lean/MockTheta/N60ELemmaP11.lean",
      "line": 214,
      "scope": "**Lemma P11** of v58: with the period integral `N₂(u) = k₂·∫₀^{i∞} g₂(w)(w + u)^{−1/2} dw` (`Im u > 0`): (i) `N₂(u) = √2·∫₀^∞ e^{πiuw²/2}·cosh(πw/2)/cosh(πw) dw`; (ii) `N₂(u) = c(u)·N₂(−1/u)`; (iii) `√(α/(2π))·K(α) = ½·N₂(u)` for McIntosh's `K(α) = ∫₀^∞ e^{−αx²/2}·cosh(αx/2)/cosh(αx) dx`, `Re α > 0`, `u = iα/π`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 39",
+   "v": 58,
+   "kind": "Theorem",
+   "label": "39",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73b_theorem39",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT39.lean",
+     "line": 144,
+     "scope": "**Theorem 39** (v58). For `Im u > 0`, with `a(u) = R^{−1/8}·A(R)`, `m(u) = ¼R^{−1/8}·μ(−R)`, `c(u) = (−iu)^{−1/2}`: (I) `a(u) = c(u)·m(−1/u) − ½N₂(u)`; (II) `m(u) = c(u)·a(−1/u) + ½N₂(u)`; (III) `Ŷ = m − a` satisfies `Ŷ(u) + c(u)·Ŷ(−1/u) = N₂(u)`."
     }
    ]
   },
@@ -5919,6 +5955,42 @@
    ]
   },
   {
+   "id": "Observation M12",
+   "v": 101,
+   "kind": "Observation",
+   "label": "M12",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_c_observationM12",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74CWrap.lean",
+     "line": 44,
+     "scope": "**Observation M12** (v101): `σ*(q) = −2·(q; q)∞·Σ_{c,d≥1} q^{c(2d−1)}/(q; q)_{c+d−1}`, with `σ*(q) = −2Σ_{n≥0} q^{n+1}(q²; q²)ₙ`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 7",
+   "v": 102,
+   "kind": "Corollary",
+   "label": "7",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_c_corollary7",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74CWrap.lean",
+     "line": 201,
+     "scope": "**Corollary 7** (v102): the series of negative coefficients of the Maass form of Bringmann, Lovejoy and Rolen with `k = ℓ = 1` are `P₁(Q) = ½(Q)∞³·(1/2πi)∮_{|t|=r} θ(t²)/(θ(t)²(t; Q)∞) dt` and `P₃(Q) = ½(Q)∞³·(1/2πi)∮_{|t|=r} θ(t²)/(tθ(t)²(t; Q)∞) dt`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P80",
    "v": 102,
    "kind": "Lemma",
@@ -6501,6 +6573,24 @@
    ]
   },
   {
+   "id": "Observation M17",
+   "v": 109,
+   "kind": "Observation",
+   "label": "M17",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_c_observationM17",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74CWrap.lean",
+     "line": 129,
+     "scope": "**Observation M17** (v109): for `0 < φ < π/2 − arg b` and the contour `C` from `∞·e^{i(π−φ)}` through `0` to `∞·e^{iφ}`, `∫_C Φ_b(y)e^{−πiy²/2 + 2πiuy} dy = −ib·e^{−πic_b²/2 + 2πiuc_b}·((q)∞/(q̃)∞)·[EẼ + EÕ + OẼ − OÕ]`, `E, O` at `iq^{1/4}e^{−2πub}` and the nome `q`, `Ẽ, Õ` at `−iq̃^{1/4}e^{−2πu/b}` and the nome `q̃`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P90",
    "v": 110,
    "kind": "Lemma",
@@ -6690,6 +6780,24 @@
      "file": "lean/MockTheta/V111P93.lean",
      "line": 503,
      "scope": "**v111 Lemma P93**, its series identities: the parts `k = 2`, `k = 3`, `k = 1` together."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 10",
+   "v": 112,
+   "kind": "Corollary",
+   "label": "10",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_c_corollary10",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74CCor10.lean",
+     "line": 317,
+     "scope": "**Corollary 10** (v112): the relation `(†) ĉ(z) + z⁻¹W₂·ĉ(−1/z) = m(z)·Ψ₁(−z) − Ψ₂(−z)` for all `z` with `Im z > 0` holds if and only if `R̂ = N₂`, that is `N₂ = mN₁ + ĉ` on the upper half plane (Observation M15 for the six series `F₁(2, ℓ)`, `A₃(2, ℓ)`, `F₃(2, ℓ)`); and both hold (Theorem 145 of v150, Corollary 26 (d))."
     }
    ]
   },
@@ -7312,6 +7420,24 @@
      "file": "lean/MockTheta/N74P105.lean",
      "line": 306,
      "scope": "**Lemma P105** of v129, both half-planes. For `Im x ≠ 0`, with `Φ_b` the product formula at the modulus `x` (`Im x > 0`) or at `1/x` (`Im x < 0`, `Φ_b = Φ_{1/b}`): `Φ_b(ib/2)` is finite and not zero, the poles `y_k = ib(k + ½)` of the kernel integrand are simple (the limits below are not zero), and the residues are `C·zᵏq^{k(k+1)/2}(−q; q)_k` (`k ≥ 0`) and `C·z^{−m−1}q^{m²+m}/(2(−q; q)_m)` (`k = −m − 1`), `C = −(b/2π)·e^{πix/4}·z^{1/2}/Φ_b(ib/2)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P106",
+   "v": 130,
+   "kind": "Lemma",
+   "label": "P106",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_c_lemmaP106",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74CP106.lean",
+     "line": 189,
+     "scope": "**Lemma P106** (v130): for all real `u`, all `ε > 0` and every even `N ≥ 2`, `log(−Pe^u; P²)∞ = −Li₂(−e^u)/(2ε) − Σ_{n even, 2≤n≤N} β_n·ε^{n−1}·Li_{2−n}(−e^u) + r_N(u, ε)` with `|r_N(u, ε)| ≤ ((2ε)^{N−1}/N!)·|B_N|·M_N`, `M_N = ∫_ℝ |(d/dv)^N log(1 + e^v)| dv < ∞`."
     }
    ]
   },
