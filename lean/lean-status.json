@@ -19892,6 +19892,7 @@
    "label": "85",
    "status": "partial",
    "parts": {
+    "a, given L1": "proved",
     "a, given Theorem 233": "proved",
     "b, given Theorems 232 and 233": "proved",
     "given Theorems 232 and 233": "proved"
@@ -19920,11 +19921,61 @@
      "file": "lean/MockTheta/N75B2C84.lean",
      "line": 140,
      "scope": "**Corollary 85** of v220, both parts, given Theorems 232, 233 and (L1): (a) `c(n) = C_J(n) + (−1)ⁿV₁(n) + O(e^{0.4999√n})`; (b) `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b3_C85a",
+     "part": "a, given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B3T233.lean",
+     "line": 466,
+     "scope": "**Corollary 85 (a)** of v220, given (L1): `c(n) = C_J(n) + (−1)ⁿV₁(n) + O(e^{0.4999√n})`."
     }
    ],
    "parts_stated": [
     "b",
     "a"
+   ]
+  },
+  {
+   "id": "Corollary 86",
+   "v": 220,
+   "kind": "Corollary",
+   "label": "86",
+   "status": "partial",
+   "parts": {
+    "a, given L1": "proved",
+    "b, given L1": "proved",
+    "given L1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b1_C86a",
+     "part": "a, given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C86.lean",
+     "line": 64,
+     "scope": "**Corollary 86 (a)** of v220: given (L1), there is `C` such that for `q = ±i·e^{−τ}`, `τ = t(1 + iσ)`, `0 < t ≤ ½`, `|σ| ≤ 30`: `|v₁(−q) − θ₄(q)𝒪(q)| = 2|P(q)| ≤ C·t^{−C}·e^{0.0075/t}`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_C86b",
+     "part": "b, given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C86.lean",
+     "line": 108,
+     "scope": "**Corollary 86 (b)** of v220: given (L1), there is `C` such that for `q = −e^{−τ}`, `0 < t ≤ ½`, `|σ| ≤ 30`: `|2P(q) + θ₄(q)𝒪(q)| = |v₁(e^{−τ})| ≤ C·t^{−C}·e^{0.03/t}`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_C86",
+     "part": "given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C86.lean",
+     "line": 126,
+     "scope": "**Corollary 86** of v220, both parts, given (L1) (see `n75_b1_C86a`, `n75_b1_C86b`)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -20011,12 +20062,112 @@
    ]
   },
   {
+   "id": "Lemma P276",
+   "v": 220,
+   "kind": "Lemma",
+   "label": "P276",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b1_P276a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P276.lean",
+     "line": 106,
+     "scope": "**Lemma P276 (a)** of v220: there is `C` such that for `q = e^{−τ}`, `τ = t(1 + iσ)`, `0 < t ≤ ½` and `|σ| ≤ 30`: `|v₁(q)| ≤ C·t^{−C}·e^{0.03/t}`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_P276b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P276.lean",
+     "line": 125,
+     "scope": "**Lemma P276 (b)** of v220: there are `t₀ > 0` and `C` such that for `0 < t ≤ t₀` and `q = e^{−t+iθ}` with `|θ − π| ≥ 10t` (modulo `2π`): `|P(q)| ≤ exp(0.058/t + C·t^{−1/2}·log(1/t))`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_P276",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P276.lean",
+     "line": 158,
+     "scope": "**Lemma P276** of v220, both parts (see `n75_b1_P276a`, `n75_b1_P276b` and their scope lines)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 233",
+   "v": 220,
+   "kind": "Theorem",
+   "label": "233",
+   "status": "partial",
+   "parts": {
+    "given L1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b3_T233",
+     "part": "given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B3T233.lean",
+     "line": 444,
+     "scope": "**Theorem 233** of v220: with `J = ⌊√n/2⌋`, `−2p(n) = C_J(n) + O(e^{0.4999√n})`, for the coefficients `p(n)` of `P`, given (L1)."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 87",
+   "v": 221,
+   "kind": "Corollary",
+   "label": "87",
+   "status": "partial",
+   "parts": {
+    "a, given L1": "proved",
+    "b, given L1": "proved",
+    "given L1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b1_C87a",
+     "part": "a, given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C87.lean",
+     "line": 40,
+     "scope": "**Corollary 87 (a)** of v221: given (L1), there is `C` such that for every primitive sixth root of unity `ζ` (`ζ² − ζ + 1 = 0`), `q = ζe^{−τ}`, `0 < t ≤ ½`, `|σ| ≤ √15`: `|2P(q) + θ₄(q)·𝒪(q)| = |v₁(−q)| ≤ C·t^{−C}·e^{0.0023/t}`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_C87b",
+     "part": "b, given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C87.lean",
+     "line": 220,
+     "scope": "**Corollary 87 (b)** of v221: given (L1), with `ζ = e^{iπ/3}`, for every `J ≥ 1` there are `t₀`, `C` such that for `0 < t ≤ t₀`, `τ = t(1 + iσ)`: for `0 ≤ σ ≤ λ`, `−2P(ζe^{−τ}) = (π/τ)^{1/2}·(−i/√3)·e^{iV/(18τ)}·(Σ_{j<J} d⁺_jτ^j + ε) + 𝔈` with `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{V/(72t)}`, and for `−λ ≤ σ ≤ 0` the same with `e^{−iV/(18τ)}` and `d⁻_j`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_C87",
+     "part": "given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C87.lean",
+     "line": 247,
+     "scope": "**Corollary 87** of v221, both parts, given (L1) (see `n75_b1_C87a`, `n75_b1_C87b`)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Corollary 88",
    "v": 221,
    "kind": "Corollary",
    "label": "88",
    "status": "partial",
    "parts": {
+    "given L1": "proved",
     "given Theorem 234": "proved"
    },
    "decls": [
@@ -20027,6 +20178,14 @@
      "file": "lean/MockTheta/N75B2C84.lean",
      "line": 203,
      "scope": "**Corollary 88** of v221, given Theorem 234 (with `J = 1`) and (L1): for `20 ≤ Σ ≤ 70`, (i) `−2p(n) = C_J(n) + S₆(n) + O(n^{−1}e^{x})` and (ii) `𝔄_Σ(n) = C_J(n) + O(n^{−1}e^{x})` are equivalent (`x = √(Vn)/3`, `J = ⌊√n/2⌋`); (ii) for one `Σ` in the range is (ii) for all; the same equivalence holds with `o(n^{−1/2}e^{x})` in both; and by (L1), (i) is `c(n) − (−1)ⁿV₁(n) = C_J(n) + S₆(n) + O(n^{−1}e^{x})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b3_C88",
+     "part": "given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B3C88.lean",
+     "line": 49,
+     "scope": "**Corollary 88** of v221, given (L1): for `20 ≤ Σ ≤ 70`, (i) `−2p(n) = C_J(n) + S₆(n) + O(n^{−1}e^{x})` and (ii) `𝔄_Σ(n) = C_J(n) + O(n^{−1}e^{x})` are equivalent; (ii) for one `Σ` is (ii) for all; the same with `o(n^{−1/2}e^{x})`; and (i) is `c(n) − (−1)ⁿV₁(n) = C_J(n) + S₆(n) + O(n^{−1}e^{x})`."
     }
    ],
    "parts_stated": [
@@ -20053,6 +20212,89 @@
    ]
   },
   {
+   "id": "Lemma P278",
+   "v": 221,
+   "kind": "Lemma",
+   "label": "P278",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b1_P278a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P278a.lean",
+     "line": 400,
+     "scope": "**Lemma P278 (a)** of v221: `E⁺(Y; σ) ≤ 0.02` for all `Y ≥ 0` and `|σ| ≤ 70`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_Em_le_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P278bc.lean",
+     "line": 225,
+     "scope": "**Lemma P278 (b)** of v221: `E⁻(Y; σ) ≤ 0.0275` for all `Y ≥ 0` and `|σ| ≥ 20`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_Em_le_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P278bc.lean",
+     "line": 263,
+     "scope": "**Lemma P278 (c)** of v221: `E⁻(Y; σ) ≤ 0.135` for all `Y ≥ 0` and `|σ| ≥ √15`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_P278",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P279.lean",
+     "line": 255,
+     "scope": "**Lemma P278** of v221, all three parts: for all `Y ≥ 0`, (a) `E⁺(Y; σ) ≤ 0.02` for `|σ| ≤ 70`; (b) `E⁻(Y; σ) ≤ 0.0275` for `20 ≤ |σ| ≤ 70`; (c) `E⁻(Y; σ) ≤ 0.135` for `√15 ≤ |σ| ≤ 70`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P279",
+   "v": 221,
+   "kind": "Lemma",
+   "label": "P279",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b1_P279a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P279.lean",
+     "line": 136,
+     "scope": "**Lemma P279 (a)** of v221: there is `C` such that for `0 < t ≤ ½`, `|σ| ≤ 70`, `τ = t(1 + iσ)`: `|v₁(e^{−τ})| ≤ C·t^{−C}·e^{0.02/t}`, and `|v₁(ξe^{−τ})| ≤ C·t^{−C}·e^{0.02/(9t)}` for every primitive third root of unity `ξ` (`ξ² + ξ + 1 = 0`)."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_P279b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P279.lean",
+     "line": 181,
+     "scope": "**Lemma P279 (b)** of v221: there are `t₀ > 0` and `C` such that for `0 < t ≤ t₀` and `q = e^{−t+iθ}` with `|θ − π| ≥ 20t` and `|θ ∓ π/3| ≥ √15·t` (modulo `2π`): `|P(q)| ≤ exp(0.0275/t + C·t^{−1/2}·log(1/t))`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_P279",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1P279.lean",
+     "line": 236,
+     "scope": "**Lemma P279** of v221, both parts (see `n75_b1_P279a`, `n75_b1_P279b`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P280",
    "v": 221,
    "kind": "Lemma",
@@ -20067,6 +20309,72 @@
      "file": "lean/MockTheta/LemmaP280.lean",
      "line": 333,
      "scope": "**Lemma P280**: for `Re τ > 0`, with `ζ = e^{iπ/3}`, `θ₄(ζ·e^{−τ}) = (π/τ)^{1/2}·Σ_{j∈ℤ} â_j·e^{−π²j²/(9τ)}`, `â_j = ⅓Σ_{r=0}^{2} a_r e^{2πijr/3}`, `a₀ = 1`, `a₁ = a₂ = e^{4πi/3}`; `â₀ = −i/√3` and `|â_j| ≤ 1`; for `|σ| ≤ √15` and `0 < t ≤ t₀ = 1/30`: `θ₄(ζe^{−τ}) = (π/τ)^{1/2}·(−i/√3 + η)`, `|η| ≤ 3·e^{−π²/(144t)}`; and at the third roots of unity the mean value is `0`: `Σ_{k<6} (−1)^k ω^{k²} = 0`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 234",
+   "v": 221,
+   "kind": "Theorem",
+   "label": "234",
+   "status": "partial",
+   "parts": {
+    "J = 1, given L1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b3_T234",
+     "part": "J = 1, given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B3C88.lean",
+     "line": 36,
+     "scope": "**Theorem 234** of v221 for `J = 1`, given (L1): for `20 ≤ Σ ≤ 70`, `−2p(n) = 𝔄_Σ(n) + S₆(n) + O(n^{−1}e^{√(Vn)/3})`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 89",
+   "v": 223,
+   "kind": "Corollary",
+   "label": "89",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_b1_C89a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C89.lean",
+     "line": 83,
+     "scope": "**Corollary 89 (a)** of v223: for every `Λ` there is `C` such that for `0 < t ≤ ½`: `|g_i(τ)| ≤ C·t^{−2}·e^{0.0265/t}` for `−Λ ≤ σ ≤ 0`, and `|g_{−i}(τ)| ≤ C·t^{−2}·e^{0.0265/t}` for `0 ≤ σ ≤ Λ` (`τ = t(1 + iσ)`)."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_C89b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C89.lean",
+     "line": 398,
+     "scope": "**Corollary 89 (b)** of v223: the error terms `𝔈` of Theorem 227 of v215 and of Theorem 229 of v216 satisfy `|𝔈| ≤ C·t^{−C}·e^{0.0265/(4t)}` and `|𝔈| ≤ C·t^{−C}·e^{0.0265/(9t)}`: parts (a), (b) of both theorems with these error bounds."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_C89c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C89.lean",
+     "line": 444,
+     "scope": "**Corollary 89 (c)** of v223: for every `Λ` there are `t₀`, `C` such that for `0 < t ≤ t₀`, `|σ| ≤ Λ`, `τ = t(1 + iσ)`: the part of `𝒪(−e^{−τ})` with the small exponential (`g_i` for `σ ≤ 0`, `g_{−i}` for `σ ≥ 0`), times `θ₄(−e^{−τ}) = θ₃(e^{−τ})` and `e^{V/(36t)}` (which is `e^{nt}` on the circle `t = √V/(6√n)`, `n75_b1_nt6`), is at most `C·t^{−3}·e^{(V/36 + 0.0265)/t}`; and `V/36 + 0.0265 < V/18`."
+    },
+    {
+     "name": "MockTheta.N75.n75_b1_C89",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75B1C89.lean",
+     "line": 482,
+     "scope": "**Corollary 89** of v223, all three parts (`n75_b1_C89a`, `n75_b1_C89b`, `n75_b1_C89c`)."
     }
    ]
   },
