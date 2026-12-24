@@ -876,6 +876,10 @@ RogersRamanujan, never `MockTheta`.
   `Γ_θ·i`, simple (`weberF1_sub_weberF2_eq_zero_iff`, `deriv_weberF1_sub_weberF2_ne_zero`).
 - `WeberPow.lean`: real powers `𝔣^a` (`weberFpow`, branch `1` at `R = 0`): `|𝔣^a| = |𝔣|^a`,
   `𝔣^a(−1/u) = 𝔣^a(u)`, `|𝔣^a(1−1/w)| = |𝔣₂(w)|^a`, holomorphic and zero-free.
+- `Gamma0TwoPresentation.lean`: relations of `Γ₀(2)` in `T` and `E₂ = (1 −1; 2 −1)`: a hom from
+  `FreeGroup Bool` with `e⁴ = 1` and `e²t = te²` kills every word whose matrix is `1`
+  (`gamma0Two_eq_one_of_rel`; ping-pong for `ℤ ∗ ℤ/2` on `ℍ` plus the central extension by
+  `e² = −1`), so a map defined on words depends only on the matrix (`gamma0Two_eq_of_gen_eq`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

@@ -1476,7 +1476,7 @@
    "v": 30,
    "kind": "Proposition",
    "label": "Q",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved"
    },
@@ -1488,13 +1488,15 @@
      "file": "lean/MockTheta/N58QShift.lean",
      "line": 327,
      "scope": "**Proposition Q (i)** of v30. For all `x ∈ ℂ \\ (−∞, 0]` and `a ∈ ℂ` (`z = e^{2πia}`, `q = e(x)`, `L·y = y(a) − zq·y(a + x) − zq²·y(a + 2x)`): `L·𝒥 = 1`, `L·𝒾₀ = L·𝒾₁ = 0` and `𝐒(a + x, x) = 𝐒(a, x)·𝐀(z)`; also `𝒥(a) − 𝒥(a + 1) = 𝒾₀(a)` and the recursion of the `𝒾` in the shift `a → a + 1`: `𝒾₁(a + 1) = −𝒾₀(a)`, `𝒾₀(a + 1) = p·𝒾₀(a) − (p/T)·𝒾₁(a)`, that is `𝐒(a + 1, x) = 𝐂·𝐒(a, x)`."
+    },
+    {
+     "name": "MockTheta.N69.n69_b_propQ_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69BP105.lean",
+     "line": 343,
+     "scope": "**Proposition Q** of v30, all parts. (i) For `x ∈ ℂ \\ (−∞, 0]`: `L·𝒥 = 1`, `L·𝒾₀ = L·𝒾₁ = 0`, `𝐒(a + x, x) = 𝐒(a, x)·𝐀(z)`, `𝒥(a) − 𝒥(a + 1) = 𝒾₀(a)` and the recursion of the `𝒾` in `a → a + 1`. (ii) `I(u; x) = I(u; 1/x)`; hence for `Im x < 0`, `I(a/b) = c·e^{−πia²/(2x)}·[H(ζ̃; p⁻²)· H_e(ζq^{−1/2}; q⁻¹) − H(−ζ̃; p⁻²)·H_o(ζq^{−1/2}; q⁻¹)]`. (iii) For `|q| > 1`, `y(z) − zq·y(zq) − zq²·y(zq²) = 1` has no convergent Laurent series solution. (iv) For `Im x < 0` neither residue sum of the kernel integral converges: the residues at the upper poles are `C` times the terms of `Σ zᵏq^{k(k+1)/2}(−q; q)_k`, those at the lower poles `C·z^{−m−1}q^{m²+m}/(2(−q; q)_m)`, and both grow without bound."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv"
    ]
   },
   {
@@ -1520,7 +1522,7 @@
    "v": 30,
    "kind": "Theorem",
    "label": "21",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "T, γ and continuation": "proved",
     "group": "proved"
@@ -1541,6 +1543,14 @@
      "file": "lean/MockTheta/N61G.lean",
      "line": 367,
      "scope": "**Theorem 21 (group)** of v30, for words. (a) Every `g ∈ Γ₀(2)` is the matrix of a word in `T^{±1}`, `γ^{±1}`; `−1` is one, `(γT⁻¹)²`, and acts by `(x, a) ↦ (x, −a)`. (b) Along every word `w`, for `Im x > 0`: `𝐉(w·P) = Λ_w(P)·𝐉(P)·Ω_w(P)` with `Λ_w` of block form `diag(1, 2 × 2)`; `Ω_w` is holomorphic on `Im x > 0`; `Ω_T = 1`, `Ω_γ(P) = 𝐒(P)⁻¹·𝐒(γ·P)`; and `Ω_{w₁w₂}(P) = Ω_{w₂}(P)·Ω_{w₁}(w₂·P)`."
+    },
+    {
+     "name": "MockTheta.N69.n69_b_theorem21",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69BGroup.lean",
+     "line": 423,
+     "scope": "**Theorem 21** of v30. Let `Im x > 0`, `a ∈ ℂ`. (T) `𝐉(a; x + 1) = C_T·𝐉(a; x)`. (γ) With `x′ = x/(1 + 2x)`, `a′ = a/(1 + 2x)`: `𝐉(a′; x′) = Λ(a, x)·𝐉(a; x)·Ω_γ(a, x)`, `Ω_γ = 𝐒(a, x)⁻¹·𝐒(a′, x′)`, `Λ = diag(1, λ, −λ)`, `λ = δ(a, x)/δ(a′, x′)`. (continuation) `Ω_γ` is holomorphic in `(a, x)` for `x ∈ ℂ \\ (−∞, 0]`. (group) `T` and `γ` generate `Γ₀(2)`; for every `g ∈ Γ₀(2)` there are `Λ_g`, `Ω_g` with `𝐉(g·P) = Λ_g(P)·𝐉(P)·Ω_g(P)`, `Λ_g` of block form `diag(1, 2 × 2)`, `Ω_g` holomorphic, `Ω_T = 1`, `Ω_γ` as above, and `Ω_{g₁g₂}(P) = Ω_{g₂}(P)·Ω_{g₁}(g₂·P)`; each `Ω_g` is the product of the matrices `𝐒^{±1}` along any word for `g`."
     }
    ]
   },
@@ -7080,6 +7090,26 @@
      "file": "lean/MockTheta/LemmaP104.lean",
      "line": 378,
      "scope": "**Lemma P104** (v128), `φ_α`: `φ_{2a+1}(x) = x + Σ_{r<a} q^{−(r+1)(a−1−r)} [a + r + 1; 2r + 2]x^{−r}(x)_{r+1}` (`φ₁ = x`, `φ_{2j+3}` with `a = j + 1`) has `𝒯₁φ = x^{1−a}(1 + x^{2a+1})/(1 + x)` at every `x = qⁿ`, `n ≥ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P105",
+   "v": 129,
+   "kind": "Lemma",
+   "label": "P105",
+   "status": "partial",
+   "parts": {
+    "Im x < 0": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N69.n69_b_P105",
+     "part": "Im x < 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N69BP105.lean",
+     "line": 149,
+     "scope": "**Lemma P105** of v129 for `Im x < 0`. `Φ_b(y₀)` (`= Φ_{1/b}(ib/2)`) is finite and not zero, and the residues of `f(y) = e^{−πiy² + 2πuy}/(Φ_b(y)(1 + e^{2πy/b}))` at the poles `y_k = ib(k + ½)` are `C·zᵏq^{k(k+1)/2}(−q; q)_k` (`k ≥ 0`) and `C·z^{−m−1}q^{m²+m}/(2(−q; q)_m)` (`k = −m − 1`), `C = −(b/2π)·e^{πix/4}·z^{1/2}/Φ_b(y₀)`, `z = e^{2πiub}`, `z^{1/2} = e^{πiub}`, `q = e(x)`."
     }
    ]
   },

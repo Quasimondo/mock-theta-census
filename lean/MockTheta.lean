@@ -1234,3 +1234,6 @@ public import MockTheta.N68KNum
 public import MockTheta.N68K
 public import MockTheta.N68CIndep
 public import MockTheta.N68SDec
+public import MockTheta.N69BGroup
+public import MockTheta.N69BPropQ
+public import MockTheta.N69BP105
