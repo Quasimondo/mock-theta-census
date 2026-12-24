@@ -503,6 +503,19 @@ RogersRamanujan, never `MockTheta`.
   real variables (`exists_analyticAt_implicit`, from Mathlib's `ContDiff ω` implicit function
   theorem), and analyticity of a left inverse of an analytic function with nonzero derivative
   (`analyticAt_of_eventually_leftInverse`).
+- `LaplaceMethod.lean`: Laplace's method with complex `t` on a contour parametrised by `s ∈ ℝ`:
+  if `|V(s) − V₀ − A₂s²/2 − A₃s³| ≤ C₄s⁴` near `0`, `Re((V(s) − V₀)|t|/t) ≤ −c·min(s², |s|)`,
+  `|f| ≤ Ce^{C|s|}|e^{V/t}|` and `f = e^{V/t}(1 + O(|t|))` near `0`, then
+  `∫ f = (2πt/(−A₂))^{1/2}e^{V₀/t} + O(|t|^{3/2}|e^{V₀/t}|)` (`laplace_method`), relative error
+  `O(|t|)` given `0 < |A₂| ≤ A` (`laplace_method_rel`); reduces to `laplace_line`.
+- `LaplaceAmp.lean`: the same with an amplitude, `f ≈ e^{V/t}g` near `0`,
+  `|g − g₀ − g₁s| ≤ Ls²`: `∫ f = (2πt/(−A₂))^{1/2}e^{V₀/t}g₀ + O(|t|^{3/2}|e^{V₀/t}|)`
+  (`laplace_amp`, `laplace_amp_rel`); first-order amplitudes `1 + g₁s` (`laplace_method_amp`).
+- `SegPrimitiveRay.lean`: segment integrals of a function holomorphic on a disc via a primitive
+  (`exists_segInt_primitive_ball`), shifted half-line integrals, and moving the base point of a
+  ray integral along the ray (`ray_integral_shift`).
+- `StolzDualPow.lean`: `Σ_k c_k(p)p^{k²+k}(p; p²)_k → 1` as `p → 1` in a Stolz angle when
+  `‖c_k(p)‖·‖p‖^k ≤ 1`, `c_0 = 1`, `c_k` continuous at `1` (`tendsto_stolz_sum_pow`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

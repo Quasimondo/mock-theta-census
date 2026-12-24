@@ -204,6 +204,10 @@ public import QSeries.Analytic.OddRootPochhammer
 public import QSeries.Analytic.FaddeevResidue
 public import QSeries.Analytic.SectorRotation
 public import QSeries.Analytic.RealImplicit
+public import QSeries.Analytic.LaplaceMethod
+public import QSeries.Analytic.LaplaceAmp
+public import QSeries.Analytic.SegPrimitiveRay
+public import QSeries.Analytic.StolzDualPow
 
 /-!
 # QSeries

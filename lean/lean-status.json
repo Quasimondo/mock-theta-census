@@ -300,6 +300,64 @@
    ]
   },
   {
+   "id": "Lemma L (v19)",
+   "v": 19,
+   "kind": "Lemma",
+   "label": "L",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N51.n51_lemmaL",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N51LemmaL.lean",
+     "line": 35,
+     "scope": "**Lemma L** of v19 (Laplace's method): if, in the contour parameter `s`, `V(s) = V₀ + A₂s²/2 + A₃s³ + O(s⁴)` near `0` (`A₂ = V″(w*)d²`), (L1) `Re((V(s) − V₀)·|t|/t) ≤ −c·min(s², |s|)` and (L2) `|E| ≤ C·e^{C|s|}·|e^{V/t}|`, `E = e^{V/t}(1 + O(|t|))` for `|s| ≤ r`, then `∫ E ds = (2πt/(−A₂))^{1/2}·e^{V₀/t}·(1 + O(|t|))`, uniformly."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 6",
+   "v": 19,
+   "kind": "Theorem",
+   "label": "6",
+   "status": "partial",
+   "parts": {
+    "at real x": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N51.n51_thm6",
+     "part": "at real x",
+     "status": "proved",
+     "file": "lean/MockTheta/N51T10Fin.lean",
+     "line": 55,
+     "scope": "**Theorem 6** of v19 at real `x`: with `t = −2πix`, `b = √x`, `Cl = Cl₂(π/3)`, the state integrals `I(u)` along `L = e^{−iδ}ℝ` satisfy, for real `x → 0⁺`, `I(−1/(2b)) = Mg·(1 + O(t))`, `I(b − 1/(2b)) = e^{2πi/3}·Mg·(1 + O(t))` (growing) and `I(1/(2b)) = Md·(1 + O(t))`, `I(b + 1/(2b)) = e^{−2πi/3}·Md·(1 + O(t))` (decaying), where `Mg, Md = (t/2π)^{1/2}·3^{−1/4}·e^{∓iπ/12}·b^{−1}·exp((−5π²/12 ∓ i·Cl)/t)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 7",
+   "v": 19,
+   "kind": "Theorem",
+   "label": "7",
+   "status": "partial",
+   "parts": {
+    "at real x": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N51.n51_dec_thm7",
+     "part": "at real x",
+     "status": "proved",
+     "file": "lean/MockTheta/N51Dec.lean",
+     "line": 338,
+     "scope": "**v19 Theorem 7 at real `x`.** Let `0 < a < 1`, `W` a root of `W² + W = e^{−2πia}` with `Im W < 0`, `w₁ = Log W`, `V(w) = −w²/2 − 2πiaw + Li₂(−e^w)`, `0 < δ < π/2`. For real `x > 0` let `b = √x`, `t = −2πix` and `I(u)` the state integral along `L = e^{−iδ}ℝ` (`n29_FI δ x u`). Then there are `C`, `x₁ > 0` with, for `0 < x ≤ x₁`, `|I(a/b) − M(x)| ≤ C·x·|M(x)|`, `M(x) = (1/(2πb))·(2πt(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}` (principal root), that is `I(a/b) = M(x)·(1 + O(t))`."
+    }
+   ]
+  },
+  {
    "id": "Lemma R1",
    "v": 20,
    "kind": "Lemma",
@@ -354,6 +412,24 @@
    ]
   },
   {
+   "id": "Theorem 10",
+   "v": 20,
+   "kind": "Theorem",
+   "label": "10",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N51.n51_thm10",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N51T10Fin.lean",
+     "line": 93,
+     "scope": "**Theorem 10** of v20: for `X = 2M → ∞` through even integers, with `q₀ = e^{2πi/X}`, `ψ₁*(q₀) = Σ_{n<M} (−1)ⁿq₀^{n(n+1)/2}(−q₀; q₀)_n` and `ψ₀*(q₀) = Σ_{n<M} (−1)ⁿq₀^{(n+1)(n+2)/2}(−q₀; q₀)_n`: `ψ₁*(q₀) = L·(1 + O(1/X))` and `ψ₀*(q₀) = e^{2πi/3}·L·(1 + O(1/X))`, `L = 3^{−1/4}(X/2)^{1/2}e^{Cl·X/2π}e^{i(2π/3 − πX/6)}`, `Cl = Cl₂(π/3)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 9",
    "v": 20,
    "kind": "Theorem",
@@ -368,6 +444,48 @@
      "file": "lean/MockTheta/N47T9.lean",
      "line": 330,
      "scope": "**Theorem 9** of v20 (ψ₁\\*, ψ₀\\* at even roots of unity as three integrals). For every even `X = 2M ≥ 2`, with `x₀ = 1/X`, `q₀ = e^{2πi/X}`, `b = x₀^{1/2}`, `δ = 10°`: `Σ_{n<X/2} (−1)ⁿq₀^{n(n+1)/2}(−q₀; q₀)_n = P·[J(1/(2b)) + I(1/(2b)) − I(−1/(2b))]` and `Σ_{n<X/2} (−1)ⁿq₀^{(n+1)(n+2)/2}(−q₀; q₀)_n = e^{πi/X}·P·[J(b + 1/(2b)) + I(b + 1/(2b)) − I(b − 1/(2b))]`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 13",
+   "v": 22,
+   "kind": "Theorem",
+   "label": "13",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N51.n51_grow_thm13",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N51GrowThm.lean",
+     "line": 56,
+     "scope": "**Theorem 13 (a)** of v22: for real `x → 0⁺`, `b = √x`, `t = −2πix`, `0 < a < 1`, `W` the root of `W² + W = e^{−2πia}` with `Im W > 0`, `w₀ = Log W`, `V(w) = −w²/2 − 2πi(a − 1)w + Li₂(−e^w)` and `V″(w₀) = −(1 + 2W)/(1 + W)`:"
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "id": "Theorem 14",
+   "v": 22,
+   "kind": "Theorem",
+   "label": "14",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N51.n51_thm14",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N51T14.lean",
+     "line": 229,
+     "scope": "**Theorem 14** of v22 (`F(z)` at even roots of unity as three integrals). For every even `X = 2M ≥ 2`, `x₀ = 1/X`, `q₀ = e^{2πi/X}`, `b = x₀^{1/2}`, `δ = 10°` and real `a ≤ 1`, `z = e^{2πia}`: `Σ_{n<X/2} zⁿq₀^{n(n+1)/2}(−q₀; q₀)_n = i·P·e^{−πia}·[J(a/b) − I((a−1)/b) + z^X·I(a/b)]`."
     }
    ]
   },
@@ -404,6 +522,24 @@
      "file": "lean/MockTheta/N43U.lean",
      "line": 74,
      "scope": "**Lemma U** of v23: for real `b > 0` and real `y`, `|Φ_b(y)| = 1`, where `Φ_b(y) = exp ∫_{ℝ+i0} e^{−2iyξ}/(4ξ·sinh(bξ)·sinh(ξ/b)) dξ` (v16 §1); `log Φ_b(y)` is purely imaginary."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 15",
+   "v": 23,
+   "kind": "Theorem",
+   "label": "15",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N51.n51_thm15",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N51T15Fin.lean",
+     "line": 125,
+     "scope": "**Theorem 15** of v23: let `0 < a < 1`, `z = e^{2πia}`, `W` the root of `W² + W = 1/z` with `Im W > 0`, `w₀ = Log W`, `V(w) = −w²/2 − 2πi(a − 1)w + Li₂(−e^w)`, `Vol(z) = −Im V(w₀) > 0`. For even `X = 2M` and `t = −2πi/X`, `F(z; e^{2πi/X}) = Main·(1 + O(1/X)) + E`, `Main = (1 + W)·W^{1/2}·(π/(t(1 + 2W)))^{1/2}·e^{(V(w₀) + π²/12)/t}` (principal roots, `W^{1/2} = e^{w₀/2}`), `|E| ≤ 1/(2√2·sin πa) + O(X^{1/2}·e^{−Vol(z)·X/2π})`; and `(1/X)·log|F(z; e^{2πi/X})| → Vol(z)/2π` along even `X`."
     }
    ]
   },
