@@ -5100,11 +5100,10 @@
    "v": 74,
    "kind": "Theorem",
    "label": "69",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "a, and b for the existence of the expansion": "proved",
-    "b, the existence of the expansion": "proved"
+    "b": "proved"
    },
    "decls": [
     {
@@ -5117,24 +5116,20 @@
     },
     {
      "name": "MockTheta.N73.n73d_theorem69b",
-     "part": "b, the existence of the expansion",
+     "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/N73DT69c.lean",
-     "line": 691,
-     "scope": "**Theorem 69 (b)** (v74): the complete asymptotic expansion `W(−e^{−ε}) = C₀e^{π²/(20ε)}·(Σ_{k=0}^{K} b_kεᵏ + O(ε^{K+1}))` for every `K ≥ 0`, with `b₀ = 1` and coefficients `b_k` that do not depend on `K`."
+     "line": 776,
+     "scope": "**Theorem 69 (b)** (v74): the complete asymptotic expansion `W(−e^{−ε}) = C₀e^{π²/(20ε)}·(Σ_{k=0}^{K} b_kεᵏ + O(ε^{K+1}))` for every `K ≥ 0`, where `Σ b_kεᵏ = e^{−5ε/24}·(1 + Σ_{k≥1} a_kεᵏ)`: `b_k = Σ_{i+j=k} ((−5/24)ⁱ/i!)·a_j` (`n73d_t69c_b`), `a₀ = 1`, and the `a_k` are the coefficients of the Laplace expansion at `u₀ = log ϕ` of `∫ exp(f(u)/(2ε) + Σ_{n even ≥ 2} β_nε^{n−1}Li_{2−n}(−e^u))·g(u) du` (`n73d_t69c_lapc`, normalised by the leading term)."
     },
     {
      "name": "MockTheta.N73.n73d_theorem69",
-     "part": "a, and b for the existence of the expansion",
+     "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N73DT69c.lean",
-     "line": 734,
+     "line": 797,
      "scope": "**Theorem 69** (v74), parts (a) and (b)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {

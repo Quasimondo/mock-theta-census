@@ -493,16 +493,14 @@ def n73d_t69c_q (N j : ℕ) : ℂ :=
   n73d_t69c_lc N j * 2 ^ j / ((n73d_t69_g n73d_t69_u0 : ℝ) : ℂ)
 
 /-- **The expansion to order `N`**: `W(−e^{−ε}) = C₀e^{π²/(20ε)}(Σ_{k<N} b_kεᵏ + O(εᴺ))`. -/
-lemma n73d_t69c_expN (N : ℕ) (hN : 1 ≤ N) : ∃ b : ℕ → ℂ, b 0 = 1 ∧ ∃ C ε₀ : ℝ, 0 < ε₀ ∧
+lemma n73d_t69c_expN (N : ℕ) (hN : 1 ≤ N) : ∃ C ε₀ : ℝ, 0 < ε₀ ∧
     ∀ ε : ℝ, 0 < ε → ε ≤ ε₀ →
       ‖n18_W (-((rexp (-ε) : ℝ) : ℂ)) - ((n73d_t69_C0 * rexp (π ^ 2 / (20 * ε)) : ℝ) : ℂ) *
-          ∑ k ∈ Finset.range N, b k * (ε : ℂ) ^ k‖ ≤
+          ∑ k ∈ Finset.range N,
+            polyMulCoeff N n73d_t69c_p (n73d_t69c_q N) k * (ε : ℂ) ^ k‖ ≤
         C * ε ^ N * (n73d_t69_C0 * rexp (π ^ 2 / (20 * ε))) := by
   have hg0 := n73d_t69_g_pos n73d_t69_u0
   have hg0c : ((n73d_t69_g n73d_t69_u0 : ℝ) : ℂ) ≠ 0 := by exact_mod_cast hg0.ne'
-  refine ⟨polyMulCoeff N n73d_t69c_p (n73d_t69c_q N), ?_, ?_⟩
-  · rw [polyMulCoeff_zero hN, n73d_t69c_q, n73d_t69c_lc0 N hN]
-    simp [n73d_t69c_p, hg0c]
   obtain ⟨ε₁, hε₁, K1, hK1⟩ := n73d_t69_laplace
   obtain ⟨ε₃, hε₃, K3, hK3⟩ := n73d_t69c_laplace N hN
   obtain ⟨BX, hBX, hT1⟩ := n73d_t69c_T1
@@ -677,70 +675,137 @@ lemma n73d_t69c_div {W S : ℂ} {M C x : ℝ} (hM : 0 < M) (h : ‖W - (M : ℂ)
     Complex.norm_real, Real.norm_of_nonneg hM.le, div_le_iff₀ hM]
   exact h
 
+/-- `ρ̂₀` normalised: `∫h/(M_r(ε)g(u₀)) = Σ_{j<N} q_{N,j}εʲ + O(εᴺ)`. -/
+lemma n73d_t69c_rhoexp (N : ℕ) (hN : 1 ≤ N) : ∃ C x₁ : ℝ, 0 < x₁ ∧ ∀ x : ℝ, 0 < x → x ≤ x₁ →
+    ‖(((∫ u : ℝ, n73d_t69_h x u) : ℝ) : ℂ) /
+        ((n73d_t69c_Mr x * n73d_t69_g n73d_t69_u0 : ℝ) : ℂ) -
+      ∑ k ∈ Finset.range N, n73d_t69c_q N k * (1 * (x : ℂ)) ^ k‖ ≤ C * x ^ N := by
+  obtain ⟨ε₃, hε₃, K3, hK3⟩ := n73d_t69c_laplace N hN
+  have hg0 := n73d_t69_g_pos n73d_t69_u0
+  have hg0c : ((n73d_t69_g n73d_t69_u0 : ℝ) : ℂ) ≠ 0 := by exact_mod_cast hg0.ne'
+  refine ⟨K3 * 2 ^ N / n73d_t69_g n73d_t69_u0, ε₃, hε₃, fun x hx hx3 ↦ ?_⟩
+  have hA : 0 < n73d_t69_A := by unfold n73d_t69_A; positivity
+  have hMr : 0 < n73d_t69c_Mr x := by
+    have := Real.pi_pos
+    unfold n73d_t69c_Mr; positivity
+  refine n73d_t69c_div (by positivity) ?_
+  have e : ((n73d_t69c_Mr x * n73d_t69_g n73d_t69_u0 : ℝ) : ℂ) *
+      ∑ k ∈ Finset.range N, n73d_t69c_q N k * (1 * (x : ℂ)) ^ k =
+      ((n73d_t69c_Mr x : ℝ) : ℂ) *
+        ∑ k ∈ Finset.range N, n73d_t69c_lc N k * ((2 * x : ℝ) : ℂ) ^ k := by
+    rw [Complex.ofReal_mul, mul_assoc]
+    congr 1
+    rw [Finset.mul_sum]
+    refine Finset.sum_congr rfl fun k _ ↦ ?_
+    simp only [n73d_t69c_q]
+    push_cast
+    field_simp
+    ring
+  rw [e]
+  refine (hK3 x hx hx3).trans (le_of_eq ?_)
+  field_simp
+  ring
+
+/-- The normalised Laplace coefficients are independent of the order: `q_{N,j} = q_{j+1,j}`. -/
+lemma n73d_t69c_q_eq {N j : ℕ} (hj : j < N) : n73d_t69c_q N j = n73d_t69c_q (j + 1) j := by
+  obtain ⟨C, x₁, hx₁, h⟩ := n73d_t69c_rhoexp N (by omega)
+  obtain ⟨C', x₁', hx₁', h'⟩ := n73d_t69c_rhoexp (j + 1) (by omega)
+  have h2 : ∀ x : ℝ, 0 < x → x ≤ min x₁ 1 →
+      ‖(((∫ u : ℝ, n73d_t69_h x u) : ℝ) : ℂ) /
+          ((n73d_t69c_Mr x * n73d_t69_g n73d_t69_u0 : ℝ) : ℂ) -
+        ∑ k ∈ Finset.range N, n73d_t69c_q N k * (1 * (x : ℂ)) ^ k‖ ≤ |C| * x ^ (j + 1) := by
+    intro x hx hxm
+    refine (h x hx (hxm.trans (min_le_left _ _))).trans ?_
+    calc C * x ^ N ≤ |C| * x ^ N :=
+          mul_le_mul_of_nonneg_right (le_abs_self C) (by positivity)
+      _ ≤ |C| * x ^ (j + 1) := mul_le_mul_of_nonneg_left
+          (pow_le_pow_of_le_one hx.le (hxm.trans (min_le_right _ _)) (by omega)) (abs_nonneg C)
+  exact apu_coeff_eq (L := N) (L' := j + 1) (n := j + 1) (by omega) le_rfl one_ne_zero
+    (lt_min hx₁ one_pos) hx₁' h2 h' j (Nat.lt_succ_self j)
+
+/-- The coefficients `a_k` of the Laplace expansion `1 + Σ_{k≥1} a_kεᵏ` at `u₀ = log ϕ` of
+`∫ exp(f(u)/(2ε) + Σ_{n even ≥ 2} β_nε^{n−1}Li_{2−n}(−e^u))·g(u) du`, normalised by its leading
+term: `a_k = q_{k+1,k} = c_k·2ᵏ/g(u₀)`, `c_k = lao_coeff` of the all-orders Laplace method at
+order `k + 1` (`t = 2ε`; the amplitude is `g·ã_m(β_{2j+2}Li_{−2j})`, `n73d_t69c_a`). -/
+def n73d_t69c_lapc (k : ℕ) : ℂ := n73d_t69c_q (k + 1) k
+
+/-- `b_k = Σ_{i+j=k} p_i a_j`: the Cauchy product of the coefficients `p_i = (−5/24)ⁱ/i!` of
+`e^{−5ε/24}` with the Laplace coefficients `a_j` (`n73d_t69c_lapc`). -/
+def n73d_t69c_b (k : ℕ) : ℂ := polyMulCoeff (k + 1) n73d_t69c_p n73d_t69c_lapc k
+
+lemma n73d_t69c_lapc_zero : n73d_t69c_lapc 0 = 1 := by
+  have hg0c : ((n73d_t69_g n73d_t69_u0 : ℝ) : ℂ) ≠ 0 := by
+    exact_mod_cast (n73d_t69_g_pos n73d_t69_u0).ne'
+  rw [n73d_t69c_lapc, n73d_t69c_q, n73d_t69c_lc0 1 le_rfl]
+  simp [hg0c]
+
+lemma n73d_t69c_b_zero : n73d_t69c_b 0 = 1 := by
+  rw [n73d_t69c_b, polyMulCoeff_zero le_rfl, n73d_t69c_lapc_zero]
+  simp [n73d_t69c_p]
+
+lemma n73d_t69c_pmc_congr {N k : ℕ} (hk : k < N) (p q q' : ℕ → ℂ)
+    (hq : ∀ j ≤ k, q j = q' j) : polyMulCoeff N p q k = polyMulCoeff (k + 1) p q' k := by
+  have hs : (Finset.range N ×ˢ Finset.range N).filter (fun ij ↦ ij.1 + ij.2 = k) =
+      (Finset.range (k + 1) ×ˢ Finset.range (k + 1)).filter (fun ij ↦ ij.1 + ij.2 = k) := by
+    ext ⟨i, j⟩
+    simp only [Finset.mem_filter, Finset.mem_product, Finset.mem_range]
+    omega
+  rw [polyMulCoeff, polyMulCoeff, hs]
+  refine Finset.sum_congr rfl fun ij hij ↦ ?_
+  simp only [Finset.mem_filter, Finset.mem_product, Finset.mem_range] at hij
+  rw [hq ij.2 (by omega)]
+
+lemma n73d_t69c_b_eq {N k : ℕ} (hk : k < N) :
+    polyMulCoeff N n73d_t69c_p (n73d_t69c_q N) k = n73d_t69c_b k :=
+  n73d_t69c_pmc_congr hk _ _ _ fun j hj ↦ n73d_t69c_q_eq (by omega)
+
 /-- **Theorem 69 (b)** (v74): the complete asymptotic expansion
-`W(−e^{−ε}) = C₀e^{π²/(20ε)}·(Σ_{k=0}^{K} b_kεᵏ + O(ε^{K+1}))` for every `K ≥ 0`, with `b₀ = 1`
-and coefficients `b_k` that do not depend on `K`.
+`W(−e^{−ε}) = C₀e^{π²/(20ε)}·(Σ_{k=0}^{K} b_kεᵏ + O(ε^{K+1}))` for every `K ≥ 0`, where
+`Σ b_kεᵏ = e^{−5ε/24}·(1 + Σ_{k≥1} a_kεᵏ)`: `b_k = Σ_{i+j=k} ((−5/24)ⁱ/i!)·a_j`
+(`n73d_t69c_b`), `a₀ = 1`, and the `a_k` are the coefficients of the Laplace expansion at
+`u₀ = log ϕ` of `∫ exp(f(u)/(2ε) + Σ_{n even ≥ 2} β_nε^{n−1}Li_{2−n}(−e^u))·g(u) du`
+(`n73d_t69c_lapc`, normalised by the leading term).
 
 Scope: without hypotheses (Theorem 68, Lemma P42 and Lemma P106 are formalised); the proof is
 that of the v130 addendum, with the all-orders Laplace method `n63_a_lemmaP337` (Lemma P337 of
-v248) in place of the substitution `v = (u − u₀)(2h(u))^{1/2}` of Step 2. The `b_k` are given by
-existence (they are unique by `apu_coeff_eq`); the description `Σ b_kεᵏ = e^{−5ε/24}(1 + Σ a_kεᵏ)`
-with the `a_k` of the formal Laplace expansion holds by construction (`n73d_t69c_expN`) but is not
-part of this statement, and `a_k ∈ ℚ(√5)` (from v74 §2) is not formalised.
-[formalises: v74 Theorem 69 (b, the existence of the expansion)] -/
-theorem n73d_theorem69b : ∃ b : ℕ → ℂ, b 0 = 1 ∧ ∀ K : ℕ, ∃ C ε₀ : ℝ, 0 < ε₀ ∧
-    ∀ ε : ℝ, 0 < ε → ε ≤ ε₀ →
+v248) in place of the substitution `v = (u − u₀)(2h(u))^{1/2}` of Step 2. The `a_k` are the
+coefficients `lao_coeff` of that method (`t = 2ε`, the exponential expanded by `n63_g_ampc`) at
+order `k + 1`; they do not depend on the order (`n73d_t69c_q_eq`). The remark `a_k ∈ ℚ(√5)` of
+v74 §2 is not part of the statement.
+[formalises: v74 Theorem 69 (b)] -/
+theorem n73d_theorem69b : n73d_t69c_b 0 = 1 ∧ n73d_t69c_lapc 0 = 1 ∧
+    (∀ k, n73d_t69c_b k = ∑ ij ∈ Finset.range (k + 1) ×ˢ Finset.range (k + 1) with
+      ij.1 + ij.2 = k, n73d_t69c_p ij.1 * n73d_t69c_lapc ij.2) ∧
+    ∀ K : ℕ, ∃ C ε₀ : ℝ, 0 < ε₀ ∧ ∀ ε : ℝ, 0 < ε → ε ≤ ε₀ →
       ‖n18_W (-((rexp (-ε) : ℝ) : ℂ)) - ((n73d_t69_C0 * rexp (π ^ 2 / (20 * ε)) : ℝ) : ℂ) *
-          ∑ k ∈ Finset.range (K + 1), b k * (ε : ℂ) ^ k‖ ≤
+          ∑ k ∈ Finset.range (K + 1), n73d_t69c_b k * (ε : ℂ) ^ k‖ ≤
         C * ε ^ (K + 1) * (n73d_t69_C0 * rexp (π ^ 2 / (20 * ε))) := by
-  have h := fun K : ℕ ↦ n73d_t69c_expN (K + 1) (by omega)
-  choose d hd0 hd using h
-  have hC0 := n73d_t69_C0_pos
-  set F : ℝ → ℂ := fun ε ↦ n18_W (-((rexp (-ε) : ℝ) : ℂ)) /
-    ((n73d_t69_C0 * rexp (π ^ 2 / (20 * ε)) : ℝ) : ℂ)
-  -- each expansion, divided by `C₀e^{π²/(20ε)}`, with `|C|` and `ε ≤ 1`
-  have hF : ∀ K : ℕ, ∃ C x₁ : ℝ, 0 < x₁ ∧ ∀ n ≤ K + 1, ∀ x : ℝ, 0 < x → x ≤ x₁ →
-      ‖F x - ∑ k ∈ Finset.range (K + 1), d K k * (1 * (x : ℂ)) ^ k‖ ≤ C * x ^ n := by
-    intro K
-    obtain ⟨C, ε₀, hε₀, hb⟩ := hd K
-    refine ⟨|C|, min ε₀ 1, lt_min hε₀ one_pos, fun n hn x hx hx1 ↦ ?_⟩
-    have hb' := n73d_t69c_div (by positivity) (hb x hx (hx1.trans (min_le_left _ _)))
-    simp only [one_mul]
-    refine hb'.trans ?_
-    have hx1' : x ≤ 1 := hx1.trans (min_le_right _ _)
-    calc C * x ^ (K + 1) ≤ |C| * x ^ (K + 1) := by gcongr; exact le_abs_self C
-      _ ≤ |C| * x ^ n :=
-        mul_le_mul_of_nonneg_left (pow_le_pow_of_le_one hx.le hx1' hn) (abs_nonneg C)
-  choose C x₁ hx₁ hFb using hF
-  have hdd : ∀ K k, k ≤ K → d k k = d K k := by
-    intro K k hk
-    exact apu_coeff_eq (F := F) (L := k + 1) (L' := K + 1) (n := k + 1) le_rfl (by omega)
-      one_ne_zero (hx₁ k) (hx₁ K) (hFb k (k + 1) le_rfl) (hFb K (k + 1) (by omega)) k
-      (Nat.lt_succ_self k)
-  refine ⟨fun k ↦ d k k, hd0 0, fun K ↦ ?_⟩
-  obtain ⟨C, ε₀, hε₀, hb⟩ := hd K
+  refine ⟨n73d_t69c_b_zero, n73d_t69c_lapc_zero, fun k ↦ rfl, fun K ↦ ?_⟩
+  obtain ⟨C, ε₀, hε₀, hb⟩ := n73d_t69c_expN (K + 1) (by omega)
   refine ⟨C, ε₀, hε₀, fun ε hε hεm ↦ ?_⟩
-  have e : ∑ k ∈ Finset.range (K + 1), d k k * (ε : ℂ) ^ k =
-      ∑ k ∈ Finset.range (K + 1), d K k * (ε : ℂ) ^ k :=
-    Finset.sum_congr rfl fun k hk ↦ by
-      rw [hdd K k (Nat.lt_succ_iff.1 (Finset.mem_range.1 hk))]
+  have e : ∑ k ∈ Finset.range (K + 1), n73d_t69c_b k * (ε : ℂ) ^ k =
+      ∑ k ∈ Finset.range (K + 1),
+        polyMulCoeff (K + 1) n73d_t69c_p (n73d_t69c_q (K + 1)) k * (ε : ℂ) ^ k :=
+    Finset.sum_congr rfl fun k hk ↦ by rw [n73d_t69c_b_eq (Finset.mem_range.1 hk)]
   rw [e]
   exact hb ε hε hεm
 
 /-- **Theorem 69** (v74), parts (a) and (b).
 
 Scope: as in `n73d_theorem69a` and `n73d_theorem69b`.
-[formalises: v74 Theorem 69 (a, and b for the existence of the expansion)] -/
+[formalises: v74 Theorem 69] -/
 theorem n73d_theorem69 :
     (∃ C ε₀ : ℝ, 0 < ε₀ ∧ ∀ ε : ℝ, 0 < ε → ε ≤ ε₀ →
       ‖n18_W (-((rexp (-ε) : ℝ) : ℂ)) -
           ((n73d_t69_C0 * rexp (π ^ 2 / (20 * ε)) : ℝ) : ℂ)‖ ≤
         C * ε * (n73d_t69_C0 * rexp (π ^ 2 / (20 * ε)))) ∧
-    ∃ b : ℕ → ℂ, b 0 = 1 ∧ ∀ K : ℕ, ∃ C ε₀ : ℝ, 0 < ε₀ ∧
-      ∀ ε : ℝ, 0 < ε → ε ≤ ε₀ →
-        ‖n18_W (-((rexp (-ε) : ℝ) : ℂ)) - ((n73d_t69_C0 * rexp (π ^ 2 / (20 * ε)) : ℝ) : ℂ) *
-            ∑ k ∈ Finset.range (K + 1), b k * (ε : ℂ) ^ k‖ ≤
-          C * ε ^ (K + 1) * (n73d_t69_C0 * rexp (π ^ 2 / (20 * ε))) :=
+    n73d_t69c_b 0 = 1 ∧ n73d_t69c_lapc 0 = 1 ∧
+    (∀ k, n73d_t69c_b k = ∑ ij ∈ Finset.range (k + 1) ×ˢ Finset.range (k + 1) with
+      ij.1 + ij.2 = k, n73d_t69c_p ij.1 * n73d_t69c_lapc ij.2) ∧
+    ∀ K : ℕ, ∃ C ε₀ : ℝ, 0 < ε₀ ∧ ∀ ε : ℝ, 0 < ε → ε ≤ ε₀ →
+      ‖n18_W (-((rexp (-ε) : ℝ) : ℂ)) - ((n73d_t69_C0 * rexp (π ^ 2 / (20 * ε)) : ℝ) : ℂ) *
+          ∑ k ∈ Finset.range (K + 1), n73d_t69c_b k * (ε : ℂ) ^ k‖ ≤
+        C * ε ^ (K + 1) * (n73d_t69_C0 * rexp (π ^ 2 / (20 * ε))) :=
   ⟨n73d_theorem69a, n73d_theorem69b⟩
 
 end MockTheta.N73
