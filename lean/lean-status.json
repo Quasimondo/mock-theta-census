@@ -20798,6 +20798,95 @@
    ]
   },
   {
+   "id": "Lemma P281",
+   "v": 222,
+   "kind": "Lemma",
+   "label": "P281",
+   "status": "partial",
+   "parts": {
+    "a, b and c, with the winding number replaced by the zero count": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c2_P281",
+     "part": "a, b and c, with the winding number replaced by the zero count",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C2P281.lean",
+     "line": 143,
+     "scope": "**Lemma P281** of v222 (computer-assisted: the certificates of `N75C2Zeros`)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Lemma P282",
+   "v": 222,
+   "kind": "Lemma",
+   "label": "P282",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c2_P282",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75C2P282.lean",
+     "line": 299,
+     "scope": "**Lemma P282** of v222: `𝔟_i` is holomorphic on `|ξ| < 0.482` and bounded on `|ξ| ≤ 0.48`; near `0` it is the `𝔟_i` of v211 (the soft one of `MinusP247`, on a small disc)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 235",
+   "v": 222,
+   "kind": "Theorem",
+   "label": "235",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_c2_T235_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C2T235.lean",
+     "line": 59,
+     "scope": "**Theorem 235 (a)** of v222: `|b_j| ≤ K·j!·R^{−j}` with `R = 0.48`."
+    },
+    {
+     "name": "MockTheta.N75.n75_c2_T235_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C2T235.lean",
+     "line": 324,
+     "scope": "**Theorem 235 (b)** of v222: for `0 < t ≤ t₀`, `0.4 ≤ σ ≤ 8`, `τ = t(1 + iσ)` and `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C·t^{−k}·|e^{A₁/τ}|·(e^{−γ/|τ|} + J·𝔐_J)`, `𝔐_J = max{Γ(x + ½)(|τ|/R)^x : min(J, 0.9γ/|τ|) ≤ x ≤ J}`, `R = 0.48` (`n75_c2_MJ`)."
+    },
+    {
+     "name": "MockTheta.N75.n75_c2_T235_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N75C2T235.lean",
+     "line": 342,
+     "scope": "**Theorem 235 (c)** of v222: for `0 < t ≤ t₀`, `0 ≤ σ ≤ √15`, `τ = t(1 + iσ)`, `ϰ = Re(1/τ)` and `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C·t^{−2}·|e^{A₁/τ}|·(e^{−κ₀ϰ} + J·𝔐_J(ϰ))` with `κ₀ = 0.157` and `𝔐_J(ϰ)` the supremum of `Γ(x + ½)(Rϰ)^{−x}` over `min(J, 0.18ϰ) ≤ x ≤ J`, `R = 0.48` (`n75_c2_bdC.MJ`)."
+    },
+    {
+     "name": "MockTheta.N75.n75_c2_T235",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75C2T235.lean",
+     "line": 356,
+     "scope": "**Theorem 235** of v222, all parts: (a) `n75_c2_T235_a`, (b) `n75_c2_T235_b`, (c) `n75_c2_T235_c`, with their scope notes (`R = 0.48`, `𝔟_i` of Lemma P282). [formalises: v222 Theorem 235]"
+    }
+   ]
+  },
+  {
    "id": "Corollary 89",
    "v": 223,
    "kind": "Corollary",
