@@ -528,6 +528,12 @@ RogersRamanujan, never `MockTheta`.
   `c_m = (1/T)∫₀^T g(t)e^{−2πimt/T}dt` (`periodicFourierCoeff`): contour shift to any horizontal
   line, `|c_m| ≤ B_y e^{2πmy/T}`, decay `c_m = O(e^{−Km})` for every `K`, and
   `g(w) = Σ_m c_m e^{2πimw/T}` on `ℂ` (`hasSum_periodicFourier`).
+- `PrincipalSqrt.lean`: facts on the principal square root: `(√z)² = z` (`sqrt_sq_self`),
+  `Re √z > 0` off `(−∞, 0]`, `Im √z > 0` for `Im z > 0`, uniqueness from the square and the sign
+  of `Re` or `Im` (`sqrt_eq_of_sq_of_re_pos`, `sqrt_eq_of_sq_of_im_pos`), `conj √z = √(conj z)`.
+- `ConjConjHolo.lean`: `z ↦ conj(g(conj z))` is holomorphic on `ℂ²` when `g` is
+  (`differentiableOn_conj_conj_prod`), and the entries of `M(p)⁻¹` for a holomorphic `3 × 3`
+  matrix `M` are holomorphic where `det M ≠ 0` (`differentiableOn_inv_fin_three`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

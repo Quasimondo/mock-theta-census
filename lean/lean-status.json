@@ -608,6 +608,121 @@
    ]
   },
   {
+   "id": "Lemma R3′",
+   "v": 25,
+   "kind": "Lemma",
+   "label": "R3′",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_a_lemmaR3",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54AR.lean",
+     "line": 48,
+     "scope": "**Lemma R3′** of v25: for real `0 < x₀ ≤ 1` and every `u` continuous at `x₀`, the integrals `I(u)`, `J(u)` of v12 over `L = e^{−10°·i}ℝ`, with Faddeev's `Φ_b`, are continuous in `x` at `x₀`; in particular for `u ∈ {±1/(2b), b ± 1/(2b)}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 18",
+   "v": 25,
+   "kind": "Theorem",
+   "label": "18",
+   "status": "partial",
+   "parts": {
+    "a, c and the identities of b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_a_thm18",
+     "part": "a, c and the identities of b",
+     "status": "proved",
+     "file": "lean/MockTheta/N54AR.lean",
+     "line": 213,
+     "scope": "**Theorem 18** of v25 (the formulas at roots of unity for `X = 1, 2, 3`), with `P = 2^{−1/2}e^{π²/(12t) + t/6}/b`, `t = −2πi/X`, `b = X^{−1/2}`: (a) `X = 2` (`q₀ = −1`, the sums stop at `n = 0`): `1 = P·[J(1/(2b)) + I(1/(2b)) − I(−1/(2b))]` and `−1 = i·P·[J(b + 1/(2b)) + I(b + 1/(2b)) − I(b − 1/(2b))]`; (c) `X = 2`, `z = e^{2πia}`: `1 = i·P·e^{−πia}·[J(a/b) − I((a−1)/b) + z²·I(a/b)]`; (b) `X = 1` (`b = 1`): `⅓ = P·[J(½) − ⅓I(½) − ⅓I(−½)]`, `⅓ = −P·[J(3/2) − ⅓I(3/2) − ⅓I(½)]`; `X = 3`: `1 = P·[J(1/(2b)) − ⅓I(1/(2b)) − ⅓I(−1/(2b))]` and `J(b + 1/(2b)) = ⅓·[I(b + 1/(2b)) + I(b − 1/(2b))]`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Lemma V (v26)",
+   "v": 26,
+   "kind": "Lemma",
+   "label": "V",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_a_lemmaV",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54AV.lean",
+     "line": 126,
+     "scope": "**Lemma V** of v26. Let `a ∈ ℝ`, `W` with `W² + W = e^{−2πia}` and `Im W < 0`, `w₁ = Log W = r₁ + iη₁`, `V(w) = −w²/2 − 2πiaw + Li₂(−e^w)`. On the line `w = r + iη₁`, `Re V(w) < Re V(w₁)` for `r ≠ r₁`; more precisely `r ↦ Re V(r + iη₁)` is strictly increasing on `(−∞, r₁]` and strictly decreasing on `[r₁, ∞)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 7′",
+   "v": 26,
+   "kind": "Theorem",
+   "label": "7′",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_s_thm7",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54SThm.lean",
+     "line": 247,
+     "scope": "**v26 Theorem 7′**: v19 Theorem 7 uniformly on the sector `0 ≤ arg x ≤ 60°`. Let `0 < a < 1`, `W` a root of `W² + W = e^{−2πia}` with `Im W < 0`, `w₁ = Log W`, `V(w) = −w²/2 − 2πiaw + Li₂(−e^w)`, and `0 < δ < π/2 − π/6`. For `x ≠ 0` let `b = √x` (principal), `t = −2πix` and `I(u) = n29_FI δ x u` the state integral along `e^{−iδ}ℝ`. Then there are `C`, `x₁ > 0` with `|I(a/b) − M(x)| ≤ C·|x|·|M(x)|` for all `x ≠ 0`, `|x| ≤ x₁`, `0 ≤ arg x ≤ π/3`, where `M(x) = (1/(2πb))·(2πt(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}` (principal root); that is `I(a/b) = M(x)·(1 + O(t))` uniformly in the sector."
+    }
+   ]
+  },
+  {
+   "id": "Lemma J (v27)",
+   "v": 27,
+   "kind": "Lemma",
+   "label": "J",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_a_lemmaJ",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54AR.lean",
+     "line": 281,
+     "scope": "**Lemma J** of v27 (Lemma J of v23 for `0 < x ≤ 1`, with the contour turned for each `x`): for real `0 < x ≤ 1` (`b = √x`), `0 < a < 1` and the kernel integral `J(a/b)` of v12 along `L = e^{−iδ}ℝ`, `0 < δ < 90°`, with Faddeev's `Φ_b`: `J(a/b) = ∫_ℝ e^{−πiy² + 2πay/b}/(Φ_b(y)(1 + e^{2πy/b})) dy`, `|J(a/b)| ≤ b/(2 sin πa)` and `|P·J(a/b)| ≤ 1/(2√2·sin πa)`; the bound is uniform in `x`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 15′",
+   "v": 27,
+   "kind": "Theorem",
+   "label": "15′",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_a_thm15p",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54A15.lean",
+     "line": 229,
+     "scope": "**Theorem 15′** of v27 (Theorem 15 with `κ = X·Vol/2π` as the parameter). Let `0 < a < 1`, `z = e^{2πia}`, `W` the root of `W² + W = 1/z` with `Im W > 0`, `X = 2M`, `x = 1/X`, `κ = X·Vol(z)/2π`. Then `F(z; e^{2πi/X}) = Π·(1 + ρ₁) + E_J + E_dec` with (i) `|Π| = (X/2)^{1/2}·|(1 + W)/(1 + 2W)|^{1/2}·e^κ`; (ii) `Π·(1 + ρ₁) = −iPe^{−πia}·I((a−1)/b)`, `|ρ₁| ≤ C/X`; (iii) `E_J = iPe^{−πia}·J(a/b)`, `|E_J| ≤ 1/(2√2·sin πa)` for every `X`; (iv) `E_dec = iPe^{−πia}·z^X·I(a/b)`, `|E_dec| = (X/2)^{1/2}(|W|/|1 + 2W|)^{1/2}e^{−κ}(1 + ρ₂)`, `|ρ₂| ≤ C′/X`; hence `|F/Π − 1| ≤ C/X + T_J + T_dec·(1 + C′/X)`, `T_J = e^{−κ}·|(1 + 2W)/(1 + W)|^{1/2}/(2X^{1/2} sin πa)`, `T_dec = |W|·e^{−2κ}`."
+    }
+   ]
+  },
+  {
    "id": "Proposition N (v28)",
    "v": 28,
    "kind": "Proposition",
@@ -736,6 +851,24 @@
    ]
   },
   {
+   "id": "Proposition C3",
+   "v": 29,
+   "kind": "Proposition",
+   "label": "C3",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_d_propC3",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54DC3.lean",
+     "line": 234,
+     "scope": "**Proposition C3** of v29 (the dual Casoratian). Fix `a ∈ ℂ`, `T = e^{πi(2a−1)/x}`, and for `m ∈ ℤ` put `Iₘ = I((a+m)/b)`, `wₘ = 𝒲(T·p^{−2m})`, `Kₘ = −Iₘ₋₁·wₘ + T·p^{1−2m}·Iₘ·wₘ₋₁`, `Jₘ = J((a+m)/b)`. Then (i) `𝒲(T) + Tp²·𝒲(p²T) − Tp³·𝒲(p⁴T) = 1`; (ii) `Iₘ₋₁ = T·p^{−2m}·(Iₘ + Iₘ₊₁/p)`; (iii) `Kₘ + Kₘ₊₁ = −Iₘ`; (iv) `Kₘ = Σ_{j≥1} (−1)ʲ·Iₘ₋ⱼ`; (v) `Jₘ + Jₘ₊₁ = Iₘ` and `F(z) = i·P·e^{−πia}·(J₀ + K₀)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma W (v30)",
    "v": 30,
    "kind": "Lemma",
@@ -800,6 +933,134 @@
    ]
   },
   {
+   "id": "Theorem 21",
+   "v": 30,
+   "kind": "Theorem",
+   "label": "21",
+   "status": "partial",
+   "parts": {
+    "T, γ and continuation": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_f_theorem21",
+     "part": "T, γ and continuation",
+     "status": "proved",
+     "file": "lean/MockTheta/N54FThm21.lean",
+     "line": 246,
+     "scope": "**Theorem 21** of v30. Let `Im x > 0`, `a ∈ ℂ`. (T) `𝐉(a; x + 1) = C_T·𝐉(a; x)`, `C_T = [1, 0, 0; 0, (1+i)/2, (1−i)/2; 0, (1−i)/2, (1+i)/2]`. (γ) With `x′ = x/(1 + 2x)`, `a′ = a/(1 + 2x)`: `𝐉(a′; x′) = Λ(a, x)·𝐉(a; x)·Ω_γ(a, x)`, `Ω_γ = 𝐒(a, x)⁻¹·𝐒(a′, x′)`, `Λ = diag(1, λ, −λ)`, `λ = δ(a, x)/δ(a′, x′) = (1 + 2x)^{−1/2}·e^{πi/12}·e^{−5πixx′/6}·e^{−πi(a − a′)}·e^{−πiaa′}`. (continuation) `Ω_γ(a, x)` is holomorphic in `(a, x)` for `x ∈ ℂ \\ (−∞, 0]`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma U (v31)",
+   "v": 31,
+   "kind": "Lemma",
+   "label": "U",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_f_lemmaU",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54FLemmaU.lean",
+     "line": 209,
+     "scope": "**Lemma U** of v31. Let `|q| > 1`. Let `𝐕(z) = [1, v; 0, V]` (`v` a row of length 2, `V` a `2 × 2` matrix) have entries holomorphic on `ℂ \\ {0}`, and let `𝐀(z)·𝐕(zq) = 𝐕(z)·𝐀(z)`. Then `𝐕 = 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma U0",
+   "v": 31,
+   "kind": "Lemma",
+   "label": "U0",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_f_lemmaU0",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54FLemmaU0.lean",
+     "line": 235,
+     "scope": "**Lemma U0** of v31. Let `|q| > 1` and `c ∈ ℂ`. If `y = Σ_{n∈ℤ} aₙzⁿ` converges on some annulus and `y(z) − zq·y(zq) − zq²·y(zq²) = c`, then `c = 0` and `y = 0`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition 1",
+   "v": 31,
+   "kind": "Proposition",
+   "label": "1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_f_prop1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54FProp1.lean",
+     "line": 120,
+     "scope": "**Proposition 1** of v31. For `Im x > 0` and every `a`: `𝐉̃(−a; x)·𝐒ᶜ(a, x) = Δ(a, x)·𝐉(a; x)`, where `𝐒ᶜ(a, x) = conj 𝐒(−ā, −x̄)`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition 2",
+   "v": 31,
+   "kind": "Proposition",
+   "label": "2",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_f_prop2",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54FProp1.lean",
+     "line": 289,
+     "scope": "**Proposition 2** of v31. Put `Ω⁽²⁾(a, x) := 𝐒ᶜ(a, x)⁻¹·𝐒ᶜ(a′, x′)`, `x′ = x/(1 + 2x)`, `a′ = a/(1 + 2x)`. For `Im x > 0`, `Ω⁽²⁾ = Ω_γ`; and `Ω⁽²⁾` is holomorphic in `(a, x)` for `x ∈ ℂ \\ ((−∞, −½] ∪ [0, ∞))`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 22",
+   "v": 31,
+   "kind": "Theorem",
+   "label": "22",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_f_theorem22",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54FThm23.lean",
+     "line": 337,
+     "scope": "**Theorem 22** of v31. (i) For `Im x < 0` and every `a`: `𝐑(a′, x′) = 𝐑(a, x)`, `𝐑(a, x) = 𝐒ᶜ(a, x)·𝐒(a, x)⁻¹`. (ii) Hence `Ω⁽¹⁾ = Ω⁽²⁾` on the lower half-plane, and `Ω_γ(a, ·)` continues to a holomorphic function on `ℂ \\ (−∞, −½]`, jointly holomorphic in `(a, x)`. On `−½ < x < 0` it is `conj[𝐒(−ā, −x)⁻¹·𝐒(−ā/(1 + 2x), −x/(1 + 2x))]`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 23",
+   "v": 32,
+   "kind": "Theorem",
+   "label": "23",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_f_theorem23",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54FThm23.lean",
+     "line": 255,
+     "scope": "**Theorem 23** of v32. Let `Im x > 0`, `a ∈ ℂ`. Then `Ω_γ(a, x) = 𝐒(a, x + 1)⁻¹·𝐒ᶜ(a′, x′ − 1)`, `x′ = x/(1 + 2x)`, `a′ = a/(1 + 2x)`. The right side is holomorphic in `(a, x)` for `x ∈ ℂ \\ (−∞, −½]`."
+    }
+   ]
+  },
+  {
    "id": "Lemma B (v33)",
    "v": 33,
    "kind": "Lemma",
@@ -851,6 +1112,85 @@
      "file": "lean/MockTheta/Words.lean",
      "line": 318,
      "scope": "**Lemma W** (v33), complete: the step (`lemmaW_v33`) and the iteration (`lemmaW_v33_word`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma Σ (v33)",
+   "v": 33,
+   "kind": "Lemma",
+   "label": "Σ",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_f_lemmaSigma",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54FLemmaSigma.lean",
+     "line": 85,
+     "scope": "**Lemma Σ** of v33. Let `Σ_m = S·T^{2m}·S`, `P = (α, ξ)` and `P′ = Σ_m·P = (α/(2mξ − 1), −ξ/(2mξ − 1))`. For `Im ξ > 0`: `𝐉(P′) = Δ(P′)⁻¹·E^m·Δ(P)·𝐉(P)·𝐒(P)⁻¹·𝐒ᶜ(P′)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 24",
+   "v": 33,
+   "kind": "Theorem",
+   "label": "24",
+   "status": "partial",
+   "parts": {
+    "i, ii and iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_f_theorem24",
+     "part": "i, ii and iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N54FThm24.lean",
+     "line": 494,
+     "scope": "**Theorem 24** of v33. Let `g = (a b; c d) ∈ Γ₀(2)`. (i) For `c > 0`, with the word `g = T^{n_k}·Σ_{m_k} ⋯ Σ_{m_1}·T^{n₀}` of Lemma W (`m_j ≥ 1`) and `Ω_g`, `Λ_g` built along it (`P_j` = image of `(a, x)` under the partial word, `D_j = Δ(P_j′)⁻¹·E^{m_j}·Δ(P_j)`): for `Im x > 0`, `𝐉(g·(a, x)) = Λ_g·𝐉(a; x)·Ω_g`, and `Λ_g` has the block form `diag(1, 2 × 2)`. (ii) `Ω_g` is holomorphic in `(a, x)` where `cx + d ∉ (−∞, 0]`. (iii) For `c < 0`, with `g* = (a −b; −c d)`, `Ω_g = conj Ω_{g*}(−ā, −x̄)` and `Λ_g` likewise, (i) holds and `Ω_g` is holomorphic where `cx + d ∉ (−∞, 0]`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
+   ]
+  },
+  {
+   "id": "Proposition E′ (v34)",
+   "v": 34,
+   "kind": "Proposition",
+   "label": "E′",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_y_propE",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54YPropE.lean",
+     "line": 86,
+     "scope": "**Proposition E′** of v34. `J(v; w̃)` is holomorphic in `(v, c₀, x)` on the set of all `x ∈ ℂ \\ (−∞, 0]` and `c₀` for which some line through `0` is admissible. Hence `W(P)` is meromorphic in `(a, c₀, x)` there, with poles only at the poles of `Φ_b(iκ/b)`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition I (v34)",
+   "v": 34,
+   "kind": "Proposition",
+   "label": "I",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_y_propI",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54YT27.lean",
+     "line": 231,
+     "scope": "**Proposition I** of v34. Let `Im x > 0`, and let `Q` and `ρ·S̃·Q` both be admissible (lines `e^{−iδ}ℝ`, `e^{−iδ′}ℝ` through `0`). Then `conj W(ρ·S̃·Q)·W(Q)·𝐀_lat(Q) = 1`, that is `W(Q)⁻¹ = 𝐀_lat(Q)·conj W(ρ·S̃·Q)`."
     }
    ]
   },
@@ -1029,6 +1369,42 @@
    ]
   },
   {
+   "id": "Theorem 27",
+   "v": 35,
+   "kind": "Theorem",
+   "label": "27",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_y_thm27",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54YT27.lean",
+     "line": 118,
+     "scope": "**Theorem 27** of v35 (the inverse matrix). For `Im x > 0`: `conj W(Q′)·W(Q)·𝐀_lat(Q) = 1`, that is `W(Q)⁻¹ = 𝐀_lat(Q)·conj W(Q′)`, where `Q = (a, c₀, x)`, `Q′ = ρ·S̃·Q = (−conj((a − ½)/x + ½), −conj((c₀ + ½)/x − ½), 1/x̄)` is the reflected dual point and `𝐀_lat(Q) = [1, q/y, (q/y)²; 0, −r, −r·q/y; 0, r·zq, r·(zq²/y − 1)]`, `r = q/y − 1`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem Y′ (v35)",
+   "v": 35,
+   "kind": "Theorem",
+   "label": "Y′",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_y_thmYp",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54YThmY.lean",
+     "line": 168,
+     "scope": "**Theorem Y′** of v35. Let `Im x > 0`, `a, κ ∈ ℂ` and `k ∈ ℤ` with `κ + k·x ∉ Σ(x)`. Then a line admissible for the strip `k` exists, and for every such line `Σ_{n≥k} zⁿq^{n(n+1)/2}(y; q)ₙ = ν(a)·[J_k(a₁/b) − w̃·I((a₁−1)/b)·𝔉(−T, w̃p; p²) + w̃·p·T·I(a₁/b)·𝔉(−p²T, w̃p; p²)]`; for `k = 0` the left side is `𝔉(z, y; q)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma W2",
    "v": 37,
    "kind": "Lemma",
@@ -1063,6 +1439,30 @@
      "line": 310,
      "scope": "**Lemma W2** (v37), complete: the step (`lemmaW2`) and the iteration (`lemmaW2_word`)."
     }
+   ]
+  },
+  {
+   "id": "Theorem 29",
+   "v": 37,
+   "kind": "Theorem",
+   "label": "29",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_y_thm29_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N54YT29.lean",
+     "line": 230,
+     "scope": "**Theorem 29 (i)** of v37. Let `g = (A B; C D) ∈ SL₂(ℤ)` with `C > 0`. There is the word `g = T^{n_k}·S·T^{n_{k−1}}·S ⋯ S·T^{n₀}` of Lemma W2 (`n_k = ⌈A/C⌉`), `l = [n_k, …, n_1]`, and for every `P = (x, a, c₀)` with `Im x > 0` the point `ĝ·P = T^{n_k}·S ⋯ S·T^{n₀}·P` has modulus `g·x` and `𝐉(ĝ·P) = Λ_ĝ(P)·𝐉(P)·Ω_ĝ(P)` with `Ω_ĝ = W(P₁)⁻¹ ⋯ W(P_k)⁻¹`, `Λ_ĝ = C_T^{n_k}·Λ_S(P_k) ⋯ Λ_S(P₁)·C_T^{n₀}`, `Λ_S = K⁻¹·Δ_y`, `W = R·𝐒_y`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
    ]
   },
   {
@@ -1221,6 +1621,51 @@
    ]
   },
   {
+   "id": "Lemma L (v40)",
+   "v": 40,
+   "kind": "Lemma",
+   "label": "L",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_d_lemmaL_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54DGp.lean",
+     "line": 581,
+     "scope": "**Lemma L** of v40 (the explicit covector). For `Im τ > 0`, `r = e^{πiτ}`, `r^{1/12} = e^{πiτ/12}`, `E = M(τ)·M(−1/τ)` and `D₊ = r^{−1/12}(r²;r²)∞·(A₁, −A₂/r)ᵀ`, the row `ℓ = ½·r^{1/12}·(A₃, −r·B₁)/(r²;r²)∞` satisfies `ℓ·E = ℓ` and `ℓ·D₊ = 1`, and it is the only row vector with these two properties."
+    }
+   ]
+  },
+  {
+   "id": "Proposition G′ (v41)",
+   "v": 41,
+   "kind": "Proposition",
+   "label": "G′",
+   "status": "partial",
+   "parts": {
+    "i, iii and v": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_d_propGp_whole",
+     "part": "i, iii and v",
+     "status": "proved",
+     "file": "lean/MockTheta/N54DGp.lean",
+     "line": 544,
+     "scope": "**Proposition G′** of v41, parts (i), (iii), (v). For `Im τ > 0`, with `M` the matrix of v39 §1, `D̂₊ = (A₁, −A₂/r)`, `D̂₋ = (B₁, A₃/r)`, `m₊ = (A₃, −r·B₁)`, `m₋ = (A₂, r·A₁)` and `λ₊ = e^{πi/4}·τ^{−1/2}·(r̃/r)^{1/6}`, `λ₋ = i·λ₊`: (i) `M·D̂_±′ = λ_±·D̂_±` and `m_±·M = λ_±·m_±′`; (iii) `λ₊·λ₊′ = 1`, `λ₋·λ₋′ = −1`; (v) `w = ½(μ₊·D̂₊ + μ₋·D̂₋)` with `μ_± = m_±·w`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv",
+    "v"
+   ]
+  },
+  {
    "id": "Theorem 31",
    "v": 41,
    "kind": "Theorem",
@@ -1327,6 +1772,24 @@
      "file": "lean/MockTheta/Theorem32.lean",
      "line": 417,
      "scope": "**Theorem 32** (v42), all four parts, as identities of formal power series in `ζ`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition J (v43)",
+   "v": 43,
+   "kind": "Proposition",
+   "label": "J",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N54.n54_d_propJ",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N54DJ.lean",
+     "line": 96,
+     "scope": "**Proposition J** of v43. For `Im x > 0` and `k ∈ ℤ`, with `u_k = b/2 + k/(2b)`, `q = e^{πix}`, `p = e^{−πi/x}` and `G(s; q) = Σ_m sᵐq^{m(m+1)/2}/(q²; q²)_m`: `e^{πiu_k²/2}·I(u_k)/c = Σ_{n≥0} (−1)ⁿ·iⁿ·p^{n²/2+n−kn/2}/(p²; p²)_n·G((−1)ⁿ·iᵏ; q)`."
     }
    ]
   },

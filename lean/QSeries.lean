@@ -211,6 +211,8 @@ public import QSeries.Analytic.StolzDualPow
 public import QSeries.Analytic.FreqDisjoint
 public import QSeries.Analytic.ConvexMidpoint
 public import QSeries.Analytic.PeriodicFourier
+public import QSeries.Analytic.PrincipalSqrt
+public import QSeries.Analytic.ConjConjHolo
 
 /-!
 # QSeries
