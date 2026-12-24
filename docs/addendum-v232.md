@@ -207,7 +207,7 @@ In B1 the remainder is far below the bound of Lemma P305 (a) (which is of the si
 
 2. **Where the margin is small.** As in v218: the arc 8 ≤ σ ≤ Λ at q = −1 (0.12589 against 0.12687). At q = 1 the largest exponent is 0.11278.
 
-3. **The next term (numerical).** The values of C1 repeat with the period 3 in n and are bounded by 3.3 for the n tested (corrected 24 Dec 2026 from "period 4"; stress test 23c). At these n the pattern is the term of the third roots of unity (Theorem 228 of v216), of relative size n^{1/2}e^{−0.0357√n} against the bound, which peaks near n = 800 and decays slowly; the term with d^±₁ at q = ±i of Theorem 227 and the next term of I₁ are smaller there. Not evaluated.
+3. **The next term (numerical).** The values of C1 repeat with the period 3 in n and are bounded by 3.3 for the n tested (corrected 24 Dec 2026 from "period 4"; stress test 23c). *(Stress test 24b, 24 Dec 2026: the period-3 pattern is exactly the q = ω term, and holds to n ≈ 12 000; from n ≈ 2·10⁴ a period-4 part of the same size, the second q = ±i term (j = 1, relative size n^{−1/2}e^{0.035√n}), is mixed in, and it would dominate beyond n ≈ 5·10⁴.)* At these n the pattern is the term of the third roots of unity (Theorem 228 of v216), of relative size n^{1/2}e^{−0.0357√n} against the bound, which peaks near n = 800 and decays slowly; the term with d^±₁ at q = ±i of Theorem 227 and the next term of I₁ are smaller there. Not evaluated.
 
 4. **What did not work.**
 

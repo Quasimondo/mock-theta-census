@@ -203,7 +203,7 @@ So at odd order m, F(z) grows on the m arcs of the z-circle of half-width a₀/m
 
 *Proof.* (a), (c): Theorem 241 and Lemma P302 (b). (b): Theorem 242. ∎
 
-**Observation M96 (numerical).** (a) At z = 1 (y = φ^{−1/m}) and odd m ≤ 35, |A(h/m; 1)| < 10⁻²² exactly at the 28 fractions h/m with 5 | m and h ≡ ±2 (mod 5); at all other h/m, |A| ≥ 0.852 (the value at 1/3). The second instance found the same for odd m ≤ 45 to 40 digits (`census3/psi1_amp.py`). (b) At m = 1 the relative correction is F/𝔏 − 1 = c₁(α)·t + O(t²) with c₁ = 0.1834, 0.1835, 0.1838, 0.1839 at α = 0, 0.05, 0.09, 0.1 (11/60 = 0.18333; at α = 0, F = ψ₁).
+**Observation M96 (numerical).** (a) At z = 1 (y = φ^{−1/m}) and odd m ≤ 35, |A(h/m; 1)| < 10⁻²² exactly at the 28 fractions h/m with 5 | m and h ≡ ±2 (mod 5); at all other h/m, |A| ≥ 0.852 (the value at 1/3). The second instance found the same for odd m ≤ 45 to 40 digits (`census3/psi1_amp.py`). (b) At m = 1 the relative correction is F/𝔏 − 1 = c₁(α)·t + O(t²) with |c₁| = 0.1833, 0.1835, 0.1838, 0.1839 at α = 0, 0.05, 0.09, 0.1 (11/60 = 0.18333; at α = 0, F = ψ₁). *(Corrected 24 Dec 2026 after stress test 24c: c₁(α) is complex for α ≠ 0, and the listed values are its modulus; by Richardson in t, c₁ = 11/60 exactly at α = 0 (the earlier 0.1834 was not yet converged), 0.183414 − 0.003976i at 0.05, 0.183616 − 0.007298i at 0.09, 0.18369 − 0.00816i at 0.1.)*
 
 ---
 
