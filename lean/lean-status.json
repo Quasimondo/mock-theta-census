@@ -15496,6 +15496,14 @@
      "scope": "**Corollary 79** of v216, the cancellation of its proof: `Σ_k a′_k·T_k = 0`, where `T_k = u_{k+1}u_{k+2}²`, `u_j = (1 − w_j)^{1/3}`, `w_j = e^{−5πi/9}ω^j`, `a′₀ = a′₂ = (2 + ω²)/3`, `a′₁ = (1 + 2ω)/3`."
     },
     {
+     "name": "MockTheta.N68.n68_g_C79",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N68GCor79.lean",
+     "line": 137,
+     "scope": "**Corollary 79** of v216: `d⁺₀ = 0`; so there are `t₀`, `C` such that for `0 < t ≤ t₀` and `0 ≤ σ ≤ λ`, `τ = t(1 + iσ)`: `𝒪(ζe^{−τ}) = τ·e^{iV/(18τ)}·(d⁺₁ + ε) + 𝔈` with `|ε| ≤ C|τ|` and `|𝔈| ≤ C·t^{−C}·e^{V/(72t)}`, `ζ = e^{iπ/3}`."
+    },
+    {
      "name": "MockTheta.N69.n69_d_C79",
      "part": null,
      "status": "proved",
@@ -15781,6 +15789,26 @@
    ]
   },
   {
+   "id": "Corollary 81",
+   "v": 217,
+   "kind": "Corollary",
+   "label": "81",
+   "status": "partial",
+   "parts": {
+    "given Lemma P267": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_d_C81",
+     "part": "given Lemma P267",
+     "status": "proved",
+     "file": "lean/MockTheta/N71DC81.lean",
+     "line": 85,
+     "scope": "**Corollary 81** of v217 (`θ₄·𝒪` on the circle), given Lemma P267 (c): there are `t₀`, `C` such that for `0 < t ≤ t₀` and `q = e^{−t+iθ}` with `θ` at the distance at least `Λt` from `π` and at least `λt` from `±π/2` (modulo `2π`): `|θ₄(q)·𝒪(q)| ≤ exp(π²/(180t) + C·t^{−1/2}·log(1/t))`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P265",
    "v": 217,
    "kind": "Lemma",
@@ -15814,6 +15842,68 @@
      "line": 134,
      "scope": "**Lemma P266** of v217: for all real `u` and all `s ≥ 0`, `Re Φ_i(u) − s·Im Φ_i(u) ≤ 0.035·(1 + s²)`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 230",
+   "v": 217,
+   "kind": "Theorem",
+   "label": "230",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c, given Lemma P267": "proved",
+    "d, given Lemma P267": "proved",
+    "given Lemma P267": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_d_T230",
+     "part": "given Lemma P267",
+     "status": "proved",
+     "file": "lean/MockTheta/N71DC81.lean",
+     "line": 215,
+     "scope": "**Theorem 230** of v217, all four parts, given Lemma P267: (a) `n71_d_T230a`, (b) `n71_d_T230b`, (c) `n71_d_T230c`, (d) `n71_d_T230d`."
+    },
+    {
+     "name": "MockTheta.N71.n71_d_T230a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N71DT230a.lean",
+     "line": 228,
+     "scope": "**Theorem 230 (a)** of v217 (the rest of the circle): there are `t₀`, `C` such that for `0 < t ≤ t₀` and `q = e^{−t+iθ}` with `θ` at the distance at least `Λt` from `0` and from `π` and at least `λt` from `±π/2` (modulo `2π`): `|𝒪(q)| ≤ exp(π²/(180t) + C·t^{−1/2}·log(1/t))`."
+    },
+    {
+     "name": "MockTheta.N71.n71_d_T230b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71DT230b.lean",
+     "line": 167,
+     "scope": "**Theorem 230 (b)** of v217 (near `±i`): Theorem 227 of v215 with the error term `O(t^{−C}·e^{0.00875/t})` in place of `O(t^{−C}·e^{V/(32t)})`: for every `J ≥ 1` there are `t₀`, `C` such that for `τ = t(1 + iσ)`, `0 < t ≤ t₀`: for `0 ≤ σ ≤ λ`, `𝒪(i·e^{−τ}) = e^{iV/(8τ)}(Σ_{j<J} d⁺_jτ^j + ε) + 𝔈`, `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{0.00875/t}`; for `−λ ≤ σ ≤ 0` the same with `e^{−iV/(8τ)}` and `d⁻_j`; `𝒪(−i·e^{−τ}) = conj 𝒪(i·e^{−τ̄})`."
+    },
+    {
+     "name": "MockTheta.N71.n71_d_T230c",
+     "part": "c, given Lemma P267",
+     "status": "proved",
+     "file": "lean/MockTheta/N71DT230cd.lean",
+     "line": 92,
+     "scope": "**Theorem 230 (c)** of v217 (near `q = −1`), given Lemma P267 (b): for every `J ≥ 1` there are `t₀`, `C` such that for `0 < t ≤ t₀`, `0 ≤ σ ≤ Λ`, `τ = t(1 + iσ)`: `𝒪(−e^{−τ}) = ½(1 + i)·(2/√3)^{1/2}·e^{iV/(2τ)}·(Σ_{j<J} β_jτ^j + ε) + 𝔈`, `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{0.035/t}`; and `𝒪(−e^{−τ}) = conj 𝒪(−e^{−τ̄})` for every `τ` (the statement for `−Λ ≤ σ ≤ 0`)."
+    },
+    {
+     "name": "MockTheta.N71.n71_d_T230d",
+     "part": "d, given Lemma P267",
+     "status": "proved",
+     "file": "lean/MockTheta/N71DT230cd.lean",
+     "line": 139,
+     "scope": "**Theorem 230 (d)** of v217 (near `q = 1`), given Lemma P267 (c): for `|σ| ≤ 1`, `𝒪(e^{−τ}) = (2/√5)^{1/2}·e^{π²/(20τ)}·(Σ_{j<J} α_jτ^j + ε)` with `|ε| ≤ C·t^J` (`≤ C|τ|^J`), where `α_j = 2^j·a_j(½, ¼; (√5 − 1)/2)` (Theorem 226 of v213); for `1 ≤ |σ| ≤ Λ`, `|𝒪(e^{−τ})| ≤ C·t^{−k}·e^{b(σ)/t}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
    ]
   },
   {
@@ -15983,8 +16073,10 @@
    "v": 220,
    "kind": "Lemma",
    "label": "P275",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
+    "b": "proved",
     "c": "proved"
    },
    "decls": [
@@ -15995,12 +16087,31 @@
      "file": "lean/MockTheta/N52CAP275.lean",
      "line": 289,
      "scope": "**Lemma P275 (c)** of v220: `E⁻(Y; σ) ≤ π²/20` for all `Y ≥ 0` and all real `σ`."
+    },
+    {
+     "name": "MockTheta.N69.n69_f_P275a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N69FP275.lean",
+     "line": 32,
+     "scope": "**Lemma P275 (a)** of v220: `E⁺(Y; σ) ≤ 0.03` for `Y ≥ 0` and `|σ| ≤ 30`."
+    },
+    {
+     "name": "MockTheta.N69.n69_f_P275b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N69FP275.lean",
+     "line": 42,
+     "scope": "**Lemma P275 (b)** of v220: `E⁻(Y; σ) ≤ 0.058` for `Y ≥ 0` and `10 ≤ |σ| ≤ 30`."
+    },
+    {
+     "name": "MockTheta.N69.n69_f_P275",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69FP275.lean",
+     "line": 55,
+     "scope": "**Lemma P275** of v220 (two inequalities), all three parts: for all `Y ≥ 0`, (a) `E⁺(Y; σ) ≤ 0.03` for `|σ| ≤ 30`; (b) `E⁻(Y; σ) ≤ 0.058` for `10 ≤ |σ| ≤ 30`; (c) `E⁻(Y; σ) ≤ π²/20` for all `σ`."
     }
-   ],
-   "parts_stated": [
-    "c",
-    "a",
-    "b"
    ]
   },
   {
@@ -16108,8 +16219,9 @@
    "v": 227,
    "kind": "Lemma",
    "label": "P290",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "b": "proved",
     "b and c and d": "proved",
     "c": "proved",
@@ -16147,13 +16259,23 @@
      "file": "lean/MockTheta/N52CBP290.lean",
      "line": 452,
      "scope": "Lemma P290 (b), (c), (d) of v227 together."
+    },
+    {
+     "name": "MockTheta.N69.n69_f_P290a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N69FP290.lean",
+     "line": 485,
+     "scope": "**Lemma P290 (a)** of v227: for `h(λ) = Re[e^{−iφ}(Ψ(u_s) − Ψ(u_s + λe^{iφ}))]`, `h(0) = h′(0) = 0`, `h` is twice differentiable, and `h″(λ) = ½cos φ + ½Re[e^{iφ}/(1 − e^{iû})]` `= ¾cos φ + (cos φ·sinh Y − sin φ·sin X)/(4(cosh Y − cos X))` with `û = 5π/3 + λe^{iφ}`, `Y = λ sin φ`, `X = 5π/3 + λ cos φ`."
+    },
+    {
+     "name": "MockTheta.N69.n69_f_P290",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69FP290.lean",
+     "line": 512,
+     "scope": "**Lemma P290** of v227 (`ℒ′` is a line of descent), all four parts, for `h(λ) = Re[e^{−iφ}(Ψ(u_s) − Ψ(u_s + λe^{iφ}))]`, `π/12 ≤ φ ≤ π/2`: (a) as in `n69_f_P290a`; (b) `h″(λ) ≥ 0.3·e^{−|λ|}` for `|λ| ≤ 20`; (c) `h″(λ) ≥ −e^{−|Y|}/(2(1 − e^{−|Y|})²)` for `|Y| ≥ 0.7`; (d) `h(λ) ≥ 0.1·min(λ², |λ|)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -19055,9 +19177,11 @@
    "label": "271",
    "status": "partial",
    "parts": {
+    "1": "proved",
     "1 at real x": "proved",
     "1 at real x, growing and decaying": "proved",
-    "2": "proved"
+    "2": "proved",
+    "3 without the four-fold symmetry": "proved"
    },
    "decls": [
     {
@@ -19083,6 +19207,22 @@
      "file": "lean/MockTheta/N68BHalf.lean",
      "line": 84,
      "scope": "**v248 Theorem 271 (1) at real `x`**: for `0 < a < 1`, `N ≥ 1`, `t = −2πix`, `b = √x`, `I = n29_FI δ x`: (decaying) `I(a/b) = M₁(x)·(Σ_{k<N} c_k^{int}(W₁; 0)t^k + O(x^N))`, `Im W₁ < 0`, `M₁ = n51_dM a W₁ x`; (growing) `I((a−1)/b) = M₀(x)·(Σ_{k<N} c_k^{int}(W₀; 0)t^k + O(x^N))`, `Im W₀ > 0`, `M₀ = n63_g_Mgrow a W₀ x`; (`e^w`-integrals at `a = ½`) `I(b ± 1/(2b)) = e^{∓2πi/3}·M(x)·(Σ_{k<N} c_k^{int}(W; 1)t^k + O(x^N))` with `W = e^{∓2πi/3}` and `M = M₁`, resp. `M₀`, at `a = ½`."
+    },
+    {
+     "name": "MockTheta.N68.n68_t271_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N68T271.lean",
+     "line": 47,
+     "scope": "**v248 Theorem 271 (1)**. Fix `0 < a < 1`, `N ≥ 1`, `0 < δ < π/3`; `t = −2πix`. * (decaying) for the root `W₁` of `W² + W = e^{−2πia}` with `Im W₁ < 0`, uniformly on `0 ≤ arg x ≤ 60°`, `I(a/b) = M(W₁)(Σ_{k<N} c_k^{int}(W₁; 0)t^k + O(|x|^N))`; * (growing) for the root `W₀` with `Im W₀ > 0`, uniformly on `0 ≤ arg x ≤ ε(a)`, `I((a − 1)/b) = M(W₀)(Σ_{k<N} c_k^{int}(W₀; 0)t^k + O(|x|^N))`; * (`e^w`-integrals at `a = ½`) `I(b + 1/(2b)) = e^{−2πi/3}M(W₁)(Σ_{k<N} c_k^{int}(W₁; 1)t^k + …)` on `0 ≤ arg x ≤ 60°` and `I(b − 1/(2b)) = e^{2πi/3}M(W₀)(Σ_{k<N} c_k^{int}(W₀; 1)t^k + …)` on `0 ≤ arg x ≤ 11°`; * `c_k^{int}(W; r)` (`r = 0, 1`) does not depend on `N > k`, is `p(W)/((1 + W)(1 + 2W))^n` with `p ∈ ℚ[X]`, and is Lemma P337's `c_k` with `A₂ = −(1 + u₀)`, `A_j = −P_{j−2}(u₀)/j!` and the amplitude `B_{m,l} = (((r + X(1 − X)d/dX)^l A_{N,m})(u₀))/l!`, `u₀ = W/(1 + W)`."
+    },
+    {
+     "name": "MockTheta.N68.n68_t271_three",
+     "part": "3 without the four-fold symmetry",
+     "status": "proved",
+     "file": "lean/MockTheta/N68T271.lean",
+     "line": 124,
+     "scope": "**v248 Theorem 271 (3), the expansions of `𝓑₁, …, 𝓑₄`**. With `t = −2πix`, `β(t) = e^{−t/24}Σ_k c_k^{int}(e^{2πi/3}; 0)t^k` (`n68_d_beta`) and `γ(t) = e^{−7t/24}Σ_k c_k^{int}(e^{2πi/3}; 1)t^k` (`n68_d_gam`), for every `N ≥ 1`: `𝓑₄ = (4/3)^{1/4}e^{−iπ/12}e^{−iCl/t}(Σ_{k<N} β_k t^k + O(|x|^N))`, `𝓑₃ = (4/3)^{1/4}e^{iπ/12}e^{−iCl/t}(Σ_{k<N} γ_k t^k + O(|x|^N))` on `0 < arg x ≤ 11°`, and `𝓑₂ = (4/3)^{1/4}e^{iπ/12}e^{iCl/t}(Σ_{k<N} conj(β_k)t^k + O(|x|^N))`, `𝓑₁ = (4/3)^{1/4}e^{−iπ/12}e^{iCl/t}(Σ_{k<N} conj(γ_k)t^k + O(|x|^N))` on `0 < arg x ≤ 60°`."
     }
    ]
   },
@@ -19657,9 +19797,10 @@
    "v": 252,
    "kind": "Theorem",
    "label": "280",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1 and 2": "proved",
+    "3": "proved",
     "3, the (L1) inequality": "proved"
    },
    "decls": [
@@ -19678,6 +19819,22 @@
      "file": "lean/MockTheta/N53V280B.lean",
      "line": 596,
      "scope": "**v252 Theorem 280, Part (3), the (L1) inequality.** For `0 < a < 1`: `Vol(a)/1800 < tan φ₁ = Vol(a)/(4π²)`; for every `0 ≤ τ ≤ Vol(a)/1800` and every `w ∈ C′`, `H_τ(w) − H_τ(w₀) = −D(w) + τR(w) ≤ −(1/72)·Vol(a)·min(d², d)`; and `ε(a) = arctan(Vol(a)/1800) ≥ Vol(a)/1801`."
+    },
+    {
+     "name": "MockTheta.N68.n68_g_thm280_3",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N68GThm280.lean",
+     "line": 38,
+     "scope": "**v252 Theorem 280 (3).** For `0 < a < 1`: (i) for every `0 ≤ τ ≤ Vol(a)/1800` and every `w ∈ C′`, `H_τ(w) − H_τ(w₀) = −D(w) + τR(w) ≤ −(1/72)·Vol(a)·min(d², d)`; (ii) `ε(a) = arctan(Vol(a)/1800) ≥ Vol(a)/1801`; (iii) v22 Theorem 13 (b) holds uniformly for `0 ≤ arg x ≤ ε(a)`: for `W` the root of `W² + W = e^{−2πia}` with `Im W > 0`, `b = √x`, `t = −2πix`, `|I((a−1)/b) − M(x)| ≤ C·|x|·|M(x)|` for `0 < |x| ≤ x₁`, `0 ≤ arg x ≤ ε(a)`, `M(x) = (1/(2πb))·(−i)·(2πt/V″(w₀))^{1/2}·e^{V(w₀)/t}`, `V″(w₀) = −(1 + 2W)/(1 + W)`."
+    },
+    {
+     "name": "MockTheta.N68.n68_g_thm280",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N68GThm280.lean",
+     "line": 67,
+     "scope": "**v252 Theorem 280.** For `0 < a < 1`, `tan φ₁ = Vol(a)/(4π²)`, `d = |w − w₀|`: (1), (2) on the pieces of `C′`: `D ≥ 0.147·Vol·min(d², d)`, `R ≤ 11·min(d², d)` on `C₁′`; `D ≥ 0.097·Vol·min(d², d)`, `R ≤ 48·min(d², d)` on `C₂′`; `D ≥ (Vol/36)·min(d², d)`, `R ≤ 29·min(d², d)` on `C₃`, `C₄`, `C₅`, refined on `C₄` to `2.4` for `a ≥ ½` and `9` for `a ≤ ¼`; (3) v22 Theorem 13 (b) holds uniformly for `0 ≤ arg x ≤ ε(a) = arctan(Vol(a)/1800)`, and `ε(a) ≥ Vol(a)/1801` (with the (L1) inequality of the proof)."
     }
    ]
   },
@@ -20335,8 +20492,9 @@
    "v": 259,
    "kind": "Corollary",
    "label": "122",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "the computed table": "proved",
     "without the computed table": "proved"
    },
    "decls": [
@@ -20347,6 +20505,22 @@
      "file": "lean/MockTheta/N50C121.lean",
      "line": 501,
      "scope": "**v259 Corollary 122.** For odd `X`, `ζ = e^{2πi/X}`, the sequences `j_k`, `ℓ_k` defined by `y_{m+2} = ζ^{−1/2}(ζ^{−m−1/2}y_m − y_{m+1})` with `j₀ = 1`, `j₁ = φ⁻¹e^{−3πi/(5X)}`, `ℓ₀ = φ⁻¹e^{−3πiX/5}`, `ℓ₁ = −e^{−3πi(X + 1/X)/5}` give, for every integer `k ≥ 0`, `I(k·b) = j_k·I(0)`, `I(k·b + 1/b) = ℓ_k·I(0)` and `c_X(k/X) = (φ·j_k − ℓ_k)·I(0)`; and `c_X(a + 1) = −c_X(a)/Y₊` for every `a`."
+    },
+    {
+     "name": "MockTheta.N68.n68_g_c122_table",
+     "part": "the computed table",
+     "status": "proved",
+     "file": "lean/MockTheta/N68GC122.lean",
+     "line": 70,
+     "scope": "**v259 Corollary 122, the computed table.** For every odd `X ≤ 75` and `0 ≤ k < X`, `φ·j_k − ℓ_k` vanishes if and only if `k = 1` and `5 ∣ X`, and otherwise `|φ·j_k − ℓ_k| ≥ 0.43·(φ|j_k| + |ℓ_k|)`."
+    },
+    {
+     "name": "MockTheta.N68.n68_g_cor122",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N68GC122.lean",
+     "line": 102,
+     "scope": "**v259 Corollary 122.** For odd `X`, `ζ = e^{2πi/X}`, the sequences `j_k`, `ℓ_k` defined by `y_{m+2} = ζ^{−1/2}(ζ^{−m−1/2}y_m − y_{m+1})` with `j₀ = 1`, `j₁ = φ⁻¹e^{−3πi/(5X)}`, `ℓ₀ = φ⁻¹e^{−3πiX/5}`, `ℓ₁ = −e^{−3πi(X + 1/X)/5}` give, for every integer `k ≥ 0`, `I(k·b) = j_k·I(0)`, `I(k·b + 1/b) = ℓ_k·I(0)` and `c_X(k/X) = (φ·j_k − ℓ_k)·I(0)`; `c_X(a + 1) = −c_X(a)/Y₊` for every `a`; and for `X ≤ 75`, `0 ≤ k < X`, `c_X(k/X)` (that is, `φ·j_k − ℓ_k`) vanishes only at `k = 1` with `5 ∣ X`, otherwise `|φ·j_k − ℓ_k| ≥ 0.43·(φ|j_k| + |ℓ_k|)`."
     }
    ]
   },

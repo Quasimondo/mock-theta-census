@@ -287,6 +287,10 @@ public import QSeries.Analytic.AsymptoticPolyUnique
 public import QSeries.Modular.Gamma0TwoPresentation
 public import QSeries.Analytic.EulerMaclaurinOffset
 public import QSeries.Analytic.OneAddExpLattice
+public import QSeries.Analytic.ExpMulTrunc
+public import QSeries.Ball.PowNorm
+public import QSeries.Ball.Scaled
+public import QSeries.Ball.Pi128
 
 /-!
 # QSeries

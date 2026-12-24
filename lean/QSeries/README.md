@@ -50,6 +50,15 @@ RogersRamanujan, never `MockTheta`.
 - `RatPoly.lean`: positivity of a polynomial with rational coefficients on an interval `[l, r]`
   (`check`, sound by `check_spec`): exact rational Taylor shifts at both ends, a lower bound on
   each piece, bisection; evaluated by `decide +kernel`.
+- `PowNorm.lean`: sharp upper bounds for the norm of a ball (`sqrtUp`, a few Newton steps,
+  checked by `normUpOK`), the product `mulS` with these bounds (radii no longer grow like `√2ⁿ`
+  in long products), powers `powB`, and balls of the golden ratio `φ` and of `φ⁻¹`.
+- `Scaled.lean`: the same balls read at any scale `s > 0` (`MemS s`): products `mulGS`, `mulSS`,
+  `divInt`, rationals, powers, `e^z` (`expBS s N`, `expB8S s N`), real numbers from two-sided
+  bounds (`memS_ofReal`), `φ` (`goldenBS`), and the checks `absGe`, `normUpOK`; for long
+  recurrences whose radii grow exponentially.
+- `Pi128.lean`: `(c − 1)/2¹²⁸ < π < (c + 1)/2¹²⁸`, `c = ⌊2¹²⁸π⌋` (Mathlib's `pi_lower_bound`,
+  `pi_upper_bound` with 72-step witnesses), and the ball `piB128` of `π` at scale `2¹²⁸`.
 
 ### Classical q-series identities (`QSeries/Identities/`)
 
@@ -714,6 +723,8 @@ RogersRamanujan, never `MockTheta`.
   slit plane, a uniform lower bound for `Re ζ ≤ B` (`exists_pos_le_norm_one_add_exp`, by
   periodicity and compactness), and Cauchy estimates for the derivatives of `e^ζ/(1+e^ζ)`
   (`norm_iteratedDeriv_expRatio_le`).
+- `ExpMulTrunc.lean`: `e^{λt}·Σ_{k<N} c_k t^k` equals its truncated Cauchy product
+  `Σ_{k<N} (Σ_{i≤k} λ^i/i!·c_{k−i})t^k` up to `O(|t|^N)` for `|t|, |λ| ≤ 1` (`emt_exp_mul`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

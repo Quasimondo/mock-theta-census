@@ -492,12 +492,12 @@ lemma n50_c122_yseq_eq {X : ℕ} (hX : 1 ≤ X) {f : ℤ → ℂ}
 `I(k·b) = j_k·I(0)`, `I(k·b + 1/b) = ℓ_k·I(0)` and `c_X(k/X) = (φ·j_k − ℓ_k)·I(0)`; and
 `c_X(a + 1) = −c_X(a)/Y₊` for every `a`.
 
-[formalises: v259 Corollary 122 (without the computed table)]
-
 Scope: `x = 1/X` is `N46.n46_xX X`, `I = n29_FI δ x` (any `0 < δ < π/2`), `b = z9_b x`,
 `c_X = n50_cX δ X`, `Y₊ = N45.n45_Yp θ` with `θ = arg e^{2πiaX}`; `j`, `ℓ` are `n50_c122_jseq X`,
-`n50_c122_lseq X`; `a` is real (the text: every `a`). Not formalised: the computation for odd
-`X ≤ 75` (vanishing only at `k = 1`, `5 ∣ X`, and the lower bound `0.43·(φ|j_k| + |ℓ_k|)`). -/
+`n50_c122_lseq X`; `a` is real (the text: every `a`). Not formalised here: the computation for
+odd `X ≤ 75` (vanishing only at `k = 1`, `5 ∣ X`, and the lower bound `0.43·(φ|j_k| + |ℓ_k|)`);
+it is certified in `N68GC122.lean`, which has the whole corollary.
+[formalises: v259 Corollary 122 (without the computed table)] -/
 theorem n50_cor122 {X : ℕ} (hX : Odd X) {δ : ℝ} (hδ0 : 0 < δ) (hδ : δ < π / 2) :
     (∀ k : ℕ, n29_FI δ (n46_xX X) (k * z9_b (n46_xX X)) =
         n50_c122_jseq X k * n29_FI δ (n46_xX X) 0 ∧
