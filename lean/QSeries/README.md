@@ -799,6 +799,10 @@ RogersRamanujan, never `MockTheta`.
   `erfcx` (`dawson_eq_erfcx`), `‖erfcx w − 1/(√π w)‖ ≤ C/‖w‖²` for `Re w ≥ 0` (`norm_erfcx_sub_le`).
 - `MaassLValuesFE.lean`: `D⁺(−k) = (−1)^{k+1}(2k!²/(2π)^{2k+2})·W·L_{k+1}(k + 1)` for `k ≥ 0` from
   the functional equation (`maassDPlus_neg_nat`).
+- `SumPathFormula.lean`: the classical summation formula with infinite paths:
+  `Σ_{j≥1} f(j) = ∫_{Γ(η₀)} f + ∫_{Γ(η₊)} f·e^{2πix}/(1 − e^{2πix}) + ∫_{Γ(−η₋)} f·e^{−2πix}/(1 − e^{−2πix})`
+  for `f` holomorphic near `{Re x ≥ ½, |Im x| ≤ η}` with `|f| ≤ C/(1 + |x|²)` (`sumPath_hasSum`);
+  `Γ(c)` runs from `½` to `½ + ic` and then to `+∞ + ic`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

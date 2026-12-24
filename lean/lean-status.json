@@ -19778,6 +19778,94 @@
    ]
   },
   {
+   "id": "Lemma P298",
+   "v": 230,
+   "kind": "Lemma",
+   "label": "P298",
+   "status": "partial",
+   "parts": {
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_lemP298_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FLemP298.lean",
+     "line": 101,
+     "scope": "**Lemma P298 (b)** of v230."
+    },
+    {
+     "name": "MockTheta.N76.n76_lemP298_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N76FLemP298.lean",
+     "line": 119,
+     "scope": "**Lemma P298 (c)** of v230: `Σ_j ϱ_j(−1/φ)τ^j = e^{−τ/4}·Σ_j ϱ_j(φ)(−τ)^j`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Corollary 96",
+   "v": 231,
+   "kind": "Corollary",
+   "label": "96",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_cor96",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76BCor96.lean",
+     "line": 53,
+     "scope": "**Corollary 96** of v231. Let `ζ = e^{2πih/m}`, `gcd(h, m) = 1`, `z = e^{2πia}`, `α = m·a − N ∈ (−½, ½]`, and `4π²κ₁(m·a) = Φ*(|α|)` (`n44_Phi`). (a) For odd `m`: if `κ₁(m·a) > 0` and `A(h/m; z) ≠ 0` (for the root `w`, `|w| < 1`), then `log|F(z; ζe^{−t})| = (4π²/m²)κ₁(m·a)/t + ½·log(1/t) + O(1)`; if `κ₁(m·a) < 0`, `F = O(1)`. (b) For even `m`: `F = O(1)` for every `z` on the unit circle, and `F` has the radial limit of Theorem 242 (with error `O(t)`). (c) For odd `m` and `|α| < ½` the leading term of `F` carries the factor `A(h/m; z)` (Theorem 241 (a)), and `κ₁(m·a) > 0` exactly for `|α| < a₀`, `a₀` the zero of Lemma P302 (b)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P300",
+   "v": 231,
+   "kind": "Lemma",
+   "label": "P300",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_P300",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76BP300.lean",
+     "line": 310,
+     "scope": "**Lemma P300** of v231: (a) `f_r` is analytic on the strip `|Im x| < π/T` and `f_r(j) = zⁿq^{n(n+1)/2}(−q; q)_n` for `n = jm + r`; (b) for `0 ≤ y₁ < π`: `f_r(x) = e^{V_α(X)/T}(𝔞_r(X) + ε_r)`, `|ε_r| ≤ Ct`, `|𝔞_r(X)| ≤ C` for `0 < t ≤ t₀`, `Re x ≥ 0`, `|Im x| ≤ y₁/T`, `X = Tx`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P301",
+   "v": 231,
+   "kind": "Lemma",
+   "label": "P301",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_P301",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76BLemP301.lean",
+     "line": 33,
+     "scope": "**Lemma P301** of v231. Let `η > 0` and `f` holomorphic on an open set containing `{Re x ≥ ½, |Im x| ≤ η}` with `|f(x)| ≤ C/(1 + |x|²)` there; let `0 < η₊, η₋ ≤ η` and `−η ≤ η₀ ≤ η`. Then `Σ_{j≥1} f(j) = ∫_{Γ(η₀)} f + ∫_{Γ(η₊)} f·e^{2πix}/(1 − e^{2πix}) + ∫_{Γ(−η₋)} f·e^{−2πix}/(1 − e^{−2πix})`, `Γ(c)` the path from `½` to `½ + ic` and then along the horizontal half-line to `+∞ + ic`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P302",
    "v": 231,
    "kind": "Lemma",
@@ -22360,6 +22448,24 @@
    ]
   },
   {
+   "id": "Corollary 108",
+   "v": 245,
+   "kind": "Corollary",
+   "label": "108",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_corollary108",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76CCor108.lean",
+     "line": 602,
+     "scope": "**v245 Corollary 108.** In `ℤ[[q]]`, coefficientwise modulo `8` (`Φ_r = Σ_k c(φ₁₀; 8k + r)q^k`, `Ψ_r = Σ_k c(ψ₁₀; 8k + r)q^k`, `R₁ = (q², q³, q⁵; q⁵)_∞`, `R₂ = (q, q⁴, q⁵; q⁵)_∞`): 1. `Φ₀ ≡ R₁`, `Ψ₂ ≡ R₂`; so `c(φ₁₀; 8k) ≡ 0` if `40k + 1` is not a square, `c(ψ₁₀; 8k + 2) ≡ 0` if `40k + 9` is not a square; `c(φ₁₀; 24n + 8) ≡ c(ψ₁₀; 24n + 18) ≡ 0`; and `c(φ₁₀; 8pn + a) ≡ 0` for `8 ∣ a`, `5a + 1 ≡ r (mod p)`, `c(ψ₁₀; 8pn + b) ≡ 0` for `b ≡ 2 (mod 8)`, `5b − 1 ≡ r (mod p)`, `r` a nonresidue modulo `p`; 2. `Φ₂ ≡ 2θ₃ψ(q²)R₁`, `Ψ₄ ≡ 2θ₃ψ(q²)R₂`; 3. `Φ₄ ≡ 4ψ(q⁴)R₁`, `Ψ₆ ≡ 4ψ(q⁴)R₂`; `c(φ₁₀; 8k + 4) ≡ 4·#{(a, b) ∈ ℤ²_{>0} : a odd, b even, a² + 5b² = 40k + 21}` and `c(ψ₁₀; 8k + 6) ≡ 4·#{…, a² + 5b² = 40k + 29}`, so both are `≡ 0` when `40k + 21`, resp. `40k + 29`, is divisible to an odd power by a prime `p ≡ 11, 13, 17, 19 (mod 20)`; 4. `Φ₅ ≡ 4ψ(q)ψ(q⁴)R₁`, `Ψ₇ ≡ 4ψ(q)ψ(q⁴)R₂`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P332",
    "v": 245,
    "kind": "Lemma",
@@ -22806,6 +22912,7 @@
     "1 at real x": "proved",
     "1 at real x, growing and decaying": "proved",
     "2": "proved",
+    "3 except the printed values of β₂ and β₃": "proved",
     "3 without the four-fold symmetry": "proved"
    },
    "decls": [
@@ -22848,6 +22955,34 @@
      "file": "lean/MockTheta/N68T271.lean",
      "line": 124,
      "scope": "**v248 Theorem 271 (3), the expansions of `𝓑₁, …, 𝓑₄`**. With `t = −2πix`, `β(t) = e^{−t/24}Σ_k c_k^{int}(e^{2πi/3}; 0)t^k` (`n68_d_beta`) and `γ(t) = e^{−7t/24}Σ_k c_k^{int}(e^{2πi/3}; 1)t^k` (`n68_d_gam`), for every `N ≥ 1`: `𝓑₄ = (4/3)^{1/4}e^{−iπ/12}e^{−iCl/t}(Σ_{k<N} β_k t^k + O(|x|^N))`, `𝓑₃ = (4/3)^{1/4}e^{iπ/12}e^{−iCl/t}(Σ_{k<N} γ_k t^k + O(|x|^N))` on `0 < arg x ≤ 11°`, and `𝓑₂ = (4/3)^{1/4}e^{iπ/12}e^{iCl/t}(Σ_{k<N} conj(β_k)t^k + O(|x|^N))`, `𝓑₁ = (4/3)^{1/4}e^{−iπ/12}e^{iCl/t}(Σ_{k<N} conj(γ_k)t^k + O(|x|^N))` on `0 < arg x ≤ 60°`."
+    },
+    {
+     "name": "MockTheta.N76.n76_a_t271_three",
+     "part": "3 except the printed values of β₂ and β₃",
+     "status": "proved",
+     "file": "lean/MockTheta/N76ASym.lean",
+     "line": 542,
+     "scope": "**v248 Theorem 271 (3)**, with the four-fold symmetry. With `t = −2πix`, `β(t) = e^{−t/24}Σ_k c_k^{int}(e^{2πi/3}; 0)t^k` (`n68_d_beta N k`, independent of `N > k`), `β₀ = 1`, `β₁ = 1/24 + i√3/54`, and for every `N ≥ 1`: `𝓑₄ = (4/3)^{1/4}e^{−iπ/12}e^{−iCl/t}(Σ_{k<N} β_k t^k + O(|x|^N))`, `𝓑₃ = (4/3)^{1/4}e^{iπ/12}e^{−iCl/t}(Σ_{k<N} (−1)^k conj(β_k) t^k + O(|x|^N))` on `0 < arg x ≤ 11°`, and `𝓑₂ = (4/3)^{1/4}e^{iπ/12}e^{iCl/t}(Σ_{k<N} conj(β_k)t^k + O(|x|^N))`, `𝓑₁ = (4/3)^{1/4}e^{−iπ/12}e^{iCl/t}(Σ_{k<N} (−1)^kβ_k t^k + O(|x|^N))` on `0 < arg x ≤ 60°`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 272",
+   "v": 248,
+   "kind": "Theorem",
+   "label": "272",
+   "status": "partial",
+   "parts": {
+    "1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_a_t272_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N76AT272.lean",
+     "line": 195,
+     "scope": "**v248 Theorem 272 (1)**: the forward laws of v19 Theorem 8 to all orders. There are the Borel transforms `B`, `B⁰` of `Φ₁`, `Φ₀` (v17 Theorem 5, coefficients of v13 §1) and, for every `N ≥ 1`, `C`, `x₁ > 0` such that for `0 < arg x ≤ 10°`, `|x| ≤ x₁`, with `|ε_j| ≤ C|x|^N`: `ψ₁* = 𝒮[Φ₁](t) + A·t^{−1/2}·[e^{5πi/12}e^{−S̄/t}W(p)(Σ_{k<N} s̄_k t^k + ε₁) + e^{−5πi/12}e^{−S/t}pW₃(p)(Σ_{k<N} conj(s̄_k) t^k + ε₃)]`, `ψ₀* = 𝒮[Φ₀](t) − A·t^{−1/2}·[e^{iπ/12}e^{−S̄/t}W(p)(Σ s̄⁽⁰⁾_k t^k + ε₂) + e^{−iπ/12}e^{−S/t}pW₃(p)(Σ conj(s̄⁽⁰⁾_k) t^k + ε₄)]`, and the same for `f₁*`, `f₀*` with `(2𝒮, −2F_a, −2F_b)` in place of `(𝒮, W, pW₃)`."
     }
    ]
   },
@@ -24049,6 +24184,24 @@
    ]
   },
   {
+   "id": "Observation M104",
+   "v": 258,
+   "kind": "Observation",
+   "label": "M104",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_obsM104",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76CM104.lean",
+     "line": 146,
+     "scope": "**v258 Observation M104** (proved in v259 Corollary 121). For every odd `X`, at `x = 1/X`, with `ω_X = e^{3πi(X−5)/5}`: `φ·I(b) = ω_X·I(b + 1/b)`, `ω_X⁵ = 1`, `I(b − 1/b) = (φ/ω_X − 1)·I(b)` and `c_X(1/X) = (ω_X − 1)·I(b + 1/b)`. If `5 ∣ X`, then `c_X(1/X) = 0` and `I(b + n/b) = φⁿ·I(b)` for all `n ∈ ℤ`; if `5 ∤ X`, then `|c_X(1/X)| = |ω_X − 1|·|I(b + 1/b)|` with `|ω_X − 1| = 2 sin(π/5)` for `X ≡ ±1 (mod 10)` and `2 sin(2π/5)` for `X ≡ ±3 (mod 10)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 288",
    "v": 258,
    "kind": "Theorem",
@@ -24295,6 +24448,24 @@
    ]
   },
   {
+   "id": "Observation M105",
+   "v": 260,
+   "kind": "Observation",
+   "label": "M105",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_obsM105",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76CCor126.lean",
+     "line": 151,
+     "scope": "**v260 Observation M105** (proved by v261 Corollary 125 (4)). For every odd `3 ≤ h ≤ 31` and every primitive `h`-th root of unity `p`, no root of `T ↦ 𝒲_{[h]}(T; p)` lies on the unit circle; so the amplitude is bounded away from `0` on the circle (by `m_h > 0`), and by Corollary 124 (2) the volume rule `(1/k)·log|F_k(z)| → Vol(z)/(2πh)` holds at every `z = e^{2πia}`, `0 < a < 1`, with relative error `O(h/k)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 291",
    "v": 260,
    "kind": "Theorem",
@@ -24377,6 +24548,24 @@
    ]
   },
   {
+   "id": "Corollary 126",
+   "v": 261,
+   "kind": "Corollary",
+   "label": "126",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_cor126",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76CCor126.lean",
+     "line": 107,
+     "scope": "**v261 Corollary 126.** Let `h` be as in Corollary 125 (an odd prime power `ℓ^a`; `3ℓ^a` with `ℓ ≥ 5`; `5ℓ^a` with `ℓ ≠ 29`; `7ℓ^a` with `ℓ ∉ {2, 338687}`; or odd `3 ≤ h ≤ 9999`), `0 < a < 1`, `z = e^{2πia}`. Then `m_h = min |𝒲_{[h]}(T; p)|` over `|T| = 1` and the primitive `h`-th roots `p` is positive (and attained), and as `k → ∞` through the even numbers prime to `h`: `F(z; e^{2πih/k}) = 𝒲_{[h]}(T₀; p₀)·Π(z; h/k)·(1 + O_{a,h}(h/k))` and `(1/k)·log|F(z; e^{2πih/k})| → Vol(z)/(2πh)`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 127",
    "v": 261,
    "kind": "Corollary",
@@ -24446,6 +24635,26 @@
      "file": "lean/MockTheta/Z2Rogers.lean",
      "line": 86,
      "scope": "**Lemma P355** (v261): `𝒲_{[h]}(T; p) = (Q; Q)_d T^d G_d(p/T; Q)`, `Q = p²`, `G_d(x; Q) = Σ_{m ≤ d} Q^{m²} x^m / (Q; Q)_m`, `d = (h − 1)/2`."
+    }
+   ]
+  },
+  {
+   "id": "Observation M106",
+   "v": 261,
+   "kind": "Observation",
+   "label": "M106",
+   "status": "partial",
+   "parts": {
+    "the consequence": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_obsM106",
+     "part": "the consequence",
+     "status": "proved",
+     "file": "lean/MockTheta/N76CM106.lean",
+     "line": 42,
+     "scope": "**v261 Observation M106**, its consequence (proved). For distinct odd primes `ℓ₁`, `ℓ₂` and `a, b ≥ 1`, the two conditions `ℓ₁ ≡ ±1 (mod ℓ₂^b)` and `ℓ₂ ≡ ±1 (mod ℓ₁^a)` do not hold together."
     }
    ]
   },
@@ -24710,6 +24919,24 @@
      "file": "lean/MockTheta/N50P358.lean",
      "line": 41,
      "scope": "`|p| = e^{−π sin ε/|x|} ≤ e^{−π}`, `|T||p|² = e^{−π(3−2a) sin ε/|x|}`, `|𝒲(T; p) − 1| ≤ 2|T||p|² ≤ 2e^{−π sin ε/|x|}`, `|𝒲(p²T; p) − 1| ≤ 2|T||p|⁴`, and hence `F(z; q) = iPe^{−πia}[J(a/b) − I((a−1)/b)(1 + δ₁) + pT·I(a/b)(1 + δ₂)]` with `|δ_j| ≤ 2e^{−π sin ε/|x|}` and `|pT| = e^{−2π(1−a) sin ε/|x|}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P359",
+   "v": 265,
+   "kind": "Lemma",
+   "label": "P359",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_lemmaP359",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76DP359.lean",
+     "line": 521,
+     "scope": "**v265 Lemma P359.** Let `x ≠ 0`, `|x| ≤ ¼`, `ε = arg x ∈ [0, 60°]`, `0 < δ < 90°`, and let `w = ±ρe^{iψ}` with `ρ > 0` and `−(90° − ε − δ) ≤ ψ ≤ ε/2` (the double sector `S_δ`). Then for every real `a`: `|f_a(w)| ≤ C_δ·|2πb|^{−1}·|e^{a·w/x}|·|e^{G₀(w)/t}|`, `C_δ = e^{63π}·e^{2 + 1/sin δ}`."
     }
    ]
   },

@@ -356,6 +356,7 @@ public import QSeries.Modular.Gamma0TwoVanish
 public import QSeries.Analytic.MaassLValuesFE
 public import QSeries.Modular.RogersRamanujanEisenstein
 public import QSeries.Modular.ValenceFourHundred
+public import QSeries.Analytic.SumPathFormula
 
 /-!
 # QSeries

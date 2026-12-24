@@ -1593,3 +1593,15 @@ public import MockTheta.N72Law5
 public import MockTheta.N72Check333
 public import MockTheta.N72P333
 public import MockTheta.N72Whole333
+public import MockTheta.N76BCor96
+public import MockTheta.N76BP300y
+public import MockTheta.N76BP300
+public import MockTheta.N76BLemP301
+public import MockTheta.N76ASym
+public import MockTheta.N76AT272
+public import MockTheta.N76CM104
+public import MockTheta.N76CM106
+public import MockTheta.N76CCor126
+public import MockTheta.N76CCor108
+public import MockTheta.N76FLemP298
+public import MockTheta.N76DP359
