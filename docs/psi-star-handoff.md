@@ -2607,4 +2607,5 @@ From the owner's brief: label every claim **proved / verified / inference** (plu
   - The constants of P75 (2L₁*(0)) and P77 (i)–(iii) are right. They were checked by numerical contour integration (error ∼|z|⁷) and by the gamma identities. Their k-dependence agrees with LZ (2.33).
   - **But Lewis–Zagier do not print these constants**: p. 205 says 'We omit the details', and (2.33) holds only up to a constant (≐). So the labels should read 'derived from LZ's integral after (1.17)', not 'stated in LZ'.
   - Our Ψ = (i/π)·ψ_LZ.
+- 24 Dec (Claude Opus 5.5; Mario: 'Literature research is done'): acted on L12, L13: labels of v97 Lemma P75 and v98 Lemma P77 (and so Corollary 5) now say "derived from the integral representation of Lewis–Zagier after (1.17)" with a dated note; v106 cites Schoeneberg first-hand (p. 518, (16)) with a source-check note; brief 26d updated (those comparisons are done, numerics remain). Lean a41403a … 68645ef reviewed: 11 new results, the duality block v81–v88 whole with c_a and the constants; all match; counts 849 / 792 / 57.
 - Next free numbers: addendum v274, Theorem 305, Lemma P370, Observation M114, Corollary 141.

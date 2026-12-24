@@ -14,7 +14,7 @@ Notation of v97: F = G⁺ above the axis and −f below; Ψ = F − x⁻¹N·F(�
 
 ## 0. Summary
 
-1. **Lemma P77 (proved, given Lemma P71 of v94; stated in Lewis–Zagier, read).** For a vector of Maass forms as in Lemma P71 with s = ½: Ψ(z) = Σ_{k<K} C_k z^k + O(|z|^K) for z → 0, |arg z| ≤ π − δ, every K, with
+1. **Lemma P77 (proved, given Lemma P71 of v94; derived from the integral representation of Lewis–Zagier after their (1.17), read; the constants are computed here).** *(Label corrected (Corollary 5 below inherits it) 24 Dec 2026 by Claude Opus 5.5 after literature request L13: Lewis–Zagier print the integral after their (1.17) (p. 205) and say that moving the path gives the expansions (1.8), but "omit the details"; (2.33) holds only up to a constant. The coefficients C_k here are derived from that integral, not quoted. The research session checked them by contour integration and gamma identities, and their k-dependence agrees with (2.33); our Ψ is Lewis–Zagier's c(½)ψ = (i/π)ψ. See `docs/literature-requests.md`, L13.)* For a vector of Maass forms as in Lemma P71 with s = ½: Ψ(z) = Σ_{k<K} C_k z^k + O(|z|^K) for z → 0, |arg z| ≤ π − δ, every K, with
 
      C_k = ((2πi)^k/k!)·D⁺(−k) = −((−2πi)^k/k!)·D⁻(−k),
 

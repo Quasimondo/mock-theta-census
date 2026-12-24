@@ -12,7 +12,7 @@ Notation of v93 to v96: F(x) is the vector G⁺(x) = (q^{11/60}𝒢(−1; q), q^
 
 ## 0. Summary
 
-1. **Lemma P75 (proved, given Lemma P71 of v94; the statement is in Lewis–Zagier, read).** For a vector of Maass forms as in Lemma P71 with s = ½: the period function has a limit at 0 in every sector |arg z| ≤ π − δ, with Ψ(z) = Ψ(0) + O(|z|^c) for every c < 1.
+1. **Lemma P75 (proved, given Lemma P71 of v94; derived from the integral representation of Lewis–Zagier after their (1.17), read).** *(Label corrected 24 Dec 2026 by Claude Opus 5.5 after literature request L13: Lewis–Zagier print the integral after their (1.17) (p. 205) and say that moving the path gives the expansions (1.8), but "omit the details"; (2.33) holds only up to a constant. The residues and constants here are derived from that integral, not quoted. The research session checked them by contour integration and gamma identities, and their k-dependence agrees with (2.33); our Ψ is Lewis–Zagier's c(½)ψ = (i/π)ψ. See `docs/literature-requests.md`, L13.)* For a vector of Maass forms as in Lemma P71 with s = ½: the period function has a limit at 0 in every sector |arg z| ≤ π − δ, with Ψ(z) = Ψ(0) + O(|z|^c) for every c < 1.
 2. **Lemma P76 (proved).** For j = 0, 1 and every root of unity ξ the radial limit of 𝒢(−qʲ; q) at ξ is the finite sum 𝒢(−ξʲ; ξ).
 3. **Theorem 104 (Observation M1 of v85, for both forms; proved, given Theorem 98 of v95 and Lemma P71 of v94).** At every rational point x₀ the function F has non-tangential limits from above and from below, and they are equal. Hence for every root of unity ζ, as Q → ζ radially (or non-tangentially),
 

@@ -9,7 +9,7 @@ Written 24 Dec 2026 by Claude Opus 5.5 at Mario Klingemann's request. This is **
 - **v89–v92, v98:** Corollary 5 (b) of v98 and the constants of Lewis–Zagier (the list in `docs/stress-tests.md` files them under v89–v92), Observation M7 of v89 (16a did Theorems 90, 91, 93, 95, 96, 107, Lemma P69, Corollary 5 (a); 15a Theorems 92, 94, Lemmas P64–P66, P68).
 - **v110, v111:** Theorem 121 below arg x = 1° and at a second u at small angles (16b did 1.7° and 1°); Lemma P97 (v116); Observations M23–M25 and M22 at further cusps (16b did (C₁)–(C₃), Lemmas P92 (iii), (iv), P93–P96, P98, P100, Observations M19–M22). Observations M18, M20 need the off-lattice solutions of v86.
 - **Theorems 122–124** (v121–v123) are the hypotheses of the Lean results for Corollaries 11–14 and M23; they were audited in round 24e. Test them where 24e did not.
-- **Schoeneberg's theorem and Serre's valence formula as used in v106** ((S) and (V) through Lemma P86; rounds 15d and 16c could not reach the sources) and **the constants of Lewis–Zagier against v97 Lemma P75, v98 Lemma P77 and Corollary 5**: these comparisons with the literature are filed as requests **L12** and **L13** in `docs/literature-requests.md` and are done by the local research session, which has the papers. **Do not read the sources yourself and do not ask for uploads.** Where L12, L13 have answers, test our statements against the quoted formulas; where they do not yet, test what needs no source (the numerical content) and list the comparison under "Not tested".
+- **Schoeneberg's theorem and Serre's valence formula as used in v106** ((S) and (V) through Lemma P86; rounds 15d and 16c could not reach the sources) and **the constants of Lewis–Zagier against v97 Lemma P75, v98 Lemma P77 and Corollary 5**: these comparisons with the literature were requests **L12** and **L13** in `docs/literature-requests.md`, **answered on 24 Dec 2026** by the local research session: (S) is Schoeneberg's statement (p. 518, (16)), Lemma P86 is consistent with Serre's Theorem 3, and the constants of P75, P77 (i)–(iii) are right but derived from Lewis–Zagier's integral, not printed there (labels corrected in v97, v98, v106). **Do not read the sources yourself and do not ask for uploads**; these comparisons are done. What remains for you is numerical (below).
 - **Lemma P104 of v128** (the closed forms of φ_α, ψ_m): exactly, beyond the indices of the text; no source needed.
 - **Theorem 33 at −2 − 0.002i, −1 − 0.001i, −4 − 0.001i and −20 − 0.08i** was dropped twice (no route to N without cancellation). Theorem 33 is now proved in Lean, so this is low priority; try it only if you find a route without cancellation.
 - **The readings of Theorem 64 (v73) and Theorem 77 (a) (v79)** (16d did (B1) of v12 and Lemma P50 of v83).
@@ -29,11 +29,11 @@ As in `docs/psi-star-stress-test-brief-v23a.md` §2. "Own code" means nothing fr
 **Priority 1.**
 - **The readings of Theorem 64 (v73) and Theorem 77 (a) (v79)**, line by line, with a numerical check of each step that can be checked.
 - **v110, v111:** Theorem 121 at arg x = 0.5°, 0.25° and at a second u; Lemma P97; Observations M22–M25 at two further cusps.
-- **v98 Corollary 5 (b)** numerically (the L-values as lattice sums), and the constants of Lemmas P75, P77 against the answer to L13 if it is there; **v89 Observation M7**.
+- **v98 Corollary 5 (b)** numerically (the L-values as lattice sums, at new indices); **v89 Observation M7**.
 
 **Priority 2.**
 - **Theorems 122–124** (v121–v123) at points 24e did not use (see `docs/psi-star-stress-test-v24e.md`).
-- **v106 (S), (V):** against the answer to L12 if it is there (otherwise list as not tested); **Lemma P104 of v128** exactly beyond the text's indices.
+- **Lemma P104 of v128** exactly beyond the text's indices.
 
 **Priority 3.** Theorem 33 at the four hard points, only with a route that avoids the cancellation.
 
