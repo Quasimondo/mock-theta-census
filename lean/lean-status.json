@@ -9643,6 +9643,7 @@
    "label": "P102",
    "status": "partial",
    "parts": {
+    "i": "proved",
     "iii, the bound for G": "proved",
     "iv": "proved"
    },
@@ -9662,6 +9663,14 @@
      "file": "lean/MockTheta/N74DP102iv.lean",
      "line": 55,
      "scope": "**v121 Lemma P102 (iv)**: `Ẽ(Y)·Ẽ(Q̃^{1/2}Y) − Õ(Y)·Õ(Q̃^{1/2}Y) = 1` for every `Y`; hence `A_c = Ẽ(Q̃^{1/2}Ỹ_c)·M_c − Õ(Ỹ_c)·N_c` and `B_c = Ẽ(Ỹ_c)·N_c − Õ(Q̃^{1/2}Ỹ_c)·M_c` exactly."
+    },
+    {
+     "name": "MockTheta.N74.n74_k_P102_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N74KP102.lean",
+     "line": 547,
+     "scope": "**v121 Lemma P102 (i)**. On a fixed ray (`z = t̂`, `|z| = 1`, `Re z = sin ε > 0`), with `h = |t|` and `Q^{j+σ} = e^{−(j+σ)hz}`: for `0 < h ≤ e^{−1}`, `σ ∈ {½, 1, 3/2}` and every `m ≤ ∞`, `log|Π_{j<m} (1 ∓ Q^{j+σ})|` differs from `−g₁(mh)/h` resp. `−g₂(mh)/h` by at most `C·log(1/h)`; `g₁(∞) = (π²/6)·sin ε`, `g₂(∞) = −(π²/12)·sin ε`; and `g₁, g₂ ≤ π²/(6·sin ε)`."
     }
    ],
    "parts_stated": [
@@ -9669,6 +9678,24 @@
     "i",
     "iii",
     "iv"
+   ]
+  },
+  {
+   "id": "Lemma P103",
+   "v": 122,
+   "kind": "Lemma",
+   "label": "P103",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_k_P103",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74KP103.lean",
+     "line": 151,
+     "scope": "**v122 Lemma P103.** On the ray `tan ε = ½`: (I) `Λ(a, b) ≤ 0.82` for all `a ≥ 0.4`, `b ≥ 0`; (I′) `J₁(a) ≤ 0.27` and `J₂(a) ≤ 1.6` for all `a ≥ 0`."
+    }
    ]
   },
   {
