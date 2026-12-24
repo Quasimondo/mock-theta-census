@@ -16277,6 +16277,30 @@
    ]
   },
   {
+   "id": "Corollary 82",
+   "v": 218,
+   "kind": "Corollary",
+   "label": "82",
+   "status": "partial",
+   "parts": {
+    "b, given Lemmas P271 and P250": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_f_corollary82b",
+     "part": "b, given Lemmas P271 and P250",
+     "status": "proved",
+     "file": "lean/MockTheta/N71FFinal.lean",
+     "line": 57,
+     "scope": "**Corollary 82 (b)** of v218: under `(L1)` `−2p(n) = c(n) − (−1)ⁿV₁(n)` (for arbitrary sequences `p`, `V₁`), `−2p(n) = C_{J(n)}(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`. Scope: the hypotheses of `n71_f_theorem231`; explicit constant for `n ≥ 1`. [formalises: v218 Corollary 82 (b, given Lemmas P271 and P250)]"
+    }
+   ],
+   "parts_stated": [
+    "b",
+    "a"
+   ]
+  },
+  {
    "id": "Lemma P268",
    "v": 218,
    "kind": "Lemma",
@@ -16356,6 +16380,26 @@
    ]
   },
   {
+   "id": "Theorem 231",
+   "v": 218,
+   "kind": "Theorem",
+   "label": "231",
+   "status": "partial",
+   "parts": {
+    "given Lemmas P271 and P250": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_f_theorem231",
+     "part": "given Lemmas P271 and P250",
+     "status": "proved",
+     "file": "lean/MockTheta/N71FFinal.lean",
+     "line": 48,
+     "scope": "**Theorem 231 of v218**: `c(n) = (−1)ⁿ√π·Re[(1 + i)(2/√3)^{1/2}Σ_{j<J(n)} β_j𝔅^{½}_j(A₁, n)] + F₄(n) + O(n^{−1}e^{w})`, `J(n) = ⌊√n/2⌋`, `w = √(Vn)/2`, with an explicit constant for all `n ≥ 1`. Scope: `c(n) = n55_c n`, the cut series is `n71_f_C n`. Lemma P271 (b) and the bound `|β_j| ≤ K·j!·0.385^{−j}` of v218 (`n71_f_H271`, `n71_f_H271a`) and Lemma P250 of v212 with `ρ = 0.28`, `σ₁ = 0.2`, `κ₀ ≥ 0.157` (`n71_f_H250`) are hypotheses; Lemma P267 (b) and Corollary 81 of v217 are proved. At `q = ±i` the sectors use Theorem 227 (exponent `V/16 + V/32`) instead of Theorem 230 (b), and the Hankel contour the horizontal ray `Im τ = 8t` instead of arcs (harmless: every exponent stays `≤ 0.1265 < V/8`). [formalises: v218 Theorem 231 (given Lemmas P271 and P250)]"
+    }
+   ]
+  },
+  {
    "id": "Corollary 83",
    "v": 219,
    "kind": "Corollary",
@@ -16364,6 +16408,7 @@
    "parts": {
     "a": "proved",
     "b, given Theorem 231": "proved",
+    "given Lemmas P271 and P250": "proved",
     "given Theorem 231": "proved"
    },
    "decls": [
@@ -16390,6 +16435,14 @@
      "file": "lean/MockTheta/N52CAC83.lean",
      "line": 150,
      "scope": "**Corollary 83** of v219, both parts: (a) `(−1)ⁿM(n) = F₄(n)` for `n ≥ 1`; (b) under (L1), Theorem 231 of v218 and the theorem of Folsom, Males, Rolen and Storzer (hypotheses as in `n52_ca_C83b`), `−2p(n) = C_{J(n)}(n) + O(n^{−1}e^{w})`."
+    },
+    {
+     "name": "MockTheta.N71.n71_f_corollary83",
+     "part": "given Lemmas P271 and P250",
+     "status": "proved",
+     "file": "lean/MockTheta/N71FFinal.lean",
+     "line": 71,
+     "scope": "**Corollary 83** of v219, both parts: (a) `(−1)ⁿM(n) = F₄(n)` for `n ≥ 1`; (b) `−2p(n) = C_{J(n)}(n) + O(n^{−1}e^{w})`. Scope: `n52_ca_C83_whole` with `c = n55_c`, `C = n71_f_C` and `hT231` discharged by `n71_f_theorem231`. `(L1)` (Ramanujan's identity) and the theorem of Folsom, Males, Rolen and Storzer (`hFMRS`) stay hypotheses on arbitrary sequences `p`, `V₁`, as in the text (both literature); so do Lemmas P271 (b) and P250 behind Theorem 231. [formalises: v219 Corollary 83 (given Lemmas P271 and P250)]"
     }
    ],
    "parts_stated": [
