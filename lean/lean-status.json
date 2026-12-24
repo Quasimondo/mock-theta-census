@@ -6711,6 +6711,24 @@
    ]
   },
   {
+   "id": "Lemma P75",
+   "v": 97,
+   "kind": "Lemma",
+   "label": "P75",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_lemmaP75",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP75.lean",
+     "line": 231,
+     "scope": "**v97 Lemma P75.** In the setting of Lemma P71 with `s = ½`, let `Ψ = Φ` be holomorphic on `ℂ ∖ (−∞, 0]` with `Ψ(z) = F(z) − z⁻¹ W F(−1/z)` for `Im z ≠ 0`. For every `δ > 0`: `Ψ(z) = 2L*₁(0) + O(|z|^c)` as `z → 0`, `|arg z| ≤ π − δ`, for every `0 < c < 1`; and `Ψ(z) = O(|z|^{−C})` on `|arg z| ≤ π − δ` for every `0 < C < 1`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P76",
    "v": 97,
    "kind": "Lemma",
@@ -6725,6 +6743,43 @@
      "file": "lean/MockTheta/N55DP76.lean",
      "line": 232,
      "scope": "**v97 Lemma P76**: let `ξ` be a primitive `k`-th root of unity and `j ≥ 0`. The series `𝒢(−qʲ; q) = Σ_n (−qʲ)ⁿq^{n(n+1)/2}(q;q)ₙ` converges uniformly on the segment `q = ρξ`, `0 < ρ < 1`, and its limit for `ρ → 1` is the finite sum `𝒢(−ξʲ; ξ) = Σ_{n<k} t_n(ξ)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P77",
+   "v": 98,
+   "kind": "Lemma",
+   "label": "P77",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_lemmaP77_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP75.lean",
+     "line": 251,
+     "scope": "**v98 Lemma P77 (i).** In the setting of Lemma P71 with `s = ½` (`Ψ = Φ` as in `n73f_lemmaP75`), for every `K ≥ 0` and `δ > 0`: `Ψ(z) = Σ_{k<K} C_k z^k + O(|z|^K)` as `z → 0`, `|arg z| ≤ π − δ`, with `C_k = n73fC` (the formulas of (i))."
+    },
+    {
+     "name": "MockTheta.N73.n73f_lemmaP77_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP75.lean",
+     "line": 268,
+     "scope": "**v98 Lemma P77 (ii).** `L_ε(−k) = 0` for `k ≡ ε mod 2`, and `C_k = ½((2πi)^k/k!)·L_{k+1}(−k) = ((2πi)^k/k!)·D⁺(−k)`; here `L_ε = n73fL` is the Dirichlet series `Σ_m A_{k,m}|m + κ_k|^{−ρ}`, resp. `Σ_m A_{k,m}(m + κ_k)|m + κ_k|^{−ρ−1}`, for large `Re ρ` (third clause), continued as `L*_ε/γ(· + ε)`."
+    },
+    {
+     "name": "MockTheta.N73.n73f_lemmaP77",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FP75.lean",
+     "line": 296,
+     "scope": "**v98 Lemma P77.** Both parts: the complete expansion of `Ψ` at `0` and the values of its coefficients."
     }
    ]
   },

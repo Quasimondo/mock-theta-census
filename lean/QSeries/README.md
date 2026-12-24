@@ -762,6 +762,17 @@ RogersRamanujan, never `MockTheta`.
   theorem along paths differentiable off a countable set, and a length bound for it.
 - `GaussHalfSum.lean`: `Σ_{n≥0} e^{−an²} ≤ 1 + ½√(π/a)` for `a > 0`, with convergence
   (`tsum_exp_neg_mul_sq_le_sharp`; the terms `n ≥ 1` against `∫₀^∞ e^{−ax²}`).
+- `MaassLDecay.lean`: the L-functions `L₀`, `L₁` of `MaassPeriodMellin` decay like `e^{−β|Im ρ|}`
+  in vertical strips for every `β < π/2` (`maassL_decay_angle`).
+- `MaassPeriodExpansion.lean`: at `s = 1/2`, the period function on every sector `|arg z| < π` is
+  the line integral of `G` (`maass_period_eq_lineInt`); residues of `G` at `−j`
+  (`tendsto_maassG_half_res`); the complete expansion `Ψ(z) = Σ_{j<N} R_j z^j + O(|z|^N)` at `0`
+  on `|arg z| ≤ π − δ` (`maass_period_expansion`, `maass_period_at_zero`,
+  `maass_period_bound_sector`).
+- `MaassLValues.lean`: the Dirichlet series `L_ε = 4L*_ε/Γ_ℝ(·+ε)²` (`maassLD`,
+  `hasSum_maassLD_zero`, `hasSum_maassLD_one`), `L_ε(−k) = 0` for `k ≡ ε` (`maassLD_neg_self`),
+  `R_k = ((2πi)^k/k!)D⁺(−k)` (`maassRes_eq_maassDPlus`); Gamma reflection/duplication at
+  half-integers.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

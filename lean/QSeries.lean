@@ -333,6 +333,9 @@ public import QSeries.Analytic.WeightedPolyTail
 public import QSeries.Analytic.SignPersist
 public import QSeries.Analytic.StarPrimitive
 public import QSeries.Analytic.GaussHalfSum
+public import QSeries.Analytic.MaassLDecay
+public import QSeries.Analytic.MaassPeriodExpansion
+public import QSeries.Analytic.MaassLValues
 
 /-!
 # QSeries
