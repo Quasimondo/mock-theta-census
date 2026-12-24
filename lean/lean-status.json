@@ -6239,6 +6239,24 @@
    ]
   },
   {
+   "id": "Observation M4",
+   "v": 86,
+   "kind": "Observation",
+   "label": "M4",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73e_obsM4",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73EM4.lean",
+     "line": 186,
+     "scope": "**Observation M4** of v86: below the axis, with the functions on the right at the nome `P²`, `Ĝ^{(1)} = L[Ĝ^{(1)}]`, `Ĝ^{(2)} = L[Ĝ^{(3)}]`, `Ĝ^{(3)} = L[Ĝ^{(2)}]`."
+    }
+   ]
+  },
+  {
    "id": "Observation M5",
    "v": 86,
    "kind": "Observation",
@@ -6699,10 +6717,11 @@
    "v": 89,
    "kind": "Theorem",
    "label": "91",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "b": "proved"
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -6718,8 +6737,24 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/N73ET91b.lean",
-     "line": 730,
+     "line": 792,
      "scope": "**Theorem 91 (b)** (v89): for `Im x < 0`, `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}` and `z = e^{2πia}`: `𝒰^Q_μ(z) = L[𝒰^P_ν](a)` and `𝒢̃^Q_μ(z) = L[𝒢̃^P_ν](a)`."
+    },
+    {
+     "name": "MockTheta.N73.n73e_theorem91_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N73ET91c.lean",
+     "line": 333,
+     "scope": "**Theorem 91 (c)** (v89): `L_h[n^P] = J_{P²}·n^Q/(x²·J_Q)` and `𝒢^∘_Q = L[𝒢^∘_P] + (i/(2πx·J_Q))·n^Q`."
+    },
+    {
+     "name": "MockTheta.N73.n73e_theorem91",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73ET91c.lean",
+     "line": 358,
+     "scope": "**Theorem 91** (v89), the whole theorem: for `Im x < 0`, `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`, `z = e^{2πia}`: (a) `R^Q_μ = x·L_h[R^P_ν]`; (b) `𝒰^Q_μ = L[𝒰^P_ν]` and `𝒢̃^Q_μ = L[𝒢̃^P_ν]`; (c) `L_h[n^P] = J_{P²}·n^Q/(x²J_Q)` and `𝒢^∘_Q = L[𝒢^∘_P] + (i/(2πx·J_Q))·n^Q`."
     }
    ]
   },

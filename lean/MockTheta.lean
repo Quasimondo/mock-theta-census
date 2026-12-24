@@ -1805,3 +1805,5 @@ public import MockTheta.N74JBetaM
 public import MockTheta.N74JBetaP
 public import MockTheta.N74JAlphaP
 public import MockTheta.N74JM21
+public import MockTheta.N73ET91c
+public import MockTheta.N73EM4

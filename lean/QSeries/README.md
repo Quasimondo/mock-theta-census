@@ -1164,6 +1164,9 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `ThetaPairProduct.lean`: `j(z; q)·j(−z; q) = (q; q)∞(q; q²)∞·j(z²; q²)`, the Laurent series
   `j(−z; t²)·j(tz; t²) = j(t; t⁴)·Σ_N ε_N·t^{N(N−1)/2}z^N`, `ε_N = (−1)^{⌊N/2⌋}`, and its twin
   at `−z`; absolute convergence of `Σ_n q^{n(n−1)/2}wⁿ` (`summable_norm_jTheta_term`).
+- `ThetaLogDeriv.lean`: `ζ∂_ζ L = P`, the derivative of `thetaL` is `weierP q ζ / ζ` off `q^ℤ`
+  (`hasDerivAt_thetaL`); term-by-term differentiation of a series over `ℕ` with a uniformly
+  summable holomorphic tail on a ball (`hasDerivAt_tsum_of_tail`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

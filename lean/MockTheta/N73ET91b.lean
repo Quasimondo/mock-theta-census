@@ -716,18 +716,59 @@ theorem n73e_theorem91_b_Gt (hx : x.im < 0) {δ h₀ : ℝ} (hadm : n34_l_adm x 
   exact n73e_alg91G _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ x a α hx0 hU h0
     (by linear_combination hd_raw) (by linear_combination hJ1) hJ2 hl1 hl2 hln
 
-/-- **Theorem 91 (b)** (v89): for `Im x < 0`, `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`
-and `z = e^{2πia}`: `𝒰^Q_μ(z) = L[𝒰^P_ν](a)` and `𝒢̃^Q_μ(z) = L[𝒢̃^P_ν](a)`.
+/-- Below the axis, lines admissible for the strip `0` at `c₀ = ½` exist: here `s₀ = c_b` and
+`s₋₁ = c_b − ib`, and every small `δ > 0` has `h(ib) > 0`, `h(c_b) > 0`. -/
+lemma n73e_half_adm_lower (hx : x.im < 0) : ∃ δ h₀ : ℝ, n34_l_adm x (1 / 2) 0 δ h₀ := by
+  have hs : x ∈ slitPlane := Or.inr hx.ne
+  have hx0 := slitPlane_ne_zero hs
+  have hu := n33_b_re_pos hs
+  have hb0 : z9_b x ≠ 0 := MockTheta.Z7.z7_sqrt_ne hx0
+  have hb2 : z9_b x ^ 2 = x := MockTheta.Z7.z7_sqrt_sq hx0
+  set b := z9_b x with hbdef
+  have hcb : n34_l_cb x = I * (b + 1 / b) / 2 := rfl
+  have hlin : ∀ (δ : ℝ) (y w : ℂ), n28_ht δ (y + w) = n28_ht δ y + n28_ht δ w := by
+    intro δ y w; unfold n28_ht; rw [add_mul, add_im]
+  have hneg : ∀ (δ : ℝ) (y : ℂ), n28_ht δ (-y) = -n28_ht δ y := by
+    intro δ y; unfold n28_ht; rw [neg_mul, neg_im]
+  have hs0 : n34_l_s x (1 / 2) 0 = n34_l_cb x := by
+    rw [n34_l_s, hcb, ← hbdef, ← hb2]; push_cast; field_simp; ring
+  have hs1 : n34_l_s x (1 / 2) (0 - 1) = n34_l_cb x + -(I * b) := by
+    rw [n34_l_s, hcb, ← hbdef, ← hb2]; push_cast; field_simp; ring
+  have h0b : 0 < n28_ht 0 (I * b) := by
+    simp [n28_ht, hu]
+  have h0c : 0 < n28_ht 0 (n34_l_cb x) := by
+    rw [hcb]
+    have hn : 0 < Complex.normSq b := Complex.normSq_pos.2 hb0
+    simp only [n28_ht, ofReal_zero, zero_mul, Complex.exp_zero, mul_one]
+    simp [Complex.inv_re]
+    positivity
+  have harg : 0 < π / 2 - |arg b| := by
+    have := (Complex.abs_arg_lt_pi_div_two_iff).2 (Or.inl hu)
+    linarith
+  have e1 : ∀ᶠ δ in 𝓝 (0 : ℝ), 0 < n28_ht δ (I * b) :=
+    continuousAt_const.eventually_lt (n34_l_g_ht_continuous _).continuousAt h0b
+  have e2 : ∀ᶠ δ in 𝓝 (0 : ℝ), 0 < n28_ht δ (n34_l_cb x) :=
+    continuousAt_const.eventually_lt (n34_l_g_ht_continuous _).continuousAt h0c
+  have e3 : ∀ᶠ δ in 𝓝 (0 : ℝ), δ < π / 2 - |arg b| := Iio_mem_nhds harg
+  obtain ⟨δ, ⟨h1, h2, h3⟩, h4⟩ := (((e1.and (e2.and e3)).filter_mono nhdsWithin_le_nhds).and
+    (self_mem_nhdsWithin : ∀ᶠ δ in 𝓝[>] (0 : ℝ), δ ∈ Ioi 0)).exists
+  set C := n28_ht δ (n34_l_cb x)
+  set B := n28_ht δ (I * b)
+  have r1 : n28_ht δ (n34_l_s x (1 / 2) (0 - 1)) = C - B := by
+    rw [hs1, hlin, hneg]; ring
+  have r2 : n28_ht δ (-n34_l_cb x) = -C := hneg _ _
+  have r3 : n28_ht δ (n34_l_s x (1 / 2) 0) = C := by rw [hs0]
+  have hm : max (C - B) (-C) < C := max_lt_iff.2 ⟨by linarith, by linarith⟩
+  have hm1 := le_max_left (C - B) (-C)
+  have hm2 := le_max_right (C - B) (-C)
+  refine ⟨δ, (max (C - B) (-C) + C) / 2, h4, h3, ?_, ?_, ?_⟩
+  · rw [r1]; linarith
+  · rw [r2]; linarith
+  · rw [r3]; linarith
 
-Scope: the conjunction of `n73e_theorem91_b_U` and `n73e_theorem91_b_Gt` (see there): `L` is
-`n73e_L91` along a line admissible for the strip `0` at `c₀ = ½`; the points `a ∈ ½ − α + ℤ + xℤ`
-are left out, and for `𝒢̃` also the lattice `a ∈ ½ + ℤ + xℤ`, where `𝒢̃^Q_μ` has its poles.
-Scope: the text's "for all a" is an identity of meromorphic functions; at the lattice
-`a ∈ ½ + ℤ + xℤ` both sides of the second identity have poles (Theorem 90 (c)), so it is
-stated off that lattice.
-
-[formalises: v89 Theorem 91 (b)] -/
-theorem n73e_theorem91_b (hx : x.im < 0) {δ h₀ : ℝ} (hadm : n34_l_adm x (1 / 2) 0 δ h₀)
+/-- Theorem 91 (b) along a given admissible line `(δ, h₀)`; `n73e_theorem91_b` is the tagged
+form, with the existence of such lines. -/
+theorem n73e_theorem91_b_line (hx : x.im < 0) {δ h₀ : ℝ} (hadm : n34_l_adm x (1 / 2) 0 δ h₀)
     {α : ℂ} (hα : α ∉ n73d_L x 0) {a : ℂ} (haα : a ∉ n73d_L x (1 / 2 - α)) :
     n20_U (n73e_Q x) (cexp (2 * π * I * α)) (cexp (2 * π * I * a)) =
         n73e_L91 x δ h₀ (n20_U (n73e_P x ^ 2) (cexp (2 * π * I * α / x))) a ∧
@@ -735,5 +776,28 @@ theorem n73e_theorem91_b (hx : x.im < 0) {δ h₀ : ℝ} (hadm : n34_l_adm x (1 
         n20_Gt (n73e_Q x) (cexp (2 * π * I * α)) (cexp (2 * π * I * a)) =
           n73e_L91 x δ h₀ (n20_Gt (n73e_P x ^ 2) (cexp (2 * π * I * α / x))) a) :=
   ⟨n73e_theorem91_b_U hx hadm hα haα, fun ha ↦ n73e_theorem91_b_Gt hx hadm hα haα ha⟩
+
+/-- **Theorem 91 (b)** (v89): for `Im x < 0`, `α ∉ ℤ + xℤ`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`
+and `z = e^{2πia}`: `𝒰^Q_μ(z) = L[𝒰^P_ν](a)` and `𝒢̃^Q_μ(z) = L[𝒢̃^P_ν](a)`.
+
+Scope: the conjunction of `n73e_theorem91_b_U` and `n73e_theorem91_b_Gt` (see there): `L` is
+`n73e_L91` along any line admissible for the strip `0` at `c₀ = ½`; such lines exist
+(`n73e_half_adm_lower`); the points `a ∈ ½ − α + ℤ + xℤ` are left out, and for `𝒢̃` also the
+lattice `a ∈ ½ + ℤ + xℤ`, where `𝒢̃^Q_μ` has its poles.
+Scope: the text's "for all a" is an identity of meromorphic functions; at the lattice
+`a ∈ ½ + ℤ + xℤ` both sides of the second identity have poles (Theorem 90 (c)), so it is
+stated off that lattice.
+
+[formalises: v89 Theorem 91 (b)] -/
+theorem n73e_theorem91_b (hx : x.im < 0) {α : ℂ} (hα : α ∉ n73d_L x 0) {a : ℂ}
+    (haα : a ∉ n73d_L x (1 / 2 - α)) :
+    (∃ δ h₀ : ℝ, n34_l_adm x (1 / 2) 0 δ h₀) ∧
+    ∀ δ h₀ : ℝ, n34_l_adm x (1 / 2) 0 δ h₀ →
+      n20_U (n73e_Q x) (cexp (2 * π * I * α)) (cexp (2 * π * I * a)) =
+          n73e_L91 x δ h₀ (n20_U (n73e_P x ^ 2) (cexp (2 * π * I * α / x))) a ∧
+        (a ∉ n73d_L x (1 / 2) →
+          n20_Gt (n73e_Q x) (cexp (2 * π * I * α)) (cexp (2 * π * I * a)) =
+            n73e_L91 x δ h₀ (n20_Gt (n73e_P x ^ 2) (cexp (2 * π * I * α / x))) a) :=
+  ⟨n73e_half_adm_lower hx, fun _ _ hadm ↦ n73e_theorem91_b_line hx hadm hα haα⟩
 
 end MockTheta.N73
