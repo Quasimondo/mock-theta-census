@@ -210,6 +210,10 @@ No statement is violated. With the contour 𝖢 the edge values reproduce the fi
 24. **Optional, Theorem 2.5.** The data suggest the sharper shape |ρ₁| ≤ C₀(a)/X + |W|e^{−2κ}(1 + o(1)) with C₀ bounded near a = 0. Observation only; if a statement uniform near a = 0 is wanted, this is its shape.
 25. **Section 12, Computations.** If edge computations go into the ancillary files: near a = 0 and beyond X ≈ 100 the contour 𝖢 is needed, not L.
 
+## From stress test 26c (24 Dec 2026; report `docs/psi-star-stress-test-v26c.md`)
+
+26. **Correction to point 22.** For even X the bump term is −W·z^{X/2}·e^{3πiX/5}·e^{−2κ}, with a fifth root of unity independent of a (invisible in 25d, where all X had X/2 ≡ 0 mod 5). Its modulus, and so sup_X X|ρ₁| ≈ |W|π/(e·Vol(z)) ≈ 0.62/a, is unchanged and is now confirmed at a = 0.002 (309.4 at X = 520, predicted 309.2) and a = 0.005 (124.3 at X = 208, predicted 123.7). Remark 10.7 as written by the author names the term as −E_dec/Π, which carries the right phase, so **nothing in the paper needs correcting**; the formula of my point 22 should not be used. Near a = 1, X|ρ₁| = 1.152 for all X ≤ 1600 (a = 0.95, 0.98), as the remark says. Theorem 2.3 (ii) holds at complex x down to |x| = 0.002, with ratio = 1 + c₁(a)t + … and one complex c₁ per a.
+
 ## Still to read
 
 The whole text once more at stage 6 (after L11 and Mario's decisions), together with the ZIP run.

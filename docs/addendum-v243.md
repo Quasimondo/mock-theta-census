@@ -63,6 +63,8 @@ Notation. As in `v239`–`v240`: $(x; Q)_n = \prod_{i=0}^{n-1}(1 - x Q^i)$, $\be
 
 ## 1. Unified criterion over $\mathbb{Z}[\omega_3]$, master $F_c(z; Q)$ Padé family, and Eisenstein-resonance divisibility
 
+*(Stress round 26c, 24 Dec 2026: the bounds of (c) are attained. For χ and ρ, all 168 exact Φ_d-valuations of Q_M(z_M), P_M(z_M) for M = 6, …, 36 equal ⌈⌊M/p⌋/2⌉ resp. ⌊M/(2p)⌋; without the resonance (z₀ = −q) Φ₅, Φ₇ do not divide Q_M. For Theorem 262 the divisor g_M is the whole common content for f, ω, χ, ρ up to M = 36, and the linear forms at b = ±2, ±3, −5, −7 behave as the proof says. Theorem 261 (a)–(e): the minimisation over κ was certified in interval arithmetic for the C(κ) of the proof (κ\* the unique global minima); (f) holds for Euler's product and σ\* at b = −2, −3, −5, −7. Reservation (1) of the reading, that the C(κ) are the true contents for κ ≠ M/M, is unchanged.)*
+
 **Lemma P328 (proved).**
 (a) *(Irrationality-exponent criterion over $\mathbb{Z}$ and $\mathbb{Z}[\omega_3]$, and negative-base cyclotomic estimate.)*
 
