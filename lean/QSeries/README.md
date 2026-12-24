@@ -1010,6 +1010,8 @@ RogersRamanujan, never `MockTheta`.
   (`rrEis_moebius`); `PolyBdC.add`, `PolyBdC.const_mul`.
 - `ValenceFourHundred.lean`: `[SL₂(ℤ) : Γ₀(400)] ≤ 720` (`index_Gamma0_fourHundred_le`, kernel
   count of unimodular rows).
+- `ValenceThreeTwenty.lean`: `[SL₂(ℤ) : Γ₀(320)] ≤ 576` (`index_Gamma0_threeTwenty_le`, kernel
+  count of unimodular rows).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
@@ -1304,6 +1306,11 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `ZagierTheorem.lean`: **Zagier's theorem** without hypotheses: `Ĥ(γτ)θ(τ)³ = θ(γτ)³Ĥ(τ)` for
   `γ ∈ Γ₀(4)` (`zagierHat_Gamma0_four`) and the explicit multiplier (`zagierHat_moebius_four`);
   `khOdd`.
+- `ScaledTheta.lean`: `θ(Mτ)`, `Ĥ(Mτ)` on `Γ₀(4M)`: `θ(Mγτ)θ(τ) = (M/d)θ(γτ)θ(Mτ)`
+  (`th3_scale_moebius`), the same for `Ĥ` with `θ³` (`zagierHat_scale_moebius`); the odd theta
+  series `oddTh = (θ(τ) − θ(4τ))/2` on `Γ₀(16M)` (`oddTh_scale_moebius`); Jacobi-symbol helpers.
+- `OddThetaProduct.lean`: `Π oddTh(aᵢτ) = Σ oddCount·q^D` for four factors (`hasSum_oddTh_four`)
+  and the `√D` box for kernel evaluation (`oddCount_eq_sqrt`).
 
 ## Licence
 

@@ -357,6 +357,9 @@ public import QSeries.Analytic.MaassLValuesFE
 public import QSeries.Modular.RogersRamanujanEisenstein
 public import QSeries.Modular.ValenceFourHundred
 public import QSeries.Analytic.SumPathFormula
+public import QSeries.ClassNumber.ScaledTheta
+public import QSeries.ClassNumber.OddThetaProduct
+public import QSeries.Modular.ValenceThreeTwenty
 
 /-!
 # QSeries

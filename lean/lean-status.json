@@ -22967,7 +22967,7 @@
    "v": 247,
    "kind": "Corollary",
    "label": "111",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P333": "proved",
     "given Lemma P333 and the congruence of Theorem 270 part 1": "proved"
@@ -22988,6 +22988,14 @@
      "file": "lean/MockTheta/N41T270.lean",
      "line": 110,
      "scope": "**v247 Corollary 111 given Lemma P333.** For `n = 8k + 2`, `D = 40k + 11`, `f = φ₁₀`, and for `n = 8k + 4`, `D = 40k + 19`, `f = ψ₁₀` (`k ≥ 0`): `c(f; n) ≡ 2H(D) + ½σ₁^{χ₅}(D) + 2nh₅(D) + (θ₄f)[n] (mod 8)`."
+    },
+    {
+     "name": "MockTheta.N72.n72_corollary111",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N72Whole111.lean",
+     "line": 29,
+     "scope": "**v247 Corollary 111**: the congruence of v245 Theorem 266 also holds for `n = 8k + 2`, `D = 40k + 11`, `f = φ₁₀` and for `n = 8k + 4`, `D = 40k + 19`, `f = ψ₁₀` (`k ≥ 0`): `c(f; n) ≡ 2H(D) + ½σ₁^{χ₅}(D) + 2nh₅(D) + (θ₄f)[n] (mod 8)` (statement of `n25_corollary111`)."
     }
    ]
   },
@@ -23054,6 +23062,8 @@
    "label": "270",
    "status": "partial",
    "parts": {
+    "1 and 2, with 3c_D(F₁₀) defined by its formula": "proved",
+    "1, the congruence": "proved",
     "1, the congruence for D ≡ ±1 mod 5": "proved",
     "2": "proved",
     "2, given the congruence of 1": "proved",
@@ -23091,6 +23101,22 @@
      "file": "lean/MockTheta/N72Step3.lean",
      "line": 389,
      "scope": "**The holomorphic projection coefficient in Step 1 of v247 Theorem 270.** For `D ≡ 3 (mod 8)`, `(D/(4√2)) Σ_{5j² − 2m² = D} ∫₀^∞ v^{−1/2}β(8πm²v)e^{−4πDv} dv` (over all `j, m ∈ ℤ`) converges absolutely and equals `(2/3)·Σ_{𝓟(D)} (5j − 3m)/2`; the text's coefficient of `π_hol(½θ₂(20τ)(ℋ̂ − ℋ)(2τ))`, the same sum over `j > 0` only, is half of it, `(1/3)·n25_e_F10non D`."
+    },
+    {
+     "name": "MockTheta.N72.n72_T270",
+     "part": "1, the congruence",
+     "status": "proved",
+     "file": "lean/MockTheta/N72T270.lean",
+     "line": 503,
+     "scope": "**v247 Theorem 270 (1), the congruence**: for every `D ≡ 3 (mod 8)`, `3c_D(F₁₀)` and `3H(D)` are integers and `3c_D(F₁₀) ≡ 3H(D) (mod 2)` (`n25_HypT270`)."
+    },
+    {
+     "name": "MockTheta.N72.n72_theorem270",
+     "part": "1 and 2, with 3c_D(F₁₀) defined by its formula",
+     "status": "proved",
+     "file": "lean/MockTheta/N72T270.lean",
+     "line": 549,
+     "scope": "**v247 Theorem 270**: (1) for every `D ≡ 3 (mod 8)`, `3c_D(F₁₀)` is an integer and `3c_D(F₁₀) ≡ 3H(D) (mod 2)`; (2) for `D ≡ 3 (mod 8)` with `(D/5) = +1`, the statement of `n41_theorem270_two`."
     }
    ]
   },
