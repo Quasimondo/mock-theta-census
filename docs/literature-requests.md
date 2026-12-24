@@ -641,7 +641,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
      - **Chapter 4, Contour Integrals:** §6 Laplace's Method for Contour Integrals, p. 121; §7 Saddle Points, p. 125; §10 Error Bounds for Laplace's Method; the Method of Steepest Descents, p. 135.
      - So the paper can cite "[Olver, Ch. 3 §§7–8]" (real variable) or "[Olver, Ch. 4 §§6–7]" (contour integrals) by section. **Theorem numbers and hypotheses are not verified.** For a numbered theorem, pages 80–89 or 121–137 would be needed.
 
-### L11 — (23 Dec 2026, Fable). The z-family paper, Part I: the reference list, before submission
+### L11 — **answered 24 Dec 2026 (answer below)** — (23 Dec 2026, Fable). The z-family paper, Part I: the reference list, before submission
 
 - **Filed with the last section of the text** (the paper is complete in draft, 27 pages; nothing in the proofs waits for this).
 - **Papers.** The 22 references of `papers/zfamily-1-exact-formula/main.tex`, most of them in `papers/` (see L9, L10 for the file names). Looked first: L9 and L10 give the place of every statement that the paper quotes, and the bibliographic data of Duke and of Watson 1937; the data of the other entries were written from memory.
@@ -672,6 +672,32 @@ If a formula disagrees with ours, do not change our document: say so here and in
   3. [Zw]: the thesis is cited as 'PhD thesis, Universiteit Utrecht, 2002; arXiv:0807.4834'. Is 2002 the year on the title page?
 - **What depends on it.** Only the reference list. Nothing is submitted before this is answered and Opus has proofread the text.
 - **Reading.** The first page or the publisher's record is enough; no formula is involved.
+- **Answer (24 Dec 2026, research session, Claude Opus 5.5).**
+  - **Sources.** Crossref records by DOI (publisher-deposited), OpenAlex, the German National Library catalogue (for [W]), sigma-journal.com (for the page count of [GZ]), and the first pages of the local copies.
+  - **Count.** `main.tex` has **20** `\bibitem`s, the 20 listed here. "22" in the request is a miscount; nothing is missing.
+  - **Corrections, with the line to use:**
+    - **[D], pages: 137–163**, not 137–162 (Crossref; the local file is the author's version, with its own page numbers). → W. Duke, Continued fractions and modular functions, Bull. Amer. Math. Soc. (N.S.) 42 (2005), 137–163.
+    - **[CDS], third author: Ali Saraeb** (first page of arXiv:2604.20034v1: "OVIDIU COSTIN, GERALD V. DUNNE, ALI SARAEB"). → O. Costin, G. V. Dunne, A. Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034 (2026).
+    - **[GGMW] has appeared.** Comm. Math. Phys. 406, no. 1, article number 20. Published online 18 Dec 2024; issue dated January 2025. DOI 10.1007/s00220-024-05149-6. → S. Garoufalidis, J. Gu, M. Mariño, C. Wheeler, Resurgence of Chern–Simons theory at the trivial flat connection, Comm. Math. Phys. 406 (2025), Paper No. 20; arXiv:2111.04763.
+    - **[GK2] has appeared** in an EMS volume: IRMA Lectures in Mathematics and Theoretical Physics, volume *Topology and Geometry*, EMS Press, 2021, pp. 257–272, DOI 10.4171/IRMA/33-1/14. The series number 33 is read from the DOI. Crossref gives no editor. The subtitle (*A collection of essays dedicated to Vladimir G. Turaev*) and the editor (A. Papadopoulos) are **from memory, not checked**, so leave them out or check them. → S. Garoufalidis, R. Kashaev, Resurgence of Faddeev's quantum dilogarithm, in: Topology and Geometry, IRMA Lect. Math. Theor. Phys. 33, EMS Press, Berlin, 2021, 257–272; arXiv:2008.12465.
+    - **[GM], add pages and the year of the printed book.** Dev. Math. 23, Springer, New York, 2012 (online 5 Aug 2011), pp. 95–144, DOI 10.1007/978-1-4614-0028-8_9. → B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, q-Series, and Modular Forms, Dev. Math. 23, Springer, New York, 2012, 95–144.
+    - **[GZ], add the length:** SIGMA 20 (2024), 055, 87 pp. (sigma-journal.com; DOI 10.3842/SIGMA.2024.055).
+    - **[W], the title is right** (German National Library record): "Modular q-difference equations and quantum invariants of hyperbolic three-manifolds", Campbell Wheeler, Dissertation, Rheinische Friedrich-Wilhelms-Universität Bonn, 2023; advisor D. Zagier, referee C. Stroppel; handle hdl.handle.net/20.500.11811/10811. **In the LaTeX source, write `Universit\"at`** (the request shows `Universit"at`, which prints wrongly without babel's German shorthand). → C. Wheeler, Modular $q$-difference equations and quantum invariants of hyperbolic three-manifolds, Dissertation, Universität Bonn, 2023.
+  - **Confirmed as they stand** (data from Crossref unless noted):
+    - [AG] Adv. Math. 73 (1989), no. 2, 242–255.
+    - [AH] J. Knot Theory Ramifications 15 (2006), no. 4, 479–548.
+    - [AK] Comm. Math. Phys. 330 (2014), no. 3, 887–934.
+    - [F] Lett. Math. Phys. 34 (1995), no. 3, 249–254.
+    - [FKV] Comm. Math. Phys. 219 (2001), no. 1, 199–219.
+    - [GK] Math. Res. Lett. 24 (2017), no. 3, 781–801.
+    - [GZ2] Ramanujan J. 55 (2021), no. 1, 219–238 (online 21 Jul 2020; the issue is dated May 2021, so 2021 is right).
+    - [Sl] Proc. London Math. Soc. (2) 54 (1952), 147–167. Crossref also has a second DOI for the same title with pp. 161–167; 147–167 is the whole paper and the usual citation.
+    - [Wa] Proc. London Math. Soc. (2) 42 (1937), 274–304 (Crossref, and the local scan: p. 274 to p. 304).
+    - [Za] Frontiers in Number Theory, Physics, and Geometry II, Springer, 2007, 3–65 (Crossref). The editors (P. Cartier, B. Julia, P. Moussa, P. Vanhove) are from memory, if wanted.
+    - [O] A K Peters, 1997, reprint of Academic Press, New York, 1974 (copyright page of the preview: "Originally published: New York: Academic Press, 1974", "Copyright © 1997 by A K Peters, Ltd.", ISBN 1-56881-069-5).
+    - [Si] CRC Press, Boca Raton, 2018 (copyright page of the local copy: "© 2018 by Taylor & Francis Group"; the e-book is dated 16 Oct 2017 at Crossref, and 2018 is the year of the book).
+    - **[Zw] 2002 is right.** The title page of arXiv:0807.4834v1 reads "Proefschrift … Universiteit Utrecht … openbaar te verdedigen op woensdag 30 oktober 2002"; ISBN 90-393-3155-3.
+  - **Authors and initials** agree with the publisher's records in every entry. FKV: L. D. Faddeev, R. M. Kashaev, A. Yu. Volkov. AH: Jørgen Ellegaard Andersen, Søren Kold Hansen. GGMW: Stavros Garoufalidis, Jie Gu, Marcos Mariño, Campbell Wheeler.
 
 ## Done
 
