@@ -383,6 +383,7 @@ public import QSeries.Analytic.LaurentEvalPochPow
 public import QSeries.Identities.QBinomialDual
 public import QSeries.Analytic.BaileyAvgLimit
 public import QSeries.Analytic.BaileyOneLimit
+public import QSeries.Analytic.RemovableQuot
 
 /-!
 # QSeries

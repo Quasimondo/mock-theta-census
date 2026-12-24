@@ -22249,6 +22249,61 @@
    ]
   },
   {
+   "id": "Corollary 92",
+   "v": 227,
+   "kind": "Corollary",
+   "label": "92",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_C92a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N76ICor92.lean",
+     "line": 363,
+     "scope": "**Corollary 92 (a)** of v227: the exact relations of `n76_C92a_exact` (for `Re τ > 0`, the first three where `e₁(p) ≠ 0`), and for `|p| ≤ 1/2`: `|e₁(p) − 1| ≤ 0.18`, `|o₁(p)| ≤ 0.69`, `|o₂(p)| ≤ 0.39`, and then `e₁(p) ≠ 0`. Scope: Theorem 31 of v41 is proved here in the analytic form `n76_iv_T31`. [formalises: v227 Corollary 92 (a)]"
+    },
+    {
+     "name": "MockTheta.N76.n76_C92b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76ICor92d.lean",
+     "line": 42,
+     "scope": "**Corollary 92 (b)** of v227: for `τ = ρe^{iφ}` with `0 < ρ ≤ 1/2`, `π/12 ≤ φ < π/2` and `|p| ≤ 1/2`: `|G(−i; q) + (o₁/e₁)G(i; q)|`, `|𝒪(−q) − ½(1 + i)(𝒪(−p)/e₁)G(i; q)|` are at most `C·e^{−V sin φ/(2ρ)}` and `|G(i; q) − e₁K₊| ≤ C|p|²e^{−V sin φ/(2ρ)}`; the three differences are `K₋/e₁`, `½(1 − i)K₋/e₁` and `−o₂K₋`, with `K₋ = (2/√3)^{1/2}e^{−iV/(2τ)}(1 + θ)`, `|θ| ≤ Cρ`. Scope: `τ ∈ 𝒰` is `0 < ρ ≤ 1/2`, `π/12 ≤ φ < π/2` (as in Theorem 237). [formalises: v227 Corollary 92 (b)]"
+    },
+    {
+     "name": "MockTheta.N76.n76_C92c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N76ICor92d.lean",
+     "line": 254,
+     "scope": "**Corollary 92 (c)** of v227: let `Λ₁ < π²/V`. There are `t₀ > 0`, `C` with: for `0 < t ≤ t₀`, `τ = t(1 + σi)` and `tan(π/12) ≤ σ ≤ Λ₁`, `G(−i; e^{−τ}) = (2/√3)^{1/2}e^{−iV/(2τ)}(1 + ε)`, `|ε| ≤ C|τ|`; and for `−Λ₁ ≤ σ ≤ −tan(π/12)`, `g_i(τ) = (2/√3)^{1/2}e^{iV/(2τ)}(1 + ε)`, `|ε| ≤ C|τ|`. Scope: `t₀ = min(1/20, 1/(5(1 + Λ₁²)))`; the text's lower bound `tan(π/12) < Λ₁` is not needed. [formalises: v227 Corollary 92 (c)]"
+    },
+    {
+     "name": "MockTheta.N76.n76_C92d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N76ICor92d.lean",
+     "line": 388,
+     "scope": "**Corollary 92 (d)** of v227: let `π²/V < Λ₂` and `Λ` real. There are `t₀ > 0`, `C` with: for `0 < t ≤ t₀`, `τ = t(1 + σi)` and `Λ₂ ≤ σ ≤ Λ`, `G(−i; e^{−τ}) = −i·p·(2/√3)^{1/2}e^{iV/(2τ)}(1 + ε)`, `|ε| ≤ C|τ|`, `p = e^{−π²/τ}`. Scope: `t₀ = min(1/20, 1/(5(1 + Λ²)))`; the text's `Λ₂ < Λ` is not needed. [formalises: v227 Corollary 92 (d)]"
+    },
+    {
+     "name": "MockTheta.N76.n76_C92",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76ICor92d.lean",
+     "line": 551,
+     "scope": "**Corollary 92** of v227, all parts: (a) `n76_C92a`, (b) `n76_C92b`, (c) `n76_C92c` for every `Λ₁ < π²/V`, (d) `n76_C92d` for every `Λ₂ > π²/V` and every `Λ`. Scope: see the four parts. [formalises: v227 Corollary 92]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P288",
    "v": 227,
    "kind": "Lemma",
@@ -22271,10 +22326,12 @@
    "v": 227,
    "kind": "Lemma",
    "label": "P289",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "b": "proved",
-    "c": "proved"
+    "c": "proved",
+    "for |τ| ≤ 1/2 in all parts": "proved"
    },
    "decls": [
     {
@@ -22292,6 +22349,22 @@
      "file": "lean/MockTheta/N76EP292.lean",
      "line": 170,
      "scope": "**Lemma P289 (c)** of v227: for `û ∈ ℒ′` and `τ = |τ|e^{iφ}`, `|τ| ≤ 1/2`: `|𝔅_φ(û) − 1| ≤ C_ℓ|τ|` and `|e^{iu/2}(1 − z)^{−1/2}| ≤ C_ℓ`, for every `0 < ℓ₀ ≤ ℓ`, `ℓ = (π/3)·sin φ`, with `C_{ℓ₀} = n76_Cl ℓ₀` depending on `ℓ₀` only."
+    },
+    {
+     "name": "MockTheta.N76.n76_P289",
+     "part": "for |τ| ≤ 1/2 in all parts",
+     "status": "proved",
+     "file": "lean/MockTheta/N76IP289.lean",
+     "line": 45,
+     "scope": "**Lemma P289** of v227 (all parts): for `τ = ρe^{iφ}`, `0 < ρ ≤ 1/2`, `0 < φ < π/2`: (a) `𝔐`, `𝔑` are meromorphic with simple poles exactly at `û = 2πk − 2jτi`, `k ≥ 1`, `j ≥ 0`, which lie on `L₁` or to its right (`A(û) ≥ 2π`), all other singularities removable; (b) the analytic continuations to `S_φ` and the product formula there (also for the filled-in `𝔑` without the condition `(z; Q)_∞ ≠ 0`); (c) the bounds on `ℒ′`."
+    },
+    {
+     "name": "MockTheta.N76.n76_P289a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N76IP289a.lean",
+     "line": 213,
+     "scope": "**Lemma P289 (a)** of v227: for `Re τ > 0`, `𝔐` and `𝔑` are meromorphic in the plane, with simple poles (order `−1`) exactly at `û = 2πk − 2jτi`, `k ≥ 1`, `j ≥ 0`; at every other point the filled-in functions `n76_Nt τ`, `n76_Mt τ` (equal to `𝔑`, `𝔐` wherever `(z; Q)_∞ ≠ 0`) are analytic, so all other singularities are removable."
     }
    ],
    "parts_stated": [
@@ -22369,7 +22442,7 @@
    "v": 227,
    "kind": "Lemma",
    "label": "P291",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P289 (a)": "proved"
    },
@@ -22381,6 +22454,14 @@
      "file": "lean/MockTheta/N76GP291.lean",
      "line": 563,
      "scope": "**Lemma P291** of v227 (from `H` to `ℒ′`), given part (a) of Lemma P289: for `τ = ρe^{iφ}`, `0 < ρ ≤ 1/2`, `π/12 ≤ φ < π/2`, `𝔑` is integrable on `ℒ′` and `∫_H 𝔑 du = ∫_{ℒ′} 𝔑 du`."
+    },
+    {
+     "name": "MockTheta.N76.n76_P291_full",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76IP289a.lean",
+     "line": 308,
+     "scope": "**Lemma P291** of v227: for `τ ∈ 𝒰`, `𝔑` is integrable on `ℒ′` and `∫_H 𝔑 du = ∫_{ℒ′} 𝔑 du`."
     }
    ]
   },
@@ -22389,10 +22470,14 @@
    "v": 227,
    "kind": "Theorem",
    "label": "237",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, given Lemma P289 (a)": "proved",
-    "b, given Lemma P289 (a)": "proved"
+    "b": "proved",
+    "b, given Lemma P289 (a)": "proved",
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
     {
@@ -22410,13 +22495,47 @@
      "file": "lean/MockTheta/N76GT237.lean",
      "line": 174,
      "scope": "**Theorem 237 (b)** of v227, given part (a) of Lemma P289: `|K₋(τ)| ≤ C·e^{−V sin φ/(2|τ|)}` on `𝒰` with an absolute constant `C`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T237a_full",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N76IP289a.lean",
+     "line": 323,
+     "scope": "**Theorem 237 (a)** of v227: `K₋ = −i·p·c₀·∫_{ℒ′}𝔑 du`, and `K₋ = −i·c₀·e^{−iV/(2τ)}·e^{iφ}·∫_ℝ 𝔞(λ)𝔅_φ(û(λ))e^{−𝔣(λ)/τ} dλ` with `𝔞 = e^{iu/2}(1 − z)^{−1/2}`, `𝔣 = Ψ(u_s) − Ψ(u)`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T237b_full",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N76IP289a.lean",
+     "line": 342,
+     "scope": "**Theorem 237 (b)** of v227: `|K₋(τ)| ≤ C·e^{−V sin φ/(2|τ|)}` on `𝒰` with an absolute constant `C`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T237d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N76IT237.lean",
+     "line": 76,
+     "scope": "**Theorem 237 (d)** of v227 (the lower directions): for `τ = ρe^{−iφ}`, `0 < ρ ≤ 1/2`, `π/12 ≤ φ < π/2`: `J₁(τ) = e₁(p)G(i; q) − o₁(p)G(−i; q) = (2/√3)^{1/2}e^{iV/(2τ)}(1 + θ)` with `|θ| ≤ C|τ|`, `C` absolute."
+    },
+    {
+     "name": "MockTheta.N76.n76_T237",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76IT237.lean",
+     "line": 102,
+     "scope": "**Theorem 237** of v227 (all parts), for `τ ∈ 𝒰` (`τ = ρe^{iφ}`, `0 < ρ ≤ 1/2`, `π/12 ≤ φ < π/2`): (a) the integral formula for `K₋` over `ℒ′`; (b) `|K₋| ≤ Ce^{−V sin φ/(2|τ|)}`; (c) `K₋ = (2/√3)^{1/2}e^{−iV/(2τ)}(1 + θ)`, `|θ| ≤ C|τ|`; (d) the lower directions `τ = ρe^{−iφ}`: `J₁ = (2/√3)^{1/2}e^{iV/(2τ)}(1 + θ)`, `|θ| ≤ C|τ|`; the constants absolute."
+    },
+    {
+     "name": "MockTheta.N76.n76_T237c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N76IT237c.lean",
+     "line": 323,
+     "scope": "**Theorem 237 (c)** of v227: on `𝒰`, `K₋(τ) = (2/√3)^{1/2}·e^{−iV/(2τ)}·(1 + θ(τ))` with `|θ(τ)| ≤ C·|τ|`, `C` absolute."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {

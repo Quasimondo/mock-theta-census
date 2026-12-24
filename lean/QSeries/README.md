@@ -875,6 +875,10 @@ RogersRamanujan, never `MockTheta`.
 - `BaileyOneLimit.lean`: Bailey's lemma (2.3) for pairs relative to 1: for `α₀ = 0` and
   `Σ‖α_r‖ < ∞`, `Σ_{j≥1}(q²;q²)_{j−1}(−q)^jβ_j = Σ_r(−q)^rα_r/(1−q^{2r})` (`tendsto_one`); the kernel
   of the finite form is a balanced ₃φ₂ summed by q-Pfaff–Saalschütz (`kernel_one`).
+- `RemovableQuot.lean`: for holomorphic `g`, `h`, the quotient `g/h` filled in with `g′/h′` at the
+  zeros of `h` (`removableQuot`) is holomorphic at every simple zero of `h` where `g` vanishes
+  (`analyticAt_removableQuot`); simple zeros are isolated; `g/h` has order `−1` at a simple zero of
+  `h` with `g ≠ 0` (`meromorphicOrderAt_div_eq_neg_one`) and order `≥ 0` elsewhere.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

@@ -1892,3 +1892,9 @@ public import MockTheta.N75LPairQ
 public import MockTheta.N75LConeF2
 public import MockTheta.N75LConeF4
 public import MockTheta.N75LCor67
+public import MockTheta.N76IP289a
+public import MockTheta.N76IP289
+public import MockTheta.N76IT237c
+public import MockTheta.N76IT237
+public import MockTheta.N76ICor92
+public import MockTheta.N76ICor92d
