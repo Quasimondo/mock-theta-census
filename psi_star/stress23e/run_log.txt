@@ -1,0 +1,46 @@
+== 23e.1 the finite verifications ==
+  12 H(n): PARI qfbhclassno against my own count of reduced forms for n <= 3000: 0 differences; H(3) = 1/3, H(4) = 1/2, H(11) = 1, H(59) = 3
+-- the bounds, recomputed (index of the group, weight, Sturm/valence bound) against the text --
+  v244 Lemma P330    h in M2(G0(1200), chi60), h^2 in M4(G0(1200))           index 2880; Sturm(M4(G0(1200))) = 4*2880/12 = 960 (PARI mfsturm: 960); so c_D(h) = 0 for D <= 480 suffices; text: D <= 480
+  v245 Lemma P333    h in M2(G0(400), chi20), h^2 in M4(G0(400))             index  720; Sturm(M4(G0(400))) = 4*720/12 = 240 (PARI mfsturm: 240); so c_D(h) = 0 for D <= 120 suffices; text: D <= 120
+  v247 Theorem 270   h in M2(G0(160), chi40), h^2 in M4(G0(160)) mod 2       index  288; Sturm(M4(G0(160))) = 4*288/12 = 96 (PARI mfsturm: 96); so c_D(h) = 0 for D <= 48 suffices; text: D <= 48 (h = O(q^51))
+  v245 Theorem 265   Delta_r of weight 9/2 on G0(40) cap {d = +-1 mod 5}     index  144 (= [SL2:G0(40)] * [G0(40):G] = 72 * 2; -I in G); valence bound k*index/12 = 54; text: ord <= 54
+  v247 Theorem 269   Delta of weight 3/2 on G0(80) cap {d = +-1 mod 5}       index  288 (= [SL2:G0(80)] * [G0(80):G] = 144 * 2; -I in G); valence bound k*index/12 = 36; text: ord <= 36
+  v244 Lemma P330: sum_y (-1)^y H(D - 15y^2) = sum (-1)^{y-1}(3y - x), all 10000 values D = 3 mod 4, (D/5) = 1, D <= 100000: 0 mismatches   [0 s]
+  v245 Lemma P333: sum_y (-1)^y H(D - 5y^2) + nh5(D) = (1/4) sum_{d|D} (5/d) d, all 10000 values D = 3 mod 4, (D/5) = 1, D <= 100000: 0 mismatches   [1 s]
+  v247 Theorem 270 (1): 3 c_D(F10) = 3H(D) mod 2 for all 125000 values D = 3 mod 8, D <= 1000000: 0 mismatches (3H((D-5j^2)/2) non-integral in 0 cases)
+  v247 Theorem 270 (2): for the 50000 values with (D/5) = 1: the Pell sum vanishes, nh5(D) is even and sum 3H((D-5j^2)/2) = H(D) + nh5(D) mod 2: 0 failures   [52 s]
+  phi10, psi10 exact to q^16007 [0 s]
+  v245 Theorem 265: Phi_0 = (th3^2/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  v245 Theorem 265: Phi_2 = (2 psi(q^2) th3/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  v245 Theorem 265: Phi_4 = (4 psi(q^2)^2/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  v245 Theorem 265: Phi_1 = (2 psi(q) th3(q^2)/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  v245 Theorem 265: Phi_5 = (4 psi(q) psi(q^4)/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  v245 Theorem 265: Psi_2 = (th3^2/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  v245 Theorem 265: Psi_4 = (2 psi(q^2) th3/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  v245 Theorem 265: Psi_6 = (4 psi(q^2)^2/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  v245 Theorem 265: Psi_3 = (2 psi(q) th3(q^2)/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  v245 Theorem 265: Psi_7 = (4 psi(q) psi(q^4)/th4^2) * (q^a, q^b, q^5; q^5): agree (to q^1999; bound 54)
+  control: Phi_3 against th3^2/th4^2 * R1: first difference at k = 0
+  v247 Theorem 269 (phi): theta4 phi10,even = the Q(sqrt10) sum: agree (to q^1999; bound 36)
+  v247 Theorem 269 (psi): theta4 psi10,even = the Q(sqrt10) sum: agree (to q^1999; bound 36)
+   [54 s]
+== 23e.2 the congruences against exact coefficients ==
+  fifth-order series mod 2^16 to q^100000 [1 s]
+  v235 Theorem 246 / Cor 100, psi0: 100000 values n <= 100000, classes odd/2/0 = 28089/23305/48606: 0 mismatches   [2 s]
+  v235 Theorem 246 / Cor 100, psi1: 100001 values n <= 100000, classes odd/2/0 = 28028/23529/48444: 0 mismatches   [2 s]
+  v235 Theorem 246 / Cor 100, f0 (odd n): 50000 values n <= 100000, classes odd/2/0 = 14121/11622/24257: 0 mismatches   [2 s]
+  v235 Theorem 246 / Cor 100, f1 (even n): 50001 values n <= 100000, classes odd/2/0 = 14025/11788/24188: 0 mismatches   [2 s]
+  phi10, psi10 mod 2^16 to q^200000 [4 s]
+  v245 Theorem 264, phi10: 200001 values n <= 200000: 0 mismatches   [4 s]
+  v245 Theorem 264, psi10: 200000 values n <= 200000: 0 mismatches   [4 s]
+  v245 Corollary 108 (1), phi10, 8k: c = 0 mod 8 at the 24801 non-square cases: 0 failures
+  v245 Corollary 108 (1), psi10, 8k+2: c = 0 mod 8 at the 24800 non-square cases: 0 failures
+  v245/v247 Thm 266, phi10 n = 8k+6: 25000 values n <= 200000 (D <= 1000001): 0 mismatches   [46 s]
+  v245/v247 Thm 266, psi10 n = 8k: 25000 values n <= 200000 (D <= 999999): 0 mismatches   [47 s]
+  v245/v247 Cor 111, phi10 n = 8k+2: 25000 values n <= 200000 (D <= 1000001): 0 mismatches   [49 s]
+  v245/v247 Cor 111, psi10 n = 8k+4: 25000 values n <= 200000 (D <= 999999): 0 mismatches   [51 s]
+== 23e.3 Lemma P332 ==
+  v245 Lemma P332 (to q^5000): theta4 phi10 = double sum: None; = norm cone: None; theta4 psi10 = double sum: None; = norm cone: None   [0 s]
+   (None = no difference; the double sums use |a|, |b| < 200, enough for exponents < 5001)
+  v244 Lemma P331: H(D - 15y^2) even for D = 11, 59 mod 60, odd y, D <= 1000000: 2868788 cases, 0 odd, 0 non-integral   [40 s]
