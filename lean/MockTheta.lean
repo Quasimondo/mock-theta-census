@@ -1095,3 +1095,10 @@ public import MockTheta.N60CP170
 public import MockTheta.N60CP171
 public import MockTheta.N60CP171c
 public import MockTheta.N60CP197
+public import MockTheta.N62DShift
+public import MockTheta.N62DUpper
+public import MockTheta.N62DThm
+public import MockTheta.N62FExact
+public import MockTheta.N62FConv
+public import MockTheta.N62FLaw
+public import MockTheta.N62RDual

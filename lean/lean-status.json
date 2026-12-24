@@ -342,7 +342,7 @@
    "v": 19,
    "kind": "Theorem",
    "label": "7",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "at real x": "proved"
    },
@@ -354,6 +354,14 @@
      "file": "lean/MockTheta/N51Dec.lean",
      "line": 338,
      "scope": "**v19 Theorem 7 at real `x`.** Let `0 < a < 1`, `W` a root of `W² + W = e^{−2πia}` with `Im W < 0`, `w₁ = Log W`, `V(w) = −w²/2 − 2πiaw + Li₂(−e^w)`, `0 < δ < π/2`. For real `x > 0` let `b = √x`, `t = −2πix` and `I(u)` the state integral along `L = e^{−iδ}ℝ` (`n29_FI δ x u`). Then there are `C`, `x₁ > 0` with, for `0 < x ≤ x₁`, `|I(a/b) − M(x)| ≤ C·x·|M(x)|`, `M(x) = (1/(2πb))·(2πt(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}` (principal root), that is `I(a/b) = M(x)·(1 + O(t))`."
+    },
+    {
+     "name": "MockTheta.N62.n62_thm7",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N62DThm.lean",
+     "line": 112,
+     "scope": "**Theorem 7** of v19. Let `0 < a < 1`, `W` the root of `W² + W = e^{−2πia}` with `Im W < 0`, `w₁ = Log W`, `V(w) = −w²/2 − 2πiaw + Li₂(−e^w)`. There is `ε(a) > 0` (here `ε = 60°` for every `a`) such that, uniformly for `0 ≤ arg x ≤ ε(a)`, `x → 0`, `I(a/b) = (1/(2πb))·(2πt(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}·(1 + O(t))` with the principal root, and `−Im V(w₁) = −Vol(z) < 0`."
     }
    ]
   },
