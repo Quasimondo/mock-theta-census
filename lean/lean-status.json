@@ -141,7 +141,7 @@
    "v": 15,
    "kind": "Lemma",
    "label": "2′",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "K = 1, as bounds on the wedge": "proved",
     "for Im x < 0 given that the dual product D does not vanish": "proved",
@@ -198,6 +198,14 @@
      "file": "lean/MockTheta/N73GLemma2R.lean",
      "line": 320,
      "scope": "**v15 Lemma 2′ (two forms).** On the sector of Theorem 2 (`ε > 0`, `K ≥ 1`): (1) the left form (2.1′) for `|w| ≤ η_ε/4` (`n73g_lemma2_disc`); (2) the left form on the left half (`n73g_lemma2_left`); (3) the right form on the right half, exactly with the error of the left form at `−w` (`n73g_lemma2_right_exact`), and (4) with `O(1)` (`n73g_lemma2_right`)."
+    },
+    {
+     "name": "MockTheta.N73.n73g_lemma2_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73GLemma2W.lean",
+     "line": 105,
+     "scope": "**v15 Lemma 2′ (two forms).** On the sector of Theorem 2 (`ε > 0`, `K ≥ 1`): (1) the left form (2.1′) for `|w| ≤ η_ε/4` (`n73g_lemma2_disc_full`); (2) the left form on the left half (`n73g_lemma2_left`); (3) the right form on the right half, exactly with the error of the left form at `−w` (`n73g_lemma2_right_exact`), and (4) with `O(1)` (`n73g_lemma2_right`)."
     }
    ]
   },
