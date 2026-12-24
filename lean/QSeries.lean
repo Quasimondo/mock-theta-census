@@ -336,6 +336,8 @@ public import QSeries.Analytic.GaussHalfSum
 public import QSeries.Analytic.MaassLDecay
 public import QSeries.Analytic.MaassPeriodExpansion
 public import QSeries.Analytic.MaassLValues
+public import QSeries.IndefTwo.Moebius
+public import QSeries.IndefTwo.MoebiusGauss
 
 /-!
 # QSeries

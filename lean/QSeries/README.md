@@ -1183,6 +1183,13 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `Isometry.lean`: lattice isometries `f` with adjoint `g`: `Σ^{fc}_{w;a,b} = Σ^{c}_{gw;a′,gb}`,
   `Θ̂^{fc₁,fc₂}_{w;a,b} = Θ̂^{c₁,c₂}_{gw;a′,gb}` (`thetaCorrLin_isometry`, `thetaHatLin_isometry`),
   for `c₂ = εc₁`.
+- `Moebius.lean`: the direct Möbius law of `Θ̂_w(0, ν)` (2-torsion twist
+  `ν = (ε₁/(2N₁), ε₂/(2N₂))`, `N₁, N₂` even) for every `γ ∈ SL₂(ℤ)` with `2N₁, 2N₂ ∣ c`:
+  `Θ̂_w(0, ν; γτ) = (cτ + d)²·K·Θ̂_w(0, ν; τ)`, `K = T₁·conj(T₂)/(c√(N₁N₂))` with twisted Gauss
+  sums `Tᵢ = Σ_{r mod c} e(aNᵢr²/(2c) + εᵢr/2)` (`thetaHatLin_moebius`, `_pos`, `_SL2`).
+- `MoebiusGauss.lean`: `K = e^{−πia(ε₁²c/N₁ − ε₂²c/N₂)/4}·(N₁N₂/a)` (`moebKpos_eq`); on
+  `Γ₀(4N₁N₂)` with `8Nᵢ ∣ εᵢ²c`: `Θ̂_w(0, ν; γτ) = (N₁N₂/±d)(cτ + d)²Θ̂_w(0, ν; τ)`
+  (`thetaHatLin_moebius_chi`), a function of `d mod 4N₁N₂`.
 
 ### Class numbers (`QSeries/ClassNumber/`)
 
