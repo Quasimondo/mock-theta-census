@@ -20720,6 +20720,7 @@
    "label": "84",
    "status": "partial",
    "parts": {
+    "given L1 and Lemma P273": "proved",
     "given Theorem 232": "proved"
    },
    "decls": [
@@ -20730,6 +20731,14 @@
      "file": "lean/MockTheta/N75B2C84.lean",
      "line": 87,
      "scope": "**Corollary 84** of v219, given Theorem 232 and (L1): for every `c′ ≥ 0.4999`, `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{c′√n})` if and only if `−2p(n) = C_{J(n)}(n) + O(e^{c′√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_g_C84",
+     "part": "given L1 and Lemma P273",
+     "status": "proved",
+     "file": "lean/MockTheta/N75GC84.lean",
+     "line": 27,
+     "scope": "**Corollary 84** of v219, given (L1) and Lemma P273 (c): for every `c′ ≥ 0.4999`, `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{c′√n})` if and only if `−2p(n) = C_{J(n)}(n) + O(e^{c′√n})`."
     }
    ]
   },
@@ -20771,6 +20780,26 @@
    ]
   },
   {
+   "id": "Theorem 232",
+   "v": 219,
+   "kind": "Theorem",
+   "label": "232",
+   "status": "partial",
+   "parts": {
+    "given Lemma P273": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_g_T232",
+     "part": "given Lemma P273",
+     "status": "proved",
+     "file": "lean/MockTheta/N75GT232.lean",
+     "line": 133,
+     "scope": "**Theorem 232** of v219, given Lemma P273 (c) of v219: with `J = ⌊√n/2⌋`, `J₄ = ⌊√n/8⌋`, `c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 85",
    "v": 220,
    "kind": "Corollary",
@@ -20779,7 +20808,9 @@
    "parts": {
     "a, given L1": "proved",
     "a, given Theorem 233": "proved",
+    "b, given L1 and Lemma P273": "proved",
     "b, given Theorems 232 and 233": "proved",
+    "given L1 and Lemma P273": "proved",
     "given Theorems 232 and 233": "proved"
    },
    "decls": [
@@ -20814,6 +20845,22 @@
      "file": "lean/MockTheta/N75B3T233.lean",
      "line": 466,
      "scope": "**Corollary 85 (a)** of v220, given (L1): `c(n) = C_J(n) + (−1)ⁿV₁(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_g_C85b",
+     "part": "b, given L1 and Lemma P273",
+     "status": "proved",
+     "file": "lean/MockTheta/N75GC84.lean",
+     "line": 43,
+     "scope": "**Corollary 85 (b)** of v220, given (L1) and Lemma P273 (c): `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{0.4999√n})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_g_C85",
+     "part": "given L1 and Lemma P273",
+     "status": "proved",
+     "file": "lean/MockTheta/N75GC84.lean",
+     "line": 54,
+     "scope": "**Corollary 85** of v220, both parts, given (L1) and Lemma P273 (c): (a) `c(n) = C_J(n) + (−1)ⁿV₁(n) + O(e^{0.4999√n})`; (b) `(−1)ⁿV₁(n) = C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})`."
     }
    ],
    "parts_stated": [

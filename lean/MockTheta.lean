@@ -1768,3 +1768,10 @@ public import MockTheta.N74FC123
 public import MockTheta.N74FCor13
 public import MockTheta.N73ET91a
 public import MockTheta.N73AObsM2
+public import MockTheta.N75GDefs
+public import MockTheta.N75GHank
+public import MockTheta.N75GT227u
+public import MockTheta.N75GSec
+public import MockTheta.N75GSec2
+public import MockTheta.N75GT232
+public import MockTheta.N75GC84
