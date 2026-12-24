@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day, and eleven more (v189 Lemmas P184, P185, P187–P189, v190 Lemmas P190–P192, v210 Lemmas P238, P239, P241) at commit `e5a6b0b`. Ten more (v197 Corollary 58, v243 Theorems 261, 262 and Corollary 105, v249 Theorem 273 and Corollary 113, v250 Lemmas P338, P339, Theorems 274, 275) reviewed 21 Dec 2026 against commit `665609a`; all match (Corollary 58 in parts (a), (b)). Twenty-four more (v137 Lemmas P109, P110, Theorem 131; v138 Lemma P111, Theorem 132; v139 Lemma P112, Theorems 133, 134; v142 Lemma P114, Theorem 137, Corollary 18; v154 Lemmas P145–P147, Theorem 149, Corollary 29; v155 Lemma P148; v158 Lemmas P153, P154; v238 Lemmas P317, P318, Theorem 250, Corollary 102; v242 Lemma P326) reviewed 22 Dec 2026 against commit `95d6454`, from the tags in the Lean files: `lean-status.json` had not yet been regenerated for them, so their status there is to be checked once it is. No `sorry`, `axiom`, `admit` or `native_decide` in the files. All match, except that the tag of Lemma P326 claimed all of part (b) where only (1.1) is formalised (fixed in `9873083`). The regenerated `lean-status.json` (`4322d97`) gives all twenty-four the statuses recorded below. Nine more (v132 Lemma P107, Theorem 127; v133 Theorem 128; v134 Theorem 129; v135 Lemma P108, Theorem 130; v238 Lemma P319, Theorem 251, Corollary 103) reviewed 22 Dec 2026 against commits `6dc07c4` and `f94ef8f`: all match, with two clauses under whole tags not formalised (since resolved: Theorem 251 is whole, the tag of Corollary 103 qualified, `8acabf7`). Seventeen more (v63 Proposition B, Corollary B; v136 Observation M27; v137 Corollary 15; v138 Corollary 16; v139 Corollary 17; v140 Theorem 135; v141 Lemma P113, Observation M28, Theorem 136; v142 Lemma P115, Theorem 138; v156 Lemmas P149, P150, Theorem 150, Corollary 30; v158 Theorem 152) reviewed 22 Dec 2026 against commit `4206ab3`, and seven entries whose status changed (v137 P109, v138 P111, v139 P112 and v142 Theorem 137 now whole, v238 P319 with the exact rate (4.5), Theorem 251 whole, Corollary 103 with a qualified tag) updated. No `sorry`, `axiom`, `admit` or `native_decide` in their files. All match as their tags state; one exponent in a docstring was wrong (the statement was right) and three parts of M27 were proved but not tagged (both since done). v75 Lemma P43 reviewed the same day at `e9dbacf`: matches. Thirteen more (v85 Theorem 86; v143 Theorem 140, Corollary 20; v145 Lemma P119, Theorem 142; v147 Observation M33; v148 Lemma P125, Observation M34, Corollary 24; v150 Theorem 145, Corollary 26; v151 Corollary 27, Observation M36) and the now whole Theorem 136 reviewed 22 Dec 2026 against commit `9c24260` (Theorem 86 from its tags). All match as their tags state, with clauses not stated under three whole tags (since added, `53559cb`) and, in Lemma P119 (a), "power series in Q" weakened to "in Q^{1/2}". Nine more (v89 Lemma P62; v92 Theorems 94, 95, Corollary 1; v149 Corollary 25; v157 Lemmas P151, P152, Theorem 151; v158 Corollary 31) reviewed 23 Dec 2026 against commit `5f175fd`, and eleven entries updated (v136 M27, v141 Theorem 136, v147 M33, v148 M34, v151 P135, v156 P149, P150, Corollary 30, v197 Corollary 58, v242 P326 now whole; v85 Theorem 86 now in `lean-status.json`). All match as their tags state; no open requests. Theorem 94 (b) for k < 0 and Theorem 95 (iii) (`60b5afc`) reviewed the same day: match. Ninety-five more (all results of `lean-status.json` without an entry, from v33 Lemma B to v261 Theorem 293) reviewed 23 Dec 2026 against commit `7f36a51`, and forty-three entries whose status changed from partial to proved updated (v28 Proposition N to v243 Lemma P328; each marked "re-reviewed 23 Dec 2026"). All match as their tags state; seven are partial by their tags (v111 P93, v118 P99, v119 P100, v125 M26, v231 Theorem 241, v261 Corollaries 125, 127), and results proved given cited hypotheses are recorded as such (v242 Corollary 104 and Theorem 260 given Jang–Löbrich (7), (2.5); v253 Corollary 114 given (2.1); v118 P99 (ii) given Theorem 120). One clause not stated under a whole tag: the four identities that open v145 Theorem 142 (c) (open request). Later the same day, at `245e6f6`: v110 Lemma P90 (partial, (i)) and Theorem 120 (whole, with the inversion relation of Φ_b proved) reviewed, and v118 P99, v145 Theorem 142, v190 P194, v231 Theorem 241 updated (now whole; the open request on Theorem 142 (c) is done, and P194 (a) now covers contours that cross the negative axis). All match. In the afternoon, at `87dbba5`: v108 Theorem 119 (whole; the array of theta characteristics compared numerically with the m(z) of v108 built from the tables of v106) reviewed, and v110 P90, v150 Corollary 26 (now whole, (d) unconditional with Ψ as the defect), v125 M26 (d), v144 M30 (c) updated. All match as tagged. At `ed26a5e`: v125 Observation M26 and v144 Observation M30 now whole; match (the first differences of M30 (c) showed that v144 gave Q²⁷ for all ℓ where it is Q²⁷, Q²⁸, Q²⁹ by ℓ; v144 corrected). Ten more at `435e0d5` (v169 M46, v170 P164 and Theorem 164, v213 Corollary 74, v236 Corollary 101, v241 Theorem 258, v251 P341, Theorems 276 to 278): all match as tagged; the Lean statements of Corollary 101 assume, besides Lemma P314 and Theorem 248, Watson's relations and the bounds for θ₄, G, H, which the tags do not name (open request). In the evening: v251 Lemma P341 and Theorem 276 now whole (Theorem 276 (3) without hypotheses), and the tags of v236 Corollary 101 name all its hypotheses; match. At `7526df9`: eleven more (v233 Theorem 244, v236 P314, P315, Theorem 248, v237 Theorem 249, v271 P366 to P368, Corollary 138, M112, M113) and v241 Theorem 258, v236 Corollary 101 now whole; all match as tagged. The Lean instance found a false bound in the proof of v236 Corollary 101 (a) (e^{π²/(60m²t)} for G, H, true order e^{π²/(15m²t)}), which my check of v236 had missed; corrected in v236, the conclusion stands. At `d126b20`: v233 Lemma P307 new, v233 Theorem 244 and v236 Lemma P315 now whole; all match. Theorem 244 is now proved in Lean without its given (Theorems 16, 17 of [Z]), through the bilateral vector of v236. At `925f9cc`: v64 Lemma P17, v65 Lemma P22, v73 Lemma P40, v77 Theorem 74, v233 Corollary 98 (all whole) and v233 Lemma P306 ((b), (c) whole; (a), (d) given Theorems 16, 17 of v24, as in the text); all match as tagged. At `c8b8c1b`: v24 Theorem 16 (Mordell form, partial as tagged), v64 Lemmas P18, P19, Theorem 47, v73 Theorem 66 (whole), v82 Theorem 80 (partial as tagged) new, and v233 Lemma P306 now without hypotheses (with M the Mordell integrals); all match. At `3355dd0` (with `9f674a1`, `35cfe2b`): v81 Theorem 78, Observation D1, v82 Theorem 79, v89 Lemma P61 (whole), v83 Lemma P51, v84 Lemma P52, v89 Theorem 90 (partial as tagged) new; v82 Theorem 80 now whole ((I2) proved over ℂ); all match. The two later commits change only the scope comments of Theorems 43, 44 in the Lean files (the identities over ℂ are in `N20I2*`); the tags and statements reviewed for Theorems 42 to 44 are unchanged. At `dbda4b6`: v12 Theorems A, B, C, v18 Theorem Z, v24 Proposition M and Theorem 17, v86 Theorem 87, v89 Observation M7, v90 Lemma P66 and Theorem 92 new; v24 Theorem 16, v83 P51, v84 P52, v89 Theorem 90, v111 P93 and v233 P306 now whole; v85 Theorem 86 (b), (c) and v90 P64, P65 now also over ℂ; all match. With Theorems A, B, C and Z the exact state-integral formula of the z-family is proved in Lean, and with Proposition M and Theorems 16, 17 the transformation laws of the fifth-order functions follow from it without the givens of v24. At `e639476` and `b171a2b` (23–24 Dec): v30 Theorem 20, v39 Proposition T, v52 Lemma P4, v54 Lemma P8, v55 Lemmas P9, P10, Theorem 37, v56 Theorem 38, v59 Lemma P12, Proposition T′, Theorems 40, 41, v61 Theorems 45, 46, v64 Theorem 48, v65 Lemmas P20, P21, Proposition M, Theorems 49, 50, v73 Lemma P41, Theorems 64, 65, 67, v77 Theorem 75, v79 Lemma P48, Theorem 77, v84 Lemma P53, Theorem 84, v103 Observation M14, v108 Observation M16, v192 Lemma P198 new (thirty-two, all whole); all match. The integrals below the axis are defined on the lines of v55, v56, as the theorems are labelled there (Lemma P58 of v88 is not formalised). One correction to the text came out of it: in v84 Lemma P53 the first O-term (1 − 20p² + O(p⁴)) has a pole at p = i·e^{−π/2} and converges only for |p| < e^{−π/2}, not for |p| < 1; v84 is corrected. With this batch the ψ* chapter from the state-integral matrix (v30) through the laws at the cusps 0 and 1 (v39–v84) is proved in Lean on the lines of v55. From `6b2e29a` to `8adfd9c` (24 Dec, twenty-one commits): seventy new results, all reviewed — v15 Proposition 1, v16 Lemmas Φ, D, F, v17 Lemmas G, T, Corollary G, v19 Lemma B, v20 Lemmas R1–R3, Theorem 9, v23 Lemmas J, U, v30 Proposition E, v34 Theorems 26, Y, v35 Lemmas E′, L, Proposition M, v88 Lemma P58, the q = ±i, ω, e^{iπ/3} saddle chapter (v211, v215–v221: P245, P258, P259, Theorem 227, Corollary 77, P262–P264, Theorems 228, 229, Corollaries 79 (part), 80, P265, P266, P268 (c), Corollary 83 (a), P272, P274, P277), v231 P302, v232 P303 (a), (e), the v235–v247 cluster (P311–P313, P331, P332, Theorems 264, 265, 269, Corollaries 107, 110 whole; Theorems 246, 263, 266, Corollaries 100, 106 given Lemma P330, resp. Corollary 111 given P333; Theorem 270 (2)), and v252–v265 (P342 part, P344, P346, P347 part, P350, Theorem 289, Corollary 124 (3), P356 part, P357, P358, P360). All match. One correction to a text came out of it: the proof of v218 Lemma P268 (c) bounded 𝔅_φ only away from |τ| = 1, while the statement claims all |τ| ≤ 1; the proof in v218 is corrected (Lean's inequality). Re-review lines for Theorems 37, 38, 48, 75, 84 (their continued forms, now that P58 is proved). At `4715d4d` (24 Dec, morning): twelve new results (v252 P343 (1) for K ≤ 2, v254 Theorem 282, v256 P345 (the identity), v257 P348, P349, v259 Corollaries 121, 122 (without the table), 123, Lemma P352, Theorem 290, v260 P353, Theorem 291) and re-reviews of v252 P342 (part 2 added), v257 P347, v262 P356, v264 P358 (now whole); all match. At `076532e` and `6c34df6` (24 Dec, morning): eleven new results (v19 Lemma L, Theorems 6, 7 at real x, v20 Theorem 10, v22 Theorems 13 (a), 14, v23 Theorem 15, v216 P260, v220 P275 (c), v223 P283 by a kernel-checked certificate, v227 P290 (b)–(d)) and re-reviews of v218 P268, v232 P303 (now whole), v219 Corollary 83 (b); all match. At `7da95a6`, `29f09f2`, `eb58863`, `ecf6736` and `d688253` (24 Dec, morning): sixty-seven new results (the untagged results of v25–v43: v25 Lemma R3′, Theorem 18, v26 Lemma V, Theorem 7′, v27 Lemma J, Theorem 15′, v29 Proposition C3, v30 Theorem 21, v31 Lemmas U, U0, Propositions 1, 2, Theorem 22, v32 Theorem 23, v33 Lemma Σ, Theorem 24, v34 Propositions E′, I, v35 Theorems 27, Y′, v37 Theorem 29, v40 Lemma L, v41 Proposition G′, v43 Proposition J; of v51–v209: v56 Corollaries E, F, v58 P11, v66 P23, P24, Theorem 51, v70 P33, v72 Proposition L, v74 P42, v86 M5, v88 P60, v91 P67, Proposition W, v94 P72, v97 P76, v98 P78, v111 P92, v114 P95, v166 P160, v167 P161, v168 P162, v169 Theorem 163, v174 P168, v176 P170, v177 P171, v180 P174, v184 P178, v185 P179, P180, v189 Corollary 49, v191 P195, P196, v192 Corollary 52, v204 M82, v209 Corollary 72; and v252 Theorem 280, v254 Theorem 283, v255 Theorem 284, v257 Theorems 286, 287, v258 P351, Theorem 288, v260 Theorem 292) and re-reviews of v252 P342, v260 Corollary 124 (both now whole), v252 P343, v256 P345 (now whole), v22 Theorem 13 (uniform in a, untagged); all match. Two requests to the Lean instance (a duplicate id, missing scope lines). At `1ef7dd3` (24 Dec, morning): six new results (v30 Proposition Q (i), v31 Proposition U, v33 Proposition T (order 0; all orders for |z| < ½), Theorem 25, v37 Lemma C, Theorem 30) and re-reviews of v25 Theorem 18, v33 Theorem 24, v37 Theorem 29, v41 Proposition G′ (all now whole) and v33 Lemma B (a second proof); all match. At `5791b6f` and `fa46fbf` (24 Dec): the two requests done; v39 Proposition S (new, whole) and a re-review of v30 Theorem 21 (the group clause for words; still partial); all match. At `f7ce832` (24 Dec): v257 Corollary 119 and v258 Corollary 120 (new, whole) and v257 Theorem 286 (now whole); all match. At `7fad98d`, `9c71d00`, `474c42f`, `d7accc9` (24 Dec): twenty-one new results (v16 Theorem 3, v17 Corollary R, Proposition 2, Theorem 4, v19 Theorem 8, all in part; v21 Lemma R2′, Theorems 11, 12; v51 Corollary C (in part), Lemmas P1, P3; v53 P7; v67 P27; v68 Theorem 56; v71 P34; v95 P74 (in part); v99 P79; v102 Theorem 110 (in part); v191 P197, v192 P199, Theorem 201 (in part)) and re-reviews of v19 Theorems 6, 7, v33 Proposition T, v58 P11, v111 P92, v176 P170, v177 P171, v192 Corollary 52 (all now whole) and v114 P95; all match. At `085e0d0`, `17d29b1`, `d9ece1d` (24 Dec): three new results (v28 Theorem 19 (a), (b); v204 Lemma P225; v204 Corollary 67 for the negative halves) and re-reviews of v22 Theorem 13, v191 P197, v209 Corollary 72 (all now whole) and v95 P74 ((iii) added); all match. At `bdfb751`, `042e512`, `113b7ab`, `d61cd1d`, `2df0986` (24 Dec): nine new results (v14 Theorem 1, v15 Lemmas 1′, 2′, 3′, A, Theorem 2, v17 Theorem 5, all in part; v51 Lemma P2; v102 Lemma P81) and re-reviews of v19 Theorem 8, v51 Corollary C, v95 P74, v102 Theorem 110, v114 P95 (all now whole) and v17 Corollary R, Theorem 4, v28 Theorem 19, v192 P199 (extended); all match. One request (the coefficients of Φ). At `d1e041e` … `42e1fc5` (24 Dec, ten commits): twenty-four new results (v16 Lemma S; v67 P25, P26; v68 Theorem 55, Corollary I; v94 P71; v248 P337, Theorem 271 (in part), Corollary 112; v252 Theorem 279; v255 Corollaries 115, 116; v256 Theorem 285, Corollaries 117, 118; v262 Theorems 294, 295, Corollaries 128, 129; v263 Theorems 296, 297, Corollaries 130, 131) and eighteen re-reviews (now whole: v14 T1, v15 T2, v16 T3, v17 Cor R, T4, T5, v98 P78, v168 P162, v180 P174, v185 P180, v216 Cor 79, v252 P343, v255 T284; extended: v15 L3′, v17 P2, v19 T8, v28 T19, v247 T270); all match; the request on the coefficients of Φ is done. At `e4c76b6` … `3c1dafe` (24 Dec, nine commits): seven new results (v129 P105; v217 Theorem 230, Corollary 81, Lemma P267 (in part); v218 P271 (given P269, P270); v244 P330 and v245 P333, the Tonelli and orbit steps only) and seventeen re-reviews (now whole: v15 L1′, L3′, LA, v17 P2, v30 Prop Q, T21, v192 P199, T201, v220 P275, v227 P290, v252 T280, v259 Cor 122; v252 T279 with its numerical remarks; extended: v15 L2′, v247 T270, v248 T271; v216 Cor 79 unchanged); all match. At `86ca311` (24 Dec): v182 Observation M58 (the algebra of (d)), v183 Lemma P177 (i)–(iii) without the Bloch group itself, v188 Observation M77 (the identity for G(φ)), all partial; all match. At `56cbf70` … `a610eeb` (24 Dec, six commits): fifty new results (the ψ* chapter v36–v99: v36 T28 (ii), v39 Obs T, v40 Prop G, v48 K, v49 K′, v57 S1, S2, v58 T39, Cor H, v66 T52, v67 P28, T53, T54, v69 P29, T57, T58 (a), v70 P31 (a), (c), T61 (a), v71 P35, v72 S3, E, T63 (a), (b), v74 T68, v76 P46, v84 T85 (a), (b), v87 P54, v88 P56, P57, v92 M8, v93 M9 (identity), v94 P73, T97, v95 T98, T99, v96 T101 (Im x > 0), v99 T108; v101 M12, v102 Cor 7, v109 M17, v112 Cor 10, v130 P106; v212 P248, P250 (a); v218 P269 (a), T231 and Cor 82 (b) given P271, P250; v227 P288, P289 (b), (c); v228 P292 (c), P295) and one re-review (v219 Cor 83); all match. Lean found that v212 Lemma P248 (c) printed 0.1508 where π/2 − 1.42 = 0.150796: corrected to 0.1507 in v212, v218, v219 (nothing else changes; my check of v212 had printed the value rounded and missed it). At `732f7f2` … `e3932fc` (24 Dec, eight commits): twenty new results (v15 Lemma 4′ (in part), v30 Lemma E, v38 F1, F2, v51 T33, Cor A, Cor B (in part), v52 P5 (i), T34, v53 P6, v75 T71, v89 P63, v121 P101, v168 T161, v171 P165 (a), (b), v172 P166, v173 T167, T168, v174 P167, v218 P270) and nine re-reviews (v72 T63, v84 T85, v218 P269, P271 now whole; v218 T231, Cor 82, v219 Cor 83 now given only P250 (c); v15 L2′ extended; v244 P330 checked for D < 600); all match. At `021ecd9`: v68 Corollary J (given (W3)) and v212 Lemma P249 (in part) new; v212 P250, v218 Theorem 231 and v219 Corollary 83 now whole (Corollary 83 (b) under (L1) and FMRS, as in the text), v218 Corollary 82 (b) under (L1); all match. At `3aa5fe2` … `b2d8cc9` (24 Dec): v71 Theorem 62 (second parts of (c), (d)), v219 Cor 84, v220 Cor 85, v221 Cor 88 (given their theorems and (L1)), v224 Cor 90 new; v218 Cor 82 whole; all match. At `1f39f22`: v97 Lemma P75 (matches) and v98 Lemma P77 ((i), (ii) match; (iii) missing although tagged proved: request filed). At `371f97e` … `5b5bf21` (24 Dec, eleven commits): thirty-three new results (v69 P30; v85 M3, v97 T104 (a), T105, v98 T106 (a), (b) at 0; v159–v168: M39, M42, M43, M44 (b), T156, T158 (bounds), T159, T160, Cor 33, 34, 35; v186–v193: M70, M71, M72, T193, Cor 51, T199, T200, Cor 54, T202, T203 (parts); v202 M80, v206 M83, v211 P244, v212 M85, v214 P255, v215 P257, v216 Cor 78 (closed forms)) and eight re-reviews (v69 T58, v70 T61 whole; v204 Cor 67 positive halves given BLR Prop 3.2; **v244 Lemma P330 proved without hypotheses**, so v235 T246, Cor 100, v244 T263, Cor 106 are now whole); all match. The P77 (iii) request stays open. At `efc9ba7`: v83 Lemma P49 (whole) and v88 Theorem 89 (given Lemma P59); both match. At `e33af18` … `0322ed3` (24 Dec): seventeen new results (v70 P32, T59, T60; v115 Cor 11, v116 M23, v118 Cor 12, v120 Cor 13, v121 Cor 14, P102 (parts, given M22 or Theorems 122–124); v169 Cor 36, T162 (i); v171 Cor 38, T165; v172 T166; v174 T169, T170, T171) and four re-reviews (v98 P77 now whole with (iii); v171 P165 whole; **v245 Lemma P333 proved without hypotheses**, so v245 Theorem 266 is whole); all match. At `065774f`: eleven new results (v230 P298 (b), (c); v231 Cor 96, P300, P301; v245 Cor 108; v248 T272 (1); v258 M104, v260 M105, v261 Cor 126, M106 (consequence); v265 P359) and v248 T271 (3) with the symmetry; all match. At `ecbca5b`: v70 Corollary K (whole), matches. At `32161af` … `17ca265` (24 Dec): thirteen new results (v81 D2, v82 T81, v83 P50, T82, v84 T83 (with ν_{−q} for c_a), v85 M1, v87 P55, T88, v88 Cor 2, 3, P59, v99 Cor 6 (given (P), (R)), T109) and six re-reviews (v88 T89, v97 T104, v247 Cor 111 now whole; v85 M3, v97 T105 given Theorem 103 only; v247 T270 (1) for all D); all match. At `a41403a` … `68645ef` (24 Dec, seven commits): eleven new results (v80 L1, v91 T93, v98 Cor 5 (without the rationality), T107 (given T103), v147 M32, v148 M35, v265 T298, Cor 132, 133, v266 P361, v269 P364 (a)) and eight re-reviews (the duality block v81–v88 now whole with c_a and the constants κ, κ♮, κ_y; v98 T106 whole); all match. At `2450dfe` … `dfb3cdc` (24 Dec, six commits): ten new results (v168 M45 (a), v170 Cor 37, v220 P276, T233, Cor 86, v221 P278, P279, T234 (J = 1), Cor 87, v223 Cor 89; the analytic ones given (L1)) and six re-reviews (v15 L2′, v36 T28, v38 F1, v169 T162 now whole; v220 Cor 85, v221 Cor 88 given (L1) only); all match.
+Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day, and eleven more (v189 Lemmas P184, P185, P187–P189, v190 Lemmas P190–P192, v210 Lemmas P238, P239, P241) at commit `e5a6b0b`. Ten more (v197 Corollary 58, v243 Theorems 261, 262 and Corollary 105, v249 Theorem 273 and Corollary 113, v250 Lemmas P338, P339, Theorems 274, 275) reviewed 21 Dec 2026 against commit `665609a`; all match (Corollary 58 in parts (a), (b)). Twenty-four more (v137 Lemmas P109, P110, Theorem 131; v138 Lemma P111, Theorem 132; v139 Lemma P112, Theorems 133, 134; v142 Lemma P114, Theorem 137, Corollary 18; v154 Lemmas P145–P147, Theorem 149, Corollary 29; v155 Lemma P148; v158 Lemmas P153, P154; v238 Lemmas P317, P318, Theorem 250, Corollary 102; v242 Lemma P326) reviewed 22 Dec 2026 against commit `95d6454`, from the tags in the Lean files: `lean-status.json` had not yet been regenerated for them, so their status there is to be checked once it is. No `sorry`, `axiom`, `admit` or `native_decide` in the files. All match, except that the tag of Lemma P326 claimed all of part (b) where only (1.1) is formalised (fixed in `9873083`). The regenerated `lean-status.json` (`4322d97`) gives all twenty-four the statuses recorded below. Nine more (v132 Lemma P107, Theorem 127; v133 Theorem 128; v134 Theorem 129; v135 Lemma P108, Theorem 130; v238 Lemma P319, Theorem 251, Corollary 103) reviewed 22 Dec 2026 against commits `6dc07c4` and `f94ef8f`: all match, with two clauses under whole tags not formalised (since resolved: Theorem 251 is whole, the tag of Corollary 103 qualified, `8acabf7`). Seventeen more (v63 Proposition B, Corollary B; v136 Observation M27; v137 Corollary 15; v138 Corollary 16; v139 Corollary 17; v140 Theorem 135; v141 Lemma P113, Observation M28, Theorem 136; v142 Lemma P115, Theorem 138; v156 Lemmas P149, P150, Theorem 150, Corollary 30; v158 Theorem 152) reviewed 22 Dec 2026 against commit `4206ab3`, and seven entries whose status changed (v137 P109, v138 P111, v139 P112 and v142 Theorem 137 now whole, v238 P319 with the exact rate (4.5), Theorem 251 whole, Corollary 103 with a qualified tag) updated. No `sorry`, `axiom`, `admit` or `native_decide` in their files. All match as their tags state; one exponent in a docstring was wrong (the statement was right) and three parts of M27 were proved but not tagged (both since done). v75 Lemma P43 reviewed the same day at `e9dbacf`: matches. Thirteen more (v85 Theorem 86; v143 Theorem 140, Corollary 20; v145 Lemma P119, Theorem 142; v147 Observation M33; v148 Lemma P125, Observation M34, Corollary 24; v150 Theorem 145, Corollary 26; v151 Corollary 27, Observation M36) and the now whole Theorem 136 reviewed 22 Dec 2026 against commit `9c24260` (Theorem 86 from its tags). All match as their tags state, with clauses not stated under three whole tags (since added, `53559cb`) and, in Lemma P119 (a), "power series in Q" weakened to "in Q^{1/2}". Nine more (v89 Lemma P62; v92 Theorems 94, 95, Corollary 1; v149 Corollary 25; v157 Lemmas P151, P152, Theorem 151; v158 Corollary 31) reviewed 23 Dec 2026 against commit `5f175fd`, and eleven entries updated (v136 M27, v141 Theorem 136, v147 M33, v148 M34, v151 P135, v156 P149, P150, Corollary 30, v197 Corollary 58, v242 P326 now whole; v85 Theorem 86 now in `lean-status.json`). All match as their tags state; no open requests. Theorem 94 (b) for k < 0 and Theorem 95 (iii) (`60b5afc`) reviewed the same day: match. Ninety-five more (all results of `lean-status.json` without an entry, from v33 Lemma B to v261 Theorem 293) reviewed 23 Dec 2026 against commit `7f36a51`, and forty-three entries whose status changed from partial to proved updated (v28 Proposition N to v243 Lemma P328; each marked "re-reviewed 23 Dec 2026"). All match as their tags state; seven are partial by their tags (v111 P93, v118 P99, v119 P100, v125 M26, v231 Theorem 241, v261 Corollaries 125, 127), and results proved given cited hypotheses are recorded as such (v242 Corollary 104 and Theorem 260 given Jang–Löbrich (7), (2.5); v253 Corollary 114 given (2.1); v118 P99 (ii) given Theorem 120). One clause not stated under a whole tag: the four identities that open v145 Theorem 142 (c) (open request). Later the same day, at `245e6f6`: v110 Lemma P90 (partial, (i)) and Theorem 120 (whole, with the inversion relation of Φ_b proved) reviewed, and v118 P99, v145 Theorem 142, v190 P194, v231 Theorem 241 updated (now whole; the open request on Theorem 142 (c) is done, and P194 (a) now covers contours that cross the negative axis). All match. In the afternoon, at `87dbba5`: v108 Theorem 119 (whole; the array of theta characteristics compared numerically with the m(z) of v108 built from the tables of v106) reviewed, and v110 P90, v150 Corollary 26 (now whole, (d) unconditional with Ψ as the defect), v125 M26 (d), v144 M30 (c) updated. All match as tagged. At `ed26a5e`: v125 Observation M26 and v144 Observation M30 now whole; match (the first differences of M30 (c) showed that v144 gave Q²⁷ for all ℓ where it is Q²⁷, Q²⁸, Q²⁹ by ℓ; v144 corrected). Ten more at `435e0d5` (v169 M46, v170 P164 and Theorem 164, v213 Corollary 74, v236 Corollary 101, v241 Theorem 258, v251 P341, Theorems 276 to 278): all match as tagged; the Lean statements of Corollary 101 assume, besides Lemma P314 and Theorem 248, Watson's relations and the bounds for θ₄, G, H, which the tags do not name (open request). In the evening: v251 Lemma P341 and Theorem 276 now whole (Theorem 276 (3) without hypotheses), and the tags of v236 Corollary 101 name all its hypotheses; match. At `7526df9`: eleven more (v233 Theorem 244, v236 P314, P315, Theorem 248, v237 Theorem 249, v271 P366 to P368, Corollary 138, M112, M113) and v241 Theorem 258, v236 Corollary 101 now whole; all match as tagged. The Lean instance found a false bound in the proof of v236 Corollary 101 (a) (e^{π²/(60m²t)} for G, H, true order e^{π²/(15m²t)}), which my check of v236 had missed; corrected in v236, the conclusion stands. At `d126b20`: v233 Lemma P307 new, v233 Theorem 244 and v236 Lemma P315 now whole; all match. Theorem 244 is now proved in Lean without its given (Theorems 16, 17 of [Z]), through the bilateral vector of v236. At `925f9cc`: v64 Lemma P17, v65 Lemma P22, v73 Lemma P40, v77 Theorem 74, v233 Corollary 98 (all whole) and v233 Lemma P306 ((b), (c) whole; (a), (d) given Theorems 16, 17 of v24, as in the text); all match as tagged. At `c8b8c1b`: v24 Theorem 16 (Mordell form, partial as tagged), v64 Lemmas P18, P19, Theorem 47, v73 Theorem 66 (whole), v82 Theorem 80 (partial as tagged) new, and v233 Lemma P306 now without hypotheses (with M the Mordell integrals); all match. At `3355dd0` (with `9f674a1`, `35cfe2b`): v81 Theorem 78, Observation D1, v82 Theorem 79, v89 Lemma P61 (whole), v83 Lemma P51, v84 Lemma P52, v89 Theorem 90 (partial as tagged) new; v82 Theorem 80 now whole ((I2) proved over ℂ); all match. The two later commits change only the scope comments of Theorems 43, 44 in the Lean files (the identities over ℂ are in `N20I2*`); the tags and statements reviewed for Theorems 42 to 44 are unchanged. At `dbda4b6`: v12 Theorems A, B, C, v18 Theorem Z, v24 Proposition M and Theorem 17, v86 Theorem 87, v89 Observation M7, v90 Lemma P66 and Theorem 92 new; v24 Theorem 16, v83 P51, v84 P52, v89 Theorem 90, v111 P93 and v233 P306 now whole; v85 Theorem 86 (b), (c) and v90 P64, P65 now also over ℂ; all match. With Theorems A, B, C and Z the exact state-integral formula of the z-family is proved in Lean, and with Proposition M and Theorems 16, 17 the transformation laws of the fifth-order functions follow from it without the givens of v24. At `e639476` and `b171a2b` (23–24 Dec): v30 Theorem 20, v39 Proposition T, v52 Lemma P4, v54 Lemma P8, v55 Lemmas P9, P10, Theorem 37, v56 Theorem 38, v59 Lemma P12, Proposition T′, Theorems 40, 41, v61 Theorems 45, 46, v64 Theorem 48, v65 Lemmas P20, P21, Proposition M, Theorems 49, 50, v73 Lemma P41, Theorems 64, 65, 67, v77 Theorem 75, v79 Lemma P48, Theorem 77, v84 Lemma P53, Theorem 84, v103 Observation M14, v108 Observation M16, v192 Lemma P198 new (thirty-two, all whole); all match. The integrals below the axis are defined on the lines of v55, v56, as the theorems are labelled there (Lemma P58 of v88 is not formalised). One correction to the text came out of it: in v84 Lemma P53 the first O-term (1 − 20p² + O(p⁴)) has a pole at p = i·e^{−π/2} and converges only for |p| < e^{−π/2}, not for |p| < 1; v84 is corrected. With this batch the ψ* chapter from the state-integral matrix (v30) through the laws at the cusps 0 and 1 (v39–v84) is proved in Lean on the lines of v55. From `6b2e29a` to `8adfd9c` (24 Dec, twenty-one commits): seventy new results, all reviewed — v15 Proposition 1, v16 Lemmas Φ, D, F, v17 Lemmas G, T, Corollary G, v19 Lemma B, v20 Lemmas R1–R3, Theorem 9, v23 Lemmas J, U, v30 Proposition E, v34 Theorems 26, Y, v35 Lemmas E′, L, Proposition M, v88 Lemma P58, the q = ±i, ω, e^{iπ/3} saddle chapter (v211, v215–v221: P245, P258, P259, Theorem 227, Corollary 77, P262–P264, Theorems 228, 229, Corollaries 79 (part), 80, P265, P266, P268 (c), Corollary 83 (a), P272, P274, P277), v231 P302, v232 P303 (a), (e), the v235–v247 cluster (P311–P313, P331, P332, Theorems 264, 265, 269, Corollaries 107, 110 whole; Theorems 246, 263, 266, Corollaries 100, 106 given Lemma P330, resp. Corollary 111 given P333; Theorem 270 (2)), and v252–v265 (P342 part, P344, P346, P347 part, P350, Theorem 289, Corollary 124 (3), P356 part, P357, P358, P360). All match. One correction to a text came out of it: the proof of v218 Lemma P268 (c) bounded 𝔅_φ only away from |τ| = 1, while the statement claims all |τ| ≤ 1; the proof in v218 is corrected (Lean's inequality). Re-review lines for Theorems 37, 38, 48, 75, 84 (their continued forms, now that P58 is proved). At `4715d4d` (24 Dec, morning): twelve new results (v252 P343 (1) for K ≤ 2, v254 Theorem 282, v256 P345 (the identity), v257 P348, P349, v259 Corollaries 121, 122 (without the table), 123, Lemma P352, Theorem 290, v260 P353, Theorem 291) and re-reviews of v252 P342 (part 2 added), v257 P347, v262 P356, v264 P358 (now whole); all match. At `076532e` and `6c34df6` (24 Dec, morning): eleven new results (v19 Lemma L, Theorems 6, 7 at real x, v20 Theorem 10, v22 Theorems 13 (a), 14, v23 Theorem 15, v216 P260, v220 P275 (c), v223 P283 by a kernel-checked certificate, v227 P290 (b)–(d)) and re-reviews of v218 P268, v232 P303 (now whole), v219 Corollary 83 (b); all match. At `7da95a6`, `29f09f2`, `eb58863`, `ecf6736` and `d688253` (24 Dec, morning): sixty-seven new results (the untagged results of v25–v43: v25 Lemma R3′, Theorem 18, v26 Lemma V, Theorem 7′, v27 Lemma J, Theorem 15′, v29 Proposition C3, v30 Theorem 21, v31 Lemmas U, U0, Propositions 1, 2, Theorem 22, v32 Theorem 23, v33 Lemma Σ, Theorem 24, v34 Propositions E′, I, v35 Theorems 27, Y′, v37 Theorem 29, v40 Lemma L, v41 Proposition G′, v43 Proposition J; of v51–v209: v56 Corollaries E, F, v58 P11, v66 P23, P24, Theorem 51, v70 P33, v72 Proposition L, v74 P42, v86 M5, v88 P60, v91 P67, Proposition W, v94 P72, v97 P76, v98 P78, v111 P92, v114 P95, v166 P160, v167 P161, v168 P162, v169 Theorem 163, v174 P168, v176 P170, v177 P171, v180 P174, v184 P178, v185 P179, P180, v189 Corollary 49, v191 P195, P196, v192 Corollary 52, v204 M82, v209 Corollary 72; and v252 Theorem 280, v254 Theorem 283, v255 Theorem 284, v257 Theorems 286, 287, v258 P351, Theorem 288, v260 Theorem 292) and re-reviews of v252 P342, v260 Corollary 124 (both now whole), v252 P343, v256 P345 (now whole), v22 Theorem 13 (uniform in a, untagged); all match. Two requests to the Lean instance (a duplicate id, missing scope lines). At `1ef7dd3` (24 Dec, morning): six new results (v30 Proposition Q (i), v31 Proposition U, v33 Proposition T (order 0; all orders for |z| < ½), Theorem 25, v37 Lemma C, Theorem 30) and re-reviews of v25 Theorem 18, v33 Theorem 24, v37 Theorem 29, v41 Proposition G′ (all now whole) and v33 Lemma B (a second proof); all match. At `5791b6f` and `fa46fbf` (24 Dec): the two requests done; v39 Proposition S (new, whole) and a re-review of v30 Theorem 21 (the group clause for words; still partial); all match. At `f7ce832` (24 Dec): v257 Corollary 119 and v258 Corollary 120 (new, whole) and v257 Theorem 286 (now whole); all match. At `7fad98d`, `9c71d00`, `474c42f`, `d7accc9` (24 Dec): twenty-one new results (v16 Theorem 3, v17 Corollary R, Proposition 2, Theorem 4, v19 Theorem 8, all in part; v21 Lemma R2′, Theorems 11, 12; v51 Corollary C (in part), Lemmas P1, P3; v53 P7; v67 P27; v68 Theorem 56; v71 P34; v95 P74 (in part); v99 P79; v102 Theorem 110 (in part); v191 P197, v192 P199, Theorem 201 (in part)) and re-reviews of v19 Theorems 6, 7, v33 Proposition T, v58 P11, v111 P92, v176 P170, v177 P171, v192 Corollary 52 (all now whole) and v114 P95; all match. At `085e0d0`, `17d29b1`, `d9ece1d` (24 Dec): three new results (v28 Theorem 19 (a), (b); v204 Lemma P225; v204 Corollary 67 for the negative halves) and re-reviews of v22 Theorem 13, v191 P197, v209 Corollary 72 (all now whole) and v95 P74 ((iii) added); all match. At `bdfb751`, `042e512`, `113b7ab`, `d61cd1d`, `2df0986` (24 Dec): nine new results (v14 Theorem 1, v15 Lemmas 1′, 2′, 3′, A, Theorem 2, v17 Theorem 5, all in part; v51 Lemma P2; v102 Lemma P81) and re-reviews of v19 Theorem 8, v51 Corollary C, v95 P74, v102 Theorem 110, v114 P95 (all now whole) and v17 Corollary R, Theorem 4, v28 Theorem 19, v192 P199 (extended); all match. One request (the coefficients of Φ). At `d1e041e` … `42e1fc5` (24 Dec, ten commits): twenty-four new results (v16 Lemma S; v67 P25, P26; v68 Theorem 55, Corollary I; v94 P71; v248 P337, Theorem 271 (in part), Corollary 112; v252 Theorem 279; v255 Corollaries 115, 116; v256 Theorem 285, Corollaries 117, 118; v262 Theorems 294, 295, Corollaries 128, 129; v263 Theorems 296, 297, Corollaries 130, 131) and eighteen re-reviews (now whole: v14 T1, v15 T2, v16 T3, v17 Cor R, T4, T5, v98 P78, v168 P162, v180 P174, v185 P180, v216 Cor 79, v252 P343, v255 T284; extended: v15 L3′, v17 P2, v19 T8, v28 T19, v247 T270); all match; the request on the coefficients of Φ is done. At `e4c76b6` … `3c1dafe` (24 Dec, nine commits): seven new results (v129 P105; v217 Theorem 230, Corollary 81, Lemma P267 (in part); v218 P271 (given P269, P270); v244 P330 and v245 P333, the Tonelli and orbit steps only) and seventeen re-reviews (now whole: v15 L1′, L3′, LA, v17 P2, v30 Prop Q, T21, v192 P199, T201, v220 P275, v227 P290, v252 T280, v259 Cor 122; v252 T279 with its numerical remarks; extended: v15 L2′, v247 T270, v248 T271; v216 Cor 79 unchanged); all match. At `86ca311` (24 Dec): v182 Observation M58 (the algebra of (d)), v183 Lemma P177 (i)–(iii) without the Bloch group itself, v188 Observation M77 (the identity for G(φ)), all partial; all match. At `56cbf70` … `a610eeb` (24 Dec, six commits): fifty new results (the ψ* chapter v36–v99: v36 T28 (ii), v39 Obs T, v40 Prop G, v48 K, v49 K′, v57 S1, S2, v58 T39, Cor H, v66 T52, v67 P28, T53, T54, v69 P29, T57, T58 (a), v70 P31 (a), (c), T61 (a), v71 P35, v72 S3, E, T63 (a), (b), v74 T68, v76 P46, v84 T85 (a), (b), v87 P54, v88 P56, P57, v92 M8, v93 M9 (identity), v94 P73, T97, v95 T98, T99, v96 T101 (Im x > 0), v99 T108; v101 M12, v102 Cor 7, v109 M17, v112 Cor 10, v130 P106; v212 P248, P250 (a); v218 P269 (a), T231 and Cor 82 (b) given P271, P250; v227 P288, P289 (b), (c); v228 P292 (c), P295) and one re-review (v219 Cor 83); all match. Lean found that v212 Lemma P248 (c) printed 0.1508 where π/2 − 1.42 = 0.150796: corrected to 0.1507 in v212, v218, v219 (nothing else changes; my check of v212 had printed the value rounded and missed it). At `732f7f2` … `e3932fc` (24 Dec, eight commits): twenty new results (v15 Lemma 4′ (in part), v30 Lemma E, v38 F1, F2, v51 T33, Cor A, Cor B (in part), v52 P5 (i), T34, v53 P6, v75 T71, v89 P63, v121 P101, v168 T161, v171 P165 (a), (b), v172 P166, v173 T167, T168, v174 P167, v218 P270) and nine re-reviews (v72 T63, v84 T85, v218 P269, P271 now whole; v218 T231, Cor 82, v219 Cor 83 now given only P250 (c); v15 L2′ extended; v244 P330 checked for D < 600); all match. At `021ecd9`: v68 Corollary J (given (W3)) and v212 Lemma P249 (in part) new; v212 P250, v218 Theorem 231 and v219 Corollary 83 now whole (Corollary 83 (b) under (L1) and FMRS, as in the text), v218 Corollary 82 (b) under (L1); all match. At `3aa5fe2` … `b2d8cc9` (24 Dec): v71 Theorem 62 (second parts of (c), (d)), v219 Cor 84, v220 Cor 85, v221 Cor 88 (given their theorems and (L1)), v224 Cor 90 new; v218 Cor 82 whole; all match. At `1f39f22`: v97 Lemma P75 (matches) and v98 Lemma P77 ((i), (ii) match; (iii) missing although tagged proved: request filed). At `371f97e` … `5b5bf21` (24 Dec, eleven commits): thirty-three new results (v69 P30; v85 M3, v97 T104 (a), T105, v98 T106 (a), (b) at 0; v159–v168: M39, M42, M43, M44 (b), T156, T158 (bounds), T159, T160, Cor 33, 34, 35; v186–v193: M70, M71, M72, T193, Cor 51, T199, T200, Cor 54, T202, T203 (parts); v202 M80, v206 M83, v211 P244, v212 M85, v214 P255, v215 P257, v216 Cor 78 (closed forms)) and eight re-reviews (v69 T58, v70 T61 whole; v204 Cor 67 positive halves given BLR Prop 3.2; **v244 Lemma P330 proved without hypotheses**, so v235 T246, Cor 100, v244 T263, Cor 106 are now whole); all match. The P77 (iii) request stays open. At `efc9ba7`: v83 Lemma P49 (whole) and v88 Theorem 89 (given Lemma P59); both match. At `e33af18` … `0322ed3` (24 Dec): seventeen new results (v70 P32, T59, T60; v115 Cor 11, v116 M23, v118 Cor 12, v120 Cor 13, v121 Cor 14, P102 (parts, given M22 or Theorems 122–124); v169 Cor 36, T162 (i); v171 Cor 38, T165; v172 T166; v174 T169, T170, T171) and four re-reviews (v98 P77 now whole with (iii); v171 P165 whole; **v245 Lemma P333 proved without hypotheses**, so v245 Theorem 266 is whole); all match. At `065774f`: eleven new results (v230 P298 (b), (c); v231 Cor 96, P300, P301; v245 Cor 108; v248 T272 (1); v258 M104, v260 M105, v261 Cor 126, M106 (consequence); v265 P359) and v248 T271 (3) with the symmetry; all match. At `ecbca5b`: v70 Corollary K (whole), matches. At `32161af` … `17ca265` (24 Dec): thirteen new results (v81 D2, v82 T81, v83 P50, T82, v84 T83 (with ν_{−q} for c_a), v85 M1, v87 P55, T88, v88 Cor 2, 3, P59, v99 Cor 6 (given (P), (R)), T109) and six re-reviews (v88 T89, v97 T104, v247 Cor 111 now whole; v85 M3, v97 T105 given Theorem 103 only; v247 T270 (1) for all D); all match. At `a41403a` … `68645ef` (24 Dec, seven commits): eleven new results (v80 L1, v91 T93, v98 Cor 5 (without the rationality), T107 (given T103), v147 M32, v148 M35, v265 T298, Cor 132, 133, v266 P361, v269 P364 (a)) and eight re-reviews (the duality block v81–v88 now whole with c_a and the constants κ, κ♮, κ_y; v98 T106 whole); all match. At `2450dfe` … `dfb3cdc` (24 Dec, six commits): ten new results (v168 M45 (a), v170 Cor 37, v220 P276, T233, Cor 86, v221 P278, P279, T234 (J = 1), Cor 87, v223 Cor 89; the analytic ones given (L1)) and six re-reviews (v15 L2′, v36 T28, v38 F1, v169 T162 now whole; v220 Cor 85, v221 Cor 88 given (L1) only); all match. At `3d90370` … `c38ba5e` (24 Dec, thirty commits): 62 new results and 28 re-reviews. Highlights: v53 Theorem 35, v54 Theorem 36, v68 Proposition W, v89 Theorem 91, v96 Theorems 100–102, Corollary 4, v110 Theorem 121, v118 Theorem 122, v120 Theorem 123, v122 P103, v176–v181 (Theorems 175–179, 186–189), v219 P273 and Theorem 232, v222 Theorem 235, v236 Theorem 247, v241 Theorem 259, v246 Corollary 109 whole; v248 Theorems 271, 272 whole with the printed β₂, β₃; v98 Corollary 5 whole (all 12 table values); v121 P102 (ii) with a weaker exponent (0.04 for 0.0371·cos ε); v177 Theorem 180 with C/t for C/√t; all match.
 
 ## For the Lean instance: requests and conventions
 
@@ -821,6 +821,7 @@ None at present.
 - **Statement:** P₁ = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1} and P₃ = −Q⁻¹Ĝ(−1/Q) with P₁ = 𝒩⁻_{(3,1)}, P₃ = 𝒩⁻_{(1,1)} the cone sums of (5, 3) (`Nminus`, weight ½ on the edge as in the text); in `theorem103` the second as 2P₃ = −A′₋₁, in `theorem103_v96` in v96's own form with the double sums of Theorem 94 (b) of v92 (`G0`, `G1`, `G2`), joined by `lemmaP80`.
 - **Scope:** K[[s]], Q = s², 2 ≠ 0, both identities times 2. The proof formalised is v201's (Theorem 213), not v96's analytic one; the statement is the same.
 - **Verdict:** matches.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73f_theorem103_an` adds the statement as an identity of analytic functions on 0 < |Q| < 1 (u₀ = −P₁, u₋₁ = −QP₃), used by Theorems 105, 107 and Observation M3, which are now unconditional. Status proved; matches.
 
 ## v102 Lemma P80
 
@@ -5177,6 +5178,7 @@ None at present.
 - **Verdict:** matches the stated parts.
 - **Re-review (24 Dec 2026, `e4c76b6`–`3c1dafe`):** `n68_t271_one` proves (1) on the text's complex sectors (0 ≤ arg x ≤ 60°, ε(a) = arctan(Vol(a)/1800) of v252 Theorem 280, 11°), with c_k^{int} independent of N, of the form p(W)/((1 + W)(1 + 2W))ⁿ, and equal to Lemma P337's c_k with the Eulerian amplitudes; `n68_t271_three` proves (3), the expansions of 𝓑₁, …, 𝓑₄. Still partial: the four-fold symmetry of (3); matches the stated parts.
 - **Re-review (24 Dec 2026, `065774f`):** `n76_a_t271_three` adds the four-fold symmetry of (3): 𝓑₁, …, 𝓑₄ through the one series β with β₀ = 1, β₁ = 1/24 + i√3/54 (and (−1)^k, conjugates as printed). Still partial: the printed values of β₂, β₃ are not formalised (my check of v248 confirmed them numerically); matches the stated parts.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N76.n76_a_t271_three_full`, `MockTheta.N76.n76_a_t271`: now whole. Status proved; matches.
 
 ## v252 Theorem 279
 
@@ -5297,6 +5299,7 @@ None at present.
 - **Statement:** (a) Lemmas P185 (b) and P191 hold in every sector 𝒮_Λ; (b) at q = −1 the expansion of g_i to every order for 0 ≤ σ ≤ Λ, and |g_i| ≤ Ct^{−C}e^{0.035/t} for −Λ ≤ σ ≤ 0; (c) Re Φ₁ − s·Im Φ₁ ≤ π²/12 + (π/6)|s|e^{−π/(2|s|)} and |g₁| ≤ Ct^{−C}e^{b(σ)/t} for |σ| ≤ Λ.
 - **Scope:** (b), (c) with the power t^{−2} and t₀ = ½ (resp. 1/20 and √(1 + Λ²)t ≤ 1/5 in the first case of (b)), which is stronger than t^{−C}; partial because the "hence" of (a), that Lemma P257 of v215 and Lemma P260 of v216 hold in 𝒮_Λ too, is not stated.
 - **Verdict:** matches the stated parts.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N75.n75_i_P267a`, `MockTheta.N75.n75_i_P267`: now whole. Status proved; matches.
 
 ## v217 Theorem 230
 
@@ -5471,6 +5474,7 @@ None at present.
 - **Statement:** (a) ℰ(τ) = −½σ²ℰ̃(σ), h₁(τ) = 2^{−3/2}(−iσ)^{−3/2}h̃₁(σ); (c) the two K-relations.
 - **Scope:** (a), (c); (b) (expansions and the zeros of ℰ, h₁) is not stated.
 - **Verdict:** matches the stated parts.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73c_lemmaP31_b`, `MockTheta.N73.n73c_lemmaP31`: now whole. Status proved; matches.
 
 ## v70 Theorem 61
 
@@ -5565,6 +5569,7 @@ None at present.
 - **Statement:** the identity P₃(Q) = −Q⁻¹Ĝ(−1/Q) with the printed bracket.
 - **Scope:** the identity only (the other numerical statements of M9 are not formalised).
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73f_obsM9_odd`: extended: the identity and the coefficients (integers, the series in Q = s², the odd positions n = (t² − 1)/60 with t ≡ ±1, ±11 mod 30); the remaining numerical statements of M9 are not formalised. Still partial; matches.
 
 ## v94 Lemma P73
 
@@ -5600,6 +5605,7 @@ None at present.
 - **Statement:** the three relations for 2πiν₀^{el}I(v), −2πiν₀^{el}pI(v + 1/b) and 2πiν₀^{el}[p²I(v) − pI(v − 1/b)] at j = 1, 2.
 - **Scope:** Im x > 0 only (the text: x ∈ ℂ′, and the case below the axis is Observation M10).
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73f_theorem101_whole`: now whole. Status proved; matches.
 
 ## v99 Theorem 108
 
@@ -5719,6 +5725,7 @@ None at present.
 - **Statement:** the expansion in the window: e^{t/8 + μt}H(s)e^{λw} = h₀(s)[Σ_{m≤N}tᵐP_m(s) + E], |E| ≤ C|t|^{N+1}(1 + |s|)^{2N+2} for |s| ≤ |t|^{−1/2}, with polynomials P_m of degree ≤ 2m, P₀ = 1, independent of t, x, ε (both ψ₁* and ψ₀*).
 - **Scope:** on the sector of Theorem 2; partial because the rest of the text's Lemma 4′ (the moments over the ray and the identification with v13's formal series, "the conclusion") is not stated.
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73g_lemma4_whole`: now whole. Status proved; matches.
 
 ## v30 Lemma E
 
@@ -5741,6 +5748,7 @@ None at present.
 - **Statement:** for Im x < 0, Ψ̂°(x) = −(Θ_B(4x), Θ_A(4x))ᵀ = −J₀Θ^{AB}(4x).
 - **Scope:** the vector form (the component statements are not separately formalised).
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73a_obsF2_whole`: now whole. Status proved; matches.
 
 ## v51 Corollary A
 
@@ -5755,6 +5763,7 @@ None at present.
 - **Statement:** Ĥ = Φ̃ − R satisfies Ĥ(τ) = (−iτ)^{−1/2}𝒮Ĥ(−1/τ) and Ĥ(τ + 2) = diag(e^{−πi/60}, e^{−49πi/60})Ĥ(τ); Ĥ(τ) = H(−τ̄, τ) with ∂H/∂a at a = −τ̄ equal to κ(2i Im τ)^{−1/2}conj ĝ(τ).
 - **Scope:** the laws, and the τ̄-derivative in the form of the derivative in the lower limit (the Wirtinger derivative ∂/∂τ̄ itself is not stated), hence partial; the interpretation as a mock modular form is not formalised.
 - **Verdict:** matches the stated parts.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73a_corB_whole`: now whole. Status proved; matches.
 
 ## v51 Theorem 33
 
@@ -5769,6 +5778,7 @@ None at present.
 - **Statement:** (i) for Im x > 0, M(x) = 2κc₀(x)𝒮Π(−1/x).
 - **Scope:** (i) only.
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73a_lemmaP5_ii`, `MockTheta.N73.n73a_lemmaP5`: now whole. Status proved; matches.
 
 ## v52 Theorem 34
 
@@ -5776,6 +5786,7 @@ None at present.
 - **Statement:** for Im x < 0, Ψ̂°(x) = −M(x) + 2c₀(x)𝒮·½Θ^{AB}(−1/x) = −J₀Θ^{AB}(4x).
 - **Scope:** the vector form.
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73a_thm34_whole`: now whole. Status proved; matches.
 
 ## v53 Lemma P6
 
@@ -5875,6 +5886,7 @@ None at present.
 - **Statement:** the second parts of (c) and (d): 0 < 𝔪(q) < 1 for 0 < q < 1, and 0 < ω(−e^{−ε}) ≤ 1 + (π/(8ε))^{1/2}.
 - **Scope:** those two parts only; (a), (b), (e), (f) and the first parts of (c), (d) are not stated.
 - **Verdict:** matches the stated parts.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73b_theorem62_a`, `MockTheta.N73.n73b_theorem62_b`, `MockTheta.N73.n73b_theorem62_c1`, `MockTheta.N73.n73b_theorem62_d1`, `MockTheta.N73.n73b_theorem62_e`, `MockTheta.N73.n73b_theorem62_f`, `MockTheta.N73.n73b_theorem62_c`, `MockTheta.N73.n73b_theorem62_d`, `MockTheta.N73.n73b_theorem62`: now whole. Status proved; matches.
 
 ## v219 Corollary 84
 
@@ -5882,6 +5894,7 @@ None at present.
 - **Statement:** for c′ ≥ 0.4999: (−1)ⁿV₁(n) = C⁽⁴⁾_{J₄}(n) + O(e^{c′√n}) iff −2p(n) = C_J(n) + O(e^{c′√n}).
 - **Scope:** given Theorem 232 (not yet formalised) and (L1), as in the text.
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N75.n75_g_C84`, `MockTheta.N75.n75_i_C84`, `MockTheta.N75.n75_k_C84`: extended: given (L1) only (Theorem 232 and Lemma P273 now proved); (L1) is literature, as in the text. Still partial; matches.
 
 ## v220 Corollary 85
 
@@ -5890,6 +5903,7 @@ None at present.
 - **Scope:** given Theorems 233 (and 232 for (b)) and (L1), as in the text; the theorems are not yet formalised.
 - **Verdict:** matches the stated part.
 - **Re-review (24 Dec 2026, `2450dfe`–`dfb3cdc`):** `n75_b3_C85a`: (a) given (L1) only (Theorem 233 now formalised given (L1)). Still partial; matches.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N75.n75_g_C85b`, `MockTheta.N75.n75_g_C85`, `MockTheta.N75.n75_i_C85b`, `MockTheta.N75.n75_i_C85`, `MockTheta.N75.n75_k_C85b`, `MockTheta.N75.n75_k_C85`: extended: both parts given (L1) only, as in the text. Still partial; matches.
 
 ## v221 Corollary 88
 
@@ -5936,6 +5950,7 @@ None at present.
 - **Scope:** given Theorem 103 and Theorem 104 (c) (the limits for k = 0, −1), through Theorem 105.
 - **Verdict:** matches the stated part.
 - **Re-review (24 Dec 2026, `32161af`–`17ca265`):** `n73f_obsM3_full`: now given Theorem 103 only (Theorem 104 (c) proved). Still partial; matches.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73f_obsM3_lat`: now whole. Status proved; matches.
 
 ## v97 Theorem 104
 
@@ -5952,6 +5967,7 @@ None at present.
 - **Scope:** given the limits for k = 0, −1 (Theorems 103, 104 (c)), for any filter.
 - **Verdict:** matches the stated part.
 - **Re-review (24 Dec 2026, `32161af`–`17ca265`):** `n73f_theorem105_full`: given Theorem 103 in analytic form only (u₀ = −P₁, u₋₁ = −QP₃), in every cone. Still partial; matches.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73f_theorem105_lat`: now whole. Status proved; matches.
 
 ## v98 Theorem 106
 
@@ -6044,6 +6060,7 @@ None at present.
 - **Statement:** at odd N the series Σa_mV_e^{(m)} converges at q = ζ with the sum −2Ψ°V_e° + 2Σ_{m<N}a_mV_e^{(m)}; given Theorem 156, it equals lim f_e(ζe^{−t}), and Ψ°, V_e° are the radial limits.
 - **Scope:** the algebra unconditionally, the identification given Theorem 156 (formalised).
 - **Verdict:** matches the stated parts.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N75.n75_h_obsM70`: now whole. Status proved; matches.
 
 ## v186 Observation M71
 
@@ -6065,6 +6082,7 @@ None at present.
 - **Statement:** at odd order N, φ(ζ) = 2Σ_{m<N}a_mV_e^{(m)} − 2Ψ°V_e° = Σ_{−N≤m<0}a_mV_e^{(m)} + 4Ψ°V_e°, with the second sum as 2Σ(−1)^i(−ζ; ζ)_i(V_{−e}^{(i)} − 1).
 - **Scope:** given Theorem 156 (formalised in this batch; the tag still says given).
 - **Verdict:** matches.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N75.n75_h_thm193`: now whole. Status proved; matches.
 
 ## v191 Corollary 51
 
@@ -6072,6 +6090,7 @@ None at present.
 - **Statement:** (a) the radial limit of Ψ is minus the sum of the a_m over negative indices (finite at even order, summed as 1/(1 + 2) at odd order); (b) at odd N, lim f_e = Σ_{−N≤m<0}a_mV_e^{(m)} + 4(lim Ψ)(lim V_e).
 - **Scope:** (b) given Theorem 156.
 - **Verdict:** matches.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N75.n75_h_cor51b`, `MockTheta.N75.n75_h_cor51`: now whole. Status proved; matches.
 
 ## v191 Theorem 199
 
@@ -6206,6 +6225,7 @@ None at present.
 - **Statement:** (a) the asymptotics of W(∓iQ^c) on the rays 1.107 ≤ α < π/2 (the decaying block on α < 1.468); (b), (c) the limits of G′(ε), G(ε) over their predicted leading terms on the ray α = 1.107.
 - **Scope:** (a) given Theorems 122, 123; (b), (c) with o(1) on that ray, given Theorem 124 (none of the three theorems is formalised yet).
 - **Verdict:** matches the stated parts.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N74.n74_f_M23a`, `MockTheta.N74.n74_m_M23c`: extended: (a) on the rays 1.107 ≤ α < π/2 unconditionally (Theorems 122, 123 now proved), (c) on the ray α = 1.107 with o(1) (Theorem 124 for G); (b) not stated unconditionally. Still partial; matches.
 
 ## v118 Corollary 12
 
@@ -6213,6 +6233,7 @@ None at present.
 - **Statement:** (i) the lower bound max(|B_n|, |B_{n+1}|) ≥ κ⁻¹exp(Cl₂cos ε/|t|)(1 + O(|t|)) and the bound for the four ω₀; (ii) |B_n| ≤ (|ω₀(p^{n+1})| + |ω₀(−p^{n+1})|)/√2; (iii) the four functions do not all have modular growth at p = −1.
 - **Scope:** given Theorem 122.
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N74.n74_f_cor12`: extended: (i), (ii) and the growth statement of (iii), now unconditional (Theorem 122 proved). Still partial; matches.
 
 ## v120 Corollary 13
 
@@ -6220,6 +6241,7 @@ None at present.
 - **Statement:** (i), (ii) the asymptotics of W(∓iQ^c) uniformly on ε₁ ≤ arg x ≤ arctan ½; (iii) the asymptotics of ω₀(±p^{n+1}) and the lack of modular growth.
 - **Scope:** given Theorems 122, 123.
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N74.n74_f_cor13`: extended: (i), (ii) and the growth statement of (iii), now unconditional (Theorems 122, 123 proved). Still partial; matches.
 
 ## v121 Corollary 14
 
@@ -6227,6 +6249,7 @@ None at present.
 - **Statement:** S₊ = G(1), S₋ = −G(−1), G′(±1) do not have modular growth at p = −1.
 - **Scope:** given Theorem 124.
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N74.n74_m_cor14_S`: extended: the growth statement for S₊ and S₋ unconditionally (Theorem 124 for G); for G′(±1) still given Theorem 124. Still partial; matches.
 
 ## v121 Lemma P102
 
@@ -6234,6 +6257,7 @@ None at present.
 - **Statement:** (iii) for G: |G(ε)| ≤ C|t|^{−1}e^{π²/(6|t|)} on the radius; (iv) ẼẼ − ÕÕ = 1 and the exact formulas for A_c, B_c.
 - **Scope:** (iii) for G only, and (iv); (i), (ii) and (iii) for G′ are not stated.
 - **Verdict:** matches the stated parts.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N74.n74_k_P102_i`, `MockTheta.N74.n74_m_P102_ii`: extended: (i), (iii) for G, (iv), and (ii) with the weaker exponent −Cl₂·cos ε + 0.04 for M_c (the text: (−Cl₂ + 0.0371)·cos ε); (iii) for G′ not stated. Still partial; matches.
 
 ## v169 Corollary 36
 
@@ -6333,6 +6357,7 @@ None at present.
 - **Statement:** (1) the forward laws of v19 Theorem 8 to all orders for ψ₁*, ψ₀*, f₁*, f₀* on 0 < arg x ≤ 10°, with the Borel sums of Φ₁, Φ₀ (v13 coefficients) and the second exponential terms.
 - **Scope:** (1) only; (2) (the values at roots of unity) is not stated.
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N76.n76_a_t272_two`, `MockTheta.N76.n76_a_t272`: now whole. Status proved; matches.
 
 ## v258 Observation M104
 
@@ -6466,6 +6491,7 @@ None at present.
 - **Statement:** given (P) N_a^+(q) = s·q^{Q(a)}f(q) and (R) the radial limits of f at roots of unity: Q^{Q(a)}N_a^−(Q) → −s·c(ζ⁻¹) non-tangentially at every root of unity.
 - **Scope:** given (P) and (R) as hypotheses (the text: Corollary 6 rests on the identification of the halves with F₁, F₃ and on their radial limits).
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73f_corollary6_k1`: extended: unconditionally for k = 1 (both classes); for general k given (P) and (R). Still partial; matches.
 
 ## v99 Theorem 109
 
@@ -6494,6 +6520,7 @@ None at present.
 - **Statement:** (a) D_j^±(ρ) entire and the generating series of D_j⁺(−k) through 𝒢(−1; e^{−t}), 𝒢(−e^{−t}; e^{−t}), with D_j⁻(−k) = (−1)^{k+1}D_j⁺(−k); (b) N·L_{k+1}(k + 1) = (−1)^{k+1}((2π)^{2k+2}/(2k!²))D⁺(−k) for k ≥ 1.
 - **Scope:** without the rationality of D_j⁺(−k) (the "in particular" of (a)).
 - **Verdict:** matches the stated parts.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73f_corollary5_a_whole`, `MockTheta.N73.n73f_corollary5_whole`: now whole. Status proved; matches.
 
 ## v98 Theorem 107
 
@@ -6501,6 +6528,7 @@ None at present.
 - **Statement:** at every root of unity, non-tangentially, the u_k = Ĝ(−Q^k) have to all orders the expansion of 𝒢(−q^{−k}; q) at q = ζ⁻¹e(v), with the coefficients of the partial sums 𝒢_N, N ≥ (c + 1)m.
 - **Scope:** given Theorem 103 in analytic form (u₀ = −P₁, u₋₁ = −QP₃).
 - **Verdict:** matches the stated part.
+- **Re-review (24 Dec 2026, `3d90370`–`c38ba5e`):** `MockTheta.N73.n73f_theorem107_full`: now whole. Status proved; matches.
 
 ## v147 Observation M32
 
@@ -6620,3 +6648,437 @@ None at present.
 - **Statement:** (a) |g_{±i}| ≤ Ct^{−2}e^{0.0265/t} on the small-exponential side; (b) the improved error bounds e^{0.0265/(4t)}, e^{0.0265/(9t)} in Theorems 227, 229; (c) the small-exponential part of 𝒪(−e^{−τ}) times θ₃ and e^{V/(36t)} is ≤ Ct^{−3}e^{(V/36 + 0.0265)/t}, below e^{V/(18t)}.
 - **Scope:** as in the text.
 - **Verdict:** matches.
+
+## v53 Theorem 35
+
+- **Lean:** `MockTheta.N73.n73a_thm35_i` (i); `MockTheta.N73.n73a_thm35_iii` (iii); `MockTheta.N73.n73a_thm35_ii` (ii); `MockTheta.N73.n73a_thm35_iv` (iv); `MockTheta.N73.n73a_thm35`; `lean/MockTheta/N73AThm35.lean`; status proved.
+- **Statement:** of v53: (i)–(iv) together.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v54 Theorem 36
+
+- **Lean:** `MockTheta.N73.n73a_thm36` (vector form); `MockTheta.N73.n73a_thm36_whole`; `lean/MockTheta/N73AThm36.lean`; status proved.
+- **Statement:** of v54. For Im τ < 0 the law G(τ) = c(τ)·ρ₃·G(−1/τ) + N₃(τ), with N₃ continued to the cut plane, has exactly one solution, G(τ) = (2Q^{1/24}ψ(Q), −2Σ_{n∈ℤ}(−1)ⁿ sgn(3n + 1)Q^{(3n+1)²/6}, 2Σ_{n∈ℤ} sgn(3n + 1)Q^{(3n+1)²/6})ᵀ; in the functions, f° = 2ψ(Q) and ω° = −Q·W(Q) in the nome of ω (the third component is the same statement at −q^{1/2}). Above the axis, given (W3), F₃ − k₃·∫_{−τ̄}^{i∞} h₃(z)(z + τ)^{−1/2} dz satisfies the homogeneous law (Proposition P7).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v68 Proposition W
+
+- **Lean:** `MockTheta.N73.n73a_propW`; `lean/MockTheta/N73AWronskianW.lean`; status proved.
+- **Statement:** (the Wronskian bound). Let v = (v₁, …, v_d)ᵀ be holomorphic on the half-plane with linearly independent components, v_j of the shape q^{λ_j}·ps(q), and v(−1/τ) = (−iτ)^k·ρ·v(τ) with a constant matrix ρ. Then λ₁ + … + λ_d ≤ d(k + d − 1)/12.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v75 Lemma P44
+
+- **Lean:** `MockTheta.N73.n73b_lemmaP44`; `lean/MockTheta/N73BP44.lean`; status proved.
+- **Statement:** of v75. For Im x > 0 and a with T = p·e^{2πia/x} = 1, z = e^{2πia}: −F̌(1/z)/(2z) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)·ǔ(−p) + p·I(a/b)·v̌(−p)].
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v75 Theorem 70
+
+- **Lean:** `MockTheta.N73.n73b_theorem70_whole`; `MockTheta.N73.n73b_theorem70` (given the analytic form of Lemma P43); `lean/MockTheta/N73BP43a.lean`, `lean/MockTheta/N73BT70.lean`; status proved.
+- **Statement:** of v75. For Im τ > 0: 𝔟(τ) = M(τ)·𝔟(−1/τ), and w̌(r) = N(τ) + M(τ)·w̌(r̃).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v85 Observation M2
+
+- **Lean:** `MockTheta.N73.n73a_obsM2_ii` (ii); `MockTheta.N73.n73a_obsM2_i` (i); `MockTheta.N73.n73a_obsM2`; `lean/MockTheta/N73AObsM2.lean`, `lean/MockTheta/N73AObsM2i.lean`; status proved.
+- **Statement:** of v85: (i) ½[Hi(−1)Tt(1) + Hi(1)Tt(−1)] is the open cone sum, and (ii) (Q)∞·Σ_{k≥1} Q^{k²}/(Q)_{2k−1} = Q(Q²;Q²)∞/(Q⁸,Q¹²;Q²⁰)∞ = Q·Σ_m (Q^{15m²+7m} − Q^{15m²+13m+2}), with Rogers' identity Σ q^{n²+2n}/(q)_{2n+1} = 1/((q;q²)∞(q⁸,q¹²;q²⁰)∞).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v86 Observation M4
+
+- **Lean:** `MockTheta.N73.n73e_obsM4`; `lean/MockTheta/N73EM4.lean`; status proved.
+- **Statement:** of v86: below the axis, with the functions on the right at the nome P², Ĝ^{(1)} = L[Ĝ^{(1)}], Ĝ^{(2)} = L[Ĝ^{(3)}], Ĝ^{(3)} = L[Ĝ^{(2)}].
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v89 Theorem 91
+
+- **Lean:** `MockTheta.N73.n73e_theorem91_a` (a); `MockTheta.N73.n73e_theorem91_b` (b); `MockTheta.N73.n73e_theorem91_c` (c); `MockTheta.N73.n73e_theorem91`; `lean/MockTheta/N73ET91a.lean`, `lean/MockTheta/N73ET91b.lean`, `lean/MockTheta/N73ET91c.lean`; status proved.
+- **Statement:** (v89), the whole theorem: for Im x < 0, α ∉ ℤ + xℤ, μ = e^{2πiα}, ν = e^{2πiα/x}, z = e^{2πia}: (a) R^Q_μ = x·L_h[R^P_ν]; (b) 𝒰^Q_μ = L[𝒰^P_ν] and 𝒢̃^Q_μ = L[𝒢̃^P_ν]; (c) L_h[n^P] = J_{P²}·n^Q/(x²J_Q) and 𝒢^∘_Q = L[𝒢^∘_P] + (i/(2πx·J_Q))·n^Q.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v93 Observation M10
+
+- **Lean:** `MockTheta.N73.n73f_obsM10`; `lean/MockTheta/N73FT102B.lean`; status proved.
+- **Statement:** of v93, whole: below the axis the coefficients of the law at a = ½, ½ + x are x·A = N_{j1}Q^{e_j}Q̃^{−e₁}, x·B = N_{j2}Q^{e_j}Q̃^{−e₂}; hence the period relation g(x) = x⁻¹N·g(−1/x) + ψ(x); and at a = ½ − x the lattice value is u₁ = 1 − u₀ + u₋₁/Q.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v96 Corollary 4
+
+- **Lean:** `MockTheta.N73.n73f_corollary4_slit`; `MockTheta.N73.n73f_corollary4` (above the axis); `lean/MockTheta/N73FCor4.lean`, `lean/MockTheta/N73FT102.lean`; status proved.
+- **Statement:** ψ = Ψ on ℂ′, where Ψ is the period function of the Maass vector U of v95: Ψ = G⁺ − x⁻¹N·G⁺(−1/x) above the axis and −f + x⁻¹N·f(−1/x) below.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v96 Theorem 100
+
+- **Lean:** `MockTheta.N73.n73f_theorem100`; `lean/MockTheta/N73FT100.lean`; status proved.
+- **Statement:** (the law of the member y = q above the axis). Let Im x > 0, a ∈ ℂ, z = e^{2πia}, T = e^{πi(2a−1)/x}, and ℬ₀(c₀) = J₀((a − c₀)/b; w̃) − w̃·I((a − c₀ − 1)/b) + w̃·p·T·I((a − c₀)/b), ν₀ = −(b/2π)·(q;q)∞·e^{−πia + πi/(4x) − πia/x}/(q^{1/8}·(p²;p²)∞). Then ℬ₀ is holomorphic near c₀ = ½, ℬ₀(½) = 0, and with a₁ = a − ½ 𝒢(z; q) = ν₀·{ℬ₀′(½) + (2πi/x)·[−pT·I((a₁−1)/b)·𝒢(−p²T; p²) + p⁴T²·I(a₁/b)·𝒢(−p⁴T; p²)]}.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v96 Theorem 102
+
+- **Lean:** `MockTheta.N73.n73f_theorem102a` (a); `MockTheta.N73.n73f_theorem102b` (b); `MockTheta.N73.n73f_theorem102c` (c); `MockTheta.N73.n73f_theorem102`; `lean/MockTheta/N73FT102.lean`, `lean/MockTheta/N73FT102B.lean`, `lean/MockTheta/N73FT102C.lean`; status proved.
+- **Statement:** all three parts: one function ψ, holomorphic on ℂ′, with G⁺(x) = x⁻¹N·G⁺(−1/x) + ψ(x) above the axis and g(x) = x⁻¹N·g(−1/x) + ψ(x) below.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v110 Lemma P91
+
+- **Lean:** `MockTheta.N74.n74_l_lemmaP91_i` (i); `MockTheta.N74.n74_l_lemmaP91_ii` (ii); `MockTheta.N74.n74_l_lemmaP91_iii` (iii); `MockTheta.N74.n74_l_lemmaP91_iv` (iv); `MockTheta.N74.n74_l_lemmaP91`; `lean/MockTheta/N74LP91.lean`, `lean/MockTheta/N74LP91iv.lean`; status proved.
+- **Statement:** of v110, all four parts: (i) n74_l_lemmaP91_i, (ii) n74_l_lemmaP91_ii, (iii) n74_l_lemmaP91_iii, (iv) n74_l_lemmaP91_iv.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v110 Theorem 121
+
+- **Lean:** `MockTheta.N74.n74_l_theorem121`; `lean/MockTheta/N74LT121.lean`; status proved.
+- **Statement:** for k = 1, 2, 3 and 0 < δ₁, δ₂ < ½, ∫_{Γ(δ₁,δ₂)} F(y)·G_k(y) dy = ℛ(u) + 𝒞_k(u); the integral and both sums converge absolutely.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v111 Observation M19
+
+- **Lean:** `MockTheta.N74.n74_i_obsM19_part` (φ^♭ and ψ^♭); `MockTheta.N74.n74_i_obsM19`; `lean/MockTheta/N74IM19.lean`, `lean/MockTheta/N74IM19X.lean`; status proved.
+- **Statement:** (v111): the four companions are false theta functions,
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v113 Observation M21
+
+- **Lean:** `MockTheta.N74.n74_h_obsM21_part` (ℱ(−1) formula and α₋(p) = α₊(−p)); `MockTheta.N74.n74_j_alpha_plus` (α₊); `MockTheta.N74.n74_j_beta_minus` (β₋); `MockTheta.N74.n74_j_beta_plus` (β₊); `MockTheta.N74.n74_j_obsM21`; `lean/MockTheta/N74HM21.lean`, `lean/MockTheta/N74JAlphaP.lean`, `lean/MockTheta/N74JBetaM.lean`, `lean/MockTheta/N74JBetaP.lean`, `lean/MockTheta/N74JM21.lean`; status proved.
+- **Statement:** all four formulas: ℱ(−1) = (1 − p)Σ_j (−1)ʲp^{j(3j+2)}(1 + p^{2j+1}), α₋(p) = α₊(−p) termwise, α₊ = (p¹⁴; p²⁸)_∞/Π_{n ≡ ±3,±4,±5,±7,±8,±9,±11 (28)} (1 − pⁿ), β₊ = Q^{1/2}/[Π_{m≢0,±4 (14)} (1 − Q^m) · Π_{m≡±5 (14)} (1 − Q^m)] (Q = p²) and β₋ = Σ_{j≥0} (−1)ʲ(p^{21j²+11j+1} + p^{21j²+17j+3} + p^{21j²+25j+7} + p^{21j²+31j+11}).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v118 Theorem 122
+
+- **Lean:** `MockTheta.N74.n74_f_thm122`; `lean/MockTheta/N74FC122.lean`; status proved.
+- **Statement:** for every real c, uniformly for 0 < arg x ≤ arctan ½, M_c = κ·e^{−iπc/3}·exp(i·Cl₂(π/3)/t)·(1 + O(|t|)), t = −2πix, κ = 2^{1/2}3^{−1/4}; in the form n74_d_thm122 of MockTheta.N74DC12.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v120 Theorem 123
+
+- **Lean:** `MockTheta.N74.n74_f_thm123`; `lean/MockTheta/N74FC123.lean`; status proved.
+- **Statement:** for every real c, uniformly for 0 < arg x ≤ arctan ½, N_c = κ·e^{iπc/3}·exp(−i·Cl₂(π/3)/t)·(1 + O(|t|)), t = −2πix, κ = 2^{1/2}3^{−1/4}; in the form n74_d_thm123 of MockTheta.N74DC13.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v121 Theorem 124
+
+- **Lean:** `MockTheta.N74.n74_m_thm124_G` (for G); `lean/MockTheta/N74MT124.lean`; status partial.
+- **Statement:** on the ray arg x = arctan ½, for ε = ±1, G(ε) = 𝔄_ε·exp(−i·Cl₂/t)·(1 + o(1)), i.e. G(ε)·exp(i·Cl₂/t) → 𝔄_ε as x → 0.
+- **Scope:** for G only (the text: for G and G′).
+- **Verdict:** matches the stated parts.
+
+## v122 Lemma P103
+
+- **Lean:** `MockTheta.N74.n74_k_P103`; `lean/MockTheta/N74KP103.lean`; status proved.
+- **Statement:** On the ray tan ε = ½: (I) Λ(a, b) ≤ 0.82 for all a ≥ 0.4, b ≥ 0; (I′) J₁(a) ≤ 0.27 and J₂(a) ≤ 1.6 for all a ≥ 0.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v175 Observation M51
+
+- **Lean:** `MockTheta.N75.n75_d_obsM51` (a for N = 2 and N = 4); `lean/MockTheta/N75DM51.lean`; status partial.
+- **Statement:** (a) of v175 for N = 2 and N = 4: at a primitive root of unity p of order N (so at ζ̄ for every primitive ζ of that order), for 0 ≤ s < N, T_s(k; p) = 0 exactly in the cases of Theorem 173 (iv): s = 0 with k odd, and for N = 4 also s = 3 with k ≡ 1, 2 mod 4.
+- **Scope:** (a) for N = 2 and N = 4 only.
+- **Verdict:** matches the stated parts.
+
+## v176 Corollary 41
+
+- **Lean:** `MockTheta.N75.n75_d_cor41_hyp` (the hypotheses of Theorems 176 and 177); `MockTheta.N75.n75_d_cor41_lim` (the limits at q = 1 for the 19 forms); `lean/MockTheta/N75DC41.lean`, `lean/MockTheta/N75DC42.lean`; status partial.
+- **Statement:** of v176, the limits: for each of the 19 forms and all d, e, the functions (−, +; (−q)_m, 1/(−q)_n) tend to 2/3 at q = 1, and the functions (−, +; (−q)_m, (−q)_n) satisfy f/ψ → 1/(1 + 2e^{−b v_c}) and t·log|f| → k_c(v_c).
+- **Scope:** the analytic part (both hypotheses hold for the 19 forms) and the limits at q = 1; the numerical table is not formalised.
+- **Verdict:** matches the stated parts.
+
+## v176 Theorem 175
+
+- **Lean:** `MockTheta.N75.n75_d_thm175`; `lean/MockTheta/N75DT175b.lean`; status proved.
+- **Statement:** of v176 (the sum over m): for a ≥ 1 and all n ≥ 0, with v = nt, I_n = L_n + T_n where |L_n| ≤ C·e^{bv/2}, L_n − 1/(1 + 2e^{−bv}) → 0 uniformly for v ≤ V, and |T_n| ≤ (C/t)·e^{C₁v}·e^{(M(v) − π²/(2a+1))/t}.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v176 Theorem 176
+
+- **Lean:** `MockTheta.N75.n75_d_thm176`; `lean/MockTheta/N75DT176.lean`; status proved.
+- **Statement:** of v176: if log²2·(a + c − 2b)/(2(ac − b²)) < π²/(2a + 1), then f/ψ^{(c,e)} → 1/(1 + 2y_c^b) and t·log|f| → k_c(v_c).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v176 Theorem 177
+
+- **Lean:** `MockTheta.N75.n75_d_thm177`; `lean/MockTheta/N75DT177.lean`; status proved.
+- **Statement:** of v176: if log²2·c/(2(ac − b²)) < π²/(2a + 1), then f(e^{−t}) → (1/3)·1/(1 − s₂/2), i.e. 2/3 for s₂ = +1.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v177 Corollary 42
+
+- **Lean:** `MockTheta.N75.n75_d_cor42` (the analytic parts of i and iii); `lean/MockTheta/N75DC42.lean`; status partial.
+- **Statement:** of v177, the analytic parts of (i) and (iii): for each of the 19 census forms (a, b, c) and all d, e with a + d, c + e even, at every root of unity ζ of odd order N: (i) the functions (−, +; (−q)_m, 1/(−q)_n) (s₂ = ±1) have the radial limit f(ζe^{−t}) → f°(ζ), so they are bounded on the radius; (iii) the functions (−, +; (−q)_m, (−q)_n) satisfy f/E_β → Ω⁻(ζ), and t·log|f| → k_c(v_c)/N² where Ω⁻(ζ) ≠ 0.
+- **Scope:** the analytic parts of (i) and (iii); (ii) and the numerical statements are not formalised.
+- **Verdict:** matches the stated parts.
+
+## v177 Theorem 178
+
+- **Lean:** `MockTheta.N75.n75_d_thm178`; `lean/MockTheta/N75DT178b.lean`; status proved.
+- **Statement:** of v177: for a ≥ 1 and all n ≥ 0, with v = nt: I_n = L_n + T_n where |L_n| ≤ C·e^{C₁v}, L_n − A_n(v)/(1 + 2e^{−bNv}) → 0 uniformly for v ≤ V₀, and |T_n| ≤ (C/t)·e^{C₁v}·e^{(M(Nv) − π²/(2a+1))/(N²t)}.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v177 Theorem 179
+
+- **Lean:** `MockTheta.N75.n75_d_thm179`; `lean/MockTheta/N75DT179.lean`; status proved.
+- **Statement:** of v177: if log²2·c/(2(ac − b²)) < π²/(2a + 1), then at every root of unity ζ of odd order N, f(ζe^{−t}) → f°(ζ) = (1/3)·(1/(1 − s₂/2))·Σ_{0≤r,s<N} (−1)^r s₂^s ζ^{E(r,s)}(−ζ; ζ)_r/(−ζ; ζ)_s; in particular f is bounded on the radius.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v177 Theorem 180
+
+- **Lean:** `MockTheta.N75.n75_d_thm180` (with C/t in place of C/√t in the upper bound); `lean/MockTheta/N75DT180.lean`; status partial.
+- **Statement:** of v177: let F₂ = (−q)_n, s₂ = +1, log²2·(a + c − 2b)/(2(ac − b²)) < π²/(2a + 1), β_n = q^{E₂(n)}(−q)_n and E_β = Σ_k β_{Nk}. Then c₁·e^{k_c(v_c)/(N²t)} ≤ |E_β| ≤ (C/t)·e^{k_c(v_c)/(N²t)}, f/E_β → Ω⁻(ζ), and where Ω⁻(ζ) ≠ 0, t·log|f| → k_c(v_c)/N².
+- **Scope:** with C/t in place of the text's C/√t in the upper bound for |E_β|, hence partial.
+- **Verdict:** matches the stated parts.
+
+## v178 Lemma P172
+
+- **Lean:** `MockTheta.N75.n75_j_P172a` (a); `lean/MockTheta/N75JP172.lean`; status partial.
+- **Statement:** At q = ζe^{−t}, ζ a primitive root of unity of even order N = 2M, with Φ⁻(ε) = Σ_n (−1)^n q^{n²+εn/2}/(−q)_n and E of Theorem 161: Φ⁻(ε)/E → λ⁻_ε(ζ) = φ^{1/2}·λ_{ε+N}(ζ) for every even ε, and |Φ⁻(ε)| ≤ (C/t²)·e^{π²/(15N²t)}; for ε ≥ 0 the limit is Λ⁻_ε = Σ_{c<N} (−1)^c ζ^{c²+εc/2}x_N^{2c+ε/2}/(−ζx_N; ζ)_c = φ^{1/2}Λ_{ε+N}.
+- **Scope:** (a) only.
+- **Verdict:** matches the stated parts.
+
+## v179 Lemma P173
+
+- **Lean:** `MockTheta.N75.n75_lemmaP173` (the monotonicity and W(1)); `lean/MockTheta/N75EP173.lean`; status partial.
+- **Statement:** (i) ∂R/∂U = −log|1 − e^{−U−iΘ}| for U > 0; (ii) R(·; Θ) increases on [0, ∞) if cos Θ ≥ 1/2 (so for |Θ| ≤ π/3) and decreases if cos Θ ≤ 0; (iii) R(0; Θ) = πΘ/2 − Θ²/4 for 0 ≤ Θ ≤ 2π; (iv) R(U; Θ) → π²/6; (v) W(1) = −π²/4.
+- **Scope:** the analytic part (the derivative, the monotonicity, R(0; Θ), the limit, W(1) = −π²/4); the numerical statements are not formalised.
+- **Verdict:** matches the stated parts.
+
+## v179 Theorem 183
+
+- **Lean:** `MockTheta.N75.n75_thm183_bounds` (the bounds on the terms); `lean/MockTheta/N75ET184.lean`; status partial.
+- **Statement:** at q = ζe^{−t}, ζ a primitive root of unity of even order N = 2M: |c_j| ≤ C·t^{⌊(j−1+M)/N⌋} and |c_{j,j′}| ≤ C·t^{⌊(j−1+M)/N⌋+⌊(j′−1+M)/N⌋} for 0 < t ≤ 1, C depending on j, j′.
+- **Scope:** the bounds on the terms c_j, c_{j,j′}; the rest of the statement is not formalised.
+- **Verdict:** matches the stated parts.
+
+## v179 Theorem 184
+
+- **Lean:** `MockTheta.N75.n75_thm184` (given Theorem 183); `lean/MockTheta/N75ET184.lean`; status partial.
+- **Statement:** (radial limits and expansions), at q = ζe^{−t}, ζ a primitive root of unity of even order N = 2M, given Theorem 183 of v179 (n75_H183b for two variables, n75_H183a for one): (1) f is bounded on the radius; (2) f(ζe^{−t}) → f^♭(ζ) = Σ_{j,j′=1}^{M} c_{j,j′}(ζ); (3) f(ζe^{−t}) has an asymptotic expansion Σ_n a_n t^n to all orders; (4) at ζ = −1: f^♭(−1) = 4σσ′(−1)^{(α−δ)/2+b+(γ−ε)/2}; (5) one variable: I → −2·Σ_{j=1}^{M} σ^j ζ^{((α−1)j²−(δ−1)j)/2}(−ζ; ζ)_{j−1}, with an expansion to all orders.
+- **Scope:** given Theorem 183 (as hypotheses on the terms).
+- **Verdict:** matches the stated parts.
+
+## v180 Lemma P175
+
+- **Lean:** `MockTheta.N75.n75_lemmaP175` (the cases b ≥ 0 and α = 1); `lean/MockTheta/N75EP173.lean`; status partial.
+- **Statement:** (a) if b ≥ 0, a_g ≥ 0 and α ≥ 0: S_F = W(α); (b) if α = 1 and a_g ≥ b²: S_F ≤ −π²/4, and the pointwise form of S_F < 0 used in Theorem 185 holds (n75_SFneg a_g 1 b).
+- **Scope:** the cases b ≥ 0 and α = 1 only.
+- **Verdict:** matches the stated parts.
+
+## v180 Theorem 185
+
+- **Lean:** `MockTheta.N75.n75_thm185` (given Theorem 181); `lean/MockTheta/N75ET185b.lean`; status partial.
+- **Statement:** (case A: a factor (−q) and an alternating variable), at q = ζe^{−t}, ζ a primitive root of unity of even order N = 2M, f = Σ_g T_g·I_g, T_g = s_g^g q^{(a_g g²+d_g g)/2}(−q)_g, I_g = Σ_h σ^h q^{(αh²+δh)/2+bgh}/(−q)_h, c_j(g) = 2σ^j q^{((α−1)j²−(δ−1)j)/2−bjg}(−q)_{j−1}, given Theorem 181 of v178 (n75_H181) and S_F < 0 (n75_SFneg): (1) for every J, f = −Σ_{g<NJ} Σ_{j=1}^{NJ} T_g c_j(g) + O(t^J) (for J = 0: f is bounded), the series over g converging absolutely; (2) f(ζe^{−t}) → f^♮(ζ) = −2·Σ_{g<M} Σ_{j=1}^{M} s_g^g σ^j ζ^{…}(−ζ; ζ)_g(−ζ; ζ)_{j−1}; (3) f(ζe^{−t}) has an asymptotic expansion Σ_k A_k t^k to all orders; (4) at ζ = −1: f^♮(−1) = −2σ(−1)^{(α−δ)/2}.
+- **Scope:** given Theorem 181 of v178 and S_F < 0 (hypotheses).
+- **Verdict:** matches the stated parts.
+
+## v180 Theorem 186
+
+- **Lean:** `MockTheta.N75.n75_thm186`; `lean/MockTheta/N75ET186.lean`; status proved.
+- **Statement:** (case B: two factors (−q)), at q = ζe^{−t}, ζ a primitive root of unity of even order N = 2M, f = Σ_{m,n≥0} s₁^m s₂^n q^{E(m,n)}(−q)_m(−q)_n with E(m, n) = (am² + dm)/2 + bmn + (cn² + en)/2, a, c > 0, ac > b²: (1) for every J, f = Σ_{m,n<NJ} s₁^m s₂^n q^{E(m,n)}(−q)_m(−q)_n + O(t^J) (for J = 0: f is bounded on the radius), the double series converging absolutely; (2) at q = ζ the terms with m ≥ M or n ≥ M are 0, so f(ζ) = Σ_{m,n<M} … is the terminating series; (3) f(ζe^{−t}) → f(ζ); (4) f(ζe^{−t}) has an asymptotic expansion Σ_k A_k t^k to all orders; (5) f(−1) = 1.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v180 Theorem 187
+
+- **Lean:** `MockTheta.N75.n75_j_theorem187`; `lean/MockTheta/N75JT187.lean`; status proved.
+- **Statement:** Let F₁ = (−q)_m, F₂ = 1/(−q)_n, c = 2, s₂ = σ′ = −1, s₁ = ±1, a ≥ 1, b ≥ −1, e even. Then f = Σ_m s₁^m q^{(am²+dm)/2}(−q)_m·Φ⁻(e + 2bm), and at q = ζe^{−t}, N = 2M: f/E → Σ_{m<M} s₁^m ζ^{(am²+dm)/2}(−ζ; ζ)_m λ⁻_{e+2bm}(ζ) with λ⁻_ε = φ^{1/2}λ_{ε+N}. Where the limit is not 0, t·log|f| → π²/(15N²), so κ(ζ) = 1/60. At ζ = −1 the limit is λ⁻_e(−1) = φ^{1/2}λ_{e+2}(−1), and f/f₀ → −φ^{3/2}, φ^{−1/2}, −φ^{1/2} for e = 0, 2, 4.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v181 Corollary 47
+
+- **Lean:** `MockTheta.N75.n75_j_cor47` (the hypotheses of Theorems 188 and 189); `lean/MockTheta/N75JC47.lean`; status partial.
+- **Statement:** of v181, the analytic part: the hypothesis of Theorem 188 holds for the 19 census forms, and Theorem 189 applies to the form (2, −1, 2) with μ = π²/30.
+- **Scope:** the analytic part (the hypotheses of Theorems 188, 189 for the census forms); the numerical statements are not formalised.
+- **Verdict:** matches the stated parts.
+
+## v181 Theorem 188
+
+- **Lean:** `MockTheta.N75.n75_h_thm188` (b ≥ 0); `MockTheta.N75.n75_h_thm188_neg` (b < 0); `MockTheta.N75.n75_h_thm188_all`; `lean/MockTheta/N75HT188.lean`, `lean/MockTheta/N75HT188n.lean`; status proved.
+- **Statement:** of v181 (a factor (−q) without a sign and a factor 1/(−q)): suppose b ≥ 0, or b < 0 with (a − ½)c ≥ b² and |b|·v_c < log 2. Then c₁·e^{k_c(v_c)/(N²t)} ≤ |E_β| ≤ (C/√t)·e^{k_c(v_c)/(N²t)} and f/E_β → Ω⁺(ζ); where Ω⁺(ζ) ≠ 0, N²t·log|f| → k_c(v_c) (so κ(ζ) = k_c(v_c)/(4π²)).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v181 Theorem 189
+
+- **Lean:** `MockTheta.N75.n75_j_thm189`; `lean/MockTheta/N75JT189.lean`; status proved.
+- **Statement:** Two factors (−q) without signs, ζ a primitive root of unity of odd order N, q = ζe^{−t}, τ_{m,n} = q^{E(m,n)}(−q)_m(−q)_n, f = Σ τ_{m,n}, E_τ = Σ_{k,l} τ_{Nk,Nl}. H_odd is strictly concave with one maximiser (U*, V*) on the closed quadrant (H_odd(U, V) ≤ μ − Q(U − U*, V − V*), μ = max H_odd); for b ≤ 0 it is interior. If it is interior: x₁^{aN}x₂^{bN}(1 + x₁^N) = 1, x₁^{bN}x₂^{cN}(1 + x₂^N) = 1; c₁e^{μ/(N²t)} ≤ |E_τ| for small t; Σ|τ_{m,n}| ≤ (C/t)e^{μ/(N²t)} (so |E_τ| and |f| are at most this); f/E_τ → Ξ⁺(ζ); and where Ξ⁺(ζ) ≠ 0, N²t·log|f| → μ. For (2, −1, 2): U* = V* = log φ, μ = π²/30, x₁ = x₂ = φ^{−1/N}, μ/(4π²) = 1/120. For N = 1: E_τ = f and Ξ⁺ = 1.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v182 Theorem 190
+
+- **Lean:** `MockTheta.N75.n75_thm190a` (a, given Theorem 181); `MockTheta.N75.n75_thm190b` (b, given Theorems 181 and 183); `MockTheta.N75.n75_thm190c` (c, given Theorems 181 and 183); `MockTheta.N75.n75_thm190` (given Theorems 181 and 183); `lean/MockTheta/N75ET190.lean`, `lean/MockTheta/N75ET190b.lean`; status partial.
+- **Statement:** (the mirror, bounded functions), the three parts together at a primitive root of unity ζ of even order N = 2M, q = ζe^{−t}: (a) case A, f + 2σq^{(α−δ)/2}𝔪_h f = O(t^J); (b) two factors 1/(−q), f + 2σq^{(α−δ)/2}𝔪_h f = O(t^J); (c) both variables alternating, f − 4σσ′q^{(α−δ)/2+(γ−ε)/2+b}𝔪_g𝔪_h f = O(t^J).
+- **Scope:** (a) given Theorem 181; (b), (c) given Theorems 181 and 183 (hypotheses).
+- **Verdict:** matches the stated parts.
+
+## v187 Theorem 194
+
+- **Lean:** `MockTheta.N75.n75_thm194` (given Theorem 184); `lean/MockTheta/N75ET194.lean`; status partial.
+- **Statement:** (the roots of even order), at a primitive root of unity ζ of even order N = 2M, e = 2k + 1, P(i) = (−ζ; ζ)_i, Δ_e = 4(−1)^{M+(e−1)/2} P(M−1) Σ_{i<M} P(i): (1) φ = −Σ_{−M≤m<0} a_m V_e^{(m)} + Δ_e, where a_m, V_e^{(m)} are continued below 0 by their recurrences a_m(1 + ζ^m) = −a_{m−1}ζ^m, V^{(m)} − V^{(m−1)} = 2c_m(e); (2) the sum is −2·Σ_{i<M} (−1)^i P(i)(V_{−e}^{(i)} − 1) = −4·Σ_{i<M} (−1)^i P(i) Σ_{n=1}^{i} c_n(−e); (3) Δ_{−e} = −Δ_e.
+- **Scope:** given Theorem 184 (formalised only given Theorem 183).
+- **Verdict:** matches the stated parts.
+
+## v219 Lemma P273
+
+- **Lean:** `MockTheta.N75.n75_i_H273c` (c, given a and b); `MockTheta.N75.n75_k_P273ab` (a and b); `MockTheta.N75.n75_k_P273`; `lean/MockTheta/N75IH273.lean`, `lean/MockTheta/N75KP273.lean`; status proved.
+- **Statement:** of v219: (a), (b) as in n75_k_P273ab, and (c) (n75_g_H273c: the factorial bounds for b^±_j, d^±_j and the remainder bound of the expansion of G_{±z}).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v219 Theorem 232
+
+- **Lean:** `MockTheta.N75.n75_g_T232` (given Lemma P273); `MockTheta.N75.n75_i_T232` (given Lemma P273 a and b); `MockTheta.N75.n75_k_T232`; `lean/MockTheta/N75GT232.lean`, `lean/MockTheta/N75IC84.lean`, `lean/MockTheta/N75KP273.lean`; status proved.
+- **Statement:** of v219: with J = ⌊√n/2⌋, J₄ = ⌊√n/8⌋, c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n}).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v222 Lemma P281
+
+- **Lean:** `MockTheta.N75.n75_c2_P281` (a, b and c, with the winding number replaced by the zero count); `lean/MockTheta/N75C2P281.lean`; status partial.
+- **Statement:** of v222 (computer-assisted: the certificates of N75C2Zeros).
+- **Scope:** (a)–(c) by kernel-checked certificates, with the winding number replaced by the zero count of f in G′ (equivalent by the argument principle, not proved as such), hence partial.
+- **Verdict:** matches the stated parts.
+
+## v222 Lemma P282
+
+- **Lean:** `MockTheta.N75.n75_c2_P282`; `lean/MockTheta/N75C2P282.lean`; status proved.
+- **Statement:** of v222: 𝔟_i is holomorphic on |ξ| < 0.482 and bounded on |ξ| ≤ 0.48; near 0 it is the 𝔟_i of v211 (the soft one of MinusP247, on a small disc).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v222 Theorem 235
+
+- **Lean:** `MockTheta.N75.n75_c2_T235_a` (a); `MockTheta.N75.n75_c2_T235_b` (b); `MockTheta.N75.n75_c2_T235_c` (c); `MockTheta.N75.n75_c2_T235`; `lean/MockTheta/N75C2T235.lean`; status proved.
+- **Statement:** of v222, all parts: (a) n75_c2_T235_a, (b) n75_c2_T235_b, (c) n75_c2_T235_c, with their scope notes (R = 0.48, 𝔟_i of Lemma P282).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v227 Lemma P291
+
+- **Lean:** `MockTheta.N76.n76_P291` (given Lemma P289 (a)); `lean/MockTheta/N76GP291.lean`; status partial.
+- **Statement:** of v227 (from H to ℒ′), given part (a) of Lemma P289: for τ = ρe^{iφ}, 0 < ρ ≤ 1/2, π/12 ≤ φ < π/2, 𝔑 is integrable on ℒ′ and ∫_H 𝔑 du = ∫_{ℒ′} 𝔑 du.
+- **Scope:** given Lemma P289 (a) (the poles of 𝔐, 𝔑), not yet formalised.
+- **Verdict:** matches the stated parts.
+
+## v227 Theorem 237
+
+- **Lean:** `MockTheta.N76.n76_T237a` (a, given Lemma P289 (a)); `MockTheta.N76.n76_T237b` (b, given Lemma P289 (a)); `lean/MockTheta/N76GT237.lean`; status partial.
+- **Statement:** of v227, given part (a) of Lemma P289: |K₋(τ)| ≤ C·e^{−V sin φ/(2|τ|)} on 𝒰 with an absolute constant C.
+- **Scope:** (a), (b) given Lemma P289 (a).
+- **Verdict:** matches the stated parts.
+
+## v228 Lemma P293
+
+- **Lean:** `MockTheta.N76.n76_gp_P293`; `lean/MockTheta/N76GP293.lean`; status proved.
+- **Statement:** (𝔏 is a line of descent): for π/12 ≤ φ ≤ π/2 and all real λ, h_φ(λ) ≥ 0.05·min(λ², |λ|), where h_φ(λ) = Re[e^{−iφ}(Φ(u_s) − Φ(u_s + λe^{iθ}))], θ = π/12, u_s = −π/6, Φ(u) = −u²/2 + Li₂(e^{iû})/2, û = u + π/2.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v230 Corollary 95
+
+- **Lean:** `MockTheta.N76.n76_cor95_a` (a, given Theorem 240 (c)); `MockTheta.N76.n76_cor95_b` (b, given Theorem 240 (c)); `MockTheta.N76.n76_cor95_c` (c, given Theorem 240 (b)); `MockTheta.N76.n76_cor95` (given Theorem 240); `lean/MockTheta/N76FCor95.lean`, `lean/MockTheta/N76FCor95c.lean`; status partial.
+- **Statement:** of v230, (a), (b) and (c) (see n76_cor95_a, n76_cor95_b, n76_cor95_c for the scope), from the coefficient bound |𝔟_j| ≤ K·1.95^{−j} of Theorem 240 (b) (which gives Theorem 240 (c) by Lemma P243 (a) of v210, n76_aP_bound).
+- **Scope:** from Theorem 240 (b), (c), which are formalised only given Lemma P298 (a) at the conjugate saddle and P299 (b).
+- **Verdict:** matches the stated parts.
+
+## v230 Lemma P299
+
+- **Lean:** `MockTheta.N76.n76_lemP299_d` (d, given Lemma P299 (b)); `lean/MockTheta/N76FP299d.lean`; status partial.
+- **Statement:** of v230: 𝔟^σ = bB u is analytic and bounded on |σ| ≤ 1.95, and |𝔟^σ_j| ≤ K_σ·1.95^{−j}.
+- **Scope:** (d) given (b).
+- **Verdict:** matches the stated parts.
+
+## v230 Theorem 240
+
+- **Lean:** `MockTheta.N76.n76_thm240_of_P299b` (given Lemmas P298 (a) at the conjugate saddle, P299 (b)); `MockTheta.N76.n76_thm240_a` (a, given Lemma P298 (a) at the conjugate saddle); `MockTheta.N76.n76_thm240_b` (b, given Lemmas P298 (a) at the conjugate saddle, P299 (d)); `MockTheta.N76.n76_thm240_c` (c, given Lemmas P298 (a) at the conjugate saddle, P299 (d)); `MockTheta.N76.n76_thm240` (given Lemmas P298 (a) at the conjugate saddle, P299 (d)); `lean/MockTheta/N76FP299d.lean`, `lean/MockTheta/N76FThm240.lean`; status partial.
+- **Statement:** of v230, (a), (b) and (c) together (see n76_thm240_a, n76_thm240_b, n76_thm240_c for the scope).
+- **Scope:** given Lemma P298 (a) at the conjugate saddle and Lemma P299 (b) (the saddle lemmas, not yet formalised).
+- **Verdict:** matches the stated parts.
+
+## v231 Observation M96
+
+- **Lean:** `MockTheta.N76.n76_m96_a` (a); `lean/MockTheta/N76BM96.lean`; status partial.
+- **Statement:** of v231, for every odd m: let gcd(h, m) = 1, ζ = e^{2πih/m}, y > 0 with y^m = 1/φ (y = φ^{−1/m}), A = A(h/m; 1). Then A = 0 if and only if 5 ∣ m and h ≡ ±2 (mod 5); at all other h/m, |A| ≥ 0.852; and at m = 3 (the fractions 1/3, 2/3), 0.852 < |A| < 0.853.
+- **Scope:** (a) only.
+- **Verdict:** matches the stated parts.
+
+## v232 Lemma P305
+
+- **Lean:** `MockTheta.N76.n76_lemP305_a` (a, given Lemma P304 (b), Theorem 240 (b)); `MockTheta.N76.n76_lemP305_b` (b, given Lemma P304 (b), Theorem 240 (b)); `MockTheta.N76.n76_lemP305` (given Lemma P304 (b), Theorem 240 (b)); `lean/MockTheta/N76FP305.lean`; status partial.
+- **Statement:** of v232, (a) and (b) (see n76_lemP305_a, n76_lemP305_b for the scope).
+- **Scope:** given Lemma P304 (b) and Theorem 240 (b).
+- **Verdict:** matches the stated parts.
+
+## v234 Observation M97
+
+- **Lean:** `MockTheta.N76.n76_cm97` (a and b, without the zero counts); `lean/MockTheta/N76CCor109Z.lean`; status partial.
+- **Statement:** of v234. Let m ≥ 3 be odd, gcd(h, m) = 1, ζ = e^{2πih/m}, and A(h/m; z) = W₀ at the cyclic data w² + w = z^{−m}, y^m = w. (a) For odd 3 ≤ m ≤ 27 (and more generally for odd m ≤ 501, odd prime powers, and m = 5p^a, 3p^a with p ≥ 7 prime): on |z| = 1 with |w| < 1, A(h/m; z) = 0 iff 5 ∣ m and (z = 1, h ≡ ±2) or (z = ζ, h ≡ ±1 (mod 5)). (b) For odd 3 ≤ m ≤ 99 (and more generally for m as in (a) or 5 ∤ m): W_j = A(h/m; ζ^j) (with |w| < 1) vanishes iff 5 ∣ m and (j ≡ 0, h ≡ ±2) or (j ≡ 1 (mod m), h ≡ ±1 (mod 5)), the zeros of Corollary 99 (c).
+- **Scope:** (a) and (b) without the zero counts.
+- **Verdict:** matches the stated parts.
+
+## v236 Theorem 247
+
+- **Lean:** `MockTheta.N76.n76_thm247_a` (a); `MockTheta.N76.n76_thm247_b` (b); `MockTheta.N76.n76_thm247`; `lean/MockTheta/N76BT247.lean`; status proved.
+- **Statement:** of v236: parts (a) and (b).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v237 Observation M99
+
+- **Lean:** `MockTheta.N76.n76_m99_a` (a, except the minimality of the modulus at 1/5); `lean/MockTheta/N76BM99.lean`; status partial.
+- **Statement:** of v237: for every odd m with 5 ∣ m, gcd(h, m) = 1, h ≡ ±1 (mod 5), ζ = e(h/m): S′_{m−1}(1; ζ) ≠ 0; at h/m = 1/5, 4/5 its modulus is 2 sin(π/5); and in ℤ[ζ_m] (𝓞 K, K = ℚ(ζ_m)) the 𝔭-adic valuation of S′_{m−1}(1; ζ) at every prime 𝔭 ∋ 5 is 1 when m = 5r, 5 ∤ r, and 9 when m = 25r, 5 ∤ r (r odd).
+- **Scope:** (a), except the minimality of the modulus at 1/5.
+- **Verdict:** matches the stated parts.
+
+## v241 Theorem 259
+
+- **Lean:** `MockTheta.N76.n76_thm259_b_lim` (b); `MockTheta.N76.n76_thm259_a_exp` (a, the first display); `MockTheta.N76.n76_thm259_a` (a); `MockTheta.N76.n76_thm259`; `MockTheta.N76.n76_thm259_a_table` (a, the table); `lean/MockTheta/N76BT259b.lean`, `lean/MockTheta/N76BT259d.lean`, `lean/MockTheta/N76BT259r.lean`; status proved.
+- **Statement:** of v241: (a) at odd m and (b) at even m.
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v246 Corollary 109
+
+- **Lean:** `MockTheta.N76.n76_corollary109`; `lean/MockTheta/N76CCor109Z.lean`; status proved.
+- **Statement:** (v246). For every odd 3 ≤ m ≤ 501 and every primitive m-th root of unity ζ, (★) holds: gcd(Q_m, Q*_m) = u + 1 for m = 3, (u − η)(u − η^{−1}) for 5 ∣ m (η = ζ^{(m+1)/2}), and 1 otherwise. In particular Observation M97 (a) and (b) of v234 hold for all odd 3 ≤ m ≤ 501: for ζ = e^{2πih/m}, gcd(h, m) = 1, on |z| = 1 with |w| < 1, A(h/m; z) = 0 iff 5 ∣ m and (z = 1, h ≡ ±2) or (z = ζ, h ≡ ±1 (mod 5)), and W_j = A(h/m; ζ^j) = 0 iff 5 ∣ m and (j ≡ 0, h ≡ ±2) or (j ≡ 1 (mod m), h ≡ ±1).
+- **Scope:** as in the text.
+- **Verdict:** matches.
+
+## v254 Observation M102
+
+- **Lean:** `MockTheta.N76.n76_m102` (1, and 2 given c_X(a) ≠ 0 for F); `lean/MockTheta/N76BM102.lean`; status partial.
+- **Statement:** of v254 (the Stokes line), for X odd, z = e^{2πia}, θ = arg z^X, along s → 0⁺: 1. if θ_c < |θ|, then F(z; ζe^{−s}) → S_X(z)/(1 − 2z^X), and 𝒲(T; p), 𝒲(p²T; p) tend to 1/(1 − 2z^X); 2. if |θ| < θ_c, then 𝒲(T; p) and 𝒲(p²T; p) grow exponentially (|𝒲| ≥ e^{c/s}, c > 0), and so does F(z; ζe^{−s}) when c_X(a) ≠ 0. Also: θ_c ∈ (0, π) is the zero of σ(θ) = Re S_θ(u₊), positive below and negative above θ_c, and σ(0) = π²/120.
+- **Scope:** 1, and 2 given c_X(a) ≠ 0 for F (as the text says).
+- **Verdict:** matches the stated parts.
+
+## v261 Observation M107
+
+- **Lean:** `MockTheta.N76.n76_m107_a` (a for Q = e^{2πi/h} and h ≤ 81); `lean/MockTheta/N76CM107a.lean`; status partial.
+- **Statement:** of v261, for Q = e^{2πi/h} and odd 5 ≤ h ≤ 71, h = 81: the number of zeros of P_{h,Q}(x) = Σ_{m ≤ d} Q^{m²} x^m / (Q; Q)_m (d = (h − 1)/2, with multiplicity) in |x| < 1 is ⌊h/5⌋, except h = 39, 49, 59, 69, where it is ⌊h/5⌋ + 1.
+- **Scope:** (a) for Q = e^{2πi/h}, odd 5 ≤ h ≤ 71 and h = 81 (the text also h = 91, 101, 111 and the other Q); (b) not stated.
+- **Verdict:** matches the stated parts.
