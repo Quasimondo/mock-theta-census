@@ -22392,11 +22392,20 @@
    "v": 245,
    "kind": "Lemma",
    "label": "P333",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "given the odd Kronecker–Hurwitz relation": "proved",
     "the Tonelli and orbit step of the proof": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N72.n72_P333_of_KHOdd",
+     "part": "given the odd Kronecker–Hurwitz relation",
+     "status": "proved",
+     "file": "lean/MockTheta/N72P333.lean",
+     "line": 366,
+     "scope": "**v245 Lemma P333, given the odd Kronecker–Hurwitz relation**: for `D ≡ 3 (mod 4)` and `D ≡ ±1 (mod 5)`, `Σ_{|y| ≤ D} (−1)^y H(D − 5y²) + nh₅(D) = ¼·Σ_{d∣D} (d/5)·d` (`n25_HypP333`)."
+    },
     {
      "name": "MockTheta.N72.n72_step3_P333",
      "part": "the Tonelli and orbit step of the proof",
@@ -22404,6 +22413,14 @@
      "file": "lean/MockTheta/N72Step3.lean",
      "line": 229,
      "scope": "**The holomorphic projection coefficient in v245 Lemma P333.** For `D ≡ 3 (mod 4)`, the `D`-th coefficient of the holomorphic projection of `R₅ = θ₄(5τ)·(ℋ̂ − ℋ)`, `(D/4) Σ_{5y² − x² = D} (−1)^y ∫₀^∞ v^{−1/2}β(4πx²v)e^{−4πDv} dv`, converges absolutely and equals `nh₅(D) = Σ_{20k² − x² = D, k > 0, 0 < x < 4k} (5k − x)`."
+    },
+    {
+     "name": "MockTheta.N72.n72_P333",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N72Whole333.lean",
+     "line": 32,
+     "scope": "**v245 Lemma P333**: for every `D ≡ 3 (mod 4)` with `(D/5) = +1`, `Σ_y (−1)^y H(D − 5y²) + nh₅(D) = σ₁^{χ₅}(D)/4` (`n25_HypP333`)."
     }
    ]
   },
@@ -22458,7 +22475,7 @@
    "v": 245,
    "kind": "Theorem",
    "label": "266",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P333": "proved"
    },
@@ -22470,6 +22487,14 @@
      "file": "lean/MockTheta/N25Main.lean",
      "line": 118,
      "scope": "**v245 Theorem 266**, given Lemma P333. For `n = 8k + 6`, `D = 5n + 1 = 40k + 31` and `f = φ₁₀` (`k ≥ 0`), and for `n = 8k`, `D = 5n − 1 = 40k − 1` and `f = ψ₁₀` (`k ≥ 1`): `c(f; n) ≡ 2H(D) + ½σ₁^{χ₅}(D) + 2nh₅(D) + (θ₄f)[n] (mod 8)`."
+    },
+    {
+     "name": "MockTheta.N72.n72_theorem266",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N72Whole333.lean",
+     "line": 38,
+     "scope": "**v245 Theorem 266**: the statement of `n25_theorem266`, without hypotheses."
     }
    ]
   },

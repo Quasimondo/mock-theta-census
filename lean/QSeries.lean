@@ -354,6 +354,8 @@ public import QSeries.ClassNumber.KroneckerHurwitzOdd
 public import QSeries.ClassNumber.ZagierTheorem
 public import QSeries.Modular.Gamma0TwoVanish
 public import QSeries.Analytic.MaassLValuesFE
+public import QSeries.Modular.RogersRamanujanEisenstein
+public import QSeries.Modular.ValenceFourHundred
 
 /-!
 # QSeries

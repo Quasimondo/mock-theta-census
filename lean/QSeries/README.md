@@ -1000,6 +1000,12 @@ RogersRamanujan, never `MockTheta`.
 - `Gamma0TwoVanish.lean`: a holomorphic `G` on `ℍ` of even weight `k` for `τ ↦ τ + 1` and
   `τ ↦ τ/(1 − 2τ)`, `O(e^{−2πB·Im τ})` at `∞` and with `τ^{−k}G(−1/τ)` bounded at `∞`, vanishes if
   `3k < 12B` (`eq_zero_of_gamma0Two`; the product over `Γ₀(2)\SL₂(ℤ)` is of level one).
+- `RogersRamanujanEisenstein.lean`: `E = (5/2πi)·R′/R` for the Rogers–Ramanujan ratio
+  `R = ϑ_{10,3}/ϑ_{10,1}` (`rrEis`): `q`-expansion `1 − 5Σ σ₁^{χ₅}(N)q^N` (`rrEis_hasSum`, triple
+  products and Lambert series mod 5) and the law `E(γτ) = (d/5)(cτ + d)²E(τ)` on `Γ₀(5)`
+  (`rrEis_moebius`); `PolyBdC.add`, `PolyBdC.const_mul`.
+- `ValenceFourHundred.lean`: `[SL₂(ℤ) : Γ₀(400)] ≤ 720` (`index_Gamma0_fourHundred_le`, kernel
+  count of unimodular rows).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

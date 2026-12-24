@@ -1588,3 +1588,8 @@ public import MockTheta.N74DC13
 public import MockTheta.N74DC14
 public import MockTheta.N74DM23
 public import MockTheta.N73FP77iii
+public import MockTheta.N72Vig5
+public import MockTheta.N72Law5
+public import MockTheta.N72Check333
+public import MockTheta.N72P333
+public import MockTheta.N72Whole333
