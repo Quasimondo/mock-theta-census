@@ -1,0 +1,205 @@
+######## cert_E.py
+P275 (a): E+ <= 0.03 for 0.0000 <= s <= 30: CERTIFIED. cells 69000, largest cell bound 0.0219, Y <= 0.01 bound 0.0280. True max 0.01358 at s = 18.285, Y = 0.2274 (text: largest value 0.0133 at s = 15.84, Y = 0.265 (check of v220: 0.01358 at 18.24)) [52 s]
+P275 (b): E- <= 0.058 for 10.0000 <= s <= 30: CERTIFIED. cells 46000, largest cell bound 0.0548, Y <= 0.01 bound 0.0280. True max 0.05048 at s = 10.000, Y = 0.1041 (text: largest value 0.0504 at s = 10, Y = 0.108) [37 s]
+P278 (a): E+ <= 0.02 for 0.0000 <= s <= 70: CERTIFIED. cells 195209, largest cell bound 0.0200, Y <= 0.003 bound 0.0102. True max 0.01358 at s = 18.265, Y = 0.2277 (text: largest value 0.0133 at s = 16.04, Y = 0.261) [52 s]
+P278 (b): E- <= 0.0275 for 20.0000 <= s <= 70: CERTIFIED. cells 139044, largest cell bound 0.0275, Y <= 0.003 bound 0.0102. True max 0.02534 at s = 20.000, Y = 0.0523 (text: largest value 0.0253 at s = 20, Y = 0.0555) [43 s]
+P278 (c): E- <= 0.135 for 3.8730 <= s <= 70: CERTIFIED. cells 183897, largest cell bound 0.1345, Y <= 0.003 bound 0.0102. True max 0.12662 at s = 3.873, Y = 0.2601 (text: largest value 0.1270 at s = 3.86, Y = 0.269 (the cells start at 3.86 < sqrt 15)) [41 s]
+Y >= 2.62: -2.62^2/8 + pi^2/12 = -0.03558296657588689
+P275 (c): max e = 0.49348022005446793094 at Y = 0.962423650119207; pi^2/20 = 0.49348022005446793094; 2 log phi = 0.962423650119207
+V s/(2(1+s^2)) = V/36 at s = 17.9443
+[225 s]
+######## cert_P269.py
+(a) |f| >= 0.3855 on the boundary of G_i: CERTIFIED with 1105 boxes; winding number 2.000000 (text: 2)
+    true min |f| on the boundary = 0.38663 at u = (-1.42-0.25212499999999993j) (text: computed 0.3866, certified 0.3860)
+(b) |f(x_b)| = [0.37519829 +/- 3.16e-9] <= 0.3752: True
+    f(p): rho* - 0.375 = [-1.8089e-13 +/- 4.72e-18], theta* - pi/3 = [-4.5252e-13 +/- 6.01e-18] (text: both < 1e-9)
+    p in G_i: True; Re p^ = [1.9405868 +/- 2.65e-8] > pi/3 = [1.0471976 +/- 4.89e-8]; arg p^ = [8.91304 +/- 2.45e-6] deg (text 8.91)
+(c) on the ray, 0 <= r <= 14: |f| >= 0.37 and 55 <= arg f <= 68 deg: CERTIFIED with 725 boxes
+    true values: min |f| = 0.3750, 60.00 <= arg f <= 66.42 deg (text: certified 0.3738, 59.72..66.52; check of v218: 0.3744, 59.91..66.45)
+    r >= 14: text bound 2|p|/r + (|p|^2 + V + 0.01)/r^2 at r = 14 is 0.07482 <= 0.075; actual max |delta| for r >= 14 is 0.07444; 1.1 e^{-Im uh} at r = 14: 7.4e-04 <= 0.01
+    |Li2(w)|/|w| at r = 14 (|w| = 6.7e-04): 1.00017 (<= 1.1)
+(e1) >= gamma + 0.016: CERTIFIED (345 cells); true min of lhs - gamma = 0.0171 at sigma = 2.260 (text 0.0171)
+(e2) >= gamma + 0.04: CERTIFIED (288 cells); true min of lhs - gamma = 0.0418 at sigma = 1.870 (text 0.0418)
+(e3) >= gamma + 0.03: CERTIFIED (269 cells); true min of lhs - gamma = 0.0336 at sigma = 1.658 (text 0.0336)
+(e4) >= gamma + 0.38: CERTIFIED (200 cells); true min of lhs - gamma = 0.3881 at sigma = 8.000 (text 0.3881)
+(e5) >= gamma + 0.18: CERTIFIED (13510 cells); true min of lhs - gamma = 0.1988 at sigma = 4.290 (text 0.1988)
+    max gamma = 0.3330 at sigma = 1.834 (text: gamma <= 0.334; check of v218: 0.3330 at 1.834)
+(d) (K) for u in Z, 0.4 <= sigma <= 8: CERTIFIED with 2203 u-boxes, 581243 (box, sigma) leaves [31 s]
+    smallest D on a grid (198 x 61 points of Z, denser at its lower edge, 381 sigma) = 0.0520 at u = -1.150 + 0.153i, sigma = 0.42 (text: 0.0502; check of v218: 0.0522)
+[186 s]
+[186 s]
+######## coeffs.py 162
+alpha: Jc = 162 at 2400 bits: 29 s
+alpha: Jc = 162 at 3200 bits: 36 s
+  largest relative difference of the midpoints between 2400 and 3200 bits, j < 162: 4.12e-519 (at j = 161)
+  against the exact values of v45, j <= 8: largest relative error 1.8e-900
+  parity: largest |wrong part|/|beta_j| = 0.0
+beta: Jc = 162 at 2400 bits: 164 s
+beta: Jc = 162 at 3200 bits: 174 s
+  largest relative difference of the midpoints between 2400 and 3200 bits, j < 162: 1.28e-598 (at j = 161)
+  against the exact values of v45, j <= 8: largest relative error 1.73e-900
+  parity: largest |wrong part|/|beta_j| = 0.0
+[403 s]
+######## exact.py 160000
+series mod 32 primes to n = 160000: 225 s
+(L1) theta4*O = v1(-q) - 2P exactly to q^160000: True
+CRT done: 236 s; modulus 2^992; largest |OE(n)| = 10^239.0, |c| = 10^171.0, |V1| = 10^84.0, |p| = 10^171.0
+first 3000 coefficients of all four series equal to a direct computation in integers: True
+last 50 coefficients equal with 32 other primes: True
+[470 s]
+[469 s]
+######## large_n.py
+== Theorems 231, 233, 243 at 20 values of n (J = floor(sqrt n / 2)) ==
+   n      J   R231=(c-C_J-F4)*n*e^{-w}   (-2p-C_J): log/sqrt n, and /e^{0.4999 sqrt n}   R243=(OE-M-(-1)^n W-F4)*n^{5/4}*e^{-w}   (w = sqrt(Vn)/2)
+ 30000   86   +0.15561                     0.30060   1.020e-15          +0.19814
+ 31963   89   -0.04821                     0.30009   3.060e-16          +0.02802
+ 34053   92   -0.05341                     0.30405   2.016e-16          +0.11895
+ 36281   95   +0.05505                     0.30257   4.749e-17          -0.08310
+ 38655   98   +0.05533                     0.30367   1.757e-17          +0.04782
+ 41183  101   -0.05508                     0.30112   3.028e-18          -0.02612
+ 43877  104   -0.05349                     0.30454   1.690e-18          -0.00803
+ 46748  108   -0.10365                     0.30797   9.495e-19          -0.09595
+ 49806  111   -0.16052                     0.30846   2.790e-19          -0.04393
+ 53064  115   -0.20233                     0.30907   8.104e-20          -0.04222
+ 56535  118   -0.02097                     0.30718   1.256e-20          -0.04445
+ 60234  122   +0.09303                     0.29857   3.473e-22          +0.00027
+ 64174  126   +0.07483                     0.30859   8.973e-22          +0.05993
+ 68372  130   +0.20096                     0.31173   4.286e-22          +0.05827
+ 72845  134   -0.04213                     0.31161   8.492e-23          -0.04439
+ 77610  139   +0.10413                     0.31329   2.647e-23          +0.07147
+ 82688  143   +0.19517                     0.31125   2.759e-24          +0.03616
+ 88097  148   -0.05323                     0.31169   5.480e-25          +0.02678
+ 93860  153   -0.19150                     0.31275   1.257e-25          -0.03795
+100000  158   -0.12334                     0.31227   1.705e-26          -0.06939
+   largest |R231| = 0.2023, largest |R243| = 0.1981 [15 s]
+   n = 100000, Theorem 231 with 118 terms: R231 = -0.123344
+   n = 100000, Theorem 231 with 138 terms: R231 = -0.123344
+   n = 100000, Theorem 231 with 158 terms: R231 = -0.123344
+   n = 100000, Theorem 231 with 162 terms: R231 = -0.123344
+== Theorem 243: the remainder on windows of 12 consecutive n, split by period ==
+   n0      |period-3 part| (q = omega)   |period-4 part| (q = +-i)   rest     [all in units n^{-5/4} e^{w}]   period-3 in units n^{-3/4} e^{0.468 sqrt n}: residues n = 0, 1, 2 mod 3
+    12000   0.8202                        0.0603                     0.0003                                     +0.335 -0.049 -0.286
+    20004   0.3430                        0.0819                     0.0003                                     +0.336 -0.049 -0.287
+    30000   0.1367                        0.0935                     0.0001                                     +0.336 -0.049 -0.287
+    32004   0.1153                        0.0828                     0.0002                                     +0.336 -0.049 -0.287
+    34008   0.0979                        0.0608                     0.0002                                     +0.337 -0.050 -0.287
+    36000   0.0834                        0.0302                     0.0003                                     +0.336 -0.048 -0.288
+    38004   0.0713                        0.0422                     0.0003                                     +0.337 -0.050 -0.287
+    40008   0.0612                        0.0808                     0.0002                                     +0.336 -0.049 -0.288
+    50004   0.0297                        0.0979                     0.0001                                     +0.337 -0.049 -0.288
+    60000   0.0153                        0.0387                     0.0002                                     +0.338 -0.052 -0.286
+    70008   0.0082                        0.0304                     0.0002                                     +0.334 -0.043 -0.290
+    80004   0.0046                        0.0270                     0.0002                                     +0.341 -0.059 -0.283
+    90000   0.0027                        0.0758                     0.0001                                     +0.337 -0.039 -0.298
+    99984   0.0015                        0.0851                     0.0001                                     +0.322 -0.036 -0.286
+[97 s]
+[98 s]
+######## p2_large_order.py
+== beta (q = -1): S = (0.0 + 1.01494160641j), kappa should be 0.159154943091895 ==
+  j =  60: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.000367, 6.44e-6, 1.26e-8, 1.22e-12, 7.12e-21  | Im kappa(j, j/2) = 0.0
+  j =  80: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.000275, 3.6e-6, 3.87e-9, 1.08e-13, 5.88e-27  | Im kappa(j, j/2) = 0.0
+  j = 100: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.00022, 2.3e-6, 1.56e-9, 1.67e-14, 5.01e-33  | Im kappa(j, j/2) = 0.0
+  j = 120: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.000183, 1.6e-6, 7.45e-10, 3.71e-15, 4.36e-39  | Im kappa(j, j/2) = 0.0
+  j = 140: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.000157, 1.17e-6, 3.99e-10, 1.04e-15, 3.85e-45  | Im kappa(j, j/2) = 0.0
+  j = 161: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.000137, 8.84e-7, 2.27e-10, 3.32e-16, 1.73e-51  | Im kappa(j, j/2) = 0.0
+  S from j c_j/c_{j+1}, Richardson with 3 terms: window j = 100.. -> (0.0 + 1.0149417253j), window j = 150.. -> (0.0 + 1.01494164275j); |S_est - S| = 1.19e-7, 3.63e-8
+  S from j c_j/c_{j+1}, Richardson with 4 terms: window j = 100.. -> (0.0 + 1.01494160777j), window j = 150.. -> (0.0 + 1.01494160669j); |S_est - S| = 1.36e-9, 2.8e-10
+  three-term fit of kappa(j, 1) on j = 100, 110, 120: constant = 0.159154941496 (kappa = 0.159154943092)
+  three-term fit of kappa(j, 1) on j = 140, 150, 160: constant = 0.159154942478 (kappa = 0.159154943092)
+== alpha (q = 1): S = -3.94784176044, kappa should be 0.318309886183791 ==
+  j =  60: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.00116, 3.04e-5, 5.03e-8, 4.84e-12, 2.85e-20  | Im kappa(j, j/2) = 0.0
+  j =  80: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.000872, 1.7e-5, 1.55e-8, 4.27e-13, 2.35e-26  | Im kappa(j, j/2) = 0.0
+  j = 100: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.000699, 1.09e-5, 6.24e-9, 6.65e-14, 2.0e-32  | Im kappa(j, j/2) = 0.0
+  j = 120: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.000583, 7.52e-6, 2.98e-9, 1.47e-14, 1.74e-38  | Im kappa(j, j/2) = 0.0
+  j = 140: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.0005, 5.51e-6, 1.6e-9, 4.14e-15, 1.54e-44  | Im kappa(j, j/2) = 0.0
+  j = 161: kappa(j, K) - kappa for K = 1, 2, 4, 8, j/2: -0.000435, 4.16e-6, 9.07e-10, 1.32e-15, 6.91e-51  | Im kappa(j, j/2) = 0.0
+  S from j c_j/c_{j+1}, Richardson with 3 terms: window j = 100.. -> -3.94784327932, window j = 150.. -> -3.94784221718; |S_est - S| = 1.52e-6, 4.57e-7
+  S from j c_j/c_{j+1}, Richardson with 4 terms: window j = 100.. -> -3.94784175331, window j = 150.. -> -3.94784175907; |S_est - S| = 7.13e-9, 1.37e-9
+  three-term fit of kappa(j, 1) on j = 100, 110, 120: constant = 0.318309934543 (kappa = 0.318309886184)
+  three-term fit of kappa(j, 1) on j = 140, 150, 160: constant = 0.318309904892 (kappa = 0.318309886184)
+== Lemma P255: saddles on the sheets of the dilogarithm ==
+  q = 1: A = 0.4934802201; saddle values found (|a| <= 3, |b| <= 1): [(-19.245729, -0.0), (-15.297887, 0.0), (0.49348, 0.0), (4.441322, 0.0), (20.232689, 0.0), (24.180531, 0.0), (39.971898, 0.0), (43.91974, 0.0), (63.658948, 0.0)]
+     smallest distances |Phi - A| to the other values: [3.94784176, 15.791367042, 19.739208802]
+  q = -1: A = (0.0 + 0.5074708032j); saddle values found (|a| <= 3, |b| <= 1): [(-19.739209, -0.507471), (-19.739209, 0.507471), (-9.869604, -0.507471), (-9.869604, 0.507471), (0.0, -0.507471), (0.0, 0.507471), (9.869604, -0.507471), (9.869604, 0.507471), (19.739209, -0.507471), (19.739209, 0.507471), (29.608813, -0.507471), (29.608813, 0.507471)]
+     smallest distances |Phi - A| to the other values: [1.014941606, 9.869604401, 9.921652962]
+  2 pi^2/5 = 3.94784176, V = 1.014941606
+[10 s]
+######## p2_v221.py
+== Corollary 88 (i): -2p(n) - C_J(n) - S6(n) in units n^-1 e^{sqrt(Vn)/3} ==
+  n =  30000: (-2p - C_J - S6) n e^{-x} = -0.0059;  with C6_2 (d_0, d_1): +0.00135;  C6_1/S6 = 1.000000
+  n =  31963: (-2p - C_J - S6) n e^{-x} = -0.1124;  with C6_2 (d_0, d_1): -0.00009;  C6_1/S6 = 1.000000
+  n =  34053: (-2p - C_J - S6) n e^{-x} = -0.0879;  with C6_2 (d_0, d_1): +0.00013;  C6_1/S6 = 1.000000
+  n =  36281: (-2p - C_J - S6) n e^{-x} = -0.1009;  with C6_2 (d_0, d_1): +0.00023;  C6_1/S6 = 1.000000
+  n =  38655: (-2p - C_J - S6) n e^{-x} = +0.1353;  with C6_2 (d_0, d_1): +0.00133;  C6_1/S6 = 1.000000
+  n =  41183: (-2p - C_J - S6) n e^{-x} = +0.1564;  with C6_2 (d_0, d_1): +0.00152;  C6_1/S6 = 1.000000
+  n =  43877: (-2p - C_J - S6) n e^{-x} = -0.1120;  with C6_2 (d_0, d_1): +0.00004;  C6_1/S6 = 1.000000
+  n =  46748: (-2p - C_J - S6) n e^{-x} = +0.0145;  with C6_2 (d_0, d_1): +0.00140;  C6_1/S6 = 1.000000
+  n =  49806: (-2p - C_J - S6) n e^{-x} = +0.1216;  with C6_2 (d_0, d_1): +0.00052;  C6_1/S6 = 1.000000
+  n =  53064: (-2p - C_J - S6) n e^{-x} = -0.0510;  with C6_2 (d_0, d_1): +0.00058;  C6_1/S6 = 1.000000
+  n =  56535: (-2p - C_J - S6) n e^{-x} = +0.0355;  with C6_2 (d_0, d_1): +0.00128;  C6_1/S6 = 1.000000
+  n =  60234: (-2p - C_J - S6) n e^{-x} = +0.1005;  with C6_2 (d_0, d_1): +0.00143;  C6_1/S6 = 1.000000
+  n =  64174: (-2p - C_J - S6) n e^{-x} = +0.1006;  with C6_2 (d_0, d_1): -0.00009;  C6_1/S6 = 1.000000
+  n =  68372: (-2p - C_J - S6) n e^{-x} = -0.0892;  with C6_2 (d_0, d_1): -0.00146;  C6_1/S6 = 1.000000
+  n =  72845: (-2p - C_J - S6) n e^{-x} = -0.1253;  with C6_2 (d_0, d_1): -0.00142;  C6_1/S6 = 1.000000
+  n =  77610: (-2p - C_J - S6) n e^{-x} = +0.1039;  with C6_2 (d_0, d_1): +0.00012;  C6_1/S6 = 1.000000
+  n =  82688: (-2p - C_J - S6) n e^{-x} = +0.1511;  with C6_2 (d_0, d_1): +0.00118;  C6_1/S6 = 1.000000
+  n =  88097: (-2p - C_J - S6) n e^{-x} = +0.1526;  with C6_2 (d_0, d_1): +0.00112;  C6_1/S6 = 1.000000
+  n =  93860: (-2p - C_J - S6) n e^{-x} = +0.1494;  with C6_2 (d_0, d_1): +0.00113;  C6_1/S6 = 1.000000
+  n = 100000: (-2p - C_J - S6) n e^{-x} = +0.0283;  with C6_2 (d_0, d_1): +0.00098;  C6_1/S6 = 1.000000
+  largest: 0.1564 with S6, 0.00152 with two terms of the sixth roots [3 s]
+== Corollary 87 at q = zeta e^{-tau}, tau = t(1 + i sigma), from the exact coefficients to n = 160000 ==
+  t = 0.005, sigma = -3.873: t log|v1(-q)| = +0.00267 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 1.72e-02, |tau|^2 = 4.0e-04, e^{V/(72t)}/main = 1.7e-01
+  t = 0.005, sigma = -3.000: t log|v1(-q)| = +0.00282 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 8.25e-03, |tau|^2 = 2.5e-04, e^{V/(72t)}/main = 7.7e-02
+  t = 0.005, sigma = -1.000: t log|v1(-q)| = +0.00321 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 5.96e-04, |tau|^2 = 5.0e-05, e^{V/(72t)}/main = 5.4e-03
+  t = 0.005, sigma = +0.000: t log|v1(-q)| = +0.00344 (bound 0.0023 + t log(C t^-C));  (b) gives no information at sigma = 0 (main term below e^{V/(72t)})
+  t = 0.005, sigma = +1.000: t log|v1(-q)| = +0.00371 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 1.28e-01, |tau|^2 = 5.0e-05, e^{V/(72t)}/main = 6.3e-01
+  t = 0.005, sigma = +3.000: t log|v1(-q)| = +0.00429 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 4.29e-01, |tau|^2 = 2.5e-04, e^{V/(72t)}/main = 4.0e+00
+  t = 0.005, sigma = +3.873: t log|v1(-q)| = +0.00449 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 7.75e-01, |tau|^2 = 4.0e-04, e^{V/(72t)}/main = 6.9e+00
+  t = 0.0025, sigma = -3.873: t log|v1(-q)| = +0.00151 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 8.89e-04, |tau|^2 = 1.0e-04, e^{V/(72t)}/main = 1.3e-01
+  t = 0.0025, sigma = -3.000: t log|v1(-q)| = +0.00156 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 2.04e-04, |tau|^2 = 6.2e-05, e^{V/(72t)}/main = 3.1e-02
+  t = 0.0025, sigma = -1.000: t log|v1(-q)| = +0.00167 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 8.92e-06, |tau|^2 = 1.3e-05, e^{V/(72t)}/main = 2.3e-04
+  t = 0.0025, sigma = +0.000: t log|v1(-q)| = +0.00173 (bound 0.0023 + t log(C t^-C));  (b) gives no information at sigma = 0 (main term below e^{V/(72t)})
+  t = 0.0025, sigma = +1.000: t log|v1(-q)| = +0.00180 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 3.93e-02, |tau|^2 = 1.3e-05, e^{V/(72t)}/main = 5.3e-02
+  t = 0.0025, sigma = +3.000: t log|v1(-q)| = +0.00196 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 1.05e-01, |tau|^2 = 6.2e-05, e^{V/(72t)}/main = 3.2e+00
+  t = 0.0025, sigma = +3.873: t log|v1(-q)| = +0.00203 (bound 0.0023 + t log(C t^-C));  -2P against two terms: relative error 1.11e-01, |tau|^2 = 1.0e-04, e^{V/(72t)}/main = 1.1e+01
+  [29 s]
+== Observation M88 ==
+  (a) max of V(sigma/(2m) - m/36) = 0.395264 at sigma = 2.49366 (text 0.3953 at 2.494); zero at sigma = 17.9443 (text 17.94)
+  (b) rectangle [L, 0.55] x [B, 1.0]: min |f| on left, bottom, right, top; pi * dist(G, uh = 0); winding
+      [-1.42, 0.55] x [-1.1, 1.0]: 0.3866 0.4286 0.4655 0.4807 | 0.4737 | winding 2.000   (text (0.3866, 0.4286, 0.4655, 0.4807, 0.4737))
+      [-1.43, 0.55] x [-1.1, 1.0]: 0.3948 0.4286 0.4655 0.4807 | 0.4423 | winding 2.000   (text (0.3948, 0.4286, 0.4655, 0.4807, 0.4423))
+      [-1.44, 0.55] x [-1.1, 1.0]: 0.4029 0.4286 0.4655 0.4807 | 0.4109 | winding 2.000   (text (0.4029, 0.4286, 0.4655, 0.4807, 0.4109))
+      [-1.45, 0.55] x [-1.1, 1.0]: 0.4111 0.4286 0.4655 0.4807 | 0.3795 | winding 2.000   (text (0.4111, 0.4286, 0.4655, 0.4807, 0.3795))
+      [-1.48, 0.55] x [-1.1, 1.0]: 0.4354 0.4286 0.4655 0.4807 | 0.2852 | winding 2.000   (text (0.4354, 0.4286, 0.4655, 0.4807, 0.2852))
+      [-1.48, 0.55] x [-1.2, 1.0]: 0.4354 0.5017 0.4655 0.4807 | 0.2852 | winding 2.000   (text (0.4354, 0.5017, 0.4655, 0.4807, 0.2852))
+      [-1.52, 0.55] x [-1.4, 1.0]: 0.4675 0.6621 0.4655 0.4807 | 0.1596 | winding 2.000   (text (0.4675, 0.6621, 0.4655, 0.4807, 0.1596))
+      largest difference from the table: 0.00005
+  (c) R = 0.40, left side -1.44, bottom -1.1: smallest pi|uh| - (R - |f|) on a 241 x 241 grid = 0.519 (text 0.519, 0.436, 0.358 in this order)
+  (c) R = 0.43, left side -1.48, bottom -1.2: smallest pi|uh| - (R - |f|) on a 241 x 241 grid = 0.433 (text 0.519, 0.436, 0.358 in this order)
+  (c) R = 0.46, left side -1.52, bottom -1.4: smallest pi|uh| - (R - |f|) on a 241 x 241 grid = 0.355 (text 0.519, 0.436, 0.358 in this order)
+[501 s]
+[502 s]
+######## p3_v224.py
+M91 (text range, 40 <= n < 12000): 33 pairs; equal to the predicted floor(t_m + 17 sqrt3/216): True; m where floor(t_m) differs: [27, 32]
+M91 (twice, 40 <= n < 24000): 48 pairs; equal to the predicted floor(t_m + 17 sqrt3/216): True; m where floor(t_m) differs: [27, 32, 39, 40, 43, 46, 49]
+M91 (to n = 160000, 40 <= n < 160000): 127 pairs; equal to the predicted floor(t_m + 17 sqrt3/216): True; m where floor(t_m) differs: [27, 32, 39, 40, 43, 46, 49, 52, 53, 83, 87, 99, 100, 112, 114, 116]
+M92 (250 <= n < 80000): 86 triples; equal to the shifted indices (43 even, 43 odd): True; paper's indices with dist >= 1/4 that are not triples: even m [27, 31, 32, 39, 43], odd m [25, 26, 27, 40]
+M92 (250 <= n < 159998): 123 triples; equal to the shifted indices (61 even, 62 odd): True; paper's indices with dist >= 1/4 that are not triples: even m [27, 31, 32, 39, 43, 46, 49, 53], odd m [25, 26, 27, 40]
+  D- = 0.511498, D+ = -0.431311 (text 0.511498, -0.431311)
+M90 (c): g(n) != 0 for 395 of n = 0..400, 795 of n = 0..800; largest |g(n)|, n <= 400: 1424802; (1 + q)G(-1; q) begins [(0, 1), (2, -1), (6, -1), (11, 1)]; its largest |coefficient| to q^400: 24062, to q^800: 111270868
+   the n <= 800 with g(n) = 0: [2, 3, 4, 5, 25, 67]
+M90 (b): g(n) - (-1)^n Wt_J(n) in units e^{sqrt(Vn)/2}, J = floor(sqrt n/2); leading term ratio
+   n =   1600: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = +0.00054;  (-1)^n g/leading = 1.00115
+   n =   1601: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = -0.00129;  (-1)^n g/leading = 1.00104
+   n =   6400: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = -0.00045;  (-1)^n g/leading = 1.01462
+   n =   6401: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = +0.00018;  (-1)^n g/leading = 1.01358
+   n =  12800: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = +0.00031;  (-1)^n g/leading = 0.99840
+   n =  12801: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = -0.00032;  (-1)^n g/leading = 0.99840
+   n =  25600: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = +0.00008;  (-1)^n g/leading = 0.99879
+   n =  25601: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = +0.00004;  (-1)^n g/leading = 0.99878
+   n =  51200: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = +0.00008;  (-1)^n g/leading = 0.99691
+   n =  51201: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = -0.00012;  (-1)^n g/leading = 0.99688
+   n = 100000: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = -0.00004;  (-1)^n g/leading = 0.99917
+   n =  99999: (g - (-1)^n Wt_J) e^{-sqrt(Vn)/2} = +0.00000;  (-1)^n g/leading = 0.99917
+[3 s]
+[3 s]
