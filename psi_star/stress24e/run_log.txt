@@ -1,0 +1,63 @@
+######## p1_audit.py
+== 24e.1 the audited constants ==
+-- v123 (Theorem 122 Step 5; Theorem 123 Steps 5, 6; Lemma P102 (ii)) --
+  g(1) = arctan(sqrt3 tanh 1/2) = 0.6749911332: lower bound 0.6749 holds: True; the first version's 0.6750 is above it: True
+  inf over 0 < r <= 12 of int_0^r g / min(r^2, r) = 0.37894522 (the statement needs 0.3374; the first version's 0.3375 is also true: the slip was in the derivation)
+  int_0^1 g = 0.378945 (text 0.3789)
+  3 ln2/(16 pi) = 0.041369175: 0.0413 is a lower bound: True; 0.0414 (first version) is not: True
+  max over [0, 5pi/3] of Cl2(th) - Cl2(pi/3) + 0.0414 (th - pi/3)^2 = 0.0 (<= 0: the inequality is true with 0.0414 as well)
+  0.2237^2/(4*0.3374) = 0.037078905 <= 0.0371: True;  (1 - e^-pi)^-1 = 1.0451657
+  derived constants: 0.3374 - 1/8 = 0.2124 >= 0.2124; 0.6749 - 0.3375 ... the linear constant 0.6749 - 1/4 - 0.3375 = 0.0874 (text 0.0874 from -0.6749 r + 0.3375 + r/4 <= -0.0874 r for r >= 1)
+-- v124 (Lemma P90 (ii) of v110; Lemma Phi; Theorem 6 of v19; Proposition 1 (iv) of v15) --
+  A(pi/3, pi/3) = 0.433013 against (1/2) tan(pi/3) = 0.866025: the old bound fails; (1/2) min(tan, sin 2beta) = 0.433013 holds
+  min over 0 < beta < pi/2, |t| <= beta of A - (1/2) min(tan beta, sin 2beta) = -2.58287e-41 (>= 0)
+  -lambda_70 = 0.831379472 < 0.832 (first version 0.831, not an upper bound: True); (pi/2) cos50 - 0.832 sin50 = 0.372339 > 0.372; (pi/2) cos60 - ln2 sin60 = 0.185115 >= 0.185
+  four brackets of Cl2(pi/3)/(sqrt3/2): exactly 414173156523019011/353923048141062400 = 1.170235052 > 1.1702: True; 0.866*1.1702 - 0.8225 = 0.190893 > 0.19
+  text's fraction 414173156523019011/353923048141062400: equal to mine: True
+-- v126, v127, v121 (Theorem 124, Steps 3 and 5; Corollary 14) --
+  lambda0 = (3 - sqrt5)/4 = 0.1909830056; min of the form minus lambda0 on the circle 7.4e-10 (>= 0); with 0.191 (rounded up): -1.7e-5 (< 0: not a lower bound)
+  gamma = lambda0 s/2 = 0.042705098; E = pi^2/(3s) - gamma 12.5^2 = 0.683697173 < 0.684: True
+  T* = 0.07335124, T = 0.1640184, Li2(e^{-6s}) = 0.06954295; exponents with T*: -7.903142, -6.799687 (< -7.90, -6.79); with T: -7.721808, -6.618353 (v122 printed -6.62 as a bound: False; -6.61 holds)
+  Cl2 cos(eps1) = 0.90779137 > 0.9077; (pi^2/6) s = 0.73563688 < 0.7357; (11 pi^2/60) s = 0.80920057 < 0.8093; (pi^2/12) s = 0.36781844 < 0.3679; (2 pi^2/3) s = 2.9425475 > 2.942
+  Step 5 of Theorem 124: 0.27 + (pi^2/12) s = 0.637818 < 0.64 (alpha+ H(1), beta- H(-1/p)); 1.6 - (2 pi^2/3) s = -1.34255 < 0 (beta+ H(1/p)); 0.64 < 0.9077
+-- Theorem 124 on the ray arg x = arctan(1/2): G(eps) = sum_{r,s} eps^r c_r w_s p^{-rs} at p = -p0 against A_eps exp(-i Cl2/t) --
+  A+ = (0.856848 - 0.713678j) (text 0.85685 - 0.71368i), A- = (0.0140416 - 0.729891j) (text 0.01404 - 0.72989i)
+  |t| = 0.2: |G(+1)/main - 1| = 0.0894, |G(-1)/main - 1| = 0.1388 (text 0.0894/0.0442/0.0217 and 0.1388/0.0678/0.0330 at |t| = 0.2/0.1/0.05)
+  |t| = 0.1: |G(+1)/main - 1| = 0.0442, |G(-1)/main - 1| = 0.0678 (text 0.0894/0.0442/0.0217 and 0.1388/0.0678/0.0330 at |t| = 0.2/0.1/0.05)
+  |t| = 0.05: |G(+1)/main - 1| = 0.0217, |G(-1)/main - 1| = 0.0330 (text 0.0894/0.0442/0.0217 and 0.1388/0.0678/0.0330 at |t| = 0.2/0.1/0.05)
+[17 s]
+######## p1_readings.py
+Thm 122 Step 5: max g'' on (0, 20] = -1.785e-9 (<= 0: concave)
+  Im V' = g(r) on the line Im w = 2pi/3, checked in the log of the reading run (4e-16)
+  0.3374 - 1/8 = 0.21239999999999998 ; 0.6749 - 1/4 - 0.3375 = 0.0874
+  Gamma_v: 1 + ln(1 - e^-2) = 0.854587 > 0.85; pi/3 - asin(e^-2) = 0.911446 > 0
+Thm 123 Step 6: max of pi^2/4 - s^2/4 - Li2(e^-s) = 1.809427474 at e^{-s/2} = 0.6180339887 (golden ratio - 1 = 0.6180339887 )
+  1.81 is an upper bound: True ; margin of 1.81 tau <= H(v-) - 0.52 at tau = 1/2: 0.00117512 (with the exact max: 0.00146139 )
+  Lambda_R exponent: pi/2 + 1/4 - 2 pi = -4.46239 (text -4.46)
+  0.52 cos(arctan 1/2) = 0.465102 (text O(e^{-0.46/|t|}))
+  1/(1 - e^-pi) = 1.04517 <= 1.05
+Thm 123 Step 5: max of [H - H(v-)] + 0.04 min(l^2, l) on L'' (grid) = 1.556e-63 (<= 0)
+Lemma P102 (ii): 0.2 / cos(arctan 1/2) = 0.2236068 <= 0.2237: True
+[2 s]
+######## p1_thm110.py
+== Q = (0.25 + 0.15j)  |Q| = 0.2915 ==
+  three-term relation on the P80 values, j = -6..4: max residual 2.28e-40
+  (a) r = 0.45: max over j = -4..4 of |integral - u_j| = 2.54e-40
+  (a) r = 0.70: max over j = -4..4 of |integral - u_j| = 8.17e-40
+  r = 0.45 minus r = 0.175 (encloses only t = Q): (1.0 + 7.46163406284e-41j); residue formula n = 0: 1
+  (a) residues at Q^{n+1}, n = 0..3, j = -2, 0, 3: max relative error 2.31e-40
+  (b) first identity, 0 <= m <= c <= 3: max |lhs - rhs| = 2.61e-39
+  (b) second identity, 0 <= m <= c + 1, c <= 3: max |lhs - rhs| = 1.76e-37
+  (c) k = 2, l = 1: R (v101, u_j, m < 10) = (0.24862023333287 + 0.12814713696297j), kernel integral = (0.24862023333287 + 0.12814713696297j), |diff| = 2.69e-30
+  (c) k = 2, l = 2: R (v101, u_j, m < 10) = (-0.128801355553845 - 0.0370148859949749j), kernel integral = (-0.128801355553845 - 0.0370148859949749j), |diff| = 3.48e-36
+== Q = (-0.3 + 0.2j)  |Q| = 0.3606 ==
+  three-term relation on the P80 values, j = -6..4: max residual 6.2e-39
+  (a) r = 0.45: max over j = -4..4 of |integral - u_j| = 6.03e-39
+  (a) r = 0.70: max over j = -4..4 of |integral - u_j| = 6.83e-39
+  r = 0.45 minus r = 0.216 (encloses only t = Q): (1.0 + 1.97302823777e-42j); residue formula n = 0: 1
+  (a) residues at Q^{n+1}, n = 0..3, j = -2, 0, 3: max relative error 2.57e-40
+  (b) first identity, 0 <= m <= c <= 3: max |lhs - rhs| = 2.53e-39
+  (b) second identity, 0 <= m <= c + 1, c <= 3: max |lhs - rhs| = 1.45e-38
+  (c) k = 2, l = 1: R (v101, u_j, m < 10) = (-0.317025336962162 + 0.148890130691628j), kernel integral = (-0.317025336962162 + 0.148890130691628j), |diff| = 5.41e-25
+  (c) k = 2, l = 2: R (v101, u_j, m < 10) = (0.169574548096429 - 0.0294000880353678j), kernel integral = (0.169574548096429 - 0.0294000880353678j), |diff| = 7.25e-30
+[967 s]
