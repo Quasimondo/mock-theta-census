@@ -18094,8 +18094,11 @@
    "status": "partial",
    "parts": {
     "given Proposition 3.2 of the paper": "proved",
+    "given the pair relative to 1 of BLR Lemma 3.1": "proved",
     "negative halves": "proved",
-    "positive halves, given Proposition 3.2 of the paper": "proved"
+    "positive half of a": "proved",
+    "positive halves, given Proposition 3.2 of the paper": "proved",
+    "positive halves, given the pair relative to 1 of BLR Lemma 3.1": "proved"
    },
    "decls": [
     {
@@ -18121,6 +18124,30 @@
      "file": "lean/MockTheta/N75C1Cor67.lean",
      "line": 104,
      "scope": "**Corollary 67** (v204), given Proposition 3.2 of the paper: the negative halves (`N64.n64_corollary67`, including `Φ_{a,b} = e(B(a, b))·u_{α,β}`) and the positive halves (`n75_c1_cor67_pos`)."
+    },
+    {
+     "name": "MockTheta.N75.n75_l_cor67a_pos",
+     "part": "positive half of a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75LCor67.lean",
+     "line": 41,
+     "scope": "**Corollary 67** (v204), the positive half of (a): for `1 ≤ ℓ ≤ k`, `β = 2k + 1 − 2ℓ`, `Im τ > 0`, `q = e(τ)`, the positive half of `u_{(2k,β)}` is `2q^{Q(a)}F₂(k, ℓ; q²)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_l_cor67_pos",
+     "part": "positive halves, given the pair relative to 1 of BLR Lemma 3.1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75LCor67.lean",
+     "line": 59,
+     "scope": "**Corollary 67** (v204), the positive halves, given the Bailey pair relative to `1` of Lemma 3.1 of the paper: the positive half of `u_{(2k,β)}` is `2q^{Q(a)}F₂(k, ℓ; q²)` and that of `u_{(0,β)}` is `−q^{Q(a)}F₄(k, ℓ; q²)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_l_cor67",
+     "part": "given the pair relative to 1 of BLR Lemma 3.1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75LCor67.lean",
+     "line": 81,
+     "scope": "**Corollary 67** (v204), given the Bailey pair relative to `1` of Lemma 3.1 of the paper: the negative halves (`N64.n64_corollary67`) and the positive halves (`n75_l_cor67_pos`)."
     }
    ],
    "parts_stated": [

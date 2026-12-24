@@ -1888,3 +1888,7 @@ public import MockTheta.N74MHead
 public import MockTheta.N74MBulk
 public import MockTheta.N74MT124
 public import MockTheta.N74MCor
+public import MockTheta.N75LPairQ
+public import MockTheta.N75LConeF2
+public import MockTheta.N75LConeF4
+public import MockTheta.N75LCor67

@@ -164,6 +164,9 @@ RogersRamanujan, never `MockTheta`.
   the limit `a → ∞`** with general `b`: `Σ (−c)^m q^{m(m+1)/2}/(bq; q)_m =
   Σ (−c)ⁿ q^{n(3n+1)/2} ∏_{i<n}(b − cq^{i+1})(1 − cq^{2n+1})/(bq; q)_n` (`hasSum_falseThetaFine`;
   `b = −1` is `falseTheta`), by the functional equation `E(c) = (1 − b) + (b − cq)E(cq)`.
+- `QBinomialDual.lean`: the dual q-binomial sum
+  `Σ_d (−z)^d q^{C(d,2)}/((q)_d(q)_{M−d}) = (z;q)_M/(q)_M` (`sum_div_poch`), and
+  `(q^T;q)_M/(q)_M = [M+T−1; M]` (`poch_div_poch`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
@@ -865,6 +868,13 @@ RogersRamanujan, never `MockTheta`.
   (`‖c‖ ≤ 1`, `a, d ≥ 1`) at `‖Q‖ < 1`, with the norm sum bounded uniformly in `n` by
   `1/(‖Q‖; ‖Q‖)_∞` (`LEv.qPochhammer_C_pow_le`, `LEv.inv_qPochhammer_C_pow_le`), for termwise
   evaluation of sums `Σ_n σ_n x^{e_n}·(…)_n` with `e_n ≥ n`.
+- `BaileyAvgLimit.lean`: Bailey's lemma at `a = q`, `ρ₁ = q`, `ρ₂ = −q` (BLR (2.5)) for averaged
+  partial sums: for `0 < ‖q‖ < 1` and `Σ‖α_r‖/‖q‖^r < ∞`, the averages of the `2M`- and `(2M+1)`-term
+  partial sums of `Σ(−1)^j(q²;q²)_jβ_j` tend to `((1−q)/2)Σ(−1)^rα_r` (`tendsto_avg`); the finite
+  identity (`finite_identity`).
+- `BaileyOneLimit.lean`: Bailey's lemma (2.3) for pairs relative to 1: for `α₀ = 0` and
+  `Σ‖α_r‖ < ∞`, `Σ_{j≥1}(q²;q²)_{j−1}(−q)^jβ_j = Σ_r(−q)^rα_r/(1−q^{2r})` (`tendsto_one`); the kernel
+  of the finite form is a balanced ₃φ₂ summed by q-Pfaff–Saalschütz (`kernel_one`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

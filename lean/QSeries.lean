@@ -380,6 +380,9 @@ public import QSeries.Analytic.QPochhammerUpperLog
 public import QSeries.Analytic.PgramSimplePole
 public import QSeries.Analytic.DecreasingLaplaceMax
 public import QSeries.Analytic.LaurentEvalPochPow
+public import QSeries.Identities.QBinomialDual
+public import QSeries.Analytic.BaileyAvgLimit
+public import QSeries.Analytic.BaileyOneLimit
 
 /-!
 # QSeries
