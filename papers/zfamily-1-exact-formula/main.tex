@@ -45,7 +45,7 @@
 \begin{document}
 
 \begin{abstract}
-The series $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ contains Ramanujan's fifth-order mock theta functions $\psi_1$ ($z=1$) and $\psi_0$ ($z=q$). We prove an exact formula for it, for every $z$ and every $q$ in the unit disc: $F(z;q)$ is a state integral of Faddeev's quantum dilogarithm with a kernel, plus two state integrals without kernel times the series of the same kind at the dual nome. The state integrals without kernel are bilinear in a Nahm sum of rank one with a Jacobi variable. From the formula we derive the behaviour of $F(z;q)$ at the roots of unity $q=e^{2\pi i/X}$ with $X$ even, where the series is a finite sum: for $|z|=1$, $z\ne1$, it grows like $e^{X\Vol(z)/2\pi}$, where $\Vol(z)$ is the volume of the ideal hyperbolic tetrahedron with shape parameter $-\overline W$, $W^2+W=1/z$, with an explicit leading term. The proof is a saddle-point analysis on explicit contours, without computer assistance. At $z=1$ and $z=q$ the volume is $0$, the state integrals become entries of the $S$-matrix of the Rogers--Ramanujan functions, the kernel integral becomes a Mordell integral, and the formula becomes the classical transformation laws of the fifth-order mock theta functions. The exact formula and its form at $z=1$ and $z=q$ are formalised in Lean~4. This is the first part of a planned series; the further parts are to treat the modular group, the continuation across the real axis, and all roots of unity.
+The series $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ contains Ramanujan's fifth-order mock theta functions $\psi_1$ ($z=1$) and $\psi_0$ ($z=q$). We prove an exact formula for it, for every $z$ and every $q$ in the unit disc: $F(z;q)$ is a state integral of Faddeev's quantum dilogarithm with a kernel, plus two state integrals without kernel times the series of the same kind at the dual nome. The state integrals without kernel are bilinear in a Nahm sum of rank one with a Jacobi variable. From the formula we derive the behaviour of $F(z;q)$ at the roots of unity $q=e^{2\pi i/X}$ with $X$ even, where the series is a finite sum: for $|z|=1$, $z\ne1$, it grows like $e^{X\Vol(z)/2\pi}$, where $\Vol(z)$ is the volume of the ideal hyperbolic tetrahedron with shape parameter $-\overline W$, $W^2+W=1/z$, with an explicit leading term. The proof is a saddle-point analysis on explicit contours, without computer assistance. At $z=1$ and $z=q$ the volume is $0$, the state integrals become entries of the $S$-matrix of the Rogers--Ramanujan functions, the kernel integral becomes a Mordell integral, and the formula becomes the classical transformation laws of the fifth-order mock theta functions. The exact formula, its form at $z=1$ and $z=q$, the formula at even roots of unity and the volume rule are formalised in Lean~4. This is the first part of a planned series; the further parts are to treat the modular group, the continuation across the real axis, and all roots of unity.
 \end{abstract}
 
 \maketitle
@@ -84,7 +84,7 @@ The structure of the formula is the one found by Garoufalidis, Gu, Mari\~no and 
 The family treated here does not come from a knot, has a continuous Jacobi variable, and ends in Ramanujan's functions. The laws at $z=1$ are not new. We did not find the family with $z$ as a variable, a state integral of Faddeev's function for a mock theta function, or a growth rate at $e^{2\pi i/X}$ given by the volume of a tetrahedron that depends on a parameter. The search behind this sentence went through the papers citing \cite{GGMW}, \cite{GK}, \cite{GZ} and three papers on resurgence and modularity of mock theta functions (266 candidates, most of them judged by title and abstract; the record is in the project repository). It is partial, and nothing here is a claim of priority. The nearest results we know are the asymptotics of Nahm sums at roots of unity of Garoufalidis and Zagier \cite{GZ2}, where twisted Nahm sums occur with a fixed root of unity as twist.
 
 \subsection{Status of the claims}
-Every proof in this paper was written by an AI system and checked by a second one with programs of its own; none has been read by a mathematician. The proofs are complete arguments in the sense of the text: where a statement of the literature is used it is named, with the place where it is printed. Theorems \ref{thm:exact}, \ref{thm:bilinear} and \ref{thm:classical} are formalised in Lean~4, without assumptions (Section \ref{sec:comp}). Of the asymptotic part, Proposition \ref{prop:J} and the case $z=-1$ of Theorem \ref{thm:even} are formalised as well; Theorems \ref{thm:integrals} and \ref{thm:volume} and the general case of Theorem \ref{thm:even} are not, and they are tested numerically from the definitions (Section \ref{sec:comp}).
+Every proof in this paper was written by an AI system and checked by a second one with programs of its own; none has been read by a mathematician. The proofs are complete arguments in the sense of the text: where a statement of the literature is used it is named, with the place where it is printed. Theorems \ref{thm:exact}, \ref{thm:bilinear} and \ref{thm:classical} are formalised in Lean~4, without assumptions, and so are Proposition \ref{prop:J}, Theorem \ref{thm:even}, Theorem \ref{thm:integrals} for real $x$ and the volume rule of Theorem \ref{thm:volume}; Section \ref{sec:comp} says in which form. Theorem \ref{thm:integrals} for complex $x$ is not formalised. All statements are also tested numerically from the definitions (Section \ref{sec:comp}).
 
 \section{Setting and statements}\label{sec:setting}
 
@@ -1105,9 +1105,12 @@ Of the analytic sections the following are formalised, in part with a different 
 \item Lemma \ref{lem:Fad}: \texttt{N34.n34\_lemmaPhi} (Faddeev's integral for $\re b>0$, the products, the functional equations, the inversion relation) and \texttt{N43.n43\_lemmaU} ($|\Phi_b|=1$ on $\R$).
 \item Lemma \ref{lem:strip} (i), (ii), (iii) and Lemma \ref{lem:outside} (iii): \texttt{N49.n49\_lemmaF}, \texttt{N49.n49\_lemmaB}, for $0<|x|\le\frac14$ and $|\arg x|\le\pi/3$ (the range of this paper is larger).
 \item Proposition \ref{prop:J}: \texttt{N43.n43\_lemmaJ}, for every real $x>0$.
-\item Lemmas \ref{lem:radial}, \ref{lem:dual}, \ref{lem:cont} and Theorem \ref{thm:even} in the case $z=-1$, $a=\frac12$: \texttt{N47.n47\_lemmaR1}, \texttt{n47\_lemmaR2}, \texttt{n47\_lemmaR3} and \texttt{N47.n47\_thm9}, for every even $X\ge2$.
+\item Lemmas \ref{lem:radial}, \ref{lem:dual}, \ref{lem:cont} in the form needed, and Theorem \ref{thm:even}: \texttt{N47.n47\_lemmaR1}, \texttt{n47\_lemmaR2}, \texttt{n47\_lemmaR3} and \texttt{N51.n51\_thm14}, for every even $X\ge2$ and every real $a\le1$.
+\item Lemma \ref{lem:laplace}: \texttt{N51.n51\_lemmaL}, with the contour in a real parameter.
+\item Theorem \ref{thm:integrals} for real $x\to0^+$: \texttt{N51.n51\_dec\_thm7} (i) and \texttt{N51.n51\_grow\_thm13} (ii).
+\item Theorem \ref{thm:volume}: \texttt{N51.n51\_thm15}, in the form $F(z;e^{2\pi i/X})=\Pi\,(1+O(1/X))+E$ with $|E|\le1/(2\sqrt2\sin\pi a)+O(X^{1/2}e^{-\kappa})$, together with the limit of the theorem.
 \end{itemize}
-Not formalised: Laplace's method (Lemma \ref{lem:laplace}), Theorem \ref{thm:integrals}, Theorem \ref{thm:even} for general $z$, and Theorem \ref{thm:volume}. Each formal statement was compared with the written one by a second model; the comparison is the file \texttt{docs/lean-review.md} of the repository.
+Not formalised: Theorem \ref{thm:integrals} for complex $x$ (the sectors), and the asymptotic value of $|E_{\mathrm{dec}}|$ in Theorem \ref{thm:volume}, of which the formal statement has only the order. Each formal statement was compared with the written one by a second model; the comparison is the file \texttt{docs/lean-review.md} of the repository.
 
 \subsection*{Computations}
 The ancillary files contain four programs (Python~3 with mpmath; the second and the third also use numpy) with their logs. They compute the objects from their definitions: $\Phi_b$ from the products for $x\in\HH$ and from Faddeev's integral for real $x$, the integrals by quadrature along $L$, the series by summation.
@@ -1130,20 +1133,20 @@ The proofs and the text of this paper were produced with AI systems (Claude Fabl
 \bibitem{AG} G. E. Andrews, F. G. Garvan, Ramanujan's ``lost'' notebook VI: the mock theta conjectures, Adv. Math. 73 (1989), 242--255.
 \bibitem{AH} J. E. Andersen, S. K. Hansen, Asymptotics of the quantum invariants for surgeries on the figure 8 knot, J. Knot Theory Ramifications 15 (2006), 479--548; arXiv:math/0506456.
 \bibitem{AK} J. E. Andersen, R. Kashaev, A TQFT from quantum Teichm\"uller theory, Comm. Math. Phys. 330 (2014), 887--934; arXiv:1109.6295.
-\bibitem{CDS} O. Costin, G. V. Dunne, and Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034.
-\bibitem{D} W. Duke, Continued fractions and modular functions, Bull. Amer. Math. Soc. 42 (2005), 137--162.
+\bibitem{CDS} O. Costin, G. V. Dunne, A. Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034 (2026).
+\bibitem{D} W. Duke, Continued fractions and modular functions, Bull. Amer. Math. Soc. (N.S.) 42 (2005), 137--163.
 \bibitem{F} L. D. Faddeev, Discrete Heisenberg--Weyl group and modular group, Lett. Math. Phys. 34 (1995), 249--254; arXiv:hep-th/9504111.
 \bibitem{FKV} L. D. Faddeev, R. M. Kashaev, A. Yu. Volkov, Strongly coupled quantum discrete Liouville theory. I: Algebraic approach and duality, Comm. Math. Phys. 219 (2001), 199--219; arXiv:hep-th/0006156.
-\bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, arXiv:2111.04763.
+\bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, Comm. Math. Phys. 406 (2025), Paper No.~20; arXiv:2111.04763.
 \bibitem{GK} S. Garoufalidis, R. Kashaev, From state integrals to $q$-series, Math. Res. Lett. 24 (2017), 781--801; arXiv:1304.2705.
-\bibitem{GK2} S. Garoufalidis, R. Kashaev, Resurgence of Faddeev's quantum dilogarithm, arXiv:2008.12465.
-\bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-Series, and Modular Forms, Dev. Math. 23, Springer, 2012.
-\bibitem{GZ} S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055; arXiv:2111.06645.
+\bibitem{GK2} S. Garoufalidis, R. Kashaev, Resurgence of Faddeev's quantum dilogarithm, in: Topology and Geometry, IRMA Lect. Math. Theor. Phys. 33, EMS Press, Berlin, 2021, 257--272; arXiv:2008.12465.
+\bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-Series, and Modular Forms, Dev. Math. 23, Springer, New York, 2012, 95--144.
+\bibitem{GZ} S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055, 87 pp.; arXiv:2111.06645.
 \bibitem{GZ2} S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021), 219--238; arXiv:1812.07690.
 \bibitem{O} F. W. J. Olver, Asymptotics and Special Functions, A K Peters, 1997 (reprint of the edition of Academic Press, 1974).
 \bibitem{Si} A. V. Sills, An Invitation to the Rogers--Ramanujan Identities, CRC Press, 2018.
 \bibitem{Sl} L. J. Slater, Further identities of the Rogers--Ramanujan type, Proc. London Math. Soc. (2) 54 (1952), 147--167.
-\bibitem{W} C. Wheeler, Modular $q$-difference equations and quantum invariants of hyperbolic three-manifolds, dissertation, Universit\"at Bonn, 2023.
+\bibitem{W} C. Wheeler, Modular $q$-difference equations and quantum invariants of hyperbolic three-manifolds, Dissertation, Universit\"at Bonn, 2023.
 \bibitem{Wa} G. N. Watson, The mock theta functions (2), Proc. London Math. Soc. (2) 42 (1937), 274--304.
 \bibitem{Za} D. Zagier, The dilogarithm function, in: Frontiers in Number Theory, Physics, and Geometry II, Springer, 2007, 3--65.
 \bibitem{Zw} S. Zwegers, Mock theta functions, PhD thesis, Universiteit Utrecht, 2002; arXiv:0807.4834.
