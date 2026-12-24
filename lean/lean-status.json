@@ -7584,7 +7584,7 @@
    "v": 96,
    "kind": "Theorem",
    "label": "101",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "Im x > 0": "proved"
    },
@@ -7596,6 +7596,14 @@
      "file": "lean/MockTheta/N73FT101.lean",
      "line": 85,
      "scope": "**Theorem 101** of v96 (Observation M10 of v93): for `Im x > 0`, with `e₁ = 11/60`, `e₂ = 59/60`, `s_j = sin(jπ/5)`, `N = (2/√5)·[−s₂, s₁; s₁, s₂]`, and for `j = 1` (`a = ½`, `v = 0`), `j = 2` (`a = ½ + x`, `v = b`): `2πi·ν₀^{el}·I(v) = N_{j1}·e^{−2πix·e_j}·e^{−2πi·e₁/x}`, `−2πi·ν₀^{el}·p·I(v + 1/b) = N_{j2}·e^{−2πix·e_j}·e^{−2πi·e₂/x}`, and `2πi·ν₀^{el}·[p²·I(v) − p·I(v − 1/b)]` equals the second expression."
+    },
+    {
+     "name": "MockTheta.N73.n73f_theorem101_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT101C.lean",
+     "line": 289,
+     "scope": "**v96 Theorem 101**, whole: the identities on `ℂ′`, and below the axis the statements of Observation M10 of v93 (`x·A`, `x·B` for the law of v86 at `a = ½`, `½ + x`)."
     }
    ]
   },
