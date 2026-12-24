@@ -902,6 +902,9 @@ RogersRamanujan, never `MockTheta`.
   `|log|(a; q)_∞| + Re Li₂(a^m)/(m²t)| ≤ (1 + C_m)·log(1/(1 − |a|))`
   (`abs_log_norm_qPochhammerInf_add_li2_le`); `0 ≤ 1/(1 − e^{−x}) − 1/x ≤ 1`
   (`inv_one_sub_exp_neg_sub_inv`).
+- `RectIntSides.lean`: boundary integrals over rectangles: `rectInt_const_mul`, `rectInt_finset_sum`
+  (under `RectSidesIntegrable`), `norm_rectInt_le_of_bounds` (the norm is at most the sum of the
+  integrals of bounds on the four sides), `intervalIntegrable_sides_mul_altKer`, `continuousAt_altKer`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

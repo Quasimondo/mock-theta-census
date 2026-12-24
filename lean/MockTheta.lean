@@ -1993,3 +1993,16 @@ public import MockTheta.N76MPhase
 public import MockTheta.N76MLaplace
 public import MockTheta.N76MP298
 public import MockTheta.N76MP305
+public import MockTheta.N75PA
+public import MockTheta.N75PB
+public import MockTheta.N75PC
+public import MockTheta.N75PD
+public import MockTheta.N75PE
+public import MockTheta.N75PF
+public import MockTheta.N75PG
+public import MockTheta.N75PH
+public import MockTheta.N75PI
+public import MockTheta.N75PJ
+public import MockTheta.N75PK
+public import MockTheta.N75PL
+public import MockTheta.N75PM

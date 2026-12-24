@@ -392,6 +392,7 @@ public import QSeries.Analytic.LocalTaylorBound
 public import QSeries.Analytic.PolyMulTrunc
 public import QSeries.Analytic.LaplaceMonomial
 public import QSeries.Analytic.RootOfUnityDilog
+public import QSeries.Analytic.RectIntSides
 
 /-!
 # QSeries

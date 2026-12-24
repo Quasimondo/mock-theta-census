@@ -15342,6 +15342,26 @@
    ]
   },
   {
+   "id": "Corollary 43",
+   "v": 178,
+   "kind": "Corollary",
+   "label": "43",
+   "status": "partial",
+   "parts": {
+    "the analytic part of i and ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_p_cor43",
+     "part": "the analytic part of i and ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N75PK.lean",
+     "line": 341,
+     "scope": "**v178 Corollary 43, the analytic part**: (i) for `α = 1` (and `|b| ≤ 1`) Theorem 182 applies without further hypotheses: `f/E → C_f(ζ)`, `t·log|f| → π²/(15N²)` where `C_f(ζ) ≠ 0`, and at `ζ = −1` `C_f(−1) ≠ 0`, so the exponent is `1/60` there; (ii) for `α = 3`, given the inequality `S < π²/15` of Lemma P173 (b) of v179, the same holds."
+    }
+   ]
+  },
+  {
    "id": "Lemma P172",
    "v": 178,
    "kind": "Lemma",
@@ -15393,7 +15413,7 @@
    "v": 178,
    "kind": "Theorem",
    "label": "182",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the limit and the exponent": "proved"
    },
@@ -15405,6 +15425,54 @@
      "file": "lean/MockTheta/N75MT182f.lean",
      "line": 142,
      "scope": "**Theorem 182 of v178** (limits for two factors `1/(−q)`, one quadratic coefficient odd): for `f = Σ_{g,h≥0} σ′^g σ^h q^{g²+εg/2+bgh+(αh²+δh)/2}/((−q)_g(−q)_h)` at `q = ζe^{−t}`: if `S < π²/15`, then `f/E → C_f(ζ) = −2·Σ_{j=1}^{M} σ^j ζ^{((α−1)j²−(δ−1)j)/2}(−ζ; ζ)_{j−1}· λ^{σ′}_{ε−2bj}(ζ)`, and where `C_f(ζ) ≠ 0`, `t·log|f| → π²/(15N²)` (`κ(ζ) = 1/60`); at `ζ = −1`, `C_f = −2σ(−1)^{(α−δ)/2}λ^{σ′}_{ε−2b}(−1)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_p_thm182",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75PK.lean",
+     "line": 302,
+     "scope": "**v178 Theorem 182** (limits for two factors `1/(−q)`, one quadratic coefficient odd): for `f = Σ_{g,h≥0} σ′^g σ^h q^{g²+εg/2+bgh+(αh²+δh)/2}/((−q)_g(−q)_h)` at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`: if `S < π²/15`, then `f/E → C_f(ζ) = −2·Σ_{j=1}^{M} σ^j ζ^{((α−1)j²−(δ−1)j)/2}(−ζ; ζ)_{j−1}·λ^{σ′}_{ε−2bj}(ζ)`, and where `C_f(ζ) ≠ 0`, `t·log|f| → π²/(15N²)`. At `ζ = −1`: `C_f = −2σ(−1)^{(α−δ)/2}λ^{σ′}_{ε−2b}(−1)`, which is not `0`, and `f/f₀` tends to `±2φ^k` for `σ′ = +1` and to `±2φ^{k+1/2}` for `σ′ = −1`, `k` an integer. For `α = 1` and `|b| ≤ 1` the hypothesis holds: `S ≤ −π²/6`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 44",
+   "v": 179,
+   "kind": "Corollary",
+   "label": "44",
+   "status": "partial",
+   "parts": {
+    "the analytic part, given Lemma P173 a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_p_cor44",
+     "part": "the analytic part, given Lemma P173 a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75PM.lean",
+     "line": 53,
+     "scope": "**v179 Corollary 44, the analytic part**: for the functions with two factors `1/(−q)`, no coupling factor, both quadratic coefficients odd and the forms `(α, b, γ)` of Lemma P173 (a), given `S° < 0` for these forms (Lemma P173 (a)): at every primitive root of unity `ζ` of even order `N = 2M`, `f` is bounded on the radius, `f(ζe^{−t}) → f^♭(ζ)`, and `f(ζe^{−t})` has an asymptotic expansion to all orders (Theorem 184); at every primitive root of odd order the terms are bounded uniformly on the radius and `f(ρζ) → f°(ζ)` (Theorem 156 of v165)."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 45",
+   "v": 179,
+   "kind": "Corollary",
+   "label": "45",
+   "status": "partial",
+   "parts": {
+    "the analytic part, given Lemma P173 b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_p_cor45",
+     "part": "the analytic part, given Lemma P173 b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75PM.lean",
+     "line": 95,
+     "scope": "**v179 Corollary 45, the analytic part**: given the inequality `S < π²/15` for `α = 3` and `b = −1, 1, 2` (Lemma P173 (b)), Theorem 182 of v178 applies to these forms: `f/E → C_f(ζ)`, `t·log|f| → π²/(15N²)` where `C_f(ζ) ≠ 0`, and `C_f(−1) ≠ 0`."
     }
    ]
   },
@@ -15433,9 +15501,10 @@
    "v": 179,
    "kind": "Theorem",
    "label": "183",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "the bounds on the terms": "proved"
    },
    "decls": [
@@ -15454,6 +15523,22 @@
      "file": "lean/MockTheta/N75MT183.lean",
      "line": 56,
      "scope": "**Theorem 183 (a) of v179** (one variable): if `W(α) < 0`, then for every `J ≥ 0` `I = −Σ_{j=1}^{NJ} c_j + O(t^J)`, `I = Σ_h σ^h q^{(αh²+δh)/2}/(−q)_h`, `c_j = 2σ^j q^{((α−1)j²−(δ−1)j)/2}(−q)_{j−1}`."
+    },
+    {
+     "name": "MockTheta.N75.n75_p_thm183b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75PI.lean",
+     "line": 134,
+     "scope": "**v179 Theorem 183 (b)**: if `S° < 0`, then for every `J ≥ 0` `f = Σ_{j,j′=1}^{NJ} c_{j,j′} + O(t^J)`, `f = Σ_{m,n≥0} σ^m σ′^n q^{E(m,n)}/((−q)_m(−q)_n)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_p_thm183",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75PJ.lean",
+     "line": 39,
+     "scope": "**v179 Theorem 183** (terms at negative indices), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `0 < t ≤ 1`: (a) if `W(α) < 0`, then `I = −Σ_{j=1}^{NJ} c_j + O(t^J)` for every `J`; (b) if `S° < 0`, then `f = Σ_{j,j′=1}^{NJ} c_{j,j′} + O(t^J)` for every `J`; `|c_j| ≤ C·t^{⌊(j−1+M)/N⌋}`, `|c_{j,j′}| ≤ C·t^{⌊(j−1+M)/N⌋+⌊(j′−1+M)/N⌋}`."
     }
    ]
   },
@@ -15465,7 +15550,8 @@
    "status": "partial",
    "parts": {
     "given Theorem 183": "proved",
-    "one variable": "proved"
+    "one variable": "proved",
+    "without the formal series of the coefficients": "proved"
    },
    "decls": [
     {
@@ -15483,6 +15569,34 @@
      "file": "lean/MockTheta/N75MT183.lean",
      "line": 114,
      "scope": "**v179 Theorem 184, one variable**: if `W(α) < 0`, then `I(ζe^{−t}) → −2·Σ_{j=1}^{M} σ^j ζ^{((α−1)j²−(δ−1)j)/2}(−ζ; ζ)_{j−1}`, and `I(ζe^{−t})` has an asymptotic expansion `Σ_n a_n t^n` to all orders."
+    },
+    {
+     "name": "MockTheta.N75.n75_p_thm184",
+     "part": "without the formal series of the coefficients",
+     "status": "proved",
+     "file": "lean/MockTheta/N75PJ.lean",
+     "line": 68,
+     "scope": "**v179 Theorem 184** (radial limits and expansions), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`. If `S° < 0`: (1) `f` is bounded on the radius; (2) `f(ζe^{−t}) → f^♭(ζ) = Σ_{j,j′=1}^{M} c_{j,j′}(ζ)`; (3) `f(ζe^{−t})` has an asymptotic expansion `Σ_n a_n t^n` to all orders; (4) at `ζ = −1`: `f^♭(−1) = 4σσ′(−1)^{(α−δ)/2+b+(γ−ε)/2}`. One variable, if `W(α) < 0`: `I → −2·Σ_{j=1}^{M} σ^j ζ^{((α−1)j²−(δ−1)j)/2}(−ζ; ζ)_{j−1}`, with an expansion to all orders."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 46",
+   "v": 180,
+   "kind": "Corollary",
+   "label": "46",
+   "status": "partial",
+   "parts": {
+    "the analytic part, given Lemma P175": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_p_cor46",
+     "part": "the analytic part, given Lemma P175",
+     "status": "proved",
+     "file": "lean/MockTheta/N75PM.lean",
+     "line": 124,
+     "scope": "**v180 Corollary 46, the analytic part**: at every primitive root of unity `ζ` of even order `N = 2M`: case A (a factor `(−q)` and an alternating variable, given `S_F < 0`, Lemma P175): `f(ζe^{−t}) → f^♮(ζ)`; case B (two factors `(−q)`): `f(ζe^{−t}) → f(ζ)`; case C (factors `(−q)_m`, `1/(−q)_n` with `c = 2`, `a ≥ 1`, `b ≥ −1`): `f/E` converges, to `Σ_{m<M} s₁^m ζ^{(am²+dm)/2}(−ζ; ζ)_m λ_{e+2bm}(ζ)` without a sign on the growing variable (Theorem 171) and with `φ^{1/2}λ_{e+2bm+N}` with the sign `−` (Theorem 187), and `t·log|f| → π²/(15N²)` where the limit is not `0`."
     }
    ]
   },
@@ -15692,6 +15806,26 @@
    ]
   },
   {
+   "id": "Corollary 48",
+   "v": 182,
+   "kind": "Corollary",
+   "label": "48",
+   "status": "partial",
+   "parts": {
+    "the analytic part, given Lemmas P173 and P175": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_p_cor48",
+     "part": "the analytic part, given Lemmas P173 and P175",
+     "status": "proved",
+     "file": "lean/MockTheta/N75PM.lean",
+     "line": 166,
+     "scope": "**v182 Corollary 48, the analytic part**: at every primitive root of unity `ζ` of even order `N = 2M`, the pairs `(f, 𝔪_h f)` of the census are related to all orders: with the other factor `(−q)` by Theorem 190 (a) (given `S_F < 0`, Lemma P175), with `1/(−q)` and an odd coefficient by Theorem 190 (b) (given `S° < 0` for `f`, Lemma P173 (a), and `S_F < 0` for `𝔪_h f`), with `1/(−q)` and the coefficient `2` by Theorem 191 (given `S < π²/15`, Lemma P173 (b)); the double mirrors of the class `(3, −1, 3; +, +)`: `f − 4q^{2−(δ+ε)/2}𝔪_g𝔪_h f = O(t^J)`, where `𝔪_g𝔪_h f` has the form `(2, 1, 2)` and the linear coefficients `3 − δ`, `3 − ε` (the class of d1152)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P176",
    "v": 182,
    "kind": "Lemma",
@@ -15734,7 +15868,7 @@
    "v": 182,
    "kind": "Theorem",
    "label": "190",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a, given Theorem 181": "proved",
@@ -15791,6 +15925,32 @@
      "file": "lean/MockTheta/N75MT185.lean",
      "line": 91,
      "scope": "**v182 Theorem 190** (the mirror, bounded functions), the three parts together at a primitive root of unity `ζ` of even order `N = 2M`, `q = ζe^{−t}`: (a) case A, `f + 2σq^{(α−δ)/2}𝔪_h f = O(t^J)`; (b) two factors `1/(−q)`, `f + 2σq^{(α−δ)/2}𝔪_h f = O(t^J)`; (c) both variables alternating, `f − 4σσ′q^{(α−δ)/2+(γ−ε)/2+b}𝔪_g𝔪_h f = O(t^J)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_p_thm190",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75PJ.lean",
+     "line": 106,
+     "scope": "**v182 Theorem 190** (the mirror, bounded functions), the three parts at a primitive root of unity `ζ` of even order `N = 2M`, `q = ζe^{−t}`: (a) case A with `S_F < 0`, `f + 2σq^{(α−δ)/2}𝔪_h f = O(t^J)`; (b) two factors `1/(−q)`, the other coefficient odd, `S° < 0` for `f` and `S_F < 0` for `𝔪_h f`: `f + 2σq^{(α−δ)/2}𝔪_h f = O(t^J)`; (c) both variables alternating with `α, γ ≥ 3`: `f − 4σσ′q^{(α−δ)/2+(γ−ε)/2+b}𝔪_g𝔪_h f = O(t^J)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 191",
+   "v": 182,
+   "kind": "Theorem",
+   "label": "191",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_p_thm191",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75PL.lean",
+     "line": 282,
+     "scope": "**v182 Theorem 191** (the mirror, growing functions): for `f = Σ_{g,h≥0} σ′^g σ^h q^{g²+εg/2+bgh+(αh²+δh)/2}/((−q)_g(−q)_h)` with `b = ±1` and `S < π²/15`, and its mirror `𝔪_h f`, at every primitive root of unity `ζ` of even order `N = 2M`, `q = ζe^{−t}`: `(f + 2σq^{(α−δ)/2}·𝔪_h f)/E = O(t^J)` for every `J`."
     }
    ]
   },
