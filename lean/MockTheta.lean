@@ -1156,3 +1156,7 @@ public import MockTheta.N65DT110
 public import MockTheta.N65DP199a
 public import MockTheta.N65DP199c
 public import MockTheta.N65DP199
+public import MockTheta.N66EThm8
+public import MockTheta.N66FThm19c
+public import MockTheta.N66GThm1
+public import MockTheta.N66HLemma2

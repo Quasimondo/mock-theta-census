@@ -81,6 +81,26 @@
    ]
   },
   {
+   "id": "Theorem 1",
+   "v": 14,
+   "kind": "Theorem",
+   "label": "1",
+   "status": "partial",
+   "parts": {
+    "with aₖ := Σ (−1)ⁿ[tᵏ]τₙ": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N66.n66_thm1",
+     "part": "with aₖ := Σ (−1)ⁿ[tᵏ]τₙ",
+     "status": "proved",
+     "file": "lean/MockTheta/N66GThm1.lean",
+     "line": 57,
+     "scope": "**v14 Theorem 1**: for every `ε > 0` and `K ≥ 0` there are `C` and `x₀ > 0` such that `|P·J(1/(2b)) − Σ_{k<K} aₖtᵏ| ≤ C|t|ᴷ` and `|P·q^{1/2}·J(b + 1/(2b)) − Σ_{k<K} a⁰ₖtᵏ| ≤ C|t|ᴷ` for all `x` with `0 < |x| ≤ x₀` and `|arg x| ≤ 90° − ε`."
+    }
+   ]
+  },
+  {
    "id": "Lemma 1′",
    "v": 15,
    "kind": "Lemma",
@@ -97,6 +117,26 @@
      "file": "lean/MockTheta/N66AEM.lean",
      "line": 135,
      "scope": "**v15 Lemma 1′ for `K = 1`, `a = ½`**: if the path `ζ₀ − t₁y` (`y ≥ 0`, `Re t₁ > 0`) stays in the cone `μ|Im ζ| ≤ −Re ζ`, then there is `ρ₁` with `|ρ₁| ≤ |t₁|/(2c_μ(1 − e^{−Re t₁}))` such that `Σ_{n<N} log(1 + e^{ζ₀ − t₁(n + ½)}) → −Li₂(−e^{ζ₀})/t₁ + ρ₁` and `(−e^{ζ₀ − t₁/2}; e^{−t₁})_∞ = Π_{n≥0} (1 + e^{ζ₀ − t₁(n + ½)}) = e^{−Li₂(−e^{ζ₀})/t₁ + ρ₁}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma 2′",
+   "v": 15,
+   "kind": "Lemma",
+   "label": "2′",
+   "status": "partial",
+   "parts": {
+    "K = 1, as bounds on the wedge": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N66.n66_lemma2",
+     "part": "K = 1, as bounds on the wedge",
+     "status": "proved",
+     "file": "lean/MockTheta/N66HLemma2.lean",
+     "line": 37,
+     "scope": "**v15 Lemma 2′ for `K = 1`, as bounds.** For `x` in the wedge `n66_W` and `ρ ≥ 0`, with `w = n49_wL ρ α` on the left half and `w = n49_wR ρ α` on the right half (`α = arg x/2 − 10°`), `t = −2πix`, `1/Φ_b(bs) = n62_s_Psi x (w/(2πb))`: `|C₀·e^{−w²/(2t)}/Φ_b(bs)| ≤ K·e^{Re(G(w)/t)}` with `G = G_L`, resp. `G_R`, and a constant `K` independent of `x` and `ρ`; in addition (left form, exact) `1/Φ_b(bs) = e^{Li₂(−e^w)/t + E}·D` with `|E| ≤ B₀`, `e^{−2} ≤ |D| ≤ e²`."
     }
    ]
   },
@@ -580,7 +620,7 @@
    "v": 19,
    "kind": "Theorem",
    "label": "8",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "with P·J in place of the Borel sum": "proved"
    },
@@ -592,6 +632,14 @@
      "file": "lean/MockTheta/N62FThm.lean",
      "line": 94,
      "scope": "**v19 Theorem 8: the forward laws.** For `0 < arg x ≤ 10°` and `|x| ≤ x₁`, with `A = (π/√3)^{1/2}`, `S = π²/3 − i·Cl₂(π/3)`, `p` the dual nome, `q^{1/2} = e(x/2)`: `ψ₁* = P·J(1/(2b)) + A·t^{−1/2}·[e^{5πi/12}e^{−S̄/t}W(p)(1 + e₁)e^{t/6} + e^{−5πi/12}e^{−S/t}pW₃(p)(1 + e₃)e^{t/6}]`, the same for `ψ₀*`, `f₁*`, `f₀*` (signs and phases as in the text), with `|eⱼ| ≤ C|x|`."
+    },
+    {
+     "name": "MockTheta.N66.n66_thm8",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N66EThm8.lean",
+     "line": 68,
+     "scope": "**v19 Theorem 8: the forward laws with the Borel sum.** There are `B`, `B⁰`, the Borel transforms of `Φ₁`, `Φ₀` (`B(ξ) = Σ ãₖξᵏ/k!` for `|ξ| < 1/240`, holomorphic on the strip `dist(iξ, [0, ∞)) < 1/240`), and `C`, `x₁ > 0` such that for `0 < arg x ≤ 10°`, `|x| ≤ x₁`: `ψ₁* = 𝒮[Φ₁](t) + A·t^{−1/2}·[e^{5πi/12}e^{−S̄/t}W(p)(1 + e₁)e^{t/6} + e^{−5πi/12}e^{−S/t}pW₃(p)(1 + e₃)e^{t/6}]`, the same for `ψ₀*` with `𝒮[Φ₀]`, and for `f₁*`, `f₀*` with `2𝒮[Φ]`, `F_a`, `F_b` (signs and phases as in the text), `|eⱼ| ≤ C|x|`; `𝒮[Φ] = borelSum (−π/2) B` is the Borel sum along `−i[0, ∞)`."
     }
    ]
   },
@@ -1099,7 +1147,8 @@
    "parts": {
     "a": "proved",
     "a and b": "proved",
-    "b": "proved"
+    "b": "proved",
+    "c, the growth statement": "proved"
    },
    "decls": [
     {
@@ -1125,6 +1174,14 @@
      "file": "lean/MockTheta/N62UThm19.lean",
      "line": 267,
      "scope": "**v28 Theorem 19 (a), (b).** Along the ray `x = r·e^{iε}`, `r → 0⁺`, with `|t| = 2πr`, `A = (π/√3)^{1/2}`, `λ₁(ε) = Cl₂(π/3)·cos ε − (π²/3)·sin ε` and `λ₂(ε) = Cl₂(π/3)·cos ε − (7π²/3)·sin ε`: for `0 < ε ≤ 10°`, `|ψ₁*|, |ψ₀*| = A·|t|^{−1/2}·e^{λ₁(ε)/|t|}·(1 + o(1))`, and for `0 < ε ≤ 2.5°`, `|f₁*|, |f₀*| = 2A·|t|^{−1/2}·e^{λ₂(ε)/|t|}·(1 + o(1))`."
+    },
+    {
+     "name": "MockTheta.N66.n66_thm19c",
+     "part": "c, the growth statement",
+     "status": "proved",
+     "file": "lean/MockTheta/N66FThm19c.lean",
+     "line": 109,
+     "scope": "**v28 Theorem 19 (c), the growth statement**: none of `ψ₁*`, `ψ₀*`, `f₁*`, `f₀*` (as functions of `x`, `q = e(x)`) has modular growth at `0`: there are no `C`, `D`, `ε₀`, `r₀` with `|f(x)| ≤ C·e^{D·Im(−1/x)}` for all `0 < arg x ≤ ε₀`, `0 < |x| ≤ r₀`."
     }
    ],
    "parts_stated": [
