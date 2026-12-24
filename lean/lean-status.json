@@ -8741,6 +8741,34 @@
    ]
   },
   {
+   "id": "Observation M19",
+   "v": 111,
+   "kind": "Observation",
+   "label": "M19",
+   "status": "proved",
+   "parts": {
+    "φ^♭ and ψ^♭": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_i_obsM19_part",
+     "part": "φ^♭ and ψ^♭",
+     "status": "proved",
+     "file": "lean/MockTheta/N74IM19.lean",
+     "line": 318,
+     "scope": "Observation M19 (v111), the formulas for `φ^♭` and `ψ^♭`: `φ^♭(q) = Σ_{n≥0} (−1)^{n+1}(q^{5n²+2n} + q^{5n²+8n+3})` and `ψ^♭(q) = Σ_{n≥1} (−1)ⁿ(q^{5n²−6n+2} + q^{5n²−4n+1})` (the latter with `n ↦ n + 1`)."
+    },
+    {
+     "name": "MockTheta.N74.n74_i_obsM19",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74IM19X.lean",
+     "line": 434,
+     "scope": "**Observation M19** (v111): the four companions are false theta functions,"
+    }
+   ]
+  },
+  {
    "id": "Corollary 10",
    "v": 112,
    "kind": "Corollary",
