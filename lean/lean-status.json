@@ -251,7 +251,7 @@
    "v": 15,
    "kind": "Lemma",
    "label": "4′",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the expansion": "proved"
    },
@@ -263,6 +263,14 @@
      "file": "lean/MockTheta/N73GLemma4.lean",
      "line": 320,
      "scope": "**v15 Lemma 4′ (expansion in the window).** For `N ≥ 0`, `λ, μ ∈ ℂ` and `ε > 0` there are `C` and `t₀ > 0` such that for all `x` in the sector of Theorem 2 with `|t| ≤ t₀` and all `s` with `|s| ≤ |t|^{−1/2}`: `e^{t/8 + μt}·H(s)·e^{λw} = h₀(s)·[Σ_{m≤N} tᵐ·P_m(s) + E]`, `|E| ≤ C·|t|^{N+1}(1 + |s|)^{2N+2}`, `w = its`, with the polynomials `P_m = n73g_P N λ μ m` of degree `≤ 2m`, `P₀ = 1`, which do not depend on `t`, `x`, `ε`. (`λ = μ = 0`: `ψ₁*`; `λ = 1`, `μ = −½`: `ψ₀*`.)"
+    },
+    {
+     "name": "MockTheta.N73.n73g_lemma4_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73GLemma4W.lean",
+     "line": 38,
+     "scope": "**v15 Lemma 4′ (expansion in the window) and the conclusion.** (1) For `N ≥ 0`, `λ, μ ∈ ℂ`, `ε > 0` there are `C`, `t₀ > 0` with `e^{t/8 + μt}·H(s)·e^{λw} = h₀(s)·[Σ_{m≤N} tᵐP_m(s) + E]`, `|E| ≤ C|t|^{N+1}(1 + |s|)^{2N+2}`, for `x` in the sector of Theorem 2, `|t| ≤ t₀`, `|t|·|s|² ≤ 1`, `w = its` (`n73g_lemma4`). (2) The conclusion: for every `K` there is `C` with `|P·J − Σ_{k<K} aₖtᵏ| ≤ C|t|ᴷ` on the sector, for `ψ₁*` and for `ψ₀*` (with `a⁰ₖ`), the `aₖ` the coefficients of the formal series of v13."
     }
    ]
   },
