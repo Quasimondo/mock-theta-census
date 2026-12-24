@@ -929,6 +929,10 @@ RogersRamanujan, never `MockTheta`.
   of a function holomorphic on a convex `δ`-neighbourhood of `[a, b]` (`exists_holo_ext_Icc`,
   local version `exists_local_holo_ext`), and the identity theorem from a real interval
   (`eqOn_of_eq_real`).
+- `EntireApproxCoeff.lean`: if `f(t) = Σ_{k<J} a_k t^k + O(t^J)` and `f(t) = P(t) + O(t^J)` on
+  `(0, 1]` with `P` entire, then `a_k = P⁽ᵏ⁾(0)/k!` (`expansion_coeff_eq_taylor`); an entire `P` with
+  `‖P(t)‖ ≤ C·t^J` on `(0, 1]` has `P⁽ᵏ⁾(0) = 0` for `k < J` (`taylor_coeff_eq_zero_of_bound`);
+  `iteratedDeriv_finset_sum`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

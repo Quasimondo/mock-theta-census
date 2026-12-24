@@ -15026,6 +15026,7 @@
    "label": "M51",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "a for N = 2 and N = 4": "proved"
    },
    "decls": [
@@ -15036,6 +15037,14 @@
      "file": "lean/MockTheta/N75DM51.lean",
      "line": 150,
      "scope": "**Observation M51** (a) of v175 for `N = 2` and `N = 4`: at a primitive root of unity `p` of order `N` (so at `ζ̄` for every primitive `ζ` of that order), for `0 ≤ s < N`, `T_s(k; p) = 0` exactly in the cases of Theorem 173 (iv): `s = 0` with `k` odd, and for `N = 4` also `s = 3` with `k ≡ 1, 2 mod 4`."
+    },
+    {
+     "name": "MockTheta.N75.n75_u_obsM51a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75UM51d.lean",
+     "line": 138,
+     "scope": "**v175 Observation M51** (a): for every even `N = 2M ≤ 120` and every primitive root of unity `p` of order `N` (in particular `p = ζ̄`), `0 ≤ s < N`, `k ∈ ℤ`: `T_s(k; p) = 0` exactly in the cases of Theorem 173 (iv) (`s = 0` with `k` odd; if `4 ∣ N`, `s = N − 1` with `k ≡ N/2` or `N/2 − 1 mod N`). Hence for `N ≤ 120` these are all zeros of `Ξ_{2i,2j}(ζ)`, and for `i, j ∈ {0, 1, 2}` (members `𝔉(2i, 2j)`): `Ξ_{2i,2j}(ζ) = 0` only for d1243 = `𝔉(2, 2)` at `N = 2`; for the sign twist (`Ξ⁻_{2i,2j} = Ξ_{2i+N,2j}`): only `(2i, 2j) = (0, 2)` (d1187), `(4, 2)` (d1315) at `N = 2`, `(2, 2)` (d1254), `(2, 4)` (d1279) at `N = 4`, `(4, 2)` (d1315) at `N = 6`."
     }
    ],
    "parts_stated": [
@@ -15573,7 +15582,7 @@
    "v": 179,
    "kind": "Theorem",
    "label": "184",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorem 183": "proved",
     "one variable": "proved",
@@ -15603,6 +15612,14 @@
      "file": "lean/MockTheta/N75PJ.lean",
      "line": 68,
      "scope": "**v179 Theorem 184** (radial limits and expansions), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`. If `S° < 0`: (1) `f` is bounded on the radius; (2) `f(ζe^{−t}) → f^♭(ζ) = Σ_{j,j′=1}^{M} c_{j,j′}(ζ)`; (3) `f(ζe^{−t})` has an asymptotic expansion `Σ_n a_n t^n` to all orders; (4) at `ζ = −1`: `f^♭(−1) = 4σσ′(−1)^{(α−δ)/2+b+(γ−ε)/2}`. One variable, if `W(α) < 0`: `I → −2·Σ_{j=1}^{M} σ^j ζ^{((α−1)j²−(δ−1)j)/2}(−ζ; ζ)_{j−1}`, with an expansion to all orders."
+    },
+    {
+     "name": "MockTheta.N75.n75_u_thm184",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75UT184.lean",
+     "line": 244,
+     "scope": "**v179 Theorem 184** (radial limits and expansions), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`. If `S° < 0`: (1) `f` is bounded on the radius; (2) `f(ζe^{−t}) → f^♭(ζ) = Σ_{j,j′=1}^{M} c_{j,j′}(ζ)`; (3) `f(ζe^{−t}) = Σ_{k<J} a_k t^k + O(t^J)` for every `J`, with `a_k` the `t^k` coefficient of the formal series `Σ_{j,j′≥1} c_{j,j′}(ζe^{−t})` in `ℂ[[t]]` (`n75_u_fSer`); only `j, j′ ≤ N(n + 1)` enter `a_n`; (4) at `ζ = −1`: `f^♭(−1) = 4σσ′(−1)^{(α−δ)/2+b+(γ−ε)/2}`. One variable, if `W(α) < 0`: `I → −2·Σ_{j=1}^{M} σ^j ζ^{((α−1)j²−(δ−1)j)/2}(−ζ; ζ)_{j−1}`, with the expansion to all orders whose coefficients are those of `−Σ_{j≥1} c_j(ζe^{−t})` (`n75_u_iSer`), only `j ≤ N(n + 1)` entering the `t^n` coefficient."
     }
    ]
   },
