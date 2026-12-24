@@ -584,6 +584,35 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `PhiDissection.lean`: over `ℂ`, in product form, the 2-dissection `φ(q) = φ(q⁴) + 2qψ(q⁸)`
   (`qPochhammerInf_phi_dissection`) and `φ(q)² + φ(−q)² = 2φ(q²)²` (`qPochhammerInf_phi_sq_add_sq`).
 
+### Indefinite theta series (`QSeries/Indefinite/`)
+
+Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1, 1)` for
+`A = diag(N₁, −N₂)`, `Q(r) = (N₁r₁² − N₂r₂²)/2`, `B(r, s) = N₁r₁s₁ − N₂r₂s₂`.
+
+- `ErrorFunction.lean`: `E(x) = 2∫₀^x e^{−πu²} du` (`erfE`): odd, `E′ = 2e^{−πx²}`, strictly
+  increasing, `E → ±1` at `±∞`, `|E(x) − sgn x| ≤ e^{−πx²}` (`abs_erfE_sub_sign_le`).
+- `GaussPoisson.lean`: the generic part of `MockTheta.ZwegersS`: Poisson summation for the 2-D
+  Gaussian with complex linear term (`tsum_G`), the S-law of the Siegel theta function
+  `Σ_{r∈a+ℤ²} q^{Q(r)} e^{−πvB(r,c)²} e(B(r,b))` for `Q(c) = −1` (`siegel_S`), bounds,
+  `tsum_coset`, `dual_split`.
+- `SiegelLinear.lean`: the same with the linear factor `B(r, w)`, `B(w, c) = 0`:
+  `Σ B(r,w)θ_{−1/τ} = −τ|τ|/√(N₁N₂)·e(B(a,b))·Σ_{A⁻¹ℤ²−b} B(r,w)θ_τ` (`siegel_S_lin`), by
+  differentiating `siegel_S` in the characteristic; `summable_explin_gauss`.
+- `ThetaHat.lean`: `ϑ̂^{c₁,c₂}_{a,b}(τ) = Σ_{r∈a+ℤ²} (ρ^{c₁} − ρ^{c₂})(r√v) q^{Q(r)} e(B(r,b))`,
+  `ρ^c(x) = E(B(c,x)/√(−Q(c)))`, for `c₁, c₂` in the cone `Q(c) < 0`, `c₂ > 0` (`thetaHat`,
+  `NegCone`); absolute convergence (`summable_norm_thetaHatTerm`); the path integral along
+  `c(t) = (√(2/N₁) sinh t, √(2/N₂) cosh t)` (`thetaHat_eq_integral`); elliptic laws
+  `thetaHat_add_int`, `thetaHat_add_dual`, `thetaHat_neg`; `thetaHat_T`
+  (`ϑ̂_{a,b}(τ+1) = e(−Q(a) − B(a,h))ϑ̂_{a,a+b+h}(τ)`, `h = (½, ½)`); `thetaHat_S` (Zwegers
+  Cor. 2.9: `ϑ̂_{a,b}(−1/τ) = −τ e(B(a,b))/√(N₁N₂)·Σ_{p∈A⁻¹ℤ²/ℤ²} ϑ̂_{−b+p,a}(τ)`).
+- `ThetaHatSL2.lean`: for every `γ ∈ SL₂(ℤ)`, `ϑ̂_{a,b}(γτ) = (cτ+d)·Σᵢ κᵢ ϑ̂_{aᵢ,bᵢ}(τ)` with a
+  finite family (`thetaHat_SL2`, `HatLaw`), by induction over `S^{±1}`, `T^{±1}`.
+- `ThetaHatInstances.lean`: `|ρ^c(r√v) − sgn B(c,r)| ≤ e^{−πvB(c,r)²/(−Q(c))}`
+  (`rhoC_sub_sign_le`); the lattices `diag(10, −2)` with `c = (±1/10, 1/2)` and `diag(20, −8)`
+  with `c = (±3/20, 1/4)`: the cones `|5y| < x`, `|10y| < 3x` of `ℚ(√5)`, `ℚ(√10)` in the
+  coordinates `r = (x/10, y/2)`, `(x/20, y/4)` (`cone5_iff`, `cone10_iff`), and their S-, T- and
+  `SL₂(ℤ)`-laws.
+
 ## Licence
 
 MIT, as the rest of the repository (`../../LICENSE`).

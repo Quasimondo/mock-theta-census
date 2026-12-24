@@ -144,6 +144,12 @@ public import QSeries.Identities.QBinomialPF
 public import QSeries.Analytic.RaySector
 public import QSeries.Arithmetic.SqrtNegFive
 public import QSeries.Arithmetic.SqrtFifteen
+public import QSeries.Indefinite.ErrorFunction
+public import QSeries.Indefinite.GaussPoisson
+public import QSeries.Indefinite.SiegelLinear
+public import QSeries.Indefinite.ThetaHat
+public import QSeries.Indefinite.ThetaHatSL2
+public import QSeries.Indefinite.ThetaHatInstances
 
 /-!
 # QSeries
