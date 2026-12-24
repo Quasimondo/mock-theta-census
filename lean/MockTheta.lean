@@ -1025,3 +1025,10 @@ public import MockTheta.N54FLemmaU0
 public import MockTheta.N54FLemmaU
 public import MockTheta.N54FLemmaSigma
 public import MockTheta.N54FThm24
+public import MockTheta.N56U1
+public import MockTheta.N56U2
+public import MockTheta.N56U3
+public import MockTheta.N56T288
+public import MockTheta.N56T283
+public import MockTheta.N56T292
+public import MockTheta.N56C124

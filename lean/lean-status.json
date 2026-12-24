@@ -17888,6 +17888,24 @@
    ]
   },
   {
+   "id": "Theorem 283",
+   "v": 254,
+   "kind": "Theorem",
+   "label": "283",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N56.n56_thm283",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N56T283.lean",
+     "line": 179,
+     "scope": "[formalises: v254 Theorem 283]"
+    }
+   ]
+  },
+  {
    "id": "Theorem 284",
    "v": 255,
    "kind": "Theorem",
@@ -18116,9 +18134,10 @@
    "v": 258,
    "kind": "Lemma",
    "label": "P351",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
+    "2": "proved",
     "3 given 2": "proved"
    },
    "decls": [
@@ -18137,6 +18156,40 @@
      "file": "lean/MockTheta/N53L6.lean",
      "line": 113,
      "scope": "[formalises: v258 Lemma P351 (3 given 2)]"
+    },
+    {
+     "name": "MockTheta.N56.n56_lemmaP351_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N56U3.lean",
+     "line": 84,
+     "scope": "[formalises: v258 Lemma P351 (2)]"
+    },
+    {
+     "name": "MockTheta.N56.n56_lemmaP351",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N56U3.lean",
+     "line": 152,
+     "scope": "[formalises: v258 Lemma P351]"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 288",
+   "v": 258,
+   "kind": "Theorem",
+   "label": "288",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N56.n56_thm288",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N56T288.lean",
+     "line": 64,
+     "scope": "[formalises: v258 Theorem 288]"
     }
    ]
   },
@@ -18283,8 +18336,11 @@
    "v": 260,
    "kind": "Corollary",
    "label": "124",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3": "proved",
     "3, the bounds on the amplitude": "proved"
    },
    "decls": [
@@ -18295,6 +18351,38 @@
      "file": "lean/MockTheta/N45C124.lean",
      "line": 62,
      "scope": "**v260 Corollary 124 (3)**, the part about the amplitude: `𝒲_{[3]}(T; p) = 1 − T·p²(1 − p)`, `|p²(1 − p)| = √3` for both primitive cube roots `p`, and `√3 − 1 ≤ |𝒲_{[3]}(T; p)| ≤ √3 + 1` for `|T| = 1`."
+    },
+    {
+     "name": "MockTheta.N56.n56_cor124_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N56C124.lean",
+     "line": 103,
+     "scope": "[formalises: v260 Corollary 124 (1)]"
+    },
+    {
+     "name": "MockTheta.N56.n56_cor124_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N56C124.lean",
+     "line": 174,
+     "scope": "[formalises: v260 Corollary 124 (2)]"
+    },
+    {
+     "name": "MockTheta.N56.n56_cor124_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N56C124.lean",
+     "line": 326,
+     "scope": "[formalises: v260 Corollary 124 (3)]"
+    },
+    {
+     "name": "MockTheta.N56.n56_cor124",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N56C124.lean",
+     "line": 371,
+     "scope": "[formalises: v260 Corollary 124]"
     }
    ]
   },
@@ -18331,6 +18419,24 @@
      "file": "lean/MockTheta/N50T291.lean",
      "line": 226,
      "scope": "**v260 Theorem 291** (the exact formula at `q₀ = e^{2πih/k}`, `h` odd, `k` even). With `x₀ = h/k`, `b = x₀^{1/2}`, `z = e^{2πia}`, `p₀ = e^{−πik/h}`, `T₀ = e^{πi(2a−1)k/h}`: `F_k(z) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)·𝒲_{[h]}(T₀; p₀) + p₀T₀·I(a/b)·𝒲_{[h]}(p₀²T₀; p₀)]`, the state integrals at the real point `x₀`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 292",
+   "v": 260,
+   "kind": "Theorem",
+   "label": "292",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N56.n56_thm292",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N56T292.lean",
+     "line": 365,
+     "scope": "[formalises: v260 Theorem 292]"
     }
    ]
   },
