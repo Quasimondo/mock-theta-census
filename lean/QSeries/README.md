@@ -467,6 +467,13 @@ RogersRamanujan, never `MockTheta`.
   `norm_inv_sinh_sub_inv_le_cone`), `‖F(x, w) − Λ(w)/(πx)‖ ≤ 21πe^{Re w/2}` for `|Im w| ≤ π`
   (`norm_fadInt_sub_fadLi_le_cone`) and `≤ 42π‖x‖e^{Re w/2}/ε` for `|Im w| ≤ π − ε`
   (`norm_fadInt_sub_fadLi_le_small`).
+- `TaylorBall.lean`: uniform Taylor remainders for functions holomorphic on a closed disc:
+  `‖f z − Σ_{n<K} f⁽ⁿ⁾(0)zⁿ/n!‖ ≤ 2B(‖z‖/R)^K` for `‖z‖ ≤ R/2` when `‖f‖ ≤ B` on the circle
+  of radius `R` (`norm_sub_taylor_le_of_sphere`).
+- `ConvExp.lean`: the convolution exponential `convExp K = Σ_n K^{*n}` of a kernel
+  `K(u, s)` along segments on a set star-shaped in `s` (`IsStarS`): holomorphy
+  (`convExp_differentiableOn`), the bound `‖E‖ ≤ c·e^{2√(c|s|)}` (`norm_convExp_le`) and the
+  Laplace transform `∫₀^∞ e^{−ξx}E = exp(∫₀^∞ e^{−ξx}K) − 1` (`laplace_convExp`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

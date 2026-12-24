@@ -11877,6 +11877,70 @@
    ]
   },
   {
+   "id": "Lemma P245",
+   "v": 211,
+   "kind": "Lemma",
+   "label": "P245",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved",
+    "e": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_fP245_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP245.lean",
+     "line": 204,
+     "scope": "**Lemma P245 (a)** of v211: the Morse map at the saddle `x₀ = −π/6` of `Φ_i`."
+    },
+    {
+     "name": "MockTheta.N48.n48_fP245_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP245.lean",
+     "line": 326,
+     "scope": "**Lemma P245 (b)** of v211: `Φ_i` on the real line near the saddle."
+    },
+    {
+     "name": "MockTheta.N48.n48_fP245_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP245.lean",
+     "line": 476,
+     "scope": "**Lemma P245 (c)** of v211: the two real points `x^± ∈ U₀` with `|A₁ − Φ_i(x^±)| = σ₁`."
+    },
+    {
+     "name": "MockTheta.N48.n48_fP245_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP245.lean",
+     "line": 602,
+     "scope": "**Lemma P245 (d)** of v211: on the arcs `𝗌 = ±𝗌₁e^{iα}`, `0 ≤ 2α ≤ π/5`, the integrand is smaller than at the saddle by `e^{−0.8σ₁ϰ}`."
+    },
+    {
+     "name": "MockTheta.N48.n48_fP245_e",
+     "part": "e",
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP245.lean",
+     "line": 641,
+     "scope": "**Lemma P245 (e)** of v211: `Φ_i` on the real line outside `(x⁻, x⁺)`."
+    },
+    {
+     "name": "MockTheta.N48.n48_fP245",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP245.lean",
+     "line": 694,
+     "scope": "**Lemma P245** of v211: the saddle of `Φ_i` (parts (a) to (e))."
+    }
+   ]
+  },
+  {
    "id": "Lemma P246",
    "v": 211,
    "kind": "Lemma",
@@ -12283,7 +12347,7 @@
    "v": 215,
    "kind": "Corollary",
    "label": "77",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P259 (a)": "proved"
    },
@@ -12295,6 +12359,14 @@
      "file": "lean/MockTheta/N44C77.lean",
      "line": 277,
      "scope": "**Corollary 77** of v215, given Lemma P259 (a): for every `J ≥ 1`, as `t → 0⁺`, `𝒪(i·e^{−t}) = e^{iV/(8t)}Σ_{j<J} d⁺_j t^j + e^{−iV/(8t)}Σ_{j<J} d⁻_j t^j + O(t^J)`, with `d⁺₀ = i(3(2 + √3))^{−1/4}` and `d⁻₀ = (3(2 − √3))^{−1/4}`."
+    },
+    {
+     "name": "MockTheta.N48.n48_C77",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48T227.lean",
+     "line": 161,
+     "scope": "**Corollary 77** of v215: for every `J ≥ 1`, as `t → 0⁺`, `𝒪(i·e^{−t}) = e^{iV/(8t)}Σ_{j<J} d⁺_j t^j + e^{−iV/(8t)}Σ_{j<J} d⁻_j t^j + O(t^J)`, with `d⁺₀ = i(3(2 + √3))^{−1/4}` and `d⁻₀ = (3(2 − √3))^{−1/4}`."
     }
    ]
   },
@@ -12352,11 +12424,85 @@
    ]
   },
   {
+   "id": "Lemma P258",
+   "v": 215,
+   "kind": "Lemma",
+   "label": "P258",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_P258a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N48Expo.lean",
+     "line": 77,
+     "scope": "**Lemma P258 (a)** of v215: for real `u`, `Re Φ⁽⁴⁾(u) ≤ −(3/8)(u + π/12)²` with equality for `−π/4 ≤ u ≤ 3π/4`, `Im Φ⁽⁴⁾(u) = Cl₂(2u + π/2)/8`, `|Im Φ⁽⁴⁾(u)| ≤ V/8`; `Φ⁽⁴⁾(−π/12) = iV/8`, `Φ⁽⁴⁾′(−π/12) = 0`, `Φ⁽⁴⁾″(−π/12) = −(√3/2)e^{iπ/6}`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P258b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N48Expo.lean",
+     "line": 126,
+     "scope": "**Lemma P258 (b)** of v215: for real `u` and `0 ≤ s ≤ λ = √15`, `Re Φ⁽⁴⁾(u) − s·Im Φ⁽⁴⁾(u) ≤ (1 + s²)·V/32`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P258",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48Expo.lean",
+     "line": 138,
+     "scope": "**Lemma P258** of v215, whole."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P259",
+   "v": 215,
+   "kind": "Lemma",
+   "label": "P259",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_P259b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N48Star.lean",
+     "line": 271,
+     "scope": "**Lemma P259 (b)** of v215: for `c = ±z` (`z = e^{iπ/4}`) and `τ = t(1 + iσ)` with `0 < t ≤ t₀` and `−λ ≤ σ ≤ 0`: `|G_c(τ)| ≤ C·t^{−C}·e^{V/(32t)}`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P259a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N48T227.lean",
+     "line": 99,
+     "scope": "**Lemma P259 (a)** of v215: for `c = ±z` (`z = e^{iπ/4}`) and every `J ≥ 1` there are `t₀`, `C` such that for `0 < t ≤ t₀`, `0 ≤ σ ≤ λ`, `τ = t(1 + iσ)`: `G_c(τ) = e^{iV/(8τ)}·𝔠_±·(Σ_{j<J} b^±_jτ^j + ε)`, `|ε| ≤ C|τ|^J`, with `𝔠_± = (2/√3)^{1/2}e^{−iπ/8}(1 ∓ e^{iπ/6})^{−1/2}` and `b^±_0 = 1`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P259",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48T227.lean",
+     "line": 118,
+     "scope": "**Lemma P259** of v215: (a) and (b) for `c = ±z`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 227",
    "v": 215,
    "kind": "Theorem",
    "label": "227",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P259": "proved"
    },
@@ -12368,12 +12514,15 @@
      "file": "lean/MockTheta/N44T227.lean",
      "line": 85,
      "scope": "**Theorem 227** of v215, given Lemma P259: for every `J ≥ 1` there are `t₀`, `C` such that for `τ = t(1 + iσ)`, `0 < t ≤ t₀`: (a) for `0 ≤ σ ≤ λ`: `𝒪(i·e^{−τ}) = e^{iV/(8τ)}(Σ_{j<J} d⁺_jτ^j + ε) + 𝔈`, `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{V/(32t)}`; (b) for `−λ ≤ σ ≤ 0` the same with `e^{−iV/(8τ)}` and `d⁻_j`; (c) `𝒪(−i·e^{−τ}) = conj 𝒪(i·e^{−τ̄})`."
+    },
+    {
+     "name": "MockTheta.N48.n48_T227",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48T227.lean",
+     "line": 140,
+     "scope": "**Theorem 227** of v215: for every `J ≥ 1` there are `t₀`, `C` such that for `τ = t(1 + iσ)`, `0 < t ≤ t₀`: (a) for `0 ≤ σ ≤ λ`: `𝒪(i·e^{−τ}) = e^{iV/(8τ)}(Σ_{j<J} d⁺_jτ^j + ε) + 𝔈`, `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{V/(32t)}`; (b) for `−λ ≤ σ ≤ 0` the same with `e^{−iV/(8τ)}` and `d⁻_j`; (c) `𝒪(−i·e^{−τ}) = conj 𝒪(i·e^{−τ̄})`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -12401,7 +12550,7 @@
    "v": 216,
    "kind": "Corollary",
    "label": "80",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorems 228 and 229": "proved"
    },
@@ -12413,6 +12562,14 @@
      "file": "lean/MockTheta/N44C80.lean",
      "line": 234,
      "scope": "**Corollary 80** of v216, given Theorems 228 and 229: there are `t₀`, `C` such that for `0 < t ≤ t₀` and `|σ| ≤ λ = √15`, `τ = t(1 + iσ)`: `|𝒪(ζe^{−τ})| ≤ C·t^{−C}·e^{π²/(180t)}` for `ζ = ω, ω²` and `|𝒪(ζe^{−τ})| ≤ C·t^{−C}·e^{V/(36t)}` for `ζ = e^{±iπ/3}`."
+    },
+    {
+     "name": "MockTheta.N48.n48_C80",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48T229.lean",
+     "line": 180,
+     "scope": "**Corollary 80** of v216: there are `t₀`, `C` such that for `0 < t ≤ t₀` and `|σ| ≤ λ = √15`, `τ = t(1 + iσ)`: `|𝒪(ζe^{−τ})| ≤ C·t^{−C}·e^{π²/(180t)}` for `ζ = ω, ω²` and `|𝒪(ζe^{−τ})| ≤ C·t^{−C}·e^{V/(36t)}` for `ζ = e^{±iπ/3}`."
     }
    ]
   },
@@ -12470,11 +12627,131 @@
    ]
   },
   {
+   "id": "Lemma P262",
+   "v": 216,
+   "kind": "Lemma",
+   "label": "P262",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_P262a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N48Expo.lean",
+     "line": 154,
+     "scope": "**Lemma P262 (a)** of v216: for real `u`, `Re Φ⁽³⁾_i(u) ≤ −(3/8)(u + π/18)²` with equality for `−π/6 ≤ u ≤ π/2`, `Im Φ⁽³⁾_i(u) = Cl₂(3u + π/2)/18`, `|Im Φ⁽³⁾_i(u)| ≤ V/18`; `Φ⁽³⁾_i(−π/18) = iV/18`, `(Φ⁽³⁾_i)′(−π/18) = 0`, `(Φ⁽³⁾_i)″(−π/18) = −(√3/2)e^{iπ/6}`; for `0 ≤ s ≤ λ`: `Re Φ⁽³⁾_i(u) − s·Im Φ⁽³⁾_i(u) ≤ (1 + s²)·V/72`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P262b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N48Expo.lean",
+     "line": 221,
+     "scope": "**Lemma P262 (b)** of v216: for real `v` and `|s| ≤ 1`, with `F = Re Φ⁽³⁾₁(v + iL/3) − s·Im Φ⁽³⁾₁(v + iL/3)`: `F ≤ π²/180 − 0.14v²` for `|v| ≤ 1/3`, `F ≤ π²/180 − 0.026` for `1/3 ≤ |v| ≤ 1`, `F ≤ π²/180 − v²/4` for `|v| ≥ 1`; `Φ⁽³⁾₁(iL/3) = π²/180`, `(Φ⁽³⁾₁)′(iL/3) = 0`, `(Φ⁽³⁾₁)″(iL/3) = −(1 + φ/2)`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P262c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N48Expo.lean",
+     "line": 269,
+     "scope": "**Lemma P262 (c)** of v216: for real `u` and `1 ≤ |s| ≤ λ`, `Re Φ⁽³⁾₁(u) − s·Im Φ⁽³⁾₁(u) ≤ 0.483·(1 + s²)/9`; for `|u| ≥ 2π/3` and `|s| ≤ λ` the left side is at most `−u²/4`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P262",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48Expo.lean",
+     "line": 289,
+     "scope": "**Lemma P262** of v216, whole."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P263",
+   "v": 216,
+   "kind": "Lemma",
+   "label": "P263",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_P263b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N48Star.lean",
+     "line": 367,
+     "scope": "**Lemma P263 (b)** of v216: for `ξ ∈ {ω, ω²}`, `c = −i·ξ^k` (`c³ = i`), `k = 0, 1, 2`, and `τ = t(1 + iσ)` with `0 < t ≤ t₀` and `−λ ≤ σ ≤ 0`: `|G^ξ_c(τ)| ≤ C·t^{−C}·e^{V/(72t)}`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P263a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N48T229.lean",
+     "line": 93,
+     "scope": "**Lemma P263 (a)** of v216 for the six functions of Theorem 229: for `ξ ∈ {ω, ω²}`, `c = −iξ^k` (so `c³ = i`) and every `J` there are `t₀`, `C` (uniform in `ξ`, `k`) such that for `0 < t ≤ t₀`, `0 ≤ σ ≤ λ`: `G^ξ_c(τ) = e^{iV/(18τ)}·𝔠(ξ, c)·(Σ_{j<J} c⁽³⁾_j(ξ, c)τ^j + ε)`, `|ε| ≤ C|τ|^J`, `c⁽³⁾_0 = 1`, `𝔠 = (2/√3)^{1/2}e^{−iπ/12}e^{iu₀/2}Π_r(1 − w₀ξ^r)^{r/3−1/2}`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P263",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48T229.lean",
+     "line": 119,
+     "scope": "**Lemma P263** of v216 for the six functions of Theorem 229: (a) and (b) together, in the form of the hypothesis `n44_Hyp263` of Theorem 229, with `c⁽³⁾_0 = 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P264",
+   "v": 216,
+   "kind": "Lemma",
+   "label": "P264",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_P264b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N48Star.lean",
+     "line": 393,
+     "scope": "**Lemma P264 (b)** of v216: for `ξ = ω²`, `c = ω^k` (`c³ = 1`), `k = 0, 1, 2`, and `τ = t(1 + iσ)` with `0 < t ≤ t₀` and `1 ≤ |σ| ≤ λ`: `|G^ξ_c(τ)| ≤ C·t^{−C}·e^{0.0537/t}`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P264a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N48T228.lean",
+     "line": 62,
+     "scope": "**Lemma P264 (a)** of v216 for `ξ = ω²`: for `c = ω^k` and every `J` there are `t₀`, `C` (uniform in `k`) such that for `0 < t ≤ t₀`, `|σ| ≤ 1`, `τ = t(1 + iσ)`: `G^{ω²}_c(τ) = e^{π²/(180τ)}·𝔠_k·(Σ_{j<J} b_{k,j}τ^j + ε)`, `|ε| ≤ C|τ|^J`, with `𝔠_k = (1 + φ/2)^{−1/2}e^{iu₀/2}Π_r(1 − w₀ξ^r)^{r/3−1/2}`, `w₀ = cφ^{−1/3}`, and `b_{k,0} = 1`."
+    },
+    {
+     "name": "MockTheta.N48.n48_P264",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48T228.lean",
+     "line": 95,
+     "scope": "**Lemma P264** of v216 for `ξ = ω²`: (a) and (b) together, in the form of the hypothesis `n44_Hyp264` of Theorem 228, with `b_{k,0} = 1`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 228",
    "v": 216,
    "kind": "Theorem",
    "label": "228",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P264": "proved"
    },
@@ -12486,12 +12763,15 @@
      "file": "lean/MockTheta/N44T228.lean",
      "line": 78,
      "scope": "**Theorem 228** of v216, given Lemma P264: for every `J ≥ 1` there are `t₀`, `C` such that for `0 < t ≤ t₀`: (a) for `|σ| ≤ 1`: `𝒪(ω·e^{−τ}) = e^{π²/(180τ)}(Σ_{j<J} d_jτ^j + ε)`, `|ε| ≤ C|τ|^J`; (b) for `1 ≤ |σ| ≤ λ`: `|𝒪(ω·e^{−τ})| ≤ C·t^{−C}·e^{0.0537/t}`; (c) `𝒪(ω²·e^{−τ}) = conj 𝒪(ω·e^{−τ̄})`."
+    },
+    {
+     "name": "MockTheta.N48.n48_T228",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48T228.lean",
+     "line": 120,
+     "scope": "**Theorem 228** of v216: for every `J ≥ 1` there are `t₀`, `C` such that for `0 < t ≤ t₀`: (a) for `|σ| ≤ 1`: `𝒪(ω·e^{−τ}) = e^{π²/(180τ)}(Σ_{j<J} d_jτ^j + ε)`, `|ε| ≤ C|τ|^J`; (b) for `1 ≤ |σ| ≤ λ`: `|𝒪(ω·e^{−τ})| ≤ C·t^{−C}·e^{0.0537/t}`; (c) `𝒪(ω²·e^{−τ}) = conj 𝒪(ω·e^{−τ̄})`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -12499,7 +12779,7 @@
    "v": 216,
    "kind": "Theorem",
    "label": "229",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P263": "proved"
    },
@@ -12511,13 +12791,15 @@
      "file": "lean/MockTheta/N44T229.lean",
      "line": 111,
      "scope": "**Theorem 229** of v216, given Lemma P263: with `ζ = e^{iπ/3}`, for every `J ≥ 1` there are `t₀`, `C` such that for `0 < t ≤ t₀`: (a) for `0 ≤ σ ≤ λ`: `𝒪(ζe^{−τ}) = e^{iV/(18τ)}(Σ_{j<J} d⁺_jτ^j + ε) + 𝔈`, `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{V/(72t)}`; (b) for `−λ ≤ σ ≤ 0` the same with `e^{−iV/(18τ)}` and `d⁻_j`; (c) `𝒪(ζe^{−t}) = e^{iV/(18t)}Σ_{j<J} d⁺_jt^j + e^{−iV/(18t)}Σ_{j<J} d⁻_jt^j + O(t^J)`; (d) `𝒪(ζ̄e^{−τ}) = conj 𝒪(ζe^{−τ̄})`."
+    },
+    {
+     "name": "MockTheta.N48.n48_T229",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48T229.lean",
+     "line": 152,
+     "scope": "**Theorem 229** of v216: with `ζ = e^{iπ/3}`, for every `J ≥ 1` there are `t₀`, `C` such that for `0 < t ≤ t₀`: (a) for `0 ≤ σ ≤ λ`: `𝒪(ζe^{−τ}) = e^{iV/(18τ)}(Σ_{j<J} d⁺_jτ^j + ε) + 𝔈`, `|ε| ≤ C|τ|^J`, `|𝔈| ≤ C·t^{−C}·e^{V/(72t)}`; (b) for `−λ ≤ σ ≤ 0` the same with `e^{−iV/(18τ)}` and `d⁻_j`; (c) `𝒪(ζe^{−t}) = e^{iV/(18t)}Σ_{j<J} d⁺_jt^j + e^{−iV/(18t)}Σ_{j<J} d⁻_jt^j + O(t^J)`; (d) `𝒪(ζ̄e^{−τ}) = conj 𝒪(ζe^{−τ̄})`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -12536,6 +12818,49 @@
      "line": 82,
      "scope": "**Lemma P265** of v217: for `0 < t ≤ 1/4`, `N = ⌊t^{−1/2}⌋`, coprime `h`, `k` with `1 ≤ k ≤ N` and `|β/(2π) − h/k| ≤ 1/(kN)`, `β₀ = β − 2πh/k`, `y = 2t − iβ₀`: `S(t, β) ≤ π²/(6k²|y|) + C·t^{−1/2}·log(1/t)`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P266",
+   "v": 217,
+   "kind": "Lemma",
+   "label": "P266",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_eP266",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48EP266.lean",
+     "line": 134,
+     "scope": "**Lemma P266** of v217: for all real `u` and all `s ≥ 0`, `Re Φ_i(u) − s·Im Φ_i(u) ≤ 0.035·(1 + s²)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P268",
+   "v": 218,
+   "kind": "Lemma",
+   "label": "P268",
+   "status": "partial",
+   "parts": {
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_fP268_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP268.lean",
+     "line": 200,
+     "scope": "**Lemma P268 (c)** of v218: `ρ̂`, `E` and `𝔅_φ` on a line that avoids `2πℤ`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -12560,6 +12885,98 @@
    "parts_stated": [
     "a",
     "b"
+   ]
+  },
+  {
+   "id": "Lemma P272",
+   "v": 219,
+   "kind": "Lemma",
+   "label": "P272",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_fP272_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP272.lean",
+     "line": 138,
+     "scope": "**Lemma P272 (a)** of v219: `log 1/(w; −Q)_∞` as a Laplace integral of `ρ̂⁽⁴⁾`."
+    },
+    {
+     "name": "MockTheta.N48.n48_fP272_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP272.lean",
+     "line": 292,
+     "scope": "**Lemma P272 (b)** of v219: `ρ̂⁽⁴⁾` and `E⁽⁴⁾` on `Ω⁽⁴⁾`, the bound for `E⁽⁴⁾`, and the Laplace form of `1/(w; −Q)_∞`."
+    },
+    {
+     "name": "MockTheta.N48.n48_fP272",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48FP272.lean",
+     "line": 349,
+     "scope": "**Lemma P272** of v219: parts (a) and (b)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P274",
+   "v": 220,
+   "kind": "Lemma",
+   "label": "P274",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_eP274_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N48EP274.lean",
+     "line": 671,
+     "scope": "**Lemma P274 (a)** of v220: for a root of unity `ζ`, `ν` the order of `ζ²` and `ε = (−1)^ν·ζ^ν`: `ε = ±1`, and there is `C` with `|−Σ_{k=0}^{M−1} log|1 + q^{2k+1}| − Re{[Li₂(ε) − Li₂(ε·e^{−2νMτ})]/(2ν²τ)}| ≤ C·log(2/t)` for `q = ζe^{−τ}`, `τ = t(1 + iσ)`, `0 < t ≤ ½`, `|σ| ≤ σ_max` and all `M ≥ 0`."
+    },
+    {
+     "name": "MockTheta.N48.n48_eP274_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N48EP274.lean",
+     "line": 733,
+     "scope": "**Lemma P274 (b)** of v220: for `ζ = 1`, i.e. `q = e^{−τ}`, there is `C` with `|−Σ_{k=1}^{M} log|1 + q^{2k}| − Re{[−π²/12 − Li₂(−e^{−2Mτ})]/(2τ)}| ≤ C·log(2/t)`."
+    },
+    {
+     "name": "MockTheta.N48.n48_eP274",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48EP274.lean",
+     "line": 755,
+     "scope": "**Lemma P274** of v220, whole: parts (a) and (b)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P277",
+   "v": 221,
+   "kind": "Lemma",
+   "label": "P277",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_eP277",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N48EP274.lean",
+     "line": 716,
+     "scope": "**Lemma P277** of v221: for a root of unity `ζ`, `ν` the order of `ζ²` and `ε′ = (−1)^ν`, there is `C` with `|−Σ_{k=1}^{M} log|1 + q^{2k}| − Re{[Li₂(ε′) − Li₂(ε′·e^{−2νMτ})]/(2ν²τ)}| ≤ C·log(2/t)` for `q = ζe^{−τ}`, `τ = t(1 + iσ)`, `0 < t ≤ ½`, `|σ| ≤ σ_max` and all `M ≥ 0`; for `ζ = e^{iπh/k}` with coprime `h, k`: `ν = k`, and `ε′ = 1` exactly when `k` is even, that is when the order of `ζ` is divisible by `4`."
+    }
    ]
   },
   {
@@ -12770,6 +13187,42 @@
      "line": 585,
      "scope": "**Theorem 242**: let `m` be even, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, `|z| = 1`. There are `t₀ > 0` and `C` depending on `m` only such that for `0 < t ≤ t₀` `|F(z; ζe^{−t}) − Σ_{n=0}^{m/2−1} zⁿζ^{n(n+1)/2}(−ζ; ζ)_n| ≤ C·t`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P303",
+   "v": 232,
+   "kind": "Lemma",
+   "label": "P303",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "e": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N48.n48_eP303_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N48EP303.lean",
+     "line": 145,
+     "scope": "**Lemma P303 (a)** of v232: for `u = x + iy`, `0 < x < π`, `y ≥ 0`: `∂ Im Φ/∂y = Re Φ′(u) = −x + ½·arg(1 − e^{iu}) ≤ −x`; for every `0 < x < π` there is exactly one `y = y(x) > 0` with `Im Φ(x + iy) = 0`, and `0 < y(x) ≤ Cl₂(x)/(2x) ≤ (π − x)·log 2/(2x)`."
+    },
+    {
+     "name": "MockTheta.N48.n48_eP303_e",
+     "part": "e",
+     "status": "proved",
+     "file": "lean/MockTheta/N48EP303.lean",
+     "line": 315,
+     "scope": "**Lemma P303 (e)** of v232 (the exit): `y₃ = y(14/5) < 0.0424`; for `u = x + iy₃`, `x ≥ 14/5`: `Re Φ(u) < 0` and `H(u) ≤ h(x) ≤ h(14/5) < 0.032`, `h(x) = (x·y₃ + V/2)²/(4·(x²/2 − y₃²/2 − π²/12))`; and for every `Λ`, `x ≥ X_Λ = 4Λ + 4` and `|σ| ≤ Λ`: `t·Re(Φ(x + iy₃)/τ) ≤ −x²/(4(1 + Λ²))`, `τ = t(1 + iσ)`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
    ]
   },
   {

@@ -194,6 +194,8 @@ public import QSeries.Analytic.RadialBlocks
 public import QSeries.Analytic.StolzDual
 public import QSeries.Analytic.FaddeevLeading
 public import QSeries.Analytic.FaddeevCone
+public import QSeries.Analytic.TaylorBall
+public import QSeries.Analytic.ConvExp
 
 /-!
 # QSeries
