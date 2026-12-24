@@ -387,6 +387,7 @@ public import QSeries.Analytic.RemovableQuot
 public import QSeries.Analytic.RealTaylorBound
 public import QSeries.Analytic.QPochhammerSelfLower
 public import QSeries.Analytic.PochPowerSeries
+public import QSeries.Analytic.PolylineShift
 
 /-!
 # QSeries

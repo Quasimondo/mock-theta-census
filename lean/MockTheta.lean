@@ -1904,3 +1904,13 @@ public import MockTheta.N74NP95
 public import MockTheta.N74NH
 public import MockTheta.N74NAB
 public import MockTheta.N74NT124
+public import MockTheta.N76HBound
+public import MockTheta.N76HTaylor
+public import MockTheta.N76HEngine
+public import MockTheta.N76HLap
+public import MockTheta.N76HCert
+public import MockTheta.N76HThm
+public import MockTheta.N76HZ1
+public import MockTheta.N76HCor
+public import MockTheta.N76HCorMain
+public import MockTheta.N76HCor136

@@ -887,6 +887,10 @@ RogersRamanujan, never `MockTheta`.
 - `PochPowerSeries.lean`: `Σ_n (a; q)_n zⁿ = Σ_k (−az)^k q^{k(k−1)/2}/(z; q)_{k+1}` for
   `|q|, |z| < 1` over `ℂ` (`pochPow_hasSum`), with `|(a; q)_n| ≤ e^{|a|/(1−|q|)}` and a lower bound
   for `|(w; q)_n|` on `|w| ≤ r < 1`.
+- `PolylineShift.lean`: moving `∫_ℝ f` onto a polygonal path `p₀, …, p_n` with a horizontal ray
+  from `−∞` to `p₀` and one from `p_n` to `+∞`, for `f` holomorphic on `{Im w > c}` (`c < 0`) with
+  `‖f(w)‖ ≤ Ce^{−κ|Re w|}` far out in the strips between `ℝ` and the two rays
+  (`integral_eq_polyline`, which also gives the integrability of the line and of the two rays).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

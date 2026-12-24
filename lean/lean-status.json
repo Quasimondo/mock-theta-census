@@ -28365,6 +28365,106 @@
    ]
   },
   {
+   "id": "Corollary 134",
+   "v": 267,
+   "kind": "Corollary",
+   "label": "134",
+   "status": "partial",
+   "parts": {
+    "T_g and K unexpanded, given Lemma P362": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_h_cor134",
+     "part": "T_g and K unexpanded, given Lemma P362",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HCorMain.lean",
+     "line": 93,
+     "scope": "**Corollary 134** of v267, given Theorem 299 (here: given Lemma P362, through `n76_h_thm299`) and v265 Corollary 132. For `0.30 ≤ a ≤ 0.95`, `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_g·(1 + O(|x|)) + p·T·K·(1 + δ₂) + 1/(1 − 2z) + O(|x|)`, `δ₂` exponentially small; and on every compact set of `(a, arg x)` with also `arg x > arctan(a/γ) − 45°`: `F = T_g·(1 + O(|x|)) + K·(1 + δ₃) + 1/(1 − 2z) + O(|x|)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 299",
+   "v": 267,
+   "kind": "Theorem",
+   "label": "299",
+   "status": "partial",
+   "parts": {
+    "second form, given Lemma P362": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_h_thm299",
+     "part": "second form, given Lemma P362",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HThm.lean",
+     "line": 84,
+     "scope": "**Theorem 299** of v267, given Lemma P362. Uniformly for `0.30 ≤ a ≤ 0.95`, `0 ≤ arg x ≤ 60°`, `0 < |x| ≤ x₁`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 135",
+   "v": 268,
+   "kind": "Corollary",
+   "label": "135",
+   "status": "partial",
+   "parts": {
+    "T_g and K unexpanded, given Lemmas P362, P363": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_h_cor135",
+     "part": "T_g and K unexpanded, given Lemmas P362, P363",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HCorMain.lean",
+     "line": 147,
+     "scope": "**Corollary 135** of v268, given Theorems 299 and 300 (here: given Lemmas P362 and P363) and v265 Corollary 132. For `0.05 ≤ a ≤ 0.95` and `ε₀ ≤ arg x ≤ ε₁(a)` (`ε₁(a) = 60°` for `a ≥ 0.30`), uniformly: `F = T_g·(1 + O(|x|)) + p·T·K·(1 + δ₂) + 1/(1 − 2z) + O(|x|)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 300",
+   "v": 268,
+   "kind": "Theorem",
+   "label": "300",
+   "status": "partial",
+   "parts": {
+    "second form, given Lemma P363": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_h_thm300",
+     "part": "second form, given Lemma P363",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HThm.lean",
+     "line": 110,
+     "scope": "**Theorem 300** of v268, given Lemma P363. Uniformly for `0.05 ≤ a ≤ 0.30`, `0 ≤ arg x ≤ ε₁(a)` (the staircase `15°, 20°, 30°, 40°, 50°`, `n76_h_eps1`): `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 136",
+   "v": 269,
+   "kind": "Corollary",
+   "label": "136",
+   "status": "partial",
+   "parts": {
+    "T_g and K unexpanded, given Lemmas P362, P363, P364": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_h_cor136",
+     "part": "T_g and K unexpanded, given Lemmas P362, P363, P364",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HCor136.lean",
+     "line": 90,
+     "scope": "**Corollary 136** of v269, given Theorem 301 (here: given Lemmas P362, P363, P364, through `n76_h_thm301`) and v265 Corollary 132. For `0.05 ≤ a ≤ 0.99` and `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_g·(1 + O(|x|)) + S + 1/(1 − 2z) + O(|x|)` with `S = K·(1 + δ₃)` where `arg x ≥ arctan(a/γ) − 40°` and `S = p·T·K·(1 + δ₂)` where `arg x ≤ arctan(a/γ) − 40°` (`δ₂`, `δ₃` exponentially small)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P364",
    "v": 269,
    "kind": "Lemma",
@@ -28381,6 +28481,92 @@
      "file": "lean/MockTheta/N76DP364.lean",
      "line": 43,
      "scope": "**v269 Lemma P364 (a).** If `Im(e^{−iε′}·D) ≥ c·m` and `Im(e^{−iε″}·D) ≥ c·m` at a point (`m ≥ 0`, `0 ≤ ε′ < ε″ ≤ 90°`), then `E_ε = Re(i·e^{−iε}·D) ≤ −c·m` for every `ε′ ≤ ε ≤ ε″`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 301",
+   "v": 269,
+   "kind": "Theorem",
+   "label": "301",
+   "status": "partial",
+   "parts": {
+    "a in the second form, given Lemma P364": "proved",
+    "b in the second form, given Lemma P364": "proved",
+    "second form, given Lemmas P362, P363, P364": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_h_thm301a",
+     "part": "a in the second form, given Lemma P364",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HThm.lean",
+     "line": 127,
+     "scope": "**Theorem 301 (a)** of v269, given Lemma P364 (b). Uniformly for `0.05 ≤ a ≤ 0.30`, `15° ≤ arg x ≤ 60°`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    },
+    {
+     "name": "MockTheta.N76.n76_h_thm301b",
+     "part": "b in the second form, given Lemma P364",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HThm.lean",
+     "line": 158,
+     "scope": "**Theorem 301 (b)** of v269, given Lemma P364 (c). Uniformly for `0.95 ≤ a ≤ 0.99`, `0 ≤ arg x ≤ 60°`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    },
+    {
+     "name": "MockTheta.N76.n76_h_thm301",
+     "part": "second form, given Lemmas P362, P363, P364",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HThm.lean",
+     "line": 173,
+     "scope": "**Theorem 301** of v269 (with Theorems 299, 300): uniformly for `0.05 ≤ a ≤ 0.99` and `0 ≤ arg x ≤ 60°`, `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "id": "Corollary 137",
+   "v": 270,
+   "kind": "Corollary",
+   "label": "137",
+   "status": "partial",
+   "parts": {
+    "ii with T_g and K unexpanded, given Lemmas P362–P365": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_h_cor137_ii",
+     "part": "ii with T_g and K unexpanded, given Lemmas P362–P365",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HCor136.lean",
+     "line": 156,
+     "scope": "**Corollary 137 (ii)** of v270, given Theorem 302 (here: given Lemmas P362, P363, P364 (b), P365) and v265 Corollary 132: the statement of Corollary 136 on `0.05 ≤ a ≤ a₂` for every `a₂ < 1`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
+   "id": "Theorem 302",
+   "v": 270,
+   "kind": "Theorem",
+   "label": "302",
+   "status": "partial",
+   "parts": {
+    "second form for 0 < arg x, given Lemma P365": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_h_thm302",
+     "part": "second form for 0 < arg x, given Lemma P365",
+     "status": "proved",
+     "file": "lean/MockTheta/N76HZ1.lean",
+     "line": 94,
+     "scope": "**Theorem 302** of v270, given Lemma P365. Uniformly for `0.95 ≤ a ≤ 1` and `0 < arg x ≤ 60°`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))` with the analytic branch `W₀`."
     }
    ]
   },
