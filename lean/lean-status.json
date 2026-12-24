@@ -6539,6 +6539,24 @@
    ]
   },
   {
+   "id": "Theorem 93",
+   "v": 91,
+   "kind": "Theorem",
+   "label": "93",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem93",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT93.lean",
+     "line": 209,
+     "scope": "**Theorem 93** (v91). Let `Im x < 0`, `κ̂ > −½`, `y ∉ q^ℕ` and a line admissible for the strip `0`, and `D(α, a) = f_μ(z) − Φ_y[g_ν](a)`, `μ = e^{2πiα}`, `ν = e^{2πiα/x}`, `z = e^{2πia}`. (i) Off its poles (`α ∈ ℤ + xℤ`, `α + a ∈ ½ + ℤ + xℤ`), `D` is elliptic in `α` for `ℤ + xℤ`, has period `1` in `a` and solves `L_E·D = 0` in `a`; (ii) for `a ∉ ½ + ℤ + xℤ`, `D` has at `α = 0` at most a simple pole, with `Res_{α=0} D = (2πi)⁻¹·[n_Q(z)/(−E;Q)∞ − x·𝒦_y[n_P](a)/(w̃P;P²)∞]`; (iii) Theorem 89 (`D = 0`) holds iff `𝒦_y[n_P] = κ_y·n_Q` with `κ_y = (w̃P;P²)∞/(x·(−E;Q)∞)`. Scope: the residue is the limit of `α·D(α, a)` as `α → 0`. (ii) is proved directly (from Lemma P51 (ii) for both families, `n73d_F_res`, `n73d_G_res`). (i) is read off from Theorem 89 (`n73d_theorem89_full`, by which `D = 0`), not proved as in v91 from Theorem 78 and Lemma P57; in (iii) the direction \"⇐\" is likewise Theorem 89, not Lemma P67, and \"⇒\" is (ii). Meromorphy of `D` on `ℂ²` is not stated. [formalises: v91 Theorem 93]"
+    }
+   ]
+  },
+  {
    "id": "Corollary 1",
    "v": 92,
    "kind": "Corollary",
