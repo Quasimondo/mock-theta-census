@@ -1371,3 +1371,6 @@ public import MockTheta.N74DP101
 public import MockTheta.N73AThm33
 public import MockTheta.N73AThm34
 public import MockTheta.N73DT71
+public import MockTheta.N73GLemma2
+public import MockTheta.N73GLemma4
+public import MockTheta.N73GLemma2L

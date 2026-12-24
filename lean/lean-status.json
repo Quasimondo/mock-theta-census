@@ -144,6 +144,8 @@
    "status": "partial",
    "parts": {
     "K = 1, as bounds on the wedge": "proved",
+    "left form near 0, on the sector of Theorem 2": "proved",
+    "left form on the left half, sector of Theorem 2": "proved",
     "left form, general K, on the wedge": "proved"
    },
    "decls": [
@@ -162,6 +164,22 @@
      "file": "lean/MockTheta/N69ALemma2.lean",
      "line": 165,
      "scope": "**v15 Lemma 2′, left form (2.1′), for general `K`, on the wedge**: for every `K ≥ 1` there is `C` such that for `x ∈ W` and `w = −ρe^{iα}` (`ρ ≥ 0`, the left half): `C₀·e^{−w²/(2t)}/Φ_b(bs) = e^{G(w)/t − ½ ln 2 + t/24 − S + E}·D`, `S = Σ_{k=2}^{K} B_k(½)(−t)^{k−1}Li_{2−k}(−e^w)/k!`, with `|E| ≤ C|t|^K`, `D = (−p₁w′; p₁²)_∞^{±1}` (`+` for `Im x > 0`, `−` for `Im x < 0`; `p₁ = e^{∓πi/x}`, `w′ = e^{w/x}`) and `e^{−2} ≤ |D| ≤ e²`."
+    },
+    {
+     "name": "MockTheta.N73.n73g_lemma2_disc",
+     "part": "left form near 0, on the sector of Theorem 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N73GLemma2.lean",
+     "line": 345,
+     "scope": "**v15 Lemma 2′, left form (2.1′), for `w` near `0`, on the sector of Theorem 2.** For `ε > 0` and `K ≥ 1` there is `C` such that for all `x ∈ n73g_Sec ε` and all `w` with `|w| ≤ η_ε/4`: `C₀·e^{−w²/(2t)}/Φ_b(bs) = e^{G(w)/t − ½ ln 2 + t/24 − S + E}·D`, `S = Σ_{k=2}^{K} B_k(½)(−t)^{k−1}Li_{2−k}(−e^w)/k!`, `|E| ≤ C|t|^K`, `D = (−p₁w′; p₁²)_∞^{±1}`."
+    },
+    {
+     "name": "MockTheta.N73.n73g_lemma2_left",
+     "part": "left form on the left half, sector of Theorem 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N73GLemma2L.lean",
+     "line": 131,
+     "scope": "**v15 Lemma 2′, left form (2.1′), on the left half of the sector of Theorem 2.** For `ε > 0` and `K ≥ 1` there is `C` such that for all `x ∈ n73g_Sec ε` and `w = −ρe^{iα}` (`ρ ≥ 0`, `α = arg x/2 − 10°`): `C₀·e^{−w²/(2t)}/Φ_b(bs) = e^{G(w)/t − ½ ln 2 + t/24 − S + E}·D`, `S = Σ_{k=2}^{K} B_k(½)(−t)^{k−1}Li_{2−k}(−e^w)/k!`, `|E| ≤ C|t|^K`, `D = (−p₁w′; p₁²)_∞^{±1}`."
     }
    ]
   },
@@ -199,6 +217,26 @@
      "file": "lean/MockTheta/N69ALemma3.lean",
      "line": 195,
      "scope": "**v15 Lemma 3′ (uniform bound)**: there is `C > 0` such that for all `x ∈ 𝕊` and every point `s = r·e^{−iγ}` of the contour, `|H(s)| ≤ C·e^{ψ(ρ)/|t|} ≤ C·e^{−0.185|s|}`, `ρ = |t||s|`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma 4′",
+   "v": 15,
+   "kind": "Lemma",
+   "label": "4′",
+   "status": "partial",
+   "parts": {
+    "the expansion": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73g_lemma4",
+     "part": "the expansion",
+     "status": "proved",
+     "file": "lean/MockTheta/N73GLemma4.lean",
+     "line": 320,
+     "scope": "**v15 Lemma 4′ (expansion in the window).** For `N ≥ 0`, `λ, μ ∈ ℂ` and `ε > 0` there are `C` and `t₀ > 0` such that for all `x` in the sector of Theorem 2 with `|t| ≤ t₀` and all `s` with `|s| ≤ |t|^{−1/2}`: `e^{t/8 + μt}·H(s)·e^{λw} = h₀(s)·[Σ_{m≤N} tᵐ·P_m(s) + E]`, `|E| ≤ C·|t|^{N+1}(1 + |s|)^{2N+2}`, `w = its`, with the polynomials `P_m = n73g_P N λ μ m` of degree `≤ 2m`, `P₀ = 1`, which do not depend on `t`, `x`, `ε`. (`λ = μ = 0`: `ψ₁*`; `λ = 1`, `μ = −½`: `ψ₀*`.)"
     }
    ]
   },

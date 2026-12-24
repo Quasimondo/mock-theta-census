@@ -329,6 +329,7 @@ public import QSeries.ClassNumber.WeightTwo
 public import QSeries.ClassNumber.ZagierLevel4
 public import QSeries.ClassNumber.ZagierProduct
 public import QSeries.ClassNumber.ZagierModular
+public import QSeries.Analytic.WeightedPolyTail
 
 /-!
 # QSeries

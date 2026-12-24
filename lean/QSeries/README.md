@@ -752,6 +752,9 @@ RogersRamanujan, never `MockTheta`.
 - `SectorPL.lean`: Phragmén–Lindelöf in a truncated sector `{|ζ| ≥ R₀, 0 ≤ arg ζ ≤ φ₀}`,
   `φ₀ < π/2`: exponential growth and a bound `M` on the arc and the two rays give `|g| ≤ M`
   (`truncSector_bound`); `y^B ≤ M·e^{ηy}` (`rpow_le_mul_exp_eta`).
+- `WeightedPolyTail.lean`: polynomials `p = Σ_m c_m(s)tᵐ ∈ ℂ[s][t]` of weighted degree
+  `deg c_m ≤ 2m` (`WDeg2`, closed under ring operations), evaluation `ev2 s t`, and the tail bound
+  `|p(s, t) − Σ_{m<N} c_m(s)tᵐ| ≤ C·(|t|(1 + |s|)²)^N` (`wdeg2_tail_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
