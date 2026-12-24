@@ -15335,7 +15335,7 @@
    "v": 177,
    "kind": "Theorem",
    "label": "180",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "with C/t in place of C/√t in the upper bound": "proved"
    },
@@ -15347,6 +15347,14 @@
      "file": "lean/MockTheta/N75DT180.lean",
      "line": 421,
      "scope": "**Theorem 180** of v177: let `F₂ = (−q)_n`, `s₂ = +1`, `log²2·(a + c − 2b)/(2(ac − b²)) < π²/(2a + 1)`, `β_n = q^{E₂(n)}(−q)_n` and `E_β = Σ_k β_{Nk}`. Then `c₁·e^{k_c(v_c)/(N²t)} ≤ |E_β| ≤ (C/t)·e^{k_c(v_c)/(N²t)}`, `f/E_β → Ω⁻(ζ)`, and where `Ω⁻(ζ) ≠ 0`, `t·log|f| → k_c(v_c)/N²`."
+    },
+    {
+     "name": "MockTheta.N75.n75_t_thm180",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75TT180.lean",
+     "line": 38,
+     "scope": "**Theorem 180** of v177: let `F₂ = (−q)_n`, `s₂ = +1`, `log²2·(a + c − 2b)/(2(ac − b²)) < π²/(2a + 1)`, `β_n = q^{E₂(n)}(−q)_n` and `E_β = Σ_k β_{Nk}`. Then `c₁·e^{k_c(v_c)/(N²t)} ≤ |E_β| ≤ (C/√t)·e^{k_c(v_c)/(N²t)}`, `f/E_β → Ω⁻(ζ)`, and where `Ω⁻(ζ) ≠ 0`, `t·log|f| → k_c(v_c)/N²`, i.e. `N²t·log|f|/(4π²) → k_c(v_c)/(4π²)`."
     }
    ]
   },
@@ -15375,10 +15383,11 @@
    "v": 178,
    "kind": "Lemma",
    "label": "P172",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "b and c": "proved"
+    "b and c": "proved",
+    "d": "proved"
    },
    "decls": [
     {
@@ -15396,6 +15405,22 @@
      "file": "lean/MockTheta/N75MP172g.lean",
      "line": 40,
      "scope": "**Lemma P172 (b), (c) of v178.** `D_r(k) = (−e^{−Ntk}q^{r+1}; q)_∞/(−q; q)_∞` is entire in `k`; (b) `D_r(k) = 1/(−q)_{Nk+r}` for integers `k` with `Nk + r ≥ 0`, and `D_r(k) = 2q^{−j(j−1)/2}(−q)_{j−1}` if `Nk + r = −j < 0`; (c) for `κ = Re k ≥ −J − ½`: `|D_r(k)| ≤ (C/t^p)·exp((π²/6 − Re Li₂(e^{−U⁺−iΘ}))/(N²t))`, `U⁺ = max(N²tκ, 0)`, `Θ = N²t|Im k|`."
+    },
+    {
+     "name": "MockTheta.N75.n75_t_P172d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N75TP172e.lean",
+     "line": 250,
+     "scope": "**Lemma P172 (d)** of v178: on the line `κ = −J − ½`, `J ≥ 1`, for `Θ = N²t|τ| ≤ 2π`: `|D_r(k)| ≤ C·t^{J−1}·(1 + |τ|)^J·e^{(πΘ/2 − Θ²/4)/(N²t)}`."
+    },
+    {
+     "name": "MockTheta.N75.n75_t_P172",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75TP172e.lean",
+     "line": 298,
+     "scope": "**v178 Lemma P172.** At `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`: (a) `Φ⁻(ε)/E → λ⁻_ε(ζ) = φ^{1/2}λ_{ε+N}(ζ)` and `|Φ⁻(ε)| ≤ (C/t²)e^{π²/(15N²t)}`; (b) `D_r(k) = (−e^{−Ntk}q^{r+1}; q)_∞/(−q; q)_∞` is entire, with the values at integers; (c) `|D_r(k)| ≤ (C/t^p)e^{(π²/6 − Re Li₂(e^{−U⁺−iΘ}))/(N²t)}` for `Re k ≥ −J − ½`; (d) `|D_r(−J − ½ + iτ)| ≤ C·t^{J−1}(1 + |τ|)^J e^{(πΘ/2 − Θ²/4)/(N²t)}`."
     }
    ]
   },
@@ -22562,7 +22587,8 @@
    "label": "234",
    "status": "partial",
    "parts": {
-    "J = 1, given L1": "proved"
+    "J = 1, given L1": "proved",
+    "given L1": "proved"
    },
    "decls": [
     {
@@ -22572,6 +22598,14 @@
      "file": "lean/MockTheta/N75B3C88.lean",
      "line": 36,
      "scope": "**Theorem 234** of v221 for `J = 1`, given (L1): for `20 ≤ Σ ≤ 70`, `−2p(n) = 𝔄_Σ(n) + S₆(n) + O(n^{−1}e^{√(Vn)/3})`."
+    },
+    {
+     "name": "MockTheta.N75.n75_t_T234",
+     "part": "given L1",
+     "status": "proved",
+     "file": "lean/MockTheta/N75TT234.lean",
+     "line": 309,
+     "scope": "**Theorem 234** of v221, given (L1): for every fixed `J ≥ 1` and `20 ≤ Σ ≤ 70`, `−2p(n) = 𝔄_Σ(n) + C⁽⁶⁾_J(n) + O(n^{−(J+1)/2}e^{√(Vn)/3})`; for `J = 1`, `−2p(n) = 𝔄_Σ(n) + S₆(n) + O(n^{−1}e^{√(Vn)/3})`."
     }
    ]
   },

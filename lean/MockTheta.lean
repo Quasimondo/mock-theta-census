@@ -2047,3 +2047,11 @@ public import MockTheta.N76QP296
 public import MockTheta.N76RBall
 public import MockTheta.N76RCert
 public import MockTheta.N76RP365
+public import MockTheta.N75TT180
+public import MockTheta.N75TS6
+public import MockTheta.N75TT234
+public import MockTheta.N75TP172a
+public import MockTheta.N75TP172b
+public import MockTheta.N75TP172c
+public import MockTheta.N75TP172d
+public import MockTheta.N75TP172e

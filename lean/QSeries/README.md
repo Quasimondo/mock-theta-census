@@ -943,6 +943,10 @@ RogersRamanujan, never `MockTheta`.
   and a bound `M` on `f″` (`exists_root_of_ball`, open mapping theorem; Taylor bound
   `norm_sub_taylor_le`), and `k ≥ 0` on `[a, b]` from `k″ ≤ 0`, `k(a), k(b) ≥ 0`
   (`nonneg_of_concave_ends`).
+- `PrimitiveStepSums.lean`: sums over an arithmetic progression against a primitive via the mean
+  value theorem (`primStep_ge`, `primStep_le`, `lip_sum_le`, `lip_sum_ge`); midpoint and trapezoid
+  rules for concave `g` (`concave_midpoint_sum`, `concave_trap_sum`); `unimodal_sum_le`; facts on
+  `log‖1 − we^{−x}‖` for `‖w‖ = 1` (concavity, monotone comparison, Lipschitz bound).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

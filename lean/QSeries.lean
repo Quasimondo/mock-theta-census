@@ -403,6 +403,7 @@ public import QSeries.Analytic.RealAnalyticExt
 public import QSeries.Analytic.EntireApproxCoeff
 public import QSeries.Analytic.RootBall
 public import QSeries.Ball.SqrtLog
+public import QSeries.Analytic.PrimitiveStepSums
 
 /-!
 # QSeries
