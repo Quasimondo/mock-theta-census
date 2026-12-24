@@ -202,6 +202,8 @@ public import QSeries.Analytic.SteepestDescent
 public import QSeries.Analytic.MidpointTaylor
 public import QSeries.Analytic.OddRootPochhammer
 public import QSeries.Analytic.FaddeevResidue
+public import QSeries.Analytic.SectorRotation
+public import QSeries.Analytic.RealImplicit
 
 /-!
 # QSeries

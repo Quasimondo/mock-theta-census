@@ -12574,6 +12574,24 @@
    ]
   },
   {
+   "id": "Lemma P260",
+   "v": 216,
+   "kind": "Lemma",
+   "label": "P260",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N52.n52_p260_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N52P260.lean",
+     "line": 230,
+     "scope": "**Lemma P260** of v216 (the product in the base `ξQ`), whole."
+    }
+   ]
+  },
+  {
    "id": "Lemma P261",
    "v": 216,
    "kind": "Lemma",
@@ -12843,8 +12861,10 @@
    "v": 218,
    "kind": "Lemma",
    "label": "P268",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
+    "b": "proved",
     "c": "proved"
    },
    "decls": [
@@ -12855,12 +12875,31 @@
      "file": "lean/MockTheta/N48FP268.lean",
      "line": 200,
      "scope": "**Lemma P268 (c)** of v218: `ρ̂`, `E` and `𝔅_φ` on a line that avoids `2πℤ`."
+    },
+    {
+     "name": "MockTheta.N52.n52_rot_P268_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N52P268a.lean",
+     "line": 869,
+     "scope": "**Lemma P268 (a)** of v218: rotating the Laplace integral of `ρ̂` to the ray of direction `φ` across the poles."
+    },
+    {
+     "name": "MockTheta.N52.n52_rot_P268_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N52P268b.lean",
+     "line": 461,
+     "scope": "**Lemma P268 (b)** of v218: the dual factor on `D_φ`."
+    },
+    {
+     "name": "MockTheta.N52.n52_rot_P268_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N52P268b.lean",
+     "line": 530,
+     "scope": "**Lemma P268** of v218: parts (a), (b) and (c)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -12870,7 +12909,9 @@
    "label": "83",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b, given Theorem 231": "proved",
+    "given Theorem 231": "proved"
    },
    "decls": [
     {
@@ -12880,6 +12921,22 @@
      "file": "lean/MockTheta/N44C83.lean",
      "line": 90,
      "scope": "**Corollary 83 (a)** of v219: `(−1)ⁿM(n) = F₄(n)` for every `n ≥ 1`, where `M(n)` is the main term of Theorem 1.3 of Folsom, Males, Rolen and Storzer (as recorded in v47) and `F₄(n)` the term of v218."
+    },
+    {
+     "name": "MockTheta.N52.n52_ca_C83b",
+     "part": "b, given Theorem 231",
+     "status": "proved",
+     "file": "lean/MockTheta/N52CAC83.lean",
+     "line": 97,
+     "scope": "**Corollary 83 (b)** of v219: if `c`, `V₁`, `p`, `C` are real sequences (`C n` standing for `C_{J(n)}(n)`) with (L1) `−2p(n) = c(n) − (−1)ⁿV₁(n)`, the statement of Theorem 231 of v218 `|c(n) − C(n) − F₄(n)| ≤ K₁·n^{−1}e^{w}` and the theorem of Folsom, Males, Rolen and Storzer `|V₁(n) − M(n)| ≤ K₂·(n^{−1/2}|M(n)| + n^{−1/2}e^{w/2})` (`n ≥ 1`, `w = √(Vn)/2`), then `|−2p(n) − C(n)| ≤ K·n^{−1}e^{w}` for `n ≥ 1`."
+    },
+    {
+     "name": "MockTheta.N52.n52_ca_C83_whole",
+     "part": "given Theorem 231",
+     "status": "proved",
+     "file": "lean/MockTheta/N52CAC83.lean",
+     "line": 150,
+     "scope": "**Corollary 83** of v219, both parts: (a) `(−1)ⁿM(n) = F₄(n)` for `n ≥ 1`; (b) under (L1), Theorem 231 of v218 and the theorem of Folsom, Males, Rolen and Storzer (hypotheses as in `n52_ca_C83b`), `−2p(n) = C_{J(n)}(n) + O(n^{−1}e^{w})`."
     }
    ],
    "parts_stated": [
@@ -12962,6 +13019,31 @@
    ]
   },
   {
+   "id": "Lemma P275",
+   "v": 220,
+   "kind": "Lemma",
+   "label": "P275",
+   "status": "partial",
+   "parts": {
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N52.n52_ca_P275c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N52CAP275.lean",
+     "line": 289,
+     "scope": "**Lemma P275 (c)** of v220: `E⁻(Y; σ) ≤ π²/20` for all `Y ≥ 0` and all real `σ`."
+    }
+   ],
+   "parts_stated": [
+    "c",
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Lemma P277",
    "v": 221,
    "kind": "Lemma",
@@ -12994,6 +13076,24 @@
      "file": "lean/MockTheta/LemmaP280.lean",
      "line": 333,
      "scope": "**Lemma P280**: for `Re τ > 0`, with `ζ = e^{iπ/3}`, `θ₄(ζ·e^{−τ}) = (π/τ)^{1/2}·Σ_{j∈ℤ} â_j·e^{−π²j²/(9τ)}`, `â_j = ⅓Σ_{r=0}^{2} a_r e^{2πijr/3}`, `a₀ = 1`, `a₁ = a₂ = e^{4πi/3}`; `â₀ = −i/√3` and `|â_j| ≤ 1`; for `|σ| ≤ √15` and `0 < t ≤ t₀ = 1/30`: `θ₄(ζe^{−τ}) = (π/τ)^{1/2}·(−i/√3 + η)`, `|η| ≤ 3·e^{−π²/(144t)}`; and at the third roots of unity the mean value is `0`: `Σ_{k<6} (−1)^k ω^{k²} = 0`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P283",
+   "v": 223,
+   "kind": "Lemma",
+   "label": "P283",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N52.n52_cb_P283",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N52CBP283.lean",
+     "line": 316,
+     "scope": "**Lemma P283** of v223: for all real `u` and all `s ≥ 0`, `Re Φ_i(u) − s·Im Φ_i(u) ≤ 0.0265·(1 + s²)`."
     }
    ]
   },
@@ -13041,6 +13141,59 @@
      "line": 428,
      "scope": "**Lemma P284** (v224): (a), (b) and (c)."
     }
+   ]
+  },
+  {
+   "id": "Lemma P290",
+   "v": 227,
+   "kind": "Lemma",
+   "label": "P290",
+   "status": "partial",
+   "parts": {
+    "b": "proved",
+    "b and c and d": "proved",
+    "c": "proved",
+    "d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N52.n52_cb_P290b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N52CBP290.lean",
+     "line": 126,
+     "scope": "**Lemma P290 (b)** of v227: `h″(λ) ≥ 0.3·e^{−|λ|}` for `π/12 ≤ φ ≤ π/2`, `|λ| ≤ 20`."
+    },
+    {
+     "name": "MockTheta.N52.n52_cb_P290c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N52CBP290.lean",
+     "line": 148,
+     "scope": "**Lemma P290 (c)** of v227: `h″(λ) ≥ −e^{−|Y|}/(2(1 − e^{−|Y|})²)` whenever `|Y| ≥ 0.7`."
+    },
+    {
+     "name": "MockTheta.N52.n52_cb_P290d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N52CBP290.lean",
+     "line": 407,
+     "scope": "**Lemma P290 (d)** of v227: `h(λ) ≥ 0.1·min(λ², |λ|)` for all real `λ` (`π/12 ≤ φ ≤ π/2`)."
+    },
+    {
+     "name": "MockTheta.N52.n52_cb_P290bcd",
+     "part": "b and c and d",
+     "status": "proved",
+     "file": "lean/MockTheta/N52CBP290.lean",
+     "line": 452,
+     "scope": "Lemma P290 (b), (c), (d) of v227 together."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
    ]
   },
   {
@@ -13194,9 +13347,12 @@
    "v": 232,
    "kind": "Lemma",
    "label": "P303",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved",
     "e": "proved"
    },
    "decls": [
@@ -13215,14 +13371,39 @@
      "file": "lean/MockTheta/N48EP303.lean",
      "line": 315,
      "scope": "**Lemma P303 (e)** of v232 (the exit): `y₃ = y(14/5) < 0.0424`; for `u = x + iy₃`, `x ≥ 14/5`: `Re Φ(u) < 0` and `H(u) ≤ h(x) ≤ h(14/5) < 0.032`, `h(x) = (x·y₃ + V/2)²/(4·(x²/2 − y₃²/2 − π²/12))`; and for every `Λ`, `x ≥ X_Λ = 4Λ + 4` and `|σ| ≤ Λ`: `t·Re(Φ(x + iy₃)/τ) ≤ −x²/(4(1 + Λ²))`, `τ = t(1 + iσ)`."
+    },
+    {
+     "name": "MockTheta.N52.n52_ift_P303_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N52P303.lean",
+     "line": 230,
+     "scope": "**Lemma P303 (b)** of v232: `y` is real-analytic on `(0, π)`, `y(x) → log φ` as `x → 0`, `y(x) → 0` as `x → π`, and `y` extends to an even real-analytic function near `0`."
+    },
+    {
+     "name": "MockTheta.N52.n52_ift_P303_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N52P303.lean",
+     "line": 392,
+     "scope": "**Lemma P303 (c)** of v232: `Φ_c(x) = Φ(x + iy(x))` is real and strictly decreasing on `(0, π)`, with `Φ_c′ = |Φ′|²/Re Φ′ < 0` (and `y′ = −Im Φ′/Re Φ′`), `Φ_c(0⁺) = A₀` and `Φ_c(π⁻) = −13π²/24`."
+    },
+    {
+     "name": "MockTheta.N52.n52_ift_P303_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N52P303.lean",
+     "line": 597,
+     "scope": "**Lemma P303 (d)** of v232: `r = A₀ − Φ_c(x)` maps `(0, π)` analytically and one-to-one onto `(0, 71π²/120)` (`71π²/120 = A₀ + 13π²/24`), with analytic inverse `x(r)`; `u₊(r) = x(r) + i·y(x(r))` and `u₋(r) = −\\overline{u₊(r)}` satisfy `Φ(u_±(r)) = A₀ − r`; for `0 < r < ρ_G = 0.27`, `u_±(r) = u(±(2r)^{1/2})` for the function `u` of Lemma P240 of v210."
+    },
+    {
+     "name": "MockTheta.N52.n52_ift_P303_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N52P303.lean",
+     "line": 623,
+     "scope": "**Lemma P303** of v232, whole: (a) `N48.n48_eP303_a`, (b) `n52_ift_P303_b`, (c) `n52_ift_P303_c`, (d) `n52_ift_P303_d`, and (e) `N48.n48_eP303_e` at `y₃ = y(14/5)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d",
-    "e"
    ]
   },
   {

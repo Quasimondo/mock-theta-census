@@ -141,7 +141,7 @@ Scope: `Φ(u) = −u²/2 + ½Li₂(e^{iu})` with the series of `Li₂` (`V210.Ph
 −u − (i/2)·log(1 − e^{iu})` with the principal logarithm (`n48_ePhiD`). The derivative in `y` is
 stated within `y ≥ 0` (the series is not defined below the real axis; at `y = 0` it is the
 one-sided derivative); the inequality `Re Φ′ ≤ −x` is proved strictly. Part (e) is
-`n48_eP303_e`; parts (b)–(d) are not formalised. -/
+`n48_eP303_e`; parts (b)–(d) are in N52P303.lean (`N52.n52_ift_P303_whole`). -/
 theorem n48_eP303_a :
     (∀ x y : ℝ, 0 < x → x < π → 0 ≤ y →
       HasDerivWithinAt (fun y' : ℝ ↦ (V210.Phi (x + y' * I)).im)

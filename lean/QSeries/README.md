@@ -493,6 +493,16 @@ RogersRamanujan, never `MockTheta`.
 - `FaddeevResidue.lean`: Faddeev's integral at real `x` moved from `Im σ = ½` up across the
   poles `σ = in`, residues `−i(−e^u)ⁿ/(2n·sin πnx)` (`fadInt_half_eq_sum`), and a bound on the
   line `Im σ = h` with `sin²(πh) = 1` (`norm_fadInt_le_of_sin`).
+- `SectorRotation.lean`: rotating a ray across a sector containing poles: linearity of
+  `segInt`/`pgramInt` (`segInt_add`, `pgramInt_add`, `pgramInt_const_mul`), and
+  `∫₀^∞ f(g + rv)v − ∫₀^∞ f(g + rw)w = K` when the boundary integrals of the parallelograms
+  `g + [0, R_m]v + [0, R_m]w` tend to `K` and their far sides tend to `0`
+  (`integral_ray_sub_ray_of_pgram`), or under an exponential bound on the far sides
+  (`integral_ray_sub_ray_of_pgram_exp`).
+- `RealImplicit.lean`: the real-analytic implicit function theorem for a scalar equation in two
+  real variables (`exists_analyticAt_implicit`, from Mathlib's `ContDiff ω` implicit function
+  theorem), and analyticity of a left inverse of an analytic function with nonzero derivative
+  (`analyticAt_of_eventually_leftInverse`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
