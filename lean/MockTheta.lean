@@ -1971,3 +1971,7 @@ public import MockTheta.N76LT238a
 public import MockTheta.N76LT238b
 public import MockTheta.N76LT238c
 public import MockTheta.N76LC93
+public import MockTheta.N76NT239a
+public import MockTheta.N76NT239b
+public import MockTheta.N76NT239c
+public import MockTheta.N76NC94

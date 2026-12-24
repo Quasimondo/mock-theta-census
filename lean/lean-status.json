@@ -23020,6 +23020,110 @@
    ]
   },
   {
+   "id": "Corollary 94",
+   "v": 229,
+   "kind": "Corollary",
+   "label": "94",
+   "status": "partial",
+   "parts": {
+    "a, given Lemma P297": "proved",
+    "b, given Lemma P297": "proved",
+    "c, given Lemma P297": "proved",
+    "given Lemma P297": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_C94a",
+     "part": "a, given Lemma P297",
+     "status": "proved",
+     "file": "lean/MockTheta/N76NC94.lean",
+     "line": 132,
+     "scope": "**Corollary 94 (a)** of v229: for `τ ∈ 𝒰₀` and every `J ≥ 1` the formulas of Corollary 93 (a) of v228 hold with `𝔰_J = (2/√3)^{1/2}e^{iV/(2τ)}(Σ_{j<J} β_jτ^j + 𝔯_J)`, `|𝔯_J| ≤ C·J²·Γ(J + ½)·(|τ|/0.3621)^J`, `C` independent of `J`, `τ` and `p`."
+    },
+    {
+     "name": "MockTheta.N76.n76_C94b",
+     "part": "b, given Lemma P297",
+     "status": "proved",
+     "file": "lean/MockTheta/N76NC94.lean",
+     "line": 165,
+     "scope": "**Corollary 94 (b)** of v229: for `τ ∈ 𝒰₀` with `|τ| ≤ 0.3` and `J₀ = ⌊0.9γ₀𝗄⌋`: `G(i; q) = e₁(p)𝔰 − o₂(p)K₋`, `G(−i; q) = −o₁(p)𝔰 + e₂(p)K₋`, `𝒪(−q) = ½(1 + i)𝒪(−p)𝔰 + ½(1 − i)A₃(p)K₋` with `𝔰 = (2/√3)^{1/2}e^{iV/(2τ)}(Σ_{j<J₀} β_jτ^j + ε)`, `|ε| ≤ C·e^{−γ₀𝗄} ≤ C·e^{−0.3621/|τ|}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_C94c",
+     "part": "c, given Lemma P297",
+     "status": "proved",
+     "file": "lean/MockTheta/N76NC94.lean",
+     "line": 199,
+     "scope": "**Corollary 94 (c)** of v229 (horocycles): for `p₀ < 1` there is `C(p₀)` with: for `τ ∈ 𝒰₀`, `|τ| ≤ 0.3`, `|p| ≤ p₀` and `J₀ = ⌊0.9γ₀𝗄⌋`: `|𝒪(−e^{−τ})e^{−iV/(2τ)} − ½(1 + i)(2/√3)^{1/2}𝒪(−p)Σ_{j<J₀} β_jτ^j| ≤ C(p₀)e^{−0.3621/|τ|}`, and the same for `G(i; q)` with `e₁(p)` and for `G(−i; q)` with `−o₁(p)`."
+    },
+    {
+     "name": "MockTheta.N76.n76_C94",
+     "part": "given Lemma P297",
+     "status": "proved",
+     "file": "lean/MockTheta/N76NC94.lean",
+     "line": 237,
+     "scope": "**Corollary 94** of v229, given Lemma P297: (a), (b) and (c)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Theorem 239",
+   "v": 229,
+   "kind": "Theorem",
+   "label": "239",
+   "status": "partial",
+   "parts": {
+    "a, given Lemma P297": "proved",
+    "b, given Lemma P297": "proved",
+    "c, given Lemma P297": "proved",
+    "given Lemma P297": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_T239a",
+     "part": "a, given Lemma P297",
+     "status": "proved",
+     "file": "lean/MockTheta/N76NT239b.lean",
+     "line": 84,
+     "scope": "**Theorem 239 (a)** of v229: for `τ ∈ 𝒰₀` and every `J ≥ 1`, `|𝔯_J|, |𝔯′_J| ≤ C(e^{−γ₀𝗄} + J·𝔐_J(𝗄))` with `C` independent of `J` and `τ`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T239b",
+     "part": "b, given Lemma P297",
+     "status": "proved",
+     "file": "lean/MockTheta/N76NT239c.lean",
+     "line": 159,
+     "scope": "**Theorem 239 (b)** of v229: for `τ ∈ 𝒰₀` and every `J ≥ 1`, `|𝔯_J|, |𝔯′_J| ≤ C·J²·Γ(J + ½)·(γ₀𝗄)^{−J} ≤ C·J²·Γ(J + ½)·(|τ|/0.3621)^J`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T239c",
+     "part": "c, given Lemma P297",
+     "status": "proved",
+     "file": "lean/MockTheta/N76NT239c.lean",
+     "line": 210,
+     "scope": "**Theorem 239 (c)** of v229: for `τ ∈ 𝒰₀` with `|τ| ≤ 0.3` and `J₀ = ⌊0.9γ₀𝗄⌋`: `J₀ ≥ 1` and `|𝔯_{J₀}|, |𝔯′_{J₀}| ≤ C·e^{−γ₀𝗄} ≤ C·e^{−0.3621/|τ|}`."
+    },
+    {
+     "name": "MockTheta.N76.n76_T239",
+     "part": "given Lemma P297",
+     "status": "proved",
+     "file": "lean/MockTheta/N76NT239c.lean",
+     "line": 290,
+     "scope": "**Theorem 239** of v229, given Lemma P297: (a), (b) and (c)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Corollary 95",
    "v": 230,
    "kind": "Corollary",
