@@ -7459,6 +7459,26 @@
    ]
   },
   {
+   "id": "Theorem 107",
+   "v": 98,
+   "kind": "Theorem",
+   "label": "107",
+   "status": "partial",
+   "parts": {
+    "given Theorem 103": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem107",
+     "part": "given Theorem 103",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT107.lean",
+     "line": 187,
+     "scope": "**v98 Theorem 107**, given Theorem 103 in analytic form (as in `n73f_theorem105_full`). Let `ζ = e(w₀)` be a root of unity of order `m` (`w₀` rational), `K ≥ 0`, `w → w₀` inside the cone `|Re w − w₀| ≤ K Im w` in the upper half-plane (`Q = e(w) → ζ` non-tangentially inside the disc), and `u_k` (`k ∈ ℤ`) with `u_k = 1 − Q^{k−1}u_{k−1} + Q^{k−2}u_{k−2}` near `w₀` in the cone, `u₀ = −P₁`, `u₋₁ = −Q·P₃` (Theorem 103: `Ĝ(−1) = −P₁`, `Ĝ(−1/Q) = −QP₃`). Then for every `k ∈ ℤ`, `u_k` has to all orders the expansion given by the formal power series `n73f_Sk k m ζ⁻¹` of `𝒢(−q^{−k}; q)` at `q = 1/Q = ζ⁻¹e(v)`, `v = −(w − w₀)`; the coefficients of that series are those of the partial sums `𝒢_N`, `N ≥ (c + 1)m`, and they satisfy the recursion of the `u_k`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 6",
    "v": 99,
    "kind": "Corollary",

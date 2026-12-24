@@ -112,6 +112,27 @@ lemma near (hl : l ≤ 𝓝 x₀) : ∀ᶠ z in l, ‖z - x₀‖ ≤ 1 := by
     simpa [dist_eq_norm] using hz
   exact hl this
 
+/-- **Sums.** -/
+lemma add (hf : HasSerExp f l x₀ S) (hg : HasSerExp g l x₀ T) :
+    HasSerExp (fun z ↦ f z + g z) l x₀ (S + T) := fun n ↦ by
+  obtain ⟨M₁, h₁⟩ := hf n
+  obtain ⟨M₂, h₂⟩ := hg n
+  refine ⟨M₁ + M₂, ?_⟩
+  filter_upwards [h₁, h₂] with z hz1 hz2
+  rw [map_add, eval_add]
+  calc ‖f z + g z - ((PowerSeries.trunc n S).eval (z - x₀) +
+        (PowerSeries.trunc n T).eval (z - x₀))‖
+      = ‖(f z - (PowerSeries.trunc n S).eval (z - x₀)) +
+          (g z - (PowerSeries.trunc n T).eval (z - x₀))‖ := by ring_nf
+    _ ≤ _ := (norm_add_le _ _).trans (by linarith)
+
+lemma neg (hf : HasSerExp f l x₀ S) : HasSerExp (fun z ↦ -f z) l x₀ (-S) := fun n ↦ by
+  obtain ⟨M, h⟩ := hf n
+  refine ⟨M, ?_⟩
+  filter_upwards [h] with z hz
+  rw [map_neg, eval_neg, ← norm_neg]
+  convert hz using 2; ring
+
 /-- **Products**: the Cauchy product of the series. -/
 lemma mul (hl : l ≤ 𝓝 x₀) (hf : HasSerExp f l x₀ S) (hg : HasSerExp g l x₀ T) :
     HasSerExp (fun z ↦ f z * g z) l x₀ (S * T) := fun n ↦ by
