@@ -253,6 +253,7 @@ public import QSeries.Analytic.LaplaceInvSqrt
 public import QSeries.Modular.MordellPeriod
 public import QSeries.Analytic.CircleTsumBound
 public import QSeries.Analytic.SlitPrimitive
+public import QSeries.Analytic.TaylorExp
 
 /-!
 # QSeries

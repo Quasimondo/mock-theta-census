@@ -627,6 +627,9 @@ RogersRamanujan, never `MockTheta`.
 - `SlitPrimitive.lean`: a primitive on the slit plane of any `f` with `f(z)·z = G(log z)`, `G` entire
   (`exists_slit_primitive`), and the fundamental theorem along any path in the slit plane that is
   continuous and differentiable off a countable set (`integral_slit_eq_prim_sub_of_countable`).
+- `TaylorExp.lean`: the formal exponential `fexp F` (`[Xᵏ] = Σ_{j ≤ k} [Xᵏ]F^j/j!`) over a
+  `ℂ`-algebra, its compatibility with algebra maps (`map_fexp`), the Taylor series of `e^{Y}` for
+  `Y(0) = 0` (`taylorSer_cexp_comp`), and `[xᵏ] f(cx) = cᵏ[xᵏ]f`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
