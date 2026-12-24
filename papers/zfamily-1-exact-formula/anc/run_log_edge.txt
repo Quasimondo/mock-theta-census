@@ -1,9 +1,9 @@
 PASS  1. Theorem 2.3 (i): X times the relative error of I(a/b) at X = 32, 64, 128  (a = 0.50: 0.521, 0.540, 0.550; a = 0.30: 0.253, 0.254, 0.255; a = 0.75: 0.365, 0.367, 0.368)
 PASS  2. Theorem 2.5: X |rho_1| at X = 32, 64, 128  (a = 0.50: 1.644, 1.610, 1.596; a = 0.30: 1.455, 1.449, 1.450; a = 0.75: 1.185, 1.188, 1.189)
-PASS  3. Towards a = 0: rho_1 = e^(t/6) - 1 - E_dec/Pi + r with X |r| < 0.2; the largest X |rho_1|  (a = 0.05: largest X|r| 0.123; largest X|rho_1| 13.31, |W| pi/(e Vol) = 12.35, 0.62/a = 12.40; a = 0.02: largest X|r| 0.114; largest X|rho_1| 31.61, |W| pi/(e Vol) = 30.92, 0.62/a = 31.00)
+PASS  3. Towards a = 0: rho_1 = e^(t/6) - 1 - E_dec/Pi + r with X |r| < 0.2; E_dec/Pi against its leading form; the rate 3/5 - a; the largest X |rho_1|  (a = 0.05: largest X|r| 0.123; largest X|E_dec/(Pi lead) - 1| 0.111; Re(V_0(w_1) - V_-1(w_0))/(2 pi^2) = 0.54888; largest X|rho_1| 13.31, |W| pi/(e Vol) = 12.35, 0.62/a = 12.40; a = 0.02: largest X|r| 0.114; largest X|E_dec/(Pi lead) - 1| 0.108; Re(V_0(w_1) - V_-1(w_0))/(2 pi^2) = 0.57982; largest X|rho_1| 31.61, |W| pi/(e Vol) = 30.92, 0.62/a = 31.00)
 PASS  4. Towards a = 1: X |rho_1| between 1.10 and 1.20  (a = 0.95: X|rho_1| = 1.150, 1.151, 1.152; X|E_dec/Pi| = 3.40, 4.63, 1.85; a = 0.98: X|rho_1| = 1.151, 1.152; X|E_dec/Pi| = 7.28, 11.56)
 failures: 0
 
-real	8m32.057s
-user	8m9.290s
-sys	0m21.610s
+real	8m32.845s
+user	8m14.080s
+sys	0m17.232s

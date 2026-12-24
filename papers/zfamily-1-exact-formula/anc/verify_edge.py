@@ -10,7 +10,10 @@ Notation: -i P e^(-pi i a) I((a-1)/b) = Pi (1 + rho_1), E_dec = i P e^(-pi i a) 
     (the remark gives the limits 0.56, 0.26, 0.37).
  2. X |rho_1| at a = 0.5, 0.3, 0.75 and X = 32, 64, 128 (the remark gives 1.6, 1.45, 1.19).
  3. Towards a = 0 (a = 0.05, 0.02): r = rho_1 - (e^(t/6) - 1) + E_dec/Pi; X |r| stays small, so rho_1 contains the
-    term -E_dec/Pi; the largest X |rho_1| is compared with |W| pi/(e Vol(z)) and with 0.62/a.
+    term -E_dec/Pi; the largest X |rho_1| is compared with |W| pi/(e Vol(z)) and with 0.62/a. E_dec/Pi is compared
+    with its leading form lead = -z^X (W/(1+W))^(1/2) exp((V_0(w_1) - V_-1(w_0))/t + t/6) (principal root; the
+    quotient of the two roots of Theorem 2.3 (i) and Lemma 10.4 is this root, nine a), and the number
+    Re(V_0(w_1) - V_-1(w_0))/(2 pi^2), which governs the phase, with 3/5 - a (its limit at a = 0 is 3/5).
  4. Towards a = 1 (a = 0.95, 0.98): X |rho_1| is about 1.15 for all X tested; X |E_dec/Pi| is printed.
 Usage: python3 verify_edge.py        (about eight minutes; needs mpmath and numpy)
 """
@@ -106,15 +109,25 @@ report("2. Theorem 2.5: X |rho_1| at X = 32, 64, 128", ok2, "; ".join(out2))
 # 3 ----------------------------------------------------------------------------------------------------
 ok = True; out = []
 for a, Xs in ((0.05, (8, 16, 20, 24, 32, 64)), (0.02, (32, 48, 56, 64))):
-    big = 0.0; rmax = 0.0
+    big = 0.0; rmax = 0.0; lmax = 0.0
     for X in Xs:
         W, w0, w1, t, vol, kap, Pi = data(a, X); r1 = rho1(a, X)
-        r = r1 - (np.exp(t / 6) - 1) + Edec_over_Pi(a, X)
+        ed = Edec_over_Pi(a, X); r = r1 - (np.exp(t / 6) - 1) + ed
         big = max(big, X * abs(r1)); rmax = max(rmax, X * abs(r))
+        am = mp.mpf(a); Wm, W1m = roots(am); tm = -2 * pi * I1 / X                 # the leading form of E_dec/Pi
+        lead = complex(-mp.exp(2 * pi * I1 * am * X) * mp.sqrt(Wm / (1 + Wm)) * mp.exp((V(mp.log(W1m), am, 0) - V(mp.log(Wm), am, -1)) / tm + tm / 6))
+        lmax = max(lmax, X * abs(ed / lead - 1))
     pred = abs(W) * np.pi / (np.e * vol)
-    ok &= rmax < 0.2 and abs(big / pred - 1) < 0.15 and abs(big * a / 0.62 - 1) < 0.15
-    out.append("a = %.2f: largest X|r| %.3f; largest X|rho_1| %.2f, |W| pi/(e Vol) = %.2f, 0.62/a = %.2f" % (a, rmax, big, pred, 0.62 / a))
-report("3. Towards a = 0: rho_1 = e^(t/6) - 1 - E_dec/Pi + r with X |r| < 0.2; the largest X |rho_1|", ok, "; ".join(out))
+    rate = float(mp.re(V(mp.log(W1m), am, 0) - V(mp.log(Wm), am, -1)) / (2 * pi ** 2))
+    ok &= rmax < 0.2 and lmax < 1.0 and abs(big / pred - 1) < 0.15 and abs(big * a / 0.62 - 1) < 0.15 and abs(rate - (0.6 - a)) < a * a
+    out.append("a = %.2f: largest X|r| %.3f; largest X|E_dec/(Pi lead) - 1| %.3f; Re(V_0(w_1) - V_-1(w_0))/(2 pi^2) = %.5f; largest X|rho_1| %.2f, |W| pi/(e Vol) = %.2f, 0.62/a = %.2f" % (a, rmax, lmax, rate, big, pred, 0.62 / a))
+errs = mp.mpf(0)
+for a in ("0.02", "0.1", "0.25", "0.4", "0.5", "0.6", "0.75", "0.9", "0.98"):       # the root in the leading form
+    am = mp.mpf(a); Wm, W1m = roots(am); tm = -2 * pi * I1 / 16
+    errs = max(errs, abs(mp.sqrt(2 * pi * tm * (1 + W1m) / (1 + 2 * W1m)) / mp.sqrt(2 * pi * tm * (1 + Wm) / (1 + 2 * Wm)) - mp.sqrt(Wm / (1 + Wm))))
+am = mp.mpf("1e-9"); Wm, W1m = roots(am); lim = mp.re(V(mp.log(W1m), am, 0) - V(mp.log(Wm), am, -1)) / (2 * pi ** 2)
+ok &= errs < mp.mpf(10) ** -25 and abs(lim - mp.mpf(3) / 5) < mp.mpf(10) ** -8
+report("3. Towards a = 0: rho_1 = e^(t/6) - 1 - E_dec/Pi + r with X |r| < 0.2; E_dec/Pi against its leading form; the rate 3/5 - a; the largest X |rho_1|", ok, "; ".join(out))
 # 4 ----------------------------------------------------------------------------------------------------
 ok = True; out = []
 for a, Xs in ((0.95, (8, 16, 64)), (0.98, (16, 64))):
