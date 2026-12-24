@@ -1237,3 +1237,11 @@ public import MockTheta.N68SDec
 public import MockTheta.N69BGroup
 public import MockTheta.N69BPropQ
 public import MockTheta.N69BP105
+public import MockTheta.N69ALemmaA
+public import MockTheta.N69ALemma3
+public import MockTheta.N69ACond
+public import MockTheta.N69AProp2R
+public import MockTheta.N69AProp2I
+public import MockTheta.N69AProp2
+public import MockTheta.N69ALemma1
+public import MockTheta.N69ALemma2

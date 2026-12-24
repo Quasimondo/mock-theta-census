@@ -113,7 +113,7 @@
    "v": 15,
    "kind": "Lemma",
    "label": "1′",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "K = 1 and a = ½": "proved"
    },
@@ -125,6 +125,14 @@
      "file": "lean/MockTheta/N66AEM.lean",
      "line": 135,
      "scope": "**v15 Lemma 1′ for `K = 1`, `a = ½`**: if the path `ζ₀ − t₁y` (`y ≥ 0`, `Re t₁ > 0`) stays in the cone `μ|Im ζ| ≤ −Re ζ`, then there is `ρ₁` with `|ρ₁| ≤ |t₁|/(2c_μ(1 − e^{−Re t₁}))` such that `Σ_{n<N} log(1 + e^{ζ₀ − t₁(n + ½)}) → −Li₂(−e^{ζ₀})/t₁ + ρ₁` and `(−e^{ζ₀ − t₁/2}; e^{−t₁})_∞ = Π_{n≥0} (1 + e^{ζ₀ − t₁(n + ½)}) = e^{−Li₂(−e^{ζ₀})/t₁ + ρ₁}`."
+    },
+    {
+     "name": "MockTheta.N69.n69_a_lemma1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69ALemma1.lean",
+     "line": 166,
+     "scope": "**v15 Lemma 1′ (Euler–Maclaurin).** For `K ≥ 1` and `η > 0` there is `C = C(K, η)` such that for all `t₁` with `Re t₁ > 0`, all `ζ₀` whose path `ζ(y) = ζ₀ − t₁y` (`y ≥ 0`) has distance `≥ η` from every `iπ(2m + 1)` and `Re ζ(y) ≤ η/2`, and all `a ∈ (0, 1]`: with `F(y) = log(1 + e^{ζ(y)})`, `Σ_{n≥0} F(n + a) = −Li₂(−e^{ζ₀})/t₁ + Σ_{k=1}^{K} B_k(a)(−t₁)^{k−1}Li_{2−k}(−e^{ζ₀})/k! + ρ_K` (limit of the partial sums) with `|ρ_K| ≤ C·|t₁|^{K−1}/cos(arg t₁)`."
     }
    ]
   },
@@ -135,7 +143,8 @@
    "label": "2′",
    "status": "partial",
    "parts": {
-    "K = 1, as bounds on the wedge": "proved"
+    "K = 1, as bounds on the wedge": "proved",
+    "left form, general K, on the wedge": "proved"
    },
    "decls": [
     {
@@ -145,6 +154,14 @@
      "file": "lean/MockTheta/N66HLemma2.lean",
      "line": 37,
      "scope": "**v15 Lemma 2′ for `K = 1`, as bounds.** For `x` in the wedge `n66_W` and `ρ ≥ 0`, with `w = n49_wL ρ α` on the left half and `w = n49_wR ρ α` on the right half (`α = arg x/2 − 10°`), `t = −2πix`, `1/Φ_b(bs) = n62_s_Psi x (w/(2πb))`: `|C₀·e^{−w²/(2t)}/Φ_b(bs)| ≤ K·e^{Re(G(w)/t)}` with `G = G_L`, resp. `G_R`, and a constant `K` independent of `x` and `ρ`; in addition (left form, exact) `1/Φ_b(bs) = e^{Li₂(−e^w)/t + E}·D` with `|E| ≤ B₀`, `e^{−2} ≤ |D| ≤ e²`."
+    },
+    {
+     "name": "MockTheta.N69.n69_a_lemma2",
+     "part": "left form, general K, on the wedge",
+     "status": "proved",
+     "file": "lean/MockTheta/N69ALemma2.lean",
+     "line": 165,
+     "scope": "**v15 Lemma 2′, left form (2.1′), for general `K`, on the wedge**: for every `K ≥ 1` there is `C` such that for `x ∈ W` and `w = −ρe^{iα}` (`ρ ≥ 0`, the left half): `C₀·e^{−w²/(2t)}/Φ_b(bs) = e^{G(w)/t − ½ ln 2 + t/24 − S + E}·D`, `S = Σ_{k=2}^{K} B_k(½)(−t)^{k−1}Li_{2−k}(−e^w)/k!`, with `|E| ≤ C|t|^K`, `D = (−p₁w′; p₁²)_∞^{±1}` (`+` for `Im x > 0`, `−` for `Im x < 0`; `p₁ = e^{∓πi/x}`, `w′ = e^{w/x}`) and `e^{−2} ≤ |D| ≤ e²`."
     }
    ]
   },
@@ -153,7 +170,7 @@
    "v": 15,
    "kind": "Lemma",
    "label": "3′",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "for Re x > 0": "proved",
     "the bound C·e^{−κ|s|} only": "proved"
@@ -174,6 +191,14 @@
      "file": "lean/MockTheta/N67AThm.lean",
      "line": 366,
      "scope": "**v15 Lemma 3′ (the uniform bound)** on the whole sector: there is `C` with `|H(r·e^{−iγ})| ≤ C·e^{−0.185|r|}` for all `x ∈ 𝕊` and all real `r` (`γ = arg x/2 + 10°`, `|s| = |r|`)."
+    },
+    {
+     "name": "MockTheta.N69.n69_a_lemma3",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69ALemma3.lean",
+     "line": 195,
+     "scope": "**v15 Lemma 3′ (uniform bound)**: there is `C > 0` such that for all `x ∈ 𝕊` and every point `s = r·e^{−iγ}` of the contour, `|H(s)| ≤ C·e^{ψ(ρ)/|t|} ≤ C·e^{−0.185|s|}`, `ρ = |t||s|`."
     }
    ]
   },
@@ -182,7 +207,7 @@
    "v": 15,
    "kind": "Lemma",
    "label": "A",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "left and right halves, in cone form": "proved"
    },
@@ -194,6 +219,14 @@
      "file": "lean/MockTheta/N66AEM.lean",
      "line": 177,
      "scope": "**v15 Lemma A (in cone form)**: for `ρ ≥ 0`, `cos α > 0` and `Re t₁ > 0`, the path `−ρe^{iα} − t₁y`, `y ≥ 0`, stays in the cone `μ|Im ζ| ≤ −Re ζ` with `μ = min(cos α, Re t₁/|t₁|)`, `Re t₁/|t₁| = cos(arg t₁)`."
+    },
+    {
+     "name": "MockTheta.N69.n69_a_lemmaA",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69ALemmaA.lean",
+     "line": 190,
+     "scope": "**v15 Lemma A (geometry of the paths).** Let `Re t ≠ 0`, `t₁ = ±t` with `Re t₁ > 0`, `cos α > 0` and `η = π·min(cos α, |cos θ|)` (`θ = arg t`). For `w = |t|·r·e^{iα}` on the left half (`r ≤ 0`) the path `w − t₁y` satisfies the hypotheses of Lemma 1′ with this `η`; for `w` on the right half (`r ≥ 0`) so does `−w − t₁y`; and for any `w` with `|w| ≤ η/4` the path `w − t₁y` satisfies them with `3η/4`. Moreover `η > 0`."
     }
    ]
   },
@@ -495,7 +528,7 @@
    "v": 17,
    "kind": "Proposition",
    "label": "2",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "N|t| ≤ 1": "proved",
     "for Re x > 0 and N|t| ≤ 1": "proved"
@@ -516,6 +549,14 @@
      "file": "lean/MockTheta/N67AThm.lean",
      "line": 322,
      "scope": "**v17 Proposition 2 (the shift identity)** on the whole cut plane, both versions: for `x ∈ ℂ \\ (−∞, 0]`, `|x| ≤ ¼`, an admissible contour angle `δ` with `|α| ≤ 70°` and `N|t| ≤ 1`, `P·J(1/(2b)) = Σ_{n<N} (−1)ⁿτₙ(t) + (−1)^N·e^{t/8}·∫_Γ H(s)·D_N(w) ds` and `P·q^{1/2}·J(b + 1/(2b)) = Σ_{n<N} (−1)ⁿτ⁰ₙ(t) + (−1)^N·e^{t/8 − t/2}·q^{−N}·∫_Γ H₀(s)·D_N(w) ds`, `Γ: s = r·e^{−iγ}`, `w = i·t·s`."
+    },
+    {
+     "name": "MockTheta.N69.n69_a_prop2_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69AProp2.lean",
+     "line": 43,
+     "scope": "**v17 Proposition 2 (the shift identity)** on the whole cut plane, both versions: for `x ∈ ℂ \\ (−∞, 0]`, `|x| ≤ ¼` and an admissible contour angle `δ` with `|α| ≤ 70°`, every `N` with `(N − ½)|t|cos γ < π cos α` (in particular every `N` with `N|t| ≤ 1`) satisfies `P·J(1/(2b)) = Σ_{n<N} (−1)ⁿτₙ(t) + (−1)^N·e^{t/8}·∫_Γ H(s)·D_N(w) ds` and `P·q^{1/2}·J(b + 1/(2b)) = Σ_{n<N} (−1)ⁿτ⁰ₙ(t) + (−1)^N·e^{t/8 − t/2}·q^{−N}·∫_Γ H₀(s)·D_N(w) ds`."
     }
    ]
   },

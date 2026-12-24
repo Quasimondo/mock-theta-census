@@ -285,6 +285,8 @@ public import QSeries.Analytic.LeftLimitPrimitive
 public import QSeries.Ball.RatPoly
 public import QSeries.Analytic.AsymptoticPolyUnique
 public import QSeries.Modular.Gamma0TwoPresentation
+public import QSeries.Analytic.EulerMaclaurinOffset
+public import QSeries.Analytic.OneAddExpLattice
 
 /-!
 # QSeries

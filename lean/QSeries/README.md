@@ -705,6 +705,15 @@ RogersRamanujan, never `MockTheta`.
 - `AsymptoticPolyUnique.lean`: a polynomial in `ux` that is `O(x^n)` as `x → 0⁺` has no
   coefficients below `n` (`apu_coeff_zero`); uniqueness of finite asymptotic expansions
   (`apu_coeff_eq`).
+- `EulerMaclaurinOffset.lean`: Euler–Maclaurin summation to any order `K` with offset
+  `a ∈ [0,1]` for complex functions of a real variable: one interval
+  (`norm_eulerMaclaurin_interval_le`, remainder `≤ (M/K!)∫₀¹‖f^{(K)}‖`, `M ≥ |B_K|` on `[0,1]`)
+  and on `[0,∞)` (`tendsto_eulerMaclaurin_sum`: `Σ_{n<N} f(n+a) → ∫₀^∞ f −
+  Σ_{k=1}^{K} B_k(a)/k!·f^{(k−1)}(0) + ρ`, `‖ρ‖ ≤ (M/K!)·A/u` when `‖f^{(K)}(y)‖ ≤ A·e^{−uy}`).
+- `OneAddExpLattice.lean`: `1 + e^ζ` away from the lattice `iπ(2ℤ+1)`: its zeros, values in the
+  slit plane, a uniform lower bound for `Re ζ ≤ B` (`exists_pos_le_norm_one_add_exp`, by
+  periodicity and compactness), and Cauchy estimates for the derivatives of `e^ζ/(1+e^ζ)`
+  (`norm_iteratedDeriv_expRatio_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
