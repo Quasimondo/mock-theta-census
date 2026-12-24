@@ -373,6 +373,7 @@ public import QSeries.Analytic.WronskianDet
 public import QSeries.Modular.NormValence
 public import QSeries.Modular.WronskianBound
 public import QSeries.AppellLerch.ThetaLogDeriv
+public import QSeries.Analytic.TaylorExpPolyRat
 
 /-!
 # QSeries

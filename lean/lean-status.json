@@ -7764,11 +7764,28 @@
    "v": 98,
    "kind": "Corollary",
    "label": "5",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a without the rationality and b": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73f_corollary5_a_whole",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FCor5R.lean",
+     "line": 222,
+     "scope": "**v98 Corollary 5 (a)**, whole."
+    },
+    {
+     "name": "MockTheta.N73.n73f_corollary5_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FCor5R.lean",
+     "line": 231,
+     "scope": "**v98 Corollary 5**, both parts with the rationality."
+    },
     {
      "name": "MockTheta.N73.n73f_corollary5",
      "part": "a without the rationality and b",
@@ -7777,10 +7794,6 @@
      "line": 308,
      "scope": "**v98 Corollary 5**, both parts, without the rationality of `D_j⁺(−k)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {

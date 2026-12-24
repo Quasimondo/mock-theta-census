@@ -835,6 +835,9 @@ RogersRamanujan, never `MockTheta`.
   `iteratedDeriv_mul_comp`), `W(ρv) = det ρ·W(v)` (`wronskian_linear`), and on a connected open
   set `W ≡ 0` forces linear dependence (`exists_dep_of_wronskian_eq_zero`,
   `exists_wronskian_ne_zero`).
+- `TaylorExpPolyRat.lean`: the subring `ratSer c` of series with `[Xᵐ] ∈ cᵐ·ℚ`; it contains the
+  Taylor series of `e^{crw}` (`r ∈ ℚ`) and of `P(e^{cw})` for `P ∈ ℤ[X]`; for `P = Σ a·Xᵐ` the
+  coefficient `[wᵏ] T(e^{cκw})·T(P(e^{cw})) = cᵏ/k!·Σ a(κ + m)ᵏ`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
