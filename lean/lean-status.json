@@ -1282,8 +1282,10 @@
    "parts": {
     "a": "proved",
     "a and b": "proved",
+    "a, b and c with the classes defined at the cusp 0": "proved",
     "b": "proved",
-    "c, the growth statement": "proved"
+    "c, the growth statement": "proved",
+    "c, with the classes defined at the cusp 0": "proved"
    },
    "decls": [
     {
@@ -1317,6 +1319,22 @@
      "file": "lean/MockTheta/N66FThm19c.lean",
      "line": 109,
      "scope": "**v28 Theorem 19 (c), the growth statement**: none of `ψ₁*`, `ψ₀*`, `f₁*`, `f₀*` (as functions of `x`, `q = e(x)`) has modular growth at `0`: there are no `C`, `D`, `ε₀`, `r₀` with `|f(x)| ≤ C·e^{D·Im(−1/x)}` for all `0 < arg x ≤ ε₀`, `0 < |x| ≤ r₀`."
+    },
+    {
+     "name": "MockTheta.N67.n67_c_thm19c",
+     "part": "c, with the classes defined at the cusp 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N67CThm19.lean",
+     "line": 553,
+     "scope": "**v28 Theorem 19 (c)**: none of `ψ₁*`, `ψ₀*`, `f₁*`, `f₀*` (as functions of `x`, `q = e(x)`) has modular growth at `0`; so none of them is a weakly holomorphic modular form, a mock modular form in the sense of the Lemma, a false theta function, or a finite sum of products of these (a mixed mock modular form), of any weight and level (`n67_c_Mixed` contains each of the classes)."
+    },
+    {
+     "name": "MockTheta.N67.n67_c_thm19",
+     "part": "a, b and c with the classes defined at the cusp 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N67CThm19.lean",
+     "line": 590,
+     "scope": "**v28 Theorem 19**: (a) for `0 < ε ≤ 10°`, `|ψ₁*|, |ψ₀*| = A·|t|^{−1/2}·e^{λ₁(ε)/|t|}·(1 + o(1))` along `arg x = ε`; (b) for `0 < ε ≤ 2.5°`, `|f₁*|, |f₀*| = 2A·|t|^{−1/2}·e^{λ₂(ε)/|t|}·(1 + o(1))`; (c) none of the four functions has modular growth at `0`, so none is a weakly holomorphic modular form, mock modular form, false theta function or mixed mock modular form."
     }
    ],
    "parts_stated": [

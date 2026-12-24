@@ -669,6 +669,10 @@ RogersRamanujan, never `MockTheta`.
   `L₀(w) = −e^w/(1 + e^w)` (`n63_f_J_zero`), `L₀^{(n)} = (−i)^n J_n/(2i)` on the strip
   (`n63_f_iteratedDeriv_L0_eq_J`), `L₀^{(n)}(w) = Σ_{k≥1} k^n(−e^w)^k` for `Re w < 0`
   (`n63_f_iteratedDeriv_L0_eq_T`).
+- `ExpSumBound.lean`: `x^A ≤ (1 + ⌈A⌉!)eˣ`, the bound
+  `Σ_{n≥0} (n+1)^A e^{−cy(n+1)} ≤ C·y^{−(A+1)}` (`tsum_rpow_mul_exp_le`), and the upper
+  incomplete gamma function `upperGamma s u = Γ(s, u)` with `0 ≤ Γ(s, u) ≤ C(1 + u^{s−1})e^{−u}`
+  (`upperGamma_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

@@ -271,6 +271,7 @@ public import QSeries.Analytic.LineRotate45
 public import QSeries.Analytic.SinBernoulli
 public import QSeries.Analytic.SinhMoment
 public import QSeries.Borel.SokalSector
+public import QSeries.Analytic.ExpSumBound
 
 /-!
 # QSeries

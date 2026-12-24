@@ -1214,3 +1214,4 @@ public import MockTheta.N63HC118
 public import MockTheta.N63HCross
 public import MockTheta.N63HCircle
 public import MockTheta.N67ABorel
+public import MockTheta.N67CThm19
