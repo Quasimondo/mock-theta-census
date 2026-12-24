@@ -14924,6 +14924,43 @@
    ]
   },
   {
+   "id": "Theorem 188",
+   "v": 181,
+   "kind": "Theorem",
+   "label": "188",
+   "status": "proved",
+   "parts": {
+    "b < 0": "proved",
+    "b ≥ 0": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_h_thm188",
+     "part": "b ≥ 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N75HT188.lean",
+     "line": 134,
+     "scope": "**Theorem 188** of v181, the case `b ≥ 0`: let `F₁ = 1/(−q)_m` with the sign `s = ±1` on `m`, `F₂ = (−q)_n` without a sign, `ac > b²`, `β_n = q^{E₂(n)}(−q)_n`, `E_β = Σ_k β_{Nk}`. Then `c₁·e^{k_c(v_c)/(N²t)} ≤ |E_β| ≤ (C/√t)·e^{k_c(v_c)/(N²t)}`, `f/E_β → Ω⁺(ζ)`, and where `Ω⁺(ζ) ≠ 0`, `N²t·log|f| → k_c(v_c)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_h_thm188_neg",
+     "part": "b < 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N75HT188n.lean",
+     "line": 77,
+     "scope": "**Theorem 188** of v181, the case `b < 0`: if `(a − ½)c ≥ b²` and `|b|·v_c < log 2`, then `c₁·e^{k_c(v_c)/(N²t)} ≤ |E_β| ≤ (C/√t)·e^{k_c(v_c)/(N²t)}`, `f/E_β → Ω⁺(ζ)`, and where `Ω⁺(ζ) ≠ 0`, `N²t·log|f| → k_c(v_c)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_h_thm188_all",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75HT188n.lean",
+     "line": 122,
+     "scope": "**Theorem 188** of v181 (a factor `(−q)` without a sign and a factor `1/(−q)`): suppose `b ≥ 0`, or `b < 0` with `(a − ½)c ≥ b²` and `|b|·v_c < log 2`. Then `c₁·e^{k_c(v_c)/(N²t)} ≤ |E_β| ≤ (C/√t)·e^{k_c(v_c)/(N²t)}` and `f/E_β → Ω⁺(ζ)`; where `Ω⁺(ζ) ≠ 0`, `N²t·log|f| → k_c(v_c)` (so `κ(ζ) = k_c(v_c)/(4π²)`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P176",
    "v": 182,
    "kind": "Lemma",
@@ -15161,7 +15198,7 @@
    "v": 186,
    "kind": "Observation",
    "label": "M70",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorem 156": "proved",
     "the algebra": "proved"
@@ -15182,6 +15219,14 @@
      "file": "lean/MockTheta/N75ACor51.lean",
      "line": 150,
      "scope": "**Observation M70** of v186, given Theorem 156 of v165: for `N` odd, `ζ` a primitive `N`-th root of unity and `e = 2k − 1`, the series `Σ_m a_m V_e^{(m)}` converges at `q = ζ` with the sum `−2Ψ°V_e° + 2·Σ_{m<N} a_m V_e^{(m)}`, it equals `φ = lim f_e(ζe^{−t})`, and `Ψ°(ζ)`, `V_e°(ζ)` are the radial limits of `Ψ` and `V_e`."
+    },
+    {
+     "name": "MockTheta.N75.n75_h_obsM70",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75HT193.lean",
+     "line": 106,
+     "scope": "**Observation M70** of v186: for `N` odd, `ζ` a primitive `N`-th root of unity and `e = 2k − 1`, the series `Σ_m a_m V_e^{(m)}` of Theorem 192 converges absolutely at `q = ζ` with the sum `−2Ψ°V_e° + 2·Σ_{m<N} a_m V_e^{(m)}`, `Ψ° = (2/3)·Σ_{m<N} a_m(ζ)`; it equals `φ = lim f_e(ζe^{−t})`, and `Ψ°(ζ)`, `V_e°(ζ)` are the radial limits of `Ψ` and `V_e`."
     }
    ]
   },
@@ -15285,7 +15330,7 @@
    "v": 187,
    "kind": "Theorem",
    "label": "193",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorem 156": "proved"
    },
@@ -15297,6 +15342,14 @@
      "file": "lean/MockTheta/N75ACor51.lean",
      "line": 47,
      "scope": "**Theorem 193** (v187): for a primitive root `ζ` of odd order `N` and `e = 2k − 1`, `φ(ζ) = 2·Σ_{0≤m<N} a_m V_e^{(m)} − 2Ψ°V_e° = Σ_{−N≤m<0} a_m V_e^{(m)} + 4Ψ°V_e°` (all at `q = ζ`), where `φ(ζ) = lim_{t→0+} f_e(ζe^{−t})`; the sum in the second form is `2·Σ_{0≤i<N} (−1)^i (−ζ; ζ)_i·(V_{−e}^{(i)} − 1)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_h_thm193",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75HT193.lean",
+     "line": 87,
+     "scope": "**Theorem 193** of v187: for a primitive root `ζ` of odd order `N` and `e = 2k − 1`, `φ(ζ) = lim_{t→0+} f_e(ζe^{−t}) = 2·Σ_{0≤m<N} a_m V_e^{(m)} − 2Ψ°V_e° = Σ_{−N≤m<0} a_m V_e^{(m)} + 4Ψ°V_e°`, the last sum being `2·Σ_{0≤i<N} (−1)^i (−ζ; ζ)_i·(V_{−e}^{(i)} − 1)`."
     }
    ]
   },
@@ -15879,9 +15932,10 @@
    "v": 191,
    "kind": "Corollary",
    "label": "51",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "b, given Theorem 156": "proved",
     "given Theorem 156": "proved"
    },
@@ -15909,6 +15963,22 @@
      "file": "lean/MockTheta/N75ACor51.lean",
      "line": 223,
      "scope": "**Corollary 51** of v191, both parts, given Theorem 156 of v165 (through Theorem 193 of v187)."
+    },
+    {
+     "name": "MockTheta.N75.n75_h_cor51b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75HT193.lean",
+     "line": 124,
+     "scope": "**Corollary 51 (b)** of v191: for `N` odd the radial limits satisfy `lim f_e = Σ_{−N≤m<0} a_m(ζ)V_e^{(m)}(ζ) + 4·(lim Ψ)·(lim V_e)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_h_cor51",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75HT193.lean",
+     "line": 138,
+     "scope": "**Corollary 51** of v191, both parts: (a) at every root of unity the radial limit of `Ψ` is minus the (at odd order regularised) sum of the `a_m` over the negative indices; (b) for `N` odd, `lim f_e = Σ_{−N≤m<0} a_m V_e^{(m)} + 4·(lim Ψ)·(lim V_e)`."
     }
    ]
   },
