@@ -7354,6 +7354,44 @@
    ]
   },
   {
+   "id": "Corollary 4",
+   "v": 96,
+   "kind": "Corollary",
+   "label": "4",
+   "status": "partial",
+   "parts": {
+    "above the axis": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_corollary4",
+     "part": "above the axis",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT102.lean",
+     "line": 215,
+     "scope": "**v96 Corollary 4**, above the axis: `ψ = Ψ`, where `Ψ = G⁺ − x⁻¹N·G⁺(−1/x)` is the period function of the Maass vector of v95 and `ψ` the function of kernel integrals."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 100",
+   "v": 96,
+   "kind": "Theorem",
+   "label": "100",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem100",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT100.lean",
+     "line": 271,
+     "scope": "**v96 Theorem 100** (the law of the member `y = q` above the axis). Let `Im x > 0`, `a ∈ ℂ`, `z = e^{2πia}`, `T = e^{πi(2a−1)/x}`, and `ℬ₀(c₀) = J₀((a − c₀)/b; w̃) − w̃·I((a − c₀ − 1)/b) + w̃·p·T·I((a − c₀)/b)`, `ν₀ = −(b/2π)·(q;q)∞·e^{−πia + πi/(4x) − πia/x}/(q^{1/8}·(p²;p²)∞)`. Then `ℬ₀` is holomorphic near `c₀ = ½`, `ℬ₀(½) = 0`, and with `a₁ = a − ½` `𝒢(z; q) = ν₀·{ℬ₀′(½) + (2πi/x)·[−pT·I((a₁−1)/b)·𝒢(−p²T; p²) + p⁴T²·I(a₁/b)·𝒢(−p⁴T; p²)]}`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 101",
    "v": 96,
    "kind": "Theorem",
@@ -7371,6 +7409,31 @@
      "line": 85,
      "scope": "**Theorem 101** of v96 (Observation M10 of v93): for `Im x > 0`, with `e₁ = 11/60`, `e₂ = 59/60`, `s_j = sin(jπ/5)`, `N = (2/√5)·[−s₂, s₁; s₁, s₂]`, and for `j = 1` (`a = ½`, `v = 0`), `j = 2` (`a = ½ + x`, `v = b`): `2πi·ν₀^{el}·I(v) = N_{j1}·e^{−2πix·e_j}·e^{−2πi·e₁/x}`, `−2πi·ν₀^{el}·p·I(v + 1/b) = N_{j2}·e^{−2πix·e_j}·e^{−2πi·e₂/x}`, and `2πi·ν₀^{el}·[p²·I(v) − p·I(v − 1/b)]` equals the second expression."
     }
+   ]
+  },
+  {
+   "id": "Theorem 102",
+   "v": 96,
+   "kind": "Theorem",
+   "label": "102",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem102a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT102.lean",
+     "line": 126,
+     "scope": "**v96 Theorem 102 (a)** (the period relation above the axis). For `Im x > 0`, with `G⁺(x) = (q^{e₁}𝒢(−1; q), q^{e₂}𝒢(−q; q))`, `e₁ = 11/60`, `e₂ = 59/60`, `N = (2/√5)·[−s₂, s₁; s₁, s₂]`, `s_j = sin(jπ/5)`, and `ψ_j(x) = e^{2πix·e_j}·ν₀^{el}(a_j, x)·{ℬ₀′(½) − (2πi/x)·I((a_j − ½)/b)}`, `a₁ = ½`, `a₂ = ½ + x` (`ℬ₀` of Theorem 100 at `a = a_j`, where `T = 1`): `G⁺(x) = x⁻¹N·G⁺(−1/x) + ψ(x)`."
+    }
+   ],
+   "parts_stated": [
+    "c",
+    "a",
+    "b"
    ]
   },
   {
