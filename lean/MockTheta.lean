@@ -1169,3 +1169,9 @@ public import MockTheta.N67AShift
 public import MockTheta.N67AProp2
 public import MockTheta.N67ABound
 public import MockTheta.N67AThm
+public import MockTheta.N65ALemmaP25
+public import MockTheta.N65ALemmaP26
+public import MockTheta.N65ATheorem55
+public import MockTheta.N65ATheorem55C
+public import MockTheta.N65ATheorem55D
+public import MockTheta.N65ACorollaryI

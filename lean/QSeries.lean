@@ -254,6 +254,15 @@ public import QSeries.Modular.MordellPeriod
 public import QSeries.Analytic.CircleTsumBound
 public import QSeries.Analytic.SlitPrimitive
 public import QSeries.Analytic.TaylorExp
+public import QSeries.Modular.ThetaGroupDomain
+public import QSeries.Modular.HauptmodulCount
+public import QSeries.Modular.WeberHauptmodul
+public import QSeries.Modular.WeberEllipticZero
+public import QSeries.Modular.WeberPow
+public import QSeries.Analytic.FactorThrough
+public import QSeries.Analytic.LocalDegree
+public import QSeries.Analytic.DiscLog
+public import QSeries.Analytic.PolyGrowth
 
 /-!
 # QSeries

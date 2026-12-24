@@ -630,6 +630,15 @@ RogersRamanujan, never `MockTheta`.
 - `TaylorExp.lean`: the formal exponential `fexp F` (`[Xᵏ] = Σ_{j ≤ k} [Xᵏ]F^j/j!`) over a
   `ℂ`-algebra, its compatibility with algebra maps (`map_fexp`), the Taylor series of `e^{Y}` for
   `Y(0) = 0` (`taylorSer_cexp_comp`), and `[xᵏ] f(cx) = cᵏ[xᵏ]f`.
+- `FactorThrough.lean`: a holomorphic `F` constant on the fibres of an analytic nonconstant `Z` is
+  `E∘Z` with `E` holomorphic on `Z(U)` (`exists_differentiableOn_comp_of_fiber`); `y/D` is holomorphic
+  when `D` has only simple zeros and `y` vanishes there (`differentiableOn_div_of_simple_zeros`).
+- `LocalDegree.lean`: at a zero of order `≥ 3` every neighbourhood contains three distinct points
+  with the same value (`exists_three_points_of_order`).
+- `DiscLog.lean`: a zero-free holomorphic function on a disc has a holomorphic logarithm
+  (`exists_log_of_ne_zero`, via Morera).
+- `PolyGrowth.lean`: an entire `E` with `|E(z)| ≤ C|z|^β` for large `|z|` has `E⁽ⁿ⁾(0) = 0` for
+  `n > β` (`iteratedDeriv_eq_zero_of_growth`) and is a polynomial (`exists_polynomial_of_growth`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -786,6 +795,21 @@ RogersRamanujan, never `MockTheta`.
   integral `∫_ℝ e^{πiσw²}cosh(2πcw)/cosh(πw)dw = 2e^{−πi/4}∫₀^{i∞}ϑ_c(z)(z+σ)^{−1/2}dz` for
   `Im σ > 0`, `|c| < ½` (`mordell_eq_period`), the version for `L_a(α)` (`mordellInt_eq_period`) and
   the Gaussian `∫_ℝe^{πiζw²} = e^{πi/4}ζ^{−1/2}` (`integral_cexp_pi_I_mul_sq`).
+- `ThetaGroupDomain.lean`: the theta group `Γ_θ = ⟨S, T²⟩` (`thetaGroup`); invariance under `S`, `T²`
+  gives `Γ_θ`-invariance (`thetaGroup_smul_invariant`); every point of `ℍ` is equivalent to one with
+  `|Re u| ≤ 1`, `|u| ≥ 1` (`exists_smul_mem_thetaDomain`).
+- `HauptmodulCount.lean`: degree one without a valence formula: a proper nonconstant holomorphic
+  `Z` on `ℍ` invariant under `G ⊆ SL(2,ℤ)` takes every `c ≠ 0` (`surjective_of_proper`) and has
+  `G`-orbits as fibres near `0` (`fiber_eq_orbit_of_proper`); zeros of holomorphic functions on `ℍ`
+  are countable (`countable_zeros_upper`).
+- `WeberHauptmodul.lean`: `Z = 𝔣⁻²⁴ = r/(−r;r²)²⁴∞` (`weberZ`) is a Hauptmodul for `Γ_θ`: `𝔣(i)²⁴ = 64`,
+  `𝔣(1−1/w)²⁴ = −𝔣₂(w)²⁴`, fibres are orbits (`weberZ_fiber`), image `ℂ∖{0}`, and a holomorphic
+  `Γ_θ`-invariant `F` is `E(Z)` with `E` entire if `F` is a power series in `r`
+  (`exists_entire_comp_weberZ`).
+- `WeberEllipticZero.lean`: `𝔣²⁴ − 64 = 𝔣⁸(𝔣₁⁸ − 𝔣₂⁸)²`; the zeros of `𝔣₁⁸ − 𝔣₂⁸` in `ℍ` are exactly
+  `Γ_θ·i`, simple (`weberF1_sub_weberF2_eq_zero_iff`, `deriv_weberF1_sub_weberF2_ne_zero`).
+- `WeberPow.lean`: real powers `𝔣^a` (`weberFpow`, branch `1` at `R = 0`): `|𝔣^a| = |𝔣|^a`,
+  `𝔣^a(−1/u) = 𝔣^a(u)`, `|𝔣^a(1−1/w)| = |𝔣₂(w)|^a`, holomorphic and zero-free.
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

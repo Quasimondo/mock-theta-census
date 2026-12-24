@@ -3370,6 +3370,42 @@
    ]
   },
   {
+   "id": "Lemma P25",
+   "v": 67,
+   "kind": "Lemma",
+   "label": "P25",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N65.n65a_lemmaP25",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65ALemmaP25.lean",
+     "line": 58,
+     "scope": "**Lemma P25** of v67. Let `X = 𝔣²⁴` and `Z = 1/X` (`weberZ`), `R = e^{πiu}`, and `Γ_θ = ⟨S, T²⟩ ⊆ SL(2, ℤ)` (`thetaGroup`). Then (a) `X(γu) = X(u)` for `γ ∈ Γ_θ`; (b) `X(u) = X(v)` iff `v ∈ Γ_θ·u`, and `X` takes exactly the values `c ≠ 0` on the upper half-plane; at the cusp `∞`, `Z = R/(−R; R²)²⁴_∞` is a holomorphic function of `R` with `Z = R + O(R²)` (a simple pole of `X`, `X = ∞` there); at the cusp `1`, `X(1 − 1/w) = −2¹²·e^{2πiw}·(−e^{2πiw}; e^{2πiw})²⁴_∞` (a simple zero, `X = 0` there); so `X` maps the compactified quotient bijectively onto the sphere; (c) `X(i) = 64`; (d) every holomorphic `F` on the upper half-plane with `F(u + 2) = F(u)` and `F(−1/u) = F(u)` is `E(Z)` with `E` holomorphic on `ℂ ∖ {0}`, and `E` is entire if `F(u) = f(R)` for large `Im u` with `f` holomorphic near `R = 0`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P26",
+   "v": 67,
+   "kind": "Lemma",
+   "label": "P26",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N65.n65a_lemmaP26",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65ALemmaP26.lean",
+     "line": 84,
+     "scope": "**Lemma P26** of v67. For `Im u > 0`, `R = e^{πiu}`: (a) `s^h = R^{1/6}·θ₃·(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴`; (b) `s^h(R) = ρ₊·s^h(P)`, i.e. `s^h(u) = ρ₊(u)·s^h(−1/u)`; (c) `s^h(u) = 0` iff `u ∈ Γ_θ·i`; (d) at these zeros `(s^h)'(u) ≠ 0` (first order)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P27",
    "v": 67,
    "kind": "Lemma",
@@ -3384,6 +3420,79 @@
      "file": "lean/MockTheta/N60BLemmaP27.lean",
      "line": 292,
      "scope": "**Lemma P27** of v67: for `|R| < 1`, with `ϱ = |R|`, `ε = log(1/ϱ)`: `|s₀(R)| ≤ e^{2/ε}` and `|(−R; R²)∞·𝔪(−R)| ≤ (5/4)·(1 − ϱ)^{−2}·e^{(1+π²/12)/ε}`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary I (v68)",
+   "v": 68,
+   "kind": "Corollary",
+   "label": "I",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N65.n65a_corollaryI",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65ACorollaryI.lean",
+     "line": 319,
+     "scope": "**Corollary I** of v68. Let `Ŷ(τ) = R^{−1/8}𝔪(−R)`, `R = e^{πiτ}`, `c(τ) = (−iτ)^{−1/2}`. (o) `Ŷ` has the shape `R^{−1/8}·ps(R)` and satisfies the law `Ŷ(τ) + c(τ)Ŷ(−1/τ) = N₂(τ)` of Theorem 51; (i) the functions `Ŷ₁` of this shape with this law are exactly `Ŷ + E(Z)·𝔣³θ₃χ₀`, `E` entire; (ii) `|𝔪(−R)| ≤ (5/4)(1 − |R|)^{−2}e^{(½+π²/12)/ε}`, `ε = log(1/|R|)`; (iii) `Ŷ` is the only solution with `|R^{1/8}Ŷ₁| ≤ C·e^{κ/ε}` for some `κ ≤ π²/2` (and `Ŷ` has this property: `|R^{1/8}Ŷ| ≤ 5e^{(3/2+π²/12)/ε}`, `3/2 + π²/12 ≤ π²/2`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 55",
+   "v": 68,
+   "kind": "Theorem",
+   "label": "55",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N65.n65a_theorem55_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N65ATheorem55.lean",
+     "line": 173,
+     "scope": "**Theorem 55 (a)** of v68. For `λ ∈ ℝ`, `δ ∈ ℕ` (`σ = (−1)^δ`), `R = e^{πiu}`: `R^{−λ}y_{λ,σ} = φ(R)·χ₀(R)^δ·(−R; R²)^{−24λ}_∞ = g(R)` with `g` holomorphic in the unit disc and `g(0) = 1`, and `y_{λ,σ}(τ) = σ·(−iτ)^{−1/2}·y_{λ,σ}(−1/τ)`."
+    },
+    {
+     "name": "MockTheta.N65.n65a_theorem55_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N65ATheorem55.lean",
+     "line": 241,
+     "scope": "**Theorem 55 (b)** of v68. For `λ ∈ ℝ`, `δ ∈ {0, 1}`: `y` has the shape `R^λ·ps(R)` and satisfies `y(τ) = σ(−iτ)^{−1/2}y(−1/τ)` if and only if `y = E(Z)·y_{λ,σ}` on the upper half-plane with `E` entire."
+    },
+    {
+     "name": "MockTheta.N65.n65a_theorem55_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N65ATheorem55C.lean",
+     "line": 254,
+     "scope": "**Theorem 55 (c)** of v68. For `τ = 1 − 1/w`, `Im w > 0`, `s = e^{πiw}`: `|y_{λ,σ}(τ)| = 2·8^{−δ}·2^{−12λ}·|w|^{1/2}·e^{πe·Im w}·|G(s)|`, `e = δ − ¼ + 2λ`, with `G` holomorphic in the unit disc, even, `G(0) = 1`; so `|G(s) − 1| ≤ C·e^{−2π·Im w}` for `Im w ≥ 1`."
+    },
+    {
+     "name": "MockTheta.N65.n65a_theorem55_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N65ATheorem55D.lean",
+     "line": 318,
+     "scope": "**Theorem 55 (d)** of v68. Let `E` be entire, `e = δ − ¼ + 2λ`, and suppose `|R^{−λ}·E(Z)·y_{λ,σ}| ≤ C·e^{κ/ε}` on the upper half-plane, `R = e^{πiτ}`, `ε = π·Im τ` (so `|R| = e^{−ε}`). Then `E` is a polynomial whose coefficients of index `> (κ/π² − e)/2` vanish, and `E = 0` if `κ ≤ π²e`."
+    },
+    {
+     "name": "MockTheta.N65.n65a_theorem55",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N65ATheorem55D.lean",
+     "line": 388,
+     "scope": "**Theorem 55** of v68 (all parts). Let `λ ∈ ℝ`, `δ ∈ {0, 1}`, `σ = (−1)^δ`, `e = δ − ¼ + 2λ`, `y_{λ,σ} = θ₃·χ₀^δ·𝔣^{−24λ}` (`n65a_y`), `R = e^{πiτ}`, `Z = 𝔣^{−24}`. (a) `y_{λ,σ} = R^λ·g(R)`, `g` holomorphic in the unit disc, `g(0) = 1`, and `y_{λ,σ}(τ) = σ(−iτ)^{−1/2}y_{λ,σ}(−1/τ)`; (b) `y = R^λ·ps(R)` satisfies this law iff `y = E(Z)·y_{λ,σ}`, `E` entire; (c) `|y_{λ,σ}(1 − 1/w)| = 2·8^{−δ}·2^{−12λ}·|w|^{1/2}·e^{πe·Im w}·|G(e^{πiw})|`, `G` holomorphic, `G(0) = 1`, `|G(e^{πiw}) − 1| ≤ C·e^{−2π·Im w}` for `Im w ≥ 1`; (d) if `e^{πλ·Im τ}|E(Z)y_{λ,σ}| ≤ C·e^{κ/(π·Im τ)}`, `E` is a polynomial with vanishing coefficients of index `> (κ/π² − e)/2`, and `E = 0` if `κ ≤ π²e`."
     }
    ]
   },
