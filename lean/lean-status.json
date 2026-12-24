@@ -17116,8 +17116,9 @@
    "v": 193,
    "kind": "Corollary",
    "label": "54",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, the exact form": "proved",
     "b": "proved",
     "c": "proved"
@@ -17146,6 +17147,22 @@
      "file": "lean/MockTheta/N75ACor54.lean",
      "line": 149,
      "scope": "**Corollary 54 (c)** of v193: for `N` odd, `ζ = e(−1/N)`: `Σ_{i<N} (−1)^i(−ζ; ζ)_i = (3/2)ζ^{−1/24}[−(1/3)e^{iπ/4}N^{1/2}e^{iπN/3} + Λ(N)]`."
+    },
+    {
+     "name": "MockTheta.N75.n75_r_cor54a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75RThm203.lean",
+     "line": 62,
+     "scope": "**Corollary 54 (a)** of v193 (whole): `𝒢(N, 1) = (√3/6)e(N/6)(2 + (−1)^N)`, the radial limit `Ψ(e(−1/N))e(−1/(24N)) = −(1/3)(2 + (−1)^N)e^{iπ/4}N^{1/2}e^{iπN/3} + Λ(N)`, and `Ψ(e(−1/N))e(−1/(24N)) = −(1/3)(2 + (−1)^N)e^{iπ/4}N^{1/2}e^{iπN/3} + 2/3 + (5πi/54)N^{−1} + O(N^{−2})` with a constant uniform in `N ≥ 1`."
+    },
+    {
+     "name": "MockTheta.N75.n75_r_cor54",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75RThm203.lean",
+     "line": 83,
+     "scope": "**Corollary 54** of v193 (whole): (a) as `n75_r_cor54a`; (b) for `N = 2M`, `Σ_{i<M}(−1)^i(−ζ; ζ)_i = ½ζ^{−1/24}[−e^{iπ/4}N^{1/2}e^{iπN/3} + Λ(N)]`; (c) for `N` odd, `Σ_{i<N}(−1)^i(−ζ; ζ)_i = (3/2)ζ^{−1/24}[−(1/3)e^{iπ/4}N^{1/2}e^{iπN/3} + Λ(N)]`, `ζ = e(−1/N)`."
     }
    ]
   },
@@ -17172,7 +17189,7 @@
    "v": 193,
    "kind": "Theorem",
    "label": "202",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the Dawson series": "proved"
    },
@@ -17184,6 +17201,14 @@
      "file": "lean/MockTheta/N75AThm202.lean",
      "line": 427,
      "scope": "**Theorem 202** of v193: for `Re τ > 0`, `q = e^{−τ}`, `α = 3τ/2`, `q^{1/24}Ψ(q) = (4/√α)·Σ_{k≥1} sin(πk/3)·F(πk/√α)` (the series as the limit of its partial sums), `F(x) = e^{−x²}∫₀^x e^{s²}ds` Dawson's function (`n75_dawson`, `n75_dawson_eq`)."
+    },
+    {
+     "name": "MockTheta.N75.n75_r_thm202",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75RThm202.lean",
+     "line": 371,
+     "scope": "**Theorem 202** of v193: for `Re τ > 0`, `q = e^{−τ}`, `α = 3τ/2`: `q^{1/24}Ψ(q) = (4/√α)·Σ_{k≥1} sin(πk/3)·F(πk/√α)` (limit of the partial sums), and equivalently `q^{1/24}Ψ(q) = (6πτ)^{−1/2}·PV∫_ℝ e^{−u²/(6τ)}·sin(u/3)/sin(u/2) du`."
     }
    ]
   },
@@ -17192,7 +17217,7 @@
    "v": 193,
    "kind": "Theorem",
    "label": "203",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the limit formula": "proved"
    },
@@ -17204,6 +17229,14 @@
      "file": "lean/MockTheta/N75AThm203.lean",
      "line": 374,
      "scope": "**Theorem 203** of v193: for `ζ = e(−h/N)` with `N, h ≥ 1` and `y = N/h`, the series `Σ_{k≥1} sin(πk/3)e^{w_k²}erfc(w_k)`, `w_k = k(πy/3)^{1/2}e^{iπ/4}`, converges (partial sums), and the radial limit `Ψ(ζ) = lim_{t→0+} Ψ(ζe^{−t})` exists with `Ψ(ζ)·ζ^{1/24} = −2e^{iπ/4}(y/3)^{1/2}·𝒢(N, h) + Λ(y)`, `ζ^{1/24} = e(−h/(24N))`."
+    },
+    {
+     "name": "MockTheta.N75.n75_r_thm203",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75RThm203.lean",
+     "line": 32,
+     "scope": "**Theorem 203** of v193 (whole). For `ζ = e(−h/N)`, `N, h ≥ 1`, `y = N/h`: the series of `Λ` converges and the radial limit satisfies `Ψ(ζ)ζ^{1/24} = −2e^{iπ/4}(y/3)^{1/2}𝒢(N, h) + Λ(y)`; at `e(h/N)` the limit is the complex conjugate. `Λ` is analytic on `y > 0`, and `Λ(y) ~ (2/π)Σ_m (2m − 1)!!L_{2m+1}(3i/(2πy))^m` with remainder `O(y^{−J})` after `J` terms; the first three terms are `2/3 + (5πi/54)y^{−1} − (17π²/432)y^{−2}`."
     }
    ]
   },
@@ -20805,7 +20838,7 @@
    "v": 216,
    "kind": "Corollary",
    "label": "78",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the closed forms of d₀², d₁/d₀ and d₂/d₀": "proved"
    },
@@ -20817,6 +20850,14 @@
      "file": "lean/MockTheta/N75C1Cor78.lean",
      "line": 608,
      "scope": "**Corollary 78** (v216): the constants at the order 3."
+    },
+    {
+     "name": "MockTheta.N75.n75_r_cor78",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75RCor78.lean",
+     "line": 190,
+     "scope": "**Corollary 78** (v216): the constants at the order 3: `d₀² = 3/2 − √5/10 + i(√3/2 + √15/10)`, `d₁/d₀ = −11√5/40 − i√3/20`, `d₂/d₀ = 4089/3200 + 17i√15/160`, and `d₀ = 1.2379918 + 0.5061922i`."
     }
    ]
   },

@@ -910,6 +910,14 @@ RogersRamanujan, never `MockTheta`.
   (`sector_exp_of_rays`, via `sector_phragmen`); then the two ray integrals agree
   (`ray_rotate_of_rays`); polar form of `ae^{iα} + ce^{i(α+β)}` with `r ≥ (a + c)/2`
   (`sector_coords`).
+- `GaussCotPV.lean`: `sin(nv)cos(v/2) = P_n(v)sin(v/2)`, the kernel `cotK v = 1 + i·cot(v/2)` and its
+  Fourier pieces `cotQ` with `∫₀^π cotQ n = ±2π`, the Gaussian `gaussShift β c u = e^{−βu²+icu}` and
+  its Poisson coefficients `gaussCoef`.
+- `GaussCotPVLimit.lean`: the principal value of `∫ e^{−βu²+icu}(1 + i·cot(u/2)) du` over the sets
+  `{u : ∀k, ε ≤ |u−2πk|}` tends to `Σ_n gaussCoef β c n·(±2π)` (`tendsto_integral_gaussShift_cotK`).
+- `ErfcxExpansion.lean`: `|e^{−s} − Σ_{m<J}(−s)^m/m!| ≤ s^J/J!`; the asymptotic expansion of `erfcx`
+  with explicit remainder for `Re w > 0` (`norm_erfcx_sub_sum_le`); `erfcx` is entire
+  (`differentiable_erfcx`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

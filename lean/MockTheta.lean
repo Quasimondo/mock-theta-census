@@ -2013,3 +2013,10 @@ public import MockTheta.N76ORay
 public import MockTheta.N76OGeo
 public import MockTheta.N76OMove
 public import MockTheta.N76OP297
+public import MockTheta.N75RCor78
+public import MockTheta.N75RCor78b
+public import MockTheta.N75RThm202
+public import MockTheta.N75RLamA
+public import MockTheta.N75RLamB
+public import MockTheta.N75RLamC
+public import MockTheta.N75RThm203

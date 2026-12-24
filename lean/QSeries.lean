@@ -394,6 +394,9 @@ public import QSeries.Analytic.LaplaceMonomial
 public import QSeries.Analytic.RootOfUnityDilog
 public import QSeries.Analytic.RectIntSides
 public import QSeries.Analytic.SectorPLExp
+public import QSeries.Analytic.GaussCotPV
+public import QSeries.Analytic.GaussCotPVLimit
+public import QSeries.Analytic.ErfcxExpansion
 
 /-!
 # QSeries
