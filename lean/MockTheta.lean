@@ -1218,3 +1218,4 @@ public import MockTheta.N67CThm19
 public import MockTheta.N65FLemmaP71
 public import MockTheta.N69DP180
 public import MockTheta.N69DC79
+public import MockTheta.N70T270
