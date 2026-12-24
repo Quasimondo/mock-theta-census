@@ -900,6 +900,11 @@ RogersRamanujan, never `MockTheta`.
   `FreeGroup Bool` with `e⁴ = 1` and `e²t = te²` kills every word whose matrix is `1`
   (`gamma0Two_eq_one_of_rel`; ping-pong for `ℤ ∗ ℤ/2` on `ℍ` plus the central extension by
   `e² = −1`), so a map defined on words depends only on the matrix (`gamma0Two_eq_of_gen_eq`).
+- `ValenceSubgroup.lean`: the valence bound for functions projectively invariant under any
+  subgroup `Γ(N) ≤ G` (`N ≥ 3`): `k·[SL₂(ℤ) : G] < 12B` forces `f = 0`
+  (`eq_zero_of_projInvariant_subgroup`; `Γ₀(N)` versions `eq_zero_of_projInvariant_Gamma0_index`,
+  `eq_zero_of_projInvariant_Gamma0`); `[SL₂(ℤ) : Γ₀(N)]·φ(N) ≤ #unimodRows N`, hence
+  `[SL₂(ℤ) : Γ₀(N)] ≤ 144, 288, 576, 2880` for `N = 80, 160, 240, 1200` (kernel counts).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
@@ -1083,6 +1088,49 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `SokalSector.lean`: the Nevanlinna–Sokal theorem in a family of directions: one Borel transform,
   holomorphic on the union of the rotated strips with a uniform exponential bound, whose Borel sum
   in every direction is `f` (`nevanlinna_sokal_sector`).
+
+### Holomorphic projection coefficients (`QSeries/HolProj/`)
+
+- `BetaIntegral.lean`: Zagier's `β(t) = ∫₁^∞ w^{−3/2}e^{−tw} dw` (`betaInt`; integrable for
+  `t ≥ 0`, `0 ≤ β(t) ≤ 2e^{−t}`) and `∫₀^∞ v^{−1/2}β(av)e^{−bv} dv = 2√π(√(a+b) − √a)/b` for
+  `a ≥ 0`, `b > 0` (`integral_rpow_betaInt_exp`, Tonelli and `Γ(1/2) = √π`), specialised to
+  `(√(x²+D) − |x|)/D` (`integral_rpow_betaInt_exp_sq`).
+- `PellOrbit.lean`: sums over Pell conics `dy² − x² = D` by orbits of a unit `ε = a + b√d`
+  (`PellData`, `a − 1 = bc`, fundamental domain `|x| < cy`): the orbit sum
+  `Σ_n σⁿ min(εⁿα, ε⁻ⁿβ)` (`hasSum_orbit_min`) and
+  `Σ_{p∈S} wt(p)(√d|y| − |x|) = 2Σ_{y>0, |x|<cy} wt(p)(κy − |x|)`, `κ = c` (`σ = −1`), `d/c`
+  (`σ = 1`) (`PellData.hasSum_indicator`, `kappa_neg_one`, `kappa_one`).
+
+### Weight-2 indefinite theta series (`QSeries/IndefTwo/`)
+
+- `ThetaHatLin.lean`: `Θ̂_w(a,b;τ) = Σ [B(r,w)(ρ^{c₁}−ρ^{c₂})(r√v) − (g^{c₁}_w−g^{c₂}_w)(r)/(4πv)]
+  q^{Q(r)}e(B(r,b))` with `g^c_w = 2√v B(c,w)/√(−Q(c))·e^{−πvB(c,r)²/(−Q(c))}` (`thetaHatLin`);
+  absolute convergence (`summable_norm_linTerm`); `Θ̂_w = L − G/(4πv)` (`thetaHatLin_eq`); the
+  derivatives of `ϑ̂` in the characteristics (`hasDerivAt_thetaHat_char`,
+  `hasDerivAt_thetaHat_shift`); `Θ̂_w = Σ(sgn B(c₁,r) − sgn B(c₂,r))B(r,w)q^{Q(r)}e(B(r,b)) +
+  Σ_{c₁} − Σ_{c₂}` (`thetaHatLin_eq_hol_add`, `thetaCorrLin`).
+- `ThetaHatLinLaws.lean`: `thetaHatLin_T`; `thetaHatLin_S` (`Θ̂_w(a,b;−1/τ) =
+  τ²e(B(a,b))/√(N₁N₂)·Σ_{p∈A⁻¹ℤ²/ℤ²} Θ̂_w(−b+p,a;τ)`, by differentiating `thetaHat_S` in `a`, `b`);
+  `thetaHatLin_SL2` (`(cτ+d)²·Σκᵢ Θ̂_w(aᵢ,bᵢ)`, `LinLaw`).
+- `Factor.lean`: for `c = (0,κ)`, `Σ_c = N₁w₁T₁U₁ + w₂T₀U₂` with unary theta series `T_k` and unary
+  erfc series `U₁`, `U₂` (completed `−N₂|x|`) (`thetaCorrLin_factor`); `T₁ = 0` for even
+  characters (`unaryT1_eq_zero`, `thetaCorrLin_factor_even`).
+- `Isometry.lean`: lattice isometries `f` with adjoint `g`: `Σ^{fc}_{w;a,b} = Σ^{c}_{gw;a′,gb}`,
+  `Θ̂^{fc₁,fc₂}_{w;a,b} = Θ̂^{c₁,c₂}_{gw;a′,gb}` (`thetaCorrLin_isometry`, `thetaHatLin_isometry`),
+  for `c₂ = εc₁`.
+
+### Class numbers (`QSeries/ClassNumber/`)
+
+- `Hurwitz.lean`: the Hurwitz class number `hurwitzH N` as a weighted count of `BQF.red N`
+  (weights `1/2` for `[a,0,a]`, `1/3` for `[a,a,a]`), `H(0) = −1/12`; `H(N) = 0` for
+  `N ≡ 1, 2 (mod 4)`, `H(N) > 0` for `N ≡ 0, 3`; `classSum M = Σ_s H(M − s²)` and its vanishing
+  for `M ≡ 2 (mod 4)`; small values.
+- `DivisorMin.lean`: `λ(n) = Σ_{d∣n} min(d, n/d)` (`lamMin`), `Σ max(d, n/d) + λ = 2σ`,
+  `2λ + Σ|d − n/d| = 2σ`, `λ(n) = 2Σ_{d²<n} d + Σ_{d²=n} d`, `λ(p)`, `λ(p²)`.
+- `MatrixCount.lean`: `Σ_{t²<4n} H(4n − t²)` is the weighted number of integer matrices of
+  determinant `n` with reduced symmetric part (`sum_hurwitzH_eq_sum_redMat`; trace `t = w − u`).
+- `Beta.lean`: `β(t) = ∫₁^∞ w^{−3/2}e^{−tw} dw` (`betaZ`): integrability, `β(0) = 2`,
+  `0 < β(t) ≤ 2e^{−t}`, decreasing (the same function as `HolProj.betaInt`).
 
 ## Licence
 

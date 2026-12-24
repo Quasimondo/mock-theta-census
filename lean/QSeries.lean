@@ -291,6 +291,17 @@ public import QSeries.Analytic.ExpMulTrunc
 public import QSeries.Ball.PowNorm
 public import QSeries.Ball.Scaled
 public import QSeries.Ball.Pi128
+public import QSeries.HolProj.BetaIntegral
+public import QSeries.HolProj.PellOrbit
+public import QSeries.Modular.ValenceSubgroup
+public import QSeries.IndefTwo.ThetaHatLin
+public import QSeries.IndefTwo.ThetaHatLinLaws
+public import QSeries.IndefTwo.Factor
+public import QSeries.IndefTwo.Isometry
+public import QSeries.ClassNumber.Hurwitz
+public import QSeries.ClassNumber.DivisorMin
+public import QSeries.ClassNumber.MatrixCount
+public import QSeries.ClassNumber.Beta
 
 /-!
 # QSeries

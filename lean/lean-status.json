@@ -18858,6 +18858,26 @@
    ]
   },
   {
+   "id": "Lemma P330",
+   "v": 244,
+   "kind": "Lemma",
+   "label": "P330",
+   "status": "partial",
+   "parts": {
+    "proof Step 3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N72.n72_step3_P330",
+     "part": "proof Step 3",
+     "status": "proved",
+     "file": "lean/MockTheta/N72Step3.lean",
+     "line": 114,
+     "scope": "**Step 3 of v244 Lemma P330.** For `D ≡ 3 (mod 4)` with `5 ∤ D`, the `D`-th coefficient of the holomorphic projection of `R = θ₄(15τ)·(ℋ̂ − ℋ)`, `(D/4) Σ_{15y² − x² = D} (−1)^y ∫₀^∞ v^{−1/2}β(4πx²v)e^{−4πDv} dv`, converges absolutely and equals `−Σ_{(x,y) ∈ 𝓕(D)} (−1)^{y−1}(3y − x)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P331",
    "v": 244,
    "kind": "Lemma",
@@ -18938,6 +18958,26 @@
      "file": "lean/MockTheta/N25P332.lean",
      "line": 789,
      "scope": "**Lemma P332** (v245): in `ℤ[[q]]`,"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P333",
+   "v": 245,
+   "kind": "Lemma",
+   "label": "P333",
+   "status": "partial",
+   "parts": {
+    "the Tonelli and orbit step of the proof": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N72.n72_step3_P333",
+     "part": "the Tonelli and orbit step of the proof",
+     "status": "proved",
+     "file": "lean/MockTheta/N72Step3.lean",
+     "line": 229,
+     "scope": "**The holomorphic projection coefficient in v245 Lemma P333.** For `D ≡ 3 (mod 4)`, the `D`-th coefficient of the holomorphic projection of `R₅ = θ₄(5τ)·(ℋ̂ − ℋ)`, `(D/4) Σ_{5y² − x² = D} (−1)^y ∫₀^∞ v^{−1/2}β(4πx²v)e^{−4πDv} dv`, converges absolutely and equals `nh₅(D) = Σ_{20k² − x² = D, k > 0, 0 < x < 4k} (5k − x)`."
     }
    ]
   },
@@ -19230,7 +19270,8 @@
    "parts": {
     "1, the congruence for D ≡ ±1 mod 5": "proved",
     "2": "proved",
-    "2, given the congruence of 1": "proved"
+    "2, given the congruence of 1": "proved",
+    "proof Step 1, the Pell sum of the projection": "proved"
    },
    "decls": [
     {
@@ -19256,6 +19297,14 @@
      "file": "lean/MockTheta/N70T270.lean",
      "line": 104,
      "scope": "**v247 Theorem 270 (1) for `(D/5) = +1`.** For every `D ≡ 3 (mod 8)` with `D ≡ ±1 (mod 5)`, `3c_D(F₁₀)` and `3H(D)` are integers and `3c_D(F₁₀) ≡ 3H(D) (mod 2)`."
+    },
+    {
+     "name": "MockTheta.N72.n72_step3_T270",
+     "part": "proof Step 1, the Pell sum of the projection",
+     "status": "proved",
+     "file": "lean/MockTheta/N72Step3.lean",
+     "line": 389,
+     "scope": "**The holomorphic projection coefficient in Step 1 of v247 Theorem 270.** For `D ≡ 3 (mod 8)`, `(D/(4√2)) Σ_{5j² − 2m² = D} ∫₀^∞ v^{−1/2}β(8πm²v)e^{−4πDv} dv` (over all `j, m ∈ ℤ`) converges absolutely and equals `(2/3)·Σ_{𝓟(D)} (5j − 3m)/2`; the text's coefficient of `π_hol(½θ₂(20τ)(ℋ̂ − ℋ)(2τ))`, the same sum over `j > 0` only, is half of it, `(1/3)·n25_e_F10non D`."
     }
    ]
   },
