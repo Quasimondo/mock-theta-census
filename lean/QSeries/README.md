@@ -582,6 +582,15 @@ RogersRamanujan, never `MockTheta`.
 - `AltSumLimit.lean`: `Σ(−1)^j g_j = g₀/2 + (g₀ − g₁)/4 + ¼Σ(−1)^jΔ²g_j` (`alt_tsum_eq`), the
   limit `Σ(−1)^j g_s(j) → L/2` by Tannery's theorem (`tendsto_alt_tsum`), and
   `|W(x+2h) − 2W(x+h) + W(x)| ≤ h²·sup|W″|` (`norm_second_diff_le`).
+- `TaylorCoeffZero.lean`: Taylor coefficients at `0` (`taylorCoeff f k = f⁽ᵏ⁾(0)/k!`) and the
+  Taylor series as a formal power series; additive and multiplicative on functions analytic at `0`,
+  a truncated substitution formula for `W·(A∘Y)` with `Y(0) = 0` (`taylorCoeff_mul_comp`), and
+  termwise expansion of a series under a summable bound (`taylorCoeff_tsum`).
+- `ParamTaylorCoeff.lean`: if `(a, x) ↦ f a x` is holomorphic on an open set containing `U × {0}`,
+  then `a ↦ taylorCoeff (f a) k` is holomorphic on `U` (`differentiableOn_taylorCoeff_param`).
+- `PolyGrowthPowerSeries.lean`: power series with coefficients bounded by `C(n+1)^p`
+  (`PolyGrowth`): summability on the unit disc, closure lemmas, the shift `u·Σbₙuⁿ` and termwise
+  `θ = u·d/du` (`PolyGrowth.theta`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -904,6 +913,15 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   `a` and `a(n) = 0` for `n ≤ 288`, then `a = 0` (`delta_vanish`).
 - `ShadowModesEight.lean`: `Σ_n X(n)·H_{w₀}(τ/8)_n` with bounded `X` is holomorphic only if
   `X = 0` (`H5_modes_eight`; period `40`).
+
+### Borel summation (`QSeries/Borel/`)
+
+- `Watson.lean`: Watson's lemma in Gevrey form: the Borel sum of `B`, holomorphic and of
+  exponential type `1/R` on a strip, has Gevrey-1 asymptotics on `C_{R′}`, `R′ < R`
+  (`watson_gevrey`, explicit, coefficient and rotated versions).
+- `Sokal.lean`: the Nevanlinna–Sokal theorem: Gevrey-1 asymptotics on `C_R` give a Borel transform
+  holomorphic on a strip with explicit exponential bound and `f = 𝒮B` (`nevanlinna_sokal`, rotated
+  version), and uniqueness (`GevreyAsymp.eqOn`).
 
 ## Licence
 

@@ -1102,3 +1102,6 @@ public import MockTheta.N62FExact
 public import MockTheta.N62FConv
 public import MockTheta.N62FLaw
 public import MockTheta.N62RDual
+public import MockTheta.N62TCoeff
+public import MockTheta.N62TSubst
+public import MockTheta.N62TProp

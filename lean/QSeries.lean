@@ -234,6 +234,11 @@ public import QSeries.Modular.OddCharCusp
 public import QSeries.Modular.EichlerPeriod
 public import QSeries.Modular.ThetaEichler
 public import QSeries.Modular.ProjLevelOne
+public import QSeries.Analytic.TaylorCoeffZero
+public import QSeries.Analytic.ParamTaylorCoeff
+public import QSeries.Analytic.PolyGrowthPowerSeries
+public import QSeries.Borel.Watson
+public import QSeries.Borel.Sokal
 
 /-!
 # QSeries

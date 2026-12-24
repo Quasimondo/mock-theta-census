@@ -1210,7 +1210,7 @@
    "v": 33,
    "kind": "Proposition",
    "label": "T",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "all orders for |z| < ½": "proved",
     "order 0": "proved"
@@ -1231,6 +1231,14 @@
      "file": "lean/MockTheta/N58TProp.lean",
      "line": 387,
      "scope": "**Proposition T** of v33 for `|z| < ½`, all orders. Let `Ω` be the continuation of `Ω_γ` to `ℂ \\ (−∞, −½]`, `a` with `|z| < ½`, `z = e^{2πia}`. Then the functions `F(z; q)`, `F(zq; q)`, `F(z′; q′)`, `F(z′q′; q′)` of `x` (`q = e^{2πix}`, `x′ = x/(1 + 2x)`, `z′ = e^{2πia/(1+2x)}`, `q′ = e^{2πix′}`) have boundary Taylor series at `x = 0` from the upper half-plane (every `φ⁽ᵏ⁾(x)/k!` has a limit as `x → 0`, `Im x > 0`); the coefficients of `𝓕(z; x)` are `c_k(z) = Σ_n [xᵏ](zⁿ·q^{n(n+1)/2}(−q; q)_n)`; and, as formal power series in `x`, `𝓕(z′; x′) = Ω₁₂ + 𝓕(z; x)·Ω₂₂ + 𝓕(zq; x)·Ω₃₂`, `𝓕(z′q′; x′) = Ω₁₃ + 𝓕(z; x)·Ω₂₃ + 𝓕(zq; x)·Ω₃₃`, with `Ωᵢⱼ` the Taylor series of the entries of `Ω(a, ·)` at `0`."
+    },
+    {
+     "name": "MockTheta.N62.n62_t_propT",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N62TProp.lean",
+     "line": 278,
+     "scope": "**Proposition T** of v33. Let `c_k(z) = Σ_{n≥0} (2z)ⁿπ_k(n)` (`(2z)ⁿπ_k(n)` the coefficient of `xᵏ` in the `n`-th term `zⁿq^{n(n+1)/2}(−q; q)_n` of `F(z; e^{2πix})`), continued to `z ≠ ½`, and `𝓕(z; x) = Σ_k c_k(z)xᵏ`. Let `Ω` be the continuation of `Ω_γ(a, x) = 𝐒(a, x)⁻¹·𝐒(a′, x′)` to `ℂ \\ (−∞, −½]`. Then for every `a` with `z = e^{2πia} ≠ ½`, as formal power series in `x`, `𝓕(z′; x′) = Ω₁₂ + 𝓕(z; x)·Ω₂₂ + 𝓕(zq; x)·Ω₃₂`, `𝓕(z′q′; x′) = Ω₁₃ + 𝓕(z; x)·Ω₂₃ + 𝓕(zq; x)·Ω₃₃` (`x′ = x/(1 + 2x)`, `z′ = e^{2πia/(1+2x)}`, `q = e^{2πix}`, `q′ = e^{2πix′}`, `Ωᵢⱼ` the Taylor series at `0` of the entries of `Ω(a, ·)`), and `(1 − 2z)·Ω₁ⱼ(a, 0) = 1 − Ω₂ⱼ(a, 0) − Ω₃ⱼ(a, 0)`."
     }
    ]
   },
