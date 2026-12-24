@@ -699,7 +699,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
     - **[Zw] 2002 is right.** The title page of arXiv:0807.4834v1 reads "Proefschrift … Universiteit Utrecht … openbaar te verdedigen op woensdag 30 oktober 2002"; ISBN 90-393-3155-3.
   - **Authors and initials** agree with the publisher's records in every entry. FKV: L. D. Faddeev, R. M. Kashaev, A. Yu. Volkov. AH: Jørgen Ellegaard Andersen, Søren Kold Hansen. GGMW: Stavros Garoufalidis, Jie Gu, Marcos Mariño, Campbell Wheeler.
 
-### L12 — (24 Dec 2026, Opus; for stress round 26d). Schoeneberg's theorem and Serre's valence formula, as used in v106
+### L12 — **answered 24 Dec 2026 (answer below; Schoeneberg found free on GDZ and read)** — (24 Dec 2026, Opus; for stress round 26d). Schoeneberg's theorem and Serre's valence formula, as used in v106
 
 - **Filed early** for `docs/psi-star-stress-test-brief-v26d.md` (round 26d, Priority 2). Rounds 15d and 16c could not reach these sources; the tester of 26d is told not to read them and to use this answer.
 - **Papers.**
@@ -714,6 +714,66 @@ If a formula disagrees with ours, do not change our document: say so here and in
   4. If B16 is available: quote Schoeneberg's (16) and say whether (S) as stated in v106 is his statement (rank, level, multiplier, holomorphy at the cusps).
 - **What depends on it.** The label of v106 (S) and (V) ("taken from a source that was read") and the entry of round 26d. If (V) or (S) differs from the sources, the proofs of Theorems 116, 117 need a note; nothing else in the repository uses them (Lean has its own valence lemmas).
 
+- **Answer (24 Dec 2026, research session, Claude Opus 5.5).** All read from the page images.
+  - **New local copies:** `papers/Schoeneberg1939_MathAnn116_511.pdf` and `papers/Schoeneberg1939_MathAnn116_780_Berichtigung.pdf`. Both are free from the Göttingen digitisation centre (GDZ, Math. Ann. 116, LOG_0030 and LOG_0050).
+  - **Script:** `psi_star/literature/check_zhu_gammaN.py`, PASS.
+  1. **Serre's valence formula, and Lemma P86.**
+     - **Where:** *A Course in Arithmetic*, Ch. VII §3.1, book p. 85 (PDF p. 95 of the scan). It is **Theorem 3**, as v106 says.
+     - **Text:** "Theorem 3.—Let f be a modular function of weight 2k, not identically zero. One has: (19) v_∞(f) + Σ_{p∈H/G} (1/e_p) v_p(f) = k/6. [We can also write this formula in the form (20) v_∞(f) + ½v_i(f) + ⅓v_ρ(f) + Σ* v_p(f) = k/6 …]".
+     - **Definitions (pp. 80, 84–85):**
+       - G = SL₂(ℤ)/{±1}.
+       - "modular function of weight 2k": weakly modular, f(z) = (cz + d)^{−2k}f((az + b)/(cz + d)), meromorphic on H, and "meromorphic at infinity" (Definition 3, p. 80).
+       - v_∞(f) is "the order for q = 0 of the function f̃(q)", with q = e^{2πiz} (p. 85).
+       - e_p = 2 at i, 3 at ρ, 1 otherwise.
+     - **P86 is consistent with it,** point by point:
+       - Hypothesis: the norm F = Π_δ f|_kδ over Γ(N)∖SL₂(ℤ) is weakly modular for SL₂(ℤ), holomorphic on H, and a power series in Q = e^{2πiτ}. So it is a modular form in Serre's sense, as Theorem 3 requires.
+       - Weight: since −1 ∉ Γ(N) for N ≥ 3, there are m = 2μ cosets in SL₂(ℤ). The weight of F is km = 2kμ, which is even, so Serre's k is kμ. For holomorphic F, all terms of (19) are ≥ 0, so v_∞(F) ≤ kμ/6.
+       - Order at ∞: Serre's v_∞ is measured in q = e^{2πiz}, the parameter of the full group. Each factor is a series in e^{2πiτ/N}, so its least exponent in Q units is (its least exponent in e^{2πiτ/N})/N. That is how P86 counts it, and v_∞(F) is the sum over the factors.
+       - The 2N cosets of ±Tʲ (0 ≤ j < N) are distinct for N ≥ 3, since −T^{j−j′} ∉ Γ(N). Each contributes e₀; the other factors contribute ≥ 0. So 2N e₀ ≤ kμ/6, i.e. e₀ ≤ kμ/(12N).
+       - Number: μ(840) = 185 794 560 (recomputed), so e₀ ≤ 18 432 for k = 1, as in v106.
+     - **The only point to watch:** Serre's "weight 2k" is the exponent of (cz + d). His k/6 is therefore (weight)/12, not k/12. P86 uses it correctly (κ = kμ for weight 2kμ).
+  2. **Zhu, Theorem 7.2 (p. 42) with (1.6) (p. 3).**
+     - **Text:** "Theorem 7.2. Let L = (L, B) be a positive definite even integral lattice of rank n ∈ ℤ≥1 and set Q(x) = ½B(x, x). Let A = (a b; c d) ∈ SL₂(ℤ) with N | c > 0, where N is the level of L. Then for w, v ∈ L♯/L we have (7.3) ρ_L(A, 1)_{w,v} = δ_{aw,v}·μ_G(a, c)·e(abQ(w)), where μ_G(a, c) is defined by (1.6) with D = |L♯/L|".
+     - **(1.6):** μ_G(a, c) = (−sgn(a)·c/|a|)ⁿ_K·(D/a)_K·e(n·sgn(a)(1 − a)/8) if 2 ∤ a; (a/D)_K if 2 | a.
+     - **Level (Theorem 1.1):** "the least positive integer such that N·G⁻¹ is even integral".
+     - **For A ∈ Γ(N) the matrix is δ_{w,v} with no character, for every even lattice of even rank:**
+       - N·L♯ ⊂ L gives aw = w in L♯/L.
+       - N·Q(L♯) ⊂ ℤ and N | b give e(abQ(w)) = 1.
+       - μ_G(a, c) = 1 in general. This is **not** factor by factor: for A₂ (N = 3) and a = 7, both e(n(1 − a)/8) = e(−3/2) = −1 and (3/7) = −1, and only the product is 1.
+       - Tested on 31 lattices (rank 2, 4, 6, including A₂, odd levels with even a, and non-squarefree D such as 2304 and 3456): 9 300 random matrices of Γ(N) with N | c > 0, a of both signs and both parities. μ_G = 1 in every case.
+     - **For v106's two lattices** (N = 420, 840, 4 | N) each factor is 1 separately, as the source check of 3 Dec argued.
+     - c ≤ 0 is not covered by Theorem 7.2. v106 handles it (A⁻¹ for c < 0; translations for c = 0), and Schoeneberg's (15) covers it directly, see 4.
+  3. **Remark 7.3 (p. 42), verbatim:** "An explicit formula for ρ_L(A, 1)_{w,v} in the case N | c, to our best knowledge, was first obtained, in the form of a transformation equation of certain theta series (see the next subsection), by Schoeneberg [38, Eq. (16)], using a method developed by Hecke. Schoeneberg considered the case 2 | n, and the case 2 ∤ n was treated by Pfetzer [31, Eq. (22)]. For more recent reference, see [17, Theorem 14.3.11]. Note that our formula are different from the above three formulas mentioned (e.g., μ_G(a, c) depends on a and c, while the formula in [17, Theorem 14.3.11] expresses μ_G(a, c) in another form depending on c and d), and the proof of the equivalence of these formulas is not very obvious."
+     - [38] = Schoeneberg, Math. Ann. 116 (1939) 511–523.
+     - [31] = W. Pfetzer, Arch. Math. (Basel) 4 (1953) 448–454.
+     - [17] = Cohen–Strömberg, *Modular Forms: A Classical Approach*, GSM 179 (AMS 2017).
+  4. **Schoeneberg (16), p. 519, and the statement on p. 518: (S) is his statement.**
+     - **Setting (pp. 512, 514–515):**
+       - 𝔄 = (a_ik) is an integral positive definite matrix in 2r variables with a_ii ≡ 0 (mod 2) (an even lattice of even rank 2r), and D = |a_ik|.
+       - N = D/K, where K is the gcd of the cofactors A_ik and the A_ii/2. This is the least N with N·𝔄⁻¹ even integral, i.e. Zhu's level.
+       - (10): ϑ(τ; 𝔥, 𝔄, P_k) = Σ_{𝔫 ≡ 𝔥 (mod N)} P_k(𝔫)·e^{2πiτ·½𝔄(𝔫,𝔫)/N²}, for integral 𝔥 with 𝔄(𝔥) ≡ 0 (mod N), where P_k is a spherical polynomial of degree k.
+       - With P₀ = 1 and x = 𝔫/N, this is θ_{L+γ} for γ = 𝔥/N ∈ L′ (the condition 𝔄𝔥 ≡ 0 mod N says exactly that 𝔥/N ∈ L′), and every coset of L′/L arises.
+     - **(16), p. 519:** "Für jede Modulsubstitution (a b; c d) mit c ≡ 0 (mod N) ist: ϑ((aτ + b)/(cτ + d); 𝔥, 𝔄, P_k)/(cτ + d)^{r+k} = χ(d)·e^{2πi·ab·½𝔄(𝔥,𝔥)/N²}·ϑ(τ; a𝔥, 𝔄, P_k)".
+       - Here χ(n) = ((−1)^r D / n) for (n, D) = 1, n > 0, and χ(n) = (−1)^r χ(−n) for n < 0.
+       - Also on p. 519: "Gerade quadratische Formen mit (−1)^r D ≡ 2 oder 3 (mod. 4) gibt es also nicht."
+     - **p. 518, from (15) "für jede Modulsubstitution mit a ≡ d ≡ 1, b ≡ c ≡ 0 (mod N)":** ϑ((aτ + b)/(cτ + d); 𝔥, 𝔄, P_k)/(cτ + d)^{r+k} = ϑ(τ; 𝔥, 𝔄, P_k). "Das heißt: Die ω₂^{−(r+k)}ϑ(ω₁/ω₂; 𝔥, 𝔄, P_k) sind ganze Modulformen in ω₁, ω₂ der Dimension −(r + k), welche bei allen homogenen Substitutionen der Hauptkongruenzgruppe der Stufe N invariant bleiben."
+     - **Comparison with (S):** with k = 0 (P = 1) this is (S) point by point.
+       - rank 2r ↔ 2k of v106;
+       - weight r ("Dimension −r");
+       - the level as in (S);
+       - trivial multiplier on Γ(N) (invariance under the principal congruence subgroup);
+       - "ganze Modulformen", i.e. holomorphic, including at the cusps.
+       - It holds for every coset and every γ ∈ Γ(N), with no sign condition on c (Schoeneberg's (15) is stated "für alle Modulsubstitutionen mit c ≡ 0 (mod N)").
+     - **Berichtigung** (Math. Ann. 116, p. 780, same GDZ volume, read). It corrects:
+       - p. 514 (7): (−i)^k for (−i)^r beside the equality sign in the numerator;
+       - p. 515 formula II: (−i)^{r+2k} for (−i)^k;
+       - p. 515 (11): delete 1/n^k;
+       - p. 516 line 2: delete "und P_k(𝔫) durch n^k P_k(𝔫)";
+       - p. 516 (12) and line 18: i^{r+2k}c^r for (ic)^r;
+       - p. 520 (19): (−i)^{r+2k} for (−i)^r;
+       - p. 520 line 20 (now: "Da nämlich ϑ eine Form der Stufe 1 ist, muß (−i)^r = 1 sein").
+       - **(15), (16) and the statement on p. 518 are not corrected.** The corrections concern the constants in the S-transformation II and the steps for P_k with k > 0. For P = 1 (k = 0) the corrected II reads (−i)^r/(… |√D|), which is the classical Poisson formula, as tested in v106 (b).
+     - **So (S) can be cited as "Schoeneberg [Math. Ann. 116 (1939)], p. 518 and (16)"** instead of through Zhu.
 ### L13 — (24 Dec 2026, Opus; for stress round 26d). Lewis–Zagier: the constants of the period-function expansion, against v97 Lemma P75 and v98 Lemma P77, Corollary 5
 
 - **Filed early** for `docs/psi-star-stress-test-brief-v26d.md` (round 26d, Priority 1). Rounds 14b, 15a and 16a did not compare the constants.
