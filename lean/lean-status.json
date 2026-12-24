@@ -17453,6 +17453,7 @@
    "label": "82",
    "status": "partial",
    "parts": {
+    "b, given Lemma P250": "proved",
     "b, given Lemmas P271 and P250": "proved"
    },
    "decls": [
@@ -17463,6 +17464,14 @@
      "file": "lean/MockTheta/N71FFinal.lean",
      "line": 57,
      "scope": "**Corollary 82 (b)** of v218: under `(L1)` `−2p(n) = c(n) − (−1)ⁿV₁(n)` (for arbitrary sequences `p`, `V₁`), `−2p(n) = C_{J(n)}(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`. Scope: the hypotheses of `n71_f_theorem231`; explicit constant for `n ≥ 1`. [formalises: v218 Corollary 82 (b, given Lemmas P271 and P250)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_z_corollary82b",
+     "part": "b, given Lemma P250",
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZFinal.lean",
+     "line": 71,
+     "scope": "**Corollary 82 (b)** of v218 given Lemma P250 (c) of v212: under `(L1)`, `−2p(n) = C_J(n) + F₄(n) − (−1)ⁿV₁(n) + O(n^{−1}e^{w})`."
     }
    ],
    "parts_stated": [
@@ -17521,9 +17530,14 @@
    "v": 218,
    "kind": "Lemma",
    "label": "P269",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "b and c and d and e": "proved",
+    "c": "proved",
+    "d": "proved",
+    "e": "proved"
    },
    "decls": [
     {
@@ -17533,14 +17547,83 @@
      "file": "lean/MockTheta/N71BP248.lean",
      "line": 150,
      "scope": "**Lemma P269 (a)** of v218."
+    },
+    {
+     "name": "MockTheta.N71.n71_c_P269b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71CP269.lean",
+     "line": 35,
+     "scope": "**Lemma P269 (b)**: `|f(x_♭)| ≤ 0.3752`; `p ∈ G_i`; `Ξ* = f(p) = ρ*e^{iθ*}` with `|ρ* − 0.375| < 10⁻⁹`, `|θ* − π/3| < 10⁻⁹`; `Re p̂ > π/3` and `arg p̂ = 8.91°` (precisely `8.91° ≤ arg p̂ ≤ 8.92°`). [formalises: v218 Lemma P269 (b)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_c_P269c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N71CP269.lean",
+     "line": 48,
+     "scope": "**Lemma P269 (c)**: on the ray `Γ_R = {p + re^{iπ/6} : r ≥ 0}`, `|f| ≥ 0.37` and `55° ≤ arg f ≤ 68°`; for `r ≥ 14`, `f = (r²/2)e^{iπ/3}(1 + δ)` with `|δ| ≤ 0.075`. [formalises: v218 Lemma P269 (c)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_c_P269d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N71CP269.lean",
+     "line": 79,
+     "scope": "**The set `Y⁽¹⁾_φ ∪ Y⁽²⁾_φ` and `Z`**: `n71_c_Yset1 σ`, `n71_c_Yset2 σ` are the sets `Y⁽¹⁾_φ`, `Y⁽²⁾_φ` of v218 §2 (`Y⁽²⁾_φ` is empty for `φ ≤ θ*`), and `n71_c_Z` is `Z = {u ∈ Ḡ_i : Im û ≥ tan 20°·Re û}` (`Ḡ_i` the closed rectangle). **Lemma P269 (d)** (`(K)`): for `u ∈ Z` and `0.4 ≤ σ ≤ 8`, `f(u) ∉ Y⁽¹⁾_φ ∪ Y⁽²⁾_φ`. [formalises: v218 Lemma P269 (d)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_c_P269e",
+     "part": "e",
+     "status": "proved",
+     "file": "lean/MockTheta/N71CP269.lean",
+     "line": 88,
+     "scope": "**Lemma P269 (e)**: for `0.4 ≤ σ ≤ 8`: (e1) `Re(e^{−iφ}f(x_♭)) ≥ γ + 0.016`; (e2) `ρ*cos(θ* − φ) ≥ γ + 0.04`; (e3) `0.37·min(cos(55° − φ), cos(68° − φ)) ≥ γ + 0.03`; (e4) `(π²/3)cos φ ≥ γ + 0.38`; (e5) `Re(e^{−iφ}f(x)) + π·x̂·cos φ ≥ γ + 0.18` for real `x` with `0.19 ≤ x̂ ≤ π/3`. [formalises: v218 Lemma P269 (e)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_c_P269bcde",
+     "part": "b and c and d and e",
+     "status": "proved",
+     "file": "lean/MockTheta/N71CP269.lean",
+     "line": 114,
+     "scope": "**Lemma P269 (b), (c), (d), (e)** together (see `n71_c_P269b` … `n71_c_P269e`). [formalises: v218 Lemma P269 (b and c and d and e)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_z_P269",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZFinal.lean",
+     "line": 32,
+     "scope": "**Lemma P269** of v218, all parts: (a) `n71_b_P269_a`, (b)–(e) `n71_c_P269bcde`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d",
-    "e"
+   ]
+  },
+  {
+   "id": "Lemma P270",
+   "v": 218,
+   "kind": "Lemma",
+   "label": "P270",
+   "status": "proved",
+   "parts": {
+    "given Lemma P269 (d)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N71.n71_gp_P270_of_K",
+     "part": "given Lemma P269 (d)",
+     "status": "proved",
+     "file": "lean/MockTheta/N71GP270Main.lean",
+     "line": 59,
+     "scope": "Scope: `𝔟_i = n71_e_bM n71_b_M` (the Morse coordinate of Lemma P248 (b) with `ρ_G = 0.3855`, helper B), `τ = t(1 + iσ)`, `0.4 ≤ σ ≤ 8`, the form `n71_e_P270` of the statement (`g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}[∫₀^{γe^{iφ}} e^{−ξ/τ}ξ^{−1/2}𝔟_i(ξ) dξ + ε]`, `|ε| ≤ C·t^{−k}e^{−γ/|τ|}`). The statement (K) of Lemma P269 (d) is the hypothesis `n71_gp_K`; everything else used by the proof is formalised. [formalises: v218 Lemma P270 (given Lemma P269 (d))]"
+    },
+    {
+     "name": "MockTheta.N71.n71_gp_P270",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N71GP270Tag.lean",
+     "line": 59,
+     "scope": "Scope: `𝔟_i = n71_e_bM n71_b_M` (the Morse coordinate of Lemma P248 (b) with `ρ_G = 0.3855`, helper B), `τ = t(1 + iσ)`, `0.4 ≤ σ ≤ 8`, the form `n71_e_P270` of the statement: `g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}[∫₀^{γe^{iφ}} e^{−ξ/τ}ξ^{−1/2}𝔟_i(ξ) dξ + ε]` with `|ε| ≤ C·t^{−k}e^{−γ/|τ|}` (the text: `C·t^{−C}`). No hypotheses. [formalises: v218 Lemma P270]"
+    }
    ]
   },
   {
@@ -17548,9 +17631,11 @@
    "v": 218,
    "kind": "Lemma",
    "label": "P271",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, given Lemma P269": "proved",
+    "b": "proved",
     "b, given Lemmas P269 and P270": "proved"
    },
    "decls": [
@@ -17569,11 +17654,31 @@
      "file": "lean/MockTheta/N71EP271b.lean",
      "line": 214,
      "scope": "**Lemma P271 (b)** of v218: for `0 < t ≤ t₀`, `0.4 ≤ σ ≤ 8`, `τ = t(1 + iσ)` and `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C·t^{−k}·|e^{A₁/τ}|·(e^{−γ/|τ|} + J·𝔐_J)`, `𝔐_J = max{Γ(x + ½)(|τ|/R)^x : min(J, 0.9γ/|τ|) ≤ x ≤ J}`, `R = 0.385` (`n71_MJ`)."
+    },
+    {
+     "name": "MockTheta.N71.n71_z_P271a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZFinal.lean",
+     "line": 39,
+     "scope": "**Lemma P271 (a)** of v218: `|β_j| ≤ K·j!·0.385^{−j}` (`β_j = b_j = V190.bP j`)."
+    },
+    {
+     "name": "MockTheta.N71.n71_z_P271b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZFinal.lean",
+     "line": 48,
+     "scope": "**Lemma P271 (b)** of v218: for `0 < t ≤ t₀`, `0.4 ≤ σ ≤ 8`, `J ≥ 1`, `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} β_jτ^j| ≤ C·t^{−k}·|e^{A₁/τ}|·(e^{−γ/|τ|} + J·𝔐_J)`."
+    },
+    {
+     "name": "MockTheta.N71.n71_z_P271",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZFinal.lean",
+     "line": 52,
+     "scope": "**Lemma P271** of v218, both parts: `n71_z_P271a` and `n71_z_P271b`. [formalises: v218 Lemma P271]"
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
@@ -17583,6 +17688,7 @@
    "label": "231",
    "status": "partial",
    "parts": {
+    "given Lemma P250": "proved",
     "given Lemmas P271 and P250": "proved"
    },
    "decls": [
@@ -17593,6 +17699,14 @@
      "file": "lean/MockTheta/N71FFinal.lean",
      "line": 48,
      "scope": "**Theorem 231 of v218**: `c(n) = (−1)ⁿ√π·Re[(1 + i)(2/√3)^{1/2}Σ_{j<J(n)} β_j𝔅^{½}_j(A₁, n)] + F₄(n) + O(n^{−1}e^{w})`, `J(n) = ⌊√n/2⌋`, `w = √(Vn)/2`, with an explicit constant for all `n ≥ 1`. Scope: `c(n) = n55_c n`, the cut series is `n71_f_C n`. Lemma P271 (b) and the bound `|β_j| ≤ K·j!·0.385^{−j}` of v218 (`n71_f_H271`, `n71_f_H271a`) and Lemma P250 of v212 with `ρ = 0.28`, `σ₁ = 0.2`, `κ₀ ≥ 0.157` (`n71_f_H250`) are hypotheses; Lemma P267 (b) and Corollary 81 of v217 are proved. At `q = ±i` the sectors use Theorem 227 (exponent `V/16 + V/32`) instead of Theorem 230 (b), and the Hankel contour the horizontal ray `Im τ = 8t` instead of arcs (harmless: every exponent stays `≤ 0.1265 < V/8`). [formalises: v218 Theorem 231 (given Lemmas P271 and P250)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_z_theorem231",
+     "part": "given Lemma P250",
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZFinal.lean",
+     "line": 60,
+     "scope": "**Theorem 231** of v218 given Lemma P250 (c) of v212: with `J = ⌊√n/2⌋`, `|c(n) − C_J(n) − F₄(n)| ≤ K·n^{−1}e^{(√V/2)√n}` for `n ≥ 1`."
     }
    ]
   },
@@ -17605,6 +17719,7 @@
    "parts": {
     "a": "proved",
     "b, given Theorem 231": "proved",
+    "given Lemma P250": "proved",
     "given Lemmas P271 and P250": "proved",
     "given Theorem 231": "proved"
    },
@@ -17640,6 +17755,14 @@
      "file": "lean/MockTheta/N71FFinal.lean",
      "line": 71,
      "scope": "**Corollary 83** of v219, both parts: (a) `(−1)ⁿM(n) = F₄(n)` for `n ≥ 1`; (b) `−2p(n) = C_{J(n)}(n) + O(n^{−1}e^{w})`. Scope: `n52_ca_C83_whole` with `c = n55_c`, `C = n71_f_C` and `hT231` discharged by `n71_f_theorem231`. `(L1)` (Ramanujan's identity) and the theorem of Folsom, Males, Rolen and Storzer (`hFMRS`) stay hypotheses on arbitrary sequences `p`, `V₁`, as in the text (both literature); so do Lemmas P271 (b) and P250 behind Theorem 231. [formalises: v219 Corollary 83 (given Lemmas P271 and P250)]"
+    },
+    {
+     "name": "MockTheta.N71.n71_z_corollary83",
+     "part": "given Lemma P250",
+     "status": "proved",
+     "file": "lean/MockTheta/N71ZFinal.lean",
+     "line": 85,
+     "scope": "**Corollary 83** of v219 given Lemma P250 (c) of v212: (a) `(−1)ⁿM(n) = F₄(n)`; (b) `−2p(n) = C_J(n) + O(n^{−1}e^{w})` under `(L1)` and the theorem of Folsom, Males, Rolen and Storzer."
     }
    ],
    "parts_stated": [

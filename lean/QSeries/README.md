@@ -755,6 +755,11 @@ RogersRamanujan, never `MockTheta`.
 - `WeightedPolyTail.lean`: polynomials `p = Σ_m c_m(s)tᵐ ∈ ℂ[s][t]` of weighted degree
   `deg c_m ≤ 2m` (`WDeg2`, closed under ring operations), evaluation `ev2 s t`, and the tail bound
   `|p(s, t) − Σ_{m<N} c_m(s)tᵐ| ≤ C·(|t|(1 + |s|)²)^N` (`wdeg2_tail_le`).
+- `SignPersist.lean`: if `h` is continuous on `[a, b]`, `h(a) = 0`, has a right derivative
+  `d > 0` (`d < 0`) at `a` and no zero on `(a, b]`, then `h > 0` (`h < 0`) on `(a, b]`.
+- `StarPrimitive.lean`: holomorphic functions on star-convex or convex open sets have a
+  primitive (`exists_primitive_of_starConvex`, `exists_primitive_of_convex`); the fundamental
+  theorem along paths differentiable off a countable set, and a length bound for it.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
