@@ -6005,12 +6005,20 @@
    "v": 85,
    "kind": "Observation",
    "label": "M3",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorem 103": "proved",
     "given Theorem 103 and Theorem 104 (c)": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73f_obsM3_lat",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FLat103.lean",
+     "line": 343,
+     "scope": "**v85 Observation M3**: at every root of unity `ζ` the non-tangential (in particular the radial) limits of `Ĝ(−Qᵏ)` are the member at `q = 1/ζ`, `z = −q^{−k}` (finite sums), for every `k ∈ ℤ` (the text checks `k = −1, 0, 1, 2` numerically)."
+    },
     {
      "name": "MockTheta.N73.n73f_obsM3_full",
      "part": "given Theorem 103",
@@ -7354,6 +7362,14 @@
      "scope": "**Theorem 103** (v96) in the form of v96: `P₁ = −Ĝ(−1)` and `P₃ = −Q⁻¹Ĝ(−1/Q)`, with `Ĝ(−1)`, `Ĝ(−1/Q)` the double sums of Theorem 94 (b) of v92."
     },
     {
+     "name": "MockTheta.N73.n73f_theorem103_an",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FLat103.lean",
+     "line": 288,
+     "scope": "**v96 Theorem 103**, as an identity of analytic functions: for `0 < |Q| < 1`, `P₁(Q) = −Ĝ(−1)` and `P₃(Q) = −Q⁻¹Ĝ(−1/Q)`, where `Ĝ(−Qᵏ) = u_k` are the double sums of Theorem 94 (b) of v92 and `P₁`, `P₃` the cone sums of v85, v93; here `Q = e(w)`, `Im w > 0`, and the statement is `u₀ = −P₁`, `u₋₁ = −Q·P₃`."
+    },
+    {
      "name": "MockTheta.ZS.theorem103",
      "part": null,
      "status": "proved",
@@ -7432,12 +7448,20 @@
    "v": 97,
    "kind": "Theorem",
    "label": "105",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorem 103": "proved",
     "given Theorem 103 and Theorem 104 (c)": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem105_lat",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FLat103.lean",
+     "line": 330,
+     "scope": "**v97 Theorem 105**: for every `k ∈ ℤ` and every root of unity `ζ = e(w₀)` (`w₀` rational, `ζ` of order `m`), as `Q = e(w) → ζ` non-tangentially inside the unit disc, the lattice value `Ĝ(−Qᵏ) = u_k(Q)` tends to `𝒢(−ζᵏ; ζ⁻¹)`, the finite sum of the member at `q = ζ⁻¹`, `z = −q^{−k}`."
+    },
     {
      "name": "MockTheta.N73.n73f_theorem105_full",
      "part": "given Theorem 103",
@@ -7596,11 +7620,19 @@
    "v": 98,
    "kind": "Theorem",
    "label": "107",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorem 103": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem107_full",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73FLat103.lean",
+     "line": 358,
+     "scope": "**v98 Theorem 107**: for every `k ∈ ℤ` and every root of unity `ζ = e(w₀)` of order `m`, the lattice value `Ĝ(−Qᵏ) = u_k(Q)` has at `Q → ζ` (non-tangentially inside the disc) the complete asymptotic expansion given by the formal power series of `𝒢(−q^{−k}; q)` at `q = 1/Q` (`n73f_Sk k m ζ⁻¹`, in `v = −(w − w₀)`), whose coefficients are those of the partial sums `𝒢_N`, `N ≥ (c + 1)m`, and which satisfy the recursion of the `u_k`."
+    },
     {
      "name": "MockTheta.N73.n73f_theorem107",
      "part": "given Theorem 103",

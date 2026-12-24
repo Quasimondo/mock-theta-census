@@ -1691,3 +1691,7 @@ public import MockTheta.N75DT180e
 public import MockTheta.N75DT180
 public import MockTheta.N75DC42
 public import MockTheta.N75DM51
+public import MockTheta.N73FLatRec
+public import MockTheta.N73FLatEv
+public import MockTheta.N73FLatCone
+public import MockTheta.N73FLat103
