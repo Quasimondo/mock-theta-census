@@ -5523,6 +5523,26 @@
    ]
   },
   {
+   "id": "Observation M3",
+   "v": 85,
+   "kind": "Observation",
+   "label": "M3",
+   "status": "partial",
+   "parts": {
+    "given Theorem 103 and Theorem 104 (c)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_obsM3",
+     "part": "given Theorem 103 and Theorem 104 (c)",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT105.lean",
+     "line": 137,
+     "scope": "**v85 Observation M3**: for every `k` the radial (non-tangential) limits of `Ĝ(−Qᵏ)` at a root of unity `ζ` are the member at `q = 1/ζ`, `z = −q^{−k}`, a finite sum; this is `n73f_theorem105`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 86",
    "v": 85,
    "kind": "Theorem",
@@ -6769,6 +6789,26 @@
     "a",
     "b",
     "c"
+   ]
+  },
+  {
+   "id": "Theorem 105",
+   "v": 97,
+   "kind": "Theorem",
+   "label": "105",
+   "status": "partial",
+   "parts": {
+    "given Theorem 103 and Theorem 104 (c)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem105",
+     "part": "given Theorem 103 and Theorem 104 (c)",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT105.lean",
+     "line": 81,
+     "scope": "**v97 Theorem 105**, given the limits for `k = 0, −1`. Let `ζ` be a primitive `m`-th root of unity, `l` any filter with `Q → ζ` along `l` (e.g. non-tangential approach inside the disc), and `u_k` (`k ∈ ℤ`) functions with `u_k = 1 − Q^{k−1}u_{k−1} + Q^{k−2}u_{k−2}` eventually along `l` (the rule of v85 for `u_k = Ĝ(−Qᵏ)`), `u₀ → 𝒢(−1; ζ⁻¹)` and `u₋₁ → 𝒢(−ζ⁻¹; ζ⁻¹)`. Then `u_k → 𝒢(−ζᵏ; ζ⁻¹)` for every `k ∈ ℤ`, the finite sum of the member at `q = ζ⁻¹`, `z = −q^{−k}`."
+    }
    ]
   },
   {
