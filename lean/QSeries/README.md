@@ -861,6 +861,10 @@ RogersRamanujan, never `MockTheta`.
 - `DecreasingLaplaceMax.lean`: the data of `DecreasingLaplaceSum.lean` from an antiderivative:
   `G(x) = F(x) − F(0)` for `F′ = g` on `x > 0` (`lapG_eq_of_deriv`, `lapG_integrableOn_of_deriv`),
   and `ξ*` with `g(βξ*) = 2aξ*` maximises `Φ` (`lapPhi_le_of_root`).
+- `LaurentEvalPochPow.lean`: `LEv` evaluation of `(c·x^a; x^d)_n` and `1/(c·x^a; x^d)_n`
+  (`‖c‖ ≤ 1`, `a, d ≥ 1`) at `‖Q‖ < 1`, with the norm sum bounded uniformly in `n` by
+  `1/(‖Q‖; ‖Q‖)_∞` (`LEv.qPochhammer_C_pow_le`, `LEv.inv_qPochhammer_C_pow_le`), for termwise
+  evaluation of sums `Σ_n σ_n x^{e_n}·(…)_n` with `e_n ≥ n`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
