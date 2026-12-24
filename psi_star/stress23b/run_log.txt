@@ -1,0 +1,376 @@
+== 23b.1 the certificates, rebuilt ==
+  cut self-test: w = 1 + i(pi +- 0.1): cut_hit = True; Arb log(1+e^w) = [+/- 0.631] + [+/- 3.15]j (a finite hull of both sides, not flagged)
+                 w = -0.2 + i(pi +- 0.1) (left of the branch point): cut_hit = False
+                 w = 2 + 3 pi i: cut_hit = True
+  a = 0.05: W0 = [-1.60481428054889681 +/- 4.41e-18] + [0.139850199176200358 +/- 1.32e-19]j, |V'(w0)| < 4.2e-18
+  a = 0.30: W0 = [-1.16853155757288652 +/- 5.79e-19] + [0.711302634499392981 +/- 3.73e-19]j, |V'(w0)| < 5.7e-18
+  a = 0.50: W0 = [-0.500000000000000000 +/- 5.43e-20] + [0.866025403784438647 +/- 2.68e-19]j, |V'(w0)| < 1.9e-18
+  a = 0.70: W0 = [0.168531557572886364 +/- 7.37e-20] + [0.711302634499393067 +/- 3.50e-19]j, |V'(w0)| < 4.3e-18
+  a = 0.99: W0 = [0.617504365045935099 +/- 1.27e-19] + [0.0280940824453658501 +/- 2.54e-20]j, |V'(w0)| < 1.3e-18
+-- v267 Lemma P362: own certificate, prec 64, c = 0.05 --
+  [0.3000, 0.3100] case B: CERTIFIED, 54 boxes; s in [-3.893, 1.636]; r0 = -3.854, mu = 0.979; r1 = 3.219; worst centre Im D/m = 0.194 (ray0)
+  [0.3100, 0.3200] case B: CERTIFIED, 48 boxes; s in [-3.841, 1.715]; r0 = -3.745, mu = 0.976; r1 = 3.155; worst centre Im D/m = 0.243 (ray0)
+  [0.3200, 0.3300] case B: CERTIFIED, 46 boxes; s in [-3.791, 1.797]; r0 = -3.637, mu = 0.974; r1 = 3.094; worst centre Im D/m = 0.290 (ray0)
+  [0.3300, 0.3400] case B: CERTIFIED, 46 boxes; s in [-3.743, 1.882]; r0 = -3.528, mu = 0.971; r1 = 3.036; worst centre Im D/m = 0.337 (ray0)
+  [0.3400, 0.3500] case B: CERTIFIED, 46 boxes; s in [-3.697, 1.970]; r0 = -3.419, mu = 0.967; r1 = 2.979; worst centre Im D/m = 0.379 (line+)
+  [0.3500, 0.3600] case B: CERTIFIED, 48 boxes; s in [-3.652, 2.064]; r0 = -3.310, mu = 0.963; r1 = 2.926; worst centre Im D/m = 0.406 (line+)
+  [0.3600, 0.3700] case B: CERTIFIED, 46 boxes; s in [-3.610, 2.162]; r0 = -3.201, mu = 0.959; r1 = 2.874; worst centre Im D/m = 0.425 (line+)
+  [0.3700, 0.3800] case B: CERTIFIED, 46 boxes; s in [-3.569, 2.267]; r0 = -3.092, mu = 0.955; r1 = 2.825; worst centre Im D/m = 0.448 (line+)
+  [0.3800, 0.3900] case B: CERTIFIED, 46 boxes; s in [-3.530, 2.378]; r0 = -2.984, mu = 0.949; r1 = 2.778; worst centre Im D/m = 0.474 (line+)
+  [0.3900, 0.4000] case B: CERTIFIED, 44 boxes; s in [-3.492, 2.498]; r0 = -2.875, mu = 0.944; r1 = 2.733; worst centre Im D/m = 0.485 (line+)
+  [0.4000, 0.4100] case B: CERTIFIED, 44 boxes; s in [-3.456, 2.626]; r0 = -2.766, mu = 0.937; r1 = 2.690; worst centre Im D/m = 0.495 (line+)
+  [0.4100, 0.4200] case B: CERTIFIED, 46 boxes; s in [-3.421, 2.765]; r0 = -2.657, mu = 0.930; r1 = 2.649; worst centre Im D/m = 0.506 (line+)
+  [0.4200, 0.4300] case B: CERTIFIED, 44 boxes; s in [-3.387, 2.914]; r0 = -2.548, mu = 0.922; r1 = 2.610; worst centre Im D/m = 0.521 (line+)
+  [0.4300, 0.4400] case B: CERTIFIED, 44 boxes; s in [-3.354, 3.076]; r0 = -2.439, mu = 0.913; r1 = 2.573; worst centre Im D/m = 0.538 (line+)
+  [0.4400, 0.4500] case B: CERTIFIED, 44 boxes; s in [-3.323, 3.252]; r0 = -2.764, mu = 1.187; r1 = 2.538; worst centre Im D/m = 0.533 (line+)
+  [0.4500, 0.4600] case A: CERTIFIED, 43 boxes; s in [-3.292, 3.245]; r0 = -2.308, mu = 0.900; r1 = 2.504; worst centre Im D/m = 0.538 (line+)
+  [0.4600, 0.4700] case A: CERTIFIED, 43 boxes; s in [-3.262, 3.206]; r0 = -2.305, mu = 0.900; r1 = 2.472; worst centre Im D/m = 0.537 (line+)
+  [0.4700, 0.4800] case A: CERTIFIED, 37 boxes; s in [-3.233, 3.170]; r0 = -2.304, mu = 0.900; r1 = 2.441; worst centre Im D/m = 0.536 (line+)
+  [0.4800, 0.4900] case A: CERTIFIED, 35 boxes; s in [-3.204, 3.136]; r0 = -2.306, mu = 0.900; r1 = 2.411; worst centre Im D/m = 0.534 (line+)
+  [0.4900, 0.5000] case A: CERTIFIED, 33 boxes; s in [-3.175, 3.105]; r0 = -2.311, mu = 0.901; r1 = 2.382; worst centre Im D/m = 0.533 (line+)
+  [0.5000, 0.5100] case A: CERTIFIED, 31 boxes; s in [-3.146, 3.076]; r0 = -2.318, mu = 0.901; r1 = 2.353; worst centre Im D/m = 0.531 (line+)
+  [0.5100, 0.5200] case A: CERTIFIED, 31 boxes; s in [-3.117, 3.048]; r0 = -2.327, mu = 0.902; r1 = 2.325; worst centre Im D/m = 0.530 (line+)
+  [0.5200, 0.5300] case A: CERTIFIED, 31 boxes; s in [-3.088, 3.023]; r0 = -2.338, mu = 0.903; r1 = 2.297; worst centre Im D/m = 0.528 (line+)
+  [0.5300, 0.5400] case A: CERTIFIED, 31 boxes; s in [-3.059, 3.000]; r0 = -2.350, mu = 0.904; r1 = 2.268; worst centre Im D/m = 0.526 (line+)
+  [0.5400, 0.5500] case A: CERTIFIED, 33 boxes; s in [-3.028, 2.979]; r0 = -2.364, mu = 0.906; r1 = 2.240; worst centre Im D/m = 0.525 (line+)
+  [0.5500, 0.5600] case A: CERTIFIED, 35 boxes; s in [-2.997, 2.958]; r0 = -2.378, mu = 0.907; r1 = 2.211; worst centre Im D/m = 0.524 (line+)
+  [0.5600, 0.5700] case A: CERTIFIED, 31 boxes; s in [-2.965, 2.940]; r0 = -2.393, mu = 0.908; r1 = 2.182; worst centre Im D/m = 0.523 (line+)
+  [0.5700, 0.5800] case A: CERTIFIED, 31 boxes; s in [-2.932, 2.922]; r0 = -2.409, mu = 0.910; r1 = 2.151; worst centre Im D/m = 0.522 (line+)
+  [0.5800, 0.5900] case A: CERTIFIED, 31 boxes; s in [-2.897, 2.906]; r0 = -2.425, mu = 0.911; r1 = 2.120; worst centre Im D/m = 0.521 (line+)
+  [0.5900, 0.6000] case A: CERTIFIED, 29 boxes; s in [-2.861, 2.890]; r0 = -2.442, mu = 0.913; r1 = 2.087; worst centre Im D/m = 0.521 (line+)
+  [0.6000, 0.6100] case A: CERTIFIED, 29 boxes; s in [-2.823, 2.875]; r0 = -2.458, mu = 0.914; r1 = 2.053; worst centre Im D/m = 0.520 (line+)
+  [0.6100, 0.6200] case A: CERTIFIED, 29 boxes; s in [-2.784, 2.861]; r0 = -2.474, mu = 0.916; r1 = 2.018; worst centre Im D/m = 0.520 (line+)
+  [0.6200, 0.6300] case A: CERTIFIED, 29 boxes; s in [-2.743, 2.847]; r0 = -2.489, mu = 0.917; r1 = 1.981; worst centre Im D/m = 0.520 (line+)
+  [0.6300, 0.6400] case A: CERTIFIED, 29 boxes; s in [-2.701, 2.834]; r0 = -2.505, mu = 0.918; r1 = 1.943; worst centre Im D/m = 0.520 (line+)
+  [0.6400, 0.6500] case A: CERTIFIED, 27 boxes; s in [-2.656, 2.821]; r0 = -2.520, mu = 0.919; r1 = 1.903; worst centre Im D/m = 0.520 (line+)
+  [0.6500, 0.6600] case A: CERTIFIED, 27 boxes; s in [-2.609, 2.808]; r0 = -2.534, mu = 0.920; r1 = 1.861; worst centre Im D/m = 0.519 (line+)
+  [0.6600, 0.6700] case A: CERTIFIED, 27 boxes; s in [-2.561, 2.796]; r0 = -2.548, mu = 0.922; r1 = 1.818; worst centre Im D/m = 0.519 (line+)
+  [0.6700, 0.6800] case A: CERTIFIED, 27 boxes; s in [-2.511, 2.783]; r0 = -2.560, mu = 0.923; r1 = 1.773; worst centre Im D/m = 0.520 (line+)
+  [0.6800, 0.6900] case A: CERTIFIED, 27 boxes; s in [-2.460, 2.770]; r0 = -2.572, mu = 0.923; r1 = 1.726; worst centre Im D/m = 0.520 (line+)
+  [0.6900, 0.7000] case A: CERTIFIED, 27 boxes; s in [-2.406, 2.757]; r0 = -2.583, mu = 0.924; r1 = 1.678; worst centre Im D/m = 0.520 (line+)
+  [0.7000, 0.7100] case A: CERTIFIED, 27 boxes; s in [-2.351, 2.744]; r0 = -2.593, mu = 0.925; r1 = 1.629; worst centre Im D/m = 0.520 (line+)
+  [0.7100, 0.7200] case A: CERTIFIED, 27 boxes; s in [-2.294, 2.731]; r0 = -2.602, mu = 0.926; r1 = 1.577; worst centre Im D/m = 0.520 (line+)
+  [0.7200, 0.7300] case A: CERTIFIED, 27 boxes; s in [-2.235, 2.718]; r0 = -2.610, mu = 0.926; r1 = 1.524; worst centre Im D/m = 0.520 (line+)
+  [0.7300, 0.7400] case A: CERTIFIED, 27 boxes; s in [-2.175, 2.704]; r0 = -2.617, mu = 0.927; r1 = 1.470; worst centre Im D/m = 0.521 (line+)
+  [0.7400, 0.7500] case A: CERTIFIED, 27 boxes; s in [-2.112, 2.691]; r0 = -2.623, mu = 0.927; r1 = 1.414; worst centre Im D/m = 0.521 (line+)
+  [0.7500, 0.7600] case A: CERTIFIED, 27 boxes; s in [-2.048, 2.677]; r0 = -2.628, mu = 0.928; r1 = 1.356; worst centre Im D/m = 0.521 (line+)
+  [0.7600, 0.7700] case A: CERTIFIED, 25 boxes; s in [-1.983, 2.662]; r0 = -2.633, mu = 0.928; r1 = 1.297; worst centre Im D/m = 0.521 (line+)
+  [0.7700, 0.7800] case A: CERTIFIED, 25 boxes; s in [-1.915, 2.648]; r0 = -2.636, mu = 0.928; r1 = 1.236; worst centre Im D/m = 0.522 (line+)
+  [0.7800, 0.7900] case A: CERTIFIED, 25 boxes; s in [-1.846, 2.633]; r0 = -2.639, mu = 0.928; r1 = 1.174; worst centre Im D/m = 0.522 (line+)
+  [0.7900, 0.8000] case A: CERTIFIED, 25 boxes; s in [-1.776, 2.618]; r0 = -2.640, mu = 0.928; r1 = 1.111; worst centre Im D/m = 0.522 (line+)
+  [0.8000, 0.8100] case A: CERTIFIED, 25 boxes; s in [-1.704, 2.603]; r0 = -2.641, mu = 0.928; r1 = 1.046; worst centre Im D/m = 0.523 (line+)
+  [0.8100, 0.8200] case A: CERTIFIED, 25 boxes; s in [-1.630, 2.587]; r0 = -2.641, mu = 0.928; r1 = 0.979; worst centre Im D/m = 0.523 (line+)
+  [0.8200, 0.8300] case A: CERTIFIED, 25 boxes; s in [-1.555, 2.571]; r0 = -2.639, mu = 0.928; r1 = 0.912; worst centre Im D/m = 0.523 (line+)
+  [0.8300, 0.8400] case A: CERTIFIED, 25 boxes; s in [-1.478, 2.554]; r0 = -2.637, mu = 0.928; r1 = 0.843; worst centre Im D/m = 0.523 (line+)
+  [0.8400, 0.8500] case A: CERTIFIED, 25 boxes; s in [-1.400, 2.538]; r0 = -2.634, mu = 0.928; r1 = 0.773; worst centre Im D/m = 0.524 (line+)
+  [0.8500, 0.8600] case A: CERTIFIED, 21 boxes; s in [-1.320, 2.521]; r0 = -2.631, mu = 0.928; r1 = 0.701; worst centre Im D/m = 0.524 (line+)
+  [0.8600, 0.8700] case A: CERTIFIED, 21 boxes; s in [-1.239, 2.504]; r0 = -2.626, mu = 0.927; r1 = 0.628; worst centre Im D/m = 0.524 (line+)
+  [0.8700, 0.8800] case A: CERTIFIED, 21 boxes; s in [-1.156, 2.486]; r0 = -2.621, mu = 0.927; r1 = 0.554; worst centre Im D/m = 0.524 (line+)
+  [0.8800, 0.8900] case A: CERTIFIED, 21 boxes; s in [-1.072, 2.468]; r0 = -2.614, mu = 0.926; r1 = 0.479; worst centre Im D/m = 0.525 (line+)
+  [0.8900, 0.9000] case A: CERTIFIED, 21 boxes; s in [-0.987, 2.450]; r0 = -2.607, mu = 0.926; r1 = 0.402; worst centre Im D/m = 0.525 (line+)
+  [0.9000, 0.9100] case A: CERTIFIED, 21 boxes; s in [-0.900, 2.431]; r0 = -2.599, mu = 0.925; r1 = 0.324; worst centre Im D/m = 0.525 (line+)
+  [0.9100, 0.9200] case A: CERTIFIED, 19 boxes; s in [-0.811, 2.413]; r0 = -2.590, mu = 0.925; r1 = 0.245; worst centre Im D/m = 0.475 (Rpt)
+  [0.9200, 0.9300] case A: CERTIFIED, 19 boxes; s in [-0.722, 2.393]; r0 = -2.581, mu = 0.924; r1 = 0.165; worst centre Im D/m = 0.420 (Rpt)
+  [0.9300, 0.9400] case A: CERTIFIED, 19 boxes; s in [-0.630, 2.374]; r0 = -2.571, mu = 0.923; r1 = 0.083; worst centre Im D/m = 0.364 (Rpt)
+  [0.9400, 0.9500] case A: CERTIFIED, 17 boxes; s in [-0.538, 2.354]; r0 = -2.560, mu = 0.922; r1 = 0.000; worst centre Im D/m = 0.308 (Rpt)
+  cover: [0.3, 0.95], 65 boxes, gaps/overlaps: none
+  geometry failures: none
+  total: CERTIFIED, 2062 boxes, worst centre margin Im D/m = 0.1940 at (0.3, 0.31, 'ray0', 1.6089051495532847, 0.305)   [0 s]
+  total: CERTIFIED, 2062 boxes, worst centre margin Im D/m = 0.1940 at (0.3, 0.31, 'ray0', 1.6089051495532847, 0.305)   [0 s]
+-- v267: sampled along the contours (5 values of a per box, step 0.004 on the line/ray, 0.05 on the infinite rays to 30): min Im D/m = 0.1692 at a = 0.3000, w = (-1.357559957710209+3.9253802606148396j); max Re D/m = -0.4042 at a = 0.8400   [6 s]
+  total: CERTIFIED, 2688 boxes, worst centre margin Im D/m = 0.1935 at (0.3, 0.31, 'ray0', 1.5542601967981478, 0.305)   [0 s]
+  total: NOT CERTIFIED, 2984 boxes, worst centre margin Im D/m = 0.1800 at (0.3, 0.31, 'ray0', 1.343800084110264, 0.30000488281250004)   [0 s]
+-- v268 Lemma P363: own certificate, c = 0.02, prec 64 --
+  [0.05, 0.06] eps = 15.0: CERTIFIED, 459 boxes; r0 = -1.017, mu = 0.630, R = 5.925; worst centre ratio 0.076 (U-Y)
+  [0.06, 0.07] eps = 15.0: CERTIFIED, 415 boxes; r0 = -1.000, mu = 0.623, R = 5.876; worst centre ratio 0.105 (U-Y)
+  [0.07, 0.08] eps = 15.0: CERTIFIED, 377 boxes; r0 = -0.983, mu = 0.617, R = 5.828; worst centre ratio 0.130 (U-Y)
+  [0.08, 0.09] eps = 15.0: CERTIFIED, 339 boxes; r0 = -0.967, mu = 0.610, R = 5.778; worst centre ratio 0.153 (U-Y)
+  [0.09, 0.10] eps = 15.0: CERTIFIED, 309 boxes; r0 = -0.950, mu = 0.603, R = 5.728; worst centre ratio 0.176 (U-Y)
+  [0.10, 0.11] eps = 20.0: CERTIFIED, 291 boxes; r0 = -1.267, mu = 0.715, R = 5.678; worst centre ratio 0.144 (U-Y)
+  [0.11, 0.12] eps = 20.0: CERTIFIED, 271 boxes; r0 = -1.244, mu = 0.708, R = 5.627; worst centre ratio 0.172 (U-Y)
+  [0.12, 0.13] eps = 20.0: CERTIFIED, 257 boxes; r0 = -1.222, mu = 0.701, R = 5.575; worst centre ratio 0.201 (U-Y)
+  [0.13, 0.14] eps = 20.0: CERTIFIED, 243 boxes; r0 = -1.199, mu = 0.694, R = 5.523; worst centre ratio 0.230 (U-Y)
+  [0.14, 0.15] eps = 20.0: CERTIFIED, 229 boxes; r0 = -1.176, mu = 0.686, R = 5.470; worst centre ratio 0.259 (U-Y)
+  [0.15, 0.16] eps = 30.0: CERTIFIED, 215 boxes; r0 = -1.829, mu = 0.839, R = 5.417; worst centre ratio 0.135 (U-Y)
+  [0.16, 0.17] eps = 30.0: CERTIFIED, 201 boxes; r0 = -1.793, mu = 0.833, R = 5.363; worst centre ratio 0.170 (U-Y)
+  [0.17, 0.18] eps = 30.0: CERTIFIED, 195 boxes; r0 = -1.756, mu = 0.826, R = 5.308; worst centre ratio 0.207 (U-Y)
+  [0.18, 0.19] eps = 30.0: CERTIFIED, 187 boxes; r0 = -1.720, mu = 0.820, R = 5.253; worst centre ratio 0.244 (U-Y)
+  [0.19, 0.20] eps = 30.0: CERTIFIED, 183 boxes; r0 = -1.684, mu = 0.813, R = 5.198; worst centre ratio 0.280 (U-Y)
+  [0.20, 0.21] eps = 40.0: CERTIFIED, 187 boxes; r0 = -2.394, mu = 0.909, R = 5.142; worst centre ratio 0.138 (U-Y)
+  [0.21, 0.22] eps = 40.0: CERTIFIED, 181 boxes; r0 = -2.342, mu = 0.904, R = 5.085; worst centre ratio 0.182 (U-Y)
+  [0.22, 0.23] eps = 40.0: CERTIFIED, 181 boxes; r0 = -2.289, mu = 0.898, R = 5.028; worst centre ratio 0.221 (U-Y)
+  [0.23, 0.24] eps = 40.0: CERTIFIED, 177 boxes; r0 = -2.236, mu = 0.893, R = 4.970; worst centre ratio 0.260 (U-Y)
+  [0.24, 0.25] eps = 40.0: CERTIFIED, 177 boxes; r0 = -2.184, mu = 0.887, R = 4.912; worst centre ratio 0.299 (U-Y)
+  [0.25, 0.26] eps = 50.0: CERTIFIED, 175 boxes; r0 = -3.026, mu = 0.951, R = 4.853; worst centre ratio 0.160 (U-Y)
+  [0.26, 0.27] eps = 50.0: CERTIFIED, 197 boxes; r0 = -2.951, mu = 0.948, R = 4.794; worst centre ratio 0.214 (U-Y)
+  [0.27, 0.28] eps = 50.0: CERTIFIED, 209 boxes; r0 = -2.877, mu = 0.944, R = 4.734; worst centre ratio 0.261 (U-Y)
+  [0.28, 0.29] eps = 50.0: CERTIFIED, 255 boxes; r0 = -2.802, mu = 0.939, R = 4.674; worst centre ratio 0.301 (U-Y)
+  [0.29, 0.30] eps = 50.0: CERTIFIED, 511 boxes; r0 = -2.727, mu = 0.935, R = 4.613; worst centre ratio 0.342 (U-Y)
+  cover: [0.05, 0.3], 25 boxes, gaps/overlaps: none
+  other failures: none
+  total v268: CERTIFIED, 6421 boxes, worst centre ratio 0.0760 at (0.05, 0.06, 'U-Y', 0.40625, 0.055)   [0 s]
+  total v268: CERTIFIED, 6421 boxes, worst centre ratio 0.0760 at (0.05, 0.06, 'U-Y', 0.40625, 0.055)   [0 s]
+-- v268 sampled (6 values of a per box, step 0.002): min Im D/m = 0.0605 at a = 0.0500, w = (-0.03939231012048832+3.134646726483116j); max Re D/m = -0.1166   [6 s]
+  total v268: CERTIFIED, 6501 boxes, worst centre ratio 0.0761 at (0.05, 0.06, 'U-Y', 0.390625, 0.055)   [0 s]
+  total v268: NOT CERTIFIED, 6375 boxes, worst centre ratio 0.0700 at (0.05, 0.06, 'U-Y', 0.32773539423942566, 0.0500048828125)   [0 s]
+-- v269 Lemma P364 (b), window [15.0, 30.0]: own certificate, c = 0.05, prec 64 --
+  [0.05, 0.06] eps = [15, 30]: CERTIFIED, 421 boxes; r0 = -2.192, mu = 0.888, R = 5.925; worst centre ratio 0.459 (U-Y)
+  [0.06, 0.07] eps = [15, 30]: CERTIFIED, 389 boxes; r0 = -2.155, mu = 0.884, R = 5.876; worst centre ratio 0.481 (U-Y)
+  [0.07, 0.08] eps = [15, 30]: CERTIFIED, 357 boxes; r0 = -2.119, mu = 0.880, R = 5.828; worst centre ratio 0.504 (U-Y)
+  [0.08, 0.09] eps = [15, 30]: CERTIFIED, 321 boxes; r0 = -2.083, mu = 0.875, R = 5.778; worst centre ratio 0.526 (U-Y)
+  [0.09, 0.10] eps = [15, 30]: CERTIFIED, 297 boxes; r0 = -2.047, mu = 0.870, R = 5.728; worst centre ratio 0.549 (U-Y)
+  [0.10, 0.11] eps = [15, 30]: CERTIFIED, 277 boxes; r0 = -2.010, mu = 0.866, R = 5.678; worst centre ratio 0.572 (U-Y)
+  [0.11, 0.12] eps = [15, 30]: CERTIFIED, 263 boxes; r0 = -1.974, mu = 0.861, R = 5.627; worst centre ratio 0.594 (U-Y)
+  [0.12, 0.13] eps = [15, 30]: CERTIFIED, 251 boxes; r0 = -1.938, mu = 0.855, R = 5.575; worst centre ratio 0.617 (U-Y)
+  [0.13, 0.14] eps = [15, 30]: CERTIFIED, 237 boxes; r0 = -1.901, mu = 0.850, R = 5.523; worst centre ratio 0.639 (U-Y)
+  [0.14, 0.15] eps = [15, 30]: CERTIFIED, 225 boxes; r0 = -1.865, mu = 0.845, R = 5.470; worst centre ratio 0.662 (U-Y)
+  [0.15, 0.16] eps = [15, 30]: CERTIFIED, 213 boxes; r0 = -1.829, mu = 0.839, R = 5.417; worst centre ratio 0.671 (U-Y)
+  [0.16, 0.17] eps = [15, 30]: CERTIFIED, 199 boxes; r0 = -1.793, mu = 0.833, R = 5.363; worst centre ratio 0.689 (U-Y)
+  [0.17, 0.18] eps = [15, 30]: CERTIFIED, 195 boxes; r0 = -1.756, mu = 0.826, R = 5.308; worst centre ratio 0.707 (U-Y)
+  [0.18, 0.19] eps = [15, 30]: CERTIFIED, 187 boxes; r0 = -1.720, mu = 0.820, R = 5.253; worst centre ratio 0.725 (U-Y)
+  [0.19, 0.20] eps = [15, 30]: CERTIFIED, 181 boxes; r0 = -1.684, mu = 0.813, R = 5.198; worst centre ratio 0.743 (U-Y)
+  [0.20, 0.21] eps = [15, 30]: CERTIFIED, 177 boxes; r0 = -1.647, mu = 0.806, R = 5.142; worst centre ratio 0.762 (U-Y)
+  [0.21, 0.22] eps = [15, 30]: CERTIFIED, 173 boxes; r0 = -1.611, mu = 0.799, R = 5.085; worst centre ratio 0.780 (U-Y)
+  [0.22, 0.23] eps = [15, 30]: CERTIFIED, 167 boxes; r0 = -1.575, mu = 0.791, R = 5.028; worst centre ratio 0.797 (U-Y)
+  [0.23, 0.24] eps = [15, 30]: CERTIFIED, 161 boxes; r0 = -1.539, mu = 0.784, R = 4.970; worst centre ratio 0.811 (U-Y)
+  [0.24, 0.25] eps = [15, 30]: CERTIFIED, 161 boxes; r0 = -1.502, mu = 0.776, R = 4.912; worst centre ratio 0.825 (U-Y)
+  [0.25, 0.26] eps = [15, 30]: CERTIFIED, 157 boxes; r0 = -1.466, mu = 0.767, R = 4.853; worst centre ratio 0.839 (U-Y)
+  [0.26, 0.27] eps = [15, 30]: CERTIFIED, 155 boxes; r0 = -1.430, mu = 0.758, R = 4.794; worst centre ratio 0.853 (U-Y)
+  [0.27, 0.28] eps = [15, 30]: CERTIFIED, 155 boxes; r0 = -1.394, mu = 0.749, R = 4.734; worst centre ratio 0.867 (U-Y)
+  [0.28, 0.29] eps = [15, 30]: CERTIFIED, 149 boxes; r0 = -1.357, mu = 0.740, R = 4.674; worst centre ratio 0.882 (U-Y)
+  [0.29, 0.30] eps = [15, 30]: CERTIFIED, 149 boxes; r0 = -1.321, mu = 0.730, R = 4.613; worst centre ratio 0.896 (U-Y)
+  cover: [0.05, 0.3], 25 boxes, gaps/overlaps: none
+  other failures: [(0.25, 0.26, 'definitions differ from the json: (2.842170943040401e-14, 0.0016143719614421514, 1.6256388768454144e-07, 5.384879209202609e-08)'), (0.26, 0.27, 'definitions differ from the json: (0.0, 0.005729105836893844, 3.2325596954763114e-07, 2.007769968059847e-07)'), (0.27, 0.28, 'definitions differ from the json: (0.0, 0.010124184883108567, 2.6096879590653543e-07, 3.477051997435865e-07)'), (0.28, 0.29, 'definitions differ from the json: (2.842170943040401e-14, 0.014814855281048811, 1.0097382574514313e-07, 4.946334044575451e-07)'), (0.29, 0.3, 'definitions differ from the json: (0.0, 0.019817175982436708, 3.180573164840439e-07, 3.5843839096827423e-07)')]
+  total v269b [15.0, 30.0]: NOT CERTIFIED, 5617 boxes, worst centre ratio 0.4589 at (0.05, 0.06, 'U-Y', 0.5625, 0.055)   [0 s]
+   the same with s2 as defined in v268 §1 (half the distance to X), which the text of v269 refers to:
+  [0.05, 0.06] eps = [15, 30]: CERTIFIED, 421 boxes; r0 = -2.192, mu = 0.888, R = 5.925; worst centre ratio 0.459 (U-Y)
+  [0.06, 0.07] eps = [15, 30]: CERTIFIED, 389 boxes; r0 = -2.155, mu = 0.884, R = 5.876; worst centre ratio 0.481 (U-Y)
+  [0.07, 0.08] eps = [15, 30]: CERTIFIED, 357 boxes; r0 = -2.119, mu = 0.880, R = 5.828; worst centre ratio 0.504 (U-Y)
+  [0.08, 0.09] eps = [15, 30]: CERTIFIED, 321 boxes; r0 = -2.083, mu = 0.875, R = 5.778; worst centre ratio 0.526 (U-Y)
+  [0.09, 0.10] eps = [15, 30]: CERTIFIED, 297 boxes; r0 = -2.047, mu = 0.870, R = 5.728; worst centre ratio 0.549 (U-Y)
+  [0.10, 0.11] eps = [15, 30]: CERTIFIED, 277 boxes; r0 = -2.010, mu = 0.866, R = 5.678; worst centre ratio 0.572 (U-Y)
+  [0.11, 0.12] eps = [15, 30]: CERTIFIED, 263 boxes; r0 = -1.974, mu = 0.861, R = 5.627; worst centre ratio 0.594 (U-Y)
+  [0.12, 0.13] eps = [15, 30]: CERTIFIED, 251 boxes; r0 = -1.938, mu = 0.855, R = 5.575; worst centre ratio 0.617 (U-Y)
+  [0.13, 0.14] eps = [15, 30]: CERTIFIED, 237 boxes; r0 = -1.901, mu = 0.850, R = 5.523; worst centre ratio 0.639 (U-Y)
+  [0.14, 0.15] eps = [15, 30]: CERTIFIED, 225 boxes; r0 = -1.865, mu = 0.845, R = 5.470; worst centre ratio 0.662 (U-Y)
+  [0.15, 0.16] eps = [15, 30]: CERTIFIED, 213 boxes; r0 = -1.829, mu = 0.839, R = 5.417; worst centre ratio 0.671 (U-Y)
+  [0.16, 0.17] eps = [15, 30]: CERTIFIED, 199 boxes; r0 = -1.793, mu = 0.833, R = 5.363; worst centre ratio 0.689 (U-Y)
+  [0.17, 0.18] eps = [15, 30]: CERTIFIED, 195 boxes; r0 = -1.756, mu = 0.826, R = 5.308; worst centre ratio 0.707 (U-Y)
+  [0.18, 0.19] eps = [15, 30]: CERTIFIED, 187 boxes; r0 = -1.720, mu = 0.820, R = 5.253; worst centre ratio 0.725 (U-Y)
+  [0.19, 0.20] eps = [15, 30]: CERTIFIED, 181 boxes; r0 = -1.684, mu = 0.813, R = 5.198; worst centre ratio 0.743 (U-Y)
+  [0.20, 0.21] eps = [15, 30]: CERTIFIED, 177 boxes; r0 = -1.647, mu = 0.806, R = 5.142; worst centre ratio 0.762 (U-Y)
+  [0.21, 0.22] eps = [15, 30]: CERTIFIED, 173 boxes; r0 = -1.611, mu = 0.799, R = 5.085; worst centre ratio 0.780 (U-Y)
+  [0.22, 0.23] eps = [15, 30]: CERTIFIED, 167 boxes; r0 = -1.575, mu = 0.791, R = 5.028; worst centre ratio 0.797 (U-Y)
+  [0.23, 0.24] eps = [15, 30]: CERTIFIED, 161 boxes; r0 = -1.539, mu = 0.784, R = 4.970; worst centre ratio 0.811 (U-Y)
+  [0.24, 0.25] eps = [15, 30]: CERTIFIED, 161 boxes; r0 = -1.502, mu = 0.776, R = 4.912; worst centre ratio 0.825 (U-Y)
+  [0.25, 0.26] eps = [15, 30]: CERTIFIED, 157 boxes; r0 = -1.466, mu = 0.767, R = 4.853; worst centre ratio 0.839 (U-Y)
+  [0.26, 0.27] eps = [15, 30]: CERTIFIED, 153 boxes; r0 = -1.430, mu = 0.758, R = 4.794; worst centre ratio 0.853 (U-Y)
+  [0.27, 0.28] eps = [15, 30]: CERTIFIED, 151 boxes; r0 = -1.394, mu = 0.749, R = 4.734; worst centre ratio 0.867 (U-Y)
+  [0.28, 0.29] eps = [15, 30]: CERTIFIED, 153 boxes; r0 = -1.357, mu = 0.740, R = 4.674; worst centre ratio 0.882 (U-Y)
+  [0.29, 0.30] eps = [15, 30]: CERTIFIED, 151 boxes; r0 = -1.321, mu = 0.730, R = 4.613; worst centre ratio 0.896 (U-Y)
+  cover: [0.05, 0.3], 25 boxes, gaps/overlaps: none
+  other failures: none
+  total v269b [15.0, 30.0], s2 by definition: CERTIFIED, 5617 boxes, worst centre ratio 0.4589 at (0.05, 0.06, 'U-Y', 0.5625, 0.055)   [0 s]
+-- v269 Lemma P364 (b), window [30.0, 60.0]: own certificate, c = 0.05, prec 64 --
+  [0.05, 0.06] eps = [30, 60]: CERTIFIED, 423 boxes; r0 = -6.575, mu = 0.999, R = 5.925; worst centre ratio 0.200 (U-Y)
+  [0.06, 0.07] eps = [30, 60]: CERTIFIED, 383 boxes; r0 = -6.466, mu = 0.998, R = 5.876; worst centre ratio 0.236 (U-Y)
+  [0.07, 0.08] eps = [30, 60]: CERTIFIED, 347 boxes; r0 = -6.357, mu = 0.998, R = 5.828; worst centre ratio 0.269 (U-Y)
+  [0.08, 0.09] eps = [30, 60]: CERTIFIED, 317 boxes; r0 = -6.248, mu = 0.998, R = 5.778; worst centre ratio 0.302 (U-Y)
+  [0.09, 0.10] eps = [30, 60]: CERTIFIED, 297 boxes; r0 = -6.140, mu = 0.998, R = 5.728; worst centre ratio 0.335 (U-Y)
+  [0.10, 0.11] eps = [30, 60]: CERTIFIED, 279 boxes; r0 = -6.031, mu = 0.998, R = 5.678; worst centre ratio 0.369 (U-Y)
+  [0.11, 0.12] eps = [30, 60]: CERTIFIED, 267 boxes; r0 = -5.922, mu = 0.997, R = 5.627; worst centre ratio 0.401 (U-Y)
+  [0.12, 0.13] eps = [30, 60]: CERTIFIED, 251 boxes; r0 = -5.813, mu = 0.997, R = 5.575; worst centre ratio 0.432 (U-Y)
+  [0.13, 0.14] eps = [30, 60]: CERTIFIED, 237 boxes; r0 = -5.704, mu = 0.997, R = 5.523; worst centre ratio 0.463 (U-Y)
+  [0.14, 0.15] eps = [30, 60]: CERTIFIED, 223 boxes; r0 = -5.595, mu = 0.996, R = 5.470; worst centre ratio 0.494 (U-Y)
+  [0.15, 0.16] eps = [30, 60]: CERTIFIED, 207 boxes; r0 = -5.487, mu = 0.996, R = 5.417; worst centre ratio 0.525 (U-Y)
+  [0.16, 0.17] eps = [30, 60]: CERTIFIED, 199 boxes; r0 = -5.378, mu = 0.995, R = 5.363; worst centre ratio 0.555 (U-Y)
+  [0.17, 0.18] eps = [30, 60]: CERTIFIED, 193 boxes; r0 = -5.269, mu = 0.995, R = 5.308; worst centre ratio 0.585 (U-Y)
+  [0.18, 0.19] eps = [30, 60]: CERTIFIED, 185 boxes; r0 = -5.160, mu = 0.994, R = 5.253; worst centre ratio 0.615 (U-Y)
+  [0.19, 0.20] eps = [30, 60]: CERTIFIED, 181 boxes; r0 = -5.051, mu = 0.994, R = 5.198; worst centre ratio 0.645 (U-Y)
+  [0.20, 0.21] eps = [30, 60]: CERTIFIED, 177 boxes; r0 = -4.942, mu = 0.993, R = 5.142; worst centre ratio 0.674 (U-Y)
+  [0.21, 0.22] eps = [30, 60]: CERTIFIED, 175 boxes; r0 = -4.834, mu = 0.992, R = 5.085; worst centre ratio 0.703 (U-Y)
+  [0.22, 0.23] eps = [30, 60]: CERTIFIED, 165 boxes; r0 = -4.725, mu = 0.991, R = 5.028; worst centre ratio 0.734 (U-Y)
+  [0.23, 0.24] eps = [30, 60]: CERTIFIED, 161 boxes; r0 = -4.616, mu = 0.990, R = 4.970; worst centre ratio 0.757 (U-Y)
+  [0.24, 0.25] eps = [30, 60]: CERTIFIED, 161 boxes; r0 = -4.507, mu = 0.989, R = 4.912; worst centre ratio 0.780 (U-Y)
+  [0.25, 0.26] eps = [30, 60]: CERTIFIED, 159 boxes; r0 = -4.398, mu = 0.988, R = 4.853; worst centre ratio 0.802 (U-Y)
+  [0.26, 0.27] eps = [30, 60]: CERTIFIED, 159 boxes; r0 = -4.290, mu = 0.986, R = 4.794; worst centre ratio 0.824 (U-Y)
+  [0.27, 0.28] eps = [30, 60]: CERTIFIED, 161 boxes; r0 = -4.181, mu = 0.985, R = 4.734; worst centre ratio 0.846 (U-Y)
+  [0.28, 0.29] eps = [30, 60]: CERTIFIED, 157 boxes; r0 = -4.072, mu = 0.983, R = 4.674; worst centre ratio 0.867 (U-Y)
+  [0.29, 0.30] eps = [30, 60]: CERTIFIED, 159 boxes; r0 = -3.963, mu = 0.981, R = 4.613; worst centre ratio 0.888 (U-Y)
+  cover: [0.05, 0.3], 25 boxes, gaps/overlaps: none
+  other failures: [(0.25, 0.26, 'definitions differ from the json: (2.842170943040401e-14, 0.0016143719614421514, 1.6256388768454144e-07, 5.384879209202609e-08)'), (0.26, 0.27, 'definitions differ from the json: (0.0, 0.005729105836893844, 3.2325596954763114e-07, 2.007769968059847e-07)'), (0.27, 0.28, 'definitions differ from the json: (0.0, 0.010124184883108567, 2.6096879590653543e-07, 3.477051997435865e-07)'), (0.28, 0.29, 'definitions differ from the json: (2.842170943040401e-14, 0.014814855281048811, 1.0097382574514313e-07, 4.946334044575451e-07)'), (0.29, 0.3, 'definitions differ from the json: (0.0, 0.019817175982436708, 3.180573164840439e-07, 3.5843839096827423e-07)')]
+  total v269b [30.0, 60.0]: NOT CERTIFIED, 5623 boxes, worst centre ratio 0.2003 at (0.05, 0.06, 'U-Y', 0.8046875, 0.055)   [1 s]
+   the same with s2 as defined in v268 §1 (half the distance to X), which the text of v269 refers to:
+  [0.05, 0.06] eps = [30, 60]: CERTIFIED, 423 boxes; r0 = -6.575, mu = 0.999, R = 5.925; worst centre ratio 0.200 (U-Y)
+  [0.06, 0.07] eps = [30, 60]: CERTIFIED, 383 boxes; r0 = -6.466, mu = 0.998, R = 5.876; worst centre ratio 0.236 (U-Y)
+  [0.07, 0.08] eps = [30, 60]: CERTIFIED, 347 boxes; r0 = -6.357, mu = 0.998, R = 5.828; worst centre ratio 0.269 (U-Y)
+  [0.08, 0.09] eps = [30, 60]: CERTIFIED, 317 boxes; r0 = -6.248, mu = 0.998, R = 5.778; worst centre ratio 0.302 (U-Y)
+  [0.09, 0.10] eps = [30, 60]: CERTIFIED, 297 boxes; r0 = -6.140, mu = 0.998, R = 5.728; worst centre ratio 0.335 (U-Y)
+  [0.10, 0.11] eps = [30, 60]: CERTIFIED, 279 boxes; r0 = -6.031, mu = 0.998, R = 5.678; worst centre ratio 0.369 (U-Y)
+  [0.11, 0.12] eps = [30, 60]: CERTIFIED, 267 boxes; r0 = -5.922, mu = 0.997, R = 5.627; worst centre ratio 0.401 (U-Y)
+  [0.12, 0.13] eps = [30, 60]: CERTIFIED, 251 boxes; r0 = -5.813, mu = 0.997, R = 5.575; worst centre ratio 0.432 (U-Y)
+  [0.13, 0.14] eps = [30, 60]: CERTIFIED, 237 boxes; r0 = -5.704, mu = 0.997, R = 5.523; worst centre ratio 0.463 (U-Y)
+  [0.14, 0.15] eps = [30, 60]: CERTIFIED, 223 boxes; r0 = -5.595, mu = 0.996, R = 5.470; worst centre ratio 0.494 (U-Y)
+  [0.15, 0.16] eps = [30, 60]: CERTIFIED, 207 boxes; r0 = -5.487, mu = 0.996, R = 5.417; worst centre ratio 0.525 (U-Y)
+  [0.16, 0.17] eps = [30, 60]: CERTIFIED, 199 boxes; r0 = -5.378, mu = 0.995, R = 5.363; worst centre ratio 0.555 (U-Y)
+  [0.17, 0.18] eps = [30, 60]: CERTIFIED, 193 boxes; r0 = -5.269, mu = 0.995, R = 5.308; worst centre ratio 0.585 (U-Y)
+  [0.18, 0.19] eps = [30, 60]: CERTIFIED, 185 boxes; r0 = -5.160, mu = 0.994, R = 5.253; worst centre ratio 0.615 (U-Y)
+  [0.19, 0.20] eps = [30, 60]: CERTIFIED, 181 boxes; r0 = -5.051, mu = 0.994, R = 5.198; worst centre ratio 0.645 (U-Y)
+  [0.20, 0.21] eps = [30, 60]: CERTIFIED, 177 boxes; r0 = -4.942, mu = 0.993, R = 5.142; worst centre ratio 0.674 (U-Y)
+  [0.21, 0.22] eps = [30, 60]: CERTIFIED, 175 boxes; r0 = -4.834, mu = 0.992, R = 5.085; worst centre ratio 0.703 (U-Y)
+  [0.22, 0.23] eps = [30, 60]: CERTIFIED, 165 boxes; r0 = -4.725, mu = 0.991, R = 5.028; worst centre ratio 0.734 (U-Y)
+  [0.23, 0.24] eps = [30, 60]: CERTIFIED, 161 boxes; r0 = -4.616, mu = 0.990, R = 4.970; worst centre ratio 0.757 (U-Y)
+  [0.24, 0.25] eps = [30, 60]: CERTIFIED, 161 boxes; r0 = -4.507, mu = 0.989, R = 4.912; worst centre ratio 0.780 (U-Y)
+  [0.25, 0.26] eps = [30, 60]: CERTIFIED, 159 boxes; r0 = -4.398, mu = 0.988, R = 4.853; worst centre ratio 0.802 (U-Y)
+  [0.26, 0.27] eps = [30, 60]: CERTIFIED, 157 boxes; r0 = -4.290, mu = 0.986, R = 4.794; worst centre ratio 0.824 (U-Y)
+  [0.27, 0.28] eps = [30, 60]: CERTIFIED, 157 boxes; r0 = -4.181, mu = 0.985, R = 4.734; worst centre ratio 0.846 (U-Y)
+  [0.28, 0.29] eps = [30, 60]: CERTIFIED, 161 boxes; r0 = -4.072, mu = 0.983, R = 4.674; worst centre ratio 0.867 (U-Y)
+  [0.29, 0.30] eps = [30, 60]: CERTIFIED, 161 boxes; r0 = -3.963, mu = 0.981, R = 4.613; worst centre ratio 0.888 (U-Y)
+  cover: [0.05, 0.3], 25 boxes, gaps/overlaps: none
+  other failures: none
+  total v269b [30.0, 60.0], s2 by definition: CERTIFIED, 5623 boxes, worst centre ratio 0.2003 at (0.05, 0.06, 'U-Y', 0.8046875, 0.055)   [1 s]
+  total v269b [15.0, 30.0]: NOT CERTIFIED, 5617 boxes, worst centre ratio 0.4589 at (0.05, 0.06, 'U-Y', 0.5625, 0.055)   [0 s]
+  total v269b [15.0, 30.0], s2 by definition: CERTIFIED, 5617 boxes, worst centre ratio 0.4589 at (0.05, 0.06, 'U-Y', 0.5625, 0.055)   [0 s]
+  total v269b [30.0, 60.0]: NOT CERTIFIED, 5623 boxes, worst centre ratio 0.2003 at (0.05, 0.06, 'U-Y', 0.8046875, 0.055)   [1 s]
+  total v269b [30.0, 60.0], s2 by definition: CERTIFIED, 5623 boxes, worst centre ratio 0.2003 at (0.05, 0.06, 'U-Y', 0.8046875, 0.055)   [1 s]
+-- v269b window [15.0, 30.0] sampled: min over both angles of Im(e^{-i eps} D)/m = 0.4465 at a = 0.0500, w = (-0.9602641770163531+4.804818996870431j)   [6 s]
+-- v269b window [30.0, 60.0] sampled: min over both angles of Im(e^{-i eps} D)/m = 0.1822 at a = 0.0500, w = (-1.3406129690679318+3.9155959121602675j)   [12 s]
+-- v269 Lemma P364 (c): own certificate, prec 64 --
+  [0.9500, 0.9525] case A: CERTIFIED, 13 boxes; s in [-0.478, 2.342]; r0 = -2.553, mu = 0.922; r1 = -0.053; worst centre Im D/m = 0.273 (Rpt)
+  [0.9525, 0.9550] case A: CERTIFIED, 13 boxes; s in [-0.455, 2.337]; r0 = -2.550, mu = 0.922; r1 = -0.074; worst centre Im D/m = 0.259 (Rpt)
+  [0.9550, 0.9575] case A: CERTIFIED, 11 boxes; s in [-0.431, 2.332]; r0 = -2.547, mu = 0.922; r1 = -0.095; worst centre Im D/m = 0.245 (Rpt)
+  [0.9575, 0.9600] case A: CERTIFIED, 11 boxes; s in [-0.407, 2.327]; r0 = -2.544, mu = 0.921; r1 = -0.117; worst centre Im D/m = 0.231 (Rpt)
+  [0.9600, 0.9625] case A: CERTIFIED, 11 boxes; s in [-0.383, 2.322]; r0 = -2.541, mu = 0.921; r1 = -0.138; worst centre Im D/m = 0.217 (Rpt)
+  [0.9625, 0.9650] case A: CERTIFIED, 11 boxes; s in [-0.359, 2.317]; r0 = -2.538, mu = 0.921; r1 = -0.160; worst centre Im D/m = 0.203 (Rpt)
+  [0.9650, 0.9675] case A: CERTIFIED, 11 boxes; s in [-0.335, 2.312]; r0 = -2.534, mu = 0.921; r1 = -0.181; worst centre Im D/m = 0.189 (Rpt)
+  [0.9675, 0.9700] case A: CERTIFIED, 11 boxes; s in [-0.311, 2.307]; r0 = -2.531, mu = 0.920; r1 = -0.203; worst centre Im D/m = 0.175 (Rpt)
+  [0.9700, 0.9725] case A: CERTIFIED, 11 boxes; s in [-0.287, 2.302]; r0 = -2.528, mu = 0.920; r1 = -0.225; worst centre Im D/m = 0.161 (Rpt)
+  [0.9725, 0.9750] case A: CERTIFIED, 11 boxes; s in [-0.262, 2.296]; r0 = -2.525, mu = 0.920; r1 = -0.247; worst centre Im D/m = 0.147 (Rpt)
+  [0.9750, 0.9775] case A: CERTIFIED, 11 boxes; s in [-0.238, 2.291]; r0 = -2.521, mu = 0.920; r1 = -0.269; worst centre Im D/m = 0.133 (Rpt)
+  [0.9775, 0.9800] case A: CERTIFIED, 11 boxes; s in [-0.213, 2.286]; r0 = -2.518, mu = 0.919; r1 = -0.291; worst centre Im D/m = 0.119 (Rpt)
+  [0.9800, 0.9825] case A: CERTIFIED, 11 boxes; s in [-0.188, 2.281]; r0 = -2.514, mu = 0.919; r1 = -0.313; worst centre Im D/m = 0.105 (Rpt)
+  [0.9825, 0.9850] case A: CERTIFIED, 11 boxes; s in [-0.164, 2.276]; r0 = -2.511, mu = 0.919; r1 = -0.335; worst centre Im D/m = 0.091 (Rpt)
+  [0.9850, 0.9875] case A: CERTIFIED, 1033 boxes; s in [-0.139, 2.270]; r0 = -2.507, mu = 0.918; r1 = -0.357; worst centre Im D/m = 0.077 (Rpt)
+  [0.9875, 0.9900] case A: CERTIFIED, 1037 boxes; s in [-0.114, 2.265]; r0 = -2.504, mu = 0.918; r1 = -0.379; worst centre Im D/m = 0.058 (Rpt)
+  cover: [0.95, 0.99], 16 boxes, gaps/overlaps: none
+  geometry failures: none
+  total: CERTIFIED, 2228 boxes, worst centre margin Im D/m = 0.0579 at (0.9875, 0.99, 'Rpt', 0.0, 0.9896875)   [0 s]
+  total: CERTIFIED, 2228 boxes, worst centre margin Im D/m = 0.0579 at (0.9875, 0.99, 'Rpt', 0.0, 0.9896875)   [0 s]
+-- high: sampled along the contours (5 values of a per box, step 0.004 on the line/ray, 0.05 on the infinite rays to 30): min Im D/m = 0.0628 at a = 0.9900, w = (0.5591638932394964+0j); max Re D/m = -0.4065 at a = 0.9525   [1 s]
+-- v270 Lemma P365: own certificate, prec 64 --
+  [0.9500, 0.9525] case A: CERTIFIED, 23 boxes; s in [-2.638, 2.342]; r0 = -2.553, mu = 0.922; r1 = 1.861; worst centre Im D/m = 0.526 (line+)
+  [0.9525, 0.9550] case A: CERTIFIED, 23 boxes; s in [-2.618, 2.337]; r0 = -2.550, mu = 0.922; r1 = 1.844; worst centre Im D/m = 0.526 (line+)
+  [0.9550, 0.9575] case A: CERTIFIED, 21 boxes; s in [-2.598, 2.332]; r0 = -2.547, mu = 0.922; r1 = 1.827; worst centre Im D/m = 0.526 (line+)
+  [0.9575, 0.9600] case A: CERTIFIED, 21 boxes; s in [-2.579, 2.327]; r0 = -2.544, mu = 0.921; r1 = 1.811; worst centre Im D/m = 0.526 (line+)
+  [0.9600, 0.9625] case A: CERTIFIED, 21 boxes; s in [-2.559, 2.322]; r0 = -2.541, mu = 0.921; r1 = 1.794; worst centre Im D/m = 0.527 (line+)
+  [0.9625, 0.9650] case A: CERTIFIED, 21 boxes; s in [-2.539, 2.317]; r0 = -2.538, mu = 0.921; r1 = 1.777; worst centre Im D/m = 0.527 (line+)
+  [0.9650, 0.9675] case A: CERTIFIED, 21 boxes; s in [-2.519, 2.312]; r0 = -2.534, mu = 0.921; r1 = 1.760; worst centre Im D/m = 0.527 (line+)
+  [0.9675, 0.9700] case A: CERTIFIED, 21 boxes; s in [-2.499, 2.307]; r0 = -2.531, mu = 0.920; r1 = 1.743; worst centre Im D/m = 0.527 (line+)
+  [0.9700, 0.9725] case A: CERTIFIED, 21 boxes; s in [-2.479, 2.302]; r0 = -2.528, mu = 0.920; r1 = 1.726; worst centre Im D/m = 0.527 (line+)
+  [0.9725, 0.9750] case A: CERTIFIED, 21 boxes; s in [-2.458, 2.296]; r0 = -2.525, mu = 0.920; r1 = 1.709; worst centre Im D/m = 0.527 (line+)
+  [0.9750, 0.9775] case A: CERTIFIED, 21 boxes; s in [-2.438, 2.291]; r0 = -2.521, mu = 0.920; r1 = 1.692; worst centre Im D/m = 0.527 (line+)
+  [0.9775, 0.9800] case A: CERTIFIED, 21 boxes; s in [-2.418, 2.286]; r0 = -2.518, mu = 0.919; r1 = 1.674; worst centre Im D/m = 0.527 (line+)
+  [0.9800, 0.9825] case A: CERTIFIED, 21 boxes; s in [-2.397, 2.281]; r0 = -2.514, mu = 0.919; r1 = 1.657; worst centre Im D/m = 0.527 (line+)
+  [0.9825, 0.9850] case A: CERTIFIED, 21 boxes; s in [-2.377, 2.276]; r0 = -2.511, mu = 0.919; r1 = 1.640; worst centre Im D/m = 0.527 (line+)
+  [0.9850, 0.9875] case A: CERTIFIED, 21 boxes; s in [-2.356, 2.270]; r0 = -2.507, mu = 0.918; r1 = 1.622; worst centre Im D/m = 0.527 (line+)
+  [0.9875, 0.9900] case A: CERTIFIED, 21 boxes; s in [-2.335, 2.265]; r0 = -2.504, mu = 0.918; r1 = 1.604; worst centre Im D/m = 0.527 (line+)
+  [0.9900, 0.9925] case A: CERTIFIED, 19 boxes; s in [-2.315, 2.260]; r0 = -2.500, mu = 0.918; r1 = 1.587; worst centre Im D/m = 0.527 (line+)
+  [0.9925, 0.9950] case A: CERTIFIED, 19 boxes; s in [-2.294, 2.255]; r0 = -2.496, mu = 0.918; r1 = 1.569; worst centre Im D/m = 0.527 (line+)
+  [0.9950, 0.9975] case A: CERTIFIED, 19 boxes; s in [-2.273, 2.249]; r0 = -2.493, mu = 0.917; r1 = 1.551; worst centre Im D/m = 0.527 (line+)
+  [0.9975, 1.0000] case A: CERTIFIED, 17 boxes; s in [-2.252, 2.244]; r0 = -2.489, mu = 0.917; r1 = 1.533; worst centre Im D/m = 0.527 (line+)
+  cover: [0.95, 1], 20 boxes, gaps/overlaps: none
+  geometry failures: none
+  total: CERTIFIED, 414 boxes, worst centre margin Im D/m = 0.5264 at (0.95, 0.9525, 'line+', 0.6853578000795095, 0.9512499999999999)   [0 s]
+  total: CERTIFIED, 414 boxes, worst centre margin Im D/m = 0.5264 at (0.95, 0.9525, 'line+', 0.6853578000795095, 0.9512499999999999)   [0 s]
+-- z1: sampled along the contours (5 values of a per box, step 0.004 on the line/ray, 0.05 on the infinite rays to 30): min Im D/m = 0.5152 at a = 0.9500, w = (-1.3613897441098235+0.6894715967988094j); max Re D/m = -0.4065 at a = 0.9525   [2 s]
+== 23b.2 the growing integral at an angle ==
+-- Theorem 299 (v267): r = (G/T_grow - 1)/t at |x| = 1/20, 1/40, 1/80, 1/160, 1/300 --
+  a = 0.30, arg x =  0: r = 0.2458-0.0617i 0.2263-0.0411i 0.2277-0.0375i 0.2281-0.0357i 0.2283-0.0348i; extrapolated 0.2285-0.0339i; max line diff 2e-15   [13 s]
+  a = 0.30, arg x = 15: r = 0.2299-0.0471i 0.2286-0.0414i 0.2286-0.0376i 0.2286-0.0357i 0.2285-0.0349i; extrapolated 0.2285-0.0339i; max line diff 2e-14   [29 s]
+  a = 0.30, arg x = 30: r = 0.2315-0.0494i 0.2307-0.0412i 0.2296-0.0374i 0.2290-0.0356i 0.2288-0.0348i; extrapolated 0.2285-0.0339i; max line diff 4e-15   [44 s]
+  a = 0.30, arg x = 45: r = 0.2369-0.0487i 0.2326-0.0404i 0.2305-0.0370i 0.2295-0.0354i 0.2290-0.0347i; extrapolated 0.2284-0.0339i; max line diff 4e-15   [61 s]
+  a = 0.30, arg x = 60: r = 0.2414-0.0452i 0.2343-0.0390i 0.2313-0.0364i 0.2298-0.0351i 0.2292-0.0345i; extrapolated 0.2284-0.0339i; max line diff 6e-14   [75 s]
+  a = 0.50, arg x =  0: r = 0.2683+0.0328i 0.2574+0.0305i 0.2534+0.0312i 0.2516+0.0316i 0.2509+0.0318i; extrapolated 0.2500+0.0321i; max line diff 2e-15   [92 s]
+  a = 0.50, arg x = 15: r = 0.2648+0.0372i 0.2573+0.0328i 0.2535+0.0322i 0.2517+0.0321i 0.2509+0.0321i; extrapolated 0.2500+0.0321i; max line diff 2e-15   [111 s]
+  a = 0.50, arg x = 30: r = 0.2615+0.0397i 0.2564+0.0346i 0.2532+0.0331i 0.2516+0.0325i 0.2509+0.0323i; extrapolated 0.2500+0.0320i; max line diff 4e-15   [126 s]
+  a = 0.50, arg x = 45: r = 0.2586+0.0411i 0.2553+0.0360i 0.2528+0.0338i 0.2514+0.0329i 0.2508+0.0325i; extrapolated 0.2500+0.0320i; max line diff 1e-15   [140 s]
+  a = 0.50, arg x = 60: r = 0.2561+0.0420i 0.2540+0.0370i 0.2522+0.0345i 0.2512+0.0332i 0.2506+0.0327i; extrapolated 0.2500+0.0321i; max line diff 3e-14   [155 s]
+  a = 0.95, arg x =  0: r = 0.1833-0.0013i 0.1834+0.0013i 0.1834+0.0027i 0.1834+0.0033i 0.1834+0.0036i; extrapolated 0.1834+0.0040i; max line diff 1e-15   [168 s]
+  a = 0.95, arg x = 15: r = 0.1847-0.0012i 0.1841+0.0014i 0.1837+0.0027i 0.1836+0.0033i 0.1835+0.0036i; extrapolated 0.1834+0.0040i; max line diff 5e-16   [181 s]
+  a = 0.95, arg x = 30: r = 0.1860-0.0007i 0.1847+0.0017i 0.1841+0.0028i 0.1837+0.0034i 0.1836+0.0037i; extrapolated 0.1834+0.0040i; max line diff 6e-16   [195 s]
+  a = 0.95, arg x = 45: r = 0.1871+0.0001i 0.1853+0.0021i 0.1843+0.0030i 0.1839+0.0035i 0.1837+0.0037i; extrapolated 0.1834+0.0040i; max line diff 4e-16   [208 s]
+  a = 0.95, arg x = 60: r = 0.1880+0.0012i 0.1857+0.0026i 0.1846+0.0033i 0.1840+0.0036i 0.1837+0.0038i; extrapolated 0.1834+0.0040i; max line diff 7e-16   [223 s]
+-- Theorem 300 (v268); the statement covers arg x <= eps_1(a): 15 deg at a = 0.05, 20 deg at a = 0.10: r = (G/T_grow - 1)/t at |x| = 1/20, 1/40, 1/80, 1/160, 1/300 --
+  a = 0.05, arg x =  0: r = 0.0700-1.9726i 0.3326+1.4855i 0.2827+0.4206i 265662659582385754432305717866588772383248209307241013326422195876497407568459067293696.0000+2723797824244690691997431642424063417873935145316168617843915114737812456290751982075904.0000i -5257533563594729592900993348326868919959509160787273395582502666815171254702751005349821957945828066331051571939644743333453533889421115392.0000-50914922575955374444115989617148206297164218184575428922344696176354680294465421841147412461391351811733061324860684579422866436753509580800.0000i; extrapolated -11266143350560133992001597301809377604593552159552820354013627617670942179814586801513601177483615509751839945951015360240127826161584570368.0000-109103405519904363231924477107054287406135539014039281864835135806546234933759465269108938350571363536400621517828337965875321392669501947904.0000i; max line diff 1e+39   [241 s]
+  a = 0.05, arg x = 15: r = 0.1889-0.0194i 0.1845-0.0114i 0.1845-0.0100i 0.1845-0.0093i 0.1845-0.0090i; extrapolated 0.1844-0.0086i; max line diff 2e-15   [262 s]
+  a = 0.05, arg x = 30: r = 0.1860-0.0139i 0.1853-0.0112i 0.1849-0.0099i 0.1847-0.0092i 0.1846-0.0089i; extrapolated 0.1844-0.0086i; max line diff 4e-15   [279 s]
+  a = 0.05, arg x = 45: r = 0.1874-0.0134i 0.1859-0.0109i 0.1852-0.0098i 0.1848-0.0092i 0.1846-0.0089i; extrapolated 0.1844-0.0086i; max line diff 1e-14   [291 s]
+  a = 0.05, arg x = 60: r = 0.1885-0.0125i 0.1865-0.0105i 0.1855-0.0095i 0.1850-0.0090i 0.1847-0.0088i; extrapolated 0.1844-0.0086i; max line diff 1e-14   [305 s]
+  a = 0.10, arg x =  0: r = 0.3340+0.7165i 0.2847+0.1833i 0.1957-0.0129i 184009430541707215093862541334838587400594667096588688515698498994176.0000+3852287548358674587693104072069957512051799183104172628359866482688.0000i 6146085591162586346132192933686262749086860900525729204686720786291333205634823382911572565565326338387874167609077315852415533056.0000+13616540204206869363674299984632459755928398898321409816256244811490594977304828966859811054236664723361636278790418390802287820800.0000i; extrapolated 13170183409634115006069206157701963472294705506255627048605089915818809295942243115014861622540363989912096605052152848491890081792.0000+29178300437586147932837675031453856400577995850981345944125180480596870166576536996025992053771234917663037474463117251600831217664.0000i; max line diff 2e+36   [319 s]
+  a = 0.10, arg x = 15: r = 0.1833-0.0187i 0.1875-0.0200i 0.1877-0.0185i 0.1878-0.0177i 0.1878-0.0173i; extrapolated 0.1879-0.0169i; max line diff 1e-15   [332 s]
+  a = 0.10, arg x = 30: r = 0.1886-0.0233i 0.1883-0.0201i 0.1881-0.0185i 0.1880-0.0177i 0.1879-0.0173i; extrapolated 0.1879-0.0169i; max line diff 3e-15   [347 s]
+  a = 0.10, arg x = 45: r = 0.1902-0.0229i 0.1891-0.0199i 0.1885-0.0184i 0.1882-0.0176i 0.1880-0.0173i; extrapolated 0.1879-0.0169i; max line diff 2e-15   [362 s]
+  a = 0.10, arg x = 60: r = 0.1918-0.0222i 0.1899-0.0194i 0.1889-0.0181i 0.1884-0.0175i 0.1881-0.0172i; extrapolated 0.1879-0.0169i; max line diff 6e-14   [377 s]
+-- Theorem 301 (v269): r = (G/T_grow - 1)/t at |x| = 1/20, 1/40, 1/80, 1/160, 1/300 --
+  a = 0.99, arg x =  0: r = 0.1832-0.0045i 0.1833-0.0019i 0.1833-0.0005i 0.1833+0.0001i 0.1833+0.0004i; extrapolated 0.1833+0.0008i; max line diff 4e-16   [390 s]
+  a = 0.99, arg x = 15: r = 0.1846-0.0044i 0.1840-0.0018i 0.1837-0.0005i 0.1835+0.0002i 0.1834+0.0004i; extrapolated 0.1833+0.0008i; max line diff 5e-16   [404 s]
+  a = 0.99, arg x = 30: r = 0.1859-0.0039i 0.1846-0.0015i 0.1840-0.0004i 0.1837+0.0002i 0.1835+0.0005i; extrapolated 0.1833+0.0008i; max line diff 2e-15   [416 s]
+  a = 0.99, arg x = 45: r = 0.1871-0.0030i 0.1852-0.0011i 0.1843-0.0002i 0.1838+0.0003i 0.1836+0.0005i; extrapolated 0.1833+0.0008i; max line diff 2e-16   [429 s]
+  a = 0.99, arg x = 60: r = 0.1880-0.0019i 0.1856-0.0006i 0.1845+0.0001i 0.1839+0.0005i 0.1836+0.0006i; extrapolated 0.1833+0.0008i; max line diff 1e-15   [443 s]
+-- Theorem 302 (v270): r = (G/T_grow - 1)/t at |x| = 1/20, 1/40, 1/80, 1/160, 1/300 --
+  a = 0.95, arg x =  0: r = 0.1833-0.0013i 0.1834+0.0013i 0.1834+0.0027i 0.1834+0.0033i 0.1834+0.0036i; extrapolated 0.1834+0.0040i; max line diff 1e-15   [457 s]
+  a = 0.95, arg x = 15: r = 0.1847-0.0012i 0.1841+0.0014i 0.1837+0.0027i 0.1836+0.0033i 0.1835+0.0036i; extrapolated 0.1834+0.0040i; max line diff 5e-16   [473 s]
+  a = 0.95, arg x = 30: r = 0.1860-0.0007i 0.1847+0.0017i 0.1841+0.0028i 0.1837+0.0034i 0.1836+0.0037i; extrapolated 0.1834+0.0040i; max line diff 6e-16   [487 s]
+  a = 0.95, arg x = 45: r = 0.1871+0.0001i 0.1853+0.0021i 0.1843+0.0030i 0.1839+0.0035i 0.1837+0.0037i; extrapolated 0.1834+0.0040i; max line diff 4e-16   [504 s]
+  a = 0.95, arg x = 60: r = 0.1880+0.0012i 0.1857+0.0026i 0.1846+0.0033i 0.1840+0.0036i 0.1837+0.0038i; extrapolated 0.1834+0.0040i; max line diff 7e-16   [520 s]
+  a = 0.99, arg x =  0: r = 0.1832-0.0045i 0.1833-0.0019i 0.1833-0.0005i 0.1833+0.0001i 0.1833+0.0004i; extrapolated 0.1833+0.0008i; max line diff 4e-16   [535 s]
+  a = 0.99, arg x = 15: r = 0.1846-0.0044i 0.1840-0.0018i 0.1837-0.0005i 0.1835+0.0002i 0.1834+0.0004i; extrapolated 0.1833+0.0008i; max line diff 5e-16   [559 s]
+  a = 0.99, arg x = 30: r = 0.1859-0.0039i 0.1846-0.0015i 0.1840-0.0004i 0.1837+0.0002i 0.1835+0.0005i; extrapolated 0.1833+0.0008i; max line diff 2e-15   [583 s]
+  a = 0.99, arg x = 45: r = 0.1871-0.0030i 0.1852-0.0011i 0.1843-0.0002i 0.1838+0.0003i 0.1836+0.0005i; extrapolated 0.1833+0.0008i; max line diff 2e-16   [604 s]
+  a = 0.99, arg x = 60: r = 0.1880-0.0019i 0.1856-0.0006i 0.1845+0.0001i 0.1839+0.0005i 0.1836+0.0006i; extrapolated 0.1833+0.0008i; max line diff 1e-15   [627 s]
+  a = 1.00, arg x =  0: r = 0.1832-0.0053i 0.1833-0.0026i 0.1833-0.0013i 0.1833-0.0007i 0.1833-0.0004i; extrapolated 0.1833-0.0000i; max line diff 6e-16   [645 s]
+  a = 1.00, arg x = 15: r = 0.1846-0.0051i 0.1840-0.0026i 0.1837-0.0013i 0.1835-0.0006i 0.1834-0.0003i; extrapolated 0.1833+0.0000i; max line diff 4e-16   [667 s]
+  a = 1.00, arg x = 30: r = 0.1859-0.0047i 0.1846-0.0023i 0.1840-0.0011i 0.1837-0.0006i 0.1835-0.0003i; extrapolated 0.1833+0.0000i; max line diff 2e-15   [687 s]
+  a = 1.00, arg x = 45: r = 0.1871-0.0038i 0.1852-0.0019i 0.1843-0.0009i 0.1838-0.0005i 0.1836-0.0002i; extrapolated 0.1833+0.0000i; max line diff 4e-16   [701 s]
+  a = 1.00, arg x = 60: r = 0.1880-0.0027i 0.1856-0.0013i 0.1845-0.0007i 0.1839-0.0003i 0.1836-0.0002i; extrapolated 0.1833+0.0000i; max line diff 9e-16   [716 s]
+== 23b.3 the kernel term and F inside the disc ==
+-- Corollary 133 (v265): r_k(a, eps) = sin(eps) Re(V_a(w1) + pi^2/12) - cos(eps) Vol <= 0 where tan eps < a/gamma, eps <= 60 --
+   r_k/cos(eps) = -Vol + tan(eps) Re(V_a(w1) + pi^2/12) is linear in tan(eps), so for each a its sup over the allowed eps is
+   at eps = 0 (-Vol < 0) or at eps_max = min(60 deg, arctan(a/gamma)); the grid is then one-dimensional in a.
+  a in (0.00, 0.01], step 1e-4: sup r_k = -0.00015 at a = 0.0001 (eps -> 0.05 deg)
+  a in (0.01, 0.99], step 1e-4: sup r_k = -0.01554 at a = 0.0101 (eps -> 5.23 deg)
+  a in (0.99, 1.00], step 1e-4: sup r_k = -0.00302 at a = 0.9990 (eps -> 60.00 deg)
+   [22 s]
+-- Theorem 298 (v265): (K - 1/(1-2z))/t against c1 = -3z/(1-2z)^3, at |x| = 1/20, 1/40, 1/80, 1/160, 1/300 --
+  a = 0.01, eps = 30, form (a): (K - triv)/t = 1.045+0.436i 1.582+0.380i 2.108+0.165i 2.492-0.152i 2.684-0.426i; c1 = 2.8204-0.9141i; |last - c1| = 0.5066; lines 4e-15   [25 s]
+  a = 0.01, eps = 60, form (a): (K - triv)/t = 1.030+0.090i 1.481-0.001i 1.929-0.168i 2.291-0.377i 2.517-0.556i; c1 = 2.8204-0.9141i; |last - c1| = 0.4697; lines 2e-15   [28 s]
+  a = 0.05, eps = 45, form (a): (K - triv)/t = 0.860-0.605i 1.015-1.097i 0.964-1.624i 0.748-2.007i 0.537-2.182i; c1 = 0.1902-2.2864i; |last - c1| = 0.3619; lines 9e-16   [31 s]
+  a = 0.20, eps = 15, form (b): (K - triv)/t = -0.022+0.592i -0.229+0.522i -0.275+0.406i -0.267+0.357i -0.260+0.340i; c1 = -0.2526+0.3240i; |last - c1| = 0.0180; lines 2e-15   [34 s]
+  a = 0.30, eps = 60, form (a): (K - triv)/t = -0.014+0.259i 0.036+0.224i 0.042+0.202i 0.043+0.194i 0.044+0.191i; c1 = 0.0439+0.1876i; |last - c1| = 0.0035; lines 3e-09   [37 s]
+  a = 0.30, eps = 60, form (b): (K - triv)/t = 0.092+0.302i 0.039+0.227i 0.042+0.202i 0.043+0.194i 0.044+0.191i; c1 = 0.0439+0.1876i; |last - c1| = 0.0035; lines 4e-15   [41 s]
+  a = 0.50, eps = 30, form (b): (K - triv)/t = 0.115-0.009i 0.113-0.004i 0.112-0.002i 0.112-0.001i 0.111-0.001i; c1 = 0.1111+0.0000i; |last - c1| = 0.0006; lines 2e-15   [44 s]
+  a = 0.80, eps = 45, form (a): (K - triv)/t = -0.254-0.167i -0.273-0.227i -0.273-0.271i -0.266-0.297i -0.261-0.310i; c1 = -0.2526-0.3240i; |last - c1| = 0.0164; lines 5e-06   [47 s]
+  a = 0.80, eps = 45, form (b): (K - triv)/t = -0.254-0.167i -0.273-0.227i -0.273-0.271i -0.266-0.297i -0.261-0.310i; c1 = -0.2526-0.3240i; |last - c1| = 0.0164; lines 2e-15   [50 s]
+  a = 1.00, eps = 60, form (a): (K - triv)/t = 0.978+0.307i 1.426+0.345i 1.891+0.328i 2.296+0.264i 2.569+0.189i; c1 = 3.0000+0.0000i; |last - c1| = 0.4707; lines 3e-06   [52 s]
+  a = 1.00, eps = 60, form (b): (K - triv)/t = 0.978+0.307i 1.426+0.345i 1.891+0.328i 2.296+0.264i 2.569+0.189i; c1 = 3.0000+0.0000i; |last - c1| = 0.4707; lines 4e-16   [56 s]
+  a = 1.00, eps =  0, form (b): (K - triv)/t = 0.762+1.000i 1.374+1.177i 2.054+1.114i 2.582+0.830i 2.842+0.532i; c1 = 3.0000+0.0000i; |last - c1| = 0.5553; lines 1e-15   [59 s]
+  a = 0.11, eps =  0, form (a): (K - triv)/t = 0.343-1.369i -0.664-1.828i -1.544-1.133i -1.365-0.500i -1.193-0.409i; c1 = -1.0705-0.3600i; |last - c1| = 0.1313; lines 7e-16   [61 s]
+  a = 0.11, eps =  0, form (b): (K - triv)/t = -0.826+1.400i -1.839+0.933i -1.921-0.148i -1.377-0.456i -1.193-0.408i; c1 = -1.0705-0.3600i; |last - c1| = 0.1313; lines 5e-15   [66 s]
+-- F(z; q) from the series against the decomposition of Corollary 132 and the law with T_grow (Cor. 134, 136, 137) --
+   R1 = F - G - S - 1/(1-2z) (G, K by quadrature), R2 = F - T_grow(1 + r t) - S - 1/(1-2z) with r = 0 (the law to O(|x|) T_grow);
+   S = K (form (a) of Thm 298 applies) or p T K (form (b) only); reported |R|/(|x| (1 + |G|)) at |x| = 1/20, 1/40, 1/80
+  a = 0.30, eps = 30 (forms ab): |R1|/(|x|(1+|G|)) = 2.331 1.439 1.299; |R2|/(|x|(1+|G|)) = 2.332 1.439 1.299; |F| 4.14e-01 |G| 1.36e-13 |S| 6.4e-07   [10 s]
+  a = 0.50, eps = 15 (forms b): |R1|/(|x|(1+|G|)) = 0.150 0.080 0.027; |R2|/(|x|(1+|G|)) = 1.166 1.472 1.514; |F| 2.48e+01 |G| 2.50e+01 |S| 2.0e-38   [20 s]
+  a = 0.50, eps = 60 (forms ab): |R1|/(|x|(1+|G|)) = 0.756 0.726 0.712; |R2|/(|x|(1+|G|)) = 0.758 0.726 0.712; |F| 3.41e-01 |G| 5.51e-13 |S| 1.3e-18   [31 s]
+  a = 0.62, eps = 45 (forms ab): |R1|/(|x|(1+|G|)) = 0.627 0.803 0.849; |R2|/(|x|(1+|G|)) = 0.422 0.753 0.848; |F| 3.60e-01 |G| 1.21e-03 |S| 2.7e-23   [45 s]
+  a = 0.80, eps = 40 (forms ab): |R1|/(|x|(1+|G|)) = 0.317 0.167 0.044; |R2|/(|x|(1+|G|)) = 1.042 1.187 1.164; |F| 5.40e+01 |G| 5.35e+01 |S| 7.2e-31   [57 s]
+  a = 0.95, eps = 50 (forms ab): |R1|/(|x|(1+|G|)) = 0.864 0.517 0.144; |R2|/(|x|(1+|G|)) = 1.561 1.354 1.166; |F| 6.49e+01 |G| 6.56e+01 |S| 4.4e-46   [73 s]
+  a = 0.97, eps = 45 (forms ab): |R1|/(|x|(1+|G|)) = 1.029 0.675 0.223; |R2|/(|x|(1+|G|)) = 1.905 1.706 1.346; |F| 4.75e+01 |G| 4.81e+01 |S| 6.4e-44   [90 s]
+  a = 0.99, eps = 55 (forms ab): |R1|/(|x|(1+|G|)) = 1.145 0.813 0.311; |R2|/(|x|(1+|G|)) = 2.068 1.835 1.359; |F| 3.68e+01 |G| 3.72e+01 |S| 2.6e-52   [105 s]
+  a = 1.00, eps = 45 (forms ab): |R1|/(|x|(1+|G|)) = 1.314 1.041 0.499; |R2|/(|x|(1+|G|)) = 2.198 1.907 1.189; |F| 2.41e+01 |G| 2.39e+01 |S| 7.3e-46   [116 s]
+  a = 1.00, eps = 60 (forms ab): |R1|/(|x|(1+|G|)) = 1.182 0.865 0.351; |R2|/(|x|(1+|G|)) = 2.088 1.827 1.299; |F| 3.31e+01 |G| 3.34e+01 |S| 4.0e-56   [130 s]
+  a = 0.10, eps = 30 (forms ab): |R1|/(|x|(1+|G|)) = 6.422 8.705 9.707; |R2|/(|x|(1+|G|)) = 6.422 8.705 9.707; |F| 1.05e+00 |G| 9.51e-26 |S| 2.3e-01   [146 s]
+-- the point a = 0.10, eps = 30 deg further: R1 against the kernel term computed directly (Theorem Z at an angle, Lemma P358) --
+  X = 80: |R1|/|x| = 9.707; R1/t = -0.9141-1.2455i; (i P e^{-pi i a}(J - I) - 1/(1-2z))/t = -0.9141-1.2455i; relative difference 1.6e-14; c1 = -1.1179-0.6247i   [5 s]
+  X = 160: |R1|/|x| = 9.321; R1/t = -1.1422-0.9468i; (i P e^{-pi i a}(J - I) - 1/(1-2z))/t = -1.1422-0.9468i; relative difference 1.2e-13; c1 = -1.1179-0.6247i   [11 s]
+  X = 300: |R1|/|x| = 8.757; R1/t = -1.1575-0.7764i; (i P e^{-pi i a}(J - I) - 1/(1-2z))/t = -1.1575-0.7764i; relative difference 4.5e-13; c1 = -1.1179-0.6247i   [22 s]
