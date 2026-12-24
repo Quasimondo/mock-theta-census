@@ -1357,3 +1357,17 @@ public import MockTheta.N73CP31
 public import MockTheta.N73AMatrix
 public import MockTheta.N73AThm28
 public import MockTheta.N72Check330
+public import MockTheta.N73DCusp
+public import MockTheta.N73DXHolo
+public import MockTheta.N73DT85c
+public import MockTheta.N73DT63c
+public import MockTheta.N74AT161
+public import MockTheta.N74BP166
+public import MockTheta.N74BP166b
+public import MockTheta.N74BT167
+public import MockTheta.N74BT168
+public import MockTheta.N74BP165
+public import MockTheta.N74DP101
+public import MockTheta.N73AThm33
+public import MockTheta.N73AThm34
+public import MockTheta.N73DT71

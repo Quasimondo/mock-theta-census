@@ -320,6 +320,11 @@ public import QSeries.ClassNumber.HurwitzFast
 public import QSeries.Modular.E2Transform
 public import QSeries.ClassNumber.ConeCount
 public import QSeries.ClassNumber.KroneckerHurwitz
+public import QSeries.Analytic.EvenSquare
+public import QSeries.Analytic.TwoSidedGeom
+public import QSeries.Analytic.SectorPL
+public import QSeries.Modular.EichlerCont
+public import QSeries.Modular.EichlerCusp
 
 /-!
 # QSeries

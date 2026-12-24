@@ -744,6 +744,14 @@ RogersRamanujan, never `MockTheta`.
   so it has a holomorphic section `u` with `σ ∘ u = id` and `u 0 = x₀` for any `x₀ ∈ σ⁻¹(0)`
   (`pli_exists_inverse`); if `E` is preconnected, also `u ∘ σ = id` on `E`
   (`pli_exists_inverse_conn`).
+- `EvenSquare.lean`: an even function holomorphic on `|s| < r` is a holomorphic function of `s²`:
+  `q ↦ f(q^{1/2})` is holomorphic on `|q| < r²` (`differentiableOn_even_comp_sqrt`; removable
+  singularity at `0`).
+- `TwoSidedGeom.lean`: `Σ_{n≥0} e^{−a|n − v|} ≤ 2eᵃ/(1 − e^{−a})` for `a > 0`, uniformly in the
+  real shift `v` (`tsum_exp_neg_abs_sub_le`).
+- `SectorPL.lean`: Phragmén–Lindelöf in a truncated sector `{|ζ| ≥ R₀, 0 ≤ arg ζ ≤ φ₀}`,
+  `φ₀ < π/2`: exponential growth and a bound `M` on the arc and the two rays give `|g| ≤ M`
+  (`truncSector_bound`); `y^B ≤ M·e^{ηy}` (`rpow_le_mul_exp_eta`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -930,6 +938,14 @@ RogersRamanujan, never `MockTheta`.
   Σ q^{j²+aj}/(q;q)_j` on the unit disc and the derivatives of `rrG`, `rrH`.
 - `E2Transform.lean`: `E₂` as a function on `ℂ` (`e2C`), with `E₂(−1/z) = z²E₂(z) + 6z/(πi)` and
   `E₂(z + 1) = E₂(z)` (from Mathlib's `EisensteinSeries.E2`).
+- `EichlerCont.lean`: continuation of the period integral `N(u) = ∫₀^{ω∞} h(w)(w+u)^{−1/2}dw`
+  to the cut plane: the ray may be turned (`eichlerN_ray_eq`), the continuation `eichlerP`
+  (holomorphic on `slitPlane`, `differentiableOn_eichlerP`) and its uniqueness (`eqOn_eichlerP`);
+  at a real cusp where `h` is sector-bounded the vertical limit `tendsto_eichlerQ_vert` and the
+  horizontal estimate `norm_eichlerQ_sub_le`; `oddCharTheta_bdd_sector`.
+- `EichlerCusp.lean`: the period relation `Q(x₀, u) = c(u)ρQ(−1/x₀, −1/u) + N(u)` from a real
+  cusp `x₀ ≠ 0` where `h` is sector-bounded (`eichler_above_cusp`), `c(u)c(−1/u) = 1` above the
+  axis (`eichlerC_mul_neg_inv_up`) and `N(u) = −c(u)ρN(−1/u)` for `ρ² = 1` (`eichlerN_above_law`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

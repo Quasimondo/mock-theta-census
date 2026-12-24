@@ -2262,6 +2262,46 @@
    ]
   },
   {
+   "id": "Observation F1",
+   "v": 38,
+   "kind": "Observation",
+   "label": "F1",
+   "status": "partial",
+   "parts": {
+    "G and the first two equivalent forms": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_obsF1",
+     "part": "G and the first two equivalent forms",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm33.lean",
+     "line": 422,
+     "scope": "**Observation F1** of v38: below the axis the unique solution of the continued law, `G = ½·(N + c·𝒮·N′)` (Proposition X (iii)), is `½·(Θ₁, −Θ₇)`; equivalently `N(τ) + c(τ)·𝒮·N(−1/τ) = (Θ₁, −Θ₇)(τ)` (and `= 0` above the axis), and `N(τ) = ½·[Θ̂(τ) − c(τ)·𝒮·Θ̂(−1/τ)]` for `Im τ < 0`."
+    }
+   ]
+  },
+  {
+   "id": "Observation F2",
+   "v": 38,
+   "kind": "Observation",
+   "label": "F2",
+   "status": "partial",
+   "parts": {
+    "vector form": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_obsF2",
+     "part": "vector form",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm34.lean",
+     "line": 381,
+     "scope": "**Observation F2** of v38 (= Theorem 34 of v52), vector form: for `Im x < 0`, `Ψ̂°(x) = −(Θ_B(4x), Θ_A(4x))ᵀ = −J₀·Θ^{AB}(4x)`."
+    }
+   ]
+  },
+  {
    "id": "Observation W (v38)",
    "v": 38,
    "kind": "Observation",
@@ -2699,6 +2739,44 @@
    ]
   },
   {
+   "id": "Corollary A (v51)",
+   "v": 51,
+   "kind": "Corollary",
+   "label": "A",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_corA",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm33.lean",
+     "line": 387,
+     "scope": "**Corollary A** of v51 (Observation F1 of v38): for `Im τ < 0` the continued law `G(τ) = c(τ)·𝒮·G(−1/τ) + N(τ)` has the solution `½·Θ̂(τ) = ½·(Θ₁, −Θ₇)(τ) = κ·∫_{−τ}^{i∞} ĝ(z)(z + τ)^{−1/2} dz`, and no other."
+    }
+   ]
+  },
+  {
+   "id": "Corollary B (v51)",
+   "v": 51,
+   "kind": "Corollary",
+   "label": "B",
+   "status": "partial",
+   "parts": {
+    "laws and lower-limit derivative": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_corB",
+     "part": "laws and lower-limit derivative",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm33.lean",
+     "line": 522,
+     "scope": "**Corollary B** of v51 (the completion): for `Im τ > 0` let `R(τ) = κ·∫_{−τ̄}^{i∞} ĝ(z)(z + τ)^{−1/2} dz` and `Ĥ = Φ̃ − R`. Then `Ĥ(τ) = (−iτ)^{−1/2}·𝒮·Ĥ(−1/τ)`, `Ĥ(τ + 2) = diag(e^{−πi/60}, e^{−49πi/60})·Ĥ(τ)`, and `Ĥ(τ) = H(−τ̄, τ)` with `H(a, τ) = Φ̃(τ) − κ·∫_a^{a+i∞} ĝ(z)(z + τ)^{−1/2} dz`, where `∂H/∂a` at `a = −τ̄` is `κ·(2i·Im τ)^{−1/2}·conj ĝ(τ)`."
+    }
+   ]
+  },
+  {
    "id": "Corollary C (v51)",
    "v": 51,
    "kind": "Corollary",
@@ -2781,6 +2859,24 @@
    ]
   },
   {
+   "id": "Theorem 33",
+   "v": 51,
+   "kind": "Theorem",
+   "label": "33",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_thm33",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm33.lean",
+     "line": 356,
+     "scope": "**Theorem 33** of v51: `N(τ) = P(τ)` on the cut plane `ℂ ∖ (−∞, 0]`, where `P(τ) = κ·∫₀^{i∞} ĝ(z)(z + τ)^{−1/2} dz`, `κ = e^{−πi/4}/(2√120)`, `ĝ = (g₁, −g₇)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P4",
    "v": 52,
    "kind": "Lemma",
@@ -2795,6 +2891,68 @@
      "file": "lean/MockTheta/N26P4.lean",
      "line": 643,
      "scope": "**Lemma P4** (v52): for `Im z > 0`: `g^{AB}(z) = (−iz/2)^{−3/2}·𝒮J₀·g^{AB}(−4/z)`, where `g^{AB}(z) = Σ_{n≥1} n·χ^{AB}(n)·e^{πin²z/120}`, `χ^{AB} = (χ_A, −χ_B)ᵀ` with the characters modulo 60 of v38, `𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]`, `s_j = sin(jπ/5)`, `J₀ = [0, −1; 1, 0]`. In particular `g^{AB}` is exponentially small at the cusp `0` in every sector `δ ≤ arg z ≤ π − δ`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P5",
+   "v": 52,
+   "kind": "Lemma",
+   "label": "P5",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_lemmaP5_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm34.lean",
+     "line": 236,
+     "scope": "**Lemma P5 (i)** of v52: for `Im x > 0`, `M(x) = 2κ·c₀(x)·𝒮·Π(−1/x)`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
+   "id": "Theorem 34",
+   "v": 52,
+   "kind": "Theorem",
+   "label": "34",
+   "status": "partial",
+   "parts": {
+    "vector form": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_thm34",
+     "part": "vector form",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm34.lean",
+     "line": 343,
+     "scope": "**Theorem 34** of v52 (Observation F2 of v38), vector form: for `Im x < 0`, `Ψ̂°(x) = −M(x) + 2c₀(x)·𝒮·½Θ^{AB}(−1/x) = −(Θ_B(4x), Θ_A(4x))ᵀ = −J₀·Θ^{AB}(4x)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P6",
+   "v": 53,
+   "kind": "Lemma",
+   "label": "P6",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73a_lemmaP6",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm34.lean",
+     "line": 269,
+     "scope": "**Lemma P6** of v53: (i) for `Im x > 0`, `c₀(x)·𝒮·Π(−1/x) = J₀·Π(4x)`; (ii) `M(x) = 2κ·J₀·Π(4x)` for all `x ∈ ℂ ∖ (−∞, 0]`."
     }
    ]
   },
@@ -4127,10 +4285,11 @@
    "v": 72,
    "kind": "Theorem",
    "label": "63",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "b": "proved"
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -4148,12 +4307,23 @@
      "file": "lean/MockTheta/N73DT63b.lean",
      "line": 68,
      "scope": "**Theorem 63 (b)** (v72): for `Im x < 0` and `𝒩 = n₊·U₊ + n₋·U₋`, `n₊ = 𝔰(Q) − ½κ₊·s₀(−P) − ¼κ₊·P^{1/8}(P; P²)∞·∫_ℝ e^{πiy²/(2x)}/cosh(πy) dy`."
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem63_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT63c.lean",
+     "line": 289,
+     "scope": "**Theorem 63 (c)** (v72). Let `Im x < 0`, `E` entire, `W₁ = W + E(Z)·s^h` (the solutions of Theorem 53) and `G₁ = ½𝔱V₋ + ½W₁V₊`. Then `𝒩 + ℳ·G₁(−P) = X₁·U₊ + Y·U₋` with `X₁ = X + E(Z)·σ^h(Q)`, `σ^h = −¼·(Q; Q)∞[(−Q^{1/2}; Q)⁸∞ + (Q^{1/2}; Q)⁸∞]/(−Q; Q)²∞`, `Z = −2^{−12}Q^{−1}(−Q; Q)^{−24}_∞`. `X₁` is holomorphic at `Q = 0` iff `E` is constant, and then `X₁(0) = −½E`; so `W` (`E = 0`) is the only solution for which `X₁` is a power series in `Q` without constant term."
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem63",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT63c.lean",
+     "line": 348,
+     "scope": "**Theorem 63** (v72), all parts. Let `Im x < 0` and `𝒩 = n₊·U₊ + n₋·U₋`. (a) `X(Q) = n₊ + ½κ₊·W(−P)` and `Y(Q) = n₋ + ½κ₋·𝔱(−P)`; (b) `n₊ = 𝔰(Q) − ½κ₊·s₀(−P) − ¼κ₊·P^{1/8}(P; P²)∞·∫_ℝ e^{πiy²/(2x)}/cosh(πy) dy`; (c) for `E` entire and `G₁ = ½𝔱V₋ + ½(W + E(Z)s^h)V₊`: `𝒩 + ℳ·G₁(−P) = X₁·U₊ + Y·U₋` with `X₁ = X + E(Z)·σ^h`, the formulas for `σ^h` and `Z`, `X₁` holomorphic at `Q = 0` iff `E` is constant, then `X₁(0) = −½E`, and `X₁(0) = 0` (holomorphic) iff `E = 0`."
     }
-   ],
-   "parts_stated": [
-    "b",
-    "c",
-    "a"
    ]
   },
   {
@@ -4397,6 +4567,24 @@
      "file": "lean/MockTheta/V75P43.lean",
      "line": 761,
      "scope": "**Lemma P43** (v75): `𝒰(−1) = ϑ̂·A₁` and `𝒰(−r²) = −ϑ̂·A₂/r`, where `𝒰(z) = Σ_{n∈ℤ} zⁿ r^{n(n+1)} (−r; r²)_n` (`ve_bU`, with `(−r; r²)_{−m} = r^{m²}/(−r; r²)_m`), `ϑ̂ = (r; r²)∞(r⁴; r⁴)∞/(−r; r²)∞ = (r²; r²)∞/(−r; r²)∞²` (`ve_vth`, `ve_vth_weber`), `A₁ = Σ ε_m r^{m(m+1)/2}/(r²; r²)_m`, `A₂ = Σ ε'_m r^{m(m+3)/2}/(r²; r²)_m` with `ε = (+, +, −, −)`, `ε' = (+, −, −, +)` of period 4."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 71",
+   "v": 75,
+   "kind": "Theorem",
+   "label": "71",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73d_theorem71",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT71.lean",
+     "line": 78,
+     "scope": "**Theorem 71** (v75). Let `Im x < 0`. (a) For `E` entire, `Ψ[G₁] = 𝒩 + ℳ·G₁(−P) = (X + E(Z)·σ^h(Q))·U₊(Q) + Y(Q)·U₋(Q)`; these are all the candidates: every `½𝔱V₋ + ½W₁V₊` solving the continued law is a `G₁`. (b) The `U₋`-component `Y = (−Q; Q)∞·(½ + Λ)` is common to all candidates. (c) The difference of two candidates is `(E − Ě)(Z)·σ^h(Q)·U₊(Q)`, and `U₊(Q) = (−Q; Q)∞·(R₀(Q), −Q·R₁(Q))`. (d) `Ψ[G]` (`E = 0`) is the only candidate whose `U₊`-component is a power series in `Q` without constant term, and `G` is the solution of slowest growth."
     }
    ]
   },
@@ -5182,11 +5370,12 @@
    "v": 84,
    "kind": "Theorem",
    "label": "85",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b, the cusp 1": "proved",
-    "b, the identities": "proved"
+    "b, the identities": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -5212,12 +5401,23 @@
      "file": "lean/MockTheta/N73DT85.lean",
      "line": 272,
      "scope": "**Theorem 85 (b)**, the cusp `1` (v84): let `u = 1 − 1/w`, `p = e^{πiw}`, `R = e^{πiu}`. There is `Y₀` such that for `Im w ≥ Y₀`: `W_{[½]} − W = ¼Π⁶J_B = 2p·s^h·A(p)` with `A(p) = 1 + O(p²)`, and `|W_{[½]} − W|`, `|W_{[½+u/2]} − W| = ¼|s^h|` are of the sizes `|w|^{1/2}e^{−(7π/12)Im w}` and `|w|^{1/2}e^{(5π/12)Im w}`."
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem85_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT85c.lean",
+     "line": 81,
+     "scope": "**Theorem 85 (c)** (v84). Let `W₁` be holomorphic in `|R| < 1` and let `½𝔱V₋ + ½W₁V₊` solve the continued law. If `W₁ − W_{[½]}` is bounded on `{Im w ≥ c, |Re w| ≤ 1}` for some `c` (`R = e^{πiu}`, `u = 1 − 1/w`), then `W₁ = W`. The same holds with `W_{[u/2]}` in place of `W_{[½]}`."
+    },
+    {
+     "name": "MockTheta.N73.n73d_theorem85",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73DT85c.lean",
+     "line": 140,
+     "scope": "**Theorem 85** (v84), all parts. Let `Im u > 0`, `R = e^{πiu}`. (a) For `λ₁ + λ₂ + λ₃ = 1`, `λ₁𝐠₋₁ + λ₂𝐠_R + λ₃𝐠_{−R}` solves the law of the pair iff `λ₁ = λ₂`, and then its free component is `W − ¼λ₃·s^h`; (b) `W_{[½]} − W = ¼Π⁶J_B = −(W_{[u/2]} − W)`, `W_{[½+u/2]} − W = −¼s^h`; at the cusp `1` the first is `2p·s^h·(1 + O(p²))`, of size `|w|^{1/2}e^{−(7π/12)Im w}`, the second of size `¼|w|^{1/2}e^{(5π/12)Im w}`; (c) a solution `½𝔱V₋ + ½W₁V₊` with `W₁ − W_{[½]}` (or `W₁ − W_{[u/2]}`) bounded on `{Im w ≥ c, |Re w| ≤ 1}` has `W₁ = W`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -7802,6 +8002,24 @@
      "file": "lean/MockTheta/V119P100.lean",
      "line": 655,
      "scope": "Lemma P100: parts (i)–(iv) (see `lemmaP100_i` … `lemmaP100_iv`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P101",
+   "v": 121,
+   "kind": "Lemma",
+   "label": "P101",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_d_lemmaP101",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74DP101.lean",
+     "line": 165,
+     "scope": "**v121 Lemma P101.** Let `f` be holomorphic for `Im x > 0`, `|x| < r₀`, with modular growth at the cusp, and let `|f(x)| ≤ C·|x|^{−B}·exp(K/|t|)` on the ray `arg x = π/2`. Then for every `ε₁ ∈ (0, π/2)`: `limsup_{x→0, arg x = ε₁} |t|·log|f(x)| ≤ K·sin ε₁`."
     }
    ]
   },
@@ -11956,6 +12174,24 @@
    ]
   },
   {
+   "id": "Theorem 161",
+   "v": 168,
+   "kind": "Theorem",
+   "label": "161",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_a_T161",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74AT161.lean",
+     "line": 1115,
+     "scope": "**v168 Theorem 161.** At `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `t → 0+`, with `E = Σ_b T_{Nb}(0)`: (i) `c·t·e^{π²/(15N²t)} ≤ |E|`, and `Σ_n |T_n(e)| ≤ (C/t²)e^{π²/(15N²t)}`, so `|Φ(e)| ≤ (C/t²)e^{π²/(15N²t)}`, for `e ≥ 0`; (ii) `Φ(e)/E → Λ_e(ζ)` for every even `e ≥ 0`; (iii) `Φ(e)/E → λ_e` for every even `e`, where `λ_e = Λ_e` for `e ≥ 0` and `λ_e = ζ^{1+e/2}λ_{e+4} − λ_{e+2}` below; in particular `f₁/f₀ → Λ₂(ζ)/Λ₀(ζ)` where `Λ₀(ζ) ≠ 0`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P163",
    "v": 169,
    "kind": "Lemma",
@@ -12080,6 +12316,98 @@
      "file": "lean/MockTheta/N6V170T164.lean",
      "line": 456,
      "scope": "**Theorem 164** (v170), whole: (i) and (ii)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P165",
+   "v": 171,
+   "kind": "Lemma",
+   "label": "P165",
+   "status": "partial",
+   "parts": {
+    "a and b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_lemmaP165_ab",
+     "part": "a and b",
+     "status": "proved",
+     "file": "lean/MockTheta/N74BP165.lean",
+     "line": 261,
+     "scope": "**Lemma P165 (a), (b)** of v171: at `q = ζe^{−t}`, `ζ` primitive of even order `N`: (a) `C⁻¹t²e^{H_N(mt,nt)/t} ≤ |τ_{m,n}| ≤ (C/t²)e^{H_N(mt,nt)/t}`; (b) `H_N(u, v) ≤ π²/(6N²) − ½((u − u°)² + (v − u°)²)`, with equality at `u = v = u°`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P166",
+   "v": 172,
+   "kind": "Lemma",
+   "label": "P166",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_lemmaP166",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BP166b.lean",
+     "line": 317,
+     "scope": "**Lemma P166** of v172: at `q = ζe^{−t}`, `ζ` a primitive root of unity of odd order `N`: (a) `|log|(−q)_m| − (1/(Nt))∫₀^{mt} log(1 + e^{−Ns}) ds| ≤ C_N` for all `m`; (b) `e^{−C}e^{k_N(mt)/t − dmt/2} ≤ |b_m| ≤ e^{C}e^{k_N(mt)/t − dmt/2}` for odd `d`, with `k_N′(u) = −u + log(1 + e^{−Nu})/N`, `k_N″ = −1 − e^{−Nu}/(1 + e^{−Nu}) ≤ −1`, and the maximum `k_N(u₁) = π²/(60N²)`, `k_N(u) ≤ π²/(60N²) − (u − u₁)²/2`; (c) `|T_n(e)| ≤ Cθ₀ⁿ` with `θ₀ < 1`, uniformly in `t`, and `T_n(e) → ζ^{n²+en/2}/(−ζ; ζ)_n`; (d) `P_e(w) = (Σ_{r<N} ζ^{r²+er/2}w^r/(−ζ; ζ)_r)/(1 − w^N/2)` for `|w| < 2^{1/N}`, and `P_e(xζ^c) = (2φ/√5)·Σ_{r<N} ζ^{r²+er/2+cr}x^r/(−ζ; ζ)_r` for `x = φ^{−1/N}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 167",
+   "v": 173,
+   "kind": "Theorem",
+   "label": "167",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_theorem167",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BT168.lean",
+     "line": 78,
+     "scope": "**Theorem 167** of v173: `|f(ζe^{−t})| ≤ (C/t⁴)·e^{4π²κ_term/(N²t)}` with `4π²κ_term = max H` over the closed quadrant, `H = H_even` or `H_odd` by the parity of `N`; so `κ(ζ) ≤ κ_term` at every root of unity."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 168",
+   "v": 173,
+   "kind": "Theorem",
+   "label": "168",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_theorem168",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BT168.lean",
+     "line": 165,
+     "scope": "**Theorem 168** of v173: if `s₁ = s₂ = +1`, then at `q = e^{−t}` the sum `f` is a positive real number, `f ≤ (C/t⁴)e^{max H_odd/t}`, and `t·log f → max H_odd = 4π²κ_term`; so `κ(1) = κ_term` for a sum with positive terms."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P167",
+   "v": 174,
+   "kind": "Lemma",
+   "label": "P167",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_b_lemmaP167",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N74BT168.lean",
+     "line": 38,
+     "scope": "**Lemma P167** of v174: at `q = ζe^{−t}`, `ζ` a primitive root of unity of order `N`, for every `K > 0` there is `C` such that for every region `S` of the quadrant and every bound `M` of `H` on `S`, and `0 < t ≤ 1`: `Σ_{(Nmt, Nnt) ∈ S} |term(m, n)| ≤ (C/t⁴)·e^{max(M, −K)/(N²t)}`."
     }
    ]
   },
