@@ -25,20 +25,20 @@ namespace QSeries.Analytic
 
 variable {f : ℂ → ℂ} {r : ℝ}
 
-lemma norm_cpow_half (q : ℂ) : ‖q ^ (1 / 2 : ℂ)‖ = ‖q‖ ^ (1 / 2 : ℝ) := by
+lemma evenSq_norm_cpow (q : ℂ) : ‖q ^ (1 / 2 : ℂ)‖ = ‖q‖ ^ (1 / 2 : ℝ) := by
   rw [show (1 / 2 : ℂ) = ((1 / 2 : ℝ) : ℂ) by push_cast; ring, norm_cpow_real]
 
-lemma cpow_half_sq (q : ℂ) : (q ^ (1 / 2 : ℂ)) ^ 2 = q := by
+lemma evenSq_cpow_sq (q : ℂ) : (q ^ (1 / 2 : ℂ)) ^ 2 = q := by
   have := cpow_nat_inv_pow q (n := 2) two_ne_zero
   rwa [show ((2 : ℕ) : ℂ)⁻¹ = 1 / 2 by norm_num] at this
 
-lemma norm_cpow_half_lt {q : ℂ} (hr : 0 < r) (hq : ‖q‖ < r ^ 2) : ‖q ^ (1 / 2 : ℂ)‖ < r := by
-  rw [norm_cpow_half, ← Real.sqrt_eq_rpow]
+lemma evenSq_norm_cpow_lt {q : ℂ} (hr : 0 < r) (hq : ‖q‖ < r ^ 2) : ‖q ^ (1 / 2 : ℂ)‖ < r := by
+  rw [evenSq_norm_cpow, ← Real.sqrt_eq_rpow]
   calc √‖q‖ < √(r ^ 2) := Real.sqrt_lt_sqrt (norm_nonneg q) hq
     _ = r := Real.sqrt_sq hr.le
 
 /-- An even function takes the same value at any two square roots. -/
-lemma even_sq_eq (he : ∀ s ∈ ball (0 : ℂ) r, f (-s) = f s) {s t : ℂ} (hs : s ∈ ball (0 : ℂ) r)
+lemma evenSq_eq (he : ∀ s ∈ ball (0 : ℂ) r, f (-s) = f s) {s t : ℂ} (hs : s ∈ ball (0 : ℂ) r)
     (hst : s ^ 2 = t ^ 2) : f s = f t := by
   rcases sq_eq_sq_iff_eq_or_eq_neg.1 hst with h | h
   · rw [h]
@@ -51,14 +51,14 @@ theorem differentiableOn_even_comp_sqrt (hr : 0 < r) (hf : DifferentiableOn ℂ 
     DifferentiableOn ℂ (fun q ↦ f (q ^ (1 / 2 : ℂ))) (ball 0 (r ^ 2)) ∧
       ∀ s ∈ ball (0 : ℂ) r, f ((s ^ 2) ^ (1 / 2 : ℂ)) = f s := by
   have hmem : ∀ q ∈ ball (0 : ℂ) (r ^ 2), q ^ (1 / 2 : ℂ) ∈ ball (0 : ℂ) r := fun q hq ↦ by
-    rw [mem_ball_zero_iff] at hq ⊢; exact norm_cpow_half_lt hr hq
+    rw [mem_ball_zero_iff] at hq ⊢; exact evenSq_norm_cpow_lt hr hq
   have hval : ∀ s ∈ ball (0 : ℂ) r, f ((s ^ 2) ^ (1 / 2 : ℂ)) = f s := by
     intro s hs
     have hs2 : s ^ 2 ∈ ball (0 : ℂ) (r ^ 2) := by
       rw [mem_ball_zero_iff] at hs ⊢
       rw [norm_pow]
       exact pow_lt_pow_left₀ hs (norm_nonneg s) two_ne_zero
-    exact even_sq_eq he (hmem _ hs2) (cpow_half_sq _)
+    exact evenSq_eq he (hmem _ hs2) (evenSq_cpow_sq _)
   refine ⟨?_, hval⟩
   set g : ℂ → ℂ := fun q ↦ f (q ^ (1 / 2 : ℂ))
   have hball : ball (0 : ℂ) (r ^ 2) ∈ 𝓝 (0 : ℂ) := ball_mem_nhds 0 (by positivity)
@@ -89,17 +89,17 @@ theorem differentiableOn_even_comp_sqrt (hr : 0 < r) (hf : DifferentiableOn ℂ 
         rw [← mem_ball_zero_iff]
         exact hmem _ (by rwa [mem_ball_zero_iff, norm_neg, ← mem_ball_zero_iff])
       have hk2 : ∀ z, k z ^ 2 = z := fun z ↦ by
-        simp only [k]; rw [mul_pow, I_sq, cpow_half_sq]; ring
+        simp only [k]; rw [mul_pow, I_sq, evenSq_cpow_sq]; ring
       have heq : (fun z ↦ f (k z)) =ᶠ[𝓝 q] g := by
         filter_upwards [hU] with z hz
-        exact even_sq_eq he (hkm z hz) (by rw [hk2, cpow_half_sq])
+        exact evenSq_eq he (hkm z hz) (by rw [hk2, evenSq_cpow_sq])
       have hd : DifferentiableAt ℂ (fun z ↦ f (k z)) q :=
         (hf.differentiableAt (isOpen_ball.mem_nhds (hkm q hq))).comp q hk
       exact hd.congr_of_eventuallyEq heq.symm
   · have h0 : (0 : ℂ) ^ (1 / 2 : ℂ) = 0 := zero_cpow (by norm_num)
     have ht : Tendsto (fun q : ℂ ↦ q ^ (1 / 2 : ℂ)) (𝓝 0) (𝓝 0) := by
       rw [tendsto_zero_iff_norm_tendsto_zero]
-      simp only [norm_cpow_half]
+      simp only [evenSq_norm_cpow]
       have hc : ContinuousAt (fun q : ℂ ↦ ‖q‖ ^ (1 / 2 : ℝ)) 0 :=
         continuous_norm.continuousAt.rpow_const (Or.inr (by norm_num))
       simpa using hc.tendsto
