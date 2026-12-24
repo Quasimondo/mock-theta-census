@@ -2402,7 +2402,7 @@
    "v": 38,
    "kind": "Observation",
    "label": "F2",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "vector form": "proved"
    },
@@ -2414,6 +2414,14 @@
      "file": "lean/MockTheta/N73AThm34.lean",
      "line": 381,
      "scope": "**Observation F2** of v38 (= Theorem 34 of v52), vector form: for `Im x < 0`, `Ψ̂°(x) = −(Θ_B(4x), Θ_A(4x))ᵀ = −J₀·Θ^{AB}(4x)`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_obsF2_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm34Y.lean",
+     "line": 653,
+     "scope": "**Observation F2** of v38 (= Theorem 34 of v52): for `Im x < 0`, `ψ₀°(x) = −½·A(Q²)` and `ψ₁°(x) = −½·Q·B(Q²)`, `Q = e^{−2πix}`."
     }
    ]
   },
@@ -3015,9 +3023,10 @@
    "v": 52,
    "kind": "Lemma",
    "label": "P5",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "ii": "proved"
    },
    "decls": [
     {
@@ -3027,11 +3036,23 @@
      "file": "lean/MockTheta/N73AThm34.lean",
      "line": 236,
      "scope": "**Lemma P5 (i)** of v52: for `Im x > 0`, `M(x) = 2κ·c₀(x)·𝒮·Π(−1/x)`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_lemmaP5_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm34Y.lean",
+     "line": 487,
+     "scope": "**Lemma P5 (ii)** of v52: for `Im x < 0`, `M(x) = 2κ·c₀(x)·𝒮·[E(−1/x) − Y(−1/x)]`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_lemmaP5",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm34Y.lean",
+     "line": 508,
+     "scope": "**Lemma P5** of v52: (i) for `Im x > 0`, `M(x) = 2κ·c₀(x)·𝒮·Π(−1/x)`; (ii) for `Im x < 0`, `M(x) = 2κ·c₀(x)·𝒮·[E(−1/x) − Y(−1/x)]`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
@@ -3039,7 +3060,7 @@
    "v": 52,
    "kind": "Theorem",
    "label": "34",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "vector form": "proved"
    },
@@ -3051,6 +3072,14 @@
      "file": "lean/MockTheta/N73AThm34.lean",
      "line": 343,
      "scope": "**Theorem 34** of v52 (Observation F2 of v38), vector form: for `Im x < 0`, `Ψ̂°(x) = −M(x) + 2c₀(x)·𝒮·½Θ^{AB}(−1/x) = −(Θ_B(4x), Θ_A(4x))ᵀ = −J₀·Θ^{AB}(4x)`."
+    },
+    {
+     "name": "MockTheta.N73.n73a_thm34_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73AThm34Y.lean",
+     "line": 636,
+     "scope": "**Theorem 34** of v52: for `Im x < 0`, `Ψ̂°(x) = 2κ·c₀(x)·𝒮·Y(−1/x) = −(Θ_B(4x), Θ_A(4x))ᵀ = −J₀·Θ^{AB}(4x)`, equivalently `ψ₀°(x) = −½·A(Q²)` and `ψ₁°(x) = −½·Q·B(Q²)`, `Q = e^{−2πix}`."
     }
    ]
   },

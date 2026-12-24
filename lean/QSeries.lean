@@ -367,6 +367,7 @@ public import QSeries.Identities.FalseThetaFine
 public import QSeries.Analytic.AltRectSum
 public import QSeries.Analytic.LaplaceAllOrdersEval
 public import QSeries.Analytic.EntireApproxExpansion
+public import QSeries.Analytic.SegmentInvExp
 
 /-!
 # QSeries

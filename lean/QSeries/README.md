@@ -827,6 +827,9 @@ RogersRamanujan, never `MockTheta`.
 - `EntireApproxExpansion.lean`: if `‖f(t) − P_J(t)‖ ≤ C_J t^J` on `(0, 1]` for every `J` with
   entire `P_J`, then `f` has an expansion `Σ_{k<J} a_k t^k + O(t^J)` to all orders with coefficients
   independent of `J` (`expansion_of_entire_approx`).
+- `SegmentInvExp.lean`: `∫₀¹ (1 − t)^{−1/2}t^{−3/2}e^{−b/t} dt = e^{−b}(π/b)^{1/2}` for
+  `Re b > 0` (substitution `t = 1/(1 + s²)` to the complex Gaussian), integrability, the norm of
+  the integrand and its integral `e^{−Re b}(π/Re b)^{1/2}`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
