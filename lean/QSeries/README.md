@@ -773,6 +773,9 @@ RogersRamanujan, never `MockTheta`.
   `hasSum_maassLD_zero`, `hasSum_maassLD_one`), `L_ε(−k) = 0` for `k ≡ ε` (`maassLD_neg_self`),
   `R_k = ((2πi)^k/k!)D⁺(−k)` (`maassRes_eq_maassDPlus`); Gamma reflection/duplication at
   half-integers.
+- `PeriodRationalLimits.lean`: from `F(z) = Ψ(z) + z⁻¹NF(−1/z)` (`N² = 1`), `F(z + 1) = DF(z)`,
+  exponential decay and a limit of `Ψ` at `0`, `F` has limits inside every double cone
+  `|Re z − x₀| ≤ K|Im z|` at every rational `x₀` (`ntCone`, `HasNTLimit`, `ntlim_rational`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

@@ -6747,6 +6747,31 @@
    ]
   },
   {
+   "id": "Theorem 104",
+   "v": 97,
+   "kind": "Theorem",
+   "label": "104",
+   "status": "partial",
+   "parts": {
+    "a for vectors as in Lemma P71, given the decay of F": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N73.n73f_theorem104_a",
+     "part": "a for vectors as in Lemma P71, given the decay of F",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FT104.lean",
+     "line": 135,
+     "scope": "**v97 Theorem 104 (a)**, for every vector as in Lemma P71 with `s = ½`. Let `F = n65fF` (positive half above, negative half below the axis), `Ψ = Φ` as in Lemma P71, and suppose `F(z) = O(e^{−c|Im z|})` for `|Im z| ≥ 1`. Then at every rational `x₀` there is a vector `ℓ` with `F(z) → ℓ` as `z → x₀` inside every double cone `|Re z − x₀| ≤ K|Im z|`, `Im z ≠ 0`: the non-tangential limits from above and from below exist and are equal. At `x₀ = 0` the limit is `Ψ(0) = 2L*₁(0)`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P77",
    "v": 98,
    "kind": "Lemma",
