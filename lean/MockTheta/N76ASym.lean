@@ -29,7 +29,7 @@ asymptotic coefficients (`apu_coeff_eq`) give `conj(γ_k) = (−1)^kβ_k` (`n76_
 * `n76_a_expB1`, `n76_a_expB2`: the expansions of the two sides at real `x`;
 * `n76_a_sym`: `γ_k = (−1)^k conj(β_k)` for `k < N`;
 * `n76_a_t271_three` (tagged): Theorem 271 (3) with the four-fold symmetry;
-* `n76_a_t271` (tagged): Theorem 271, parts (1), (2), (3).
+* `n76_a_t271` (tagged, in `N76ABeta.lean`): Theorem 271, parts (1), (2), (3).
 -/
 
 @[expose] public section

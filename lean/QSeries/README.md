@@ -820,6 +820,10 @@ RogersRamanujan, never `MockTheta`.
   `taylorSer_comp_neg`.
 - `AltRectSum.lean`: alternating sums `Σ(−1)^m g(m)` over a rectangle written as boundary contour
   integrals of `g(s)/sin(πs)` (the contour step of Theorem 175 of v176).
+- `LaplaceAllOrdersEval.lean`: evaluating `c_k = lao_coeff N A₂ A B k` for small `k`: the
+  weighted sums `lao_wsum n p w c s = Σ_{f : Fin p → Fin n} [Σ w(fᵢ) = s]∏ c(fᵢ)` with their
+  recursion (`lao_wsum_succ`, `lao_wsum_succ_le`) and `c_k` as a finite sum over `(m, l, p)` of
+  `B_{m,l}/p!·lao_wsum(…)·(2(k + p − m) − 1)!!·(−1/A₂)^{k+p−m}` (`lao_coeff_eq_wsum`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

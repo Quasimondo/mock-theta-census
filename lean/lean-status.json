@@ -24223,12 +24223,13 @@
    "v": 248,
    "kind": "Theorem",
    "label": "271",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "1 at real x": "proved",
     "1 at real x, growing and decaying": "proved",
     "2": "proved",
+    "3": "proved",
     "3 except the printed values of β₂ and β₃": "proved",
     "3 without the four-fold symmetry": "proved"
    },
@@ -24274,6 +24275,22 @@
      "scope": "**v248 Theorem 271 (3), the expansions of `𝓑₁, …, 𝓑₄`**. With `t = −2πix`, `β(t) = e^{−t/24}Σ_k c_k^{int}(e^{2πi/3}; 0)t^k` (`n68_d_beta`) and `γ(t) = e^{−7t/24}Σ_k c_k^{int}(e^{2πi/3}; 1)t^k` (`n68_d_gam`), for every `N ≥ 1`: `𝓑₄ = (4/3)^{1/4}e^{−iπ/12}e^{−iCl/t}(Σ_{k<N} β_k t^k + O(|x|^N))`, `𝓑₃ = (4/3)^{1/4}e^{iπ/12}e^{−iCl/t}(Σ_{k<N} γ_k t^k + O(|x|^N))` on `0 < arg x ≤ 11°`, and `𝓑₂ = (4/3)^{1/4}e^{iπ/12}e^{iCl/t}(Σ_{k<N} conj(β_k)t^k + O(|x|^N))`, `𝓑₁ = (4/3)^{1/4}e^{−iπ/12}e^{iCl/t}(Σ_{k<N} conj(γ_k)t^k + O(|x|^N))` on `0 < arg x ≤ 60°`."
     },
     {
+     "name": "MockTheta.N76.n76_a_t271_three_full",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N76ABeta.lean",
+     "line": 309,
+     "scope": "**v248 Theorem 271 (3)**, with the printed coefficients. The series `β(t) = e^{−t/24}Σ_k c_k^{int}(e^{2πi/3}; 0)t^k` has coefficients `β_k = n68_d_beta N k`, independent of `N > k`, with `β₀ = 1`, `β₁ = 1/24 + i√3/54`, `β₂ = −565/31104 + 25i√3/1296`, `β₃ = −24391/746496 − 262187i√3/25194240`, and for every `N ≥ 1` the expansions of `𝓑₄, 𝓑₃` (`0 < arg x ≤ 11°`) and `𝓑₂, 𝓑₁` (`0 < arg x ≤ 60°`) with coefficients `β_k`, `(−1)^k conj(β_k)`, `conj(β_k)`, `(−1)^kβ_k` of `n76_a_t271_three` hold."
+    },
+    {
+     "name": "MockTheta.N76.n76_a_t271",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76ABeta.lean",
+     "line": 325,
+     "scope": "**v248 Theorem 271**: parts (1) (`n68_t271_one`), (2) (`n63_g_thm271_two`) and (3) (`n76_a_t271_three_full`)."
+    },
+    {
      "name": "MockTheta.N76.n76_a_t271_three",
      "part": "3 except the printed values of β₂ and β₃",
      "status": "proved",
@@ -24288,9 +24305,10 @@
    "v": 248,
    "kind": "Theorem",
    "label": "272",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "1": "proved"
+    "1": "proved",
+    "2": "proved"
    },
    "decls": [
     {
@@ -24300,6 +24318,22 @@
      "file": "lean/MockTheta/N76AT272.lean",
      "line": 195,
      "scope": "**v248 Theorem 272 (1)**: the forward laws of v19 Theorem 8 to all orders. There are the Borel transforms `B`, `B⁰` of `Φ₁`, `Φ₀` (v17 Theorem 5, coefficients of v13 §1) and, for every `N ≥ 1`, `C`, `x₁ > 0` such that for `0 < arg x ≤ 10°`, `|x| ≤ x₁`, with `|ε_j| ≤ C|x|^N`: `ψ₁* = 𝒮[Φ₁](t) + A·t^{−1/2}·[e^{5πi/12}e^{−S̄/t}W(p)(Σ_{k<N} s̄_k t^k + ε₁) + e^{−5πi/12}e^{−S/t}pW₃(p)(Σ_{k<N} conj(s̄_k) t^k + ε₃)]`, `ψ₀* = 𝒮[Φ₀](t) − A·t^{−1/2}·[e^{iπ/12}e^{−S̄/t}W(p)(Σ s̄⁽⁰⁾_k t^k + ε₂) + e^{−iπ/12}e^{−S/t}pW₃(p)(Σ conj(s̄⁽⁰⁾_k) t^k + ε₄)]`, and the same for `f₁*`, `f₀*` with `(2𝒮, −2F_a, −2F_b)` in place of `(𝒮, W, pW₃)`."
+    },
+    {
+     "name": "MockTheta.N76.n76_a_t272_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N76AT272Two.lean",
+     "line": 335,
+     "scope": "**v248 Theorem 272 (2)**: `ψ₁*`, `ψ₀*` at even and odd roots of unity to all orders. For every `N ≥ 1` there are `K`, `X₀` such that, with `x = 1/X`, `t = −2πi/X` (`n51_t x`) and `Lead(x) = 3^{−1/4}(X/2)^{1/2}e^{Cl·X/(2π)}e^{2πi/3 − iπX/6}` (`n51_Lead x`): for even `X = 2M ≥ X₀`, `ψ₁*(e^{2πi/X}) = Lead·(Σ_{k<N} s̄_k t^k + O(X^{−N}))` and `ψ₀*(e^{2πi/X}) = e^{2πi/3}·Lead·(Σ_{k<N} s̄⁽⁰⁾_k t^k + O(X^{−N}))` (the finite sums of v20 Theorem 9); for odd `X ≥ X₀` the radial limits are `A/3`, `A₀/3` (v21 Theorem 11) and `A/3 = ⅓·Lead·(Σ_{k<N} s̄_k t^k + O(X^{−N}))`, `A₀/3 = ⅓·e^{2πi/3}·Lead·(Σ s̄⁽⁰⁾_k t^k + O(X^{−N}))`; and `−2πi·s̄₁ = π√3/27 − πi/2`, `−2πi·s̄⁽⁰⁾₁ = π√3/27 + πi/6`."
+    },
+    {
+     "name": "MockTheta.N76.n76_a_t272",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76AT272Two.lean",
+     "line": 403,
+     "scope": "**v248 Theorem 272**: the forward laws to all orders inside the sector (part (1), `n76_a_t272_one`) and at even and odd roots of unity (part (2), `n76_a_t272_two`)."
     }
    ]
   },
