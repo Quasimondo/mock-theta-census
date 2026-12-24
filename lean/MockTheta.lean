@@ -1635,3 +1635,12 @@ public import MockTheta.N74EM32b
 public import MockTheta.N74EM35
 public import MockTheta.N74EM35b
 public import MockTheta.N73FT106W
+public import MockTheta.N76DLine
+public import MockTheta.N76DLocal
+public import MockTheta.N76DGlobal
+public import MockTheta.N76DCore
+public import MockTheta.N76DT298
+public import MockTheta.N76DC132
+public import MockTheta.N76DC133
+public import MockTheta.N76DP364
+public import MockTheta.N76DP361

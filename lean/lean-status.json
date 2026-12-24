@@ -25439,6 +25439,42 @@
    ]
   },
   {
+   "id": "Corollary 132",
+   "v": 265,
+   "kind": "Corollary",
+   "label": "132",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_cor132",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76DC132.lean",
+     "line": 323,
+     "scope": "**v265 Corollary 132.** Let `0 < ε₀ ≤ ε ≤ 60°`, `G := −i·P·e^{−πia}·I((a−1)/b)`, `K := i·P·e^{−πia}·I(a/b)`. (1) On every compact set of pairs `(a, ε)`, `0 < a < 1`, with `arctan(a/γ) < min(ε + 45°, 85°)`: `F(z; q) = G(1 + δ₁) + K(1 + δ₃) + 1/(1 − 2z) + O(|x|)`, `|δ₁| ≤ 2e^{−π sin ε/|x|}`, `|δ₃| ≤ 2e^{−2π(1−a) sin ε/|x|}`. (2) On every compact set of pairs with `arctan(a/γ) > ε`: `F(z; q) = G(1 + δ₁) + pT·K(1 + δ₂) + 1/(1 − 2z) + O(|x|)`, `|δ₂| ≤ 2e^{−π sin ε/|x|}`, `|pT| = e^{−2π(1−a) sin ε/|x|}`. In both, `K = T_ker·(1 + O(t))` with `T_ker = i·P·e^{−πia}·(2πb)^{−1}·(2πt(1 + W₁)/(1 + 2W₁))^{1/2}·e^{V_a(w₁)/t}`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 133",
+   "v": 265,
+   "kind": "Corollary",
+   "label": "133",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_cor133",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76DC133.lean",
+     "line": 349,
+     "scope": "**v265 Corollary 133.** If `ε < arctan(a/γ) < min(ε + 45°, 85°)`, with `0 ≤ ε ≤ 60°`, then `K = i·P·e^{−πia}·I(a/b) = O(|x|)`. Consequently, for all `0 < a < 1` and `0 < ε ≤ 60°` with `tan ε < a/γ`: `r_k(a, ε) = −cos ε·Vol(z) + sin ε·Re(V_a(w₁) + π²/12) ≤ 0`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P359",
    "v": 265,
    "kind": "Lemma",
@@ -25471,6 +25507,62 @@
      "file": "lean/MockTheta/N46P357.lean",
      "line": 377,
      "scope": "**v265 Lemma P360.** Let `0 ≤ ε ≤ 60°`, `0 < θ ≤ 45°`, `θ_s = θ + ε ≤ 85°`, `φ = θ + θ_s`, `r_θ = (π/2 − θ)/sin θ`, `B = log 2·sin θ_s`, `Φ(w) = Re(i·e^{−iε}(G₀(w) − G₀(0)))`, and for real `c`, `A_c = 2πc·cos θ_s`. (1) For `w = r·e^{−iθ}`, `r ≥ 0`: in the strip (`r ≤ π/sin θ`) `Φ(w) ≤ −B·min(r, r_θ) − ½r²·sin φ`; outside `Φ(w) ≤ −r²·sin φ + π²/4`; and `2πc·Re(e^{−iε}w) + Φ(w) ≤ −(B − A_c)·r/4` if `0 ≤ A_c < B`, `≤ −B·r/4` if `c ≤ 0`. (2) For `w = −ρ·e^{−iθ}`, `ρ ≥ 0`: in the strip `Φ(w) ≤ B·ρ − ½ρ²·sin φ`; outside `Φ(w) ≤ −½ρ²·sin φ + π²/4`; and `2πc·Re(e^{−iε}w) + Φ(w) ≤ −min(A_c − B, 1)·ρ` if `A_c > B`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 298",
+   "v": 265,
+   "kind": "Theorem",
+   "label": "298",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_thm298",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76DT298.lean",
+     "line": 196,
+     "scope": "**v265 Theorem 298.** Let `η₀ > 0`. There are `C` and `x₀ > 0` such that for all `0 ≤ ε ≤ 60°`, `0 < θ ≤ 45°` with `θ_s = θ + ε ≤ 85°`, all `0 < |x| ≤ x₀` with `arg x = ε`, and all `0 < a ≤ 1`: (a) if `γ sin θ_s − a cos θ_s ≥ η₀` and `(1 + a) cos θ_s − γ sin θ_s ≥ η₀`, then `|i·P·e^{−πia}·(J(a/b) − I(a/b)) − 1/(1 − 2z)| ≤ C|x|`; (b) if `a cos θ_s − γ sin θ_s ≥ η₀` and `γ sin θ_s ≥ η₀`, then `|i·P·e^{−πia}·J(a/b) − 1/(1 − 2z)| ≤ C|x|`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P361",
+   "v": 266,
+   "kind": "Lemma",
+   "label": "P361",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_lemmaP361",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N76DP361.lean",
+     "line": 460,
+     "scope": "**v266 Lemma P361.** (i) Above the strip, for `π ≤ Im w ≤ 3π` and `0 ≤ ε ≤ 60°`: `|1/Φ_b(w)| ≤ C·(1 + |p·e^{w/x}|)·|e^{Li₂(−e^w)/t}|` with the principal (periodic) dilogarithm, and `|p·e^{w/x}| = e^{Re(e^{−iε}(w − iπ))/|x|} ≤ 1` exactly on the side of the line through `iπ` of direction `i·e^{iε}` that contains `−∞`; so the height above the strip is at most `E_ε` plus `2π·max(0, Re(e^{−iε}(w − iπ)))` (in units of `1/(2π|x|)`, up to the factor 2). (ii) If a contour through `w₀` lies, apart from `w₀`, in `Q` and outside the wedge `{Im w > π, 0 < arg(w − iπ) < 90° + ε_max}`, then `E_ε ≤ cos ε·E₀` on it for every `0 ≤ ε ≤ ε_max`, and (L1) at real `x` gives (L1) in the whole sector. (iii) At `w₀` the directions `s` that point into `Q` are those with `90° < arg(V″(w₀)·s²) < 180°`: two opposite sectors of opening `45°`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P364",
+   "v": 269,
+   "kind": "Lemma",
+   "label": "P364",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N76.n76_lemmaP364a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N76DP364.lean",
+     "line": 43,
+     "scope": "**v269 Lemma P364 (a).** If `Im(e^{−iε′}·D) ≥ c·m` and `Im(e^{−iε″}·D) ≥ c·m` at a point (`m ≥ 0`, `0 ≤ ε′ < ε″ ≤ 90°`), then `E_ε = Re(i·e^{−iε}·D) ≤ −c·m` for every `ε′ ≤ ε ≤ ε″`."
     }
    ]
   },
