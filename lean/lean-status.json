@@ -9487,7 +9487,8 @@
    "parts": {
     "a on the rays 1.107 ≤ α < π/2": "proved",
     "a on the rays 1.107 ≤ α < π/2, given Theorems 122, 123": "proved",
-    "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved"
+    "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved",
+    "c on the ray α = 1.107 with o(1)": "proved"
    },
    "decls": [
     {
@@ -9513,6 +9514,14 @@
      "file": "lean/MockTheta/N74FCor13.lean",
      "line": 67,
      "scope": "**v116 Observation M23 (a) on the rays `1.107 ≤ α < π/2`.** For real `c` and `x → 0` with `0 < arg x ≤ arctan ½` (`α = π/2 − arg x ∈ [1.107, π/2)`): the block with `σ = −1` satisfies `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/T)·(1 + O(|t|))`, and the decaying block (`σ = +1`) satisfies `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/T)·(1 + O(|t|))` on the rays with `tan(arg x) > Cl₂/π²`."
+    },
+    {
+     "name": "MockTheta.N74.n74_m_M23c",
+     "part": "c on the ray α = 1.107 with o(1)",
+     "status": "proved",
+     "file": "lean/MockTheta/N74MCor.lean",
+     "line": 59,
+     "scope": "**v116 Observation M23 (c) on the ray `α = 1.107` with `o(1)`.** On the ray `arg x = arctan ½` (`α = arctan 2 = 1.107`, `σ = −1`, `𝔄_ε^σ = 𝔄_ε`), for `ε = ±1`: `G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) → 1`."
     }
    ],
    "parts_stated": [
@@ -9831,6 +9840,7 @@
    "label": "14",
    "status": "partial",
    "parts": {
+    "the growth statement for S₊ and S₋": "proved",
     "the growth statement, given Theorem 124": "proved"
    },
    "decls": [
@@ -9841,6 +9851,14 @@
      "file": "lean/MockTheta/N74DC14.lean",
      "line": 312,
      "scope": "**v121 Corollary 14, given Theorem 124.** The functions `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` of `p` on the unit disc do not have modular growth at the cusp `p = −1`."
+    },
+    {
+     "name": "MockTheta.N74.n74_m_cor14_S",
+     "part": "the growth statement for S₊ and S₋",
+     "status": "proved",
+     "file": "lean/MockTheta/N74MCor.lean",
+     "line": 45,
+     "scope": "**v121 Corollary 14 for `S₊` and `S₋`.** The functions `S₊ = G(1)` and `S₋ = −G(−1)` of `p` on the unit disc do not have modular growth at the cusp `p = −1`."
     }
    ]
   },
@@ -9870,6 +9888,7 @@
    "status": "partial",
    "parts": {
     "i": "proved",
+    "ii, with −Cl₂·cos ε + 0.04 for M_c": "proved",
     "iii, the bound for G": "proved",
     "iv": "proved"
    },
@@ -9897,6 +9916,14 @@
      "file": "lean/MockTheta/N74KP102.lean",
      "line": 547,
      "scope": "**v121 Lemma P102 (i)**. On a fixed ray (`z = t̂`, `|z| = 1`, `Re z = sin ε > 0`), with `h = |t|` and `Q^{j+σ} = e^{−(j+σ)hz}`: for `0 < h ≤ e^{−1}`, `σ ∈ {½, 1, 3/2}` and every `m ≤ ∞`, `log|Π_{j<m} (1 ∓ Q^{j+σ})|` differs from `−g₁(mh)/h` resp. `−g₂(mh)/h` by at most `C·log(1/h)`; `g₁(∞) = (π²/6)·sin ε`, `g₂(∞) = −(π²/12)·sin ε`; and `g₁, g₂ ≤ π²/(6·sin ε)`."
+    },
+    {
+     "name": "MockTheta.N74.n74_m_P102_ii",
+     "part": "ii, with −Cl₂·cos ε + 0.04 for M_c",
+     "status": "proved",
+     "file": "lean/MockTheta/N74MP102.lean",
+     "line": 198,
+     "scope": "**v121 Lemma P102 (ii).** Let `0 < arg x ≤ arctan ½` and `c` real with `−0.2/|t| ≤ c ≤ 0`. Then `|N_c| ≤ C·exp(Cl₂·cos ε/|t|)` and `|M_c| ≤ C·|t|^{−1/2}·exp((−Cl₂·cos ε + 0.04)/|t|)`, with `C` independent of `c` and `x` (`|x|` small). On a sector `ε₁ ≤ arg x ≤ arctan ½` (in particular on a fixed ray), `|A_c| + |B_c| ≤ C·exp(Cl₂·cos ε/|t|)` for these `c`, and `|a_{−r−1}| ≤ C·exp(Cl₂·cos ε/|t|)` for `0 ≤ r ≤ 0.4/|t|`."
     }
    ],
    "parts_stated": [
@@ -9904,6 +9931,26 @@
     "i",
     "iii",
     "iv"
+   ]
+  },
+  {
+   "id": "Theorem 124",
+   "v": 121,
+   "kind": "Theorem",
+   "label": "124",
+   "status": "partial",
+   "parts": {
+    "for G": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N74.n74_m_thm124_G",
+     "part": "for G",
+     "status": "proved",
+     "file": "lean/MockTheta/N74MT124.lean",
+     "line": 183,
+     "scope": "**v121 Theorem 124 for `G`**: on the ray `arg x = arctan ½`, for `ε = ±1`, `G(ε) = 𝔄_ε·exp(−i·Cl₂/t)·(1 + o(1))`, i.e. `G(ε)·exp(i·Cl₂/t) → 𝔄_ε` as `x → 0`."
+    }
    ]
   },
   {
