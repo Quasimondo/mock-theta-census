@@ -177,7 +177,7 @@ I(a/b)=\frac1{2\pi b}\Bigl(\frac{2\pi t\,(1+W_1)}{1+2W_1}\Bigr)^{1/2}e^{V_0(w_1)
 I\bigl((a-1)/b\bigr)=\frac1{2\pi b}\Bigl(\frac{2\pi t\,(1+W)}{1+2W}\Bigr)^{1/2}e^{V_{-1}(w_0)/t}\,\bigl(1+O(t)\bigr).
 \]
 \end{itemize}
-In (i) the square root is the principal one, and in (ii) it is the one whose product with $i$ has positive real part; $\Li(-e^w)$ is principal at $w_0$ and $w_1$. For real $x$ the integrals are those with Faddeev's function at real $b$ (Section \ref{sec:faddeev}), and $|e^{V_0(w_1)/t}|=e^{-\Vol(z)/|t|}$, $|e^{V_{-1}(w_0)/t}|=e^{\Vol(z)/|t|}$. The constants in the error terms are locally uniform in $a$.
+In both parts $x$ is then in the range of Section \ref{sec:faddeev}. In (i) the square root is the principal one, and in (ii) it is the one whose product with $i$ has positive real part; $\Li(-e^w)$ is principal at $w_0$ and $w_1$. For real $x$ the integrals are those with Faddeev's function at real $b$ (Section \ref{sec:faddeev}), and $|e^{V_0(w_1)/t}|=e^{-\Vol(z)/|t|}$, $|e^{V_{-1}(w_0)/t}|=e^{\Vol(z)/|t|}$. The constants in the error terms are locally uniform in $a$.
 \end{theorem}
 
 \subsection{Even roots of unity and the volume rule}
@@ -755,7 +755,7 @@ Lemma \ref{lem:laplace} now gives (ii) for $0\le\arg x\le\varepsilon(a):=\min(\v
 \end{proof}
 
 \begin{remark}\label{rem:sector}
-The proof does not give a value for $\varepsilon(a)$, and \eqref{eq:phi1} is crude. For the decaying integral the horizontal line through the critical point is a path of descent in the whole range; for the growing one $\im V$ has a maximum at $w_0$ along the horizontal line through $w_0$, since $\frac d{dr}\im V(r+i\eta_0)=\arg(1+W)-\arg(1+e^{r-r_0}W)$ is positive for $r<r_0$ and negative for $r>r_0$, and at real $x$ the integral over that line does not converge. This is why the contour turns at $w_0$.
+The proof does not give a value for $\varepsilon(a)$, and \eqref{eq:phi1} is crude; in tests kept in the repository the formula of (ii) holds numerically up to $\arg x=\pi/3$ at $a=0.3$, $0.5$, $0.8$, so the small sector is a feature of the proof. For the decaying integral the horizontal line through the critical point is a path of descent in the whole range; for the growing one $\im V$ has a maximum at $w_0$ along the horizontal line through $w_0$, since $\frac d{dr}\im V(r+i\eta_0)=\arg(1+W)-\arg(1+e^{r-r_0}W)$ is positive for $r<r_0$ and negative for $r>r_0$, and at real $x$ the integral over that line does not converge. This is why the contour turns at $w_0$.
 \end{remark}
 
 \section{The kernel integral at real \texorpdfstring{$x$}{x}}\label{sec:J}
@@ -848,7 +848,7 @@ where for $x\in\HH$ the integrals are those of \eqref{eq:IJ} with the products \
 \end{lemma}
 
 \begin{proof}
-By Lemma \ref{lem:Fad}, for $x\in\HH$ the products are Faddeev's function, which is analytic in $b$ on $\re b>0$ and continuous in $(b,y)$ away from its zeros and poles: the integral \eqref{eq:Fint} is continuous in $(b,y)$ for $|\im y|<\re(b+1/b)/2$, and the functional equations carry this to the other strips. The zeros of $\Phi_b$ are among the points $-c_b-ibk-in/b$; for $\beta=\arg b\ge0$ their arguments lie within $\beta$ of $-\pi/2$ and their moduli are at least $1$, so for small $\beta$ they stay away from $L$. Hence the integrands converge pointwise on $L$, and it suffices to bound them by an integrable function that does not depend on $x$, for $x$ in the range with $|x-x_0|\le x_0/2$ and $\varphi=\arg x\le\pi/6$.
+By Lemma \ref{lem:Fad}, for $x\in\HH$ the products are Faddeev's function, which is analytic in $b$ on $\re b>0$ and continuous in $(b,y)$ away from its zeros and poles: the integral \eqref{eq:Fint} is continuous in $(b,y)$ for $|\im y|<\re(b+1/b)/2$, and the functional equations carry this to the other strips. The zeros of $\Phi_b$ are among the points $-c_b-ibk-in/b$; for $\beta=\arg b\ge0$ their arguments lie within $\beta$ of $-\pi/2$ and their moduli are at least $\frac12$, so for small $\beta$ they stay away from $L$. Hence the integrands converge pointwise on $L$, and it suffices to bound them by an integrable function that does not depend on $x$, for $x$ in the range with $|x-x_0|\le x_0/2$ and $\varphi=\arg x\le\delta$.
 
 Let $y=r\,e^{-i\delta}$, $r\in\R$. Then $|e^{-\pi iy^2}|=e^{-\pi r^2\sin2\delta}$, which does not depend on $x$, and $|e^{2\pi(a'/b)y}|\le e^{2\pi|a'|\,|r|/|b|}$. In the variable $w=2\pi by$ the line is $w=\pm\rho\,e^{-i\delta'}$ with $\rho=2\pi|b|\,|r|$ and $\delta'=\delta-\beta$; here $\delta'\ge\delta/2>0$ and $\delta'+\varphi=\delta+\beta\le\pi/4$.
 
@@ -935,7 +935,7 @@ For the other $z$ on the unit circle the tetrahedron of shape $-\overline W$ tak
 \end{remark}
 
 \begin{remark}[What is not proved]\label{rem:uniform}
-The terms $T_J$ and $T_{\mathrm{dec}}$ are explicit, and $0.618<|W|<1.619$. The constants $C(a)$, $C'(a)$ come from Laplace's method on contours that depend on $a$, and the proofs do not bound them as $a\to0$ or $a\to1$, where the critical points approach the edge of the strip and $\Vol(z)\to0$. In the computations of Section 12, $X|\rho_1|$ is close to $1.6$, $1.45$, $1.19$ at $a=\frac12$, $0.3$, $0.75$ and $X|\rho_2|$ close to $0.2$. Here $\rho_1$ contains the factor $e^{t/6}$, which alone gives $2\pi/6$, and $\rho_2$ compares moduli; the relative error of $I(a/b)$ itself in Theorem \ref{thm:integrals} (i) has a phase and is larger, $X$ times it being between $0.25$ and $0.53$ at these $a$. For odd $X$ the dual nome tends to $-1$, the dual series do not tend to $1$, and the series $F(z;q)$ has no finite radial limit in general; this case and the other roots of unity are planned for a later part.
+The terms $T_J$ and $T_{\mathrm{dec}}$ are explicit, and $0.618<|W|<1.619$. The constants $C(a)$, $C'(a)$ come from Laplace's method on contours that depend on $a$, and the proofs do not bound them as $a\to0$ or $a\to1$, where the critical points approach the edge of the strip and $\Vol(z)\to0$. In the computations of Section 12, $X|\rho_1|$ is close to $1.6$, $1.45$, $1.19$ at $a=\frac12$, $0.3$, $0.75$ and $X|\rho_2|$ close to $0.2$. Here $\rho_1$ contains the factor $e^{t/6}$, which alone gives $2\pi/6$, and $\rho_2$ compares moduli; the relative error of $I(a/b)$ itself in Theorem \ref{thm:integrals} (i) has a phase and is larger: $X$ times it tends to $0.56$, $0.26$, $0.37$ at these $a$. Towards the two ends the behaviour is not the same. In tests kept in the repository, $X|\rho_1|$ is about $13$ at $a=0.05$ and larger at $a=0.01$, where $w_0$ comes near the edge $\im w=\pi$, while at $a=0.99$ it is $1.15$; so numerically only $a\to0$ is bad. For odd $X$ the dual nome tends to $-1$, the dual series do not tend to $1$, and the series $F(z;q)$ has no finite radial limit in general; this case and the other roots of unity are planned for a later part.
 \end{remark}
 
 \section{The classical points}\label{sec:classical}

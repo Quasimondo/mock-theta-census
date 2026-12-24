@@ -1,0 +1,60 @@
+{
+  "title": "A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule",
+  "abstract": "The series $F(z;q)=\\sum_{n\\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ contains Ramanujan's fifth-order mock theta functions $\\psi_1$ ($z=1$) and $\\psi_0$ ($z=q$). We prove an exact formula for it, for every $z$ and every $q$ in the unit disc: $F(z;q)$ is a state integral of Faddeev's quantum dilogarithm with a kernel, plus two state integrals without kernel times the series of the same kind at the dual nome. The state integrals without kernel are bilinear in a Nahm sum of rank one with a Jacobi variable. From the formula we derive the behaviour of $F(z;q)$ at the roots of unity $q=e^{2\\pi i/X}$ with $X$ even, where the series is a finite sum: for $|z|=1$, $z\\ne1$, it grows like $e^{X\\mathrm{Vol}(z)/2\\pi}$, where $\\mathrm{Vol}(z)$ is the volume of the ideal hyperbolic tetrahedron with shape parameter $-\\overline W$, $W^2+W=1/z$, with an explicit leading term. The proof is a saddle-point analysis on explicit contours, without computer assistance. At $z=1$ and $z=q$ the volume is $0$, the state integrals become entries of the $S$-matrix of the Rogers--Ramanujan functions, the kernel integral becomes a Mordell integral, and the formula becomes the classical transformation laws of the fifth-order mock theta functions. The exact formula, its form at $z=1$ and $z=q$, the formula at even roots of unity and the volume rule are formalised in Lean 4. This is the first part of a planned series; the further parts are to treat the modular group, the continuation across the real axis, and all roots of unity.",
+  "subject": "math.NT",
+  "crossListSubjects": [
+    "math.GT",
+    "math.CA"
+  ],
+  "mscCodes": [
+    "11F37",
+    "33D15",
+    "11F27",
+    "57K32",
+    "41A60"
+  ],
+  "authorshipMode": "mixed",
+  "authors": [
+    {
+      "name": "Mario Klingemann"
+    }
+  ],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Mario Klingemann",
+  "humanUnderstanding": "some",
+  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. The statements were found there numerically and proved by Claude Fable 5.2 (Anthropic) in the repository addenda v12, v16 to v27 and v30, and the same model wrote this paper from them in December 2026. Claude Opus 5.5 (Anthropic), in separate sessions, rechecked each addendum with programs of its own, proofread every section of the paper with programs of its own, ran adversarial tests of the addenda and of the finished paper, read the cited literature from the page images and answered numbered reading requests (what the paper quotes from the literature rests on those readings, and the paper says which source was not seen at first hand), and formalised the theorems in Lean 4 with Mathlib (folder lean/ of the repository); every formal statement was compared with the written one in a further session. One statement of the paper, the asymptotics of the growing state integral for complex x, has a written proof only. The author directed the work and moved material between the sessions. The proofs have not been checked by a human mathematician.",
+  "correctnessConfirmed": true,
+  "communityInterestConfirmed": true,
+  "citationsConfirmed": true,
+  "license": "CC BY 4.0",
+  "rightsConfirmed": true,
+  "comments": "28 pages. Ancillary files: four verification programs (Python 3 with mpmath; two also use numpy) and their logs. Lean 4 formalisation: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.N21.n21_thmZ, MockTheta.N21.n21_thm17, MockTheta.N51.n51_thm14, MockTheta.N54.n54_s_thm7, MockTheta.N54.n54_a_thm15p)",
+  "tags": [
+    "mock theta functions",
+    "state integrals",
+    "Faddeev quantum dilogarithm",
+    "Nahm sums",
+    "hyperbolic volume",
+    "Bloch-Wigner dilogarithm",
+    "Mordell integrals",
+    "roots of unity",
+    "Lean 4"
+  ],
+  "aiSystems": [
+    {
+      "provider": "Anthropic",
+      "name": "Claude Fable",
+      "version": "5.2"
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Claude Opus",
+      "version": "5.5"
+    },
+    {
+      "provider": "Lean FRO",
+      "name": "Lean 4 with Mathlib",
+      "version": "4.36.0"
+    }
+  ]
+}
