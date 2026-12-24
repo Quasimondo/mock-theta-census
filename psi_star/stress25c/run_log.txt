@@ -1,0 +1,618 @@
+######## p1_pade.py 60 24
+== Theorem 261 (e): min of mu(kappa) on [1/2, 1] by a grid of 2e5 points: 6.5037980901 at kappa = 0.934783; the closed forms: 6.503798090119 at 0.934781795126 ==
+== (1) the Pade identities at 3 random rational points, M <= 20, coefficients z^0 .. z^{2M+4} ==
+  Lemma P320 (b): 0 mismatches;  Lemma P323 (a): 0 mismatches [2 s]
+== T252 sigma*(1/b): claimed mu <= 2.8420351911735513 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.6400, 0.6325, 0.6244 (claimed limit C = 0.606570)
+  M = 10: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  4.749e-01  4.194e-01  8.0111  4.7902  2.6724
+       8  True  4.741e-01  4.194e-01  7.3350  4.1778  2.7557
+      12  True  4.741e-01  4.194e-01  7.0606  4.0284  2.7527
+      16  True  4.741e-01  4.194e-01  6.9949  3.8833  2.8013
+      20  True  4.741e-01  4.194e-01  6.9219  3.8302  2.8072
+      24  True  4.741e-01  4.194e-01  6.8694  3.7987  2.8083
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  7.684e-01  6.390e-01  7.9233  4.8788  2.6240
+       8  True  7.684e-01  6.390e-01  7.2997  4.2133  2.7325
+      12  True  7.684e-01  6.390e-01  7.0476  4.0415  2.7438
+      16  True  7.684e-01  6.390e-01  6.9828  3.8955  2.7925
+      20  True  7.684e-01  6.390e-01  6.9140  3.8381  2.8014
+      24  True  7.684e-01  6.390e-01  6.8639  3.8042  2.8043
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.185e-01  7.933e-01  7.8926  4.9142  2.6061
+       8  True  9.185e-01  7.933e-01  7.2879  4.2263  2.7244
+      12  True  9.185e-01  7.933e-01  7.0437  4.0459  2.7409
+      16  True  9.185e-01  7.933e-01  6.9788  3.8998  2.7895
+      20  True  9.185e-01  7.933e-01  6.9114  3.8408  2.7995
+      24  True  9.185e-01  7.933e-01  6.8621  3.8061  2.8029
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.588e-01  8.546e-01  7.8850  4.9238  2.6014
+       8  True  9.588e-01  8.546e-01  7.2850  4.2297  2.7224
+      12  True  9.588e-01  8.546e-01  7.0428  4.0471  2.7402
+      16  True  9.588e-01  8.546e-01  6.9778  3.9009  2.7888
+      20  True  9.588e-01  8.546e-01  6.9108  3.8415  2.7990
+      24  True  9.588e-01  8.546e-01  6.8617  3.8066  2.8026
+  recomputed from the constants: alpha = 6.643430, beta = 3.606570, 1 + alpha/beta = 2.8420351912 (claimed 2.8420351911735513)
+  [306 s]
+== T253 (1/b;1/b)_inf: claimed mu <= 2.282804450943181 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.8175, 0.7863, 0.7714 (claimed limit C = 0.745046)
+  M = 10: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.305e-02  2.892e-01  3.4728  3.5045  1.9910
+       8  True  8.391e-02  2.888e-01  3.2212  2.7910  2.1541
+      12  True  8.343e-02  2.888e-01  3.0938  2.6131  2.1839
+      16  True  8.340e-02  2.888e-01  3.0471  2.5107  2.2136
+      20  True  8.340e-02  2.888e-01  3.0221  2.4474  2.2348
+      24  True  8.340e-02  2.888e-01  2.9846  2.4265  2.2300
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  3.166e-01  5.601e-01  3.4857  3.4218  2.0187
+       8  True  3.138e-01  5.601e-01  3.2190  2.7736  2.1606
+      12  True  3.137e-01  5.601e-01  3.0954  2.6027  2.1893
+      16  True  3.137e-01  5.601e-01  3.0469  2.5060  2.2159
+      20  True  3.137e-01  5.601e-01  3.0208  2.4455  2.2353
+      24  True  3.137e-01  5.601e-01  2.9855  2.4234  2.2319
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  5.784e-01  7.603e-01  3.4932  3.3924  2.0297
+       8  True  5.781e-01  7.603e-01  3.2188  2.7683  2.1627
+      12  True  5.781e-01  7.603e-01  3.0964  2.5992  2.1913
+      16  True  5.781e-01  7.603e-01  3.0469  2.5046  2.2165
+      20  True  5.781e-01  7.603e-01  3.0203  2.4451  2.2353
+      24  True  5.781e-01  7.603e-01  2.9859  2.4224  2.2326
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  7.003e-01  8.368e-01  3.4958  3.3849  2.0328
+       8  True  7.002e-01  8.368e-01  3.2188  2.7671  2.1632
+      12  True  7.002e-01  8.368e-01  3.0967  2.5983  2.1918
+      16  True  7.002e-01  8.368e-01  3.0469  2.5043  2.2167
+      20  True  7.002e-01  8.368e-01  3.0202  2.4450  2.2352
+      24  True  7.002e-01  8.368e-01  2.9860  2.4222  2.2328
+  recomputed from the constants: alpha = 2.879954, beta = 2.245046, 1 + alpha/beta = 2.2828044509 (claimed 2.282804450943181)
+  [363 s]
+== T254 W2(1/b) (s=3): claimed mu <= 7.274724621191047 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.8900, 0.8438, 0.8500 (claimed limit C = 0.824773)
+  M = 10: extra common cyclotomic content beyond g_M: degree 26 (0.260 M^2) e.g. Phi_2^2, Phi_6^2, Phi_10^1, Phi_14^1, Phi_22^1; other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 86 (0.215 M^2) e.g. Phi_2^2, Phi_6^2, Phi_10^1, Phi_14^2, Phi_18^2, Phi_22^1; other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 124 (0.138 M^2) e.g. Phi_2^2, Phi_6^1, Phi_10^1, Phi_14^1, Phi_18^1, Phi_22^2; other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 204 (0.128 M^2) e.g. Phi_2^2, Phi_6^2, Phi_10^1, Phi_14^1, Phi_18^2, Phi_22^1; other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 350 (0.140 M^2) e.g. Phi_2^2, Phi_6^2, Phi_10^1, Phi_14^1, Phi_18^1, Phi_22^1; other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 388 (0.108 M^2) e.g. Phi_2^2, Phi_6^1, Phi_10^1, Phi_14^1, Phi_18^1, Phi_22^2; other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.130e+00  4.917e-01  6.0075  1.7300  4.4725
+       8  True  1.130e+00  4.917e-01  5.5568  1.3150  5.2256
+      12  True  1.130e+00  4.917e-01  5.4562  1.1257  5.8470
+      16  True  1.130e+00  4.917e-01  5.4357  1.0011  6.4299
+      20  True  1.130e+00  4.917e-01  5.3383  1.0112  6.2793
+      24  True  1.130e+00  4.917e-01  5.3328  0.9585  6.5637
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.202e+00  6.657e-01  6.0665  1.7124  4.5427
+       8  True  1.202e+00  6.657e-01  5.5935  1.2887  5.3404
+      12  True  1.202e+00  6.657e-01  5.4803  1.1062  5.9540
+      16  True  1.202e+00  6.657e-01  5.4494  0.9899  6.5049
+      20  True  1.202e+00  6.657e-01  5.3507  1.0005  6.3481
+      24  True  1.202e+00  6.657e-01  5.3410  0.9515  6.6134
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.158e+00  7.999e-01  6.0983  1.6999  4.5875
+       8  True  1.158e+00  7.999e-01  5.6112  1.2759  5.3979
+      12  True  1.158e+00  7.999e-01  5.4915  1.0972  6.0048
+      16  True  1.158e+00  7.999e-01  5.4558  0.9847  6.5408
+      20  True  1.158e+00  7.999e-01  5.3560  0.9959  6.3781
+      24  True  1.158e+00  7.999e-01  5.3445  0.9485  6.6349
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.122e+00  8.571e-01  6.1085  1.6953  4.6031
+       8  True  1.122e+00  8.571e-01  5.6166  1.2719  5.4159
+      12  True  1.122e+00  8.571e-01  5.4948  1.0945  6.0204
+      16  True  1.122e+00  8.571e-01  5.4578  0.9830  6.5520
+      20  True  1.122e+00  8.571e-01  5.3576  0.9945  6.3870
+      24  True  1.122e+00  8.571e-01  5.3456  0.9476  6.6414
+  recomputed from the constants: alpha = 5.175227, beta = 0.824773, 1 + alpha/beta = 7.2747246212 (claimed 7.274724621191047)
+  [945 s]
+== T257 W2(1/b) (s=3), sharp window, k = M: claimed mu <= 6.558547105878251 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.9925, 0.9294, 0.9381 (claimed limit C = 0.914837)
+  M = 10: extra common cyclotomic content beyond g_M: degree 19 (0.190 M^2) e.g. Phi_2^1, Phi_6^1, Phi_14^1, Phi_22^1; other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 45 (0.113 M^2) e.g. Phi_2^1, Phi_6^1, Phi_14^1, Phi_18^1, Phi_42^1, Phi_54^1; other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 41 (0.046 M^2) e.g. Phi_2^1, Phi_22^1, Phi_62^1; other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 67 (0.042 M^2) e.g. Phi_2^1, Phi_6^1, Phi_18^1, Phi_54^1, Phi_82^1; other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 117 (0.047 M^2) e.g. Phi_2^1, Phi_6^1, Phi_34^1, Phi_102^1, Phi_134^1; other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 71 (0.020 M^2) e.g. Phi_2^1, Phi_22^1, Phi_122^1; other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.130e+00  4.917e-01  5.9084  1.8291  4.2303
+       8  True  1.130e+00  4.917e-01  5.4532  1.4186  4.8440
+      12  True  1.130e+00  4.917e-01  5.3725  1.2094  5.4423
+      16  True  1.130e+00  4.917e-01  5.3658  1.0709  6.0104
+      20  True  1.130e+00  4.917e-01  5.2415  1.1080  5.7307
+      24  True  1.130e+00  4.917e-01  5.2511  1.0403  6.0479
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.202e+00  6.657e-01  5.9876  1.7913  4.3427
+       8  True  1.202e+00  6.657e-01  5.4876  1.3946  4.9350
+      12  True  1.202e+00  6.657e-01  5.3934  1.1931  5.5203
+      16  True  1.202e+00  6.657e-01  5.3772  1.0621  6.0628
+      20  True  1.202e+00  6.657e-01  5.2508  1.1004  5.7718
+      24  True  1.202e+00  6.657e-01  5.2573  1.0351  6.0789
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.158e+00  7.999e-01  6.0287  1.7694  4.4071
+       8  True  1.158e+00  7.999e-01  5.5035  1.3836  4.9778
+      12  True  1.158e+00  7.999e-01  5.4027  1.1860  5.5555
+      16  True  1.158e+00  7.999e-01  5.3825  1.0580  6.0875
+      20  True  1.158e+00  7.999e-01  5.2547  1.0973  5.7889
+      24  True  1.158e+00  7.999e-01  5.2601  1.0329  6.0924
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.122e+00  8.571e-01  6.0417  1.7621  4.4286
+       8  True  1.122e+00  8.571e-01  5.5082  1.3802  4.9908
+      12  True  1.122e+00  8.571e-01  5.4055  1.1838  5.5660
+      16  True  1.122e+00  8.571e-01  5.3841  1.0567  6.0951
+      20  True  1.122e+00  8.571e-01  5.2558  1.0964  5.7938
+      24  True  1.122e+00  8.571e-01  5.2609  1.0323  6.0964
+  recomputed from the constants: alpha = 5.085163, beta = 0.914837, 1 + alpha/beta = 6.5585471059 (claimed 6.558547105878251)
+  [1474 s]
+== T261 (e) W2(1/b) (s=3), k = floor(kappa* M): claimed mu <= 6.5037980901190915 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.9525, 0.8962, 0.9114 (claimed limit C = 0.890934)
+  M = 10: extra common cyclotomic content beyond g_M: degree 19 (0.190 M^2) e.g. Phi_2^1, Phi_6^1, Phi_14^1, Phi_22^1; other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 21 (0.052 M^2) e.g. Phi_2^1, Phi_6^1, Phi_14^1, Phi_42^1; other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 31 (0.034 M^2) e.g. Phi_2^1, Phi_62^1; other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 67 (0.042 M^2) e.g. Phi_2^1, Phi_6^1, Phi_18^1, Phi_54^1, Phi_82^1; other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 51 (0.020 M^2) e.g. Phi_2^1, Phi_6^1, Phi_34^1, Phi_102^1; other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 71 (0.020 M^2) e.g. Phi_2^1, Phi_22^1, Phi_122^1; other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.134e+00  4.917e-01  4.9709  1.5787  4.1487
+       8  True  1.130e+00  4.917e-01  5.0901  1.2348  5.1221
+      12  True  1.130e+00  4.917e-01  5.0461  1.1816  5.2705
+      16  True  1.130e+00  4.917e-01  4.8892  1.0241  5.7744
+      20  True  1.130e+00  4.917e-01  4.8960  1.0385  5.7147
+      24  True  1.130e+00  4.917e-01  4.9649  0.9826  6.0527
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.203e+00  6.657e-01  5.0895  1.5018  4.3889
+       8  True  1.202e+00  6.657e-01  5.1178  1.2175  5.2035
+      12  True  1.202e+00  6.657e-01  5.0714  1.1610  5.3682
+      16  True  1.202e+00  6.657e-01  4.9056  1.0103  5.8556
+      20  True  1.202e+00  6.657e-01  4.9057  1.0305  5.7607
+      24  True  1.202e+00  6.657e-01  4.9720  0.9767  6.0907
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.158e+00  7.999e-01  5.1450  1.4656  4.5105
+       8  True  1.158e+00  7.999e-01  5.1306  1.2096  5.2415
+      12  True  1.158e+00  7.999e-01  5.0823  1.1522  5.4109
+      16  True  1.158e+00  7.999e-01  4.9127  1.0044  5.8912
+      20  True  1.158e+00  7.999e-01  4.9097  1.0273  5.7793
+      24  True  1.158e+00  7.999e-01  4.9751  0.9741  6.1072
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.122e+00  8.571e-01  5.1618  1.4546  4.5486
+       8  True  1.122e+00  8.571e-01  5.1345  1.2071  5.2534
+      12  True  1.122e+00  8.571e-01  5.0855  1.1497  5.4234
+      16  True  1.122e+00  8.571e-01  4.9148  1.0027  5.9017
+      20  True  1.122e+00  8.571e-01  4.9108  1.0264  5.7846
+      24  True  1.122e+00  8.571e-01  4.9760  0.9734  6.1121
+  recomputed from the constants: alpha = 4.856700, beta = 0.882427, 1 + alpha/beta = 6.5037980901 (claimed 6.5037980901190915)
+  [2018 s]
+== T254 L(1/b) (s=4): claimed mu <= 7.274724621191047 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.9150, 0.8662, 0.8561 (claimed limit C = 0.824773)
+  M = 10: extra common cyclotomic content beyond g_M: degree 12 (0.120 M^2) e.g. Phi_4^2, Phi_8^1, Phi_12^1; other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 52 (0.130 M^2) e.g. Phi_4^2, Phi_8^1, Phi_12^2, Phi_16^1, Phi_20^1, Phi_24^1; other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 92 (0.102 M^2) e.g. Phi_4^2, Phi_8^1, Phi_12^1, Phi_16^1, Phi_20^1, Phi_24^1; other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 152 (0.095 M^2) e.g. Phi_4^2, Phi_8^1, Phi_12^1, Phi_16^1, Phi_20^1, Phi_24^1; other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 260 (0.104 M^2) e.g. Phi_4^2, Phi_8^1, Phi_12^2, Phi_16^1, Phi_20^1, Phi_24^1; other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 348 (0.097 M^2) e.g. Phi_4^2, Phi_8^1, Phi_12^1, Phi_16^1, Phi_20^1, Phi_24^1; other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.130e+00  4.550e-01  6.4607  1.5198  5.2511
+       8  True  1.130e+00  4.550e-01  5.7272  1.2679  5.5171
+      12  True  1.130e+00  4.550e-01  5.5555  1.1090  6.0095
+      16  True  1.130e+00  4.550e-01  5.4725  1.0263  6.3323
+      20  True  1.130e+00  4.550e-01  5.3811  1.0181  6.2856
+      24  True  1.130e+00  4.550e-01  5.3676  0.9651  6.5615
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.202e+00  6.479e-01  6.4486  1.5787  5.0848
+       8  True  1.202e+00  6.479e-01  5.7331  1.2738  5.5009
+      12  True  1.202e+00  6.479e-01  5.5607  1.1090  6.0144
+      16  True  1.202e+00  6.479e-01  5.4736  1.0281  6.3238
+      20  True  1.202e+00  6.479e-01  5.3858  1.0153  6.3049
+      24  True  1.202e+00  6.479e-01  5.3697  0.9644  6.5677
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.158e+00  7.947e-01  6.4431  1.6048  5.0150
+       8  True  1.158e+00  7.947e-01  5.7347  1.2773  5.4898
+      12  True  1.158e+00  7.947e-01  5.5623  1.1097  6.0127
+      16  True  1.158e+00  7.947e-01  5.4734  1.0296  6.3163
+      20  True  1.158e+00  7.947e-01  5.3872  1.0147  6.3090
+      24  True  1.158e+00  7.947e-01  5.3700  0.9647  6.5667
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.122e+00  8.550e-01  6.4412  1.6126  4.9942
+       8  True  1.122e+00  8.550e-01  5.7348  1.2786  5.4852
+      12  True  1.122e+00  8.550e-01  5.5626  1.1101  6.0110
+      16  True  1.122e+00  8.550e-01  5.4732  1.0301  6.3131
+      20  True  1.122e+00  8.550e-01  5.3874  1.0147  6.3092
+      24  True  1.122e+00  8.550e-01  5.3700  0.9648  6.5657
+  recomputed from the constants: alpha = 5.175227, beta = 0.824773, 1 + alpha/beta = 7.2747246212 (claimed 7.274724621191047)
+  [2625 s]
+== T257 L(1/b) (s=4), sharp window, k = M: claimed mu <= 6.558547105878251 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 1.0000, 0.9600, 0.9522 (claimed limit C = 0.914837)
+  M = 10: extra common cyclotomic content beyond g_M: degree 2 (0.020 M^2) e.g. Phi_4^1; other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 18 (0.045 M^2) e.g. Phi_4^1, Phi_12^1, Phi_28^1; other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 2 (0.002 M^2) e.g. Phi_4^1; other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 2 (0.001 M^2) e.g. Phi_4^1; other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 38 (0.015 M^2) e.g. Phi_4^1, Phi_12^1, Phi_68^1; other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 2 (0.001 M^2) e.g. Phi_4^1; other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.130e+00  4.550e-01  6.3156  1.6649  4.7934
+       8  True  1.130e+00  4.550e-01  5.6271  1.3680  5.1133
+      12  True  1.130e+00  4.550e-01  5.4297  1.2348  5.3972
+      16  True  1.130e+00  4.550e-01  5.3717  1.1271  5.7661
+      20  True  1.130e+00  4.550e-01  5.2969  1.1023  5.8051
+      24  True  1.130e+00  4.550e-01  5.2611  1.0717  5.9090
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.202e+00  6.479e-01  6.3176  1.7097  4.6952
+       8  True  1.202e+00  6.479e-01  5.6376  1.3692  5.1175
+      12  True  1.202e+00  6.479e-01  5.4357  1.2340  5.4047
+      16  True  1.202e+00  6.479e-01  5.3723  1.1294  5.7569
+      20  True  1.202e+00  6.479e-01  5.3011  1.1000  5.8190
+      24  True  1.202e+00  6.479e-01  5.2623  1.0717  5.9101
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.158e+00  7.947e-01  6.3166  1.7313  4.6485
+       8  True  1.158e+00  7.947e-01  5.6406  1.3714  5.1129
+      12  True  1.158e+00  7.947e-01  5.4373  1.2347  5.4039
+      16  True  1.158e+00  7.947e-01  5.3720  1.1310  5.7496
+      20  True  1.158e+00  7.947e-01  5.3023  1.0997  5.8217
+      24  True  1.158e+00  7.947e-01  5.2625  1.0722  5.9080
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.122e+00  8.550e-01  6.3155  1.7383  4.6332
+       8  True  1.122e+00  8.550e-01  5.6409  1.3725  5.1098
+      12  True  1.122e+00  8.550e-01  5.4376  1.2351  5.4026
+      16  True  1.122e+00  8.550e-01  5.3717  1.1317  5.7467
+      20  True  1.122e+00  8.550e-01  5.3024  1.0997  5.8217
+      24  True  1.122e+00  8.550e-01  5.2624  1.0724  5.9069
+  recomputed from the constants: alpha = 5.085163, beta = 0.914837, 1 + alpha/beta = 6.5585471059 (claimed 6.558547105878251)
+  [3104 s]
+== T261 (e) L(1/b) (s=4), k = floor(kappa* M): claimed mu <= 6.5037980901190915 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.9600, 0.9269, 0.9256 (claimed limit C = 0.890934)
+  M = 10: extra common cyclotomic content beyond g_M: degree 2 (0.020 M^2) e.g. Phi_4^1; other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 18 (0.045 M^2) e.g. Phi_4^1, Phi_12^1, Phi_28^1; other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 2 (0.002 M^2) e.g. Phi_4^1; other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 2 (0.001 M^2) e.g. Phi_4^1; other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 38 (0.015 M^2) e.g. Phi_4^1, Phi_12^1, Phi_68^1; other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 2 (0.001 M^2) e.g. Phi_4^1; other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.130e+00  4.550e-01  5.4406  1.2899  5.2179
+       8  True  1.130e+00  4.550e-01  5.2796  1.1530  5.5790
+      12  True  1.130e+00  4.550e-01  5.1103  1.1931  5.2831
+      16  True  1.130e+00  4.550e-01  4.9030  1.0646  5.6056
+      20  True  1.130e+00  4.550e-01  4.9564  1.0228  5.8458
+      24  True  1.130e+00  4.550e-01  4.9784  1.0071  5.9431
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.202e+00  6.479e-01  5.4821  1.2952  5.2325
+       8  True  1.202e+00  6.479e-01  5.2834  1.1609  5.5512
+      12  True  1.202e+00  6.479e-01  5.1206  1.1880  5.3103
+      16  True  1.202e+00  6.479e-01  4.9085  1.0619  5.6222
+      20  True  1.202e+00  6.479e-01  4.9610  1.0201  5.8632
+      24  True  1.202e+00  6.479e-01  4.9805  1.0064  5.9491
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.158e+00  7.947e-01  5.4954  1.3025  5.2193
+       8  True  1.158e+00  7.947e-01  5.2833  1.1662  5.5303
+      12  True  1.158e+00  7.947e-01  5.1239  1.1870  5.3166
+      16  True  1.158e+00  7.947e-01  4.9099  1.0618  5.6241
+      20  True  1.158e+00  7.947e-01  4.9622  1.0197  5.8665
+      24  True  1.158e+00  7.947e-01  4.9810  1.0065  5.9489
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.122e+00  8.550e-01  5.4981  1.3057  5.2108
+       8  True  1.122e+00  8.550e-01  5.2827  1.1682  5.5221
+      12  True  1.122e+00  8.550e-01  5.1245  1.1870  5.3171
+      16  True  1.122e+00  8.550e-01  4.9101  1.0620  5.6236
+      20  True  1.122e+00  8.550e-01  4.9624  1.0197  5.8665
+      24  True  1.122e+00  8.550e-01  4.9810  1.0066  5.9483
+  recomputed from the constants: alpha = 4.856700, beta = 0.882427, 1 + alpha/beta = 6.5037980901 (claimed 6.5037980901190915)
+  [3568 s]
+== T255 psi(1/b): claimed mu <= 3 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.3400, 0.3350, 0.3361 (claimed limit C = 0.333333)
+  M = 10: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 1
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.369e-01  4.194e-01  5.9962  2.9938  3.0028
+       8  True  9.336e-01  4.194e-01  5.3311  2.6665  2.9993
+      12  True  9.336e-01  4.194e-01  5.0933  2.5723  2.9800
+      16  True  9.336e-01  4.194e-01  4.9939  2.5055  2.9932
+      20  True  9.336e-01  4.194e-01  4.9212  2.4784  2.9857
+      24  True  9.336e-01  4.194e-01  4.8797  2.4534  2.9889
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.876e-01  6.390e-01  5.9209  3.1169  2.8996
+       8  True  9.875e-01  6.390e-01  5.2991  2.7103  2.9551
+      12  True  9.875e-01  6.390e-01  5.0776  2.5932  2.9580
+      16  True  9.875e-01  6.390e-01  4.9826  2.5197  2.9774
+      20  True  9.875e-01  6.390e-01  4.9139  2.4876  2.9753
+      24  True  9.875e-01  6.390e-01  4.8743  2.4601  2.9813
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.984e-01  7.933e-01  5.8923  3.1613  2.8639
+       8  True  9.984e-01  7.933e-01  5.2878  2.7256  2.9401
+      12  True  9.984e-01  7.933e-01  5.0724  2.6002  2.9508
+      16  True  9.984e-01  7.933e-01  4.9788  2.5246  2.9721
+      20  True  9.984e-01  7.933e-01  4.9114  2.4907  2.9719
+      24  True  9.984e-01  7.933e-01  4.8725  2.4623  2.9788
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.996e-01  8.546e-01  5.8849  3.1726  2.8549
+       8  True  9.996e-01  8.546e-01  5.2850  2.7294  2.9363
+      12  True  9.996e-01  8.546e-01  5.0711  2.6019  2.9490
+      16  True  9.996e-01  8.546e-01  4.9778  2.5258  2.9708
+      20  True  9.996e-01  8.546e-01  4.9108  2.4915  2.9710
+      24  True  9.996e-01  8.546e-01  4.8721  2.4628  2.9782
+  recomputed from the constants: alpha = 4.666667, beta = 2.333333, 1 + alpha/beta = 3.0000000000 (claimed 3)
+  [3621 s]
+== T255 psi(-1/b): claimed mu <= 3 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.3400, 0.3350, 0.3361 (claimed limit C = 0.333333)
+  M = 10: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 1
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.321e-01  1.758e+00  5.8056  3.3141  2.7518
+       8  True  9.336e-01  1.758e+00  5.2512  2.7787  2.8898
+      12  True  9.336e-01  1.758e+00  5.0546  2.6254  2.9253
+      16  True  9.336e-01  1.758e+00  4.9659  2.5416  2.9538
+      20  True  9.336e-01  1.758e+00  4.9030  2.5017  2.9599
+      24  True  9.336e-01  1.758e+00  4.8664  2.4703  2.9700
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.875e-01  1.389e+00  5.8425  3.2394  2.8036
+       8  True  9.875e-01  1.389e+00  5.2685  2.7520  2.9144
+      12  True  9.875e-01  1.389e+00  5.0635  2.6123  2.9384
+      16  True  9.875e-01  1.389e+00  4.9722  2.5329  2.9630
+      20  True  9.875e-01  1.389e+00  4.9072  2.4961  2.9660
+      24  True  9.875e-01  1.389e+00  4.8695  2.4661  2.9746
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.984e-01  1.210e+00  5.8609  3.2091  2.8263
+       8  True  9.984e-01  1.210e+00  5.2759  2.7416  2.9244
+      12  True  9.984e-01  1.210e+00  5.0670  2.6074  2.9433
+      16  True  9.984e-01  1.210e+00  4.9748  2.5296  2.9666
+      20  True  9.984e-01  1.210e+00  4.9088  2.4940  2.9683
+      24  True  9.984e-01  1.210e+00  4.8707  2.4646  2.9763
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  9.996e-01  1.146e+00  5.8664  3.2005  2.8330
+       8  True  9.996e-01  1.146e+00  5.2780  2.7387  2.9272
+      12  True  9.996e-01  1.146e+00  5.0680  2.6061  2.9447
+      16  True  9.996e-01  1.146e+00  4.9755  2.5287  2.9676
+      20  True  9.996e-01  1.146e+00  4.9093  2.4934  2.9689
+      24  True  9.996e-01  1.146e+00  4.8710  2.4641  2.9768
+  recomputed from the constants: alpha = 4.666667, beta = 2.333333, 1 + alpha/beta = 3.0000000000 (claimed 3)
+  [3672 s]
+== T255 phi(1/b): claimed mu <= 3 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.3700, 0.3550, 0.3444 (claimed limit C = 0.333333)
+  M = 10: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  2.890e-01  1.356e+00  5.7317  3.7826  2.5153
+       8  True  2.888e-01  1.356e+00  5.1761  3.0150  2.7168
+      12  True  2.888e-01  1.356e+00  5.0225  2.7568  2.8218
+      16  True  2.888e-01  1.356e+00  4.9173  2.6617  2.8474
+      20  True  2.888e-01  1.356e+00  4.8771  2.5835  2.8878
+      24  True  2.888e-01  1.356e+00  4.8382  2.5441  2.9017
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  5.601e-01  1.127e+00  5.7441  3.6707  2.5649
+       8  True  5.601e-01  1.127e+00  5.1843  2.9819  2.7386
+      12  True  5.601e-01  1.127e+00  5.0264  2.7419  2.8331
+      16  True  5.601e-01  1.127e+00  4.9207  2.6521  2.8554
+      20  True  5.601e-01  1.127e+00  4.8792  2.5774  2.8931
+      24  True  5.601e-01  1.127e+00  4.8397  2.5398  2.9055
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  7.603e-01  1.042e+00  5.7485  3.6387  2.5798
+       8  True  7.603e-01  1.042e+00  5.1867  2.9726  2.7449
+      12  True  7.603e-01  1.042e+00  5.0274  2.7378  2.8363
+      16  True  7.603e-01  1.042e+00  4.9216  2.6495  2.8576
+      20  True  7.603e-01  1.042e+00  4.8798  2.5757  2.8946
+      24  True  7.603e-01  1.042e+00  4.8401  2.5387  2.9066
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  8.368e-01  1.021e+00  5.7494  3.6320  2.5830
+       8  True  8.368e-01  1.021e+00  5.1872  2.9707  2.7461
+      12  True  8.368e-01  1.021e+00  5.0276  2.7370  2.8369
+      16  True  8.368e-01  1.021e+00  4.9218  2.6490  2.8580
+      20  True  8.368e-01  1.021e+00  4.8799  2.5753  2.8949
+      24  True  8.368e-01  1.021e+00  4.8402  2.5384  2.9068
+  recomputed from the constants: alpha = 4.666667, beta = 2.333333, 1 + alpha/beta = 3.0000000000 (claimed 3)
+  [3706 s]
+== T255 phi(-1/b): claimed mu <= 3 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.3700, 0.3550, 0.3444 (claimed limit C = 0.333333)
+  M = 10: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.210e+00  1.356e+00  5.7317  3.6535  2.5688
+       8  True  1.211e+00  1.356e+00  5.1761  2.9827  2.7354
+      12  True  1.211e+00  1.356e+00  5.0225  2.7425  2.8314
+      16  True  1.211e+00  1.356e+00  4.9173  2.6536  2.8530
+      20  True  1.211e+00  1.356e+00  4.8771  2.5783  2.8916
+      24  True  1.211e+00  1.356e+00  4.8382  2.5405  2.9044
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.218e+00  1.127e+00  5.7441  3.6265  2.5839
+       8  True  1.218e+00  1.127e+00  5.1843  2.9708  2.7451
+      12  True  1.218e+00  1.127e+00  5.0264  2.7370  2.8364
+      16  True  1.218e+00  1.127e+00  4.9207  2.6494  2.8573
+      20  True  1.218e+00  1.127e+00  4.8792  2.5756  2.8944
+      24  True  1.218e+00  1.127e+00  4.8397  2.5386  2.9064
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.160e+00  1.042e+00  5.7485  3.6224  2.5869
+       8  True  1.160e+00  1.042e+00  5.1867  2.9685  2.7473
+      12  True  1.160e+00  1.042e+00  5.0274  2.7360  2.8375
+      16  True  1.160e+00  1.042e+00  4.9216  2.6485  2.8583
+      20  True  1.160e+00  1.042e+00  4.8798  2.5750  2.8951
+      24  True  1.160e+00  1.042e+00  4.8401  2.5382  2.9069
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.122e+00  1.021e+00  5.7494  3.6226  2.5871
+       8  True  1.122e+00  1.021e+00  5.1872  2.9683  2.7475
+      12  True  1.122e+00  1.021e+00  5.0276  2.7359  2.8376
+      16  True  1.122e+00  1.021e+00  4.9218  2.6484  2.8584
+      20  True  1.122e+00  1.021e+00  4.8799  2.5750  2.8951
+      24  True  1.122e+00  1.021e+00  4.8402  2.5382  2.9070
+  recomputed from the constants: alpha = 4.666667, beta = 2.333333, 1 + alpha/beta = 3.0000000000 (claimed 3)
+  [3740 s]
+== T255 nu(1/b): claimed mu <= 3 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.3400, 0.3350, 0.3361 (claimed limit C = 0.333333)
+  M = 10: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  2.886e-01  1.758e+00  5.3056  3.4199  2.5514
+       8  True  2.888e-01  1.758e+00  5.0012  2.8051  2.7829
+      12  True  2.888e-01  1.758e+00  4.8879  2.6371  2.8535
+      16  True  2.888e-01  1.758e+00  4.8409  2.5482  2.8997
+      20  True  2.888e-01  1.758e+00  4.8030  2.5060  2.9166
+      24  True  2.888e-01  1.758e+00  4.7831  2.4732  2.9340
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  5.601e-01  1.389e+00  5.3425  3.2716  2.6330
+       8  True  5.601e-01  1.389e+00  5.0185  2.7601  2.8182
+      12  True  5.601e-01  1.389e+00  4.8968  2.6158  2.8720
+      16  True  5.601e-01  1.389e+00  4.8472  2.5349  2.9122
+      20  True  5.601e-01  1.389e+00  4.8072  2.4974  2.9249
+      24  True  5.601e-01  1.389e+00  4.7862  2.4670  2.9401
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  7.603e-01  1.210e+00  5.3609  3.2197  2.6650
+       8  True  7.603e-01  1.210e+00  5.0259  2.7443  2.8314
+      12  True  7.603e-01  1.210e+00  4.9003  2.6086  2.8785
+      16  True  7.603e-01  1.210e+00  4.8498  2.5303  2.9167
+      20  True  7.603e-01  1.210e+00  4.8088  2.4944  2.9279
+      24  True  7.603e-01  1.210e+00  4.7874  2.4649  2.9423
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  8.368e-01  1.146e+00  5.3664  3.2062  2.6738
+       8  True  8.368e-01  1.146e+00  5.0280  2.7401  2.8349
+      12  True  8.368e-01  1.146e+00  4.9013  2.6067  2.8803
+      16  True  8.368e-01  1.146e+00  4.8505  2.5291  2.9179
+      20  True  8.368e-01  1.146e+00  4.8093  2.4936  2.9287
+      24  True  8.368e-01  1.146e+00  4.7877  2.4643  2.9428
+  recomputed from the constants: alpha = 4.666667, beta = 2.333333, 1 + alpha/beta = 3.0000000000 (claimed 3)
+  [3796 s]
+== T255 nu(-1/b): claimed mu <= 3 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 0.3400, 0.3350, 0.3361 (claimed limit C = 0.333333)
+  M = 10: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.215e+00  4.194e-01  5.4962  2.9704  2.8503
+       8  True  1.211e+00  4.194e-01  5.0811  2.6607  2.9097
+      12  True  1.211e+00  4.194e-01  4.9266  2.5697  2.9172
+      16  True  1.211e+00  4.194e-01  4.8689  2.5040  2.9444
+      20  True  1.211e+00  4.194e-01  4.8212  2.4774  2.9460
+      24  True  1.211e+00  4.194e-01  4.7963  2.4528  2.9555
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.218e+00  6.390e-01  5.4209  3.1049  2.7459
+       8  True  1.218e+00  6.390e-01  5.0491  2.7074  2.8649
+      12  True  1.218e+00  6.390e-01  4.9110  2.5919  2.8947
+      16  True  1.218e+00  6.390e-01  4.8576  2.5190  2.9284
+      20  True  1.218e+00  6.390e-01  4.8139  2.4872  2.9355
+      24  True  1.218e+00  6.390e-01  4.7910  2.4598  2.9477
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.160e+00  7.933e-01  5.3923  3.1554  2.7089
+       8  True  1.160e+00  7.933e-01  5.0378  2.7241  2.8493
+      12  True  1.160e+00  7.933e-01  4.9057  2.5996  2.8871
+      16  True  1.160e+00  7.933e-01  4.8538  2.5242  2.9229
+      20  True  1.160e+00  7.933e-01  4.8114  2.4905  2.9319
+      24  True  1.160e+00  7.933e-01  4.7892  2.4621  2.9451
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  1.122e+00  8.546e-01  5.3849  3.1688  2.6993
+       8  True  1.122e+00  8.546e-01  5.0350  2.7284  2.8454
+      12  True  1.122e+00  8.546e-01  4.9044  2.6015  2.8852
+      16  True  1.122e+00  8.546e-01  4.8528  2.5255  2.9215
+      20  True  1.122e+00  8.546e-01  4.8108  2.4913  2.9310
+      24  True  1.122e+00  8.546e-01  4.7888  2.4627  2.9445
+  recomputed from the constants: alpha = 4.666667, beta = 2.333333, 1 + alpha/beta = 3.0000000000 (claimed 3)
+  [3852 s]
+== T256 Psi3(1/b): claimed mu <= 2.3333333333333335 ==
+  M = 1..60: g_M divides A and B for all M: True; deg A, deg B <= D for all M: True
+  deg g_M / M^2 at M = 20, 40, 60: 1.0000, 1.0000, 1.0000 (claimed limit C = 1.000000)
+  M = 10: extra common cyclotomic content beyond g_M: degree 6 (0.060 M^2) e.g. Phi_18^1; other common factor (mod p): degree 0
+  M = 20: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 30: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 40: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 50: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  M = 60: extra common cyclotomic content beyond g_M: degree 0 (0.000 M^2); other common factor (mod p): degree 0
+  b = 2: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  2.901e-01  4.194e-01  4.7498  3.8460  2.2350
+       8  True  2.888e-01  4.194e-01  4.3750  3.3990  2.2871
+      12  True  2.888e-01  4.194e-01  4.2500  3.2607  2.3034
+      16  True  2.888e-01  4.194e-01  4.1875  3.1935  2.3113
+      20  True  2.888e-01  4.194e-01  4.1500  3.1538  2.3159
+      24  True  2.888e-01  4.194e-01  4.1250  3.1277  2.3189
+  b = 3: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  5.602e-01  6.390e-01  4.7500  3.8200  2.2435
+       8  True  5.601e-01  6.390e-01  4.3750  3.3925  2.2896
+      12  True  5.601e-01  6.390e-01  4.2500  3.2578  2.3046
+      16  True  5.601e-01  6.390e-01  4.1875  3.1919  2.3119
+      20  True  5.601e-01  6.390e-01  4.1500  3.1528  2.3163
+      24  True  5.601e-01  6.390e-01  4.1250  3.1269  2.3192
+  b = 5: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  7.603e-01  7.933e-01  4.7500  3.8142  2.2454
+       8  True  7.603e-01  7.933e-01  4.3750  3.3910  2.2902
+      12  True  7.603e-01  7.933e-01  4.2500  3.2571  2.3048
+      16  True  7.603e-01  7.933e-01  4.1875  3.1915  2.3121
+      20  True  7.603e-01  7.933e-01  4.1500  3.1526  2.3164
+      24  True  7.603e-01  7.933e-01  4.1250  3.1268  2.3192
+  b = 7: M, L_M != 0, |L_M| b^{E-D} g_M(b), |q_M| g_M(b)/b^D, log_b|q_M|/M^2, -log_b|L_M|/M^2, 1 + alpha_M/beta_M:
+       4  True  8.368e-01  8.546e-01  4.7500  3.8132  2.2457
+       8  True  8.368e-01  8.546e-01  4.3750  3.3908  2.2903
+      12  True  8.368e-01  8.546e-01  4.2500  3.2570  2.3049
+      16  True  8.368e-01  8.546e-01  4.1875  3.1914  2.3121
+      20  True  8.368e-01  8.546e-01  4.1500  3.1525  2.3164
+      24  True  8.368e-01  8.546e-01  4.1250  3.1268  2.3193
+  recomputed from the constants: alpha = 4.000000, beta = 3.000000, 1 + alpha/beta = 2.3333333333 (claimed 2.3333333333333335)
+  [3898 s]
+######## p1_g3.py 24
+Theorem 250 modulo primes p = 1 mod 3m (two primes per m, all primitive m-th roots q, 12 random x): 4320 evaluations, G = F_tail = F_fwd = F_Sch fails 0 times; (1 + x^m) | N_m fails 0 times; G(x) + G(w x) + G(w^2 x) != 0: 0 times [4 s]
+Radial limits of g3(zeta_b^a q^A, q^B) (minus M^eps or M^eps/2 where the theorems subtract it) at q = zeta_k^h e^{-t}, k <= 12:
+  family (a,b,A,B) = (1,3,0,1) started [4 s]
+  family (a,b,A,B) = (1,4,0,1) started [196 s]
+  family (a,b,A,B) = (1,2,1,2) started [272 s]
+  family (a,b,A,B) = (2,5,1,3) started [316 s]
+  (a,b,A,B) = (2,5,1,3), h/k = 1/2 (k' = 2, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (2.614721966 - 3.074701378j) vs predicted (2.618033989 - 3.077683537j), error 4.5e-03 (raw 1.3e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 1/6 (k' = 2, ||alpha|| = 0.1333, ||alpha|| < 1/6): extrapolated (-2.915093298 + 2.367768821j) vs predicted (-2.956295201 + 2.404867172j), error 5.5e-02 (raw 5.7e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 1/7 (k' = 7, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (-6.208294067 - 4.771065506j) vs predicted (-6.214747155 - 4.776371523j), error 8.4e-03 (raw 2.5e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 2/7 (k' = 7, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (7.115137132 + 2.496945395j) vs predicted (7.123253358 + 2.498926062j), error 8.4e-03 (raw 2.5e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 3/7 (k' = 7, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (-2.708647915 - 6.972366859j) vs predicted (-2.712159751 - 6.979947305j), error 8.4e-03 (raw 2.5e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 4/7 (k' = 7, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (-0.63734784 - 8.004367486j) vs predicted (-0.637222863 - 8.01272096j), error 8.4e-03 (raw 2.5e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 5/7 (k' = 7, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (-7.153390362 + 5.300561242j) vs predicted (-7.159999293 + 5.305671837j), error 8.4e-03 (raw 2.5e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 6/7 (k' = 7, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (3.552053695 - 5.45737411j) vs predicted (3.555790732 - 5.464846105j), error 8.4e-03 (raw 2.5e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 1/8 (k' = 8, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (-0.02000559001 + 6.828721956j) vs predicted (-0.01988867885 + 6.837652799j), error 8.9e-03 (raw 2.7e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 3/8 (k' = 8, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (-6.572617795 + 1.923408392j) vs predicted (-6.580824079 + 1.926934089j), error 8.9e-03 (raw 2.7e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 5/8 (k' = 8, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (7.608788394 - 0.3980897696j) vs predicted (7.617719237 - 0.3982066807j), error 8.9e-03 (raw 2.7e-01)
+  (a,b,A,B) = (2,5,1,3), h/k = 7/8 (k' = 8, ||alpha|| = 0.2000, ||alpha|| > 1/6): extrapolated (4.2155358 + 7.740373723j) vs predicted (4.219061498 + 7.748580006j), error 8.9e-03 (raw 2.7e-01)
+  family (a,b,A,B) = (1,6,0,1) started [529 s]
+  family (a,b,A,B) = (1,1,1,3) started [733 s]
+  ||alpha|| > 1/6  171 cusps: largest error of the extrapolated limit 8.9e-03 (largest |M| subtracted 0.0e+00)
+  ||alpha|| < 1/6   25 cusps: largest error of the extrapolated limit 5.5e-02 (largest |M| subtracted 5.1e+25)
+  boundary 1/6      21 cusps: largest error of the extrapolated limit 4.0e-08 (largest |M| subtracted 1.2e+02)
+[1041 s]
+######## p1_cor102.py
+Corollary 102 (a), (3.1) = G_{3k} at random x, k <= 8: 960 cases, 0 failures
+Corollary 102 (b), (3.2) at every x with x^{3k} = 1, k <= 8: 1584 cases, 0 failures; the misprinted form (q for q^j) fails in {2: 24, 3: 108, 4: 96, 5: 240, 6: 216, 7: 504, 8: 384} cases by k (k = 1 must give none)
+(3.3) at every x with x^m = 1, m <= 24: 5830 cases, 0 failures
