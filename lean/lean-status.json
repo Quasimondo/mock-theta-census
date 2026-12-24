@@ -8005,9 +8005,18 @@
    "label": "6",
    "status": "partial",
    "parts": {
-    "given P and R": "proved"
+    "given P and R": "proved",
+    "k = 1": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N73.n73f_corollary6_k1",
+     "part": "k = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N73FCor6K1.lean",
+     "line": 59,
+     "scope": "**v99 Corollary 6 for `k = 1`.** For every root of unity `ζ = e(w₀)` (`w₀` rational, `ζ` of order `m`), as `Q = e(w) → ζ` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −F₁(1, 1; ζ⁻¹) = −𝒢(−1; ζ⁻¹)` for `(α, β) = (3, 1)`, and `Q^{Q(a)}·N_a^−(Q) → +F₃(1, 1; ζ⁻¹) = −ζ⁻¹·𝒢(−ζ⁻¹; ζ⁻¹)` for `(α, β) = (1, 1)`, with the finite sums `𝒢(z; ξ) = Σ_{n<m} zⁿξ^{n(n+1)/2}(ξ; ξ)ₙ`."
+    },
     {
      "name": "MockTheta.N73.n73f_corollary6",
      "part": "given P and R",
