@@ -782,6 +782,21 @@ RogersRamanujan, never `MockTheta`.
 - `PeriodRationalExpansions.lean`: the same with asymptotic expansions to all orders: if `Ψ` is
   analytic on the positive reals and has expansions at `0` inside the cones, `F` has expansions
   inside every double cone at every rational point (`HasPolyExp`, `NTE`, `ntexp_rational`).
+- `FalseThetaDual.lean`: for `‖q‖ < 1`, `z ∈ ℂ`: `Σ(−z)^m q^{m(m+1)/2}/(−q;q)_m =
+  1 − zΣ(−1)^j q^{j+1}(−zq;q)_j` (`falseTheta_eq_dual`), via the step `F(z) = 2 − (1+zq)F(zq)`.
+- `FalseThetaAnalytic.lean`: Rogers' false theta identity over `ℂ`,
+  `Σ(−1)^m q^{m(m+1)/2}/(−q;q)_m = Σ q^{n(3n+1)/2}(1 − q^{2n+1})` (`falseTheta_complex`); uniqueness
+  for the step equation (`falseTheta_eq_zero_of_step`).
+- `ThetaDerivSin.lean`: the `a`-derivative of the theta transformation in sine form,
+  `Σ_{k≥1} k sin(2πka)e^{−βk²} = π/(2β)(π/β)^{1/2}Σ_n (n+a)e^{−π²(n+a)²/β}`
+  (`hasSum_nat_mul_sin_exp`).
+- `DawsonAux.lean`: Abel-summation bounds for `Σ s_k(k+1)e^{−β(k+1)²}`, and
+  `∫₀¹e^{−c(1−u²)}du = ∫₀^∞e^{−c/(1+w²)}(1+w²)^{−3/2}dw` (`integral_exp_one_sub_sq_eq`).
+- `PeriodicGaussLimit.lean`: for `σ` periodic with mean zero and `E → 0` in `‖E‖ ≤ 2 Re E`,
+  `Σσ_k e^{−E(k+1)²} → −(1/P)Σ_{r<P} rσ_r` (`tendsto_periodic_gauss`).
+- `ErfcxDawson.lean`: `erfcx w = (2/√π)∫₀^∞e^{−t²−2wt}dt` over `ℂ` (`erfcx_eq`,
+  `continuous_erfcx`, shifted half-line integral `integral_exp_neg_sq_add`), Dawson's function via
+  `erfcx` (`dawson_eq_erfcx`), `‖erfcx w − 1/(√π w)‖ ≤ C/‖w‖²` for `Re w ≥ 0` (`norm_erfcx_sub_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

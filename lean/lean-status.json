@@ -13323,6 +13323,55 @@
    ]
   },
   {
+   "id": "Observation M70",
+   "v": 186,
+   "kind": "Observation",
+   "label": "M70",
+   "status": "partial",
+   "parts": {
+    "given Theorem 156": "proved",
+    "the algebra": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_obsM70_algebra",
+     "part": "the algebra",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor51.lean",
+     "line": 91,
+     "scope": "**Observation M70 (the algebra)** of v186: for `N` odd, `ζ` a primitive `N`-th root of unity and `e = 2k − 1`, the series `Σ_m a_m V_e^{(m)}` of Theorem 192 converges absolutely at `q = ζ`, and its sum is `−2Ψ°(ζ)V_e°(ζ) + 2·Σ_{m<N} a_m(ζ)V_e^{(m)}(ζ)`, `Ψ°(ζ) = (2/3)·Σ_{m<N} a_m(ζ)`, `V_e°(ζ) = 1 + Σ_{r=1}^{N} c_r(ζ)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_obsM70",
+     "part": "given Theorem 156",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor51.lean",
+     "line": 150,
+     "scope": "**Observation M70** of v186, given Theorem 156 of v165: for `N` odd, `ζ` a primitive `N`-th root of unity and `e = 2k − 1`, the series `Σ_m a_m V_e^{(m)}` converges at `q = ζ` with the sum `−2Ψ°V_e° + 2·Σ_{m<N} a_m V_e^{(m)}`, it equals `φ = lim f_e(ζe^{−t})`, and `Ψ°(ζ)`, `V_e°(ζ)` are the radial limits of `Ψ` and `V_e`."
+    }
+   ]
+  },
+  {
+   "id": "Observation M71",
+   "v": 186,
+   "kind": "Observation",
+   "label": "M71",
+   "status": "partial",
+   "parts": {
+    "the size of Ψ°": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_obsM71",
+     "part": "the size of Ψ°",
+     "status": "proved",
+     "file": "lean/MockTheta/N75AObs.lean",
+     "line": 292,
+     "scope": "**Observation M71** of v186, the size of `Ψ°`: for `N` odd and `ζ = e(−1/N)`, `Ψ°(ζ) = −(1/3)e^{iπ/4}N^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`, uniformly in `N`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 192",
    "v": 186,
    "kind": "Theorem",
@@ -13365,6 +13414,55 @@
      "file": "lean/MockTheta/R187C.lean",
      "line": 156,
      "scope": "**Lemma P183** (v187), whole: parts (a) and (b) and the first claim of (c) as in `lemmaP183_ab` (over any field `F`), and the rest of (c) over `ℂ`: at a primitive root `ζ` of even order `N = 2M`, `|(−ζ; ζ)_{M−1}|² = M`, and for `ζ = e(−1/N)`, `(−ζ; ζ)_{M−1} = M^{1/2}·e(−(M−1)/8)`."
+    }
+   ]
+  },
+  {
+   "id": "Observation M72",
+   "v": 187,
+   "kind": "Observation",
+   "label": "M72",
+   "status": "partial",
+   "parts": {
+    "the size of Ψ": "proved",
+    "the value of Ψ": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_obsM72_value",
+     "part": "the value of Ψ",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor51.lean",
+     "line": 246,
+     "scope": "**Observation M72**, the value of `Ψ` (proved by Theorem 199 of v191): at a primitive root `ζ` of even order `N = 2M` the radial limit of `Ψ` is `2·Σ_{i<M} (−1)^i (−ζ; ζ)_i`."
+    },
+    {
+     "name": "MockTheta.N75.n75_obsM72_size",
+     "part": "the size of Ψ",
+     "status": "proved",
+     "file": "lean/MockTheta/N75AObs.lean",
+     "line": 310,
+     "scope": "**Observation M72** of v187, the size of `Ψ` at even order: for `N = 2M` and `ζ = e(−1/N)`, the radial limit `Ψ(ζ) = 2Σ_{i<M}(−1)^i(−ζ; ζ)_i` satisfies `Ψ(ζ) = −e^{iπ/4}N^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`, uniformly in `M`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 193",
+   "v": 187,
+   "kind": "Theorem",
+   "label": "193",
+   "status": "partial",
+   "parts": {
+    "given Theorem 156": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm193",
+     "part": "given Theorem 156",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor51.lean",
+     "line": 47,
+     "scope": "**Theorem 193** (v187): for a primitive root `ζ` of odd order `N` and `e = 2k − 1`, `φ(ζ) = 2·Σ_{0≤m<N} a_m V_e^{(m)} − 2Ψ°V_e° = Σ_{−N≤m<0} a_m V_e^{(m)} + 4Ψ°V_e°` (all at `q = ζ`), where `φ(ζ) = lim_{t→0+} f_e(ζe^{−t})`; the sum in the second form is `2·Σ_{0≤i<N} (−1)^i (−ζ; ζ)_i·(V_{−e}^{(i)} − 1)`."
     }
    ]
   },
@@ -13923,6 +14021,44 @@
    ]
   },
   {
+   "id": "Corollary 51",
+   "v": 191,
+   "kind": "Corollary",
+   "label": "51",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b, given Theorem 156": "proved",
+    "given Theorem 156": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_cor51a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor51.lean",
+     "line": 180,
+     "scope": "**Corollary 51 (a)** of v191: at every root of unity the radial limit of `Ψ` is minus the sum of the `a_m` over the negative indices. At even order `N = 2M` the sum is finite (`a_m(ζ) = 0` for `m < −M`); at odd order `a_{m−N} = −2a_m` and the sum over the periods is summed as `1/(1 + 2)`: `Ψ(ζ) = −(1/3)·Σ_{−N≤m<0} a_m(ζ)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_cor51b",
+     "part": "b, given Theorem 156",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor51.lean",
+     "line": 208,
+     "scope": "**Corollary 51 (b)** of v191, given Theorem 156 of v165: for `N` odd the radial limits satisfy `lim f_e = Σ_{−N≤m<0} a_m(ζ)V_e^{(m)}(ζ) + 4·(lim Ψ)·(lim V_e)`."
+    },
+    {
+     "name": "MockTheta.N75.n75_cor51",
+     "part": "given Theorem 156",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor51.lean",
+     "line": 223,
+     "scope": "**Corollary 51** of v191, both parts, given Theorem 156 of v165 (through Theorem 193 of v187)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P195",
    "v": 191,
    "kind": "Lemma",
@@ -13992,6 +14128,42 @@
      "file": "lean/MockTheta/N65CP197Rate.lean",
      "line": 296,
      "scope": "**Lemma P197** of v191: for `N` odd, `ζ` a primitive `N`-th root of unity and `e` odd, `V_e(ζe^{−t}) = V_e°(ζ) + O(t^{1/2})` as `t → 0+`: the limit is `V_e°(ζ) = 1 + Σ_{r=1}^{N} c_r(ζ)` (`n60_lemmaP197`) and `‖V_e(ζe^{−t}) − V_e°(ζ)‖ ≤ C·t^{1/2}` for `0 < t ≤ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 199",
+   "v": 191,
+   "kind": "Theorem",
+   "label": "199",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm199",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75AThm199Exp.lean",
+     "line": 173,
+     "scope": "**Theorem 199** (v191): let `ζ` be a primitive root of unity of even order `N = 2M` and `q = ζe^{−t}`. For every `J ≥ 1`, `Ψ(ζe^{−t}) = 1 − Σ_{j<NJ} (−1)^j q^{j+1}(−q)_j + O(t^{J−1/2})`. Hence `lim_{t→0+} Ψ(ζe^{−t}) = 1 − Σ_{j<M} (−1)^j ζ^{j+1}P(j) = 2·Σ_{i<M} (−1)^i P(i)`, `P(i) = (−ζ; ζ)_i`, and `Ψ(ζe^{−t})` has an asymptotic expansion in powers of `t` to every order, whose coefficient of `t^n` is that of the finite sum `S_{n+1}` (`J = n + 1`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 200",
+   "v": 191,
+   "kind": "Theorem",
+   "label": "200",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm200",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N75AThm200.lean",
+     "line": 127,
+     "scope": "**Theorem 200** (v191): let `N` be odd and `ζ` a primitive `N`-th root of unity. The series `Σ_m a_m` converges at `q = ζ`, and `lim_{t→0+} Ψ(ζe^{−t}) = Σ_{m≥0} a_m(ζ) = (2/3)·Σ_{m<N} a_m(ζ) = (2/3)·Σ_{i<N} (−1)^i (−ζ; ζ)_i = Ψ°(ζ)`, with `a_{N−1−i}(ζ) = (−1)^i (−ζ; ζ)_i` for `0 ≤ i < N`. At `ζ = 1` (`N = 1`) the limit is `2/3`."
     }
    ]
   },
@@ -14107,6 +14279,44 @@
    ]
   },
   {
+   "id": "Corollary 54",
+   "v": 193,
+   "kind": "Corollary",
+   "label": "54",
+   "status": "partial",
+   "parts": {
+    "a, the exact form": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_cor54a",
+     "part": "a, the exact form",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor54.lean",
+     "line": 105,
+     "scope": "**Corollary 54 (a)** of v193 (exact form): `Ψ(e(−1/N))·e(−1/(24N)) = −(1/3)(2 + (−1)^N)e^{iπ/4}N^{1/2}e^{iπN/3} + Λ(N)`, `Ψ(e(−1/N))` the radial limit."
+    },
+    {
+     "name": "MockTheta.N75.n75_cor54b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor54.lean",
+     "line": 123,
+     "scope": "**Corollary 54 (b)** of v193: for `N = 2M`, `ζ = e(−1/N)`: `Σ_{i<M} (−1)^i(−ζ; ζ)_i = ½ζ^{−1/24}[−e^{iπ/4}N^{1/2}e^{iπN/3} + Λ(N)]`."
+    },
+    {
+     "name": "MockTheta.N75.n75_cor54c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N75ACor54.lean",
+     "line": 149,
+     "scope": "**Corollary 54 (c)** of v193: for `N` odd, `ζ = e(−1/N)`: `Σ_{i<N} (−1)^i(−ζ; ζ)_i = (3/2)ζ^{−1/24}[−(1/3)e^{iπ/4}N^{1/2}e^{iπN/3} + Λ(N)]`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P200",
    "v": 193,
    "kind": "Lemma",
@@ -14121,6 +14331,46 @@
      "file": "lean/MockTheta/S193.lean",
      "line": 69,
      "scope": "**Lemma P200** (v193): `Ψ(q) = Σ_{n≥0} q^{n(3n+1)/2}(1 − q^{2n+1}) = Σ_{n∈ℤ} sgn(n + 1/6)·q^{n(3n+1)/2}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 202",
+   "v": 193,
+   "kind": "Theorem",
+   "label": "202",
+   "status": "partial",
+   "parts": {
+    "the Dawson series": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm202",
+     "part": "the Dawson series",
+     "status": "proved",
+     "file": "lean/MockTheta/N75AThm202.lean",
+     "line": 427,
+     "scope": "**Theorem 202** of v193: for `Re τ > 0`, `q = e^{−τ}`, `α = 3τ/2`, `q^{1/24}Ψ(q) = (4/√α)·Σ_{k≥1} sin(πk/3)·F(πk/√α)` (the series as the limit of its partial sums), `F(x) = e^{−x²}∫₀^x e^{s²}ds` Dawson's function (`n75_dawson`, `n75_dawson_eq`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 203",
+   "v": 193,
+   "kind": "Theorem",
+   "label": "203",
+   "status": "partial",
+   "parts": {
+    "the limit formula": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N75.n75_thm203",
+     "part": "the limit formula",
+     "status": "proved",
+     "file": "lean/MockTheta/N75AThm203.lean",
+     "line": 374,
+     "scope": "**Theorem 203** of v193: for `ζ = e(−h/N)` with `N, h ≥ 1` and `y = N/h`, the series `Σ_{k≥1} sin(πk/3)e^{w_k²}erfc(w_k)`, `w_k = k(πy/3)^{1/2}e^{iπ/4}`, converges (partial sums), and the radial limit `Ψ(ζ) = lim_{t→0+} Ψ(ζe^{−t})` exists with `Ψ(ζ)·ζ^{1/24} = −2e^{iπ/4}(y/3)^{1/2}·𝒢(N, h) + Λ(y)`, `ζ^{1/24} = e(−h/(24N))`."
     }
    ]
   },

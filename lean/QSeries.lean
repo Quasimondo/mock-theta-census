@@ -342,6 +342,12 @@ public import QSeries.Analytic.PeriodRationalLimits
 public import QSeries.Analytic.DiscTaylorBound
 public import QSeries.Analytic.PeriodRationalExpansions
 public import QSeries.Modular.ResidueProjection
+public import QSeries.Analytic.FalseThetaDual
+public import QSeries.Analytic.FalseThetaAnalytic
+public import QSeries.Analytic.ThetaDerivSin
+public import QSeries.Analytic.DawsonAux
+public import QSeries.Analytic.PeriodicGaussLimit
+public import QSeries.Analytic.ErfcxDawson
 
 /-!
 # QSeries

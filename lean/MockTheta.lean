@@ -1526,3 +1526,15 @@ public import MockTheta.N75C1Rec
 public import MockTheta.N75C1Kf
 public import MockTheta.N75C1Kr
 public import MockTheta.N75C1Cor78
+public import MockTheta.N75ASeq
+public import MockTheta.N75AThm199
+public import MockTheta.N75AThm199Exp
+public import MockTheta.N75AThm200
+public import MockTheta.N75AThm193
+public import MockTheta.N75ACor51
+public import MockTheta.N75AThm202a
+public import MockTheta.N75AThm202
+public import MockTheta.N75AThm203a
+public import MockTheta.N75AThm203
+public import MockTheta.N75ACor54
+public import MockTheta.N75AObs
