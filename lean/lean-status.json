@@ -465,6 +465,42 @@
    ]
   },
   {
+   "id": "Theorem 26",
+   "v": 34,
+   "kind": "Theorem",
+   "label": "26",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N37.n37_thm26",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N37T26.lean",
+     "line": 194,
+     "scope": "**Theorem 26** of v34. For `Im x > 0`, `a ∈ ℂ`, `c₀` admissible (line through `0`): (S) `K(P)·𝐉(S·P)·R(P)·𝐒_y(P) = Δ_y(P)·𝐉(P)`, that is `𝐉(S·P) = Λ_S(P)·𝐉(P)·W(P)⁻¹` with `Λ_S = K⁻¹·Δ_y` and `W = R·𝐒_y`; (T) `𝐉(T·P) = C_T·𝐉(P)`; `det 𝐒_y ≠ 0`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem Y (v34)",
+   "v": 34,
+   "kind": "Theorem",
+   "label": "Y",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N37.n37_thmY",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N37Y.lean",
+     "line": 370,
+     "scope": "**Theorem Y** of v34. Let `Im x > 0`, `a ∈ ℂ`, and let `c₀` be admissible: the line `e^{−iδ}ℝ` through `0` passes between the kernel poles `s₋₁` and `s₀` (`n28_adm x c₀ δ 0`). Then `𝔉(z, y; q) = ν(a)·[J(a₁/b; w̃) − w̃·I((a₁−1)/b)·𝔉(−T, w̃p; p²) + w̃·p·T·I(a₁/b)·𝔉(−p²T, w̃p; p²)]` with `z = e^{2πia}`, `y = −q·e^{2πic₀}`, `a₁ = a − c₀`, `w̃ = e^{2πic₀/x}`, `T = e^{πi(2a−1)/x}`, `ν(a) = i·Φ_b(iκ/b)·e^{−πia}·e^{πic₀²/x − 2πiac₀/x}/(b·q^{1/8})`, `κ = c₀ + x/2`; at the poles `κ ∈ P` of `ν` the formula holds as a limit `c → c₀`."
+    }
+   ]
+  },
+  {
    "id": "Lemma E′ (v35)",
    "v": 35,
    "kind": "Lemma",
@@ -554,6 +590,7 @@
    "label": "M",
    "status": "partial",
    "parts": {
+    "i and ii": "proved",
     "i, 𝒥 without W": "proved",
     "iii, J₀ across the positive real axis": "proved"
    },
@@ -573,6 +610,14 @@
      "file": "lean/MockTheta/N34LMCont.lean",
      "line": 573,
      "scope": "**Proposition M (i) of v35 for `𝒥`.** Let `Im x > 0`, `κ = c₀ + x/2`, `a₁ = a − c₀`, `P = {(m + ½)x + n + ½ : m, n ≥ 0}`, and `𝒥(a, κ)` (`n34_mc_cJ`) the value of `ν(a)·J_k(a₁/b) + Σ_{0≤n<k} t_n` for some admissible line of some strip `k` (one exists for every `κ`, Lemma L). Then (a) off `P` this value does not depend on `k ∈ ℤ` (for `k < 0` the sum is `−Σ_{k≤n<0} t_n`) nor on the admissible line; (b) `𝒥 = ν·J₀` on `𝒜₀ \\ P` (`J₀` on any line admissible in the sense of v34); (c) `𝒥` is holomorphic in `(a, c₀)` on `ℂ × (ℂ \\ P)`; (d) `𝒥` is meromorphic on `ℂ²` with poles at most on `P`: `(pw̃; p²)_∞·𝒥` (`p = e^{−πi/x}`, `w̃ = e^{2πic₀/x}`) extends to an entire function `H` of `(a, c₀)`, and `(pw̃; p²)_∞` is entire in `c₀` with isolated zeros."
+    },
+    {
+     "name": "MockTheta.N37.n37_propM_i_ii",
+     "part": "i and ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N37PropM.lean",
+     "line": 153,
+     "scope": "**Proposition M (i) and (ii)** of v35. Let `Im x > 0`, `κ = c₀ + x/2`, `P = {(m + ½)x + n + ½ : m, n ≥ 0}`. (i) The first row `(1, 𝒥(a), 𝒥(a + x))` of `𝐒_y` continues from `𝒜₀` to a meromorphic function of `(a, κ) ∈ ℂ²`: on `𝒜_k`, `k ≥ 0`, `𝒥(a) = ν(a)·J_k(a₁/b) + Σ_{0≤n<k} t_n`; its poles are at most those of `ν`, on `P`. The same holds for `W = R·𝐒_y`. (ii) (S) `K·𝐉(S·P)·W(P) = Δ_y(P)·𝐉(P)` holds for all `(a, κ)`."
     }
    ],
    "parts_stated": [

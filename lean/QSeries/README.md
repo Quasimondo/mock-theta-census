@@ -411,6 +411,9 @@ RogersRamanujan, never `MockTheta`.
 - `LineHolo.lean`: holomorphy of parametric line integrals under locally uniform Gaussian bounds
   (`differentiableOn_integral_of_gauss_bound`), and one integrable Gaussian dominating function
   on compact parameter sets (`exists_gauss_dom`).
+- `RecurrenceSumW.lean`: the weighted version of the second sum: for `‖p‖ < 1`, `‖w‖ ≤ 1` and
+  `b_{m+2} = t·p^{2m+1}(b_m + p·b_{m+1})`, `Σ(−1)ᵐwᵐb_m = b₀·Σ(−tw)ᵏp^{k(k−1)}(wp; p²)_k(1 +
+  twp^{2k}) − b₁·w·Σ(−tw)ᵏp^{k(k−1)}(wp; p²)_k·p^{2k}` (`tsum_alt_w_of_rec_up`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

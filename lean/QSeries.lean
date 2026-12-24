@@ -175,6 +175,7 @@ public import QSeries.Analytic.FaddeevB
 public import QSeries.Analytic.QPochhammerJoint
 public import QSeries.Analytic.LineStrip
 public import QSeries.Analytic.LineHolo
+public import QSeries.Analytic.RecurrenceSumW
 
 /-!
 # QSeries

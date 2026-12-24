@@ -817,3 +817,11 @@ public import MockTheta.N34LPsi
 public import MockTheta.N34LIndep
 public import MockTheta.N34LRes
 public import MockTheta.N34LMCont
+public import MockTheta.N37Defs
+public import MockTheta.N37YSum
+public import MockTheta.N37AKer
+public import MockTheta.N37AThm
+public import MockTheta.N37Y
+public import MockTheta.N37SLaw
+public import MockTheta.N37T26
+public import MockTheta.N37PropM
