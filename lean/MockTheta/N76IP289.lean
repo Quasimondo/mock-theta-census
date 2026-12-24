@@ -32,17 +32,17 @@ lemma n76_ia_Nt_S {ρ φ : ℝ} (hρ : 0 < ρ) (hφ0 : 0 < φ) (hφ2 : φ < π /
   exact n76_gc_FG hρ hφ0 hφ2 rfl (n76_ia_Nt_diffOn hρ hφ0 hφ2)
     (fun v hv ↦ ((n76_P289a hτr).2.2.2 v hv).1) u hu
 
-/-- **Lemma P289** of v227 (all parts): for `τ = ρe^{iφ}`, `0 < ρ ≤ 1/2`, `0 < φ < π/2`:
+/-- **Lemma P289** of v227 (all parts): for `τ = ρe^{iφ}`, `0 < ρ`, `0 < φ < π/2`:
 (a) `𝔐`, `𝔑` are meromorphic with simple poles exactly at `û = 2πk − 2jτi`, `k ≥ 1`, `j ≥ 0`,
 which lie on `L₁` or to its right (`A(û) ≥ 2π`), all other singularities removable;
 (b) the analytic continuations to `S_φ` and the product formula there (also for the filled-in
-`𝔑` without the condition `(z; Q)_∞ ≠ 0`); (c) the bounds on `ℒ′`.
+`𝔑` without the condition `(z; Q)_∞ ≠ 0`); (c) for `|τ| ≤ 1/2`, the bounds on `ℒ′`.
 
-Scope: as in `n76_P289a`, `n76_P289b`, `n76_P289c`; `|τ| ≤ 1/2` is assumed throughout (the text
-needs it in (c) only; (a), (b) hold without it, see the part theorems).
+Scope: as in `n76_P289a`, `n76_P289b`, `n76_P289c`; `|τ| ≤ 1/2` is assumed in (c) only, as in
+the text.
 
-[formalises: v227 Lemma P289 (for |τ| ≤ 1/2 in all parts)] -/
-theorem n76_P289 {ρ φ : ℝ} (hρ : 0 < ρ) (hρ2 : ρ ≤ 1 / 2) (hφ0 : 0 < φ) (hφ1 : φ < π / 2) :
+[formalises: v227 Lemma P289] -/
+theorem n76_P289 {ρ φ : ℝ} (hρ : 0 < ρ) (hφ0 : 0 < φ) (hφ1 : φ < π / 2) :
     ((∀ u : ℂ, MeromorphicAt (n76_N (ρ * cexp (φ * I))) u ∧
       MeromorphicAt (n76_M (ρ * cexp (φ * I))) u) ∧
     (∀ u : ℂ, n76_ia_pole (ρ * cexp (φ * I)) u →
@@ -81,7 +81,7 @@ theorem n76_P289 {ρ φ : ℝ} (hρ : 0 < ρ) (hρ2 : ρ ≤ 1 / 2) (hφ0 : 0 < 
     (∀ u : ℂ, u + π / 2 ∈ n76_Sphi φ →
       n76_Nt (ρ * cexp (φ * I)) u = cexp (I * u / 2) * n76_sq (u + π / 2) *
         n48_fB (ρ * cexp (φ * I)) φ (u + π / 2) * cexp (n69_f_Psi u / (ρ * cexp (φ * I))))) ∧
-    (∀ ℓ₀ : ℝ, 0 < ℓ₀ → ℓ₀ ≤ π / 3 * Real.sin φ → ∀ l : ℝ,
+    (ρ ≤ 1 / 2 → ∀ ℓ₀ : ℝ, 0 < ℓ₀ → ℓ₀ ≤ π / 3 * Real.sin φ → ∀ l : ℝ,
       ‖n48_fB (ρ * cexp (φ * I)) φ (5 * π / 3 + l * cexp (φ * I)) - 1‖ ≤ n76_Cl ℓ₀ * ρ ∧
       ‖cexp (I * ((5 * π / 3 + l * cexp (φ * I)) - π / 2) / 2) *
         n76_sq (5 * π / 3 + l * cexp (φ * I))‖ ≤ n76_Cl ℓ₀) := by
@@ -90,6 +90,6 @@ theorem n76_P289 {ρ φ : ℝ} (hρ : 0 < ρ) (hρ2 : ρ ≤ 1 / 2) (hφ0 : 0 < 
   obtain ⟨a1, a2, a3, a4⟩ := n76_P289a hτr
   refine ⟨⟨a1, fun u hu ↦ ⟨(a2 u hu).1, (a2 u hu).2, n76_ia_A_ge hρ hφ0 hφ1 hu⟩, a3, a4⟩,
     ⟨n76_P289b hρ hφ0 hφ1, fun u hu ↦ n76_ia_Nt_S hρ hφ0 hφ1 hu⟩,
-    fun ℓ₀ h1 h2 l ↦ n76_P289c hρ hρ2 hφ0 hφ1 h1 h2 l⟩
+    fun hρ2 ℓ₀ h1 h2 l ↦ n76_P289c hρ hρ2 hφ0 hφ1 h1 h2 l⟩
 
 end MockTheta.N76

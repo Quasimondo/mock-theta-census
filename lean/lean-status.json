@@ -22330,8 +22330,7 @@
    "parts": {
     "a": "proved",
     "b": "proved",
-    "c": "proved",
-    "for |τ| ≤ 1/2 in all parts": "proved"
+    "c": "proved"
    },
    "decls": [
     {
@@ -22352,11 +22351,11 @@
     },
     {
      "name": "MockTheta.N76.n76_P289",
-     "part": "for |τ| ≤ 1/2 in all parts",
+     "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N76IP289.lean",
      "line": 45,
-     "scope": "**Lemma P289** of v227 (all parts): for `τ = ρe^{iφ}`, `0 < ρ ≤ 1/2`, `0 < φ < π/2`: (a) `𝔐`, `𝔑` are meromorphic with simple poles exactly at `û = 2πk − 2jτi`, `k ≥ 1`, `j ≥ 0`, which lie on `L₁` or to its right (`A(û) ≥ 2π`), all other singularities removable; (b) the analytic continuations to `S_φ` and the product formula there (also for the filled-in `𝔑` without the condition `(z; Q)_∞ ≠ 0`); (c) the bounds on `ℒ′`."
+     "scope": "**Lemma P289** of v227 (all parts): for `τ = ρe^{iφ}`, `0 < ρ`, `0 < φ < π/2`: (a) `𝔐`, `𝔑` are meromorphic with simple poles exactly at `û = 2πk − 2jτi`, `k ≥ 1`, `j ≥ 0`, which lie on `L₁` or to its right (`A(û) ≥ 2π`), all other singularities removable; (b) the analytic continuations to `S_φ` and the product formula there (also for the filled-in `𝔑` without the condition `(z; Q)_∞ ≠ 0`); (c) for `|τ| ≤ 1/2`, the bounds on `ℒ′`."
     },
     {
      "name": "MockTheta.N76.n76_P289a",
@@ -22366,11 +22365,6 @@
      "line": 213,
      "scope": "**Lemma P289 (a)** of v227: for `Re τ > 0`, `𝔐` and `𝔑` are meromorphic in the plane, with simple poles (order `−1`) exactly at `û = 2πk − 2jτi`, `k ≥ 1`, `j ≥ 0`; at every other point the filled-in functions `n76_Nt τ`, `n76_Mt τ` (equal to `𝔑`, `𝔐` wherever `(z; Q)_∞ ≠ 0`) are analytic, so all other singularities are removable."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
