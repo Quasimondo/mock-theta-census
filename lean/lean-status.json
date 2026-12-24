@@ -5636,7 +5636,7 @@
    "v": 98,
    "kind": "Lemma",
    "label": "P78",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the vanishing order and the tail bound": "proved"
    },
@@ -5648,6 +5648,14 @@
      "file": "lean/MockTheta/N55DP76.lean",
      "line": 398,
      "scope": "**v98 Lemma P78**, the vanishing order and the tail bound: let `ξ` be a primitive `k`-th root of unity, `j ≥ 0`, and `t_n(q) = (−qʲ)ⁿq^{n(n+1)/2}(q;q)ₙ`. Then `t_n` vanishes at `q = ξ` to the order `⌊n/k⌋` at least, and for every `M` the tail `Σ_{n≥Mk} |t_n(rξ)|` is `O((1 − r)^M)`; hence `𝒢(−qʲ; rξ) = Σ_{n<Mk} t_n(rξ) + O((1 − r)^M)`."
+    },
+    {
+     "name": "MockTheta.N69.n69_c_lemmaP78",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69CP78.lean",
+     "line": 121,
+     "scope": "**v98 Lemma P78**: let `ξ` be a primitive `k`-th root of unity, `j ≥ 0`, and `t_n(q) = (−qʲ)ⁿq^{n(n+1)/2}(q;q)ₙ`. Then `t_n` vanishes at `q = ξ` to the order `⌊n/k⌋` at least, and for every `M` the tail `Σ_{n≥Mk} |t_n(rξ)|` is `O((1 − r)^M)`. Consequently `𝒢(−qʲ; q) = Σ_n t_n(q)` has, for `q → ξ` along the radius, the asymptotic expansion given by the formal power series `Σ_n t_n(ξe^{2πiw})` in `w`: each `t_n(ξe^{2πiw})` has Taylor series divisible by `w^{⌊n/k⌋}`, so the coefficient of `w^m` of the sum is the finite sum over `n < (m + 1)k`, and for every `M`, `𝒢 − Σ_{m<M} c_m w^m = O(|w|^M)` at `q = ξe^{2πiw}`, `w = is`, `s → 0+`."
     }
    ]
   },
@@ -10965,7 +10973,7 @@
    "v": 168,
    "kind": "Lemma",
    "label": "P162",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and b and c": "proved",
     "d": "proved"
@@ -10986,13 +10994,15 @@
      "file": "lean/MockTheta/N57CP162d.lean",
      "line": 248,
      "scope": "**Lemma P162 (d)** of v168: at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, there is `C_N` with `|log|(−q)_n| − (1/(Nt))∫₀^{nt} log(1 − e^{−Ns}) ds| ≤ C_N + log(1/t)` for all `n`; so `e^{−C_N}·t·e^{h_N(nt)/t} ≤ |T_n(0)| ≤ (e^{C_N}/t)·e^{h_N(nt)/t}` and `|T_n(e)| ≤ |T_n(0)|` for even `e ≥ 0`; and `h_N″ ≤ −2`, `h_N′(u_N) = 0`, `h_N(u_N) = π²/(15N²)`, `h_N(u) ≤ π²/(6N²) − u²`."
+    },
+    {
+     "name": "MockTheta.N69.n69_c_lemmaP162",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69CP162.lean",
+     "line": 305,
+     "scope": "**v168 Lemma P162**, at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `K = 2^{N−1}N²`, `C₀ = 2^N e^{2K/N}`, `𝓡 = {z : z^N ∈ [0, 1]}`, `ν(J) = ⌊(J + M)/N⌋`. (a) For `0 < Nt ≤ 1`: `|(z; q)_i| ≤ C₀` for `z ∈ 𝓡`, `i ≥ 0`, and `|G(z)| ≤ (1 + 2C₀)/t`. (b) `|(−q)_J| ≤ 2^J (Jt)^{ν(J)}`, and `|(−q)_j| ≤ C₀|(−q)_J|` for `j ≥ J` and `0 < Nt ≤ 1`. (c) For `J ≥ 0`, `0 < δ ≤ 1` there are `C₁, C₂, c, t₀ > 0` with `|τ^{(J)}(z)| ≤ C₁|(−q)_J| + C₂t^{−1}e^{−c/t}` for `0 < t ≤ t₀`, `z ∈ 𝓡`, `|z| ≥ δ`. (d) There is `C_N` with `|log|(−q)_n| − (1/(Nt))∫₀^{nt} log(1 − e^{−Ns}) ds| ≤ C_N + log(1/t)`, so `e^{−C_N}t e^{h_N(nt)/t} ≤ |T_n(0)| ≤ (e^{C_N}/t)e^{h_N(nt)/t}`, `|T_n(e)| ≤ |T_n(0)|` (`e ≥ 0` even), for all `n` and `0 < t ≤ 1`; `h_N″ ≤ −2`, `h_N′(u_N) = 0`, `h_N(u_N) = π²/(15N²)`, `h_N(u) ≤ π²/(6N²) − u²`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -11266,7 +11276,7 @@
    "v": 180,
    "kind": "Lemma",
    "label": "P174",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
@@ -11296,6 +11306,14 @@
      "file": "lean/MockTheta/N57CP174a.lean",
      "line": 141,
      "scope": "**Lemma P174 (a)** of v180: at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, there is `C` with `|(−q)_g| ≤ C·t^{−1/2}·exp(−A(Ntg)/(N²t))` for all `g ≥ 0` and `0 < t ≤ 1`, where `A(V) = π²/6 − Li₂(e^{−V}) = ∫₀^V −log(1 − e^{−s}) ds`."
+    },
+    {
+     "name": "MockTheta.N69.n69_c_lemmaP174",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N69CP174.lean",
+     "line": 38,
+     "scope": "**v180 Lemma P174** (the weights `(−q)_g`), at `q = ζe^{−t}`, `ζ` a primitive root of unity of even order `N = 2M`, `A(V) = ∫₀^V −log(1 − e^{−s}) ds`. (a) There is `C` with `|(−q)_g| ≤ C·t^{−1/2}·exp(−A(Ntg)/(N²t))` for all `g ≥ 0`, `0 < t ≤ 1`. (b) `|(−q)_g| ≤ C·t^{⌊(g+M)/N⌋}` with `C = 2^g g^{⌊(g+M)/N⌋}`; `(−ζ; ζ)_g = 0` exactly for `g ≥ M`. (c) For real `a > 0`, `C₁` and an integer `G ≥ 0` there is `C` with `Σ_{g≥G} e^{−atg²/2+C₁tg}·|(−q)_g| ≤ C·t^{G/N−1/2}` (the series converging) for `0 < t ≤ 1`."
     }
    ]
   },
@@ -18955,6 +18973,7 @@
    "label": "271",
    "status": "partial",
    "parts": {
+    "1 at real x": "proved",
     "1 at real x, growing and decaying": "proved",
     "2": "proved"
    },
@@ -18974,6 +18993,14 @@
      "file": "lean/MockTheta/N63GCor2.lean",
      "line": 92,
      "scope": "**v248 Theorem 271 (1), first two bullets, at real `x`**: for `0 < a < 1`, `N ≥ 1`, with `t = −2πix`, `b = √x`, `I = n29_FI δ x`: (decaying) `I(a/b) = M₁(x)·(Σ_{k<N} c_k^{int}(W₁; 0)t^k + O(x^N))`, `W₁` the root of `W² + W = e^{−2πia}` with `Im W₁ < 0`, `M₁ = n51_dM a W₁ x` `= (1/(2πb))(2πt(1 + W₁)/(1 + 2W₁))^{1/2}e^{V(w₁)/t}`; (growing) `I((a−1)/b) = M₀(x)·(Σ_{k<N} c_k^{int}(W₀; 0)t^k + O(x^N))`, `W₀` the root with `Im W₀ > 0`, `M₀ = n63_g_Mgrow a W₀ x` (the root with positive real part after division by `−i`)."
+    },
+    {
+     "name": "MockTheta.N68.n68_b_thm271_one",
+     "part": "1 at real x",
+     "status": "proved",
+     "file": "lean/MockTheta/N68BHalf.lean",
+     "line": 84,
+     "scope": "**v248 Theorem 271 (1) at real `x`**: for `0 < a < 1`, `N ≥ 1`, `t = −2πix`, `b = √x`, `I = n29_FI δ x`: (decaying) `I(a/b) = M₁(x)·(Σ_{k<N} c_k^{int}(W₁; 0)t^k + O(x^N))`, `Im W₁ < 0`, `M₁ = n51_dM a W₁ x`; (growing) `I((a−1)/b) = M₀(x)·(Σ_{k<N} c_k^{int}(W₀; 0)t^k + O(x^N))`, `Im W₀ > 0`, `M₀ = n63_g_Mgrow a W₀ x`; (`e^w`-integrals at `a = ½`) `I(b ± 1/(2b)) = e^{∓2πi/3}·M(x)·(Σ_{k<N} c_k^{int}(W; 1)t^k + O(x^N))` with `W = e^{∓2πi/3}` and `M = M₁`, resp. `M₀`, at `a = ½`."
     }
    ]
   },

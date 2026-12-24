@@ -1219,3 +1219,12 @@ public import MockTheta.N65FLemmaP71
 public import MockTheta.N69DP180
 public import MockTheta.N69DC79
 public import MockTheta.N70T270
+public import MockTheta.N68ALocal
+public import MockTheta.N68BDec
+public import MockTheta.N68BGrow
+public import MockTheta.N68BHalf
+public import MockTheta.N68EEuler
+public import MockTheta.N68ERat
+public import MockTheta.N69CP78
+public import MockTheta.N69CP162
+public import MockTheta.N69CP174

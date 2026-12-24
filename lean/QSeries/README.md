@@ -690,6 +690,10 @@ RogersRamanujan, never `MockTheta`.
 - `MaassPeriod.lean`: period functions of vectors of Maass forms (Lewis–Zagier I §4, vector form):
   `F(z) − z^{−2s}WF(−1/z)` continues to `ℂ∖(−∞,0]` and is `O(|z|^{−C})` on `Re z ≥ 0`, `0 < C < 2 Re s`
   (`maass_period_function`).
+- `EulerianSigmoid.lean`: Eulerian-type polynomials `P₀ = X`, `P_{m+1} = X(1 − X)P_m′`
+  (`eul_P`); iterated derivatives of `e^{r(w − a)}Q(σ(w))`, `σ = e^w/(1 + e^w)`
+  (`eul_iteratedDeriv_exp`, `eul_iteratedDeriv`); `lao_coeff` lies in every `ℚ`-subalgebra of
+  `ι → ℂ` containing its data (`eul_lao_coeff_mem`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

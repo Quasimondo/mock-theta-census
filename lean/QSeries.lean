@@ -280,6 +280,7 @@ public import QSeries.Analytic.MaassGammaFactors
 public import QSeries.Analytic.MaassLineIntegral
 public import QSeries.Analytic.MaassPeriodMellin
 public import QSeries.Analytic.MaassPeriod
+public import QSeries.Analytic.EulerianSigmoid
 
 /-!
 # QSeries
