@@ -4628,8 +4628,16 @@
    "v": 71,
    "kind": "Theorem",
    "label": "62",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved",
+    "e": "proved",
+    "f": "proved",
+    "first part of c": "proved",
+    "first part of d": "proved",
     "second parts of c and d": "proved"
    },
    "decls": [
@@ -4640,15 +4648,79 @@
      "file": "lean/MockTheta/N73BT62.lean",
      "line": 122,
      "scope": "**Theorem 62 (c) and (d), second parts** of v71: `0 < 𝔪(q) < 1` for `0 < q < 1`, and `0 < ω(−e^{−ε}) ≤ 1 + (π/(8ε))^{1/2}` for `ε > 0`."
+    },
+    {
+     "name": "MockTheta.N73.n73b_theorem62_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62a.lean",
+     "line": 219,
+     "scope": "**Theorem 62 (a)** of v71: at `R = −e^{−ε}`, `0 < ε ≤ ε₀`: `s₀(R) > 0`, `W(R) = s₀(R) + θ` with `0 < θ < 1`, and `c·ε^κ·e^{π²/(20ε)} ≤ s₀(R) ≤ C·ε^{−κ}·e^{π²/(20ε)}`."
+    },
+    {
+     "name": "MockTheta.N73.n73b_theorem62_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62b.lean",
+     "line": 212,
+     "scope": "**Theorem 62 (b)** of v71: at `R = e^{−ε}`, `0 < ε ≤ ε₀`: `W(R) = ¼ρ₊·(1 + δ)` with `|δ| ≤ C·e^{−1.1/ε}`."
+    },
+    {
+     "name": "MockTheta.N73.n73b_theorem62_c1",
+     "part": "first part of c",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62c.lean",
+     "line": 126,
+     "scope": "**Theorem 62 (c), first part** of v71: for `0 < ε ≤ ε₀`, `𝔪(−e^{−ε}) = −¼(π/ε)^{1/2}e^{−ε/8}e^{π²/(8ε)}·(1 + δ)` with `|δ| ≤ C·e^{−π²/(8ε)}`."
+    },
+    {
+     "name": "MockTheta.N73.n73b_theorem62_d1",
+     "part": "first part of d",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62d.lean",
+     "line": 384,
+     "scope": "**Theorem 62 (d), first part** of v71: `c·ε^κ·e^{π²/(12ε)} ≤ ω(e^{−ε}) ≤ C·ε^{−κ}·e^{π²/(12ε)}` for `0 < ε ≤ ε₀`."
+    },
+    {
+     "name": "MockTheta.N73.n73b_theorem62_e",
+     "part": "e",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62d.lean",
+     "line": 408,
+     "scope": "**Theorem 62 (e)** of v71: `φ₀(e^{−ε})` and `φ₁(e^{−ε})` lie between `c·ε^κ·e^{π²/(120ε)}` and `C·ε^{−κ}·e^{π²/(120ε)}` for `0 < ε ≤ ε₀`."
+    },
+    {
+     "name": "MockTheta.N73.n73b_theorem62_f",
+     "part": "f",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62f.lean",
+     "line": 72,
+     "scope": "**Theorem 62 (f)** of v71: for `W₁ = W + E(Z)·s^h` with `E` entire, `W₁(e^{−ε})/ρ₊ → ¼ + E(0)` as `ε → 0⁺`."
+    },
+    {
+     "name": "MockTheta.N73.n73b_theorem62_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62w.lean",
+     "line": 30,
+     "scope": "**Theorem 62 (c)** of v71: `𝔪(−e^{−ε}) = −¼(π/ε)^{1/2}e^{−ε/8}e^{π²/(8ε)}·(1 + δ)` with `|δ| ≤ C·e^{−π²/(8ε)}` for `0 < ε ≤ ε₀`; and `0 < 𝔪(q) < 1` for `0 < q < 1`."
+    },
+    {
+     "name": "MockTheta.N73.n73b_theorem62_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62w.lean",
+     "line": 43,
+     "scope": "**Theorem 62 (d)** of v71: `c·ε^κ·e^{π²/(12ε)} ≤ ω(e^{−ε}) ≤ C·ε^{−κ}·e^{π²/(12ε)}` for `0 < ε ≤ ε₀`; and `0 < ω(−e^{−ε}) ≤ 1 + (π/(8ε))^{1/2}`."
+    },
+    {
+     "name": "MockTheta.N73.n73b_theorem62",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N73BT62w.lean",
+     "line": 64,
+     "scope": "**Theorem 62** of v71. Let `0 < ε ≤ ε₀`. (a) At `R = −e^{−ε}`: `s₀(R) > 0`, `W(R) = s₀(R) + θ` with `0 < θ < 1`, and `s₀(R)` lies between `c·ε^κe^{π²/(20ε)}` and `C·ε^{−κ}e^{π²/(20ε)}`; (b) at `R = e^{−ε}`: `W(R) = ¼ρ₊(1 + δ)`, `|δ| ≤ C·e^{−1.1/ε}`; (c) `𝔪(−e^{−ε}) = −¼(π/ε)^{1/2}e^{−ε/8}e^{π²/(8ε)}(1 + δ)`, `|δ| ≤ Ce^{−π²/(8ε)}`, and `0 < 𝔪(q) < 1`; (d) the bounds for `ω(e^{−ε})` (rate `π²/12`) and `ω(−e^{−ε})`; (e) those for `φ₀(e^{−ε})`, `φ₁(e^{−ε})` (rate `π²/120`); (f) `W₁(e^{−ε})/ρ₊ → ¼ + E(0)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d",
-    "e",
-    "f"
    ]
   },
   {

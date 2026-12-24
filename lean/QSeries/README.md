@@ -858,6 +858,9 @@ RogersRamanujan, never `MockTheta`.
 - `PgramSimplePole.lean`: the residue theorem on a parallelogram for functions with at most
   simple poles, residues given as limits of `(w − p)f(w)` (`pgramInt_eq_sum_residues_of_tendsto`);
   `(z − y)f(z)` has a limit at points of order `≥ −1`; bounds on compacts from local bounds.
+- `DecreasingLaplaceMax.lean`: the data of `DecreasingLaplaceSum.lean` from an antiderivative:
+  `G(x) = F(x) − F(0)` for `F′ = g` on `x > 0` (`lapG_eq_of_deriv`, `lapG_integrableOn_of_deriv`),
+  and `ξ*` with `g(βξ*) = 2aξ*` maximises `Φ` (`lapPhi_le_of_root`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

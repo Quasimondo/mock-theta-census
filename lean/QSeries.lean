@@ -378,6 +378,7 @@ public import QSeries.Ball.Dilog
 public import QSeries.Analytic.SectorStripPL
 public import QSeries.Analytic.QPochhammerUpperLog
 public import QSeries.Analytic.PgramSimplePole
+public import QSeries.Analytic.DecreasingLaplaceMax
 
 /-!
 # QSeries
