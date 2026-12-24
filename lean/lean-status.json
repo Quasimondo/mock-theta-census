@@ -960,6 +960,49 @@
    ]
   },
   {
+   "id": "Theorem 19",
+   "v": 28,
+   "kind": "Theorem",
+   "label": "19",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "a and b": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N62.n62_u_thm19a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N62UThm19.lean",
+     "line": 145,
+     "scope": "**v28 Theorem 19 (a).** For `0 < ε ≤ 10°` and `x = r·e^{iε}`, `r → 0⁺`: `|ψ₁*(q)| = A·|t|^{−1/2}·e^{λ₁(ε)/|t|}·(1 + o(1))` and the same for `ψ₀*`, where `λ₁(ε) = Cl₂(π/3)·cos ε − (π²/3)·sin ε`, `A = (π/√3)^{1/2}`, `|t| = 2πr`."
+    },
+    {
+     "name": "MockTheta.N62.n62_u_thm19b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N62UThm19.lean",
+     "line": 200,
+     "scope": "**v28 Theorem 19 (b).** For `0 < ε ≤ 2.5°` and `x = r·e^{iε}`, `r → 0⁺`: `|f₁*(q)| = 2A·|t|^{−1/2}·e^{λ₂(ε)/|t|}·(1 + o(1))` and the same for `f₀*`, where `λ₂(ε) = Cl₂(π/3)·cos ε − (7π²/3)·sin ε`, `A = (π/√3)^{1/2}`, `|t| = 2πr`."
+    },
+    {
+     "name": "MockTheta.N62.n62_u_thm19",
+     "part": "a and b",
+     "status": "proved",
+     "file": "lean/MockTheta/N62UThm19.lean",
+     "line": 267,
+     "scope": "**v28 Theorem 19 (a), (b).** Along the ray `x = r·e^{iε}`, `r → 0⁺`, with `|t| = 2πr`, `A = (π/√3)^{1/2}`, `λ₁(ε) = Cl₂(π/3)·cos ε − (π²/3)·sin ε` and `λ₂(ε) = Cl₂(π/3)·cos ε − (7π²/3)·sin ε`: for `0 < ε ≤ 10°`, `|ψ₁*|, |ψ₀*| = A·|t|^{−1/2}·e^{λ₁(ε)/|t|}·(1 + o(1))`, and for `0 < ε ≤ 2.5°`, `|f₁*|, |f₀*| = 2A·|t|^{−1/2}·e^{λ₂(ε)/|t|}·(1 + o(1))`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Proposition C1",
    "v": 29,
    "kind": "Proposition",
