@@ -154,6 +154,8 @@ public import QSeries.Analytic.ParamHolo
 public import QSeries.Analytic.SinhFourier
 public import QSeries.Analytic.Faddeev
 public import QSeries.Analytic.FaddeevProduct
+public import QSeries.Analytic.GaussLine
+public import QSeries.Analytic.QPochhammerExpLower
 
 /-!
 # QSeries

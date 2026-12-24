@@ -81,6 +81,39 @@
    ]
   },
   {
+   "id": "Lemma Φ (v16)",
+   "v": 16,
+   "kind": "Lemma",
+   "label": "Φ",
+   "status": "partial",
+   "parts": {
+    "i, Re b² > 0": "proved",
+    "ii, Re b² > 0, analyticity and the functional equations": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N33.n33_lemmaPhi_i",
+     "part": "i, Re b² > 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N33Phi.lean",
+     "line": 71,
+     "scope": "**Lemma Φ (i)** of v16 for `Re b² > 0`: Faddeev's integral `Λ(w)`, `w = 2πby`, is the logarithm of the product formula, `Φ_b(y) = e^{Λ(2πby)}`. For `Im x > 0` it is the product formula of v12, `(−q^{1/2}e^{2πby}; q)_∞/(−p·e^{2πy/b}; p²)_∞` (`z9_Phi x`); for `Im x < 0` it is the product formula at the modulus `1/x`, that is `Φ_{1/b}` (`z9_Phi x⁻¹`, `√(1/x) = 1/b`)."
+    },
+    {
+     "name": "MockTheta.N33.n33_lemmaPhi_ii",
+     "part": "ii, Re b² > 0, analyticity and the functional equations",
+     "status": "proved",
+     "file": "lean/MockTheta/N33Phi.lean",
+     "line": 97,
+     "scope": "**Lemma Φ (ii)** of v16 for `Re b² > 0`, without the inversion relation: Faddeev's integral `Λ(w)` is holomorphic in `(x, w)` (`x = b²`), and `e^{Λ}` satisfies the two functional equations `Φ_b(z − ib^{±1}/2) = (1 + e^{2πb^{±1}z})·Φ_b(z + ib^{±1}/2)`, which in the variable `w = 2πbz` read `e^{Λ(w − πix)} = (1 + e^w)·e^{Λ(w + πix)}` and `e^{Λ(w − πi)} = (1 + e^{w/x})·e^{Λ(w + πi)}`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
    "id": "Theorem Z (v18)",
    "v": 18,
    "kind": "Theorem",
@@ -313,7 +346,7 @@
    "v": 30,
    "kind": "Proposition",
    "label": "E",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "across the positive real axis": "proved"
    },
@@ -325,6 +358,14 @@
      "file": "lean/MockTheta/N29PropE.lean",
      "line": 435,
      "scope": "**Proposition E of v30 across the positive real axis.** For `0 < δ < π/2` there is an open neighbourhood `U` of `(0, ∞)` on which `I(u)` and `J(u)` along `e^{−iδ}ℝ` — `n21_I x δ u`, `n21_J x δ u` for `Im x > 0` and `n21_I x⁻¹ δ u`, `n28_Jline x 1 δ 0 u` for `Im x < 0` — are restrictions of functions holomorphic in `(x, u)` on `U × ℂ`."
+    },
+    {
+     "name": "MockTheta.N33.n33_propE",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N33PropE.lean",
+     "line": 320,
+     "scope": "**Proposition E of v30.** For every `u ∈ ℂ` and every admissible `δ₀` (`0 < δ₀ < π/2 − |arg b|`, `b = √x`) the integrals `I(u) = ∫ e^{−πiy² + 2πuy}/Φ_b(y) dy` and `J(u) = ∫ e^{−πiy² + 2πuy}/(Φ_b(y)(1 + e^{2πy/b})) dy` along `e^{−iδ₀}ℝ` converge absolutely, do not depend on `δ₀`, and are holomorphic in `(u, x)` on `ℂ × (ℂ \\ (−∞, 0])`. For `Im x > 0` they are the integrals of v12. Hence `𝐒(a, x)` is holomorphic in `(a, x)` for `x ∈ ℂ \\ (−∞, 0]`, and `det 𝐒` is given by the formula of Theorem 20 there; in particular `𝐒` is invertible."
     }
    ]
   },
@@ -399,6 +440,54 @@
      "line": 318,
      "scope": "**Lemma W** (v33), complete: the step (`lemmaW_v33`) and the iteration (`lemmaW_v33_word`)."
     }
+   ]
+  },
+  {
+   "id": "Lemma E′ (v35)",
+   "v": 35,
+   "kind": "Lemma",
+   "label": "E′",
+   "status": "partial",
+   "parts": {
+    "near the positive real axis": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N33.n33_m_lemmaE",
+     "part": "near the positive real axis",
+     "status": "proved",
+     "file": "lean/MockTheta/N33MLine.lean",
+     "line": 398,
+     "scope": "**Lemma E′ of v35 near a point `a > 0` of the positive real axis.** Let `0 < δ < π/2`, `y₀ ∈ ℂ`, and suppose that the line `L = y₀ + e^{−iδ}ℝ` contains no zero of `Φ_b` (no pole of the continuation `Ψ` of `1/Φ_b`, `n29_Psi`) for all `x` near `a`, and no pole of the kernel `1/(1 + e^{2πy/b}/w̃)`, `w̃ = e^{2πic₀/x}`, for all `(x, c₀)` near `(a, c₀*)`. Then there is `C` with `|1/Φ_b(y)| ≤ C` for `s ≤ 0`, `|e^{πiy²}/Φ_b(y)| ≤ C` for `s ≥ 0` and `|1/(1 + e^{2πy/b}/w̃)| ≤ C` on `L`, `y = y₀ + s·e^{−iδ}`, for all `(x, c₀)` near `(a, c₀*)`."
+    }
+   ],
+   "parts_stated": [
+    "a"
+   ]
+  },
+  {
+   "id": "Proposition M (v35)",
+   "v": 35,
+   "kind": "Proposition",
+   "label": "M",
+   "status": "partial",
+   "parts": {
+    "iii, J₀ across the positive real axis": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N33.n33_m_propM",
+     "part": "iii, J₀ across the positive real axis",
+     "status": "proved",
+     "file": "lean/MockTheta/N33PropM.lean",
+     "line": 279,
+     "scope": "**Proposition M (iii) of v35 across the positive real axis, for `J₀` on a shifted line.** For fixed `δ` and `h₀` there is an open set `U ⊆ ℂ²` that contains every `(a, c₀)` with `a > 0` at which the line `e^{−iδ}(ih₀ + ℝ)` is admissible for the strip `0` (`n28_adm`), on which the line stays admissible, and such that the kernel integral `J₀(v)` along this line — `n33_m_Jup x c₀ δ h₀ v` for `Im x > 0` and `n28_Jline x (e^{2πic₀/x}) δ h₀ v` for `Im x < 0` — is the restriction of a function holomorphic in `(x, c₀, v)` on `U × ℂ`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {

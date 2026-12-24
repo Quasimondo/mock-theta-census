@@ -787,3 +787,15 @@ public import MockTheta.N29Psi
 public import MockTheta.N29Glue
 public import MockTheta.N29Bound
 public import MockTheta.N29PropE
+public import MockTheta.N33Phi
+public import MockTheta.N33EBase
+public import MockTheta.N33EBound
+public import MockTheta.N33EHolo
+public import MockTheta.N33ERegion
+public import MockTheta.N33EGlobal
+public import MockTheta.N33PropE
+public import MockTheta.N33MInv
+public import MockTheta.N33MBound
+public import MockTheta.N33MAdm
+public import MockTheta.N33MLine
+public import MockTheta.N33PropM

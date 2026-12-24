@@ -383,6 +383,15 @@ RogersRamanujan, never `MockTheta`.
   `e^{F(w)}·(−e^{−πi/x}e^{w/x}; e^{−2πi/x})∞ = (−e^{πix}e^w; e^{2πix})∞` for `Im x > 0`
   (`fad_product_upper`) and `e^{F(w)}·(−e^{−πix}e^w; e^{−2πix})∞ = (−e^{πi/x}e^{w/x}; e^{2πi/x})∞`
   for `Im x < 0` (`fad_product_lower`), both for `Re x > 0`.
+- `GaussLine.lean`: on a line `y = y₀ + r·e^{−iδ}`, `0 < δ < π/2`,
+  `‖e^{−πiy² + 2πuy}‖ ≤ exp(π‖y₀‖² + 2π‖u‖‖y₀‖ + (2π‖y₀‖ + 2π‖u‖)|r| − π sin(2δ) r²)`
+  (`gaussLine_norm_le`); if `A(p, r)` is a.e. strongly measurable in `r`, holomorphic in `p ∈ V`
+  (open, finite-dimensional) and `‖A(p, r)‖ ≤ Ce^{K|r|}`, then
+  `(p, u) ↦ ∫ e^{−πiy² + 2πuy}A(p, r) dr` is holomorphic on `V × ℂ`
+  (`differentiableOn_integral_gaussLine`) and the integrand is integrable (`integrable_gaussLine`).
+- `QPochhammerExpLower.lean`: for `‖a‖ ≤ α < 1` and `‖q‖ ≤ ρ < 1`,
+  `exp(−α/((1 − α)(1 − ρ))) ≤ ‖(a; q)∞‖ ≤ exp(α/(1 − ρ))`
+  (`norm_qPochhammerInf_ge_exp_of_le`, `norm_qPochhammerInf_le_exp_of_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
