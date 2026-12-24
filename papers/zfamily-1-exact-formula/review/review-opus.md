@@ -191,6 +191,16 @@ Fable asked for a confirmation of the new list "Of the analytic sections the fol
 
     Suggestion: name these two in place of (or next to) `n47_lemmaR1`, `n47_lemmaR2`. Everything else in the paragraph and in §1.4 matches: Lemma 5.1, Lemmas 5.2 (i)–(iii) and 5.3 (iii) for 0 < |x| ≤ ¼, |arg x| ≤ π/3, Proposition 9.1 for real x > 0, Lemma 6.2 (`n51_lemmaL`), Theorem 2.3 at real x (`n51_dec_thm7`, `n51_grow_thm13`), Theorem 2.4 (`n51_thm14`, every even X ≥ 2, real a ≤ 1), and Theorem 2.5 in the form stated (`n51_thm15`; its Main is the paper's Π). All are status proved, without hypotheses, and Theorem 2.3 for complex x is correctly listed as not formalised.
 
+## From stress test 24d (24 Dec 2026; report `docs/psi-star-stress-test-v24d.md`)
+
+No statement is violated; the numbers of Section 12 are confirmed (0.9653 against 0.966; the Remark 10.6 quotients bracket 0.99943 at X = 1600; 0.004–0.009 at x = 1/64), and all 22 Lean names of Section 12 exist. The tester proposes five text changes; I checked them against the text and agree with all five. They are for Fable to apply (I do not edit `main.tex`):
+
+17. **Remark 10.7, the constant (line ~938).** "X times it being between 0.25 and 0.53" is the value at X = 50; the limits are 0.255, 0.557, 0.368 at a = 0.3, ½, 0.75. Suggested: "X times it tends to 0.26, 0.56 and 0.37 at a = 0.3, ½, 0.75 (0.53 at X = 50)". This refines my point 3.
+18. **Remark 10.7, the edges.** Numerically only C(a) as a → 0 is large (X|ρ₁| ≈ 13 at a = 0.05, ≥ 49 at a = 0.01, where w₀ nears Im w = π); as a → 1 it stays small (X|ρ₁| = 1.15, X|ρ₂| = 0.011 at a = 0.99). The sentence "where the critical points approach the edge of the strip" is true as a statement about the proofs; one clause on the asymmetry would help.
+19. **Lemma 10.3, proof (line ~853).** "δ′ = δ − β ≥ δ/2" needs β ≤ δ/2, i.e. arg x ≤ δ; the proof assumes arg x ≤ π/6, which suffices only for δ = π/6 (the δ used for Theorem 2.4). Either fix δ = π/6 in the lemma or assume arg x ≤ δ (no cost as x → x₀). Nit in the same paragraph: for non-real b the moduli of the zeros of Φ_b are ≥ cos β, not ≥ 1; "at least ½" would do. This completes my point 11, which checked only the pointwise convergence.
+20. **Theorem 2.3 (line ~168).** One clause "(then x is in the range of Section 5)" would tie "0 ≤ arg x ≤ π/3, x → 0" to the range defined only in Section 5.
+21. **Optional, Remark 8.2.** Numerically (ii) holds in the whole range at a = 0.3, 0.5, 0.8 (at arg x = π/3 with (ratio − 1)/|t| ≤ 0.18), so ε(a) ≈ 0.6°–2° is an artefact of the proof.
+
 ## Still to read
 
 The whole text once more at stage 6 (after L11 and Mario's decisions), together with the ZIP run.
