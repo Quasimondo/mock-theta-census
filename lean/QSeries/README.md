@@ -187,6 +187,16 @@ RogersRamanujan, never `MockTheta`.
 - `BinQuadGenus.lean`: for squarefree `D ≡ 3 (mod 4)`, `4 ∣ h(−D)` if `ω(D) ≥ 3`
   (`four_dvd_card_red`) and Rédei's `h(−pq) ≡ 2` or `0 (mod 4)` as `(p/q) = −1` or `+1`
   (`card_red_mul_mod_four`); ambiguous forms (`card_amb`).
+- `SqrtNegTen.lean`: `ℤ[√−10]` as `QuadraticAlgebra ℤ (-10) 0`, as `SqrtNegFive.lean`: a Dedekind
+  domain of class number `2`; `p ≠ 2, 5` split or inert as `(−10/p) = χ₋₈(p)χ₅(p)`
+  (`legendreSym_neg_ten`); the number of ideals of norm `M` is `Σ_{d∣M} χ₋₈(d)χ₅(d)`
+  (`rI_eq_rD`); ideals of norm `≡ ±1 (mod 5)` are principal (`exists_eq_span`, pigeonhole and
+  the ideals of norm `≤ 11`); hence `#{(s, k) ∈ ℤ² : s² + 10k² = M} = 2Σ_{d∣M} χ₋₈(d)χ₅(d)` for
+  `M ≡ ±1 (mod 5)` (`card_sq_add_ten_sq`).
+- `DivisorPairing.lean`: for a completely multiplicative `±1`-valued `f` with `f(N) = 1`, `N` not
+  a square, `Σ_{d∣N} f(d) ≡ 2#{d ∣ N : d² < N} (mod 4)` (`sum_divisors_modEq_four`); the integer
+  solutions of `s² + ck² = M` are `4` times the positive ones if none has a zero coordinate
+  (`card_quadrants`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

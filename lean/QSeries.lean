@@ -184,6 +184,8 @@ public import QSeries.Arithmetic.BinQuadForm
 public import QSeries.Arithmetic.BinQuadHecke
 public import QSeries.Arithmetic.BinQuadGenusPsi
 public import QSeries.Arithmetic.BinQuadGenus
+public import QSeries.Arithmetic.SqrtNegTen
+public import QSeries.Arithmetic.DivisorPairing
 
 /-!
 # QSeries
