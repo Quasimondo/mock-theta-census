@@ -15103,7 +15103,7 @@
    "v": 175,
    "kind": "Corollary",
    "label": "40",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "ii and iii": "proved"
    },
@@ -15115,6 +15115,14 @@
      "file": "lean/MockTheta/N75OT174.lean",
      "line": 305,
      "scope": "**v175 Corollary 40 (ii), (iii).** (ii) For every primitive root `ζ` of even order `N = 2M`, the zeros of Observation M50 (a) of v174 are zeros: `Ξ_{2i,2j}(ζ) = 0` for `i + j ≡ 0 mod N` with `i` odd, and, if `4 ∣ N`, for `(i, j) ≡ (N/2, N/2 + 1)` or `(N/2 + 1, N/2)`; for the sign twist the same with `i` replaced by `i + N/2` (Theorem 173 (v)). (iii) For odd `k`, `|𝔉(−2k, 2k)| ≤ (C/t²)e^{π²/(15N²t)}` (exponent at most `1/60`), so `𝔉(−2k, 2k)/E₂ → 0`, while `d1243 = 𝔉(2, 2)` has `d1243/(t·d1151) → 1/4` at `q = −1`, where `Ξ_{2,2}(−1) = Ξ_{−2,2}(−1)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_qq_corollary40",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77QC40.lean",
+     "line": 116,
+     "scope": "**v175 Corollary 40.** (i) Each of the 24 functions of the four classes without saddle volume has its census exponent proved, with a leading term, at `q = −1` or `q = 1` (`n77_qq_cor40i`); (ii) the zeros of Observation M50 (a) of v174 are zeros for every `N`; (iii) `𝔉(−2k, 2k)` with `k` odd has the exponent at most `1/60` at every root of even order, while `d1243/(t·d1151) → 1/4` at `q = −1`, where `Ξ_{2,2}(−1) = Ξ_{−2,2}(−1)`."
     }
    ]
   },
