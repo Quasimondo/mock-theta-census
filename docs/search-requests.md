@@ -124,6 +124,11 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
     - **Theorem 1.9 (p. 11)** adds a second variable x ("behaves like a Jacobi variable", p. 10) and has state integrals ∫Φ_b(x + ibu)Φ_b(x − ibu)·(same kernel) dx ((44)). This is the analogue of our statement (2) with y.
     - Their proofs go through monodromy and Theorem 1.2: Ω_T = I and Ω_S on ℂ × ℂ′ give all γ.
     - The objects are knot equations. There is no Nahm sum of our type, and no mock theta function.
+  - **(a), second source (added 25 Dec 2026, later; from the text layer, not yet from page images):** Wheeler's thesis (Bonn 2023, local `papers/Wheeler_thesis_Bonn_2023.pdf`, item B38).
+    - Definition 23 (Ch. 8, "Quantum Jacobi form"): f on ℂ × (h ∪ ℚ ∪ h̄) with f(z/(cτ + d); γτ) = j(τ; γ)Ω_γ(z; τ)f(z; τ) and f(z + τ; τ) = A(z; τ)f(z; τ).
+    - Theorem A–41: Φ_γ(u; τ) is holomorphic for u ∈ ℂ and τ ∈ ℂ′_γ, "equivalent to proving that (e(u); e(τ))∞ is a quantum Jacobi form with cocycle Φ_γ(u; τ)". The thesis attributes the extension to ℂ′_γ to its ref. [58], "in slightly less generality". This is the SL₂(ℤ)-extended Faddeev function that the missing anchor was about.
+    - Relevant to (c) as background: §7.9–7.10 treat mock theta functions through inhomogeneous q-difference families (f_m of the third order, (7.103)–(7.104)) and a t-deformation F₊(t; q) of the seventh-order functions with its full-lattice partner, via q-Borel resummation. Conjecture 8 says F₋ − F₊ is a Jacobi form of index 0 (Storzer–Wheeler). No state-integral frame and no fifth-order functions.
+    - To be read from the pages before it is cited (see the reply of 25 Dec).
   - **(b) Garoufalidis–Wheeler, p. 10, after Theorem 1.7:** "M is modular on an index three subgroup Γ′ of SL₂(ℤ) (conjugate to the θ subgroup and to the congruence subgroup Γ₀(2)) and if γ ∈ Γ′ then Ω_{U,γ} = Ω_{V,γ} is independent of λ and modular. The corresponding state integrals are defined in forthcoming work [27]."
     - The cocycle they write down by state integrals is the one for all of SL₂(ℤ), after averaging the monodromy ((33); the same in Theorems 1.8 and 1.9; p. 17 explains the averaging).
     - So a cocycle on (a conjugate of) Γ₀(2) appears, with its state integrals deferred to [27]. A cocycle of state integrals written out on Γ₀(2) itself was not found.
