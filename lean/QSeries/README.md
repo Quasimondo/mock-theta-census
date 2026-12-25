@@ -981,6 +981,9 @@ RogersRamanujan, never `MockTheta`.
 - `SlitContinuation2.lean`: continuation from the lower half plane along any open preconnected
   set meeting it (`eqOn_of_preconnected_lower`); a function continuous at `c` that is constant off
   a countable set takes that value at `c` (`eq_of_countable_compl_continuousAt`).
+- `LocMerReflect.lean`: `LocMer.reflect`, a locally meromorphic `f` reflected by
+  `p ↦ conj (f (v − star p))` is locally meromorphic on the reflected set, with the reflected pole
+  sets.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
