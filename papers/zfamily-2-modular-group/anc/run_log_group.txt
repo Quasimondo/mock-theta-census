@@ -1,0 +1,14 @@
+PASS  1. The Euclid word multiplies to g (220 elements)  (largest error 0.0)
+    g = (3, 2, 4, 3)  word [1, 2, 1]
+PASS  2. Theorem 7.3 (i) for (3 2; 4 3)  (largest error 1.51e-26)
+    words: [2, 1, 0] [1, 2, 1] [1, 1, 1]
+PASS  3. Theorem 7.5: Omega and Lambda for two words of gamma  (largest error 1.06e-26)
+PASS  4a. Lemma 7.4 for (3 2; 4 3), the shift a + 1 (tolerance 1e-15, see the comment)  (largest error 1.88e-20)
+PASS  4b. Lemma 7.4 for (3 2; 4 3), the shift a + x  (largest error 1.37e-21)
+PASS  5a. Lemma 8.1: the trace of the product of the A does not depend on z  (largest error 1.27e-30)
+PASS  5b. Lemma 8.1: the leading coefficient of the other trace is (-1)^h p^(h(h+1))  (largest error 2.4e-30)
+failures: 0
+
+real	5m37.724s
+user	5m37.397s
+sys	0m0.016s

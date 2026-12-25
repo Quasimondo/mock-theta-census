@@ -1,0 +1,8 @@
+PASS  1. Phi_1 from the dilogarithm against Faddeev's integral  (largest error 1.88e-21)
+PASS  2. S(a, 1): det S, and C S(a, 1) = S(a + 1, 1) = S(a, 1) A(z)  (largest error 8.85e-29)
+PASS  3. Proposition 8.3 at order 0, both columns  (largest error 3.56e-31)
+failures: 0
+
+real	0m27.420s
+user	0m27.352s
+sys	0m0.008s
