@@ -214,6 +214,29 @@ No statement is violated. With the contour 𝖢 the edge values reproduce the fi
 
 26. **Correction to point 22.** For even X the bump term is −W·z^{X/2}·e^{3πiX/5}·e^{−2κ}, with a fifth root of unity independent of a (invisible in 25d, where all X had X/2 ≡ 0 mod 5). Its modulus, and so sup_X X|ρ₁| ≈ |W|π/(e·Vol(z)) ≈ 0.62/a, is unchanged and is now confirmed at a = 0.002 (309.4 at X = 520, predicted 309.2) and a = 0.005 (124.3 at X = 208, predicted 123.7). Remark 10.7 as written by the author names the term as −E_dec/Π, which carries the right phase, so **nothing in the paper needs correcting**; the formula of my point 22 should not be used. Near a = 1, X|ρ₁| = 1.152 for all X ≤ 1600 (a = 0.95, 0.98), as the remark says. Theorem 2.3 (ii) holds at complex x down to |x| = 0.002, with ratio = 1 + c₁(a)t + … and one complex c₁ per a.
 
-## Still to read
+## Final reading before submission (25 Dec 2026, at `e866d95`; Mario: 'one more reading … ready for submission?')
 
-The whole text once more at stage 6 (after L11 and Mario's decisions), together with the ZIP run.
+Read: the whole of `main.tex` (1160 lines), with most attention on the text changed since `65bda72` (Remark 10.7, Lemma 10.4, the remark after Theorem 2.5, Remark 8.2, Section 12), the package and the metadata.
+
+Checked mechanically:
+- `hexagon-submission.zip` is in step with the folder. `main.tex` and all ten files of `anc/` are byte-identical to the committed ones. Built from the unpacked ZIP: 28 pages, no undefined reference, no overfull box, no multiply-defined label.
+- Every `\bibitem` (20) is cited at least once.
+- Every Lean declaration named in Section 12 (24 names) exists in `lean/MockTheta/` under the file named. The Lean version 4.36.0 matches `lean/lean-toolchain`.
+- "the second, third and fourth also use numpy" matches the imports (saddle, even, edge).
+
+Checked numerically, with my own lines and not the ancillary programs:
+- Remark 10.7: sup_X X|W|e^{−2κ} = |W|π/(e·Vol) (the maximum at X = π/Vol), and |W|π/(e·Vol)·a = 0.618 at a = 0.01, 0.02, 0.05. So "about 0.62/a" holds.
+- The phase rate 2πa + Re ΔV/(2π) gives πa + 3π/5 per unit X near a = 0, which agrees with point 26.
+- Remark 10.6: Vol(−1) = 1.0149416, and the prefactors 3^{−1/4}(X/2)^{1/2} = (2/X)·3^{−1/4}(X/2)^{3/2} agree.
+
+Points 3, 10, 16, 17, 18, 19, 22, 23, 26 are in the text, with the phase resolved. Point 20 was not taken; this is fine, since x → 0 with arg x ≤ π/3 is eventually in the range. Points 21, 24, 25 are optional and were not taken.
+
+**Verdict: the mathematics is ready. Nothing found affects a statement or a proof.** Before uploading, the following remain:
+
+27. **[must] Date line (line 41):** "Draft, 24 December 2026." should become the submission date, without "Draft".
+28. **[nit] Line 36:** the `\todo` macro is defined but never used and can be deleted.
+29. **[nit] Remark 10.7 (line 938):** "In the computations of Section 12" is written out by hand. Use `Section \ref{sec:comp}`. The number is right today.
+30. **[for Mario] Metadata `provenance`:** it credits Claude Opus 5.5 with three things: the Lean formalisation, the reading of the literature from page images, and the stress tests. In the repository these were done by separate sessions: the Lean session, the local research instance, and the stress-test instances. The provenance text and the paper's section "Use of AI tools" are right only if all of those sessions ran on Opus 5.5. Mario should confirm the model of each (README item (2), the declarations, is his anyway).
+31. **[nit] Metadata `abstract`:** "without computer assistance" sits two sentences before "All theorems … are formalised in Lean 4". Writing "the written proofs do not depend on computation" would avoid a reader seeing a contradiction. This is optional.
+
+If points 27 to 29 are applied, `main.tex` changes, so the ZIP has to be rebuilt.
