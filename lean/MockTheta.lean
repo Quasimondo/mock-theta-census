@@ -2073,3 +2073,6 @@ public import MockTheta.N77AC86
 public import MockTheta.N77AC85
 public import MockTheta.N77AT234
 public import MockTheta.N77AC90
+public import MockTheta.N77ECore
+public import MockTheta.N77EP285e
+public import MockTheta.N77EP285

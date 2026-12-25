@@ -22969,7 +22969,9 @@
     "b": "proved",
     "c": "proved",
     "d": "proved",
-    "f, with 0.0101 for the text's 0.0102": "proved"
+    "e": "proved",
+    "f, with 0.0101 for the text's 0.0102": "proved",
+    "with the zero count for the winding number, 0.0101 for 0.0102": "proved"
    },
    "decls": [
     {
@@ -23011,6 +23013,22 @@
      "file": "lean/MockTheta/N76SRay.lean",
      "line": 150,
      "scope": "**Lemma P285 (c)** of v225: on the ray `Γ_R = {p + re^{iπ/6} : r ≥ 0}`, `|f| ≥ 0.468` and `59.7° ≤ arg f ≤ 66.0°`; for `r ≥ 16`, `f = (r²/2)e^{iπ/3}(1 + δ)` with `|δ| ≤ 0.08`."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemP285",
+     "part": "with the zero count for the winding number, 0.0101 for 0.0102",
+     "status": "proved",
+     "file": "lean/MockTheta/N77EP285.lean",
+     "line": 37,
+     "scope": "**Lemma P285** of v225, parts (a) to (f): (a) `|f| ≥ 0.482` on `∂G″`, the zero count and the lifts in `G″`; (b) the points `x_♭ = −1.47` and `p`; (c) the ray `Γ_R`; (d) the statement (K); (e) the seven inequalities in `σ`; (f) `γ < 0.3975`, the sets in `|Ξ| ≤ 0.46` and the two half-plane bounds."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemP285_e",
+     "part": "e",
+     "status": "proved",
+     "file": "lean/MockTheta/N77EP285e.lean",
+     "line": 156,
+     "scope": "**Lemma P285 (e)** of v225: for `0.35 ≤ σ ≤ 20`, `φ = arctan σ`, `γ = γ(σ)`: (e1) `Re(e^{−iφ}f(x_♭)) ≥ γ + 0.03`; (e2) `ρ*cos(θ* − φ) ≥ γ + 0.06`; (e3) `0.468·min(cos(59.7° − φ), cos(66.0° − φ)) ≥ γ + 0.06`; (e4) `(π²/3)cos φ ≥ γ + 0.09`; (e5) `Re(e^{−iφ}f(x)) + π·x̂·cos φ ≥ γ + 0.007` for real `x` with `x̂_♭ ≤ x̂ ≤ π/3`; (e6) `0.411·cos φ + (V/2)·sin φ ≥ γ + 0.2`; (e7) `6.5·cos φ ≥ γ + 0.3`."
     }
    ],
    "parts_stated": [
