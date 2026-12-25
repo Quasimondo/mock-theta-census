@@ -30723,9 +30723,18 @@
    "label": "P373",
    "status": "partial",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "ii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_oo_P373_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP373L.lean",
+     "line": 365,
+     "scope": "**v275 Lemma P373 (ii).** On `ℂ × ℂ × (ℂ \\ (−∞, 0])`: `W(σ_xP) = W(P)𝐀_y(P)`, `W(σ₁P) = 𝐀_y(σ_x⁻¹S·P)W(P)`, `W(τ_xP) = W(P)𝐁_y(P)`, `W(τ₁P) = 𝐁_y(τ_x⁻¹S·P)W(P)`; for every `(m, n, r, s) ∈ ℤ⁴`, `W(λ_{m,n;r,s}P)⁻¹ = 𝐌_{n,s}(P)⁻¹W(P)⁻¹𝐌_{−m,−r}(S·P)`; and for `Ω_{S⁻¹}(P) = conj W(ρ₀P)⁻¹` on `ℂ × ℂ × (ℂ \\ [0, ∞))`, `Ω_{S⁻¹}(λ_{m,n;r,s}P) = 𝐌_{n,s}(P)⁻¹Ω_{S⁻¹}(P)𝐌_{m,r}(S⁻¹·P)`."
+    },
     {
      "name": "MockTheta.N77.n77_oo_P373_i",
      "part": "i",

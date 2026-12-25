@@ -975,6 +975,9 @@ RogersRamanujan, never `MockTheta`.
   (`norm_sum_le_kusminLandau`, via `1/(e(θ) − 1) = −1/2 − (i/2)cot(πθ)`); summation by parts
   against `(−1)^j` and real weights; `cot` antitone on each half of `(−π, π) \ {0}`,
   `0 < cot y ≤ 1/y`, `cot y − 1/y` antitone on `(0, π)`; Leibniz with the error `1/(2k + 1)`.
+- `SlitContinuation.lean`: continuation from the upper half plane: two functions holomorphic on an
+  open `V ⊆ ℂ \ (−∞, 0]` with countable complement that agree on `V ∩ ℍ` off a countable set agree
+  on `V`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

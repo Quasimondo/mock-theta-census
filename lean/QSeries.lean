@@ -414,6 +414,7 @@ public import QSeries.LinearAlgebra.ModPIndep
 public import QSeries.Arithmetic.KronList
 public import QSeries.Analytic.KusminLandau
 public import QSeries.LinearAlgebra.ShiftCocycle
+public import QSeries.Analytic.SlitContinuation
 
 /-!
 # QSeries
