@@ -1,0 +1,24 @@
+ok   P373 (i) sigma_1 2.01e-31
+ok   P373 (i) tau_1 1.57e-31
+ok   P373 (i) sigma_x 1.62e-30
+ok   P373 (i) tau_x 2.71e-31
+ok   P373 (i) A_y B_y(sx) = B_y A_y(tx) 4.61e-30
+ok   B_y^{-1} as displayed 6.72e-32
+ok   P373 (i) sigma_1 1.96e-31
+ok   P373 (i) tau_1 4.13e-31
+ok   P373 (i) sigma_x 8.78e-31
+ok   P373 (i) tau_x 7.3e-31
+ok   P373 (i) A_y B_y(sx) = B_y A_y(tx) 6.45e-31
+ok   B_y^{-1} as displayed 1.4e-36
+ok   P372 (ii) recursion u_n/u_{n-1} as displayed 0
+ok   P372 (ii) downward recursion as displayed 0
+ok   P372 sharpness y = q^-0: L_y F = 1 at |q| > 1 0.0
+ok   P372 sharpness y = q^-1: L_y F = 1 at |q| > 1 1.97e-31
+ok   P372 sharpness y = q^-2: L_y F = 1 at |q| > 1 1.1e-31
+ok   P372 remark: |q| < 1 counterexample A V(zq) = V A 0.0
+ok   braid (TST)(ST) P = tau_1 tau_x^-1 S P 9.86e-32
+ok   Thm 306 (iv): w.P = t1^r tx^s (g * P), r, s integers, 4000 random words (failures) 0
+     worst deviation 5.51e-30
+ok   Cor 142: a-shift (1-A)/2 + (C/2) g.x on 763 words in Gamma_0(2), C > 0 (failures) 0
+ok   Cor 142 example gamma: (r, s) = (2, -2) 9.86e-31
+all pass

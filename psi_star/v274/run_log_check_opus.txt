@@ -1,0 +1,19 @@
+ok   P370 (i) theta, alpha = 0.3333333333333333333333333, ray 1 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 0.2181 0.335 0.326
+ok   P370 (i) theta, alpha = 0.3333333333333333333333333, ray 10 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 0.2394 0.3943 0.3347
+ok   P370 (i) theta, alpha = 0.3333333333333333333333333, ray 60 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 0.2894 0.4686 0.4202
+ok   P370 (i) theta, alpha = 0.4, ray 1 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 0.3756 0.221 0.2747
+ok   P370 (i) theta, alpha = 0.4, ray 10 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 0.4156 0.2307 0.2928
+ok   P370 (i) theta, alpha = 0.4, ray 60 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 0.2816 0.3127 0.3987
+ok   P370 (i) Delta, alpha = 0.3333333333333333333333333, ray 1 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 9.6e-6 9.555e-6 9.567e-6
+ok   P370 (i) Delta, alpha = 0.3333333333333333333333333, ray 10 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 1.113e-5 9.693e-6 9.488e-6
+ok   P370 (i) Delta, alpha = 0.3333333333333333333333333, ray 60 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 2.699e-5 1.157e-5 9.085e-6
+ok   P370 (i) Delta, alpha = 0.4, ray 1 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 9.599e-6 9.555e-6 9.567e-6
+ok   P370 (i) Delta, alpha = 0.4, ray 10 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 1.113e-5 9.693e-6 9.488e-6
+ok   P370 (i) Delta, alpha = 0.4, ray 60 deg: sup |g0| u^r+ e^{cu} at |X| = 0.2, 0.05, 0.0125 2.699e-5 1.157e-5 9.085e-6
+ok   P371 (i) Zagier: g_can from the kernel definitions = Zagier non-holomorphic part, tau = (0.17 + 0.31j) 0.0
+ok      d/dtaubar (1/(8 pi sqrt y)) = c y^{-3/2} 3.75e-17
+ok   P371 (i) Zagier: g_can from the kernel definitions = Zagier non-holomorphic part, tau = (-0.4 + 0.12j) 1.94e-26
+ok      d/dtaubar (1/(8 pi sqrt y)) = c y^{-3/2} 1.04e-15
+ok   P305 (b): Im(-1/W) <= sin(theta)/rho on the radial ray 
+ok   P305 (b) (2): |s#(W)| exp(-2 pi sin(theta)/rho) at rho = 0.03, 0.01, 0.003 stays bounded (D_g = 2 pi) 10 deg: 1.0 1.0 1.0; 30 deg: 1.0 1.0 1.0; 60 deg: 1.0 1.0 1.0
+all pass

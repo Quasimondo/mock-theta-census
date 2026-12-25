@@ -458,7 +458,9 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      270: 'The z-family, roots of unity',                          # the growing integral up to z = 1: 0.95 <= a <= 1, right-hand ray below the real axis
                      271: 'Every k: the proof, lattice values as moments',          # what H_n counts at 1/Q; the index c as the number of parts; Berkovich-Paule
                      272: 'The z-family, roots of unity',                          # the criterion of v261 with one prime above l
-                     273: 'The z-family, roots of unity'}                          # no odd l not dividing r divides R_r for r <= 99
+                     273: 'The z-family, roots of unity',                          # no odd l not dividing r divides R_r for r <= 99
+                     274: 'The z-family, roots of unity',                          # modular growth at every cusp for every finite depth; v28, v118-v121 upgraded
+                     275: 'State-integral matrix, SL₂(ℤ), sign twist'}             # the SL2(Z) cocycle for general y: word independence, C < 0, v33 comparison
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

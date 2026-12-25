@@ -2,7 +2,20 @@
 
 Session of 25 Dec 2026 (Gemini Neon with Mario Klingemann). Addresses the open task filed in `docs/psi-star-handoff.md` (25 Dec 2026, after the full read of Males–Mono–Rolen, *Forum Math.* 33 (2021) 857–866, `papers/2101.04991.pdf`, §2.2 p. 5): whether the modular-growth Lemma of v28 §1 — and with it the "not mock modular" exclusions of Theorem 19 (c) of v28, Corollary 12 (iii) of v118, Corollary 13 (iii) of v120, and Corollary 14 of v121 (and v115 Corollary 11) — extends from depth one to **arbitrary finite depth $d \ge 0$**.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 25 Dec 2026; `psi_star/v274/check_v274_opus.py`, own code, nothing imported from `verify_higher_depth.py`; log `psi_star/v274/run_log_check_opus.txt`, 4 min). §1–§4 read; every step of Lemmas P370, P371, Theorem 305 and Corollary 141 was followed by hand. That includes:
+- the cone geometry in P370 (i) (Im z′ ≥ sin²ε/(2q₀²u), and |q₀W|^{−r} ≤ u^{−r₊} for both signs of r);
+- the chain rule ∂_τ̄[K(τ; y)] = (∂_tK)·(i/2) in P370 (ii);
+- the Vandermonde step and the lift identity H̃_j(τ; y) = Ĥ_j(τ) that makes ∂_τ̄ g_can = ∂_τ̄F̂ in P371 (i);
+- the exponent inequality 4πΣν_a u_{j_a} ≥ 3πVy + πδ₀u_r and the coefficient bounds in P371 (ii);
+- the three ranges and the geometry of the radial ray (|W′ + X| ≥ ρ′ sin ε, |arg((W′ + X)/2i)| ≤ π/2 − ε) in Theorem 305 (b);
+- the definition of modular growth (D independent of ε), which is the one negated in v28, v118, v120 and v121, so Corollary 141 follows.
+
+Tested:
+- the cone bound of P370 (i) for θ − 1 and Δ at the cusps 1/3 and 2/5 (the author used 0 and 1/2) on the rays 1°, 10°, 60° (bounded as |X| = 0.2 → 0.0125);
+- the conventions of P371 (i) on Zagier's weight-3/2 class-number form (depth 1, shadow θ with constant term 1, ℓ = 3/2). The kernels c·(P_ℓ[1] + I_{θ⁰,ℓ}[1]), built from the definitions of §2 by quadrature with c = −i/(32π), reproduce Zagier's non-holomorphic part 1/(8π√y) + (4√π)⁻¹Σ nΓ(−½, 4πn²y)q^{−n²} to 10⁻²⁶. So the factor 2i, the sign and the zero-constant normalisation of P_ℓ are right, and f_can is the class-number series;
+- the radial bound (2) of Theorem 305 (b) for s = j − q⁻¹ − 744 at α = 0 (|s^♯(W)|e^{−2π sin θ/ρ} → 1 as ρ → 0 on the rays 10°, 30°, 60°).
+
+**The statements hold.** One precision, which changes no statement. In the last case of Theorem 305 (b) (depth 1, a shadow with a pole at ∞), Lemma P371 (ii) does not apply: the antiderivatives of the principal-part terms grow exponentially in y. So 'the canonical holomorphic part' is not defined there, and the conclusion should read 'every holomorphic part'. The possible choices differ by multiples of e^{−2πiν′τ} (ν′ < 0), which are bounded on the cone, and the proof shows exactly this. Lean proves Lemma P370 and Theorem 305 (a) whole, and Lemma P371 and Corollary 141 in part (`docs/lean-review.md`, once reviewed).
 
 Script and output: `psi_star/v274/verify_higher_depth.py`, log `psi_star/v274/run_log.txt` (59 s, mpmath 25–75 digits; all five check groups pass).
 
