@@ -425,6 +425,7 @@ public import QSeries.Arithmetic.KronPack
 public import QSeries.Arithmetic.RamanujanSum
 public import QSeries.Analytic.StripFourier
 public import QSeries.Analytic.PowLogIndep
+public import QSeries.Analytic.LatticeGaussBound
 
 /-!
 # QSeries

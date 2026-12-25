@@ -1003,6 +1003,10 @@ RogersRamanujan, never `MockTheta`.
   `hasSum_stripFourier`, a growth bound and uniqueness.
 - `PowLogIndep.lean`: a finite sum `Σ β y^a (log y)^m` bounded by `C e^{−δy}` for large `y` has all
   coefficients zero (`powLog_coeff_zero`).
+- `LatticeGaussBound.lean`: `Σ_{m∈ℤ} r^{|m|} = (1 + r)/(1 − r)` (`hasSum_int_pow_natAbs`),
+  `Σ_{ν : Fin n → α} ∏ᵢ g(νᵢ) = (Σ g)ⁿ` for `g ≥ 0` (`hasSum_pi_prod`), and for `ε > 0`,
+  `0 < t ≤ T`: `Σ_{ν∈ℤⁿ} e^{−t·Σᵢ(ενᵢ² − A|νᵢ|)} ≤ C·t^{−n}` (`int_gauss_bound`,
+  `lattice_gauss_bound`): theta series over positive cones grow at most like `(Im τ)^{−n}`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

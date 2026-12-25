@@ -9428,7 +9428,7 @@
    "v": 115,
    "kind": "Corollary",
    "label": "11",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the growth statement, given Observation M22": "proved",
     "with the classes at p = −1, without the clause in particular": "proved",
@@ -9458,6 +9458,14 @@
      "file": "lean/MockTheta/N77TCusp.lean",
      "line": 352,
      "scope": "**v115 Corollary 11.** None of `G′(1)`, `G′(−1)`, `G(1)`, `G(−1)` (as functions of `x`, `p = −e^{πix}`) has modular growth at the cusp `p = −1`; so none of them, as a function of `X` with `p = e(X)`, is a weakly holomorphic modular form, a mock modular form, a false or partial theta function, or a finite sum of products of these, for any weight, level and multiplier."
+    },
+    {
+     "name": "MockTheta.N77.n77_vv_cor11",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77VCor11.lean",
+     "line": 64,
+     "scope": "**v115 Corollary 11.** None of `G(1)`, `G(−1)`, `G′(1)`, `G′(−1)` (as functions of `x`, `p = −e^{πix}`) has modular growth at the cusp `p = −1`; so none of them, as a function of `X` with `p = e(X)`, is a weakly holomorphic modular form, a mock modular form, a false or partial theta function, or a finite sum of products of these, for any weight, level and multiplier. In particular none is a Hecke-type double sum over a cone with rational data, or an Appell–Lerch sum, divided by a modular form, nor a finite sum of such."
     }
    ]
   },
