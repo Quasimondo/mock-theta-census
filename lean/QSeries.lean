@@ -420,6 +420,8 @@ public import QSeries.Analytic.LocMerReflect
 public import QSeries.Analytic.CountableEventually
 public import QSeries.HolProj.Sturm
 public import QSeries.Modular.SL2Presentation
+public import QSeries.Arithmetic.KronListCyc
+public import QSeries.Arithmetic.KronPack
 
 /-!
 # QSeries

@@ -242,6 +242,14 @@ RogersRamanujan, never `MockTheta`.
   `Σ_s 𝐏_s(x,t)𝐐_s(x,t) = c(x)` for `x` a root of `Φ` in any commutative ring, with `𝐏_s, 𝐐_s`
   polynomials in `t` over `ℤ[x]`; `cyc_of_check`: a table of cyclotomic polynomials from
   `Φ_r Π_{d∣r, d<r} Φ_d = X^r − 1` checked at `2^B`.
+- `KronListCyc.lean`: helpers for `KronList` certificates: `cycAll` checks a whole table of
+  cyclotomic polynomials (all odd `r ≤ M`) in one Boolean (`cyc_of_cycAll`); `lgcd`, the gcd of
+  the entries of an integer list, with `dvd_lgcd`.
+- `KronPack.lean`: a faster kernel check for `KronList` identities (`check2`, `check2_sound`): the
+  `T`-coefficients are packed once more, so one product of large integers per pair gives all
+  coefficient values (`fvP_eq_digit`, from `coeff_eq_digit`); one uniform norm bound; values and
+  digit lists computed in `ℕ` (`evF`, `dlF`), which avoids slow chains of negative integers in
+  the kernel; `eq_mul_of_eval_list`: the division check with any digit list.
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

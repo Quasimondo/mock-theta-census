@@ -30703,6 +30703,30 @@
    ]
   },
   {
+   "id": "Corollary 139",
+   "v": 272,
+   "kind": "Corollary",
+   "label": "139",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_pp_corollary139a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PT304D.lean",
+     "line": 103,
+     "scope": "**Corollary 139 (a)** (v272): for `h = r ℓ^a` with `r` odd, `1 ≤ r ≤ 15`, `ℓ` an odd prime not dividing `r`, `a ≥ 1`, and every primitive `h`-th root of unity `p`, `𝒲_{[h]}(T; p)` has no zero on `|T| = 1`; also `φ₀(−p) ≠ 0`, `φ₁(−p) ≠ 0`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Theorem 303",
    "v": 272,
    "kind": "Theorem",
@@ -30717,6 +30741,26 @@
      "file": "lean/MockTheta/N77PT303.lean",
      "line": 488,
      "scope": "**Theorem 303** (v272). Let `h ≥ 3` be odd, `ℓ` a prime, `h = ℓ^a r` with `a ≥ 1`, `ℓ ∤ r`, and `ρ` a primitive `r`-th root of unity. If `ℓ ∤ R_r` in `ℤ[ρ]`, then for every primitive `h`-th root of unity `p` there is no pair `T, T′` with `𝒲_{[h]}(T; p) = 0`, `𝒲_{[h]}(T′; p⁻¹) = 0`, `TT′ = 1`, and `𝒲_{[h]}(T; p) ≠ 0` for `|T| = 1`. The condition does not depend on `ρ`, and it is equivalent to (b) and to (c). If `ℓ ∣ R_r` in `ℤ[ρ]`, then `ℓ^{φ(r)} ∣ N_r`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 304",
+   "v": 273,
+   "kind": "Theorem",
+   "label": "304",
+   "status": "partial",
+   "parts": {
+    "the odd primes of g_r divide r, for r ≤ 59": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_pp_t304_le59",
+     "part": "the odd primes of g_r divide r, for r ≤ 59",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PT304D.lean",
+     "line": 29,
+     "scope": "**Theorem 304** (v273) for odd `3 ≤ r ≤ 59`: no odd prime `ℓ ∤ r` divides `R_r` in `ℤ[ρ]`."
     }
    ]
   },
