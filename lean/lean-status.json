@@ -30854,11 +30854,12 @@
    "v": 275,
    "kind": "Theorem",
    "label": "306",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "ii": "proved",
-    "iii": "proved"
+    "iii": "proved",
+    "iv": "proved"
    },
    "decls": [
     {
@@ -30884,13 +30885,23 @@
      "file": "lean/MockTheta/N77OP306L.lean",
      "line": 278,
      "scope": "**v275 Theorem 306 (ii)** (word independence on `ℍ⁺` without domain restriction). Let `ŵ₁, ŵ₂` be words in `S^{±1}, T^{±1}` with the same matrix, and `ŵ₁·P = τ₁^{r₀}τ_x^{s₀}(ŵ₂·P)` (with `(r₀, s₀)` unique). Then on `ℂ × ℂ × ℍ⁺`: `Ω_{ŵ₁}(P) = Ω_{ŵ₂}(P)·𝐌_{0,s₀}(ŵ₂·P)` and `Λ_{ŵ₁}(P) = Π^{r₀}·Λ_{τ_x^{s₀}}(ŵ₂·P)·Λ_{ŵ₂}(P)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_oo_T306_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP306V.lean",
+     "line": 358,
+     "scope": "**v275 Theorem 306 (iv)** (normalized word-independent cocycle and strict cocycle on `Γ_θ`). With `α_g = ½(AB mod 2)`, `β_g = ½(CD mod 2)` and `g ⋆ P` (`n77_oo_star`): for every word `ĝ`, `ĝ·P = τ₁^{r_g}τ_x^{s_g}(g ⋆ P)` for unique `(r_g, s_g)` (`n77_oo_star_rel`); the normalized cocycle `Ω̃_g(P) = Ω_ĝ(P)·𝐌_{0,−s_g}(ĝ·P)` does not depend on the word (`n77_oo_norm_indep`); on `Γ_θ`, `α_g = β_g = 0`, `⋆` is a strict action (`n77_oo_theta_action`) and `Ω̃_{g₂}(P)·Ω̃_{g₁}(g₂ ⋆ P) = Ω̃_{g₁g₂}(P)` (`n77_oo_strict`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_oo_T306",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP306V.lean",
+     "line": 366,
+     "scope": "**v275 Theorem 306**: parts (i)–(iv) (`n77_oo_T306_i`, `n77_oo_T306_ii`, `n77_oo_T306_iii`, `n77_oo_T306_iv`, with their scopes). [formalises: v275 Theorem 306]"
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv"
    ]
   }
  ]

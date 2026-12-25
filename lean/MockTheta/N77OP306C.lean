@@ -70,7 +70,7 @@ lemma n77_oo_Gd_c_bad (X : ℂ) {α β : ℂ} (hα : α ≠ 0) :
 
 lemma n77_oo_im_slit {X : ℂ} (h : X.im ≠ 0) : X ∈ slitPlane := mem_slitPlane_iff.2 (Or.inr h)
 
-lemma n77_oo_Om_c_bad' {X A : ℂ} (hX : X.im ≠ 0) {g : ℂ → ℂ} (hg : Function.Injective g) :
+lemma n77_oo_Om_c_badX {X A : ℂ} (hX : X.im ≠ 0) {g : ℂ → ℂ} (hg : Function.Injective g) :
     {d : ℂ | (X, A, g d) ∉ n39_Om}.Countable := by
   refine (n77_oo_Om_c_bad (X := X) (A := A) hg).mono ?_
   intro d hd
@@ -88,7 +88,7 @@ lemma n77_oo_lfine_c_bad (g : n77_oo_Gen) {X A : ℂ} (hX : X.im ≠ 0) {α β :
   have hX0 : X ≠ 0 := n77_oo_im_ne_zero hX
   cases g with
   | S =>
-    refine ((n77_oo_Om_c_bad' (A := A) hX hi).union (n77_oo_Om_c_bad' (A := n77_oo_RA X A)
+    refine ((n77_oo_Om_c_badX (A := A) hX hi).union (n77_oo_Om_c_badX (A := n77_oo_RA X A)
       (n77_oo_RX_im hX) (n77_oo_RC_inj hX0 hi))).mono fun c hc ↦ ?_
     simp only [n77_oo_lfine, not_and_or, mem_setOf_eq, mem_union] at hc ⊢
     exact hc
@@ -101,8 +101,8 @@ lemma n77_oo_lfine_c_bad (g : n77_oo_Gen) {X A : ℂ} (hX : X.im ≠ 0) {α β :
       have h' := congrArg (fun z ↦ -(starRingEnd ℂ z)) h
       simp only [map_neg, neg_neg, conj_conj] at h'
       exact h'
-    refine ((n77_oo_Om_c_bad' (A := n77_oo_Sia X A) (n77_oo_im_neg_inv hX) hi1).union
-      (n77_oo_Om_c_bad' (X := -(starRingEnd ℂ X)) (A := 1 - starRingEnd ℂ A)
+    refine ((n77_oo_Om_c_badX (A := n77_oo_Sia X A) (n77_oo_im_neg_inv hX) hi1).union
+      (n77_oo_Om_c_badX (X := -(starRingEnd ℂ X)) (A := 1 - starRingEnd ℂ A)
         (by simpa using hX) hi2)).mono
       fun c hc ↦ ?_
     simp only [n77_oo_lfine, n77_oo_gact, not_and_or, mem_setOf_eq, mem_union] at hc ⊢

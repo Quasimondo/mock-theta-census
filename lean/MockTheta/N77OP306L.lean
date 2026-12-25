@@ -168,7 +168,7 @@ lemma n77_oo_frame_LtN {p : ℂ × ℂ × ℂ} (hp : 0 < p.1.im) (hg : n77_oo_go
     rw [show c + (n + 1) * x = c + n * x + x by ring, hf, ih, hM, n77_oo_MP_zero_one]
     simp only [Matrix.mul_assoc]
 
-lemma n77_oo_MP_unit' {p : ℂ × ℂ × ℂ} (hg : n77_oo_goodP p.1 p.2.2) (s : ℤ) :
+lemma n77_oo_MP_unitZ {p : ℂ × ℂ × ℂ} (hg : n77_oo_goodP p.1 p.2.2) (s : ℤ) :
     IsUnit (n77_oo_MP 0 s p.1 p.2.1 p.2.2).det := n77_oo_MP_unit hg 0 s p.2.1
 
 /-- **`𝐉(τ_x^sQ) = Λ_{τ_x^s}(Q)·𝐉(Q)·𝐌_{0,s}(Q)`** on `ℍ⁺` at good points. -/
@@ -189,7 +189,7 @@ theorem n77_oo_frame_LtS {p : ℂ × ℂ × ℂ} (hp : 0 < p.1.im) (hg : n77_oo_
     rw [show ((n + 1 : ℕ) : ℤ) + Int.negSucc n = 0 by simp [Int.negSucc_eq],
       n77_oo_MP_zero] at hM
     obtain ⟨hL, -⟩ := n77_oo_solve h (n77_oo_frame_unit hp _ _) (n77_oo_frame_unit hq _ _)
-      (n77_oo_MP_unit' hgq _)
+      (n77_oo_MP_unitZ hgq _)
     have h3 : (n77_oo_tx ((n + 1 : ℕ) : ℤ) q).2.2 = p.2.2 := congrArg (·.2.2) e
     simp only [n77_oo_tx] at h3
     rw [h3] at hM
@@ -203,7 +203,7 @@ theorem n77_oo_frame_LtS {p : ℂ × ℂ × ℂ} (hp : 0 < p.1.im) (hg : n77_oo_
     rw [hM', h]
     simp only [Matrix.mul_assoc]
     rw [Matrix.nonsing_inv_mul_cancel_left _ _ hL,
-      Matrix.mul_nonsing_inv _ (n77_oo_MP_unit' hgq _), Matrix.mul_one]
+      Matrix.mul_nonsing_inv _ (n77_oo_MP_unitZ hgq _), Matrix.mul_one]
 
 lemma n77_oo_Pi_unit : IsUnit n77_oo_Pi.det := by
   refine isUnit_iff_ne_zero.2 ?_

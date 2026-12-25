@@ -78,14 +78,14 @@ lemma Eqv.wmat_eq {w w' : List Ltr} (h : Eqv w w') : wmat w = wmat w' := by
   | symm _ _ _ ih => exact ih.symm
   | trans _ _ _ _ _ ih1 ih2 => exact ih1.trans ih2
 
-lemma Eqv.rfl' (w : List Ltr) : Eqv w w := Relation.EqvGen.refl w
+lemma Eqv.refl0 (w : List Ltr) : Eqv w w := Relation.EqvGen.refl w
 
-lemma Eqv.symm' {w w' : List Ltr} (h : Eqv w w') : Eqv w' w := Relation.EqvGen.symm _ _ h
+lemma Eqv.symm0 {w w' : List Ltr} (h : Eqv w w') : Eqv w' w := Relation.EqvGen.symm _ _ h
 
-lemma Eqv.trans' {w₁ w₂ w₃ : List Ltr} (h₁ : Eqv w₁ w₂) (h₂ : Eqv w₂ w₃) : Eqv w₁ w₃ :=
+lemma Eqv.trans0 {w₁ w₂ w₃ : List Ltr} (h₁ : Eqv w₁ w₂) (h₂ : Eqv w₂ w₃) : Eqv w₁ w₃ :=
   Relation.EqvGen.trans _ _ _ h₁ h₂
 
-lemma Eqv.of_eq {w w' : List Ltr} (h : w = w') : Eqv w w' := h ▸ Eqv.rfl' w
+lemma Eqv.of_eq {w w' : List Ltr} (h : w = w') : Eqv w w' := h ▸ Eqv.refl0 w
 
 lemma Eqv.cong {w w' : List Ltr} (h : Eqv w w') (u v : List Ltr) :
     Eqv (u ++ w ++ v) (u ++ w' ++ v) := by
@@ -93,9 +93,9 @@ lemma Eqv.cong {w w' : List Ltr} (h : Eqv w w') (u v : List Ltr) :
   | rel a b h =>
     obtain ⟨u', e, e', v', he, rfl, rfl⟩ := h
     exact Relation.EqvGen.rel _ _ ⟨u ++ u', e, e', v' ++ v, he, by simp, by simp⟩
-  | refl => exact Eqv.rfl' _
-  | symm _ _ _ ih => exact ih.symm'
-  | trans _ _ _ _ _ ih1 ih2 => exact ih1.trans' ih2
+  | refl => exact Eqv.refl0 _
+  | symm _ _ _ ih => exact ih.symm0
+  | trans _ _ _ _ _ ih1 ih2 => exact ih1.trans0 ih2
 
 lemma Eqv.app_left {w w' : List Ltr} (h : Eqv w w') (u : List Ltr) : Eqv (u ++ w) (u ++ w') := by
   simpa using h.cong u []
@@ -109,10 +109,10 @@ lemma Elem.eqv {e e' : List Ltr} (h : Elem e e') : Eqv e e' :=
 /-! ### Derived relations -/
 
 lemma eqv_SS_U3 : Eqv [.S, .S] [.T, .S, .T, .S, .T, .S] :=
-  (Elem.br.eqv.app_right [.S]).symm'
+  (Elem.br.eqv.app_right [.S]).symm0
 
 lemma eqv_SS_T : Eqv [.S, .S, .T] [.T, .S, .S] := by
-  refine (eqv_SS_U3.app_right [.T]).trans' ?_
+  refine (eqv_SS_U3.app_right [.T]).trans0 ?_
   have := Elem.br.eqv.app_left [.T, .S]
   simpa using this
 
@@ -121,31 +121,31 @@ def ST : List Ltr → Prop := fun w ↦ ∀ g ∈ w, g = .S ∨ g = .T
 
 lemma eqv_SS_comm {w : List Ltr} (hw : ST w) : Eqv ([.S, .S] ++ w) (w ++ [.S, .S]) := by
   induction w with
-  | nil => exact Eqv.rfl' _
+  | nil => exact Eqv.refl0 _
   | cons g w ih =>
     have hg := hw g (by simp)
     have ih' := ih fun g' hg' ↦ hw g' (by simp [hg'])
     rcases hg with rfl | rfl
     · simpa using ih'.app_left [.S]
-    · refine (eqv_SS_T.app_right w).trans' ?_
+    · refine (eqv_SS_T.app_right w).trans0 ?_
       simpa using ih'.app_left [.T]
 
 lemma eqv_Si : Eqv [.Si] [.S, .S, .S] := by
-  refine ((Elem.s4.eqv.app_right [.Si]).symm').trans' ?_
+  refine ((Elem.s4.eqv.app_right [.Si]).symm0).trans0 ?_
   simpa using Elem.ssi.eqv.app_left [.S, .S, .S]
 
 lemma eqv_T : Eqv [.T] [.T, .S, .S, .S, .S] := by
-  simpa using (Elem.s4.eqv.app_left [.T]).symm'
+  simpa using (Elem.s4.eqv.app_left [.T]).symm0
 
 lemma eqv_Ti : Eqv [.Ti] [.S, .T, .S, .T, .S, .S, .S] := by
   have hX : Eqv [.S, .T, .S, .T, .S, .S, .S, .T] [] := by
     have h1 := (eqv_SS_T.cong [.S, .T, .S, .T, .S] [])
     have h2 := (Elem.br.eqv.cong [.S] [.S, .S])
     have h3 := Elem.s4.eqv
-    refine (Eqv.of_eq (by simp)).trans' (h1.trans' ((Eqv.of_eq (by simp)).trans' (h2.trans' ?_)))
+    refine (Eqv.of_eq (by simp)).trans0 (h1.trans0 ((Eqv.of_eq (by simp)).trans0 (h2.trans0 ?_)))
     simpa using h3
-  have := (hX.app_right [.Ti]).symm'
-  refine this.trans' ?_
+  have := (hX.app_right [.Ti]).symm0
+  refine this.trans0 ?_
   simpa using Elem.tti.eqv.app_left [.S, .T, .S, .T, .S, .S, .S]
 
 /-! ### Normal forms -/
@@ -223,8 +223,8 @@ lemma pushU_eqv (n : ℕ × List Blk) : Eqv (toW (pushU n)) (toW n ++ [.T, .S]) 
     rw [rep_SS]
     have h1 := (eqv_SS_comm (ST_sw st)).cong (List.replicate (2 * e) .S) []
     have h2 := eqv_SS_U3.cong (List.replicate (2 * e) .S ++ sw st) []
-    refine (Eqv.of_eq (by simp)).trans' (h1.trans' ((Eqv.of_eq (by simp)).trans'
-      (h2.trans' (Eqv.of_eq (by simp)))))
+    refine (Eqv.of_eq (by simp)).trans0 (h1.trans0 ((Eqv.of_eq (by simp)).trans0
+      (h2.trans0 (Eqv.of_eq (by simp)))))
   | [] => exact Eqv.of_eq (by simp [pushU, toW, sw, bw])
   | .u1 :: st => exact Eqv.of_eq (by simp [pushU, toW, sw, bw])
   | .s :: st => exact Eqv.of_eq (by simp [pushU, toW, sw, bw])
@@ -276,19 +276,19 @@ lemma expand_eqv (g : Ltr) : Eqv [g] ((expand g).flatMap fw) := by
   | Si => simpa [expand, fw] using eqv_Si
   | T => simpa [expand, fw] using eqv_T
   | Ti =>
-    refine eqv_Ti.trans' ?_
+    refine eqv_Ti.trans0 ?_
     have h1 := eqv_T.cong [.S] [.S, .T, .S, .S, .S]
     have h2 := eqv_T.cong [.S, .T, .S, .S, .S, .S, .S] [.S, .S, .S]
-    refine (Eqv.of_eq (by simp)).trans' (h1.trans' ((Eqv.of_eq (by simp)).trans'
-      (h2.trans' (Eqv.of_eq (by simp [expand, fw])))))
+    refine (Eqv.of_eq (by simp)).trans0 (h1.trans0 ((Eqv.of_eq (by simp)).trans0
+      (h2.trans0 (Eqv.of_eq (by simp [expand, fw])))))
 
 lemma feeds_eqv (bs : List Bool) :
     ∀ n, Eqv (toW (bs.foldl feed n)) (toW n ++ bs.flatMap fw) := by
   induction bs with
-  | nil => intro n; simpa using Eqv.rfl' _
+  | nil => intro n; simpa using Eqv.refl0 _
   | cons b bs ih =>
     intro n
-    refine (ih (feed n b)).trans' ?_
+    refine (ih (feed n b)).trans0 ?_
     have hb : Eqv (toW (feed n b)) (toW n ++ fw b) := by
       cases b
       · exact pushU_eqv n
@@ -307,11 +307,11 @@ lemma feeds_valid (bs : List Bool) : ∀ n, valid n.2 → valid (bs.foldl feed n
 
 lemma expand_all_eqv (w : List Ltr) : Eqv w ((w.flatMap expand).flatMap fw) := by
   induction w with
-  | nil => exact Eqv.rfl' _
+  | nil => exact Eqv.refl0 _
   | cons g w ih =>
     have h1 := (expand_eqv g).app_right w
     have h2 := ih.app_left ((expand g).flatMap fw)
-    refine (Eqv.of_eq (by simp)).trans' (h1.trans' (h2.trans' (Eqv.of_eq (by simp))))
+    refine (Eqv.of_eq (by simp)).trans0 (h1.trans0 (h2.trans0 (Eqv.of_eq (by simp))))
 
 /-! ### Ping-pong -/
 
@@ -449,18 +449,18 @@ lemma wmat_rep_S (e : ℕ) :
 
 lemma eqv_rep_S4 (k : ℕ) : Eqv (List.replicate (4 * k) .S) [] := by
   induction k with
-  | zero => exact Eqv.rfl' _
+  | zero => exact Eqv.refl0 _
   | succ k ih =>
     rw [show 4 * (k + 1) = 4 * k + 4 by ring, List.replicate_add]
-    refine (Elem.s4.eqv.app_left _).trans' ?_
+    refine (Elem.s4.eqv.app_left _).trans0 ?_
     simpa using ih
 
 /-- A word with matrix `1` reduces to the empty word. -/
 theorem eqv_nil_of_wmat_one {w : List Ltr} (hw : wmat w = 1) : Eqv w [] := by
   set bs := w.flatMap expand
   set n := bs.foldl feed (0, [])
-  have h1 : Eqv w (toW n) := (expand_all_eqv w).trans' (by simpa [toW, sw] using
-    (feeds_eqv bs (0, [])).symm')
+  have h1 : Eqv w (toW n) := (expand_all_eqv w).trans0 (by simpa [toW, sw] using
+    (feeds_eqv bs (0, [])).symm0)
   have hv : valid n.2 := feeds_valid bs (0, []) (by simp [valid])
   have hm : wmat (toW n) = 1 := h1.wmat_eq ▸ hw
   rw [toW, wmat_append, wmat_rep_S] at hm
@@ -474,7 +474,7 @@ theorem eqv_nil_of_wmat_one {w : List Ltr} (hw : wmat w = 1) : Eqv w [] := by
       have := congrFun (congrFun hm 0) 0
       simp at this
     obtain ⟨k, hk⟩ := he
-    refine h1.trans' ?_
+    refine h1.trans0 ?_
     simp only [toW, hne, sw, List.append_nil]
     rw [show 2 * n.1 = 4 * k by omega]
     exact eqv_rep_S4 k
@@ -512,18 +512,18 @@ lemma eqv_cancel_inv (g : Ltr) : Eqv [inv g, g] [] := by
 
 lemma eqv_winv_right (w : List Ltr) : Eqv (w ++ winv w) [] := by
   induction w with
-  | nil => exact Eqv.rfl' _
+  | nil => exact Eqv.refl0 _
   | cons g w ih =>
     have h1 := ih.cong [g] [inv g]
-    refine (Eqv.of_eq (by simp [winv])).trans' (h1.trans' ?_)
+    refine (Eqv.of_eq (by simp [winv])).trans0 (h1.trans0 ?_)
     simpa using eqv_inv_cancel g
 
 lemma eqv_winv_left (w : List Ltr) : Eqv (winv w ++ w) [] := by
   induction w with
-  | nil => exact Eqv.rfl' _
+  | nil => exact Eqv.refl0 _
   | cons g w ih =>
     have h1 := (eqv_cancel_inv g).cong (winv w) w
-    refine (Eqv.of_eq (by simp [winv])).trans' (h1.trans' ?_)
+    refine (Eqv.of_eq (by simp [winv])).trans0 (h1.trans0 ?_)
     simpa using ih
 
 lemma mat_inv_mul (g : Ltr) : mat (inv g) * mat g = 1 := by
@@ -539,7 +539,7 @@ theorem eqv_of_wmat_eq {w₁ w₂ : List Ltr} (h : wmat w₁ = wmat w₂) : Eqv 
     rw [wmat_append, h, wmat_winv_mul]
   have h2 := (eqv_nil_of_wmat_one h1).app_right w₂
   have h3 := (eqv_winv_left w₂).app_left w₁
-  refine (Eqv.of_eq (List.append_nil w₁).symm).trans' (h3.symm'.trans'
-    ((Eqv.of_eq (List.append_assoc _ _ _).symm).trans' (h2.trans' (Eqv.of_eq (List.nil_append _)))))
+  refine (Eqv.of_eq (List.append_nil w₁).symm).trans0 (h3.symm0.trans0
+    ((Eqv.of_eq (List.append_assoc _ _ _).symm).trans0 (h2.trans0 (Eqv.of_eq (List.nil_append _)))))
 
 end QSeries.SL2Word
