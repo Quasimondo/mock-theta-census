@@ -30721,12 +30721,29 @@
    "v": 275,
    "kind": "Lemma",
    "label": "P373",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
-    "ii": "proved"
+    "ii": "proved",
+    "iii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_oo_P373_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP373C.lean",
+     "line": 281,
+     "scope": "**v275 Lemma P373 (iii).** Let `ĝ` be any word in `S, S⁻¹, T, T⁻¹` with matrix `g = (A B; C D)` and cocycle `Ω_ĝ` (the product of `Ω_S(Q) = W(Q)⁻¹`, `Ω_{S⁻¹}(Q) = conj W(ρ₀Q)⁻¹` and `Ω_{T^{±1}} = I₃` along the word). Then `ĝ·(λ_{m,n;r,s}P) = λ_{Am−Bn, −Cm+Dn; Ar−Bs, −Cr+Ds}(ĝ·P)` and `Ω_ĝ(λ_{m,n;r,s}P) = 𝐌_{n,s}(P)⁻¹·Ω_ĝ(P)·𝐌_{−Cm+Dn, −Cr+Ds}(ĝ·P)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_oo_P373",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP373C.lean",
+     "line": 298,
+     "scope": "**v275 Lemma P373**: parts (i), (ii) and (iii) (`n77_oo_P373_i`, `n77_oo_P373_ii`, `n77_oo_P373_iii`, with their scopes). [formalises: v275 Lemma P373]"
+    },
     {
      "name": "MockTheta.N77.n77_oo_P373_ii",
      "part": "ii",
@@ -30743,11 +30760,6 @@
      "line": 659,
      "scope": "**v275 Lemma P373 (i).** For `Im x > 0` the frame `𝐉(P)` (`n37_frame`) satisfies `𝐉(σ₁P) = Π𝐉(P)`, `𝐉(τ₁P) = Π𝐉(P)`, `𝐉(σ_xP) = Λ_σ(P)𝐉(P)𝐀_y(P)` and, where `y ≠ 1`, `𝐉(τ_xP) = Λ_τ(P)𝐉(P)𝐁_y(P)`; `𝐀_y(P)𝐁_y(σ_xP) = 𝐁_y(P)𝐀_y(τ_xP)` where `y ≠ 1`; the rational matrices `𝐌_{n,s}` (`n77_oo_M`, depending only on `(z, y, q)`) have `𝐌_{1,0} = 𝐀_y`, `𝐌_{0,1} = 𝐁_y`, satisfy the `ℤ²`-cocycle law at good points and are the unique such family, have real coefficients and first column `(1, 0, 0)ᵀ`, and are holomorphic in `(q, z, y)` wherever `q, z, y ≠ 0` and `1 − yq^j ≠ 0` (`0 ≤ j < s`)."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   }
  ]
