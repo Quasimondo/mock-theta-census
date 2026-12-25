@@ -1,0 +1,42 @@
+=== CHECK 1: Lemma P372 (general-y Lemma U0 and Lemma U) ===
+  1a. Symbolic recursion for Lemma P372 (ii) exact: u_n = q^{n+2}(1-q^n)/(y(1+q^n)(1-q^{2n+1})) * u_{n-1}
+  1b. Sharpness confirmed: for y = q^{-m} (m = 0,1,2) with |q|>1, polynomial F(z, q^{-m}; q) solves L_y f = 1
+  1c. |q|<1 counterexample for general y verified: err = 7.1e-30
+
+=== CHECK 2: Lemma P373 (frame shifts & lattice covariance of W and Omega on H+ and H-) ===
+  2a. Frame shifts: sig1=4.497e-25, tau1=2.02e-25, sigx=2.651e-24, taux=3.709e-25, AB=BA=1.342e-23
+  2b. W covariance on H+: sig_x=1.201e-24, sig_1=2.391e-21, tau_x=2.744e-24, tau_1=1.426e-20
+  2b. W covariance on H-: sig_x=1.962e-24, sig_1=3.35e-24, tau_x=1.813e-24, tau_1=2.608e-24
+  2c. Word covariance C>0 (1,0;3,1) on H+: rel err = 9.98e-21
+  2c. Word covariance C>0 (1,0;3,1) on H-: rel err = 3.313e-21
+  2c. Word covariance C<0 (-1,0;-1,-1) on H+: rel err = 2.341e-22
+  2c. Word covariance C<0 (-1,0;-1,-1) on H-: rel err = 1.019e-19
+
+=== CHECK 3: Lemma P374 (reflection C<0, S^4=I, S*S^{-1}=I, braid (TST)(ST)=S) ===
+  3a. Symbolic exponent sum for S^4: sum_{j=0}^3 (E_1+E_k)(S^j P) = -3 (exact)
+  3b. S^4 on H+: |Lam_{S^4} - I| = 2.357e-24, |Om_{S^4} - I| = 2.823e-21
+  3c. Omega_S(P)*Omega_{S^-1}(SP) - I on H+: 8.026e-23
+  3c. Omega_S(P)*Omega_{S^-1}(SP) - I on H-: 2.492e-23
+  3c(ii). C < 0 frame law J(g P) = Lam J(P) Om on H+: rel err = 1.597e-24
+  3d. Braid relation on H+ (r0=1, s0=-1): Om rel err = 6.111e-21, Lam rel err = 2.134e-24
+  3d. Braid relation on H- (r0=1, s0=-1): Om rel err = 1.04e-21
+
+=== CHECK 4: Theorem 306 (SL_2(Z) cocycle for general y, mixed-sign, and strict Gamma_theta cocycle) ===
+  4. Pair A (C1,C2,C12>0) on H+ (r0=2, s0=-3): Om rel err = 2.884e-18, Lam rel err = 3.348e-29
+  4. Pair A (C1,C2,C12>0) on H- (r0=2, s0=-3): Om rel err = 1.773e-17
+  4. Pair B (C1,C2>0, C12<0) on H+ (r0=0, s0=0): Om rel err = 8.824e-25, Lam rel err = 1.966e-27
+  4. Pair B (C1,C2>0, C12<0) on H- (r0=0, s0=0): Om rel err = 3.672e-26
+  4. Pair C (Gamma_theta) on H+ (r0=0, s0=0): Om rel err = 4.115e-28, Lam rel err = 0.0
+  4. Pair C (Gamma_theta) on H- (r0=0, s0=0): Om rel err = 9.128e-30
+  4b. Strict Gamma_theta cocycle (zero lattice shift): rel err = 3.292e-24
+  4c. Exact parity formula alpha_g=(AB mod 2)/2, beta_g=(CD mod 2)/2 verified on 287 matrices in SL_2(Z)
+
+=== CHECK 5: Corollary 142 (exact relation Omega_g^v37 = Omega_g^v33 * M_{C/2, s_g} on Gamma_0(2)) ===
+  5a. g=(1,0;2,1) on H+ (C/2=1, s_g=-2): rel err = 4.094e-24
+  5b. g=(1,0;4,1) on H+ (C/2=2, s_g=-8): rel err = 8.616e-21
+  5c. g=(3,4;2,3) on H+ (C/2=1, s_g=-2): rel err = 5.017e-24
+  5a. g=(1,0;2,1) on H- (C/2=1, s_g=-2): rel err = 3.868e-24
+  5b. g=(1,0;4,1) on H- (C/2=2, s_g=-8): rel err = 7.449e-21
+  5c. g=(3,4;2,3) on H- (C/2=1, s_g=-2): rel err = 3.174e-23
+
+All checks PASSED in 175.29 s.
