@@ -40,12 +40,13 @@
 \newcommand{\Jc}{\mathcal{J}}
 \newcommand{\Ic}{\mathcal{I}}
 \newcommand{\tH}{\widetilde{H}}
+\newcommand{\fF}{\mathfrak{F}}
 \newcommand{\todo}[1]{\par\smallskip\noindent\textsl{[Draft note: #1]}\par\smallskip}
 
 \title[A two-variable family containing the fifth-order mock theta functions, II]{A two-variable family containing the fifth-order mock theta functions, II: the modular group}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 25 December 2026. Sections 2 to 8 are written; the introduction and the later sections are not yet in this file.}
+\date{Draft in preparation, 25 December 2026. Sections 2 to 9 are written; the introduction and the later sections are not yet in this file.}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50, 39A13}
 \keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, holomorphic quantum modular forms, cocycles, Jacobi variable}
 
@@ -664,7 +665,162 @@ Let $|z|<\frac12$. For $\im x\ge0$ we have $|q|\le1$, and the $n$-th term of $F$
 The series $\mathcal F(z;x)$ is not expected to converge; whether it does is not used. The proposition says that the combination $\mathcal F(z';x')-\mathcal F(z;x)\,\Omega_{22}-\mathcal F(zq;x)\,\Omega_{32}$ of formal series is the convergent series $\Omega_{12}$. This is the form in which quantum modularity is usually stated at a rational point; here it is at the fixed point $0$ of $\gamma$, with the Jacobi variable, which the transformation moves: the left side has $\mathcal F$ at $z'\ne z$. By the identities at order $0$ the first row of $\Omega_\gamma(a,0)=\bS(a,1)^{-1}\,\overline{\bS(-\bar a,1)}$ is determined by its lower block.
 \end{remark}
 
-\todo{To be written: Section 9 (the second variable $y$), Section 10 (the full modular group; the fixed point $y=-q^{1/2}$), Section 11 (formalisation, computations, concordance).}
+\section{The second variable}\label{sec:second}
+
+The dual series $\cW$ of the exact formula is not $F$ at another point. Both are values of one function of two variables, and with the second variable the inversion $x\mapsto-1/x$ maps the family to itself. In this section the exact formula is proved for the whole family; the next section draws the consequences for the modular group. In this section and the next the letter $y$ is the second variable, and the variable of integration is called $s$.
+
+\subsection{The family}
+For $|q|<1$ let
+\[
+\fF(z,y;q)=\sum_{n\ge0}z^n\,q^{n(n+1)/2}\,(y;q)_n ,
+\]
+an entire function of $z$ and $y$. Then $F(z;q)=\fF(z,-q;q)$ and $\cW(T;p)=\fF(-T,p;p^2)$. From $(y;q)_n=(y;q)_{n-1}(1-yq^{n-1})$,
+\begin{equation}\label{eq:Ly}
+\fF(z,y;q)-zq\,\fF(zq,y;q)+zqy\,\fF(zq^2,y;q)=1 .
+\end{equation}
+A \emph{point} is a triple $P=(a,c_0,x)$ with $a,c_0\in\C$ and $x\in\HH$ (later $x\in\C\setminus(-\infty,0]$). We put
+\[
+a_0=a-\tfrac12,\qquad\kappa=c_0+\tfrac x2,\qquad a_1=a-c_0,
+\]
+\[
+z=e^{2\pi ia},\qquad y=-q\,e^{2\pi ic_0}=-q^{1/2}e^{2\pi i\kappa},\qquad\tilde w=e^{2\pi ic_0/x},\qquad T=e^{\pi i(2a-1)/x}=p\,\tilde\zeta^2 .
+\]
+For $c_0=0$ this is the setting of the earlier sections, with $y=-q$ and $\tilde w=1$. For $n\in\Z$ let
+\[
+t_n=z^n\,q^{n(n+1)/2}\,(y;q)_n,\qquad(y;q)_n=\begin{cases}\prod_{0\le j<n}(1-yq^j)&(n\ge0),\\[2pt]\prod_{n\le j<0}(1-yq^j)^{-1}&(n<0);\end{cases}
+\]
+for $|q|<1$ this is $(y;q)_\infty/(yq^n;q)_\infty$. Let
+\begin{equation}\label{eq:nu}
+\nu(P)=\frac{i\,\Phi_b(i\kappa/b)}{b\,q^{1/8}}\;e^{-\pi ia}\;e^{\pi ic_0^2/x-2\pi iac_0/x},\qquad\Phi_b(i\kappa/b)=\frac{(y;q)_\infty}{(p\tilde w;p^2)_\infty}.
+\end{equation}
+For $c_0=0$, $\nu=iPe^{-\pi ia}$. As a function of $\kappa$, $\Phi_b(i\kappa/b)$ has its poles at $\kappa=(m+\frac12)x+n+\frac12$, where $y=q^{m+1}$, and its zeros at $\kappa=-(m+\frac12)x-n-\frac12$, where $y=q^{-m}$ ($m,n\ge0$).
+
+\subsection{Lines and the kernel integral}
+The kernel $1/(1+e^{2\pi s/b}/\tilde w)$ has the poles
+\[
+s_n=i\,(\kappa+nx)/b\qquad(n\in\Z),
+\]
+on one line of the direction $ib$, and $e^{2\pi s_n/b}=-\tilde w$, $e^{2\pi bs_n}=-y\,q^{n-1/2}$. The poles of $1/\Phi_b$ are among the points $-c_b-imb-in/b$ with $m,n\ge0$, where $c_b=i(b+1/b)/2$. For $0<\delta<\pi/2-|\beta|$ the \emph{height} of a point over the direction $\delta$ is $h(s)=\im(s\,e^{i\delta})$, and for real $h_0$ the line of height $h_0$ is $L=i\,e^{-i\delta}h_0+e^{-i\delta}\R$. We have $h(ib)=|b|\cos(\beta+\delta)>0$ and $h(i/b)=\cos(\delta-\beta)/|b|>0$. So the heights of the kernel poles increase with $n$, and all poles of $1/\Phi_b$ have a height at most $h(-c_b)$. The line is \emph{admissible for the strip $k$} ($k\in\Z$) if
+\[
+\max\bigl(h(s_{k-1}),\,h(-c_b)\bigr)<h_0<h(s_k) .
+\]
+Over such a line let
+\begin{equation}\label{eq:Jk}
+J_k(v)=\int_L\frac{e^{-\pi is^2+2\pi vs}}{\Phi_b(s)\,\bigl(1+e^{2\pi s/b}/\tilde w\bigr)}\,ds\qquad(v\in\C).
+\end{equation}
+For $c_0=0$ the line $L$ of Section \ref{sec:setting} is admissible for the strip $0$, and $J_0=J$. Let
+\[
+\Xi(x)=-\frac{x+1}2+\operatorname{cone}(ib,\,-1,\,-x),
+\]
+the closed convex cone spanned by the three directions, moved to the apex $-(x+1)/2$; it is a closed sector of an opening less than $\pi$. At the apex $y=1$, and $\Xi(x)$ contains all zeros of $\Phi_b(i\kappa/b)$.
+
+\begin{lemma}\label{lem:lines}
+Let $x\in\C\setminus(-\infty,0]$.
+\begin{itemize}
+\item[(i)] A line admissible for the strip $k$ exists if and only if $\kappa+kx\notin\Xi(x)$.
+\item[(ii)] A direction that is admissible for $k$ is admissible for $k+1$. So the open sets $\mathcal A_k=\{\kappa:\kappa+kx\notin\Xi(x)\}$ increase with $k$, and their union is $\C$.
+\item[(iii)] The integral \eqref{eq:Jk} converges absolutely and does not depend on the admissible line. It is holomorphic in $(v,\kappa,x)$ on the open set where $\kappa+kx\notin\Xi(x)$.
+\item[(iv)] For $k<k'$ and $\kappa\in\mathcal A_k$: $\ J_k(v)-J_{k'}(v)=2\pi i\sum_{k\le n<k'}\Res_{s=s_n}$. For $v=a_1/b$ the residue at $s_n$, times $2\pi i$, is $t_n/\nu(P)$.
+\end{itemize}
+\end{lemma}
+
+The proof uses bounds on lines that do not pass through $0$.
+
+\begin{lemma}\label{lem:shifted}
+Let $\mathcal K$ be a compact set of triples $(x,\delta,s_*)$ with $x\in\C\setminus(-\infty,0]$, $0<\delta<\pi/2-|\beta|$ and $s_*\in\C$, such that for every triple the line $s_*+e^{-i\delta}\R$ contains no zero of $\Phi_b$. Then there is $C$ such that for all triples and $s=s_*+r\,e^{-i\delta}$
+\[
+\Bigl|\frac1{\Phi_b(s)}\Bigr|\le C\quad(r\le0),\qquad\Bigl|\frac{e^{\pi is^2}}{\Phi_b(s)}\Bigr|\le C\quad(r\ge0).
+\]
+If in addition $\tilde w$ runs through a compact subset of $\C\setminus\{0\}$ and the lines contain no point with $e^{2\pi s/b}=-\tilde w$, then also $|1/(1+e^{2\pi s/b}/\tilde w)|\le C$ on them.
+\end{lemma}
+
+\begin{proof}
+This is the proof of Lemma \ref{lem:line} with the following changes. On the line,
+\begin{equation}\label{eq:onaline}
+|e^{2\pi bs}|=e^{2\pi\re(bs_*)}\,e^{2\pi|b|\cos(\beta-\delta)\,r},\qquad|e^{2\pi s/b}|=e^{2\pi\re(s_*/b)}\,e^{2\pi\cos(\beta+\delta)\,r/|b|}.
+\end{equation}
+By the inversion relation the second bound follows from a bound for $|\Phi_b|$ on the half $r\le0$ of the line $-s_*+e^{-i\delta}\R$, which contains no pole of $\Phi_b$. So it suffices to bound $|\Phi_b|^{\pm1}$ on the half $r\le0$ of a line without zeros, respectively without poles.
+
+\emph{The far part for $\im x\ne0$.} Let $\im x>0$. By \eqref{eq:onaline} there is $r_1$, the same for all triples, with $|e^{2\pi bs}|\le\frac12$ and $|e^{2\pi s/b}|\le\frac12$ for $r\le-r_1$. Then every factor of the two products is $1+\eta$ with $|\eta|\le\frac12|q|^{n+1/2}$ or $|\eta|\le\frac12|p|^{2n+1}$, which bounds $|\Phi_b|^{\pm1}$ locally uniformly. For $\im x<0$ use $\Phi_b=\Phi_{1/b}$.
+
+\emph{The far part near a point $x_0>0$.} With $w=2\pi bs$ and $N$ as in the proof of Lemma \ref{lem:line} we now have $\re w\le A_1$ for $r\le0$, with a constant $A_1$, and $|N|\le|b|(|s_*|+|r|)+\frac12$. On the line $\im\sigma=c_0'$ of Faddeev's integral, $|e^{-i(w-2\pi iN)\sigma}|\le e^{c_0'A_1}e^{\pi|\re\sigma|}$, so the integral is bounded as before. In the product every term is at most $M\,e^{-\epsilon_0|r|}$ in absolute value, with a constant $M$ in place of $2$ and the positive constant $\epsilon_0$ that was called $\kappa_0$ there, and for $M\,e^{-\epsilon_0|r|}\le\frac12$ the product of at most $|b|(|s_*|+|r|)+1$ factors and its inverse are bounded.
+
+\emph{The near part.} On the remaining compact set of points $(x,s)$ the function $\Phi_b(s)$ is meromorphic in $s$ and holomorphic in $b$, without zeros, respectively without poles; so $1/\Phi_b$, respectively $\Phi_b$, is bounded there. (A shifted line may pass through a point where the numerator and the denominator of the product formula vanish together; such a point is neither a zero nor a pole of $\Phi_b$. This is why the near part is treated by continuity.)
+
+\emph{The kernel.} By \eqref{eq:onaline}, $|e^{2\pi s/b}/\tilde w|$ tends to $0$ for $r\to-\infty$ and to $\infty$ for $r\to+\infty$, uniformly; in between the function is continuous on a compact set without poles.
+\end{proof}
+
+\begin{proof}[Proof of Lemma \ref{lem:lines}]
+(i) Since $h(s_{k-1})<h(s_k)$, a line exists if and only if $h(s_k)>h(-c_b)$ for some $\delta$. Now $s_k+c_b=(i/b)\,u$ with $u=\kappa+kx+(x+1)/2$, so $h(s_k)-h(-c_b)=\re(e^{i(\delta-\beta)}u)/|b|$. The angle $\theta=\delta-\beta$ runs through the interval $(-\beta,\ \pi/2-|\beta|-\beta)$. The set of $u$ with $\re(e^{i\theta}u)\le0$ for all these $\theta$ consists of $0$ and of the $u$ with $\arg u\in[\pi/2+\beta,\ \pi+\beta+|\beta|]$. For $\beta\ge0$ this is the cone between $ib$ and $-x$, which contains $-1$; for $\beta<0$ it is the cone between $ib$ and $-1$, which contains $-x$.
+
+(ii) $h(s_{k+1})>h(s_k)$ for every direction. The direction of $x$ is not in the closed cone, so $\kappa+kx\notin\Xi(x)$ for large $k$.
+
+(iii) On an admissible line the integrand is at most $C\,e^{-\pi\sin(2\delta)r^2+C'|r|}$ by Lemma \ref{lem:shifted}, as in the proof of Proposition \ref{prop:cont}; the same line is admissible in a neighbourhood of a given $(\kappa,x)$, which gives the holomorphy. Two admissible lines of the same direction have no pole between them. For two directions $\delta$, $\delta'$ turn the line about a point of the line of kernel poles just below $s_k$: no kernel pole is crossed, because the line of kernel poles is transversal to every admissible direction, and $\im(e^{i\delta''}(s_k+c_b))>0$ at $\delta$ and $\delta'$ implies the same for $\delta''$ between them, so no pole of $1/\Phi_b$ is crossed. The bounds of Lemma \ref{lem:shifted} hold uniformly for the lines swept.
+
+(iv) The first statement is Cauchy's theorem. At $s_n$ the kernel has the residue $-b/(2\pi)$. By the functional equation $\Phi_b(s+ib)=\Phi_b(s)/(1+q^{1/2}e^{2\pi bs})$ \cite[Lemma 5.1]{I} and $q^{1/2}e^{2\pi bs_j}=-yq^j$, we have $\Phi_b(s_n)=\Phi_b(s_0)/(y;q)_n$ for all $n\in\Z$, and $s_0=i\kappa/b$. With $v=a_1/b$,
+\[
+-\pi is_n^2+2\pi vs_n=\frac{\pi i\kappa^2}x+\frac{2\pi ia_1\kappa}x+2\pi in\bigl(a+\tfrac x2\bigr)+\pi in^2x ,
+\]
+and $\kappa^2+2a_1\kappa=-c_0^2+2ac_0+ax+x^2/4$. So $e^{-\pi is_n^2+2\pi vs_n}=e^{-\pi ic_0^2/x+2\pi iac_0/x}\,e^{\pi ia}\,q^{1/8}\,z^nq^{n(n+1)/2}$, and $2\pi i$ times the residue is $t_n/\nu(P)$ by \eqref{eq:nu}.
+\end{proof}
+
+\subsection{The exact formula for the family}
+
+\begin{theorem}\label{thm:Y}
+Let $x\in\HH$, $a\in\C$, $\kappa\in\C$ and $k\in\Z$ with $\kappa+kx\notin\Xi(x)$. Then
+\begin{equation}\label{eq:Y}
+\begin{aligned}
+\sum_{n\ge k}z^n\,q^{n(n+1)/2}\,(y;q)_n=\nu(P)\Bigl[J_k(a_1/b)&-\tilde w\,I\bigl((a_1-1)/b\bigr)\,\fF(-T,\tilde wp;p^2)\\
+&+\tilde w\,p\,T\,I(a_1/b)\,\fF(-p^2T,\tilde wp;p^2)\Bigr].
+\end{aligned}
+\end{equation}
+For $k=0$ the left side is $\fF(z,y;q)$. For $k<0$ the left side has poles at $y=q,\dots,q^{-k}$, and \eqref{eq:Y} is an identity of meromorphic functions of $\kappa$.
+\end{theorem}
+
+For $c_0=0$ and $k=0$ this is \eqref{eq:Z}. The dual series are $\fF(\tilde Z,\tilde Y;p^2)$ and $\fF(\tilde Zp^2,\tilde Y;p^2)$ with $\tilde Z=-T=-e^{2\pi ia_0/x}$ and $\tilde Y=\tilde wp=-(p^2)^{1/2}e^{2\pi i\kappa/x}$: the same family at the point $(a_0/x,\kappa/x,-1/x)$ in the coordinates $(a_0,\kappa,x)$.
+
+\begin{proof}
+\emph{Step 1: $k=0$ and $c_0$ near $0$.} Choose $\varepsilon>0$ with $e^{2\pi|\re x|\varepsilon}|q|^{1/2}<1$, and let $|\im(c_0/x)|<\varepsilon$ and $c_0$ be so small that the line $L$ through $0$ is admissible for the strip $0$. The kernel poles have $\re(s_n/b)=-\im(c_0/x)$, and $|\tilde w|=e^{-2\pi\im(c_0/x)}$. The upper route in the proof of \cite[Proposition 3.2]{I} applies with the kernel $1/(1+e^{2\pi s/b}/\tilde w)$ in place of $1/(1+e^{2\pi s/b})$: the path $L'$ of that proof lies to the right of the line of kernel poles; the closing segments are taken at $\im(s/b)=N+\arg(\tilde w)/(2\pi)$, where $e^{2\pi s/b}/\tilde w>0$; and on $L'$ the kernel is $\sum_{j\ge1}(-1)^{j-1}\tilde w^j\,e^{-2\pi js/b}$ with $|e^{2\pi s/b}/\tilde w|\ge e^{2\pi(\varepsilon+\im(c_0/x))}>1$. With Lemma \ref{lem:lines} (iv) for the residues this gives
+\begin{equation}\label{eq:upY}
+J_0(v)=\frac{\fF(z,y;q)}{\nu(P)}-G(\tilde w),\qquad G(w):=\sum_{j\ge1}(-w)^j\,I(v-j/b),\qquad v=a_1/b .
+\end{equation}
+\emph{Step 2: the sum $G$.} Let $I_m=I(v+m/b)$ and $T_1=p\,e^{2\pi iv/b}$. By \cite[Proposition 3.3]{I} at $u=v+(m-1)/b$, $I_{m-1}=T_1\,p^{-2m}(I_m+I_{m+1}/p)$. Inserting this for $m=-j$ into $G(w)=-wI_{-1}+\sum_{j\ge1}(-w)^{j+1}I_{-j-1}$ gives
+\[
+G(w)=-w\,I_{-1}+w^2\,p\,T_1\,I_0-w\,T_1\,(1-wp)\,G(wp^2).
+\]
+The $I(v-j/b)$ decay like $|p|^{j^2/2}$ for $j\to\infty$ by \eqref{eq:C}, so $G$ is entire, $G(wp^{2k})\to0$, and iteration gives
+\[
+G(w)=-w\,I_{-1}\sum_{k\ge0}(-wT_1)^k\,p^{k^2+k}\,(wp;p^2)_k+w^2\,p\,T_1\,I_0\sum_{k\ge0}(-wT_1p^2)^k\,p^{k^2+k}\,(wp;p^2)_k .
+\]
+The two sums are $\fF(-wT_1,wp;p^2)$ and $\fF(-wT_1p^2,wp;p^2)$, and for $w=\tilde w$ we have $\tilde w\,T_1=T$. With \eqref{eq:upY} this is \eqref{eq:Y} for $k=0$ and these $c_0$.
+
+\emph{Step 3: all $\kappa\in\mathcal A_0$.} For fixed $x$ and $a$ both sides of \eqref{eq:Y} with $k=0$ are meromorphic functions of $\kappa$ on $\mathcal A_0=\C\setminus\Xi(x)$: the left side is entire, $J_0$ is holomorphic there by Lemma \ref{lem:lines} (iii), the other integrals and the dual series are entire in $\kappa$, and $\nu$ is meromorphic. The set $\mathcal A_0$ is the complement of a closed convex sector, hence connected, and the two sides agree on the open set of Step 1.
+
+\emph{Step 4: all $k$.} By Lemma \ref{lem:lines} (iv) the right sides for $k$ and for $0$ differ by the sum of the $t_n$ with $n$ between, on the smaller of $\mathcal A_0$, $\mathcal A_k$; for $k>0$ continue in $\kappa$ over $\mathcal A_k$.
+\end{proof}
+
+A line between $s_{k-1}$ and $s_k$ sees the terms $n\ge k$ of the series, which are the residues above it. All points $\kappa=\theta x$ with $\theta>-\frac12$, where $y=-q^{\theta+1/2}$, and the points $\kappa=0$, $\frac12$, $\frac x2$ lie outside $\Xi(x)$ for every $x$.
+
+\begin{proposition}\label{prop:M}
+For $P=(a,c_0,x)$ with $x\in\C\setminus(-\infty,0]$ let $\nu(P)$ be given by \eqref{eq:nu} (the first formula), and
+\begin{gather*}
+\Ic_0(P)=\nu(P)\,I(a_1/b),\qquad\Ic_1(P)=\nu(P)\,I\bigl((a_1-1)/b\bigr),\\
+\Jc(P)=\nu(P)\,J_k(a_1/b)+\sum_{0\le n<k}t_n\qquad(\kappa\in\mathcal A_k,\ k\ge0).
+\end{gather*}
+\begin{itemize}
+\item[(i)] These definitions of $\Jc$ agree where two of them apply. The three functions are meromorphic in $(a,\kappa,x)\in\C\times\C\times(\C\setminus(-\infty,0])$ and entire in $a$; their poles are at most those of $\Phi_b(i\kappa/b)$, that is $\kappa=(m+\frac12)x+n+\frac12$ with $m,n\ge0$.
+\item[(ii)] For $x\in\HH$ and all $(a,\kappa)$:
+\[
+\fF(z,y;q)=\Jc(P)-\tilde w\,\fF(-T,\tilde wp;p^2)\,\Ic_1(P)+\tilde w\,p\,T\,\fF(-p^2T,\tilde wp;p^2)\,\Ic_0(P).
+\]
+\end{itemize}
+\end{proposition}
+
+\begin{proof}
+(i) The definitions agree on overlaps by Lemma \ref{lem:lines} (iv), the $t_n$ with $n\ge0$ are polynomials in $y$, and every $\kappa$ lies in some $\mathcal A_k$ by Lemma \ref{lem:lines} (ii). $J_k$ and $I$ are holomorphic by Lemma \ref{lem:lines} (iii) and Proposition \ref{prop:cont}, and entire in $v$; $\Phi_b(i\kappa/b)$ is meromorphic in $(\kappa,x)$ with the poles named \cite[Lemma 5.1]{I}. (ii) is Theorem \ref{thm:Y} with $k\ge0$.
+\end{proof}
+
+\todo{To be written: Section 10 (the full modular group; the fixed point $y=-q^{1/2}$), Section 11 (formalisation, computations, concordance).}
 
 \begin{thebibliography}{GGMW}
 \bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, Comm. Math. Phys. 406 (2025), Paper No.~20; arXiv:2111.04763.
