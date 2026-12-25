@@ -1205,6 +1205,10 @@ RogersRamanujan, never `MockTheta`.
   `le_of_norm_neg_inv`); maximum principle for `|W|/|η|^{2K}` on the fundamental domain.
 - `WronskianBound.lean`: the Wronskian bound: independent `v_j = e^{2πiλ_jτ}·h_j(q)` with
   `v(−1/τ) = (−iτ)^k·ρ·v(τ)` have `Σλ_j ≤ d(k + d − 1)/12` (`wronskian_bound`).
+- `SL2Presentation.lean`: words in `S^{±1}, T^{±1}` and the elementary moves `TT⁻¹, T⁻¹T, SS⁻¹,
+  S⁻¹S, S⁴ ↔ ∅`, `TSTST ↔ S`; two words with the same matrix are connected by moves
+  (`SL2Word.eqv_of_wmat_eq`, the presentation `SL₂(ℤ) = ⟨S, T | S⁴, (TST)(ST) = S⟩`), via a
+  normal form and ping-pong.
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

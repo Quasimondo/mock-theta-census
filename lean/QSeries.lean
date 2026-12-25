@@ -419,6 +419,7 @@ public import QSeries.Analytic.SlitContinuation2
 public import QSeries.Analytic.LocMerReflect
 public import QSeries.Analytic.CountableEventually
 public import QSeries.HolProj.Sturm
+public import QSeries.Modular.SL2Presentation
 
 /-!
 # QSeries
