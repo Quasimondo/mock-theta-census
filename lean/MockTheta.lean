@@ -2128,3 +2128,13 @@ public import MockTheta.N77EHAsm
 public import MockTheta.N77EHMain
 public import MockTheta.N77EP287Full
 public import MockTheta.N77GClasses
+public import MockTheta.N77FM107
+public import MockTheta.N77FM107A
+public import MockTheta.N77FM107B1
+public import MockTheta.N77FM107B2
+public import MockTheta.N77FM107C
+public import MockTheta.N77FM107W
+public import MockTheta.N77FM106G
+public import MockTheta.N77FM106M
+public import MockTheta.N77FM106C
+public import MockTheta.N77FM106W
