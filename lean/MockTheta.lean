@@ -2323,3 +2323,5 @@ public import MockTheta.N77PV274M
 public import MockTheta.N77PV274N
 public import MockTheta.N77PV274O
 public import MockTheta.N77PV274P
+public import MockTheta.N77PV274Q
+public import MockTheta.N77PV274R

@@ -31000,7 +31000,8 @@
    "label": "141",
    "status": "partial",
    "parts": {
-    "for mock forms of the shape of P371 i, without in particular": "proved"
+    "for mock forms of the shape of P371 i, without in particular": "proved",
+    "for the classes of Theorem 305, without in particular": "proved"
    },
    "decls": [
     {
@@ -31010,6 +31011,14 @@
      "file": "lean/MockTheta/N77PV274D.lean",
      "line": 252,
      "scope": "**Corollary 141** (v274). None of the following is a weakly holomorphic modular form, a mock modular form of any finite depth `d ≥ 0`, a partial or false theta function, or a finite sum of products of these, for any weight and level: (i) `ψ₁*`, `ψ₀*`, `f₁*`, `f₀*`, `θ₄R₁`, `θ₄R₀`, `R₀`, `R₁` (functions of `x`, `q = e(x)`; cusp `0`); (ii) `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` as functions of `X`, `p = e(X)` (cusp `½`); (iii) `ω₀(p^{n+1})`, `ω₀(−p^{n+1})` for every `n ∈ ℤ` (cusp `½`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_corollary141W",
+     "part": "for the classes of Theorem 305, without in particular",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PV274R.lean",
+     "line": 94,
+     "scope": "The class of Corollary 141 with the holomorphic parts of Theorem 305 (b). -/ inductive n77_pp_ClassDW : (ℂ → ℂ) → Prop | base {f : ℂ → ℂ} : n77_pp_ClassD f → n77_pp_ClassDW f | mockW {d : ℕ} {f : ℂ → ℂ} : n77_pp_MockDW d f → n77_pp_ClassDW f | pole {f F : ℂ → ℂ} {k : ℝ} {M : ℕ} (h : Fin M → ℂ → ℂ) (K : Fin M → ℂ → ℝ → ℂ) : ContinuousOn F {τ | 0 < τ.im} → n77_nn_cuspGrowth k F → (∀ i, n77_pp_MockDW 0 (h i)) → (∀ i, K i ∈ n77_pp_KerPW) → (∀ τ : ℂ, 0 < τ.im → f τ = F τ - ∑ i, h i τ * K i τ τ.im) → n77_pp_ClassDW f | add {f g : ℂ → ℂ} : n77_pp_ClassDW f → n77_pp_ClassDW g → n77_pp_ClassDW fun x ↦ f x + g x | mul {f g : ℂ → ℂ} : n77_pp_ClassDW f → n77_pp_ClassDW g → n77_pp_ClassDW fun x ↦ f x * g x | congr {f g : ℂ → ℂ} : n77_pp_ClassDW f → (∀ x : ℂ, 0 < x.im → g x = f x) → n77_pp_ClassDW g"
     }
    ]
   },
@@ -31061,8 +31070,9 @@
    "v": 274,
    "kind": "Lemma",
    "label": "P371",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "i": "proved",
     "i, without the periodicity of f_can": "proved",
     "ii, for decompositions with the properties of (i)": "proved"
    },
@@ -31082,11 +31092,23 @@
      "file": "lean/MockTheta/N77PV274K.lean",
      "line": 380,
      "scope": "**Lemma P371 (ii)** (v274). Let `F(τ) = f(τ) + Σ_ν h_ν(τ) K_ν(τ; y)` be a decomposition as in Lemma P371 (i) (`n77_pp_PerDec`: period `h > 0`, character `e^{2πiκ}`), and let `c_N(y) = (1/h) ∫_0^h F(x + iy) e^{−2πi(N+κ)(x+iy)/h} dx`. Then for every `N ∈ ℤ` there are a power-log sum `P_N(y) = Σ c_{N,α,m} y^α (log y)^m` over finitely many `(α, m) ≠ (0, 0)`, `C` and `δ > 0` with `c_N(y) = a(N) + P_N(y) + O(e^{−δy})` for `y ≥ 1`, where `a(N)` are the Fourier coefficients of `f` (the same at every height); `f(τ) = Σ_N a(N) e^{2πi(N+κ)τ/h}`; the constant `a(N)` in any such expansion is unique, so `f` depends only on `F`: any other decomposition `F = f' + Σ h'_μ K'_μ` with the same period and character has `f' = f`; and if `|F(τ)| ≤ C e^{D Im τ}` for `Im τ ≥ y₀`, then `a(N) = 0` for all sufficiently negative `N`."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_lemmaP371i_whole",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PV274Q.lean",
+     "line": 521,
+     "scope": "**Lemma P371 (i)** (v274), with the periodicity. Let `F` be a component of a completed form of depth `≤ d` with `F(τ + h) = e^{2πiκ} F(τ)`. Then `F(τ) = f_can(τ) + g_can(τ; y)` with `f_can` holomorphic on `ℍ`, `f_can(τ + h) = e^{2πiκ} f_can(τ)`, and `g_can(τ; t) = Σ_ν h_ν(τ) K_ν(τ; t)`, where each `K_ν` is a kernel without the constant monomial and each `h_ν` is a holomorphic canonical holomorphic part of depth `≤ d − 1`; the lift `f_can(τ) + g_can(τ; t)` is holomorphic in `τ ∈ U_t` and satisfies the same periodicity there."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_lemmaP371_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77PV274Q.lean",
+     "line": 636,
+     "scope": "**Lemma P371** (v274), (i) and (ii) together: every component `F` of a completed form of depth `≤ d` with period `h` and character `e^{2πiκ}` has a canonical decomposition `F = f_can + g_can` as in (i), and `f_can` is the unique holomorphic part of any decomposition with these properties; it is read off from the `y → ∞` expansion `c_N(y) = a(N) + Σ c_{N,α,m} y^α (log y)^m + O(e^{−δy})` (`(α, m) ≠ (0, 0)`) of the Fourier coefficients of `F`, `f_can = Σ_N a(N) e^{2πi(N+κ)τ/h}`, and `a(N) = 0` for all sufficiently negative `N`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
@@ -31142,11 +31164,15 @@
      "file": "lean/MockTheta/N77PV274P.lean",
      "line": 555,
      "scope": "**Theorem 305 (b)** (v274), both statements: modular growth at every rational cusp for every finite depth when the shadow factors are holomorphic at `∞` (`n77_pp_theorem305b`), and in depth `1` for arbitrary weakly holomorphic shadows (`n77_pp_theorem305b_depth1`, every holomorphic part)."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_theorem305_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77PV274Q.lean",
+     "line": 664,
+     "scope": "**Theorem 305** (v274), (a) and (b) together."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
