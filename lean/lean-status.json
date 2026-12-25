@@ -16082,6 +16082,7 @@
    "label": "M58",
    "status": "partial",
    "parts": {
+    "a except the ranks, b, c and the algebra of d": "proved",
     "the algebra of d": "proved"
    },
    "decls": [
@@ -16092,6 +16093,14 @@
      "file": "lean/MockTheta/N75FObs.lean",
      "line": 61,
      "scope": "Scope: the exact algebra of (d): `C/π = 2φ/√(50 − 14√5)` and the norm `1520 = 16·95` of `50 − 14√5`, neither a rational square nor `5` times one. Not formalised: the asymptotic expansion, the numerical values of `C, a₁, a₂`, the Galois-theoretic conclusion (non-normal quartic field) and the heuristic argument against modularity. [formalises: v182 Observation M58 (the algebra of d)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ii_obsM58",
+     "part": "a except the ranks, b, c and the algebra of d",
+     "status": "proved",
+     "file": "lean/MockTheta/N77IM58Obs.lean",
+     "line": 318,
+     "scope": "**Observation M58** (v182), the class of d1152 (`𝔊(d, e) = Σ_{m,n≥0} q^{m²−mn+n²+(dm+en)/2}(−q)_m(−q)_n`, `Ψ(e) = Σ_n q^{n²+en/2}(−q)_n`, `S_d = A_d(0)` the diagonals): (a) the relations `Σ_s P_s(q)·F_s = 0` among the six functions d1152 `= 𝔊(0, 0)`, `𝔊(0, 2)`, `𝔊(0, 4)`, d1244 `= 𝔊(2, 2)`, d1269 `= 𝔊(2, 4)`, d1329 `= 𝔊(4, 4)` and `Ψ(0), Ψ(2), Ψ(4), 1` with polynomials `P_s ∈ ℚ[q]` of degree `≤ 14` are exactly the multiples `c·R` of the relation `d1152 = q·d1244 + 2q²·d1269 + q³·d1329 + 2Ψ(0) − 1` of Lemma P176 (b); (b) d1152 satisfies no relation of degree `≤ 16` with `ψ₀², ψ₀ψ₁, ψ₁², ψ₀, ψ₁, 1`; (c) `S₀, …, S₃` and `1` satisfy no relation of degree `≤ 12`; five consecutive ones `S_d, …, S_{d+4}` with `1` satisfy a non-trivial polynomial relation (all `S_d` lie in the `ℚ(q)`-span of `1, A₀(0), …, A₀(3)`, Lemma P176 (d)); (d) the exact algebra `C/π = 2φ/√(50 − 14√5)`, norm `1520 = 16·95`, not a square nor `5` times one (`n75_M58_d`)."
     }
    ]
   },

@@ -1195,6 +1195,13 @@ RogersRamanujan, never `MockTheta`.
   vectors `V` and the strict diagonal dominance of `VᵀB₀ᵀB₀V − c²VᵀV`.
 - `Fin2Reflection.lean`: a `2 × 2` matrix with linearly independent eigenvectors for `+1` and
   `−1` has trace `0`, determinant `−1`, square `1`, and these eigenspaces are the two lines.
+- `PowerSeriesBits.lean`: truncated power series over `𝔽₂` packed into natural numbers
+  (`Rep2 K n P`: bit `k < K` of `n` is the coefficient of `X^k`); sums (`xor`), shifts, products
+  by `Π(1 + X^{i+1})` and truncated products, cheap for `decide +kernel`.
+- `ModPIndep.lean`: integer columns independent modulo a prime are independent over `ℚ`
+  (fraction-free elimination over a domain, or bit-packed elimination over `𝔽₂`); hence no
+  polynomial relation of degree `≤ D` among Laurent series whose first `K` coefficients give
+  independent shifted columns (`no_poly_relation`, `no_poly_relation_two`).
 
 ### Appell–Lerch (`QSeries/AppellLerch/`)
 

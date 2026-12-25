@@ -409,6 +409,8 @@ public import QSeries.AppellLerch.RankBilateral
 public import QSeries.Analytic.RecurrenceMaxPrinciple
 public import QSeries.Analytic.BetaKernel
 public import QSeries.Analytic.RectWinding
+public import QSeries.LinearAlgebra.PowerSeriesBits
+public import QSeries.LinearAlgebra.ModPIndep
 
 /-!
 # QSeries
