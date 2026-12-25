@@ -250,6 +250,10 @@ RogersRamanujan, never `MockTheta`.
   coefficient values (`fvP_eq_digit`, from `coeff_eq_digit`); one uniform norm bound; values and
   digit lists computed in `ℕ` (`evF`, `dlF`), which avoids slow chains of negative integers in
   the kernel; `eq_mul_of_eval_list`: the division check with any digit list.
+- `RamanujanSum.lean`: Ramanujan sums `c_n(k) = Σ_{d ∣ n} μ(n/d) [d ∣ k] d` (`ram`): in every
+  domain with a primitive `n`-th root of unity, `Σ_{x primitive} x^k = c_n(k)`
+  (`sum_primitiveRoots_pow`) and `Σ_{x primitive} q(x) = trZ n q` for `q ∈ ℤ[X]`
+  (`sum_primitiveRoots_eval`; the same integer in characteristic 0 and in characteristic `ℓ ∤ n`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

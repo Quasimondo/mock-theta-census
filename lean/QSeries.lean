@@ -422,6 +422,7 @@ public import QSeries.HolProj.Sturm
 public import QSeries.Modular.SL2Presentation
 public import QSeries.Arithmetic.KronListCyc
 public import QSeries.Arithmetic.KronPack
+public import QSeries.Arithmetic.RamanujanSum
 
 /-!
 # QSeries

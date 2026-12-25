@@ -30734,7 +30734,8 @@
    "label": "139",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b, condition c at the 14 pairs": "proved"
    },
    "decls": [
     {
@@ -30744,6 +30745,14 @@
      "file": "lean/MockTheta/N77PT304D.lean",
      "line": 103,
      "scope": "**Corollary 139 (a)** (v272): for `h = r ℓ^a` with `r` odd, `1 ≤ r ≤ 15`, `ℓ` an odd prime not dividing `r`, `a ≥ 1`, and every primitive `h`-th root of unity `p`, `𝒲_{[h]}(T; p)` has no zero on `|T| = 1`; also `φ₀(−p) ≠ 0`, `φ₁(−p) ≠ 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_corollary139b",
+     "part": "b, condition c at the 14 pairs",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PT304Z.lean",
+     "line": 142,
+     "scope": "**Corollary 139 (b)** (v272): at each of the 14 pairs `(r, ℓ)` of v261 §3 at which `ℓ ∣ N_r`, condition (c) of Theorem 303 holds (for some primitive `r`-th root of unity `x₀` of `𝔽̄_ℓ` the polynomials `A_r`, `B_r` formed with `x₀` are coprime)."
     }
    ],
    "parts_stated": [
@@ -30770,12 +30779,49 @@
    ]
   },
   {
+   "id": "Corollary 140",
+   "v": 273,
+   "kind": "Corollary",
+   "label": "140",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_pp_corollary140",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77PT304Z.lean",
+     "line": 160,
+     "scope": "**Corollary 140** (v273): let `h ≥ 3` be odd with a prime `ℓ`, `ℓ^a ∥ h` (`a ≥ 1`), such that `r = h/ℓ^a ≤ 99`. Then for every primitive `h`-th root of unity `p` there is no pair `T`, `T'` with `𝒲_{[h]}(T; p) = 0`, `𝒲_{[h]}(T'; p⁻¹) = 0`, `T T' = 1`; in particular `𝒲_{[h]}(T; p) ≠ 0` for `|T| = 1`; also `φ₀(−p) ≠ 0`, `φ₁(−p) ≠ 0`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P369",
+   "v": 273,
+   "kind": "Lemma",
+   "label": "P369",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_pp_lemmaP369",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77PP369.lean",
+     "line": 67,
+     "scope": "**Lemma P369** (v273). Let `ℓ` be a prime not dividing `r` and `x = q(ρ) ∈ ℤ[ρ]`. Then `ℓ ∣ x` in `ℤ[ρ]` exactly if `ℓ ∣ Tr(x ρ^{−i})` for all `0 ≤ i < r`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 304",
    "v": 273,
    "kind": "Theorem",
    "label": "304",
    "status": "partial",
    "parts": {
+    "the odd primes of g_r divide r": "proved",
     "the odd primes of g_r divide r, for r ≤ 59": "proved"
    },
    "decls": [
@@ -30786,6 +30832,14 @@
      "file": "lean/MockTheta/N77PT304D.lean",
      "line": 29,
      "scope": "**Theorem 304** (v273) for odd `3 ≤ r ≤ 59`: no odd prime `ℓ ∤ r` divides `R_r` in `ℤ[ρ]`."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_theorem304",
+     "part": "the odd primes of g_r divide r",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PT304Z.lean",
+     "line": 111,
+     "scope": "**Theorem 304** (v273): for every odd `r` with `3 ≤ r ≤ 99`, every prime divisor `ℓ` of `g_r` divides `r`, or `ℓ = 2` and `r ∈ {3, 7}`. In particular the odd primes of `g_r` divide `r`: no odd prime `ℓ ∤ r` divides `R_r` in `ℤ[ρ]` (Lemma P369)."
     }
    ]
   },
