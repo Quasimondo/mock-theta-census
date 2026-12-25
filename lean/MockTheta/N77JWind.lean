@@ -153,8 +153,8 @@ theorem n77_jj_P285a :
 `n77_lemP285` together with `n77_jj_wind285`.
 
 Scope: as `n77_lemP285`; in (a) the winding number `2` along `∂G″` is now stated; in (f) the last
-bound is `0.0101` (the text's `0.0102` is slightly too large). Supersedes `n77_lemP285`.
-[formalises: v225 Lemma P285 (0.0101 for 0.0102)] -/
+bound is `0.0101`, as in the text since its correction of 25 Dec 2026. Supersedes `n77_lemP285`.
+[formalises: v225 Lemma P285] -/
 theorem n77_jj_P285 :
     (((∀ u ∈ n76_kk_Gppc, u ∉ n76_kk_Gpp → 0.482 ≤ ‖n71_fi u‖) ∧
         (∀ u ∈ n76_kk_Gppc, n71_fi u = 0 ↔ u = n71_b_x0) ∧ n71_b_x0 ∈ n76_kk_Gpp ∧

@@ -51,10 +51,10 @@ theorem n76_lemP285_d {σ : ℝ} (h0 : 0.35 ≤ σ) (h1 : σ ≤ 20) {u : ℂ} (
 in `|Ξ| ≤ 0.46`; on `Ḡ″` and for `σ ≥ 0.35`, `Im((û − 2π)e^{−iφ}) ≥ 0.17`; `ℓ_φ(u) ≥ 0.0101`
 for `u ∈ Ḡ″` with `Im û ≤ 0`.
 
-Scope: the last bound is `0.0101` (the text: `0.0102`; its own value `0.0307·sin(arctan 0.35)`
-is `0.01014`, and with `Re û ≥ −1.54 + π/2 = 0.030796` it is `0.01017`).
+Scope: the last bound is `0.0101`, as in the text since its correction of 25 Dec 2026 (before:
+`0.0102`; its own value `0.0307·sin(arctan 0.35)` is `0.01014`).
 
-[formalises: v225 Lemma P285 (f, with 0.0101 for the text's 0.0102)] -/
+[formalises: v225 Lemma P285 (f)] -/
 theorem n76_lemP285_f :
     (∀ σ : ℝ, 0.35 ≤ σ → σ ≤ 20 → n76_ss_gam σ < 0.3975) ∧
     (∀ σ : ℝ, 0.35 ≤ σ → σ ≤ 20 → ∀ Ξ ∈ n76_ss_Y1 σ ∪ n76_ss_Y2 σ, ‖Ξ‖ ≤ 0.46) ∧
