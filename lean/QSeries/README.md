@@ -236,6 +236,12 @@ RogersRamanujan, never `MockTheta`.
   the balanced base-`2^B` digits of any `w ≡ f(2^B) mod 2^{BL}` when `2|fᵢ| < 2^B`
   (`coeff_eq_digit`, `coeff_eq_zero_of_dvd`); the truncated `ℓ¹` norm `tl L f = Σ_{i<L}|fᵢ|`,
   subadditive, submultiplicative (`tl_mul`), `tl L [n; k]_X ≤ C(n, k)` (`tl_qChoose`).
+- `KronList.lean`: integer polynomials as coefficient lists (`lp`, values `ev B` at `2^B`, norms
+  `asum`); `eq_mul_of_eval`: `f = P·W` from one exact division `f(2^B) = P(2^B)·w` and a bound,
+  with `W` the balanced digits of `w` (not stored); `check_sound`: a kernel-checkable identity
+  `Σ_s 𝐏_s(x,t)𝐐_s(x,t) = c(x)` for `x` a root of `Φ` in any commutative ring, with `𝐏_s, 𝐐_s`
+  polynomials in `t` over `ℤ[x]`; `cyc_of_check`: a table of cyclotomic polynomials from
+  `Φ_r Π_{d∣r, d<r} Φ_d = X^r − 1` checked at `2^B`.
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

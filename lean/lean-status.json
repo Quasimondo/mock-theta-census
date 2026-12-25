@@ -30634,6 +30634,24 @@
    ]
   },
   {
+   "id": "Theorem 303",
+   "v": 272,
+   "kind": "Theorem",
+   "label": "303",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_pp_theorem303",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77PT303.lean",
+     "line": 488,
+     "scope": "**Theorem 303** (v272). Let `h ≥ 3` be odd, `ℓ` a prime, `h = ℓ^a r` with `a ≥ 1`, `ℓ ∤ r`, and `ρ` a primitive `r`-th root of unity. If `ℓ ∤ R_r` in `ℤ[ρ]`, then for every primitive `h`-th root of unity `p` there is no pair `T, T′` with `𝒲_{[h]}(T; p) = 0`, `𝒲_{[h]}(T′; p⁻¹) = 0`, `TT′ = 1`, and `𝒲_{[h]}(T; p) ≠ 0` for `|T| = 1`. The condition does not depend on `ρ`, and it is equivalent to (b) and to (c). If `ℓ ∣ R_r` in `ℤ[ρ]`, then `ℓ^{φ(r)} ∣ N_r`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P372",
    "v": 275,
    "kind": "Lemma",

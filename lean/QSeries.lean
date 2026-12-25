@@ -411,6 +411,7 @@ public import QSeries.Analytic.BetaKernel
 public import QSeries.Analytic.RectWinding
 public import QSeries.LinearAlgebra.PowerSeriesBits
 public import QSeries.LinearAlgebra.ModPIndep
+public import QSeries.Arithmetic.KronList
 
 /-!
 # QSeries
