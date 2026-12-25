@@ -29656,6 +29656,7 @@
    "label": "134",
    "status": "partial",
    "parts": {
+    "T_g and K unexpanded": "proved",
     "T_g and K unexpanded, given Lemma P362": "proved"
    },
    "decls": [
@@ -29666,7 +29667,40 @@
      "file": "lean/MockTheta/N76HCorMain.lean",
      "line": 93,
      "scope": "**Corollary 134** of v267, given Theorem 299 (here: given Lemma P362, through `n76_h_thm299`) and v265 Corollary 132. For `0.30 ≤ a ≤ 0.95`, `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_g·(1 + O(|x|)) + p·T·K·(1 + δ₂) + 1/(1 − 2z) + O(|x|)`, `δ₂` exponentially small; and on every compact set of `(a, arg x)` with also `arg x > arctan(a/γ) − 45°`: `F = T_g·(1 + O(|x|)) + K·(1 + δ₃) + 1/(1 − 2z) + O(|x|)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_cor134",
+     "part": "T_g and K unexpanded",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP362.lean",
+     "line": 77,
+     "scope": "**Corollary 134** of v267, from Theorem 299 and v265 Corollary 132. For `0.30 ≤ a ≤ 0.95`, `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_g·(1 + O(|x|)) + p·T·K·(1 + δ₂) + 1/(1 − 2z) + O(|x|)`, `δ₂` exponentially small; and on every compact set of `(a, arg x)` with also `arg x > arctan(a/γ) − 45°`: `F = T_g·(1 + O(|x|)) + K·(1 + δ₃) + 1/(1 − 2z) + O(|x|)`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P362",
+   "v": 267,
+   "kind": "Lemma",
+   "label": "P362",
+   "status": "partial",
+   "parts": {
+    "for a contour of our own": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_c_lemP362",
+     "part": "for a contour of our own",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP362.lean",
+     "line": 42,
+     "scope": "**Lemma P362** of v267: for every `a ∈ [0.30, 0.95]` a contour through `w₀ = log W(a)` with `Im D ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on it, outside the wedge of `60°`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {
@@ -29676,6 +29710,7 @@
    "label": "299",
    "status": "partial",
    "parts": {
+    "second form": "proved",
     "second form, given Lemma P362": "proved"
    },
    "decls": [
@@ -29686,6 +29721,14 @@
      "file": "lean/MockTheta/N76HThm.lean",
      "line": 84,
      "scope": "**Theorem 299** of v267, given Lemma P362. Uniformly for `0.30 ≤ a ≤ 0.95`, `0 ≤ arg x ≤ 60°`, `0 < |x| ≤ x₁`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_thm299",
+     "part": "second form",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP362.lean",
+     "line": 62,
+     "scope": "**Theorem 299** of v267. Uniformly for `0.30 ≤ a ≤ 0.95`, `0 ≤ arg x ≤ 60°`, `0 < |x| ≤ x₁`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
     }
    ]
   },

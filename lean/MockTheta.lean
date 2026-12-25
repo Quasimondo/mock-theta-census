@@ -2084,3 +2084,14 @@ public import MockTheta.N77DP298
 public import MockTheta.N77DField
 public import MockTheta.N77DExist
 public import MockTheta.N77DLemP298
+public import MockTheta.N77CAna
+public import MockTheta.N77CBall
+public import MockTheta.N77CWalk
+public import MockTheta.N77CSpec
+public import MockTheta.N77CBox
+public import MockTheta.N77CP362Defs
+public import MockTheta.N77CCert1
+public import MockTheta.N77CCert2
+public import MockTheta.N77CCert3
+public import MockTheta.N77CCert4
+public import MockTheta.N77CP362
