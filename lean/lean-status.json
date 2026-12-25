@@ -15327,7 +15327,8 @@
    "label": "42",
    "status": "partial",
    "parts": {
-    "the analytic parts of i and iii": "proved"
+    "the analytic parts of i and iii": "proved",
+    "the analytic parts of i, ii and iii": "proved"
    },
    "decls": [
     {
@@ -15337,6 +15338,14 @@
      "file": "lean/MockTheta/N75DC42.lean",
      "line": 131,
      "scope": "**Corollary 42** of v177, the analytic parts of (i) and (iii): for each of the 19 census forms `(a, b, c)` and all `d`, `e` with `a + d`, `c + e` even, at every root of unity `ζ` of odd order `N`: (i) the functions `(−, +; (−q)_m, 1/(−q)_n)` (`s₂ = ±1`) have the radial limit `f(ζe^{−t}) → f°(ζ)`, so they are bounded on the radius; (iii) the functions `(−, +; (−q)_m, (−q)_n)` satisfy `f/E_β → Ω⁻(ζ)`, and `t·log|f| → k_c(v_c)/N²` where `Ω⁻(ζ) ≠ 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_hh_cor42",
+     "part": "the analytic parts of i, ii and iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77HC42.lean",
+     "line": 45,
+     "scope": "**v177 Corollary 42, the analytic parts of (i), (ii) and (iii).** Let `ζ` be a primitive root of unity of odd order `N`. (i) For the 19 census forms `(a, b, c)` and all `d`, `e` with `a + d`, `c + e` even, the functions `(−, +; (−q)_m, 1/(−q)_n)` (`s₂ = ±1`) have the radial limit `f(ζe^{−t}) → f°(ζ)`. (ii) Observation M39 for the sign-twist functions bounded at the roots of odd order: for two factors `1/(−q)`, signs `±1` and every positive definite form, `f` is bounded on the radius and `f(ρζ) → f°(ζ)` (Theorem 156); for `(−, +; (−q)_m, 1/(−q)_n)` and the 19 forms it is (i). (iii) For the 19 forms the functions `(−, +; (−q)_m, (−q)_n)` satisfy `f/E_β → Ω⁻(ζ)`, and `t·log|f| → k_c(v_c)/N²` where `Ω⁻(ζ) ≠ 0`."
     }
    ]
   },
@@ -15905,6 +15914,7 @@
    "label": "47",
    "status": "partial",
    "parts": {
+    "the analytic part": "proved",
     "the hypotheses of Theorems 188 and 189": "proved"
    },
    "decls": [
@@ -15915,6 +15925,14 @@
      "file": "lean/MockTheta/N75JC47.lean",
      "line": 67,
      "scope": "**Corollary 47** of v181, the analytic part: the hypothesis of Theorem 188 holds for the 19 census forms, and Theorem 189 applies to the form `(2, −1, 2)` with `μ = π²/30`."
+    },
+    {
+     "name": "MockTheta.N77.n77_hh_cor47",
+     "part": "the analytic part",
+     "status": "proved",
+     "file": "lean/MockTheta/N77HC47.lean",
+     "line": 105,
+     "scope": "**v181 Corollary 47, the analytic part.** (a) Theorem 188 applies to the census functions with a factor `1/(−q)` with a sign `s = ±1` and a factor `(−q)` without a sign, for the 19 forms `(a, b, c)` (`n77_hh_thm188_forms`). (b) Theorem 189 applies to the six functions `(2, −1, 2; +, +)` with two factors `(−q)`: `(U*, V*)` is interior, `μ = π²/30`, `f/E_τ → Ξ⁺(ζ)`, and `N²t·log|f| → π²/30` where `Ξ⁺(ζ) ≠ 0`. (c) With Theorems 156, 179 and 180 (Corollary 42, `n77_hh_cor42`) every sign-twist function of the census has a proved leading behaviour at every root of odd order, and (d) with Corollary 46 of v180 (`n75_s_cor46`) at every root of even order."
     }
    ]
   },
