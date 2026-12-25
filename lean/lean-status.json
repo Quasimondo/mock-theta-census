@@ -20500,7 +20500,7 @@
    "v": 212,
    "kind": "Lemma",
    "label": "P249",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and b and c, x⁺ and α^± coarsely enclosed": "proved",
     "a, with x⁺ and the angles α^± coarsely enclosed": "proved",
@@ -20539,12 +20539,15 @@
      "file": "lean/MockTheta/N71HP249.lean",
      "line": 497,
      "scope": "**Lemma P249** of v212 (parts (a), (b), (c)), with the scope notes of `n71_h_P249_a`, `n71_h_P249_b`, `n71_h_P249_c` (enclosures coarser than the text's digits in (a); all `σ ≥ 0`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_qq_P249",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77QP249.lean",
+     "line": 661,
+     "scope": "**Lemma P249** of v212 (σ₁ = 0.2): `N71.n71_h_P249` (parts (a), (b), (c), with all `σ ≥ 0` and `t > 0`) together with the digits of (a) (`n77_qq_P249_digits`): `x⁻ = −1.170830807`, `x⁺ = 0.172992335`, `2α⁻ = 0.66737`, `2α⁺ = 0.42794`, `δ = 0.64723`, `κ₀ = 0.15709` (each to the stated digits, rounded). As in the text, \"given Lemma P245 (b) of v211\" is the proved `N48.n48_fP245_b`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
