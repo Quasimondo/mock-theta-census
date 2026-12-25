@@ -1,6 +1,6 @@
 # The z-family paper, Part II: the modular group
 
-**Status (25 Dec 2026, 14:07): plan and inventory written; reading request L14 and search request S8 filed; `main.tex` not started beyond the first stage (see §4).** Part I is published (hexagon:2612.07757) and is cited, not repeated.
+**Status (25 Dec 2026, 14:25): draft in progress. `main.tex` has Sections 2 to 5 (6 pages): setting and the two frames, the matrix of state integrals (repository Theorem 20) with the converse and the shift, the continuation in x (Lemma E, Proposition E, proofs in full), and the frame under T and γ (Theorem 21). Sections 6 to 11 and the introduction are not written. Check program `anc/verify_matrix.py` (four groups, about 2 minutes, log `anc/run_log_matrix.txt`). Open requests: L14 (reading), S8 (search).** Part I is published (hexagon:2612.07757) and is cited, not repeated.
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, II: the modular group.*
 

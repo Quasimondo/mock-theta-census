@@ -1,0 +1,285 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\Li}{\operatorname{Li}_2}
+\newcommand{\Vol}{\operatorname{Vol}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\tv}{\tilde v}
+
+\newcommand{\bJ}{\mathbf{J}}
+\newcommand{\bJt}{\widetilde{\mathbf{J}}}
+\newcommand{\bS}{\mathbf{S}}
+\newcommand{\Jc}{\mathcal{J}}
+\newcommand{\Ic}{\mathcal{I}}
+\newcommand{\tH}{\widetilde{H}}
+\newcommand{\todo}[1]{\par\smallskip\noindent\textsl{[Draft note: #1]}\par\smallskip}
+
+\title[A two-variable family containing the fifth-order mock theta functions, II]{A two-variable family containing the fifth-order mock theta functions, II: the modular group}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{Draft in preparation, 25 December 2026. Sections 1 to 5 are written; the later sections are not yet in this file.}
+\subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50, 39A13}
+\keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, holomorphic quantum modular forms, cocycles, Jacobi variable}
+
+\begin{document}
+
+\begin{abstract}
+The first part of this series proved an exact formula for the family $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$, which contains Ramanujan's fifth-order mock theta functions $\psi_1$ and $\psi_0$: a state integral of Faddeev's quantum dilogarithm with a kernel, plus state integrals times series of the same kind at the dual nome. Here the six state integrals at the arguments $z$ and $zq$ are assembled into one $3\times3$ matrix $\mathbf S$, which is the quotient of a frame of $q$-series with first row $(1,F(z;q),F(zq;q))$ by a frame of series in the dual nome. \emph{[The abstract will be completed with the later sections: the action of $\Gamma_0(2)$ with a cocycle of state integrals, its exact domain, the second Jacobi variable and the full modular group.]}
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\todo{To be written when the statements of Sections 6 and later are in the file, and with the answers to the reading request L14 and the search request S8 of the project repository (the frame of Garoufalidis and Zagier, what is proved for the figure-eight knot, and whether a cocycle of state integrals with a Jacobi variable has appeared).}
+
+This paper continues \cite{I}, which is cited as Part I; its notation is recalled in Section \ref{sec:setting}. The statements of Part I that are used are: the exact formula \cite[Theorem 2.1]{I}, the bilinear form of the state integrals \cite[Theorem 2.2]{I}, the properties of Faddeev's function \cite[Lemma 5.1]{I}, and the identity \cite[Lemma 11.1]{I}.
+
+\section{Setting}\label{sec:setting}
+
+\subsection{From Part I}
+Let $x\in\HH$, $b=x^{1/2}$ with $\re b>0$, $q=e^{2\pi ix}$ and $p=e^{-\pi i/x}$; fractional powers are $q^\alpha=e^{2\pi ix\alpha}$ and $p^\alpha=e^{-\pi i\alpha/x}$. For $a\in\C$ let
+\[
+\zeta=e^{\pi ia},\qquad z=\zeta^2,\qquad\tilde\zeta=e^{\pi ia/x},\qquad T=p\,\tilde\zeta^2 .
+\]
+The series are $F(z)=F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ and $\cW(T)=\cW(T;p)=\sum_{k\ge0}(-T)^kp^{k^2+k}(p;p^2)_k$. Faddeev's function is $\Phi_b(y)=(-q^{1/2}e^{2\pi by};q)_\infty/(-p\,e^{2\pi y/b};p^2)_\infty$, and
+\[
+I(u)=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)}\,dy,\qquad J(u)=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)\,(1+e^{2\pi y/b})}\,dy,\qquad L=e^{-i\delta_0}\R,
+\]
+with $0<\delta_0<\pi/2-\arg b$; the integrals do not depend on $\delta_0$. Further $P=2^{-1/2}q^{-1/6}p^{-1/24}/b$ and $c=e^{-\pi i/4}2^{-1/2}q^{-1/24}p^{1/12}$. With these, \cite[Theorem 2.1]{I} is
+\begin{equation}\label{eq:Z}
+F(z)=i\,P\,e^{-\pi ia}\Bigl[J(a/b)-I\bigl((a-1)/b\bigr)\,\cW(T)+p\,T\,I(a/b)\,\cW(p^2T)\Bigr]\qquad(a\in\C),
+\end{equation}
+and \cite[Theorem 2.2]{I} is
+\begin{equation}\label{eq:C}
+I(a/b)=c\,e^{-\pi ia^2/(2x)}\Bigl[H_e(\zeta;q)\,H(-\tilde\zeta p;p^2)+H_o(\zeta;q)\,H(\tilde\zeta p;p^2)\Bigr],
+\end{equation}
+where $H(y;r)=\sum_{m\ge0}y^mr^{m^2/4}/(r;r)_m$ and $H_e$, $H_o$ are its even and odd parts in $y$. We write $H(y)=H(y;q)$ with $q^{1/4}=e^{\pi ix/2}$, and $\tH(y)=H(y;p^2)$ with $(p^2)^{1/4}=p^{1/2}$. By \cite[Lemma 11.1 and its proof]{I},
+\begin{equation}\label{eq:W}
+H(y;r)-H(ry;r)=y\,r^{1/4}H(r^{1/2}y;r),\qquad H_e(y)H_e(r^{1/2}y)-H_o(y)H_o(r^{1/2}y)=1 ;
+\end{equation}
+the second equation is $H(y)H(-r^{1/2}y)+H(-y)H(r^{1/2}y)=2$, written in even and odd parts.
+
+\subsection{The six state integrals}
+For $a\in\C$ let
+\[
+\Jc(a)=i\,P\,e^{-\pi ia}J(a/b),\qquad\Ic_0(a)=i\,P\,e^{-\pi ia}I(a/b),\qquad\Ic_1(a)=i\,P\,e^{-\pi ia}I\bigl((a-1)/b\bigr),
+\]
+so that \eqref{eq:Z} reads $F(z)=\Jc(a)-\cW(T)\,\Ic_1(a)+p\,T\,\cW(p^2T)\,\Ic_0(a)$. Replacing $a$ by $a+x$ replaces $z$ by $zq$ and $\tilde\zeta$ by $-\tilde\zeta$, and does not change $T$. The matrix of state integrals is
+\begin{equation}\label{eq:S}
+\bS(a,x)=\begin{pmatrix}1&\Jc(a)&\Jc(a+x)\\0&\Ic_0(a)&\Ic_0(a+x)\\0&\Ic_1(a)&\Ic_1(a+x)\end{pmatrix}.
+\end{equation}
+
+\subsection{Two frames and the Jacobi factor}
+Let $\mu=q^{-3/4}\zeta^{-1}$. The \emph{frame of $q$-series} and the \emph{dual frame} are
+\begin{equation}\label{eq:frames}
+\begin{aligned}
+\bJ(a;x)&=\begin{pmatrix}1&F(z)&F(zq)\\0&H(\zeta)&\mu\,H(\zeta q^{1/2})\\0&H(-\zeta)&-\mu\,H(-\zeta q^{1/2})\end{pmatrix},\\[4pt]
+\bJt(a;x)&=\begin{pmatrix}1&p\,T\,\cW(p^2T)&-\cW(T)\\0&\tH_e(\tilde\zeta p^2)&\tilde\zeta^{-1}p^{-1/2}\,\tH_o(\tilde\zeta p)\\0&\tH_o(\tilde\zeta p^2)&\tilde\zeta^{-1}p^{-1/2}\,\tH_e(\tilde\zeta p)\end{pmatrix}.
+\end{aligned}
+\end{equation}
+The entries of $\bJ$ are series in $q^{1/4}$ whose coefficients are Laurent polynomials in $\zeta$, and those of $\bJt$ are series in $p^{1/2}$ whose coefficients are Laurent polynomials in $\tilde\zeta$. By \eqref{eq:W},
+\begin{equation}\label{eq:dets}
+\det\bJ=-2\mu,\qquad\det\bJt=\tilde\zeta^{-1}p^{-1/2},
+\end{equation}
+and the lower block of $\bJt$ is the inverse of
+\begin{equation}\label{eq:Mt}
+\widetilde M=\begin{pmatrix}\tH_e(\tilde\zeta p)&-\tH_o(\tilde\zeta p)\\-\tilde\zeta p^{1/2}\,\tH_o(\tilde\zeta p^2)&\tilde\zeta p^{1/2}\,\tH_e(\tilde\zeta p^2)\end{pmatrix}.
+\end{equation}
+The \emph{Jacobi factor} is $\Delta(a,x)=\operatorname{diag}(1,\delta,\delta)$ with
+\begin{equation}\label{eq:delta}
+\delta(a,x)=i\,P\,c\;e^{-\pi ia-\pi ia^2/(2x)}=\frac{e^{\pi i/4}}{2b}\;q^{-5/24}\,p^{1/24}\;e^{-\pi ia-\pi ia^2/(2x)} .
+\end{equation}
+It carries the weight $\frac12$ (the factor $1/b$) and the Gaussian $e^{-\pi ia^2/(2x)}$, which is not a function of $z$ and $q$: it is the automorphy factor of a Jacobi form in the variable $a$, and it is kept out of the frames so that these contain $q$-series and $p$-series only.
+
+\begin{remark}[In which sense these are frames]\label{rem:frames}
+Let $\mathsf L$ be the operator $(\mathsf Ly)(a)=y(a)-zq\,y(a+x)-zq^2\,y(a+2x)$. From the series, $\mathsf LF=1$ for $y(a)=F(e^{2\pi ia})$. With $\gamma(a)=e^{-\pi ia-\pi ia^2/(2x)}$, the functions $y_+(a)=\gamma(a)H(\zeta)$ and $y_-(a)=\tilde\zeta\,\gamma(a)H(-\zeta)$ satisfy $\mathsf Ly=0$, by the first equation of \eqref{eq:W} and $\gamma(a+x)=\mu\,\gamma(a)$. So $\operatorname{diag}(1,\gamma,\tilde\zeta\gamma)\,\bJ$ has the rows $(1,F(a),F(a+x))$ and $(0,y_\pm(a),y_\pm(a+x))$: it is a fundamental matrix of the inhomogeneous equation $\mathsf Ly=1$ in the shift $a\mapsto a+x$.
+\end{remark}
+
+\section{The matrix of state integrals}\label{sec:matrix}
+
+\begin{theorem}\label{thm:matrix}
+For $x\in\HH$ and every $a\in\C$,
+\begin{equation}\label{eq:matrix}
+\bJt(a;x)\,\bS(a,x)=\Delta(a,x)\,\bJ(a;x),\qquad\text{that is}\qquad\bS=\bJt^{\,-1}\,\Delta\,\bJ ,
+\end{equation}
+and
+\begin{equation}\label{eq:detS}
+\det\bS(a,x)=-\frac i{2x}\;q^{-7/6}\,p^{7/12}\;e^{-3\pi ia+\pi ia/x-\pi ia^2/x}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+\emph{Rows 2 and 3.} By \eqref{eq:C}, written with $H=H_e+H_o$ on the left,
+\[
+I(a/b)=c\,e^{-\pi ia^2/(2x)}\bigl[H(\zeta)\,\tH_e(\tilde\zeta p)-H(-\zeta)\,\tH_o(\tilde\zeta p)\bigr].
+\]
+Under $a\mapsto a-1$ we have $\zeta\mapsto-\zeta$, $\tilde\zeta\mapsto\tilde\zeta\,p$ and $e^{-\pi ia^2/(2x)}\mapsto e^{-\pi ia^2/(2x)}\,\tilde\zeta\,p^{1/2}$; under $a\mapsto a+x$ we have $\zeta\mapsto\zeta q^{1/2}$, $\tilde\zeta\mapsto-\tilde\zeta$ and $e^{-\pi ia-\pi ia^2/(2x)}\mapsto\mu\,e^{-\pi ia-\pi ia^2/(2x)}$. Let $\rho_2=(H(\zeta),\mu H(\zeta q^{1/2}))$ and $\rho_3=(H(-\zeta),-\mu H(-\zeta q^{1/2}))$ be the last two entries of rows 2 and 3 of $\bJ$. The substitutions give
+\begin{align*}
+\bigl(\Ic_0(a),\Ic_0(a+x)\bigr)&=\delta\,\bigl[\tH_e(\tilde\zeta p)\,\rho_2-\tH_o(\tilde\zeta p)\,\rho_3\bigr],\\
+\bigl(\Ic_1(a),\Ic_1(a+x)\bigr)&=\delta\,\tilde\zeta p^{1/2}\,\bigl[-\tH_o(\tilde\zeta p^2)\,\rho_2+\tH_e(\tilde\zeta p^2)\,\rho_3\bigr].
+\end{align*}
+So the lower $2\times2$ block of $\bS$ is $\delta\,\widetilde M$ times that of $\bJ$.
+
+\emph{Row 1.} Formula \eqref{eq:Z} at $a$ and at $a+x$, where $T$ is the same, gives
+\[
+\bigl(1,\Jc(a),\Jc(a+x)\bigr)=\bigl(1,F(z),F(zq)\bigr)-p\,T\,\cW(p^2T)\cdot(\text{row 2 of }\bS)+\cW(T)\cdot(\text{row 3 of }\bS).
+\]
+
+\emph{Together.} With $v=(-p\,T\,\cW(p^2T),\ \cW(T))$,
+\[
+\bS=\begin{pmatrix}1&v\,\widetilde M\\0&\widetilde M\end{pmatrix}\Delta\,\bJ,
+\]
+and the inverse of the first factor is $\bJt$, by \eqref{eq:Mt}. The determinant is $\delta^2\det\bJ/\det\bJt=\delta^2\cdot(-2q^{-3/4}\zeta^{-1})\cdot\tilde\zeta p^{1/2}$, which is \eqref{eq:detS} by \eqref{eq:delta}.
+\end{proof}
+
+\begin{corollary}[The converse of the exact formula]\label{cor:converse}
+$(1,\ p\,T\,\cW(p^2T),\ -\cW(T))=(1,F(z),F(zq))\;\bS(a,x)^{-1}$. With $d=\det\bS$,
+\begin{align*}
+\cW(T)&=\frac{[F(z)-\Jc(a)]\,\Ic_0(a+x)-[F(zq)-\Jc(a+x)]\,\Ic_0(a)}d,\\
+p\,T\,\cW(p^2T)&=\frac{[F(z)-\Jc(a)]\,\Ic_1(a+x)-[F(zq)-\Jc(a+x)]\,\Ic_1(a)}d .
+\end{align*}
+So the series at the dual nome is recovered from $F$ at $z$ and $zq$ and the six state integrals.
+\end{corollary}
+
+\begin{proof}
+The first row of $\bJt=\Delta\,\bJ\,\bS^{-1}$, and Cramer's rule.
+\end{proof}
+
+\begin{remark}\label{rem:shift}
+(a) By $\mathsf LF=1$ and the first equation of \eqref{eq:W}, $\bJ(a+x;x)=\operatorname{diag}(1,\mu^{-1},-\mu^{-1})\,\bJ(a;x)\,\mathbf A(z)$ with the matrix $\mathbf A(z)$ below. Further $\bJt(a+x;x)=\operatorname{diag}(1,1,-1)\,\bJt(a;x)$, because $\tilde\zeta$ changes its sign and $T$ does not change, and $\delta(a+x,x)=\mu\,\delta(a,x)$. With Theorem \ref{thm:matrix},
+\[
+\bS(a+x,x)=\bS(a,x)\,\mathbf A(z),\qquad\mathbf A(z)=\begin{pmatrix}1&0&-1/(zq^2)\\0&0&1/(zq^2)\\0&1&-1/q\end{pmatrix}.
+\]
+So every row of $\bS$, as a function of $a$, satisfies $\mathsf Ly=1$ (the first row) or $\mathsf Ly=0$ (the others).
+(b) \textsl{[Draft note: the equation number and the wording of this comparison wait for the answer to reading request L14.]} In \cite{GGMW} the corresponding identity for the figure-eight knot has a diagonal matrix of powers of $\tau$ between two copies of one frame. Here the diagonal matrix has the weight $\frac12$ and a Jacobi factor, and the two frames are different functions: $\bJ$ contains $F$ and $\bJt$ contains $\cW$.
+\end{remark}
+
+\section{Continuation in $x$}\label{sec:cont}
+
+For $x\in\C\setminus(-\infty,0]$ let $b=x^{1/2}$ with $\re b>0$ and $\beta=\arg b\in(-\pi/2,\pi/2)$, and let $\Phi_b$ be Faddeev's function, defined for $\re b>0$ by Faddeev's integral \cite[(5.1), Lemma 5.1]{I}; for $x\in\HH$ it is the product above, and $\Phi_b=\Phi_{1/b}$. For $0<\delta_0<\pi/2$ let $L_{\delta_0}=e^{-i\delta_0}\R$.
+
+\begin{lemma}\label{lem:line}
+Let $0<\delta_0<\pi/2$ and let $K$ be a compact subset of $\{x\in\C\setminus(-\infty,0]:|\beta|<\pi/2-\delta_0\}$. There is $C$ such that for all $x\in K$ and $y=s\,e^{-i\delta_0}$,
+\[
+\Bigl|\frac1{\Phi_b(y)}\Bigr|\le C\quad(s\le0),\qquad\Bigl|\frac{e^{\pi iy^2}}{\Phi_b(y)}\Bigr|\le C\quad(s\ge0),\qquad\Bigl|\frac1{1+e^{2\pi y/b}}\Bigr|\le C\quad(s\in\R).
+\]
+\end{lemma}
+
+\begin{proof}
+\emph{Zeros and poles.} The zeros of $\Phi_b$ are among the points $-i[(m+\frac12)b+(n+\frac12)/b]$ and its poles among their negatives ($m,n\ge0$) \cite[Lemma 5.1]{I}, and the zeros of $1+e^{2\pi y/b}$ are $ib(n+\frac12)$, $n\in\Z$. Their arguments lie in $\pm\pi/2+[-|\beta|,|\beta|]$, and the line has the arguments $-\delta_0$ and $\pi-\delta_0$; for $|\beta|<\pi/2-\delta_0$ it meets none of them.
+
+\emph{The second bound follows from the first}, applied to $\Phi_b$ and to $1/\Phi_b$: by the inversion relation $\Phi_b(y)\Phi_b(-y)=\Phi_b(0)^2e^{\pi iy^2}$, we have $e^{\pi iy^2}/\Phi_b(y)=\Phi_b(-y)/\Phi_b(0)^2$. So it suffices to bound $|\Phi_b(y)|$ and $1/|\Phi_b(y)|$ for $s\le0$, uniformly for $x$ in a neighbourhood of every point of the cut plane; the three cases below cover it.
+
+\emph{The case $\im x>0$.} For $s\le0$, $\re(by)=|b|\,s\cos(\beta-\delta_0)\le0$ and $\re(y/b)=(s/|b|)\cos(\beta+\delta_0)\le0$. So in the product formula both exponentials have modulus at most $1$, and $|\Phi_b(y)|^{\pm1}\le(-|q|^{1/2};|q|)_\infty(-|p|;|p|^2)_\infty/\bigl((|q|^{1/2};|q|)_\infty(|p|;|p|^2)_\infty\bigr)$, which is locally bounded on $\HH$.
+
+\emph{The case $\im x<0$.} $\Phi_b=\Phi_{1/b}$, $\im(1/x)>0$, and the hypotheses are symmetric under $b\mapsto1/b$.
+
+\emph{Near a point $x_0>0$.} Let $w=2\pi by$ and let $N$ be the integer with $|\im w-2\pi N|\le\pi$, so $|N|\le|b|\,|s|+\frac12$. By the functional equation in the direction $i/b$, used $|N|$ times,
+\[
+\Phi_b(y)=\Phi_b(y-iN/b)\prod_{0\le j<|N|}\bigl(1+p^{\pm(2j+1)}e^{2\pi y/b}\bigr)^{\mp1},
+\]
+with the upper signs for $N>0$ and the lower ones for $N<0$. The first factor is the exponential of Faddeev's integral \cite[(5.1)]{I}, which in the variable $\sigma=\xi/(\pi b)$ is
+\[
+\int\frac{e^{-i(w-2\pi iN)\sigma}}{4\sigma\sinh(\pi\sigma)\sinh(\pi x\sigma)}\,d\sigma ,
+\]
+taken over the line $\im\sigma=c_0$ with a fixed $0<c_0<\min(1,\re(1/x))$; between this line and the original contour the integrand has no pole, since the zeros of the two hyperbolic sines other than $0$ are $ik$ and $ik/x$ with integers $k\ne0$. On this line $|e^{-i(w-2\pi iN)\sigma}|=e^{c_0\re w+\im(w-2\pi iN)\re\sigma}\le e^{\pi|\re\sigma|}$, because $\re w\le0$ and $|\im(w-2\pi iN)|\le\pi$, and $|\sigma\sinh(\pi\sigma)\sinh(\pi x\sigma)|\ge c'e^{\pi(1+\re x)|\re\sigma|}$ locally uniformly; so the integral is bounded. In the product,
+\[
+\bigl|p^{\pm(2j+1)}e^{2\pi y/b}\bigr|\le e^{\pi|\im(1/x)|}\exp\Bigl(-|s|\Bigl[\frac{2\pi\cos(\beta+\delta_0)}{|b|}-2\pi|b|\,|\im(1/x)|\Bigr]\Bigr).
+\]
+At $x_0$ the bracket is $2\pi\cos\delta_0/b_0>0$, so in a neighbourhood of $x_0$ every such term is at most $2e^{-\kappa_0|s|}$ with a $\kappa_0>0$. For $|s|\ge s_0$ the product of at most $|b|\,|s|+1$ factors $(1+\eta_j)^{\mp1}$ with $|\eta_j|\le2e^{-\kappa_0|s|}\le\frac12$ is bounded above and below, because $\sum_j|\eta_j|\le2(|b|\,|s|+1)\,e^{-\kappa_0|s|}$ is bounded. For $|s|\le s_0$ the function $\Phi_b(y)$ is continuous in $(x,y)$ and has neither zeros nor poles, on a compact set.
+
+\emph{The kernel.} $1+e^{2\pi y/b}$ has no zero on the line and tends to $1$ and to $\infty$ at its two ends, locally uniformly in $x$.
+\end{proof}
+
+\begin{proposition}\label{prop:cont}
+For every $u\in\C$, every $x\in\C\setminus(-\infty,0]$ and every $\delta_0$ with $0<\delta_0<\pi/2-|\beta|$, the integrals
+\[
+I(u)=\int_{L_{\delta_0}}\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)}\,dy,\qquad J(u)=\int_{L_{\delta_0}}\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)\,(1+e^{2\pi y/b})}\,dy
+\]
+converge absolutely, do not depend on $\delta_0$, and are holomorphic in $(u,x)$ on $\C\times(\C\setminus(-\infty,0])$. For $x\in\HH$ they are the integrals of Section \ref{sec:setting}. Hence $\bS(a,x)$ is holomorphic in $(a,x)$ for $x\in\C\setminus(-\infty,0]$; its determinant is given by \eqref{eq:detS} there, so $\bS$ is invertible.
+\end{proposition}
+
+\begin{proof}
+On the line $|e^{-\pi iy^2}|=e^{-\pi s^2\sin2\delta_0}$. By Lemma \ref{lem:line} the integrands are at most $C\,e^{-\pi s^2\sin2\delta_0+2\pi|u|\,|s|}$, locally uniformly in $(u,x)$; for $s\ge0$ write $e^{-\pi iy^2}/\Phi_b(y)=e^{-2\pi iy^2}\cdot e^{\pi iy^2}/\Phi_b(y)$ and use the second bound of the lemma. For fixed $y$ on the line the integrands are holomorphic in $(u,x)$, because $\Phi_b(y)$ is holomorphic in $b$ on $\re b>0$ away from its zeros and poles. So the integrals are holomorphic. Two admissible lines bound two sectors without zeros or poles of the integrand, and the bounds hold uniformly for the lines between them; by Cauchy's theorem the integrals agree. Every $x$ of the cut plane has $|\beta|<\pi/2$, hence an admissible $\delta_0$. The identity \eqref{eq:detS} continues analytically from $\HH$, with $P$, $q^\alpha$, $p^\alpha$ given by their exponential formulas.
+\end{proof}
+
+\begin{remark}\label{rem:boundary}
+The negative real axis is a boundary for this construction: as $\beta\to\pm\pi/2$ the zeros and poles of the integrand close in on the line from both sides. Theorem D \todo{reference, when Section 8 is written} shows that it is a boundary for $\bS$ itself.
+\end{remark}
+
+\section{The frame under $T$ and $\gamma$}\label{sec:Tgamma}
+
+The group $\Gamma_0(2)/\{\pm1\}$ is generated by $T=\bigl(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\bigr)$ and $\gamma=\bigl(\begin{smallmatrix}1&0\\2&1\end{smallmatrix}\bigr)$. A matrix $g=\bigl(\begin{smallmatrix}\alpha&\beta\\c&d\end{smallmatrix}\bigr)$ acts on pairs by $g\cdot(a,x)=\bigl(a/(cx+d),\ (\alpha x+\beta)/(cx+d)\bigr)$.
+
+\begin{theorem}\label{thm:Tgamma}
+Let $x\in\HH$ and $a\in\C$.
+\begin{itemize}
+\item[(i)] $\bJ(a;x+1)=C_T\,\bJ(a;x)$ with
+\[
+C_T=\begin{pmatrix}1&0&0\\0&\frac{1+i}2&\frac{1-i}2\\0&\frac{1-i}2&\frac{1+i}2\end{pmatrix}.
+\]
+\item[(ii)] Let $x'=x/(1+2x)$ and $a'=a/(1+2x)$. Then
+\[
+\bJ(a';x')=\Lambda(a,x)\,\bJ(a;x)\,\Omega_\gamma(a,x),\qquad\Omega_\gamma(a,x)=\bS(a,x)^{-1}\,\bS(a',x'),
+\]
+with $\Lambda=\operatorname{diag}(1,\lambda,-\lambda)$ and
+\[
+\lambda(a,x)=\frac{\delta(a,x)}{\delta(a',x')}=(1+2x)^{-1/2}\;e^{\pi i/12}\;e^{-5\pi i\,xx'/6}\;e^{-\pi i(a-a')}\;e^{-\pi i\,aa'} .
+\]
+\item[(iii)] $\Omega_\gamma(a,x)$ is holomorphic in $(a,x)$ for $x\in\C\setminus(-\infty,0]$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(i) $F$ does not change. In $H(\zeta)$ the factor $q^{m^2/4}$ is multiplied by $i^{m^2}$, which is $1$ for even and $i$ for odd $m$; so $H(\zeta)\mapsto H_e(\zeta)+iH_o(\zeta)=\frac{1+i}2H(\zeta)+\frac{1-i}2H(-\zeta)$. In the third column $q^{-3/4}\mapsto i\,q^{-3/4}$ and $q^{1/2}\mapsto-q^{1/2}$, and $i\,(H_e-iH_o)=\frac{1+i}2(H_e+H_o)-\frac{1-i}2(H_e-H_o)$ gives the same matrix.
+
+(ii) $1/x'=1/x+2$ and $a'/x'=a/x$. So $p$, $\tilde\zeta$ and $T$ are the same at $(a',x')$ and at $(a,x)$, and $p^{1/2}$ changes its sign. Then $\tH(y)\mapsto\tH(-y)$, that is $\tH_e\mapsto\tH_e$ and $\tH_o\mapsto-\tH_o$, and from \eqref{eq:frames} $\bJt(a';x')=E\,\bJt(a;x)$ with $E=\operatorname{diag}(1,1,-1)$. Theorem \ref{thm:matrix} at both points gives
+\[
+\Delta(a',x')\,\bJ(a';x')\,\bS(a',x')^{-1}=E\,\Delta(a,x)\,\bJ(a;x)\,\bS(a,x)^{-1},
+\]
+which is the statement with $\Lambda=\Delta(a',x')^{-1}E\,\Delta(a,x)$. For $\lambda$: $b'/b=(1+2x)^{-1/2}$ with principal values, since $\arg x'=\arg x-\arg(1+2x)\in(0,\pi)$; and $x-x'=2xx'$, $1/x-1/x'=-2$, $a^2/x-a'^2/x'=2aa'$.
+
+(iii) $x'\in(-\infty,0]$ exactly for $x\in(-\frac12,0]$, and $1+2x\ne0$ in the cut plane. So for $x\in\C\setminus(-\infty,0]$ both $(a,x)$ and $(a',x')$ are in the domain of Proposition \ref{prop:cont}, and $\bS(a,x)$ is invertible.
+\end{proof}
+
+\begin{remark}\label{rem:group}
+For every $g\in\Gamma_0(2)$ a word in $T$ and $\gamma$ gives a matrix $\Omega_g$ with $\bJ(g\cdot(a,x))=\Lambda_g\,\bJ(a;x)\,\Omega_g(a,x)$, where $\Lambda_g$ is elementary of the block form $\operatorname{diag}(1,2\times2)$ and $\Omega_g$ is a product of matrices $\bS^{\pm1}$ at points of the orbit. That this does not depend on the word, and where $\Omega_g$ is holomorphic, is the subject of the following sections.
+\end{remark}
+
+\todo{To be written: Section 6 (across $(-\frac12,0)$: $\Omega_\gamma$ on $\C\setminus(-\infty,-\frac12]$ by one formula), Section 7 (words in $\Gamma_0(2)$, the cocycle), Section 8 (the exact domain; the perturbative series), Section 9 (the second variable $y$), Section 10 (the full modular group; the fixed point $y=-q^{1/2}$), Section 11 (formalisation, computations, concordance).}
+
+\begin{thebibliography}{GGMW}
+\bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, Comm. Math. Phys. 406 (2025), Paper No.~20; arXiv:2111.04763.
+\bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
+\end{thebibliography}
+
+\end{document}
