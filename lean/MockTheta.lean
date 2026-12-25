@@ -2296,3 +2296,10 @@ public import MockTheta.N77PT304W5
 public import MockTheta.N77PT304W6
 public import MockTheta.N77PT304W7
 public import MockTheta.N77PT304Tab
+public import MockTheta.N77UM107D
+public import MockTheta.N77UM107E
+public import MockTheta.N77UM107A1
+public import MockTheta.N77UM107A2
+public import MockTheta.N77UM107B1
+public import MockTheta.N77UM107B2
+public import MockTheta.N77UM107W
