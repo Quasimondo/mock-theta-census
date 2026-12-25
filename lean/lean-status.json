@@ -7441,7 +7441,7 @@
    "v": 93,
    "kind": "Observation",
    "label": "M9",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the coefficients and the odd positions": "proved",
     "the identity": "proved"
@@ -7462,6 +7462,14 @@
      "file": "lean/MockTheta/N73FObsM9.lean",
      "line": 214,
      "scope": "**v93 Observation M9**, the coefficients: the coefficients of `2P₃` are integers, `2P₃` is a series in `Q = s²`, `2P₃ = 1 − 2Q − 3Q² − 2Q³ − 2Q⁴ − Q⁶ + 2Q⁷ + 2Q⁹ + …`, and for every `n ≥ 0` the coefficient of `Qⁿ` is odd if and only if `n = (t² − 1)/60` for some `t ≥ 0`, and then `t ≡ ±1, ±11 mod 30`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ii_obsM9",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77IM9.lean",
+     "line": 203,
+     "scope": "**v93 Observation M9.** `P₃(Q) = −Q⁻¹·Ĝ(−1/Q)` with `Ĝ(−1/Q) = (Q)∞·{Σ_{a≥1} Q^{1−a}[½Σ_{b=a}^{a+2} + Σ_{b≥a+3}]Q^{ab}/(Q)_{a+b−1} − ½Q − ½Q/(1 − Q)}`; `2P₃ = 1 − 2Q − 3Q² − 2Q³ − 2Q⁴ − Q⁶ + 2Q⁷ + 2Q⁹ + …`; the odd coefficients are at the exponents `(t² − 1)/60`, `t ≡ ±1, ±11 mod 30`; the coefficients of `2P₃` up to `Q³⁰⁰⁰` are at most `8` in absolute value."
     }
    ]
   },
