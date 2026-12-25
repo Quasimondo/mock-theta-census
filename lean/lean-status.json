@@ -30852,12 +30852,29 @@
    "v": 272,
    "kind": "Corollary",
    "label": "139",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "b, condition c at the 14 pairs": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_pp_corollary139b_whole",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PC139.lean",
+     "line": 597,
+     "scope": "**Corollary 139 (b)** (v272), the whole statement: at each of the 14 pairs `(r, ℓ)` of v261 §3 at which `ℓ ∣ N_r` condition (c) of Theorem 303 holds; so every odd `h ≤ 9999` is certified through its first prime in the order of v261 (the prime `ℓ` with the smallest cofactor `r = h/ℓ^a`, `ℓ^a ∥ h`): condition (c) holds at `(r, ℓ)`, and with it (Theorem 303) for every primitive `h`-th root of unity `p` there is no pair of zeros `T`, `T′` of `𝒲_{[h]}(·; p)`, `𝒲_{[h]}(·; p⁻¹)` with `TT′ = 1`, `𝒲_{[h]}(T; p) ≠ 0` on `|T| = 1`, `φ₀(−p) ≠ 0`, `φ₁(−p) ≠ 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_corollary139",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77PC139.lean",
+     "line": 629,
+     "scope": "**Corollary 139** (v272): (a) and (b)."
+    },
     {
      "name": "MockTheta.N77.n77_pp_corollary139a",
      "part": "a",
@@ -30874,10 +30891,6 @@
      "line": 142,
      "scope": "**Corollary 139 (b)** (v272): at each of the 14 pairs `(r, ℓ)` of v261 §3 at which `ℓ ∣ N_r`, condition (c) of Theorem 303 holds (for some primitive `r`-th root of unity `x₀` of `𝔽̄_ℓ` the polynomials `A_r`, `B_r` formed with `x₀` are coprime)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
