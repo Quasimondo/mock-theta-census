@@ -970,6 +970,11 @@ RogersRamanujan, never `MockTheta`.
   boundary loop `Rect.loop` (range = boundary, `Rect.range_loop`); `rectWinding f R`, and
   `rectWinding_of_factor`: if `f = (u − c)ⁿ·g` near the closed rectangle, `g(c) ≠ 0` and `c` is the
   only zero of `f` there, the winding number of `f` along the boundary is `n`.
+- `KusminLandau.lean`: exponential sums by summation by parts: for unimodular `z_j` with
+  `z_{j+1} = z_j·e(θ_j)`, `‖Σ_{j<n} z_j‖ ≤ 1 + |cot(πθ_{n−1})| + Σ|cot(πθ_{i+1}) − cot(πθ_i)|`
+  (`norm_sum_le_kusminLandau`, via `1/(e(θ) − 1) = −1/2 − (i/2)cot(πθ)`); summation by parts
+  against `(−1)^j` and real weights; `cot` antitone on each half of `(−π, π) \ {0}`,
+  `0 < cot y ≤ 1/y`, `cot y − 1/y` antitone on `(0, π)`; Leibniz with the error `1/(2k + 1)`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

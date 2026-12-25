@@ -16409,7 +16409,8 @@
    "label": "M71",
    "status": "partial",
    "parts": {
-    "the size of Ψ°": "proved"
+    "the size of Ψ°": "proved",
+    "the sizes of Ψ°, V₋₁° and V₁°": "proved"
    },
    "decls": [
     {
@@ -16419,6 +16420,14 @@
      "file": "lean/MockTheta/N75AObs.lean",
      "line": 292,
      "scope": "**Observation M71** of v186, the size of `Ψ°`: for `N` odd and `ζ = e(−1/N)`, `Ψ°(ζ) = −(1/3)e^{iπ/4}N^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`, uniformly in `N`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ll_obsM71",
+     "part": "the sizes of Ψ°, V₋₁° and V₁°",
+     "status": "proved",
+     "file": "lean/MockTheta/N77LM71.lean",
+     "line": 33,
+     "scope": "**Observation M71** of v186, the sizes: at `ζ = e(−1/N)`, `N` odd, `Ψ°(ζ) = −(1/3)e^{iπ/4}N^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`, `V_{−1}°(ζ) = −N/2 + O(N^{3/4})` and `V_1°(ζ) = N/2 + O(N^{3/4})`; explicitly `|V_{−1}° + N/2| ≤ 27N^{3/4}` and `|V_1° − N/2| ≤ 28N^{3/4}` for `N ≥ 257` (`N^{3/4}` written `√(N√N)`)."
     }
    ]
   },
