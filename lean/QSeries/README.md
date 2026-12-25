@@ -947,6 +947,9 @@ RogersRamanujan, never `MockTheta`.
   value theorem (`primStep_ge`, `primStep_le`, `lip_sum_le`, `lip_sum_ge`); midpoint and trapezoid
   rules for concave `g` (`concave_midpoint_sum`, `concave_trap_sum`); `unimodal_sum_le`; facts on
   `log‖1 − we^{−x}‖` for `‖w‖ = 1` (concavity, monotone comparison, Lipschitz bound).
+- `DilationVanishZpow.lean`: the same for every `c ∉ q^ℤ` (`0 < ‖q‖ < 1`):
+  `eq_zero_of_mul_dilation_eq_of_ne_zpow` (multiplication by `dᵐ` moves `‖c‖` into `(‖q‖, 1]`;
+  for `‖c‖ = 1`, `c ≠ 1`, Liouville for the bounded `F`, `eq_zero_of_mul_dilation_eq_of_norm_one`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -1279,6 +1282,14 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `ThetaLogDeriv.lean`: `ζ∂_ζ L = P`, the derivative of `thetaL` is `weierP q ζ / ζ` off `q^ℤ`
   (`hasDerivAt_thetaL`); term-by-term differentiation of a series over `ℕ` with a uniformly
   summable holomorphic tail on a ball (`hasDerivAt_tsum_of_tail`).
+- `RankBilateral.lean`: **Entry 3.4.7 of Ramanujan's lost notebook** (Andrews–Berndt, Part II),
+  multiplied by `b(−q/b)∞`: for `a ≠ 0`, `1 + aqᵏ ≠ 0` (`k ∈ ℤ`), `b ≠ 0`,
+  `Σ_{n≥0} e_{n+1}b·b^{−n}q^{n²}(−q^{n+1}/b)∞ + Σ_{n≥0} b(−q/b)∞(−aq)_n(−b)_{n+1}q^{n+1} =
+  (−aq)∞/(q)∞·Σ_r q^{r(r−1)/2}bʳ/(1 + aq^{r−1})`, `e_n = ∏_{i<n}(a + qⁱ)⁻¹` (`rankBil_eq`), by
+  the `q`-difference equation `F(b) + (a/q)F(qb) = φ(b)` of each side (telescoping) and
+  `eq_zero_of_mul_dilation_eq_of_ne_zpow`; holomorphy in `b` of the three series, a telescoping
+  `HasSum` (`hasSum_sub_succ_of_tendsto`). At `a = −1/x`, `b = −x` it is the bilateral identity
+  of Jang–Löbrich for `g̃` (`MockTheta.N77.n77_g3_JL7`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

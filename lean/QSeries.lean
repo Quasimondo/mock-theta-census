@@ -404,6 +404,8 @@ public import QSeries.Analytic.EntireApproxCoeff
 public import QSeries.Analytic.RootBall
 public import QSeries.Ball.SqrtLog
 public import QSeries.Analytic.PrimitiveStepSums
+public import QSeries.Analytic.DilationVanishZpow
+public import QSeries.AppellLerch.RankBilateral
 
 /-!
 # QSeries

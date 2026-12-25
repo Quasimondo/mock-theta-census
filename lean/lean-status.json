@@ -25180,6 +25180,22 @@
      "file": "lean/MockTheta/M1G3Modular.lean",
      "line": 536,
      "scope": "**v238 Corollary 103**, with the modularity of `M^±`: the limits of `corollary103` (some `M ∈ {0, M⁺, M⁻}` with `g₃(ζ_b^a q^A, q^B) − M(q) → F_{k′}^{Sch}(X₀; Q₀)`, `= G_{k′}(X₀; Q₀)` when moreover `α ≠ 1/2`), where `M^± = g3_Mpm (±1)` are the functions `m1_M 0`, `m1_M 1` on the ray `τ = h/k + it/(2π)` (`m1_Mpm_eq`), `M = q^{B(3α² − 3α + 1/12)/2} H` (`m1_M_eq_H`), and `H = G/η(Bτ)` is a weakly holomorphic modular form of weight `1/2` for `Γ(8B³b²)` (`m1_modular_half`); also `G` has weight 1 with trivial multiplier (`m1_M_eq`, `m1_modular`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_corollary103",
+     "part": "limits",
+     "status": "proved",
+     "file": "lean/MockTheta/N77BG3NoJL7.lean",
+     "line": 77,
+     "scope": "**v238 Corollary 103**, the limits (`corollary103`), without the hypothesis `g3_JL7`."
+    },
+    {
+     "name": "MockTheta.N77.n77_corollary103_modular",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77BG3NoJL7.lean",
+     "line": 89,
+     "scope": "**v238 Corollary 103**, the limits (`n77_corollary103`) with the modularity of `M^±` (`m1_Mpm_eq`, `m1_M_eq_H`, `m1_modular_half`, `m1_M_eq`, `m1_modular`), as in `corollary103_modular`, without the hypothesis `g3_JL7`."
     }
    ]
   },
@@ -25334,6 +25350,30 @@
      "file": "lean/MockTheta/G3Radial.lean",
      "line": 409,
      "scope": "**v238 Lemma P319**, both parts: (a) (4.3) and (4.5) (`lemmaP319_a`), (b) (4.6) (`lemmaP319_b`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemmaP319_a_decomp",
+     "part": "a, (4.3)",
+     "status": "proved",
+     "file": "lean/MockTheta/N77BG3NoJL7.lean",
+     "line": 30,
+     "scope": "**v238 Lemma P319 (a)**, the exact decomposition (4.3), `lemmaP319_a_decomp` without the hypothesis `g3_JL7`: for every `t > 0`, `g₃(X, Q) − M^ε(q) = −X⁻¹ + X⁻² g̃_t(X, Q) + AL_ε(X, Q)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemmaP319_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77BG3NoJL7.lean",
+     "line": 39,
+     "scope": "**v238 Lemma P319 (a)**: the decomposition (4.3) (`n77_lemmaP319_a_decomp`) and the decay (4.5) (`lemmaP319_a_decay`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemmaP319",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77BG3NoJL7.lean",
+     "line": 47,
+     "scope": "**v238 Lemma P319**, both parts: (a) (`n77_lemmaP319_a`) and (b) (`lemmaP319_b`)."
     }
    ]
   },
@@ -25370,6 +25410,14 @@
      "file": "lean/MockTheta/G3Radial.lean",
      "line": 506,
      "scope": "**v238 Theorem 251**, whole: the limit (4.8) with the identification of `G_{k′} = F^{tail} = F^{Sch} = F^{fwd}` (`theorem251_main`) and, for `3 ∣ k′`, the corrected naive formula (3.1) as the limit (`theorem251_3k`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_theorem251",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77BG3NoJL7.lean",
+     "line": 57,
+     "scope": "**v238 Theorem 251**, whole, without the hypothesis `g3_JL7`: the radial limit (4.8) (`theorem251_main`) and its identification for `3 ∣ k′` (`theorem251_3k`), with the identity of Jang–Löbrich proved (`n77_g3_JL7`)."
     }
    ]
   },
@@ -25932,6 +25980,22 @@
      "file": "lean/MockTheta/M1G3Modular.lean",
      "line": 552,
      "scope": "**v242 Corollary 104**, with the modularity of `M^±`: the limits of `corollary104` at every cusp, with `M` in the fixed set `{0, M⁺, M⁻, M⁺/2, M⁻/2}`, together with the modularity of `M^±` in weight `1/2` up to a rational power of `q` (`m1_Mpm_eq`, `m1_M_eq_H`, `m1_modular_half`; `M^±/2` are constant multiples), as in `corollary103_modular`."
+    },
+    {
+     "name": "MockTheta.N77.n77_corollary104",
+     "part": "limits",
+     "status": "proved",
+     "file": "lean/MockTheta/N77BG3NoJL7.lean",
+     "line": 100,
+     "scope": "**v242 Corollary 104**, the limits (`corollary104`), without the hypothesis `g3_JL7`."
+    },
+    {
+     "name": "MockTheta.N77.n77_corollary104_modular",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77BG3NoJL7.lean",
+     "line": 110,
+     "scope": "**v242 Corollary 104**, the limits (`n77_corollary104`) with the modularity of `M^±`, as in `corollary104_modular`, without the hypothesis `g3_JL7`."
     }
    ]
   },
@@ -26023,6 +26087,14 @@
      "file": "lean/MockTheta/G3BoundaryThm.lean",
      "line": 183,
      "scope": "**v242 Theorem 260**, the limit: given the cited identity `g3_JL7`, at `α = {k′(a/b + Ah/k)} ∈ {1/6, 5/6}` the Laurent expansion `G_{k′}(X₀e^u; Q₀) = R/u + C₀ + o(1)` exists, and for every such `R, C₀`: `g₃(ζ_b^a q^A, q^B) − M^ε(q)/2 → C₀ + 3(1/2 − A/B)R` as `t → 0⁺` (`q = ζ_k^h e^{−t}`, `ε = (−1)^{hB′−1}`), and `C₀ + 3(1/2 − A/B)R` is the constant term of `e^{3(1/2 − A/B)u} G_{k′}(X₀e^u; Q₀)`, i.e. `[u⁰](e^{3(1/2 − A/B)u} G_{k′}(X₀e^u; Q₀))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_theorem260",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77BG3NoJL7.lean",
+     "line": 67,
+     "scope": "**v242 Theorem 260**, the limit, without the hypothesis `g3_JL7` (`theorem260` with the identity of Jang–Löbrich proved, `n77_g3_JL7`)."
     }
    ]
   },
