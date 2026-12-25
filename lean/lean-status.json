@@ -29940,7 +29940,7 @@
    "v": 267,
    "kind": "Corollary",
    "label": "134",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "K unexpanded": "proved",
     "T_g and K unexpanded": "proved",
@@ -29970,6 +29970,14 @@
      "file": "lean/MockTheta/N77KCor.lean",
      "line": 43,
      "scope": "**Corollary 134** of v267, from Theorem 299 and v265 Corollary 132. For `0.30 ≤ a ≤ 0.95`, `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_grow·(1 + O(|x|)) + p·T·K·(1 + δ₂) + 1/(1 − 2z) + O(|x|)`, `δ₂` exponentially small; and on every compact set of `(a, arg x)` with also `arg x > arctan(a/γ) − 45°`: `F = T_grow·(1 + O(|x|)) + K·(1 + δ₃) + 1/(1 − 2z) + O(|x|)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_mm_cor134",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77MCor.lean",
+     "line": 140,
+     "scope": "**Corollary 134** of v267, from Theorem 299 and v265 Corollary 132. For `0.30 ≤ a ≤ 0.95`, `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_grow·(1 + O(|x|)) + p·T·T_ker·(1 + O(|x|)) + 1/(1 − 2z) + O(|x|)`; and on every compact set of `(a, arg x)` with also `arg x > arctan(a/γ) − 45°`: `F = T_grow·(1 + O(|x|)) + T_ker·(1 + O(|x|)) + 1/(1 − 2z) + O(|x|)`."
     }
    ]
   },
@@ -30040,7 +30048,7 @@
    "v": 268,
    "kind": "Corollary",
    "label": "135",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "K unexpanded": "proved",
     "T_g and K unexpanded": "proved",
@@ -30070,6 +30078,14 @@
      "file": "lean/MockTheta/N77KCor.lean",
      "line": 93,
      "scope": "**Corollary 135** of v268, from Theorems 299 and 300 and v265 Corollary 132. For `0.05 ≤ a ≤ 0.95` and `ε₀ ≤ arg x ≤ ε₁(a)` (`ε₁(a) = 60°` for `a ≥ 0.30`), uniformly: `F = T_grow·(1 + O(|x|)) + p·T·K·(1 + δ₂) + 1/(1 − 2z) + O(|x|)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_mm_cor135",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77MCor.lean",
+     "line": 190,
+     "scope": "**Corollary 135** of v268, from Theorems 299 and 300 and v265 Corollary 132. For `0.05 ≤ a ≤ 0.95` and `ε₀ ≤ arg x ≤ ε₁(a)` (`ε₁(a) = 60°` for `a ≥ 0.30`), uniformly: `F = T_grow·(1 + O(|x|)) + p·T·T_ker·(1 + O(|x|)) + 1/(1 − 2z) + O(|x|)`."
     }
    ]
   },
@@ -30140,7 +30156,7 @@
    "v": 269,
    "kind": "Corollary",
    "label": "136",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "K unexpanded": "proved",
     "T_g and K unexpanded": "proved",
@@ -30170,6 +30186,14 @@
      "file": "lean/MockTheta/N77KCor.lean",
      "line": 122,
      "scope": "**Corollary 136** of v269, from Theorem 301 and v265 Corollary 132. For `0.05 ≤ a ≤ 0.99` and `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_grow·(1 + O(|x|)) + S + 1/(1 − 2z) + O(|x|)` with `S = K·(1 + δ₃)` where `arg x ≥ arctan(a/γ) − 40°` and `S = p·T·K·(1 + δ₂)` where `arg x ≤ arctan(a/γ) − 40°`."
+    },
+    {
+     "name": "MockTheta.N77.n77_mm_cor136",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77MCor.lean",
+     "line": 218,
+     "scope": "**Corollary 136** of v269, from Theorem 301 and v265 Corollary 132. For `0.05 ≤ a ≤ 0.99` and `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_grow·(1 + O(|x|)) + S + 1/(1 − 2z) + O(|x|)` with `S = T_ker·(1 + O(|x|))` where `arg x ≥ arctan(a/γ) − 40°` and `S = p·T·T_ker·(1 + O(|x|))` where `arg x ≤ arctan(a/γ) − 40°`."
     }
    ]
   },
@@ -30316,12 +30340,13 @@
    "v": 270,
    "kind": "Corollary",
    "label": "137",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "K unexpanded": "proved",
     "T_g and K unexpanded": "proved",
     "i": "proved",
     "i with T_g unexpanded": "proved",
+    "ii": "proved",
     "ii with K unexpanded": "proved",
     "ii with T_g and K unexpanded": "proved",
     "ii with T_g and K unexpanded, given Lemmas P362–P365": "proved"
@@ -30382,11 +30407,23 @@
      "file": "lean/MockTheta/N77KCor.lean",
      "line": 229,
      "scope": "**Corollary 137** of v270: (i) `n77_kk_cor137_i` and (ii) `n77_kk_cor137_ii`."
+    },
+    {
+     "name": "MockTheta.N77.n77_mm_cor137_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77MCor.lean",
+     "line": 265,
+     "scope": "**Corollary 137 (ii)** of v270, from Theorem 302 and v265 Corollary 132: the statement of Corollary 136 (with `T_ker`) on `0.05 ≤ a ≤ a₂` for every `a₂ < 1`."
+    },
+    {
+     "name": "MockTheta.N77.n77_mm_cor137",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77MCor.lean",
+     "line": 310,
+     "scope": "**Corollary 137** of v270: (i) `n77_kk_cor137_i` and (ii) `n77_mm_cor137_ii`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
