@@ -30764,6 +30764,32 @@
      "scope": "**v275 Lemma P373 (i).** For `Im x > 0` the frame `𝐉(P)` (`n37_frame`) satisfies `𝐉(σ₁P) = Π𝐉(P)`, `𝐉(τ₁P) = Π𝐉(P)`, `𝐉(σ_xP) = Λ_σ(P)𝐉(P)𝐀_y(P)` and, where `y ≠ 1`, `𝐉(τ_xP) = Λ_τ(P)𝐉(P)𝐁_y(P)`; `𝐀_y(P)𝐁_y(σ_xP) = 𝐁_y(P)𝐀_y(τ_xP)` where `y ≠ 1`; the rational matrices `𝐌_{n,s}` (`n77_oo_M`, depending only on `(z, y, q)`) have `𝐌_{1,0} = 𝐀_y`, `𝐌_{0,1} = 𝐁_y`, satisfy the `ℤ²`-cocycle law at good points and are the unique such family, have real coefficients and first column `(1, 0, 0)ᵀ`, and are holomorphic in `(q, z, y)` wherever `q, z, y ≠ 0` and `1 − yq^j ≠ 0` (`0 ≤ j < s`)."
     }
    ]
+  },
+  {
+   "id": "Lemma P374",
+   "v": 275,
+   "kind": "Lemma",
+   "label": "P374",
+   "status": "partial",
+   "parts": {
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_oo_P374_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP374S.lean",
+     "line": 347,
+     "scope": "**v275 Lemma P374 (iii)** (the `S·S⁻¹ = I` relation): `Ω_S(P)·Ω_{S⁻¹}(S·P) = I₃` and `Ω_{S⁻¹}(P)·Ω_S(S⁻¹·P) = I₃`, with `Ω_S(Q) = W(Q)⁻¹`, `Ω_{S⁻¹}(Q) = conj W(ρ₀Q)⁻¹`; equivalently `W(P)⁻¹ = conj W(ρ₀S·P)`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
+   ]
   }
  ]
 }
