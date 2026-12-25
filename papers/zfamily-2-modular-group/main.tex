@@ -45,7 +45,7 @@
 \title[A two-variable family containing the fifth-order mock theta functions, II]{A two-variable family containing the fifth-order mock theta functions, II: the modular group}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 25 December 2026. Sections 1 to 5 are written; the later sections are not yet in this file.}
+\date{Draft in preparation, 25 December 2026. Sections 2 to 6 are written; the introduction and the later sections are not yet in this file.}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50, 39A13}
 \keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, holomorphic quantum modular forms, cocycles, Jacobi variable}
 
@@ -275,7 +275,198 @@ which is the statement with $\Lambda=\Delta(a',x')^{-1}E\,\Delta(a,x)$. For $\la
 For every $g\in\Gamma_0(2)$ a word in $T$ and $\gamma$ gives a matrix $\Omega_g$ with $\bJ(g\cdot(a,x))=\Lambda_g\,\bJ(a;x)\,\Omega_g(a,x)$, where $\Lambda_g$ is elementary of the block form $\operatorname{diag}(1,2\times2)$ and $\Omega_g$ is a product of matrices $\bS^{\pm1}$ at points of the orbit. That this does not depend on the word, and where $\Omega_g$ is holomorphic, is the subject of the following sections.
 \end{remark}
 
-\todo{To be written: Section 6 (across $(-\frac12,0)$: $\Omega_\gamma$ on $\C\setminus(-\infty,-\frac12]$ by one formula), Section 7 (words in $\Gamma_0(2)$, the cocycle), Section 8 (the exact domain; the perturbative series), Section 9 (the second variable $y$), Section 10 (the full modular group; the fixed point $y=-q^{1/2}$), Section 11 (formalisation, computations, concordance).}
+\section{Across the interval $(-\frac12,0)$}\label{sec:across}
+
+By Theorem \ref{thm:Tgamma} the matrix $\Omega_\gamma$ continues from the upper half-plane through the positive real axis. In this section it is continued through the interval $(-\frac12,0)$ and through the point $0$. The cut that remains is $(-\infty,-\frac12]$, where $1+2x\le0$.
+
+\subsection{The reflected matrix}
+For $x\in\C\setminus[0,\infty)$ and $a\in\C$ let
+\[
+\bS^c(a,x)=\overline{\bS(-\bar a,-\bar x)} .
+\]
+It is holomorphic in $(a,x)$ and invertible, by Proposition \ref{prop:cont}.
+
+\begin{proposition}\label{prop:refl}
+For $x\in\HH$ and every $a\in\C$: $\ \bJt(-a;x)\,\bS^c(a,x)=\Delta(a,x)\,\bJ(a;x)$.
+\end{proposition}
+
+\begin{proof}
+The point $(-\bar a,-\bar x)$ also has its second entry in $\HH$. We take the complex conjugate of Theorem \ref{thm:matrix} at this point. The entries of $\bJ$ are series in $q^{1/4}$ and $\zeta^{\pm1}$ with real coefficients, and $q^{1/4}$ and $\zeta$ at $(-\bar a,-\bar x)$ are the complex conjugates of their values at $(a,x)$; so $\overline{\bJ(-\bar a;-\bar x)}=\bJ(a;x)$. The entries of $\bJt$ are series in $p^{1/2}$ and $\tilde\zeta^{\pm1}$ with real coefficients; $p^{1/2}$ at $-\bar x$ is the conjugate of $p^{1/2}$ at $x$, and $\tilde\zeta$ at $(-\bar a,-\bar x)$ is the conjugate of $1/\tilde\zeta$ at $(a,x)$; so $\overline{\bJt(-\bar a;-\bar x)}=\bJt(-a;x)$. In \eqref{eq:delta} the conjugate of the exponential factors at $(-\bar a,-\bar x)$ is their value at $(a,x)$, and the conjugate of $e^{\pi i/4}/(-\bar x)^{1/2}$ is $e^{-\pi i/4}/(-x)^{1/2}=e^{\pi i/4}/x^{1/2}$, because $(-x)^{1/2}=-i\,x^{1/2}$ for $x\in\HH$. So $\overline{\delta(-\bar a,-\bar x)}=\delta(a,x)$.
+\end{proof}
+
+\subsection{One formula on the whole domain}
+
+\begin{theorem}\label{thm:across}
+Let $x\in\HH$, $a\in\C$, $x'=x/(1+2x)$ and $a'=a/(1+2x)$. Then
+\begin{equation}\label{eq:across}
+\Omega_\gamma(a,x)=\bS(a,x+1)^{-1}\;\bS^c(a',x'-1).
+\end{equation}
+The right side is holomorphic in $(a,x)$ for $x\in\C\setminus(-\infty,-\frac12]$.
+\end{theorem}
+
+\begin{proof}
+Let $X_1=x+1$ and $X_2=x'-1=-(x+1)/(2x+1)$; both are in $\HH$. By Theorem \ref{thm:Tgamma} (i), $\bJ(a;X_1)=C_T\,\bJ(a;x)$ and $\bJ(a';x')=C_T\,\bJ(a';X_2)$. Theorem \ref{thm:matrix} at $(a,X_1)$ and Proposition \ref{prop:refl} at $(a',X_2)$ are
+\[
+\bJt(a;X_1)\,\bS(a,X_1)=\Delta(a,X_1)\,\bJ(a;X_1),\qquad\bJt(-a';X_2)\,\bS^c(a',X_2)=\Delta(a',X_2)\,\bJ(a';X_2).
+\]
+Now $-1/X_2=2-1/X_1$ and $-a'/X_2=a/X_1$. So $p$ and $\tilde\zeta$ are the same for $(-a',X_2)$ and for $(a,X_1)$, and $p^{1/2}$ changes its sign; as in the proof of Theorem \ref{thm:Tgamma}, $\bJt(-a';X_2)=E\,\bJt(a;X_1)$ with $E=\operatorname{diag}(1,1,-1)$. Together,
+\[
+\bJ(a';x')=C_T\,\Delta(a',X_2)^{-1}E\,\Delta(a,X_1)\,C_T\;\bJ(a;x)\;\bS(a,X_1)^{-1}\,\bS^c(a',X_2).
+\]
+\emph{The left factor.} Let $d=\delta(a,X_1)/\delta(a',X_2)$. The lower block of $C_T$ is $\bigl(\begin{smallmatrix}\alpha&\beta\\\beta&\alpha\end{smallmatrix}\bigr)$ with $\alpha=\frac{1+i}2$, $\beta=\frac{1-i}2$, and
+\[
+\begin{pmatrix}\alpha&\beta\\\beta&\alpha\end{pmatrix}\begin{pmatrix}d&0\\0&-d\end{pmatrix}\begin{pmatrix}\alpha&\beta\\\beta&\alpha\end{pmatrix}=d\,(\alpha^2-\beta^2)\begin{pmatrix}1&0\\0&-1\end{pmatrix}=i\,d\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\]
+So the left factor is $\operatorname{diag}(1,id,-id)$. We show $id=\lambda(a,x)$. In \eqref{eq:delta}: $X_2=X_1w$ with $w=-1/(2x+1)\in\HH$, so $X_2^{1/2}/X_1^{1/2}=w^{1/2}=i\,(1+2x)^{-1/2}$ with principal values; $X_1-X_2=2(x+1)^2/(2x+1)=2xx'+2$; $1/X_1-1/X_2=2$; and $a^2/X_1-a'^2/X_2=2aa'$. Hence
+\begin{align*}
+d&=i\,(1+2x)^{-1/2}\;e^{-5\pi i(2xx'+2)/12}\;e^{-\pi i/12}\;e^{-\pi i(a-a')}\;e^{-\pi i\,aa'}\\
+&=-i\,e^{\pi i/12}\,(1+2x)^{-1/2}\,e^{-5\pi i\,xx'/6}\,e^{-\pi i(a-a')}\,e^{-\pi i\,aa'},
+\end{align*}
+and $id=\lambda$. So $\bJ(a';x')=\Lambda\,\bJ(a;x)\,[\bS(a,X_1)^{-1}\bS^c(a',X_2)]$. This is the equation of Theorem \ref{thm:Tgamma} (ii), and $\Lambda\,\bJ$ is invertible; \eqref{eq:across} follows.
+
+\emph{The domain.} $\bS(a,x+1)$ is holomorphic and invertible for $x\notin(-\infty,-1]$. $\bS^c(a',x'-1)$ is holomorphic for $x\ne-\frac12$ and $x'-1\notin[0,\infty)$, and $-(x+1)/(2x+1)\ge0$ exactly for $x\in[-1,-\frac12)$.
+\end{proof}
+
+The identity $w^{1/2}=i(1+2x)^{-1/2}$ of this proof holds for $x\in\HH$ only; below the real axis the principal values give $-i$. The proof uses it in the upper half-plane, and the two sides of \eqref{eq:across} are then continued.
+
+\begin{corollary}\label{cor:across}
+\begin{itemize}
+\item[(i)] For every $a$ the function $\Omega_\gamma(a,\cdot)$ continues from $\HH$ to a holomorphic function on $\C\setminus(-\infty,-\frac12]$, jointly holomorphic in $(a,x)$.
+\item[(ii)] On $\C\setminus(-\infty,0]$ it is $\bS(a,x)^{-1}\bS(a',x')$. On $\C\setminus\bigl((-\infty,-\frac12]\cup[0,\infty)\bigr)$ it is $\bS^c(a,x)^{-1}\bS^c(a',x')$. In particular, for real $-\frac12<x<0$,
+\[
+\Omega_\gamma(a,x)=\overline{\bS(-\bar a,-x)}^{\,-1}\;\overline{\bS\bigl(-\bar a',-x'\bigr)},\qquad-x>0,\quad-x'=\frac{-x}{1+2x}>0,
+\]
+and $\Omega_\gamma(a,0)=\bS(a,1)^{-1}\,\overline{\bS(-\bar a,1)}$.
+\item[(iii)] For $\im x<0$: $\bS(a,x)^{-1}\bS(a',x')=\bS^c(a,x)^{-1}\bS^c(a',x')$.
+\end{itemize}
+\end{corollary}
+
+\begin{proof}
+For $x\in\HH$ we have $\bJ(a';x')=\Lambda\,\bJ(a;x)\,\bS^c(a,x)^{-1}\bS^c(a',x')$: this is the proof of Theorem \ref{thm:Tgamma} (ii) with Proposition \ref{prop:refl} in place of Theorem \ref{thm:matrix}, since $\bJt(-a';x')=E\,\bJt(-a;x)$. So the three expressions $\bS(a,x)^{-1}\bS(a',x')$, $\bS^c(a,x)^{-1}\bS^c(a',x')$ and \eqref{eq:across} agree on $\HH$. Each is holomorphic on a connected open set that contains $\HH$: the first on $\C\setminus(-\infty,0]$ (Theorem \ref{thm:Tgamma} (iii)); the second where $x\notin[0,\infty)$ and $x'\notin[0,\infty)$, $x\ne-\frac12$, and $x'\ge0$ exactly for $x\ge0$ or $x<-\frac12$; the third by Theorem \ref{thm:across}. The first two domains contain the lower half-plane, which gives (iii). At $x=0$: $x'-1=-1$ and $a'=a$.
+\end{proof}
+
+\begin{remark}\label{rem:qmf}
+(a) The first rows of Theorem \ref{thm:Tgamma} (ii) are
+\[
+\bigl(1,\ F(z';q'),\ F(z'q';q')\bigr)=\bigl(1,\ F(z;q),\ F(zq;q)\bigr)\;\Omega_\gamma(a,x)\qquad(x\in\HH),
+\]
+with $z'=e^{2\pi ia'}$ and $q'=e^{2\pi ix'}$. The matrix $\Omega_\gamma$ is not a $q$-series. At real $x$ the lower rows of the frames have no meaning, but $\Omega_\gamma$ is analytic on the real interval $(-\frac12,\infty)$.
+
+(b) Neither $\bS(a,x)^{-1}\bS(a',x')$ nor $\bS^c(a,x)^{-1}\bS^c(a',x')$ is defined at $x=0$, the fixed point of $\gamma$: both use the inversion $x\mapsto-1/x$ at $x$ and at $x'$. Formula \eqref{eq:across} belongs to the word $\gamma=T\,\sigma\,T^2\,\sigma\,T$ with $\sigma=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$, which moves the two inversions to $x+1$ and $x'-1$.
+
+(c) For $\gamma^{-1}$: $\Omega_{\gamma^{-1}}(a,x)=\Omega_\gamma(\gamma^{-1}(a,x))^{-1}$ is holomorphic for $x/(1-2x)\notin(-\infty,-\frac12]$, that is on $\C\setminus[\frac12,\infty)$. In both cases the domain is $\{x:cx+d\notin(-\infty,0]\}$ for the lower row $(c,d)$ of the matrix. The second formula of Corollary \ref{cor:across} (ii) is $\Omega_\gamma(a,x)=\overline{\Omega_{\gamma^{-1}}(-\bar a,-\bar x)}$, with the first formula for $\Omega_{\gamma^{-1}}$.
+\end{remark}
+
+\subsection{The lower half-plane}
+For $\im x<0$ we have $|q|>1$ and $|p|>1$. Part (iii) of Corollary \ref{cor:across} has a second proof, which shows what is special there: for $|q|>1$ the shift equation has no solutions in Laurent series. It uses the shift $a\mapsto a+1$.
+
+\begin{lemma}\label{lem:dualshift}
+For $x\in\C\setminus(-\infty,0]$ and $a\in\C$,
+\[
+\bS(a+1,x)=\mathbf C(a,x)\,\bS(a,x),\qquad\mathbf C=\begin{pmatrix}1&-1&0\\0&p&-p/T\\0&-1&0\end{pmatrix},
+\]
+and $\bS(a+x,x)=\bS(a,x)\,\mathbf A(z)$. For $x\in\C\setminus[0,\infty)$,
+\[
+\bS^c(a+x,x)=\bS^c(a,x)\,\mathbf A(z),\qquad\bS^c(a+1,x)=\mathbf C^c(a,x)\,\bS^c(a,x),
+\]
+where $\mathbf C^c$ is the inverse of the matrix $\mathbf C$ with $p^4/T$ in place of $T$. The matrices $\mathbf C$ and $\mathbf C^c$ depend on $(a,x)$ through $p$ and $T$ only, and these are the same at $(a',x')$ and at $(a,x)$.
+\end{lemma}
+
+\begin{proof}
+For $x\in\HH$: $\Jc(a+1)=\Jc(a)-\Ic_0(a)$, because the kernels of $J(u)$ and $J(u+1/b)$ add up to $1$; $\Ic_1(a+1)=-\Ic_0(a)$ from the definitions; and $\Ic_0(a+1)=p\,\Ic_0(a)-(p/T)\,\Ic_1(a)$, which is the first relation of \cite[Proposition 3.3]{I} at $u=(a-1)/b$, where $p^{-1}e^{2\pi iu/b}=T$. The number $T$ is the same at $a+x$, so the relations hold in both columns. Both sides are holomorphic on the cut plane (Proposition \ref{prop:cont}), and so is the relation with $\mathbf A$ of Remark \ref{rem:shift}. For $\bS^c$ take the conjugates at $(-\bar a,-\bar x)$: $\mathbf A$ has real coefficients in $z$ and $q$, whose values at $(-\bar a,-\bar x)$ are the conjugates of those at $(a,x)$. Further $\bS^c(a+1,x)=\overline{\bS(-\bar a-1,-\bar x)}=\overline{\mathbf C(-\bar a-1,-\bar x)}^{\,-1}\,\bS^c(a,x)$; the conjugate of $p$ at $-\bar x$ is $p$, and the conjugate of $T$ at $(-\bar a-1,-\bar x)$ is $p^3/\tilde\zeta^2=p^4/T$. Finally $1/x'=1/x+2$ and $a'/x'=a/x$.
+\end{proof}
+
+\begin{lemma}\label{lem:U0}
+Let $|q|>1$ and $\kappa\in\C$. If $y(z)=\sum_{n\in\Z}c_nz^n$ converges on an annulus and
+\[
+y(z)-zq\,y(zq)-zq^2\,y(zq^2)=\kappa ,
+\]
+then $\kappa=0$ and $y=0$.
+\end{lemma}
+
+\begin{proof}
+The equation is $c_n=q^n(1+q^n)\,c_{n-1}+\kappa\,\delta_{n,0}$. If $c_n\ne0$ for some $n\ge0$, then all later coefficients are different from $0$ and grow like $|q|^{n^2}$, and the series diverges for every $z\ne0$. Otherwise the equation at $n=0$ gives $c_{-1}=-\kappa/2$, and $c_{-m-1}=c_{-m}\,q^m/(1+q^{-m})$ for $m\ge1$. If $\kappa\ne0$ these grow like $|q|^{m^2/2}$, and the series diverges for every $z$. If $\kappa=0$ all coefficients vanish.
+\end{proof}
+
+\begin{lemma}\label{lem:U}
+Let $|q|>1$. Let $\mathbf V(z)=\bigl(\begin{smallmatrix}1&v\\0&V\end{smallmatrix}\bigr)$, with a row $v$ of length $2$ and a $2\times2$ matrix $V$, have entries holomorphic on $\C\setminus\{0\}$, and let $\mathbf A(z)\,\mathbf V(zq)=\mathbf V(z)\,\mathbf A(z)$. Then $\mathbf V=1$.
+\end{lemma}
+
+\begin{proof}
+Write $\mathbf A=\bigl(\begin{smallmatrix}1&\alpha\\0&A\end{smallmatrix}\bigr)$ with $\alpha=(0,-1/(zq^2))$ and $A=\bigl(\begin{smallmatrix}0&1/(zq^2)\\1&-1/q\end{smallmatrix}\bigr)$. The equation splits into
+\[
+A(z)\,V(zq)=V(z)\,A(z),\qquad v(zq)+\alpha(z)\,V(zq)=\alpha(z)+v(z)\,A(z).
+\]
+\emph{The block.} Let $V=\bigl(\begin{smallmatrix}g&u\\r&s\end{smallmatrix}\bigr)$. The four entries of the first equation are
+\begin{align*}
+&u(z)=r(zq)/(zq^2),\qquad s(z)=g(zq)-r(zq)/q,\\
+&g(z)/(zq^2)-u(z)/q=s(zq)/(zq^2),\qquad r(z)/(zq^2)-s(z)/q=u(zq)-s(zq)/q .
+\end{align*}
+The first two give $r(z)=zq\,u(z/q)$ and $s(z)=g(zq)-zq\,u(z)$, and with them the last two become
+\begin{align*}
+g(z)-g(zq^2)&=zq\,u(z)-zq^2\,u(zq),\\
+u(z/q)-q\,u(zq)&=g(zq)-g(zq^2)-zq\,u(z)+zq^2\,u(zq).
+\end{align*}
+For the coefficients of $g=\sum g_nz^n$ and $u=\sum u_nz^n$ these are
+\[
+g_n(1-q^{2n})=q\,(1-q^n)\,u_{n-1},\qquad u_n\,(q^{-n}-q^{n+1})=g_n\,q^n(1-q^n)-q\,(1-q^n)\,u_{n-1}.
+\]
+At $n=0$ the second one is $u_0(1-q)=0$, so $u_0=0$. For $n\ne0$ the first one is $g_n(1+q^n)=q\,u_{n-1}$, and inserted in the second it gives
+\[
+u_n=-\frac{q^{n+1}(1-q^n)}{(1+q^n)(1-q^{2n+1})}\;u_{n-1}\qquad(n\ne0).
+\]
+So $u_n=0$ for all $n\ge0$. For $n=-m\le-1$ the recursion runs downwards,
+\[
+u_{-m-1}=-\frac{(1+q^{-m})(1-q^{1-2m})\,q^{m-1}}{1-q^{-m}}\;u_{-m},
+\]
+with no vanishing factor; if $u_{-1}\ne0$ the coefficients grow like $|q|^{m^2/2}$, and $u$ diverges for every $z$. So $u=0$. Then $g_n=0$ for $n\ne0$, $r=0$ and $s=g_0$: $V=g_0\cdot1$ with a constant $g_0$.
+
+\emph{The row.} With $V=g_0$ the second equation is $v(zq)=v(z)A(z)+(1-g_0)\,\alpha(z)$, that is $v_1(zq)=v_2(z)$ and $v_2(zq)=v_1(z)/(zq^2)-v_2(z)/q-(1-g_0)/(zq^2)$. Eliminating $v_2$,
+\[
+v_1(z)-zq\,v_1(zq)-zq^2\,v_1(zq^2)=1-g_0 .
+\]
+By Lemma \ref{lem:U0}, $g_0=1$ and $v_1=0$; then $v_2=0$.
+\end{proof}
+
+\begin{proposition}\label{prop:R}
+For $x\in\C\setminus\R$ let $\mathbf R(a,x)=\bS^c(a,x)\,\bS(a,x)^{-1}$. For $\im x<0$ and every $a$: $\ \mathbf R(a',x')=\mathbf R(a,x)$. This is Corollary \ref{cor:across} (iii).
+\end{proposition}
+
+\begin{proof}[Proof with Lemma \ref{lem:U}]
+Fix $x$ with $\im x<0$; then $\im x'<0$. All matrices below have the form $\bigl(\begin{smallmatrix}1&*\\0&*\end{smallmatrix}\bigr)$, are entire in $a$ and invertible. By Lemma \ref{lem:dualshift}, $\mathbf R(a+x,x)=\bS^c(a,x)\,\mathbf A\,\mathbf A^{-1}\,\bS(a,x)^{-1}=\mathbf R(a,x)$, and in the same way $\mathbf R(\cdot,x')$ has the period $x'$. Let
+\[
+\mathbf V(a)=\bS^c(a,x)^{-1}\;\mathbf R(a',x')\;\bS(a,x).
+\]
+\emph{$\mathbf V(a+1)=\mathbf V(a)$.} We have $(a+1)'=a'+1-2x'$. By the period $x'$ and Lemma \ref{lem:dualshift} at $x'$, $\mathbf R((a+1)',x')=\mathbf R(a'+1,x')=\mathbf C^c(a',x')\,\mathbf R(a',x')\,\mathbf C(a',x')^{-1}$, and $\mathbf C(a',x')=\mathbf C(a,x)$, $\mathbf C^c(a',x')=\mathbf C^c(a,x)$. With $\bS(a+1,x)=\mathbf C\,\bS(a,x)$ and $\bS^c(a+1,x)=\mathbf C^c\,\bS^c(a,x)$ the four factors cancel.
+
+\emph{$\mathbf V(a+x)=\mathbf A(z)^{-1}\,\mathbf V(a)\,\mathbf A(z)$.} We have $(a+x)'=a'+x'$, so $\mathbf R((a+x)',x')=\mathbf R(a',x')$, and $\bS$, $\bS^c$ are multiplied by $\mathbf A(z)$ on the right.
+
+So $\mathbf V$ is an entire function of $a$ with the period $1$, that is a holomorphic function of $z\in\C\setminus\{0\}$, with $\mathbf A(z)\mathbf V(zq)=\mathbf V(z)\mathbf A(z)$ and $|q|>1$. By Lemma \ref{lem:U}, $\mathbf V=1$.
+\end{proof}
+
+\begin{proposition}\label{prop:U}
+Let $\im x<0$. If $y$ is an entire function of $a$ with
+\[
+y(a)-zq\,y(a+x)-zq^2\,y(a+2x)=1\qquad\text{and}\qquad y(a)-y(a+1)=\Ic_0(a),
+\]
+then $y=\Jc$.
+\end{proposition}
+
+\begin{proof}
+$\Jc$ has both properties, by Lemma \ref{lem:dualshift}. The difference $y-\Jc$ is entire with the period $1$ and satisfies the homogeneous shift equation; as a Laurent series in $z$ it vanishes by Lemma \ref{lem:U0}.
+\end{proof}
+
+\begin{remark}\label{rem:lower}
+(a) \emph{Where $|q|>1$ is used.} Only in Lemmas \ref{lem:U0} and \ref{lem:U}. For $x\in\HH$ the statement of Proposition \ref{prop:R} also holds, for another reason: there $\mathbf R=\bJt(-a;x)^{-1}\bJt(a;x)$ by Theorem \ref{thm:matrix} and Proposition \ref{prop:refl}, a function of $\tilde\zeta$ and $p^{1/2}$ in which the sign of $p^{1/2}$ cancels. Lemma \ref{lem:U} itself is false for $|q|<1$: by $\mathsf LF=1$ the matrix with the rows $(1,-F(z),-F(zq))$, $(0,2,0)$, $(0,0,2)$ satisfies its equation. Proposition \ref{prop:U} is false for $x\in\HH$ as well: there the homogeneous equation has the solution $\sum_{m\in\Z}\Ic_0(a+m)=F(z)+\check F(1/z)/(2z)$ with the period $1$ \cite[(3.3)]{I}, where $\check F(v)=\sum_{n\ge0}v^nq^{n^2+n}/(-q;q)_n$; adding a multiple of it to $\Jc$ changes neither equation.
+
+(b) \emph{What the frames become.} $I(u)$ depends on $b$ through $\Phi_b=\Phi_{1/b}$ only, so \eqref{eq:C} at $1/x$ gives, for $\im x<0$,
+\[
+I(a/b)=c\,e^{-\pi ia^2/(2x)}\Bigl[H_e(\tilde\zeta;p^{-2})\,H(-\zeta q^{-1/2};q^{-1})+H_o(\tilde\zeta;p^{-2})\,H(\zeta q^{-1/2};q^{-1})\Bigr],
+\]
+with the fourth roots $p^{-1/2}$ and $q^{-1/4}$. So the lower block of $\bS$ is bilinear in series in $q^{-1}$ and $p^{-2}$. The first row is not of this kind: the series $F$ diverges for $|q|>1$, by Lemma \ref{lem:U0} the equation $\mathsf Ly=1$ has no other solution in Laurent series, and $\Jc$ is given by the integral, which Proposition \ref{prop:U} characterises.
+\end{remark}
+
+\todo{To be written: Section 7 (words in $\Gamma_0(2)$, the cocycle), Section 8 (the exact domain; the perturbative series), Section 9 (the second variable $y$), Section 10 (the full modular group; the fixed point $y=-q^{1/2}$), Section 11 (formalisation, computations, concordance).}
 
 \begin{thebibliography}{GGMW}
 \bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, Comm. Math. Phys. 406 (2025), Paper No.~20; arXiv:2111.04763.
