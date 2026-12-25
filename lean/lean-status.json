@@ -25269,6 +25269,7 @@
    "label": "M99",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "a, except the minimality of the modulus at 1/5": "proved"
    },
    "decls": [
@@ -25279,6 +25280,14 @@
      "file": "lean/MockTheta/N76BM99.lean",
      "line": 37,
      "scope": "**Observation M99 (a)** of v237: for every odd `m` with `5 ∣ m`, `gcd(h, m) = 1`, `h ≡ ±1 (mod 5)`, `ζ = e(h/m)`: `S′_{m−1}(1; ζ) ≠ 0`; at `h/m = 1/5, 4/5` its modulus is `2 sin(π/5)`; and in `ℤ[ζ_m]` (`𝓞 K`, `K = ℚ(ζ_m)`) the `𝔭`-adic valuation of `S′_{m−1}(1; ζ)` at every prime `𝔭 ∋ 5` is `1` when `m = 5r`, `5 ∤ r`, and `9` when `m = 25r`, `5 ∤ r` (`r` odd)."
+    },
+    {
+     "name": "MockTheta.N77.n77_f_m99_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77FM99.lean",
+     "line": 202,
+     "scope": "**Observation M99 (a)** of v237. Among the `136` fractions `h/m` (`0 < h < m`) with odd `5 ∣ m ≤ 85`, `gcd(h, m) = 1`, `h ≡ ±1 (mod 5)`, and `ζ = e(h/m)`: `S′_{m−1}(1; ζ) ≠ 0` (for every odd `5 ∣ m`); the smallest modulus is `2 sin(π/5)`, attained exactly at `m = 5` (`h/m = 1/5, 4/5`); and in `ℤ[ζ_m]` the `𝔭`-adic valuation of `S′_{m−1}(1; ζ)` at every prime `𝔭 ∋ 5` is `1` for `5 ‖ m` and `9` for `25 ‖ m`."
     }
    ],
    "parts_stated": [
