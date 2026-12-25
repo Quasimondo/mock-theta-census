@@ -14450,7 +14450,7 @@
    "v": 166,
    "kind": "Theorem",
    "label": "158",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the error bounds": "proved"
    },
@@ -14462,6 +14462,14 @@
      "file": "lean/MockTheta/N74AT158.lean",
      "line": 41,
      "scope": "**v166 Theorem 158** (the error bounds). At `q = −e^{−t}`, for even `e = 2k ≥ 0` and `J ≥ 0` there are `C, t₀ > 0` with, for `0 < t ≤ t₀`: for `r ≥ 1`, `|𝔉_B(2r − 1, e) + 2Σ_{j=1}^{J}(−q)_{j−1}q^{j(1−r)}Φ(e − 2j)| ≤ C·t^{⌈J/2⌉−2}e^{π²/(60t)}`; for odd `d = 2k₀ − 1`, `|𝔉_A(d, e) − Σ_{0≤n<k₀}T_n(e)π_{k₀−n} − 2Σ_{j=1}^{J}(−1)^{j−1}(−q)_{j−1}q^{j(1−k₀)}Φ^{≥k₀}(e + 2j)| ≤ C·t^{⌈J/2⌉−3}e^{π²/(60t)}`."
+    },
+    {
+     "name": "MockTheta.N77.n77_rr_T158",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77RT158.lean",
+     "line": 129,
+     "scope": "**v166 Theorem 158.** Let `e = 2k ≥ 0` and `J ≥ 0`, `q = −e^{−t}`, `t → 0`. (1) The error bounds: `𝔉_B(2r − 1, e) = −2Σ_{j=1}^{J}(−q)_{j−1}q^{j(1−r)}Φ(e − 2j) + O(t^{⌈J/2⌉−2}e^{π²/(60t)})` (`r ≥ 1`), and the sum of Theorem 157 cut after `j = J` has the error `O(t^{⌈J/2⌉−3}e^{π²/(60t)})` (`n74_a_T158`). (2) `(−q)_{j−1} = O(t^{⌈(j−1)/2⌉})`: `|(−q)_j| ≤ 2^j j! t^{⌈j/2⌉}` for all `j`. (3) `Φ(e ∓ 2j)`, indeed `Φ(2k)` for every `k ∈ ℤ`, is `α f₀ + β f₁ + γ` with Laurent polynomials `α, β, γ ∈ ℤ[q, q⁻¹]`, for all `0 < |q| < 1`; at `q = −e^{−t}` this is the `Φ` of (1). (4) For the class `(1, 1, 2)` the full series `Σ_{j≥1}(−q)_{j−1}q^{j(1−r)}Φ(e − 2j)` diverges for every `0 < |q| < 1` and `r ≥ 1`: its terms do not tend to `0`, it is not summable and its partial sums do not converge."
     }
    ]
   },
