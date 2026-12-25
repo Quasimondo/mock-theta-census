@@ -30632,6 +30632,43 @@
      "scope": "**Observation M113** (v271), (a) and (b): for the paths with steps `±1` in a strip of `k` heights and the weight `w(p)` = sum of the `x`-coordinates of the peaks, `D_{0,L}(h, a; q)` the sum of `q^{w(p)}` over the paths from `(0, h)` to `(L, a)`:"
     }
    ]
+  },
+  {
+   "id": "Lemma P372",
+   "v": 275,
+   "kind": "Lemma",
+   "label": "P372",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_oo_P372_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP372.lean",
+     "line": 171,
+     "scope": "**Lemma P372 (i)** of v275 (scalar uniqueness). Let `|q| > 1`, `y ∉ {0} ∪ {1, q⁻¹, q⁻², …}` and `c ∈ ℂ`. If `f = Σ_{n∈ℤ} aₙzⁿ` converges and `f(z) − zq·f(zq) + zqy·f(zq²) = c` on an annulus, then `c = 0` and `f = 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_oo_P372_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP372.lean",
+     "line": 462,
+     "scope": "**Lemma P372 (ii)** of v275 (matrix uniqueness). Let `|q| > 1` and `y ∉ {0} ∪ {1, q⁻¹, q⁻², …}`. If `𝐕(z) = [1, v; 0, V]` has entries holomorphic on `ℂ \\ {0}` and `𝐀_y(z)·𝐕(zq) = 𝐕(z)·𝐀_y(z)` for `z ≠ 0`, then `𝐕 = 1` on `ℂ \\ {0}`."
+    },
+    {
+     "name": "MockTheta.N77.n77_oo_P372",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP372.lean",
+     "line": 505,
+     "scope": "**Lemma P372** of v275, both parts: (i) as in `n77_oo_P372_i`, (ii) as in `n77_oo_P372_ii`."
+    }
+   ]
   }
  ]
 }
