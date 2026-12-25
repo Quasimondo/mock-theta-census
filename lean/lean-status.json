@@ -24848,7 +24848,7 @@
    "v": 234,
    "kind": "Observation",
    "label": "M97",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a and b, without the zero counts": "proved"
    },
@@ -24860,10 +24860,15 @@
      "file": "lean/MockTheta/N76CCor109Z.lean",
      "line": 191,
      "scope": "**Observation M97** of v234. Let `m ≥ 3` be odd, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, and `A(h/m; z) = W₀` at the cyclic data `w² + w = z^{−m}`, `y^m = w`. (a) For odd `3 ≤ m ≤ 27` (and more generally for odd `m ≤ 501`, odd prime powers, and `m = 5p^a`, `3p^a` with `p ≥ 7` prime): on `|z| = 1` with `|w| < 1`, `A(h/m; z) = 0` iff `5 ∣ m` and (`z = 1`, `h ≡ ±2`) or (`z = ζ`, `h ≡ ±1 (mod 5)`). (b) For odd `3 ≤ m ≤ 99` (and more generally for `m` as in (a) or `5 ∤ m`): `W_j = A(h/m; ζ^j)` (with `|w| < 1`) vanishes iff `5 ∣ m` and (`j ≡ 0`, `h ≡ ±2`) or (`j ≡ 1 (mod m)`, `h ≡ ±1 (mod 5)`), the zeros of Corollary 99 (c)."
+    },
+    {
+     "name": "MockTheta.N77.n77_f_m97",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77FM97W.lean",
+     "line": 167,
+     "scope": "**Observation M97** of v234. Let `m ≥ 3` be odd, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`. (a) For odd `3 ≤ m ≤ 27`: the polynomials `T_m(x; ζ)/x` have `1356` roots in all; with `|w| < 1` the zeros of `A(h/m; z)` on `|z| = 1` are `z = 1` for `5 ∣ m`, `h ≡ ±2`, and `z = ζ` for `5 ∣ m`, `h ≡ ±1 (mod 5)`, `32` zeros (at `m = 5, 15, 25`), and no others; one more zero lies on the circle with `|w| = 1`, at `m = 3`, `z³ = −1`. (b) For the `2006` fractions with odd `3 ≤ m ≤ 99` and all `j`, `W_j = A(h/m; ζ^j)` vanishes only for `j ≡ 0, 1` as in Corollary 99 (c) (`344` zeros), and the smallest other `|W_j|` (at the real `y = φ^{−1/m}`) is `0.055`: all are `≥ 0.0546`, and `|W_{40}| < 0.0549` at `h/m = 64/89`."
     }
-   ],
-   "parts_stated": [
-    "a"
    ]
   },
   {
