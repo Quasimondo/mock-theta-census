@@ -15466,6 +15466,7 @@
    "label": "43",
    "status": "partial",
    "parts": {
+    "the analytic part": "proved",
     "the analytic part of i and ii": "proved"
    },
    "decls": [
@@ -15476,6 +15477,14 @@
      "file": "lean/MockTheta/N75PK.lean",
      "line": 341,
      "scope": "**v178 Corollary 43, the analytic part**: (i) for `α = 1` (and `|b| ≤ 1`) Theorem 182 applies without further hypotheses: `f/E → C_f(ζ)`, `t·log|f| → π²/(15N²)` where `C_f(ζ) ≠ 0`, and at `ζ = −1` `C_f(−1) ≠ 0`, so the exponent is `1/60` there; (ii) for `α = 3`, given the inequality `S < π²/15` of Lemma P173 (b) of v179, the same holds."
+    },
+    {
+     "name": "MockTheta.N77.n77_hh_cor43",
+     "part": "the analytic part",
+     "status": "proved",
+     "file": "lean/MockTheta/N77HC43.lean",
+     "line": 41,
+     "scope": "**v178 Corollary 43, the analytic part.** (i) For `α = 1`, `|b| ≤ 1`, at every primitive root `ζ` of even order `2M`: `f/E → C_f(ζ)`, `t·log|f| → π²/(15(2M)²)` where `C_f(ζ) ≠ 0`, and `C_f(−1) ≠ 0` (`n75_p_cor43`; its second part is the case `α = 3` given `S < π²/15`). (ii) For `α = 3` and `b = −1, 1, 2` the same holds without hypotheses (`n75_s_cor45`). (iii) At `q = 1` the functions `(−, +; (−q)_m, (−q)_n)` with the 19 forms satisfy `f/ψ → 1/(1 + 2e^{−bv_c})` and `t·log|f| → k_c(v_c)` (Theorem 176); with (i), (ii) this is the analytic content of (iii)."
     }
    ]
   },
