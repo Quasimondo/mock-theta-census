@@ -2095,3 +2095,6 @@ public import MockTheta.N77CCert2
 public import MockTheta.N77CCert3
 public import MockTheta.N77CCert4
 public import MockTheta.N77CP362
+public import MockTheta.N77EP287
+public import MockTheta.N77EP287c
+public import MockTheta.N77EP287T

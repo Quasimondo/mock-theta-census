@@ -23041,6 +23041,58 @@
    ]
   },
   {
+   "id": "Lemma P287",
+   "v": 225,
+   "kind": "Lemma",
+   "label": "P287",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b, given Lemma P286": "proved",
+    "c": "proved",
+    "given Lemma P286": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_lemP287_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77EP287T.lean",
+     "line": 32,
+     "scope": "**Lemma P287 (a)** of v225: `|β_j| ≤ K·j!·R^{−j}` for all `j ≥ 0`, `R = 0.48`."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemP287_b",
+     "part": "b, given Lemma P286",
+     "status": "proved",
+     "file": "lean/MockTheta/N77EP287T.lean",
+     "line": 45,
+     "scope": "**Lemma P287 (b)** of v225, given Lemma P286: for `0 < t ≤ t₀`, `0.35 ≤ σ ≤ 20`, `τ = t(1 + iσ)` and `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} β_jτ^j| ≤ C·t^{−k}·|e^{A₁/τ}|·(e^{−γ/|τ|} + J·𝔐_J)`, `𝔐_J = max{Γ(x + ½)(|τ|/R)^x : min(J, 0.9γ/|τ|) ≤ x ≤ J}`, `R = 0.48` (`n77_e_MJ`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemP287_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77EP287T.lean",
+     "line": 63,
+     "scope": "**Lemma P287 (c)** of v225: for all `j ≥ 0`, `n > 0` and `r > 0`: `|β_j·𝔅_j(A₁, n)| ≤ K·j!·R^{−j}·[r^{j+1/2}·exp(((V/(2r))² + (nr)²)^{1/2}) + Γ(j + ½)·n^{−j−1/2}]`."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemP287",
+     "part": "given Lemma P286",
+     "status": "proved",
+     "file": "lean/MockTheta/N77EP287T.lean",
+     "line": 96,
+     "scope": "**Lemma P287** of v225, given Lemma P286: (a), (b), (c) together."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Corollary 92",
    "v": 227,
    "kind": "Corollary",
