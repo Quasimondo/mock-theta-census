@@ -30857,7 +30857,8 @@
    "status": "partial",
    "parts": {
     "i": "proved",
-    "ii": "proved"
+    "ii": "proved",
+    "iii": "proved"
    },
    "decls": [
     {
@@ -30867,6 +30868,14 @@
      "file": "lean/MockTheta/N77OP306I.lean",
      "line": 186,
      "scope": "**v275 Theorem 306 (i)** (word independence on connected domains meeting `ℍ⁻`). Let `ŵ₁, ŵ₂` be words in `S^{±1}, T^{±1}` with the same matrix `g`. Then there is a unique `(r₀, s₀) ∈ ℤ²` with `ŵ₁·P = τ₁^{r₀}τ_x^{s₀}(ŵ₂·P)` for all `P` with `Im x ≠ 0`; and on every open preconnected `V ⊆ ℂ` meeting `ℍ⁻` on which both cocycles are given by their formulas, `Ω_{ŵ₁}(P) = Ω_{ŵ₂}(P)·𝐌_{0,s₀}(ŵ₂·P)` for all `a` and `x ∈ V`."
+    },
+    {
+     "name": "MockTheta.N77.n77_oo_T306_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP306K.lean",
+     "line": 75,
+     "scope": "**v275 Theorem 306 (iii)** (full `SL₂(ℤ)` cocycle property). Let `ĝ₁, ĝ₂, ĝ₁₂` be words in `S^{±1}, T^{±1}` with matrices `g₁, g₂, g₁g₂`. Then `ĝ₁(ĝ₂·P) = τ₁^{r₀}τ_x^{s₀}(ĝ₁₂·P)` for a unique `(r₀, s₀) ∈ ℤ²`, and `Ω_{ĝ₂}(P)·Ω_{ĝ₁}(ĝ₂·P) = Ω_{ĝ₁₂}(P)·𝐌_{0,s₀}(ĝ₁₂·P)` at every point of the domain (in `ℍ⁺`, `ℍ⁻` and on real intervals alike); on `ℍ⁺`, `Λ_{ĝ₁}(ĝ₂·P)·Λ_{ĝ₂}(P) = Π^{r₀}·Λ_{τ_x^{s₀}}(ĝ₁₂·P)·Λ_{ĝ₁₂}(P)`."
     },
     {
      "name": "MockTheta.N77.n77_oo_T306_ii",
