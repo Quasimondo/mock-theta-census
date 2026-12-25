@@ -1,11 +1,11 @@
-"""Checks for Sections 2 to 4 of Part II (the matrix of state integrals; T and gamma), with mpmath (30 digits).
+"""Checks for Sections 2 to 5 of Part II (the matrix of state integrals; the translation and gamma), with mpmath (30 digits).
 
 All objects are computed from their definitions as in Part I: Phi_b from the products, I(u) and J(u) by quadrature
 along L, the series by summation. Two points x of the upper half-plane and two complex a.
  1. The frames: det J = -2 mu, det J~ = 1/(zeta~ p^(1/2)); the two forms of delta.
- 2. Theorem A: J~ S = Delta J (nine entries), det S, and the converse (the first row of J~ from F and S).
+ 2. Theorem 3.1 and Corollary 3.2: J~ S = Delta J (nine entries), det S, and the converse (the first row of J~ from F and S).
  3. The shift (Remark 3.3): S(a + x, x) = S(a, x) A(z), with the three relations for J, J~ and delta behind it.
- 4. Theorem B: J(a; x + 1) = C_T J(a; x); for gamma = (1 0; 2 1): J(a'; x') = Lambda J(a; x) Omega with
+ 4. Theorem 5.1: J(a; x + 1) = Theta J(a; x); for gamma = (1 0; 2 1): J(a'; x') = Lambda J(a; x) Omega with
     Omega = S(a, x)^(-1) S(a', x'), and the closed form of lambda.
 Usage: python3 verify_matrix.py        (about 2 minutes)
 """
@@ -101,7 +101,7 @@ for x, dl, a in PTS:
     lam2 = (1 + 2 * x) ** (-mp.mpf(1) / 2) * mp.exp(pi * I1 / 12) * mp.exp(-5 * pi * I1 * x * xp / 6) * mp.exp(-pi * I1 * (a - ap)) * mp.exp(-pi * I1 * a * ap)
     e4 = max(e4, mdiff(Jp, mp.diag([1, lam, -lam]) * J * Om), abs(lam / lam2 - 1), mdiff(Jtp, mp.diag([1, 1, -1]) * Jt))
 report("1. The frames: det J, det J~, the two forms of delta", e1)
-report("2. Theorem A: J~ S = Delta J, det S, the converse", e2)
+report("2. Theorem 3.1: J~ S = Delta J, det S, the converse", e2)
 report("3. The shift S(a + x, x) = S(a, x) A(z) and the relations for J, J~, delta", e3)
-report("4. Theorem B: T, and gamma with Omega = S^(-1) S', lambda", e4)
+report("4. Theorem 5.1: the translation, and gamma with Omega = S^(-1) S', lambda", e4)
 print("failures:", fails)

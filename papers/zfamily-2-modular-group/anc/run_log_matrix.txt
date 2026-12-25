@@ -1,9 +1,9 @@
 PASS  1. The frames: det J, det J~, the two forms of delta  (largest error 7.06e-30)
-PASS  2. Theorem A: J~ S = Delta J, det S, the converse  (largest error 9.94e-29)
+PASS  2. Theorem 3.1: J~ S = Delta J, det S, the converse  (largest error 9.94e-29)
 PASS  3. The shift S(a + x, x) = S(a, x) A(z) and the relations for J, J~, delta  (largest error 1.95e-25)
-PASS  4. Theorem B: T, and gamma with Omega = S^(-1) S', lambda  (largest error 8.49e-28)
+PASS  4. Theorem 5.1: the translation, and gamma with Omega = S^(-1) S', lambda  (largest error 8.49e-28)
 failures: 0
 
-real	1m46.997s
-user	1m46.868s
-sys	0m0.036s
+real	1m56.254s
+user	1m56.027s
+sys	0m0.004s

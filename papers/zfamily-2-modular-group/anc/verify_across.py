@@ -3,7 +3,7 @@
 All objects are computed from their definitions. For Im x > 0 Faddeev's function is the product of Part I; for
 Im x < 0 it is the same product at 1/b (Phi_b = Phi_{1/b}), and P, c, delta are given by their exponential formulas.
 S^c(a, x) is the complex conjugate of S(-conj a, -conj x). gamma = (1 0; 2 1), x' = x/(1 + 2x), a' = a/(1 + 2x).
- 1. The reflected matrix (Proposition 6.1 of the draft of 25 Dec): J~(-a; x) S^c(a, x) = Delta(a, x) J(a; x), Im x > 0.
+ 1. The reflected matrix (Proposition 6.1): J~(-a; x) S^c(a, x) = Delta(a, x) J(a; x), Im x > 0.
  2. Theorem 6.2: S(a, x)^(-1) S(a', x') = S(a, x + 1)^(-1) S^c(a', x' - 1) = S^c(a, x)^(-1) S^c(a', x'), Im x > 0.
  3. The dual shift (Lemma 6.5): S(a + 1, x) = C S(a, x) and S^c(a + 1, x) = C^c S^c(a, x), C^c = C(p, p^4/T)^(-1).
     Remark 6.10 (a): the bilateral function F(z) + F^(1/z)/(2z) solves the homogeneous shift equation.

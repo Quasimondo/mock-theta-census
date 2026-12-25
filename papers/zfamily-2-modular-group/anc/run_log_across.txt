@@ -8,6 +8,6 @@ PASS  4c. Im x < 0: R(a', x') = R(a, x), R = S^c S^(-1)  (largest error 2.3e-26)
 PASS  4d. Im x < 0: I(a/b) as a bilinear form in series in q^(-1) and p^(-2)  (largest error 1.98e-31)
 failures: 0
 
-real	4m31.571s
-user	4m31.316s
-sys	0m0.032s
+real	4m38.524s
+user	4m37.136s
+sys	0m0.060s

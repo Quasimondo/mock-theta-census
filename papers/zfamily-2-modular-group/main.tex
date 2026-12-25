@@ -49,14 +49,14 @@
 \title[A two-variable family containing the fifth-order mock theta functions, II]{A two-variable family containing the fifth-order mock theta functions, II: the modular group}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 25 December 2026. All sections are written except for one subsection of Section 10; passages that wait for a check or for a reading are marked as draft notes.}
+\date{Draft in preparation, 25 December 2026. Complete draft; one draft note is left, in Section 12.}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50, 39A13}
 \keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, holomorphic quantum modular forms, cocycles, Jacobi variable}
 
 \begin{document}
 
 \begin{abstract}
-The first part of this series proved an exact formula for the family $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$, which contains Ramanujan's fifth-order mock theta functions $\psi_1$ and $\psi_0$: a state integral of Faddeev's quantum dilogarithm with a kernel, plus state integrals times a series in the dual nome. Here the state integrals at $z$ and $zq$ are assembled into a $3\times3$ matrix, which is the quotient of a frame of $q$-series with first row $(1,F(z;q),F(zq;q))$ by a frame of series in the dual nome. Under the group $\Gamma_0(2)$, acting on $z=e^{2\pi ia}$ as on a Jacobi variable, the frame is multiplied by a cocycle of state integrals. The cocycle of an element with lower row $(C,D)$ is holomorphic on the plane cut along $Cx+D\le0$; for the generator $x\mapsto x/(1+2x)$ this domain is shown to be exact. With a second variable $y$ in place of $-q$ in the Pochhammer symbol the exact formula holds for the whole family, the dual series is the same function at the dual point, and the full modular group acts on one frame. At the fixed point $y=-q^{1/2}$ of the inversion the frame contains the mock theta functions $\varphi_0$, $\varphi_1$, and their transformation law is obtained with the remainder as a pair of state integrals with a kernel.
+The first part of this series proved an exact formula for the family $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$, which contains Ramanujan's fifth-order mock theta functions $\psi_1$ and $\psi_0$: a state integral of Faddeev's quantum dilogarithm with a kernel, plus state integrals times a series in the dual nome. Here the state integrals at $z$ and $zq$ are assembled into a $3\times3$ matrix, which is the quotient of a frame of $q$-series with first row $(1,F(z;q),F(zq;q))$ by a frame of series in the dual nome. Under the group $\Gamma_0(2)$, acting on $z=e^{2\pi ia}$ as on a Jacobi variable, the frame is multiplied by a cocycle of state integrals. The cocycle of an element with lower row $(C,D)$ is holomorphic on the plane cut along $Cx+D\le0$; for the generator $x\mapsto x/(1+2x)$ this domain is shown to be exact. With a second variable $y$ in place of $-q$ in the Pochhammer symbol the exact formula holds for the whole family, the dual series is the same function at the dual point, and the full modular group acts on one frame, with a cocycle of state integrals whose law holds up to explicit rational matrices. At the fixed point $y=-q^{1/2}$ of the inversion the frame contains the mock theta functions $\varphi_0$, $\varphi_1$, and their transformation law is obtained with the remainder as a pair of state integrals with a kernel.
 \end{abstract}
 
 \maketitle
@@ -92,7 +92,7 @@ where $\bJt$ is a frame of series in the dual nome with first row $(1,\ pT\cW(p^
 \end{gather*}
 where $z'=e^{2\pi ia'}$, $q'=e^{2\pi ix'}$, and the matrix $\Omega_\gamma$ is holomorphic in $(a,x)$ for $x\in\C\setminus(-\infty,-\frac12]$, a domain that contains the fixed point $0$ of $\gamma$.
 
-\smallskip\noindent\textbf{(C) The group $\Gamma_0(2)$} (Section \ref{sec:group}). For every $g=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)\in\Gamma_0(2)$ with $C\ne0$ a word in the generators gives $\bJ(g\cdot(a,x))=\Lambda_g\,\bJ(a;x)\,\Omega_g(a,x)$, with $\Lambda_g$ elementary and $\Omega_g$ a product of matrices $\bS^{\pm1}$ and their conjugates, holomorphic for $Cx+D\notin(-\infty,0]$. Two words for the same element give the same $\Omega_g$, and $\Omega_{g_1g_2}(P)=\Omega_{g_2}(P)\,\Omega_{g_1}(g_2\cdot P)$ (Theorem \ref{thm:cocycle}; for lower left entries of one sign).
+\smallskip\noindent\textbf{(C) The group $\Gamma_0(2)$} (Section \ref{sec:group}). For every $g=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)\in\Gamma_0(2)$ with $C\ne0$ a word in the generators gives $\bJ(g\cdot(a,x))=\Lambda_g\,\bJ(a;x)\,\Omega_g(a,x)$, with $\Lambda_g$ elementary and $\Omega_g$ a product of matrices $\bS^{\pm1}$ and their conjugates, holomorphic for $Cx+D\notin(-\infty,0]$. Two words for the same element give the same $\Omega_g$, and $\Omega_{g_1g_2}(P)=\Omega_{g_2}(P)\,\Omega_{g_1}(g_2\cdot P)$ for lower left entries of one sign (Theorem \ref{thm:cocycle}); for mixed signs see Corollary \ref{cor:rel}.
 
 \smallskip\noindent\textbf{(D) The domain is exact} (Section \ref{sec:boundary}). The matrix $\bS$ has no continuation across the negative real axis that is holomorphic in $(a,x)$, and $\Omega_\gamma$ has none across $(-\infty,-\frac12)$. At $x=0$ the perturbative series of $F$ is transformed by the convergent Taylor series of $\Omega_\gamma$ (Proposition \ref{prop:pert}).
 
@@ -102,21 +102,23 @@ where $z'=e^{2\pi ia'}$, $q'=e^{2\pi ix'}$, and the matrix $\Omega_\gamma$ is ho
 \]
 and the exact formula of Part I holds for the whole family, with the dual series $\fF$ at the dual point: Theorem \ref{thm:Y}, for every $y$.
 
-\smallskip\noindent\textbf{(F) The full modular group} (Section \ref{sec:full}). With the second variable there is one frame $\bJ(P)$, where the point $P$ consists of $a$, $x$ and a number $c_0$ with $y=-q\,e^{2\pi ic_0}$, on which both generators of $SL_2(\Z)$ act: $\bJ(\sS\cdot P)=\Lambda_\sS\,\bJ(P)\,W(P)^{-1}$ with a matrix $W$ of state integrals, and $\bJ(\sT\cdot P)=C_T\,\bJ(P)$. Every element with $C>0$ gets a matrix $\Omega_{\hat g}$, meromorphic for $Cx+D\notin(-\infty,0]$.
+\smallskip\noindent\textbf{(F) The full modular group} (Section \ref{sec:full}). With the second variable there is one frame $\bJ(P)$, where the point $P$ consists of $a$, $x$ and a number $c_0$ with $y=-q\,e^{2\pi ic_0}$, on which both generators of $SL_2(\Z)$ act: $\bJ(\sS\cdot P)=\Lambda_\sS\,\bJ(P)\,W(P)^{-1}$ with a matrix $W$ of state integrals, and $\bJ(\sT\cdot P)=\Theta\,\bJ(P)$. Every element with $C\ne0$ gets a matrix $\Omega_{\hat g}$, meromorphic for $Cx+D\notin(-\infty,0]$. The inverse of $W$ is the complex conjugate of $W$ at a reflected point, two words for the same element give the same matrix up to an explicit rational factor, and the cocycle law holds for the whole group up to such factors (Theorem \ref{thm:full}).
 
 \smallskip\noindent\textbf{(G) The fixed point} (Section \ref{sec:fixed}). The point $y=-q^{1/2}$ is fixed by the inversion. There the frame contains the fifth-order functions $\varphi_0$, $\varphi_1$, which are transformed into themselves with the $S$-matrix of the Rogers--Ramanujan functions; the remainder is a pair of kernel integrals, and a combination of Mordell integrals (Theorem \ref{thm:phi}).
 
 \subsection{Earlier work}
-Matrix-valued cocycles with a Jacobi variable that extend to $\C\times\C_\gamma$, $\C_\gamma=\C\setminus(-\infty,-D/C]$, were introduced by Garoufalidis and Wheeler \cite[Definition 1.1]{GW}, who call a $q$-difference equation modular if the cocycle of a fundamental matrix extends in this way; see also Wheeler's thesis \cite[Chapter 8]{W}. Their examples include the equation of the figure-eight knot, its inhomogeneous version, whose cocycle contains state integrals with a kernel like our $J$, and a deformation with a second variable \cite[Theorems 1.7 to 1.9]{GW}; for the figure-eight equation they note that the monodromy is modular on a subgroup of index three, conjugate to $\Gamma_0(2)$, and defer the corresponding state integrals to later work \cite[p.~10]{GW}. A cocycle of state integrals with a Jacobi variable on $SL_2(\Z)$, for a homogeneous equation, is in \cite[Theorem 3.2]{GRW}. The frame of three rows for the figure-eight knot, with a diagonal matrix of powers of $x$ between two copies of it, is in \cite{GGMW}, and the notion of a holomorphic quantum modular form goes back to Zagier and to \cite{GZ}. Scalar holomorphic quantum modular forms on $\Gamma_0(N)$ are treated in \cite{MR}.
+\emph{The notion.} Holomorphic quantum modular forms, scalar and matrix-valued, are described by Garoufalidis and Zagier in \cite[Section 5.4]{GZ2}, see also \cite[Section 5.4]{GZ}: a matrix $Q$ of functions on $\C\setminus\R$ such that $W_\gamma(\tau)=Q(\gamma\tau)^{-1}j_\gamma(\tau)\,Q(\tau)$, with a factor of automorphy $j_\gamma$, extends holomorphically to $\C_\gamma=\{\tau:c\tau+d\notin(-\infty,0]\}$ for every $\gamma$. These are the domains $D_g$ of this paper. Garoufalidis and Wheeler \cite{GW} put a Jacobi variable into the definition: a linear $q$-difference equation is modular if the cocycle $\Omega_\gamma(z,\tau)$ of a fundamental matrix, with $z\mapsto z/(c\tau+d)$, extends to a meromorphic function on $\C\times\C_\gamma$ \cite[Definition 1.1]{GW}; see also \cite[Chapter 8]{W}. The quantum Jacobi forms of Bringmann and Folsom \cite{BF} are a different notion: scalar functions on $\Q\times\Q$ whose modular and elliptic defects are continuous or analytic on a subset of $\R\times\R$.
 
-So the frame of this paper is an instance of an existing notion, for the equation \eqref{eq:intro-L} and its deformation in $y$. What we did not find in the literature is: mock theta functions as entries of such a frame; a cocycle of state integrals written out on $\Gamma_0(2)$; and a proof that the domain $\C_\gamma$ cannot be enlarged. The search behind this sentence went through the papers that cite \cite{GZ}, \cite{GW}, \cite{GGMW} and related ones (468 candidates, most of them judged from the abstract; the record is in the project repository). We claim no priority.
+\emph{Examples.} For the figure-eight knot the matrix of \cite{GZ2} is a cocycle of state integrals at the inversion; that it extends to $\C_\gamma$ for every $\gamma$ is stated there as an observation, with a proof announced. The frame with a first column $(1,0,0)^{\!\top}$ and a solution of an inhomogeneous equation in the first row is in \cite[(12)]{GGMW}, where the cocycle at the inversion is shown to be a matrix of state integrals with a kernel \cite[Theorem 10]{GGMW}. In \cite{GW} the generalised $q$-hypergeometric equation, the equation of the figure-eight knot, its inhomogeneous version and a deformation with a second variable are proved to be modular \cite[Theorems 1.4, 1.7 to 1.9]{GW}; for the figure-eight equation the monodromy is modular on a subgroup of index three, conjugate to $\Gamma_0(2)$, and the corresponding state integrals are deferred to later work \cite[p.~10]{GW}. A cocycle of state integrals with a Jacobi variable on $SL_2(\Z)$, for a homogeneous equation, is in \cite[Theorem 3.2]{GRW}; descendant state integrals at the inversion for a pretzel knot are in \cite[Theorem 4]{AGL}; scalar holomorphic quantum modular forms on $\Gamma_0(N)$ are treated in \cite{MR}.
 
-\todo{Three points wait for the answers to reading request L14, items 9 to 11: whether \cite[Theorem 1.2]{GW} already gives the extension for every $g$ from the one for the inversion (then (C) and (F) are instances of it, proved here by explicit words); whether the homogeneous part of our equation is covered by \cite[Theorem 1.4]{GW}; and whether the use of the lower half-plane in the proof of the cocycle property is theirs. The definition of \cite{GZ} and what is proved there for the figure-eight knot (items 1, 2) will also be quoted here.}
+\emph{The relation to this paper.} The frame $\bJ$ is an instance of these notions, for the equation \eqref{eq:intro-L} and its deformation in $y$. This equation is not in the class of \cite[Theorem 1.4]{GW}: its solution is the confluent series ${}_2\phi_2(y,q;0,0;q,-zq)$, the Newton polygon of the equation has a slope, and its state integrals have one Faddeev function and a Gaussian, as those of the figure-eight knot, and not a balanced quotient. The step from the inversion to a general element (Theorems \ref{thm:group} and \ref{thm:words2}) uses the argument of \cite[Theorem 1.2 (c)]{GW}: the cocycle is written as a product along a continued-fraction word, and the domain comes out of a chain of inequalities. Our theorems are not instances of that statement, because $\Gamma_0(2)$ does not contain the inversion and because the translation acts here with an elementary factor and, with the second variable, with a shift; in \cite{GW} a subgroup is avoided by averaging the monodromy. In \cite{GW} the cocycle law is formal, since one fundamental matrix is given on both sides of the real axis. Here the frames exist on one side only, and the cocycle law has to be proved; a uniqueness argument with Laurent series, used in \cite[Corollary 5.5 and the remark after it]{GW} to identify solutions, is the nearest relative of Lemmas \ref{lem:U0} and \ref{lem:U}. Proposition \ref{prop:pert}, on the perturbative series, is the analogue for our family of the refined quantum modularity conjecture of \cite[Section 4.5]{GZ}; for knots that statement is a conjecture.
+
+What we did not find in the literature is: mock theta functions as entries of such a frame; a cocycle of state integrals written out on $\Gamma_0(2)$; and a proof that a domain $\C_\gamma$ cannot be enlarged (in \cite[p.~5]{GW} it is remarked, without proof, that the cocycle of $-1$ in general does not extend beyond $\C\setminus\R$). The search behind this sentence went through the papers that cite \cite{GZ}, \cite{GW}, \cite{GGMW} and related ones (468 candidates, most of them judged from the abstract; the record is in the project repository). We claim no priority. The transformation law of $\varphi_0$, $\varphi_1$ with Mordell integrals is classical in another form, see Remark \ref{rem:phi} (d).
 
 \subsection{About the proofs}
-Given Part I, statement (A) is linear algebra, and the continuation in $x$ is an estimate of Faddeev's function on a line. The continuation of $\Omega_\gamma$ across $(-\frac12,0)$ uses a second matrix, the complex conjugate of $\bS$ at the reflected point, and the word $T\sigma T^2\sigma T$ for $\gamma$. The cocycle property is not a formal consequence of the frame identities. We prove it on the lower half-plane, where $|q|>1$: there the equation \eqref{eq:intro-L} has no solutions in Laurent series (Lemmas \ref{lem:U0}, \ref{lem:U}), so a matrix with the right covariance under the shifts $a\mapsto a+1$ and $a\mapsto a+x$ is the identity, and the result is continued to the upper half-plane through the real interval on which the cocycle is holomorphic. The exactness of the domain comes from the two monodromies of the lower block of $\bS$ at a negative rational point, which are not conjugate.
+Given Part I, statement (A) is linear algebra, and the continuation in $x$ is an estimate of Faddeev's function on a line. The continuation of $\Omega_\gamma$ across $(-\frac12,0)$ uses a second matrix, the complex conjugate of $\bS$ at the reflected point, and the word $\sT\sigma \sT^2\sigma \sT$ for $\gamma$. The cocycle property is not a formal consequence of the frame identities. We prove it on the lower half-plane, where $|q|>1$: there the equation \eqref{eq:intro-L} has no solutions in Laurent series (Lemmas \ref{lem:U0}, \ref{lem:U}), so a matrix with the right covariance under the shifts $a\mapsto a+1$ and $a\mapsto a+x$ is the identity, and the result is continued to the upper half-plane through the real interval on which the cocycle is holomorphic. With the second variable the relations of the modular group are checked one by one: for $\sS^4=1$ the product of the elementary factors is computed and equals $1$, which gives the statement on the upper half-plane directly, and the other relations hold on cut planes (Theorem \ref{thm:full}). The exactness of the domain comes from the two monodromies of the lower block of $\bS$ at a negative rational point, which are not conjugate.
 
-\todo{Formalisation: one sentence here, after the comparison of the statements with the Lean declarations (Section 12). The use of AI tools is described at the end of the paper.}
+The results are formalised in Lean~4, in the form in which they were first written down in the project repository; Section \ref{sec:comp} lists the declarations and describes the programs that test the statements numerically. The use of AI tools is described at the end of the paper.
 
 \subsection{Plan}
 Section \ref{sec:setting} recalls the notation of Part I and defines the frames. Sections \ref{sec:matrix} to \ref{sec:boundary} treat the family $F$ and the group $\Gamma_0(2)$, in the order of (A) to (D). Sections \ref{sec:second} to \ref{sec:fixed} treat the second variable, the full group and the fixed point. Section \ref{sec:comp} describes the formalisation and the programs that test the statements numerically.
@@ -179,7 +181,7 @@ The \emph{Jacobi factor} is $\Delta(a,x)=\operatorname{diag}(1,\delta,\delta)$ w
 It carries the weight $\frac12$ (the factor $1/b$) and the Gaussian $e^{-\pi ia^2/(2x)}$, which is not a function of $z$ and $q$: it is the automorphy factor of a Jacobi form in the variable $a$, and it is kept out of the frames so that these contain $q$-series and $p$-series only.
 
 \begin{remark}[In which sense these are frames]\label{rem:frames}
-Let $\mathsf L$ be the operator $(\mathsf Ly)(a)=y(a)-zq\,y(a+x)-zq^2\,y(a+2x)$. From the series, $\mathsf LF=1$ for $y(a)=F(e^{2\pi ia})$. With $\gamma(a)=e^{-\pi ia-\pi ia^2/(2x)}$, the functions $y_+(a)=\gamma(a)H(\zeta)$ and $y_-(a)=\tilde\zeta\,\gamma(a)H(-\zeta)$ satisfy $\mathsf Ly=0$, by the first equation of \eqref{eq:W} and $\gamma(a+x)=\mu\,\gamma(a)$. So $\operatorname{diag}(1,\gamma,\tilde\zeta\gamma)\,\bJ$ has the rows $(1,F(a),F(a+x))$ and $(0,y_\pm(a),y_\pm(a+x))$: it is a fundamental matrix of the inhomogeneous equation $\mathsf Ly=1$ in the shift $a\mapsto a+x$.
+Let $\mathsf L$ be the operator $(\mathsf Ly)(a)=y(a)-zq\,y(a+x)-zq^2\,y(a+2x)$. From the series, $\mathsf LF=1$ for $y(a)=F(e^{2\pi ia})$. With $\chi(a)=e^{-\pi ia-\pi ia^2/(2x)}$, the functions $y_+(a)=\chi(a)H(\zeta)$ and $y_-(a)=\tilde\zeta\,\chi(a)H(-\zeta)$ satisfy $\mathsf Ly=0$, by the first equation of \eqref{eq:W} and $\chi(a+x)=\mu\,\chi(a)$. So $\operatorname{diag}(1,\chi,\tilde\zeta\chi)\,\bJ$ has the rows $(1,F(a),F(a+x))$ and $(0,y_\pm(a),y_\pm(a+x))$: it is a fundamental matrix of the inhomogeneous equation $\mathsf Ly=1$ in the shift $a\mapsto a+x$.
 \end{remark}
 
 \section{The matrix of state integrals}\label{sec:matrix}
@@ -238,7 +240,7 @@ The first row of $\bJt=\Delta\,\bJ\,\bS^{-1}$, and Cramer's rule.
 \bS(a+x,x)=\bS(a,x)\,\mathbf A(z),\qquad\mathbf A(z)=\begin{pmatrix}1&0&-1/(zq^2)\\0&0&1/(zq^2)\\0&1&-1/q\end{pmatrix}.
 \]
 So every row of $\bS$, as a function of $a$, satisfies $\mathsf Ly=1$ (the first row) or $\mathsf Ly=0$ (the others).
-(b) \textsl{[Draft note: the equation number and the wording of this comparison wait for the answer to reading request L14.]} In \cite{GGMW} the corresponding identity for the figure-eight knot has a diagonal matrix of powers of $\tau$ between two copies of one frame. Here the diagonal matrix has the weight $\frac12$ and a Jacobi factor, and the two frames are different functions: $\bJ$ contains $F$ and $\bJt$ contains $\cW$.
+(b) The closest precedent for the frame $\bJ$ is the matrix $J_m(q)$ of \cite[(12)]{GGMW} for the figure-eight knot, which has the first column $(1,0,0)^{\!\top}$ and in its first row a solution of an inhomogeneous equation. For it, $J_\lambda(\tilde q)^{-1}\operatorname{diag}(\tau^{3/2},\tau^{1/2},\tau^{-1/2})\,J_\mu(q)$ extends to the cut plane and is a matrix of state integrals with a kernel, up to factors of automorphy \cite[(83), Theorem 10]{GGMW}. Here the diagonal matrix has the weight $\frac12$ and a Jacobi factor, and the two frames are different functions: $\bJ$ contains $F$ and $\bJt$ contains $\cW$.
 \end{remark}
 
 \section{Continuation in $x$}\label{sec:cont}
@@ -271,9 +273,9 @@ with the upper signs for $N>0$ and the lower ones for $N<0$. The first factor is
 \]
 taken over the line $\im\sigma=c_0$ with a fixed $0<c_0<\min(1,\re(1/x))$; between this line and the original contour the integrand has no pole, since the zeros of the two hyperbolic sines other than $0$ are $ik$ and $ik/x$ with integers $k\ne0$. On this line $|e^{-i(w-2\pi iN)\sigma}|=e^{c_0\re w+\im(w-2\pi iN)\re\sigma}\le e^{\pi|\re\sigma|}$, because $\re w\le0$ and $|\im(w-2\pi iN)|\le\pi$, and $|\sigma\sinh(\pi\sigma)\sinh(\pi x\sigma)|\ge c'e^{\pi(1+\re x)|\re\sigma|}$ locally uniformly; so the integral is bounded. In the product,
 \[
-\bigl|p^{\pm(2j+1)}e^{2\pi y/b}\bigr|\le e^{\pi|\im(1/x)|}\exp\Bigl(-|s|\Bigl[\frac{2\pi\cos(\beta+\delta_0)}{|b|}-2\pi|b|\,|\im(1/x)|\Bigr]\Bigr).
+\bigl|p^{\pm(2j+1)}e^{2\pi y/b}\bigr|\le\exp\Bigl(-|s|\Bigl[\frac{2\pi\cos(\beta+\delta_0)}{|b|}-2\pi|b|\,|\im(1/x)|\Bigr]\Bigr).
 \]
-At $x_0$ the bracket is $2\pi\cos\delta_0/b_0>0$, so in a neighbourhood of $x_0$ every such term is at most $2e^{-\kappa_0|s|}$ with a $\kappa_0>0$. For $|s|\ge s_0$ the product of at most $|b|\,|s|+1$ factors $(1+\eta_j)^{\mp1}$ with $|\eta_j|\le2e^{-\kappa_0|s|}\le\frac12$ is bounded above and below, because $\sum_j|\eta_j|\le2(|b|\,|s|+1)\,e^{-\kappa_0|s|}$ is bounded. For $|s|\le s_0$ the function $\Phi_b(y)$ is continuous in $(x,y)$ and has neither zeros nor poles, on a compact set.
+At $x_0$ the bracket is $2\pi\cos\delta_0/b_0>0$, (here $2j+1\le2|N|-1\le2|b|\,|s|$ was used), so in a neighbourhood of $x_0$ every such term is at most $e^{-\kappa_0|s|}$ with a $\kappa_0>0$. For $|s|\ge s_0$ the product of at most $|b|\,|s|+1$ factors $(1+\eta_j)^{\mp1}$ with $|\eta_j|\le e^{-\kappa_0|s|}\le\frac12$ is bounded above and below, because $\sum_j|\eta_j|\le(|b|\,|s|+1)\,e^{-\kappa_0|s|}$ is bounded. For $|s|\le s_0$ and $x$ in a compact neighbourhood of $x_0$, the function $\Phi_b(y)$ is continuous in $(x,y)$ on the closed segment of the line and has neither zeros nor poles there.
 
 \emph{The kernel.} $1+e^{2\pi y/b}$ has no zero on the line and tends to $1$ and to $\infty$ at its two ends, locally uniformly in $x$.
 \end{proof}
@@ -294,16 +296,16 @@ On the line $|e^{-\pi iy^2}|=e^{-\pi s^2\sin2\delta_0}$. By Lemma \ref{lem:line}
 The negative real axis is a boundary for this construction: as $\beta\to\pm\pi/2$ the zeros and poles of the integrand close in on the line from both sides. Theorem \ref{thm:boundary} shows that it is a boundary for $\bS$ itself.
 \end{remark}
 
-\section{The frame under $T$ and $\gamma$}\label{sec:Tgamma}
+\section{The frame under $\sT$ and $\gamma$}\label{sec:Tgamma}
 
-The group $\Gamma_0(2)/\{\pm1\}$ is generated by $T=\bigl(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\bigr)$ and $\gamma=\bigl(\begin{smallmatrix}1&0\\2&1\end{smallmatrix}\bigr)$. A matrix $g=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)$ acts on pairs by $g\cdot(a,x)=\bigl(a/(Cx+D),\ (Ax+B)/(Cx+D)\bigr)$; for a pair $P=(a,x)$ we write $\bJ(P)=\bJ(a;x)$, $\bS(P)$, $\Delta(P)$, and $D_g=\{x\in\C:Cx+D\notin(-\infty,0]\}$.
+The group $\Gamma_0(2)/\{\pm1\}$ is generated by $\sT=\bigl(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\bigr)$ and $\gamma=\bigl(\begin{smallmatrix}1&0\\2&1\end{smallmatrix}\bigr)$. (The translation is written with a sans-serif letter, because $T$ is the number $p\,\tilde\zeta^2$ of Part I.) A matrix $g=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)$ acts on pairs by $g\cdot(a,x)=\bigl(a/(Cx+D),\ (Ax+B)/(Cx+D)\bigr)$; for a pair $P=(a,x)$ we write $\bJ(P)=\bJ(a;x)$, $\bS(P)$, $\Delta(P)$, and $D_g=\{x\in\C:Cx+D\notin(-\infty,0]\}$.
 
 \begin{theorem}\label{thm:Tgamma}
 Let $x\in\HH$ and $a\in\C$.
 \begin{itemize}
-\item[(i)] $\bJ(a;x+1)=C_T\,\bJ(a;x)$ with
+\item[(i)] $\bJ(a;x+1)=\Theta\,\bJ(a;x)$ with
 \[
-C_T=\begin{pmatrix}1&0&0\\0&\frac{1+i}2&\frac{1-i}2\\0&\frac{1-i}2&\frac{1+i}2\end{pmatrix}.
+\Theta=\begin{pmatrix}1&0&0\\0&\frac{1+i}2&\frac{1-i}2\\0&\frac{1-i}2&\frac{1+i}2\end{pmatrix}.
 \]
 \item[(ii)] Let $x'=x/(1+2x)$ and $a'=a/(1+2x)$. Then
 \[
@@ -329,8 +331,10 @@ which is the statement with $\Lambda=\Delta(a',x')^{-1}E\,\Delta(a,x)$. For $\la
 (iii) $x'\in(-\infty,0]$ exactly for $x\in(-\frac12,0]$, and $1+2x\ne0$ in the cut plane. So for $x\in\C\setminus(-\infty,0]$ both $(a,x)$ and $(a',x')$ are in the domain of Proposition \ref{prop:cont}, and $\bS(a,x)$ is invertible.
 \end{proof}
 
+In (ii) the frames exist for $x\in\HH$ only. Part (iii) is about the matrix $\Omega_\gamma$ alone, which is defined wherever the two matrices $\bS$ are; at real $x$ it has a meaning and the frames have none (see Remark \ref{rem:qmf}).
+
 \begin{remark}\label{rem:group}
-For every $g\in\Gamma_0(2)$ a word in $T$ and $\gamma$ gives a matrix $\Omega_g$ with $\bJ(g\cdot(a,x))=\Lambda_g\,\bJ(a;x)\,\Omega_g(a,x)$, where $\Lambda_g$ is elementary of the block form $\operatorname{diag}(1,2\times2)$ and $\Omega_g$ is a product of matrices $\bS^{\pm1}$ at points of the orbit. That this does not depend on the word, and where $\Omega_g$ is holomorphic, is the subject of the following sections.
+For every $g\in\Gamma_0(2)$ a word in $\sT$ and $\gamma$ gives a matrix $\Omega_g$ with $\bJ(g\cdot(a,x))=\Lambda_g\,\bJ(a;x)\,\Omega_g(a,x)$, where $\Lambda_g$ is elementary of the block form $\operatorname{diag}(1,2\times2)$ and $\Omega_g$ is a product of matrices $\bS^{\pm1}$ at points of the orbit. That this does not depend on the word, and where $\Omega_g$ is holomorphic, is the subject of the following sections.
 \end{remark}
 
 \section{Across the interval $(-\frac12,0)$}\label{sec:across}
@@ -363,17 +367,17 @@ The right side is holomorphic in $(a,x)$ for $x\in\C\setminus(-\infty,-\frac12]$
 \end{theorem}
 
 \begin{proof}
-Let $X_1=x+1$ and $X_2=x'-1=-(x+1)/(2x+1)$; both are in $\HH$. By Theorem \ref{thm:Tgamma} (i), $\bJ(a;X_1)=C_T\,\bJ(a;x)$ and $\bJ(a';x')=C_T\,\bJ(a';X_2)$. Theorem \ref{thm:matrix} at $(a,X_1)$ and Proposition \ref{prop:refl} at $(a',X_2)$ are
+Let $X_1=x+1$ and $X_2=x'-1=-(x+1)/(2x+1)$; both are in $\HH$. By Theorem \ref{thm:Tgamma} (i), $\bJ(a;X_1)=\Theta\,\bJ(a;x)$ and $\bJ(a';x')=\Theta\,\bJ(a';X_2)$. Theorem \ref{thm:matrix} at $(a,X_1)$ and Proposition \ref{prop:refl} at $(a',X_2)$ are
 \[
 \bJt(a;X_1)\,\bS(a,X_1)=\Delta(a,X_1)\,\bJ(a;X_1),\qquad\bJt(-a';X_2)\,\bS^c(a',X_2)=\Delta(a',X_2)\,\bJ(a';X_2).
 \]
 Now $-1/X_2=2-1/X_1$ and $-a'/X_2=a/X_1$. So $p$ and $\tilde\zeta$ are the same for $(-a',X_2)$ and for $(a,X_1)$, and $p^{1/2}$ changes its sign; as in the proof of Theorem \ref{thm:Tgamma}, $\bJt(-a';X_2)=E\,\bJt(a;X_1)$ with $E=\operatorname{diag}(1,1,-1)$. Together,
 \[
-\bJ(a';x')=C_T\,\Delta(a',X_2)^{-1}E\,\Delta(a,X_1)\,C_T\;\bJ(a;x)\;\bS(a,X_1)^{-1}\,\bS^c(a',X_2).
+\bJ(a';x')=\Theta\,\Delta(a',X_2)^{-1}E\,\Delta(a,X_1)\,\Theta\;\bJ(a;x)\;\bS(a,X_1)^{-1}\,\bS^c(a',X_2).
 \]
-\emph{The left factor.} Let $d=\delta(a,X_1)/\delta(a',X_2)$. The lower block of $C_T$ is $\bigl(\begin{smallmatrix}\alpha&\beta\\\beta&\alpha\end{smallmatrix}\bigr)$ with $\alpha=\frac{1+i}2$, $\beta=\frac{1-i}2$, and
+\emph{The left factor.} Let $d=\delta(a,X_1)/\delta(a',X_2)$. The lower block of $\Theta$ is $\bigl(\begin{smallmatrix}\omega&\bar\omega\\\bar\omega&\omega\end{smallmatrix}\bigr)$ with $\omega=\frac{1+i}2$, and
 \[
-\begin{pmatrix}\alpha&\beta\\\beta&\alpha\end{pmatrix}\begin{pmatrix}d&0\\0&-d\end{pmatrix}\begin{pmatrix}\alpha&\beta\\\beta&\alpha\end{pmatrix}=d\,(\alpha^2-\beta^2)\begin{pmatrix}1&0\\0&-1\end{pmatrix}=i\,d\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\begin{pmatrix}\omega&\bar\omega\\\bar\omega&\omega\end{pmatrix}\begin{pmatrix}d&0\\0&-d\end{pmatrix}\begin{pmatrix}\omega&\bar\omega\\\bar\omega&\omega\end{pmatrix}=d\,(\omega^2-\bar\omega^2)\begin{pmatrix}1&0\\0&-1\end{pmatrix}=i\,d\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
 \]
 So the left factor is $\operatorname{diag}(1,id,-id)$. We show $id=\lambda(a,x)$. In \eqref{eq:delta}: $X_2=X_1w$ with $w=-1/(2x+1)\in\HH$, so $X_2^{1/2}/X_1^{1/2}=w^{1/2}=i\,(1+2x)^{-1/2}$ with principal values; $X_1-X_2=2(x+1)^2/(2x+1)=2xx'+2$; $1/X_1-1/X_2=2$; and $a^2/X_1-a'^2/X_2=2aa'$. Hence
 \begin{align*}
@@ -400,7 +404,7 @@ and $\Omega_\gamma(a,0)=\bS(a,1)^{-1}\,\overline{\bS(-\bar a,1)}$.
 \end{corollary}
 
 \begin{proof}
-For $x\in\HH$ we have $\bJ(a';x')=\Lambda\,\bJ(a;x)\,\bS^c(a,x)^{-1}\bS^c(a',x')$: this is the proof of Theorem \ref{thm:Tgamma} (ii) with Proposition \ref{prop:refl} in place of Theorem \ref{thm:matrix}, since $\bJt(-a';x')=E\,\bJt(-a;x)$. So the three expressions $\bS(a,x)^{-1}\bS(a',x')$, $\bS^c(a,x)^{-1}\bS^c(a',x')$ and \eqref{eq:across} agree on $\HH$. Each is holomorphic on a connected open set that contains $\HH$: the first on $\C\setminus(-\infty,0]$ (Theorem \ref{thm:Tgamma} (iii)); the second where $x\notin[0,\infty)$ and $x'\notin[0,\infty)$, $x\ne-\frac12$, and $x'\ge0$ exactly for $x\ge0$ or $x<-\frac12$; the third by Theorem \ref{thm:across}. The first two domains contain the lower half-plane, which gives (iii). At $x=0$: $x'-1=-1$ and $a'=a$.
+For $x\in\HH$ we have $\bJ(a';x')=\Lambda\,\bJ(a;x)\,\bS^c(a,x)^{-1}\bS^c(a',x')$: this is the proof of Theorem \ref{thm:Tgamma} (ii) with Proposition \ref{prop:refl} in place of Theorem \ref{thm:matrix}, since $\bJt(-a';x')=E\,\bJt(-a;x)$. So the three expressions $\bS(a,x)^{-1}\bS(a',x')$, $\bS^c(a,x)^{-1}\bS^c(a',x')$ and \eqref{eq:across} agree on $\HH$. Each is holomorphic on a connected open set that contains $\HH$: the first on $\C\setminus(-\infty,0]$ (Theorem \ref{thm:Tgamma} (iii)); the second where $x\notin[0,\infty)$ and $x'\notin[0,\infty)$, $x\ne-\frac12$, and $x'\ge0$ exactly for $x\ge0$ or $x<-\frac12$; the third by Theorem \ref{thm:across}. The domain of the first is contained in that of the third, and the domain of the second meets that of the third in $\C\setminus\bigl((-\infty,-\frac12]\cup[0,\infty)\bigr)$; both sets are connected and contain $\HH$. So each of the first two expressions agrees with \eqref{eq:across} on its whole domain, which gives (i) and (ii). Both domains contain the lower half-plane, which gives (iii); note that their intersection $\C\setminus\R$ is not connected, so (iii) is obtained through \eqref{eq:across}. At $x=0$: $x'-1=-1$ and $a'=a$.
 \end{proof}
 
 \begin{remark}\label{rem:qmf}
@@ -410,7 +414,7 @@ For $x\in\HH$ we have $\bJ(a';x')=\Lambda\,\bJ(a;x)\,\bS^c(a,x)^{-1}\bS^c(a',x')
 \]
 with $z'=e^{2\pi ia'}$ and $q'=e^{2\pi ix'}$. The matrix $\Omega_\gamma$ is not a $q$-series. At real $x$ the lower rows of the frames have no meaning, but $\Omega_\gamma$ is analytic on the real interval $(-\frac12,\infty)$.
 
-(b) Neither $\bS(a,x)^{-1}\bS(a',x')$ nor $\bS^c(a,x)^{-1}\bS^c(a',x')$ is defined at $x=0$, the fixed point of $\gamma$: both use the inversion $x\mapsto-1/x$ at $x$ and at $x'$. Formula \eqref{eq:across} belongs to the word $\gamma=T\,\sigma\,T^2\,\sigma\,T$ with $\sigma=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$, which moves the two inversions to $x+1$ and $x'-1$.
+(b) Neither $\bS(a,x)^{-1}\bS(a',x')$ nor $\bS^c(a,x)^{-1}\bS^c(a',x')$ is defined at $x=0$, the fixed point of $\gamma$: both use the inversion $x\mapsto-1/x$ at $x$ and at $x'$. Formula \eqref{eq:across} belongs to the word $\gamma=\sT\,\sigma\,\sT^2\,\sigma\,\sT$ with $\sigma=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$, which moves the two inversions to $x+1$ and $x'-1$.
 
 (c) For $\gamma^{-1}$: $\Omega_{\gamma^{-1}}(a,x)=\Omega_\gamma(\gamma^{-1}(a,x))^{-1}$ is holomorphic for $x/(1-2x)\notin(-\infty,-\frac12]$, that is on $\C\setminus[\frac12,\infty)$. In both cases the domain is the set $D_g$ of Section \ref{sec:Tgamma}. The second formula of Corollary \ref{cor:across} (ii) is $\Omega_\gamma(a,x)=\overline{\Omega_{\gamma^{-1}}(-\bar a,-\bar x)}$, with the first formula for $\Omega_{\gamma^{-1}}$.
 \end{remark}
@@ -515,7 +519,7 @@ $\Jc$ has both properties, by Lemma \ref{lem:dualshift}. The difference $y-\Jc$ 
 \end{proof}
 
 \begin{remark}\label{rem:lower}
-(a) \emph{Where $|q|>1$ is used.} Only in Lemmas \ref{lem:U0} and \ref{lem:U}. For $x\in\HH$ the statement of Proposition \ref{prop:R} also holds, for another reason: there $\mathbf R=\bJt(-a;x)^{-1}\bJt(a;x)$ by Theorem \ref{thm:matrix} and Proposition \ref{prop:refl}, a function of $\tilde\zeta$ and $p^{1/2}$ in which the sign of $p^{1/2}$ cancels. Lemma \ref{lem:U} itself is false for $|q|<1$: by $\mathsf LF=1$ the matrix with the rows $(1,-F(z),-F(zq))$, $(0,2,0)$, $(0,0,2)$ satisfies its equation. Proposition \ref{prop:U} is false for $x\in\HH$ as well: there the homogeneous equation has the solution $\sum_{m\in\Z}\Ic_0(a+m)=F(z)+\check F(1/z)/(2z)$ with the period $1$ \cite[(3.3)]{I}, where $\check F(v)=\sum_{n\ge0}v^nq^{n^2+n}/(-q;q)_n$; adding a multiple of it to $\Jc$ changes neither equation.
+(a) \emph{Where $|q|>1$ is used.} Only in Lemmas \ref{lem:U0} and \ref{lem:U}. For $x\in\HH$ the statement of Proposition \ref{prop:R} also holds, for another reason: there $\mathbf R=\bJt(-a;x)^{-1}\bJt(a;x)$ by Theorem \ref{thm:matrix} and Proposition \ref{prop:refl}, a function of $\tilde\zeta$ and $p^{1/2}$ in which the sign of $p^{1/2}$ cancels. Lemma \ref{lem:U} itself is false for $|q|<1$: by $\mathsf LF=1$ the matrix with the rows $(1,-F(z),-F(zq))$, $(0,2,0)$, $(0,0,2)$ satisfies its equation. Proposition \ref{prop:U} is false for $x\in\HH$ as well: there the homogeneous equation has the solution $\sum_{m\in\Z}\Ic_0(a+m)=F(z)+\check F(1/z)/(2z)$ with the period $1$ \cite[(3.3)]{I}, where $\check F(v)=\sum_{n\ge0}v^nq^{n^2+n}/(-q;q)_n$ and the sum over $m$ converges absolutely \cite[Proposition 3.2]{I}; adding a multiple of it to $\Jc$ changes neither equation.
 
 (b) \emph{What the frames become.} $I(u)$ depends on $b$ through $\Phi_b=\Phi_{1/b}$ only, so \eqref{eq:C} at $1/x$ gives, for $\im x<0$,
 \[
@@ -554,28 +558,28 @@ m&=\lceil C/(2C_1)\rceil,& C_2&=2mC_1-C,& D_2&=2mD_1-D,
 \end{align*}
 and $g'=\bigl(\begin{smallmatrix}C_1&D_1\\C_2&D_2\end{smallmatrix}\bigr)$. Then:
 \begin{itemize}
-\item[(i)] $0<C_1<C$, $m\ge1$, $0\le C_2<C$, $C_2$ is even, $g'\in\Gamma_0(2)$, and $g=T^n\,\Sigma_m\,g'$;
+\item[(i)] $0<C_1<C$, $m\ge1$, $0\le C_2<C$, $C_2$ is even, $g'\in\Gamma_0(2)$, and $g=\sT^n\,\Sigma_m\,g'$;
 \item[(ii)] if $C_2=0$, then $g'=T^{D_1}$;
 \item[(iii)] for real $x$ with $Cx+D>0$: $C_1x+D_1>0$ and $C_2x+D_2>0$;
 \item[(iv)] for $P=g'\cdot(a,x)$ and $P'=\Sigma_m\cdot P$ the second entries are $\xi=(C_1x+D_1)/(C_2x+D_2)$ and $\xi'=-(C_1x+D_1)/(Cx+D)$.
 \end{itemize}
 Repeating this with $g'$ in place of $g$ until $C_2=0$ gives a word
 \begin{equation}\label{eq:word}
-g=T^{n_k}\,\Sigma_{m_k}\,T^{n_{k-1}}\cdots\Sigma_{m_1}\,T^{n_0}\qquad\text{with all }m_j\ge1 .
+g=\sT^{n_k}\,\Sigma_{m_k}\,\sT^{n_{k-1}}\cdots\Sigma_{m_1}\,\sT^{n_0}\qquad\text{with all }m_j\ge1 .
 \end{equation}
 \end{lemma}
 
 \begin{proof}
-$A$ is odd and prime to the even number $C\ge2$, so $A/C$ is not an integer and $0<C_1<C$. If $C_1\le C/2$, then $C_2<2C_1\le C$; if $C_1>C/2$, then $m=1$ and $C_2=2C_1-C<C$. Next $\Sigma_m\,g'=\bigl(\begin{smallmatrix}-C_1&-D_1\\2mC_1-C_2&2mD_1-D_2\end{smallmatrix}\bigr)=\bigl(\begin{smallmatrix}-C_1&-D_1\\C&D\end{smallmatrix}\bigr)$, and $T^n$ turns the first row into $(A,B)$. The determinants are $CD_1-DC_1=1$ and $C_1D_2-D_1C_2=1$. Hence $C_1x+D_1=(C_1(Cx+D)+1)/C$ and $C_2x+D_2=(C_2(C_1x+D_1)+1)/C_1$, which gives (iii). If $C_2=0$ the determinant gives $C_1=D_2=1$. The numbers in (iv) are read off from $g'$ and from $T^{-n}g=\bigl(\begin{smallmatrix}-C_1&-D_1\\C&D\end{smallmatrix}\bigr)$.
+$A$ is odd and prime to the even number $C\ge2$, so $A/C$ is not an integer and $0<C_1<C$. If $C_1\le C/2$, then $C_2<2C_1\le C$; if $C_1>C/2$, then $m=1$ and $C_2=2C_1-C<C$. Next $\Sigma_m\,g'=\bigl(\begin{smallmatrix}-C_1&-D_1\\2mC_1-C_2&2mD_1-D_2\end{smallmatrix}\bigr)=\bigl(\begin{smallmatrix}-C_1&-D_1\\C&D\end{smallmatrix}\bigr)$, and $\sT^n$ turns the first row into $(A,B)$. The determinants are $CD_1-DC_1=1$ and $C_1D_2-D_1C_2=1$. Hence $C_1x+D_1=(C_1(Cx+D)+1)/C$ and $C_2x+D_2=(C_2(C_1x+D_1)+1)/C_1$, which gives (iii). If $C_2=0$ the determinant gives $C_1=D_2=1$. The numbers in (iv) are read off from $g'$ and from $\sT^{-n}g=\bigl(\begin{smallmatrix}-C_1&-D_1\\C&D\end{smallmatrix}\bigr)$.
 \end{proof}
 
-For example $\gamma=T\,\Sigma_1\,T$, $\gamma^2=T\,\Sigma_1\,T^2\,\Sigma_1\,T$ and $\bigl(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\bigr)=T\,\Sigma_2\,T$.
+For example $\gamma=\sT\,\Sigma_1\,\sT$, $\gamma^2=\sT\,\Sigma_1\,\sT^2\,\Sigma_1\,\sT$ and $\bigl(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\bigr)=\sT\,\Sigma_2\,\sT$.
 
 \begin{theorem}\label{thm:group}
-Let $g\in\Gamma_0(2)$ with $C>0$ and with the word \eqref{eq:word}. For $P=(a,x)$ put $P_1=T^{n_0}\cdot P$, $P_j'=\Sigma_{m_j}\cdot P_j$, $P_{j+1}=T^{n_j}\cdot P_j'$, and
+Let $g\in\Gamma_0(2)$ with $C>0$ and with the word \eqref{eq:word}. For $P=(a,x)$ put $P_1=\sT^{n_0}\cdot P$, $P_j'=\Sigma_{m_j}\cdot P_j$, $P_{j+1}=\sT^{n_j}\cdot P_j'$, and
 \begin{align*}
 \Omega_g(a,x)&=\bS(P_1)^{-1}\bS^c(P_1')\;\bS(P_2)^{-1}\bS^c(P_2')\cdots\bS(P_k)^{-1}\bS^c(P_k'),\\
-\Lambda_g(a,x)&=C_T^{\,n_k}\,L_k\,C_T^{\,n_{k-1}}\cdots L_1\,C_T^{\,n_0},\qquad L_j=\Delta(P_j')^{-1}E^{m_j}\Delta(P_j).
+\Lambda_g(a,x)&=\Theta^{\,n_k}\,L_k\,\Theta^{\,n_{k-1}}\cdots L_1\,\Theta^{\,n_0},\qquad L_j=\Delta(P_j')^{-1}E^{m_j}\Delta(P_j).
 \end{align*}
 \begin{itemize}
 \item[(i)] For $x\in\HH$: $\ \bJ(g\cdot(a,x))=\Lambda_g(a,x)\,\bJ(a;x)\,\Omega_g(a,x)$. The matrix $\Lambda_g$ has the block form $\operatorname{diag}(1,*)$ with a $2\times2$ block of elementary functions.
@@ -586,19 +590,19 @@ For $\gamma$ these are the matrices of Theorems \ref{thm:Tgamma} and \ref{thm:ac
 \end{theorem}
 
 \begin{proof}
-(i) By Theorem \ref{thm:Tgamma} (i), $\bJ(T^n\cdot Q)=C_T^{\,n}\,\bJ(Q)$, and by Lemma \ref{lem:level}, $\bJ(P_j')=L_j\,\bJ(P_j)\,\bS(P_j)^{-1}\bS^c(P_j')$; all points are in $\C\times\HH$. Along the word the factors $\bS^{-1}\bS^c$ collect on the right and the elementary ones on the left.
+(i) By Theorem \ref{thm:Tgamma} (i), $\bJ(\sT^n\cdot Q)=\Theta^{\,n}\,\bJ(Q)$, and by Lemma \ref{lem:level}, $\bJ(P_j')=L_j\,\bJ(P_j)\,\bS(P_j)^{-1}\bS^c(P_j')$; all points are in $\C\times\HH$. Along the word the factors $\bS^{-1}\bS^c$ collect on the right and the elementary ones on the left.
 
-(ii) For non-real $x$ the second entries of all $P_j$, $P_j'$ are non-real. Let $x$ be real with $Cx+D>0$. By Lemma \ref{lem:word} (iii), (iv), applied at every step of the word, all linear forms that occur are positive, so no denominator vanishes and at every level $\xi_j>0$ and $\xi_j'<0$; at the last step $g'=T^{D_1}$ and $\xi=x+D_1=C_1x+D_1>0$. So every factor is holomorphic near $x$, by Proposition \ref{prop:cont}.
+(ii) For non-real $x$ the second entries of all $P_j$, $P_j'$ are non-real. Let $x$ be real with $Cx+D>0$. By Lemma \ref{lem:word} (iii), (iv), applied at every step of the word, all linear forms that occur are positive, so no denominator vanishes and at every level $\xi_j>0$ and $\xi_j'<0$; at the last step $g'=\sT^{D_1}$ and $\xi=x+D_1=C_1x+D_1>0$. So every factor is holomorphic near $x$, by Proposition \ref{prop:cont}.
 
 (iii) $g^*\in\Gamma_0(2)$ has the lower left entry $-C>0$, and $g^*\cdot(-\bar a,-\bar x)=(-\bar a_g,-\bar x_g)$ for $(a_g,x_g)=g\cdot(a,x)$. Since $\overline{\bJ(-\bar a;-\bar x)}=\bJ(a;x)$ (proof of Proposition \ref{prop:refl}), the conjugate of (i) for $g^*$ at $(-\bar a,-\bar x)$ is (i) for $g$. The condition $-C(-\bar x)+D\notin(-\infty,0]$ is $Cx+D\notin(-\infty,0]$.
 
-For $\gamma$ the word is $T\Sigma_1T$, $P_1=(a,x+1)$ and $P_1'=(a',x'-1)$; this is \eqref{eq:across}, and $\Lambda_\gamma=\Lambda$ was shown in the proof of Theorem \ref{thm:across}.
+For $\gamma$ the word is $\sT\Sigma_1\sT$, $P_1=(a,x+1)$ and $P_1'=(a',x'-1)$; this is \eqref{eq:across}, and $\Lambda_\gamma=\Lambda$ was shown in the proof of Theorem \ref{thm:across}.
 \end{proof}
 
 \subsection{The cocycle}
 The matrix $\Omega_g$ of Theorem \ref{thm:group} is defined by one word. That another word for the same element gives the same matrix is a statement about state integrals, and it does not follow from (i): if $\bJ(gP)=\Lambda\,\bJ(P)\,\Omega=\Lambda^\circ\,\bJ(P)\,\Omega^\circ$ for two words, then $\Lambda^{-1}\Lambda^\circ$ and $\Omega\,\Omega^{\circ-1}$ are conjugate under $\bJ(P)$, and nothing more follows. The proof below uses the lower half-plane, where the frames do not exist, and Lemma \ref{lem:U}.
 
-For any integers $n_0,\dots,n_k$ and $m_1,\dots,m_k$ and the word $W=T^{n_k}\Sigma_{m_k}\cdots\Sigma_{m_1}T^{n_0}$ we define $\Omega_W$ and $\Lambda_W$ by the formulas of Theorem \ref{thm:group}; by its proof, $\bJ(g\cdot P)=\Lambda_W(P)\,\bJ(P)\,\Omega_W(P)$ for $x\in\HH$, where $g$ is the product of the word. If $W_1$, $W_2$ are words with the products $g_1$, $g_2$, then the concatenation $W_1W_2$ is a word (the two powers of $T$ in the middle are multiplied), and from the definitions
+For any integers $n_0,\dots,n_k$ and $m_1,\dots,m_k$ and the word $W=\sT^{n_k}\Sigma_{m_k}\cdots\Sigma_{m_1}\sT^{n_0}$ we define $\Omega_W$ and $\Lambda_W$ by the formulas of Theorem \ref{thm:group}; by its proof, $\bJ(g\cdot P)=\Lambda_W(P)\,\bJ(P)\,\Omega_W(P)$ for $x\in\HH$, where $g$ is the product of the word. If $W_1$, $W_2$ are words with the products $g_1$, $g_2$, then the concatenation $W_1W_2$ is a word (the two powers of $\sT$ in the middle are multiplied), and from the definitions
 \begin{equation}\label{eq:concat}
 \Omega_{W_1W_2}(P)=\Omega_{W_2}(P)\;\Omega_{W_1}(g_2\cdot P),\qquad\Lambda_{W_1W_2}(P)=\Lambda_{W_1}(g_2\cdot P)\;\Lambda_{W_2}(P).
 \end{equation}
@@ -647,11 +651,11 @@ for all $a$ and all $x\in\C$ outside the real half-line $x\le\max(-D_2/C_2,\,-D_
 \end{proof}
 
 \begin{remark}\label{rem:cocycle}
-(a) Part (ii) has content even when the word of $g_1g_2$ is not the concatenation. For example $\gamma=g_1g_2$ with $g_1=\bigl(\begin{smallmatrix}3&-2\\2&-1\end{smallmatrix}\bigr)=T^2\Sigma_1$ and $g_2=\bigl(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\bigr)=T\Sigma_2T$: the two words $T\Sigma_1T$ and $T^2\Sigma_1T\Sigma_2T$ give the same matrix $\Omega_\gamma$, a product of two and a product of four matrices of state integrals.
+(a) Part (ii) has content even when the word of $g_1g_2$ is not the concatenation. For example $\gamma=g_1g_2$ with $g_1=\bigl(\begin{smallmatrix}3&-2\\2&-1\end{smallmatrix}\bigr)=\sT^2\Sigma_1$ and $g_2=\bigl(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\bigr)=\sT\Sigma_2\sT$: the two words $\sT\Sigma_1\sT$ and $\sT^2\Sigma_1\sT\Sigma_2\sT$ give the same matrix $\Omega_\gamma$, a product of two and a product of four matrices of state integrals.
 
-(b) By conjugation, (ii) holds for $g_1$, $g_2$, $g_1g_2$ with negative lower left entries. Pairs of mixed signs are not treated here; they involve the element $-1$, which acts by $a\mapsto-a$ and whose matrix $\Omega_{-1}(a,x)=\bS(a,x)^{-1}\bS^c(-a,x)$ (the word $\Sigma_0$) is defined for non-real $x$ only, see Theorem \ref{thm:boundary} (iii).
+(b) By conjugation, (ii) holds for $g_1$, $g_2$, $g_1g_2$ with negative lower left entries. Pairs of mixed signs are treated in Corollary \ref{cor:rel}, with the second variable; they involve the element $-1$, which acts by $a\mapsto-a$ and whose matrix $\Omega_{-1}(a,x)=\bS(a,x)^{-1}\bS^c(-a,x)$ (the word $\Sigma_0$) is defined for non-real $x$ only, see Theorem \ref{thm:boundary} (iii).
 
-(c) For the elements $\pm T^n$ with $C=0$: $\Omega_{T^n}=1$, and $D_{-T^n}$ is empty.
+(c) For the elements $\pm \sT^n$ with $C=0$: $\Omega_{\sT^n}=1$, and $D_{-\sT^n}$ is empty.
 \end{remark}
 
 \section{The exact domain, and the series at $x=0$}\label{sec:boundary}
@@ -719,7 +723,7 @@ Let $|z|<\frac12$. For $\im x\ge0$ we have $|q|\le1$, and the $n$-th term of $F$
 \end{proof}
 
 \begin{remark}\label{rem:pert}
-The series $\mathcal F(z;x)$ is not expected to converge; whether it does is not used. The proposition says that the combination $\mathcal F(z';x')-\mathcal F(z;x)\,\Omega_{22}-\mathcal F(zq;x)\,\Omega_{32}$ of formal series is the convergent series $\Omega_{12}$. This is the form in which quantum modularity is usually stated at a rational point; here it is at the fixed point $0$ of $\gamma$, with the Jacobi variable, which the transformation moves: the left side has $\mathcal F$ at $z'\ne z$. By the identities at order $0$ the first row of $\Omega_\gamma(a,0)=\bS(a,1)^{-1}\,\overline{\bS(-\bar a,1)}$ is determined by its lower block.
+The series $\mathcal F(z;x)$ is not expected to converge; whether it does is not used. The proposition says that the combination $\mathcal F(z';x')-\mathcal F(z;x)\,\Omega_{22}-\mathcal F(zq;x)\,\Omega_{32}$ of formal series is the convergent series $\Omega_{12}$. This is the form in which quantum modularity is usually stated at a rational point; here it is at the fixed point $0$ of $\gamma$, with the Jacobi variable, which the transformation moves: the left side has $\mathcal F$ at $z'\ne z$. By the identities at order $0$ the first row of $\Omega_\gamma(a,0)=\bS(a,1)^{-1}\,\overline{\bS(-\bar a,1)}$ is determined by its lower block. For knots, the statement that the matrix of perturbative series is transformed by the cocycle is the refined quantum modularity conjecture of \cite[Section 4.5]{GZ}. Here it is a theorem at the point $0$, because $\Omega_\gamma$ is holomorphic there and $F$ has an asymptotic expansion for $|z|<\frac12$; at the other rational points we have not studied it.
 \end{remark}
 
 \section{The second variable}\label{sec:second}
@@ -800,7 +804,7 @@ By the inversion relation the second bound follows from a bound for $|\Phi_b|$ o
 
 \emph{The far part for $\im x\ne0$.} Let $\im x>0$. By \eqref{eq:onaline} there is $r_1$, the same for all triples, with $|e^{2\pi bs}|\le\frac12$ and $|e^{2\pi s/b}|\le\frac12$ for $r\le-r_1$. Then every factor of the two products is $1+\eta$ with $|\eta|\le\frac12|q|^{n+1/2}$ or $|\eta|\le\frac12|p|^{2n+1}$, which bounds $|\Phi_b|^{\pm1}$ locally uniformly. For $\im x<0$ use $\Phi_b=\Phi_{1/b}$.
 
-\emph{The far part near a point $x_0>0$.} With $w=2\pi bs$ and $N$ as in the proof of Lemma \ref{lem:line} we now have $\re w\le A_1$ for $r\le0$, with a constant $A_1$, and $|N|\le|b|(|s_*|+|r|)+\frac12$. On the line $\im\sigma=c_0'$ of Faddeev's integral, $|e^{-i(w-2\pi iN)\sigma}|\le e^{c_0'A_1}e^{\pi|\re\sigma|}$, so the integral is bounded as before. In the product every term is at most $M\,e^{-\epsilon_0|r|}$ in absolute value, with a constant $M$ in place of $2$ and the positive constant $\epsilon_0$ that was called $\kappa_0$ there, and for $M\,e^{-\epsilon_0|r|}\le\frac12$ the product of at most $|b|(|s_*|+|r|)+1$ factors and its inverse are bounded.
+\emph{The far part near a point $x_0>0$.} With $w=2\pi bs$ and $N$ as in the proof of Lemma \ref{lem:line} we now have $\re w\le A_1$ for $r\le0$, with a constant $A_1$, and $|N|\le|b|(|s_*|+|r|)+\frac12$. On the line $\im\sigma=c_0'$ of Faddeev's integral, $|e^{-i(w-2\pi iN)\sigma}|\le e^{c_0'A_1}e^{\pi|\re\sigma|}$, so the integral is bounded as before. In the product every term is at most $M\,e^{-\epsilon_0|r|}$ in absolute value, with a constant factor $M$ and the positive constant $\epsilon_0$ that was called $\kappa_0$ there, and for $M\,e^{-\epsilon_0|r|}\le\frac12$ the product of at most $|b|(|s_*|+|r|)+1$ factors and its inverse are bounded.
 
 \emph{The near part.} On the remaining compact set of points $(x,s)$ the function $\Phi_b(s)$ is meromorphic in $s$ and holomorphic in $b$, without zeros, respectively without poles; so $1/\Phi_b$, respectively $\Phi_b$, is bounded there. (A shifted line may pass through a point where the numerator and the denominator of the product formula vanish together; such a point is neither a zero nor a pole of $\Phi_b$. This is why the near part is treated by continuity.)
 
@@ -879,7 +883,7 @@ For $P=(a,c_0,x)$ with $x\in\C\setminus(-\infty,0]$ let $\nu(P)$ be given by \eq
 
 \section{One frame and the full modular group}\label{sec:full}
 
-With the second variable the dual frame of Section \ref{sec:setting} is the frame itself at another point, and the inversion and the translation act on one frame. In this section and the next the two generators, as maps of points, are written $\sS$ and $\sT$; $\sT$ is the translation called $T$ in Sections \ref{sec:Tgamma} to \ref{sec:boundary}, and the letter $T$ stands for the number $e^{\pi i(2a-1)/x}$.
+With the second variable the dual frame of Section \ref{sec:setting} is the frame itself at another point, and the inversion and the translation act on one frame. The two generators, as maps of points, are written $\sS$ and $\sT$; on the points with $c_0=0$ the map $\sT$ is the translation of Section \ref{sec:Tgamma}. The letter $T$ stands for the number $e^{\pi i(2a-1)/x}$, as before.
 
 \subsection{The frame, the action and the matrix of state integrals}
 For a point $P=(a,c_0,x)$ with $x\in\HH$ let $\zeta_1=e^{\pi ia_1}$, $\mu=e^{-2\pi ic_0}q^{-3/4}/\zeta_1$, and
@@ -902,7 +906,7 @@ k=-\frac1{2\,\tilde w\,p^{1/2}\,\tilde\zeta_1},\qquad\delta_y=\nu(P)\,c\,e^{-\pi
 \begin{theorem}\label{thm:frame}
 \begin{itemize}
 \item[(i)] For $x\in\HH$ and all $(a,\kappa)\in\C^2$: $\ \bJ(\sS\cdot P)=\Lambda_\sS(P)\,\bJ(P)\,W(P)^{-1}$.
-\item[(ii)] For $x\in\HH$: $\ \bJ(\sT\cdot P)=C_T\,\bJ(P)$, with the constant matrix $C_T$ of Theorem \ref{thm:Tgamma}.
+\item[(ii)] For $x\in\HH$: $\ \bJ(\sT\cdot P)=\Theta\,\bJ(P)$, with the constant matrix $\Theta$ of Theorem \ref{thm:Tgamma}.
 \item[(iii)] $W$ is meromorphic in $(a,\kappa,x)$ on $\C\times\C\times(\C\setminus(-\infty,0])$, with poles at most at the poles of $\nu(P)$. Its determinant is $\nu(P)^2$ times an exponential function, and $W^{-1}$ is meromorphic with poles at most at the zeros of $\nu(P)$. These sets do not depend on $a$.
 \end{itemize}
 \end{theorem}
@@ -940,17 +944,17 @@ So the three kinds of series that occurred in Sections \ref{sec:setting} to \ref
 \subsection{Words}
 
 \begin{lemma}\label{lem:word2}
-Let $g=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)\in SL_2(\Z)$ with $C>0$, and $x_0=-D/C$. Let $n=\lceil A/C\rceil$ and $g'=\bigl(\begin{smallmatrix}C&D\\nC-A&nD-B\end{smallmatrix}\bigr)$. Then $g=T^n\,\sigma\,g'$ with $\sigma=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$, $g'\in SL_2(\Z)$, $0\le nC-A<C$, both rows of $g'$, as linear forms in $x$, are positive for $x>x_0$, and if $nC-A=0$ then $g'=T^D$. Repeating this gives a word $g=T^{n_k}\sigma T^{n_{k-1}}\sigma\cdots\sigma T^{n_0}$, and for the partial products $g_j=T^{n_{j-1}}\sigma\cdots\sigma T^{n_0}$ ($1\le j\le k$) both rows are positive linear forms for $x>x_0$; in particular $g_j\cdot x>0$ for real $x>x_0$.
+Let $g=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)\in SL_2(\Z)$ with $C>0$, and $x_0=-D/C$. Let $n=\lceil A/C\rceil$ and $g'=\bigl(\begin{smallmatrix}C&D\\nC-A&nD-B\end{smallmatrix}\bigr)$. Then $g=\sT^n\,\sigma\,g'$ with $\sigma=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$, $g'\in SL_2(\Z)$, $0\le nC-A<C$, both rows of $g'$, as linear forms in $x$, are positive for $x>x_0$, and if $nC-A=0$ then $g'=\sT^D$. Repeating this gives a word $g=\sT^{n_k}\sigma \sT^{n_{k-1}}\sigma\cdots\sigma \sT^{n_0}$, and for the partial products $g_j=\sT^{n_{j-1}}\sigma\cdots\sigma \sT^{n_0}$ ($1\le j\le k$) both rows are positive linear forms for $x>x_0$; in particular $g_j\cdot x>0$ for real $x>x_0$.
 \end{lemma}
 
 \begin{proof}
-$\sigma g'=\bigl(\begin{smallmatrix}-(nC-A)&-(nD-B)\\C&D\end{smallmatrix}\bigr)$, and $T^n$ adds $n$ times the second row to the first. $\det g'=AD-BC$. The first row of $g'$ is $Cx+D$. The second is $n(Cx+D)-(Ax+B)$; at $x_0$ it equals $-(Ax_0+B)=1/C>0$, and its slope $nC-A$ is $\ge0$. If the slope is $0$, then $C(nD-B)=1$. Otherwise the lower form of $g'$ vanishes at a point $x_0'<x_0$, and the statement for $g'$ holds on the larger ray $x>x_0'$.
+$\sigma g'=\bigl(\begin{smallmatrix}-(nC-A)&-(nD-B)\\C&D\end{smallmatrix}\bigr)$, and $\sT^n$ adds $n$ times the second row to the first. $\det g'=AD-BC$. The first row of $g'$ is $Cx+D$. The second is $n(Cx+D)-(Ax+B)$; at $x_0$ it equals $-(Ax_0+B)=1/C>0$, and its slope $nC-A$ is $\ge0$. If the slope is $0$, then $C(nD-B)=1$. Otherwise the lower form of $g'$ vanishes at a point $x_0'<x_0$, and the statement for $g'$ holds on the larger ray $x>x_0'$.
 \end{proof}
 
 \begin{theorem}\label{thm:words2}
 Let $g\in SL_2(\Z)$ with $C>0$ and the word of Lemma \ref{lem:word2}. For a point $P$ let $P_1=\sT^{n_0}\cdot P$, $P_{j+1}=\sT^{n_j}\sS\cdot P_j$, $\hat g\cdot P=\sT^{n_k}\sS\cdot P_k$, and
 \[
-\Omega_{\hat g}(P)=W(P_1)^{-1}\,W(P_2)^{-1}\cdots W(P_k)^{-1},\qquad\Lambda_{\hat g}(P)=C_T^{\,n_k}\,\Lambda_\sS(P_k)\,C_T^{\,n_{k-1}}\cdots\Lambda_\sS(P_1)\,C_T^{\,n_0}.
+\Omega_{\hat g}(P)=W(P_1)^{-1}\,W(P_2)^{-1}\cdots W(P_k)^{-1},\qquad\Lambda_{\hat g}(P)=\Theta^{\,n_k}\,\Lambda_\sS(P_k)\,\Theta^{\,n_{k-1}}\cdots\Lambda_\sS(P_1)\,\Theta^{\,n_0}.
 \]
 \begin{itemize}
 \item[(i)] For $x\in\HH$ and all $(a,\kappa)$: $\ \bJ(\hat g\cdot P)=\Lambda_{\hat g}(P)\,\bJ(P)\,\Omega_{\hat g}(P)$.
@@ -959,12 +963,140 @@ Let $g\in SL_2(\Z)$ with $C>0$ and the word of Lemma \ref{lem:word2}. For a poin
 \end{theorem}
 
 \begin{proof}
-(i) Induction along the word with Theorem \ref{thm:frame} (i), (ii). (ii) The second entry of $P_j$ is $g_j\cdot x$, a real M\"obius map of $x$. It maps non-real $x$ to non-real points, and by Lemma \ref{lem:word2} it maps real $x>-D/C$ to positive numbers, and its pole is at most $-D/C$. So $x\mapsto P_j$ is holomorphic on $D_g$ with values in the cut plane, and Theorem \ref{thm:frame} (iii) applies. The $\kappa$-coordinate of $P_j$ is $(\kappa+\alpha_jx+\beta_j)/(c_jx+d_j)$ with $\alpha_j,\beta_j\in\frac12\Z$ and the lower row $(c_j,d_j)$ of $g_j$; a zero or pole of $\nu(P_j)$ is a solution of $\kappa_j=\pm\bigl((m+\frac12)\,g_j\cdot x+n+\frac12\bigr)$, which for $\kappa=\theta x+\theta'$ is an equation in $x$ with real coefficients of degree at most $1$.
+(i) Induction along the word with Theorem \ref{thm:frame} (i), (ii). (ii) The second entry of $P_j$ is $g_j\cdot x$, a real M\"obius map of $x$. It maps non-real $x$ to non-real points, and by Lemma \ref{lem:word2} it maps real $x>-D/C$ to positive numbers, and its pole is at most $-D/C$. So $x\mapsto P_j$ is holomorphic on $D_g$ with values in the cut plane, and Theorem \ref{thm:frame} (iii) applies. The $\kappa$-coordinate of $P_j$ is $(\kappa+r_jx+r_j')/(C_jx+D_j)$ with $r_j,r_j'\in\frac12\Z$ and the lower row $(C_j,D_j)$ of $g_j$; a zero or pole of $\nu(P_j)$ is a solution of $\kappa_j=\pm\bigl((m+\frac12)\,g_j\cdot x+n+\frac12\bigr)$, which for $\kappa=\theta x+\theta'$ is an equation in $x$ with real coefficients of degree at most $1$.
 \end{proof}
 
 For $\gamma$ the word is $\sT\sS\sT^2\sS\sT$, the word of Theorem \ref{thm:across}; but the two products of matrices are different, $W(P_1)^{-1}W(P_2)^{-1}$ here and $\bS(P_1)^{-1}\bS^c(P_1')$ there. In Sections \ref{sec:across} and \ref{sec:group} only the matrix $\bS$ of the type $y=-q$ was used, and every second inversion had to be written through the reflected matrix. Here $W$ exists at every point.
 
-\todo{To be added here, after the check of the project note on the cocycle for general $y$: the rational matrices of the lattice shifts, the uniqueness lemma for general $y$, the formula for $W^{-1}$ as a reflected $W$, the cocycle property for the full group and the relation to $\Omega_g$ of Section \ref{sec:group}.}
+\subsection{Lattice shifts, the inverse of $W$, and the cocycle}
+The relations of the modular group hold on points only up to shifts of $\kappa$ by the lattice $\Z+\Z x$ (Corollary \ref{cor:action}), so the cocycle law holds up to matrices that belong to these shifts. They are rational. For integers $m,n,r,s$ let
+\begin{gather*}
+\lambda_{m,n;r,s}:\ (a_0,\kappa,x)\mapsto(a_0+m+nx,\ \kappa+r+sx,\ x),\\
+\sigma_1=\lambda_{1,0;0,0},\qquad\sigma_x=\lambda_{0,1;0,0},\qquad\tau_1=\lambda_{0,0;1,0},\qquad\tau_x=\lambda_{0,0;0,1}.
+\end{gather*}
+Then $\sS\,\lambda_{m,n;r,s}=\lambda_{n,-m;s,-r}\,\sS$ and $\sT\,\lambda_{m,n;r,s}=\lambda_{m-n,n;r-s,s}\,\sT$. The shifts $\sigma_1$, $\tau_1$ do not change $(z,y,q)$; $\sigma_x$ replaces $z$ by $zq$, and $\tau_x$ replaces $y$ by $yq$. Let
+\[
+\mathbf A_y(P)=\begin{pmatrix}1&0&\frac1{zqy}\\[2pt]0&0&-\frac1{zqy}\\[2pt]0&1&\frac1y\end{pmatrix},\qquad
+\mathbf B_y(P)=\begin{pmatrix}1&0&-\frac1{zq(1-y)}\\[2pt]0&\frac1{1-y}&\frac1{zq(1-y)}\\[2pt]0&-\frac y{1-y}&0\end{pmatrix},\qquad\Pi=\begin{pmatrix}1&0&0\\0&0&1\\0&1&0\end{pmatrix}.
+\]
+For $y=-q$ the matrix $\mathbf A_y$ is the matrix $\mathbf A(z)$ of Remark \ref{rem:shift}.
+
+\begin{lemma}\label{lem:fshift}
+For $x\in\HH$:
+\begin{align*}
+\bJ(\sigma_1P)&=\Pi\,\bJ(P)=\bJ(\tau_1P),\\
+\bJ(\sigma_xP)&=\operatorname{diag}(1,\mu^{-1},-\mu^{-1})\;\bJ(P)\;\mathbf A_y(P),\\
+\bJ(\tau_xP)&=\operatorname{diag}\Bigl(1,\,-\frac{1-y}{y\mu},\,\frac{1-y}{y\mu}\Bigr)\;\bJ(P)\;\mathbf B_y(P),
+\end{align*}
+and $\mathbf A_y(P)\,\mathbf B_y(\sigma_xP)=\mathbf B_y(P)\,\mathbf A_y(\tau_xP)$. Hence there are unique matrices $\mathbf M_{n,s}(P)$, $(n,s)\in\Z^2$, with $\mathbf M_{1,0}=\mathbf A_y$, $\mathbf M_{0,1}=\mathbf B_y$ and
+\[
+\mathbf M_{n+n',s+s'}(P)=\mathbf M_{n,s}(P)\;\mathbf M_{n',s'}(\sigma_x^n\tau_x^sP).
+\]
+Their entries are rational functions of $(z,y,q)$ with real coefficients, they have the first column $(1,0,0)^{\!\top}$, and $\mathbf M_{n,0}(a,0,x)$ is the matrix $\mathbf M_n(z;q)$ of Section \ref{sec:group}.
+\end{lemma}
+
+\begin{proof}
+The shifts $\sigma_1$ and $\tau_1$ replace $(\zeta_1,\mu)$ by $(-\zeta_1,-\mu)$, which exchanges the rows $2$ and $3$. We have $\mu=-q^{1/4}/(y\zeta_1)$ and $\zeta_1^2=-zq/y$.
+
+\emph{$\sigma_x$.} Row 1 is \eqref{eq:Ly}, solved for $\fF(zq^2,y;q)$. The shift replaces $(\zeta_1,\mu)$ by $(\zeta_1q^{1/2},\mu q^{-1/2})$. With $-1/(zqy)=\mu^2q^{-1/2}$ and $1/y=-\mu\zeta_1q^{-1/4}$ the third entry of the second row of $\bJ(P)\mathbf A_y$ is $\mu^2q^{-1/2}[H(\zeta_1)-\zeta_1q^{1/4}H(\zeta_1q^{1/2})]=\mu^2q^{-1/2}H(\zeta_1q)$, by \eqref{eq:W}; so this row is $\mu$ times the second row of $\bJ(\sigma_xP)$. The third row has $-\zeta_1$, $-\mu$.
+
+\emph{$\tau_x$.} Row 1: from $(yq;q)_n=(y;q)_n(1-yq^n)/(1-y)$, $(1-y)\,\fF(z,yq)=\fF(z,y)-y\,\fF(zq,y)$, and with \eqref{eq:Ly}, $(1-y)\,\fF(zq,yq)=(\fF(z,y)-1)/(zq)$. The shift replaces $(\zeta_1,\mu)$ by $(\zeta_1q^{-1/2},\mu q^{-1/2})$. By \eqref{eq:W}, $H(\zeta_1q^{-1/2})=H(\zeta_1q^{1/2})+\zeta_1q^{-1/4}H(\zeta_1)$, and $-y\mu\zeta_1q^{-1/4}=1$, $-y\mu^2q^{-1/2}=1/(zq)$; so the second row of $\bJ(P)\mathbf B_y$ is $-y\mu/(1-y)$ times $(0,\ H(\zeta_1q^{-1/2}),\ \mu q^{-1/2}H(\zeta_1))$.
+
+The two diagonal factors commute in the required sense: at $\tau_xP$ and at $\sigma_xP$ the number $\mu$ is $\mu q^{-1/2}$, so both orders give $\operatorname{diag}(1,\epsilon,\epsilon)$ with $\epsilon=-(1-y)q^{1/2}/(y\mu^2)$. Since $\bJ$ is invertible, the relation between $\mathbf A_y$ and $\mathbf B_y$ follows for $x\in\HH$, and it is an identity of rational functions.
+\end{proof}
+
+\begin{lemma}\label{lem:Wshift}
+As meromorphic functions of $(a,\kappa,x)$, $x\in\C\setminus(-\infty,0]$:
+\begin{align*}
+W(\sigma_xP)&=W(P)\,\mathbf A_y(P),& W(\tau_xP)&=W(P)\,\mathbf B_y(P),\\
+W(\sigma_1P)&=\mathbf A_y(\sigma_x^{-1}\sS P)\,W(P),& W(\tau_1P)&=\mathbf B_y(\tau_x^{-1}\sS P)\,W(P).
+\end{align*}
+Hence $W(\lambda_{m,n;r,s}P)=\mathbf M_{-m,-r}(\sS P)^{-1}\,W(P)\,\mathbf M_{n,s}(P)$.
+\end{lemma}
+
+\begin{proof}
+\emph{$\sigma_x$.} $R$ does not change, and every row of $\bS_y$, as a function of $a$, satisfies \eqref{eq:Ly} with the right side $1$ (row 1) or $0$ (rows 2, 3): for the rows 2 and 3 this is the three-term relation of $I$ in the direction $b$ \cite[Proposition 3.3]{I} with $\nu(\sigma_xP)=q^{-1/2}e^{-2\pi ic_0}\nu(P)$, and for the first row it follows from Proposition \ref{prop:M} (ii), whose coefficients do not change under $\sigma_x$. This is the first relation.
+
+For the other three let $x\in\HH$; they continue to the cut plane. By Theorem \ref{thm:frame} (i), $W(P)=\bJ(\sS P)^{-1}\Lambda_\sS(P)\,\bJ(P)$. With $\sS\sigma_1=\sigma_x^{-1}\sS$, $\sS\tau_x=\tau_1\sS$, $\sS\tau_1=\tau_x^{-1}\sS$ and Lemma \ref{lem:fshift} the three relations are equivalent to identities between the elementary matrices, and with $\Lambda_\sS=\bigl(\begin{smallmatrix}1&0&0\\0&\rho&\rho\\0&-\rho&\rho\end{smallmatrix}\bigr)$ these reduce to
+\[
+\rho(\sigma_1P)=\mu(\sigma_x^{-1}\sS P)\,\rho(P),\qquad\rho(\tau_xP)=\frac{y\mu}{1-y}\,\rho(P),\qquad\rho(\tau_1P)=-\Bigl[\frac{y\mu}{1-y}\Bigr]_{\tau_x^{-1}\sS P}\rho(P).
+\]
+These follow from the definitions. With $\mu(P)=e^{-\pi i(a+c_0+3x/2)}$: under $\sigma_1$, $\nu$ is multiplied by $-e^{-2\pi ic_0/x}$, $e^{-\pi ia_1^2/(2x)}$ by $e^{-\pi i(2a_1+1)/(2x)}$ and $1/k$ by $e^{\pi i/x}$, which gives $\rho(\sigma_1P)/\rho(P)=e^{-\pi i(1+(a+c_0-1/2)/x)}$, and this is $\mu$ at $\sigma_x^{-1}\sS P$. Under $\tau_x$, $\Phi_b(i\kappa/b)$ is divided by $1-y$ (functional equation), and the exponential factors and the sign of $k$ give $\rho(\tau_xP)/\rho(P)=-e^{\pi i(c_0-a+x/2)}/(1-y)$, where $y\mu=-e^{\pi i(c_0-a+x/2)}$. Under $\tau_1$, $\Phi_b(i\kappa/b)$ is divided by $1-\tilde w/p$, and $\rho(\tau_1P)/\rho(P)=e^{\pi i(c_0-a+3/2)/x}/(1-\tilde w/p)$; at $\tau_x^{-1}\sS P$ the second variable is $\tilde w/p$ and $y\mu=-e^{\pi i(c_0-a+3/2)/x}$. The last formula combines the four relations with the rule for $\mathbf M_{n+n',s+s'}$, using that $\mathbf M_{n,s}$ does not change under $\sigma_1$, $\tau_1$.
+\end{proof}
+
+\begin{lemma}\label{lem:Uy}
+Let $|q|>1$ and $y\in\C$, $y\ne0$, $y\ne q^{-m}$ for $m\ge0$.
+\begin{itemize}
+\item[(i)] If $f(z)=\sum_{n\in\Z}c_nz^n$ converges on an annulus and $f(z)-zq\,f(zq)+zqy\,f(zq^2)=\kappa_0$ with a constant $\kappa_0$, then $\kappa_0=0$ and $f=0$.
+\item[(ii)] If $\mathbf V(z)=\bigl(\begin{smallmatrix}1&v\\0&V\end{smallmatrix}\bigr)$ is holomorphic on $\C\setminus\{0\}$ and $\mathbf A_y(z)\,\mathbf V(zq)=\mathbf V(z)\,\mathbf A_y(z)$, then $\mathbf V=1$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+These are Lemmas \ref{lem:U0} and \ref{lem:U} with $y$ in place of $-q$, and the proofs are the same with the following recursions. (i) $c_n=q^n(1-yq^{n-1})\,c_{n-1}+\kappa_0\delta_{n,0}$. For $n\ge1$ the factor does not vanish, since $y\ne q^{1-n}$, and a coefficient $c_n\ne0$ with $n\ge0$ forces growth like $|y|^n|q|^{n^2}$. If $c_n=0$ for all $n\ge0$ and $y\notin\{q,q^2,\dots\}$: $c_{-1}=-\kappa_0/(1-y/q)$ and $c_{-m-1}=q^m\,c_{-m}/(1-yq^{-m-1})$, which grow like $|q|^{m^2/2}$ unless $\kappa_0=0$. If $y=q^k$ with $k\ge1$, the equation at $n=1-k$ gives $c_{1-k}=0$, then $c_n=0$ for $1-k\le n\le-1$ and $\kappa_0=0$ from $n=0$, and the recursion below $-k$ has no vanishing factor. (ii) With $V=\bigl(\begin{smallmatrix}g&u\\r&s\end{smallmatrix}\bigr)$: $r(z)=-zy\,u(z/q)$, $s(z)=g(zq)-zq\,u(z)$, $g_n(1+q^n)=q\,u_{n-1}$ for $n\ne0$, $u_0=0$ and
+\[
+u_n=\frac{q^{n+2}(1-q^n)}{y\,(1+q^n)(1-q^{2n+1})}\;u_{n-1}\qquad(n\ne0),
+\]
+so $u=0$ and $V=g_0$ as before; the row gives $v_1(z)-zq\,v_1(zq)+zqy\,v_1(zq^2)=1-g_0$, and (i) applies.
+\end{proof}
+
+\subsubsection*{Words and their matrices}
+Let $\rho_0(a_0,\kappa,x)=(-\bar a_0,-\bar\kappa,-\bar x)$ and $\sS^{-1}=\rho_0\sS\rho_0:(a_0,\kappa,x)\mapsto(-a_0/x,-\kappa/x,-1/x)$, the inverse of the map $\sS$. A \emph{word} is a product $\hat w=\ell_k\cdots\ell_1$ of letters $\sS$, $\sS^{-1}$, $\sT$, $\sT^{-1}$. With $Q_0=P$ and $Q_j=\ell_j\cdot Q_{j-1}$ let
+\begin{gather*}
+\Omega_{\hat w}(P)=\Omega_{\ell_1}(Q_0)\,\Omega_{\ell_2}(Q_1)\cdots\Omega_{\ell_k}(Q_{k-1}),\\
+\Omega_{\sT^{\pm1}}=1,\qquad\Omega_\sS(Q)=W(Q)^{-1},\qquad\Omega_{\sS^{-1}}(Q)=\overline{W(\rho_0Q)}^{\,-1}.
+\end{gather*}
+For the words of Theorem \ref{thm:words2} this is the matrix defined there. For $g$ with $C<0$ and $g^*=\bigl(\begin{smallmatrix}A&-B\\-C&D\end{smallmatrix}\bigr)$ the \emph{canonical word} of $g$ is $\hat g=\rho_0\,\widehat{g^*}\rho_0$, the word of $g^*$ with every letter inverted; then $\Omega_{\hat g}(P)=\overline{\Omega_{\widehat{g^*}}(\rho_0P)}$, it is meromorphic for $x\in D_g$, and Theorem \ref{thm:words2} (i) holds for it with $\Lambda_{\hat g}(P)=\Pi\,\overline{\Lambda_{\widehat{g^*}}(\rho_0P)}\,\Pi$, because $\overline{\bJ(\rho_0Q)}=\bJ(Q)$ for the reflection in the coordinates $(a,c_0,x)\mapsto(-\bar a,-\bar c_0,-\bar x)$, and $\rho_0$ differs from it by $\sigma_1$. For $C=0$, $D=1$ the canonical word is $\sT^B$.
+
+By Lemma \ref{lem:Wshift}, by its complex conjugate at $\rho_0P$ (note $\rho_0\lambda_{m,n;r,s}=\lambda_{-m,n;-r,s}\rho_0$), and by the two rules for $\sS\lambda$ and $\sT\lambda$, every word $\hat w$ with the matrix $\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)$ satisfies
+\begin{equation}\label{eq:covy}
+\Omega_{\hat w}(\lambda_{m,n;r,s}P)=\mathbf M_{n,s}(P)^{-1}\;\Omega_{\hat w}(P)\;\mathbf M_{-Cm+Dn,\,-Cr+Ds}(\hat w\cdot P),
+\end{equation}
+wherever its factors are meromorphic: along the word the right factor of one letter is the inverse of the left factor of the next. This is Lemma \ref{lem:cov} for the family.
+
+\begin{theorem}\label{thm:full}
+\begin{itemize}
+\item[(i)] \emph{The inverse of $W$.} For $x\in\C\setminus(-\infty,0]$: $\ W(P)^{-1}=\overline{W(\rho_0\,\sS P)}$. Equivalently, $\Omega_{\sS^{-1}}(Q)=W(\sS^{-1}Q)$ for $x\in\C\setminus[0,\infty)$, so $\Omega_\sS(P)\,\Omega_{\sS^{-1}}(\sS P)=1$.
+\item[(ii)] \emph{Two words.} Let $\hat w_1$, $\hat w_2$ be words with the same matrix $g\in SL_2(\Z)$. Then $\hat w_1\cdot P=\tau_1^{r_0}\tau_x^{s_0}\,(\hat w_2\cdot P)$ with integers $r_0,s_0$ that do not depend on $P$, and
+\[
+\Omega_{\hat w_1}(P)=\Omega_{\hat w_2}(P)\;\mathbf M_{0,s_0}(\hat w_2\cdot P)
+\]
+for all $x\in\HH$, and on every connected open set of $x$ that contains a point of the lower half-plane and on which both sides are meromorphic.
+\item[(iii)] \emph{The cocycle.} Let $g_1,g_2\in SL_2(\Z)$ be such that none of $g_1$, $g_2$, $g_1g_2$ is $-\sT^n$, with the canonical words $\hat g_1$, $\hat g_2$, $\hat g_{12}$. Then, with the integer $s_0$ of (ii) for the words $\hat g_1\hat g_2$ and $\hat g_{12}$,
+\[
+\Omega_{\hat g_2}(P)\;\Omega_{\hat g_1}(\hat g_2\cdot P)=\Omega_{\hat g_{12}}(P)\;\mathbf M_{0,s_0}(\hat g_{12}\cdot P)
+\]
+for all $x$ with $x\in D_{g_2}$, $g_2\cdot x\in D_{g_1}$ and $x\in D_{g_1g_2}$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+\emph{(i).} Let $\mathbf V(P)=\Omega_\sS(P)\,\Omega_{\sS^{-1}}(\sS P)=W(P)^{-1}\,\overline{W(\rho_0\sS P)}^{\,-1}$. It is meromorphic for $x\in\C\setminus(-\infty,0]$, because $\rho_0\sS P$ has the modulus $1/\bar x$; its poles do not depend on $a$ (Theorem \ref{thm:frame} (iii)), and it has the form $\bigl(\begin{smallmatrix}1&*\\0&*\end{smallmatrix}\bigr)$. The word $\sS^{-1}\sS$ has the matrix $1$ and maps $P$ to $P$, so by \eqref{eq:covy}, $\mathbf V(\lambda_{m,n;r,s}P)=\mathbf M_{n,s}(P)^{-1}\mathbf V(P)\,\mathbf M_{n,s}(P)$. Fix $x$ with $\im x<0$ and $\kappa$ outside a countable set. Then $\mathbf V$ is entire in $a$ with the period $1$, hence a holomorphic function of $z\ne0$, and $\mathbf A_y(z)\mathbf V(zq)=\mathbf V(z)\mathbf A_y(z)$ with $|q|>1$. By Lemma \ref{lem:Uy}, $\mathbf V=1$, and this continues to the cut plane, which is connected. For the second form put $Q=\sS P$.
+
+\emph{The relation $\sS^4=1$, for $x\in\HH$.} From the definitions,
+\[
+\rho(P)=\frac{e^{-3\pi i/4}}{\sqrt2\;b}\;\Phi_b(i\kappa/b)\;e^{\pi iE(P)},\qquad E(P)=-a+\frac{c_0^2-2ac_0}x-\frac x3-\frac7{12x}-\frac{a_1^2}{2x}+\frac{a+c_0}x .
+\]
+Along $P,\sS P,\sS^2P,\sS^3P$ the numbers $b$ are $b_0,b_1,b_0,b_1$ with $b_0b_1=i$; the arguments of $\Phi$ are $s_0,s_1,-s_0,-s_1$ with $s_0^2=-\kappa^2/x=-s_1^2$, so by the inversion relation the four values of $\Phi$ multiply to $1$; and the four values of $E$ add up to $-3$. So the four numbers $\rho$ multiply to $\frac14e^{-3\pi i}\cdot(-1)\cdot e^{-3\pi i}=-\frac14$, and since $\bigl(\begin{smallmatrix}1&1\\-1&1\end{smallmatrix}\bigr)^4=-4$, the product of the four matrices $\Lambda_\sS$ is $1$. By Theorem \ref{thm:frame} (i) and $\sS^4P=P$, $\bJ(P)=\bJ(P)\,\Omega_\sS(P)\Omega_\sS(\sS P)\Omega_\sS(\sS^2P)\Omega_\sS(\sS^3P)$, so $\Omega_{\sS^4}=1$ on $\HH$.
+
+\emph{The relation $(\sT\sS\sT)(\sS\sT)=\tau_1\tau_x^{-1}\sS$.} Let $\mathbf Y(P)=\Omega_\sS(P)\,\mathbf M_{0,-1}(\sS P)\,\Omega_{(\sT\sS\sT)(\sS\sT)}(P)^{-1}$. The two words have the matrix $\sigma$, and their end points differ by $\tau_1\tau_x^{-1}$; by \eqref{eq:covy} and the rule for $\mathbf M$, both $\Omega_\sS(P)\mathbf M_{0,-1}(\sS P)$ and $\Omega_{(\sT\sS\sT)(\sS\sT)}(P)$ get the factors $\mathbf M_{n,s}(P)^{-1}$ on the left and $\mathbf M_{-m,-r}(\tau_x^{-1}\sS P)$ on the right. So $\mathbf Y$ has the covariance of $\mathbf V$. It is meromorphic for $x\in\C\setminus(-\infty,0]$, since the moduli $x+1$ and $x/(x+1)$ of the two factors $W$ are in the cut plane. As in (i), $\mathbf Y=1$.
+
+\emph{(ii).} The group $SL_2(\Z)$ is presented by the generators $\sigma$, $T$ and the relations $\sigma^4=1$, $(T\sigma T)(\sigma T)=\sigma$. So two words with the same matrix are connected by a chain of moves, each of which replaces a subword $\hat e$ by $\hat e'$ for one of the pairs $\{\sS\sS^{-1},1\}$, $\{\sS^{-1}\sS,1\}$, $\{\sT\sT^{-1},1\}$, $\{\sT^{-1}\sT,1\}$, $\{\sS^4,1\}$, $\{(\sT\sS\sT)(\sS\sT),\sS\}$. For each pair we have shown $\hat e\cdot Q=\tau_1^{r_e}\tau_x^{s_e}(\hat e'\cdot Q)$ and $\Omega_{\hat e}(Q)=\Omega_{\hat e'}(Q)\,\mathbf M_{0,s_e}(\hat e'\cdot Q)$ for all $Q$ with modulus in $\HH$ (for the first two pairs this is (i), which also gives $\Omega_{\sS^{-1}}(Q)\Omega_\sS(\sS^{-1}Q)=1$). In a word $\hat u\hat e\hat v$ the part $\hat u$ is then applied at a point shifted by $\tau_1^{r_e}\tau_x^{s_e}$, and by \eqref{eq:covy} its matrix gets the inverse of $\mathbf M_{0,s_e}$ on the left and a matrix $\mathbf M_{0,s'}$ at the end point on the right. So every move changes $\Omega$ by a factor $\mathbf M_{0,s'}$ at the end point, and the factors of a chain multiply by the rule for $\mathbf M$. The integers $r_0$, $s_0$ are unique because $1$ and $g\cdot x$ are linearly independent over $\Q$ for generic $x$. For a connected open set $U$ that meets the lower half-plane, the quotient $\Omega_{\hat w_2}(P)\,\mathbf M_{0,s_0}(\hat w_2P)\,\Omega_{\hat w_1}(P)^{-1}$ has the covariance of $\mathbf V$ by \eqref{eq:covy}, and Lemma \ref{lem:Uy} applies as in (i).
+
+\emph{(iii).} The left side is $\Omega$ of the word $\hat g_1\hat g_2$. The three matrices are meromorphic on the set $U$ of the $x$ named (Theorem \ref{thm:words2} (ii) and its reflection). Every connected component of $U$ contains $\HH$ or the lower half-plane, and (ii) applies to each.
+\end{proof}
+
+\begin{corollary}\label{cor:rel}
+Let $g\in\Gamma_0(2)$ with $C>0$, let $\Omega_g(a,x)$ be the matrix of Theorem \ref{thm:group} and $\hat g$ the canonical word of Lemma \ref{lem:word2}, and let $P=(a,0,x)$ and $P_g=(a/(Cx+D),\,0,\,g\cdot x)$ in the coordinates $(a,c_0,x)$. Then $\hat g\cdot P=\sigma_1^{(1-A)/2}\sigma_x^{C/2}\tau_1^{r_g}\tau_x^{s_g}P_g$ with integers $r_g$, $s_g$, and
+\[
+\Omega_{\hat g}(a,0,x)=\Omega_g(a,x)\;\mathbf M_{C/2,\,s_g}(P_g)\qquad\text{on }\C\times D_g .
+\]
+So on $\Gamma_0(2)$ and at $y=-q$ the two constructions, by the matrices $\bS$, $\bS^c$ of the type $y=-q$ and by the matrices $W$ of the family, differ by a rational matrix, and with Theorem \ref{thm:full} (iii) the cocycle law of Theorem \ref{thm:cocycle} (ii) holds for all $g_1,g_2\in\Gamma_0(2)$ such that none of $g_1$, $g_2$, $g_1g_2$ is $\pm\sT^n$, up to rational matrices $\mathbf M_{n,s}$ at the end point.
+\end{corollary}
+
+\begin{proof}
+The first coordinate of $\hat g\cdot P$ in the coordinates $(a_0,\kappa,x)$ is $(a-\frac12)/(Cx+D)$, and $1/(Cx+D)=A-C\,(g\cdot x)$; the second is $\frac x2/(Cx+D)$ up to the lattice, and $x/(Cx+D)=-B+D\,(g\cdot x)$, where $D$ is odd and $C$ is even. This gives the shifts. Let $\mathbf Z(a,x)=\Omega_g(a,x)\,\mathbf M_{C/2,s_g}(P_g)\,\Omega_{\hat g}(a,0,x)^{-1}$. By Lemma \ref{lem:cov}, by \eqref{eq:covy} and by the rule for $\mathbf M$ it satisfies $\mathbf Z(a+1,x)=\mathbf Z(a,x)$ and $\mathbf Z(a+x,x)=\mathbf A(z)^{-1}\mathbf Z(a,x)\mathbf A(z)$. For $\im x<0$ it is entire in $a$: at $\kappa=\frac x2$ the poles of $\Omega_{\hat g}^{\pm1}$ lie at real $x$ (Theorem \ref{thm:words2} (ii)), and the matrices $\mathbf M$ at $y=-q$ have poles only where $1+q^k=0$. By Lemma \ref{lem:U}, $\mathbf Z=1$ for $\im x<0$, and $D_g$ is connected. For $g$ with $C<0$ take complex conjugates at the reflected point (Theorem \ref{thm:group} (iii)). For the cocycle law, $\hat g_2\cdot P$ is a lattice shift of $P_{g_2}$, and by \eqref{eq:covy} the matrix $\Omega_{\hat g_1}$ at this point is $\Omega_{\hat g_1}(P_{g_2})$ with the inverse of the factor $\mathbf M$ of $g_2$ on the left and a matrix $\mathbf M$ at the end point on the right; so in Theorem \ref{thm:full} (iii) the factors between the two matrices cancel, and what remains are matrices $\mathbf M$ at the end point.
+\end{proof}
 
 \section{The fixed point: $\varphi_0$ and $\varphi_1$}\label{sec:fixed}
 
@@ -986,7 +1118,7 @@ and $W$, $W^{-1}$ are holomorphic in $(a_0,x)$ for $x\in\C\setminus(-\infty,0]$.
 \end{proposition}
 
 \begin{proof}
-Theorem \ref{thm:frame} (i) at $\kappa=0$; $\Phi_b(0)$ has neither a zero nor a pole. For the second statement, $\sT^2$ maps the point to $(a_0+\frac12,-\frac x2,x+2)$, which is the point of $\mathbf U(a_0;x+2)$ with $c_0$ raised by $1$; by Theorem \ref{thm:frame} (ii), $\bJ(\sT^2\cdot P)=C_T^2\,\bJ(P)$, and $C_T^2$ exchanges the rows $2$ and $3$, as does the change of $c_0$ by $1$ (which replaces $(\zeta_1,\mu)$ by $(-\zeta_1,-\mu)$).
+Theorem \ref{thm:frame} (i) at $\kappa=0$; $\Phi_b(0)$ has neither a zero nor a pole. For the second statement, $\sT^2$ maps the point to $(a_0+\frac12,-\frac x2,x+2)$, which is the point of $\mathbf U(a_0;x+2)$ with $c_0$ raised by $1$; by Theorem \ref{thm:frame} (ii), $\bJ(\sT^2\cdot P)=\Theta^2\,\bJ(P)$, and $\Theta^2$ exchanges the rows $2$ and $3$, as does the change of $c_0$ by $1$ (which replaces $(\zeta_1,\mu)$ by $(-\zeta_1,-\mu)$).
 \end{proof}
 
 Let $s_1,s_2$ be as in \cite[Section 2.6]{I}, $\cS=\frac2{\sqrt5}\bigl(\begin{smallmatrix}s_2&s_1\\s_1&-s_2\end{smallmatrix}\bigr)$, so that $\cS^2=1$, and for $\tau\in\HH$ let
@@ -1039,12 +1171,13 @@ A computation in the field of the $240$-th roots of unity gives $D_1\cS D\cS D_1
 \begin{remark}\label{rem:phi}
 (a) The same four numbers that make the laws of $\psi_0$, $\psi_1$ classical in Part I, the state integrals at volume zero, appear at the fixed point, and the mixing matrix is the $S$-matrix of the Rogers--Ramanujan pair itself. In the matrix form, \eqref{eq:philaw} is the first row of Proposition \ref{prop:fixed} at $z=1/r$; the lower block of $W$ there is elementary.
 
-(b) Comparing (i) and (ii): the kernel integrals with the kernel $1/(1-e^{2\pi s/b})$ at $v=1/b$ and $v=b+1/b$ are combinations of Mordell integrals at the two moduli $t$ and $\tau t$. The step ``$\psi_0,\psi_1$ depend on $q$ only'' in the proof of (ii) is the law of the type $y=-q$ under the translation; so (ii) is the relation $\sigma T\sigma=T^{-1}\sigma T^{-1}$ of the modular group, read on the three types of Corollary \ref{cor:action} (iii).
+(b) Comparing (i) and (ii): the kernel integrals with the kernel $1/(1-e^{2\pi s/b})$ at $v=1/b$ and $v=b+1/b$ are combinations of Mordell integrals at the two moduli $t$ and $\tau t$. The step ``$\psi_0,\psi_1$ depend on $q$ only'' in the proof of (ii) is the law of the type $y=-q$ under the translation; so (ii) is the relation $\sigma \sT\sigma=\sT^{-1}\sigma \sT^{-1}$ of the modular group, read on the three types of Corollary \ref{cor:action} (iii).
 
 (c) Applying \eqref{eq:philaw} at $\tau$ and at $-1/\tau$ gives $N(\tau)=-(-i\tau)^{-1/2}\,\cS\,N(-1/\tau)$. Together with $\widetilde\Phi(\tau+2)=\operatorname{diag}(e^{-\pi i/60},e^{-49\pi i/60})\,\widetilde\Phi(\tau)$ this says that $\widetilde\Phi$ is a vector-valued mock modular object of weight $\frac12$ on the theta group, with $N$ as its period function for the inversion.
+
+(d) Watson \cite[p.~274]{Wa} wrote that he had not found an exact transformation theory for the functions of the fifth order. Laws with Mordell integrals are in the survey of Gordon and McIntosh \cite{GM}, which we know through \cite{CDS}: there \cite[(8), (69)]{CDS} the pair $\frac32(\varphi_0(-Q)-\psi_0(Q^{1/2}))$, $-\frac32(\varphi_1(-Q)+Q^{1/2}\psi_1(Q^{1/2}))$ satisfies the law of $\chi_0$, $\chi_1$, with the integrals $L(\frac15,\cdot)$, $L(\frac25,\cdot)$. Theorem \ref{thm:phi} is a law for the pair $\varphi_0(r)$, $\varphi_1(r)$ itself under $\tau\mapsto-1/\tau$, with the same integrals at two moduli. We have not derived one form from the other.
 \end{remark}
 
-\todo{The comparison of \eqref{eq:philaw} with the law of $\varphi_0,\varphi_1$ in the literature waits for the answer to item 8 of reading request L14.}
 
 \section{Formalisation, computations, concordance}\label{sec:comp}
 
@@ -1059,11 +1192,12 @@ The results of this paper are formalised in Lean~4 (version 4.36.0, with Mathlib
 \item Section \ref{sec:boundary}: \texttt{N58.n58\_lemmaB} (Lemma \ref{lem:mono}), \texttt{N58.n58\_theorem25} (Theorem \ref{thm:boundary}), \texttt{N62.n62\_t\_propT} (Proposition \ref{prop:pert}).
 \item Section \ref{sec:second}: \texttt{N34.n34\_l\_lemmaL} (Lemma \ref{lem:lines}), \texttt{N34.n34\_lemmaE} (Lemma \ref{lem:shifted}), \texttt{N37.n37\_thmY} and \texttt{N54.n54\_y\_thmYp} (Theorem \ref{thm:Y}), \texttt{N39.n39\_propM} (Proposition \ref{prop:M}).
 \item Sections \ref{sec:full} and \ref{sec:fixed}: \texttt{N37.n37\_thm26} with \texttt{N39.n39\_propM} (Theorem \ref{thm:frame}), \texttt{lemmaW2\_all} (Lemma \ref{lem:word2}), \texttt{N58.n58\_y\_thm29} (Theorem \ref{thm:words2}), \texttt{N73.n73a\_thm28} (Theorem \ref{thm:phi}).
+\item Section \ref{sec:full}, the last subsection: \texttt{N77.n77\_oo\_P373} (Lemmas \ref{lem:fshift}, \ref{lem:Wshift} and \eqref{eq:covy}), \texttt{N77.n77\_oo\_P372} (Lemma \ref{lem:Uy}), \texttt{N77.n77\_oo\_P374} and \texttt{N77.n77\_oo\_T306} (Theorem \ref{thm:full}), \texttt{N77.n77\_oo\_C142} (the formula of Corollary \ref{cor:rel}). The last sentence of Corollary \ref{cor:rel}, on the cocycle law for mixed signs, is not formalised.
 \end{itemize}
 Each formal statement was compared with the statement of the addendum by a second model; the comparison is the file \texttt{docs/lean-review.md} of the repository. The results of Part I that are used here are formalised as described in \cite[Section 12]{I}.
 
 \subsection*{Computations}
-The ancillary files contain six programs (Python~3 with mpmath, 30 digits) with their logs. They compute the objects from their definitions: $\Phi_b$ from the products for $\im x>0$, from the products at $1/b$ for $\im x<0$, and at $x=1$ from the dilogarithm (after a test against Faddeev's integral); the integrals by quadrature along lines; the series by summation.
+The ancillary files contain seven programs (Python~3 with mpmath, 30 digits) with their logs. They compute the objects from their definitions: $\Phi_b$ from the products for $\im x>0$, from the products at $1/b$ for $\im x<0$, and at $x=1$ from the dilogarithm (after a test against Faddeev's integral); the integrals by quadrature along lines; the series by summation.
 \begin{itemize}
 \item \texttt{anc/verify\_matrix.py} (Sections \ref{sec:setting} to \ref{sec:Tgamma}; two minutes): the determinants \eqref{eq:dets}, Theorem \ref{thm:matrix} with \eqref{eq:detS} and Corollary \ref{cor:converse}, the shift of Remark \ref{rem:shift}, Theorem \ref{thm:Tgamma}; to $2\cdot10^{-25}$.
 \item \texttt{anc/verify\_across.py} (Section \ref{sec:across}; five minutes): Proposition \ref{prop:refl}; the three formulas for $\Omega_\gamma$ above and below the real axis; Lemma \ref{lem:dualshift}; Proposition \ref{prop:R}; Remark \ref{rem:lower}; to $4\cdot10^{-26}$.
@@ -1071,24 +1205,31 @@ The ancillary files contain six programs (Python~3 with mpmath, 30 digits) with 
 \item \texttt{anc/verify\_zero.py} (the point $x=0$; under a minute): the matrix $\bS(a,1)$ with \eqref{eq:detS} and the two shifts, and the identities at order $0$ of Proposition \ref{prop:pert} with $\Omega_\gamma(a,0)$ from Corollary \ref{cor:across}; to $10^{-28}$.
 \item \texttt{anc/verify\_second.py} (Section \ref{sec:second}; two minutes): Lemma \ref{lem:lines} (i) against a search for lines; Theorem \ref{thm:Y} for $k=0$ at four values of $y$, among them $y=-q^{1/2}$ and $y=q^{1/2}$, and for $k=1$, $k=-1$; Proposition \ref{prop:M} (ii) at a point where the line of the strip $2$ is needed; to $2\cdot10^{-30}$.
 \item \texttt{anc/verify\_fixed.py} (Sections \ref{sec:full}, \ref{sec:fixed}; two minutes): Theorem \ref{thm:frame} (i), (ii) at a general point; Theorem \ref{thm:words2} (i) for $\gamma$ with a general $y$; Proposition \ref{prop:fixed}; Theorem \ref{thm:phi} (i) and (ii), with the Mordell integrals by quadrature, and the matrix identity in its proof; to $6\cdot10^{-29}$.
+\item \texttt{anc/verify\_shifts.py} (Section \ref{sec:full}, the last subsection; four minutes): Lemmas \ref{lem:fshift} and \ref{lem:Wshift}; Theorem \ref{thm:full} (i); the two relations in its proof, $\sS^4=1$ with the product of the four matrices $\Lambda_\sS$, and the braid relation with its factor $\mathbf M_{0,-1}$; Corollary \ref{cor:rel} for $\gamma$, where $(r_g,s_g)=(2,-2)$; to $2\cdot10^{-22}$.
 \end{itemize}
 Two remarks on the numerics. For a word of several letters the point $x$ should be taken near $-D/C$; otherwise the image $g\cdot x$ is close to the real axis and the series converge slowly. And the direction of a line for $J_k$ must not be chosen by the width of its window of heights alone: for small $\delta$ the integrand decays slowly along the line, and the quadrature loses all digits. The statements were first proved and tested in the addenda of the repository; there a second model checked each addendum with programs of its own, and further models tested the chain in several rounds, whose reports are in the folder \texttt{docs/}.
 
 \subsection*{Concordance}
-The repository uses its own labels. Theorem \ref{thm:matrix}, Lemma \ref{lem:line}, Proposition \ref{prop:cont} and Theorem \ref{thm:Tgamma} are Theorem 20, Lemma E, Proposition E and Theorem 21 of its addendum v30. Proposition \ref{prop:refl}, Lemmas \ref{lem:U0}, \ref{lem:U} and Propositions \ref{prop:R}, \ref{prop:U} are Proposition 1, Lemmas U0, U, Theorem 22 (i) and Proposition U of v31; Theorem \ref{thm:across} is Theorem 23 of v32. Lemmas \ref{lem:level}, \ref{lem:word}, Theorem \ref{thm:group}, Lemma \ref{lem:mono}, Theorem \ref{thm:boundary} and Proposition \ref{prop:pert} are Lemmas $\Sigma$, W, Theorem 24, Lemma B, Theorem 25 and Proposition T of v33; Lemma \ref{lem:cov} and Theorem \ref{thm:cocycle} are Lemma C and Theorem 30 of v37, the lemma in a more general form. Theorem \ref{thm:Y} is Theorem Y of v34 and Theorem Y$'$ of v35; Lemmas \ref{lem:lines}, \ref{lem:shifted} and Proposition \ref{prop:M} are Lemmas L, E$'$ and Proposition M of v35. Theorem \ref{thm:frame} is Theorem 26 of v34, Lemma \ref{lem:word2} and Theorem \ref{thm:words2} are Lemma W2 and Theorem 29 of v37, and Theorem \ref{thm:phi} is Theorem 28 of v36. The repository writes $\Sigma(x)$ for the sector $\Xi(x)$ and $S$, $T$ for the maps $\sS$, $\sT$.
+The repository uses its own labels. Theorem \ref{thm:matrix}, Lemma \ref{lem:line}, Proposition \ref{prop:cont} and Theorem \ref{thm:Tgamma} are Theorem 20, Lemma E, Proposition E and Theorem 21 of its addendum v30. Proposition \ref{prop:refl}, Lemmas \ref{lem:U0}, \ref{lem:U} and Propositions \ref{prop:R}, \ref{prop:U} are Proposition 1, Lemmas U0, U, Theorem 22 (i) and Proposition U of v31; Theorem \ref{thm:across} is Theorem 23 of v32. Lemmas \ref{lem:level}, \ref{lem:word}, Theorem \ref{thm:group}, Lemma \ref{lem:mono}, Theorem \ref{thm:boundary} and Proposition \ref{prop:pert} are Lemmas $\Sigma$, W, Theorem 24, Lemma B, Theorem 25 and Proposition T of v33; Lemma \ref{lem:cov} and Theorem \ref{thm:cocycle} are Lemma C and Theorem 30 of v37, the lemma in a more general form. Theorem \ref{thm:Y} is Theorem Y of v34 and Theorem Y$'$ of v35; Lemmas \ref{lem:lines}, \ref{lem:shifted} and Proposition \ref{prop:M} are Lemmas L, E$'$ and Proposition M of v35. Theorem \ref{thm:frame} is Theorem 26 of v34, Lemma \ref{lem:word2} and Theorem \ref{thm:words2} are Lemma W2 and Theorem 29 of v37, and Theorem \ref{thm:phi} is Theorem 28 of v36. Lemmas \ref{lem:Uy}, \ref{lem:fshift}, \ref{lem:Wshift}, Theorem \ref{thm:full} and Corollary \ref{cor:rel} are Lemmas P372, P373, P374, Theorem 306 and Corollary 142 of v275; Theorem \ref{thm:full} (i) is also Theorem 27 of v35 in another form. The repository writes $\Sigma(x)$ for the sector $\Xi(x)$, $S$, $T$ for the maps $\sS$, $\sT$, and $C_T$ for the matrix $\Theta$.
 
 \section*{Use of AI tools}
 
-The proofs and the text of this paper were produced with AI systems (Claude Fable 5.2 and Claude Opus 5.5, Anthropic), which also wrote the formalisation and the programs of Section \ref{sec:comp} and carried out the literature search. The author directed the project and is responsible for the content.
+The proofs and the text of this paper were produced with AI systems (Claude Fable 5.2 and Claude Opus 5.5, Anthropic), which also wrote the formalisation and the programs of Section \ref{sec:comp} and carried out the literature search. The results of the last subsection of Section \ref{sec:full} were first obtained by another system (Gemini Neon, Google) and then checked and formalised by the former two. The author directed the project and is responsible for the content.
 
 \begin{thebibliography}{GGMW}
+\bibitem{AGL} N. An, S. Garoufalidis, S. Y. Li, Algebraic aspects of holomorphic quantum modular forms, Res. Math. Sci. 11 (2024); arXiv:2403.02880.
+\bibitem{BF} K. Bringmann, A. Folsom, Quantum Jacobi forms and finite evaluations of unimodal rank generating functions, Arch. Math. (Basel) 107 (2016), 367--378.
+\bibitem{CDS} O. Costin, G. V. Dunne, A. Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034 (2026).
 \bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, Comm. Math. Phys. 406 (2025), Paper No.~20; arXiv:2111.04763.
+\bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-Series, and Modular Forms, Dev. Math. 23, Springer, New York, 2012, 95--144.
 \bibitem{GRW} S. Garoufalidis, D. Radchenko, C. Wheeler, Real quadratic fields and finite quantum dilogarithms II: traces of quantum modular cocycles, arXiv:2611.12257 (2026).
 \bibitem{GW} S. Garoufalidis, C. Wheeler, Modular $q$-holonomic modules, arXiv:2203.17029 (2022).
 \bibitem{GZ} S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055, 87 pp.; arXiv:2111.06645.
+\bibitem{GZ2} S. Garoufalidis, D. Zagier, Knots and their related $q$-series, SIGMA 19 (2023), 082; arXiv:2304.09377.
 \bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
 \bibitem{MR} E. McSpirit, L. Rolen, Quantum modular forms and resurgence, arXiv:2505.00799 (2025).
 \bibitem{W} C. Wheeler, Modular $q$-difference equations and quantum invariants of hyperbolic three-manifolds, Dissertation, Universit\"at Bonn, 2023.
+\bibitem{Wa} G. N. Watson, The mock theta functions (2), Proc. London Math. Soc. (2) 42 (1937), 274--304.
 \end{thebibliography}
 
 \end{document}

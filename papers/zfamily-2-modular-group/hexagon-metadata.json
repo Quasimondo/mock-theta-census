@@ -1,0 +1,65 @@
+{
+  "title": "A two-variable family containing the fifth-order mock theta functions, II: the modular group",
+  "abstract": "The first part of this series proved an exact formula for the family $F(z;q)=\\sum_{n\\ge0}z^nq^{n(n+1)/2}(-q;q)_n$, which contains Ramanujan's fifth-order mock theta functions $\\psi_1$ and $\\psi_0$: a state integral of Faddeev's quantum dilogarithm with a kernel, plus state integrals times a series in the dual nome. Here the state integrals at $z$ and $zq$ are assembled into a $3\\times3$ matrix, which is the quotient of a frame of $q$-series with first row $(1,F(z;q),F(zq;q))$ by a frame of series in the dual nome. Under the group $\\Gamma_0(2)$, acting on $z=e^{2\\pi ia}$ as on a Jacobi variable, the frame is multiplied by a cocycle of state integrals. The cocycle of an element with lower row $(C,D)$ is holomorphic on the plane cut along $Cx+D\\le0$; for the generator $x\\mapsto x/(1+2x)$ this domain is shown to be exact. With a second variable $y$ in place of $-q$ in the Pochhammer symbol the exact formula holds for the whole family, the dual series is the same function at the dual point, and the full modular group acts on one frame, with a cocycle of state integrals whose law holds up to explicit rational matrices. At the fixed point $y=-q^{1/2}$ of the inversion the frame contains the mock theta functions $\\varphi_0$, $\\varphi_1$, and their transformation law is obtained with the remainder as a pair of state integrals with a kernel.",
+  "subject": "math.NT",
+  "crossListSubjects": [
+    "math.GT",
+    "math.CA"
+  ],
+  "mscCodes": [
+    "11F37",
+    "33D15",
+    "11F27",
+    "11F50",
+    "39A13"
+  ],
+  "authorshipMode": "mixed",
+  "authors": [
+    {
+      "name": "Mario Klingemann"
+    }
+  ],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Mario Klingemann",
+  "humanUnderstanding": "some",
+  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. The statements of Sections 3 to 11 except the last subsection of Section 10 were found and proved by Claude Fable 5.2 (Anthropic) in the repository addenda v30 to v37, and the same model wrote this paper from them in December 2026. The results of the last subsection of Section 10 (the cocycle law for the full modular group with the second variable) were first obtained by Gemini Neon (Google) in addendum v275; Claude Fable 5.2 checked that addendum by hand and corrected six small points before writing the subsection. Claude Opus 5.5 (Anthropic), in a separate session, rechecked the addenda v30 to v37 and proofread the paper with programs of its own. Further separate sessions of the Anthropic models ran adversarial tests of the addenda, read the cited literature from the page images and answered numbered reading requests (what the paper quotes from the literature rests on those readings; the survey of Gordon and McIntosh was not seen at first hand), and formalised the results in Lean 4 with Mathlib (folder lean/ of the repository), in the form of the addenda; one sentence of Corollary 10.9 is not formalised, and the paper says so. The author directed the work and moved material between the sessions. The proofs have not been checked by a human mathematician.",
+  "correctnessConfirmed": true,
+  "communityInterestConfirmed": true,
+  "citationsConfirmed": true,
+  "license": "CC BY 4.0",
+  "rightsConfirmed": true,
+  "comments": "30 pages. Part I: hexagon:2612.07757. Ancillary files: seven verification programs (Python 3 with mpmath) and their logs. Lean 4 formalisation: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.N27.n27_theorem20, MockTheta.N54.n54_f_theorem23, MockTheta.N58.n58_theorem24, MockTheta.N58.n58_theorem25, MockTheta.N58.n58_theorem30, MockTheta.N54.n54_y_thmYp, MockTheta.N58.n58_y_thm29, MockTheta.N77.n77_oo_T306, MockTheta.N73.n73a_thm28)",
+  "tags": [
+    "mock theta functions",
+    "state integrals",
+    "Faddeev quantum dilogarithm",
+    "quantum modular forms",
+    "modular q-difference equations",
+    "Jacobi forms",
+    "cocycles",
+    "Mordell integrals",
+    "Lean 4"
+  ],
+  "aiSystems": [
+    {
+      "provider": "Anthropic",
+      "name": "Claude Fable",
+      "version": "5.2"
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Claude Opus",
+      "version": "5.5"
+    },
+    {
+      "provider": "Google",
+      "name": "Gemini",
+      "version": "Neon"
+    },
+    {
+      "provider": "Lean FRO",
+      "name": "Lean 4 with Mathlib",
+      "version": "4.36.0"
+    }
+  ]
+}

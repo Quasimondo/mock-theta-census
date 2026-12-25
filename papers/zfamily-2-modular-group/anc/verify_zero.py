@@ -1,4 +1,4 @@
-"""Checks for the point x = 0 (Corollary 6.3 (ii), Proposition 8.3 of Part II), with mpmath (30 digits).
+"""Checks for the point x = 0 (Corollary 6.3 (ii), Proposition 8.4 of Part II), with mpmath (30 digits).
 
 At x = 1 (b = 1) Faddeev's function is elementary in the dilogarithm:
     Phi_1(y) = exp( (i/2 pi) (Li_2(e^(2 pi y)) + 2 pi y log(1 - e^(2 pi y))) )      for Re y <= 0, |Im y| <= 1/2,
@@ -7,7 +7,7 @@ Part I at b = 1). The program first tests this against Faddeev's integral, and d
  1. Phi_1 from the dilogarithm against Faddeev's integral (5.1) of Part I at four points of the strip.
  2. The matrix S(a, 1) at the real point x = 1 (Proposition 4.2): det S by (3.2); and, since the two shifts coincide
     there, C(a, 1) S(a, 1) = S(a + 1, 1) = S(a, 1) A(z) with q = 1.
- 3. Proposition 8.3 at order 0, with Omega_gamma(a, 0) = S(a, 1)^(-1) conj S(-conj a, 1) (Corollary 6.3 (ii)):
+ 3. Proposition 8.4 at order 0, with Omega_gamma(a, 0) = S(a, 1)^(-1) conj S(-conj a, 1) (Corollary 6.3 (ii)):
     (1 - 2z) Omega_12 = 1 - Omega_22 - Omega_32, and the same in the third column.
 Not tested here: Omega_gamma(a, 0) against values of Omega_gamma(a, x) at small non-real x (the products converge
 slowly there; a mean over four points of radius 0.1 was tried and takes more than 20 minutes).
@@ -125,5 +125,5 @@ SSp = Smat(S1, a + 1)
 report("2. S(a, 1): det S, and C S(a, 1) = S(a + 1, 1) = S(a, 1) A(z)", max(abs(mp.det(SS) / dS - 1), mdiff(Cm * SS, SSp), mdiff(SS * Am, SSp)))
 Om0 = SS ** -1 * Smat(S1, -mp.conj(a)).apply(mp.conj)
 e3 = max(abs((1 - 2 * z) * Om0[0, 1] - (1 - Om0[1, 1] - Om0[2, 1])), abs((1 - 2 * z) * Om0[0, 2] - (1 - Om0[1, 2] - Om0[2, 2])))
-report("3. Proposition 8.3 at order 0, both columns", e3)
+report("3. Proposition 8.4 at order 0, both columns", e3)
 print("failures:", fails)

@@ -2,7 +2,7 @@
 
 Points are P = (a, c0, x); S P = ((a - 1/2)/x + 1/2, (c0 + 1/2)/x + 1/2, -1/x), T P = (a, c0, x + 1). W(P) = R S_y(P)
 is computed from kernel integrals over lines chosen as in verify_second.py.
- 1. Theorem 10.1 at a point with general second variable: (i) J(S P) = Lambda_S(P) J(P) W(P)^(-1); (ii) J(T P) = C_T J(P).
+ 1. Theorem 10.1 at a point with general second variable: (i) J(S P) = Lambda_S(P) J(P) W(P)^(-1); (ii) J(T P) = Theta J(P).
  2. Theorem 10.4 (i) for g = (1 0; 2 1) with the word T S T^2 S T and c0 = 0.1 + 0.05 i.
  3. Proposition 11.1: the frame of U at kappa = 0 under x -> -1/x and under x -> x + 2.
  4. Theorem 11.2: (i) Phi~(tau) - (-i tau)^(-1/2) S Phi~(-1/tau) equals the pair N of kernel integrals;

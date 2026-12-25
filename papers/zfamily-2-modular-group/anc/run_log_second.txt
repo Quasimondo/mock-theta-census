@@ -8,6 +8,6 @@ PASS  3. Theorem 9.3 with k = 1 and k = -1  (largest error 2.66e-31)
 PASS  4. Proposition 9.4 (ii) at a point of A_2 outside A_1  (largest error 2.25e-30)
 failures: 0
 
-real	1m20.703s
-user	1m20.374s
-sys	0m0.032s
+real	1m0.234s
+user	0m59.959s
+sys	0m0.016s
