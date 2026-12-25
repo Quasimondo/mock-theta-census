@@ -998,6 +998,11 @@ RogersRamanujan, never `MockTheta`.
   sets.
 - `CountableEventually.lean`: a function continuous at `c` that equals `b` near `c` off a
   countable set takes the value `b` at `c` (`eq_of_eventually_countable_compl`).
+- `StripFourier.lean`: Fourier coefficients of a periodic holomorphic function on a horizontal
+  strip are independent of the height (`stripFourierCoeff_eq`), with the expansion
+  `hasSum_stripFourier`, a growth bound and uniqueness.
+- `PowLogIndep.lean`: a finite sum `Σ β y^a (log y)^m` bounded by `C e^{−δy}` for large `y` has all
+  coefficients zero (`powLog_coeff_zero`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

@@ -423,6 +423,8 @@ public import QSeries.Modular.SL2Presentation
 public import QSeries.Arithmetic.KronListCyc
 public import QSeries.Arithmetic.KronPack
 public import QSeries.Arithmetic.RamanujanSum
+public import QSeries.Analytic.StripFourier
+public import QSeries.Analytic.PowLogIndep
 
 /-!
 # QSeries

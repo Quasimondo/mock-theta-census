@@ -31063,7 +31063,8 @@
    "label": "P371",
    "status": "partial",
    "parts": {
-    "i, without the periodicity of f_can": "proved"
+    "i, without the periodicity of f_can": "proved",
+    "ii, for decompositions with the properties of (i)": "proved"
    },
    "decls": [
     {
@@ -31073,6 +31074,14 @@
      "file": "lean/MockTheta/N77PV274J.lean",
      "line": 148,
      "scope": "**Lemma P371 (i)** (v274). Every component `F` of a completed mock modular form of depth `≤ d` admits a decomposition `F(τ) = f_can(τ) + g_can(τ; y)` with `f_can` holomorphic on `ℍ` (a canonical holomorphic part, `n77_pp_Can d`) and `g_can(τ; t) = Σ_ν h_ν(τ) K_ν(τ; t)`, where each `K_ν` is a kernel and each `h_ν` is a holomorphic canonical holomorphic part of depth `≤ d − 1`; the lift `f_can(τ) + g_can(τ; t)` is holomorphic in `τ ∈ U_t = {0 < Im τ < 2t}`."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_lemmaP371ii",
+     "part": "ii, for decompositions with the properties of (i)",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PV274K.lean",
+     "line": 380,
+     "scope": "**Lemma P371 (ii)** (v274). Let `F(τ) = f(τ) + Σ_ν h_ν(τ) K_ν(τ; y)` be a decomposition as in Lemma P371 (i) (`n77_pp_PerDec`: period `h > 0`, character `e^{2πiκ}`), and let `c_N(y) = (1/h) ∫_0^h F(x + iy) e^{−2πi(N+κ)(x+iy)/h} dx`. Then for every `N ∈ ℤ` there are a power-log sum `P_N(y) = Σ c_{N,α,m} y^α (log y)^m` over finitely many `(α, m) ≠ (0, 0)`, `C` and `δ > 0` with `c_N(y) = a(N) + P_N(y) + O(e^{−δy})` for `y ≥ 1`, where `a(N)` are the Fourier coefficients of `f` (the same at every height); `f(τ) = Σ_N a(N) e^{2πi(N+κ)τ/h}`; the constant `a(N)` in any such expansion is unique, so `f` depends only on `F`: any other decomposition `F = f' + Σ h'_μ K'_μ` with the same period and character has `f' = f`; and if `|F(τ)| ≤ C e^{D Im τ}` for `Im τ ≥ y₀`, then `a(N) = 0` for all sufficiently negative `N`."
     }
    ],
    "parts_stated": [
