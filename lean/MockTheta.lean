@@ -2311,3 +2311,9 @@ public import MockTheta.N77PV274A
 public import MockTheta.N77PV274B
 public import MockTheta.N77PV274C
 public import MockTheta.N77PV274D
+public import MockTheta.N77PV274E
+public import MockTheta.N77PV274F
+public import MockTheta.N77PV274G
+public import MockTheta.N77PV274H
+public import MockTheta.N77PV274I
+public import MockTheta.N77PV274J
