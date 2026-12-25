@@ -1,0 +1,38 @@
+=== CHECK 1: Claim 1 (pointwise cone bound on holomorphic modular forms) ===
+  cusp alpha=0: max |theta^0(w)|*u^(1/2) = 0.46340691, max |Delta(w)|*u^12 = 7.9191414e-6 (both O(1) as Claim 1 predicts)
+  cusp alpha=1/2: max |theta^0(w)|*u^(1/2) = 0.41547219, max |Delta(w)|*u^12 = 7.9327887e-6 (both O(1) as Claim 1 predicts)
+
+=== CHECK 2: Depth-2 canonical decomposition on Zagier's H_hat(tau)^2 ===
+  2a. partial_{bar tau} g_1 relative error: 3.99288e-24
+  2b(i). K_E1 Fourier vs quadrature rel err: 4.88286e-42
+  2b(ii). 2*c0^2*(K_PP + K_PE + K_EP + K_EE) vs g_1(tau)^2 rel err: 1.15998e-41
+  2b(iii). Shuffle relations (P1^2=2K_PP, P1*E1=K_PE+K_EP, E1^2=2K_EE) verified to <1e-28
+  2c. cusp 0, eps=5 deg: (|X|, y^2|K_EP|, y^2|K_PE|, y^2|K_EE|) = (0.10: 0.07544, 0.04405, 0.05084), (0.04: 0.06855, 0.03754, 0.1002)
+  2c. cusp 0, eps=15 deg: (|X|, y^2|K_EP|, y^2|K_PE|, y^2|K_EE|) = (0.10: 0.205, 0.07003, 0.09107), (0.04: 0.1626, 0.06633, 0.1573)
+  2c. cusp 1/2, eps=5 deg: (|X|, y^2|K_EP|, y^2|K_PE|, y^2|K_EE|) = (0.10: 0.1738, 0.06407, 0.2018), (0.04: 0.05076, 0.02184, 0.04715)
+  2c. cusp 1/2, eps=15 deg: (|X|, y^2|K_EP|, y^2|K_PE|, y^2|K_EE|) = (0.10: 0.2617, 0.07779, 0.1383), (0.04: 0.07846, 0.0407, 0.04286)
+
+=== CHECK 3: Non-product depth-2 K_{Delta, theta^0} and depth-3 K_{Delta, Delta, Delta} ===
+  3a. Non-product shuffle K_{Delta,theta^0} + K_{theta^0,Delta} = K_Delta * K_{theta^0} rel err: 2.80119e-31
+  3b. Non-product check: K_{Delta,theta^0}/(K_Delta*K_{theta^0}) at tau0=(0.012266 + 0.0099847j), tau1=(0.001688 + 0.012079j) (distinct!)
+  3c. partial_{bar tau} K_{Delta,theta^0} = y^10 conj(Delta) K_{theta^0} rel err: 6.68961e-19
+  3d. Depth-3 K_{Delta,Delta,Delta} vs K_Delta^3 / 6 rel err: 8.72316e-31
+  3e. cusp 0, eps=5 deg: (|X|, |K_{Delta,theta^0}|, y^2|K|) = (0.15: 2.582e-09, 4.413e-13), (0.06: 2.223e-09, 6.078e-14)
+  3e. cusp 1/2, eps=5 deg: (|X|, |K_{Delta,theta^0}|, y^2|K|) = (0.15: 3.366e-09, 5.753e-13), (0.06: 6.042e-09, 1.652e-13)
+
+=== CHECK 4: Weakly holomorphic shadow s(tau) = j(tau) - q^{-1} - 744 (radial contour vs vertical blow-up) ===
+  4a. eps=25 deg, |tau|=0.55: Fourier vs radial rel err = 7.26803e-69 (|I_s|=513.81, peak Fourier term=3.724e+9)
+  4a. eps=20 deg, |tau|=0.60: Fourier vs radial rel err = 3.26658e-66 (|I_s|=504.68, peak Fourier term=1.106e+11)
+  4a. eps=15 deg, |tau|=0.55: Fourier vs radial rel err = 1.26681e-45 (|I_s|=13686.0, peak Fourier term=4.659e+16)
+  4b. Ray eps = 10 deg (modular growth limit 2*pi*sin eps = 1.0911, vertical abs limit pi/cos eps = 3.1901):
+      |tau|=0.15: |tau|*log|I_s| =  1.2517 (-> <= 1.0911), |tau|*log(vert abs int) =  3.4463 (-> 3.1901)
+      |tau|=0.08: |tau|*log|I_s| =  1.1751 (-> <= 1.0911), |tau|*log(vert abs int) =  3.3504 (-> 3.1901)
+      |tau|=0.04: |tau|*log|I_s| =  1.1314 (-> <= 1.0911), |tau|*log(vert abs int) =  3.2837 (-> 3.1901)
+      |tau|=0.02: |tau|*log|I_s| =  1.1108 (-> <= 1.0911), |tau|*log(vert abs int) =  3.2437 (-> 3.1901)
+
+=== CHECK 5: Males-Mono-Rolen depth-2 f_1(tau) at zeta=-1 vs psi_1*(q) on tilted rays ===
+  eps= 5 deg, |t|=0.08: |t|*log|f_1^{MMR}| = +0.0221 (modular growth -> 0 as eps->0), |t|*log|psi_1*| = +0.8496 (pred lambda_1 = +0.7243 -> Cl_2 = 1.0149)
+  eps=10 deg, |t|=0.08: |t|*log|f_1^{MMR}| = +0.0217 (modular growth -> 0 as eps->0), |t|*log|psi_1*| = +0.5536 (pred lambda_1 = +0.4282 -> Cl_2 = 1.0149)
+  eps=15 deg, |t|=0.08: |t|*log|f_1^{MMR}| = +0.0215 (modular growth -> 0 as eps->0), |t|*log|psi_1*| = +0.2533 (pred lambda_1 = +0.1289 -> Cl_2 = 1.0149)
+
+All checks PASSED in 59.09 s.
