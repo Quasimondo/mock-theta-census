@@ -30856,7 +30856,8 @@
    "label": "306",
    "status": "partial",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "ii": "proved"
    },
    "decls": [
     {
@@ -30866,6 +30867,14 @@
      "file": "lean/MockTheta/N77OP306I.lean",
      "line": 186,
      "scope": "**v275 Theorem 306 (i)** (word independence on connected domains meeting `ℍ⁻`). Let `ŵ₁, ŵ₂` be words in `S^{±1}, T^{±1}` with the same matrix `g`. Then there is a unique `(r₀, s₀) ∈ ℤ²` with `ŵ₁·P = τ₁^{r₀}τ_x^{s₀}(ŵ₂·P)` for all `P` with `Im x ≠ 0`; and on every open preconnected `V ⊆ ℂ` meeting `ℍ⁻` on which both cocycles are given by their formulas, `Ω_{ŵ₁}(P) = Ω_{ŵ₂}(P)·𝐌_{0,s₀}(ŵ₂·P)` for all `a` and `x ∈ V`."
+    },
+    {
+     "name": "MockTheta.N77.n77_oo_T306_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP306L.lean",
+     "line": 278,
+     "scope": "**v275 Theorem 306 (ii)** (word independence on `ℍ⁺` without domain restriction). Let `ŵ₁, ŵ₂` be words in `S^{±1}, T^{±1}` with the same matrix, and `ŵ₁·P = τ₁^{r₀}τ_x^{s₀}(ŵ₂·P)` (with `(r₀, s₀)` unique). Then on `ℂ × ℂ × ℍ⁺`: `Ω_{ŵ₁}(P) = Ω_{ŵ₂}(P)·𝐌_{0,s₀}(ŵ₂·P)` and `Λ_{ŵ₁}(P) = Π^{r₀}·Λ_{τ_x^{s₀}}(ŵ₂·P)·Λ_{ŵ₂}(P)`."
     }
    ],
    "parts_stated": [
