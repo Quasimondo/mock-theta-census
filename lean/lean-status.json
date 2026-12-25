@@ -23912,7 +23912,7 @@
    "v": 229,
    "kind": "Lemma",
    "label": "P296",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "with P̂± to 3·10⁻¹⁰ instead of 12 digits": "proved"
    },
@@ -23924,12 +23924,15 @@
      "file": "lean/MockTheta/N76QP296.lean",
      "line": 227,
      "scope": "**Lemma P296** of v229: (a) the lifts `u(yε)`, `|y| ≤ r₀`, lie in `G′` at the distance `≥ 0.004` from `e^{iψ₀}ℝ` and `≥ 0.17` from `2π + e^{iψ₀}ℝ`, with `Im u` of the sign of `y`; (b) `P̂_±` and the distances of `Γ_±`; (c) the ray inequality for `ψ₀ ≤ φ ≤ π/2`."
+    },
+    {
+     "name": "MockTheta.N77.n77_qq_P296",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77QP296.lean",
+     "line": 252,
+     "scope": "**Lemma P296** of v229: (a) the lifts `u(yε)`, `|y| ≤ r₀`, lie in `G′` at the distance `≥ 0.004` from `e^{iψ₀}ℝ` and `≥ 0.17` from `2π + e^{iψ₀}ℝ`, with `Im u` of the sign of `y`; (b) `P̂_± = P_± + π/2` to 12 digits, and the distances `1.6528`, `0.2027` of `Γ_±` from the line `e^{iψ₀}ℝ` (and more than `4` from `2π + e^{iψ₀}ℝ`); (c) the ray inequality for `ψ₀ ≤ φ ≤ π/2`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
