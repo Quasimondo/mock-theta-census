@@ -43,3 +43,39 @@ Own program, nothing imported from `anc/`: `review/check_sections_2_6_opus.py`, 
 6. **Theorem 4.2 (ii)** is stated for x ∈ ℍ, and (iii) on the cut plane. A reader may ask in which sense the identity of (ii) holds off ℍ, where 𝐉 is not defined. Remark 5.4 (a) says it ("at real x the lower rows of the frames have no meaning"), but only in Section 5. One sentence after Theorem 4.2 would answer the question where it arises.
 
 What the program does not test: Lemma 4.1 as such (the bounds), and Propositions 6.4 and 6.5 by themselves. Those are uniqueness statements, checked by hand above; the identity of Proposition 6.4 is Corollary 5.3 (iii), which is tested.
+
+## The whole paper, Sections 7 to 12 new (25 Dec 2026, at `d08b355`; Mario: 'Okay pull and check the paper')
+
+Read: all of `main.tex` (1235 lines). Sections 1–6 were read again against points 1–6: all six are taken up (the proof of Corollary 5.3 (iii) now goes through (5.2); 𝖳 and Θ in place of T and C_T, χ(a) in Remark 2.1; Lemma 4.1 tidied; the convergence clause in Remark 6.6 (a); the sentence after Theorem 4.2). Sections 7–11 were read for the first time and every computation redone by hand:
+- Lemma 7.2 (the inequalities 0 < C₁ < C, 0 ≤ C₂ < C, and the positivity in (iii));
+- the three cases of Lemma 7.4, including the index sD − rC for a concatenation;
+- the domain argument of Theorem 7.5 (ii);
+- Lemma 8.1 (the inverse of C_b, T at a − j is Tp^{2j}, and the leading coefficient (−1)^h p^{h(h+1)});
+- the map of Theorem 8.2 (ii) (x₁′ > ½ for x₁ < −½);
+- z′ in Proposition 8.4;
+- the residue computation of Lemma 9.1 (iv);
+- Step 2 of Theorem 9.3;
+- Corollary 10.2;
+- the product of the four ρ in the proof of Theorem 10.8 ((−1)(−¼)(1)(−1) = −¼, times (−4));
+- the powers in Theorem 11.2 (i).
+
+Own program, reusing only my own functions of the Sections 2–6 check: `review/check_sections_7_11_opus.py` (log `run_log_check_7_11_opus.txt`, 15 min). It tests:
+- Theorem 7.3 (i) for g = (3 2; 4 3) with its word 𝖳Σ₂𝖳, to 10⁻²⁵;
+- Theorem 7.5 through the two words of γ in Remark 7.6 (a), giving the same Ω above and below the axis, to 10⁻²⁵;
+- Lemma 8.1 at x₀ = −1/3, −2/5, −3/7 (the trace of the A-product constant, that of the C-product not);
+- Theorem 11.2 (i), the law of (φ₀, φ₁) with N(τ) by quadrature over a line between −ib and 0, at two τ, to 10⁻²⁵;
+- the identity D₁𝒮D𝒮D₁ = e^{−πi/4}𝒮 of the proof of (ii).
+
+**No gap that affects a statement.** The ZIP is in step with the folder (main.tex and all 14 files of anc/ identical), all 12 references are cited, and all 34 Lean declarations named in Section 12 exist under the namespaces given. Points:
+
+7. **[must] `\Q` is undefined** (lines 110 and 1084: '$\Q\times\Q$' in the paragraph on Bringmann–Folsom, and 'linearly independent over $\Q$' in the proof of Theorem 10.8 (ii)). pdflatex reports 'Undefined control sequence' and leaves the ℚ out of the PDF, and a strict build would stop. Add `\newcommand{\Q}{\mathbb{Q}}` to the preamble, then rebuild main.pdf and the ZIP.
+8. **[must] The date line** ('Draft in preparation, … one draft note is left, in Section 12') and **the draft note in Section 12.** The note asks the check instance to compare the declarations with the paper's wording. I did this:
+   - *Lemma 7.4.* `N58.n58_lemmaC` is the lemma for the canonical positive words and the shifts by 1 and by x only. The paper's general form (any word, any shift r + sx, wherever the factors are holomorphic) is `N58.n58_c_lemmaC_uv` (hypothesis `n58_c_Good`: every step at allowed moduli), with the same factor 𝐌_{sD−rC}(z_g; q_g). Cite both.
+   - *Theorem 7.5 (i)* is the last conjunct of `N58.n58_theorem30`, for any two words with the same matrix, on an open preconnected V meeting the lower half-plane. Lean has Λ_W = Λ_{W°} on V ∩ ℍ, and the paper has it on all of ℂ × ℍ. The step between them is the identity theorem (both Λ are holomorphic on ℂ × ℍ), which the paper's proof states. Fine as it is, or write 'on ℂ × (U ∩ ℍ), hence on ℂ × ℍ'.
+   - *Theorem 10.1 (iii)* (meromorphy of W and W⁻¹, the poles, the determinant): `N37.n37_thm26` has (i), (ii) and det ≠ 0 on ℍ only. Part (iii) is `N58.n58_y_thm29_ii` at g = σ (the word of length one, Ω = W⁻¹) together with `N39.n39_propM`. Add `n58_y_thm29_ii` to the declarations for Theorem 10.1.
+
+   With these citations the note can go.
+9. **[nit] The letter T for the matrix survives** in five places: Σ_m = σT^{2m}σ (line 536); g′ = T^{D₁} in Lemma 7.2 (ii) (line 562); 'A power of T' in the proof of Lemma 7.4 (line 622); '(TST)(ST) = S of that group' in Corollary 10.2 (ii); 'the generators σ, T' in the proof of Theorem 10.8 (ii). Use 𝖳, or say 'the matrices'.
+10. **[small] Proof of Theorem 10.1 (iii).** 'The entries of W have at most simple poles at a pole of ν' is not true at every point of the cut plane. For real rational x two of the points (m + ½)x + n + ½ can coincide, and then Φ_b(iκ/b) has a higher-order pole. The argument goes through with orders: if ν has a pole of order k, the entries of W have poles of order ≤ k, the adjugate ≤ 2k, and det W = ν²·(exponential) has order exactly 2k. So W⁻¹ is regular there. One sentence.
+
+**Verdict:** once 7 and 8 are done (and 9, 10 if wanted), the paper is ready for submission from my side. Nothing found changes a statement.

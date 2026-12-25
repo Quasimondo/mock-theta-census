@@ -1,0 +1,15 @@
+ok   Thm 7.3 (i): image point of T Sigma_2 T is g.(a,x) 1.29e-26
+ok   Thm 7.3 (i): J(g.P) = Lambda_g J(P) Omega_g for g = (3 2; 4 3) 9.99e-26
+ok   Thm 7.5 / Rem 7.6 (a): two words of gamma, same Omega, x = (-0.3 + 0.35j) 1.42e-25
+ok   Thm 7.5 / Rem 7.6 (a): two words of gamma, same Omega, x = (0.2 - 0.45j) 2.32e-25
+ok   Lemma 8.1: tr of the A-product constant at x0 = -1/3 3.66e-26
+ok   Lemma 8.1: tr of the C-product depends on T at x0 = -1/3 0.698
+ok   Lemma 8.1: tr of the A-product constant at x0 = -2/5 1.93e-24
+ok   Lemma 8.1: tr of the C-product depends on T at x0 = -2/5 0.74
+ok   Lemma 8.1: tr of the A-product constant at x0 = -3/7 4.13e-26
+ok   Lemma 8.1: tr of the C-product depends on T at x0 = -3/7 0.629
+ok   Thm 11.2 (i): phi law with the kernel integrals, tau = (0.15 + 0.9j) 6.77e-26
+ok   Thm 11.2 (i): phi law with the kernel integrals, tau = (-0.3 + 0.7j) 4.67e-26
+ok   Thm 11.2 proof of (ii): D1 S D S D1 = e^{-pi i/4} S 3.66e-26
+ok   S^2 = 1 2.58e-26
+all pass
