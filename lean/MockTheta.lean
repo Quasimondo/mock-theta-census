@@ -2260,3 +2260,4 @@ public import MockTheta.N77PT304A
 public import MockTheta.N77PT304B
 public import MockTheta.N77PT304C
 public import MockTheta.N77PT304D
+public import MockTheta.N77TCusp

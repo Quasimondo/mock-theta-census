@@ -9431,7 +9431,8 @@
    "status": "partial",
    "parts": {
     "the growth statement, given Observation M22": "proved",
-    "with the classes at p = −1, without the clause in particular": "proved"
+    "with the classes at p = −1, without the clause in particular": "proved",
+    "without the clause in particular": "proved"
    },
    "decls": [
     {
@@ -9449,6 +9450,14 @@
      "file": "lean/MockTheta/N77GClasses.lean",
      "line": 107,
      "scope": "**v115 Corollary 11.** None of `G′(1)`, `G′(−1)`, `G(1)`, `G(−1)` (as functions of `x`, `p = −e^{πix}`) has modular growth at the cusp `p = −1`; so none of them is a weakly holomorphic modular form, a mock modular form in the sense of the Lemma of v28, a false or partial theta function, or a finite sum of products of these, for any weight, level and multiplier system."
+    },
+    {
+     "name": "MockTheta.N77.n77_tt_cor11",
+     "part": "without the clause in particular",
+     "status": "proved",
+     "file": "lean/MockTheta/N77TCusp.lean",
+     "line": 352,
+     "scope": "**v115 Corollary 11.** None of `G′(1)`, `G′(−1)`, `G(1)`, `G(−1)` (as functions of `x`, `p = −e^{πix}`) has modular growth at the cusp `p = −1`; so none of them, as a function of `X` with `p = e(X)`, is a weakly holomorphic modular form, a mock modular form, a false or partial theta function, or a finite sum of products of these, for any weight, level and multiplier."
     }
    ]
   },
@@ -9710,7 +9719,7 @@
    "v": 118,
    "kind": "Corollary",
    "label": "12",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i, ii and iii with the classes defined at the cusp p = −1": "proved",
     "i, ii and the growth statement of iii": "proved",
@@ -9740,12 +9749,15 @@
      "file": "lean/MockTheta/N77GClasses.lean",
      "line": 132,
      "scope": "**v118 Corollary 12.** Let `n` be an integer. (i) On every sector `ε₁ ≤ arg x ≤ arctan ½`: `max(|B_n|, |B_{n+1}|) ≥ κ⁻¹·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`, and the sum of the moduli of `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` is at least `(2√2/κ)·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`. (ii) At `p = −p₀`: `|B_n| ≤ (|ω₀(p^{n+1})| + |ω₀(−p^{n+1})|)/√2`. (iii) The four functions `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` do not all have modular growth at the cusp `p = −1`, so they are not all in the classes of the Lemma of v28 (finite sums of products included)."
+    },
+    {
+     "name": "MockTheta.N77.n77_tt_cor12",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77TCusp.lean",
+     "line": 377,
+     "scope": "**v118 Corollary 12.** Let `n` be an integer. (i) On every sector `ε₁ ≤ arg x ≤ arctan ½`: `max(|B_n|, |B_{n+1}|) ≥ κ⁻¹·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`, and the sum of the moduli of `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` is at least `(2√2/κ)·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`. (ii) At `p = −p₀`: `|B_n| ≤ (|ω₀(p^{n+1})| + |ω₀(−p^{n+1})|)/√2`. (iii) The four functions `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` do not all have modular growth at the cusp `p = −1`, so they are not all in the classes of the Lemma of v28 (finite sums of products included)."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
@@ -9890,7 +9902,7 @@
    "v": 120,
    "kind": "Corollary",
    "label": "13",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i, ii and iii with the classes defined at the cusp p = −1": "proved",
     "i, ii and the growth statement of iii": "proved",
@@ -9920,10 +9932,15 @@
      "file": "lean/MockTheta/N77GClasses.lean",
      "line": 168,
      "scope": "**v120 Corollary 13.** Let `0 < ε₁ ≤ arg x ≤ arctan ½`, `x → 0`, `c` real and `n` an integer. Then (i) `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (ii) `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/t)·(1 + O(|t|)) + i·κ·e^{7πic/3}·Q̃^{1/2}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (iii) `ω₀(±p^{n+1}) = ½(1 ∓ si)·κ·e^{iπ(n+1)/6}·exp(−i·Cl₂/t)·(1 + O(|t|))`, `s = (−1)^{n+1}`, so each of `ω₀(p^{n+1})`, `ω₀(−p^{n+1})` lacks modular growth at `p = −1` and is not a modular form, a mock modular form, a false theta function or a finite sum of products of such."
+    },
+    {
+     "name": "MockTheta.N77.n77_tt_cor13",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77TCusp.lean",
+     "line": 420,
+     "scope": "**v120 Corollary 13.** Let `0 < ε₁ ≤ arg x ≤ arctan ½`, `x → 0`, `c` real and `n` an integer. Then (i) `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (ii) `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/t)·(1 + O(|t|)) + i·κ·e^{7πic/3}·Q̃^{1/2}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (iii) `ω₀(±p^{n+1}) = ½(1 ∓ si)·κ·e^{iπ(n+1)/6}·exp(−i·Cl₂/t)·(1 + O(|t|))`, `s = (−1)^{n+1}`, so each of `ω₀(p^{n+1})`, `ω₀(−p^{n+1})` lacks modular growth at `p = −1` and is not a modular form, a mock modular form, a false theta function or a finite sum of products of such."
     }
-   ],
-   "parts_stated": [
-    "iii"
    ]
   },
   {
@@ -9949,7 +9966,7 @@
    "v": 121,
    "kind": "Corollary",
    "label": "14",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the growth statement": "proved",
     "the growth statement for S₊ and S₋": "proved",
@@ -9988,6 +10005,14 @@
      "file": "lean/MockTheta/N77GClasses.lean",
      "line": 82,
      "scope": "**v121 Corollary 14.** The functions `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` of `p` on the unit disc do not have modular growth at the cusp `p = −1`; so none of them is a weakly holomorphic modular form, a mock modular form in the sense of the Lemma of v28, a false or partial theta function, or a finite sum of products of these, of any weight and level."
+    },
+    {
+     "name": "MockTheta.N77.n77_tt_cor14",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77TCusp.lean",
+     "line": 326,
+     "scope": "**v121 Corollary 14.** The functions `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` of `p` on the unit disc do not have modular growth at the cusp `p = −1`; so none of them is a weakly holomorphic modular form, a mock modular form, a false or partial theta function, or a finite sum of products of these, of any weight and level."
     }
    ]
   },
