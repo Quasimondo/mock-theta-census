@@ -16264,6 +16264,7 @@
    "status": "partial",
    "parts": {
     "a except the ranks, b, c and the algebra of d": "proved",
+    "a with ranks in bounded degree, b, c and the algebra of d": "proved",
     "the algebra of d": "proved"
    },
    "decls": [
@@ -16282,6 +16283,14 @@
      "file": "lean/MockTheta/N77IM58Obs.lean",
      "line": 318,
      "scope": "**Observation M58** (v182), the class of d1152 (`𝔊(d, e) = Σ_{m,n≥0} q^{m²−mn+n²+(dm+en)/2}(−q)_m(−q)_n`, `Ψ(e) = Σ_n q^{n²+en/2}(−q)_n`, `S_d = A_d(0)` the diagonals): (a) the relations `Σ_s P_s(q)·F_s = 0` among the six functions d1152 `= 𝔊(0, 0)`, `𝔊(0, 2)`, `𝔊(0, 4)`, d1244 `= 𝔊(2, 2)`, d1269 `= 𝔊(2, 4)`, d1329 `= 𝔊(4, 4)` and `Ψ(0), Ψ(2), Ψ(4), 1` with polynomials `P_s ∈ ℚ[q]` of degree `≤ 14` are exactly the multiples `c·R` of the relation `d1152 = q·d1244 + 2q²·d1269 + q³·d1329 + 2Ψ(0) − 1` of Lemma P176 (b); (b) d1152 satisfies no relation of degree `≤ 16` with `ψ₀², ψ₀ψ₁, ψ₁², ψ₀, ψ₁, 1`; (c) `S₀, …, S₃` and `1` satisfy no relation of degree `≤ 12`; five consecutive ones `S_d, …, S_{d+4}` with `1` satisfy a non-trivial polynomial relation (all `S_d` lie in the `ℚ(q)`-span of `1, A₀(0), …, A₀(3)`, Lemma P176 (d)); (d) the exact algebra `C/π = 2φ/√(50 − 14√5)`, norm `1520 = 16·95`, not a square nor `5` times one (`n75_M58_d`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_xx_obsM58",
+     "part": "a with ranks in bounded degree, b, c and the algebra of d",
+     "status": "proved",
+     "file": "lean/MockTheta/N77XM58Rank.lean",
+     "line": 305,
+     "scope": "**Observation M58** (v182), the class of d1152 (`𝔊(d, e) = Σ_{m,n≥0} q^{m²−mn+n²+(dm+en)/2}(−q)_m(−q)_n`, `Ψ(e) = Σ_n q^{n²+en/2}(−q)_n`, `S_d = A_d(0)` the diagonals), with the ranks of (a): (a) the relations among d1152, `𝔊(0, 2)`, `𝔊(0, 4)`, d1244, d1269, d1329, `Ψ(0), Ψ(2), Ψ(4), 1` with polynomial coefficients of degree `≤ 14` are the multiples of the relation of Lemma P176 (b); the class of d1151 has rank 2 over its single sums: its six members are combinations of `D = 𝔉(0, 0)`, `X = 𝔉(2, 2)` and `f₀, f₁, 1` (Corollary 32 of v161, `RK.corollary32`), and `D, X, f₀, f₁, 1` satisfy no relation of degree `≤ 14`; the class of d1152 has rank at least 5: its five members other than d1152 with `Ψ(0), Ψ(2), Ψ(4), 1` satisfy no relation of degree `≤ 17`; (b), (c) and the algebra of (d) as in `N77.n77_ii_obsM58`."
     }
    ]
   },
