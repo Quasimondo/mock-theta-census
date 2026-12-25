@@ -30205,6 +30205,8 @@
    "label": "137",
    "status": "partial",
    "parts": {
+    "T_g and K unexpanded": "proved",
+    "i with T_g unexpanded": "proved",
     "ii with T_g and K unexpanded": "proved",
     "ii with T_g and K unexpanded, given Lemmas P362–P365": "proved"
    },
@@ -30224,6 +30226,22 @@
      "file": "lean/MockTheta/N77CP364b.lean",
      "line": 153,
      "scope": "**Corollary 137 (ii)** of v270, from Theorem 302 and v265 Corollary 132: the statement of Corollary 136 on `0.05 ≤ a ≤ a₂` for every `a₂ < 1`."
+    },
+    {
+     "name": "MockTheta.N77.n77_jj_cor137_i",
+     "part": "i with T_g unexpanded",
+     "status": "proved",
+     "file": "lean/MockTheta/N77JC137.lean",
+     "line": 182,
+     "scope": "**Corollary 137 (i)** of v270. Uniformly for `0.95 ≤ a ≤ 1` and `40° ≤ arg x ≤ 60°`: `K = i·P·e^{−πia}·I(a/b) = O(|x|)` and `F(z; q) = T_g·(1 + O(|x|)) + 1/(1 − 2z) + O(|x|)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_jj_cor137",
+     "part": "T_g and K unexpanded",
+     "status": "proved",
+     "file": "lean/MockTheta/N77JC137.lean",
+     "line": 286,
+     "scope": "**Corollary 137** of v270: (i) `n77_jj_cor137_i` and (ii) `n77_c_cor137_ii`."
     }
    ],
    "parts_stated": [
@@ -30238,6 +30256,7 @@
    "label": "P365",
    "status": "partial",
    "parts": {
+    "for a contour of our own": "proved",
     "for a contour of our own, with |s| ≥ 1.98": "proved"
    },
    "decls": [
@@ -30248,6 +30267,14 @@
      "file": "lean/MockTheta/N76RP365.lean",
      "line": 522,
      "scope": "**Lemma P365** of v270: for every `a ∈ [0.95, 1]` a contour through `w₀ = log W₀(a)` (analytic branch `W₀`) with `Im D ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on it."
+    },
+    {
+     "name": "MockTheta.N77.n77_jj_P365",
+     "part": "for a contour of our own",
+     "status": "proved",
+     "file": "lean/MockTheta/N77JP365.lean",
+     "line": 334,
+     "scope": "**Lemma P365** of v270: for every `a ∈ [0.95, 1]` a contour `C_a` (left ray | the line through `w₀ = log W₀(a)` in the direction `d` | the ray `r − i`) with (i) `Im D ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on `C_a`, (ii) `−1 ≤ Im w ≤ η_L < π − 1.8` on `C_a`, (iii) the line contains `w₀ + sd` for all `|s| ≤ 2.2`."
     }
    ],
    "parts_stated": [
@@ -30263,6 +30290,7 @@
    "label": "302",
    "status": "partial",
    "parts": {
+    "second form": "proved",
     "second form for 0 < arg x": "proved",
     "second form for 0 < arg x, given Lemma P365": "proved"
    },
@@ -30282,6 +30310,14 @@
      "file": "lean/MockTheta/N76RP365.lean",
      "line": 530,
      "scope": "**Theorem 302** of v270. Uniformly for `0.95 ≤ a ≤ 1` and `0 < arg x ≤ 60°`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))` with the analytic branch `W₀`."
+    },
+    {
+     "name": "MockTheta.N77.n77_jj_thm302",
+     "part": "second form",
+     "status": "proved",
+     "file": "lean/MockTheta/N77JT302.lean",
+     "line": 116,
+     "scope": "**Theorem 302** of v270. Uniformly for `0.95 ≤ a ≤ 1`, `0 ≤ arg x ≤ 60°`, `0 < |x| ≤ x₁`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))` with the analytic branch `W₀`."
     }
    ]
   },
