@@ -24401,7 +24401,8 @@
    "label": "M96",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b at α = 0": "proved"
    },
    "decls": [
     {
@@ -24411,6 +24412,14 @@
      "file": "lean/MockTheta/N76BM96.lean",
      "line": 94,
      "scope": "**Observation M96 (a)** of v231, for every odd `m`: let `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, `y > 0` with `y^m = 1/φ` (`y = φ^{−1/m}`), `A = A(h/m; 1)`. Then `A = 0` if and only if `5 ∣ m` and `h ≡ ±2 (mod 5)`; at all other `h/m`, `|A| ≥ 0.852`; and at `m = 3` (the fractions `1/3`, `2/3`), `0.852 < |A| < 0.853`."
+    },
+    {
+     "name": "MockTheta.N77.n77_rr_m96_b",
+     "part": "b at α = 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N77RM96.lean",
+     "line": 98,
+     "scope": "**v231 Observation M96 (b) at `α = 0`**: at `m = 1`, `z = 1` (`F = ψ₁`), `F/𝔏 − 1 = (11/60)t + O(t²)` as `t → 0⁺`; more precisely `|F/𝔏 − e^{11t/60}| ≤ Ct^{1/2}e^{−π²/(60t)}`, so every coefficient of the expansion in `t` is that of `e^{11t/60}`."
     }
    ],
    "parts_stated": [
