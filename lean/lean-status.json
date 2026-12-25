@@ -8161,6 +8161,7 @@
    "status": "partial",
    "parts": {
     "given P and R": "proved",
+    "given R": "proved",
     "k = 1": "proved"
    },
    "decls": [
@@ -8179,6 +8180,14 @@
      "file": "lean/MockTheta/N73FT109.lean",
      "line": 96,
      "scope": "**v99 Corollary 6**, given (P) and (R). Let `x ∈ 𝒜_k` (class `a`, `κ = Q(a)`), `s = ±1`, and `f`, `c` functions with (P) `N_a^+(q) = s·q^{Q(a)}f(q)` (`Im z > 0`, `q = e(z)`; the text: `f = F₁(k, ℓ; ·)`, `s = 1`, or `f = F₃(k, ℓ; ·)`, `s = −1`) and (R) `f(ρξ) → c(ξ)` as `ρ → 1⁻` for every root of unity `ξ` (the finite sums). Then for every root of unity `ζ = e(w₀)`, as `Q = e(w) → ζ` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −s·c(ζ⁻¹)`, i.e. `−F₁(k, ℓ; ζ⁻¹)` resp. `+F₃(k, ℓ; ζ⁻¹)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_xx_corollary6",
+     "part": "given R",
+     "status": "proved",
+     "file": "lean/MockTheta/N77XCor6.lean",
+     "line": 118,
+     "scope": "**v99 Corollary 6, given (R)**: for `1 ≤ ℓ ≤ k` and every root of unity `ζ = e(w₀)`, as `Q = e(w) → ζ` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −F₁(k, ℓ; ζ⁻¹)` for `(α, β) = (2k + 1, 2k − 2ℓ + 1)` and `Q^{Q(a)}·N_a^−(Q) → +F₃(k, ℓ; ζ⁻¹)` for `(α, β) = (1, 2k − 2ℓ + 1)`, with `F_j(k, ℓ; ξ)` the finite sums up to the order of `ξ`."
     }
    ]
   },

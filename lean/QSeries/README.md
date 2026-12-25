@@ -1007,6 +1007,10 @@ RogersRamanujan, never `MockTheta`.
   `Σ_{ν : Fin n → α} ∏ᵢ g(νᵢ) = (Σ g)ⁿ` for `g ≥ 0` (`hasSum_pi_prod`), and for `ε > 0`,
   `0 < t ≤ T`: `Σ_{ν∈ℤⁿ} e^{−t·Σᵢ(ενᵢ² − A|νᵢ|)} ≤ C·t^{−n}` (`int_gauss_bound`,
   `lattice_gauss_bound`): theta series over positive cones grow at most like `(Im τ)^{−n}`.
+- `BaileyRhoInf.lean`: Bailey's lemma with `ρ₁ → ∞`, `ρ₂ = aq` over `ℂ` for absolutely summable
+  `α`: for pairs relative to `q`, `Σ_n (−1)ⁿq^{n(n+1)/2}(q)_nβ_n = (1 − q)Σ_r (−1)^r q^{r(r+1)/2}α_r`
+  (`hasSum_q`); for pairs relative to `1` with `α₀ = 0`, `Σ_{n≥1} (−1)ⁿq^{n(n+1)/2}(q)_{n−1}β_n =
+  Σ_{r≥1} (−1)^r q^{r(r+1)/2}α_r/(1 − q^r)` (`hasSum_one`); the inner sums are `₁φ₁`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
