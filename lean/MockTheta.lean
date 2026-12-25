@@ -2286,3 +2286,13 @@ public import MockTheta.N77TC41
 public import MockTheta.N77TC43
 public import MockTheta.N77UC41
 public import MockTheta.N77UM39
+public import MockTheta.N77PT304V
+public import MockTheta.N77PT304Red
+public import MockTheta.N77PT304W1
+public import MockTheta.N77PT304W2
+public import MockTheta.N77PT304W3
+public import MockTheta.N77PT304W4
+public import MockTheta.N77PT304W5
+public import MockTheta.N77PT304W6
+public import MockTheta.N77PT304W7
+public import MockTheta.N77PT304Tab

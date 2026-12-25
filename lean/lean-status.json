@@ -30921,7 +30921,8 @@
    "status": "partial",
    "parts": {
     "the odd primes of g_r divide r": "proved",
-    "the odd primes of g_r divide r, for r ≤ 59": "proved"
+    "the odd primes of g_r divide r, for r ≤ 59": "proved",
+    "the table for r ≠ 3, 7": "proved"
    },
    "decls": [
     {
@@ -30931,6 +30932,14 @@
      "file": "lean/MockTheta/N77PT304D.lean",
      "line": 29,
      "scope": "**Theorem 304** (v273) for odd `3 ≤ r ≤ 59`: no odd prime `ℓ ∤ r` divides `R_r` in `ℤ[ρ]`."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_theorem304_table",
+     "part": "the table for r ≠ 3, 7",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PT304Tab.lean",
+     "line": 41,
+     "scope": "**Theorem 304** (v273), the values of `g_r = gcd_i Tr(R_r ρ^{−i})` for odd `3 ≤ r ≤ 99` other than `3, 7`: `g_r` is `3, 3², 3, 3, 3³, 3` for `r = 9, 27, 45, 63, 81, 99`, `5` for `r = 25, 75`, `7` for `r = 49`, and `1` otherwise; that is `g_r = ∏_{p^v ∥ r} p^{v−1}`."
     },
     {
      "name": "MockTheta.N77.n77_pp_theorem304",
