@@ -2223,3 +2223,4 @@ public import MockTheta.N77LM71
 public import MockTheta.N77OP373Fr
 public import MockTheta.N77OP373M
 public import MockTheta.N77NThm19
+public import MockTheta.N77QC36

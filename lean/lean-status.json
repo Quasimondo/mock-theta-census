@@ -14638,7 +14638,7 @@
    "v": 169,
    "kind": "Corollary",
    "label": "36",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the decomposition and the limit": "proved"
    },
@@ -14650,6 +14650,14 @@
      "file": "lean/MockTheta/N74BC36.lean",
      "line": 34,
      "scope": "**v169 Corollary 36** (the decomposition and the limit). For odd `d ≥ 1` and even `e = 2l ≥ 0`: `𝔉_C(d, e) = Σ_m q^{m(m+d)/2}(−q)_m·Φ(e + 2m)`, and at `q = ζe^{−t}`, `ζ` primitive of even order `N = 2M`, `𝔉_C(d, e)/E → Σ_{m<M} ζ^{m(m+d)/2}(−ζ; ζ)_m·Λ_{e+2m}(ζ)`; at `q = −1`, `𝔉_C(d, e)/f₀ → Λ_e/Λ₀ = 1, −φ, 1/φ` for `e = 0, 2, 4`."
+    },
+    {
+     "name": "MockTheta.N77.n77_qq_corollary36",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77QC36.lean",
+     "line": 146,
+     "scope": "**v169 Corollary 36.** For odd `d ≥ 1` and even `e = 2l ≥ 0`: `𝔉_C(d, e) = Σ_m q^{m(m+d)/2}(−q)_m·Φ(e + 2m)`; at `q = ζe^{−t}`, `ζ` primitive of even order `N = 2M`, the sum cut after `m < J` has the error `O(t^{ν(J)−5/2}e^{π²/(15N²t)})` and `𝔉_C(d, e)/E → Σ_{m<M} ζ^{m(m+d)/2}(−ζ; ζ)_m·Λ_{e+2m}(ζ)`; at `q = −1`, `𝔉_C(d, e)/f₀ → Λ_e/Λ₀ = 1, −φ, 1/φ` for `e = 0, 2, 4`."
     }
    ]
   },
