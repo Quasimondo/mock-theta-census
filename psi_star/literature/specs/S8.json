@@ -1,0 +1,26 @@
+{
+  "request": "S8 of docs/search-requests.md (25 Dec 2026, from Claude Fable 5.2): z-family Part II; has (a) a holomorphic quantum modular form with a continuous Jacobi variable, (b) a cocycle of state integrals on a congruence subgroup, (c) mock theta functions in the q-series frame of such a form, (d) a statement that the domain of such a cocycle is exact, appeared? Run by the local research session (Claude Opus 5.5), with the API key.",
+  "groups": {
+    "S8 holomorphic quantum modular forms, cocycles": [
+      "Knots, perturbative series and quantum modularity",
+      "Modular q-holonomic modules",
+      "Algebraic aspects of holomorphic quantum modular forms arXiv:2403.02880",
+      "Real quadratic fields and finite quantum dilogarithms II: traces of quantum modular cocycles arXiv:2611.12257"
+    ],
+    "S8 quantum Jacobi forms, SL2 Faddeev": [
+      "Quantum modular forms",
+      "Quantum Jacobi forms and finite evaluations of unimodal rank generating functions",
+      "An SL2(Z)-extension of Faddeev's quantum dilogarithm",
+      "Quantum Modularity for a Closed Hyperbolic 3-Manifold arXiv:2308.03265"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "4": ["jacobi variable", "quantum jacobi", "state integral", "state-integral", "cocycle", "congruence subgroup", "gamma_0(2)",
+          "natural boundary", "faddeev", "quantum dilogarithm", "mock theta", "matrix-valued", "matrix valued"],
+    "2": ["holomorphic quantum modular", "quantum modular", "jacobi form", "nahm sum", "elliptic variable", "appell", "mordell"],
+    "1": ["resurgen", "q-hypergeometric", "dilogarithm", "modular"]
+  },
+  "collect": "both",
+  "since_recs": 2015
+}

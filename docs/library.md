@@ -143,6 +143,7 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `2410.20973v1.pdf` | Fantini–Wheeler, *Summability for state integrals of hyperbolic knots* | §1 |
 | `2611.36965v1.pdf` | Aljanabi–Mondal, *Quantum modularity and resurgence of the q-Pochhammer symbol* | §1 |
 | `2111.04763v2.pdf` | Garoufalidis–Gu–Mariño–Wheeler, *Resurgence of Chern–Simons theory at the trivial flat connection* | §1 |
+| `2505.00799v2.pdf` | McSpirit–Rolen, *Quantum modular forms and resurgence* | §1 |
 | `2111.06645v3.pdf` | Garoufalidis–Zagier, *Knots, perturbative series and quantum modularity* | §1 |
 | `2304.09377v2.pdf` | Garoufalidis–Zagier, *Knots and their related q-series* | §1 |
 | `2203.17029v1.pdf` | Garoufalidis–Wheeler, *Modular q-holonomic modules* | §1 |
@@ -175,6 +176,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | C. Wheeler, *Modular q-difference equations and quantum invariants of hyperbolic three-manifolds*, dissertation (Bonn) | used for the GGMW comparison | |
 | S. Garoufalidis, P. Scholze, C. Wheeler, D. Zagier, *The Habiro ring of a number field*, arXiv:2412.04241 | Opus: `related-arithmetic.md` §3 (§1.4–1.7, §4.2–4.3 read) | |
 | P. Di Francesco, R. Kedem, S. Khoroshkin, G. Schrader, A. Shapiro, *Ruijsenaars wavefunctions as modular group matrix coefficients*, arXiv:2402.14214 | Opus: `related-arithmetic.md` §2 | |
+| E. McSpirit, L. Rolen, *Quantum modular forms and resurgence*, arXiv:2505.00799v2 (29 May 2025; open access, fetched 25 Dec 2026 for S8) | research session (Opus 5.5), 25 Dec 2026, for S8: pp. 1–2 and 6–7 read; the rest searched in full text | Definition 1.1: a scalar holomorphic quantum modular form of weight κ on Γ₀(N), with h_γ = g − g|_κγ analytic on ℂ_γ = {cz + d ∉ ℝ≤0}. Theorem 1.5: cusp forms, Eichler integrals (integer and half-integral weight), and periodic functions of Maass forms and E_{1/2} are holomorphic quantum modular forms, with h_γ a Borel–Laplace sum; this proves conjectures of Fantini–Rella (Corollary 1.6). Zagier's definition is cited only as an HCM lecture (2020). **Not in the paper:** a Jacobi variable, state integrals, mock theta functions. Useful for Part II only for the wording of the definition on Γ₀(N). |
 | L. Liles, E. McSpirit, *Infinite families of quantum modular 3-manifold invariants*, arXiv:2306.14765 | Opus: README Related work | |
 | M. Jagadale, *Mock modularity, resurgence, and dual false theta functions*, arXiv:2610.00516 | Opus: `related-dual-false-theta.md`; Fable: v38 | |
 | O. Costin, G. V. Dunne, A. Saraeb, *Resurgent rigidity of mock theta functions*, arXiv:2609.40276 | Opus: §1–§3 (`related-dual-false-theta.md`); 30 Nov: (49), (20)–(24), (43), Theorem 3.28, Note 3.27, §4.4.1 (153) for v53 | the factor −3/2 of v53 is theirs; (153) is a second transcription of Gordon–McIntosh's law of χ₀, χ₁, equal to v24's (Q2); the proofs of §4–§5 not read |
