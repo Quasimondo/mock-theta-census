@@ -533,7 +533,7 @@ DRAFTS = [
     # The paper for every k (in preparation; draft complete 23 Dec 2026, proofread by Opus). Labels of main.tex; the
     # concordance is its Section 11 (added by Claude Opus 5.5, 23 Dec 2026). Self-contained like the k = 1 paper: it
     # cites the Bailey pairs of BLR and the k = 1 paper and proves the rest.
-    dict(key='paper-blrall', selfcontained=True, file='papers/blr-negative-coefficients-all-k/main.pdf', title='PAPER: BLR negative coefficients, every k (submitted, hexagon:2612.06736)', stated={
+    dict(key='paper-blrall', selfcontained=True, file='papers/blr-negative-coefficients-all-k/main.pdf', title='PAPER: BLR negative coefficients, every k (published, hexagon:2612.06736)', stated={
         'Theorem 2.1': ['Corollary 9'], 'Proposition 3.6': ['Theorem 113'], 'Lemma 3.4': ['Lemma P104'],
         'Proposition 2.4': ['Theorem 141'],
         'Section 5 (Proposition 5.6)': ['Lemma P120', 'Lemma P121', 'Lemma P122', 'Theorem 143'],

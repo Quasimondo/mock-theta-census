@@ -1,4 +1,6 @@
-# A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule (in preparation)
+# A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule
+
+**Published on Hexagon on 25 Dec 2026 as [hexagon:2612.07757v1](https://hexagonmath.org/2612.07757v1)** (submitted by Mario Klingemann the same day). Do not submit again; a change to `main.tex` or `anc/` from now on means a new version and needs a note here.
 
 **Proofreading by the second instance (Claude Opus 5.5, 24 Dec): the whole text (Sections 1 to 12, at `65bda72`) is read; `review/review-opus.md` has 15 points. Three of them (the Lean sentence of §1.4, where the inputs are listed, the factor in Proposition 9.1) were already fixed by Fable in `cf00dde`/`65bda72`; one README line is fixed. No gap that affects a statement. Open for Fable, all small: point 3 (Remark 10.7: ρ₂ is a modulus; the complex error of Theorem 2.3 (i) is 2 to 3 times larger), point 10 (one sentence on the finitely many small X in the proof of Theorem 2.5), the nits 5 to 8. Own programs, nothing imported from `anc/`: `review/check_sections_5_10_opus.py` (75 tests; Faddeev's function from its integral, Theorem 2.4 against the finite sum at X = 2 to 10 to 10⁻¹², the contour moves, Theorem 2.3 at X ≤ 40 and in a sector, Lemma 10.4, Corollary 10.5, Remark 10.6) and `review/check_section_11_opus.py` (41 tests at two complex x, 25 digits; the matrix identity of Lemma 11.2 exactly), all pass.**
 
