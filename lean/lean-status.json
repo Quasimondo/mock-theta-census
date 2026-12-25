@@ -30839,6 +30839,32 @@
      "scope": "**v275 Lemma P374 (iii)** (the `S·S⁻¹ = I` relation): `Ω_S(P)·Ω_{S⁻¹}(S·P) = I₃` and `Ω_{S⁻¹}(P)·Ω_S(S⁻¹·P) = I₃`, with `Ω_S(Q) = W(Q)⁻¹`, `Ω_{S⁻¹}(Q) = conj W(ρ₀Q)⁻¹`; equivalently `W(P)⁻¹ = conj W(ρ₀S·P)`."
     }
    ]
+  },
+  {
+   "id": "Theorem 306",
+   "v": 275,
+   "kind": "Theorem",
+   "label": "306",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_oo_T306_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP306I.lean",
+     "line": 186,
+     "scope": "**v275 Theorem 306 (i)** (word independence on connected domains meeting `ℍ⁻`). Let `ŵ₁, ŵ₂` be words in `S^{±1}, T^{±1}` with the same matrix `g`. Then there is a unique `(r₀, s₀) ∈ ℤ²` with `ŵ₁·P = τ₁^{r₀}τ_x^{s₀}(ŵ₂·P)` for all `P` with `Im x ≠ 0`; and on every open preconnected `V ⊆ ℂ` meeting `ℍ⁻` on which both cocycles are given by their formulas, `Ω_{ŵ₁}(P) = Ω_{ŵ₂}(P)·𝐌_{0,s₀}(ŵ₂·P)` for all `a` and `x ∈ V`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
+   ]
   }
  ]
 }

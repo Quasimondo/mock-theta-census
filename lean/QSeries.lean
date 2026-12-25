@@ -417,6 +417,7 @@ public import QSeries.LinearAlgebra.ShiftCocycle
 public import QSeries.Analytic.SlitContinuation
 public import QSeries.Analytic.SlitContinuation2
 public import QSeries.Analytic.LocMerReflect
+public import QSeries.Analytic.CountableEventually
 
 /-!
 # QSeries

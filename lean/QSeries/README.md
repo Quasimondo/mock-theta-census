@@ -984,6 +984,8 @@ RogersRamanujan, never `MockTheta`.
 - `LocMerReflect.lean`: `LocMer.reflect`, a locally meromorphic `f` reflected by
   `p ↦ conj (f (v − star p))` is locally meromorphic on the reflected set, with the reflected pole
   sets.
+- `CountableEventually.lean`: a function continuous at `c` that equals `b` near `c` off a
+  countable set takes the value `b` at `c` (`eq_of_eventually_countable_compl`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
