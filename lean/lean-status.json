@@ -31094,11 +31094,13 @@
    "v": 274,
    "kind": "Theorem",
    "label": "305",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a, for holomorphic parts of the shape of Lemma P371 i": "proved",
-    "b, first part, for holomorphic parts of the shape of P371 i": "proved"
+    "b": "proved",
+    "b, first part, for holomorphic parts of the shape of P371 i": "proved",
+    "b, second part, for every holomorphic part": "proved"
    },
    "decls": [
     {
@@ -31124,6 +31126,22 @@
      "file": "lean/MockTheta/N77PV274O.lean",
      "line": 482,
      "scope": "Functions of the shape of Lemma P371 (i), depth `≤ d`, with weakly holomorphic shadow factors (holomorphic at `∞`) in the kernels. -/ inductive n77_pp_MockDW : ℕ → (ℂ → ℂ) → Prop | zero {f : ℂ → ℂ} {k : ℝ} : ContinuousOn f {τ | 0 < τ.im} → n77_nn_cuspGrowth k f → n77_pp_MockDW 0 f | lift {d : ℕ} {f : ℂ → ℂ} : n77_pp_MockDW d f → n77_pp_MockDW (d + 1) f | step {d M : ℕ} {f F : ℂ → ℂ} {k : ℝ} (h : Fin M → ℂ → ℂ) (K : Fin M → ℂ → ℝ → ℂ) : ContinuousOn F {τ | 0 < τ.im} → n77_nn_cuspGrowth k F → (∀ i, n77_pp_MockDW d (h i)) → (∀ i, K i ∈ n77_pp_KerW) → (∀ τ : ℂ, 0 < τ.im → f τ = F τ - ∑ i, h i τ * K i τ τ.im) → n77_pp_MockDW (d + 1) f"
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_theorem305b_depth1",
+     "part": "b, second part, for every holomorphic part",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PV274P.lean",
+     "line": 535,
+     "scope": "**Theorem 305 (b), depth one** (v274). Let `F̂ = f + Σ_ν h_ν K_ν(τ; y)` be a harmonic-type completion of depth `1`, with `h_ν` of depth `0` and kernels `K_ν` built from completely arbitrary weakly holomorphic shadows `g = P + a₀ + g⁰` (poles allowed at `∞` and at every finite cusp). Then every holomorphic part `f` has modular growth at every rational cusp `α`."
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_theorem305b_whole",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PV274P.lean",
+     "line": 555,
+     "scope": "**Theorem 305 (b)** (v274), both statements: modular growth at every rational cusp for every finite depth when the shadow factors are holomorphic at `∞` (`n77_pp_theorem305b`), and in depth `1` for arbitrary weakly holomorphic shadows (`n77_pp_theorem305b_depth1`, every holomorphic part)."
     }
    ],
    "parts_stated": [
