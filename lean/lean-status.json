@@ -9958,10 +9958,12 @@
    "v": 121,
    "kind": "Lemma",
    "label": "P102",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
+    "ii": "proved",
     "ii, with −Cl₂·cos ε + 0.04 for M_c": "proved",
+    "iii": "proved",
     "iii, the bound for G": "proved",
     "iv": "proved"
    },
@@ -9997,13 +9999,31 @@
      "file": "lean/MockTheta/N74MP102.lean",
      "line": 198,
      "scope": "**v121 Lemma P102 (ii).** Let `0 < arg x ≤ arctan ½` and `c` real with `−0.2/|t| ≤ c ≤ 0`. Then `|N_c| ≤ C·exp(Cl₂·cos ε/|t|)` and `|M_c| ≤ C·|t|^{−1/2}·exp((−Cl₂·cos ε + 0.04)/|t|)`, with `C` independent of `c` and `x` (`|x|` small). On a sector `ε₁ ≤ arg x ≤ arctan ½` (in particular on a fixed ray), `|A_c| + |B_c| ≤ C·exp(Cl₂·cos ε/|t|)` for these `c`, and `|a_{−r−1}| ≤ C·exp(Cl₂·cos ε/|t|)` for `0 ≤ r ≤ 0.4/|t|`."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemP102",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77DLemP102.lean",
+     "line": 36,
+     "scope": "**v121 Lemma P102.** (i) products against integrals on every ray, with `g₁(∞)`, `g₂(∞)`; (ii) the bounds for `N_c`, `M_c` at real `c ∈ [−0.2/|t|, 0]` and for `A_c`, `B_c`, `a_{−r−1}`; (iii) the bounds for `G(±1)`, `G′(±1)` on the radius; (iv) the determinant identity and the expressions of `A_c`, `B_c` by `M_c`, `N_c`."
+    },
+    {
+     "name": "MockTheta.N77.n77_P102_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77DP102.lean",
+     "line": 380,
+     "scope": "**v121 Lemma P102 (ii).** Let `0 < arg x ≤ arctan ½` and `c` real with `−0.2/|t| ≤ c ≤ 0`. Then `|N_c| ≤ C·exp(Cl₂·cos ε/|t|)` and `|M_c| ≤ C·|t|^{−1/2}·exp((−Cl₂ + 0.0371)·cos ε/|t|)`, with `C` independent of `c` and `x` (`|x|` small). On a sector `ε₁ ≤ arg x ≤ arctan ½` (in particular on a fixed ray), `|A_c| + |B_c| ≤ C·exp(Cl₂·cos ε/|t|)` for these `c`, and `|a_{−r−1}| ≤ C·exp(Cl₂·cos ε/|t|)` for `0 ≤ r ≤ 0.4/|t|`."
+    },
+    {
+     "name": "MockTheta.N77.n77_P102_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77DP102iii.lean",
+     "line": 430,
+     "scope": "**v121 Lemma P102 (iii).** For `arg x = π/2` (`p = −p₀`, `0 < p₀ < 1`) and `ε = ±1`: `|G(ε)| ≤ C·|t|^{−1}·e^{π²/(6|t|)}` and `|G′(ε)| ≤ C·|t|^{−2}·e^{11π²/(60|t|)}`."
     }
-   ],
-   "parts_stated": [
-    "ii",
-    "i",
-    "iii",
-    "iv"
    ]
   },
   {
