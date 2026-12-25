@@ -15291,7 +15291,9 @@
    "label": "41",
    "status": "partial",
    "parts": {
+    "given the census table, except irrationality": "proved",
     "given the census table, except irrationality and 1/240": "proved",
+    "given the census table, the value 1/240": "proved",
     "the analytic part": "proved",
     "the hypotheses of Theorems 176 and 177": "proved",
     "the limits at q = 1 for the 19 forms": "proved"
@@ -15328,6 +15330,22 @@
      "file": "lean/MockTheta/N77TC41.lean",
      "line": 87,
      "scope": "**v176 Corollary 41, with the census table.** (A) the analytic part `n77_hh_cor41`; (B) the census counts `n77_tt_counts41`: 916 = 300 + 228 + 194 + 194 (228 = 194 + 28 + 6), the same 19 forms in the families of Theorems 176, 177, 169, the 166 functions of Theorem 176 with `c = 2, 3` are exactly its functions of the class \"neither\", 361 = 181 + 166 + 14; (C) for every census function of the family `((−q), (−q); −, +)`: `f/ψ → 1/(1 + 2e^{−bv_c})` and `t·log|f| → k_c(v_c)` (Theorem 176); of `((−q), 1/(−q); −, +)`: `f → 2/3` (Theorem 177); with two factors `1/(−q)`: bounded on the radius with the limit `f°(1)` (Lemma P155); of `(1/(−q), (−q); −, +)`: `t·log|f| → k_c(v_c) = max H_odd`, `κ(1) = κ_term` (Theorem 169)."
+    },
+    {
+     "name": "MockTheta.N77.n77_uu_cor41_240",
+     "part": "given the census table, the value 1/240",
+     "status": "proved",
+     "file": "lean/MockTheta/N77UC41.lean",
+     "line": 117,
+     "scope": "**v176 Corollary 41, the value `1/240`.** Each of the 14 census functions of the class \"neither\" in the family `((−q), 1/(−q); +, +)` (Theorem 168) has the form `(1, −1, 2)` or `(1, −1, 3)`, is positive at `q = e^{−t}`, and `t·log f → max H_odd = π²/60`; so `κ(1) = (π²/60)/(4π²) = 1/240`. The census cell at `q = 1` is `1/240` for the six functions with `c = 2`; for the eight with `c = 3` the census recorded `20/4801` (within `10⁻⁶` of `1/240`, a fit with a large denominator)."
+    },
+    {
+     "name": "MockTheta.N77.n77_uu_cor41",
+     "part": "given the census table, except irrationality",
+     "status": "proved",
+     "file": "lean/MockTheta/N77UC41.lean",
+     "line": 156,
+     "scope": "**v176 Corollary 41, with the census table.** `n77_tt_cor41` (the analytic part, the census counts, the statements for every census function of the families of Theorems 176, 177, 169 and with two factors `1/(−q)`) together with `n77_uu_cor41_240`: the 14 functions of the class \"neither\" of Theorem 168 have `t·log f → π²/60`, so `κ(1) = 1/240`."
     }
    ]
   },
