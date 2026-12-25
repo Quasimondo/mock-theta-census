@@ -9551,6 +9551,7 @@
    "parts": {
     "a on the rays 1.107 ≤ α < π/2": "proved",
     "a on the rays 1.107 ≤ α < π/2, given Theorems 122, 123": "proved",
+    "b and c on the ray α = 1.107": "proved",
     "b and c on the ray α = 1.107 with o(1)": "proved",
     "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved",
     "c on the ray α = 1.107 with o(1)": "proved"
@@ -9595,6 +9596,14 @@
      "file": "lean/MockTheta/N74NT124.lean",
      "line": 219,
      "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.107` with `o(1)`.** On the ray `arg x = arctan ½` (`α = arctan 2`, `σ = −1`), for `ε = ±1`: `G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) → 1` and `G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) → 1`."
+    },
+    {
+     "name": "MockTheta.N77.n77_gg_M23bc",
+     "part": "b and c on the ray α = 1.107",
+     "status": "proved",
+     "file": "lean/MockTheta/N77GT124.lean",
+     "line": 271,
+     "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.107`.** On the ray `arg x = arctan ½` (`α = arctan 2`, `σ = −1`), for `ε = ±1` there are `K`, `δ` with, for `0 < ρ < δ`, `|G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` and `|G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` (`|t| = 2πρ`)."
     }
    ],
    "parts_stated": [
