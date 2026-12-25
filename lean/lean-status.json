@@ -16158,7 +16158,8 @@
    "parts": {
     "i": "proved",
     "ii": "proved",
-    "iii": "proved"
+    "iii": "proved",
+    "with the positive root in ii": "proved"
    },
    "decls": [
     {
@@ -16184,6 +16185,14 @@
      "file": "lean/MockTheta/N75FP177.lean",
      "line": 386,
      "scope": "Scope: `F` any field, `σ² = 1` (a sign); the equation `σx^α y^b = 1 + x` of the variable with the factor `1/(−q)` and its mirror `σX^{α−1}y^{−b}(1 + X) = 1`; the other equation contains `x^b = X^{−b}` literally. `ξ = [−x] + ε₂[−y]`, mirror element `ξ′ = −[−X] + ε₂[−y]`; that `ξ′ = ξ` in the Bloch group (`[1/z] = −[z]`, a five-term consequence) is formalised on `δ` and on the Bloch–Wigner function `D`. Not formalised: the Bloch group modulo five-term relations. [formalises: v183 Lemma P177 (iii)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_hh_lemmaP177",
+     "part": "with the positive root in ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77HP177.lean",
+     "line": 41,
+     "scope": "**v183 Lemma P177.** (i) For a solution `(x, y)` of `(1 + x)^{ε₁} = s₁x^a y^b`, `(1 + y)^{ε₂} = s₂x^b y^c` (`s₁, s₂` roots of unity) in a field `F`: `ε₁·(−x) ∧ (1 + x) + ε₂·(−y) ∧ (1 + y) = 0` in `Λ²(F^×) ⊗ ℚ`, i.e. `δξ = 0` for `ξ = ε₁[−x] + ε₂[−y]`; in one variable `(−x) ∧ (1 + x) = 0`. (ii) For `c ≥ 1`, `k_c(V) = −cV²/2 + Li₂(−e^{−V}) + π²/12` has its maximum on `V ≥ 0` at `v_c = −log y_c`, `y_c` the unique positive root of `y^c(1 + y) = 1` (it lies in `(0, 1)`), and `k_c(v_c) = π²/12 + L(−y_c)` with the Rogers dilogarithm `L`. (iii) The mirror `X = 1/x` maps `σx^α y^b = 1 + x` to `σX^{α−1}y^{−b}(1 + X) = 1`, and `δ` of the mirror element `−[−X] + ε₂[−y]` equals `δξ`; `D(−1/w) = −D(−w)` for the Bloch–Wigner function."
     }
    ]
   },
