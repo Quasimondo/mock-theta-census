@@ -41,12 +41,15 @@
 \newcommand{\Ic}{\mathcal{I}}
 \newcommand{\tH}{\widetilde{H}}
 \newcommand{\fF}{\mathfrak{F}}
+\newcommand{\sS}{\mathsf{S}}
+\newcommand{\sT}{\mathsf{T}}
+\newcommand{\cS}{\mathcal{S}}
 \newcommand{\todo}[1]{\par\smallskip\noindent\textsl{[Draft note: #1]}\par\smallskip}
 
 \title[A two-variable family containing the fifth-order mock theta functions, II]{A two-variable family containing the fifth-order mock theta functions, II: the modular group}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 25 December 2026. Sections 2 to 9 are written; the introduction and the later sections are not yet in this file.}
+\date{Draft in preparation, 25 December 2026. Sections 2 to 11 are written except for one subsection of Section 10; the introduction and the last section are not yet in this file.}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50, 39A13}
 \keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, holomorphic quantum modular forms, cocycles, Jacobi variable}
 
@@ -820,7 +823,176 @@ For $P=(a,c_0,x)$ with $x\in\C\setminus(-\infty,0]$ let $\nu(P)$ be given by \eq
 (i) The definitions agree on overlaps by Lemma \ref{lem:lines} (iv), the $t_n$ with $n\ge0$ are polynomials in $y$, and every $\kappa$ lies in some $\mathcal A_k$ by Lemma \ref{lem:lines} (ii). $J_k$ and $I$ are holomorphic by Lemma \ref{lem:lines} (iii) and Proposition \ref{prop:cont}, and entire in $v$; $\Phi_b(i\kappa/b)$ is meromorphic in $(\kappa,x)$ with the poles named \cite[Lemma 5.1]{I}. (ii) is Theorem \ref{thm:Y} with $k\ge0$.
 \end{proof}
 
-\todo{To be written: Section 10 (the full modular group; the fixed point $y=-q^{1/2}$), Section 11 (formalisation, computations, concordance).}
+\section{One frame and the full modular group}\label{sec:full}
+
+With the second variable the dual frame of Section \ref{sec:setting} is the frame itself at another point, and the inversion and the translation act on one frame. In this section and the next the two generators, as maps of points, are written $\sS$ and $\sT$; $\sT$ is the translation called $T$ in Sections \ref{sec:Tgamma} to \ref{sec:boundary}, and the letter $T$ stands for the number $e^{\pi i(2a-1)/x}$.
+
+\subsection{The frame, the action and the matrix of state integrals}
+For a point $P=(a,c_0,x)$ with $x\in\HH$ let $\zeta_1=e^{\pi ia_1}$, $\mu=e^{-2\pi ic_0}q^{-3/4}/\zeta_1$, and
+\[
+\bJ(P)=\begin{pmatrix}1&\fF(z,y;q)&\fF(zq,y;q)\\0&H(\zeta_1)&\mu\,H(\zeta_1q^{1/2})\\0&H(-\zeta_1)&-\mu\,H(-\zeta_1q^{1/2})\end{pmatrix},\qquad\det\bJ(P)=-2\mu .
+\]
+For $c_0=0$ this is $\bJ(a;x)$. In the coordinates $(a_0,\kappa,x)$ let
+\[
+\sS\cdot(a_0,\kappa,x)=\Bigl(\frac{a_0}x,\ \frac\kappa x,\ -\frac1x\Bigr),\qquad\sT\cdot(a_0,\kappa,x)=\bigl(a_0,\ \kappa+\tfrac12,\ x+1\bigr),
+\]
+that is $\sS\cdot(a,c_0,x)=\bigl((a-\frac12)/x+\frac12,\ (c_0+\frac12)/x+\frac12,\ -1/x\bigr)$ and $\sT\cdot(a,c_0,x)=(a,c_0,x+1)$. The map $\sS$ sends $(z,y,q)$ to $(-T,\ \tilde wp,\ p^2)$, and $\sT$ does not change $(z,y,q)$. Let $\sigma_x$ be the shift $a\mapsto a+x$, which changes neither $T$ nor $\tilde w$. With the functions of Proposition \ref{prop:M} let
+\[
+\bS_y(P)=\begin{pmatrix}1&\Jc(P)&\Jc(\sigma_xP)\\0&\Ic_0(P)&\Ic_0(\sigma_xP)\\0&\Ic_1(P)&\Ic_1(\sigma_xP)\end{pmatrix},\qquad R=\begin{pmatrix}1&0&0\\0&0&-\tilde w\\0&\tilde w\,p\,T&0\end{pmatrix},\qquad W(P)=R(P)\,\bS_y(P),
+\]
+and, with $\tilde\zeta_1=e^{\pi ia_1/x}$ and the constant $c$ of Section \ref{sec:setting},
+\[
+k=-\frac1{2\,\tilde w\,p^{1/2}\,\tilde\zeta_1},\qquad\delta_y=\nu(P)\,c\,e^{-\pi ia_1^2/(2x)},\qquad\Lambda_\sS(P)=\begin{pmatrix}1&0&0\\0&\rho&\rho\\0&-\rho&\rho\end{pmatrix},\quad\rho=\frac{\delta_y}{2k}.
+\]
+
+\begin{theorem}\label{thm:frame}
+\begin{itemize}
+\item[(i)] For $x\in\HH$ and all $(a,\kappa)\in\C^2$: $\ \bJ(\sS\cdot P)=\Lambda_\sS(P)\,\bJ(P)\,W(P)^{-1}$.
+\item[(ii)] For $x\in\HH$: $\ \bJ(\sT\cdot P)=C_T\,\bJ(P)$, with the constant matrix $C_T$ of Theorem \ref{thm:Tgamma}.
+\item[(iii)] $W$ is meromorphic in $(a,\kappa,x)$ on $\C\times\C\times(\C\setminus(-\infty,0])$, with poles at most at the poles of $\nu(P)$. Its determinant is $\nu(P)^2$ times an exponential function, and $W^{-1}$ is meromorphic with poles at most at the zeros of $\nu(P)$. These sets do not depend on $a$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(i) \emph{Rows 2 and 3 of $\bS_y$.} Let $\varrho=\nu(P)/(iPe^{-\pi ia_1})$. Then $\Ic_0(P)=\varrho$ times the function $\Ic_0$ of Section \ref{sec:setting} at $a_1$, and the same for $\Ic_1$; further $\nu(\sigma_xP)/\nu(P)=q^{-1/2}e^{-2\pi ic_0}$. So the lower block of $\bS_y(P)$ is $\varrho$ times the lower block of $\bS(a_1,x)$ times $\operatorname{diag}(1,e^{-2\pi ic_0})$. By the proof of Theorem \ref{thm:matrix} at $a_1$ it is $\delta_y\,\widetilde M(a_1)$ times the lower block of $\bJ(P)$; the factor $e^{-2\pi ic_0}$ is the one in $\mu$, and $\varrho\,\delta(a_1,x)=\delta_y$.
+
+\emph{Row 1.} Proposition \ref{prop:M} (ii) at $P$ and at $\sigma_xP$, with $\fF_1=\fF(-T,\tilde wp;p^2)$ and $\fF_2=\fF(-p^2T,\tilde wp;p^2)$:
+\[
+\bigl(1,\Jc(P),\Jc(\sigma_xP)\bigr)=\bigl(1,\fF(z),\fF(zq)\bigr)+\tilde w\,\fF_1\cdot(\text{row 3})-\tilde w\,p\,T\,\fF_2\cdot(\text{row 2}).
+\]
+\emph{Together,} as in Theorem \ref{thm:matrix}: $\bJt_y\,\bS_y=\operatorname{diag}(1,\delta_y,\delta_y)\,\bJ(P)$, where $\bJt_y$ has the first row $(1,\ \tilde wpT\,\fF_2,\ -\tilde w\,\fF_1)$ and the lower block $\widetilde M(a_1)^{-1}$.
+
+\emph{The matrix $\bJt_y$ is the frame at $\sS\cdot P$.} At $\sS\cdot P$ the nome is $p^2$, the first row of the frame is $(1,\fF_1,\fF_2)$, the number $a_1$ is $(a_1-1)/x$, so $\zeta_1$ becomes $\tilde\zeta_1p$, and $\mu$ becomes $\tilde\mu=-p^{-3/2}/(\tilde w\tilde\zeta_1)$. Multiplying $\bJ(\sS\cdot P)$ by $R$ from the right gives the first row of $\bJt_y$ and the rows $(0,\ \pm\tilde\mu\tilde wpT\,\tH(\pm\tilde\zeta_1p^2),\ -\tilde w\,\tH(\pm\tilde\zeta_1p))$. Half their difference and half their sum are $(0,\ \tilde\mu\tilde wpT\,\tH_e(\tilde\zeta_1p^2),\ -\tilde w\,\tH_o(\tilde\zeta_1p))$ and the same with $e$, $o$ exchanged. Since $T=p\,\tilde w\,\tilde\zeta_1^2$, we have $\tilde\mu\,p\,T=-p^{1/2}\tilde\zeta_1$, and these two rows are $-\tilde wp^{1/2}\tilde\zeta_1=1/(2k)$ times the rows of $\widetilde M(a_1)^{-1}$, see \eqref{eq:frames}. With $K=\bigl(\begin{smallmatrix}1&0&0\\0&k&-k\\0&k&k\end{smallmatrix}\bigr)$ this is $K\,\bJ(\sS\cdot P)\,R=\bJt_y$. Hence $K\,\bJ(\sS\cdot P)\,W(P)=\operatorname{diag}(1,\delta_y,\delta_y)\,\bJ(P)$, and $\Lambda_\sS=K^{-1}\operatorname{diag}(1,\delta_y,\delta_y)$.
+
+(ii) As in Theorem \ref{thm:Tgamma} (i): $z$, $y$ and $\zeta_1$ do not change, and the factors $i^{m^2}$ act on $H$ and on $q^{-3/4}$ as there.
+
+(iii) The first statement is Proposition \ref{prop:M} (i). From the proof of (i), $\det W=\det R\cdot\delta_y^2\cdot\det\bJ(P)/\det\widetilde M(a_1)^{-1}=\tilde w^2pT\cdot\delta_y^2\cdot(-2\mu)\,\tilde\zeta_1p^{1/2}$ for $x\in\HH$, and this continues to the cut plane. The entries of $W$ have at most simple poles at a pole of $\nu$, so the entries of the adjoint matrix have at most double poles there, and $W^{-1}$ is regular there.
+\end{proof}
+
+\begin{corollary}\label{cor:action}
+\begin{itemize}
+\item[(i)] $\sS^2\cdot(a_0,\kappa,x)=(-a_0,-\kappa,x)$, that is $(z,y)\mapsto(1/z,\,q/y)$, and $\sS^4=1$.
+\item[(ii)] $(\sT\sS\sT)(\sS\sT)=\tau_1\tau_x^{-1}\,\sS$, where $\tau_1:\kappa\mapsto\kappa+1$ and $\tau_x:\kappa\mapsto\kappa+x$. So $\sS$ and $\sT$ act on $x$ as $SL_2(\Z)$, and the relation $(TST)(ST)=S$ of that group holds on points up to a shift of $\kappa$ by the lattice $\Z+\Z x$. The shift $\tau_1$ does not change $y$, and $\tau_x$ replaces $y$ by $yq$.
+\item[(iii)] The points $\kappa=\frac x2$, $\kappa=\frac12$ and $\kappa=0$, where $y=-q$, $y=q^{1/2}$ and $y=-q^{1/2}$, are permuted: $\sS$ exchanges the first two (up to the lattice) and fixes the third, $\sT$ fixes the first and exchanges the other two.
+\end{itemize}
+\end{corollary}
+
+\begin{proof}
+Direct computation with the two maps. For (ii): $(\sT\sS\sT)(\sS\sT)\cdot(a_0,\kappa,x)=(a_0/x,\ (\kappa+1)/x+1,\ -1/x)$. For (iii): $\sS$ maps $\kappa=\frac x2$ to $\frac12$ and $\kappa=\frac12$ to $\frac1{2x}=-\frac12\cdot(-\frac1x)$, which is the first type up to the lattice at the image point; $\sT$ maps $\frac x2$ to $\frac{x+1}2$ and $0$ to $\frac12$.
+\end{proof}
+
+So the three kinds of series that occurred in Sections \ref{sec:setting} to \ref{sec:boundary}, namely $F$ (at $y=-q$), $\cW$ (at $y=q^{1/2}$ for the dual nome) and its image under the translation, are three points of one family, permuted like the three even theta characteristics; the group $\Gamma_0(2)$ of those sections is the stabiliser of the first.
+
+\subsection{Words}
+
+\begin{lemma}\label{lem:word2}
+Let $g=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)\in SL_2(\Z)$ with $C>0$, and $x_0=-D/C$. Let $n=\lceil A/C\rceil$ and $g'=\bigl(\begin{smallmatrix}C&D\\nC-A&nD-B\end{smallmatrix}\bigr)$. Then $g=T^n\,\sigma\,g'$ with $\sigma=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$, $g'\in SL_2(\Z)$, $0\le nC-A<C$, both rows of $g'$, as linear forms in $x$, are positive for $x>x_0$, and if $nC-A=0$ then $g'=T^D$. Repeating this gives a word $g=T^{n_k}\sigma T^{n_{k-1}}\sigma\cdots\sigma T^{n_0}$, and for the partial products $g_j=T^{n_{j-1}}\sigma\cdots\sigma T^{n_0}$ ($1\le j\le k$) both rows are positive linear forms for $x>x_0$; in particular $g_j\cdot x>0$ for real $x>x_0$.
+\end{lemma}
+
+\begin{proof}
+$\sigma g'=\bigl(\begin{smallmatrix}-(nC-A)&-(nD-B)\\C&D\end{smallmatrix}\bigr)$, and $T^n$ adds $n$ times the second row to the first. $\det g'=AD-BC$. The first row of $g'$ is $Cx+D$. The second is $n(Cx+D)-(Ax+B)$; at $x_0$ it equals $-(Ax_0+B)=1/C>0$, and its slope $nC-A$ is $\ge0$. If the slope is $0$, then $C(nD-B)=1$. Otherwise the lower form of $g'$ vanishes at a point $x_0'<x_0$, and the statement for $g'$ holds on the larger ray $x>x_0'$.
+\end{proof}
+
+\begin{theorem}\label{thm:words2}
+Let $g\in SL_2(\Z)$ with $C>0$ and the word of Lemma \ref{lem:word2}. For a point $P$ let $P_1=\sT^{n_0}\cdot P$, $P_{j+1}=\sT^{n_j}\sS\cdot P_j$, $\hat g\cdot P=\sT^{n_k}\sS\cdot P_k$, and
+\[
+\Omega_{\hat g}(P)=W(P_1)^{-1}\,W(P_2)^{-1}\cdots W(P_k)^{-1},\qquad\Lambda_{\hat g}(P)=C_T^{\,n_k}\,\Lambda_\sS(P_k)\,C_T^{\,n_{k-1}}\cdots\Lambda_\sS(P_1)\,C_T^{\,n_0}.
+\]
+\begin{itemize}
+\item[(i)] For $x\in\HH$ and all $(a,\kappa)$: $\ \bJ(\hat g\cdot P)=\Lambda_{\hat g}(P)\,\bJ(P)\,\Omega_{\hat g}(P)$.
+\item[(ii)] $\Omega_{\hat g}$ and $\Omega_{\hat g}^{-1}$ are meromorphic in $(a,\kappa,x)$ on $\C\times\C\times D_g$. The poles of $\Omega_{\hat g}$ are at most at the zeros, and those of $\Omega_{\hat g}^{-1}$ at most at the poles, of the functions $\nu(P_j)$; they do not depend on $a$, and for a point with $\kappa=\theta x+\theta'$, $\theta,\theta'$ real, they lie at real $x$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(i) Induction along the word with Theorem \ref{thm:frame} (i), (ii). (ii) The second entry of $P_j$ is $g_j\cdot x$, a real M\"obius map of $x$. It maps non-real $x$ to non-real points, and by Lemma \ref{lem:word2} it maps real $x>-D/C$ to positive numbers, and its pole is at most $-D/C$. So $x\mapsto P_j$ is holomorphic on $D_g$ with values in the cut plane, and Theorem \ref{thm:frame} (iii) applies. The $\kappa$-coordinate of $P_j$ is $(\kappa+\alpha_jx+\beta_j)/(c_jx+d_j)$ with $\alpha_j,\beta_j\in\frac12\Z$ and the lower row $(c_j,d_j)$ of $g_j$; a zero or pole of $\nu(P_j)$ is a solution of $\kappa_j=\pm\bigl((m+\frac12)\,g_j\cdot x+n+\frac12\bigr)$, which for $\kappa=\theta x+\theta'$ is an equation in $x$ with real coefficients of degree at most $1$.
+\end{proof}
+
+For $\gamma$ the word is $\sT\sS\sT^2\sS\sT$, the word of Theorem \ref{thm:across}; but the two products of matrices are different, $W(P_1)^{-1}W(P_2)^{-1}$ here and $\bS(P_1)^{-1}\bS^c(P_1')$ there. In Sections \ref{sec:across} and \ref{sec:group} only the matrix $\bS$ of the type $y=-q$ was used, and every second inversion had to be written through the reflected matrix. Here $W$ exists at every point.
+
+\todo{To be added here, after the check of the project note on the cocycle for general $y$: the rational matrices of the lattice shifts, the uniqueness lemma for general $y$, the formula for $W^{-1}$ as a reflected $W$, the cocycle property for the full group and the relation to $\Omega_g$ of Section \ref{sec:group}.}
+
+\section{The fixed point: $\varphi_0$ and $\varphi_1$}\label{sec:fixed}
+
+The point $\kappa=0$, where $y=-q^{1/2}$, is fixed by $\sS$. It lies outside $\Xi(x)$ for every $x$: a line can pass between the kernel poles $s_{-1}=-ib$ and $s_0=0$. Let $r=q^{1/2}=e^{\pi ix}$, $\tilde r=p=e^{-\pi i/x}$, and
+\[
+U(z;r)=\fF(z,-r;r^2)=\sum_{n\ge0}z^n\,r^{n(n+1)}\,(-r;r^2)_n,\qquad\mathbf U(a_0;x)=\bJ\bigl(a_0+\tfrac12,\,-\tfrac x2,\,x\bigr),
+\]
+the frame with the first row $(1,U(z;r),U(zr^2;r))$. With the fifth-order mock theta functions $\varphi_0(r)=\sum_{n\ge0}r^{n^2}(-r;r^2)_n$ and $\varphi_1(r)=\sum_{n\ge0}r^{(n+1)^2}(-r;r^2)_n$,
+\[
+U(1/r;r)=\varphi_0(r),\qquad r\,U(r;r)=\varphi_1(r),\qquad U(z;r)=\cW(-z;-r).
+\]
+
+\begin{proposition}\label{prop:fixed}
+For $x\in\HH$ and all $a_0$, with $W$ and $\Lambda_\sS$ at the point $(a_0+\frac12,-\frac x2,x)$:
+\[
+\mathbf U(a_0/x;\,-1/x)=\Lambda_\sS\;\mathbf U(a_0;x)\;W^{-1},\qquad\mathbf U(a_0;x+2)=\mathbf U(a_0;x),
+\]
+and $W$, $W^{-1}$ are holomorphic in $(a_0,x)$ for $x\in\C\setminus(-\infty,0]$. So the frame of $U$ is mapped to itself by the group generated by $x\mapsto-1/x$ and $x\mapsto x+2$, with matrices of state integrals.
+\end{proposition}
+
+\begin{proof}
+Theorem \ref{thm:frame} (i) at $\kappa=0$; $\Phi_b(0)$ has neither a zero nor a pole. For the second statement, $\sT^2$ maps the point to $(a_0+\frac12,-\frac x2,x+2)$, which is the point of $\mathbf U(a_0;x+2)$ with $c_0$ raised by $1$; by Theorem \ref{thm:frame} (ii), $\bJ(\sT^2\cdot P)=C_T^2\,\bJ(P)$, and $C_T^2$ exchanges the rows $2$ and $3$, as does the change of $c_0$ by $1$ (which replaces $(\zeta_1,\mu)$ by $(-\zeta_1,-\mu)$).
+\end{proof}
+
+Let $s_1,s_2$ be as in \cite[Section 2.6]{I}, $\cS=\frac2{\sqrt5}\bigl(\begin{smallmatrix}s_2&s_1\\s_1&-s_2\end{smallmatrix}\bigr)$, so that $\cS^2=1$, and for $\tau\in\HH$ let
+\[
+\widetilde\Phi(\tau)=\begin{pmatrix}r^{-1/120}\,\varphi_0(r)\\r^{-49/120}\,\varphi_1(r)\end{pmatrix},\qquad r=e^{\pi i\tau},
+\]
+with $r^\alpha=e^{\pi i\tau\alpha}$. In the next theorem the modulus is called $\tau$, so $b=\tau^{1/2}$, $q=e^{2\pi i\tau}=r^2$ and $p=e^{-\pi i/\tau}$.
+
+\begin{theorem}\label{thm:phi}
+For $\tau\in\HH$,
+\begin{equation}\label{eq:philaw}
+\widetilde\Phi(\tau)=(-i\tau)^{-1/2}\;\cS\;\widetilde\Phi(-1/\tau)+N(\tau),
+\end{equation}
+where:
+\begin{itemize}
+\item[(i)] $N$ is the pair of kernel integrals over a line that passes between $-ib$ and $0$,
+\[
+N(\tau)=\frac ib\;p^{-1/24}\begin{pmatrix}q^{1/60}\,J_0(1/b)\\q^{19/60}\,J_0(b+1/b)\end{pmatrix},\qquad J_0(v)=\int_L\frac{e^{-\pi is^2+2\pi vs}}{\Phi_b(s)\,(1-e^{2\pi s/b})}\,ds ;
+\]
+\item[(ii)] with $t=2\pi i/(\tau-1)$, the Mordell integrals $\mathbf L(\alpha)=\bigl(L(\frac25,\alpha),\,L(\frac15,\alpha)\bigr)^{\!\top}$ of \cite[Section 2.6]{I}, $D=\operatorname{diag}(e^{-11\pi i/30},e^{\pi i/30})$ and $D_1=\operatorname{diag}(e^{\pi i/120},e^{49\pi i/120})$,
+\[
+N(\tau)=\frac{\sqrt{15}\;t}\pi\;\cS\,D_1\,\cS\,\Bigl[e^{\pi i/4}\,D\,\mathbf L(10t)-i\,(-i\tau)^{1/2}\,\mathbf L(10\tau t)\Bigr].
+\]
+\end{itemize}
+Part (i) is proved given \cite[Theorem 2.6 (i)]{I}, and part (ii) given \cite[Theorem 2.6 (ii), (iii)]{I}.
+\end{theorem}
+
+\begin{proof}
+(i) We use Theorem \ref{thm:Y} with $k=0$ at the point $(a,c_0,x)=(1-\frac\tau2,-\frac\tau2,\tau)$ and at $a+\tau$. There $\kappa=0$, $y=-r$, $\tilde w=-1$, $z=1/r$ respectively $r$, $a_1=1$ respectively $1+\tau$, and $T=-1/p$. So $\tilde wpT=1$, the dual series are $\fF(1/p,-p;p^2)=\varphi_0(p)$ and $\fF(p,-p;p^2)=\varphi_1(p)/p$, and
+\begin{align*}
+\varphi_0(r)&=\nu\,\bigl[J_0(1/b)+I(0)\,\varphi_0(p)+I(1/b)\,\varphi_1(p)/p\bigr],\\
+\varphi_1(r)/r&=\nu\,\bigl[J_0(b+1/b)+I(b)\,\varphi_0(p)+I(b+1/b)\,\varphi_1(p)/p\bigr].
+\end{align*}
+In \eqref{eq:nu}, $e^{-\pi ia}=-q^{1/4}$, $e^{\pi ic_0^2/\tau}=q^{1/8}$ and $e^{-2\pi iac_0/\tau}=-q^{-1/4}$, and $\nu$ is the same at $a$ and $a+\tau$; so $\nu=i\,\Phi_b(0)/b$. Further $\Phi_b(0)=q^{1/48}p^{-1/24}$: the squares agree by \cite[Lemma 3.1 (i)]{I}, both sides are holomorphic without zeros on $\HH$, and both are $1$ at $\tau=i$. The four state integrals are given by \cite[Theorem 2.6 (i)]{I}. Collecting the powers, with $i\,e^{-\pi i/4}/b=(-i\tau)^{-1/2}$, $\frac1{48}-\frac1{60}=\frac1{240}$, $\frac1{30}-\frac1{24}=-\frac1{120}$, $\frac{19}{30}-\frac1{24}-1=-\frac{49}{120}$ and $\frac12+\frac1{48}-\frac{19}{60}=\frac{49}{240}$, gives \eqref{eq:philaw} with the $N$ of (i).
+
+(ii) The second and the fourth formula of \cite[Theorem 2.6 (ii)]{I} at a modulus $x\in\HH$ are, in vector form,
+\[
+\widehat\Psi(x)=-M(x)+2\,(\pi/t_x)^{1/2}\,\cS\,\widehat\Phi(x),\qquad t_x=-2\pi ix,
+\]
+where, at $q=e^{2\pi ix}$ and $p=e^{-\pi i/x}$,
+\[
+\widehat\Psi=\begin{pmatrix}2q^{11/60}\psi_1(q)\\2q^{-1/60}\psi_0(q)\end{pmatrix},\qquad\widehat\Phi(x)=\begin{pmatrix}p^{-1/120}\varphi_0(-p)\\p^{-49/120}\varphi_1(-p)\end{pmatrix},\qquad M=\begin{pmatrix}M_1\\M_0\end{pmatrix}.
+\] Take $x=1/(1-\tau)$; then $x$ and $x-1=\tau/(1-\tau)$ are in $\HH$, and $t_x=t$, $t_{x-1}=\tau t$. At $x$ we have $-p=r$ and $p^\alpha=r^\alpha e^{-\pi i\alpha}$, so $\widehat\Phi(x)=D_1\widetilde\Phi(\tau)$; at $x-1$ we have $-p=\tilde r=e^{-\pi i/\tau}$ and $p^\alpha=\tilde r^\alpha e^{\pi i\alpha}$, so $\widehat\Phi(x-1)=D_1^{-1}\widetilde\Phi(-1/\tau)$. The functions $\psi_0,\psi_1$ depend on $q$ only, so $\widehat\Psi(x-1)=D\,\widehat\Psi(x)$. Eliminating $\widehat\Psi$, with $(t_{x-1}/t_x)^{1/2}=\tau^{1/2}$,
+\[
+\widetilde\Phi(-1/\tau)=\tau^{1/2}\,D_1\cS D\cS D_1\,\widetilde\Phi(\tau)+\tfrac12\,(\tau t/\pi)^{1/2}\,D_1\cS\,\bigl[M(x-1)-D\,M(x)\bigr].
+\]
+A computation in the field of the $240$-th roots of unity gives $D_1\cS D\cS D_1=e^{-\pi i/4}\cS$. So the linear part is $(-i\tau)^{1/2}\cS$, the inverse of the one in \eqref{eq:philaw}, and $N=-(-i\tau)^{-1/2}\,\frac12(\tau t/\pi)^{1/2}\,\cS D_1\cS\,[M(x-1)-DM(x)]$. By \cite[Theorem 2.6 (iii)]{I}, $M(x)=(60t/\pi)^{1/2}\mathbf L(10t)$ and $M(x-1)=(60\tau t/\pi)^{1/2}\mathbf L(10\tau t)$, and $(-i\tau)^{-1/2}\tau=i(-i\tau)^{1/2}$, $(-i\tau)^{-1/2}\tau^{1/2}=e^{\pi i/4}$.
+\end{proof}
+
+\begin{remark}\label{rem:phi}
+(a) The same four numbers that make the laws of $\psi_0$, $\psi_1$ classical in Part I, the state integrals at volume zero, appear at the fixed point, and the mixing matrix is the $S$-matrix of the Rogers--Ramanujan pair itself. In the matrix form, \eqref{eq:philaw} is the first row of Proposition \ref{prop:fixed} at $z=1/r$; the lower block of $W$ there is elementary.
+
+(b) Comparing (i) and (ii): the kernel integrals with the kernel $1/(1-e^{2\pi s/b})$ at $v=1/b$ and $v=b+1/b$ are combinations of Mordell integrals at the two moduli $t$ and $\tau t$. The step ``$\psi_0,\psi_1$ depend on $q$ only'' in the proof of (ii) is the law of the type $y=-q$ under the translation; so (ii) is the relation $\sigma T\sigma=T^{-1}\sigma T^{-1}$ of the modular group, read on the three types of Corollary \ref{cor:action} (iii).
+
+(c) Applying \eqref{eq:philaw} at $\tau$ and at $-1/\tau$ gives $N(\tau)=-(-i\tau)^{-1/2}\,\cS\,N(-1/\tau)$. Together with $\widetilde\Phi(\tau+2)=\operatorname{diag}(e^{-\pi i/60},e^{-49\pi i/60})\,\widetilde\Phi(\tau)$ this says that $\widetilde\Phi$ is a vector-valued mock modular object of weight $\frac12$ on the theta group, with $N$ as its period function for the inversion.
+\end{remark}
+
+\todo{The comparison of \eqref{eq:philaw} with the law of $\varphi_0,\varphi_1$ in the literature waits for the answer to item 8 of reading request L14.}
+
+\todo{To be written: Section 12 (formalisation, computations, concordance).}
 
 \begin{thebibliography}{GGMW}
 \bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, Comm. Math. Phys. 406 (2025), Paper No.~20; arXiv:2111.04763.

@@ -1,13 +1,13 @@
 PASS  1. Lemma 9.1 (i): a line exists exactly outside the sector (198 samples)  (largest error 0.0)
-    c0 = (0.07 - 0.04j)  kappa = (0.17 + 0.26j)  difference 9.73e-32
+    c0 = (0.07 - 0.04j)  kappa = (0.17 + 0.26j)  difference 3.27e-31
     c0 = (-0.1 - 0.3j)  kappa = (0.0 + 0.0j)  difference 1.01e-31
-    c0 = (0.4 - 0.3j)  kappa = (0.5 + 0.0j)  difference 9.92e-31
-    c0 = (0.4 + 0.3j)  kappa = (0.5 + 0.6j)  difference 1.22e-30
-PASS  2. Theorem 9.3 with k = 0 at four values of the second variable  (largest error 1.22e-30)
-PASS  3. Theorem 9.3 with k = 1 and k = -1  (largest error 2.2e-26)
-PASS  4. Proposition 9.4 (ii) at a point of A_2 outside A_1  (largest error 2.39e-31)
+    c0 = (0.4 - 0.3j)  kappa = (0.5 + 0.0j)  difference 8.01e-31
+    c0 = (0.4 + 0.3j)  kappa = (0.5 + 0.6j)  difference 4.96e-31
+PASS  2. Theorem 9.3 with k = 0 at four values of the second variable  (largest error 8.01e-31)
+PASS  3. Theorem 9.3 with k = 1 and k = -1  (largest error 2.66e-31)
+PASS  4. Proposition 9.4 (ii) at a point of A_2 outside A_1  (largest error 2.25e-30)
 failures: 0
 
-real	2m25.873s
-user	2m25.644s
-sys	0m0.016s
+real	1m20.703s
+user	1m20.374s
+sys	0m0.032s

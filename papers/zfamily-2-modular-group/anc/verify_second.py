@@ -2,8 +2,8 @@
 
 A point is P = (a, c0, x); kappa = c0 + x/2, a1 = a - c0, y = -q e^(2 pi i c0), w~ = e^(2 pi i c0/x),
 T = e^(pi i (2a - 1)/x). The kernel integral J_k is taken over a line of direction e^(-i delta) and height h0 that
-passes between the kernel poles s_(k-1) and s_k and above -c_b; the program chooses delta with the widest window of
-heights and puts the line in the middle (uniform break points for the quadrature).
+passes between the kernel poles s_(k-1) and s_k and above -c_b; among the directions with a wide window of heights
+the program takes the one with the fastest decay and puts the line in the middle (uniform break points).
  1. Lemma 9.1 (i): for random kappa, x a line admissible for the strip k is found by the search exactly when
     kappa + k x is outside the sector Xi(x) (200 samples; samples closer than 0.02 to the boundary are skipped).
  2. Theorem 9.3, k = 0: c0 = 0.07 - 0.04 i (line through 0 admissible); kappa = 0 (y = -q^(1/2), the fixed point of
@@ -11,7 +11,7 @@ heights and puts the line in the middle (uniform break points for the quadrature
  3. Theorem 9.3 with k = 1 and k = -1 at kappa = 0.2 + 0.1 i (the sums over n >= 1 and n >= -1).
  4. Proposition 9.4: at kappa = -1.1 x - 1, which lies in A_2 and not in A_1, the function J(P) defined with k = 2
     satisfies the formula (ii).
-Usage: python3 verify_second.py        (about 2 minutes)
+Usage: python3 verify_second.py        (about 1.5 minutes)
 """
 import random
 import mpmath as mp
@@ -112,12 +112,18 @@ def window(kappa, x, k, delta):
     lo = max(h(I1 * (kappa + (k - 1) * x) / b), h(-cb)); hi = h(I1 * (kappa + k * x) / b)
     return lo, hi
 def best_line(kappa, x, k, n=60):
-    beta = abs(mp.arg(mp.sqrt(x))); best = None
+    """(width, delta, h0) of a line admissible for the strip k, or None. Among the directions whose window of
+    heights is at least half as wide as the widest one, the direction with the largest sin(2 delta) is taken:
+    the integrand decays like exp(-pi sin(2 delta) r^2) along the line, and a very small delta makes the
+    quadrature lose all digits."""
+    beta = abs(mp.arg(mp.sqrt(x))); cand = []
     for i in range(1, n):
         delta = (pi / 2 - beta) * i / n
         lo, hi = window(kappa, x, k, delta)
-        if hi > lo and (best is None or hi - lo > best[0]): best = (hi - lo, delta, (lo + hi) / 2)
-    return best
+        if hi > lo: cand.append((hi - lo, delta, (lo + hi) / 2))
+    if not cand: return None
+    wmax = max(c[0] for c in cand)
+    return max((c for c in cand if c[0] >= wmax / 2), key=lambda c: mp.sin(2 * c[1]))
 def Jk(Pt, k, v):
     S = Pt.S; width, delta, h0 = best_line(Pt.kappa, Pt.x, k)
     assert width > mp.mpf("0.05"), "window of heights too narrow"

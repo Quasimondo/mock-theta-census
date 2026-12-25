@@ -1,0 +1,11 @@
+PASS  1. Theorem 10.1 (i), (ii) at a general point  (largest error 5.82e-29)
+PASS  2. Theorem 10.4 (i) for (1 0; 2 1), word T S T^2 S T  (largest error 2.67e-30)
+PASS  3. Proposition 11.1: the frame of U under x -> -1/x and x -> x + 2  (largest error 5.45e-27)
+PASS  4a. Theorem 11.2 (i): the law of phi_0, phi_1 with the two kernel integrals  (largest error 2.96e-31)
+PASS  4b. Theorem 11.2 (ii): the same N from Mordell integrals  (largest error 1.63e-31)
+PASS  4c. D_1 S D S D_1 = e^(-pi i/4) S  (largest error 2.2e-31)
+failures: 0
+
+real	1m35.506s
+user	1m35.365s
+sys	0m0.012s
