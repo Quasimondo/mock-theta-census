@@ -138,7 +138,7 @@ root = mp.findroot(lambda s: s*(1 + s*s) - 18, 2.5)
 chk = [gmax < 0.3975, abs(gmax - 0.397152) < 2e-6, abs(smax - 2.517) < 2e-3, abs(mneed - 0.395264) < 2e-6, abs(root - 2.4937) < 1e-4,
        Vf/2 - 2*(Vf/36 - d0) <= 0.4525, 0.3975/math.cos(math.radians(30) + 1e-8) <= 0.4590, (-1.2*math.cos(math.atan(0.35)) + (2*math.pi - (math.pi/2 + 0.75))*math.sin(math.atan(0.35))) >= 0.1763 - 1e-4,
        (math.pi/2 - 1.54)*math.sin(math.atan(0.35)) >= 0.0101, float(Va.mid())/(math.pi/3)**2 - 0.9255 < 1e-4, abs(math.degrees(math.atan(4/3*Vf/(math.pi/3)**2)) - 50.98) < 0.01]
-report(f'P285 (f), facts: max gamma = {gmax:.6f} at {smax:.3f}, max m need = {mneed:.6f} at the root {mp.nstr(root, 5)} of s(1+s^2) = 18; the bounds 0.4525, 0.4590, 0.1763, 0.0102; 0.9255 and 50.98 deg', all(chk), f'{chk.count(False)} false')
+report(f'P285 (f), facts: max gamma = {gmax:.6f} at {smax:.3f}, max m need = {mneed:.6f} at the root {mp.nstr(root, 5)} of s(1+s^2) = 18; the bounds 0.4525, 0.4590, 0.1763, 0.0101 (tested as such; the text had 0.0102, corrected 25 Dec); 0.9255 and 50.98 deg', all(chk), f'{chk.count(False)} false')
 # ---------------------------------------------------------------- B
 print('Part B. the exponents of Theorem 236')
 R = 0.48; k1, k2, kJ, sc = 0.05, 0.13, Vf**0.5/12, 5.5

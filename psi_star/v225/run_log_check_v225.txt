@@ -5,7 +5,7 @@ OK   P285 (c): on Gamma_R, r <= 16: |f| >= 0.46937, arg f in [59.923, 65.684] de
     f at 688746 nodes in 0 s (double precision; the series for Li2 agrees with mpmath to 2e-16 at five points)
 OK   P285 (d) (K): 688746 nodes, 383279 candidates, 41535764 pairs with sigma; smallest D = 0.0408, smallest D minus the allowances = 0.0335 at sigma = 0.350, u-hat = 0.455+0.152j; no pairs beyond sigma = 1.966
 OK   P285 (e): the margins (e1)..(e7) with my allowances: 0.0321, 0.0655, 0.0630, 0.0951, 0.0075, 0.2120, 0.3090 (text 0.0321, 0.0655, 0.063, 0.0951, 0.0075, 0.212, 0.309); each above its constant
-OK   P285 (f), facts: max gamma = 0.397152 at 2.517, max m need = 0.395264 at the root 2.4937 of s(1+s^2) = 18; the bounds 0.4525, 0.4590, 0.1763, 0.0102; 0.9255 and 50.98 deg  0 false
+OK   P285 (f), facts: max gamma = 0.397152 at 2.517, max m need = 0.395264 at the root 2.4937 of s(1+s^2) = 18; the bounds 0.4525, 0.4590, 0.1763, 0.0101 (tested as such; the text had 0.0102, corrected 25 Dec); 0.9255 and 50.98 deg  0 false
 Part B. the exponents of Theorem 236
     sigma<=0: 0.05469
     sigma>=20: 0.05350
