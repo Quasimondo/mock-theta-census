@@ -30772,9 +30772,18 @@
    "label": "P374",
    "status": "partial",
    "parts": {
+    "ii": "proved",
     "iii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_oo_P374_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP374R.lean",
+     "line": 210,
+     "scope": "**v275 Lemma P374 (ii)** (the `S⁴ = I` relation on `ℍ⁺`): `Λ_S(S³P)Λ_S(S²P)Λ_S(SP)Λ_S(P) = I₃` and `Ω_S(P)Ω_S(SP)Ω_S(S²P)Ω_S(S³P) = I₃`, with `Λ_S = K⁻¹Δ_y = 1 ⊕ (δ_y/2k)[1, 1; −1, 1]` and `Ω_S = W⁻¹`."
+    },
     {
      "name": "MockTheta.N77.n77_oo_P374_iii",
      "part": "iii",
