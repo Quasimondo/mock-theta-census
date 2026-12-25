@@ -15133,6 +15133,7 @@
    "status": "partial",
    "parts": {
     "a": "proved",
+    "a and c": "proved",
     "a for N = 2 and N = 4": "proved"
    },
    "decls": [
@@ -15151,6 +15152,14 @@
      "file": "lean/MockTheta/N75UM51d.lean",
      "line": 138,
      "scope": "**v175 Observation M51** (a): for every even `N = 2M ≤ 120` and every primitive root of unity `p` of order `N` (in particular `p = ζ̄`), `0 ≤ s < N`, `k ∈ ℤ`: `T_s(k; p) = 0` exactly in the cases of Theorem 173 (iv) (`s = 0` with `k` odd; if `4 ∣ N`, `s = N − 1` with `k ≡ N/2` or `N/2 − 1 mod N`). Hence for `N ≤ 120` these are all zeros of `Ξ_{2i,2j}(ζ)`, and for `i, j ∈ {0, 1, 2}` (members `𝔉(2i, 2j)`): `Ξ_{2i,2j}(ζ) = 0` only for d1243 = `𝔉(2, 2)` at `N = 2`; for the sign twist (`Ξ⁻_{2i,2j} = Ξ_{2i+N,2j}`): only `(2i, 2j) = (0, 2)` (d1187), `(4, 2)` (d1315) at `N = 2`, `(2, 2)` (d1254), `(2, 4)` (d1279) at `N = 4`, `(4, 2)` (d1315) at `N = 6`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ll_obsM51ac",
+     "part": "a and c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77LM51.lean",
+     "line": 37,
+     "scope": "**v175 Observation M51** (a) and (c). (a) as in `n75_u_obsM51a`: for every even `N = 2M ≤ 120` the zeros of `T_s(k; ζ̄)` (`0 ≤ s < N`) are exactly those of Theorem 173 (iv), with the consequences for `Ξ` and the census members. (c) At every primitive root `ζ` of even order `N = 2M ≤ 16`: Theorem 173 (ii) `Ξ_{i,j} = (−x)^s T_s(−i; ζ̄)Ξ_{0,0}` for `N ∣ s + i + j`, and (iii) the closed form of `Ξ_{0,0}`; and the limits of Theorem 174 at `q = −e^{−t}`."
     }
    ],
    "parts_stated": [
