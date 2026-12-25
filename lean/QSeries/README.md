@@ -954,6 +954,10 @@ RogersRamanujan, never `MockTheta`.
   `c ≥ 0`, on `n ∈ ℤ`: a real solution bounded on `ℕ` with `f(n) → 0` as `n → −∞` vanishes
   (`eq_zero_of_two_add_mul`; positive values propagate to `−∞`, since `f(n) > 0`,
   `f(n + 1) > f(n)` would force linear growth).
+- `BetaKernel.lean`: the Beta integral
+  `∫₀¹ y^{2m}(1 − y²)^i dy = (2m − 1)!!·2^i·i!/(2m + 2i + 1)!!` (`integral_pow_mul_one_sub_sq_pow`),
+  and the expansion of `∫₀¹ K(yw, (1 − y²)w²/2) dy` as `w → 0⁺` for `K` holomorphic on a bidisc,
+  with the coefficients `[p^a][x^b]K` and the Beta integrals (`betaKernel_expansion`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

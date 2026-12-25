@@ -2076,3 +2076,11 @@ public import MockTheta.N77AC90
 public import MockTheta.N77ECore
 public import MockTheta.N77EP285e
 public import MockTheta.N77EP285
+public import MockTheta.N77DMorse
+public import MockTheta.N77DPhase
+public import MockTheta.N77DBorel
+public import MockTheta.N77DCoeff
+public import MockTheta.N77DP298
+public import MockTheta.N77DField
+public import MockTheta.N77DExist
+public import MockTheta.N77DLemP298

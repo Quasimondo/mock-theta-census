@@ -23793,8 +23793,9 @@
    "v": 230,
    "kind": "Lemma",
    "label": "P298",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, at the conjugate saddle": "proved",
     "b": "proved",
     "c": "proved"
@@ -23823,12 +23824,23 @@
      "file": "lean/MockTheta/N76MP298.lean",
      "line": 200,
      "scope": "**Lemma P298 (a)** of v230 at the conjugate saddle: `T^σ_j = ϱ_j(−1/φ)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemP298_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77DLemP298.lean",
+     "line": 37,
+     "scope": "**Lemma P298 (a)** of v230: there are `ϱ_j ∈ 𝕂 = ℚ[y, (1 + y/2)^{−1}]`, `ϱ₀ = 1`, depending only on `j`, with `T_j = 𝔟*_jΓ(j + ½)/(𝔟*_0Γ(½)) = ϱ_j(y*)` in every setting."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemP298",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77DLemP298.lean",
+     "line": 58,
+     "scope": "**Lemma P298** of v230: (a) as in `n77_lemP298_a`; (b) `e^{τ/8}Σϱ_j(y)τ^j = Σc_j(y)τ^j` (for every `y`, in particular `y = φ` and `y = −1/φ`); (c) `Σϱ_j(−1/φ)τ^j = e^{−τ/4}Σϱ_j(φ)(−τ)^j`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {

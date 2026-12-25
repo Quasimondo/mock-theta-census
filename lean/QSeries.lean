@@ -407,6 +407,7 @@ public import QSeries.Analytic.PrimitiveStepSums
 public import QSeries.Analytic.DilationVanishZpow
 public import QSeries.AppellLerch.RankBilateral
 public import QSeries.Analytic.RecurrenceMaxPrinciple
+public import QSeries.Analytic.BetaKernel
 
 /-!
 # QSeries
