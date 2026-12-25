@@ -2285,3 +2285,4 @@ public import MockTheta.N77TCensusCounts
 public import MockTheta.N77TC41
 public import MockTheta.N77TC43
 public import MockTheta.N77UC41
+public import MockTheta.N77UM39
