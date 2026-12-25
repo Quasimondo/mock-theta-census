@@ -49,23 +49,77 @@
 \title[A two-variable family containing the fifth-order mock theta functions, II]{A two-variable family containing the fifth-order mock theta functions, II: the modular group}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 25 December 2026. Sections 2 to 11 are written except for one subsection of Section 10; the introduction and the last section are not yet in this file.}
+\date{Draft in preparation, 25 December 2026. All sections are written except for one subsection of Section 10; passages that wait for a check or for a reading are marked as draft notes.}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50, 39A13}
 \keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, holomorphic quantum modular forms, cocycles, Jacobi variable}
 
 \begin{document}
 
 \begin{abstract}
-The first part of this series proved an exact formula for the family $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$, which contains Ramanujan's fifth-order mock theta functions $\psi_1$ and $\psi_0$: a state integral of Faddeev's quantum dilogarithm with a kernel, plus state integrals times series of the same kind at the dual nome. Here the six state integrals at the arguments $z$ and $zq$ are assembled into one $3\times3$ matrix $\mathbf S$, which is the quotient of a frame of $q$-series with first row $(1,F(z;q),F(zq;q))$ by a frame of series in the dual nome. \emph{[The abstract will be completed with the later sections: the action of $\Gamma_0(2)$ with a cocycle of state integrals, its exact domain, the second Jacobi variable and the full modular group.]}
+The first part of this series proved an exact formula for the family $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$, which contains Ramanujan's fifth-order mock theta functions $\psi_1$ and $\psi_0$: a state integral of Faddeev's quantum dilogarithm with a kernel, plus state integrals times a series in the dual nome. Here the state integrals at $z$ and $zq$ are assembled into a $3\times3$ matrix, which is the quotient of a frame of $q$-series with first row $(1,F(z;q),F(zq;q))$ by a frame of series in the dual nome. Under the group $\Gamma_0(2)$, acting on $z=e^{2\pi ia}$ as on a Jacobi variable, the frame is multiplied by a cocycle of state integrals. The cocycle of an element with lower row $(C,D)$ is holomorphic on the plane cut along $Cx+D\le0$; for the generator $x\mapsto x/(1+2x)$ this domain is shown to be exact. With a second variable $y$ in place of $-q$ in the Pochhammer symbol the exact formula holds for the whole family, the dual series is the same function at the dual point, and the full modular group acts on one frame. At the fixed point $y=-q^{1/2}$ of the inversion the frame contains the mock theta functions $\varphi_0$, $\varphi_1$, and their transformation law is obtained with the remainder as a pair of state integrals with a kernel.
 \end{abstract}
 
 \maketitle
 
 \section{Introduction}
 
-\todo{To be written when the statements of Sections 6 and later are in the file, and with the answers to the reading request L14 and the search request S8 of the project repository (the frame of Garoufalidis and Zagier, what is proved for the figure-eight knot, and whether a cocycle of state integrals with a Jacobi variable has appeared).}
+\subsection{The subject}
+Part I of this series \cite{I} studied the family
+\[
+F(z;q)=\sum_{n\ge0}z^n\,q^{n(n+1)/2}\,(-q;q)_n ,
+\]
+which contains Ramanujan's fifth-order mock theta functions $\psi_1(q)=F(1;q)$ and $\psi_0(q)=q\,F(q;q)$. Its main result is an exact formula: with $q=e^{2\pi ix}$, $p=e^{-\pi i/x}$ and $z=e^{2\pi ia}$, the function $F$ is a state integral of Faddeev's quantum dilogarithm with a kernel, plus two state integrals without kernel times a second series $\cW$ in the dual nome. The mock theta laws of $\psi_0$, $\psi_1$ under $x\mapsto-1/x$ are the cases $z=1$ and $z=q$ of this formula.
 
-This paper continues \cite{I}, which is cited as Part I; its notation is recalled in Section \ref{sec:setting}. The statements of Part I that are used are: the exact formula \cite[Theorem 2.1]{I}, the bilinear form of the state integrals \cite[Theorem 2.2]{I}, the properties of Faddeev's function \cite[Lemma 5.1]{I}, and the identity \cite[Lemma 11.1]{I}.
+This part is about the modular group. For the mock theta functions themselves the answer is classical: they are, up to powers of $q$, components of vector-valued mock modular forms. For the family the answer has another form. The functions $F(z;q)$ and $F(zq;q)$, together with the constant $1$ and two rows of theta-like series, form a $3\times3$ matrix $\bJ(a;x)$, the \emph{frame}, and under an element $g$ of $\Gamma_0(2)$ the frame is multiplied from the right by a matrix $\Omega_g(a,x)$ of state integrals. The entries of $\Omega_g$ are not $q$-series. They continue analytically from the upper half-plane across a part of the real axis, to the plane cut along a half-line, while the frame itself has no meaning at real $x$. This is the behaviour that Zagier called quantum modularity, in the holomorphic form of Garoufalidis and Zagier \cite{GZ}, with a Jacobi variable $a$ as in the modular $q$-difference equations of Garoufalidis and Wheeler \cite{GW}. The equation here is
+\begin{equation}\label{eq:intro-L}
+y(a)-zq\,y(a+x)-zq^2\,y(a+2x)=1 ,
+\end{equation}
+which $F$ satisfies as a function of $a$.
+
+\subsection{Results}
+Let $x\in\HH$. The precise statements are in the sections named.
+
+\smallskip\noindent\textbf{(A) The matrix of state integrals} (Sections \ref{sec:matrix}, \ref{sec:cont}). The six state integrals of Part I at $a$ and $a+x$ form a matrix $\bS(a,x)$ with
+\[
+\bS(a,x)=\bJt(a;x)^{-1}\,\Delta(a,x)\,\bJ(a;x) ,
+\]
+where $\bJt$ is a frame of series in the dual nome with first row $(1,\ pT\cW(p^2T),\ -\cW(T))$, and $\Delta$ is diagonal and elementary. So the dual series is recovered from $F$ and the state integrals. The matrix $\bS$ is holomorphic in $(a,x)$ for all $x\in\C\setminus(-\infty,0]$, and $\det\bS$ is an exponential function.
+
+\smallskip\noindent\textbf{(B) The generators of $\Gamma_0(2)$} (Sections \ref{sec:Tgamma}, \ref{sec:across}). The frame is multiplied by a constant matrix under $x\mapsto x+1$. For $\gamma=\bigl(\begin{smallmatrix}1&0\\2&1\end{smallmatrix}\bigr)$, $x'=x/(1+2x)$ and $a'=a/(1+2x)$,
+\begin{gather*}
+\bigl(1,\ F(z';q'),\ F(z'q';q')\bigr)=\bigl(1,\ F(z;q),\ F(zq;q)\bigr)\;\Omega_\gamma(a,x),\\
+\Omega_\gamma(a,x)=\bS(a,x+1)^{-1}\;\overline{\bS\bigl(-\bar a',\,1-\bar x'\bigr)} ,
+\end{gather*}
+where $z'=e^{2\pi ia'}$, $q'=e^{2\pi ix'}$, and the matrix $\Omega_\gamma$ is holomorphic in $(a,x)$ for $x\in\C\setminus(-\infty,-\frac12]$, a domain that contains the fixed point $0$ of $\gamma$.
+
+\smallskip\noindent\textbf{(C) The group $\Gamma_0(2)$} (Section \ref{sec:group}). For every $g=\bigl(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\bigr)\in\Gamma_0(2)$ with $C\ne0$ a word in the generators gives $\bJ(g\cdot(a,x))=\Lambda_g\,\bJ(a;x)\,\Omega_g(a,x)$, with $\Lambda_g$ elementary and $\Omega_g$ a product of matrices $\bS^{\pm1}$ and their conjugates, holomorphic for $Cx+D\notin(-\infty,0]$. Two words for the same element give the same $\Omega_g$, and $\Omega_{g_1g_2}(P)=\Omega_{g_2}(P)\,\Omega_{g_1}(g_2\cdot P)$ (Theorem \ref{thm:cocycle}; for lower left entries of one sign).
+
+\smallskip\noindent\textbf{(D) The domain is exact} (Section \ref{sec:boundary}). The matrix $\bS$ has no continuation across the negative real axis that is holomorphic in $(a,x)$, and $\Omega_\gamma$ has none across $(-\infty,-\frac12)$. At $x=0$ the perturbative series of $F$ is transformed by the convergent Taylor series of $\Omega_\gamma$ (Proposition \ref{prop:pert}).
+
+\smallskip\noindent\textbf{(E) The second variable} (Section \ref{sec:second}). The series $F$ and $\cW$ are the cases $y=-q$ and $y=q^{1/2}$ of
+\[
+\fF(z,y;q)=\sum_{n\ge0}z^n\,q^{n(n+1)/2}\,(y;q)_n ,
+\]
+and the exact formula of Part I holds for the whole family, with the dual series $\fF$ at the dual point: Theorem \ref{thm:Y}, for every $y$.
+
+\smallskip\noindent\textbf{(F) The full modular group} (Section \ref{sec:full}). With the second variable there is one frame $\bJ(P)$, where the point $P$ consists of $a$, $x$ and a number $c_0$ with $y=-q\,e^{2\pi ic_0}$, on which both generators of $SL_2(\Z)$ act: $\bJ(\sS\cdot P)=\Lambda_\sS\,\bJ(P)\,W(P)^{-1}$ with a matrix $W$ of state integrals, and $\bJ(\sT\cdot P)=C_T\,\bJ(P)$. Every element with $C>0$ gets a matrix $\Omega_{\hat g}$, meromorphic for $Cx+D\notin(-\infty,0]$.
+
+\smallskip\noindent\textbf{(G) The fixed point} (Section \ref{sec:fixed}). The point $y=-q^{1/2}$ is fixed by the inversion. There the frame contains the fifth-order functions $\varphi_0$, $\varphi_1$, which are transformed into themselves with the $S$-matrix of the Rogers--Ramanujan functions; the remainder is a pair of kernel integrals, and a combination of Mordell integrals (Theorem \ref{thm:phi}).
+
+\subsection{Earlier work}
+Matrix-valued cocycles with a Jacobi variable that extend to $\C\times\C_\gamma$, $\C_\gamma=\C\setminus(-\infty,-D/C]$, were introduced by Garoufalidis and Wheeler \cite[Definition 1.1]{GW}, who call a $q$-difference equation modular if the cocycle of a fundamental matrix extends in this way; see also Wheeler's thesis \cite[Chapter 8]{W}. Their examples include the equation of the figure-eight knot, its inhomogeneous version, whose cocycle contains state integrals with a kernel like our $J$, and a deformation with a second variable \cite[Theorems 1.7 to 1.9]{GW}; for the figure-eight equation they note that the monodromy is modular on a subgroup of index three, conjugate to $\Gamma_0(2)$, and defer the corresponding state integrals to later work \cite[p.~10]{GW}. A cocycle of state integrals with a Jacobi variable on $SL_2(\Z)$, for a homogeneous equation, is in \cite[Theorem 3.2]{GRW}. The frame of three rows for the figure-eight knot, with a diagonal matrix of powers of $x$ between two copies of it, is in \cite{GGMW}, and the notion of a holomorphic quantum modular form goes back to Zagier and to \cite{GZ}. Scalar holomorphic quantum modular forms on $\Gamma_0(N)$ are treated in \cite{MR}.
+
+So the frame of this paper is an instance of an existing notion, for the equation \eqref{eq:intro-L} and its deformation in $y$. What we did not find in the literature is: mock theta functions as entries of such a frame; a cocycle of state integrals written out on $\Gamma_0(2)$; and a proof that the domain $\C_\gamma$ cannot be enlarged. The search behind this sentence went through the papers that cite \cite{GZ}, \cite{GW}, \cite{GGMW} and related ones (468 candidates, most of them judged from the abstract; the record is in the project repository). We claim no priority.
+
+\todo{Three points wait for the answers to reading request L14, items 9 to 11: whether \cite[Theorem 1.2]{GW} already gives the extension for every $g$ from the one for the inversion (then (C) and (F) are instances of it, proved here by explicit words); whether the homogeneous part of our equation is covered by \cite[Theorem 1.4]{GW}; and whether the use of the lower half-plane in the proof of the cocycle property is theirs. The definition of \cite{GZ} and what is proved there for the figure-eight knot (items 1, 2) will also be quoted here.}
+
+\subsection{About the proofs}
+Given Part I, statement (A) is linear algebra, and the continuation in $x$ is an estimate of Faddeev's function on a line. The continuation of $\Omega_\gamma$ across $(-\frac12,0)$ uses a second matrix, the complex conjugate of $\bS$ at the reflected point, and the word $T\sigma T^2\sigma T$ for $\gamma$. The cocycle property is not a formal consequence of the frame identities. We prove it on the lower half-plane, where $|q|>1$: there the equation \eqref{eq:intro-L} has no solutions in Laurent series (Lemmas \ref{lem:U0}, \ref{lem:U}), so a matrix with the right covariance under the shifts $a\mapsto a+1$ and $a\mapsto a+x$ is the identity, and the result is continued to the upper half-plane through the real interval on which the cocycle is holomorphic. The exactness of the domain comes from the two monodromies of the lower block of $\bS$ at a negative rational point, which are not conjugate.
+
+\todo{Formalisation: one sentence here, after the comparison of the statements with the Lean declarations (Section 12). The use of AI tools is described at the end of the paper.}
+
+\subsection{Plan}
+Section \ref{sec:setting} recalls the notation of Part I and defines the frames. Sections \ref{sec:matrix} to \ref{sec:boundary} treat the family $F$ and the group $\Gamma_0(2)$, in the order of (A) to (D). Sections \ref{sec:second} to \ref{sec:fixed} treat the second variable, the full group and the fixed point. Section \ref{sec:comp} describes the formalisation and the programs that test the statements numerically.
 
 \section{Setting}\label{sec:setting}
 
@@ -992,11 +1046,49 @@ A computation in the field of the $240$-th roots of unity gives $D_1\cS D\cS D_1
 
 \todo{The comparison of \eqref{eq:philaw} with the law of $\varphi_0,\varphi_1$ in the literature waits for the answer to item 8 of reading request L14.}
 
-\todo{To be written: Section 12 (formalisation, computations, concordance).}
+\section{Formalisation, computations, concordance}\label{sec:comp}
+
+\todo{This section is a first version. Before submission the check instance compares each declaration named below with the statement as it is worded in this paper; the points where the paper's wording differs from the repository's are Lemma \ref{lem:cov}, Theorem \ref{thm:cocycle} (i) and Theorem \ref{thm:frame} (iii).}
+
+\subsection*{Formalisation}
+The results of this paper are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, in the form in which they were first stated in the addenda of the repository (see the concordance below). The declarations, in the namespace \texttt{MockTheta}, are:
+\begin{itemize}
+\item Sections \ref{sec:matrix} to \ref{sec:Tgamma}: \texttt{N27.n27\_theorem20} (Theorem \ref{thm:matrix}, Corollary \ref{cor:converse}), \texttt{N73.n73g\_lemmaE} and \texttt{N33.n33\_propE} (Lemma \ref{lem:line}, Proposition \ref{prop:cont}), \texttt{N69.n69\_b\_theorem21} (Theorem \ref{thm:Tgamma}).
+\item Section \ref{sec:across}: \texttt{N54.n54\_f\_prop1} (Proposition \ref{prop:refl}), \texttt{N54.n54\_f\_theorem23} (Theorem \ref{thm:across}), \texttt{N54.n54\_f\_prop2} and \texttt{N54.n54\_f\_theorem22} (Corollary \ref{cor:across}, Proposition \ref{prop:R}), \texttt{N54.n54\_f\_lemmaU0} and \texttt{N54.n54\_f\_lemmaU} (Lemmas \ref{lem:U0}, \ref{lem:U}), \texttt{N58.n58\_propU} (Proposition \ref{prop:U}), \texttt{N69.n69\_b\_propQ\_whole} (Lemma \ref{lem:dualshift} for $\bS$ and Remark \ref{rem:lower} (b)).
+\item Section \ref{sec:group}: \texttt{N54.n54\_f\_lemmaSigma} (Lemma \ref{lem:level}), \texttt{lemmaW\_v33\_all} (Lemma \ref{lem:word}), \texttt{N58.n58\_theorem24} (Theorem \ref{thm:group}), \texttt{N58.n58\_lemmaC} (Lemma \ref{lem:cov} for the shifts by $1$ and by $x$), \texttt{N58.n58\_theorem30} (Theorem \ref{thm:cocycle}).
+\item Section \ref{sec:boundary}: \texttt{N58.n58\_lemmaB} (Lemma \ref{lem:mono}), \texttt{N58.n58\_theorem25} (Theorem \ref{thm:boundary}), \texttt{N62.n62\_t\_propT} (Proposition \ref{prop:pert}).
+\item Section \ref{sec:second}: \texttt{N34.n34\_l\_lemmaL} (Lemma \ref{lem:lines}), \texttt{N34.n34\_lemmaE} (Lemma \ref{lem:shifted}), \texttt{N37.n37\_thmY} and \texttt{N54.n54\_y\_thmYp} (Theorem \ref{thm:Y}), \texttt{N39.n39\_propM} (Proposition \ref{prop:M}).
+\item Sections \ref{sec:full} and \ref{sec:fixed}: \texttt{N37.n37\_thm26} with \texttt{N39.n39\_propM} (Theorem \ref{thm:frame}), \texttt{lemmaW2\_all} (Lemma \ref{lem:word2}), \texttt{N58.n58\_y\_thm29} (Theorem \ref{thm:words2}), \texttt{N73.n73a\_thm28} (Theorem \ref{thm:phi}).
+\end{itemize}
+Each formal statement was compared with the statement of the addendum by a second model; the comparison is the file \texttt{docs/lean-review.md} of the repository. The results of Part I that are used here are formalised as described in \cite[Section 12]{I}.
+
+\subsection*{Computations}
+The ancillary files contain six programs (Python~3 with mpmath, 30 digits) with their logs. They compute the objects from their definitions: $\Phi_b$ from the products for $\im x>0$, from the products at $1/b$ for $\im x<0$, and at $x=1$ from the dilogarithm (after a test against Faddeev's integral); the integrals by quadrature along lines; the series by summation.
+\begin{itemize}
+\item \texttt{anc/verify\_matrix.py} (Sections \ref{sec:setting} to \ref{sec:Tgamma}; two minutes): the determinants \eqref{eq:dets}, Theorem \ref{thm:matrix} with \eqref{eq:detS} and Corollary \ref{cor:converse}, the shift of Remark \ref{rem:shift}, Theorem \ref{thm:Tgamma}; to $2\cdot10^{-25}$.
+\item \texttt{anc/verify\_across.py} (Section \ref{sec:across}; five minutes): Proposition \ref{prop:refl}; the three formulas for $\Omega_\gamma$ above and below the real axis; Lemma \ref{lem:dualshift}; Proposition \ref{prop:R}; Remark \ref{rem:lower}; to $4\cdot10^{-26}$.
+\item \texttt{anc/verify\_group.py} (Sections \ref{sec:group}, \ref{sec:boundary}; six minutes): Lemma \ref{lem:word} for $220$ elements; Theorem \ref{thm:group} (i) for $\bigl(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\bigr)$; the two words of $\gamma$ of Remark \ref{rem:cocycle} (a); Lemma \ref{lem:cov} for both shifts; the traces of Lemma \ref{lem:mono}. To $2\cdot10^{-26}$, except one comparison in Lemma \ref{lem:cov}, where the quadrature loses digits ($2\cdot10^{-20}$ at $30$ digits, $5\cdot10^{-33}$ at $42$ digits).
+\item \texttt{anc/verify\_zero.py} (the point $x=0$; under a minute): the matrix $\bS(a,1)$ with \eqref{eq:detS} and the two shifts, and the identities at order $0$ of Proposition \ref{prop:pert} with $\Omega_\gamma(a,0)$ from Corollary \ref{cor:across}; to $10^{-28}$.
+\item \texttt{anc/verify\_second.py} (Section \ref{sec:second}; two minutes): Lemma \ref{lem:lines} (i) against a search for lines; Theorem \ref{thm:Y} for $k=0$ at four values of $y$, among them $y=-q^{1/2}$ and $y=q^{1/2}$, and for $k=1$, $k=-1$; Proposition \ref{prop:M} (ii) at a point where the line of the strip $2$ is needed; to $2\cdot10^{-30}$.
+\item \texttt{anc/verify\_fixed.py} (Sections \ref{sec:full}, \ref{sec:fixed}; two minutes): Theorem \ref{thm:frame} (i), (ii) at a general point; Theorem \ref{thm:words2} (i) for $\gamma$ with a general $y$; Proposition \ref{prop:fixed}; Theorem \ref{thm:phi} (i) and (ii), with the Mordell integrals by quadrature, and the matrix identity in its proof; to $6\cdot10^{-29}$.
+\end{itemize}
+Two remarks on the numerics. For a word of several letters the point $x$ should be taken near $-D/C$; otherwise the image $g\cdot x$ is close to the real axis and the series converge slowly. And the direction of a line for $J_k$ must not be chosen by the width of its window of heights alone: for small $\delta$ the integrand decays slowly along the line, and the quadrature loses all digits. The statements were first proved and tested in the addenda of the repository; there a second model checked each addendum with programs of its own, and further models tested the chain in several rounds, whose reports are in the folder \texttt{docs/}.
+
+\subsection*{Concordance}
+The repository uses its own labels. Theorem \ref{thm:matrix}, Lemma \ref{lem:line}, Proposition \ref{prop:cont} and Theorem \ref{thm:Tgamma} are Theorem 20, Lemma E, Proposition E and Theorem 21 of its addendum v30. Proposition \ref{prop:refl}, Lemmas \ref{lem:U0}, \ref{lem:U} and Propositions \ref{prop:R}, \ref{prop:U} are Proposition 1, Lemmas U0, U, Theorem 22 (i) and Proposition U of v31; Theorem \ref{thm:across} is Theorem 23 of v32. Lemmas \ref{lem:level}, \ref{lem:word}, Theorem \ref{thm:group}, Lemma \ref{lem:mono}, Theorem \ref{thm:boundary} and Proposition \ref{prop:pert} are Lemmas $\Sigma$, W, Theorem 24, Lemma B, Theorem 25 and Proposition T of v33; Lemma \ref{lem:cov} and Theorem \ref{thm:cocycle} are Lemma C and Theorem 30 of v37, the lemma in a more general form. Theorem \ref{thm:Y} is Theorem Y of v34 and Theorem Y$'$ of v35; Lemmas \ref{lem:lines}, \ref{lem:shifted} and Proposition \ref{prop:M} are Lemmas L, E$'$ and Proposition M of v35. Theorem \ref{thm:frame} is Theorem 26 of v34, Lemma \ref{lem:word2} and Theorem \ref{thm:words2} are Lemma W2 and Theorem 29 of v37, and Theorem \ref{thm:phi} is Theorem 28 of v36. The repository writes $\Sigma(x)$ for the sector $\Xi(x)$ and $S$, $T$ for the maps $\sS$, $\sT$.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems (Claude Fable 5.2 and Claude Opus 5.5, Anthropic), which also wrote the formalisation and the programs of Section \ref{sec:comp} and carried out the literature search. The author directed the project and is responsible for the content.
 
 \begin{thebibliography}{GGMW}
 \bibitem{GGMW} S. Garoufalidis, J. Gu, M. Mari\~no, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, Comm. Math. Phys. 406 (2025), Paper No.~20; arXiv:2111.04763.
+\bibitem{GRW} S. Garoufalidis, D. Radchenko, C. Wheeler, Real quadratic fields and finite quantum dilogarithms II: traces of quantum modular cocycles, arXiv:2611.12257 (2026).
+\bibitem{GW} S. Garoufalidis, C. Wheeler, Modular $q$-holonomic modules, arXiv:2203.17029 (2022).
+\bibitem{GZ} S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055, 87 pp.; arXiv:2111.06645.
 \bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
+\bibitem{MR} E. McSpirit, L. Rolen, Quantum modular forms and resurgence, arXiv:2505.00799 (2025).
+\bibitem{W} C. Wheeler, Modular $q$-difference equations and quantum invariants of hyperbolic three-manifolds, Dissertation, Universit\"at Bonn, 2023.
 \end{thebibliography}
 
 \end{document}
