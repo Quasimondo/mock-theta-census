@@ -1213,6 +1213,9 @@ RogersRamanujan, never `MockTheta`.
   (fraction-free elimination over a domain, or bit-packed elimination over `𝔽₂`); hence no
   polynomial relation of degree `≤ D` among Laurent series whose first `K` coefficients give
   independent shifted columns (`no_poly_relation`, `no_poly_relation_two`).
+- `ShiftCocycle.lean`: the `ℤ`-cocycle `M_n(x) = A(x)A(ex)⋯A(e^{n−1}x)` of a permutation `e` and
+  step map `A : X → G`, and the `ℤ²`-cocycle of two commuting permutations with step maps `A`, `B`
+  satisfying `A(x)B(ex) = B(x)A(fx)`: cocycle laws, closure in a subgroup, naturality.
 
 ### Appell–Lerch (`QSeries/AppellLerch/`)
 

@@ -413,6 +413,7 @@ public import QSeries.LinearAlgebra.PowerSeriesBits
 public import QSeries.LinearAlgebra.ModPIndep
 public import QSeries.Arithmetic.KronList
 public import QSeries.Analytic.KusminLandau
+public import QSeries.LinearAlgebra.ShiftCocycle
 
 /-!
 # QSeries
