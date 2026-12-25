@@ -29551,7 +29551,8 @@
    "label": "P364",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "c for a contour of our own": "proved"
    },
    "decls": [
     {
@@ -29561,6 +29562,14 @@
      "file": "lean/MockTheta/N76DP364.lean",
      "line": 43,
      "scope": "**v269 Lemma P364 (a).** If `Im(e^{−iε′}·D) ≥ c·m` and `Im(e^{−iε″}·D) ≥ c·m` at a point (`m ≥ 0`, `0 ≤ ε′ < ε″ ≤ 90°`), then `E_ε = Re(i·e^{−iε}·D) ≤ −c·m` for every `ε′ ≤ ε ≤ ε″`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_P364c",
+     "part": "c for a contour of our own",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP364c.lean",
+     "line": 70,
+     "scope": "**Lemma P364 (c)** of v269: for `0.95 ≤ a ≤ 0.99` a contour through `w₀ = log W₀(a)` with `Im D ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on it, of the form `n76_h_P364c`."
     }
    ]
   },
@@ -29572,6 +29581,7 @@
    "status": "partial",
    "parts": {
     "a in the second form, given Lemma P364": "proved",
+    "b in the second form": "proved",
     "b in the second form, given Lemma P364": "proved",
     "second form, given Lemmas P362, P363, P364": "proved"
    },
@@ -29599,6 +29609,14 @@
      "file": "lean/MockTheta/N76HThm.lean",
      "line": 173,
      "scope": "**Theorem 301** of v269 (with Theorems 299, 300): uniformly for `0.05 ≤ a ≤ 0.99` and `0 ≤ arg x ≤ 60°`, `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_thm301b",
+     "part": "b in the second form",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP364c.lean",
+     "line": 80,
+     "scope": "**Theorem 301 (b)** of v269. Uniformly for `0.95 ≤ a ≤ 0.99`, `0 ≤ arg x ≤ 60°`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
     }
    ],
    "parts_stated": [
