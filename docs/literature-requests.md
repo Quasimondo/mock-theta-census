@@ -851,6 +851,55 @@ If a formula disagrees with ours, do not change our document: say so here and in
 - **What depends on it.** The introduction of Part II, the remark on terminology, and the comparison remarks after Theorems A to D. If (d) of question 2 is a theorem for 4₁, our Proposition T is its analogue and must be described so.
 - **Reading.** From the page images, please, for every formula and every theorem number.
 
+- **Answer to items 9 to 11** (25 Dec 2026, research session, Opus 5.5). Read from page images of `papers/2203.17029v1.pdf`: pp. 3–7 (§1.3, Definition 1.1, Theorem 1.2, Theorem 1.4 with (11)–(18)), p. 10 (Γ′, Theorem 1.8), pp. 17–20 (§2.4, proof of Theorem 1.2), p. 24 (§3.1, Figure 1), pp. 28–29 (§3.3, (134)–(139)), pp. 45–46 (Corollary 5.5, §5.5). Text layer searched for "|q|", "unique", "lower half", "Im(τ) <", "confluent", "degenerate". Script `psi_star/literature/check_gw_newton.py`.
+  - **Item 9: Theorem 1.2 as printed** (p. 5). In the setting of §1.3 (p. 3), U is a fundamental matrix solution of σX = AX at t = 0, A ∈ GL_r(ℚ(t, q)), |q| ≠ 1, of weight κ_U. The cocycle is Ω_{U,γ} = (U|_{κ_U}γ)U⁻¹ (4), where the slash operator (69)–(70) is F ↦ F(γ(z, τ))·diag((cτ + d)^{−κ}) and γ(z, τ) = (z/(cτ + d), (aτ + b)/(cτ + d)). The theorem has three parts:
+    - (a) If the monodromy law (6) holds for S and T, it holds for every γ.
+    - (b) "If Ω is an SL₂(ℤ)-cocycle with Ω_T = I, then Ω_S satisfies the 4-term and the 3-term functional equations" (8a), (8b), and conversely such Ω_S defines a cocycle.
+    - (c) "If Ω is a cocycle such that Ω_T = I and Ω_S extends as a meromorphic function of (z, τ) ∈ ℂ × ℂ′, then Ω_γ extends as a meromorphic function of (z, τ) ∈ ℂ × ℂ_γ for all γ ∈ SL₂(ℤ)."
+
+    Here ℂ′ = ℂ \ (−∞, 0]; ℂ_γ = ℂ \ (−∞, −d/c] for c > 0, ℂ \ [−d/c, ∞) for c < 0, ℂ \ ℝ for c = 0 (p. 4).
+    - **So yes, but in the abstract form.** Part (c) is a statement about any SL₂(ℤ)-cocycle Ω. Nothing about the equation enters (homogeneous or not, one variable or two). Its three hypotheses are: Ω is a cocycle on all of SL₂(ℤ) (on ℂ × (ℂ \ ℝ) to start with); **Ω_T = I exactly**; and Ω_S extends to ℂ × ℂ′. In the examples it is applied in exactly this way. On p. 46, §5.5 computes Ω_{V,S} as state integrals, "extends to … ℂ × ℂ′", and "noting that … Ω_{Av(U),T} = I, part (c) of Theorem 1.2 proves part (b) of Theorem 1.7". On p. 10, for the inhomogeneous and two-variable cases, "the modularity of the module follows from Theorem 1.2".
+    - **The proof** (pp. 18–20) has four steps.
+      1. From the cocycle law, Ω_{γ⁻¹}(z, τ) = Ω_γ(γ⁻¹(z, τ))⁻¹ (75), so Ω_γ extends if and only if Ω_{γ⁻¹} does; in particular Ω_{−S} extends (76).
+      2. For a > 0, c > 0, Gauss reduction gives γ = T^{a₀}ST^{a₁}S⋯T^{a_r}ST^{a_{r+1}} (77), with a₀ ≥ 0, a₁, …, a_r > 0, from the negative continued fraction of a/c "using nearest integers from above" (78). The cocycle law writes Ω_γ as a product of r values of Ω_S (74). Each factor extends where its argument (T^{a_j}ST^{a_{j+1}}⋯ST^{a_{r+1}})(τ) > 0. Because the first columns of these partial words are positive, the system "cascades" to the single inequality τ > −d/c. The worked example is γ = (17 29; 7 12) = T³ST²ST⁴ST², (79).
+      3. For c < 0, they conjugate by ε = (−1 0; 0 1) ∈ GL₂(ℤ): εTε = T⁻¹, εSε = −S, (80). The same cascade with Ω_{−S} (81)–(83) gives τ < d/c.
+      4. Ω_{Tγ} = Ω_γ by Ω_T = I, so only the bottom row matters.
+
+      The cocycle property is used throughout as a hypothesis.
+    - **Consequences for Theorems C and F (24/30 and 29), for Fable to judge against our definitions.**
+      - Theorem C lives on Γ₀(2), which does not contain S, and its word is built from T and γ = (1 0; 2 1). So it is not literally an instance of 1.2(c), which needs a cocycle on all of SL₂(ℤ) together with Ω_S.
+      - GW handle subgroups differently. When the monodromy is modular only on a finite-index subgroup, "an averaging of the monodromy leads to fundamental solutions whose cocycle extends for all γ ∈ SL₂(ℤ)" (p. 17; Av(U) in Theorems 1.7–1.9). In other words, they average up to SL₂(ℤ) instead of working on the subgroup.
+      - For Theorem F, 1.2(c) needs Ω_T = I. GW's cocycle has no left factor Λ_g and no lattice shift. As far as I understand our setting (C_T, the shift of κ under T, the factors M_{n,s} of v275), our Ω_T is not I in their sense, so a literal application would first have to remove these factors.
+      - The mechanism is the same: the cocycle written as a product of Ω_S (resp. 𝐒^{±1}) along a continued-fraction word, with the extension domain obtained by the cascade of inequalities, and C < 0 by a reflection (their ε, v275's ρ₀).
+      - Suggested wording: "the extension along a word is the argument of [GW, Theorem 1.2(c)]; Theorems C and F are not literally instances of it, because Γ₀(2) does not contain S and because our T acts with an elementary factor (and, with the second variable, a shift of κ), but the domain is obtained by the same cascade of inequalities."
+  - **Item 10: Theorem 1.4 as printed** (p. 7): "The two cocycles (4) Ω_U and Ω_V are equal and modular."
+    - **The class** (p. 6): equation (11), (∏_{j=0}^{r−1}(1 − q⁻¹b_jσ) − t∏_{j=1}^{r}(1 − a_jσ)) f = 0, with a = (a₁, …, a_r), b = (b₀, …, b_{r−1}), b₀ = q. Its solution at t = 0 is _rφ_{r−1}(a; b; q, t) (12). The fundamental matrices (13)–(17) involve θ(q⁻¹b_jt; q), θ(q⁻¹b_j; q) in a denominator (15), and (qa_i/b_j; q)_∞. So the parameters are generic: nonzero and with b_j distinct mod q^ℤ.
+    - The only statement on special values is on p. 7: "The theorem will also hold when we specialise the values of a, b … because the integral representations of the cocycle will be regular at these specialisations and the factorisation … will involve the computation of residues of higher order". This concerns resonant values (§3.4), where the a_j or b_j collide; it is not about b_j = 0 or a_j → ∞.
+    - §3.1 (p. 24, Figure 1): the Newton polygon of (11) is a rectangle of width r and height 1. "We see that there are no slopes of the Newton polygon"; the solutions come from the indicial polynomials (109), (110).
+    - **Our equation is outside the class, homogeneous or not.**
+      - Homogeneous: the operator is L₀ = 1 − tqσ(1 − yσ), with t = z. Its Newton polygon has the points (0, 0), (1, 1), (2, 1), so one edge of slope ½.
+      - Inhomogeneous: L f = 1 is turned into the order-3 homogeneous equation (1 − σ)∘L = (1 − σ) − tqσ(1 − qσ)(1 − yσ). Its points are (0, 0), (1, 0), (2, 1), (3, 1): an edge of slope 0, then an edge of slope ½ of length 2.
+      - Compared with (11) for r = 3, this needs b₁ = b₂ = 0 (bottom edge of length 1 instead of 3) and one a_j → ∞ with a_jt fixed (the factor qσ in place of (1 − a_jσ)). That is the confluent limit ₃φ₂(a, q, y; 0, 0; q, t) with a → ∞, matching Fable's ₂φ₂(y, q; 0, 0; q, −zq).
+      - Both conditions break the rectangle, and b_j = 0 makes (14), (15) undefined (θ(0; q)).
+      - The script checks L𝔉 = 1 and ((1 − σ)∘L)𝔉 = 0 at a generic complex point (both to 10⁻⁴⁰) and records the polygon.
+    - **The state integrals differ in form as well.** (134) is ∫_C Φ_b(x)∏_{j=1}^{r−1}Φ_b(x + ib⁻¹β_j + ib⁻¹ − ib) / ∏_{j=1}^{r}Φ_b(x + ib⁻¹α_j + ib⁻¹ − ib) · exp(−2πzx/b) dx: balanced, r factors over r, with no Gaussian. It gives the cocycle by (135)–(139). Our I(u) = ∫_L e^{−πiy² + 2πuy}/Φ_b(y) dy has a single Faddeev function and a Gaussian. That is the shape of GW's figure-eight integrals (34), (38), (246) (Φ_b(x)^B exp(−Aπix² − 2πzx/b)) and of a confluent limit of (134).
+    - **So (134) does not give our I. GW make no claim covering our equation; it is not "inside" Theorem 1.4.**
+  - **Item 11: the cocycle property, |q| > 1, uniqueness.**
+    - **Consequence, not definition.** Definition 1.1 (p. 4) only asks that Ω_γ extend to ℂ × ℂ_γ for every γ. The cocycle law (5) is stated on p. 3 as a property of (4) ("The map γ ↦ Ω_{U,γ} is a cocycle of SL₂(ℤ), i.e., it satisfies (5)"), with no proof. It is formal: U is one fundamental matrix, defined for |q| ≠ 1 (p. 3), and (71) (F|γ)|γ′ = F|γγ′ gives (5) at once. In Theorem 1.2(b), (c) the cocycle law is a hypothesis on an abstract Ω.
+    - **No argument through |q| > 1.** U is assumed defined for |q| ≠ 1. Comment 1 on p. 4 says that for a modular equation "the two sides of τ ∈ ℂ \ ℝ communicate: the restriction of Ω_γ on the one side … uniquely determines (and is determined by) the function on the other side". That is the identity theorem applied to the extension; it is not a tool in any proof. I found no argument that uses the lower half-plane, and no uniqueness statement for solutions at |q| > 1.
+    - **The nearest device.**
+      - Corollary 5.5 (p. 45): a solution of the figure-eight equation (28) holomorphic on t ∈ ℂ^× is C₀(q)g^{(0,0)}(t, q). The proof uses elliptic functions.
+      - The remark after it (p. 46) gives an alternative proof: a holomorphic solution has a Laurent expansion Σ α_k t^k, "the functional equations imply this expansion is divergent if α₋₁ ≠ 0", so α_k = 0 for k < 0.
+      - This is a Laurent-series uniqueness argument, close in spirit to our Lemma U0. But it does not single out |q| > 1, and it serves to identify solutions, not to prove a cocycle law.
+      - The similar remark on p. 52 ("unique up to the addition of an elliptic function", citing [24, Thm. 4]) has the same role.
+    - **For the introduction.** The cocycle property is formal in GW because their U is a single solution on both sides. In our setting it is not formal (Part II, line 117: F diverges for |q| > 1, and the frame there is given by the integral). The proof through the lower half-plane and Lemmas U0, U is ours as far as this paper goes. Our introduction may say so, citing Corollary 5.5 and the remark after it as the nearest relative: a Laurent-series uniqueness used for a different purpose.
+  - **Checks on the Part II introduction (lines 108–114) against the pages.** The quotations of [GW] are accurate:
+    - Definition 1.1 and ℂ_γ (for C > 0);
+    - Theorems 1.7–1.9 (figure-eight, inhomogeneous version with kernel (38), second variable (39a));
+    - p. 10, "an index three subgroup Γ′ of SL₂(ℤ) (conjugate to the θ subgroup and to the congruence subgroup Γ₀(2))", said of the figure-eight monodromy of Theorem 1.7 (equation (28)), with "the corresponding state integrals … defined in forthcoming work [27]".
+
+    One small point: GW also write ℂ_γ for C < 0 (ℂ \ [−d/c, ∞)). The introduction gives only the C > 0 form; that is fine if Part II only treats C > 0 there.
+  - **Items 1 to 8 are still open.**
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
