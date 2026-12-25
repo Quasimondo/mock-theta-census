@@ -978,6 +978,9 @@ RogersRamanujan, never `MockTheta`.
 - `SlitContinuation.lean`: continuation from the upper half plane: two functions holomorphic on an
   open `V ⊆ ℂ \ (−∞, 0]` with countable complement that agree on `V ∩ ℍ` off a countable set agree
   on `V`.
+- `SlitContinuation2.lean`: continuation from the lower half plane along any open preconnected
+  set meeting it (`eqOn_of_preconnected_lower`); a function continuous at `c` that is constant off
+  a countable set takes that value at `c` (`eq_of_countable_compl_continuousAt`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

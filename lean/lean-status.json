@@ -30776,9 +30776,18 @@
    "status": "partial",
    "parts": {
     "ii": "proved",
-    "iii": "proved"
+    "iii": "proved",
+    "iv": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_oo_P374_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP374B.lean",
+     "line": 585,
+     "scope": "**v275 Lemma P374 (iv)** (the braid relation `(TST)(ST) = τ₁τ_x⁻¹S`): `(TST)(ST)·P = τ₁τ_x⁻¹(S·P)` and `Ω_{ST}(P)·Ω_{TST}(ST·P) = Ω_S(P)·𝐌_{0,−1}(S·P)`."
+    },
     {
      "name": "MockTheta.N77.n77_oo_P374_ii",
      "part": "ii",
