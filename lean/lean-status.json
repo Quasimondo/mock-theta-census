@@ -30721,6 +30721,24 @@
    ]
   },
   {
+   "id": "Corollary 142",
+   "v": 275,
+   "kind": "Corollary",
+   "label": "142",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_oo_C142",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77OP142.lean",
+     "line": 301,
+     "scope": "**v275 Corollary 142** (exact comparison with the v33 `Γ₀(2)` cocycle). Let `g = (A B; C D) ∈ Γ₀(2)` with `C > 0`, `Ω_g^{v33}` the cocycle of v33 Theorem 24 (`n54_f_OmW` along the positive word of `n54_f_thm24_pos`), `ĝ` a word for `g` and `Ω_ĝ(x, a, 0)` its general-`y` cocycle at `c₀ = 0` (`y = −q`). With `P_g = (g·x, a/(Cx+D), 0)`: there are unique `r_g, s_g ∈ ℤ` with `ĝ·P = σ₁^{(1−A)/2}σ_x^{C/2}τ₁^{r_g}τ_x^{s_g}(P_g)`, and `Ω_ĝ(x, a, 0) = Ω_g^{v33}(x, a)·𝐌_{C/2, s_g}(P_g)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P372",
    "v": 275,
    "kind": "Lemma",

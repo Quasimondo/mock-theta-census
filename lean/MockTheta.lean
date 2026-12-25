@@ -2253,3 +2253,5 @@ public import MockTheta.N77RT270L
 public import MockTheta.N77OP306K
 public import MockTheta.N77OP306V
 public import MockTheta.N77RT270V
+public import MockTheta.N77OP142A
+public import MockTheta.N77OP142
