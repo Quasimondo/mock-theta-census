@@ -25186,16 +25186,16 @@
      "part": "limits",
      "status": "proved",
      "file": "lean/MockTheta/N77BG3NoJL7.lean",
-     "line": 77,
-     "scope": "**v238 Corollary 103**, the limits (`corollary103`), without the hypothesis `g3_JL7`."
+     "line": 79,
+     "scope": "**v238 Corollary 103**, the limits (`corollary103`), without the hypotheses `g3_JL7` and `g3_JL25`."
     },
     {
      "name": "MockTheta.N77.n77_corollary103_modular",
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N77BG3NoJL7.lean",
-     "line": 89,
-     "scope": "**v238 Corollary 103**, the limits (`n77_corollary103`) with the modularity of `M^±` (`m1_Mpm_eq`, `m1_M_eq_H`, `m1_modular_half`, `m1_M_eq`, `m1_modular`), as in `corollary103_modular`, without the hypothesis `g3_JL7`."
+     "line": 91,
+     "scope": "**v238 Corollary 103**, the limits (`n77_corollary103`) with the modularity of `M^±` (`m1_Mpm_eq`, `m1_M_eq_H`, `m1_modular_half`, `m1_M_eq`, `m1_modular`), as in `corollary103_modular`, without the hypotheses `g3_JL7` and `g3_JL25`."
     }
    ]
   },
@@ -25356,7 +25356,7 @@
      "part": "a, (4.3)",
      "status": "proved",
      "file": "lean/MockTheta/N77BG3NoJL7.lean",
-     "line": 30,
+     "line": 31,
      "scope": "**v238 Lemma P319 (a)**, the exact decomposition (4.3), `lemmaP319_a_decomp` without the hypothesis `g3_JL7`: for every `t > 0`, `g₃(X, Q) − M^ε(q) = −X⁻¹ + X⁻² g̃_t(X, Q) + AL_ε(X, Q)`."
     },
     {
@@ -25364,7 +25364,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/N77BG3NoJL7.lean",
-     "line": 39,
+     "line": 40,
      "scope": "**v238 Lemma P319 (a)**: the decomposition (4.3) (`n77_lemmaP319_a_decomp`) and the decay (4.5) (`lemmaP319_a_decay`)."
     },
     {
@@ -25372,7 +25372,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N77BG3NoJL7.lean",
-     "line": 47,
+     "line": 48,
      "scope": "**v238 Lemma P319**, both parts: (a) (`n77_lemmaP319_a`) and (b) (`lemmaP319_b`)."
     }
    ]
@@ -25416,7 +25416,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N77BG3NoJL7.lean",
-     "line": 57,
+     "line": 58,
      "scope": "**v238 Theorem 251**, whole, without the hypothesis `g3_JL7`: the radial limit (4.8) (`theorem251_main`) and its identification for `3 ∣ k′` (`theorem251_3k`), with the identity of Jang–Löbrich proved (`n77_g3_JL7`)."
     }
    ]
@@ -25986,16 +25986,16 @@
      "part": "limits",
      "status": "proved",
      "file": "lean/MockTheta/N77BG3NoJL7.lean",
-     "line": 100,
-     "scope": "**v242 Corollary 104**, the limits (`corollary104`), without the hypothesis `g3_JL7`."
+     "line": 103,
+     "scope": "**v242 Corollary 104**, the limits (`corollary104`), without the hypotheses `g3_JL7` and `g3_JL25`."
     },
     {
      "name": "MockTheta.N77.n77_corollary104_modular",
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N77BG3NoJL7.lean",
-     "line": 110,
-     "scope": "**v242 Corollary 104**, the limits (`n77_corollary104`) with the modularity of `M^±`, as in `corollary104_modular`, without the hypothesis `g3_JL7`."
+     "line": 112,
+     "scope": "**v242 Corollary 104**, the limits (`n77_corollary104`) with the modularity of `M^±`, as in `corollary104_modular`, without the hypotheses `g3_JL7` and `g3_JL25`."
     }
    ]
   },
@@ -26093,7 +26093,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N77BG3NoJL7.lean",
-     "line": 67,
+     "line": 68,
      "scope": "**v242 Theorem 260**, the limit, without the hypothesis `g3_JL7` (`theorem260` with the identity of Jang–Löbrich proved, `n77_g3_JL7`)."
     }
    ]
