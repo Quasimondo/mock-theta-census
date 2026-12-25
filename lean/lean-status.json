@@ -30994,6 +30994,26 @@
    ]
   },
   {
+   "id": "Corollary 141",
+   "v": 274,
+   "kind": "Corollary",
+   "label": "141",
+   "status": "partial",
+   "parts": {
+    "for mock forms of the shape of P371 i, without in particular": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_pp_corollary141",
+     "part": "for mock forms of the shape of P371 i, without in particular",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PV274D.lean",
+     "line": 252,
+     "scope": "**Corollary 141** (v274). None of the following is a weakly holomorphic modular form, a mock modular form of any finite depth `d ≥ 0`, a partial or false theta function, or a finite sum of products of these, for any weight and level: (i) `ψ₁*`, `ψ₀*`, `f₁*`, `f₀*`, `θ₄R₁`, `θ₄R₀`, `R₀`, `R₁` (functions of `x`, `q = e(x)`; cusp `0`); (ii) `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` as functions of `X`, `p = e(X)` (cusp `½`); (iii) `ω₀(p^{n+1})`, `ω₀(−p^{n+1})` for every `n ∈ ℤ` (cusp `½`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P370",
    "v": 274,
    "kind": "Lemma",
