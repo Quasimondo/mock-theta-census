@@ -2186,3 +2186,6 @@ public import MockTheta.N77JWind
 public import MockTheta.N77IM58
 public import MockTheta.N77IM58Obs
 public import MockTheta.N77LM44
+public import MockTheta.N77KTgrow
+public import MockTheta.N77KThm
+public import MockTheta.N77KCor
