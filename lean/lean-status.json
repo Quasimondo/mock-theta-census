@@ -14241,7 +14241,7 @@
    "v": 164,
    "kind": "Observation",
    "label": "M42",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "c exponent and d": "proved"
    },
@@ -14253,13 +14253,15 @@
      "file": "lean/MockTheta/N74AObs.lean",
      "line": 45,
      "scope": "**v164 Observation M42, the proved part.** At `q = −e^{−t}`, `t → 0+`: `X = d259` has the exponent `π²/60`, i.e. `t·log|X| → π²/60` (part of (c)), and `X/f₀ → 3 + √5` (d)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ii_obsM42",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77IM42Obs.lean",
+     "line": 259,
+     "scope": "**v164 Observation M42.** At `q = −e^{−t}`, `t → 0+`, with `σ = G(q)`, `X = d259 = 𝔉_B(1, 0)` and `Rem = Σ_{n≥1} (−1)^n q^{n²}Q_n/(q²; q²)_n`: (a) `σ → −2`, and `|(q; q²)_∞·σ| ≈ e^{π²/(24t)}`: `t·log|(q; q²)_∞σ| → π²/24`; (b) `X = (q; q²)_∞σ − 2·Rem` (Theorem 154) and `2·Rem/((q; q²)_∞σ) → 1`; (c) `X` grows like `t^{−1/2}e^{π²/(60t)}`: `t·log|X| → π²/60` and `|X|` lies between constant multiples of `t^{−1/2}e^{π²/(60t)}`; `X` is real and negative for small `t`; (d) `X/f₀ → 3 + √5`, where `f₀` has the exponent `π²/60` and the power `t^{−1/2}` (same bounds)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
