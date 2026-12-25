@@ -31097,7 +31097,8 @@
    "status": "partial",
    "parts": {
     "a": "proved",
-    "a, for holomorphic parts of the shape of Lemma P371 i": "proved"
+    "a, for holomorphic parts of the shape of Lemma P371 i": "proved",
+    "b, first part, for holomorphic parts of the shape of P371 i": "proved"
    },
    "decls": [
     {
@@ -31115,6 +31116,14 @@
      "file": "lean/MockTheta/N77PV274E.lean",
      "line": 90,
      "scope": "Components of completed mock modular forms of depth `≤ d` (§1). -/ inductive n77_pp_Comp : ℕ → (ℂ → ℂ) → Prop | zero {F : ℂ → ℂ} {k : ℝ} : DifferentiableOn ℂ F {τ | 0 < τ.im} → n77_nn_cuspGrowth k F → n77_pp_Comp 0 F | lift {d : ℕ} {F : ℂ → ℂ} : n77_pp_Comp d F → n77_pp_Comp (d + 1) F | step {d N : ℕ} {F : ℂ → ℂ} {k : ℝ} (ℓ r : Fin N → ℝ) (g H : Fin N → ℂ → ℂ) : (∀ τ : ℂ, 0 < τ.im → DifferentiableAt ℝ F τ) → n77_nn_cuspGrowth k F → (∀ j, n77_pp_HolMF (g j) (r j)) → (∀ j, n77_pp_Comp d (H j)) → (∀ τ : ℂ, 0 < τ.im → n77_pp_dbar F τ = ∑ j, ((τ.im ^ (-ℓ j) : ℝ) : ℂ) * conj (g j τ) * H j τ) → n77_pp_Comp (d + 1) F"
+    },
+    {
+     "name": "MockTheta.N77.n77_pp_theorem305b",
+     "part": "b, first part, for holomorphic parts of the shape of P371 i",
+     "status": "proved",
+     "file": "lean/MockTheta/N77PV274O.lean",
+     "line": 482,
+     "scope": "Functions of the shape of Lemma P371 (i), depth `≤ d`, with weakly holomorphic shadow factors (holomorphic at `∞`) in the kernels. -/ inductive n77_pp_MockDW : ℕ → (ℂ → ℂ) → Prop | zero {f : ℂ → ℂ} {k : ℝ} : ContinuousOn f {τ | 0 < τ.im} → n77_nn_cuspGrowth k f → n77_pp_MockDW 0 f | lift {d : ℕ} {f : ℂ → ℂ} : n77_pp_MockDW d f → n77_pp_MockDW (d + 1) f | step {d M : ℕ} {f F : ℂ → ℂ} {k : ℝ} (h : Fin M → ℂ → ℂ) (K : Fin M → ℂ → ℝ → ℂ) : ContinuousOn F {τ | 0 < τ.im} → n77_nn_cuspGrowth k F → (∀ i, n77_pp_MockDW d (h i)) → (∀ i, K i ∈ n77_pp_KerW) → (∀ τ : ℂ, 0 < τ.im → f τ = F τ - ∑ i, h i τ * K i τ τ.im) → n77_pp_MockDW (d + 1) f"
     }
    ],
    "parts_stated": [
