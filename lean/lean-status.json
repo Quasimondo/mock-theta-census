@@ -9419,7 +9419,8 @@
    "label": "11",
    "status": "partial",
    "parts": {
-    "the growth statement, given Observation M22": "proved"
+    "the growth statement, given Observation M22": "proved",
+    "with the classes at p = −1, without the clause in particular": "proved"
    },
    "decls": [
     {
@@ -9429,6 +9430,14 @@
      "file": "lean/MockTheta/N74DC14.lean",
      "line": 388,
      "scope": "**v115 Corollary 11, given the law of Observation M22.** If the law of Observation M22 (iv), (v) holds on the rays `0.9 ≤ α < π/2`, then none of `G(1)`, `G(−1)`, `G′(1)`, `G′(−1)` (as functions of `x`, `p = −e^{πix}` the nome) has modular growth at the cusp `p = −1`."
+    },
+    {
+     "name": "MockTheta.N77.n77_gg_cor11",
+     "part": "with the classes at p = −1, without the clause in particular",
+     "status": "proved",
+     "file": "lean/MockTheta/N77GClasses.lean",
+     "line": 107,
+     "scope": "**v115 Corollary 11.** None of `G′(1)`, `G′(−1)`, `G(1)`, `G(−1)` (as functions of `x`, `p = −e^{πix}`) has modular growth at the cusp `p = −1`; so none of them is a weakly holomorphic modular form, a mock modular form in the sense of the Lemma of v28, a false or partial theta function, or a finite sum of products of these, for any weight, level and multiplier system."
     }
    ]
   },
@@ -9683,6 +9692,7 @@
    "label": "12",
    "status": "partial",
    "parts": {
+    "i, ii and iii with the classes defined at the cusp p = −1": "proved",
     "i, ii and the growth statement of iii": "proved",
     "i, ii and the growth statement of iii, given Theorem 122": "proved"
    },
@@ -9702,6 +9712,14 @@
      "file": "lean/MockTheta/N74FC122.lean",
      "line": 665,
      "scope": "**v118 Corollary 12.** Let `n` be an integer. (i) On every sector `ε₁ ≤ arg x ≤ arctan ½`: `max(|B_n|, |B_{n+1}|) ≥ κ⁻¹·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`, and the sum of the moduli of `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` at `p = −e^{−t/2}` is at least `(2√2/κ)·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`. (ii) At `p = −p₀`: `|B_n| ≤ (|ω₀(p^{n+1})| + |ω₀(−p^{n+1})|)/√2`. (iii) The four functions `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` of `x` (`p = −e^{πix}`) do not all have modular growth at the cusp `p = −1`."
+    },
+    {
+     "name": "MockTheta.N77.n77_gg_cor12",
+     "part": "i, ii and iii with the classes defined at the cusp p = −1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77GClasses.lean",
+     "line": 132,
+     "scope": "**v118 Corollary 12.** Let `n` be an integer. (i) On every sector `ε₁ ≤ arg x ≤ arctan ½`: `max(|B_n|, |B_{n+1}|) ≥ κ⁻¹·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`, and the sum of the moduli of `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` is at least `(2√2/κ)·exp(Cl₂·cos ε/|t|)·(1 + O(|t|))`. (ii) At `p = −p₀`: `|B_n| ≤ (|ω₀(p^{n+1})| + |ω₀(−p^{n+1})|)/√2`. (iii) The four functions `ω₀(±p^{n+1})`, `ω₀(±p^{n+2})` do not all have modular growth at the cusp `p = −1`, so they are not all in the classes of the Lemma of v28 (finite sums of products included)."
     }
    ],
    "parts_stated": [
@@ -9854,6 +9872,7 @@
    "label": "13",
    "status": "partial",
    "parts": {
+    "i, ii and iii with the classes defined at the cusp p = −1": "proved",
     "i, ii and the growth statement of iii": "proved",
     "i, ii and the growth statement of iii, given Theorems 122, 123": "proved"
    },
@@ -9873,6 +9892,14 @@
      "file": "lean/MockTheta/N74FCor13.lean",
      "line": 38,
      "scope": "**v120 Corollary 13.** Let `0 < ε₁ ≤ arg x ≤ arctan ½`, `x → 0`, `c` real and `n` an integer. Then (i) `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (ii) `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/t)·(1 + O(|t|)) + i·κ·e^{7πic/3}·Q̃^{1/2}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (iii) at `p = −e^{−t/2}`, `ω₀(±p^{n+1}) = ½(1 ∓ si)·κ·e^{iπ(n+1)/6}·exp(−i·Cl₂/t)·(1 + O(|t|))` with `s = (−1)^{n+1}`, and each of `ω₀(p^{n+1})`, `ω₀(−p^{n+1})` lacks modular growth at `p = −1`. The errors are uniform for `ε₁ ≤ arg x ≤ arctan ½`."
+    },
+    {
+     "name": "MockTheta.N77.n77_gg_cor13",
+     "part": "i, ii and iii with the classes defined at the cusp p = −1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77GClasses.lean",
+     "line": 168,
+     "scope": "**v120 Corollary 13.** Let `0 < ε₁ ≤ arg x ≤ arctan ½`, `x → 0`, `c` real and `n` an integer. Then (i) `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (ii) `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/t)·(1 + O(|t|)) + i·κ·e^{7πic/3}·Q̃^{1/2}·exp(−i·Cl₂/t)·(1 + O(|t|))`; (iii) `ω₀(±p^{n+1}) = ½(1 ∓ si)·κ·e^{iπ(n+1)/6}·exp(−i·Cl₂/t)·(1 + O(|t|))`, `s = (−1)^{n+1}`, so each of `ω₀(p^{n+1})`, `ω₀(−p^{n+1})` lacks modular growth at `p = −1` and is not a modular form, a mock modular form, a false theta function or a finite sum of products of such."
     }
    ],
    "parts_stated": [
@@ -9906,7 +9933,8 @@
    "parts": {
     "the growth statement": "proved",
     "the growth statement for S₊ and S₋": "proved",
-    "the growth statement, given Theorem 124": "proved"
+    "the growth statement, given Theorem 124": "proved",
+    "with the classes defined at the cusp p = −1": "proved"
    },
    "decls": [
     {
@@ -9932,6 +9960,14 @@
      "file": "lean/MockTheta/N74NT124.lean",
      "line": 204,
      "scope": "**v121 Corollary 14 (the growth statement).** The functions `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` of `p` on the unit disc do not have modular growth at the cusp `p = −1`."
+    },
+    {
+     "name": "MockTheta.N77.n77_gg_cor14",
+     "part": "with the classes defined at the cusp p = −1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77GClasses.lean",
+     "line": 82,
+     "scope": "**v121 Corollary 14.** The functions `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` of `p` on the unit disc do not have modular growth at the cusp `p = −1`; so none of them is a weakly holomorphic modular form, a mock modular form in the sense of the Lemma of v28, a false or partial theta function, or a finite sum of products of these, of any weight and level."
     }
    ]
   },
@@ -23061,18 +23097,53 @@
    ]
   },
   {
+   "id": "Lemma P286",
+   "v": 225,
+   "kind": "Lemma",
+   "label": "P286",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_lemP286",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77EHMain.lean",
+     "line": 57,
+     "scope": "Scope: `𝔟_i = n75_c2_b` (`e^{−iπ/4}·bB û` with the Morse coordinate `u = n75_c2_U` of Lemma P281 (b) of v222 on `|𝗌|²/2 < 0.482`, values in `G″` by Lemma P285 (a)), `τ = t(1 + iσ)`, `0.35 ≤ σ ≤ 20`, `γ = γ(σ)` of v225 (`n76_ss_gam`); the form `n77_e_P286`: `g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}[∫₀^{γe^{iφ}} e^{−ξ/τ}ξ^{−1/2}𝔟_i(ξ) dξ + ε]` with `|ε| ≤ C·t^{−k}e^{−γ/|τ|}`. The proof is that of Lemma P270 of v218 (`N71GP2*`, `N71E2*`) with the constants of v225, (K) of Lemma P285 (d), (e1)–(e7) of Lemma P285 (e), the ray bounds of Lemma P285 (c) and Lemma P285 (f); in step 6 the pairs `(û, s)` lie in `Ω` because `|s| ≤ γ − |f(u)| < π|û|` (Lemma P281 (c) of v222). No hypotheses. [formalises: v225 Lemma P286]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P287",
    "v": 225,
    "kind": "Lemma",
    "label": "P287",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "b, given Lemma P286": "proved",
     "c": "proved",
     "given Lemma P286": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_lemP287_b_uncond",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77EP287Full.lean",
+     "line": 34,
+     "scope": "**Lemma P287 (b)** of v225: for `0 < t ≤ t₀`, `0.35 ≤ σ ≤ 20`, `τ = t(1 + iσ)` and `J ≥ 1`: `|g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} β_jτ^j| ≤ C·t^{−k}·|e^{A₁/τ}|·(e^{−γ/|τ|} + J·𝔐_J)`, `R = 0.48` (`n77_e_MJ`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_lemP287_uncond",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77EP287Full.lean",
+     "line": 49,
+     "scope": "**Lemma P287** of v225: (a), (b), (c) together."
+    },
     {
      "name": "MockTheta.N77.n77_lemP287_a",
      "part": "a",
@@ -23105,11 +23176,6 @@
      "line": 96,
      "scope": "**Lemma P287** of v225, given Lemma P286: (a), (b), (c) together."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
