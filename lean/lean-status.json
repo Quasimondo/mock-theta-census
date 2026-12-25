@@ -28552,7 +28552,8 @@
    "label": "M102",
    "status": "partial",
    "parts": {
-    "1, and 2 given c_X(a) ≠ 0 for F": "proved"
+    "1, and 2 given c_X(a) ≠ 0 for F": "proved",
+    "1, and 2 given c_X(a) ≠ 0 or z = ζ for F": "proved"
    },
    "decls": [
     {
@@ -28562,6 +28563,14 @@
      "file": "lean/MockTheta/N76BM102.lean",
      "line": 107,
      "scope": "**Observation M102** of v254 (the Stokes line), for `X` odd, `z = e^{2πia}`, `θ = arg z^X`, along `s → 0⁺`: 1. if `θ_c < |θ|`, then `F(z; ζe^{−s}) → S_X(z)/(1 − 2z^X)`, and `𝒲(T; p)`, `𝒲(p²T; p)` tend to `1/(1 − 2z^X)`; 2. if `|θ| < θ_c`, then `𝒲(T; p)` and `𝒲(p²T; p)` grow exponentially (`|𝒲| ≥ e^{c/s}`, `c > 0`), and so does `F(z; ζe^{−s})` when `c_X(a) ≠ 0`. Also: `θ_c ∈ (0, π)` is the zero of `σ(θ) = Re S_θ(u₊)`, positive below and negative above `θ_c`, and `σ(0) = π²/120`."
+    },
+    {
+     "name": "MockTheta.N77.n77_rr_m102",
+     "part": "1, and 2 given c_X(a) ≠ 0 or z = ζ for F",
+     "status": "proved",
+     "file": "lean/MockTheta/N77RM102.lean",
+     "line": 155,
+     "scope": "**v254 Observation M102** with part 2 for `F` under `c_X(a) ≠ 0` or `z = ζ`: the statement of `N76.n76_m102`, whose `F`-clause of part 2 assumes `c_X(a) ≠ 0`, with the growth of `F` added at `z = ζ = e^{2πi/X}` for every odd `X` (where `c_X(1/X) = 0` iff `5 ∣ X`)."
     }
    ]
   },
