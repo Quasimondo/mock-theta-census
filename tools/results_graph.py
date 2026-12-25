@@ -546,6 +546,18 @@ DRAFTS = [
         'Theorem 2.7': ['Corollary 63'], 'Corollary 9.8': ['Corollary 62'],
         'Theorem 2.8': ['Theorem 214', 'Lemma P220', 'Lemma P221', 'Lemma P222', 'Lemma P223'],
         'Proposition 2.9': ['Lemma P225']}),
+    # The z-family paper, Part I (published 25 Dec 2026). Labels of main.tex; the concordance is its Section 12.
+    # Self-contained: it proves its statements from the definitions and names what it quotes.
+    dict(key='paper-zfamily1', selfcontained=True, url='https://hexagonmath.org/2612.07757v1', file='papers/zfamily-1-exact-formula/main.pdf', title='PAPER: The z-family, Part I: exact formula and volume rule (published, hexagon:2612.07757)', stated={
+        'Theorem 2.1': ['Theorem Z (v18)', 'Theorem A (v12)', 'Theorem B (v12)'],
+        'Theorem 2.2': ['Theorem C (v12)'],
+        'Theorem 2.3': ['Theorem 7', 'Theorem 7′', 'Theorem 13'],
+        'Theorem 2.4': ['Theorem 14', 'Theorem 18'],
+        'Theorem 2.5, Corollary 10.5': ['Theorem 15', 'Theorem 15′'],
+        'Theorem 2.6': ['Proposition M (v24)', 'Theorem 16', 'Theorem 17'],
+        'Proposition 9.1': ['Lemma J (v23)', 'Lemma J (v27)'],
+        'Sections 5 to 7 (lemmas)': ['Lemma Φ (v16)', 'Lemma S (v16)', 'Lemma F (v16)', 'Lemma D (v16)', 'Lemma B (v19)', 'Lemma L (v19)', 'Lemma U (v23)', 'Lemma V (v26)'],
+        'Section 10 (lemmas)': ['Lemma R1', 'Lemma R2', 'Lemma R3', 'Lemma R3′']}),
     dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],
