@@ -14392,7 +14392,7 @@
    "v": 166,
    "kind": "Observation",
    "label": "M44",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a at roots of even order and b": "proved",
     "b": "proved"
@@ -14413,11 +14413,15 @@
      "file": "lean/MockTheta/N77IM44.lean",
      "line": 137,
      "scope": "**v166 Observation M44**, (a) at the roots of even order and (b). (a) For a primitive root of unity `ζ` of order `2M` and `r ≥ 0`, the radial limit of `σ_r(q) = G(q^r)` at `ζ` is the terminating sum `1 + Σ_{i<2M} (−1)^i ζ^{r+i}(ζ^r; ζ)_i` of Lemma P159 (iii). (b) At every root of even order the expansion of Theorem 158 for `d259 = 𝔉_B(1, 0)` holds: with `q = ζe^{−t}`, `|d259 + 2Σ_{j=1}^{J}(−q; q)_{j−1}Φ(−2j)| ≤ C t^{⌊(J+M)/(2M)⌋ − 2} e^{π²/(15(2M)²t)}`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ll_obsM44",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77LM44.lean",
+     "line": 487,
+     "scope": "**v166 Observation M44.** (a) For a primitive root of unity `ζ` of any order `n ≥ 1` and `r ≥ 0`, the radial limit of `σ_r(q) = G(q^r)` at `ζ` is the terminating sum `1 + Σ_{i<n} (−1)^i ζ^{r+i}(ζ^r; ζ)_i` (the sum of Lemma P159 (iii) at even order). (b) At every root of even order `2M` the expansion of Theorem 158 for `d259 = 𝔉_B(1, 0)` holds: with `q = ζe^{−t}`, `|d259 + 2Σ_{j=1}^{J}(−q; q)_{j−1}Φ(−2j)| ≤ C t^{⌊(J+M)/(2M)⌋ − 2}e^{H/t}`."
     }
-   ],
-   "parts_stated": [
-    "b",
-    "a"
    ]
   },
   {
