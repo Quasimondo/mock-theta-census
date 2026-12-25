@@ -1424,6 +1424,11 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   `Σ_n σⁿ min(εⁿα, ε⁻ⁿβ)` (`hasSum_orbit_min`) and
   `Σ_{p∈S} wt(p)(√d|y| − |x|) = 2Σ_{y>0, |x|<cy} wt(p)(κy − |x|)`, `κ = c` (`σ = −1`), `d/c`
   (`σ = 1`) (`PellData.hasSum_indicator`, `kappa_neg_one`, `kappa_one`).
+- `Sturm.lean`: the Fourier coefficient `fourierCoeffAt f D v = ∫₀¹ f(u + iv)e^{−2πiDu} du` and
+  Sturm's weight-`2` coefficient formula `holProjCoeff f D = 4πD ∫₀^∞ a_D(v)e^{−2πDv} dv` of the
+  holomorphic projection; `∫₀¹ e^{2πiku} du = [k = 0]` (`intervalIntegral_cexp_int`); the
+  coefficients of an absolutely convergent series `Σ c_i e^{2πiN_iu}` (`fourierCoeffAt_tsum`);
+  `holProjCoeff` of a holomorphic term (`four_pi_mul_integral_exp`).
 
 ### Weight-2 indefinite theta series (`QSeries/IndefTwo/`)
 

@@ -27658,6 +27658,7 @@
    "status": "partial",
    "parts": {
     "1 and 2, with 3c_D(F₁₀) defined by its formula": "proved",
+    "1 and 2, with π_hol given by Sturm's formula": "proved",
     "1, the congruence": "proved",
     "1, the congruence for D ≡ ±1 mod 5": "proved",
     "2": "proved",
@@ -27712,6 +27713,14 @@
      "file": "lean/MockTheta/N72T270.lean",
      "line": 549,
      "scope": "**v247 Theorem 270**: (1) for every `D ≡ 3 (mod 8)`, `3c_D(F₁₀)` is an integer and `3c_D(F₁₀) ≡ 3H(D) (mod 2)`; (2) for `D ≡ 3 (mod 8)` with `(D/5) = +1`, the statement of `n41_theorem270_two`."
+    },
+    {
+     "name": "MockTheta.N77.n77_rr_theorem270",
+     "part": "1 and 2, with π_hol given by Sturm's formula",
+     "status": "proved",
+     "file": "lean/MockTheta/N77RT270.lean",
+     "line": 505,
+     "scope": "**v247 Theorem 270** with `F₁₀ = π_hol(G₁₀)`, `G₁₀ = ½θ₂(20τ)Ĥ(2τ)`: (1) for every `D ≡ 3 (mod 8)`, `3c_D(F₁₀) = Σ_{j≥1 odd, 5j² < D} 3H((D − 5j²)/2) + Σ_{5j² − 2m² = D, j > 0 odd, 0 < 2m < 3j} (5j − 3m)/2` (`n25_F10 D`), an integer, and `3c_D(F₁₀) ≡ 3H(D) (mod 2)`; (2) for `D ≡ 3 (mod 8)` with `(D/5) = +1` the statement of `N41.n41_theorem270_two` (no Pell solution, the second sum vanishes, `nh₅(D)` even, and `Σ 3H((D − 5j²)/2) ≡ H(D) + nh₅(D) (mod 2)`)."
     }
    ]
   },
