@@ -408,6 +408,7 @@ public import QSeries.Analytic.DilationVanishZpow
 public import QSeries.AppellLerch.RankBilateral
 public import QSeries.Analytic.RecurrenceMaxPrinciple
 public import QSeries.Analytic.BetaKernel
+public import QSeries.Analytic.RectWinding
 
 /-!
 # QSeries

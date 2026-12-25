@@ -958,6 +958,12 @@ RogersRamanujan, never `MockTheta`.
   `∫₀¹ y^{2m}(1 − y²)^i dy = (2m − 1)!!·2^i·i!/(2m + 2i + 1)!!` (`integral_pow_mul_one_sub_sq_pow`),
   and the expansion of `∫₀¹ K(yw, (1 − y²)w²/2) dy` as `w → 0⁺` for `K` holomorphic on a bidisc,
   with the coefficients `[p^a][x^b]K` and the Beta integrals (`betaKernel_expansion`).
+- `RectWinding.lean`: winding numbers around `0` of closed curves in `ℂ∖{0}` (`loopWinding`, via
+  Mathlib's `AddCircle.windingNumber` of `t ↦ arg γ(t)` in `ℝ/2πℤ`; `loopWinding_eq_of_exp`: the
+  change of the imaginary part of a continuous logarithm over `2π`); rectangles `Rect` with a
+  boundary loop `Rect.loop` (range = boundary, `Rect.range_loop`); `rectWinding f R`, and
+  `rectWinding_of_factor`: if `f = (u − c)ⁿ·g` near the closed rectangle, `g(c) ≠ 0` and `c` is the
+  only zero of `f` there, the winding number of `f` along the boundary is `n`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

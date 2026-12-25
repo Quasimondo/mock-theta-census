@@ -22855,7 +22855,7 @@
    "v": 222,
    "kind": "Lemma",
    "label": "P281",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a, b and c, with the winding number replaced by the zero count": "proved"
    },
@@ -22867,12 +22867,15 @@
      "file": "lean/MockTheta/N75C2P281.lean",
      "line": 143,
      "scope": "**Lemma P281** of v222 (computer-assisted: the certificates of `N75C2Zeros`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_jj_P281",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77JWind.lean",
+     "line": 108,
+     "scope": "**Lemma P281** of v222: the statement of `n75_c2_P281` (parts (a), (b), (c) with the zero count) together with the winding number `2` of `f` along `∂G′` (`n77_jj_wind281`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -23094,6 +23097,8 @@
    "label": "P285",
    "status": "partial",
    "parts": {
+    "0.0101 for 0.0102": "proved",
+    "a": "proved",
     "a, with the winding number replaced by the zero count": "proved",
     "b": "proved",
     "c": "proved",
@@ -23158,6 +23163,22 @@
      "file": "lean/MockTheta/N77EP285e.lean",
      "line": 156,
      "scope": "**Lemma P285 (e)** of v225: for `0.35 ≤ σ ≤ 20`, `φ = arctan σ`, `γ = γ(σ)`: (e1) `Re(e^{−iφ}f(x_♭)) ≥ γ + 0.03`; (e2) `ρ*cos(θ* − φ) ≥ γ + 0.06`; (e3) `0.468·min(cos(59.7° − φ), cos(66.0° − φ)) ≥ γ + 0.06`; (e4) `(π²/3)cos φ ≥ γ + 0.09`; (e5) `Re(e^{−iφ}f(x)) + π·x̂·cos φ ≥ γ + 0.007` for real `x` with `x̂_♭ ≤ x̂ ≤ π/3`; (e6) `0.411·cos φ + (V/2)·sin φ ≥ γ + 0.2`; (e7) `6.5·cos φ ≥ γ + 0.3`."
+    },
+    {
+     "name": "MockTheta.N77.n77_jj_P285a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77JWind.lean",
+     "line": 139,
+     "scope": "**Lemma P285 (a)** of v225: the statement of `n76_lemP285_a` together with the winding number `2` of `f` along `∂G″` (`n77_jj_wind285`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_jj_P285",
+     "part": "0.0101 for 0.0102",
+     "status": "proved",
+     "file": "lean/MockTheta/N77JWind.lean",
+     "line": 158,
+     "scope": "**Lemma P285** of v225, parts (a) to (f), with the winding number of (a): the statement of `n77_lemP285` together with `n77_jj_wind285`."
     }
    ],
    "parts_stated": [
