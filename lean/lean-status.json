@@ -16560,6 +16560,7 @@
    "label": "M77",
    "status": "partial",
    "parts": {
+    "the golden and Weeks saddles, their constants and G at φ": "proved",
     "the identity for G at the golden ratio": "proved"
    },
    "decls": [
@@ -16570,6 +16571,14 @@
      "file": "lean/MockTheta/N75FObs.lean",
      "line": 80,
      "scope": "Scope: `G(φ) = −2i/(φ³√((1 + s)(3 + s)))` as in the text, `C` the constant of d1152 at `q = 1` of v182: the identity `2πi·G(φ) = 4C/φ⁴`. Not formalised: the fit of `T₃`, the saddle constants `G(−1/φ)`, `G(φ)` as coefficients of `φ(−1/N)`, and the interpretation. [formalises: v188 Observation M77 (the identity for G at the golden ratio)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ll_obsM77",
+     "part": "the golden and Weeks saddles, their constants and G at φ",
+     "status": "proved",
+     "file": "lean/MockTheta/N77LM77.lean",
+     "line": 481,
+     "scope": "**v188 Observation M77**, the exact and the numerical statements about the four terms that are not fits: (a) the saddle `x₁ = x₂ = −1/φ` (saddle equations, eigenvalues of `H`, exponent `71πi/60`, `G(−1/φ) = 2iφ³/√((φ² + 1)(φ² + 3))`); (b) the saddle `x₁ = x₂ = φ` (the same, exponent `−iπ/60`, `G(φ) = −2i/(φ³√((1 + s)(3 + s)))`); the values `G(−1/φ) = 1.879163i`, `G(φ) = −0.2183905i`; the identity `2πi·G(φ) = 4C/φ⁴` (`n75_M77_G`); (d) the real root `y = 1.3247179572` of `y³ = y + 1`, its saddle equation, `θ = −0.0154373(66…69)` and `D = 1.6607·e^{−iπ/4}`."
     }
    ],
    "parts_stated": [
