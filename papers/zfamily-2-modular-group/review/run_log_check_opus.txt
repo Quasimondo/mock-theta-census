@@ -1,0 +1,36 @@
+# Log of check_sections_2_6_opus.py, assembled from the runs of 25 Dec 2026 (each line as printed by the script).
+# head (python3 check_sections_2_6_opus.py head), 20 digits:
+x = (0.2999999999999999889 + 0.80000000000000004441j)  a = (0.36999999999999999556 + 0.11000000000000000056j)
+ok   Thm 3.1  Jt S = Delta J 2.98e-21
+ok   (3.3) det S 5.95e-21
+ok   (2.6) det J = -2 mu, det Jt 1.8e-21
+ok   Rem 3.3  S(a+x) = S A(z) 7.97e-21
+ok   Lem 6.1  S(a+1) = C S 1.78e-21
+ok   Thm 4.2 (i)  J(x+1) = C_T J 6.11e-21
+ok   Thm 4.2 (ii)  lambda = delta/delta' 1.71e-21
+ok   Thm 4.2 (ii)  J(a';x') = Lambda J Omega 4.69e-21
+ok   Prop 5.1  Jt(-a) S^c = Delta J 1.16e-21
+ok   Thm 5.2  Omega = S(a,x+1)^-1 S^c(a',x'-1) 4.82e-21
+x = (-0.2000000000000000111 + 0.5999999999999999778j)  a = (-0.5999999999999999778 + 0.25j)
+ok   Thm 3.1  Jt S = Delta J 9.71e-21
+ok   (3.3) det S 2.89e-21
+ok   (2.6) det J = -2 mu, det Jt 1.19e-21
+ok   Rem 3.3  S(a+x) = S A(z) 1.01e-20
+ok   Lem 6.1  S(a+1) = C S 7.44e-21
+ok   Thm 4.2 (i)  J(x+1) = C_T J 1.83e-21
+ok   Thm 4.2 (ii)  lambda = delta/delta' 2.36e-21
+ok   Thm 4.2 (ii)  J(a';x') = Lambda J Omega 1.13e-20
+ok   Prop 5.1  Jt(-a) S^c = Delta J 6.95e-21
+ok   Thm 5.2  Omega = S(a,x+1)^-1 S^c(a',x'-1) 1.06e-20
+# tail at x0 = -0.2 (first tail run, 20 digits):
+ok   Cor 5.3 (ii) at x = (-0.2 + 0.02j) 1.18e-19
+ok   Cor 5.3 (ii) at x = (-0.2 - 0.02j) 4.56e-19
+# tail at x0 = 0 and below the axis at a = 0.3 + 0.1i (tail zeroonly, 30 digits; the line at x = -0.1i and the old
+# Cor 5.3 (iii) line were removed from the script: ill-conditioned comparison, cond(S^c) up to 7e28, see 'lower'):
+ok   Cor 5.3 (ii) at x = (0.0 + 0.1j) 1.08e-18
+ok   Thm 5.2 below the axis 2.5e-30
+ok   Rem 6.7 (b)  I(a/b) at Im x < 0 1.88e-31
+# lower (a = 0.05 + 0.1i, 30 digits, 57-piece quadrature):
+     x = 0.25-0.5j  a = 0.05+0.1i:  Cor 5.3 (iii) f1 vs f2 3.24e-13 ;  Thm 5.2 f3 vs f1 1.1e-29 ;  Cor 5.3 (ii) f3 vs f2 3.24e-13
+     x = -0.1j  a = 0.05+0.1i:  Cor 5.3 (iii) f1 vs f2 5.26e-8 ;  Thm 5.2 f3 vs f1 3.57e-17 ;  Cor 5.3 (ii) f3 vs f2 5.26e-8
+all pass (in the form now in the script)
