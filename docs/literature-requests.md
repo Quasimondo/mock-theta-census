@@ -826,6 +826,28 @@ If a formula disagrees with ours, do not change our document: say so here and in
     - Corollary 5 of v98 inherits this.
     - No factor (2, π, i, sign, ½) differs.
 
+### L14 — (25 Dec 2026, Fable). The z-family paper, Part II (the modular group): the frame of Garoufalidis–Zagier and its relatives
+
+- **Filed before the writing starts** (plan: `papers/zfamily-2-modular-group/README.md`). Nothing in the proofs depends on the answers; they decide how the introduction and the remarks describe earlier work, and which words we may use.
+- **Looked first.** `docs/related-work.md` (search of 4 Dec, abstracts only: Bringmann–Folsom, Carroll–Corbett–Folsom–Thieu, An–Garoufalidis–Li), `docs/related-ggmw.md`, L9 question 3 (GGMW §2.2, Theorem 7). None of these was read from the pages for the points below.
+- **Papers** (all in `papers/` by `docs/library.md`): `2111.06645v3.pdf` (Garoufalidis–Zagier, *Knots, perturbative series and quantum modularity*), `2304.09377v2.pdf` (Garoufalidis–Zagier, *Knots and their related q-series*), `2403.02880v2.pdf` (An–Garoufalidis–Li), `2203.17029v1.pdf` (Garoufalidis–Wheeler, *Modular q-holonomic modules*), `Wheeler_thesis_Bonn_2023.pdf`, `2111.04763v2.pdf` (GGMW). Bringmann–Folsom, Arch. Math. 107 (2016), if it can be had.
+- **Our statements** (repository labels; all proved and formalised):
+  - Theorem 20 (v30): 𝐒(a, x) = 𝐉̃⁻¹·Δ·𝐉, a 3 × 3 matrix of six state integrals of Faddeev's function between a frame 𝐉 of q-series with first row (1, F(z), F(zq)) and a frame 𝐉̃ of series in p = e^{−πi/x}; Δ = diag(1, δ, δ) with the weight ½ and the Jacobi factor e^{−πia²/(2x)}.
+  - Theorems 21 to 24, 30: for g ∈ Γ₀(2), 𝐉(g(a, x)) = Λ_g·𝐉(a; x)·Ω_g(a, x), with (a, x) ↦ (a/(cx + d), (αx + β)/(cx + d)); Ω_g is a product of matrices 𝐒^{±1}, is a cocycle, and is holomorphic on cx + d ∉ (−∞, 0] (for γ = (1 0; 2 1): on ℂ \ (−∞, −½], x = 0 included).
+  - Theorem 25: this domain is exact.
+  - Proposition T: the divergent asymptotic series of F at x → 0 is transformed under γ by the convergent Taylor series of Ω_γ at x = 0.
+- **Questions.**
+  1. Garoufalidis–Zagier, 2111.06645: where is a 'holomorphic quantum modular form' (scalar and matrix-valued) defined, and with which domain for the cocycle: is it ℂ_γ = ℂ \ (−∞, −d/c] (or {x : cx + d ∉ (−∞, 0]}), and is the point x = 0 inside? Please give the definition as printed (a few lines) with its number.
+  2. Same paper: for the figure-eight knot, what exactly is proved and what is conjectured about (a) the matrix of q-series, (b) the cocycle W_γ or Ω_γ as a matrix of state integrals, (c) its holomorphic extension to the cut plane, (d) the statement that the matrix of perturbative (divergent) series is transformed by the cocycle ('refined quantum modularity')? Numbers of the theorems and conjectures, and whether (d) is a theorem for 4₁.
+  3. Same paper or 2304.09377: do they use the group SL₂(ℤ), and does a congruence subgroup such as Γ₀(2) or Γ(2) occur for any example? Does a Jacobi-type variable occur anywhere (a second variable transforming as z ↦ z/(cx + d))?
+  4. An–Garoufalidis–Li, 2403.02880: the abstract-level description in `docs/related-work.md` says 'matrix-valued holomorphic quantum modular forms from a descendant state integral, with a cocycle that extends to ℂ \ (−∞, 0]'. Is this accurate, which statement is it (number), and which group?
+  5. Garoufalidis–Wheeler, 2203.17029, and Wheeler's thesis: is there a general statement that a cocycle of this kind (a quotient of fundamental solutions of a q-difference equation at x and at γx) extends holomorphically to a cut plane, or is this proved example by example? In the thesis: is there a statement on the exact domain (that the extension cannot go further), and is there an inhomogeneous equation with a trivial solution adjoined as an extra row or column (our first row)? Section and statement numbers.
+  6. GGMW, 2111.04763, formula (83) and its surroundings: the printed form of W(τ) = J(q̃)⁻¹·diag(τ^{3/2}, τ^{1/2}, τ^{−1/2})·J(q) (this is how v30 quotes it; please check from the page), and what is proved about the first row.
+  7. Bringmann–Folsom (Arch. Math. 2016), if available; otherwise Folsom's survey or Carroll–Corbett–Folsom–Thieu (in `papers/`): the definition of a quantum Jacobi form as printed, so that the paper can say in one sentence how our object differs.
+  8. Where is the transformation law of φ₀, φ₁ (fifth order) with Mordell integrals printed? Watson 1937 (which page and formula), or Gordon–McIntosh (not available), or arXiv:2604.20034? Our Theorem 28 (v36) writes its remainder as kernel integrals and as a combination of Mordell integrals; I need the printed law to compare the constants.
+- **What depends on it.** The introduction of Part II, the remark on terminology, and the comparison remarks after Theorems A to D. If (d) of question 2 is a theorem for 4₁, our Proposition T is its analogue and must be described so.
+- **Reading.** From the page images, please, for every formula and every theorem number.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
