@@ -1391,7 +1391,7 @@
    "v": 28,
    "kind": "Theorem",
    "label": "19",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a and b": "proved",
@@ -1448,12 +1448,15 @@
      "file": "lean/MockTheta/N67CThm19.lean",
      "line": 590,
      "scope": "**v28 Theorem 19**: (a) for `0 < ε ≤ 10°`, `|ψ₁*|, |ψ₀*| = A·|t|^{−1/2}·e^{λ₁(ε)/|t|}·(1 + o(1))` along `arg x = ε`; (b) for `0 < ε ≤ 2.5°`, `|f₁*|, |f₀*| = 2A·|t|^{−1/2}·e^{λ₂(ε)/|t|}·(1 + o(1))`; (c) none of the four functions has modular growth at `0`, so none is a weakly holomorphic modular form, mock modular form, false theta function or mixed mock modular form."
+    },
+    {
+     "name": "MockTheta.N77.n77_nn_thm19",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77NThm19.lean",
+     "line": 373,
+     "scope": "**v28 Theorem 19**: (a) for `0 < ε ≤ 10°`, `|ψ₁*|, |ψ₀*| = A·|t|^{−1/2}·e^{λ₁(ε)/|t|}·(1 + o(1))` along `arg x = ε`; (b) for `0 < ε ≤ 2.5°`, `|f₁*|, |f₀*| = 2A·|t|^{−1/2}·e^{λ₂(ε)/|t|}·(1 + o(1))`; (c) none of the four functions has modular growth at `0`, so none is a weakly holomorphic modular form, a mock modular form, a false theta function or a finite sum of products of these, of any weight and level."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
