@@ -31009,6 +31009,7 @@
    "status": "partial",
    "parts": {
     "for mock forms of the shape of P371 i, without in particular": "proved",
+    "for the classes of Theorem 305 and positive-cone theta series": "proved",
     "for the classes of Theorem 305, without in particular": "proved"
    },
    "decls": [
@@ -31027,6 +31028,14 @@
      "file": "lean/MockTheta/N77PV274R.lean",
      "line": 94,
      "scope": "The class of Corollary 141 with the holomorphic parts of Theorem 305 (b). -/ inductive n77_pp_ClassDW : (ℂ → ℂ) → Prop | base {f : ℂ → ℂ} : n77_pp_ClassD f → n77_pp_ClassDW f | mockW {d : ℕ} {f : ℂ → ℂ} : n77_pp_MockDW d f → n77_pp_ClassDW f | pole {f F : ℂ → ℂ} {k : ℝ} {M : ℕ} (h : Fin M → ℂ → ℂ) (K : Fin M → ℂ → ℝ → ℂ) : ContinuousOn F {τ | 0 < τ.im} → n77_nn_cuspGrowth k F → (∀ i, n77_pp_MockDW 0 (h i)) → (∀ i, K i ∈ n77_pp_KerPW) → (∀ τ : ℂ, 0 < τ.im → f τ = F τ - ∑ i, h i τ * K i τ τ.im) → n77_pp_ClassDW f | add {f g : ℂ → ℂ} : n77_pp_ClassDW f → n77_pp_ClassDW g → n77_pp_ClassDW fun x ↦ f x + g x | mul {f g : ℂ → ℂ} : n77_pp_ClassDW f → n77_pp_ClassDW g → n77_pp_ClassDW fun x ↦ f x * g x | congr {f g : ℂ → ℂ} : n77_pp_ClassDW f → (∀ x : ℂ, 0 < x.im → g x = f x) → n77_pp_ClassDW g"
+    },
+    {
+     "name": "MockTheta.N77.n77_vv_corollary141",
+     "part": "for the classes of Theorem 305 and positive-cone theta series",
+     "status": "proved",
+     "file": "lean/MockTheta/N77VCor141.lean",
+     "line": 234,
+     "scope": "**v274 Corollary 141**, for the classes of Theorem 305, with the clause \"in particular\" for theta series over positive cones. None of (i) `ψ₁*`, `ψ₀*`, `f₁*`, `f₀*`, `θ₄R₁`, `θ₄R₀`, `R₀`, `R₁` (cusp `0`), (ii) `S₊ = G(1)`, `S₋ = −G(−1)`, `G′(1)`, `G′(−1)` (cusp `½`), (iii) `ω₀(±p^{n+1})`, `n ∈ ℤ` (cusp `½`) is in the class `n77_pp_ClassDW` of Theorem 305 (weakly holomorphic and mock modular forms of every finite depth, partial and false theta functions, sums and products); in particular none is an indefinite theta series divided by a modular form, nor a finite sum of such."
     }
    ]
   },
