@@ -29717,6 +29717,7 @@
    "label": "M106",
    "status": "partial",
    "parts": {
+    "completeness of the failure list, but for two pairs": "proved",
     "given the list of failures of §3": "proved",
     "the consequence": "proved"
    },
@@ -29736,6 +29737,14 @@
      "file": "lean/MockTheta/N77FM106W.lean",
      "line": 44,
      "scope": "**Observation M106** of v261. (1) At each of the 14 pairs `(r, ℓ)` (`ℓ·r ≤ 9999`) the criterion of Theorem 293 fails: `¬ n1_Cert r ℓ`, i.e. `ℓ ∣ N_r`. (2) For all of them except `(57, 7)`, `ℓ ≡ ±1 (mod r)`; `7` has order `3` modulo `57`. (3) The primes found in `N_r` for `r ≤ 15` divide `N_r`: `29` (`r = 5`), `2` and `338687` (`r = 7`), `512009` and `939349` (`r = 9`), `19997` (`r = 11`), `419` (`r = 15`); they are prime, `29 ≡ −1 (mod 5)`, `338687 ≡ −1 (mod 7)`, `512009 ≡ −1`, `939349 ≡ 1 (mod 9)`, `19997 ≡ −1 (mod 11)`, `419 ≡ −1 (mod 15)`, and `2` has order `3` modulo `7`. (4) The consequence: for distinct odd primes `ℓ₁`, `ℓ₂` and `a, b ≥ 1`, `ℓ₁ ≡ ±1 (mod ℓ₂^b)` and `ℓ₂ ≡ ±1 (mod ℓ₁^a)` do not both hold."
+    },
+    {
+     "name": "MockTheta.N77.n77_uu_m106_search",
+     "part": "completeness of the failure list, but for two pairs",
+     "status": "proved",
+     "file": "lean/MockTheta/N77UM106W.lean",
+     "line": 224,
+     "scope": "**v261 Observation M106, exhaustiveness of the list of failures.** In the search of §3 (check 4) of v261, which tries for each odd `3 ≤ h ≤ 9999` the primes `ℓ ∣ h` in the order of increasing cofactor `r = h/ℓ^a` until the criterion of Theorem 293 holds (`n77_uu_tried h`), the criterion holds at every tried pair `(r, ℓ)` other than the 14 pairs of §3 and the two pairs `(841, 5)`, `(1257, 5)` (in the sense of `N1.n1_Cert r ℓ`: `A_r`, `B_r` have no common root at an element of order `r` over any ring with `ℓ = 0`); each of the 14 is tried, and fails there (`N77.n77_f106_m106`)."
     }
    ]
   },
