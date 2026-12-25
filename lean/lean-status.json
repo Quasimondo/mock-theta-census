@@ -29977,6 +29977,7 @@
    "label": "135",
    "status": "partial",
    "parts": {
+    "T_g and K unexpanded": "proved",
     "T_g and K unexpanded, given Lemmas P362, P363": "proved"
    },
    "decls": [
@@ -29987,7 +29988,40 @@
      "file": "lean/MockTheta/N76HCorMain.lean",
      "line": 147,
      "scope": "**Corollary 135** of v268, given Theorems 299 and 300 (here: given Lemmas P362 and P363) and v265 Corollary 132. For `0.05 ≤ a ≤ 0.95` and `ε₀ ≤ arg x ≤ ε₁(a)` (`ε₁(a) = 60°` for `a ≥ 0.30`), uniformly: `F = T_g·(1 + O(|x|)) + p·T·K·(1 + δ₂) + 1/(1 − 2z) + O(|x|)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_cor135",
+     "part": "T_g and K unexpanded",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP363.lean",
+     "line": 93,
+     "scope": "**Corollary 135** of v268, from Theorems 299 and 300 and v265 Corollary 132. For `0.05 ≤ a ≤ 0.95` and `ε₀ ≤ arg x ≤ ε₁(a)` (`ε₁(a) = 60°` for `a ≥ 0.30`), uniformly: `F = T_g·(1 + O(|x|)) + p·T·K·(1 + δ₂) + 1/(1 − 2z) + O(|x|)`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P363",
+   "v": 268,
+   "kind": "Lemma",
+   "label": "P363",
+   "status": "partial",
+   "parts": {
+    "for a contour of our own": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_c_lemP363",
+     "part": "for a contour of our own",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP363.lean",
+     "line": 60,
+     "scope": "**Lemma P363** of v268: for every `a ∈ [0.05, 0.30]` a contour through `w₀ = log W(a)` with `Im D ≥ 0.02·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on it, outside the wedge of `ε₁(a)` (the staircase `15°, 20°, 30°, 40°, 50°`)."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {
@@ -29997,6 +30031,7 @@
    "label": "300",
    "status": "partial",
    "parts": {
+    "second form": "proved",
     "second form, given Lemma P363": "proved"
    },
    "decls": [
@@ -30007,6 +30042,14 @@
      "file": "lean/MockTheta/N76HThm.lean",
      "line": 110,
      "scope": "**Theorem 300** of v268, given Lemma P363. Uniformly for `0.05 ≤ a ≤ 0.30`, `0 ≤ arg x ≤ ε₁(a)` (the staircase `15°, 20°, 30°, 40°, 50°`, `n76_h_eps1`): `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_thm300",
+     "part": "second form",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP363.lean",
+     "line": 79,
+     "scope": "**Theorem 300** of v268. Uniformly for `0.05 ≤ a ≤ 0.30`, `0 ≤ arg x ≤ ε₁(a)` (the staircase `15°, 20°, 30°, 40°, 50°`, `n76_h_eps1`): `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
     }
    ]
   },
@@ -30017,6 +30060,7 @@
    "label": "136",
    "status": "partial",
    "parts": {
+    "T_g and K unexpanded": "proved",
     "T_g and K unexpanded, given Lemmas P362, P363, P364": "proved"
    },
    "decls": [
@@ -30027,6 +30071,14 @@
      "file": "lean/MockTheta/N76HCor136.lean",
      "line": 90,
      "scope": "**Corollary 136** of v269, given Theorem 301 (here: given Lemmas P362, P363, P364, through `n76_h_thm301`) and v265 Corollary 132. For `0.05 ≤ a ≤ 0.99` and `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_g·(1 + O(|x|)) + S + 1/(1 − 2z) + O(|x|)` with `S = K·(1 + δ₃)` where `arg x ≥ arctan(a/γ) − 40°` and `S = p·T·K·(1 + δ₂)` where `arg x ≤ arctan(a/γ) − 40°` (`δ₂`, `δ₃` exponentially small)."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_cor136",
+     "part": "T_g and K unexpanded",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP364b.lean",
+     "line": 127,
+     "scope": "**Corollary 136** of v269, from Theorem 301 and v265 Corollary 132. For `0.05 ≤ a ≤ 0.99` and `ε₀ ≤ arg x ≤ 60°`, uniformly: `F = T_g·(1 + O(|x|)) + S + 1/(1 − 2z) + O(|x|)` with `S = K·(1 + δ₃)` where `arg x ≥ arctan(a/γ) − 40°` and `S = p·T·K·(1 + δ₂)` where `arg x ≤ arctan(a/γ) − 40°`."
     }
    ]
   },
@@ -30038,7 +30090,9 @@
    "status": "partial",
    "parts": {
     "a": "proved",
-    "c for a contour of our own": "proved"
+    "b for a contour of our own": "proved",
+    "c for a contour of our own": "proved",
+    "for a contour of our own": "proved"
    },
    "decls": [
     {
@@ -30048,6 +30102,22 @@
      "file": "lean/MockTheta/N76DP364.lean",
      "line": 43,
      "scope": "**v269 Lemma P364 (a).** If `Im(e^{−iε′}·D) ≥ c·m` and `Im(e^{−iε″}·D) ≥ c·m` at a point (`m ≥ 0`, `0 ≤ ε′ < ε″ ≤ 90°`), then `E_ε = Re(i·e^{−iε}·D) ≤ −c·m` for every `ε′ ≤ ε ≤ ε″`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_lemP364b",
+     "part": "b for a contour of our own",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP364b.lean",
+     "line": 60,
+     "scope": "**Lemma P364 (b)** of v269: for every `a ∈ [0.05, 0.30]` and the windows `[15°, 30°]`, `[30°, 60°]` a contour through `w₀ = log W(a)` with `Im(e^{−iε′}D) ≥ 0.05·min(d², d)` and `Im(e^{−iε″}D) ≥ 0.05·min(d², d)` on it, outside the wedge of `ε″`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_lemP364",
+     "part": "for a contour of our own",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP364b.lean",
+     "line": 86,
+     "scope": "**Lemma P364** of v269: (a) two inequalities `Im(e^{−iε′}D) ≥ c·m`, `Im(e^{−iε″}D) ≥ c·m` give `E_ε ≤ −c·m` for `ε′ ≤ ε ≤ ε″`; (b) the window contours for `0.05 ≤ a ≤ 0.30`; (c) the statements of Lemma P362 for `0.95 ≤ a ≤ 0.99`."
     },
     {
      "name": "MockTheta.N77.n77_c_P364c",
@@ -30066,9 +30136,11 @@
    "label": "301",
    "status": "partial",
    "parts": {
+    "a in the second form": "proved",
     "a in the second form, given Lemma P364": "proved",
     "b in the second form": "proved",
     "b in the second form, given Lemma P364": "proved",
+    "second form": "proved",
     "second form, given Lemmas P362, P363, P364": "proved"
    },
    "decls": [
@@ -30097,6 +30169,22 @@
      "scope": "**Theorem 301** of v269 (with Theorems 299, 300): uniformly for `0.05 ≤ a ≤ 0.99` and `0 ≤ arg x ≤ 60°`, `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
     },
     {
+     "name": "MockTheta.N77.n77_c_thm301a",
+     "part": "a in the second form",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP364b.lean",
+     "line": 99,
+     "scope": "**Theorem 301 (a)** of v269. Uniformly for `0.05 ≤ a ≤ 0.30`, `15° ≤ arg x ≤ 60°`: `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_thm301",
+     "part": "second form",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP364b.lean",
+     "line": 112,
+     "scope": "**Theorem 301** of v269 (with Theorems 299, 300): uniformly for `0.05 ≤ a ≤ 0.99` and `0 ≤ arg x ≤ 60°`, `I((a − 1)/b) = n67_u_M a W₀ x·(1 + O(|x|))`."
+    },
+    {
      "name": "MockTheta.N77.n77_c_thm301b",
      "part": "b in the second form",
      "status": "proved",
@@ -30117,6 +30205,7 @@
    "label": "137",
    "status": "partial",
    "parts": {
+    "ii with T_g and K unexpanded": "proved",
     "ii with T_g and K unexpanded, given Lemmas P362–P365": "proved"
    },
    "decls": [
@@ -30127,6 +30216,14 @@
      "file": "lean/MockTheta/N76HCor136.lean",
      "line": 156,
      "scope": "**Corollary 137 (ii)** of v270, given Theorem 302 (here: given Lemmas P362, P363, P364 (b), P365) and v265 Corollary 132: the statement of Corollary 136 on `0.05 ≤ a ≤ a₂` for every `a₂ < 1`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c_cor137_ii",
+     "part": "ii with T_g and K unexpanded",
+     "status": "proved",
+     "file": "lean/MockTheta/N77CP364b.lean",
+     "line": 153,
+     "scope": "**Corollary 137 (ii)** of v270, from Theorem 302 and v265 Corollary 132: the statement of Corollary 136 on `0.05 ≤ a ≤ a₂` for every `a₂ < 1`."
     }
    ],
    "parts_stated": [
