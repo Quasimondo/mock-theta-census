@@ -950,6 +950,10 @@ RogersRamanujan, never `MockTheta`.
 - `DilationVanishZpow.lean`: the same for every `c ∉ q^ℤ` (`0 < ‖q‖ < 1`):
   `eq_zero_of_mul_dilation_eq_of_ne_zpow` (multiplication by `dᵐ` moves `‖c‖` into `(‖q‖, 1]`;
   for `‖c‖ = 1`, `c ≠ 1`, Liouville for the bounded `F`, `eq_zero_of_mul_dilation_eq_of_norm_one`).
+- `RecurrenceMaxPrinciple.lean`: a maximum principle for `f(n + 1) + f(n − 1) = (2 + c(n))f(n)`,
+  `c ≥ 0`, on `n ∈ ℤ`: a real solution bounded on `ℕ` with `f(n) → 0` as `n → −∞` vanishes
+  (`eq_zero_of_two_add_mul`; positive values propagate to `−∞`, since `f(n) > 0`,
+  `f(n + 1) > f(n)` would force linear growth).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
