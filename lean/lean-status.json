@@ -31773,6 +31773,7 @@
    "label": "P375",
    "status": "partial",
    "parts": {
+    "1 for |x| ≤ 1/4": "proved",
     "1 for |x| ≤ 1/4 and |α| ≤ 70°": "proved",
     "2": "proved"
    },
@@ -31791,6 +31792,14 @@
      "status": "proved",
      "file": "lean/MockTheta/N77M9P375.lean",
      "line": 299,
+     "scope": "**v276 Lemma P375 (1)** (the shift identity): for `x = b²` in the cut plane, every real `a` (`z = e^{2πia}`), every admissible contour `Γ_γ` (`γ = arg x/2 + δ`, `α = arg x/2 − δ`) and every `N` with `(N − ½)|t|cos γ < π cos α`, `e^{t/8}∫_Γ H_a = Σ_{n<N}(−z^{−n−1})τₙ(t) + z^{−N}·e^{t/8}∫_Γ H_a·D_N`, and the same with `H̃_a` in place of `H_a`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_lemP375_oneW",
+     "part": "1 for |x| ≤ 1/4",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9P375W.lean",
+     "line": 251,
      "scope": "**v276 Lemma P375 (1)** (the shift identity): for `x = b²` in the cut plane, every real `a` (`z = e^{2πia}`), every admissible contour `Γ_γ` (`γ = arg x/2 + δ`, `α = arg x/2 − δ`) and every `N` with `(N − ½)|t|cos γ < π cos α`, `e^{t/8}∫_Γ H_a = Σ_{n<N}(−z^{−n−1})τₙ(t) + z^{−N}·e^{t/8}∫_Γ H_a·D_N`, and the same with `H̃_a` in place of `H_a`."
     }
    ]
@@ -31846,7 +31855,8 @@
    "parts": {
     "1": "proved",
     "2": "proved",
-    "3 on blocks with |α| ≤ 70°, given Lemma P377": "proved"
+    "3 on blocks with |α| ≤ 70°, given Lemma P377": "proved",
+    "3 on blocks, given Lemma P377": "proved"
    },
    "decls": [
     {
@@ -31872,6 +31882,14 @@
      "file": "lean/MockTheta/N77M9T307C.lean",
      "line": 95,
      "scope": "**v276 Theorem 307 (3)** on blocks: there are `A, B, t₀ > 0`, depending only on `C_U` and `κ`, such that for every real `a`, every `x` in the cut plane with `|x| ≤ ¼`, `0 < |t| ≤ t₀`, and every admissible contour `Γ_γ` with `|α| ≤ 70°` on which `|H_a(s)| ≤ C_U·e^{−κ|s|}` (resp. `|H̃_a(s)| ≤ C_U·e^{−κ|s|}`), `F = e^{t/8}∫_Γ H_a` (resp. `e^{t/8}∫_Γ H̃_a`) satisfies `|F − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)ᴷ` for all `K ≥ 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_thm307_threeW",
+     "part": "3 on blocks, given Lemma P377",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9T307W.lean",
+     "line": 100,
+     "scope": "**v276 Theorem 307 (3)** on blocks: there are `A, B, t₀ > 0`, depending only on `C_U` and `κ`, such that for every real `a`, every `x` in the cut plane with `|x| ≤ ¼`, `0 < |t| ≤ t₀`, and every admissible contour `Γ_γ` with `cos α ≥ 1/10` on which `|H_a(s)| ≤ C_U·e^{−κ|s|}` (resp. `|H̃_a(s)| ≤ C_U·e^{−κ|s|}`), `F = e^{t/8}∫_Γ H_a` (resp. `e^{t/8}∫_Γ H̃_a`) satisfies `|F − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)ᴷ` for all `K ≥ 0`."
     }
    ]
   },
