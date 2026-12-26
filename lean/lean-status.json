@@ -31771,8 +31771,9 @@
    "v": 276,
    "kind": "Lemma",
    "label": "P375",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
     "1 for Im x ≠ 0 or 0 < x < 1": "proved",
     "1 for |x| ≤ 1/4": "proved",
     "1 for |x| ≤ 1/4 and |α| ≤ 70°": "proved",
@@ -31793,6 +31794,22 @@
      "status": "proved",
      "file": "lean/MockTheta/N77M9P375.lean",
      "line": 299,
+     "scope": "**v276 Lemma P375 (1)** (the shift identity): for `x = b²` in the cut plane, every real `a` (`z = e^{2πia}`), every admissible contour `Γ_γ` (`γ = arg x/2 + δ`, `α = arg x/2 − δ`) and every `N` with `(N − ½)|t|cos γ < π cos α`, `e^{t/8}∫_Γ H_a = Σ_{n<N}(−z^{−n−1})τₙ(t) + z^{−N}·e^{t/8}∫_Γ H_a·D_N`, and the same with `H̃_a` in place of `H_a`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_lemP375",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9P375All.lean",
+     "line": 33,
+     "scope": "**v276 Lemma P375**: (1) the shift identity `e^{t/8}∫_Γ H_a = Σ_{n<N}(−z^{−n−1})τₙ(t) + z^{−N}·e^{t/8}∫_Γ H_a·D_N` (and the same for `H̃_a`) for every `x` in the cut plane, real `a`, admissible contour and `N` with `(N − ½)|t|cos γ < π cos α`; (2) `|g(e^{−ω})| ≤ ½·e^{L(d)|ω|}` when the segment `[0, ω]` keeps distance `≥ d ∈ (0, 1]` from the poles `iπ(2m + 1)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_ulemP375_oneW",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9P375U.lean",
+     "line": 163,
      "scope": "**v276 Lemma P375 (1)** (the shift identity): for `x = b²` in the cut plane, every real `a` (`z = e^{2πia}`), every admissible contour `Γ_γ` (`γ = arg x/2 + δ`, `α = arg x/2 − δ`) and every `N` with `(N − ½)|t|cos γ < π cos α`, `e^{t/8}∫_Γ H_a = Σ_{n<N}(−z^{−n−1})τₙ(t) + z^{−N}·e^{t/8}∫_Γ H_a·D_N`, and the same with `H̃_a` in place of `H_a`."
     },
     {
