@@ -2760,3 +2760,6 @@ public import MockTheta.N77M9Glue
 public import MockTheta.N77M9T307F
 public import MockTheta.N77M9T308F
 public import MockTheta.N77M9Whole
+public import MockTheta.N77M9Sing
+public import MockTheta.N77M9Half
+public import MockTheta.N77M9T308All

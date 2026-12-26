@@ -31964,7 +31964,7 @@
    "v": 276,
    "kind": "Theorem",
    "label": "308",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1, 2 and the jump identity of 3, given Lemma P377": "proved",
     "1, 2 and the jump of 3": "proved",
@@ -31979,6 +31979,14 @@
      "file": "lean/MockTheta/N77M9T308.lean",
      "line": 122,
      "scope": "**v276 Theorem 308** (parts (1), (2) and the jump identity of (3)), on patches given by Lemma P377 (3):"
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_thm308_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9T308All.lean",
+     "line": 44,
+     "scope": "**v276 Theorem 308**:"
     },
     {
      "name": "MockTheta.N77.n77_m9_thm308P",
