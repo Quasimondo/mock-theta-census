@@ -16453,7 +16453,7 @@
    "v": 183,
    "kind": "Lemma",
    "label": "P177",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "ii": "proved",
@@ -16484,6 +16484,14 @@
      "file": "lean/MockTheta/N75FP177.lean",
      "line": 386,
      "scope": "Scope: `F` any field, `σ² = 1` (a sign); the equation `σx^α y^b = 1 + x` of the variable with the factor `1/(−q)` and its mirror `σX^{α−1}y^{−b}(1 + X) = 1`; the other equation contains `x^b = X^{−b}` literally. `ξ = [−x] + ε₂[−y]`, mirror element `ξ′ = −[−X] + ε₂[−y]`; that `ξ′ = ξ` in the Bloch group (`[1/z] = −[z]`, a five-term consequence) is formalised on `δ` and on the Bloch–Wigner function `D`. Not formalised: the Bloch group modulo five-term relations. [formalises: v183 Lemma P177 (iii)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_h8_lemmaP177",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77H8P177.lean",
+     "line": 225,
+     "scope": "**v183 Lemma P177.** (i) For a solution `(x, y)` of `(1 + x)^{ε₁} = s₁x^a y^b`, `(1 + y)^{ε₂} = s₂x^b y^c` in a field `F` (`s₁, s₂` roots of unity): `ε₁·(−x) ∧ (1 + x) + ε₂·(−y) ∧ (1 + y) = 0` in `Λ²(F^×) ⊗ ℚ`; the class of `ξ = ε₁[−x] + ε₂[−y]` lies in the Bloch group `ℬ(F)_ℚ = ker(δ : 𝒫(F)_ℚ → Λ²(F^×) ⊗ ℚ)`, `𝒫(F)_ℚ` the quotient of `ℚ[F]` by the five-term relations (which `δ` kills); the same in one variable. The Bloch–Wigner function `D` satisfies the five-term relation, so at a complex place `σ` it is a function `D_σ` on `𝒫(F)_ℚ`, and the volume `|ε₁D(−σx) + ε₂D(−σy)|` is `|D_σ(ξ)|`. (ii) `y_c` (the unique positive root of `y^c(1 + y) = 1`) gives `v_c = −log y_c`, the maximum of `k_c` on `V ≥ 0`, and `k_c(v_c) = π²/12 + L(−y_c)`; the one-variable saddle equation of the factor `(−q)` with `s = +1`, `x^c = (1 + x)^{−1}`, is `x^c(1 + x) = 1`, the same polynomial, and its real roots have volume `0`. (iii) The mirror `x → 1/x` maps the saddle equations to those of the mirror class and keeps `δξ`, and `D(−1/w) = −D(−w)`."
     },
     {
      "name": "MockTheta.N77.n77_hh_lemmaP177",
