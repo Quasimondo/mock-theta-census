@@ -22,6 +22,7 @@
 \newtheorem{remark}[theorem]{Remark}
 
 \newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\C}{\mathbb{C}}
 \newcommand{\HH}{\mathbb{H}}
@@ -44,12 +45,11 @@
 \newcommand{\sS}{\mathsf{S}}
 \newcommand{\sT}{\mathsf{T}}
 \newcommand{\cS}{\mathcal{S}}
-\newcommand{\todo}[1]{\par\smallskip\noindent\textsl{[Draft note: #1]}\par\smallskip}
 
 \title[A two-variable family containing the fifth-order mock theta functions, II]{A two-variable family containing the fifth-order mock theta functions, II: the modular group}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{Draft in preparation, 25 December 2026. Complete draft; one draft note is left, in Section 12.}
+\date{26 December 2026}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50, 39A13}
 \keywords{mock theta functions, state integrals, Faddeev's quantum dilogarithm, holomorphic quantum modular forms, cocycles, Jacobi variable}
 
@@ -533,7 +533,7 @@ with the fourth roots $p^{-1/2}$ and $q^{-1/4}$. So the lower block of $\bS$ is 
 \subsection{One level}
 Let $\sigma=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$ and, for $m\in\Z$,
 \[
-\Sigma_m=\sigma\,T^{2m}\sigma=\begin{pmatrix}-1&0\\2m&-1\end{pmatrix},\qquad\Sigma_m\cdot(\alpha,\xi)=\Bigl(\frac\alpha{2m\xi-1},\ \frac{-\xi}{2m\xi-1}\Bigr).
+\Sigma_m=\sigma\,\sT^{2m}\sigma=\begin{pmatrix}-1&0\\2m&-1\end{pmatrix},\qquad\Sigma_m\cdot(\alpha,\xi)=\Bigl(\frac\alpha{2m\xi-1},\ \frac{-\xi}{2m\xi-1}\Bigr).
 \]
 
 \begin{lemma}\label{lem:level}
@@ -559,7 +559,7 @@ m&=\lceil C/(2C_1)\rceil,& C_2&=2mC_1-C,& D_2&=2mD_1-D,
 and $g'=\bigl(\begin{smallmatrix}C_1&D_1\\C_2&D_2\end{smallmatrix}\bigr)$. Then:
 \begin{itemize}
 \item[(i)] $0<C_1<C$, $m\ge1$, $0\le C_2<C$, $C_2$ is even, $g'\in\Gamma_0(2)$, and $g=\sT^n\,\Sigma_m\,g'$;
-\item[(ii)] if $C_2=0$, then $g'=T^{D_1}$;
+\item[(ii)] if $C_2=0$, then $g'=\sT^{D_1}$;
 \item[(iii)] for real $x$ with $Cx+D>0$: $C_1x+D_1>0$ and $C_2x+D_2>0$;
 \item[(iv)] for $P=g'\cdot(a,x)$ and $P'=\Sigma_m\cdot P$ the second entries are $\xi=(C_1x+D_1)/(C_2x+D_2)$ and $\xi'=-(C_1x+D_1)/(Cx+D)$.
 \end{itemize}
@@ -619,7 +619,7 @@ Let $W$ be a word with the product $g=\bigl(\begin{smallmatrix}A&B\\C&D\end{smal
 \end{lemma}
 
 \begin{proof}
-\emph{A power of $T$.} $\Omega=1$, $C=0$, $D=1$, $z_g=z$ and $q_g=q$.
+\emph{A power of $\sT$.} $\Omega=1$, $C=0$, $D=1$, $z_g=z$ and $q_g=q$.
 
 \emph{One level.} Let $W=\Sigma_m$, so $C=2m$, $D=-1$, $P'=(a',x')=(a/(2mx-1),\,x/(1-2mx))$ and $\Omega=\bS(P)^{-1}\bS^c(P')$. Since $x/(2mx-1)=-x'$, the shift $a\mapsto a+sx$ moves $a'$ to $a'-sx'$, and by \eqref{eq:Mn}, $\Omega\mapsto\mathbf M_s(z;q)^{-1}\,\Omega\,\mathbf M_{-s}(z';q')$. Since $1/(2mx-1)=-1-2mx'$, the shift $a\mapsto a+1$ moves $a'$ to $a'-1-2mx'$, and by Lemma \ref{lem:dualshift} and \eqref{eq:Mn}
 \[
@@ -632,7 +632,7 @@ The matrix $\mathbf C$ depends on $p=e^{-\pi i/x}$ and $T=e^{\pi i(2a-1)/x}$, an
 
 \begin{theorem}\label{thm:cocycle}
 \begin{itemize}
-\item[(i)] Let $W$ and $W^\circ$ be two words with the same product $g$, and let $U\subset\C$ be a connected open set on which all factors of $\Omega_W(a,\cdot)$ and of $\Omega_{W^\circ}(a,\cdot)$ are holomorphic and which contains a point with $\im x<0$. Then $\Omega_W=\Omega_{W^\circ}$ on $\C\times U$. If $U$ also meets $\HH$, then $\Lambda_W=\Lambda_{W^\circ}$ on $\C\times\HH$.
+\item[(i)] Let $W$ and $W^\circ$ be two words with the same product $g$, and let $U\subset\C$ be a connected open set on which all factors of $\Omega_W(a,\cdot)$ and of $\Omega_{W^\circ}(a,\cdot)$ are holomorphic and which contains a point with $\im x<0$. Then $\Omega_W=\Omega_{W^\circ}$ on $\C\times U$. If $U$ also meets $\HH$, then $\Lambda_W=\Lambda_{W^\circ}$ on $\C\times(U\cap\HH)$, and hence on $\C\times\HH$.
 \item[(ii)] Let $g_1,g_2\in\Gamma_0(2)$ have positive lower left entries $C_1$, $C_2$, and let the lower left entry $C_{12}$ of $g_1g_2$ be positive. Then
 \[
 \Omega_{g_1g_2}(P)=\Omega_{g_2}(P)\;\Omega_{g_1}(g_2\cdot P)
@@ -924,13 +924,13 @@ k=-\frac1{2\,\tilde w\,p^{1/2}\,\tilde\zeta_1},\qquad\delta_y=\nu(P)\,c\,e^{-\pi
 
 (ii) As in Theorem \ref{thm:Tgamma} (i): $z$, $y$ and $\zeta_1$ do not change, and the factors $i^{m^2}$ act on $H$ and on $q^{-3/4}$ as there.
 
-(iii) The first statement is Proposition \ref{prop:M} (i). From the proof of (i), $\det W=\det R\cdot\delta_y^2\cdot\det\bJ(P)/\det\widetilde M(a_1)^{-1}=\tilde w^2pT\cdot\delta_y^2\cdot(-2\mu)\,\tilde\zeta_1p^{1/2}$ for $x\in\HH$, and this continues to the cut plane. The entries of $W$ have at most simple poles at a pole of $\nu$, so the entries of the adjoint matrix have at most double poles there, and $W^{-1}$ is regular there.
+(iii) The first statement is Proposition \ref{prop:M} (i). From the proof of (i), $\det W=\det R\cdot\delta_y^2\cdot\det\bJ(P)/\det\widetilde M(a_1)^{-1}=\tilde w^2pT\cdot\delta_y^2\cdot(-2\mu)\,\tilde\zeta_1p^{1/2}$ for $x\in\HH$, and this continues to the cut plane. If $\nu$ has a pole of order $k$ at a point (the order can be greater than $1$ at real rational $x$, where two of the points $(m+\frac12)x+n+\frac12$ can coincide), then the entries of $W$ have poles of order at most $k$ there, those of the adjoint matrix of order at most $2k$, and $\det W$ has a pole of order exactly $2k$; so $W^{-1}$ is regular there.
 \end{proof}
 
 \begin{corollary}\label{cor:action}
 \begin{itemize}
 \item[(i)] $\sS^2\cdot(a_0,\kappa,x)=(-a_0,-\kappa,x)$, that is $(z,y)\mapsto(1/z,\,q/y)$, and $\sS^4=1$.
-\item[(ii)] $(\sT\sS\sT)(\sS\sT)=\tau_1\tau_x^{-1}\,\sS$, where $\tau_1:\kappa\mapsto\kappa+1$ and $\tau_x:\kappa\mapsto\kappa+x$. So $\sS$ and $\sT$ act on $x$ as $SL_2(\Z)$, and the relation $(TST)(ST)=S$ of that group holds on points up to a shift of $\kappa$ by the lattice $\Z+\Z x$. The shift $\tau_1$ does not change $y$, and $\tau_x$ replaces $y$ by $yq$.
+\item[(ii)] $(\sT\sS\sT)(\sS\sT)=\tau_1\tau_x^{-1}\,\sS$, where $\tau_1:\kappa\mapsto\kappa+1$ and $\tau_x:\kappa\mapsto\kappa+x$. So $\sS$ and $\sT$ act on $x$ as $SL_2(\Z)$, and the relation $(\sT\sigma\sT)(\sigma\sT)=\sigma$ between the matrices holds on points up to a shift of $\kappa$ by the lattice $\Z+\Z x$. The shift $\tau_1$ does not change $y$, and $\tau_x$ replaces $y$ by $yq$.
 \item[(iii)] The points $\kappa=\frac x2$, $\kappa=\frac12$ and $\kappa=0$, where $y=-q$, $y=q^{1/2}$ and $y=-q^{1/2}$, are permuted: $\sS$ exchanges the first two (up to the lattice) and fixes the third, $\sT$ fixes the first and exchanges the other two.
 \end{itemize}
 \end{corollary}
@@ -1081,7 +1081,7 @@ Along $P,\sS P,\sS^2P,\sS^3P$ the numbers $b$ are $b_0,b_1,b_0,b_1$ with $b_0b_1
 
 \emph{The relation $(\sT\sS\sT)(\sS\sT)=\tau_1\tau_x^{-1}\sS$.} Let $\mathbf Y(P)=\Omega_\sS(P)\,\mathbf M_{0,-1}(\sS P)\,\Omega_{(\sT\sS\sT)(\sS\sT)}(P)^{-1}$. The two words have the matrix $\sigma$, and their end points differ by $\tau_1\tau_x^{-1}$; by \eqref{eq:covy} and the rule for $\mathbf M$, both $\Omega_\sS(P)\mathbf M_{0,-1}(\sS P)$ and $\Omega_{(\sT\sS\sT)(\sS\sT)}(P)$ get the factors $\mathbf M_{n,s}(P)^{-1}$ on the left and $\mathbf M_{-m,-r}(\tau_x^{-1}\sS P)$ on the right. So $\mathbf Y$ has the covariance of $\mathbf V$. It is meromorphic for $x\in\C\setminus(-\infty,0]$, since the moduli $x+1$ and $x/(x+1)$ of the two factors $W$ are in the cut plane. As in (i), $\mathbf Y=1$.
 
-\emph{(ii).} The group $SL_2(\Z)$ is presented by the generators $\sigma$, $T$ and the relations $\sigma^4=1$, $(T\sigma T)(\sigma T)=\sigma$. So two words with the same matrix are connected by a chain of moves, each of which replaces a subword $\hat e$ by $\hat e'$ for one of the pairs $\{\sS\sS^{-1},1\}$, $\{\sS^{-1}\sS,1\}$, $\{\sT\sT^{-1},1\}$, $\{\sT^{-1}\sT,1\}$, $\{\sS^4,1\}$, $\{(\sT\sS\sT)(\sS\sT),\sS\}$. For each pair we have shown $\hat e\cdot Q=\tau_1^{r_e}\tau_x^{s_e}(\hat e'\cdot Q)$ and $\Omega_{\hat e}(Q)=\Omega_{\hat e'}(Q)\,\mathbf M_{0,s_e}(\hat e'\cdot Q)$ for all $Q$ with modulus in $\HH$ (for the first two pairs this is (i), which also gives $\Omega_{\sS^{-1}}(Q)\Omega_\sS(\sS^{-1}Q)=1$). In a word $\hat u\hat e\hat v$ the part $\hat u$ is then applied at a point shifted by $\tau_1^{r_e}\tau_x^{s_e}$, and by \eqref{eq:covy} its matrix gets the inverse of $\mathbf M_{0,s_e}$ on the left and a matrix $\mathbf M_{0,s'}$ at the end point on the right. So every move changes $\Omega$ by a factor $\mathbf M_{0,s'}$ at the end point, and the factors of a chain multiply by the rule for $\mathbf M$. The integers $r_0$, $s_0$ are unique because $1$ and $g\cdot x$ are linearly independent over $\Q$ for generic $x$. For a connected open set $U$ that meets the lower half-plane, the quotient $\Omega_{\hat w_2}(P)\,\mathbf M_{0,s_0}(\hat w_2P)\,\Omega_{\hat w_1}(P)^{-1}$ has the covariance of $\mathbf V$ by \eqref{eq:covy}, and Lemma \ref{lem:Uy} applies as in (i).
+\emph{(ii).} The group $SL_2(\Z)$ is presented by the matrices $\sigma$, $\sT$ as generators and the relations $\sigma^4=1$, $(\sT\sigma\sT)(\sigma\sT)=\sigma$. So two words with the same matrix are connected by a chain of moves, each of which replaces a subword $\hat e$ by $\hat e'$ for one of the pairs $\{\sS\sS^{-1},1\}$, $\{\sS^{-1}\sS,1\}$, $\{\sT\sT^{-1},1\}$, $\{\sT^{-1}\sT,1\}$, $\{\sS^4,1\}$, $\{(\sT\sS\sT)(\sS\sT),\sS\}$. For each pair we have shown $\hat e\cdot Q=\tau_1^{r_e}\tau_x^{s_e}(\hat e'\cdot Q)$ and $\Omega_{\hat e}(Q)=\Omega_{\hat e'}(Q)\,\mathbf M_{0,s_e}(\hat e'\cdot Q)$ for all $Q$ with modulus in $\HH$ (for the first two pairs this is (i), which also gives $\Omega_{\sS^{-1}}(Q)\Omega_\sS(\sS^{-1}Q)=1$). In a word $\hat u\hat e\hat v$ the part $\hat u$ is then applied at a point shifted by $\tau_1^{r_e}\tau_x^{s_e}$, and by \eqref{eq:covy} its matrix gets the inverse of $\mathbf M_{0,s_e}$ on the left and a matrix $\mathbf M_{0,s'}$ at the end point on the right. So every move changes $\Omega$ by a factor $\mathbf M_{0,s'}$ at the end point, and the factors of a chain multiply by the rule for $\mathbf M$. The integers $r_0$, $s_0$ are unique because $1$ and $g\cdot x$ are linearly independent over $\Q$ for generic $x$. For a connected open set $U$ that meets the lower half-plane, the quotient $\Omega_{\hat w_2}(P)\,\mathbf M_{0,s_0}(\hat w_2P)\,\Omega_{\hat w_1}(P)^{-1}$ has the covariance of $\mathbf V$ by \eqref{eq:covy}, and Lemma \ref{lem:Uy} applies as in (i).
 
 \emph{(iii).} The left side is $\Omega$ of the word $\hat g_1\hat g_2$. The three matrices are meromorphic on the set $U$ of the $x$ named (Theorem \ref{thm:words2} (ii) and its reflection). Every connected component of $U$ contains $\HH$ or the lower half-plane, and (ii) applies to each.
 \end{proof}
@@ -1181,20 +1181,19 @@ A computation in the field of the $240$-th roots of unity gives $D_1\cS D\cS D_1
 
 \section{Formalisation, computations, concordance}\label{sec:comp}
 
-\todo{This section is a first version. Before submission the check instance compares each declaration named below with the statement as it is worded in this paper; the points where the paper's wording differs from the repository's are Lemma \ref{lem:cov}, Theorem \ref{thm:cocycle} (i) and Theorem \ref{thm:frame} (iii).}
 
 \subsection*{Formalisation}
 The results of this paper are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, in the form in which they were first stated in the addenda of the repository (see the concordance below). The declarations, in the namespace \texttt{MockTheta}, are:
 \begin{itemize}
 \item Sections \ref{sec:matrix} to \ref{sec:Tgamma}: \texttt{N27.n27\_theorem20} (Theorem \ref{thm:matrix}, Corollary \ref{cor:converse}), \texttt{N73.n73g\_lemmaE} and \texttt{N33.n33\_propE} (Lemma \ref{lem:line}, Proposition \ref{prop:cont}), \texttt{N69.n69\_b\_theorem21} (Theorem \ref{thm:Tgamma}).
 \item Section \ref{sec:across}: \texttt{N54.n54\_f\_prop1} (Proposition \ref{prop:refl}), \texttt{N54.n54\_f\_theorem23} (Theorem \ref{thm:across}), \texttt{N54.n54\_f\_prop2} and \texttt{N54.n54\_f\_theorem22} (Corollary \ref{cor:across}, Proposition \ref{prop:R}), \texttt{N54.n54\_f\_lemmaU0} and \texttt{N54.n54\_f\_lemmaU} (Lemmas \ref{lem:U0}, \ref{lem:U}), \texttt{N58.n58\_propU} (Proposition \ref{prop:U}), \texttt{N69.n69\_b\_propQ\_whole} (Lemma \ref{lem:dualshift} for $\bS$ and Remark \ref{rem:lower} (b)).
-\item Section \ref{sec:group}: \texttt{N54.n54\_f\_lemmaSigma} (Lemma \ref{lem:level}), \texttt{lemmaW\_v33\_all} (Lemma \ref{lem:word}), \texttt{N58.n58\_theorem24} (Theorem \ref{thm:group}), \texttt{N58.n58\_lemmaC} (Lemma \ref{lem:cov} for the shifts by $1$ and by $x$), \texttt{N58.n58\_theorem30} (Theorem \ref{thm:cocycle}).
+\item Section \ref{sec:group}: \texttt{N54.n54\_f\_lemmaSigma} (Lemma \ref{lem:level}), \texttt{lemmaW\_v33\_all} (Lemma \ref{lem:word}), \texttt{N58.n58\_theorem24} (Theorem \ref{thm:group}), \texttt{N58.n58\_lemmaC} and \texttt{N58.n58\_c\_lemmaC\_uv} (Lemma \ref{lem:cov}: for the words of Lemma \ref{lem:word} and the shifts by $1$ and by $x$, and for every word and every shift), \texttt{N58.n58\_theorem30} (Theorem \ref{thm:cocycle}; part (i) is its last clause, with the equality of the two matrices $\Lambda$ on $U\cap\HH$).
 \item Section \ref{sec:boundary}: \texttt{N58.n58\_lemmaB} (Lemma \ref{lem:mono}), \texttt{N58.n58\_theorem25} (Theorem \ref{thm:boundary}), \texttt{N62.n62\_t\_propT} (Proposition \ref{prop:pert}).
 \item Section \ref{sec:second}: \texttt{N34.n34\_l\_lemmaL} (Lemma \ref{lem:lines}), \texttt{N34.n34\_lemmaE} (Lemma \ref{lem:shifted}), \texttt{N37.n37\_thmY} and \texttt{N54.n54\_y\_thmYp} (Theorem \ref{thm:Y}), \texttt{N39.n39\_propM} (Proposition \ref{prop:M}).
-\item Sections \ref{sec:full} and \ref{sec:fixed}: \texttt{N37.n37\_thm26} with \texttt{N39.n39\_propM} (Theorem \ref{thm:frame}), \texttt{lemmaW2\_all} (Lemma \ref{lem:word2}), \texttt{N58.n58\_y\_thm29} (Theorem \ref{thm:words2}), \texttt{N73.n73a\_thm28} (Theorem \ref{thm:phi}).
+\item Sections \ref{sec:full} and \ref{sec:fixed}: \texttt{N37.n37\_thm26} with \texttt{N39.n39\_propM} (Theorem \ref{thm:frame} (i), (ii)) and \texttt{N58.n58\_y\_thm29\_ii} for the word of one letter (Theorem \ref{thm:frame} (iii)), \texttt{lemmaW2\_all} (Lemma \ref{lem:word2}), \texttt{N58.n58\_y\_thm29} (Theorem \ref{thm:words2}), \texttt{N73.n73a\_thm28} (Theorem \ref{thm:phi}).
 \item Section \ref{sec:full}, the last subsection: \texttt{N77.n77\_oo\_P373} (Lemmas \ref{lem:fshift}, \ref{lem:Wshift} and \eqref{eq:covy}), \texttt{N77.n77\_oo\_P372} (Lemma \ref{lem:Uy}), \texttt{N77.n77\_oo\_P374} and \texttt{N77.n77\_oo\_T306} (Theorem \ref{thm:full}), \texttt{N77.n77\_oo\_C142} (the formula of Corollary \ref{cor:rel}). The last sentence of Corollary \ref{cor:rel}, on the cocycle law for mixed signs, is not formalised.
 \end{itemize}
-Each formal statement was compared with the statement of the addendum by a second model; the comparison is the file \texttt{docs/lean-review.md} of the repository. The results of Part I that are used here are formalised as described in \cite[Section 12]{I}.
+Each formal statement was compared with the statement of the addendum by a second model (file \texttt{docs/lean-review.md} of the repository), and where the wording of this paper differs from the addendum's (Lemma \ref{lem:cov}, Theorem \ref{thm:cocycle} (i), Theorem \ref{thm:frame} (iii)) the declaration was compared with the statement of the paper. The results of Part I that are used here are formalised as described in \cite[Section 12]{I}.
 
 \subsection*{Computations}
 The ancillary files contain seven programs (Python~3 with mpmath, 30 digits) with their logs. They compute the objects from their definitions: $\Phi_b$ from the products for $\im x>0$, from the products at $1/b$ for $\im x<0$, and at $x=1$ from the dilogarithm (after a test against Faddeev's integral); the integrals by quadrature along lines; the series by summation.
