@@ -79,3 +79,7 @@ Own program, reusing only my own functions of the Sections 2–6 check: `review/
 10. **[small] Proof of Theorem 10.1 (iii).** 'The entries of W have at most simple poles at a pole of ν' is not true at every point of the cut plane. For real rational x two of the points (m + ½)x + n + ½ can coincide, and then Φ_b(iκ/b) has a higher-order pole. The argument goes through with orders: if ν has a pole of order k, the entries of W have poles of order ≤ k, the adjugate ≤ 2k, and det W = ν²·(exponential) has order exactly 2k. So W⁻¹ is regular there. One sentence.
 
 **Verdict:** once 7 and 8 are done (and 9, 10 if wanted), the paper is ready for submission from my side. Nothing found changes a statement.
+
+## Points 7–10 applied (26 Dec 2026, at `70af09b`)
+
+All four are applied as asked: `\Q` defined, the date line '26 December 2026', the draft note gone, `n58_c_lemmaC_uv` and `n58_y_thm29_ii` cited (Section 12 now says where the paper's wording differs from the addenda's), 𝖳 in the five places, pole orders in the proof of Theorem 10.1 (iii); Theorem 7.5 (i) now says 'on ℂ × (U ∩ ℍ), and hence on ℂ × ℍ'. The ZIP holds the current main.tex and the 14 ancillary files, and builds with `pdflatex -halt-on-error` without an undefined control sequence (30 pages). Ready for submission from my side. One optional line for the metadata: the provenance names Fable's hand check of v275, and could add that Claude Opus 5.5 checked v275 independently as well (as it says for v30–v37).
