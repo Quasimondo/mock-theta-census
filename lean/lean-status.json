@@ -9654,6 +9654,7 @@
     "b and c on the ray α = 1.107": "proved",
     "b and c on the ray α = 1.107 with o(1)": "proved",
     "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved",
+    "b and c on the ray α = 1.5, given the band bound": "proved",
     "b and c on the rays α = 1.107 and α = 1.2": "proved",
     "b and c on the rays α = 1.107, 1.2, 1.4, −1.2": "proved",
     "b on the ray α = 0.9": "proved",
@@ -9715,6 +9716,14 @@
      "file": "lean/MockTheta/N77GT124.lean",
      "line": 271,
      "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.107`.** On the ray `arg x = arctan ½` (`α = arctan 2`, `σ = −1`), for `ε = ±1` there are `K`, `δ` with, for `0 < ρ < δ`, `|G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` and `|G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` (`|t| = 2πρ`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_k9_g_M23bc",
+     "part": "b and c on the ray α = 1.5, given the band bound",
+     "status": "proved",
+     "file": "lean/MockTheta/N77K9GT124.lean",
+     "line": 351,
+     "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.5`, given the band bound.** On the ray `x = ρe^{iε}`, `ε = π/2 − 3/2` (`α = 3/2`, `σ = −1`), if the band rows satisfy `|c_r·a_{−r−1}| ≤ e^{0.98/h}` for `3.3 ≤ rh ≤ 5` and small `ρ` (`n77_k9_g_band`), then for `ε = ±1` there are `K`, `δ` with, for `0 < ρ < δ`, `|G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` and `|G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` (`|t| = 2πρ`)."
     },
     {
      "name": "MockTheta.N77.n77_l9_M23a",
