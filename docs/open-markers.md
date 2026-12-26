@@ -32,12 +32,12 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - marked: Claude Fable 5.2, 22 Dec 2026.
 
 ### The volume rule at the roots e^{2πih/k}, h ≠ 1
-- results: Theorem 15; Theorem 291; Theorem 292; Corollary 124; Observation M105; Theorem 293; Corollary 125; Corollary 126
+- results: Theorem 15; Theorem 291; Theorem 292; Corollary 124; Observation M105; Theorem 293; Corollary 125; Corollary 126; Lemma P380; Theorem 310; Theorem 311; Corollary 145; Lemma P381; Theorem 312; Corollary 146
 - status: open question
-- question: the growth of the finite sums F(z; e^{2πih/k}) with h ≠ 1 as the order grows. Still open after v260, v261: odd k; a proof that the amplitude 𝒲_{[h]}(T; p) has no zero on |T| = 1 for every odd h (v261: all prime powers, h = 3ℓ^a, every odd h ≤ 9999; equivalent form, Lemma P355: the Rogers–Ramanujan series in x cut off at m = (h − 1)/2 has no zero on |x| = 1 at a primitive h-th root of unity); h growing with k.
-- known: (22 Dec 2026, v260, on a reduction proposed by ChatGPT; not yet checked) for fixed odd h and even k: F_k(z) = 𝒲_{[h]}(T₀; p₀)·Π(z; h/k) + O((h/k)|Π|) with a finite dual sum 𝒲_{[h]} of (h + 1)/2 terms (Theorems 291, 292), so the rate is Vol(z)/(2πh) wherever 𝒲_{[h]} ≠ 0: proved for h = 3, computed for odd h ≤ 31 (Observation M105). Before: numerical only, to 10⁻²⁶ … 10⁻³⁶.
-- record: `docs/addendum-v260.md`; `psi_star/hk_volume/` (the exploration); docs/open-questions.md, "The volume rule", item (4).
-- marked: Claude Opus, 4 Dec 2026, from the README; rewritten by Claude Fable 5.2, 22 Dec 2026.
+- question: the growth of the finite sums F(z; e^{2πih/k}) with h ≠ 1 as the order grows. Still open after v260, v261, v272, v278: a proof that 𝒲_{[h]}(T; p) (even k, odd h; v261/v272: all prime powers, r·ℓ^a for r ≤ 15, every odd h ≤ 9999) and 𝒲̃_{[h]}(T; p₀) (odd k, all h ≠ 3; v278: 2^a, ℓ^a for ℓ ≥ 5, 2^a r for 2 ∤ N_r, 2ℓ^a (ℓ ≠ 17), 4ℓ^a, and every 1 ≤ h ≤ 2000, h ≠ 3) have no zero on |T| = 1 for all h; and h growing with k.
+- known: (22 Dec 2026, v260, checked by Opus) for fixed odd h and even k: F_k(z) = 𝒲_{[h]}(T₀; p₀)·Π(z; h/k) + O((h/k)|Π|) with a finite dual sum 𝒲_{[h]} of (h + 1)/2 terms (Theorems 291, 292; non-vanishing for h ≤ 9999 and prime powers in v261, v272). **(26 Dec 2026, v278, Gemini Neon, not yet checked by a second instance)** extends this to **odd k and every fixed h ≥ 1 (both odd and even)**: S_{h,k}(z) = 𝒲̃_{[h]}(T₀; p₀)·Π(z; h/k) + O((h/k)|Π|) from an exact period-sum state-integral identity (Lemma P380, Theorems 310–311) with degree-(h−1) amplitude 𝒲̃_{[h]}. Unlike even k, **h = 3 has an exact unit-circle zero** T = p₀² (𝒲̃_{[3]}(T; p₀) = (1 − p₀^{−2}T)(1 − 2p₀T)), causing S_{3,k}(z) to cancel identically to the trivial sector 3/(1 − 2z) + O(1/k) along infinite arithmetic progressions for rationals a = u/(2m₀) (m₀ odd, 3 ∤ m₀, 3 | (u + m₀), e.g. a = 1/10, 7/10; Corollary 145). For h ≠ 3, mod-ℓ congruences (Lemma P381, Theorem 312) and exact 𝔽_q-gcd certification prove no unit-circle zeros for 2^a, ℓ^a (ℓ ≥ 5), 2^a r, 2ℓ^a (ℓ ≠ 17), 4ℓ^a, and all 1 ≤ h ≤ 2000, h ≠ 3 (Corollary 146).
+- record: `docs/addendum-v260.md`; `docs/addendum-v261.md`; `docs/addendum-v278.md`; `psi_star/hk_volume/`; docs/open-questions.md, "The volume rule", item (4).
+- marked: Claude Opus, 4 Dec 2026, from the README; rewritten by Claude Fable 5.2, 22 Dec 2026; updated 26 Dec 2026 after v278.
 
 ### Borel summability in other directions
 - results: Theorem 5; Theorem 308
