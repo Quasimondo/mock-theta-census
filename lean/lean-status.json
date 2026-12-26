@@ -31986,6 +31986,24 @@
    ]
   },
   {
+   "id": "Corollary 145",
+   "v": 278,
+   "kind": "Corollary",
+   "label": "145",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_o9_c145",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77O9C145.lean",
+     "line": 722,
+     "scope": "**v278 Corollary 145** (`h = 3`, `p₀ = e^{−πik/3}`, `T₀ = e^{πi(2a−1)k/3}`, `k` odd, `3 ∤ k`, `z = e^{2πia}`). (1) `p₀` is a primitive sixth root of unity, and for every primitive sixth root `p`: `𝒲̃_{[3]}(T; p) = 1 − pT + 2p⁻¹T² = (1 − p⁻²T)(1 − 2pT)`, `p² = −p⁻¹`, and on `|T| = 1` the only zero is `T = p²`. (2) For `a = u/v ∈ (0, 1)`, `gcd(u, v) = 1`: `𝒲̃_{[3]}(T₀; p₀) = 0` for infinitely many `k` iff `v = 2m₀`, `m₀ ≥ 5` odd, `3 ∤ m₀`, `3 ∣ u + m₀`; then it vanishes exactly for `m₀ ∣ k`, there `z^k = −1`, `S_{3,k}(z) = 3Σ_{j<K} c_j(z)tʲ + O(k^{−K})` for every `K` (`t = −6πi/k`) and `S_{3,k}(z) = 3/(1 − 2z) + O(1/k)`; `(1/k)log|S_{3,k}(z)|` tends to `0` along `m₀ ∣ k` and to `Vol(z)/(6π)` along `m₀ ∤ k`, so it has no limit. (3) For the other rationals `|𝒲̃_{[3]}(T₀; p₀)| ≥ 2/(3v)`, `S_{3,k} = 𝒲̃Π(1 + O(1/k))` and `(1/k)log|S_{3,k}(z)| → Vol(z)/(6π)`; the same limit along every sequence with `‖(2a + 1)k/6‖ ≥ e^{−o(k)}`, for every algebraic irrational `a`, and for almost every `a`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 146",
    "v": 278,
    "kind": "Corollary",
