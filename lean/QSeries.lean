@@ -437,6 +437,7 @@ public import QSeries.Analytic.QDilogTangent
 public import QSeries.Analytic.QDilogRate
 public import QSeries.Analytic.AltConvexGauss
 public import QSeries.Analytic.LatticeExpBound
+public import QSeries.Identities.RootPochSum
 
 /-!
 # QSeries

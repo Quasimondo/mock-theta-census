@@ -173,6 +173,13 @@ RogersRamanujan, never `MockTheta`.
 - `QBinomialDual.lean`: the dual q-binomial sum
   `Σ_d (−z)^d q^{C(d,2)}/((q)_d(q)_{M−d}) = (z;q)_M/(q)_M` (`sum_div_poch`), and
   `(q^T;q)_M/(q)_M = [M+T−1; M]` (`poch_div_poch`).
+- `RootPochSum.lean`: at a primitive `N`-th root of unity `ζ` in a field,
+  `Σ_{n<N} (x; ζ)_n = Σ_{k<N} ζ^{−k}(ζ; ζ)_{N−1−k}xᵏ` for every `x` (`sum_poch_eq`; both sides
+  agree at the `N` points `ζ^{−j}`); for `N = 2M`, `Σ_{i<M} (−ζ; ζ)_i = −Σ_{n<2M} (−1)ⁿ(ζ; ζ)_n`
+  (`sum_neg_poch_eq`) and `2Σ_{i<M} (−ζ; ζ)_i = −σ^{(2M)}(ζ)` with Cohen's
+  `σ^{(K)}(q) = 1 + Σ_{n<K} (−1)ⁿq^{n+1}(q; q)_n` (`two_sum_neg_poch_eq_neg_sigma`); the
+  summation by parts `σ^{(K)}(q) = 2Σ_{n<K} (−1)ⁿ(q; q)_n + (−1)^K(q; q)_K` in any commutative
+  ring (`sigma_trunc_eq`).
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
