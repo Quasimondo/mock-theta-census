@@ -441,6 +441,10 @@ public import QSeries.Identities.RootPochSum
 public import QSeries.Identities.RootPochAlt
 public import QSeries.Analytic.DawsonExpansion
 public import QSeries.Analytic.FaddeevConeAngle
+public import QSeries.Borel.Defs
+public import QSeries.Borel.Basic
+public import QSeries.Borel.Fourier
+public import QSeries.Borel.Line
 
 /-!
 # QSeries

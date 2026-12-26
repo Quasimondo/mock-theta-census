@@ -1496,6 +1496,15 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `SokalSector.lean`: the Nevanlinna–Sokal theorem in a family of directions: one Borel transform,
   holomorphic on the union of the rotated strips with a uniform exponential bound, whose Borel sum
   in every direction is `f` (`nevanlinna_sokal_sector`).
+- `Defs.lean`: the Borel transform, the Laplace transform (along a ray), the Borel sum, the disc
+  `C_R` (`borelDisc`) and the strip around `[0, ∞)` (`borelStrip`).
+- `Basic.lean`: convergence and holomorphy of the Borel transform under `‖aₖ‖ ≤ Aσᵏk!`, Laplace
+  transforms of `tᵏ/k!`, integrability, bounds and holomorphy of Laplace transforms and Borel sums
+  of exponentially bounded functions.
+- `Fourier.lean`: Laplace inversion by Fourier inversion (`LineDecay.laplace_lineInt`) and the
+  inverse Laplace transform of `w⁻²` (`lineInt_inv_sq`).
+- `Line.lean`: vertical line integrals `∫e^{t(a+iy)}G(a+iy)dy` of `G` holomorphic on a half-plane
+  with `|G| ≤ C/|w|²`: independence of `a`, vanishing for `t ≤ 0`, differentiation in `t`.
 
 ### Holomorphic projection coefficients (`QSeries/HolProj/`)
 
