@@ -430,6 +430,7 @@ public import QSeries.Analytic.BaileyRhoInf
 public import QSeries.LinearAlgebra.PowerSeriesBitsDiv
 public import QSeries.Analytic.RootPochTwoSided
 public import QSeries.Analytic.RootPochLayers
+public import QSeries.Modular.PeriodicGrowth
 
 /-!
 # QSeries

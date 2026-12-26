@@ -27859,7 +27859,7 @@
    "v": 247,
    "kind": "Theorem",
    "label": "270",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1 and 2, F₁₀ holomorphic with χ₄₀ law at level 160": "proved",
     "1 and 2, with 3c_D(F₁₀) defined by its formula": "proved",
@@ -27934,6 +27934,14 @@
      "file": "lean/MockTheta/N77RT270V.lean",
      "line": 587,
      "scope": "**v247 Theorem 270 with the Vignéras completion**: (1) and (2) as in `n77_rr_theorem270` (`3c_D = n25_F10 D` for `D ≡ 3 (mod 8)`, with Sturm's coefficient formula `c_D = holProjCoeff G₁₀ D`, and the congruences); moreover for every `D ≥ 1`, `c_D = (A(D) − C(D)/480)/2`, the series `F = Σ_{D≥1} c_D q^D` converges on `ℍ` to the holomorphic function `(θ₂(20τ)Ĥ(2τ) − N̂(τ)/480)/2`, and `F(γτ) = (10 / d)(cτ + d)²F(τ)` for `160 ∣ c`."
+    },
+    {
+     "name": "MockTheta.N77.n77_zz_theorem270",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77ZT270MF.lean",
+     "line": 401,
+     "scope": "**v247 Theorem 270**: `F₁₀ = π_hol(G₁₀) ∈ M₂(Γ₀(80), χ₄₀)`, and (1), (2) as in `n77_rr_theorem270_v`: for `D ≡ 3 (mod 8)`, `3c_D(F₁₀) = n25_F10 D` (the stated sum formula) is an integer `≡ 3H(D) (mod 2)`; for `D ≡ 3 (mod 8)` with `(D / 5) = +1`, `5j² − 2m² = D` has no solution, the second sum vanishes, `nh₅(D)` is even and the first sum is `≡ H(D) + nh₅(D)` `(mod 2)`. Here `F₁₀ = Σ_{D≥1} c_D qᴰ` is `n77_zz_F10MF : ModularForm (Gamma1 80) 2` and `F₁₀|₂γ = χ₄₀(d)F₁₀` for every `γ ∈ Γ₀(80)`."
     }
    ]
   },

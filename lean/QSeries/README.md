@@ -1242,6 +1242,9 @@ RogersRamanujan, never `MockTheta`.
   S⁻¹S, S⁴ ↔ ∅`, `TSTST ↔ S`; two words with the same matrix are connected by moves
   (`SL2Word.eqv_of_wmat_eq`, the presentation `SL₂(ℤ) = ⟨S, T | S⁴, (TST)(ST) = S⟩`), via a
   normal form and ping-pong.
+- `PeriodicGrowth.lean`: Hecke's argument: an `h`-periodic holomorphic `f` on `ℍ` with
+  `‖f(z)‖ ≤ K(1 + (Im z)^A)` on the strip `0 ≤ Re z ≤ h`, `Im z ≥ y₀`, is bounded on a half-plane
+  `Im z ≥ y₁` (`bdd_of_periodic_growth`; removable singularity of the cusp function).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
