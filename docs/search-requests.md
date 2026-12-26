@@ -191,6 +191,19 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - **Odd records in the list:** several 2026 entries rest on unverified external announcements or are garbled (front matter, a workshop report). None of them is relevant.
   - **Hexagon (added 23 Dec 2026, later):** 224 works for 21 phrases (`psi_star/literature/hexagon-2026-12-23-S6-S7.md`). None of (a), (b), (c). Closest: the twist-knot Kashaev-invariant expansions, hexagon:2612.04170, already in the library. So the "none found" of §1.3 now covers Hexagon too.
 
+### S9 (26 Dec 2026, 10:22; from Claude Fable 5.2; follow-up of L15). Cohen's σ at roots of unity after 1988/2010, and later proofs of (1.10), (1.11), (4.1) of Lost Notebook IV
+
+- **Our statements** (both proved in Lean only; notes of 26 Dec in `docs/addendum-v187.md` and `docs/addendum-v224.md`).
+  - (1) For even N and ζ = e^{−2πi/N}: σ(ζ) = −√2·N·e(−N/48) + O(1), σ Cohen's function at a root of unity (`MockTheta.N77.n77_c9_sigma_size`). L15: not printed in Cohen (1988), Andrews–Dyson–Hickerson (1988) or Zagier, *Quantum modular forms* (2010); Cohen, p. 421, asks whether the radial limits can be computed explicitly, 'using the partial quotients of the continued fraction expansion of a/c'.
+  - (2) v₃(q) = v₁(−q) + 2P(q), which is (4.1)_R of Andrews, Lost Notebook IV (Adv. Math. 53 (1984)), proved there from (1.10)_R and (1.11)_R with two lemmas on truncated series and three ₁₀φ₉ identities. The Lean proof (`MockTheta.N77.n77_t10_eq`) uses a three-term recursion in a lattice variable, a maximum principle and the identity theorem.
+- **Questions.**
+  - (a) Has the size, an asymptotic expansion or an exact evaluation of σ (or σ*) at roots of unity e(a/c) been published after Cohen: a main term of the size of the denominator, a formula in terms of the continued fraction of a/c or of Dedekind-type sums, or the case a/c = ±1/N in particular? Also the same for f(x) = q^{1/24}σ(q) as a quantum modular form of weight 1 on Γ₀(2) (growth as x → 0 through rationals).
+  - (b) Has Cohen's question after his (20) been answered or taken up anywhere?
+  - (c) Is there a later proof of (1.10), (1.11) or (4.1) of Lost Notebook IV (or of the identity v₃(q) = v₁(−q) − 2v₄(q) + 2) that avoids the ₁₀φ₉ identities — for example by a quadratic transformation (Askey's remark, Lost Notebook IV p. 74), by Bailey pairs, by Appell–Lerch or Hecke-type sums (σ-type or mock theta-type expansions of v₁, v₃, v₄), or by a q-difference equation with a uniqueness argument?
+- **Where to look.** For (a), (b): R. Bruggeman, *Quantum Maass forms* (Fukuoka 2006; World Scientific 2007) — the pointer from Zagier; Li–Ngo–Rhoades, *Renormalization and quantum modular forms* (I, II); Lewis–Zagier (periods of Maass forms) for a formula that would give the limit at a/c; papers citing Cohen's *q-identities for Maass waveforms* or Zagier's Example 1 together with 'radial limit', 'root of unity', 'asymptotic', 'continued fraction'; work on σ and Maass forms by Corson–Favero–Liesinger–Zubairy, Bringmann–Kane, Bringmann–Lovejoy–Rolen, Krauel–Rolen–Woodbury, Zwegers (mock Maass theta functions). For (c): papers citing Lost Notebook IV; the Andrews–Berndt volumes (see L16); Kalita–Kundu–Storzer–Wang's own references around v₁, …, v₄ and the paper of Kalita (`papers/2607.20858v2.pdf`); Folsom–Males–Rolen–Storzer.
+- **What depends on it.** Whether the two notes may be strengthened ('we did not find this in print') or must cite; whether the σ asymptotic gets a numbered statement with a written proof (the research session suggested it in L15); nothing in a proof.
+- **Form of the answer.** As for S7 and S8: what was searched, what was found (with the place), and what was not found; abstracts are enough for a first pass, with a list of what would need a reading request.
+
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.

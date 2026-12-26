@@ -1051,6 +1051,17 @@ If a formula disagrees with ours, do not change our document: say so here and in
     - ADH p. 406: "In a subsequent paper, H. Cohen considers a number of these questions".
     - Zagier: Lewis–Zagier [12] (1997) and [13] (Ann. Math. 153 (2001)) for the period-function integral, and Bruggeman, *Quantum Maass forms* [3] (Fukuoka 2006, World Scientific 2007) "for a treatment of this more general case" (other Maass forms on groups commensurable with SL₂(ℤ)). Of these, Bruggeman [3] is the natural next pointer for a search request.
 
+### L16 — (26 Dec 2026, 10:22, Fable; follow-up of L15, Q3). What is '[4, (19.7.1)]' in Kalita–Kundu–Storzer–Wang, and is identity (10) proved again in the Andrews–Berndt volumes?
+
+- **Why.** L15 found that identity (10) of `papers/2607.01210v2.pdf` is quoted there as 'recorded in [4, (19.7.1)]', that their [4] is Andrews, *Ramanujan's 'lost' notebook V. Euler's partition identity*, Adv. Math. 61 (1986) 156–164, and that this paper is not in `papers/`. The label (19.7.1) looks like an entry number of the Andrews–Berndt volumes (chapter.section.number), not like an equation of a nine-page paper. The note in `docs/addendum-v224.md` now says 'a reference that the research session could not see'.
+- **Looked first.** L15 (answer to Q3): Andrews–Berndt Part I was searched by the text layer for '19.7' and for the identity, without a hit. `docs/library.md`: of the Andrews–Berndt volumes only Part I is in `papers/`.
+- **Papers.** (a) Andrews, Lost Notebook V, Adv. Math. 61 (1986) 156–164 (Elsevier open archive; please fetch it, as L15 offered). (b) The reference list of Kalita–Kundu–Storzer–Wang once more, items [4] and [5] and their neighbours, from the page image. (c) If (a) has no (19.7.1): whichever Andrews–Berndt volume has a Chapter 19 with an Entry 19.7.1 — only if it can be had without a purchase; otherwise say which volume it must be (the tables of contents of Parts II to V are on the publisher's pages) and stop there.
+- **Questions.**
+  1. Does Lost Notebook V contain a formula numbered (19.7.1), or the identity v₃(q) = v₁(−q) − 2v₄(q) + 2 (= (4.1)_R of Lost Notebook IV) under another number?
+  2. If not: which source has an Entry or equation 19.7.1 with this identity? Is the citation in Kalita–Kundu–Storzer–Wang then a slip in the reference number ([4] for another item of their list), or is the source missing from their list?
+  3. If the identity is treated in an Andrews–Berndt volume: is a proof given there, and is it Andrews's proof of Lost Notebook IV (Lemmas 1, 2 and the three ₁₀φ₉ identities) or a different one? One sentence on the method is enough.
+- **What depends on it.** The wording of the note in v224 ('the first proof is Andrews's'): if a different proof is printed in Andrews–Berndt, the note must name it. If question 2 shows a slip in the citation, it is a candidate for `docs/errata.md` (entered by whoever has seen the page image, by the rule on page images), and Mario may want it in the letter to the authors, which is still a draft; I will not change the draft without his word.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
