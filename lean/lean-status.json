@@ -31827,10 +31827,11 @@
    "v": 276,
    "kind": "Lemma",
    "label": "P377",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "2": "proved",
+    "3": "proved",
     "3, the integrand bounds": "proved"
    },
    "decls": [
@@ -31857,11 +31858,23 @@
      "file": "lean/MockTheta/N77M9P377d.lean",
      "line": 43,
      "scope": "**v276 Lemma P377 (3)**, the integrand bounds: for some `C_U, t₀ > 0`, on every block of each of the patches A (`0 < a ≤ 0.11`, `H̃_a`, `κ = 0.035`), B (`0.10 ≤ a ≤ 0.16`, `κ = 0.019`), C (`0.15 ≤ a ≤ 0.88`, `κ = 0.034`), D (`0.85 ≤ a ≤ 1`, `κ = 0.120`) and C5-5 (`a = ½`, `κ = 0.143`), `|H_a(s)| ≤ C_U·e^{−κ|s|}` (`|H̃_a(s)|` on Patch A) on `Γ_γ` for `0 < |t| ≤ t₀`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_lemP377_threeAll",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9Whole.lean",
+     "line": 79,
+     "scope": "**v276 Lemma P377 (3)**: on each patch (A: `0 < a ≤ 0.11`, `H̃_a`, `κ = 0.035`, `−36° < ε < 145°`; B: `0.10 ≤ a ≤ 0.16`, `κ = 0.019`, `−112° < ε < 70°`; C: `0.15 ≤ a ≤ 0.88`, `κ = 0.034`, `−112° < ε < 92°`; D: `0.85 ≤ a ≤ 1`, `κ = 0.120`, `−72° < ε < 138°`; and at `a = ½` the extended Patch C with C5-5, `−112° < ε < 139°`), `|H_a(s)| ≤ C_U·e^{−κ|s|}` (`|H̃_a(s)|` on Patch A) on every block, and `F(a; t)` is holomorphic on the open sector for small `|t|`, independent of the block, and equal to `iPe^{−πia}(J − I)` (Patch A) resp. `iPe^{−πia}J` at small real `x > 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_lemP377",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9Whole.lean",
+     "line": 116,
+     "scope": "**v276 Lemma P377**, parts (1), (2), (3): see `n77_m9_lemP377_one`, `n77_m9_lemP377_two` and `n77_m9_lemP377_threeAll`. [formalises: v276 Lemma P377]"
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
@@ -31869,11 +31882,12 @@
    "v": 276,
    "kind": "Theorem",
    "label": "307",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "1, 2 and 3 for the block integrals": "proved",
     "2": "proved",
+    "3": "proved",
     "3 for the block integrals": "proved",
     "3 on blocks with |α| ≤ 70°, given Lemma P377": "proved",
     "3 on blocks, given Lemma P377": "proved"
@@ -31926,6 +31940,22 @@
      "file": "lean/MockTheta/N77M9T307W.lean",
      "line": 100,
      "scope": "**v276 Theorem 307 (3)** on blocks: there are `A, B, t₀ > 0`, depending only on `C_U` and `κ`, such that for every real `a`, every `x` in the cut plane with `|x| ≤ ¼`, `0 < |t| ≤ t₀`, and every admissible contour `Γ_γ` with `cos α ≥ 1/10` on which `|H_a(s)| ≤ C_U·e^{−κ|s|}` (resp. `|H̃_a(s)| ≤ C_U·e^{−κ|s|}`), `F = e^{t/8}∫_Γ H_a` (resp. `e^{t/8}∫_Γ H̃_a`) satisfies `|F − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)ᴷ` for all `K ≥ 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_thm307_threeF",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9Whole.lean",
+     "line": 165,
+     "scope": "**v276 Theorem 307 (3)**: on each patch of Lemma P377 (3) there are `x₁, A, B, t₀ > 0` (`t₀ ≤ 2πx₁`) such that for every `a` of the patch, `F(a; ·)` is holomorphic on the open sector `ε₋ < arg x < ε₊`, `0 < |x| < x₁`, equals `iPe^{−πia}(J(a/b) − I(a/b))` (Patch A) resp. `iPe^{−πia}J(a/b)` (B, C, D, C5-5) at real `0 < x < x₁`, is the only function holomorphic on the sector with these real values, and `|F(a; t) − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)^K` for `ε₋ ≤ ε ≤ ε₊`, `0 < |t| ≤ t₀`, `K ≥ 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_thm307_all",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9Whole.lean",
+     "line": 182,
+     "scope": "**v276 Theorem 307**: parts (1) and (2) at real `x = 1/X` (`n77_m9_thm307_one`, `n77_m9_thm307_two`) and part (3) for `F(a; t)` on the patches (`n77_m9_thm307_threeF`)."
     }
    ]
   },
@@ -31937,6 +31967,7 @@
    "status": "partial",
    "parts": {
     "1, 2 and the jump identity of 3, given Lemma P377": "proved",
+    "1, 2 and the jump of 3": "proved",
     "1, 2 and the jump of 3 on all blocks, given Lemma P377": "proved",
     "1, 2 and the jump of 3, given the analyticity in Lemma P377": "proved"
    },
@@ -31964,6 +31995,14 @@
      "file": "lean/MockTheta/N77M9T308W.lean",
      "line": 86,
      "scope": "**v276 Theorem 308** (parts (1), (2) and the jump identity of (3)), on patches given by Lemma P377 (3):"
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_thm308F",
+     "part": "1, 2 and the jump of 3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9Whole.lean",
+     "line": 222,
+     "scope": "**v276 Theorem 308** (parts (1), (2) and the jump identity of (3)):"
     }
    ]
   },

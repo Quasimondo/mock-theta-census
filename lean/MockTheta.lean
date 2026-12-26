@@ -2753,3 +2753,10 @@ public import MockTheta.N77M9T308P
 public import MockTheta.N77P9T313u
 public import MockTheta.N77P9T313d
 public import MockTheta.N77P9T313
+public import MockTheta.N77M9Gauss
+public import MockTheta.N77M9Rot
+public import MockTheta.N77M9Holo
+public import MockTheta.N77M9Glue
+public import MockTheta.N77M9T307F
+public import MockTheta.N77M9T308F
+public import MockTheta.N77M9Whole
