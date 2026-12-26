@@ -32542,6 +32542,24 @@
    ]
   },
   {
+   "id": "Lemma P390",
+   "v": 281,
+   "kind": "Lemma",
+   "label": "P390",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_s9_P390",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77S9P390.lean",
+     "line": 90,
+     "scope": "**Lemma P390.** For `6° ≤ ε < 90°`, `a ≥ a₁(ε) = π/(2cos ε)` and `b ≥ 0`, `Λ(a, b; ε) = −(sin ε/2)(a² − ab + b²/2) + g₂(a; ε) + g₁(b; ε) ≤ Cl₂ cos ε − 0.02`, with `Cl₂ = Cl₂(π/3)` and `g₁`, `g₂` at `t̂ = sin ε − i cos ε` (`n77_s9_Lam`). [formalises: v281 Lemma P390]"
+    }
+   ]
+  },
+  {
    "id": "Theorem 318",
    "v": 281,
    "kind": "Theorem",
