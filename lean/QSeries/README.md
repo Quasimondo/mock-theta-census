@@ -1037,6 +1037,8 @@ RogersRamanujan, never `MockTheta`.
   (`convex_seq_pow`, `convex_seq_mul`), and Abelian limits as `ρ → 1⁻` against the weights
   `ρ^{r²} − ρ^{(r+1)²}` (`tendsto_tsum_sq_diff_mul`) with Gaussian error terms
   (`tendsto_tsum_gauss_err`).
+- `LatticeExpBound.lean`: `Σ_{ν∈ℤⁿ} e^{−t·Σᵢ|νᵢ|} = ((1 + e^{−t})/(1 − e^{−t}))ⁿ ≤ C·t^{−n}` for
+  `0 < t ≤ T` (`lattice_exp_bound`, with `exp_ratio_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

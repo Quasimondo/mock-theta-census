@@ -2570,3 +2570,6 @@ public import MockTheta.N77H8M71
 public import MockTheta.N77V7Hecke
 public import MockTheta.N77V7Lim
 public import MockTheta.N77V7Cor6
+public import MockTheta.N77J8Cone
+public import MockTheta.N77J8Null
+public import MockTheta.N77J8Cor141

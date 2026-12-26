@@ -31194,11 +31194,20 @@
    "label": "141",
    "status": "partial",
    "parts": {
+    "except null cones of depth at least 2": "proved",
     "for mock forms of the shape of P371 i, without in particular": "proved",
     "for the classes of Theorem 305 and positive-cone theta series": "proved",
     "for the classes of Theorem 305, without in particular": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_j8_corollary141",
+     "part": "except null cones of depth at least 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77J8Cor141.lean",
+     "line": 142,
+     "scope": "**v274 Corollary 141**, for the classes of Theorem 305, with the clause \"in particular\" for indefinite theta series of every depth `d` (over positive cones) and for depth `1` also with null boundary vectors. (A) none of the functions of (i)–(iii) is in the class `n77_pp_ClassDW` of Theorem 305 (`n77_pp_corollary141W`); (B) none is a finite sum `Σᵢ Θᵢ/fᵢ` of theta series with linear support bound `Θᵢ` divided by weakly holomorphic modular forms `fᵢ ≢ 0` (`n77_j8_cor141_lin`); (C) this class contains the quotients of the depth-`d` series of Alexandrov–Banerjee–Manschot–Pioline (`n77_j8_abmp`, any `d`, any signature), of Zwegers' series of signature `(n − 1, 1)` with negative or null boundary vectors (`n77_j8_zwegers_null`), and all quotients of `n77_vv_QuotTheta`."
+    },
     {
      "name": "MockTheta.N77.n77_pp_corollary141",
      "part": "for mock forms of the shape of P371 i, without in particular",
