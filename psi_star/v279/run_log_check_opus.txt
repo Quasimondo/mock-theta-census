@@ -1,0 +1,21 @@
+ok   r_0, eta_0 strictly decreasing on (0, 1) (grid 0.001)
+ok   a = 0.14: r_0 = 0.446162, pi - eta_0 = 0.245272, r_top = 0.02134, (pi-eta_0)/r_0 = 0.54974  0.44616238 0.24527153
+ok   endpoint values pi^2/60 and -71 pi^2/60  4.93e-32 0.0
+ok   a_c = 0.1073658418...  0.10736584181229
+ok   Re(V(w_0(0.11)) + pi^2/12) + pi^2/60 < -9.4  -9.4094144
+ok   Thm 313 (2) is consistent: the true rate Re(V_a(w_1)) + pi^2/12 <= -(2a - 11/12) pi^2 on [1/2, 1)
+ok   Vol(z) = Im V_a(w_1) = -Im V(w_0) > 0
+ok   Lemma P383: Im(e^{-i eps} D)/min(d^2, d) > 0 on all five pieces  min 0.001901 at a, eps, w = (0.002, 0, 6.283185307179586j)
+ok   C_4: beta <= 0 (the printed beta = e^u sin v/|1+zeta|^2 >= 0 has the wrong sign); Im(d^2 V'') >= 0.886; Re(d^2 V'') <= -0.75  max beta 0.0, min Im 1.6948, max Re -0.99789
+ok   P384: the two sum-of-squares identities and the identity for 2x l*^2 + 3u l* + 1 (exact)  0 0 0
+ok   P384: p_1 > 0 on [1.85, phi^2] and (3x^2-x+1)^2 - 8x(x^2-1)^2 > 0 on (1, 1.85] (no real roots there; grid)  denominator of p_1: 1
+ok   P384: {Delta >= 0, 3u - v/sqrt3 < 0} is an interval (0, a_conv] with x > 1 there  a_conv in [0.314, 0.315]; note: 3u - v/sqrt3 < 0 also on x <= 1 up to a ~ 0.7 (Delta < 0 there), so the parenthetical claim "3u - v/sqrt3 >= 0 whenever x <= 1" is false, unused
+ok   f_60(lambda_1(0.14)) = -0.0119633  -0.0119633088
+ok   Lemma P384: Im(e^{-i eps} D)/min(s^2, |s|) > 0 on the horizontal line, a in [0.14, 1], eps = 60, 75, 90 (the text says numerically c_0 >= 0.24; the minimum is 0.2388, at a = 0.14, eps = 60, s = -1.85)  min 0.23879 at (0.14, 60, -1.85)
+ok   Lemma P385 linear margins 0.07775, 0.56546  0.07775 0.56546
+ok   Cor 147 at a = 1.0, eps = 80: (F - sum_{k<4} c_k t^k - other)/T -> 1 (dominant T_grow)  |x| = 1/200: dev 0.00578, |T_grow| 1.48e+3, |T_ker| 0.0, |c_4 t^4| 0.0091; |x| = 1/400: dev 0.00288, |T_grow| 3.62e+5, |T_ker| 0.0, |c_4 t^4| 0.00057; r_g = 0.162
+ok   Cor 147 at a = 1.0, eps = 20: (F - sum_{k<4} c_k t^k - other)/T -> 1 (dominant T_grow)  |x| = 1/200: dev 0.00585, |T_grow| 51.0, |T_ker| 0.0, |c_4 t^4| 0.0091; |x| = 1/400: dev 0.00288, |T_grow| 432.0, |T_ker| 0.0, |c_4 t^4| 0.00057; r_g = 0.05626
+ok   Cor 147 at a = 0.97, eps = 70: (F - sum_{k<4} c_k t^k - other)/T -> 1 (dominant T_grow)  |x| = 1/200: dev 0.00578, |T_grow| 2.13e+3, |T_ker| 0.0, |c_4 t^4| 0.0066; |x| = 1/400: dev 0.00288, |T_grow| 7.53e+5, |T_ker| 0.0, |c_4 t^4| 0.00041; r_g = 0.1735
+ok   Cor 147 at a = 0.9, eps = 62: (F - sum_{k<4} c_k t^k - other)/T -> 1 (dominant T_grow)  |x| = 1/200: dev 0.00579, |T_grow| 1.36e+3, |T_ker| 0.0, |c_4 t^4| 0.00062; |x| = 1/400: dev 0.00289, |T_grow| 3.07e+5, |T_ker| 0.0, |c_4 t^4| 3.9e-5; r_g = 0.1594
+ok   Cor 147 at a = 0.03, eps = 80: (F - sum_{k<4} c_k t^k - other)/T -> 1 (dominant T_ker)  |x| = 1/200: dev 0.000523, |T_grow| 8.62e-151, |T_ker| 601.0, |c_4 t^4| 0.0066; |x| = 1/400: dev 0.000265, |T_grow| 2.0e-301, |T_ker| 5.96e+4, |c_4 t^4| 0.00041; r_g = -10.91
+all pass

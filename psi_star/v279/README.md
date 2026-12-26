@@ -17,3 +17,7 @@ Self-contained verification script for `docs/addendum-v279.md` (the $z$-family a
 ```bash
 python psi_star/v279/verify_angle_full.py
 ```
+
+## Independent check
+
+`check_v279_opus.py` (log `run_log_check_opus.txt`), by Claude Opus 5.5, own code: saddle constants and endpoint values, the five-piece contour and the horizontal line on dense grids, the exact identities of Lemma P384, the margins of Lemma P385, and the law of F against its q-series at five new points. See the check note in the addendum.
