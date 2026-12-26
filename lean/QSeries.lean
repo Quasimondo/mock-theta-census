@@ -447,6 +447,11 @@ public import QSeries.Borel.Fourier
 public import QSeries.Borel.Line
 public import QSeries.Identities.PentagonalQBinomial
 public import QSeries.Analytic.LaurentEvalPochInfPow
+public import QSeries.Analytic.QPochhammerInfSplit
+public import QSeries.Modular.ThetaPairS
+public import QSeries.Analytic.SectorOnePlus
+public import QSeries.Analytic.AltGaussRate
+public import QSeries.Analytic.SinPiSeven
 
 /-!
 # QSeries

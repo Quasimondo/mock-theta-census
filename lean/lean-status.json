@@ -32548,9 +32548,27 @@
    "label": "318",
    "status": "partial",
    "parts": {
-    "1": "proved"
+    "1": "proved",
+    "2, eta-quotient forms": "proved",
+    "2a and 2b at k = 2": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_r9_H_eta",
+     "part": "2, eta-quotient forms",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R9HEta.lean",
+     "line": 57,
+     "scope": "**The eta-quotient forms of `ℋ(±1)`, `ℋ(±1/p)`** (v281 Theorem 318 (2), first display): for `0 < |p| < 1`, `ℋ(1) = 2(1 − p)E₄³/E₂²`, `ℋ(1/p) = (1 − p)E₂⁷/(E₁³E₄³)`, `ℋ(−1) = 0` and `ℋ(−1/p) = (1 − p)(p; p²)_∞ = (1 − p)E₁/E₂`, with `ℋ = n74_n_H` and `E_d = (p^d; p^d)_∞`."
+    },
+    {
+     "name": "MockTheta.N77.n77_r9_thm318_k2",
+     "part": "2a and 2b at k = 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R9K2.lean",
+     "line": 751,
+     "scope": "**v281 Theorem 318 (2a) and (2b) at the cusp `k = 2`.** For `p = −e^{−t/2}`, `Re t > 0`, and `t → 0` in every sector `κ|t| ≤ Re t` (`OnePlusO`, an `O(|t|)` error with sector constants): `β₋(p) = −2(1 + O(|t|))`, `−β₋ℋ(−1/p) = 4e^{π²/(12t)}(1 + O(|t|))`, and `−α₊ℋ(+1) − β₊ℋ(+1/p) = −4√(2π/(7t)) sin(3π/7) e^{5π²/(84t)}(1 + O(|t|))` (principal square root). Scope: only `k = 2`; the general even and odd cusps are not covered. [formalises: v281 Theorem 318 (2a and 2b at k = 2)]"
+    },
     {
      "name": "MockTheta.N77.n77_r9_thm318_one",
      "part": "1",

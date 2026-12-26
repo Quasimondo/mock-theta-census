@@ -1069,6 +1069,15 @@ RogersRamanujan, never `MockTheta`.
 - `LaurentEvalPochInfPow.lean`: `LEv` is closed under finite products (`LEv.finset_prod`), and
   `(c·x^a; x^d)_∞` evaluates to `(c·Q^a; Q^d)_∞` for `‖c‖ ≤ 1`, `‖Q‖ < 1`, `a, d ≥ 1`
   (`LEv.qPochhammerInf_C_pow`, Euler's expansion formally and analytically).
+- `QPochhammerInfSplit.lean`: analytic `(a; q)_∞(−a; q)_∞ = (a²; q²)_∞`
+  (`qPochhammerInf_mul_neg_an`) and `(a; q)_∞ = (a; q²)_∞(aq; q²)_∞` (`qPochhammerInf_split_an`).
+- `SectorOnePlus.lean`: `OnePlusO f`, i.e. `f(t) = 1 + O(|t|)` as `t → 0` in every sector
+  `κ|t| ≤ Re t`; closed under products, inverses, powers, quotients, finite products, averages,
+  `e^{at}`, `(a(t); q(t))_∞` with `|a|, |q| ≤ e^{−c Re(1/t)}` (`OnePlusO.poch`), and adding
+  `c·e^{−A/t}·G(t)` with `G = 1 + O(|t|)` (`OnePlusO.add_exp_small`).
+- `AltGaussRate.lean`: `2∑_{j≥0}(−1)^j e^{−x(Aj² + Bj + C)} = 1 + O(|x|)` in every sector
+  (`onePlusO_alt_gauss`), via one Euler summation step with third-derivative bounds.
+- `SinPiSeven.lean`: `sin(π/7) sin(2π/7) sin(3π/7) = √7/8` (`sin_pi_div_seven_mul`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -1295,6 +1304,10 @@ RogersRamanujan, never `MockTheta`.
 - `PeriodicGrowth.lean`: Hecke's argument: an `h`-periodic holomorphic `f` on `ℍ` with
   `‖f(z)‖ ≤ K(1 + (Im z)^A)` on the strip `0 ≤ Re z ≤ h`, `Im z ≥ y₀`, is bounded on a half-plane
   `Im z ≥ y₁` (`bdd_of_periodic_growth`; removable singularity of the cusp function).
+- `ThetaPairS.lean`: S-transformations of the theta pairs `(q^c; q)_∞(q^{1−c}; q)_∞` and
+  `(−q^c; q)_∞(−q^{1−c}; q)_∞` with their exact exponential factors (`pairPlus_S`,
+  `pairMinus_S`), and the same in the cusp variable `q = e^{−lt}`, `Re t > 0` (`pairPlus_t`,
+  `pairMinus_t`, `weberOne_t`, `weber_t`, `eta_t`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
