@@ -36,7 +36,7 @@ s_k = sin(πk/3) = (√3/2)·(1, 1, 0, −1, −1, 0) for k ≡ 1, …, 6 mod 6.
        Ψ(e(−1/N))·e(−1/(24N)) = −(1/3)·(2 + (−1)^N)·e^{iπ/4}·N^{1/2}·e^{iπN/3} + 2/3 + (5πi/54)·N^{−1} + O(N^{−2}):
 
    the leading term is −(1/3)e^{iπ/4}N^{1/2}e^{iπN/3} for odd N and three times that for even N. This is the first statement of Observation M71 of v186 and the value of Ψ in Observation M72 of v187. (b) For N = 2M even: Σ_{i<M} (−1)^i P(i) = ½·ζ^{−1/24}·[−e^{iπ/4}N^{1/2}e^{iπN/3} + Λ(N)]. (c) For N odd: Σ_{i<N} (−1)^i P(i) = (3/2)·ζ^{−1/24}·[−(1/3)e^{iπ/4}N^{1/2}e^{iπN/3} + Λ(N)]. So these alternating sums of products, whose terms are as large as e^{0.16N}, are N^{1/2} times a constant plus a function with an expansion in powers of 1/N.
-5. **Not treated.** The size of V_e°(e(−1/N)) ≈ ∓N/2 (the second statement of M71) and of Σ_{i<M} P(i) ≈ N/√2 (M72), which together with the above would prove the constants ±(2/3)e^{iπ/4} and ∓2e^{iπ/4} of the term of rate 0 of d437, d457 (Observation M69 of v185). The first is a sum with poles near r = N/2 (§4 Remark 3); for the second no formula of the kind of Theorem 202 is known to me.
+5. **Not treated.** The size of V_e°(e(−1/N)) ≈ ∓N/2 (the second statement of M71) and of Σ_{i<M} P(i) ≈ N/√2 (M72), which together with the above would prove the constants ±(2/3)e^{iπ/4} and ∓2e^{iπ/4} of the term of rate 0 of d437, d457 (Observation M69 of v185). The first is a sum with poles near r = N/2 (§4 Remark 3); for the second no formula of the kind of Theorem 202 is known to me. *Note of 26 Dec 2026:* the second is settled in v277 (Corollary 144): Σ_{i<M} P(i) = (N/√2)·e(−N/48 + 1/(24N)) − ½σ̂(2πi/N) to all orders, σ̂ the expansion of Cohen's σ at q = 1; the Lean session had proved it with O(1) (`MockTheta.N77.n77_c9_A_size`).
 
 ---
 
