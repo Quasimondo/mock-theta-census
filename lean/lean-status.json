@@ -30555,9 +30555,10 @@
    "v": 269,
    "kind": "Lemma",
    "label": "P364",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "b for a contour of our own": "proved",
     "c": "proved",
     "c for a contour of our own": "proved",
@@ -30603,6 +30604,22 @@
      "file": "lean/MockTheta/N77SP364c.lean",
      "line": 64,
      "scope": "**Lemma P364 (c)** of v269. For every `a ∈ [0.95, 0.99]` the statements of Lemma P362 hold for the contour `C_a` of v267 (`n77_ss_onC`), with `|s| ≥ 0.09` in (iii): (i) `Im D(w) ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D(w) ≤ 0` on `C_a`; (ii) `0 ≤ Im w ≤ η_L` on `C_a`, `η_L < 3π − 0.1`, `λ(w) ≤ 0` where `Im w > π`, `Im w < π` where `Re w > 0`, and `π − Im w₀ > 1/2`; (iii) `s_R ≤ −0.09` and `s_T ≥ 0.09`."
+    },
+    {
+     "name": "MockTheta.N77.n77_zz_lemP364b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77ZP364b.lean",
+     "line": 154,
+     "scope": "**Lemma P364 (b)** of v269. For every `a ∈ [0.05, 0.30]` and each window `[ε′, ε″]`, `[15°, 30°]` (`i = 0`) and `[30°, 60°]` (`i = 1`), with `w₀ = log W(a)`, `D(w) = V(w; a) − V(w₀; a)` and `C_a` the contour of v268 §1 with `e = i·e^{iε″}`: (i) `Im(e^{−iε′}D(w)) ≥ 0.05·min(d², d)` and `Im(e^{−iε″}D(w)) ≥ 0.05·min(d², d)` on `C_a`, `d = |w − w₀|`; (ii) the geometric facts of Lemma P363 (ii) with `ε_m = ε″`: `0 ≤ Im w ≤ η_L < 3π − 0.1` on `C_a`, every point with `Im w ≥ π` has `Re(e^{−iε″}(w − iπ)) ≤ 0` and `Re w < 0`, and `π − Im w₀ > 0.08`; and `0 < s₂`."
+    },
+    {
+     "name": "MockTheta.N77.n77_zz_lemP364",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77ZP364b.lean",
+     "line": 173,
+     "scope": "**Lemma P364** of v269, all three parts: (a) the window lemma (`N76.n76_lemmaP364a`); (b) the window contours for `a ∈ [0.05, 0.30]` (`n77_zz_lemP364b`); (c) Lemma P362 with `|s| ≥ 0.09` for `a ∈ [0.95, 0.99]` (`n77_ss_lemP364c`)."
     }
    ]
   },
