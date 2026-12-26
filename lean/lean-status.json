@@ -32442,6 +32442,26 @@
    ]
   },
   {
+   "id": "Theorem 314",
+   "v": 279,
+   "kind": "Theorem",
+   "label": "314",
+   "status": "partial",
+   "parts": {
+    "for 0.14 ≤ a ≤ 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_p9_thm314_a",
+     "part": "for 0.14 ≤ a ≤ 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9T314.lean",
+     "line": 351,
+     "scope": "**Theorem 314** of v279 for `0.14 ≤ a ≤ 1`: uniformly for `a ∈ [0.14, 1]`, `0 ≤ arg x ≤ ε_max < 90°`, `0 < |x| ≤ x₁`: `|G/T_grow − 1| ≤ C|x|`, and the second form `I((a − 1)/b) = M(1 + O(|x|))`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 315",
    "v": 279,
    "kind": "Theorem",
