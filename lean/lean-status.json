@@ -31777,6 +31777,78 @@
    ]
   },
   {
+   "id": "Corollary 144",
+   "v": 277,
+   "kind": "Corollary",
+   "label": "144",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_n9_cor144",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77N9Cor144.lean",
+     "line": 175,
+     "scope": "**v277 Corollary 144**. At `ζ = e(−1/N)`, `N = 2M`, `τ = 2πi/N`, `w = e^{iπ/4}`, for every `J`: (a) `Σ_{i<M}(−ζ; ζ)_i = (N/√2)e(−N/48 + 1/(24N)) − ½σ̂_J(τ) + O(N^{−J})`, in particular `= (N/√2)e(−N/48) − 1 + (πi/(12√2))e(−N/48) + O(1/N)`; (b) for odd `e = 2k + 1`, `Δ_e = (−1)^{(e+1)/2}[−2wN^{3/2}e^{iπN/3}e(1/(24N)) + (−1)^M(2N)^{1/2}e(−(M − 1)/8)σ̂_J(τ)] + O(N^{1/2−J})`; hence `Δ₋₁ = −2wN^{3/2}e^{iπN/3} + O(N^{1/2})` and `Δ_e = (−1)^{(e+1)/2}·2NΨ(ζ)(1 + O(N^{−1/2}))`, `Ψ(ζ) = 2Σ_{i<M}(−1)^i(−ζ; ζ)_i`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P378",
+   "v": 277,
+   "kind": "Lemma",
+   "label": "P378",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_n9_P378",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77N9P378.lean",
+     "line": 234,
+     "scope": "**v277 Lemma P378**. For a primitive root `ζ` of even order `N = 2M`, `σ(ζ)` Cohen's terminating sum, `S = Σ_{m<M}(−1)^m(ζ; ζ)_m`, `B = Σ_{i<M}(−1)^i(−ζ; ζ)_i`, `A = Σ_{i<M}(−ζ; ζ)_i`, `R = Σ_{k<M} a_k(ζ)`: (a) `σ(ζ) = 2Σ_{n<N}(−1)^n(ζ; ζ)_n`; (b) `σ(ζ) = 2S + 2(−1)^M(ζ; ζ)_M B`; (c) `(ζ; ζ)_M = 2(ζ; ζ)_{M−1}`, `(ζ; ζ)_{M−1−k} = (ζ; ζ)_{M−1}ζ^{k(k+1)/2}/(−ζ; ζ)_k` (`k < M`), and `S = Σ_{m<M−K}(−1)^m(ζ; ζ)_m + (−1)^{M−1}(ζ; ζ)_{M−1}Σ_{k<K} a_k(ζ)` (`K ≤ M`); (d) at `ζ = e(−1/N)`: `(ζ; ζ)_{M−1} = M^{1/2}e((M − 1)/8)`; (e) `σ(ζ) = −2A` and `A = (−1)^M ζ^{−M(M+1)/2}(−ζ; ζ)_{M−1}(2B − R)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P379",
+   "v": 277,
+   "kind": "Lemma",
+   "label": "P379",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_n9_P379",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77N9Thm309.lean",
+     "line": 44,
+     "scope": "**v277 Lemma P379**. At `ζ = e(−1/N)`, `τ = 2πi/N`, `N = 2M`, `K = ⌈M/2⌉`, for every `J` there is `C_J` with: (a) `|Σ_{m<M−K}(−1)^m(ζ; ζ)_m − ½σ̂_J(τ)| ≤ C_J N^{−J}`; (b) `|Σ_{k<K} a_k(ζ) − Ψ̂_J(τ)| ≤ C_J N^{−J}`; (c) `Ψ̂(τ) = e^{τ/24}Σ_m(2/π)(2m − 1)!!L_{2m+1} (3τ/(4π²))^m` in `ℂ[[τ]]`, and `|ζ^{−1/24}Λ(N) − Ψ̂_J(τ)| ≤ C_J N^{−J}`. The series: `σ̂ = Σ_j s_jτ^j`, `s_j = 2Σ_{m≤j}(−1)^m[τ^j]g_m`, `g_m(τ) = Π_{l≤m}(1 − e^{−lτ})` with `[τ^j]g_m = 0` for `j < m`; `Ψ̂ = Σ_j ψ_jτ^j`, `ψ_j = Σ_k[τ^j]a_k(e^{−τ})` absolutely convergent."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 309",
+   "v": 277,
+   "kind": "Theorem",
+   "label": "309",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_n9_thm309",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77N9Thm309.lean",
+     "line": 258,
+     "scope": "**v277 Theorem 309**. For every `J ≥ 0` there is `C_J` with `|σ(e(−1/N)) + √2·N·e(−N/48 + 1/(24N)) − σ̂_J(2πi/N)| ≤ C_J·N^{−J}` for all even `N = 2M`; in particular (`J = 1`) `σ(e(−1/N)) = −√2N e(−N/48) + 2 − (√2πi/12)e(−N/48) + O(1/N)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P381",
    "v": 278,
    "kind": "Lemma",

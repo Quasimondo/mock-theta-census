@@ -439,6 +439,7 @@ public import QSeries.Analytic.AltConvexGauss
 public import QSeries.Analytic.LatticeExpBound
 public import QSeries.Identities.RootPochSum
 public import QSeries.Identities.RootPochAlt
+public import QSeries.Analytic.DawsonExpansion
 
 /-!
 # QSeries

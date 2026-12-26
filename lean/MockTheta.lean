@@ -2698,3 +2698,9 @@ public import MockTheta.N77M9Rem
 public import MockTheta.N77M9P376
 public import MockTheta.N77M9G
 public import MockTheta.N77M9P375
+public import MockTheta.N77N9P378
+public import MockTheta.N77N9Ends
+public import MockTheta.N77N9Psi
+public import MockTheta.N77N9Lam
+public import MockTheta.N77N9Thm309
+public import MockTheta.N77N9Cor144

@@ -1051,6 +1051,10 @@ RogersRamanujan, never `MockTheta`.
   (`tendsto_tsum_gauss_err`).
 - `LatticeExpBound.lean`: `Σ_{ν∈ℤⁿ} e^{−t·Σᵢ|νᵢ|} = ((1 + e^{−t})/(1 − e^{−t}))ⁿ ≤ C·t^{−n}` for
   `0 < t ≤ T` (`lattice_exp_bound`, with `exp_ratio_le`).
+- `DawsonExpansion.lean`: Taylor's bound `0 ≤ e^y − Σ_{m<J}y^m/m! ≤ y^Je^y/J!` for `y ≥ 0`
+  (`exp_sub_sum_le`); Dawson's function `F(x) = x∫₀¹e^{−x²(1−u²)}du = ∫₀ˣe^{r²−2xr}dr`
+  (`dawson_eq_integral`) and its asymptotic expansion for real `x ≥ 1`:
+  `|F(x) − Σ_{m<J}(2m)!/(m!2^{2m+1})x^{−2m−1}| ≤ (J + 1)(2J)!x^{−2J−1}` (`abs_dawson_sub_sum_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
