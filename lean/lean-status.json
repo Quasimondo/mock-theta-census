@@ -31730,6 +31730,53 @@
    ]
   },
   {
+   "id": "Lemma P375",
+   "v": 276,
+   "kind": "Lemma",
+   "label": "P375",
+   "status": "partial",
+   "parts": {
+    "1 for |x| ≤ 1/4 and |α| ≤ 70°": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_m9_lemmaG",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9G.lean",
+     "line": 205,
+     "scope": "**v276 Lemma P375 (2)** (v17 Lemma G for a pole distance `d ∈ (0, 1]`): if every point of the segment `[0, ω]` has distance `≥ d` from all points `iπ(2m + 1)`, then `|g(e^{−ω})| ≤ ½·e^{L(d)|ω|}`, `L(d) = 2 + 1/c₃(d)`, `c₃(d) = 2e^{−d/2}·sin(d/2)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_lemP375_one",
+     "part": "1 for |x| ≤ 1/4 and |α| ≤ 70°",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9P375.lean",
+     "line": 299,
+     "scope": "**v276 Lemma P375 (1)** (the shift identity): for `x = b²` in the cut plane, every real `a` (`z = e^{2πia}`), every admissible contour `Γ_γ` (`γ = arg x/2 + δ`, `α = arg x/2 − δ`) and every `N` with `(N − ½)|t|cos γ < π cos α`, `e^{t/8}∫_Γ H_a = Σ_{n<N}(−z^{−n−1})τₙ(t) + z^{−N}·e^{t/8}∫_Γ H_a·D_N`, and the same with `H̃_a` in place of `H_a`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P376",
+   "v": 276,
+   "kind": "Lemma",
+   "label": "P376",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_m9_lemP376",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9P376.lean",
+     "line": 616,
+     "scope": "**v276 Lemma P376**: with `τ_{n,k} = [tᵏ]τₙ(t)`, `τₙ(t) = q^{n²+n}/(2(−q; q)ₙ)`, `q = e^{−t}`: (1) for every `k` the series `c̃_k(z) = Σ_{n≥0} (−z^{−n−1})·τ_{n,k}` converges absolutely for `|z| > ½` and defines a holomorphic function there; (2) `c̃_k(z) = c_k(z)` for `|z| > ½`, where `c_k` is the coefficient of `tᵏ` in the trivial series `𝓕(z; t)` of v33 §4, and `|c_k(z)| ≤ A₀·k!·B₀ᵏ` for `|z| = 1` (indeed `|z| ≥ 1`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P381",
    "v": 278,
    "kind": "Lemma",
