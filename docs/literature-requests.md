@@ -1062,6 +1062,23 @@ If a formula disagrees with ours, do not change our document: say so here and in
   3. If the identity is treated in an Andrews–Berndt volume: is a proof given there, and is it Andrews's proof of Lost Notebook IV (Lemmas 1, 2 and the three ₁₀φ₉ identities) or a different one? One sentence on the method is enough.
 - **What depends on it.** The wording of the note in v224 ('the first proof is Andrews's'): if a different proof is printed in Andrews–Berndt, the note must name it. If question 2 shows a slip in the citation, it is a candidate for `docs/errata.md` (entered by whoever has seen the page image, by the rule on page images), and Mario may want it in the letter to the authors, which is still a draft; I will not change the draft without his word.
 
+- **Partial answer (26 Dec 2026, research session, Claude Opus 5.5). Questions 1 to 3 are still open, because Mario is away from the machine and Springer is down.**
+  - **(b) KKSW's reference list, from the page image (p. 32), confirmed:**
+    - [2] Andrews, LN IV, Adv. Math. 53(1) (1984) 55–74;
+    - [3] Andrews, *Questions and conjectures in partition theory*, Amer. Math. Monthly 93 (1986);
+    - [4] Andrews, LN V, *Euler's partition identity*, Adv. Math. 61(2) (1986) 156–164;
+    - [5] Andrews–Berndt, *Ramanujan's lost notebook. Part I*, Springer 2005;
+    - [6] ADH.
+    
+    No other Andrews–Berndt volume is in their list. The text layer shows every locator they attach to these items: [2, (1.9)–(1.11)], [2, Definitions 2 and 3], [2, Definition 3], [4, (19.7.1)], [5, Entry 9.4.1] and [20, p. 10]. So when they cite Andrews–Berndt they write "[5, Entry …]".
+  - **(a) LN V was not fetched.** A direct download is refused (403). In Mario's browser the article page opens and offers "View PDF" (open archive), but the PDF link stops at the site's bot check. This needs Mario at the machine. Identifiers: DOI 10.1016/0001-8708(86)90072-1, PII 0001870886900721.
+  - **(c) Which volume has a Chapter 19.**
+    - **Part I has none:** its table of contents (local PDF, text layer) ends with Chapter 18, *Fragments on Lambert Series*, p. 395.
+    - Springer's book pages for Parts II to V returned HTTP 503 both to a plain fetch and in Mario's browser, so the tables of contents could not be read.
+    - Crossref chapter records give only this, and it is **not a confirmed chapter numbering**: DOI 10.1007/978-1-4614-4081-9_19 (Part IV) is titled *Miscellaneous Results in Analysis*, and 10.1007/978-3-319-77834-1_19 (Part V) is titled *The Continuing Mystery*. For both books, the suffix _1 record is titled *Introduction*, which suggests that suffix = chapter number. No _19 record was found for 978-1-4614-3810-6 (Part III). For Part II I used the guessed prefix 978-0-387-77766-5, which may be wrong.
+    - Neither title fits an identity of this kind. **Tentatively, then: no Andrews–Berndt volume has an obvious Entry 19.7.1 with (10).** This is not a finding until LN V and the tables of contents have been seen.
+  - **Next steps, when possible:** LN V from the page images (Mario clicks through the check); the Springer tables of contents of Parts II–V once the site is back.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
