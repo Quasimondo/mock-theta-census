@@ -32109,7 +32109,7 @@
    "v": 278,
    "kind": "Corollary",
    "label": "146",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1 and 2 and 3 and 4": "proved"
    },
@@ -32121,6 +32121,14 @@
      "file": "lean/MockTheta/N77O9C146.lean",
      "line": 318,
      "scope": "**v278 Corollary 146 (1)–(4)**: `𝒲̃_{[h]}(T; p₀) ≠ 0` on `|T| = 1` for every primitive `2h`-th root of unity `p₀` (`n77_o9_NZ h`) for (1) `h = 1` and `h = 2^a`, `a ≥ 1`; (2) `h = ℓ^a`, `ℓ ≥ 5` prime, `a ≥ 1`; (3) `h = 2^a r`, `a ≥ 1`, `r` odd with `2 ∤ N_r`, in particular `r ∈ {5, 9, 11, 13, 15}`; (4) `h = 2ℓ^a` (`ℓ ≥ 5`, `ℓ ≠ 17`) and `h = 4ℓ^a` (`ℓ ≥ 5`, `ℓ ∉ {17, 41, 73, 89, 3217}`). For every such `h` (indeed for every `h > 0` with `n77_o9_NZ h`) and `0 < a < 1`: `|S_{h,k}(z) − 𝒲̃_{[h]}(T₀; p₀)Π(z; h/k)| ≤ C(h/k)|𝒲̃_{[h]}(T₀; p₀)Π(z; h/k)|` for odd `k ≥ k₀` prime to `h`, and `(1/k)log|S_{h,k}(z)| → Vol(z)/(2πh)` along every sequence of odd `k → ∞` prime to `h`."
+    },
+    {
+     "name": "MockTheta.N77.n77_o9_c146_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77O9C5.lean",
+     "line": 93,
+     "scope": "**v278 Corollary 146**: `𝒲̃_{[h]}(T; p₀) ≠ 0` on `|T| = 1` for every primitive `2h`-th root of unity `p₀` (`n77_o9_NZ h`) in the cases (1)–(4) of `n77_o9_c146` and (5) every `1 ≤ h ≤ 2000`, `h ≠ 3`; for every `h > 0` with `n77_o9_NZ h` and `0 < a < 1`, `S_{h,k}(z) = 𝒲̃_{[h]}(T₀; p₀)Π(z; h/k)(1 + O(h/k))` and `(1/k)log|S_{h,k}(z)| → Vol(z)/(2πh)`."
     }
    ]
   },

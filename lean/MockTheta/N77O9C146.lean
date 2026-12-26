@@ -312,7 +312,7 @@ Scope: `N_r` is `zf_N r`, the resultant norm of v261 §2 (`Z2Reduce`). In (3) th
 In (4) the exact norms `Ñ₂ = 1`, `M̃₂ = 17`, `Ñ₄ = 17²·41²`, `M̃₄ = 3⁴·73·89·3217` are replaced by
 Bezout identities modulo `Φ_{2r}` with the integers `1`, `17`, `17·41`, `3·73·89·3217` on the
 right (`n77_o9_certR2`, `n77_o9_certM2`, `n77_o9_certR4`, `n77_o9_certM4`), used in the core of
-Theorem 312 (3). Part (5) of the text (every `h ≤ 2000`, `h ≠ 3`) is not included. The
+Theorem 312 (3). Part (5) (every `h ≤ 2000`, `h ≠ 3`) is in `n77_o9_c146_whole`. The
 consequence holds for every `h > 0` with `n77_o9_NZ h`, as a separate clause.
 [formalises: v278 Corollary 146 (1 and 2 and 3 and 4)] -/
 theorem n77_o9_c146 :
