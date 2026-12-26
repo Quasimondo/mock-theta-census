@@ -16835,6 +16835,7 @@
    "label": "M77",
    "status": "partial",
    "parts": {
+    "c except the fit": "proved",
     "c except the fit and the decimal value of Im λ_σ": "proved",
     "the golden and Weeks saddles, their constants and G at φ": "proved",
     "the identity for G at the golden ratio": "proved"
@@ -16847,6 +16848,14 @@
      "file": "lean/MockTheta/N75FObs.lean",
      "line": 80,
      "scope": "Scope: `G(φ) = −2i/(φ³√((1 + s)(3 + s)))` as in the text, `C` the constant of d1152 at `q = 1` of v182: the identity `2πi·G(φ) = 4C/φ⁴`. Not formalised: the fit of `T₃`, the saddle constants `G(−1/φ)`, `G(φ)` as coefficients of `φ(−1/N)`, and the interpretation. [formalises: v188 Observation M77 (the identity for G at the golden ratio)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_b9_obsM77c",
+     "part": "c except the fit",
+     "status": "proved",
+     "file": "lean/MockTheta/N77B9M77c.lean",
+     "line": 145,
+     "scope": "**v188 Observation M77 (c)** with the decimal value of `Im λ_σ`: everything of `n77_d9_obsM77c`, and `4.93189457225 < Im λ_σ < 4.93189457226` (`n77_b9_lam_bounds`), so `λ_σ = 4.9318945723i` to the printed digits (with `Re λ_σ = 0`)."
     },
     {
      "name": "MockTheta.N77.n77_d9_obsM77c",
