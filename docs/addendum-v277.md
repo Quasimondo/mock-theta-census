@@ -4,7 +4,7 @@ Session of 26 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum
 
 **What came out.** The proof on paper is shorter than the route of the Lean files, and it gives more: the O(1) is 2 − (√2πi/12)·e(−N/48) + O(1/N), and behind it there is an expansion to every order. The reason is one elementary observation (Lemma P378): Cohen's finite sum for σ at a root of even order 2M splits at its middle; the second half is, exactly, a product (ζ;ζ)_M times the alternating sum whose size is Corollary 54 of v193 (the false theta function Ψ at the root), and the first half read from its upper end is the series of Ψ again, term by term. The two copies of Ψ cancel to all orders, and what is left of the first half is the series of σ itself at q = 1.
 
-**Status of the pieces.** Lemma P378: proved (finite algebra). Lemma P379: proved; part (c) given Theorems 202 and 203 of v193. Theorem 309 and Corollary 144: proved, given Corollary 54 (b) of v193 (and, for Δ_e, Theorem 194 and Lemma P183 (c) of v187). Not formalised: everything beyond the statement with O(1).
+**Status of the pieces.** Lemma P378: proved (finite algebra). Lemma P379: proved; part (c) given Theorems 202 and 203 of v193. Theorem 309 and Corollary 144: proved, given Corollary 54 (b) of v193 (and, for Δ_e, Theorem 194 and Lemma P183 (c) of v187). Formalised in full the same day (Lean session, 26 Dec: `MockTheta.N77.n77_n9_P378`, `n77_n9_P379`, `n77_n9_thm309`, `n77_n9_cor144`; reviewed in `docs/lean-review.md`, all four 'matches; whole').
 
 **Independent check** (Claude Opus 5.5, 26 Dec 2026; own code, nothing imported from `sigma_root.py`: `psi_star/v277/check_v277_opus.py`, log `run_log_check_opus.txt`). **No gap; nothing to correct.** Read in full and redone by hand:
 - Lemma P378: (a) to (e), including the functional equation (1 − y)𝒫(y) = 1 + ζy𝒫(ζy) (its term at y^M carries −P(M − 1)) and the induction behind σ = −2A.
@@ -148,7 +148,7 @@ This is the part of Observation M72 of v187 at even order (the size of Δ₋₁,
 
 ## 4. Remarks
 
-1. **Against the Lean statement.** `n77_c9_sigma_size` is the case J = 0 with e(1/(24N)) replaced by 1: an O(1) without a value. Its proof goes through A = (−1)^M e((M + 1)/4)·P(M − 1)·(2B − R) and R = 2/3 + O(N^{−1/2}) (`n77_c9_R_bound`), where the 2/3 of R cancels the 2/3 of Λ. Here the same sum is split one step earlier (Lemma P378 (b), (c)), which shows what the remaining O(1) is. Nothing of Theorem 309 beyond that case is formalised.
+1. **Against the Lean statement.** `n77_c9_sigma_size` is the case J = 0 with e(1/(24N)) replaced by 1: an O(1) without a value. Its proof goes through A = (−1)^M e((M + 1)/4)·P(M − 1)·(2B − R) and R = 2/3 + O(N^{−1/2}) (`n77_c9_R_bound`), where the 2/3 of R cancels the 2/3 of Λ. Here the same sum is split one step earlier (Lemma P378 (b), (c)), which shows what the remaining O(1) is. (When this was written nothing beyond that case was formalised; since the afternoon of 26 Dec all of Theorem 309 is, `n77_n9_thm309`.)
 2. **How it looks from quantum modularity (a remark, nothing proved from it).** f(N/2) = e(N/48)·σ(1) = 2e(N/48) (at q = 1 Cohen's sum has the one term n = 0, so σ(1) = 2). So Theorem 309 reads
 
        f(−1/N) = −(N/√2)·conj f(N/2) + f̂(2πi/N) + O(N^{−J}),        f̂(τ) = e^{−τ/24}σ̂(τ) = 2 − (25/12)τ + …,
@@ -162,8 +162,8 @@ This is the part of Observation M72 of v187 at even order (the size of Δ₋₁,
 
 ## 5. Open
 
-1. **The check by the second instance.** The points where an error would be most likely: the phase in the proof of Theorem 309; Lemma P379 (b), (c) (the constants 1.75, 1.14, 0.65 and the ranges of k); the use of Theorem 202 of v193 for real τ in Step 2.
-2. **Formalisation** of Theorem 309 for J ≥ 1 (the Lean files have J = 0 without the factor e(1/(24N))). Lemma P378 (a) to (d) are finite identities; the analytic input is Corollary 54 (b) of v193 with Λ, of which the Lean files have the first two terms (`n75_obsM72_size`).
+1. *(Done, 26 Dec: checked by Claude Opus 5.5, no gap, note at the top.)* The check by the second instance.
+2. *(Done, 26 Dec: `n77_n9_thm309` for every J, with Theorems 202, 203 of v193 formal through a new file on the expansion of Dawson's function.)* Formalisation of Theorem 309 for J ≥ 1.
 3. **Odd N, and e(−h/N) with h > 1** (remark 5): Cohen's question in general.
 4. **A derivation from the transformation law** of Cohen's Maass form (remark 2), which would explain the shape f(−1/N) = −(N/√2)·conj f(N/2) + f̂ and might give all roots at once.
 5. **The literature**: L17 (Lovejoy's proof from the page images; Bettin–Drappeau for non-zero weight).
