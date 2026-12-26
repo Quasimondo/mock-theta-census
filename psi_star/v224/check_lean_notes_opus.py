@@ -2,14 +2,15 @@
 from mpmath import *
 mp.dps=40
 # (1) sigma(e(-1/N)) = -sqrt2 N e(-N/48) + O(1) for even N, sigma(q) = 1 + sum (-1)^n q^{n+1} (q;q)_n (terminating)
-def sigma(z):
-    s=mpc(1); P=mpc(1); n=0
-    while True:
-        s+=(-1)**n*z**(n+1)*P
-        n+=1; P*=1-z**n
-        if abs(P)<mpf(10)**-30: return s
-for N in [20,50,100,200,400,800]:
-    z=exp(-2j*pi/N); e=sigma(z)+sqrt(2)*N*exp(-2j*pi*N/48)
+def sigma(z,N):
+    with workdps(200):
+        s=mpc(1); P=mpc(1)
+        for n in range(N):
+            s+=(-1)**n*z**(n+1)*P; P*=1-z**(n+1)
+        return s
+for N in [20,50,100,200,400,800,1600]:
+    with workdps(200):
+        z=exp(-2j*pi/N); e=sigma(z,N)+sqrt(2)*N*exp(-2j*pi*N/48)
     print('sigma N=%d  |sigma + sqrt2 N e(-N/48)| = %s'%(N,nstr(abs(e),6)))
 # (2) the lattice argument for KKSW (10): t(n)=T(q^n), recursion t(n-1)+(2+q^n)t(n)+t(n+1)=4, S recursion, E = 0
 p=mpf('0.6'); q=p*p

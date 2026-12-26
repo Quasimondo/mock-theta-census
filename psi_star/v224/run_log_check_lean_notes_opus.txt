@@ -3,7 +3,8 @@ sigma N=50  |sigma + sqrt2 N e(-N/48)| = 1.93062
 sigma N=100  |sigma + sqrt2 N e(-N/48)| = 1.85043
 sigma N=200  |sigma + sqrt2 N e(-N/48)| = 1.69284
 sigma N=400  |sigma + sqrt2 N e(-N/48)| = 1.6851
-sigma N=800  |sigma + sqrt2 N e(-N/48)| = 1130.36
+sigma N=800  |sigma + sqrt2 N e(-N/48)| = 2.32648
+sigma N=1600  |sigma + sqrt2 N e(-N/48)| = 1.6886
 t recursion n=-3: -3.9948e-39
 t recursion n=0: 0.0
 t recursion n=2: 0.0
