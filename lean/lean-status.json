@@ -25779,10 +25779,11 @@
    "v": 237,
    "kind": "Observation",
    "label": "M99",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "a, except the minimality of the modulus at 1/5": "proved"
+    "a, except the minimality of the modulus at 1/5": "proved",
+    "b": "proved"
    },
    "decls": [
     {
@@ -25794,6 +25795,22 @@
      "scope": "**Observation M99 (a)** of v237: for every odd `m` with `5 ∣ m`, `gcd(h, m) = 1`, `h ≡ ±1 (mod 5)`, `ζ = e(h/m)`: `S′_{m−1}(1; ζ) ≠ 0`; at `h/m = 1/5, 4/5` its modulus is `2 sin(π/5)`; and in `ℤ[ζ_m]` (`𝓞 K`, `K = ℚ(ζ_m)`) the `𝔭`-adic valuation of `S′_{m−1}(1; ζ)` at every prime `𝔭 ∋ 5` is `1` when `m = 5r`, `5 ∤ r`, and `9` when `m = 25r`, `5 ∤ r` (`r` odd)."
     },
     {
+     "name": "MockTheta.N77.n77_e9_m99b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77E9M99.lean",
+     "line": 94,
+     "scope": "**Observation M99 (b)** of v237. Let `m` be odd with `5 ∣ m`, `gcd(h, m) = 1`, `h ≡ ±2 (mod 5)`, `ζ = e(h/m)`, `y = φ^{−1/m}`. Then 1. `ψ₁(ζe^{−t}) = F(1; ζe^{−t})` is bounded as `t → 0⁺`; 2. a holomorphic branch `y(z)` near `1` with `y(1) = y`, `w(z)² + w(z) = z^{−m}`, `w = y(z)^m`, exists, and for every such branch, with `A(z) = A(h/m; z)` along it and `β = √5/φ`: `F(e^{−t}; ζe^{−t}) = −y(2πm²t/β)^{1/2} e^{π²/(60m²t)} (𝔤(y)/m²) A′(1) + O(t e^{π²/(60m²t)})`, `√5·A′(1) = −yζ·A(h/m; ζ)·T′_m(1; ζ)` and `A′(1) ≠ 0`; 3. `|F(e^{−t}; ζe^{−t})| = C′ t^{1/2} e^{π²/(60m²t)} + O(t e^{π²/(60m²t)})` with `C′ = C′(h/m) = (π/(5m))^{1/2} φ^{−1/m} |T′_m(1; ζ)|`; 4. `|F(e^{−t}; ζe^{−t})|/(t^{1/2} e^{π²/(60m²t)}) → C′`, `C′ ≠ 0` (`T′_m(1; ζ) ≠ 0`), and `|F(e^{−t}; ζe^{−t})| → ∞`."
+    },
+    {
+     "name": "MockTheta.N77.n77_e9_m99",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77E9M99.lean",
+     "line": 186,
+     "scope": "**Observation M99** (v237), whole: (a) is `N77.n77_f_m99_a`, (b) is `n77_e9_m99b`."
+    },
+    {
      "name": "MockTheta.N77.n77_f_m99_a",
      "part": "a",
      "status": "proved",
@@ -25801,10 +25818,6 @@
      "line": 202,
      "scope": "**Observation M99 (a)** of v237. Among the `136` fractions `h/m` (`0 < h < m`) with odd `5 ∣ m ≤ 85`, `gcd(h, m) = 1`, `h ≡ ±1 (mod 5)`, and `ζ = e(h/m)`: `S′_{m−1}(1; ζ) ≠ 0` (for every odd `5 ∣ m`); the smallest modulus is `2 sin(π/5)`, attained exactly at `m = 5` (`h/m = 1/5, 4/5`); and in `ℤ[ζ_m]` the `𝔭`-adic valuation of `S′_{m−1}(1; ζ)` at every prime `𝔭 ∋ 5` is `1` for `5 ‖ m` and `9` for `25 ‖ m`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {

@@ -2578,3 +2578,8 @@ public import MockTheta.N77H8BW
 public import MockTheta.N77H8P177
 public import MockTheta.N77D9Delta
 public import MockTheta.N77D9M77c
+public import MockTheta.N77E9Ga
+public import MockTheta.N77E9Gb
+public import MockTheta.N77E9Gc
+public import MockTheta.N77E9Gd
+public import MockTheta.N77E9M99
