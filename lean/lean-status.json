@@ -32249,6 +32249,24 @@
    ]
   },
   {
+   "id": "Corollary 147",
+   "v": 279,
+   "kind": "Corollary",
+   "label": "147",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_p9_cor147",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9C6.lean",
+     "line": 275,
+     "scope": "**v279 Corollary 147.** (1) Uniformly on `[a₀, 0.16] × [ε₀, ε_max]` and for all `K ≥ 0`, `F(z; e^{2πix}) = T_grow(1 + O(|x|)) + T_ker(1 + O(|x|)) + Σ_{k<K} c_k(z) tᵏ + O(K!(B|t|)ᴷ)`. (2) The root `a_c` of `R_k` satisfies `a_c < 0.11`, and for every `a₁ > a_c`, uniformly on `[a₁, 1] × [ε₀, ε_max]` (up to `z = 1`), `F = T_grow(1 + O(|x|)) + Σ_{k<K} c_k tᵏ + O(K!(B|t|)ᴷ)`. (3) `2π|x|·log|F(e^{2πia}; e^{2πix})| → max(r_g, r_k, 0)` at every `(a, ε) ∈ (0, 1] × (0°, 90°)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P382",
    "v": 279,
    "kind": "Lemma",
