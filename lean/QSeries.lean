@@ -428,6 +428,7 @@ public import QSeries.Analytic.PowLogIndep
 public import QSeries.Analytic.LatticeGaussBound
 public import QSeries.Analytic.BaileyRhoInf
 public import QSeries.LinearAlgebra.PowerSeriesBitsDiv
+public import QSeries.Analytic.RootPochTwoSided
 
 /-!
 # QSeries

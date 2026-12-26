@@ -1011,6 +1011,11 @@ RogersRamanujan, never `MockTheta`.
   `α`: for pairs relative to `q`, `Σ_n (−1)ⁿq^{n(n+1)/2}(q)_nβ_n = (1 − q)Σ_r (−1)^r q^{r(r+1)/2}α_r`
   (`hasSum_q`); for pairs relative to `1` with `α₀ = 0`, `Σ_{n≥1} (−1)ⁿq^{n(n+1)/2}(q)_{n−1}β_n =
   Σ_{r≥1} (−1)^r q^{r(r+1)/2}α_r/(1 − q^r)` (`hasSum_one`); the inner sums are `₁φ₁`.
+- `RootPochTwoSided.lean`: at `q = ρξ`, `ξ` a primitive `m`-th root of unity, `Q = ρ^{m²}`:
+  `c·(Q; Q)_{⌊N/m⌋} ≤ ‖(q; q)_N‖ ≤ C·(Q; Q)_{⌊N/m⌋}` for `ρ` near `1` (`qPoch_root_two_sided`),
+  `‖[A + B; A]_q‖ ≤ K·binom(⌊A/m⌋ + ⌊B/m⌋, ⌊A/m⌋)` (`norm_qChoose_root_le`),
+  `0 ≤ [n; k]_Q ≤ binom(n, k)` for `0 ≤ Q ≤ 1` (`qChoose_real_le_choose`), and
+  `ρ^{N(N+1)/2}(Q; Q)_ν ≤ (2ν + 1)/4^ν` for `mν ≤ N` (`pow_tri_mul_prod_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
