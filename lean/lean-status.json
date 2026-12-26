@@ -16641,7 +16641,8 @@
    "status": "partial",
    "parts": {
     "the size of Ψ°": "proved",
-    "the sizes of Ψ°, V₋₁° and V₁°": "proved"
+    "the sizes of Ψ°, V₋₁° and V₁°": "proved",
+    "with the term of rate 0 in the exact form of v187": "proved"
    },
    "decls": [
     {
@@ -16651,6 +16652,14 @@
      "file": "lean/MockTheta/N75AObs.lean",
      "line": 292,
      "scope": "**Observation M71** of v186, the size of `Ψ°`: for `N` odd and `ζ = e(−1/N)`, `Ψ°(ζ) = −(1/3)e^{iπ/4}N^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`, uniformly in `N`."
+    },
+    {
+     "name": "MockTheta.N77.n77_h8_obsM71",
+     "part": "with the term of rate 0 in the exact form of v187",
+     "status": "proved",
+     "file": "lean/MockTheta/N77H8M71.lean",
+     "line": 203,
+     "scope": "**v186 Observation M71**, with the term of rate 0 in the exact form that v187 gives it. At `ζ = e(−1/N)`, `N` odd: (1) `Ψ°(ζ) = −(1/3)wN^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`, `w = e^{iπ/4}`; (2) `V_{−1}°(ζ) = −N/2 + O(N^{1/2})` and `V_1°(ζ) = N/2 + O(N^{1/2})` (explicitly `64N^{1/2}`, `65N^{1/2}` for `N ≥ 257`); (3) `4Ψ°V_{∓1}° = ±(2/3)wN^{3/2}e^{iπN/3} + O(N)`: the constant `4·(−1/3)·(∓1/2) = ±2/3`, the power `3/2`, the phase `e^{iπN/3}` of `Ψ°` and the opposite signs of d437 (`e = −1`) and d457 (`e = 1`) of Observation M69 of v185; (4) for every odd `e = 2k − 1` (d437, d457, d477, d497) the radial limit is `φ = Σ_{−N≤m<0} a_m V_e^{(m)} + 4Ψ°V_e°`."
     },
     {
      "name": "MockTheta.N77.n77_ll_obsM71",
@@ -16716,6 +16725,7 @@
    "status": "partial",
    "parts": {
     "the size of Ψ": "proved",
+    "the value and size of Ψ, and 4Ψ°V° at odd N": "proved",
     "the value of Ψ": "proved"
    },
    "decls": [
@@ -16734,6 +16744,14 @@
      "file": "lean/MockTheta/N75AObs.lean",
      "line": 310,
      "scope": "**Observation M72** of v187, the size of `Ψ` at even order: for `N = 2M` and `ζ = e(−1/N)`, the radial limit `Ψ(ζ) = 2Σ_{i<M}(−1)^i(−ζ; ζ)_i` satisfies `Ψ(ζ) = −e^{iπ/4}N^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`, uniformly in `M`."
+    },
+    {
+     "name": "MockTheta.N77.n77_h8_obsM72",
+     "part": "the value and size of Ψ, and 4Ψ°V° at odd N",
+     "status": "proved",
+     "file": "lean/MockTheta/N77H8M71.lean",
+     "line": 244,
+     "scope": "**v187 Observation M72**, all but the size of `Δ_e`: (1) the radial limit of `Ψ` at a primitive root of even order `N = 2M` is `Ψ(ζ) = 2Σ_{i<M}(−1)^i(−ζ; ζ)_i`; (2) at `ζ = e(−1/N)`, `N = 2M`, `Ψ(ζ) = −wN^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`; (3) at odd `N = 2M + 1 ≥ 257` and `ζ = e(−1/N)`: `4Ψ°V_e° = −(−1)^{(e+1)/2}·2N·Ψ°·(1 + O(N^{−1/2}))` for `e = ∓1`, explicitly `|4Ψ°V_{−1}° + 2NΨ°| ≤ (128/N^{1/2})|2NΨ°|` and `|4Ψ°V_1° − 2NΨ°| ≤ (130/N^{1/2})|2NΨ°|`."
     }
    ]
   },

@@ -2565,3 +2565,5 @@ public import MockTheta.N77ZWinDefs
 public import MockTheta.N77ZWinSpec
 public import MockTheta.N77T10Lat
 public import MockTheta.N77T10C90
+public import MockTheta.N77H8Vo
+public import MockTheta.N77H8M71
