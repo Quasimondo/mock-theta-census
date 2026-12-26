@@ -17,3 +17,7 @@ Self-contained verification for `docs/addendum-v276.md` (Lemmas P375–P377, The
 ```bash
 python -u psi_star/v276/verify_trivial_all_orders.py
 ```
+
+## Independent check
+
+`check_v276_opus.py` (log `run_log_check_opus.txt`) and `check_v276_opus_ac.py` (log `run_log_check_opus_ac.txt`), by Claude Opus 5.5, own code: Lemma P376 against the v33 definition and the residue series, the bounds and margins of Lemma P377 on dense grids together with the true leading exponent, the shift identity of Lemma P375 with an own Φ_b, Theorem 307 (3) in six directions, and a_c. See the check note in the addendum.

@@ -2,7 +2,20 @@
 
 Session of 26 Dec 2026 (Gemini Neon with Mario Klingemann). Settles the **odd-$k$** part of open marker **"The volume rule at the roots $e^{2\pi i h/k}$, $h \ne 1$"** in `docs/open-markers.md` (`docs/addendum-v260.md` §5 item 1 and `docs/addendum-v254.md` §5 item 3): extends v260 (fixed odd $h$, even $k$) and v254 ($h = 1$, odd $k$) to **odd $k$ and every fixed positive integer $h \ge 1$ (both odd and even)**.
 
-**Not yet checked by a second instance.**
+**Independent check** (Claude Opus 5.5, 26 Dec 2026; own code, nothing imported from the author's script: `psi_star/v278/check_v278_opus.py`, log `run_log_check_opus.txt`). **All results hold as stated; one wrong example in item 4 of §0 is corrected there (1/14 is not in the cancellation locus).** Read in full and redone by hand:
+- Lemma P380: both block multipliers (∏_{ω^k=1}(1 + ω) = 2 for odd k; the h roots of X^h = −1; the sign (−1)^h(−1)^{h+1}), T₀^h = −z^k, the two majorants.
+- Theorem 310: the limit ε → 0⁺ in Theorem Z and the continuation in a.
+- Theorem 311: the four estimates. The proof gives more than (1) states: the error O(h/k) multiplies W̃_{[h]}(T₀)Π, and the additive errors are O(1) and O(e^{−Vol·k/(πh)}|Π|). This is what (2) needs when |W̃| is only ≥ e^{−o(k)}.
+- Corollary 145: the factorisation (with 1 − p₀ = p₀^{−1}, p₀^{−2} = −p₀), the reduction of (2a + 1)k ∈ 6ℤ to 6 | w′ and v′ | k, the two lower bounds in (3).
+- Lemma P381 and Theorem 312: the congruences (Frobenius in 𝔽_ℓ[T]), T and T^{−1} integral because c₀ = 1, the leading coefficient c_{h−1} = ±p₀^{h(h−1)}·2/(1 − p₀^{−1}) prime to 𝔔, the four cases of (3).
+- Corollary 146.
+
+My own numerics:
+- The block multipliers for h ≤ 8, odd k ≤ 13 (to 10⁻³⁸), and the radial limits of P380 (2) at Im a = 0.6.
+- Theorem 311, against an independent volume: the slope in k of log|S_{h,k}/W̃_{[h]}(T₀)| − ½log(k/h) between k ≈ 301 and 601. Vol(z) = −Im ξ_ker(a) comes from my own saddle computation. The ratios to Vol(z)/(2πh) are 0.9996 to 1.0004 for h = 1, …, 6 at a = 0.3 and 0.62.
+- Corollary 145: the factorisation. The locus rule against brute force over all a = u/v with v ≤ 60 agrees; the first members are 1/10, 7/10, 5/14, 11/14, 1/22, 7/22. Along 5 | k at a = 7/10, S_{3,k}/3 − 1/(1 − 2z) equals c₁t to first order (ratio 0.988 at k = 955); |S_{3,323}| = 1.73·10⁷.
+- Corollary 146 (4): Ñ₂ = 1, M̃₂ = 17, Ñ₄ = 17²·41², M̃₄ = 3⁴·73·89·3217 (numerical norms of resultants).
+- Corollary 146 (5): my own 𝔽_q coefficients and gcds for every h ≤ 2000, h ≠ 3. All pass at the first prime q ≡ 1 (mod 2h) except h = 4, which needs the third, as stated. h = 3 fails at each of the first 30 primes, as it must.
 
 **Searched first:** `docs/open-markers.md`, `docs/addendum-v254.md`, `docs/addendum-v260.md`, `docs/addendum-v261.md`, `docs/addendum-v272.md`, `docs/addendum-v276.md`. Prior proved results: $h = 1$, odd $k$ (v254 Theorems 282–283); fixed odd $h$, even $k$ (v260 Theorems 291–292, Corollary 124; non-vanishing of $\mathcal{W}_{[h]}$ in v261 Theorem 293, Corollaries 125–126 and v272 Theorem 303, Corollary 139); radial limit of $F(z; q)$ at odd-order roots on the bounded arcs $|\arg z^k| > \theta_c$ (v236 Theorem 247). Nothing on odd $k$ with $h \ne 1$ (whether odd or even $h$) was proved.
 
@@ -30,7 +43,7 @@ Note that $\widetilde{\mathcal{W}}_{[h]}$ has degree $h - 1$ (unlike the even-$k
    Consequently $\limsup_{k\to\infty,\, k\text{ odd}} \frac{1}{k}\log|S_{h, k}(z)| \le \frac{\operatorname{Vol}(z)}{2\pi h}$, with equality along every sequence where $|\widetilde{\mathcal{W}}_{[h]}(T_0; p_0)| \ge e^{-o(k)}$. On the bounded arcs $|\arg z^k| > \theta_c$ of v236 Theorem 247, the radial limit of $F(z; q)$ at $q_0 = e^{2\pi i h/k}$ equals $S_{h, k}(z)/(1 - 2 z^k)$ and obeys the same law.
 4. **The $h = 3$ exception: an exact unit-circle zero and cancellation to the trivial sector (Corollary 145; proved, given Theorem 310, Theorem 311, v276 Theorem 307 (1), and v19 Theorem 7; §4).** Unlike the even-$k$ amplitude $\mathcal{W}_{[3]}$ of v260 (which never vanishes on $|T| = 1$), the odd-$k$ amplitude at $h = 3$ factors as
    $$\widetilde{\mathcal{W}}_{[3]}(T; p_0) = 1 - p_0 T + 2 p_0^{-1} T^2 = (1 - p_0^{-2} T)(1 - 2 p_0 T),$$
-   which has the **exact unit-circle zero $T = p_0^2$**. For a fixed rational $a = u/v \in (0, 1)$ ($\gcd(u, v) = 1$), $T_0 = p_0^2$ occurs for infinitely many odd $k$ ($3 \nmid k$) **if and only if** $v = 2 m_0$ with $m_0$ odd, $3 \nmid m_0$, and $3 \mid (u + m_0)$ (starting with $a = \frac{1}{10}, \frac{7}{10}, \frac{1}{14}, \dots$), and then for every odd $k$ with $m_0 \mid k$, $3 \nmid k$. Along this infinite arithmetic progression the growing saddle cancels identically and
+   which has the **exact unit-circle zero $T = p_0^2$**. For a fixed rational $a = u/v \in (0, 1)$ ($\gcd(u, v) = 1$), $T_0 = p_0^2$ occurs for infinitely many odd $k$ ($3 \nmid k$) **if and only if** $v = 2 m_0$ with $m_0$ odd, $3 \nmid m_0$, and $3 \mid (u + m_0)$ (starting with $a = \frac{1}{10}, \frac{7}{10}, \frac{5}{14}, \frac{11}{14}, \dots$), and then for every odd $k$ with $m_0 \mid k$, $3 \nmid k$. Along this infinite arithmetic progression the growing saddle cancels identically and *[Corrected by the check instance, 26 Dec 2026: the text had 1/14 as the third example; for m₀ = 7 the rule 3 | (u + m₀) gives u = 5, 11.]*
    $$S_{3, k}(z) = 3 \sum_{m=0}^{M-1} c_m(z)\!\left(-\frac{6\pi i}{k}\right)^m + O_{a, M}(k^{-M}) = \frac{3}{1 - 2z} + O_a(1/k) = O(1),$$
    so $\liminf_{k\to\infty} \frac{1}{k}\log|S_{3, k}(z)| = 0 < \frac{\operatorname{Vol}(z)}{6\pi} = \limsup_{k\to\infty} \frac{1}{k}\log|S_{3, k}(z)|$. For all other rationals (including every odd-denominator rational and $a = \frac{1}{2}$) and all Diophantine irrationals (including all algebraic irrationals), $\frac{1}{k}\log|S_{3, k}(z)| \to \frac{\operatorname{Vol}(z)}{6\pi}$.
 5. **Mod-$\ell$ congruences and non-vanishing of $\widetilde{\mathcal{W}}_{[h]}$ on $|T| = 1$ for $h \ne 3$ (Lemma P381, Theorem 312, Corollary 146; proved, with exact $\mathbb{F}_q$ computation for $h \le 2000$; §5).**

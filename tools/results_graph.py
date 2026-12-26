@@ -460,7 +460,9 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      272: 'The z-family, roots of unity',                          # the criterion of v261 with one prime above l
                      273: 'The z-family, roots of unity',                          # no odd l not dividing r divides R_r for r <= 99
                      274: 'The z-family, roots of unity',                          # modular growth at every cusp for every finite depth; v28, v118-v121 upgraded
-                     275: 'State-integral matrix, SL₂(ℤ), sign twist'}             # the SL2(Z) cocycle for general y: word independence, C < 0, v33 comparison
+                     275: 'State-integral matrix, SL₂(ℤ), sign twist',             # the SL2(Z) cocycle for general y: word independence, C < 0, v33 comparison
+                     276: 'The z-family, roots of unity',                          # the trivial sector to all orders; Borel sums for every a; the jump on [0.10, 0.11]
+                     278: 'The z-family, roots of unity'}                          # odd k, every fixed h: period-sum identity, volume rule, h = 3 cancellation, non-vanishing to h = 2000
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

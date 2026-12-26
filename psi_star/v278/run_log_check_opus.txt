@@ -1,0 +1,24 @@
+ok   P380 (1) block multipliers, h <= 8, k <= 13 odd coprime  1.96e-38
+ok   P380 (2) radial limits at Im a = 0.6, eps = 1e-7 (h, k) = (2,5), (3,7), (4,5), (6,7)  4.17e-8
+ok   Thm 311 slope a = 0.3, h = 1 (k = 301, 601)  slope/(Vol/2 pi h) = 1.0000094
+ok   Thm 311 slope a = 0.3, h = 2 (k = 301, 601)  slope/(Vol/2 pi h) = 1.0000382
+ok   Thm 311 slope a = 0.3, h = 3 (k = 301, 601)  slope/(Vol/2 pi h) = 1.0000875
+ok   Thm 311 slope a = 0.3, h = 4 (k = 301, 601)  slope/(Vol/2 pi h) = 1.0001589
+ok   Thm 311 slope a = 0.3, h = 5 (k = 301, 601)  slope/(Vol/2 pi h) = 1.0002336
+ok   Thm 311 slope a = 0.3, h = 6 (k = 301, 601)  slope/(Vol/2 pi h) = 1.0003922
+ok   Thm 311 slope a = 0.62, h = 1 (k = 301, 601)  slope/(Vol/2 pi h) = 0.99998983
+ok   Thm 311 slope a = 0.62, h = 2 (k = 301, 601)  slope/(Vol/2 pi h) = 0.99995873
+ok   Thm 311 slope a = 0.62, h = 3 (k = 301, 601)  slope/(Vol/2 pi h) = 0.99990579
+ok   Thm 311 slope a = 0.62, h = 4 (k = 301, 601)  slope/(Vol/2 pi h) = 0.99983006
+ok   Thm 311 slope a = 0.62, h = 5 (k = 301, 601)  slope/(Vol/2 pi h) = 0.99973115
+ok   Thm 311 slope a = 0.62, h = 6 (k = 301, 601)  slope/(Vol/2 pi h) = 0.99959538
+ok   Cor 145 (1) factorisation of W~_[3]
+ok   Cor 145 (2) the locus rule = brute force for v <= 60  first: 1/10, 7/10, 5/14, 11/14, 1/22, 7/22
+ok   Cor 145 (2) a = 1/14 is NOT in the locus (stated as an example in item 4 of section 0)  the m_0 = 7 members are 5/14 and 11/14
+ok   Cor 145 (2) S_{3,k}/3 - 1/(1-2z) ~ c_1 t along 5 | k, a = 7/10  k=115: ratio 0.3367, |S/3 - c0 - c1 t| 0.0233; k=235: ratio 0.95637, |S/3 - c0 - c1 t| 0.000802; k=475: ratio 0.97611, |S/3 - c0 - c1 t| 0.000242; k=955: ratio 0.98803, |S/3 - c0 - c1 t| 6.14e-5
+ok   Cor 145: k = 323 (5 does not divide k) grows  1.731e+7
+ok   Cor 146 (4): N~_2 = 1, M~_2 = 17  |N| = 1.0, |M| = 17.0
+ok   Cor 146 (4): N~_4 = 485809, M~_4 = 1692968769  |N| = 485809.0, |M| = 1692968769.0
+ok   Cor 146 (5): F_q gcd certificate for every h <= 2000, h != 3 (first four primes q = 1 mod 2h)  failures []; needed a later prime: {4: 2}
+ok   h = 3 fails the certificate at the first 30 primes q = 1 mod 6 (it has the zero T = p_0^2)
+all pass

@@ -1,0 +1,40 @@
+ok   c_k(1) = -1, 3, -57/2, 873/2  [-1, 3, -57/2, 873/2]
+ok   v33 definition = recursion of L Y = 1 at z = 1/5, k <= 7  6.62e-24
+ok   residue series = c_k at z = 0.6, k <= 7  5.54e-17
+ok   residue series = c_k at z = (-0.309 + 0.9511j), k <= 7  6.75e-17
+ok   residue series = c_k at z = 1.0, k <= 7  4.36e-17
+ok   residue series = c_k at z = (-0.55 + 0.3j), k <= 7  1.4e-15
+ok   lambda(0.3), A0, B0  0.79044 3.2207 15.906
+ok   |c_k| <= A0 k! B0^k (spot, k <= 7)
+ok   P377 (1) bounds on alpha in (-89, 89) deg, 0 < u < 40  min slack 0.00e+00
+ok   P377 (3) block A-1: quadratic margins > 0 on the grid  min 0.03319
+ok   P377 (3) block A-2: quadratic margins > 0 on the grid  min 0.00257
+ok   P377 (3) block BC-1: quadratic margins > 0 on the grid  min 0.05432
+ok   P377 (3) block BC-2: quadratic margins > 0 on the grid  min 0.11237
+ok   P377 (3) block BC-3: quadratic margins > 0 on the grid  min 0.03490
+ok   P377 (3) block B-4: quadratic margins > 0 on the grid  min 0.02497
+ok   P377 (3) block C-4: quadratic margins > 0 on the grid  min 0.01004
+ok   P377 (3) block D-1: quadratic margins > 0 on the grid  min 0.01673
+ok   P377 (3) block D-2: quadratic margins > 0 on the grid  min 0.04251
+ok   P377 (3) block C5-5: quadratic margins > 0 on the grid  min 0.01098
+ok   P377 (3) patch A: linear margins >= kappa = 0.035  min 0.0356
+ok   P377 (3) patch B: linear margins >= kappa = 0.019  min 0.0195
+ok   P377 (3) patch C: linear margins >= kappa = 0.034  min 0.0340
+ok   P377 (3) patch D: linear margins >= kappa = 0.120  min 0.1204
+ok   P377 (3) patch C5: linear margins >= kappa = 0.143  min 0.1436
+ok   true exponent on patch A: <= -kappa rho (kappa = 0.035)  min decay rate 0.0397
+ok   true exponent on patch B: <= -kappa rho (kappa = 0.019)  min decay rate 0.0226
+ok   true exponent on patch C: <= -kappa rho (kappa = 0.034)  min decay rate 0.0372
+ok   true exponent on patch D: <= -kappa rho (kappa = 0.120)  min decay rate 0.1214
+ok   true exponent on patch C5: <= -kappa rho (kappa = 0.143)  min decay rate 0.1465
+ok   P375 shift identity N = 2, |x| = 1/5, a = 0.3, eps = 30, gamma = 41, J (admissible True)  1.06e-21
+ok   P375 shift identity N = 2, |x| = 1/5, a = 0.07, eps = 40, gamma = 47, JI (admissible True)  2.12e-22
+ok   P375 shift identity N = 2, |x| = 1/20, a = 0.9, eps = -50, gamma = 10, J (admissible True)  3.49e-21
+ok   P375 shift identity N = 2, |x| = 1/20, a = 0.12, eps = -90, gamma = -20, J (admissible True)  3.46e-21
+ok   Thm 307 (3) a = 0.3, eps = 30 (gamma = 41, J): err_K/|c_K t^K + c_K+1 t^K+1| -> 1  K=1: 1.0085/1.0021 K=2: 1.0217/1.0054 K=3: 1.0366/1.0093
+ok   Thm 307 (3) a = 0.5, eps = 80 (gamma = 52, J): err_K/|c_K t^K + c_K+1 t^K+1| -> 1  K=1: 1.0005/1.0001 K=2: 1.0002/1.0001 K=3: 0.9945/0.9988
+ok   Thm 307 (3) a = 0.07, eps = 100 (gamma = 83, JI): err_K/|c_K t^K + c_K+1 t^K+1| -> 1  K=1: 0.9199/0.9810 K=2: 0.7196/0.9330 K=3: 0.5138/0.8575
+ok   Thm 307 (3) a = 1.0, eps = 120 (gamma = 80, J): err_K/|c_K t^K + c_K+1 t^K+1| -> 1  K=1: 1.0274/1.0071 K=2: 1.0605/1.0159 K=3: 1.1040/1.0283  [|t| = 0.02, 0.01; this case was run on its own after the script was changed to these |t| (at 0.08, 0.04 it is not yet asymptotic: K=1: 1.2445/1.1005 K=2: 0.8320/1.1914 K=3: 0.4304/1.1714)]
+ok   Thm 307 (3) a = 0.9, eps = -40 (gamma = 10, J): err_K/|c_K t^K + c_K+1 t^K+1| -> 1  K=1: 0.9951/1.0007 K=2: 0.9484/1.0045 K=3: 0.7954/0.9951
+ok   Thm 307 (3) a = 0.12, eps = -90 (gamma = -20, J): err_K/|c_K t^K + c_K+1 t^K+1| -> 1  K=1: 0.8767/0.9611 K=2: 0.7502/0.9146 K=3: 0.6210/0.8564
+all pass
