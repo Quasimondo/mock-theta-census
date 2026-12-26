@@ -1,0 +1,45 @@
+=== Check 1: Lemma P392 (Universal bilateral decomposition & q-diff eqs) ===
+  split B0: 0.00e+00, split calB: 0.00e+00, duality: 1.48e-31
+  q-diff B0: 2.03e-31, q-diff f: 1.99e-31, q-diff calB: 1.50e-31
+  master identity (num): 1.99e-31, (sym in z mod q^13): 0
+  B0(-1) single sum: 4.93e-31, B0(-q) single sum: 5.92e-31
+  [PASS] Check 1
+
+=== Check 2: Theorem 323 (Bailey pairs, Watson two-term forms, z = q^m) ===
+  Pair C (a=1) and Pair D (a=q) verified symbolically for n = 0..6
+  U identities: 3.94e-31, 2.47e-32, 3.94e-31, 2.47e-32
+  Watson forms: B0(1) err=3.94e-31, B0(q) err=3.94e-31
+  Lattice z = q^m (-3 <= m <= 4) max rel error: 5.40e-31
+  [PASS] Check 2
+
+=== Check 3: Lemma P393 & Theorem 324 (Modular forms & Sturm bound 144) ===
+  [SL_2(Z) : Gamma] = 2304, [PSL_2(Z) : bar(Gamma)] = 1152, Sturm bound = 144
+  Minimum cusp valuations across all cusps: {'W11': '1/40', 'W12': '1/40', 'W31': '1/40', 'W32': '1/40', 'T11': '1/40', 'T12': '1/40', 'T31': '1/40', 'T32': '1/40'}
+  Multiplier formulas verified on 13 matrices in Gamma: max error = 1.48e-24
+  Exact integer q-series verified to q^180 (> Sturm bound 144):
+    W11 + W12 == R1 (10n+1): True
+    W31 + W32 == R3 (10n+3): True
+    Bajpai bridge identities (both): True
+  [PASS] Check 3
+
+=== Check 4: Lemma P394 (Pure-paper uniform bound on f(w; e^{2pi i x})) ===
+  Euler integral 2 int_0^{pi/2} (-log sin theta) dtheta = 2.17758609 = pi*log(2) = 2.17758609
+  At eps=10 deg: h1=-0.01244 < 0, h2=-0.09833 < 0, m>=1 coeff=-2.71694 < 0
+  Direct check across 20 (eps, w) pairs at |x|=0.015: max |f|/bound = 6.4341e-02 <= 1
+  [PASS] Check 4
+
+=== Check 5: Theorem 325 & Corollaries 150-151 ===
+  v3 = 1.014942, critical angle atan(3*v3/pi^2) = 17.1453 deg
+  r_g(1/2, 17 deg) = +0.008729 > 0, r_g(1, 10 deg) = +0.028564 > 0
+  Testing calB(e^{2pi i a}; e^{2pi i x}) / T_grow at z = -1 (a=0.5), a=0.7, a=0.9:
+    a=0.5, eps=10°: |calB/T_grow - 1| = 0.0128, slope emp=+2.986 vs th=+2.466
+    a=0.5, eps=15°: |calB/T_grow - 1| = 0.0128, slope emp=+0.847 vs th=+0.498
+    a=0.7, eps=10°: |calB/T_grow - 1| = 0.0098, slope emp=+3.997 vs th=+3.449
+    a=0.7, eps=15°: |calB/T_grow - 1| = 0.0098, slope emp=+2.258 vs th=+1.890
+    a=0.9, eps=12°: |calB/T_grow - 1| = 0.0092, slope emp=+1.888 vs th=+1.427
+    a=0.25, arg x=168° (left ray): |calB / conj(T_grow(0.75, -conj x)) - 1| = 0.0095
+  Radial limit at zeta_4 (r = 1 - 1e-5): |diff| = 2.12e-04
+  Radial limit at zeta_6 (r = 1 - 1e-5): |diff| = 8.94e-04
+  [PASS] Check 5
+
+ALL 5 CHECKS PASSED in 5.47 s
