@@ -9648,6 +9648,7 @@
    "label": "M23",
    "status": "partial",
    "parts": {
+    "a on the rays 0.8961 ≤ α < π/2": "proved",
     "a on the rays 1.107 ≤ α < π/2": "proved",
     "a on the rays 1.107 ≤ α < π/2, given Theorems 122, 123": "proved",
     "b and c on the ray α = 1.107": "proved",
@@ -9655,6 +9656,7 @@
     "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved",
     "b and c on the rays α = 1.107 and α = 1.2": "proved",
     "b and c on the rays α = 1.107, 1.2, 1.4, −1.2": "proved",
+    "b on the ray α = 0.9": "proved",
     "c on the ray α = 1.107 with o(1)": "proved"
    },
    "decls": [
@@ -9713,6 +9715,22 @@
      "file": "lean/MockTheta/N77GT124.lean",
      "line": 271,
      "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.107`.** On the ray `arg x = arctan ½` (`α = arctan 2`, `σ = −1`), for `ε = ±1` there are `K`, `δ` with, for `0 < ρ < δ`, `|G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` and `|G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` (`|t| = 2πρ`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_l9_M23a",
+     "part": "a on the rays 0.8961 ≤ α < π/2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77L9Cor13.lean",
+     "line": 150,
+     "scope": "**v116 Observation M23 (a) on the rays `0.8961 ≤ α < π/2`.** For real `c` and `x → 0` with `0 < arg x ≤ arctan(4/5)` (`α = π/2 − arg x ≥ arctan(5/4) = 0.89606`; this contains the ray `α = 0.9`): the block with `σ = −sign α = −1` satisfies `W(−i·Q^c) = κ·e^{iπc/3}·exp(−i·Cl₂/T)·(1 + O(|t|))`, and the decaying block (`σ = +1`) satisfies `W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/T)·(1 + O(|t|))` on the rays with `tan(arg x) > Cl₂/π²` (`α < 1.468`, the range of the correction of v118)."
+    },
+    {
+     "name": "MockTheta.N77.n77_l9_M23b",
+     "part": "b on the ray α = 0.9",
+     "status": "proved",
+     "file": "lean/MockTheta/N77L9M23.lean",
+     "line": 45,
+     "scope": "**v116 Observation M23 (b) on the ray `α = 0.9`.** On the ray `x = ρe^{i(π/2 − 9/10)}` (`α = 0.9`, `σ = −1`, `𝔄_ε^σ = 𝔄_ε`), for `ε = ±1` there are `K`, `δ` with, for `0 < ρ < δ`, `|G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) − 1| ≤ K·|t|`, and also `|G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` (`|t| = 2πρ`)."
     },
     {
      "name": "MockTheta.N77.n77_ww_M23bc",
