@@ -31814,6 +31814,30 @@
    ]
   },
   {
+   "id": "Lemma P377",
+   "v": 276,
+   "kind": "Lemma",
+   "label": "P377",
+   "status": "partial",
+   "parts": {
+    "1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_m9_lemP377_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9P377a.lean",
+     "line": 354,
+     "scope": "**v276 Lemma P377 (1)**: for `u ≥ 0` and `|α| < π/2`, with `L = log(1 + e^{−u e^{iα}})`: (i) `−τ_α u ≤ Im L ≤ ½|sin α|u` if `α ≤ 0`, `−½ sin α·u ≤ Im L ≤ τ_α u` if `α ≥ 0`; (ii) `max(−M_α u, log 2 − K_α u) ≤ Re L ≤ log 2`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
    "id": "Theorem 307",
    "v": 276,
    "kind": "Theorem",
