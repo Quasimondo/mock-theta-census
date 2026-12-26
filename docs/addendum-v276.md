@@ -4,7 +4,7 @@ Session of 26 Dec 2026 (Gemini Neon with Mario Klingemann). Settles the open mar
 
 **Independent check** (Claude Opus 5.5, 26 Dec 2026; own code, nothing imported from the author's script: `psi_star/v276/check_v276_opus.py`, log `run_log_check_opus.txt`, and `check_v276_opus_ac.py`, log `run_log_check_opus_ac.txt`). **The six results hold as stated; one correction to the Remark on a_c (below), which is not part of any labelled statement.** Read in full and redone by hand:
 - Lemma P375: the transformation law, the exclusion of the zeros of Φ_b by the imaginary part of (·)e^{−iα}, the residue at −i/2 and its transport to s_n, the ends; Lemma G for a general distance d, all four cases.
-- Lemma P376: the coefficient formula of L Y (with D^j(zf) = z(D + 1)^j f), the identity (e^{(m+1)t} + e^{2(m+1)t})τ_{m+1} = τ_m, the telescoping to δ_{k,0}, uniqueness because 1 − 2z ≠ 0; A₀, B₀ through Σ n^K λ^n ≤ K!/(1 − λ)^{K+1}.
+- Lemma P376: the coefficient formula of L Y (with D^j(zf) = z(D + 1)^j f), the identity (e^{(m+1)t} + e^{2(m+1)t})τ_{m+1} = τ_m, the telescoping to δ_{k,0}, uniqueness because 1 − 2z ≠ 0; A₀, B₀ through Σ n^K λ^n ≤ K!/(1 − λ)^{K+1} (A₀ = 3.2207…, so the printed 3.22 was rounded down; corrected to 3.221 after the Lean session noticed it — my test had used a tolerance of 0.005 and missed it).
 - Lemma P377: (1) both parts; (3) the derivative ψ^± of the exponent, whose signs I re-derived from G′(w) = −w − log(1 + e^w), the conditions for both halves (Options A and B included), the coverage and overlaps of the ε-intervals of all ten blocks, the independence of the block. Part (2) rests on v15 and v16 as stated.
 - Theorem 307: the choice of N and c₁, the bound on D_N (the factor 2^{−N}e^{LNc₁}), the pieces (I)–(III), and B₁ ≥ max(B₀, 1/(νc₁)).
 - Theorem 308: the directions θ₀ ∈ [ε₋, ε₊ − 180°], the real-x disc, part (3) as the difference of two Borel sums.
@@ -110,7 +110,7 @@ Let $\tau_{n,k} := [t^k]\tau_n(t) = [t^k]\frac{e^{-(n^2+n)t}}{2(-e^{-t}; e^{-t})
 1. For every $k \ge 0$, the series $\tilde c_k(z) := \sum_{n=0}^\infty (-z^{-n-1})\,\tau_{n,k}$ converges absolutely and locally uniformly on $\{|z| > \frac{1}{2}\}$, defining a holomorphic function there.
 2. For every $k \ge 0$ and every $z \in \mathbb{C}$ with $|z| > \frac{1}{2}$,
    $$\tilde c_k(z) = c_k(z).$$
-   In particular, for every $z = e^{2\pi i a}$ ($a \in \mathbb{R}$), $\sum_{n=0}^\infty (-z^{-n-1})\tau_{n,k} = c_k(z)$ and $|c_k(z)| \le A_0\, k!\, B_0^k$ with $A_0 = 3.22$, $B_0 = 15.91$ (uniformly in $a$).
+   In particular, for every $z = e^{2\pi i a}$ ($a \in \mathbb{R}$), $\sum_{n=0}^\infty (-z^{-n-1})\tau_{n,k} = c_k(z)$ and $|c_k(z)| \le A_0\, k!\, B_0^k$ with $A_0 = 3.221$, $B_0 = 15.91$ *[corrected 26 Dec 2026 from 3.22, which is rounded down: e^{0.3}/(2(1 − λ)) = 3.2207; noted by the Lean session, `n77_m9_lemP376`]* (uniformly in $a$).
 
 *Proof.* **(1)** For any $c \in (0, 0.3]$, the proof of v17 Lemma T gives $|\tau_{n,k}| \le \frac{e^c}{2}\lambda(c)^n (n/c)^k$ for all $n, k \ge 0$, where $\lambda(c) := e^c/(1 + e^{-c}\cos c)$. Since $\lambda(c) \to \frac{1}{2}^+$ as $c \to 0^+$, for any $r > \frac{1}{2}$ we may choose $c \in (0, 0.3]$ with $\lambda(c) < r$; then $\sum_{n \ge 0} |z|^{-n-1}|\tau_{n,k}| \le \frac{e^c}{2r}\sum_{n \ge 0} (\lambda(c)/r)^n (n/c)^k < \infty$ uniformly on $\{|z| \ge r\}$.
 
@@ -126,7 +126,7 @@ using $D^j(z f) = z(D + 1)^j f$. Because $1 - 2z \ne 0$ on $U$, the equation $L 
   holds as analytic functions near $t = 0$, while for $n = 0$, $\tau_0(t) = \frac{1}{2}$. For fixed $k \ge 0$ and $|z| \ge r > \lambda(c)$, $\tilde c_{k-j}(z) = \sum_{n \ge 0} (-z^{-n-1})\tau_{n, k-j}$ may be differentiated termwise with respect to $z$, giving $z(D + 1)^j(-z^{-n-1}) = -z^{-n}(-n)^j$. Since $\sum_{n=0}^\infty \sum_{j=0}^k |z|^{-n} \frac{(2n)^j}{j!} |\tau_{n, k-j}| < \infty$, Fubini's theorem yields for every $k \ge 0$:
   $$[t^k](L\widetilde{\mathcal{F}})(z; t) = [t^k]\!\bigl(\tau_0(t) + \tau_0(t)\bigr) + \sum_{m=0}^\infty z^{-m-1} [t^k]\!\left(-\tau_m(t) + (e^{(m+1)t} + e^{2(m+1)t})\tau_{m+1}(t)\right) = \delta_{k,0}.$$
 
-By uniqueness in $\mathcal{O}(\{|z| > \frac{1}{2}\})[[t]]$, $\tilde c_k(z) = c_k(z)$ for all $k \ge 0$ and $|z| > \frac{1}{2}$. For $|z| = 1$, taking $c = 0.3$ ($\lambda = 0.7904$) in v17 Lemma T gives $|c_k(z)| \le A_0\, k!\, B_0^k$ with $A_0 = e^{0.3}/(2(1-\lambda)) = 3.22$, $B_0 = 1/(0.3(1-\lambda)) = 15.91$. $\square$
+By uniqueness in $\mathcal{O}(\{|z| > \frac{1}{2}\})[[t]]$, $\tilde c_k(z) = c_k(z)$ for all $k \ge 0$ and $|z| > \frac{1}{2}$. For $|z| = 1$, taking $c = 0.3$ ($\lambda = 0.7904$) in v17 Lemma T gives $|c_k(z)| \le A_0\, k!\, B_0^k$ with $A_0 = e^{0.3}/(2(1-\lambda)) = 3.2207\ldots \le 3.221$, $B_0 = 1/(0.3(1-\lambda)) = 15.91$. $\square$
 
 ---
 
