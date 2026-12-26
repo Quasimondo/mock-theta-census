@@ -32337,7 +32337,7 @@
    "v": 279,
    "kind": "Lemma",
    "label": "P385",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the linear margins": "proved"
    },
@@ -32349,6 +32349,14 @@
      "file": "lean/MockTheta/N77P9P385.lean",
      "line": 33,
      "scope": "**v279 Lemma P385**, the arithmetic: the two linear margins at `γ = 83°` exceed `0.077` uniformly on `0 ≤ a ≤ 0.16`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP385",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9T315.lean",
+     "line": 73,
+     "scope": "**v279 Lemma P385.** On the block `A-2` of v276 Lemma P377 (3) (`γ = 83°`, `α ∈ [−60°, +62°]`, so `ε = α + γ ∈ [23°, 145°]`), `|H̃_a(s)| ≤ C_U·e^{−κ|s|}` with `κ = 0.077`, uniformly on the enlarged range `0 < a ≤ 0.16` and `0 < |x| ≤ x₀`."
     }
    ]
   },
@@ -32413,6 +32421,24 @@
      "file": "lean/MockTheta/N77P9T313u.lean",
      "line": 623,
      "scope": "**v279 Theorem 313 (1)** (saddle formula of the kernel integral up to `90°`), uniformly in `a ∈ [a₀, a₂] ⊂ (0, 1)`: let `0 ≤ ε_max < 90°`, `W = W_k(a) = −1 − W₀(a)` (`n46_W1`, the root of `W² + W = e^{−2πia}` with `Im W < 0`), `w₁ = Log W`, `V(w) = −w²/2 − 2πiaw + Li₂(−e^w)`. There are `C`, `x₁ > 0` with `|I(a/b) − M(x)| ≤ C·|x|·|M(x)|` for all `a ∈ [a₀, a₂]`, `x ≠ 0`, `|x| ≤ x₁`, `0 ≤ arg x ≤ ε_max`, `0 < δ < 90° − ε_max/2`, where `M(x) = (1/(2πb))·(2πt(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}` (`n54_s_M`); multiplied by `i·P·e^{−πia}` this is `K = T_ker·(1 + O(|x|))`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 315",
+   "v": 279,
+   "kind": "Theorem",
+   "label": "315",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_p9_thm315",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9T315.lean",
+     "line": 173,
+     "scope": "**v279 Theorem 315.** There are `A, B, t₀ > 0` such that for `0 < |t| ≤ t₀`, `K ≥ 0`: (1) on `(0, 0.11] × [0°, 90°]` (Patch A of v276 Theorem 307 (3)) and on `(0, 0.16] × [23°, 90°)` (block `A-2`, by Lemma P385) the function `iPe^{−πia}(J(a/b) − I(a/b))` has the Gevrey-1 expansion `|… − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)ᴷ`; (2) on `[0.10, 0.16] × [0°, 70°]` (Patch B) and `[0.15, 1] × [0°, 90°]` (Patches C, D) the same holds for `iPe^{−πia}J(a/b)`."
     }
    ]
   }
