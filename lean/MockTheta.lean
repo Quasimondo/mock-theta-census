@@ -2793,3 +2793,11 @@ public import MockTheta.N77O9C5D15
 public import MockTheta.N77O9C5D16
 public import MockTheta.N77O9C5D17
 public import MockTheta.N77O9C5
+public import MockTheta.N77M9VShiftR
+public import MockTheta.N77M9VProp2R
+public import MockTheta.N77M9VPsiI
+public import MockTheta.N77M9VShiftI
+public import MockTheta.N77M9VProp2I
+public import MockTheta.N77M9VP2R
+public import MockTheta.N77M9VP2I
+public import MockTheta.N77M9P375V
