@@ -435,6 +435,7 @@ public import QSeries.Analytic.RootQBinomReal
 public import QSeries.Analytic.QPochDilog
 public import QSeries.Analytic.QDilogTangent
 public import QSeries.Analytic.QDilogRate
+public import QSeries.Analytic.AltConvexGauss
 
 /-!
 # QSeries

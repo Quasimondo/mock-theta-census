@@ -1032,6 +1032,11 @@ RogersRamanujan, never `MockTheta`.
   bound (`qChoose_le_exp_tangent`); `(Q; Q)_ν ≤ (ν/u₀)e^{1 + u₁/4}e^{νΦ(u₁)/u₁}`
   (`qPoch_le_rate`), `(Q; Q)_ν ≤ (εν)^ν` (`qPoch_le_small`), `[A + C; A]_Q ≤ e^{π²/(6ε)}`
   (`qChoose_le_exp_pi`) and `≤ 2^{A+C}` (`qChoose_le_two_pow`).
+- `AltConvexGauss.lean`: an alternating sum of a monotone convex sequence is half its end terms up
+  to the last difference (`alt_sum_convex`), monotone convex sequences `X^{E(i)}` and products
+  (`convex_seq_pow`, `convex_seq_mul`), and Abelian limits as `ρ → 1⁻` against the weights
+  `ρ^{r²} − ρ^{(r+1)²}` (`tendsto_tsum_sq_diff_mul`) with Gaussian error terms
+  (`tendsto_tsum_gauss_err`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

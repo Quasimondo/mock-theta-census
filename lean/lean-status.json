@@ -8167,7 +8167,8 @@
     "k = 3": "proved",
     "k = 4": "proved",
     "k = 5": "proved",
-    "k = 6": "proved"
+    "k = 6": "proved",
+    "ζ = 1": "proved"
    },
    "decls": [
     {
@@ -8209,6 +8210,14 @@
      "file": "lean/MockTheta/N77QRK6.lean",
      "line": 87,
      "scope": "**v99 Corollary 6 for `k = 6`**: for `1 ≤ ℓ ≤ 6` and every root of unity `ζ = e(w₀)`, as `Q = e(w) → ζ` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −F₁(6, ℓ; ζ⁻¹)` for `(α, β) = (13, 13 − 2ℓ)` and `Q^{Q(a)}·N_a^−(Q) → +F₃(6, ℓ; ζ⁻¹)` for `(α, β) = (1, 13 − 2ℓ)`, with `F_j(6, ℓ; ξ)` the finite sums up to the order of `ξ`."
+    },
+    {
+     "name": "MockTheta.N77.n77_v7_corollary6_int",
+     "part": "ζ = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V7Cor6.lean",
+     "line": 186,
+     "scope": "**v99 Corollary 6 at `ζ = 1`, for every `k`**: for `1 ≤ ℓ ≤ k` and `w₀ ∈ ℤ`, as `Q = e(w) → 1` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −F₁(k, ℓ; 1) = −1` for `(α, β) = (2k + 1, 2k − 2ℓ + 1)` and `Q^{Q(a)}·N_a^−(Q) → +F₃(k, ℓ; 1) = −ℓ` for `(α, β) = (1, 2k − 2ℓ + 1)`, with `F_j(k, ℓ; 1)` the finite sums (`n77_v7_F1fin_one`, `n77_v7_F3fin_one`)."
     },
     {
      "name": "MockTheta.N77.n77_xx_corollary6",
