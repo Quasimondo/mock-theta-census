@@ -1016,6 +1016,9 @@ RogersRamanujan, never `MockTheta`.
   `‖[A + B; A]_q‖ ≤ K·binom(⌊A/m⌋ + ⌊B/m⌋, ⌊A/m⌋)` (`norm_qChoose_root_le`),
   `0 ≤ [n; k]_Q ≤ binom(n, k)` for `0 ≤ Q ≤ 1` (`qChoose_real_le_choose`), and
   `ρ^{N(N+1)/2}(Q; Q)_ν ≤ (2ν + 1)/4^ν` for `mν ≤ N` (`pow_tri_mul_prod_le`).
+- `RootPochLayers.lean`: the layered form of `pow_tri_mul_prod_le`:
+  `Π_{l<ν}(1 − x^{2l+2})x^{(2l+1)c_l} ≤ (2ν + 1)Π G_l` for `0 ≤ x ≤ 1` if `(1 − w)w^{c_l} ≤ G_l`
+  on `[0, 1]` (`prod_layers_le`); `(1 − w)w^c ≤ 1/4, 27/256, 3125/46656` for `c = 1, 3, 5`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

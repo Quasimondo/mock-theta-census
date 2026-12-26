@@ -429,6 +429,7 @@ public import QSeries.Analytic.LatticeGaussBound
 public import QSeries.Analytic.BaileyRhoInf
 public import QSeries.LinearAlgebra.PowerSeriesBitsDiv
 public import QSeries.Analytic.RootPochTwoSided
+public import QSeries.Analytic.RootPochLayers
 
 /-!
 # QSeries
