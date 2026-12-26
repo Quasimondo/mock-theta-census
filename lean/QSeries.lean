@@ -431,6 +431,10 @@ public import QSeries.LinearAlgebra.PowerSeriesBitsDiv
 public import QSeries.Analytic.RootPochTwoSided
 public import QSeries.Analytic.RootPochLayers
 public import QSeries.Modular.PeriodicGrowth
+public import QSeries.Analytic.RootQBinomReal
+public import QSeries.Analytic.QPochDilog
+public import QSeries.Analytic.QDilogTangent
+public import QSeries.Analytic.QDilogRate
 
 /-!
 # QSeries

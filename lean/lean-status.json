@@ -8164,7 +8164,10 @@
     "given R": "proved",
     "k = 1": "proved",
     "k = 2": "proved",
-    "k = 3": "proved"
+    "k = 3": "proved",
+    "k = 4": "proved",
+    "k = 5": "proved",
+    "k = 6": "proved"
    },
    "decls": [
     {
@@ -8182,6 +8185,30 @@
      "file": "lean/MockTheta/N73FT109.lean",
      "line": 96,
      "scope": "**v99 Corollary 6**, given (P) and (R). Let `x ∈ 𝒜_k` (class `a`, `κ = Q(a)`), `s = ±1`, and `f`, `c` functions with (P) `N_a^+(q) = s·q^{Q(a)}f(q)` (`Im z > 0`, `q = e(z)`; the text: `f = F₁(k, ℓ; ·)`, `s = 1`, or `f = F₃(k, ℓ; ·)`, `s = −1`) and (R) `f(ρξ) → c(ξ)` as `ρ → 1⁻` for every root of unity `ξ` (the finite sums). Then for every root of unity `ζ = e(w₀)`, as `Q = e(w) → ζ` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −s·c(ζ⁻¹)`, i.e. `−F₁(k, ℓ; ζ⁻¹)` resp. `+F₃(k, ℓ; ζ⁻¹)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_qr_corollary6_k4",
+     "part": "k = 4",
+     "status": "proved",
+     "file": "lean/MockTheta/N77QRK4.lean",
+     "line": 51,
+     "scope": "**v99 Corollary 6 for `k = 4`**: for `1 ≤ ℓ ≤ 4` and every root of unity `ζ = e(w₀)`, as `Q = e(w) → ζ` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −F₁(4, ℓ; ζ⁻¹)` for `(α, β) = (9, 9 − 2ℓ)` and `Q^{Q(a)}·N_a^−(Q) → +F₃(4, ℓ; ζ⁻¹)` for `(α, β) = (1, 9 − 2ℓ)`, with `F_j(4, ℓ; ξ)` the finite sums up to the order of `ξ`."
+    },
+    {
+     "name": "MockTheta.N77.n77_qr_corollary6_k5",
+     "part": "k = 5",
+     "status": "proved",
+     "file": "lean/MockTheta/N77QRK5.lean",
+     "line": 58,
+     "scope": "**v99 Corollary 6 for `k = 5`**: for `1 ≤ ℓ ≤ 5` and every root of unity `ζ = e(w₀)`, as `Q = e(w) → ζ` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −F₁(5, ℓ; ζ⁻¹)` for `(α, β) = (11, 11 − 2ℓ)` and `Q^{Q(a)}·N_a^−(Q) → +F₃(5, ℓ; ζ⁻¹)` for `(α, β) = (1, 11 − 2ℓ)`, with `F_j(5, ℓ; ξ)` the finite sums up to the order of `ξ`."
+    },
+    {
+     "name": "MockTheta.N77.n77_qr_corollary6_k6",
+     "part": "k = 6",
+     "status": "proved",
+     "file": "lean/MockTheta/N77QRK6.lean",
+     "line": 87,
+     "scope": "**v99 Corollary 6 for `k = 6`**: for `1 ≤ ℓ ≤ 6` and every root of unity `ζ = e(w₀)`, as `Q = e(w) → ζ` with `w → w₀` inside every cone in the upper half-plane: `Q^{Q(a)}·N_a^−(Q) → −F₁(6, ℓ; ζ⁻¹)` for `(α, β) = (13, 13 − 2ℓ)` and `Q^{Q(a)}·N_a^−(Q) → +F₃(6, ℓ; ζ⁻¹)` for `(α, β) = (1, 13 − 2ℓ)`, with `F_j(6, ℓ; ξ)` the finite sums up to the order of `ξ`."
     },
     {
      "name": "MockTheta.N77.n77_xx_corollary6",

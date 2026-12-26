@@ -1019,6 +1019,19 @@ RogersRamanujan, never `MockTheta`.
 - `RootPochLayers.lean`: the layered form of `pow_tri_mul_prod_le`:
   `Π_{l<ν}(1 − x^{2l+2})x^{(2l+1)c_l} ≤ (2ν + 1)Π G_l` for `0 ≤ x ≤ 1` if `(1 − w)w^{c_l} ≤ G_l`
   on `[0, 1]` (`prod_layers_le`); `(1 − w)w^c ≤ 1/4, 27/256, 3125/46656` for `c = 1, 3, 5`.
+- `RootQBinomReal.lean`: at `q = ρξ`, `ξ` a primitive `m`-th root of unity: the real form of
+  `norm_qChoose_root_le`, `‖[A + B; A]_q‖ ≤ K·[⌊A/m⌋ + ⌊B/m⌋; ⌊A/m⌋]_{ρ^{m²}}` together with
+  `‖(q; q)_N‖ ≤ K·(Q; Q)_{⌊N/m⌋}` (`norm_qChoose_root_le_real`); monotonicity of `[n; k]_Q`.
+- `QPochDilog.lean`: `Φ(t) = −Σ_{r≥1}(1 − e^{−rt})/r²` (`qdPhi`, `= Li₂(e^{−t}) − π²/6`), its
+  monotonicity and bounds `−π²/6 ≤ Φ ≤ 0`, and
+  `[a + c; a]_Q ≤ exp((Φ(ε(a + c)) − Φ(εa) − Φ(εc))/ε)`, `ε = −log Q` (`qChoose_le_exp_qdPhi`).
+- `QDilogTangent.lean`: `Φ' = log(1 − e^{−t})` (`hasDerivAt_qdPhi`, `qdLog`),
+  `(Q; Q)_ν ≤ exp((Φ(εν) − Φ(ε))/ε)` (`qPoch_le_exp_qdPhi`), and the concave function
+  `G(a, c) = Φ(u₁(a + c))/u₁ − Φ(u₀a)/u₀ − Φ(u₀c)/u₀` below its tangent planes (`qdG_tangent`).
+- `QDilogRate.lean`: for `u₀ ≤ εν ≤ u₁`: `[A + C; A]_Q ≤ exp(νG(A/ν, C/ν))` and the tangent-plane
+  bound (`qChoose_le_exp_tangent`); `(Q; Q)_ν ≤ (ν/u₀)e^{1 + u₁/4}e^{νΦ(u₁)/u₁}`
+  (`qPoch_le_rate`), `(Q; Q)_ν ≤ (εν)^ν` (`qPoch_le_small`), `[A + C; A]_Q ≤ e^{π²/(6ε)}`
+  (`qChoose_le_exp_pi`) and `≤ 2^{A+C}` (`qChoose_le_two_pow`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
