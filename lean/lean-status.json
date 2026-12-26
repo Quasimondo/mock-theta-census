@@ -31986,6 +31986,26 @@
    ]
   },
   {
+   "id": "Corollary 146",
+   "v": 278,
+   "kind": "Corollary",
+   "label": "146",
+   "status": "partial",
+   "parts": {
+    "1 and 2 and 3 and 4": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_o9_c146",
+     "part": "1 and 2 and 3 and 4",
+     "status": "proved",
+     "file": "lean/MockTheta/N77O9C146.lean",
+     "line": 318,
+     "scope": "**v278 Corollary 146 (1)–(4)**: `𝒲̃_{[h]}(T; p₀) ≠ 0` on `|T| = 1` for every primitive `2h`-th root of unity `p₀` (`n77_o9_NZ h`) for (1) `h = 1` and `h = 2^a`, `a ≥ 1`; (2) `h = ℓ^a`, `ℓ ≥ 5` prime, `a ≥ 1`; (3) `h = 2^a r`, `a ≥ 1`, `r` odd with `2 ∤ N_r`, in particular `r ∈ {5, 9, 11, 13, 15}`; (4) `h = 2ℓ^a` (`ℓ ≥ 5`, `ℓ ≠ 17`) and `h = 4ℓ^a` (`ℓ ≥ 5`, `ℓ ∉ {17, 41, 73, 89, 3217}`). For every such `h` (indeed for every `h > 0` with `n77_o9_NZ h`) and `0 < a < 1`: `|S_{h,k}(z) − 𝒲̃_{[h]}(T₀; p₀)Π(z; h/k)| ≤ C(h/k)|𝒲̃_{[h]}(T₀; p₀)Π(z; h/k)|` for odd `k ≥ k₀` prime to `h`, and `(1/k)log|S_{h,k}(z)| → Vol(z)/(2πh)` along every sequence of odd `k → ∞` prime to `h`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P380",
    "v": 278,
    "kind": "Lemma",
@@ -32052,7 +32072,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N77O9T311.lean",
-     "line": 615,
+     "line": 619,
      "scope": "**v278 Theorem 311** (the odd-`k` volume rule for every fixed `h ≥ 1`). Let `h ≥ 1`, `0 < a₁ ≤ a₂ < 1`, `z = e^{2πia}`, `k` odd prime to `h`. (1) There are `k₀`, `C` with `|S_{h,k}(z) − 𝒲̃_{[h]}(T₀; p₀)Π(z; h/k)| ≤ C(h/k)|Π(z; h/k)|` for `k ≥ k₀`, `a ∈ [a₁, a₂]`. (2) For `0 < a < 1`: `limsup (1/k)log|S_{h,k}(z)| ≤ Vol(z)/(2πh)`; along every sequence with `|𝒲̃_{[h]}(T₀; p₀)| ≥ e^{−o(k)}` the limit is `Vol(z)/(2πh)`; if `|𝒲̃_{[h]}(T₀; p₀)| ≥ d > 0`, then `S_{h,k} = 𝒲̃Π(1 + O(h/(dk)))`. (3) For `k ≥ k₀`, `a ∈ [a₁, a₂]` with `‖ka‖ > a₀`, the radial limit `F(z; q₀)` exists, equals `S_{h,k}(z)/(1 − 2z^k)`, and `|F(z; q₀) − 𝒲̃_{[h]}(T₀; p₀)Π/(1 − 2z^k)| ≤ C(h/k)|Π|`."
     }
    ]
@@ -32070,7 +32090,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N77O9T312.lean",
-     "line": 560,
+     "line": 570,
      "scope": "**v278 Theorem 312.** Let `h ≥ 2`. Each of the following implies `𝒲̃_{[h]}(T; p₀) ≠ 0` for every `|T| = 1` and every primitive `2h`-th root of unity `p₀`: (1) a prime `q` and a primitive `2h`-th root `ρ_q ∈ 𝔽_q` with `gcd(Ã_h(T; ρ_q), B̃_h(T; ρ_q⁻¹)) = 1` in `𝔽_q[T]`; (2) `h = 2^a r` (`a ≥ 1`, `r` odd) with `2 ∤ N_r`, or `R_r ∉ 𝔓` for some prime ideal `𝔓 ∣ 2`; (3) `h = ℓ^a r` (`a ≥ 1`, `ℓ ≥ 5` prime, `ℓ ∤ r`) with `ℓ ∤ Ñ_r M̃_r`."
     }
    ]

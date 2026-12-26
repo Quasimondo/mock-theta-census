@@ -58,7 +58,8 @@ set_option maxHeartbeats 1000000 in
 -- one estimate with many local definitions
 /-- **Theorem 311 (1) with the finer error**: besides `|S_{h,k} − 𝒲̃Π| ≤ C(h/k)|Π|`, also
 `|S_{h,k} − 𝒲̃Π| ≤ K₂(h/k)|𝒲̃||Π| + 3/(2√2 sin πa) + 8·2^h·e^{−Vol·k/(πh)}|Π|` (the three terms
-of the proof), with `𝒲̃ = 𝒲̃_{[h]}(T₀; p₀)`. -/
+of the proof), with `𝒲̃ = 𝒲̃_{[h]}(T₀; p₀)`; and the decaying saddle
+`|P·I(a/b)| ≤ 8e^{−Vol·k/(πh)}|Π|`. -/
 theorem n77_o9_t311_both {h : ℕ} (hh : 0 < h) {a₁ a₂ : ℝ} (h0 : 0 < a₁) (h1 : a₂ < 1) :
     ∃ k₀ : ℕ, ∃ C K₂ : ℝ, ∀ k : ℕ, Odd k → h.Coprime k → k₀ ≤ k → ∀ a ∈ Icc a₁ a₂,
       ‖n77_o9_S h k (cexp (2 * π * I * a)) -
@@ -69,7 +70,10 @@ theorem n77_o9_t311_both {h : ℕ} (hh : 0 < h) {a₁ a₂ : ℝ} (h0 : 0 < a₁
         K₂ * (h / k) * ‖n77_o9_W h (n50_t291_p0 h k) (n77_o9_T0 h k a)‖ *
           ‖n53_Pi a (k / h)‖ + 3 / (2 * Real.sqrt 2 * Real.sin (π * a)) +
         8 * 2 ^ h * Real.exp (-(n53_Vol a * (k / h) / π)) *
-          ‖n53_Pi a (k / h)‖ := by
+          ‖n53_Pi a (k / h)‖ ∧
+      ‖n33_P (n50_t291_x0 h k) *
+          n29_FI (π / 18) (n50_t291_x0 h k) (a / z9_b (n50_t291_x0 h k))‖ ≤
+        8 * Real.exp (-(n53_Vol a * (k / h) / π)) * ‖n53_Pi a (k / h)‖ := by
   have hpi := Real.pi_pos
   rcases lt_or_ge a₂ a₁ with h12 | h12
   · exact ⟨0, 0, 0, fun k _ _ _ a ha ↦ absurd (ha.1.trans ha.2) (not_le.2 h12)⟩
@@ -321,7 +325,7 @@ theorem n77_o9_t311_both {h : ℕ} (hh : 0 < h) {a₁ a₂ : ℝ} (h0 : 0 < a₁
     calc ‖Wh2‖ * ‖P * I2‖ ≤ BW * (8 * Real.exp (-(n53_Vol a * X / π)) * ‖Pm‖) :=
           mul_le_mul hWh2 hI2 (norm_nonneg _) hBW0
       _ = _ := by ring
-  refine ⟨?_, hsum.trans (add_le_add (add_le_add n1' n2') n3')⟩
+  refine ⟨?_, hsum.trans (add_le_add (add_le_add n1' n2') n3'), hI2⟩
   have n1 : ‖Wh * (-I * P * e * I1 - Pm)‖ ≤ BW * (K₂ * x * ‖Pm‖) := by
     rw [norm_mul]; exact mul_le_mul hWh hA (norm_nonneg _) hBW0
   have n2 : ‖I * e * (Dk * (P * J))‖ ≤ x * ‖Pm‖ := by
@@ -463,7 +467,7 @@ theorem n77_o9_t311_seq {h : ℕ} (hh : 0 < h) {a : ℝ} (h0 : 0 < a) (h1 : a < 
       set k := ks n
       have hk0 : 0 < k := lt_of_lt_of_le (by omega) ((le_max_right _ _).trans hkn)
       have hkr0 : (0 : ℝ) < k := by exact_mod_cast hk0
-      obtain ⟨-, hfine⟩ := hC k (hks n).1 (hks n).2 ((le_max_left _ _).trans hkn) a
+      obtain ⟨-, hfine, -⟩ := hC k (hks n).1 (hks n).2 ((le_max_left _ _).trans hkn) a
         ⟨le_rfl, le_rfl⟩
       set F := n77_o9_S h k (cexp (2 * π * I * a))
       set Wk := n77_o9_W h (n50_t291_p0 h k) (n77_o9_T0 h k a)

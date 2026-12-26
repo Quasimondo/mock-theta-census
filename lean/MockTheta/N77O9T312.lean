@@ -418,10 +418,17 @@ theorem n77_o9_t312_two {a r : ℕ} (ha : 0 < a) (hr : Odd r)
 
 /-! ### (3): reduction at an odd prime `ℓ ≥ 5` -/
 
-/-- **v278 Theorem 312 (3)**: `h = ℓ^a r` (`a ≥ 1`, `ℓ ≥ 5` prime, `ℓ ∤ r`) with
-`ℓ ∤ Ñ_r M̃_r`. -/
-theorem n77_o9_t312_three {ℓ a r : ℕ} (hℓ : ℓ.Prime) (hℓ5 : 5 ≤ ℓ) (ha : 0 < a) (hr : 0 < r)
-    (hlr : ¬ ℓ ∣ r) (hNM : ¬ (ℓ : ℤ) ∣ n77_o9_Nt r * n77_o9_Mt r) {p : ℂ}
+/-- The core of Theorem 312 (3): `h = ℓ^a r` (`a ≥ 1`, `ℓ ≥ 5` prime, `ℓ ∤ r`), and in every
+commutative ring of characteristic `ℓ`, no root `y` of `Φ_{2r}` admits a common zero of
+`Ã_r(·; y)` and `B̃_r(·; y^{2r−1})` (`r ≥ 2`) or of `Ã_r(·; y)` and `T^r + 2`. -/
+theorem n77_o9_t312_core {ℓ a r : ℕ} (hℓ : ℓ.Prime) (hℓ5 : 5 ≤ ℓ) (ha : 0 < a) (hr : 0 < r)
+    (hlr : ¬ ℓ ∣ r)
+    (HR : 2 ≤ r → ∀ (D : Type) [CommRing D] [CharP D ℓ] (y t : D),
+      (cyclotomic (2 * r) ℤ).eval₂ (Int.castRingHom D) y = 0 → n77_o9_W r y t = 0 →
+        n1_B (2 * r - 1) (y ^ (2 * r - 1)) t = 0 → False)
+    (HM : ∀ (D : Type) [CommRing D] [CharP D ℓ] (y t : D),
+      (cyclotomic (2 * r) ℤ).eval₂ (Int.castRingHom D) y = 0 → n77_o9_W r y t = 0 →
+        t ^ r + 2 = 0 → False) {p : ℂ}
     (hp : IsPrimitiveRoot p (2 * (ℓ ^ a * r))) {T : ℂ} (hTn : ‖T‖ = 1) :
     n77_o9_W (ℓ ^ a * r) p T ≠ 0 := by
   intro hT
@@ -492,38 +499,24 @@ theorem n77_o9_t312_three {ℓ a r : ℕ} (hℓ : ℓ.Prime) (hℓ5 : 5 ≤ ℓ)
     have := n77_o9_geom_char (R := D) (ℓ := ℓ) (a := a) hodd u
     rw [hu, zero_mul] at this
     exact pow_eq_zero_iff (by omega) |>.1 this.symm
-  have hNM' : ∀ z : D, (cyclotomic (2 * r) ℤ).eval₂ (Int.castRingHom D) z = 0 →
-      (n77_o9_Rgen r).eval₂ (Int.castRingHom D) z = 0 ∨
-        (n77_o9_Mgen r).eval₂ (Int.castRingHom D) z = 0 → False := by
-    intro z hz hRM
-    have hdeg : (cyclotomic (2 * r) ℤ).natDegree ≠ 0 := by
-      rw [natDegree_cyclotomic]; exact (Nat.totient_pos.2 hm).ne'
-    apply hNM
-    rcases hRM with hR | hM
-    · have := n77_o9_res_zero _ _ hdeg hz hR
-      rw [← n77_o9_Nt, CharP.intCast_eq_zero_iff D ℓ] at this
-      exact this.mul_right _
-    · have := n77_o9_res_zero _ _ hdeg hz hM
-      rw [← n77_o9_Mt, CharP.intCast_eq_zero_iff D ℓ] at this
-      exact this.mul_left _
   have hW1 : ∀ z u : D, r = 1 → n77_o9_W r z u ≠ 0 := fun z u hr1 ↦ by
     simp [n77_o9_W, hr1, n77_o9_c_zero]
   rcases mul_eq_zero.1 hW with hA | hA <;> rcases mul_eq_zero.1 hW' with hA' | hA'
   · -- (i) both amplitudes vanish
     rcases Nat.lt_or_ge r 2 with hr2 | hr2
     · exact hW1 y t (by omega) hA
-    refine hNM' y hΦ (Or.inl (n77_o9_bezout hr2 y t hA ?_))
+    refine HR hr2 D y t hΦ hA ?_
     rw [← hy', n1_B_eq (2 * r - 1) (v := t') htt, ← n77_o9_W_eq_n1 hr, hA', mul_zero]
   · -- (iii) `𝒲̃_{[r]}(t; y) = 0` and `t^r = −2`
     have h1 := hsum _ hA'
-    refine hNM' y hΦ (Or.inr (n77_o9_bezoutM hr y t hA ?_))
+    refine HM D y t hΦ hA ?_
     have : t ^ r * (1 + 2 * t' ^ r) = t ^ r + 2 := by
       rw [mul_add, mul_one, ← mul_assoc, mul_comm (t ^ r) 2, mul_assoc, ← mul_pow, htt, one_pow,
         mul_one]
     rw [← this, h1, mul_zero]
   · -- (iv) `t^r = −1/2` and `𝒲̃_{[r]}(t'; y') = 0`
     have h1 := hsum _ hA
-    refine hNM' y' hΦ' (Or.inr (n77_o9_bezoutM hr y' t' hA' ?_))
+    refine HM D y' t' hΦ' hA' ?_
     have : t' ^ r * (1 + 2 * t ^ r) = t' ^ r + 2 := by
       rw [mul_add, mul_one, ← mul_assoc, mul_comm (t' ^ r) 2, mul_assoc, ← mul_pow,
         mul_comm t' t, htt, one_pow, mul_one]
@@ -538,6 +531,23 @@ theorem n77_o9_t312_three {ℓ a r : ℕ} (hℓ : ℓ.Prime) (hℓ5 : 5 ≤ ℓ)
     rw [CharP.cast_eq_zero_iff D ℓ] at this
     have := Nat.le_of_dvd (by norm_num) this
     omega
+
+/-- **v278 Theorem 312 (3)**: `h = ℓ^a r` (`a ≥ 1`, `ℓ ≥ 5` prime, `ℓ ∤ r`) with
+`ℓ ∤ Ñ_r M̃_r`. -/
+theorem n77_o9_t312_three {ℓ a r : ℕ} (hℓ : ℓ.Prime) (hℓ5 : 5 ≤ ℓ) (ha : 0 < a) (hr : 0 < r)
+    (hlr : ¬ ℓ ∣ r) (hNM : ¬ (ℓ : ℤ) ∣ n77_o9_Nt r * n77_o9_Mt r) {p : ℂ}
+    (hp : IsPrimitiveRoot p (2 * (ℓ ^ a * r))) {T : ℂ} (hTn : ‖T‖ = 1) :
+    n77_o9_W (ℓ ^ a * r) p T ≠ 0 := by
+  have hdeg : (cyclotomic (2 * r) ℤ).natDegree ≠ 0 := by
+    rw [natDegree_cyclotomic]; exact (Nat.totient_pos.2 (by omega)).ne'
+  refine n77_o9_t312_core hℓ hℓ5 ha hr hlr (fun hr2 D _ _ y t hz hA hB ↦ hNM ?_)
+    (fun D _ _ y t hz hA hT ↦ hNM ?_) hp hTn
+  · have := n77_o9_res_zero _ _ hdeg hz (n77_o9_bezout hr2 y t hA hB)
+    rw [← n77_o9_Nt, CharP.intCast_eq_zero_iff D ℓ] at this
+    exact this.mul_right _
+  · have := n77_o9_res_zero _ _ hdeg hz (n77_o9_bezoutM hr y t hA hT)
+    rw [← n77_o9_Mt, CharP.intCast_eq_zero_iff D ℓ] at this
+    exact this.mul_left _
 
 /-- **v278 Theorem 312.** Let `h ≥ 2`. Each of the following implies `𝒲̃_{[h]}(T; p₀) ≠ 0` for every
 `|T| = 1` and every primitive `2h`-th root of unity `p₀`:
