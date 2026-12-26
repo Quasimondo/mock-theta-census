@@ -1,0 +1,1583 @@
+{
+  "bits": 64,
+  "total_boxes": 308747,
+  "elapsed_s": 7.19,
+  "patches": [
+    {
+      "name": "J-half",
+      "func": "J",
+      "a_range": [
+        0.5,
+        0.5
+      ],
+      "eps_range": [
+        -164.0,
+        161.0
+      ],
+      "theta0_range": [
+        -164.0,
+        -19.0
+      ],
+      "kappa": 0.03,
+      "worst_upper": -0.030001,
+      "n_boxes": 55241,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": -76.5,
+          "eps": [
+            -164.0,
+            -155.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.031736,
+          "n_boxes": 296
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -68.5,
+          "eps": [
+            -156.0,
+            -139.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.032991,
+          "n_boxes": 296
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -52.5,
+          "eps": [
+            -140.0,
+            -107.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.067831,
+          "n_boxes": 252
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -20.5,
+          "eps": [
+            -108.0,
+            -43.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.103085,
+          "n_boxes": 212
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 43.5,
+          "eps": [
+            -44.0,
+            85.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.037889,
+          "n_boxes": 312
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 76.5,
+          "eps": [
+            82.0,
+            151.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.030001,
+          "n_boxes": 20870
+        },
+        {
+          "kind": "bent_left_J",
+          "alpha1": 87.0,
+          "rc": 2.0,
+          "alpha2": 73.5,
+          "eps": [
+            149.5,
+            161.0
+          ],
+          "a_min": 0.5,
+          "kappa": 0.03,
+          "u_star": 90.0,
+          "pole_dist_min": 0.1644,
+          "worst_upper": -0.030001,
+          "n_boxes": 10775
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "straight_R",
+          "gamma": -76.5,
+          "eps": [
+            -164.0,
+            -155.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.030004,
+          "n_boxes": 19750
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -68.5,
+          "eps": [
+            -156.0,
+            -139.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.030683,
+          "n_boxes": 984
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -52.5,
+          "eps": [
+            -140.0,
+            -107.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.045938,
+          "n_boxes": 426
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -20.5,
+          "eps": [
+            -108.0,
+            -43.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.093971,
+          "n_boxes": 234
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 43.5,
+          "eps": [
+            -44.0,
+            85.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.032571,
+          "n_boxes": 234
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 76.5,
+          "eps": [
+            82.0,
+            151.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.045381,
+          "n_boxes": 232
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 81.5,
+          "eps": [
+            149.5,
+            161.0
+          ],
+          "c_min": 0.5,
+          "kappa": 0.03,
+          "rho_star": 10.0,
+          "worst_upper": -0.033783,
+          "n_boxes": 368
+        }
+      ]
+    },
+    {
+      "name": "JI-half",
+      "func": "J-I",
+      "a_range": [
+        0.5,
+        0.5
+      ],
+      "eps_range": [
+        -16.0,
+        169.5
+      ],
+      "theta0_range": [
+        -16.0,
+        -10.5
+      ],
+      "kappa": 0.025,
+      "worst_upper": -0.025001,
+      "n_boxes": 36282,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": 1.5,
+          "eps": [
+            -16.0,
+            2.0
+          ],
+          "c_min": 1.5,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -6.320957,
+          "n_boxes": 38
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 85.0,
+          "eps": [
+            -1.0,
+            168.0
+          ],
+          "c_min": 1.5,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025006,
+          "n_boxes": 10752
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 85.5,
+          "eps": [
+            166.0,
+            169.5
+          ],
+          "c_min": 1.5,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025011,
+          "n_boxes": 12880
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "bent_right_JI",
+          "gamma0": 86.5,
+          "rc": 2.0,
+          "psiR": -20.0,
+          "eps": [
+            -16.0,
+            0.0
+          ],
+          "a_max": 0.5,
+          "kappa": 0.025,
+          "u_cross": 1.2282,
+          "u_star": 25.0,
+          "re_at_strip_min": 1.4402,
+          "worst_upper": -0.025001,
+          "n_boxes": 9894
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 86.5,
+          "eps": [
+            -0.5,
+            5.0
+          ],
+          "c_min": -0.5,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025232,
+          "n_boxes": 718
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 87.0,
+          "eps": [
+            2.0,
+            169.5
+          ],
+          "c_min": -0.5,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025105,
+          "n_boxes": 2000
+        }
+      ]
+    },
+    {
+      "name": "J-1",
+      "func": "J",
+      "a_range": [
+        0.05,
+        0.12
+      ],
+      "eps_range": [
+        -169.0,
+        42.0
+      ],
+      "theta0_range": [
+        -169.0,
+        -138.0
+      ],
+      "kappa": 0.02,
+      "worst_upper": -0.020001,
+      "n_boxes": 11566,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": -81.5,
+          "eps": [
+            -169.0,
+            -165.0
+          ],
+          "c_min": 0.05,
+          "kappa": 0.02,
+          "rho_star": 15.0,
+          "worst_upper": -0.020106,
+          "n_boxes": 1760
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -78.5,
+          "eps": [
+            -166.0,
+            -159.0
+          ],
+          "c_min": 0.05,
+          "kappa": 0.02,
+          "rho_star": 15.0,
+          "worst_upper": -0.020114,
+          "n_boxes": 948
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -72.5,
+          "eps": [
+            -160.0,
+            -147.0
+          ],
+          "c_min": 0.05,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.024116,
+          "n_boxes": 574
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -60.5,
+          "eps": [
+            -148.0,
+            -123.0
+          ],
+          "c_min": 0.05,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.02038,
+          "n_boxes": 732
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -36.5,
+          "eps": [
+            -124.0,
+            -75.0
+          ],
+          "c_min": 0.05,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.022748,
+          "n_boxes": 566
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 11.5,
+          "eps": [
+            -76.0,
+            21.0
+          ],
+          "c_min": 0.05,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.020374,
+          "n_boxes": 1512
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 22.0,
+          "eps": [
+            18.0,
+            42.0
+          ],
+          "c_min": 0.05,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.020001,
+          "n_boxes": 1786
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "straight_R",
+          "gamma": -81.5,
+          "eps": [
+            -169.0,
+            -165.0
+          ],
+          "c_min": 0.88,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.02006,
+          "n_boxes": 1946
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -78.5,
+          "eps": [
+            -166.0,
+            -159.0
+          ],
+          "c_min": 0.88,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.023075,
+          "n_boxes": 630
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -72.5,
+          "eps": [
+            -160.0,
+            -147.0
+          ],
+          "c_min": 0.88,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.030595,
+          "n_boxes": 376
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -60.5,
+          "eps": [
+            -148.0,
+            -123.0
+          ],
+          "c_min": 0.88,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.024403,
+          "n_boxes": 304
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -36.5,
+          "eps": [
+            -124.0,
+            -75.0
+          ],
+          "c_min": 0.88,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.05302,
+          "n_boxes": 204
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 11.5,
+          "eps": [
+            -76.0,
+            21.0
+          ],
+          "c_min": 0.88,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.84995,
+          "n_boxes": 190
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 22.0,
+          "eps": [
+            18.0,
+            42.0
+          ],
+          "c_min": 0.88,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -1.677844,
+          "n_boxes": 38
+        }
+      ]
+    },
+    {
+      "name": "J-2",
+      "func": "J",
+      "a_range": [
+        0.1,
+        0.22
+      ],
+      "eps_range": [
+        -167.0,
+        78.0
+      ],
+      "theta0_range": [
+        -167.0,
+        -102.0
+      ],
+      "kappa": 0.025,
+      "worst_upper": -0.025003,
+      "n_boxes": 9010,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": -79.5,
+          "eps": [
+            -167.0,
+            -161.0
+          ],
+          "c_min": 0.1,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025044,
+          "n_boxes": 592
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -74.5,
+          "eps": [
+            -162.0,
+            -151.0
+          ],
+          "c_min": 0.1,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.033474,
+          "n_boxes": 510
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -64.5,
+          "eps": [
+            -152.0,
+            -131.0
+          ],
+          "c_min": 0.1,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.029043,
+          "n_boxes": 590
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -44.5,
+          "eps": [
+            -132.0,
+            -91.0
+          ],
+          "c_min": 0.1,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.026786,
+          "n_boxes": 488
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -4.5,
+          "eps": [
+            -92.0,
+            -11.0
+          ],
+          "c_min": 0.1,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.026915,
+          "n_boxes": 486
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 40.0,
+          "eps": [
+            -14.0,
+            78.0
+          ],
+          "c_min": 0.1,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025003,
+          "n_boxes": 3740
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "straight_R",
+          "gamma": -79.5,
+          "eps": [
+            -167.0,
+            -161.0
+          ],
+          "c_min": 0.78,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025559,
+          "n_boxes": 1204
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -74.5,
+          "eps": [
+            -162.0,
+            -151.0
+          ],
+          "c_min": 0.78,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.026493,
+          "n_boxes": 510
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -64.5,
+          "eps": [
+            -152.0,
+            -131.0
+          ],
+          "c_min": 0.78,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.035173,
+          "n_boxes": 384
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -44.5,
+          "eps": [
+            -132.0,
+            -91.0
+          ],
+          "c_min": 0.78,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.221431,
+          "n_boxes": 234
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -4.5,
+          "eps": [
+            -92.0,
+            -11.0
+          ],
+          "c_min": 0.78,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.479295,
+          "n_boxes": 186
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 40.0,
+          "eps": [
+            -14.0,
+            78.0
+          ],
+          "c_min": 0.78,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.543837,
+          "n_boxes": 86
+        }
+      ]
+    },
+    {
+      "name": "J-3",
+      "func": "J",
+      "a_range": [
+        0.2,
+        0.4
+      ],
+      "eps_range": [
+        -164.0,
+        114.0
+      ],
+      "theta0_range": [
+        -164.0,
+        -66.0
+      ],
+      "kappa": 0.025,
+      "worst_upper": -0.025136,
+      "n_boxes": 7634,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": -76.5,
+          "eps": [
+            -164.0,
+            -155.0
+          ],
+          "c_min": 0.2,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.02571,
+          "n_boxes": 398
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -68.5,
+          "eps": [
+            -156.0,
+            -139.0
+          ],
+          "c_min": 0.2,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.029716,
+          "n_boxes": 452
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -52.5,
+          "eps": [
+            -140.0,
+            -107.0
+          ],
+          "c_min": 0.2,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.045451,
+          "n_boxes": 424
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -20.5,
+          "eps": [
+            -108.0,
+            -43.0
+          ],
+          "c_min": 0.2,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.060016,
+          "n_boxes": 302
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 43.5,
+          "eps": [
+            -44.0,
+            85.0
+          ],
+          "c_min": 0.2,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.026244,
+          "n_boxes": 990
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 58.0,
+          "eps": [
+            82.0,
+            114.0
+          ],
+          "c_min": 0.2,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025136,
+          "n_boxes": 1566
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "straight_R",
+          "gamma": -76.5,
+          "eps": [
+            -164.0,
+            -155.0
+          ],
+          "c_min": 0.6,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025215,
+          "n_boxes": 1948
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -68.5,
+          "eps": [
+            -156.0,
+            -139.0
+          ],
+          "c_min": 0.6,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.028451,
+          "n_boxes": 644
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -52.5,
+          "eps": [
+            -140.0,
+            -107.0
+          ],
+          "c_min": 0.6,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.058871,
+          "n_boxes": 356
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -20.5,
+          "eps": [
+            -108.0,
+            -43.0
+          ],
+          "c_min": 0.6,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.079358,
+          "n_boxes": 222
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 43.5,
+          "eps": [
+            -44.0,
+            85.0
+          ],
+          "c_min": 0.6,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.080705,
+          "n_boxes": 224
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 58.0,
+          "eps": [
+            82.0,
+            114.0
+          ],
+          "c_min": 0.6,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.133643,
+          "n_boxes": 108
+        }
+      ]
+    },
+    {
+      "name": "J-4",
+      "func": "J",
+      "a_range": [
+        0.35,
+        0.68
+      ],
+      "eps_range": [
+        -156.0,
+        138.0
+      ],
+      "theta0_range": [
+        -156.0,
+        -42.0
+      ],
+      "kappa": 0.025,
+      "worst_upper": -0.025,
+      "n_boxes": 21000,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": -68.5,
+          "eps": [
+            -156.0,
+            -139.0
+          ],
+          "c_min": 0.35,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.031128,
+          "n_boxes": 350
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -52.5,
+          "eps": [
+            -140.0,
+            -107.0
+          ],
+          "c_min": 0.35,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.06874,
+          "n_boxes": 296
+        },
+        {
+          "kind": "straight_L",
+          "gamma": -20.5,
+          "eps": [
+            -108.0,
+            -43.0
+          ],
+          "c_min": 0.35,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.13818,
+          "n_boxes": 240
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 43.5,
+          "eps": [
+            -44.0,
+            85.0
+          ],
+          "c_min": 0.35,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.036773,
+          "n_boxes": 416
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 70.0,
+          "eps": [
+            82.0,
+            138.0
+          ],
+          "c_min": 0.35,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025,
+          "n_boxes": 5040
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "straight_R",
+          "gamma": -68.5,
+          "eps": [
+            -156.0,
+            -139.0
+          ],
+          "c_min": 0.31999999999999995,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025001,
+          "n_boxes": 13052
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -52.5,
+          "eps": [
+            -140.0,
+            -107.0
+          ],
+          "c_min": 0.31999999999999995,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.026024,
+          "n_boxes": 830
+        },
+        {
+          "kind": "straight_R",
+          "gamma": -20.5,
+          "eps": [
+            -108.0,
+            -43.0
+          ],
+          "c_min": 0.31999999999999995,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.028147,
+          "n_boxes": 296
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 43.5,
+          "eps": [
+            -44.0,
+            85.0
+          ],
+          "c_min": 0.31999999999999995,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025397,
+          "n_boxes": 276
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 70.0,
+          "eps": [
+            82.0,
+            138.0
+          ],
+          "c_min": 0.31999999999999995,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.087173,
+          "n_boxes": 204
+        }
+      ]
+    },
+    {
+      "name": "J-5",
+      "func": "J",
+      "a_range": [
+        0.64,
+        0.88
+      ],
+      "eps_range": [
+        -128.0,
+        154.0
+      ],
+      "theta0_range": [
+        -128.0,
+        -26.0
+      ],
+      "kappa": 0.025,
+      "worst_upper": -0.025063,
+      "n_boxes": 10980,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": -40.5,
+          "eps": [
+            -128.0,
+            -83.0
+          ],
+          "c_min": 0.64,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.071589,
+          "n_boxes": 226
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 3.5,
+          "eps": [
+            -84.0,
+            5.0
+          ],
+          "c_min": 0.64,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.028478,
+          "n_boxes": 194
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 78.0,
+          "eps": [
+            2.0,
+            154.0
+          ],
+          "c_min": 0.64,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025073,
+          "n_boxes": 5882
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "straight_R",
+          "gamma": -40.5,
+          "eps": [
+            -128.0,
+            -83.0
+          ],
+          "c_min": 0.12,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025063,
+          "n_boxes": 3606
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 3.5,
+          "eps": [
+            -84.0,
+            5.0
+          ],
+          "c_min": 0.12,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.030662,
+          "n_boxes": 470
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 78.0,
+          "eps": [
+            2.0,
+            154.0
+          ],
+          "c_min": 0.12,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025974,
+          "n_boxes": 602
+        }
+      ]
+    },
+    {
+      "name": "J-6",
+      "func": "J",
+      "a_range": [
+        0.85,
+        1.0
+      ],
+      "eps_range": [
+        -84.0,
+        162.0
+      ],
+      "theta0_range": [
+        -84.0,
+        -18.0
+      ],
+      "kappa": 0.025,
+      "worst_upper": -0.025004,
+      "n_boxes": 31676,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": 3.5,
+          "eps": [
+            -84.0,
+            5.0
+          ],
+          "c_min": 0.85,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.770242,
+          "n_boxes": 188
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 82.0,
+          "eps": [
+            2.0,
+            162.0
+          ],
+          "c_min": 0.85,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025004,
+          "n_boxes": 27268
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "straight_R",
+          "gamma": 3.5,
+          "eps": [
+            -84.0,
+            5.0
+          ],
+          "c_min": 0.0,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025248,
+          "n_boxes": 3126
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 82.0,
+          "eps": [
+            2.0,
+            162.0
+          ],
+          "c_min": 0.0,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025043,
+          "n_boxes": 1094
+        }
+      ]
+    },
+    {
+      "name": "JI-1",
+      "func": "J-I",
+      "a_range": [
+        0.0,
+        0.15
+      ],
+      "eps_range": [
+        -30.0,
+        164.0
+      ],
+      "theta0_range": [
+        -30.0,
+        -16.0
+      ],
+      "kappa": 0.025,
+      "worst_upper": -0.025001,
+      "n_boxes": 24246,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": 1.5,
+          "eps": [
+            -30.0,
+            2.0
+          ],
+          "c_min": 1.0,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -1.728601,
+          "n_boxes": 50
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 83.0,
+          "eps": [
+            -1.0,
+            164.0
+          ],
+          "c_min": 1.0,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025001,
+          "n_boxes": 19512
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "bent_right_JI",
+          "gamma0": 85.5,
+          "rc": 1.8,
+          "psiR": -28.0,
+          "eps": [
+            -30.0,
+            -14.0
+          ],
+          "a_max": 0.15,
+          "kappa": 0.025,
+          "u_cross": 1.4498,
+          "u_star": 15.0,
+          "re_at_strip_min": 1.1127,
+          "worst_upper": -0.02516,
+          "n_boxes": 2450
+        },
+        {
+          "kind": "bent_right_JI",
+          "gamma0": 84.5,
+          "rc": 2.0,
+          "psiR": -20.0,
+          "eps": [
+            -16.0,
+            0.0
+          ],
+          "a_max": 0.15,
+          "kappa": 0.025,
+          "u_cross": 1.1918,
+          "u_star": 15.0,
+          "re_at_strip_min": 1.4737,
+          "worst_upper": -0.025272,
+          "n_boxes": 618
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 83.5,
+          "eps": [
+            -0.5,
+            164.0
+          ],
+          "c_min": -0.15,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025264,
+          "n_boxes": 1616
+        }
+      ]
+    },
+    {
+      "name": "JI-2",
+      "func": "J-I",
+      "a_range": [
+        0.12,
+        0.3
+      ],
+      "eps_range": [
+        -23.0,
+        166.0
+      ],
+      "theta0_range": [
+        -23.0,
+        -14.0
+      ],
+      "kappa": 0.025,
+      "worst_upper": -0.025001,
+      "n_boxes": 47928,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": 1.5,
+          "eps": [
+            -23.0,
+            2.0
+          ],
+          "c_min": 1.12,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -3.608834,
+          "n_boxes": 46
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 84.0,
+          "eps": [
+            -1.0,
+            90.0
+          ],
+          "c_min": 1.12,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025011,
+          "n_boxes": 9776
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 84.0,
+          "eps": [
+            85.0,
+            166.0
+          ],
+          "c_min": 1.12,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025001,
+          "n_boxes": 31400
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "bent_right_JI",
+          "gamma0": 86.0,
+          "rc": 2.0,
+          "psiR": -22.0,
+          "eps": [
+            -23.0,
+            0.0
+          ],
+          "a_max": 0.3,
+          "kappa": 0.025,
+          "u_cross": 1.2756,
+          "u_star": 25.0,
+          "re_at_strip_min": 1.1791,
+          "worst_upper": -0.025001,
+          "n_boxes": 4732
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 85.0,
+          "eps": [
+            -0.5,
+            166.0
+          ],
+          "c_min": -0.3,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025095,
+          "n_boxes": 1974
+        }
+      ]
+    },
+    {
+      "name": "JI-3",
+      "func": "J-I",
+      "a_range": [
+        0.28,
+        0.44
+      ],
+      "eps_range": [
+        -18.0,
+        167.0
+      ],
+      "theta0_range": [
+        -18.0,
+        -13.0
+      ],
+      "kappa": 0.025,
+      "worst_upper": -0.025,
+      "n_boxes": 25574,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": 1.5,
+          "eps": [
+            -18.0,
+            2.0
+          ],
+          "c_min": 1.28,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -4.102633,
+          "n_boxes": 40
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 84.5,
+          "eps": [
+            -1.0,
+            167.0
+          ],
+          "c_min": 1.28,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025,
+          "n_boxes": 19648
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "bent_right_JI",
+          "gamma0": 86.0,
+          "rc": 2.0,
+          "psiR": -20.0,
+          "eps": [
+            -18.0,
+            0.0
+          ],
+          "a_max": 0.44,
+          "kappa": 0.025,
+          "u_cross": 1.2553,
+          "u_star": 25.0,
+          "re_at_strip_min": 1.4198,
+          "worst_upper": -0.025015,
+          "n_boxes": 3986
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 86.5,
+          "eps": [
+            -0.5,
+            167.0
+          ],
+          "c_min": -0.44,
+          "kappa": 0.025,
+          "rho_star": 10.0,
+          "worst_upper": -0.025477,
+          "n_boxes": 1900
+        }
+      ]
+    },
+    {
+      "name": "JI-4",
+      "func": "J-I",
+      "a_range": [
+        0.42,
+        0.55
+      ],
+      "eps_range": [
+        -13.0,
+        168.5
+      ],
+      "theta0_range": [
+        -13.0,
+        -11.5
+      ],
+      "kappa": 0.02,
+      "worst_upper": -0.020005,
+      "n_boxes": 27610,
+      "ok": true,
+      "left_blocks": [
+        {
+          "kind": "straight_L",
+          "gamma": 1.5,
+          "eps": [
+            -13.0,
+            2.0
+          ],
+          "c_min": 1.42,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -5.631223,
+          "n_boxes": 34
+        },
+        {
+          "kind": "straight_L",
+          "gamma": 85.0,
+          "eps": [
+            -1.0,
+            168.5
+          ],
+          "c_min": 1.42,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.02001,
+          "n_boxes": 17512
+        }
+      ],
+      "right_blocks": [
+        {
+          "kind": "bent_right_JI",
+          "gamma0": 87.0,
+          "rc": 2.0,
+          "psiR": -20.0,
+          "eps": [
+            -13.0,
+            0.0
+          ],
+          "a_max": 0.55,
+          "kappa": 0.02,
+          "u_cross": 1.1827,
+          "u_star": 25.0,
+          "re_at_strip_min": 1.4831,
+          "worst_upper": -0.020007,
+          "n_boxes": 7074
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 86.5,
+          "eps": [
+            -0.5,
+            5.0
+          ],
+          "c_min": -0.55,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.02001,
+          "n_boxes": 1106
+        },
+        {
+          "kind": "straight_R",
+          "gamma": 87.0,
+          "eps": [
+            2.0,
+            168.5
+          ],
+          "c_min": -0.55,
+          "kappa": 0.02,
+          "rho_star": 10.0,
+          "worst_upper": -0.020005,
+          "n_boxes": 1884
+        }
+      ]
+    }
+  ]
+}

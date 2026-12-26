@@ -1,0 +1,36 @@
+=== Arb ball-arithmetic certificate (precision = 64 bits) ===
+  [PASS] J-half  (J  , a in [0.50,0.50]): eps in [-164.0, +161.0] -> theta0 in [-164.0, -19.0] (w=145.0 deg) | kappa=0.030, worst=-0.0300, boxes=55241
+  [PASS] JI-half (J-I, a in [0.50,0.50]): eps in [ -16.0, +169.5] -> theta0 in [ -16.0, -10.5] (w=  5.5 deg) | kappa=0.025, worst=-0.0250, boxes=36282
+  [PASS] J-1     (J  , a in [0.05,0.12]): eps in [-169.0, +42.0] -> theta0 in [-169.0, -138.0] (w= 31.0 deg) | kappa=0.020, worst=-0.0200, boxes=11566
+  [PASS] J-2     (J  , a in [0.10,0.22]): eps in [-167.0, +78.0] -> theta0 in [-167.0, -102.0] (w= 65.0 deg) | kappa=0.025, worst=-0.0250, boxes=9010
+  [PASS] J-3     (J  , a in [0.20,0.40]): eps in [-164.0, +114.0] -> theta0 in [-164.0, -66.0] (w= 98.0 deg) | kappa=0.025, worst=-0.0251, boxes=7634
+  [PASS] J-4     (J  , a in [0.35,0.68]): eps in [-156.0, +138.0] -> theta0 in [-156.0, -42.0] (w=114.0 deg) | kappa=0.025, worst=-0.0250, boxes=21000
+  [PASS] J-5     (J  , a in [0.64,0.88]): eps in [-128.0, +154.0] -> theta0 in [-128.0, -26.0] (w=102.0 deg) | kappa=0.025, worst=-0.0251, boxes=10980
+  [PASS] J-6     (J  , a in [0.85,1.00]): eps in [ -84.0, +162.0] -> theta0 in [ -84.0, -18.0] (w= 66.0 deg) | kappa=0.025, worst=-0.0250, boxes=31676
+  [PASS] JI-1    (J-I, a in [0.00,0.15]): eps in [ -30.0, +164.0] -> theta0 in [ -30.0, -16.0] (w= 14.0 deg) | kappa=0.025, worst=-0.0250, boxes=24246
+  [PASS] JI-2    (J-I, a in [0.12,0.30]): eps in [ -23.0, +166.0] -> theta0 in [ -23.0, -14.0] (w=  9.0 deg) | kappa=0.025, worst=-0.0250, boxes=47928
+  [PASS] JI-3    (J-I, a in [0.28,0.44]): eps in [ -18.0, +167.0] -> theta0 in [ -18.0, -13.0] (w=  5.0 deg) | kappa=0.025, worst=-0.0250, boxes=25574
+  [PASS] JI-4    (J-I, a in [0.42,0.55]): eps in [ -13.0, +168.5] -> theta0 in [ -13.0, -11.5] (w=  1.5 deg) | kappa=0.020, worst=-0.0200, boxes=27610
+Total: 12 patches, 308747 Arb boxes, 7.19 s -> ALL CERTIFIED
+Certificate written to /media/mario/10_TB_2021/mock-theta-census/psi_star/v280/certificate.json
+
+=== Negative control tests (each MUST be rejected) ===
+  [REJECTED as expected] straight_L with impossible kappa=2.00 on J-half [-164,-155] -> origin [0,0.2] failed: (-164.0, -155.0, 0.0, 0.2, 'strictly > target: [-1.4 +/- 
+  [REJECTED as expected] bent_left_J with impossible kappa=0.15 on [149.5, 161.0] -> L1 body failed: (160.28125, 161.0, 1.96953125, 2.0, 'strictly > target: [+/- 0.1
+  [REJECTED as expected] bent_right_JI pushed past Stokes wall to eps=-18.5 deg at a=0.50 -> R2 inner [0,1.273] failed: (-18.5, -18.498870849609375, 0.9630186126708986, 0.96
+  [REJECTED as expected] bent_right_JI violating eps <= 0 (pole-free hypothesis) -> bent_right_JI requires eps in [-60, 0], got [-16.0, 2.0]
+
+=== Arb ball-arithmetic certificate (precision = 128 bits) ===
+  [PASS] J-half  (J  , a in [0.50,0.50]): eps in [-164.0, +161.0] -> theta0 in [-164.0, -19.0] (w=145.0 deg) | kappa=0.030, worst=-0.0300, boxes=55241
+  [PASS] JI-half (J-I, a in [0.50,0.50]): eps in [ -16.0, +169.5] -> theta0 in [ -16.0, -10.5] (w=  5.5 deg) | kappa=0.025, worst=-0.0250, boxes=36282
+  [PASS] J-1     (J  , a in [0.05,0.12]): eps in [-169.0, +42.0] -> theta0 in [-169.0, -138.0] (w= 31.0 deg) | kappa=0.020, worst=-0.0200, boxes=11566
+  [PASS] J-2     (J  , a in [0.10,0.22]): eps in [-167.0, +78.0] -> theta0 in [-167.0, -102.0] (w= 65.0 deg) | kappa=0.025, worst=-0.0250, boxes=9010
+  [PASS] J-3     (J  , a in [0.20,0.40]): eps in [-164.0, +114.0] -> theta0 in [-164.0, -66.0] (w= 98.0 deg) | kappa=0.025, worst=-0.0251, boxes=7634
+  [PASS] J-4     (J  , a in [0.35,0.68]): eps in [-156.0, +138.0] -> theta0 in [-156.0, -42.0] (w=114.0 deg) | kappa=0.025, worst=-0.0250, boxes=21000
+  [PASS] J-5     (J  , a in [0.64,0.88]): eps in [-128.0, +154.0] -> theta0 in [-128.0, -26.0] (w=102.0 deg) | kappa=0.025, worst=-0.0251, boxes=10980
+  [PASS] J-6     (J  , a in [0.85,1.00]): eps in [ -84.0, +162.0] -> theta0 in [ -84.0, -18.0] (w= 66.0 deg) | kappa=0.025, worst=-0.0250, boxes=31676
+  [PASS] JI-1    (J-I, a in [0.00,0.15]): eps in [ -30.0, +164.0] -> theta0 in [ -30.0, -16.0] (w= 14.0 deg) | kappa=0.025, worst=-0.0250, boxes=24246
+  [PASS] JI-2    (J-I, a in [0.12,0.30]): eps in [ -23.0, +166.0] -> theta0 in [ -23.0, -14.0] (w=  9.0 deg) | kappa=0.025, worst=-0.0250, boxes=47928
+  [PASS] JI-3    (J-I, a in [0.28,0.44]): eps in [ -18.0, +167.0] -> theta0 in [ -18.0, -13.0] (w=  5.0 deg) | kappa=0.025, worst=-0.0250, boxes=25574
+  [PASS] JI-4    (J-I, a in [0.42,0.55]): eps in [ -13.0, +168.5] -> theta0 in [ -13.0, -11.5] (w=  1.5 deg) | kappa=0.020, worst=-0.0200, boxes=27610
+Total: 12 patches, 308747 Arb boxes, 7.65 s -> ALL CERTIFIED

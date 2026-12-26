@@ -1,0 +1,38 @@
+
+=== Check 1: Homotopy, shift identity, and integrand bounds on bent contours (Lemma P386) ===
+  [PASS] bent-L J  psi_1* (a=0.5) |t|=0.20, eps=+160: hom=2.09e-15, shift(N<=2)=2.14e-15, sup|H|e^{0.03|s|}=1.096
+  [PASS] bent-L J  psi_1* (a=0.5) |t|=0.10, eps=+160: hom=1.58e-14, shift(N<=2)=2.91e-15, sup|H|e^{0.03|s|}=1.095
+  [PASS] bent-L J  psi_0* (a=0.5) |t|=0.20, eps=+160: hom=3.02e-15, shift(N<=2)=9.93e-16, sup|H|e^{0.03|s|}=1.118
+  [PASS] bent-L J  psi_0* (a=0.5) |t|=0.10, eps=+160: hom=7.52e-15, shift(N<=2)=2.09e-15, sup|H|e^{0.03|s|}=1.105
+  [PASS] bent-R JI psi_1* (a=0.50) |t|=0.20, eps=-15.0: hom(|t|=1.0)=2.37e-13, shift(N<=2)=4.45e-16, sup|H|e^{0.02|s|}=3.194
+  [PASS] bent-R JI psi_1* (a=0.50) |t|=0.10, eps=-15.0: hom(|t|=1.0)=2.37e-13, shift(N<=2)=1.69e-15, sup|H|e^{0.02|s|}=3.191
+  [PASS] bent-R JI psi_0* (a=0.50) |t|=0.20, eps=-15.0: hom(|t|=1.0)=6.36e-12, shift(N<=2)=6.66e-16, sup|H|e^{0.02|s|}=3.132
+  [PASS] bent-R JI psi_0* (a=0.50) |t|=0.10, eps=-15.0: hom(|t|=1.0)=6.36e-12, shift(N<=2)=1.25e-15, sup|H|e^{0.02|s|}=3.160
+  [PASS] bent-R JI gen a=0.25     |t|=0.20, eps=-20.0: hom(|t|=1.0)=6.47e-16, shift(N<=2)=3.99e-16, sup|H|e^{0.02|s|}=2.724
+  [PASS] bent-R JI gen a=0.25     |t|=0.10, eps=-20.0: hom(|t|=1.0)=6.47e-16, shift(N<=2)=3.58e-15, sup|H|e^{0.02|s|}=2.719
+  [PASS] bent-R JI gen a=0.54     |t|=0.20, eps=-12.0: hom(|t|=1.0)=1.65e-13, shift(N<=2)=1.42e-15, sup|H|e^{0.02|s|}=3.647
+  [PASS] bent-R JI gen a=0.54     |t|=0.10, eps=-12.0: hom(|t|=1.0)=1.65e-13, shift(N<=2)=2.05e-15, sup|H|e^{0.02|s|}=3.645
+
+=== Check 2: Exact Stokes jumps & extended Borel directions for psi_1* and psi_0* (Theorems 316-317) ===
+  [PASS] psi_1* t=0.15: |PI|=1.077e-9, |S_-19 - PJ|=5.03e-17, |S_-11 - P(J-I)|=5.33e-12, jump(-17.15) rel=4.95e-03, jump(+17.15)=5.33e-12
+  [PASS] psi_0* t=0.15: |PI|=1.025e-9, |S_-19 - PJ|=4.56e-17, |S_-11 - P(J-I)|=2.97e-12, jump(-17.15) rel=2.90e-03, jump(+17.15)=2.97e-12
+  [PASS] psi_1* t=0.20: |PI|=2.271e-7, |S_-19 - PJ|=5.03e-17, |S_-11 - P(J-I)|=3.66e-9, jump(-17.15) rel=1.61e-02, jump(+17.15)=3.66e-9
+  [PASS] psi_0* t=0.20: |PI|=2.126e-7, |S_-19 - PJ|=4.42e-17, |S_-11 - P(J-I)|=2.03e-9, jump(-17.15) rel=9.54e-03, jump(+17.15)=2.03e-9
+  [PASS] psi_1* far-left t=0.20e^{-150i}, theta0=-160: |S_theta0 - PJ| = 2.56e-16
+  [PASS] psi_1* far-left t=0.20e^{-150i}, theta0=-140: |S_theta0 - PJ| = 2.56e-16
+  [PASS] psi_1* far-left t=0.20e^{-150i}, theta0=-100: |S_theta0 - PJ| = 2.56e-16
+  [PASS] psi_0* far-left t=0.20e^{-150i}, theta0=-160: |S_theta0 - PJ| = 4.07e-16
+  [PASS] psi_0* far-left t=0.20e^{-150i}, theta0=-140: |S_theta0 - PJ| = 4.07e-16
+  [PASS] psi_0* far-left t=0.20e^{-150i}, theta0=-100: |S_theta0 - PJ| = 4.07e-16
+  [PASS] t=1.0 conjugate relation: |conj(PI_+)+PI_-|/(p*|PI_+|) = 0.999999995
+
+=== Check 3: General-a extended Borel sectors and exact Stokes jumps (Theorems 316-317) ===
+  [PASS] a=0.06 (th-=-150.0, th+=-25.0): |iPe^{-pia}I|=1.20e+00, |S_- - J|=2.49e-05, |S_+ - (J-I)|=2.91e-12, jump rel=2.08e-05
+  [PASS] a=0.15 (th-=-110.0, th+=-20.0): |iPe^{-pia}I|=2.15e-01, |S_- - J|=1.31e-09, |S_+ - (J-I)|=1.44e-11, jump rel=6.12e-09
+  [PASS] a=0.25 (th-= -70.0, th+=-16.0): |iPe^{-pia}I|=7.17e-03, |S_- - J|=1.23e-14, |S_+ - (J-I)|=7.15e-13, jump rel=9.81e-11
+  [PASS] a=0.35 (th-= -50.0, th+=-15.0): |iPe^{-pia}I|=5.12e-05, |S_- - J|=3.33e-16, |S_+ - (J-I)|=3.85e-13, jump rel=7.52e-09
+  [PASS] a=0.45 (th-= -45.0, th+=-12.0): |iPe^{-pia}I|=2.25e-05, |S_- - J|=1.48e-16, |S_+ - (J-I)|=8.88e-08, jump rel=3.95e-03
+  [PASS] a=0.54 (th-= -45.0, th+=-11.5): |iPe^{-pia}I|=7.60e-09, |S_- - J|=5.72e-17, |S_+ - (J-I)|=1.71e-09, jump rel=2.25e-01
+  [PASS] a=1.00 (Mordell M_1) t=0.12: |S_-20 - (-iPJ)|=2.68e-15, |S_+20 - conj(-iPJ)|=2.68e-15
+
+=== Summary: ALL CHECKS PASSED (153.25 s) ===
