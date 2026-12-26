@@ -2704,3 +2704,6 @@ public import MockTheta.N77N9Psi
 public import MockTheta.N77N9Lam
 public import MockTheta.N77N9Thm309
 public import MockTheta.N77N9Cor144
+public import MockTheta.N77O9P380
+public import MockTheta.N77O9T310
+public import MockTheta.N77O9T311

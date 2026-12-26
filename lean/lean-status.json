@@ -31849,6 +31849,24 @@
    ]
   },
   {
+   "id": "Lemma P380",
+   "v": 278,
+   "kind": "Lemma",
+   "label": "P380",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_o9_p380",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77O9P380.lean",
+     "line": 391,
+     "scope": "**v278 Lemma P380.** Let `h ≥ 1`, `k ≥ 1` odd, `gcd(h, k) = 1`, `a ∈ ℂ`, `z = e^{2πia}`. (1) `term_{n+k}(z) = 2z^k·term_n(z)` and `u_{n+h}(T; p₀) = −2T^h·u_n(T; p₀)` for all `T`, and `−2T^h = 2z^k` for `T ∈ {T₀, p₀²T₀}`. (2) If `Im a > h log 2/(2πk)`, then `|2T₀| < 1`, `|2z^k| < 1`, and along `x = h/k + iε`, `ε → 0⁺`: `F(z; q) → S_{h,k}(z)/(1 − 2z^k)`, `𝒲(T; p) → 𝒲̃_{[h]}(T₀; p₀)/(1 − 2z^k)`, `𝒲(p²T; p) → 𝒲̃_{[h]}(p₀²T₀; p₀)/(1 − 2z^k)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P381",
    "v": 278,
    "kind": "Lemma",
@@ -31863,6 +31881,42 @@
      "file": "lean/MockTheta/N77O9P381.lean",
      "line": 169,
      "scope": "**v278 Lemma P381.** Let `h ≥ 2`, `p₀` a primitive `2h`-th root of unity, `ℓ` a prime divisor of `h`, `h = ℓ^a r` with `ℓ ∤ r`, and `𝔓 ⊂ ℤ̄` a prime ideal containing `ℓ`. (1) `ℓ = 2` (`r` odd), `p₀ = p_{2^{a+1}}p_r`: `𝒲̃_{[h]}(T; p₀) ≡ 𝒲_{[r]}(T; p_r)`; (2) `ℓ ≥ 3`, `p₀ = p_{ℓ^a}p_{2r}`: `𝒲̃_{[h]}(T; p₀) ≡ 𝒲̃_{[r]}(T; p_{2r})(1 + 2T^r)^{ℓ^a−1}`; both coefficient by coefficient modulo `𝔓`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 310",
+   "v": 278,
+   "kind": "Theorem",
+   "label": "310",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_o9_t310",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77O9T310.lean",
+     "line": 126,
+     "scope": "**v278 Theorem 310** (the exact period-sum identity). Let `h ≥ 1`, `k ≥ 1` odd, `gcd(h, k) = 1`, `x₀ = h/k`, `b = x₀^{1/2}`, `p₀ = e^{−πik/h}`, `T₀ = e^{πi(2a−1)k/h}`. For every `a ∈ ℂ`, `z = e^{2πia}`: `S_{h,k}(z) = iPe^{−πia}[(1 − 2z^k)J(a/b) − I((a−1)/b)𝒲̃_{[h]}(T₀; p₀) + p₀T₀I(a/b)𝒲̃_{[h]}(p₀²T₀; p₀)]`, the state integrals at the real point `x₀`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 311",
+   "v": 278,
+   "kind": "Theorem",
+   "label": "311",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_o9_t311",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77O9T311.lean",
+     "line": 615,
+     "scope": "**v278 Theorem 311** (the odd-`k` volume rule for every fixed `h ≥ 1`). Let `h ≥ 1`, `0 < a₁ ≤ a₂ < 1`, `z = e^{2πia}`, `k` odd prime to `h`. (1) There are `k₀`, `C` with `|S_{h,k}(z) − 𝒲̃_{[h]}(T₀; p₀)Π(z; h/k)| ≤ C(h/k)|Π(z; h/k)|` for `k ≥ k₀`, `a ∈ [a₁, a₂]`. (2) For `0 < a < 1`: `limsup (1/k)log|S_{h,k}(z)| ≤ Vol(z)/(2πh)`; along every sequence with `|𝒲̃_{[h]}(T₀; p₀)| ≥ e^{−o(k)}` the limit is `Vol(z)/(2πh)`; if `|𝒲̃_{[h]}(T₀; p₀)| ≥ d > 0`, then `S_{h,k} = 𝒲̃Π(1 + O(h/(dk)))`. (3) For `k ≥ k₀`, `a ∈ [a₁, a₂]` with `‖ka‖ > a₀`, the radial limit `F(z; q₀)` exists, equals `S_{h,k}(z)/(1 − 2z^k)`, and `|F(z; q₀) − 𝒲̃_{[h]}(T₀; p₀)Π/(1 − 2z^k)| ≤ C(h/k)|Π|`."
     }
    ]
   },
