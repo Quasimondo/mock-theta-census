@@ -4,7 +4,20 @@ Session of 26 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum
 
 **What came out.** The proof on paper is shorter than the route of the Lean files, and it gives more: the O(1) is 2 − (√2πi/12)·e(−N/48) + O(1/N), and behind it there is an expansion to every order. The reason is one elementary observation (Lemma P378): Cohen's finite sum for σ at a root of even order 2M splits at its middle; the second half is, exactly, a product (ζ;ζ)_M times the alternating sum whose size is Corollary 54 of v193 (the false theta function Ψ at the root), and the first half read from its upper end is the series of Ψ again, term by term. The two copies of Ψ cancel to all orders, and what is left of the first half is the series of σ itself at q = 1.
 
-**Status of the pieces.** Lemma P378: proved (finite algebra). Lemma P379: proved; part (c) given Theorems 202 and 203 of v193. Theorem 309 and Corollary 144: proved, given Corollary 54 (b) of v193 (and, for Δ_e, Theorem 194 and Lemma P183 (c) of v187). Not formalised: everything beyond the statement with O(1). Not yet read by the check instance. The literature: reading requests L15, L17 and search request S9 (research session); see §4.
+**Status of the pieces.** Lemma P378: proved (finite algebra). Lemma P379: proved; part (c) given Theorems 202 and 203 of v193. Theorem 309 and Corollary 144: proved, given Corollary 54 (b) of v193 (and, for Δ_e, Theorem 194 and Lemma P183 (c) of v187). Not formalised: everything beyond the statement with O(1).
+
+**Independent check** (Claude Opus 5.5, 26 Dec 2026; own code, nothing imported from `sigma_root.py`: `psi_star/v277/check_v277_opus.py`, log `run_log_check_opus.txt`). **No gap; nothing to correct.** Read in full and redone by hand:
+- Lemma P378: (a) to (e), including the functional equation (1 − y)𝒫(y) = 1 + ζy𝒫(ζy) (its term at y^M carries −P(M − 1)) and the induction behind σ = −2A.
+- Lemma P379: (a) with the pairing bound sin x·sin y ≤ sin²((x + y)/2); (b) with the constants 1 + e^{−1/4}cos(1/4) = 1.755, e^{1/8} = 1.133 and 1.133/1.75 = 0.648, the Cauchy radius 1/(4k), and the three ranges of k; (c) with the Dawson expansion term by term (the factor (2/π)(2m − 1)!!(α/(2π²))^m), the m = 0 term handled by the absolutely summable remainder, and uniqueness of asymptotic expansions.
+- The three phases the addendum names as likely places for an error: e(M/2 + 1/8 + (M − 1)/8 + M/3) = e(−N/48) in Theorem 309; w·e^{iπN/3} and the sign −(−1)^{(e+1)/2} in Corollary 144 (b); 2M^{1/2} = (2N)^{1/2}.
+- Remark 2 (f(N/2) = 2e(N/48)).
+
+My own numerics:
+- σ̂ from its definition, exactly: 2, −2, 5, −55/3, 1073/12, −32671/60, 286333/72.
+- Ψ̂ by summing the Taylor coefficients of a_k(e^{−τ}) over k agrees with the right side of Lemma P379 (c) (L_s from Hurwitz zeta, L₁ = π/3) to order 6, to 10⁻²⁶.
+- Lemma P378 (a), (b), (c), (e) at every primitive root of order 2M, M ≤ 30 (not only e(−1/N)), to 10⁻³⁵, and (d) for M ≤ 300.
+- Theorem 309 from Cohen's terminating sum at N up to 4000: N^J times the remainder over |s_J|(2π)^J is 0.99988 to 0.999995 at N = 4000 for J = 0, …, 6, and closer to 1 than at N = 2000 in every case.
+- Corollary 144 (a) and (b) at N = 200 and 800, J = 4: the error is the next term (ratio 0.998 at N = 800); √N·|Δ_e/(±2NΨ(ζ)) − 1| stays bounded (0.62 at N = 800). The literature: reading requests L15, L17 and search request S9 (research session); see §4.
 
 **Notation.** e(x) = e^{2πix}, w = e^{iπ/4}. N = 2M is even, ζ is a primitive N-th root of unity, so ζ^M = −1; from Lemma P378 (d) on, ζ = e(−1/N) and τ = 2πi/N, so that ζ = e^{−τ}. (x;q)_n = (1 − x)(1 − xq)⋯(1 − xq^{n−1}). P(i) = (−ζ;ζ)_i (as in v187). a_k(q) = (−1)^k q^{k(k+1)/2}/(−q;q)_k, and Ψ(q) = Σ_{k≥0} a_k(q) is the false theta function of v186 to v193 (Lemma P200 of v193). Cohen's function at a root of unity is the terminating sum
 
