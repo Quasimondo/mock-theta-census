@@ -32285,13 +32285,23 @@
    "v": 279,
    "kind": "Theorem",
    "label": "313",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
     "1, for each a": "proved",
     "2": "proved",
-    "3, i and ii": "proved"
+    "3, i and ii": "proved",
+    "3, iii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_p9_thm313",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9T313.lean",
+     "line": 37,
+     "scope": "**v279 Theorem 313** (the decaying integral `K = i·P·e^{−πia}·I(a/b)` on `0 ≤ arg x < 90°`): (1) `I(a/b) = M(x)(1 + O(|x|))` uniformly on `[a₀, a₂] ⊂ (0, 1)`, `0 ≤ arg x ≤ ε_max`; (2) `|K| ≤ C(ε_max)·(|x| sin ε)^{−1/2}·e^{−(2a − 11/12)π sin ε/(2|x|)}` on `[½, 1]`; (3) (i) `R_k` decreases strictly from `π²/60` to `−71π²/60`, `R_g` increases, derivatives `2π Im w₁`, `2π Im w₀`, unique root `a_c`; (ii) `r_k < 0` on `[a_c, 1) × [0°, 90°)` and on `(a_c, 1) × [0°, 90°]`, `{r_g ≥ 0} ∩ {r_k ≥ 0} = ∅`; (iii) `R_k < 4π²(1 − a) + cot ε·Vol` and `|p·T·K| ≤ C·e^{−c sin ε/|x|}` on `[a₀, 1] × [ε₀, ε_max]`."
+    },
     {
      "name": "MockTheta.N77.n77_p9_thm313_1",
      "part": "1, for each a",
@@ -32315,12 +32325,23 @@
      "file": "lean/MockTheta/N77P9T313c.lean",
      "line": 211,
      "scope": "**v279 Theorem 313 (3)**, the parts on the exponents: (i) `n77_p9_thm313_3i`; (ii) for the root `a_c` of `R_k`: `r_k(a, ε) < 0` on `[a_c, 1) × [0°, 90°)` and on `(a_c, 1) × [0°, 90°]`, and `{r_g ≥ 0} ∩ {r_k ≥ 0} = ∅` on `(0, 1) × (0°, 90°)`; (iii) `R_k(a) < 4π²(1 − a) + cot ε·Vol(a)` on `(0, 1) × (0°, 90°)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_thm313_3iii",
+     "part": "3, iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9T313d.lean",
+     "line": 253,
+     "scope": "**v279 Theorem 313 (3) (iii)** (`p·T·K` is exponentially small): for `0 < a₀ < 1`, `0 < ε₀ ≤ ε_max < 90°` there are `C, c, x₁ > 0` with `|p·T·K| ≤ C·e^{−c·sin ε/|x|}` for all `a ∈ [a₀, 1]`, `ε₀ ≤ ε = arg x ≤ ε_max`, `0 < |x| ≤ x₁`, where `p·T = n21_p x·e^{πi(2a − 1)/x}` and `K = i·P·e^{−πia}·I(a/b)`, `I = n29_FI δ x` for every `0 < δ < 90° − ε_max/2`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_thm313_1u",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9T313u.lean",
+     "line": 623,
+     "scope": "**v279 Theorem 313 (1)** (saddle formula of the kernel integral up to `90°`), uniformly in `a ∈ [a₀, a₂] ⊂ (0, 1)`: let `0 ≤ ε_max < 90°`, `W = W_k(a) = −1 − W₀(a)` (`n46_W1`, the root of `W² + W = e^{−2πia}` with `Im W < 0`), `w₁ = Log W`, `V(w) = −w²/2 − 2πiaw + Li₂(−e^w)`. There are `C`, `x₁ > 0` with `|I(a/b) − M(x)| ≤ C·|x|·|M(x)|` for all `a ∈ [a₀, a₂]`, `x ≠ 0`, `|x| ≤ x₁`, `0 ≤ arg x ≤ ε_max`, `0 < δ < 90° − ε_max/2`, where `M(x) = (1/(2πb))·(2πt(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}` (`n54_s_M`); multiplied by `i·P·e^{−πia}` this is `K = T_ker·(1 + O(|x|))`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   }
  ]
