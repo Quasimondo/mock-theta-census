@@ -440,6 +440,7 @@ public import QSeries.Analytic.LatticeExpBound
 public import QSeries.Identities.RootPochSum
 public import QSeries.Identities.RootPochAlt
 public import QSeries.Analytic.DawsonExpansion
+public import QSeries.Analytic.FaddeevConeAngle
 
 /-!
 # QSeries

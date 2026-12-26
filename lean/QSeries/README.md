@@ -1055,6 +1055,12 @@ RogersRamanujan, never `MockTheta`.
   (`exp_sub_sum_le`); Dawson's function `F(x) = x∫₀¹e^{−x²(1−u²)}du = ∫₀ˣe^{r²−2xr}dr`
   (`dawson_eq_integral`) and its asymptotic expansion for real `x ≥ 1`:
   `|F(x) − Σ_{m<J}(2m)!/(m!2^{2m+1})x^{−2m−1}| ≤ (J + 1)(2J)!x^{−2J−1}` (`abs_dawson_sub_sum_le`).
+- `FaddeevConeAngle.lean`: the same on every sector `|arg x| ≤ ε_max < 90°`, written as
+  `‖x‖ ≤ κ·Re x`, `2κ‖x‖ ≤ 1`, `κ ≥ 2`: `‖u‖ ≤ 1` or `‖u‖ ≤ 10κ|Re u|` on the line
+  (`cone_line_sector`), `|1/sinh u − 1/u| ≤ (2M + 2)|u|/(1 + |u|²)` for `‖u‖ ≤ M|Re u|`, `M ≥ 20`
+  (`norm_inv_sinh_sub_inv_le_coneM`), `‖F(x, w) − Λ(w)/(πx)‖ ≤ (10κ + 1)πe^{Re w/2}`
+  (`norm_fadInt_sub_fadLi_le_sector`) and `≤ (20κ + 2)π‖x‖e^{Re w/2}/ε` for `|Im w| ≤ π − ε`
+  (`norm_fadInt_sub_fadLi_le_small_sector`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

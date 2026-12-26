@@ -32094,6 +32094,79 @@
      "scope": "**v278 Theorem 312.** Let `h ≥ 2`. Each of the following implies `𝒲̃_{[h]}(T; p₀) ≠ 0` for every `|T| = 1` and every primitive `2h`-th root of unity `p₀`: (1) a prime `q` and a primitive `2h`-th root `ρ_q ∈ 𝔽_q` with `gcd(Ã_h(T; ρ_q), B̃_h(T; ρ_q⁻¹)) = 1` in `𝔽_q[T]`; (2) `h = 2^a r` (`a ≥ 1`, `r` odd) with `2 ∤ N_r`, or `R_r ∉ 𝔓` for some prime ideal `𝔓 ∣ 2`; (3) `h = ℓ^a r` (`a ≥ 1`, `ℓ ≥ 5` prime, `ℓ ∤ r`) with `ℓ ∤ Ñ_r M̃_r`."
     }
    ]
+  },
+  {
+   "id": "Lemma P382",
+   "v": 279,
+   "kind": "Lemma",
+   "label": "P382",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3, i": "proved",
+    "3, ii": "proved",
+    "3, iii": "proved",
+    "3, iv": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP382_3i",
+     "part": "3, i",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9B.lean",
+     "line": 246,
+     "scope": "**v279 Lemma P382 (3) (i)** (v19 Lemma B (i) on `|arg x| ≤ ε_max`): for `0 ≤ ε_max < 90°`, `x ≠ 0`, `|arg x| ≤ ε_max`, `|x| ≤ min(¼, ½cos ε_max)` and `|Im w| ≤ π`: `|1/Φ_b(w/(2πb))| ≤ C·|e^{Li₂(−e^w)/t}|`, `C = e^{(30κ+3)π}`, `κ = max(2, 1/cos ε_max)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP382_3ii",
+     "part": "3, ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9B.lean",
+     "line": 260,
+     "scope": "**v279 Lemma P382 (3) (ii)** (v19 Lemma B (ii) on `|arg x| ≤ ε_max`): for `0 ≤ ε_max < 90°` and `ε₁ > 0` there is `C` with `|e^{−Λ(w)} − e^{Li₂(−e^w)/t}| ≤ C|t|·|e^{Li₂(−e^w)/t}|` for `x ≠ 0`, `|arg x| ≤ ε_max`, `|x| ≤ min(¼, ½cos ε_max)` and `|Im w| ≤ π − ε₁`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP382_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9F.lean",
+     "line": 138,
+     "scope": "**v279 Lemma P382 (2)** (v16 Lemma F on `|arg x| ≤ ε_max`): for `0 ≤ ε_max < 90°`, `x ≠ 0`, `|arg x| ≤ ε_max`, `|x| ≤ min(¼, ½cos ε_max)`, `Re w ≤ 0`, `|Im w| ≤ π`: `|Λ(w) + Li₂(−e^w)/t| ≤ C₁·e^{Re w/2}` with `C₁ = (10κ + 1)π`, `κ = max(2, 1/cos ε_max)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP382_4",
+     "part": "3, iv",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9P359.lean",
+     "line": 122,
+     "scope": "**v279 Lemma P382 (3) (iv)** (v265 Lemma P359 on `0 ≤ arg x ≤ ε_max`): let `0 ≤ ε_max < 90°`, `x ≠ 0`, `|x| ≤ min(¼, ⅓cos ε_max)`, `ε = arg x ∈ [0, ε_max]`, `0 < δ < 90°`, and `w = ±ρe^{iψ}` with `ρ > 0` and `−(90° − ε − δ) ≤ ψ ≤ ε/2` (the double sector `S_δ`). Then for every real `a`: `|f_a(w)| ≤ C_δ·|2πb|^{−1}·|e^{a·w/x}|·|e^{G₀(w)/t}|`, `C_δ = e^{(30κ+3)π}·e^{2 + 1/sin δ}`, `κ = max(2, 1/cos ε_max)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP382_3iii",
+     "part": "3, iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9P361.lean",
+     "line": 92,
+     "scope": "**v279 Lemma P382 (3) (iii)** (v266 Lemma P361 (i) on `|arg x| ≤ ε_max`): for `0 ≤ ε_max < 90°`, `x ≠ 0`, `|arg x| ≤ ε_max`, `|x| ≤ min(¼, ½cos ε_max)` and `π ≤ Im w ≤ 3π`: `|1/Φ_b(w/(2πb))| ≤ C(1 + |p·e^{w/x}|)·|e^{Li₂(−e^w)/t}|` with `C = e^{(30κ+3)π}`, `κ = max(2, 1/cos ε_max)`, `Li₂(−e^w)` `2πi`-periodic in `w`, and `|p·e^{w/x}| = e^{Re(e^{−iε}(w − iπ))/|x|}`, `ε = arg x`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP382",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9P382.lean",
+     "line": 40,
+     "scope": "**v279 Lemma P382**: for `0 ≤ ε_max < 90°` and `κ = max(2, 1/cos ε_max)`, on `|arg x| ≤ ε_max`, `0 < |x| ≤ min(¼, ½cos ε_max)`: (1) v16 Lemma S (every `K ≥ 2`, `ε₁ > 0`); (2) v16 Lemma F with `C₁ = (10κ + 1)π`; (3) (i) `|1/Φ_b| ≤ e^{(30κ+3)π}|e^{Li₂(−e^w)/t}|` on the closed strip, (ii) `1/Φ_b = e^{Li₂/t}(1 + O(|t|))` on `|Im w| ≤ π − ε₁`, (iii) one step above the strip with the factor `1 + |p·e^{w/x}|`, (iv) the bound of v265 Lemma P359 on the double sectors `S_δ` (for `0 ≤ arg x ≤ ε_max`, `|x| ≤ min(¼, ⅓cos ε_max)`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP382_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9S.lean",
+     "line": 328,
+     "scope": "**v279 Lemma P382 (1)** (v16 Lemma S on `|arg x| ≤ ε_max`): for `0 ≤ ε_max < 90°`, every `K ≥ 2` and `ε₁ > 0` there is `C > 0` such that for all `x ≠ 0` with `|arg x| ≤ ε_max`, `|x| ≤ min(¼, ½cos ε_max)`, `t = −2πix`, and every `w` with `|Im w| ≤ π − ε₁` (any `Re w`), `‖−Λ(w) − Σ_{j<K} B_{2j}(½)/(2j)!·t^{2j}/t·Li_{2−2j}(−e^w)‖ ≤ C‖t‖^{2K−1}`."
+    }
+   ]
   }
  ]
 }
