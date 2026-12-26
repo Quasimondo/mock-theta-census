@@ -9654,6 +9654,7 @@
     "b and c on the ray α = 1.107 with o(1)": "proved",
     "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved",
     "b and c on the rays α = 1.107 and α = 1.2": "proved",
+    "b and c on the rays α = 1.107, 1.2, 1.4, −1.2": "proved",
     "c on the ray α = 1.107 with o(1)": "proved"
    },
    "decls": [
@@ -9696,6 +9697,14 @@
      "file": "lean/MockTheta/N74NT124.lean",
      "line": 219,
      "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.107` with `o(1)`.** On the ray `arg x = arctan ½` (`α = arctan 2`, `σ = −1`), for `ε = ±1`: `G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) → 1` and `G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) → 1`."
+    },
+    {
+     "name": "MockTheta.N77.n77_a9_M23bc",
+     "part": "b and c on the rays α = 1.107, 1.2, 1.4, −1.2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77A9M23.lean",
+     "line": 160,
+     "scope": "**v116 Observation M23 (b), (c) on the rays `α = 1.107, 1.2, 1.4, −1.2`.** For `ε = ±1`, on each of the rays `x = ρe^{i·arctan ½}` (`α = arctan 2 = 1.107`), `x = ρe^{i(π/2 − 6/5)}` (`α = 6/5`), `x = ρe^{i(π/2 − 7/5)}` (`α = 7/5`), all with `σ = −1`, there are `K`, `δ` with, for `0 < ρ < δ`, `|G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` and `|G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) − 1| ≤ K·|t|`; and on the ray `x′ = −x̄`, `x = ρe^{i(π/2 − 6/5)}` (`α = −6/5`, `σ = +1`) the same with `𝔄_ε^{+}` and `exp(+i·Cl₂/T)` (`|t| = 2πρ`)."
     },
     {
      "name": "MockTheta.N77.n77_gg_M23bc",
@@ -31279,7 +31288,7 @@
    "v": 274,
    "kind": "Corollary",
    "label": "141",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "except null cones of depth at least 2": "proved",
     "for mock forms of the shape of P371 i, without in particular": "proved",
@@ -31287,6 +31296,14 @@
     "for the classes of Theorem 305, without in particular": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_a9_corollary141",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77A9Null.lean",
+     "line": 247,
+     "scope": "**v274 Corollary 141**, for the classes of Theorem 305, with the clause \"in particular\" for indefinite theta series of every depth `d`, also with null boundary vectors. (A), (B), (C) as in `n77_j8_corollary141`: none of the functions of (i)–(iii) is in the class of Theorem 305, nor a finite sum `Σᵢ Θᵢ/fᵢ` of theta series with linear support bound divided by weakly holomorphic modular forms `fᵢ ≢ 0` (`n77_j8_QuotLin`), and this class contains the depth-`d` series over positive kernel cones and Zwegers' series with negative or null boundary vectors; (D) it also contains the depth-`d` series of Alexandrov–Banerjee–Manschot–Pioline with null boundary vectors under `n77_a9_nullCond` when the shifted lattice avoids the null hyperplanes (`n77_a9_abmp_null_quot`); (E) `n77_a9_nullCond` follows from the condition of (C) (`n77_a9_nullCond_of_pos`) and holds in a depth-`2` example with four null vectors where that condition fails (`n77_a9_ex_cond`, `n77_a9_ex_not_pos`)."
+    },
     {
      "name": "MockTheta.N77.n77_j8_corollary141",
      "part": "except null cones of depth at least 2",
