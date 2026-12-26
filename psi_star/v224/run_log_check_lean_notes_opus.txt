@@ -1,0 +1,13 @@
+sigma N=20  |sigma + sqrt2 N e(-N/48)| = 1.56723
+sigma N=50  |sigma + sqrt2 N e(-N/48)| = 1.93062
+sigma N=100  |sigma + sqrt2 N e(-N/48)| = 1.85043
+sigma N=200  |sigma + sqrt2 N e(-N/48)| = 1.69284
+sigma N=400  |sigma + sqrt2 N e(-N/48)| = 1.6851
+sigma N=800  |sigma + sqrt2 N e(-N/48)| = 1130.36
+t recursion n=-3: -3.9948e-39
+t recursion n=0: 0.0
+t recursion n=2: 0.0
+t recursion n=5: 0.0
+E(n) for n=-4..4: ['-9.87e-40', '1.61e-40', '4.59e-41', '2.3e-41', '0.0', '0.0', '-6.89e-41', '-9.18e-41', '-9.18e-41']
+S(0) + conj S(0) - (2(1-P) - v1(-q)) = 0.0
+v3 - v1(-q) - 2P = 0.0
