@@ -185,6 +185,11 @@ RogersRamanujan, never `MockTheta`.
   to `y = 1`, `Σ_{i<M} (−1)ⁱ(−ζ; ζ)_i = ½Σ_{k<M} Π_{j<k} (−ζ^{j+1}/(1 + ζ^{j+1})) +
   Π_{j<M} (−ζ^{j+1}/(1 + ζ^j))·Σ_{i<M} (−ζ; ζ)_i` (`alt_sum_eq`): the unsigned and the
   alternating sum of `(−ζ; ζ)_i` up to a sum of reciprocals.
+- `PentagonalQBinomial.lean`: finite pentagonal q-binomial identities (any commutative ring,
+  `[N; m]` extended by `0` to `m < 0`): `Σ_j (−1)ʲq^{j(3j−1)/2}[N; ⌊(N+1−3j)/2⌋] = 1`
+  (`aSum_eq_one`) and `Σ_j (−1)ʲq^{j(3j−1)/2}[N; m(N, j)] = 1 − q^N` (`sSum_eq`), by q-Pascal and
+  telescoping; Slater's Bailey pairs `βₙ = 1/(q; q)_{2n}` relative to `a = q` (`baileyPairA`) and
+  `βₙ = (1 − q)/(q; q)_{2n+1}` relative to `a = q²` (`baileyPairB`) over a field.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
@@ -1061,6 +1066,9 @@ RogersRamanujan, never `MockTheta`.
   (`norm_inv_sinh_sub_inv_le_coneM`), `‖F(x, w) − Λ(w)/(πx)‖ ≤ (10κ + 1)πe^{Re w/2}`
   (`norm_fadInt_sub_fadLi_le_sector`) and `≤ (20κ + 2)π‖x‖e^{Re w/2}/ε` for `|Im w| ≤ π − ε`
   (`norm_fadInt_sub_fadLi_le_small_sector`).
+- `LaurentEvalPochInfPow.lean`: `LEv` is closed under finite products (`LEv.finset_prod`), and
+  `(c·x^a; x^d)_∞` evaluates to `(c·Q^a; Q^d)_∞` for `‖c‖ ≤ 1`, `‖Q‖ < 1`, `a, d ≥ 1`
+  (`LEv.qPochhammerInf_C_pow`, Euler's expansion formally and analytically).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

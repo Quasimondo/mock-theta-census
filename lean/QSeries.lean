@@ -445,6 +445,8 @@ public import QSeries.Borel.Defs
 public import QSeries.Borel.Basic
 public import QSeries.Borel.Fourier
 public import QSeries.Borel.Line
+public import QSeries.Identities.PentagonalQBinomial
+public import QSeries.Analytic.LaurentEvalPochInfPow
 
 /-!
 # QSeries

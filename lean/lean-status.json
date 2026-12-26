@@ -32522,6 +32522,44 @@
      "scope": "**v279 Theorem 315.** There are `A, B, t₀ > 0` such that for `0 < |t| ≤ t₀`, `K ≥ 0`: (1) on `(0, 0.11] × [0°, 90°]` (Patch A of v276 Theorem 307 (3)) and on `(0, 0.16] × [23°, 90°)` (block `A-2`, by Lemma P385) the function `iPe^{−πia}(J(a/b) − I(a/b))` has the Gevrey-1 expansion `|… − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)ᴷ`; (2) on `[0.10, 0.16] × [0°, 70°]` (Patch B) and `[0.15, 1] × [0°, 90°]` (Patches C, D) the same holds for `iPe^{−πia}J(a/b)`."
     }
    ]
+  },
+  {
+   "id": "Lemma P388",
+   "v": 281,
+   "kind": "Lemma",
+   "label": "P388",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_r9_lemmaP388",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77R9P388.lean",
+     "line": 35,
+     "scope": "**Lemma P388 (v281).** With `[N; m]_q` the Gaussian binomial (`0` for `m < 0` or `m > N`): 1. `A(N) = Σ_{j∈ℤ} (−1)ʲ q^{j(3j−1)/2} [N; ⌊(N + 1 − 3j)/2⌋]_q = 1` for every `N ≥ 0`; 2. `S(N) = Σ_{j∈ℤ} (−1)ʲ q^{j(3j−1)/2} [N; m(N, j)]_q = 1 − q^N` for every `N ≥ 1`, with `m(N, j) = (N − 3j − 1)/2` (`N − 3j` odd) and `(N − 3j)/2 + 1` (`N − 3j` even); 3. `βₙ = 1/(q; q)_{2n}` with `α_{3k} = q^{6k²−k}(1 − q^{6k+1})/(1 − q)`, `α_{3k+1} = 0`, `α_{3k+2} = −q^{6k²+7k+2}(1 − q^{6k+5})/(1 − q)` is a Bailey pair relative to `a = q`, and `βₙ = (1 − q)/(q; q)_{2n+1}` with `α_{3k} = q^{6k²+k}(1 − q^{6k+2})/(1 − q²)`, `α_{3k+1} = −q^{6k²+5k+1}(1 − q^{6k+4})/(1 − q²)`, `α_{3k+2} = 0` is one relative to `a = q²`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 318",
+   "v": 281,
+   "kind": "Theorem",
+   "label": "318",
+   "status": "partial",
+   "parts": {
+    "1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_r9_thm318_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R9M21An.lean",
+     "line": 282,
+     "scope": "**Theorem 318 (1) (v281)**: the four identities of `v113` Observation M21 (`α₊`, `β₊`, `β₋`, `ℱ(−1)`) together with `α₋(p) = α₊(−p)`, as formal power series in `p` and analytically for `|p| < 1`."
+    }
+   ]
   }
  ]
 }
