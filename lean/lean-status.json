@@ -32322,6 +32322,24 @@
    ]
   },
   {
+   "id": "Lemma P383",
+   "v": 279,
+   "kind": "Lemma",
+   "label": "P383",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP383",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9Q3.lean",
+     "line": 314,
+     "scope": "**Lemma P383** of v279. For `0 < a ≤ 0.14` and `0 ≤ ε < 90°`: (1) `r_top > 0` (here `≥ 0.011`), `r_bot > 5.4`, the contour lies in `0 ≤ Im w ≤ 2π`, and every point with `Im w > π` has `Re(e^{−iε}(w − iπ)) ≤ 0`; (2) for every `a₀ ∈ (0, 0.14]` there is `c > 0` with `Im(e^{−iε}D(w)) ≥ c·min(|w − w₀|², |w − w₀|)` on `C_{a,ε}` for all `a ∈ [a₀, 0.14]`, `ε ∈ [0°, 90°)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P384",
    "v": 279,
    "kind": "Lemma",
