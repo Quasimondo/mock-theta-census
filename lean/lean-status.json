@@ -32596,6 +32596,26 @@
      "scope": "**Theorem 318 (1) (v281)**: the four identities of `v113` Observation M21 (`α₊`, `β₊`, `β₋`, `ℱ(−1)`) together with `α₋(p) = α₊(−p)`, as formal power series in `p` and analytically for `|p| < 1`."
     }
    ]
+  },
+  {
+   "id": "Theorem 320",
+   "v": 281,
+   "kind": "Theorem",
+   "label": "320",
+   "status": "partial",
+   "parts": {
+    "2, given part 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_s9_T320_2",
+     "part": "2, given part 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S9T320.lean",
+     "line": 93,
+     "scope": "**Theorem 320 (2), given part (1).** On the radius `p = −e^{−T/2}` (`n77_r9_pk`), if `|G(+1)| + |G(−1)| ≤ C T^{−1/2}` for small `T > 0`, then `G′(−1) = 4 e^{π²/(12T)}(1 + O(T))` and `G′(+1) = −4 √(2π/(7T)) sin(3π/7) e^{5π²/(84T)}(1 + O(T))` (principal square root). [formalises: v281 Theorem 320 (2, given part 1)]"
+    }
+   ]
   }
  ]
 }

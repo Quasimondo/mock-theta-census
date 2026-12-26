@@ -2845,3 +2845,4 @@ public import MockTheta.N77S9P390E8
 public import MockTheta.N77S9P390E9
 public import MockTheta.N77S9P390
 public import MockTheta.N77S9P390M
+public import MockTheta.N77S9T320
