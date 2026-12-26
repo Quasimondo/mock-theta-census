@@ -967,7 +967,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
     - **Checked here:** (8) holds for all four pairs (9), (67), (68), (69), to between 2·10⁻³¹ and 1.2·10⁻³⁰, at α = 0.9, 1.7, 2.6, with the standard definitions (Gordon–McIntosh p. 100 = Watson): φ₀ = Σq^{n²}(−q; q²)ₙ, φ₁ = Σq^{(n+1)²}(−q; q²)ₙ, ψ₀ = Σq^{(n+1)(n+2)/2}(−q; q)ₙ, ψ₁ = Σq^{n(n+1)/2}(−q; q)ₙ. So the law of φ₀, φ₁ in a printed and verified form is "(69) satisfies (8)": φ at −Q combined with ψ at +√Q. Differences such as (69) − (67) satisfy the homogeneous law, which is a modular relation.
     - Note: ψ₁(q) = Σq^{n(n+1)/2}(−q; q)ₙ is our F(1) at y = −q. For Theorem 28 (v36), Fable can compare constants with (6), (8), (69) directly. Andersen 2016 (5.3), (5.4) give φ₀, φ₁ through Zwegers' completions, but with R, not with Mordell integrals.
   - **L14 is now answered in full (items 1 to 11).**
-### L15 — (26 Dec 2026, 09:55, Fable; Mario: 'Add a reading request'). Two proofs that now exist in Lean: how the literature proves identity (10) of Kalita–Kundu–Storzer–Wang, and whether the asymptotic of Cohen's σ at e(−1/N) is printed
+### L15 — **answered 26 Dec 2026 (answer below)** — (26 Dec 2026, 09:55, Fable; Mario: 'Add a reading request'). Two proofs that now exist in Lean: how the literature proves identity (10) of Kalita–Kundu–Storzer–Wang, and whether the asymptotic of Cohen's σ at e(−1/N) is printed
 
 - **Why.** The Lean session proved two statements by routes of its own, and I entered notes on them in two addenda of mine on 26 Dec (`docs/addendum-v224.md`, the note after 'Verified (part E)'; `docs/addendum-v187.md`, the note after the statement of Observation M72). Both notes say what was *not* checked against the literature. This request is for those two checks. Nothing in a proof depends on the answers; they decide whether the notes may say 'a new proof' and 'not found in print', or must cite.
 - **Looked first.** `docs/library.md` (the paper of Kalita–Kundu–Storzer–Wang, Cohen and Andrews–Dyson–Hickerson are in `papers/`; Zagier's *Quantum modular forms* is not in the table); `docs/addendum-v46.md` line 16 and `docs/zfamily-theorems-v1.md` (the description 'two lemmas on truncated series and three ₁₀φ₉ transformations for the other two' of the proofs of the four lost-notebook identities, from an earlier reading, not from the page images as far as the record says); `docs/errata.md` items 11, 12 (on the same paper, other formulas). None of these answers the questions below.
@@ -992,6 +992,64 @@ If a formula disagrees with ours, do not change our document: say so here and in
 - **What depends on it.** The last sentence of the note in v187 ('whether this form is printed there I have not checked'); and whether the asymptotic deserves a numbered statement of its own.
 
 - **Please read from the page images** (the Göttingen scans of Cohen and of Andrews–Dyson–Hickerson have no reliable text layer), and say for each answer whether it is from the image.
+
+- **Answer (26 Dec 2026, research session, Claude Opus 5.5).** Everything below was read **from page images** (`pdftoppm`, 85–130 dpi), and the text layer was used only to find pages. The Göttingen scans of Cohen and of Andrews–Dyson–Hickerson have no text layer at all. Zagier's *Quantum modular forms* is open access as part of the Clay volume (Clay Math. Proc. 11, *Quanta of Maths*, 2010, the whole volume at claymath.org, 8.7 MB). It is now local as `papers/Clay_cmip011_QuantaOfMaths.pdf`; the article is pp. 659–675, PDF pp. 678–694. Checks: `psi_star/literature/check_ln4_identity.py`, `check_cohen_roots.py`, `check_zagier_qmf_ex1.py`.
+
+  **Part 1. KKSW (10) does not have a proof in KKSW. It is Ramanujan's identity (4.1)_R of Andrews, *Lost Notebook IV* (Adv. Math. 53 (1984) 55–74, local `1-s2.0-0001870884900173-main.pdf`), and v46's description is that of Andrews's proof there.**
+  - **Q1.** In KKSW, the definitions are on p. 2 and (10) is on p. 11, at the start of §4:
+    - v₁(q) := Σ_{n≥0} q^{n(n+1)/2}/(−q²;q²)_n;
+    - v₃(q) := Σ_{n≥0} (−1)ⁿq^{n(n+1)/2}/(−q;q)_n² (the square is on the Pochhammer symbol, not a subscript 2n);
+    - v₄(q) := Σ_{n≥0} (−1)ⁿq^{2n²}/(−q;q²)_{2n} = 1 − q² + q³ − q⁴ + 2q⁵ + ⋯;
+    - the identity: "It is recorded in [4, (19.7.1)] that v₃(q) = v₁(−q) − 2v₄(q) + 2. (10)".
+    
+    They have no P; their v₄ = 1 − P, since the n = 0 term is 1 and the signs flip. So −2v₄ + 2 = 2P, and (10) is our statement sign for sign. Numerically (10), our form and Andrews's (4.1) all hold to 10⁻⁴⁰ at four values of q, one of them complex.
+  - **Q2. KKSW give no proof.** (10) is quoted, and used only to get the asymptotics of v₃ from those of v₁ and v₄: p. 12, p. 21 (proof of Corollary 4.8, "we use the relationship (10)"; page image not rendered for this, the quotation is from the text layer), and p. 26. The acknowledgement on p. 5 thanks Koustav Banerjee "for pointing out equations (10) and (36)". **The proof with ₁₀φ₉ transformations is Andrews's, in LN IV.**
+    - The identity is printed there, p. 70, as
+      (4.1)_R Σ_{n≥0}(−1)ⁿq^{n(n+1)/2}/((1+q)²⋯(1+qⁿ)²) = Σ_{n≥0}(−q)^{n(n+1)/2}/((1+q²)⋯(1+q^{2n})) + 2Σ_{n≥1}(−1)^{n−1}q^{2n²}/((1+q)(1+q³)⋯(1+q^{4n−1})).
+      This is **literally our v₃ = v₁(−q) + 2P**, introduced by "If we subtract identity (1.11) from (1.10) and divide the result by 2, we obtain". The subscript R means the formula is in the lost notebook (p. 57: "Actually one finds there '(1.10) + (1.11)' and '(1.10) − (1.11)'"). (1.10)_R and (1.11)_R are on p. 57 and were checked separately to 10⁻⁴⁰.
+    - Andrews's proof is in §2, pp. 57–66; the part for (1.10), (1.11) is pp. 60–66. It uses:
+      - **Lemma 1** (2.5), p. 60, a truncated-series identity in m and a, proved pp. 60–62;
+      - **Lemma 2** (2.8), p. 62, derived from Lemma 1;
+      - **three ₁₀φ₉ identities**, pp. 62–63: (2.9) and (2.10) are Bailey's (Proc. LMS 1949, (6.1) and (6.3)), and (2.11) is the case k = 3 of Andrews's generalisation of Watson's q-Whipple theorem (Andrews 1975, Theorem 4).
+    - **Proof of (1.10)**, pp. 64–65: [Andrews, *Theory of Partitions*, p. 19], then Lemma 1, then [ibid., last equation of p. 38], then (2.11), then (2.10) with a ↦ −q.
+    - **Proof of (1.11)**, pp. 65–66: p. 19, then Lemma 2, then p. 38, then (2.11), then (2.9) with q ↦ q², a = q³, r₁ = q², and b, r₂, N → ∞.
+    - The conclusion, p. 74, speaks of "the four essential separate transformations that are required in each of the proofs of (1.10) and (1.11)".
+    - So the description in v46 ("two lemmas on truncated series and three ₁₀φ₉ transformations for the other two") **is correct as a description of LN IV**, which is what v46 describes. Proving (4.1) needs both (1.10) and (1.11), so it uses all of it. **What must be corrected is the v224 note** (`docs/addendum-v224.md` line 101, "their proof, by the description in v46, uses ₁₀φ₉ transformations"):
+      - KKSW have no proof;
+      - the identity is (4.1)_R of LN IV, which is (1.10)_R − (1.11)_R, proved by Andrews with Lemmas 1 and 2 and the three ₁₀φ₉ identities (2.9)–(2.11).
+      
+      With that correction, "a second proof, without ₁₀φ₉ transformations" is accurate. I suggest citing [Andrews, LN IV, (4.1)] next to KKSW (10). `docs/errata.md` is not affected.
+  - **Q3.** KKSW say only "It is recorded in [4, (19.7.1)]". [4] in their list is **Andrews, *Ramanujan's "lost" notebook V. Euler's partition identity*, Adv. Math. 61 (1986) 156–164**, not LN IV and not Andrews–Berndt. Their [5] is Andrews–Berndt Part I, which I searched by text layer for "19.7" and for the identity, with no hit. LN V is not in `papers/`, so **I could not see what "(19.7.1)" refers to.** The label does not look like an equation number of a 9-page paper, but I have not seen LN V, so this is **not** recorded as an erratum. LN V is in Elsevier's open archive; say if it should be fetched. Neither KKSW nor LN IV mentions another proof. LN IV p. 74 adds only Askey's remark that Lemma 1 "undoubtedly follows from some quadratic transformation for basic hypergeometric series".
+  - **Q4.** Nowhere in KKSW is there a "same recursion in a lattice variable plus boundedness or maximum principle" argument (text search for recurr, maximum and bounded; the only hit is the boundedness of V_{r,b}, p. 12). The nearest relatives:
+    - LN IV **Lemma 1** is proved (pp. 60–62) by showing that both sides satisfy the same first-order recursion (2.6)/(2.7), f₀ = 1, (1 − a)f_{m+1}(a) − ((1 − q^{2m+1})/(1 − aq))f_m(aq²) = (q^{2m+2} − a)/(q²;q²)_{m+1}, and then by induction. That is an exact finite induction in the truncation index m (with a ↦ aq²), not a boundedness argument.
+    - The proofs of Zagier's Lemma (below) and of ADH's Lemma 2 are also recursion-plus-induction.
+    - No maximum principle occurs in any of the four papers.
+
+  **Part 2. Cohen's σ at roots of unity.**
+  - **Q5, conventions.** All three use the same σ and σ*:
+    - σ(q) = Σ q^{n(n+1)/2}/((1+q)⋯(1+qⁿ)) = 1 + Σ_{n≥0}(−1)ⁿq^{n+1}(1−q)⋯(1−qⁿ);
+    - σ*(q) = 2Σ_{n≥1}(−1)ⁿq^{n²}/((1−q)(1−q³)⋯(1−q^{2n−1})) = −2Σ_{n≥0}q^{n+1}(1−q²)⋯(1−q^{2n}).
+    
+    Where each defines them:
+    - **Cohen**: (1) and (2), p. 409. At a root of unity ξ = e^{2πia/c}, approached radially (q = e^{2πiτ}, τ → a/c vertically), he takes the finite sums given by the second forms of (1) and (2) at q = ξ (proof of Cor. 4.3, p. 420).
+    - **ADH**: (1.1), p. 391, first form only, with no roots of unity. Their §5, p. 404, uses Σ(−1)ⁿq^{n²}/(q;q²)_n (= σ*/2) without the name σ*.
+    - **Zagier**: (8), p. 663, defines σ and σ* at roots of unity by the second forms. His Lemma: σ(q) = −σ*(q⁻¹) for every root of unity q. Also f(x) = q^{1/24}σ(q) = −q^{1/24}σ*(q⁻¹) for x ∈ ℚ, q = e^{2πix} (10).
+    
+    So **our σ at a root of unity is theirs**, and both directions occur: Cohen's statements are for every primitive k-th root, Zagier's for every x ∈ ℚ. Our ζ = e(−1/N) is Zagier's x = −1/N, with q^{1/24} = e(−1/(24N)).
+  - **Q6.** **The exact identity behind the Lean statement is printed; the asymptotic is not.**
+    - **Cohen, Remark 4.6, p. 421** (from the image; proof "left to the reader"): both sides of (19) equal −Σ_{n=0}^{k/2−1}(1+ξ⁻¹)(1+ξ⁻²)⋯(1+ξ⁻ⁿ) if ξ is a primitive k-th root of unity with k even, and Σ_{n=0}^{(k−1)/2}(1−ξ)(1−ξ³)⋯(1−ξ^{2n−1}) if k is odd.
+    - The right side of (19), Σ_{n≥0}(ξ⁻¹−1)⋯(ξ⁻ⁿ−1), is σ(ξ⁻¹)/2: this is the rearrangement in the proof of Cor. 4.3, p. 420, Σ(−1)ⁿξ^{n+1}(1−ξ)⋯(1−ξⁿ) = 2Σ(ξ−1)⋯(ξⁿ−1) − 1, applied at ξ⁻¹.
+    - With η = ξ⁻¹ this reads **σ(η) = −2Σ_{i<k/2}(−η;η)_i for every primitive root η of even order k**. That is exactly **our Σ_{i<M}(−ζ;ζ)_i = −σ(ζ)/2**, so the step `QSeries.Identities.RootPochSum` is Cohen's Remark 4.6, a statement without proof there. Checked at all primitive roots of order ≤ 40, worst residual 8·10⁻²⁶, and at e(−1/N) for N ≤ 1024.
+    - **The size is not printed.** Cohen, p. 421, after (20), where the radial limit of φ at ξ is 4i·Im(ξ^{1/24}Σ_{n≥0}(ξ−1)⋯(ξⁿ−1)), writes: "I do not know whether (20) can be computed explicitly. I believe that it can, using the partial quotients of the continued fraction expansion of a/c, or similar quantities."
+    - Zagier prints values only at denominators ≤ 4 (p. 663: σ(1) = 2, σ(−1) = −2, σ(ω) = 2ω + 6, σ(±i) = ∓2i − 4, all correct) and the expansion σ(e^{−t}) = 2 − 2t + 5t² − (55/3)t³ + ⋯, correct to t⁶ (p. 664). He says that f "jumps around erratically" (p. 663; Figure 1 plots Re f for denominators ≤ 100).
+    - **What Zagier does print is the "Maass-form period" statement.** Proposition (11), p. 663: f(x+1) = e^{2πi/24}f(x) and (2x+1)⁻¹f(x/(2x+1)) = e^{2πi/24}f(x) + h(x), with h C^∞ on ℝ and real-analytic except at x = −1/2. That is weight 1 on Γ₀(2). It is proved by (12)–(14), pp. 664–665: f on ℍ ∪ ℍ⁻ is the Lewis–Zagier integral of the Maass form u of (7) (Cohen's φ₀, Theorem 3.1), with u(−1/(2z)) = conj u(z).
+    - Our main term of size N (= the denominator) is what weight 1 leads one to expect, but neither Zagier nor Cohen derives a main term with the phase e(∓N/48). ADH have nothing on roots of unity.
+    - **So "not found in print" may be said of the asymptotic for these three papers. It must not be said of the identity Σ_{i<M}(−ζ;ζ)_i = −σ(ζ)/2, which is Cohen's Remark 4.6 (to be cited).** In my view the asymptotic does merit a numbered statement: Cohen explicitly asked whether (20) can be computed, and ours answers the case a/c = −1/N, N even.
+    - Numerically, |σ(e(−1/N)) + √2·N·e(−N/48)| = 1.29, 1.38, 2.19, 1.64, 2.31, 1.68, 2.33, 1.69 at N = 8, 16, …, 1024 (working precision 30 + N/2 digits; at 30 digits it fails from N = 512 on).
+  - **Q7, pointers.** There are no pointers in the three papers to later work on values at roots of unity, which postdates them.
+    - Cohen: Remark 4.4 (Cor. 4.3 follows from the automorphy of φ₀) and Remark 4.5 (Gordon: Ramanujan's last letter to Hardy, on mock theta functions not being theta functions).
+    - ADH p. 406: "In a subsequent paper, H. Cohen considers a number of these questions".
+    - Zagier: Lewis–Zagier [12] (1997) and [13] (Ann. Math. 153 (2001)) for the period-function integral, and Bruggeman, *Quantum Maass forms* [3] (Fukuoka 2006, World Scientific 2007) "for a treatment of this more general case" (other Maass forms on groups commensurable with SL₂(ℤ)). Of these, Bruggeman [3] is the natural next pointer for a search request.
 
 ## Done
 
