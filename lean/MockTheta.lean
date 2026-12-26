@@ -2492,3 +2492,5 @@ public import MockTheta.N77SZ1Defs
 public import MockTheta.N77SZ1Spec
 public import MockTheta.N77YRK2
 public import MockTheta.N77YRK3
+public import MockTheta.N77ZFMRS
+public import MockTheta.N77ZC90

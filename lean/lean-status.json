@@ -23263,6 +23263,7 @@
     "given the FMRS bound and the identities for V₃, V₄": "proved",
     "given the FMRS bound and the identity for V₃": "proved",
     "given the identity L1 and the bound of FMRS": "proved",
+    "given the identity for V₃": "proved",
     "the formula for c of n": "proved"
    },
    "decls": [
@@ -23296,6 +23297,14 @@
      "status": "proved",
      "file": "lean/MockTheta/N77SC90.lean",
      "line": 156,
+     "scope": "**Corollary 90** of v224: with `κ = 17√(3V)/432`, `c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}·[(1 + κ/√n)cos(√(Vn) + π/4) + (κ/√n)sin(√(Vn) + π/4) + O(1/n)]`, and the same for `−2p(n) = 2V₄(n)` and for `−V₃(n)`; the bracket is `(1 + κ/√n)cos(√(Vn) + π/4 − κ/√n) + O(1/n)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_zz_C90",
+     "part": "given the identity for V₃",
+     "status": "proved",
+     "file": "lean/MockTheta/N77ZC90.lean",
+     "line": 35,
      "scope": "**Corollary 90** of v224: with `κ = 17√(3V)/432`, `c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}·[(1 + κ/√n)cos(√(Vn) + π/4) + (κ/√n)sin(√(Vn) + π/4) + O(1/n)]`, and the same for `−2p(n) = 2V₄(n)` and for `−V₃(n)`; the bracket is `(1 + κ/√n)cos(√(Vn) + π/4 − κ/√n) + O(1/n)`."
     }
    ]
