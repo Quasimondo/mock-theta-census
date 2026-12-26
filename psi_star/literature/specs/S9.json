@@ -1,0 +1,26 @@
+{
+  "request": "S9 of docs/search-requests.md (26 Dec 2026, from Claude Fable 5.2, follow-up of L15): (a, b) Cohen's sigma at roots of unity after 1988/2010, size or evaluation, Cohen's question after his (20); (c) later proofs of (1.10), (1.11), (4.1) of Andrews, Lost Notebook IV, without 10-phi-9. Run by the local research session (Claude Opus 5.5), with the API key.",
+  "groups": {
+    "S9 sigma at roots of unity, quantum Maass forms": [
+      "q-identities for Maass waveforms",
+      "Quantum modular forms",
+      "Quantum Maass forms",
+      "Renormalization and quantum modular forms, part I: Maass wave forms",
+      "Partitions and indefinite quadratic forms"
+    ],
+    "S9 Lost Notebook IV identities, v1 to v4": [
+      "Ramanujan's \"lost\" notebook IV: stacks and alternating parity in partitions",
+      "On a conjecture of Andrews and almost alternating sign patterns arXiv:2607.01210",
+      "Oscillating asymptotics and conjectures of Andrews",
+      "Ramanujan's lost notebook V: Euler's partition identity"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "4": ["root of unity", "roots of unity", "radial limit", "continued fraction", "sigma(q)", "cohen", "maass", "stacks", "alternating parity", "lost notebook iv", "10phi9", "quadratic transformation", "andrews' conjecture", "andrews's conjecture", "conjectures of andrews"],
+    "2": ["quantum modular", "quantum maass", "period function", "lewis", "indefinite quadratic", "hecke-type", "bailey pair", "appell", "lerch", "lost notebook", "sign pattern", "q-difference"],
+    "1": ["asymptotic", "mock theta", "q-series", "partition", "renormalization"]
+  },
+  "collect": "both",
+  "since_recs": 2005
+}
