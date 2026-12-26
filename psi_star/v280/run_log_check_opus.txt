@@ -1,0 +1,32 @@
+ok   P387 patch J-half : max of exponent/|w| <= -kappa = -0.030 on all blocks (grid)  min decay 0.041505 at ('left_blocks', 'bentL', 161.0, (-0.09027959576718825-1.7226373069465637j))
+ok   P387 patch JI-half: max of exponent/|w| <= -kappa = -0.025 on all blocks (grid)  min decay 0.032571 at ('right_blocks', 'bentR', -16.0, (-0.003287456463598626-2.108950631919746j))
+ok   P387 patch J-1    : max of exponent/|w| <= -kappa = -0.020 on all blocks (grid)  min decay 0.022227 at ('left_blocks', 'tail', -72.5, -147.0, 10.0)
+ok   P387 patch J-2    : max of exponent/|w| <= -kappa = -0.025 on all blocks (grid)  min decay 0.035832 at ('left_blocks', 'straight_L', 40.0, 78.0, 0.0022468927315381295)
+ok   P387 patch J-3    : max of exponent/|w| <= -kappa = -0.025 on all blocks (grid)  min decay 0.078153 at ('left_blocks', 'straight_L', 58.0, 114.0, 0.0022468927315381295)
+ok   P387 patch J-4    : max of exponent/|w| <= -kappa = -0.025 on all blocks (grid)  min decay 0.092037 at ('right_blocks', 'straight_R', -68.5, -139.0, 0.0022468927315381295)
+ok   P387 patch J-5    : max of exponent/|w| <= -kappa = -0.025 on all blocks (grid)  min decay 0.123228 at ('right_blocks', 'straight_R', -40.5, -83.0, 0.0022468927315381295)
+ok   P387 patch J-6    : max of exponent/|w| <= -kappa = -0.025 on all blocks (grid)  min decay 0.042374 at ('right_blocks', 'straight_R', 3.5, 5.0, 0.0022468927315381295)
+ok   P387 patch JI-1   : max of exponent/|w| <= -kappa = -0.025 on all blocks (grid)  min decay 0.043520 at ('right_blocks', 'bentR', -30.0, (-0.7749199742549309-1.6246535118297494j))
+ok   P387 patch JI-2   : max of exponent/|w| <= -kappa = -0.025 on all blocks (grid)  min decay 0.030377 at ('right_blocks', 'bentR', -23.0, (-0.6511363089143136-1.8910371511986335j))
+ok   P387 patch JI-3   : max of exponent/|w| <= -kappa = -0.025 on all blocks (grid)  min decay 0.064547 at ('right_blocks', 'bentR', -18.0, (-0.2871534875611608-2.01218086844507j))
+ok   P387 patch JI-4   : max of exponent/|w| <= -kappa = -0.020 on all blocks (grid)  min decay 0.024522 at ('right_blocks', 'straight_R', 86.5, -0.5, 3.699501126672042)
+ok   patch J-half : eps-sector [-164, 161] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch JI-half: eps-sector [-16, 169.5] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch J-1    : eps-sector [-169, 42] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch J-2    : eps-sector [-167, 78] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch J-3    : eps-sector [-164, 114] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch J-4    : eps-sector [-156, 138] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch J-5    : eps-sector [-128, 154] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch J-6    : eps-sector [-84, 162] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch JI-1   : eps-sector [-30, 164] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch JI-2   : eps-sector [-23, 166] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch JI-3   : eps-sector [-18, 167] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   patch JI-4   : eps-sector [-13, 168.5] covered on both sides with overlaps >= 0.5 deg; Borel interval [eps_-, eps_+ - 180]
+ok   arg xi_ker(a) lies above every J-interval and below every (J - I)-interval  J-half: -19 < -17.15; JI-half: -16 > -17.15; J-1: -138 < -130.52; J-2: -102 < -94.17; J-3: -66 < -54.84; J-4: -42 < -29.72; J-5: -26 < -9.71; J-6: -18 < -2.86; JI-1: -30 > -70.49; JI-2: -23 > -35.91; JI-3: -18 > -21.40; JI-4: -13 > -14.14
+ok   Theorem 317 (2): the stated theta_+ = -12 on [0.35, 0.55] is NOT in a (J - I)-interval for a in [0.35, 0.42) (correction: -13); all other choices are covered  not covered: [('theta_+', -12, 0.35), ('theta_+', -12, 0.352), ('theta_+', -12, 0.418)] ... (JI-3 = [0.28, 0.44] has [-18, -13], JI-4 starts at a = 0.42)
+ok   with theta_+ = -13 on [0.35, 0.55] every a is covered
+ok   sup |H(s)| e^{kappa|s|} on the bent-left, eps = 160, a = 1/2, H, |t| = 0.2, 0.1, bounded uniformly  0.9047, 0.9001
+ok   sup |H(s)| e^{kappa|s|} on the bent-right, eps = -15, a = 1/2, H~, |t| = 0.2, 0.1, bounded uniformly  0.9848, 0.9848
+ok   sup |H(s)| e^{kappa|s|} on the bent-right, eps = -12, a = 0.54, H~ (psi_R = -20), |t| = 0.2, 0.1, bounded uniformly  0.9882, 0.9885
+ok   section 6 item 2: arg xi_ker(a) < -132 deg holds only for a <= 0.048, not on all of (0, 0.05) (arg xi_ker(0.05) = -130.52 deg)
+all pass

@@ -17,3 +17,7 @@ python certify_borel.py --bits 64 --negative-test
 python certify_borel.py --bits 128 --no-write
 python verify_stokes_borel.py
 ```
+
+## Independent check
+
+Claude Opus 5.5, 26 Dec 2026: `check_v280_opus.py` (own code; only the block parameters are read from `certificate.json`), log `run_log_check_opus.txt`, all pass. It recomputes the exponents of Lemma P387 on a dense grid for all 12 patches, the sector coverage and the Borel intervals, the position of every patch relative to arg ξ_ker(a), the choices (θ₋, θ₊) of Theorem 317 (2), and sup |H(s)| e^{κ|s|} with its own Φ_b on three bent contours. Correction: θ₊ = −13° (not −12°) on [0.35, 0.55] in Theorem 317 (2), and < −130.5° (not < −132°) in §6 item 2; see the note at the top of the addendum.
