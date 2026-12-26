@@ -16835,6 +16835,7 @@
    "label": "M77",
    "status": "partial",
    "parts": {
+    "c except the fit and the decimal value of Im λ_σ": "proved",
     "the golden and Weeks saddles, their constants and G at φ": "proved",
     "the identity for G at the golden ratio": "proved"
    },
@@ -16846,6 +16847,14 @@
      "file": "lean/MockTheta/N75FObs.lean",
      "line": 80,
      "scope": "Scope: `G(φ) = −2i/(φ³√((1 + s)(3 + s)))` as in the text, `C` the constant of d1152 at `q = 1` of v182: the identity `2πi·G(φ) = 4C/φ⁴`. Not formalised: the fit of `T₃`, the saddle constants `G(−1/φ)`, `G(φ)` as coefficients of `φ(−1/N)`, and the interpretation. [formalises: v188 Observation M77 (the identity for G at the golden ratio)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_d9_obsM77c",
+     "part": "c except the fit and the decimal value of Im λ_σ",
+     "status": "proved",
+     "file": "lean/MockTheta/N77D9M77c.lean",
+     "line": 594,
+     "scope": "**v188 Observation M77 (c)**: the two saddles of volume `0` of d3711. For the real root `s` of `s³ + s² + 2s + 1` (`−0.569840290998054 < s < −0.569840290998053`, unique) and `x₁ = s/2 + i(1 + 3s²/4)^{1/2}`, `x₂ = x̄₁` (`x₁ = −0.28492 + 1.11514i`): (1) `x₁`, `x₂` are roots of `x⁶ + x⁵ + 2x⁴ + 2x³ + 2x² + 2x + 1` and solve `x₁³ = x₂(1 + x₁)`, `x₂³ = x₁(1 + x₂)`; (2) with `ℓ₁ = Log x₁ − 2πi`, `ℓ₂ = Log x₂` (`−2π < Im ℓ₁ < −π < Im ℓ₂ < 0`, `ρ = (1, 0)`), the saddle equations of Lemma P178 of v184 hold with `m = −2`, `n = 0`; (3) `Re λ_σ = 0` (volume `0`), and the exchanged saddle `(x₂, x₁)` (`m = 0`, `n = −2`, `ρ = (0, 1)`) has the same `λ` and `G`; (4) the eigenvalues `A`, `B > 0` of `H` (`det(H − μ) = (A − μ)(B − μ)`), `5.199765 < det H < 5.199766`; (5) `G_σ = 2i/(6s² − 2s + 9)^{1/2}` with `0.57524516851 < G_σ/i < 0.57524516852` and `2.30098 < 4G_σ/i < 2.30099`; (6) the formula of Observation M63 of v184 at `h = 1`, `X = N`, `η = e(N/2)`: at odd `N` (`η = −1`) both saddles have `Ω_σ(−1) = 2` and their terms sum to `4G_σNe^{λ_σN}`; at even `N` (`η = 1`) `Ω♭_σ(1) = 0` for both, so the term is `0` whatever `λ♭`, `G♭`; and `2G_σNe^{λ_σN} − 2G_σNe^{(λ_σ+iπ)N} = (1 − (−1)^N)·2G_σNe^{λ_σN}`."
     },
     {
      "name": "MockTheta.N77.n77_ll_obsM77",
