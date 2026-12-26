@@ -31730,6 +31730,43 @@
    ]
   },
   {
+   "id": "Corollary 143",
+   "v": 276,
+   "kind": "Corollary",
+   "label": "143",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_m9_cor143_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9C143.lean",
+     "line": 43,
+     "scope": "**v276 Corollary 143 (1)**: for every fixed `a ∈ (0, 1)` there are `A, B, X₀ > 0` with `|iPe^{−πia}J(a/b) − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)ᴷ` for all real `X ≥ X₀` and all `K`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_cor143_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9C143.lean",
+     "line": 63,
+     "scope": "**v276 Corollary 143 (2)**: with `T_K = Σ_{k<K} c_k(z)tᵏ`, `t = −2πi/X`: for `a₁ < γ₀` there are `A, B, X₀` such that for `0 < a ≤ a₁`, all `K`, `|F − Π(1 + ρ₊) − iPe^{−πia}I(a/b) − T_K| ≤ A·K!·(B/X)ᴷ` (`X = 2M ≥ X₀`) and `|S_X − Π(1 + ρ₊) − iPe^{−πia}I(a/b) − (1 − 2z^X)T_K| ≤ A·K!·(B/X)ᴷ` (odd `X ≥ X₀`); and there are `A, B, X₀` such that for `0.15 ≤ a < 1`, all `K`, `|F − Π(1 + ρ₁) − E − T_K| ≤ A·K!·(B/X)ᴷ` (`X = 2M ≥ X₀`) and `|S_X − Π(1 + ρ₁) − E − (1 − 2z^X)T_K| ≤ A·K!·(B/X)ᴷ` (odd `X ≥ X₀`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_cor143",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9C143.lean",
+     "line": 172,
+     "scope": "**v276 Corollary 143**: parts (1) and (2) (`n77_m9_cor143_one`, `n77_m9_cor143_two`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P375",
    "v": 276,
    "kind": "Lemma",
@@ -31773,6 +31810,64 @@
      "file": "lean/MockTheta/N77M9P376.lean",
      "line": 616,
      "scope": "**v276 Lemma P376**: with `τ_{n,k} = [tᵏ]τₙ(t)`, `τₙ(t) = q^{n²+n}/(2(−q; q)ₙ)`, `q = e^{−t}`: (1) for every `k` the series `c̃_k(z) = Σ_{n≥0} (−z^{−n−1})·τ_{n,k}` converges absolutely for `|z| > ½` and defines a holomorphic function there; (2) `c̃_k(z) = c_k(z)` for `|z| > ½`, where `c_k` is the coefficient of `tᵏ` in the trivial series `𝓕(z; t)` of v33 §4, and `|c_k(z)| ≤ A₀·k!·B₀ᵏ` for `|z| = 1` (indeed `|z| ≥ 1`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 307",
+   "v": 276,
+   "kind": "Theorem",
+   "label": "307",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3 on blocks with |α| ≤ 70°, given Lemma P377": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_m9_thm307_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9T307.lean",
+     "line": 249,
+     "scope": "**v276 Theorem 307 (1)**: for every `0 < a₁` there are `A, B, X₀ > 0` with `|i·P·e^{−πia}·J(a/b) − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)ᴷ` for all `a ∈ [a₁, 1]`, real `X ≥ X₀` and `K ≥ 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_thm307_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9T307.lean",
+     "line": 294,
+     "scope": "**v276 Theorem 307 (2)**: for every `a₁ < γ₀ = log 2/(2π)` there are `A, B, X₀ > 0` with `|i·P·e^{−πia}·(J(a/b) − I(a/b)) − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)ᴷ` for all `a ∈ [0, a₁]`, real `X ≥ X₀` and `K ≥ 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_thm307_three",
+     "part": "3 on blocks with |α| ≤ 70°, given Lemma P377",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9T307C.lean",
+     "line": 95,
+     "scope": "**v276 Theorem 307 (3)** on blocks: there are `A, B, t₀ > 0`, depending only on `C_U` and `κ`, such that for every real `a`, every `x` in the cut plane with `|x| ≤ ¼`, `0 < |t| ≤ t₀`, and every admissible contour `Γ_γ` with `|α| ≤ 70°` on which `|H_a(s)| ≤ C_U·e^{−κ|s|}` (resp. `|H̃_a(s)| ≤ C_U·e^{−κ|s|}`), `F = e^{t/8}∫_Γ H_a` (resp. `e^{t/8}∫_Γ H̃_a`) satisfies `|F − Σ_{k<K} c_k(z)tᵏ| ≤ A·K!·(B|t|)ᴷ` for all `K ≥ 0`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 308",
+   "v": 276,
+   "kind": "Theorem",
+   "label": "308",
+   "status": "partial",
+   "parts": {
+    "1, 2 and the jump identity of 3, given Lemma P377": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_m9_thm308",
+     "part": "1, 2 and the jump identity of 3, given Lemma P377",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9T308.lean",
+     "line": 122,
+     "scope": "**v276 Theorem 308** (parts (1), (2) and the jump identity of (3)), on patches given by Lemma P377 (3):"
     }
    ]
   },
