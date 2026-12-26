@@ -1,0 +1,73 @@
+=== CHECK 1: Lemma P382 (Phi_b strip vs product, Lemma F, Lemma S at 70, 80, 85 deg) ===
+  Strip integral vs product formula at 70, 80, 85 deg: max rel err = 4.328e-30
+  Lemma F at eps=70.0 deg (|x|=1/40, 1/80, 1/160): max C1 = [0.3496, 0.3481, 0.3472]
+  Lemma F at eps=80.0 deg (|x|=1/40, 1/80, 1/160): max C1 = [0.3498, 0.3481, 0.3473]
+  Lemma F at eps=85.0 deg (|x|=1/40, 1/80, 1/160): max C1 = [0.538, 0.3482, 0.3473]
+  Lemma S (K=2) at eps=70.0 deg: rem/|t|^3 = [0.00051, 0.00051, 0.00051]
+  Lemma S (K=2) at eps=80.0 deg: rem/|t|^3 = [0.00051, 0.00051, 0.00051]
+  Lemma S (K=2) at eps=85.0 deg: rem/|t|^3 = [0.00051, 0.00051, 0.00051]
+  CHECK 1 PASSED.
+
+=== CHECK 2: Theorem 313 (K = T_ker at 75-85 deg, lower-edge bound on [1/2, 1], r_g vs r_k) ===
+  Thm 313(1) a=0.03, eps=75.0: (K/T_ker-1)/t @ 1/40=0.0167-0.0023j, @ 1/80=0.0167-0.0023j, halving=2.002
+  Thm 313(1) a=0.08, eps=85.0: (K/T_ker-1)/t @ 1/40=0.0169-0.0063j, @ 1/80=0.0169-0.0064j, halving=1.997
+  Thm 313(1) a=0.30, eps=80.0: (K/T_ker-1)/t @ 1/40=0.0248-0.0304j, @ 1/80=0.0252-0.0309j, halving=1.965
+  Thm 313(1) a=0.70, eps=85.0: (K/T_ker-1)/t @ 1/40=0.0655+0.0338j, @ 1/80=0.0635+0.0339j, halving=2.046
+  Thm 313(2) lower-edge inequalities on [0.5, 1] x [-15, 15]: min Im V_a = -3.000e-13, max Re excess = -8.626e-01
+  Thm 313(2) a=1.00, eps=10.0: quad vs Prop M rel err = 5.22e-15, |K|/bound = 5.229e-02
+  Thm 313(2) a=1.00, eps=25.0: quad vs Prop M rel err = 1.76e-14, |K|/bound = 1.719e-02
+  Thm 313(2) a=1.00, eps=80.0: quad vs Prop M rel err = 3.14e-14, |K|/bound = 7.797e-04
+  Thm 313(3) endpoints: pi^2/60 err=2.8e-17, -71pi^2/60 err=1.8e-15, overlap count=0
+  CHECK 2 PASSED.
+
+=== CHECK 3: Lemma P383 & Theorem 314(1) (5-piece pure-paper contour for a in (0, 0.14]) ===
+  At a=0.14: r0=0.4461623807, pi-eta0=0.2452715266, r_top=0.021339635
+  rat_top=0.54973601 < 1/sqrt(3)=0.57735027, rat_bot=0.43967656 < 1/sqrt(3)
+  5-piece C_{a,eps} at a=0.0001 (eps=0..85 deg): min Im(e^{-i eps}D)/m = +9.51277e-05
+  5-piece C_{a,eps} at a=0.0050 (eps=0..85 deg): min Im(e^{-i eps}D)/m = +4.74369e-03
+  5-piece C_{a,eps} at a=0.0200 (eps=0..85 deg): min Im(e^{-i eps}D)/m = +1.88146e-02
+  5-piece C_{a,eps} at a=0.0500 (eps=0..85 deg): min Im(e^{-i eps}D)/m = +4.61814e-02
+  5-piece C_{a,eps} at a=0.1000 (eps=0..85 deg): min Im(e^{-i eps}D)/m = +8.91936e-02
+  5-piece C_{a,eps} at a=0.1400 (eps=0..85 deg): min Im(e^{-i eps}D)/m = +1.20918e-01
+  Thm 314(1) a=0.005, eps=70.0: (G/T_grow-1)/t @ 1/40=0.1859-0.0019j, @ 1/80=0.1845-0.0013j, halving=2.014
+  Thm 314(1) a=0.020, eps=25.0: (G/T_grow-1)/t @ 1/40=0.1843-0.0060j, @ 1/80=0.1840-0.0048j, halving=2.004
+  Thm 314(1) a=0.020, eps=85.0: (G/T_grow-1)/t @ 1/40=0.1872-0.0038j, @ 1/80=0.1849-0.0035j, halving=2.026
+  Thm 314(1) a=0.040, eps=15.0: (G/T_grow-1)/t @ 1/40=0.1842-0.0096j, @ 1/80=0.1843-0.0085j, halving=2.000
+  Thm 314(1) a=0.120, eps=75.0: (G/T_grow-1)/t @ 1/40=0.1927-0.0222j, @ 1/80=0.1913-0.0211j, halving=2.016
+  CHECK 3 PASSED.
+
+=== CHECK 4: Lemma P384 & Theorem 314(2) (Symbolic identities & horizontal line on [0.14, 1] x [60, 90)) ===
+  p1(37/20 + t): all 9 coeffs > 0 (min = 12.00)
+  p2 Bernstein on [1, 37/20]: all 6 coeffs > 0 (min = 1.8354)
+  Exact SOS identities for p3 (h(1) > 0) and p4 (h'(1) > 0): EXACT 0 difference.
+  Cassini identity |Z(lam)|^2 = lam^2 (lam + (1-lam) x (1 - lam x)): EXACT 0 difference.
+  f_{60}(lam_1(0.14)) = -0.01196330876580985 < 0
+  Horizontal line on [0.14, 1.00]: min Im(e^{-i 60}D)/m = +0.2401, min (-Re D)/m = +0.6345
+  Thm 314(2) a=0.15, eps=65.0: (G/T_grow-1)/t @ 1/40=0.1963-0.0276j, @ 1/80=0.1950-0.0260j, halving=2.015
+  Thm 314(2) a=0.35, eps=75.0: (G/T_grow-1)/t @ 1/40=0.2528-0.0281j, @ 1/80=0.2481-0.0275j, halving=2.038
+  Thm 314(2) a=0.50, eps=85.0: (G/T_grow-1)/t @ 1/40=0.2517+0.0379j, @ 1/80=0.2510+0.0351j, halving=2.008
+  Thm 314(2) a=0.85, eps=80.0: (G/T_grow-1)/t @ 1/40=0.1868+0.0123j, @ 1/80=0.1856+0.0125j, halving=2.014
+  Thm 314(2) a=0.98, eps=75.0: (G/T_grow-1)/t @ 1/40=0.1859+0.0009j, @ 1/80=0.1846+0.0012j, halving=2.014
+  Thm 314(2) a=1.00, eps=85.0: (G/T_grow-1)/t @ 1/40=0.1860-0.0002j, @ 1/80=0.1847-0.0001j, halving=2.014
+  CHECK 4 PASSED.
+
+=== CHECK 5: Lemma P385 (block A-2 on (0, 0.16]) & Corollary 147 (direct q-series F(z; q)) ===
+  Lemma P385 (block A-2, gamma=83 deg, a in (0, 0.16]): left margin = +0.07775, right margin = +0.56546
+  a=0.01, eps=15.0 (small a, low eps              ): |F|=7.20e+00, err/(|x|*scale) = 2.149 -> 1.849, K=3 rel=1.54e-02
+  a=0.01, eps=80.0 (small a, high eps (T_ker grows)): |F|=3.89e+01, err/(|x|*scale) = 0.867 -> 0.361, K=3 rel=2.49e-03
+  a=0.03, eps=35.0 (small a, mid eps              ): |F|=7.24e+00, err/(|x|*scale) = 1.959 -> 1.686, K=3 rel=1.33e-02
+  a=0.03, eps=85.0 (small a, 85 deg (T_ker grows) ): |F|=3.38e+01, err/(|x|*scale) = 0.849 -> 0.308, K=3 rel=8.94e-04
+  a=0.96, eps=15.0 (near z=1, eps < 40 deg        ): |F|=3.80e+01, err/(|x|*scale) = 1.804 -> 1.345, K=3 rel=1.37e-02
+  a=0.99, eps=20.0 (near z=1, eps < 40 deg        ): |F|=1.63e+01, err/(|x|*scale) = 2.165 -> 1.176, K=3 rel=9.04e-03
+  a=1.00, eps=15.0 (z=1, eps=15 deg               ): |F|=1.00e+01, err/(|x|*scale) = 2.386 -> 1.058, K=3 rel=1.54e-02
+  a=1.00, eps=30.0 (z=1, eps=30 deg               ): |F|=1.60e+01, err/(|x|*scale) = 2.094 -> 1.050, K=3 rel=9.81e-03
+  a=0.12, eps=75.0 (gap a=0.12, 75 deg            ): |F|=9.37e-01, err/(|x|*scale) = 1.952 -> 3.104, K=3 rel=5.55e-03
+  a=0.25, eps=80.0 (mid a, 80 deg                 ): |F|=4.67e-01, err/(|x|*scale) = 2.298 -> 1.811, K=3 rel=3.63e-04
+  a=0.50, eps=75.0 (a=1/2, 75 deg                 ): |F|=3.42e-01, err/(|x|*scale) = 0.729 -> 0.713, K=3 rel=5.02e-06
+  a=0.50, eps=85.0 (a=1/2, 85 deg                 ): |F|=3.42e-01, err/(|x|*scale) = 0.730 -> 0.714, K=3 rel=5.02e-06
+  a=0.85, eps=80.0 (high a, 80 deg                ): |F|=1.51e+00, err/(|x|*scale) = 1.781 -> 1.086, K=3 rel=1.07e-02
+  a=1.00, eps=85.0 (z=1, 85 deg                   ): |F|=4.31e+01, err/(|x|*scale) = 1.830 -> 1.396, K=3 rel=1.60e-02
+  a=0.12, eps=75.0 at |x|=1/400 (two-term check): |T_ker|=2.735e-03, |F - c0|/|x|=7.082 (2pi|c1|=6.265), |F - c0 - c1*t|=2.251e-03
+  CHECK 5 PASSED.
+
+ALL 5 CHECKS PASSED in 10.53 s.
