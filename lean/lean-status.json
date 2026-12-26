@@ -24682,7 +24682,7 @@
    "v": 231,
    "kind": "Observation",
    "label": "M96",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b at α = 0": "proved",
@@ -24706,6 +24706,14 @@
      "scope": "**v231 Observation M96 (b)**: at `m = 1`, `F/𝔏 − 1 = c₁(α)t + O(t²)` with `c₁ = (1 + w)(20w² + 9w + 2)/(12(1 + 2w)³)`, `𝔏 = (2π/(tβ))^{1/2}e^{V_α(X*)/t}𝔤(y)A` the leading term of Theorem 241 (a), for every `|α| < a₀` (where `Φ* > 0`); at `α = 0` this is `n77_rr_m96_b` (`F = ψ₁`, `c₁ = 11/60`, and `c₁(w) = 11/60` at `w² + w = 1`); and `c₁ = 0.1834135 − 0.0039761i`, `0.1836155 − 0.0072985i`, `0.1836915 − 0.0081635i` (to `10⁻⁷`) at `α = 0.05, 0.09, 0.1`, with `|c₁| = 0.18345…, 0.18376…, 0.18387…`."
     },
     {
+     "name": "MockTheta.N77.n77_c9_obsM96",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77C9M96.lean",
+     "line": 37,
+     "scope": "**v231 Observation M96**. (a) For odd `m`, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, `y^m = 1/φ`: `A(h/m; 1) = 0` iff `5 ∣ m` and `h ≡ ±2 (mod 5)`, `|A| ≥ 0.852` otherwise, `0.852 < |A| < 0.853` at `m = 3`. (b) At `m = 1`: `F/𝔏 − 1 = c₁(α)t + O(t²)` for every `|α| ≤ 1/10` (inside the range `|α| < a₀`, `0.1073658418 < a₀ < 0.1073658419`), with `c₁ = 11/60` at `α = 0` (where `F = ψ₁`) and `|c₁| = 0.18345…, 0.18376…, 0.18387…` at `α = 0.05, 0.09, 0.1`."
+    },
+    {
      "name": "MockTheta.N77.n77_rr_m96_b",
      "part": "b at α = 0",
      "status": "proved",
@@ -24713,10 +24721,6 @@
      "line": 98,
      "scope": "**v231 Observation M96 (b) at `α = 0`**: at `m = 1`, `z = 1` (`F = ψ₁`), `F/𝔏 − 1 = (11/60)t + O(t²)` as `t → 0⁺`; more precisely `|F/𝔏 − e^{11t/60}| ≤ Ct^{1/2}e^{−π²/(60t)}`, so every coefficient of the expansion in `t` is that of `e^{11t/60}`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
