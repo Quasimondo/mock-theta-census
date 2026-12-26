@@ -31728,6 +31728,42 @@
      "scope": "**v275 Theorem 306**: parts (i)–(iv) (`n77_oo_T306_i`, `n77_oo_T306_ii`, `n77_oo_T306_iii`, `n77_oo_T306_iv`, with their scopes). [formalises: v275 Theorem 306]"
     }
    ]
+  },
+  {
+   "id": "Lemma P381",
+   "v": 278,
+   "kind": "Lemma",
+   "label": "P381",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_o9_p381",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77O9P381.lean",
+     "line": 169,
+     "scope": "**v278 Lemma P381.** Let `h ≥ 2`, `p₀` a primitive `2h`-th root of unity, `ℓ` a prime divisor of `h`, `h = ℓ^a r` with `ℓ ∤ r`, and `𝔓 ⊂ ℤ̄` a prime ideal containing `ℓ`. (1) `ℓ = 2` (`r` odd), `p₀ = p_{2^{a+1}}p_r`: `𝒲̃_{[h]}(T; p₀) ≡ 𝒲_{[r]}(T; p_r)`; (2) `ℓ ≥ 3`, `p₀ = p_{ℓ^a}p_{2r}`: `𝒲̃_{[h]}(T; p₀) ≡ 𝒲̃_{[r]}(T; p_{2r})(1 + 2T^r)^{ℓ^a−1}`; both coefficient by coefficient modulo `𝔓`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 312",
+   "v": 278,
+   "kind": "Theorem",
+   "label": "312",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_o9_t312",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77O9T312.lean",
+     "line": 560,
+     "scope": "**v278 Theorem 312.** Let `h ≥ 2`. Each of the following implies `𝒲̃_{[h]}(T; p₀) ≠ 0` for every `|T| = 1` and every primitive `2h`-th root of unity `p₀`: (1) a prime `q` and a primitive `2h`-th root `ρ_q ∈ 𝔽_q` with `gcd(Ã_h(T; ρ_q), B̃_h(T; ρ_q⁻¹)) = 1` in `𝔽_q[T]`; (2) `h = 2^a r` (`a ≥ 1`, `r` odd) with `2 ∤ N_r`, or `R_r ∉ 𝔓` for some prime ideal `𝔓 ∣ 2`; (3) `h = ℓ^a r` (`a ≥ 1`, `ℓ ≥ 5` prime, `ℓ ∤ r`) with `ℓ ∤ Ñ_r M̃_r`."
+    }
+   ]
   }
  ]
 }
