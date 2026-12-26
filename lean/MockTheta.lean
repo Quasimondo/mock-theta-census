@@ -2846,3 +2846,7 @@ public import MockTheta.N77S9P390E9
 public import MockTheta.N77S9P390
 public import MockTheta.N77S9P390M
 public import MockTheta.N77S9T320
+public import MockTheta.N77R10Rates
+public import MockTheta.N77R10Exp
+public import MockTheta.N77R10Beta
+public import MockTheta.N77R10Thm318

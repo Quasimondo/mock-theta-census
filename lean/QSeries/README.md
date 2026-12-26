@@ -1078,6 +1078,16 @@ RogersRamanujan, never `MockTheta`.
 - `AltGaussRate.lean`: `2∑_{j≥0}(−1)^j e^{−x(Aj² + Bj + C)} = 1 + O(|x|)` in every sector
   (`onePlusO_alt_gauss`), via one Euler summation step with third-derivative bounds.
 - `SinPiSeven.lean`: `sin(π/7) sin(2π/7) sin(3π/7) = √7/8` (`sin_pi_div_seven_mul`).
+- `QPochhammerDissect.lean`: `K`-dissection `(a; q)_∞ = ∏_{j<K}(aq^j; q^K)_∞`
+  (`qPochhammerInf_dissect`) and its finite form `(a; q)_{Kn} = ∏_{j<K}(aq^j; q^K)_n`.
+- `CuspRate.lean`: `CuspRate f x b`, i.e. `log‖f(t)‖ = x·Re(1/t) + b·log‖t‖ + O(1)` (and `f ≠ 0`)
+  as `t → 0` in every sector `κ‖t‖ ≤ Re t`; closed under products, quotients, powers, `n`-th roots
+  (`CuspRate.of_pow`), cancellation (`CuspRate.cancel_right`) and `t ↦ λt`; contains constants,
+  `1 + O(|t|)` functions, `e^{c/t}`, `t`, `1 − e^{−λt}` and `1 − ζe^{−t}` (`ζ ≠ 1`).
+- `AbelExpBound.lean`: `‖e^{−at} − e^{−bt}‖ ≤ (‖t‖/Re t)(e^{−a Re t} − e^{−b Re t})`; Abel
+  summation `‖Σ_j χ(j)e^{−f(j)t}‖ ≤ B‖t‖/Re t` for partial sums of `χ` bounded by `B` and `f`
+  nondecreasing (`norm_tsum_mul_cexp_le`); antiperiodic `χ(j + m) = −χ(j)` have partial sums
+  `≤ 2m` (`norm_sum_range_le_of_antiperiodic`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -1308,6 +1318,17 @@ RogersRamanujan, never `MockTheta`.
   `(−q^c; q)_∞(−q^{1−c}; q)_∞` with their exact exponential factors (`pairPlus_S`,
   `pairMinus_S`), and the same in the cusp variable `q = e^{−lt}`, `Re t > 0` (`pairPlus_t`,
   `pairMinus_t`, `weberOne_t`, `weber_t`, `eta_t`).
+- `BernTwoSum.lean`: `B₂(u) = u² − u + 1/6` (`bernTwo`): `Σ_{r<n}B₂((r + s)/n) = B₂(s)/n`, the
+  distribution relation `Σ_{i<n}B₂({w + i/n}) = B₂({nw})/n` (`sum_bernTwo_fract`) and
+  `Σ_{j<k}B₂({(u + vj)/k}) = (g²/k)B₂({u/g})`, `g = gcd(v, k)`
+  (`sum_bernTwo_fract_progression`).
+- `CuspPair.lean`: rates at every rational cusp `q = e(h/k)e^{−t}` (`cuspQ`): the twisted theta
+  pair `(e(θ)e^{−cλt}; e^{−λt})_∞(e(−θ)e^{−(1−c)λt}; e^{−λt})_∞` in dual form (`pairTwist_t`,
+  from `pairPlus_S` at complex `c + θ/σ`) with rate `(−2π²B₂(θ)/λ, 0)` (`cuspRate_pairTwist`);
+  `(qⁿ; q^L)_∞(q^{L−n}; q^L)_∞` (`cuspRate_cuspPair`), `(q; q)_∞` with rate
+  `(−π²gcd(h, k)²/(6k²), −1/2)` (`cuspRate_euler`), `η` (`cuspRate_eta`) and
+  `(q^a; q^M)_∞(q^{M−a}; q^M)_∞` with rate `(−2π²g²B₂({ha/g})/(Mk²), 0)`, `g = gcd(hM, k)`
+  (`cuspRate_pairProd`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

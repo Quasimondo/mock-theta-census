@@ -32564,13 +32564,30 @@
    "v": 281,
    "kind": "Theorem",
    "label": "318",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
+    "2": "proved",
     "2, eta-quotient forms": "proved",
     "2a and 2b at k = 2": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_r10_thm318_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R10Thm318.lean",
+     "line": 155,
+     "scope": "**v281 Theorem 318 (2) at every rational cusp.** Let `p = e(h/k)e^{−t}` (`cuspQ h k t`, `t = t_{v115}`), `gcd(h, k) = 1`, and write `U = π²/(6k²)`. `CuspRate f x b` means `log‖f(t)‖ = x·Re(1/t) + b·log‖t‖ + O(1)` (and `f ≠ 0`) as `t → 0` in every sector `κ‖t‖ ≤ Re t` (i.e. `|arg t| ≤ α₀ < π/2`; `Re(1/t) = cos α/|t|`). * (a) even `k`: `ℋ(−1/p)` has rate `(U, 0)`, and `‖β₋(p)‖ ≤ 4k/κ` on the whole sector; * (b) even `k`: `α₊ℋ(+1)`, `β₊ℋ(+1/p)` have rates `(xU, −1/2)` with `x = (5/7, −43/7)` (`k ≡ 2 (4)`, `7 ∤ k`), `(−43/7, 5/7)` (`k ≡ 0 (4)`, `7 ∤ k`), and for `7 ∣ k`: `(5/7, −163/7)`, `(−235/7, −67/7)`, `(−43/7, −43/7)` (`k ≡ 2 (4)`, `h ≡ ±2, ±1, ±3 (7)`) and `(−163/7, 5/7)`, `(−67/7, −235/7)`, `(−43/7, −43/7)` (`k ≡ 0 (4)`, same order); * (c) odd `k ≥ 3`: `ℋ(−1/p)` has rate `(−U/2, 0)` (and both plus terms `(5U/7, −1/2)` if `7 ∤ k`); `k = 1`: `ℋ(−1/p)` has rate `(−π²/12, 1)`, both plus terms have rate `(5π²/42, 1/2)` (exponent `5/7`, prefactor `≍ |t|^{1/2}`) and are positive reals for real `t > 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_r10_thm318",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77R10Thm318.lean",
+     "line": 219,
+     "scope": "**v281 Theorem 318, whole**: (1) the four identities of `v113` Observation M21 (`n77_r9_thm318_one`); (2) the eta-quotient forms of `ℋ(±1)`, `ℋ(±1/p)` (`n77_r9_H_eta`), the `k = 2` asymptotics with `1 + O(|t|)` in the variable `t = 2t_{v115}`, `p = −e^{−t/2}` (`n77_r9_thm318_k2`), and (2a)–(2c) at every rational cusp (`n77_r10_thm318_two`)."
+    },
     {
      "name": "MockTheta.N77.n77_r9_H_eta",
      "part": "2, eta-quotient forms",

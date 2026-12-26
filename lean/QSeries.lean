@@ -452,6 +452,11 @@ public import QSeries.Modular.ThetaPairS
 public import QSeries.Analytic.SectorOnePlus
 public import QSeries.Analytic.AltGaussRate
 public import QSeries.Analytic.SinPiSeven
+public import QSeries.Analytic.QPochhammerDissect
+public import QSeries.Analytic.CuspRate
+public import QSeries.Analytic.AbelExpBound
+public import QSeries.Modular.BernTwoSum
+public import QSeries.Modular.CuspPair
 
 /-!
 # QSeries
