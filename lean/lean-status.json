@@ -23243,6 +23243,7 @@
    "status": "partial",
    "parts": {
     "given the FMRS bound and the identities for V₃, V₄": "proved",
+    "given the FMRS bound and the identity for V₃": "proved",
     "given the identity L1 and the bound of FMRS": "proved",
     "the formula for c of n": "proved"
    },
@@ -23269,6 +23270,14 @@
      "status": "proved",
      "file": "lean/MockTheta/N77AC90.lean",
      "line": 37,
+     "scope": "**Corollary 90** of v224: with `κ = 17√(3V)/432`, `c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}·[(1 + κ/√n)cos(√(Vn) + π/4) + (κ/√n)sin(√(Vn) + π/4) + O(1/n)]`, and the same for `−2p(n) = 2V₄(n)` and for `−V₃(n)`; the bracket is `(1 + κ/√n)cos(√(Vn) + π/4 − κ/√n) + O(1/n)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ss_C90",
+     "part": "given the FMRS bound and the identity for V₃",
+     "status": "proved",
+     "file": "lean/MockTheta/N77SC90.lean",
+     "line": 156,
      "scope": "**Corollary 90** of v224: with `κ = 17√(3V)/432`, `c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}·[(1 + κ/√n)cos(√(Vn) + π/4) + (κ/√n)sin(√(Vn) + π/4) + O(1/n)]`, and the same for `−2p(n) = 2V₄(n)` and for `−V₃(n)`; the bracket is `(1 + κ/√n)cos(√(Vn) + π/4 − κ/√n) + O(1/n)`."
     }
    ]
@@ -30262,7 +30271,7 @@
    "v": 267,
    "kind": "Lemma",
    "label": "P362",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "for a contour of our own": "proved"
    },
@@ -30274,12 +30283,15 @@
      "file": "lean/MockTheta/N77CP362.lean",
      "line": 42,
      "scope": "**Lemma P362** of v267: for every `a ∈ [0.30, 0.95]` a contour through `w₀ = log W(a)` with `Im D ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on it, outside the wedge of `60°`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ss_lemP362",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77SP362.lean",
+     "line": 136,
+     "scope": "**Lemma P362** of v267. For every `a ∈ [0.30, 0.95]`, with `w₀ = log W(a)`, `D(w) = V(w; a) − V(w₀; a)` (principal value of `Li₂(−e^w)`), `e = i·e^{iπ/3}`, `λ(w) = Re(e^{−iπ/3}(w − iπ))` and `C_a` the contour of the text for the box of `a`: (i) `Im D(w) ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D(w) ≤ 0` on `C_a`; (ii) `0 ≤ Im w ≤ η_L` on `C_a`, `η_L < 3π − 0.1`, `λ(w) ≤ 0` where `Im w > π`, `Im w < π` where `Re w > 0`, and `π − Im w₀ > 1/2`; (iii) `w₀` is an interior point of the line, `s_R ≤ −0.45` and `s_T ≥ 0.45`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
@@ -30370,7 +30382,7 @@
    "v": 268,
    "kind": "Lemma",
    "label": "P363",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "for a contour of our own": "proved"
    },
@@ -30382,12 +30394,15 @@
      "file": "lean/MockTheta/N77CP363.lean",
      "line": 60,
      "scope": "**Lemma P363** of v268: for every `a ∈ [0.05, 0.30]` a contour through `w₀ = log W(a)` with `Im D ≥ 0.02·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on it, outside the wedge of `ε₁(a)` (the staircase `15°, 20°, 30°, 40°, 50°`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ss_lemP363",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77SP363.lean",
+     "line": 75,
+     "scope": "**Lemma P363** of v268. For every `a ∈ [0.05, 0.30]`, with `ε = ε_m` the wedge angle of its step, `w₀ = log W(a)`, `D(w) = V(w; a) − V(w₀; a)` (principal dilogarithm) and `C_a` the contour of the text: (i) `Im D(w) ≥ 0.02·min(|w − w₀|², |w − w₀|)` and `Re D(w) ≤ 0` on `C_a`; (ii) `0 ≤ Im w ≤ η_L < 3π − 0.1` on `C_a`, every point with `Im w ≥ π` has `Re(e^{−iε}(w − iπ)) ≤ 0` and `Re w < 0`, and `π − Im w₀ > 0.08`; (iii) `w₀` is an interior point of the core."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
@@ -30482,6 +30497,7 @@
    "parts": {
     "a": "proved",
     "b for a contour of our own": "proved",
+    "c": "proved",
     "c for a contour of our own": "proved",
     "for a contour of our own": "proved"
    },
@@ -30517,6 +30533,14 @@
      "file": "lean/MockTheta/N77CP364c.lean",
      "line": 70,
      "scope": "**Lemma P364 (c)** of v269: for `0.95 ≤ a ≤ 0.99` a contour through `w₀ = log W₀(a)` with `Im D ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on it, of the form `n76_h_P364c`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ss_lemP364c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77SP364c.lean",
+     "line": 64,
+     "scope": "**Lemma P364 (c)** of v269. For every `a ∈ [0.95, 0.99]` the statements of Lemma P362 hold for the contour `C_a` of v267 (`n77_ss_onC`), with `|s| ≥ 0.09` in (iii): (i) `Im D(w) ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D(w) ≤ 0` on `C_a`; (ii) `0 ≤ Im w ≤ η_L` on `C_a`, `η_L < 3π − 0.1`, `λ(w) ≤ 0` where `Im w > π`, `Im w < π` where `Re w > 0`, and `π − Im w₀ > 1/2`; (iii) `s_R ≤ −0.09` and `s_T ≥ 0.09`."
     }
    ]
   },
@@ -30707,7 +30731,7 @@
    "v": 270,
    "kind": "Lemma",
    "label": "P365",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "for a contour of our own": "proved",
     "for a contour of our own, with |s| ≥ 1.98": "proved"
@@ -30728,12 +30752,15 @@
      "file": "lean/MockTheta/N77JP365.lean",
      "line": 334,
      "scope": "**Lemma P365** of v270: for every `a ∈ [0.95, 1]` a contour `C_a` (left ray | the line through `w₀ = log W₀(a)` in the direction `d` | the ray `r − i`) with (i) `Im D ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D ≤ 0` on `C_a`, (ii) `−1 ≤ Im w ≤ η_L < π − 1.8` on `C_a`, (iii) the line contains `w₀ + sd` for all `|s| ≤ 2.2`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ss_lemP365",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77SP365.lean",
+     "line": 71,
+     "scope": "**Lemma P365** of v270. For every `a ∈ [0.95, 1]`, with `W₀ = (−1 + (1 + 4e^{−2πia})^{1/2})/2` (the analytic branch; `W₀(1) = 1/φ`), `w₀ = log W₀`, `D(w) = V(w; a) − V(w₀; a)` (principal value of `Li₂(−e^w)`) and `C_a` the contour of the text for the box of `a`: (i) `Im D(w) ≥ 0.05·min(|w − w₀|², |w − w₀|)` and `Re D(w) ≤ 0` on `C_a`; (ii) `−1 ≤ Im w ≤ η_L` on `C_a` and `η_L < π − 1.8`; (iii) `w₀` is an interior point of the line, `s_R ≤ −2.2` and `s_T ≥ 2.2`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
