@@ -225,6 +225,24 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
     1. Bettin–Drappeau (whether σ is covered, and what it gives at a/c = −1/N);
     2. Lovejoy (1.13)/(1.26) and its proof from the page images, if the v187 note is to cite it;
     3. Dousse–Lovejoy, arXiv:2509.21230 (whether their proof covers Cohen's Remark 4.6).
+  - **Reading of the two candidates (research session, 26 Dec 2026, page images; both arXiv PDFs now local in `papers/`).**
+    - **Bettin–Drappeau, arXiv:1903.00457v2 (27 Jan 2022; Proc. LMS): σ is not covered.** Read pp. 1–2 from the images, the rest by text search.
+      - The question they answer is the distribution of the multiset {f(x) : x ∈ ℚ ∩ (0,1], denom(x) ≤ Q} as Q → ∞ ((1.2), p. 2). That is a statistical statement over all rationals, not the value at one sequence such as a/c = −1/N.
+      - Theorem 1.1 (p. 2) is for "a weight 0 QMF for SL(2,ℤ)", with h_σ(x) = f(x) − f(−1/x). They write that "the restriction to Γ = SL(2,ℤ) is important in our argument", because the Gauss map is needed, and that "the restriction to weight zero QMF is also natural, as the problem for non-zero weights is of different nature and typically simpler; see [BDc]". [BDc] is Bettin–Drappeau, *On the distribution of non-zero weight quantum modular forms*, a preprint, not local.
+      - Cohen's f (weight 1 on Γ₀(2), with a multiplier) is neither of weight 0 nor on SL(2,ℤ), and neither Cohen nor σ occurs in the paper (text search). **No reading request is needed on this paper. [BDc] would be the next pointer for (b).**
+    - **Dousse–Lovejoy, arXiv:2509.21230v1 (25 Sep 2025): an exact closed form for our sum A, with no asymptotic.** Read pp. 1–3, 5–7 from the images.
+      - Their (1.2) (p. 1) is Cohen's first exercise: Σ_{n≥0}(q²;q²)_n q^{n+1} = −Σ_{n≥0}(−q⁻¹;q⁻¹)_n for q an even root of unity. That is Remark 4.6, the step of the v187 note.
+      - **Proposition 3.2, (3.5) (p. 7):** for q a primitive even n-th root of unity,
+        Σ_{k=0}^{n−1}(−q)_k = ¼ Σ_{k=−n}^{n−1} sgn(k) Σ_{j=−k}^{k} (−1)^{k+j} q^{−k²+j(3j+1)/2},
+        with the convention Σ_{j=a}^{b} = −Σ_{j=b+1}^{a−1} for a > b (p. 5). The terms with k ≥ M vanish at ζ, so **the left side is our A = Σ_{i<M}(−ζ;ζ)_i = −σ(ζ)/2, and (3.5) is an exact formula for it as a truncated indefinite theta sum.**
+      - (3.4) gives the same for Σ(q²;q²)_k q^{k+1} at odd and even order. Prop. 3.1 gives (3.1), (3.2) for Σ(q)_k and Σ(q)²_k q^{k+1}.
+      - The proofs: one Bailey pair of Andrews ((2.7), (2.8)) inserted into Lemma 2.4, then l'Hôpital at q = ζ_n (the factor 1 − qⁿ). For two of the four classical identities they also need Bressoud–Ismail–Stanton changes of base.
+      - **They give no asymptotic or size; the paper never mentions growth.** p. 3 announces that later papers in the series will treat "the role such identities play in establishing the quantum modularity of the relevant series". **(3.5) is the natural starting point for a written proof of our σ asymptotic:** a quadratic exponential sum in (k, j), whose main term N/√2·e(−N/48) a reciprocity (Gauss-sum) argument should give. That proof is not in the paper.
+      - Checked (`psi_star/literature/check_dousse_lovejoy.py`): (3.1), (3.2), (3.4) (both parities) and (3.5) at every primitive root of order ≤ 20, worst residual 2·10⁻²⁶. At e(−1/N), (3.5) + σ/2 is at round-off for N = 20, 50, 100, 200, and |(3.5) − (N/√2)e(−N/48)| = 0.78, 0.97, 0.93, 0.85.
+      - **A slip of mine, not theirs:** I first read Σ_{j=−k}^{k} for k < 0 as empty or as |j| ≤ |k|, which fails. The paper states the convention on p. 5.
+    - **What follows for the notes:**
+      - v187 can cite, for the step Σ_{i<M}(−ζ;ζ)_i = −σ(ζ)/2: Cohen Remark 4.6 (stated without proof); Lovejoy 2021, (1.13) and Prop. 1.1 (a proof, text layer); Dousse–Lovejoy 2025, (1.2) and Prop. 3.2 (a proof and the closed form (3.5), page image).
+      - The asymptotic stays "not found in print". The size of σ at roots of unity is not treated in either paper.
 
 ## Done
 
