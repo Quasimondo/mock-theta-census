@@ -32203,6 +32203,49 @@
      "scope": "**v279 Lemma P382 (1)** (v16 Lemma S on `|arg x| ≤ ε_max`): for `0 ≤ ε_max < 90°`, every `K ≥ 2` and `ε₁ > 0` there is `C > 0` such that for all `x ≠ 0` with `|arg x| ≤ ε_max`, `|x| ≤ min(¼, ½cos ε_max)`, `t = −2πix`, and every `w` with `|Im w| ≤ π − ε₁` (any `Re w`), `‖−Λ(w) − Σ_{j<K} B_{2j}(½)/(2j)!·t^{2j}/t·Li_{2−2j}(−e^w)‖ ≤ C‖t‖^{2K−1}`."
     }
    ]
+  },
+  {
+   "id": "Theorem 313",
+   "v": 279,
+   "kind": "Theorem",
+   "label": "313",
+   "status": "partial",
+   "parts": {
+    "1, for each a": "proved",
+    "2": "proved",
+    "3, i and ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_p9_thm313_1",
+     "part": "1, for each a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9T313a.lean",
+     "line": 414,
+     "scope": "**v279 Theorem 313 (1)** (saddle formula of the kernel integral up to `90°`): let `0 ≤ ε_max < 90°`, `0 < a < 1`, `W² + W = e^{−2πia}` with `Im W < 0`, `w₁ = Log W`, `V(w) = −w²/2 − 2πiaw + Li₂(−e^w)`, `0 < δ < 90° − ε_max/2`. There are `C`, `x₁ > 0` with `|I(a/b) − M(x)| ≤ C·|x|·|M(x)|` for all `x ≠ 0`, `|x| ≤ x₁`, `0 ≤ arg x ≤ ε_max`, where `M(x) = (1/(2πb))·(2πt(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}`; multiplied by `i·P·e^{−πia}` this is `K = T_ker·(1 + O(|x|))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_thm313_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9T313b.lean",
+     "line": 494,
+     "scope": "**v279 Theorem 313 (2)** (uniform exponential decay up to `z = 1`): for `0 ≤ ε_max < 90°`, `κ = max(2, 1/cos ε_max)`, `½ ≤ a ≤ 1`, `0 < ε = arg x ≤ ε_max`, `0 < |x| ≤ min(¼, ½cos ε_max)`: `|i·P·e^{−πia}·I(a/b)| ≤ C·(|x| sin ε)^{−1/2}·e^{−(2a − 11/12)π sin ε/(2|x|)}` with `C = e^{π/12}·e^{(30κ+3)π}/√2`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_thm313_3",
+     "part": "3, i and ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9T313c.lean",
+     "line": 211,
+     "scope": "**v279 Theorem 313 (3)**, the parts on the exponents: (i) `n77_p9_thm313_3i`; (ii) for the root `a_c` of `R_k`: `r_k(a, ε) < 0` on `[a_c, 1) × [0°, 90°)` and on `(a_c, 1) × [0°, 90°]`, and `{r_g ≥ 0} ∩ {r_k ≥ 0} = ∅` on `(0, 1) × (0°, 90°)`; (iii) `R_k(a) < 4π²(1 − a) + cot ε·Vol(a)` on `(0, 1) × (0°, 90°)`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
+   ]
   }
  ]
 }
