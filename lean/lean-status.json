@@ -32292,7 +32292,7 @@
    "v": 279,
    "kind": "Lemma",
    "label": "P384",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "at ε = 90°": "proved"
    },
@@ -32304,6 +32304,14 @@
      "file": "lean/MockTheta/N77P9P384.lean",
      "line": 206,
      "scope": "**v279 Lemma P384 at `ε = 90°`**: for every `0 < a < 1` and every `w = r + iη₀(a)` on the horizontal line `H_a` through the growing saddle, `Im(e^{−iε}D(w)) ≥ c₀·min(|w − w₀|², |w − w₀|)` at `ε = 90°`, with `c₀ = 1/4`."
+    },
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP384",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9P384b.lean",
+     "line": 537,
+     "scope": "**v279 Lemma P384.** For every `a ∈ [0.14, 1)`, every `ε ∈ [60°, 90°]` and every `w = r + iη₀(a)` on the horizontal line `H_a` through the growing saddle, `Im(e^{−iε}D(w)) ≥ c₀·min(|w − w₀|², |w − w₀|)` with `c₀ = 1/12000`."
     }
    ]
   },

@@ -2763,3 +2763,13 @@ public import MockTheta.N77M9Whole
 public import MockTheta.N77M9Sing
 public import MockTheta.N77M9Half
 public import MockTheta.N77M9T308All
+public import MockTheta.N77P9CB
+public import MockTheta.N77P9CBT1
+public import MockTheta.N77P9CBT2
+public import MockTheta.N77P9CBT3
+public import MockTheta.N77P9CBT4
+public import MockTheta.N77P9CBT5
+public import MockTheta.N77P9CBT6
+public import MockTheta.N77P9CBT7
+public import MockTheta.N77P9P384a
+public import MockTheta.N77P9P384b
