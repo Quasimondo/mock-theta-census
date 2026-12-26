@@ -2563,3 +2563,5 @@ public import MockTheta.N77ZP364b
 public import MockTheta.N77ZWinBoxes
 public import MockTheta.N77ZWinDefs
 public import MockTheta.N77ZWinSpec
+public import MockTheta.N77T10Lat
+public import MockTheta.N77T10C90
