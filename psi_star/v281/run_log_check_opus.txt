@@ -1,0 +1,36 @@
+ok   Lemma P388 (1): A(N) = 1 for N = 0..25 (exact polynomials)
+ok   Lemma P388 (2): S(N) = 1 - q^N for N = 1..25 (exact polynomials)
+ok   Lemma P388 (3): Bailey pairs A (a = q) and B (a = q^2) for n = 0..10 (exact series, q^220)
+ok   Theorem 318 (1): alpha_+ (single sum of v113) = the product of modulus 28 (exact to p^220)
+ok   Theorem 318 (1): beta_+ = p / [prod_{m != 0, +-4 (14)} (1 - p^{2m}) prod_{m = +-5 (14)} (1 - p^{2m})]
+ok   Theorem 318 (1): beta_- = the four-term false theta series
+ok   Theorem 318 (1): F(-1) = (1 - p) sum (-1)^j p^{j(3j+2)}(1 + p^{2j+1})
+ok   Theorem 318 proof: Bailey's lemma on pair A with rho = -p gives alpha_+ (exact)
+ok   Theorem 318 proof: Bailey's lemma on pair B with rho = -p^2 and rho = +p^2 gives beta_+ and beta_- (times (1 - p^2)/p)
+ok   Theorem 318 proof: the two quintuple-product evaluations (Q = p^14, z = p and z = p^6)
+ok   Theorem 318 (2): eta-quotient forms of H(+1), H(+1/p), H(-1/p) from v114 Lemma P95 (iii) (H(-1) = 0 since j(p^2; p^2) = 0)
+ok   Theorem 318 (2): exponents of alpha_+H(+1), beta_+H(+1/p), H(-1/p) at every cusp h/k, k <= 84 (B_2 formula)  []
+ok   proof of Theorem 318 (2): at every odd k with 7 not | k both terms have exponent 5/7 (k <= 84)
+     (odd k divisible by 7, not covered by the statement: exponent pairs [('-25/7', '-25/7'), ('-1/7', '-1/7'), ('5/7', '5/7')] )
+ok   B_2 exponents against the actual products at arg t = -0.3 rad (difference quotients of |t| log|X|)  1/2 alpha+H(+1) 0.282 vs 0.281; 1/2 beta+H(+1/p) -2.412 vs -2.413; 1/4 alpha+H(+1) -0.602 vs -0.603; 1/4 beta+H(+1/p) 0.072 vs 0.070; 1/14 alpha+H(+1) -0.268 vs -0.269; 1/14 beta+H(+1/p) -0.075 vs -0.077; 3/14 alpha+H(+1) -0.048 vs -0.049; 3/14 beta+H(+1/p) -0.048 vs -0.049; 2/7 alpha+H(+1) 0.024 vs 0.023; 2/7 beta+H(+1/p) 0.024 vs 0.023
+ok   Theorem 318 (2a), (2b) at k = 2: beta_- = -2 + O(t), -beta_-H(-1/p) = 4e^{pi^2/(12t)}(1 + O(t)), the +1 term with -4 sqrt(2pi/7t) sin(3pi/7): errors O(|t|) (beta_- = -2 - 5t + O(t^2))  arg t = 0.0: |beta_- + 2| 0.2903 0.1160 0.0534; rel. err. (2a) 0.1329 0.0523 0.0239, (2b) 0.00197 0.00100 0.00050 | arg t = 0.5: |beta_- + 2| 0.2982 0.1116 0.0529; rel. err. (2a) 0.1374 0.0502 0.0237, (2b) 0.00198 0.00100 0.00050 | arg t = 1.0: |beta_- + 2| 0.4311 0.1266 0.0515; rel. err. (2a) 0.2123 0.0578 0.0230, (2b) 0.00200 0.00100 0.00050
+ok   Theorem 318 (2a): beta_-(e(h/k) e^{-t}) = O(1) at 1/4, 1/6, 3/8, 1/10 (|t| = 0.004 ... 0.001, arg t = 0, -0.7)  max 4.838
+ok   Lemma P389 (1a) on Gamma_-: -Im V(w) + Im V(w_+) <= -0.3374 min(r^2, |r|) and Re V difference = -I_2(|r|)  min ratio 0.3789
+ok   Lemma P389 (1a) on Gamma_+: E_eps(w) - E_eps(w_+) <= -0.02 min(s^2, s) for eps in [20, 90] (grid)  min ratio 0.1578 at (20, 0.0625)
+ok   Lemma P389 (2b): E_tot(-i(pi + s)) = pi^2/12 sin - pi s sin - Cl2(s) cos and the bound on [0, pi]
+ok   Lemma P389 (2c): on Lambda_R, E_tot <= E_eps(v_-) - 0.13 Cl2 cos(eps) - c_1 s with c_1 > 0 (eps in [25, 89], grid)  min of the margin over s: 3.6000 at (89, 9.951)
+ok   Lemma P389 (3a): C_g = int_0^inf (pi/3 - arctan(sqrt3 tanh(u/2))) du equals Cl2(pi/3) = 1.01494, not 0.635 as in the text  C_g = 1.014942
+ok   Lemma P389 (3a) arithmetic with the true C_g: eps <= 30: margin 2Cl2 - C_g = Cl2 (text: 1.38 Cl2); 30 < eps <= 45: 0.274 + 0.879 + 0.194 = 1.347 < 2 Cl2 cos 45 = 1.435
+ok   Theorem 320 (1): h(a) = g(a) - a^2/2 - I_1(a) <= -a^2/8 - (ln 2/2) a (grid a in [0.05, 16])
+ok   code cross-check: G(eps) - G'(eps) = alpha_eps H(eps) + beta_eps H(eps/p) at |t| = 0.2  2.2e-32, 1.5e-33
+ok   Theorem 320: |G(+-1)| <= C T^{-1/2} at the radius and the radial laws of G'(-1), G'(+1)  T=0.08: sqrt(T)|G(+-1)| = 0.434, 0.022 (|G| = 1.534, 0.076); rel. err. G'(-1) 0.2787, G'(+1) 0.00392; T=0.04: sqrt(T)|G(+-1)| = 0.266, 0.057 (|G| = 1.332, 0.284); rel. err. G'(-1) 0.1329, G'(+1) 0.00197; T=0.02: sqrt(T)|G(+-1)| = 0.122, 0.090 (|G| = 0.866, 0.634); rel. err. G'(-1) 0.0523, G'(+1) 0.00100
+ok   Lemma P390: max over a >= a_1(eps), b >= 0 of Lambda - Cl2 cos(eps) < -0.02 on [6, 80] (dense grid, not a certificate)  max -0.1074 at (eps, a, b, a_1) = (6, 3.94, 1.32, 1.579)
+ok   Lemma P390 at 60 degrees: the analytic bound equals -0.16012  -0.16012
+ok   Theorem 321 end to end at 30, 50, 70 degrees, rho = 0.08 -> 0.04 (errors relative to the larger of the two terms)  30 deg: G(+1) 0.0350->0.0172, G(-1) 0.0534->0.0262, G'(+1) 0.0350->0.0172, G'(-1) 0.0408->0.0262; 50 deg: G(+1) 0.0338->0.0170, G(-1) 0.0518->0.0258, G'(+1) 0.0369->0.0168, G'(-1) 0.4419->0.1495; 70 deg: G(+1) 0.0328->0.0167, G(-1) 0.0504->0.0254, G'(+1) 0.0041->0.0020, G'(-1) 0.3138->0.1352
+ok   Lemma P391 (1): omega_0(p^{n+1}) = A_0 B_{h,k}(n) exp(pi^2/(20k^2 t)) + O(|t| exp(pi^2 cos(alpha)/(20k^2|t|))) at 6 odd cusps, alpha = 0, 30, -45, n = 0, 2 (error / |A_0 e^{pi^2/(20k^2 t)}|)  0/1, 0 deg: 0.0033 -> 0.0017; 0/1, -45 deg: 0.0033 -> 0.0017; 1/3, 0 deg: 0.0273 -> 0.0139; 1/3, -45 deg: 0.0277 -> 0.0140; 2/3, 0 deg: 0.0273 -> 0.0139; 2/3, -45 deg: 0.0274 -> 0.0139; 1/5, 0 deg: 0.0676 -> 0.0353; 1/5, -45 deg: 0.0697 -> 0.0360; 3/5, 0 deg: 0.0801 -> 0.0417; 3/5, -45 deg: 0.0796 -> 0.0416; 2/7, 0 deg: 0.1260 -> 0.0673; 2/7, -45 deg: 0.1257 -> 0.0677
+ok   Lemma P391 (1) as stated with (1 + O(|t|)) fails where B_{h,k}(n) = 0: this happens, e.g. B_{1,5}(1) = B_{2,5}(2) = 0 (all zeros with n <= (k-1)/2, k < 30, have 5 | k); only the additive form holds there, which is what Theorem 322 uses  zeros (h, k, n): [(1, 5, 1), (2, 5, 2), (3, 5, 2), (4, 5, 1), (1, 15, 6), (2, 15, 7), (4, 15, 6), (7, 15, 7)]
+ok   Theorem 322 (2): |A_eps(h, k)| > 0 for all 423 odd cusps 1 <= k <= 45 (text: 423; min 0.15829 at (34, 35, +1))  min 0.15829 at (1, 35, 1)
+ok   Lemma P391 (3): sum_{n >= (k+1)/2} |p^n (p; p^2)_n| / |t| converges to a constant (|t| = 0.000625, 0.00016, 0.00004; large constants, e.g. 30 at 1/3 and 415 at 1/7)  0/1, 0 deg: 1.0 1.0 1.0; 0/1, 45 deg: 1.0 1.0 1.0; 1/3, 0 deg: 30.1 29.9 29.8; 1/3, 45 deg: 30.2 29.9 29.8; 1/5, 0 deg: 147.7 143.9 143.0; 1/5, 45 deg: 148.4 144.1 143.1; 2/5, 0 deg: 158.0 154.0 153.1; 2/5, 45 deg: 158.8 154.2 153.1; 1/7, 0 deg: 438.2 414.9 409.7; 1/7, 45 deg: 442.4 415.7 409.9; 2/9, 0 deg: 1035.3 937.4 917.7; 2/9, 45 deg: 1103.4 940.9 918.5
+ok   Theorem 322 (1): G'(eps) = C_{h,k,eps} t^{delta_{k,1}} exp(pi^2/(20k^2 t))(1 + O(|t|)) at 0/1, 1/3, 2/5, 1/5 (k = 1: |t| = 0.04, 0.02; k >= 3: |t| = 0.004, 0.002, 0.001)  0/1 0 deg eps=+1: 0.0316 -> 0.0164; 0/1 0 deg eps=-1: 0.0163 -> 0.0079; 0/1 40 deg eps=+1: 0.0320 -> 0.0165; 0/1 40 deg eps=-1: 0.0161 -> 0.0079; 1/3 0 deg eps=+1: 0.0205 -> 0.0106 -> 0.0054; 1/3 0 deg eps=-1: 0.0086 -> 0.0042 -> 0.0021; 1/3 -30 deg eps=+1: 0.0207 -> 0.0107 -> 0.0054; 1/3 -30 deg eps=-1: 0.0086 -> 0.0042 -> 0.0021; 2/5 20 deg eps=+1: 0.0546 -> 0.0296 -> 0.0155; 2/5 20 deg eps=-1: 0.0461 -> 0.0216 -> 0.0105; 1/5 45 deg eps=+1: 0.0716 -> 0.0386 -> 0.0201; 1/5 45 deg eps=-1: 0.0277 -> 0.0135 -> 0.0066
+ok   Theorem 322 (3): log|G(-1)| at k = 1 and the 5pi^2/(42|t|) rate of G(+1) on the radius  T=0.08: log|G(+1)| - 5pi^2/(42T) - (1/2)log T = -0.2037; T=0.04: log|G(+1)| - 5pi^2/(42T) - (1/2)log T = -0.1998; alpha=0: log|G(-1)| - law = 0.0342 -> 0.0162; alpha=40: log|G(-1)| - law = 0.0238 -> 0.0119
+all pass

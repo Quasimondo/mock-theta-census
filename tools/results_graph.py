@@ -464,7 +464,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      276: 'The z-family, roots of unity',                          # the trivial sector to all orders; Borel sums for every a; the jump on [0.10, 0.11]
                      278: 'The z-family, roots of unity',                          # odd k, every fixed h: period-sum identity, volume rule, h = 3 cancellation, non-vanishing to h = 2000
                      279: 'The z-family, roots of unity',                          # F at an angle inside the disc completed: all 0 < a <= 1, 0 <= arg x < 90 degrees
-                     280: 'The z-family, roots of unity'}                          # Borel summability over 301 degrees; exact Stokes jumps at -17.15 and on [0.05, 0.55]
+                     280: 'The z-family, roots of unity',                          # Borel summability over 301 degrees; exact Stokes jumps at -17.15 and on [0.05, 0.55]
+                     281: 'The remaining relation: double sums, tetrahedron'}      # proof of M21 (v113), G(+-1), G'(+-1) away from one ray, at k = 2 and at odd cusps
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

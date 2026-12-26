@@ -37,3 +37,7 @@ python psi_star/v281/verify_growth_law.py
 ```
 
 Requires `sympy`, `numpy`, `mpmath`, and `python-flint`.
+
+## Independent check
+
+Claude Opus 5.5, 26 Dec 2026: `check_v281_opus.py` (own code, nothing imported from `verify_growth_law.py`), log `run_log_check_opus.txt`, 34 checks, all pass, 3.5 min. Exact series for Lemma P388 and every step of Theorem 318 (1); the cusp exponents of Theorem 318 (2) for all k ≤ 84; the constants of Lemma P389; the double sums G(±1), G′(±1) at the radius and on rays at 30°, 50°, 70°; Lemma P390 on a dense grid; Lemma P391 and Theorem 322 at odd cusps; A_ε ≠ 0 for k ≤ 45. Corrections: Lemma P391 (1) needs an additive error (B_{h,k}(n) vanishes, e.g. B_{1,5}(1) = 0); C_g = Cl₂(π/3), not 0.635, in the proof of Lemma P389 (3a) (conclusion unchanged). See the note at the top of the addendum.
