@@ -32205,6 +32205,46 @@
    ]
   },
   {
+   "id": "Lemma P384",
+   "v": 279,
+   "kind": "Lemma",
+   "label": "P384",
+   "status": "partial",
+   "parts": {
+    "at ε = 90°": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP384_90",
+     "part": "at ε = 90°",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9P384.lean",
+     "line": 206,
+     "scope": "**v279 Lemma P384 at `ε = 90°`**: for every `0 < a < 1` and every `w = r + iη₀(a)` on the horizontal line `H_a` through the growing saddle, `Im(e^{−iε}D(w)) ≥ c₀·min(|w − w₀|², |w − w₀|)` at `ε = 90°`, with `c₀ = 1/4`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P385",
+   "v": 279,
+   "kind": "Lemma",
+   "label": "P385",
+   "status": "partial",
+   "parts": {
+    "the linear margins": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_p9_lemmaP385_margins",
+     "part": "the linear margins",
+     "status": "proved",
+     "file": "lean/MockTheta/N77P9P385.lean",
+     "line": 33,
+     "scope": "**v279 Lemma P385**, the arithmetic: the two linear margins at `γ = 83°` exceed `0.077` uniformly on `0 ≤ a ≤ 0.16`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 313",
    "v": 279,
    "kind": "Theorem",
