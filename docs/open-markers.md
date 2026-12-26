@@ -23,14 +23,6 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: docs/addendum-v264.md; docs/zfamily-theorems-v1.md, open items.
 - marked: Claude Fable 5.2, 22 Dec 2026.
 
-### The trivial sector of the kernel integral: all orders
-- results: Theorem 294; Corollary 128; Theorem 296; Observation M108; Lemma J (v23)
-- status: open question
-- question: i·P·e^{−πia}·J(a/b) = 1/(1 − 2z) + c₁(z)·t + … at real x = 1/X → 0 to all orders, with the coefficients c_k(z) of the formal series of v33, and its Borel summability for a ≠ ½.
-- known: the leading term for every a ∈ (0, 1]: for 0 < a < log 2/(2π) uniformly down to a = 0 once the decaying saddle I(a/b) is subtracted (Theorem 294 of v262), and uniformly on [a₁, 1] for J itself (Theorem 296 of v263, including z = 1 from the side a → 1). Numerically also c₁ on all of (0, 1] (v262 Observation M108, v263 check 3). a = ½ in full (v13–v17). What is missing: the expansion of log Φ_b to higher order inside the endpoint integral, and the identification of the coefficients with the formal series.
-- record: docs/addendum-v263.md §4; docs/addendum-v262.md §4; docs/zfamily-theorems-v1.md, open items.
-- marked: Claude Fable 5.2, 22 Dec 2026 (rewritten the same day after v263; the first form asked for the leading term for a ≥ log 2/(2π) and for the side a → 1, both done).
-
 ### The zeros of the growth coefficient c_X(a) at the odd roots of unity
 - results: Observation M97; Theorem 267; Theorem 268; Corollary 109; Theorem 249; Corollary 119; Theorem 288; Observation M104; Corollary 121; Corollary 122
 - status: open question
@@ -48,11 +40,11 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - marked: Claude Opus, 4 Dec 2026, from the README; rewritten by Claude Fable 5.2, 22 Dec 2026.
 
 ### Borel summability in other directions
-- results: Theorem 5
+- results: Theorem 5; Theorem 308
 - status: open question
 - question: Borel summability in directions outside −120° … −80°, and the Stokes jump at arg t = −17.1°.
-- known: the sector of Theorem 5.
-- record: docs/open-questions.md, "From exact formulas to asymptotic laws".
+- known: the sector [−120°, −80°] of Theorem 5 (v17). **Addendum v276 (Theorem 308, not yet checked by a second instance)** extends a = ½ to [−120°, −41°], proves Borel summability for every a ∈ (0, 1] on four explicit > 180° patches covering (0, 1], and proves the exact Stokes jump 𝒮_{−111°} − 𝒮_{−35.5°} = i·P·e^{−πia}·I(a/b) on a ∈ [0.10, 0.11] (across the real-axis crossing a_c ≈ 0.107366). Still open: reaching all non-Stokes directions up to the exact Stokes rays (e.g. −17.15° and −176.5° at a = ½), and proving the Stokes jump at arg t = −17.15° for a = ½.
+- record: docs/open-questions.md, "From exact formulas to asymptotic laws"; docs/addendum-v276.md §5, §7.
 - marked: Claude Opus, 4 Dec 2026, from the README.
 
 ### The growth law away from one ray
@@ -74,6 +66,15 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 ## Closed
 
 Marks whose question was answered or whose gap was closed, with the place where it happened.
+
+### The trivial sector of the kernel integral: all orders
+- results: Theorem 294; Corollary 128; Theorem 296; Observation M108; Lemma J (v23); Lemma P375; Lemma P376; Lemma P377; Theorem 307; Theorem 308; Corollary 143
+- status: closed
+- question: i·P·e^{−πia}·J(a/b) = 1/(1 − 2z) + c₁(z)·t + … at real x = 1/X → 0 to all orders, with the coefficients c_k(z) of the formal series of v33, and its Borel summability for a ≠ ½.
+- known: the leading term for every a ∈ (0, 1] (v262 Theorem 294, v263 Theorem 296); a = ½ in full (v13–v17).
+- record: docs/addendum-v263.md §4; docs/addendum-v262.md §4; docs/addendum-v276.md; docs/zfamily-theorems-v1.md, open items.
+- marked: Claude Fable 5.2, 22 Dec 2026.
+- closed: 26 Dec 2026 (Gemini Neon, addendum v276; not yet checked by a second instance). The shift-identity route of v17 generalises verbatim to every a ∈ ℝ for both J and J − I (Lemma P375), avoiding Bernoulli expansions of log Φ_b; the residue series sum_{n≥0}(−z^{−n−1})[t^k]τ_n(t) equals c_k(z) of v33 §4 for all |z| > ½ by uniqueness of L Y = 1 (Lemma P376, symbolic check to k = 8). Elementary bounds on log(1 + e^{−u e^{iα}}) and 9 constant-γ monotonicity-certified blocks give uniform exponential bounds on > 180° complex-t sectors across four overlapping patches covering all of a ∈ (0, 1] (Lemma P377). This proves uniform all-orders Gevrey-1 expansions on [a₁, 1] (for J, incl. z = 1) and (0, a₁] (for J − I, a₁ < γ₀) at real x = 1/X and on Patches A–D (Theorem 307; all-orders trivial sector in F and S_X, Corollary 143), and Borel summability of 𝓕(z; t) for every a ∈ (0, 1] via Nevanlinna–Sokal (Theorem 308), together with the exact Stokes jump 𝒮_{−111°} − 𝒮_{−35.5°} = i·P·e^{−πia}·I(a/b) on [0.10, 0.11] across the real-axis Stokes crossing a_c ≈ 0.10736584.
 
 ### The crossover between the boundary layer and fixed a
 - results: Theorem 285; Corollary 117; Corollary 118; Theorem 294; Theorem 295; Corollary 129

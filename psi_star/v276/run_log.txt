@@ -1,0 +1,101 @@
+==============================================================================
+CHECK 1 (Lemma P376): Exact symbolic rational identity c_k(z) = c_tilde_k(z)
+==============================================================================
+  k=0: c_k(z) = -1/(2*z - 1)   |  c_v33 - c_res = 0
+  k=1: c_k(z) = 3*z/(2*z - 1)**3   |  c_v33 - c_res = 0
+  k=2: c_k(z) = -z*(16*z**2 + 36*z + 5)/(2*(2*z - 1)**5)   |  c_v33 - c_res = 0
+  k=3: c_k(z) = 3*z*(8*z**4 + 104*z**3 + 144*z**2 + 34*z + 1)/(2*(2*z - 1)**7)   |  c_v33 - c_res = 0
+  k=4: exact match? True (diff = 0)
+  k=5: exact match? True (diff = 0)
+  k=6: exact match? True (diff = 0)
+  k=7: exact match? True (diff = 0)
+  k=8: exact match? True (diff = 0)
+  Max diff vs L*Y=1 recursion at a=0.3 (k=0..8): 6.205e-28
+CHECK 1 PASSED.
+
+==============================================================================
+CHECK 2 (Lemma P375): Shift identity (real & complex x) & Generalized Lemma G
+==============================================================================
+  Phi_b strip vs product at x=0.05*e^(i*pi/6): mp=3.208e-21, fast=4.956e-16
+  real x=1/20, a=0.05 (J-I) | N=4 | |LHS - RHS| = 4.254e-16 | |rem| = 3.466e-02
+  real x=1/20, a=0.10 (J-I) | N=4 | |LHS - RHS| = 6.051e-16 | |rem| = 3.861e-02
+  real x=1/20, a=0.25 (J)   | N=4 | |LHS - RHS| = 3.158e-16 | |rem| = 2.320e-01
+  real x=1/20, a=0.85 (J)   | N=4 | |LHS - RHS| = 2.121e-16 | |rem| = 2.774e-02
+  real x=1/20, a=1.00 (J)   | N=4 | |LHS - RHS| = 3.484e-16 | |rem| = 3.178e-02
+  eps=+45 deg, a=0.05 (J-I) | N=3 | |LHS - RHS| = 1.285e-15 | |rem| = 8.773e-03
+  eps=+45 deg, a=0.80 (J)   | N=3 | |LHS - RHS| = 5.808e-16 | |rem| = 7.494e-03
+  eps=-45 deg, a=0.30 (J)   | N=3 | |LHS - RHS| = 4.463e-16 | |rem| = 3.027e-01
+  eps=-100 deg, a=0.50 (J)  | N=3 | |LHS - RHS| = 3.461e-16 | |rem| = 2.813e-01
+  eps=+120 deg, a=1.00 (J)  | N=2 | |LHS - RHS| = 1.072e-15 | |rem| = 3.910e-02
+  Generalized Lemma G (d=0.25, c3=0.2201, L=6.5444): max |g|/bound = 0.394024 <= 1 (2000 pts)
+  Generalized Lemma G (d=0.50, c3=0.3854, L=4.5950): max |g|/bound = 0.716529 <= 1 (2000 pts)
+  Generalized Lemma G (d=1.00, c3=0.5816, L=3.7195): max |g|/bound = 0.934957 <= 1 (2000 pts)
+CHECK 2 PASSED.
+
+==============================================================================
+CHECK 3 (Lemma P377): Monotonicity certificates (30 dps) & uniform |H_a| bound
+==============================================================================
+  Block B/C-1 | gamma=-36 (-) | alpha=[-76,-50] | eps=[-112, -86] | min_qL=+0.01335 | min_qR=+0.14459
+  Block B/C-2 | gamma=-20 (-) | alpha=[-84,-30] | eps=[-104, -50] | min_qL=+0.07561 | min_qR=+0.07113
+  Block B/C-3 | gamma= +0 (A) | alpha=[-84, -2] | eps=[ -84,  -2] | min_qL=+0.03490 | min_qR=+0.01753
+  Block B-4   | gamma=+41 (A) | alpha=[-84,+29] | eps=[ -43, +70] | min_qL=+0.02497 | min_qR=+0.40292
+  Block C-4   | gamma=+52 (A) | alpha=[-84,+40] | eps=[ -32, +92] | min_qL=+0.01004 | min_qR=+0.14390
+  Block C5-5  | gamma=+75 (A) | alpha=[-65,+64] | eps=[ +10,+139] | min_qL=+0.07450 | min_qR=+0.01098
+  Block A-1   | gamma=+47 (B) | alpha=[-83,+31] | eps=[ -36, +78] | min_qL=+0.10001 | min_qR=+0.03319
+  Block A-2   | gamma=+83 (B) | alpha=[-60,+62] | eps=[ +23,+145] | min_qL=+0.30457 | min_qR=+0.00257
+  Block D-1   | gamma=+10 (B) | alpha=[-82, +6] | eps=[ -72, +16] | min_qL=+0.01829 | min_qR=+0.01673
+  Block D-2   | gamma=+80 (B) | alpha=[-68,+58] | eps=[ +12,+138] | min_qL=+0.30098 | min_qR=+0.04251
+  Actual sup_{s} |H_a(s)| * exp(kappa * |s|) across Patches A-D:
+    Patch A (J-I) a=0.05 eps= -30 g=+47: sup(|H|e^{k|s|}) = 0.625 (|t|=0.4), 0.642 (|t|=0.2)
+    Patch A (J-I) a=0.11 eps=  +0 g=+47: sup(|H|e^{k|s|}) = 0.696 (|t|=0.4), 0.713 (|t|=0.2)
+    Patch A (J-I) a=0.11 eps=+135 g=+83: sup(|H|e^{k|s|}) = 1.101 (|t|=0.4), 1.105 (|t|=0.2)
+    Patch B (J)   a=0.10 eps=-108 g=-36: sup(|H|e^{k|s|}) = 0.460 (|t|=0.4), 0.472 (|t|=0.2)
+    Patch B (J)   a=0.10 eps= +65 g=+41: sup(|H|e^{k|s|}) = 0.713 (|t|=0.4), 0.711 (|t|=0.2)
+    Patch C (J)   a=0.50 eps=-108 g=-36: sup(|H|e^{k|s|}) = 0.345 (|t|=0.4), 0.349 (|t|=0.2)
+    Patch C (J)   a=0.50 eps=  +0 g=+52: sup(|H|e^{k|s|}) = 0.420 (|t|=0.4), 0.430 (|t|=0.2)
+    Patch C (J)   a=0.50 eps= +88 g=+52: sup(|H|e^{k|s|}) = 0.445 (|t|=0.4), 0.442 (|t|=0.2)
+    Patch D (J)   a=1.00 eps= -68 g=+10: sup(|H|e^{k|s|}) = 0.611 (|t|=0.4), 0.634 (|t|=0.2)
+    Patch D (J)   a=1.00 eps=+132 g=+80: sup(|H|e^{k|s|}) = 0.990 (|t|=0.4), 0.992 (|t|=0.2)
+CHECK 3 PASSED.
+
+==============================================================================
+CHECK 4 (Theorem 307): All-orders expansion (k=0..5) & Gevrey-1 ratios
+==============================================================================
+  a=0.03 (JmI): K=1:(0.296->0.150) K=2:(0.468->0.246) K=3:(0.627->0.345) K=4:(0.761->0.443) | max Gevrey ratio (K=1..8)=4.656
+  a=0.10 (JmI): K=1:(0.229->0.092) K=2:(0.456->0.164) K=3:(0.763->0.247) K=4:(1.152->0.344) | max Gevrey ratio (K=1..8)=2.873
+  a=0.20 (J  ): K=1:(0.067->0.032) K=2:(0.126->0.059) K=3:(0.184->0.085) K=4:(0.246->0.111) | max Gevrey ratio (K=1..8)=1.088
+  a=0.50 (J  ): K=1:(0.009->0.004) K=2:(0.010->0.005) K=3:(0.005->0.003) K=4:(0.139->0.070) | max Gevrey ratio (K=1..8)=0.339
+  a=0.85 (J  ): K=1:(0.084->0.045) K=2:(0.138->0.075) K=3:(0.184->0.103) K=4:(0.225->0.129) | max Gevrey ratio (K=1..8)=1.596
+  a=1.00 (J  ): K=1:(0.261->0.143) K=2:(0.390->0.224) K=3:(0.503->0.302) K=4:(0.594->0.374) | max Gevrey ratio (K=1..8)=4.827
+  Complex-t all-orders match (|t| = 0.02 -> 0.01, K=3):
+    Patch A a=0.05 eps=+120: |(rem/(c_3 t^3)) - 1| = 0.2510 -> 0.1464
+    Patch B a=0.10 eps=-105: |(rem/(c_3 t^3)) - 1| = 0.2117 -> 0.1123
+    Patch C a=0.35 eps= +80: |(rem/(c_3 t^3)) - 1| = 0.0400 -> 0.0195
+    Patch D a=1.00 eps=+120: |(rem/(c_3 t^3)) - 1| = 0.2908 -> 0.1727
+CHECK 4 PASSED.
+
+==============================================================================
+CHECK 5 (Theorem 308): Borel sums across (0, 1] & exact Stokes jump across a_c
+==============================================================================
+  Exact Stokes crossing a_c = 0.107365841812291666
+  At a_c: w1 = (-0.4607056426 - 0.4871996723j), xi_ker = -(V_a(w1)+pi^2/12) = (0.0 - 0.3200279534j) (arg = -90.00 deg)
+  Borel sums at real x = 1/20 (|t| = 0.31416):
+    Patch A a=0.05       theta0= -35.5 (JmI): |S_theta0 - int| = 1.194e-07
+    Patch A a=0.10       theta0= -35.5 (JmI): |S_theta0 - int| = 1.295e-06
+    Patch B a=0.10       theta0=-111.0 (J  ): |S_theta0 - int| = 9.856e-06
+    Patch A a=0.10736584 theta0= -35.5 (JmI): |S_theta0 - int| = 1.570e-06
+    Patch B a=0.10736584 theta0=-111.0 (J  ): |S_theta0 - int| = 4.272e-06
+    Patch A a=0.11       theta0= -35.5 (JmI): |S_theta0 - int| = 1.722e-06
+    Patch B a=0.11       theta0=-111.0 (J  ): |S_theta0 - int| = 3.088e-06
+    Patch C a=0.25       theta0= -90.0 (J  ): |S_theta0 - int| = 6.843e-13
+    Patch C a=0.50       theta0= -90.0 (J  ): |S_theta0 - int| = 2.522e-18
+    Patch C a=0.50       theta0= -45.0 (J  ): |S_theta0 - int| = 5.487e-17
+    Patch C a=0.85       theta0= -90.0 (J  ): |S_theta0 - int| = 4.248e-14
+    Patch D a=1.00       theta0= -55.0 (J  ): |S_theta0 - int| = 2.650e-09
+  Exact Stokes jump verification S_{-111} - S_{-35.5} = i*P*e^{-pi i a}*I(a/b):
+    a=0.10      : |I_exact| = 1.036039, |(S_-111 - S_-35.5) - I_exact| = 8.871e-06
+    a=0.10736584: |I_exact| = 0.967507, |(S_-111 - S_-35.5) - I_exact| = 5.309e-06
+    a=0.11      : |I_exact| = 0.944205, |(S_-111 - S_-35.5) - I_exact| = 4.679e-06
+CHECK 5 PASSED.
+
+ALL 5 CHECKS PASSED in 47.4s.
