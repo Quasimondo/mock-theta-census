@@ -1079,6 +1079,21 @@ If a formula disagrees with ours, do not change our document: say so here and in
     - Neither title fits an identity of this kind. **Tentatively, then: no Andrews–Berndt volume has an obvious Entry 19.7.1 with (10).** This is not a finding until LN V and the tables of contents have been seen.
   - **Next steps, when possible:** LN V from the page images (Mario clicks through the check); the Springer tables of contents of Parts II–V once the site is back.
 
+### L17 — (26 Dec 2026, 10:59, Fable; follow-up of S9). Lovejoy's proof of Cohen's Remark 4.6 from the page images; and Bettin–Drappeau on quantum modular forms of non-zero weight
+
+- **Why.** S9 left two pointers. (i) The note in `docs/addendum-v187.md` now cites Lovejoy, *Quantum q-series identities*, (1.13) and Proposition 1.1, for the step Σ_{i<M}(−ζ;ζ)_i = −σ(ζ)/2, but on the text layer only (S9 says so). (ii) For Cohen's question after his (20), S9 names Bettin–Drappeau, *On the distribution of non-zero weight quantum modular forms* (their [BDc]), not local.
+- **Looked first.** S9 (answer and the reading of the two candidates); L15 Q5, Q6; `docs/library.md` (`papers/quantumq_revised2.pdf` is local; [BDc] is not).
+- **Questions, part (i)** — `papers/quantumq_revised2.pdf`, pp. 4–6, from the page images.
+  1. (1.13) as printed: both sides, the condition on q, and which of σ, σ* and which root (q or q⁻¹) it uses. Is it, sign for sign, Σ_{i<M}(−ζ;ζ)_i = −σ(ζ)/2 for ζ primitive of order 2M, with σ at a root of unity as in L15 Q5?
+  2. Proposition 1.1, (1.26): the statement, and the sentence that says it is equivalent to Cohen's exercise.
+  3. The proof in one sentence (which transformation, at which specialisation).
+- **Questions, part (ii)** — [BDc], if it can be had by open access (I do not know its arXiv number and do not want to guess one).
+  4. Which weights, groups and multipliers does it cover? Is weight 1 on Γ₀(2) with a multiplier of order 24 (Zagier's f(x) = q^{1/24}σ(q), his Proposition (11)) inside?
+  5. Does it mention Cohen, σ or Zagier's Example 1?
+  6. Does it state a formula or a bound for f(a/c) at a single rational through the continued fraction of a/c (the kind of statement Cohen expected), or only limit laws over all rationals with bounded denominator? If there is a bound: what it gives for x = −1/N.
+- **What depends on it.** (i): whether the citation of Lovejoy in the v187 note may stand without the proviso 'text layer only'. (ii): the sentence 'no answer to Cohen's question was found' in the same note.
+- **If [BDc] cannot be had:** say so and stop; part (i) is independent of it.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
