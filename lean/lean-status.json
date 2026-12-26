@@ -9591,6 +9591,7 @@
     "b and c on the ray α = 1.107": "proved",
     "b and c on the ray α = 1.107 with o(1)": "proved",
     "b and c on the ray α = 1.107 with o(1), given Theorem 124": "proved",
+    "b and c on the rays α = 1.107 and α = 1.2": "proved",
     "c on the ray α = 1.107 with o(1)": "proved"
    },
    "decls": [
@@ -9641,6 +9642,14 @@
      "file": "lean/MockTheta/N77GT124.lean",
      "line": 271,
      "scope": "**v116 Observation M23 (b), (c) on the ray `α = 1.107`.** On the ray `arg x = arctan ½` (`α = arctan 2`, `σ = −1`), for `ε = ±1` there are `K`, `δ` with, for `0 < ρ < δ`, `|G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` and `|G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` (`|t| = 2πρ`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ww_M23bc",
+     "part": "b and c on the rays α = 1.107 and α = 1.2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77WGT124.lean",
+     "line": 339,
+     "scope": "**v116 Observation M23 (b), (c) on the rays `α = 1.107` and `α = 1.2`.** For `ε = ±1` and each of the rays `x = ρe^{i·arctan ½}` (`α = arctan 2 = 1.107`) and `x = ρe^{i(π/2 − 6/5)}` (`α = 6/5`), with `σ = −1`, there are `K`, `δ` with, for `0 < ρ < δ`, `|G′(ε)/(𝔄_ε·(1 + p₀)/2·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` and `|G(ε)/(𝔄_ε·exp(−i·Cl₂/T)) − 1| ≤ K·|t|` (`|t| = 2πρ`)."
     }
    ],
    "parts_stated": [
@@ -29737,6 +29746,7 @@
    "parts": {
     "completeness of the failure list, but for two pairs": "proved",
     "given the list of failures of §3": "proved",
+    "the 14 pairs read as the failures of the search of §3": "proved",
     "the consequence": "proved"
    },
    "decls": [
@@ -29763,6 +29773,14 @@
      "file": "lean/MockTheta/N77UM106W.lean",
      "line": 224,
      "scope": "**v261 Observation M106, exhaustiveness of the list of failures.** In the search of §3 (check 4) of v261, which tries for each odd `3 ≤ h ≤ 9999` the primes `ℓ ∣ h` in the order of increasing cofactor `r = h/ℓ^a` until the criterion of Theorem 293 holds (`n77_uu_tried h`), the criterion holds at every tried pair `(r, ℓ)` other than the 14 pairs of §3 and the two pairs `(841, 5)`, `(1257, 5)` (in the sense of `N1.n1_Cert r ℓ`: `A_r`, `B_r` have no common root at an element of order `r` over any ring with `ℓ = 0`); each of the 14 is tried, and fails there (`N77.n77_f106_m106`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ww_m106",
+     "part": "the 14 pairs read as the failures of the search of §3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77WM106.lean",
+     "line": 56,
+     "scope": "**v261 Observation M106.** (0) The 14 pairs of §3 are all the failures of the criterion of Theorem 293 in the search of §3 (`n77_ww_m106_search`). (1) At each of them the criterion fails: `¬ n1_Cert r ℓ`, i.e. `ℓ ∣ N_r`. (2) For all of them except `(57, 7)`, `ℓ ≡ ±1 (mod r)`; `7` has order `3` modulo `57`. (3) The primes named for `N_r`, `r ≤ 15`, divide `N_r`, are prime and satisfy the stated congruences (`2` has order `3` modulo `7`). (4) The consequence: for distinct odd primes `ℓ₁`, `ℓ₂` and `a, b ≥ 1`, `ℓ₁ ≡ ±1 (mod ℓ₂^b)` and `ℓ₂ ≡ ±1 (mod ℓ₁^a)` do not both hold."
     }
    ]
   },
