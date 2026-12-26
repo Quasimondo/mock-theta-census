@@ -31829,7 +31829,8 @@
    "label": "P377",
    "status": "partial",
    "parts": {
-    "1": "proved"
+    "1": "proved",
+    "2": "proved"
    },
    "decls": [
     {
@@ -31839,6 +31840,14 @@
      "file": "lean/MockTheta/N77M9P377a.lean",
      "line": 354,
      "scope": "**v276 Lemma P377 (1)**: for `u ≥ 0` and `|α| < π/2`, with `L = log(1 + e^{−u e^{iα}})`: (i) `−τ_α u ≤ Im L ≤ ½|sin α|u` if `α ≤ 0`, `−½ sin α·u ≤ Im L ≤ τ_α u` if `α ≥ 0`; (ii) `max(−M_α u, log 2 − K_α u) ≤ Re L ≤ log 2`."
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_lemP377_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9P377b.lean",
+     "line": 170,
+     "scope": "**v276 Lemma P377 (2)**: for `0 < α_max, γ_max < 90°` and `0 < ε_max < 180°` there are `C_Φ, x₀ > 0` such that for all `x` with `0 < |x| ≤ x₀` (`|t| = 2π|x|`), `|ε| ≤ ε_max`, every admissible `(α, γ)` with `|α| ≤ α_max`, `|γ| ≤ γ_max`, `α + γ = ε` and every `s ∈ Γ_γ`, `|C₀e^{ts²/2}/Φ_b(bs)| ≤ C_Φ·exp(Re(e^{−iθ}G(w))/|t|)`."
     }
    ],
    "parts_stated": [
@@ -31900,7 +31909,8 @@
    "label": "308",
    "status": "partial",
    "parts": {
-    "1, 2 and the jump identity of 3, given Lemma P377": "proved"
+    "1, 2 and the jump identity of 3, given Lemma P377": "proved",
+    "1, 2 and the jump of 3 on all blocks, given Lemma P377": "proved"
    },
    "decls": [
     {
@@ -31909,6 +31919,14 @@
      "status": "proved",
      "file": "lean/MockTheta/N77M9T308.lean",
      "line": 122,
+     "scope": "**v276 Theorem 308** (parts (1), (2) and the jump identity of (3)), on patches given by Lemma P377 (3):"
+    },
+    {
+     "name": "MockTheta.N77.n77_m9_thm308W",
+     "part": "1, 2 and the jump of 3 on all blocks, given Lemma P377",
+     "status": "proved",
+     "file": "lean/MockTheta/N77M9T308W.lean",
+     "line": 86,
      "scope": "**v276 Theorem 308** (parts (1), (2) and the jump identity of (3)), on patches given by Lemma P377 (3):"
     }
    ]
