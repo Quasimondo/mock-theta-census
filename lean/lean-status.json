@@ -16749,6 +16749,7 @@
    "label": "M72",
    "status": "partial",
    "parts": {
+    "all but the tables and the numerical checks": "proved",
     "the size of Ψ": "proved",
     "the value and size of Ψ, and 4Ψ°V° at odd N": "proved",
     "the value of Ψ": "proved"
@@ -16769,6 +16770,14 @@
      "file": "lean/MockTheta/N75AObs.lean",
      "line": 310,
      "scope": "**Observation M72** of v187, the size of `Ψ` at even order: for `N = 2M` and `ζ = e(−1/N)`, the radial limit `Ψ(ζ) = 2Σ_{i<M}(−1)^i(−ζ; ζ)_i` satisfies `Ψ(ζ) = −e^{iπ/4}N^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`, uniformly in `M`."
+    },
+    {
+     "name": "MockTheta.N77.n77_c9_obsM72",
+     "part": "all but the tables and the numerical checks",
+     "status": "proved",
+     "file": "lean/MockTheta/N77C9M72W.lean",
+     "line": 43,
+     "scope": "**v187 Observation M72**. At `ζ = e(−1/N)`, `w = e^{iπ/4}`: (1) the radial limit of `Ψ` at a primitive root of even order `N = 2M` is `Ψ(ζ) = 2Σ_{i<M}(−1)^i(−ζ; ζ)_i`; (2) at even `N`, `Ψ(ζ) = −wN^{1/2}e^{iπN/3} + 2/3 + O(N^{−1/2})`; (3) at odd `N = 2M + 1 ≥ 257`, `4Ψ°V_e° = −(−1)^{(e+1)/2}·2NΨ°·(1 + O(N^{−1/2}))` for `e = −1, 1, 3, 5` (explicit constants `128, 130, 220, 230`); at even `N = 2M`: (4) exactly `Δ_e = (−1)^{(e+1)/2}·2N·(Ψ(ζ) − R)` with `R = Σ_{k<M}Π_{j≤k}(−ζ^j/(1 + ζ^j))` (`e = 2k + 1`); (5) `Δ₋₁ = −2wN^{3/2}e^{iπN/3} + O(N^{1/2})`; (6) `Δ_e = (−1)^{(e+1)/2}·2NΨ(ζ)· (1 + O(N^{−1/2}))`; (7) `Σ_{i<M}(−ζ; ζ)_i = (N/√2)e(−N/48) + O(1)`, so the unsigned sum has size `N/√2`, and Cohen's `σ(e(−1/N)) = −√2N·e(−N/48) + O(1)`."
     },
     {
      "name": "MockTheta.N77.n77_h8_obsM72",

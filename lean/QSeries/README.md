@@ -180,6 +180,11 @@ RogersRamanujan, never `MockTheta`.
   `σ^{(K)}(q) = 1 + Σ_{n<K} (−1)ⁿq^{n+1}(q; q)_n` (`two_sum_neg_poch_eq_neg_sigma`); the
   summation by parts `σ^{(K)}(q) = 2Σ_{n<K} (−1)ⁿ(q; q)_n + (−1)^K(q; q)_K` in any commutative
   ring (`sigma_trunc_eq`).
+- `RootPochAlt.lean`: for `ζ^M = −1` and `1 + ζ^j ≠ 0` (`j < M`) in a field, with
+  `P(y) = Σ_{i<M} (−ζ; ζ)_i yⁱ`: `(1 − y)P(y) = 1 + ζyP(ζy)` (`fe`), and unrolled from `y = −1`
+  to `y = 1`, `Σ_{i<M} (−1)ⁱ(−ζ; ζ)_i = ½Σ_{k<M} Π_{j<k} (−ζ^{j+1}/(1 + ζ^{j+1})) +
+  Π_{j<M} (−ζ^{j+1}/(1 + ζ^j))·Σ_{i<M} (−ζ; ζ)_i` (`alt_sum_eq`): the unsigned and the
+  alternating sum of `(−ζ; ζ)_i` up to a sum of reciprocals.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
