@@ -87,7 +87,7 @@ Now substitute $\beta_n = \sum_{r=0}^n \frac{\alpha_r}{(q; q)_{n-r}(a q; q)_{n+r
 
 ---
 
-**Theorem 330 (proved, given Lemma P404).** For all $|q| < 1$:
+**Theorem 330 (proved, given Lemma P404).** For all $|q| < 1$: *[Check instance, 27 Dec 2026, after L19: the 1/q-formulas for χ₀, χ₁ are in Hikami, *Mock (false) theta functions as quantum invariants* (2005), arXiv:math-ph/0506073, (3.3)–(3.4) (his χ₀*(q) = 2 − χ₀(1/q)); the same paper has 1/q-formulas for the third-order functions (§4). The proofs here are independent; Theorem 331 (1) was not compared with Hikami's §4.]*
 - **(a)** $\chi_0(1/q) = 2 - A(q)$ and $\chi_1(1/q) = -q\, B(q)$.
 - **(b)** $f^\star(q) = f(q)$.
 

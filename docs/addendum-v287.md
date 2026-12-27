@@ -39,10 +39,10 @@ Labels: **proved** (a complete proof is written here; nobody else has checked it
    - **Order 7 ($p = 7$):** $\mathcal{F}_0(q) \mapsto -\Phi_1^{(7)}(Q)$, $\mathcal{F}_1(q) \mapsto -\Phi_2^{(7)}(Q)$, $\mathcal{F}_2(q) \mapsto -Q\,\Phi_3^{(7)}(Q)$.
    - **Order 11 ($p = 11$):** $X_j^{(11)}(q) \mapsto \Phi_j^{(11)}(Q)$ for $1 \le j \le 5$, i.e. $(M_{11, 5}, M_{11, 1}, M_{11, 4}, M_{11, 2}, M_{11, 3})(\tau) \mapsto \bigl(Q^{25/264}\Phi_1^{(11)}(Q),\, Q^{1/264}\Phi_2^{(11)}(Q),\, Q^{49/264}\Phi_3^{(11)}(Q),\, Q^{169/264}\Phi_4^{(11)}(Q),\, Q^{361/264}\Phi_5^{(11)}(Q)\bigr)$.
    - **Order 5 ($p = 5$):** recovers `v53` Theorem 35 (i), $\chi_0 - 2 \mapsto -\frac{3}{2} A(Q)$ and $\chi_1 \mapsto -\frac{3}{2} Q B(Q)$.
-3. **Self-contained $q$-reversal Bailey-pair proofs of $\mathcal{F}_0(1/q), \mathcal{F}_1(1/q), \mathcal{F}_2(1/q)$ and exact coincidence with the continued law at order 7 (Lemma P407, Theorem 334, and Corollary 156; proved; §2).**
+3. **Self-contained $q$-reversal Bailey-pair proofs of $\mathcal{F}_0(1/q), \mathcal{F}_1(1/q), \mathcal{F}_2(1/q)$ and exact coincidence with the continued law at order 7 (Lemma P407, Theorem 334, and Corollary 156; proved; §2).** *[Check instance, 27 Dec 2026, after L19: the three 1/q-identities are in print: Hikami, *Mock (false) theta functions as quantum invariants*, Regul. Chaotic Dyn. 10 (2005), arXiv:math-ph/0506073, §5, (5.4)–(5.9), Proposition 9, proved there by the Bailey chain with Slater's pairs A(3), A(2), A(4). The proofs here are an independent route, not a new result.]*
    Replacing $q \mapsto q^{-1}$ in the two mod-$3$ finite $q$-binomial identities $A(N) = q^{N^2}, B(N) = q^{N^2+N}$ of `v286` Lemma P404 (1) and taking two $q$-Pascal steps proves the three seventh-order Bailey-pair identities $C_0(N) = q^N$, $C_1(N) = 1$, $C_2(N) = q^N$ (**Lemma P407**). Inserting them into `v286` Lemma P404 (2) gives complete, self-contained proofs that for all $|q| < 1$ (**Theorem 334**),
    $$\mathcal{F}_0(1/q) = -\Phi_1^{(7)}(q), \qquad \mathcal{F}_1(1/q) = -\Phi_2^{(7)}(q), \qquad \mathcal{F}_2(1/q) = -q\,\Phi_3^{(7)}(q).$$
-   Consequently (**Corollary 156**), **order 7 is the first classical mock-theta family where Ramanujan's own defining $q$-series already equal the unique continued-law solution on $|q| > 1$ with factor $1$ in every component** — with zero partial-theta remainder (unlike order-3 $f, \omega$) and zero $2/3$-factor discrepancy or constant shift (unlike order-5 $\chi_0, \chi_1$).
+   Consequently (**Corollary 156**), **order 7 is the first classical mock-theta family where Ramanujan's own defining $q$-series already equal the unique continued-law solution on $|q| > 1$ with factor $1$ in every component** — with zero partial-theta remainder (unlike order-3 $f, \omega$) and zero $2/3$-factor discrepancy or constant shift (unlike order-5 $\chi_0, \chi_1$). *[Check instance, 27 Dec 2026, after L19: "first" holds only among the families this project treats (order 3 with f, ω; order 5 with χ₀, χ₁; order 7). Hikami (2005) gives 1/q-formulas of the same kind for further families, some of them false theta series with no constant (third-order φ, ν; orders 6 and 10); whether those match their continued laws with factor 1 was not checked. The identification of the 1/q-vector with the Eichler integral in the lower half-plane is in Hikami (5.10), (5.12) and §8 as a remark; it follows rigorously from his Proposition 9 with Costin–Dunne–Saraeb Theorem 3.28 (3), and here from Theorems 333, 334.]*
 
 ---
 
@@ -125,7 +125,7 @@ $$D(N) = 1, \qquad C_1(N) = 1, \qquad C_2(N) = q^N, \qquad C_0(N) = q^N.$$
 
 ---
 
-**Theorem 334 (proved, given Lemma P407 and `v286` Lemma P404 (2)).** For all $|q| < 1$:
+**Theorem 334 (proved, given Lemma P407 and `v286` Lemma P404 (2)).** For all $|q| < 1$: *[Check instance, 27 Dec 2026, after L19: this is Hikami (2005), Proposition 9 (with his 𝓕₂*(q) = q⁻¹𝓕₂(1/q)); the proof below is independent of his.]*
 $$\mathcal{F}_0(1/q) = -\Phi_1^{(7)}(q), \qquad \mathcal{F}_1(1/q) = -\Phi_2^{(7)}(q), \qquad \mathcal{F}_2(1/q) = -q\,\Phi_3^{(7)}(q).$$
 
 *Proof.* **($\mathcal{F}_0$)** Using $(q^{-n-1}; q^{-1})_n = (-1)^n q^{-n^2 - \binom{n+1}{2}} (q^{n+1}; q)_n$ gives
@@ -169,7 +169,7 @@ covering every $m \ge 1$ with $\chi_3^{(7)}(m) \ne 0$ exactly once, so $\mathcal
 
 ---
 
-**Corollary 156 (proved, given Theorems 333 and 334).** For $\operatorname{Im}\tau < 0$ ($|q| > 1$, $Q = 1/q$), Ramanujan's defining $q$-series for $\mathcal{F}_0(q), \mathcal{F}_1(q), \mathcal{F}_2(q)$ converge absolutely and satisfy
+**Corollary 156 (proved, given Theorems 333 and 334).** For $\operatorname{Im}\tau < 0$ ($|q| > 1$, $Q = 1/q$), Ramanujan's defining $q$-series for $\mathcal{F}_0(q), \mathcal{F}_1(q), \mathcal{F}_2(q)$ converge absolutely and satisfy *[Check instance, 27 Dec 2026, after L19: Hikami (2005), (5.10), (5.12) and §8, already relates the 1/q-vector to the Eichler integral in the lower half-plane, without the normalisation comparison; see the note in §0 item 3.]*
 $$\bigl(-q^{-\frac{1}{168}}\mathcal{F}_0(q),\; -q^{-\frac{25}{168}}\mathcal{F}_1(q),\; -q^{-\frac{121}{168}}\cdot q\mathcal{F}_2(q)\bigr)^T = G^{(7)}(\tau),$$
 the unique continued-law solution of Theorem 333 (2) below the real axis.
 
