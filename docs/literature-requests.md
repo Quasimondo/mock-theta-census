@@ -1137,6 +1137,17 @@ Here f(−q) = (q; q)_∞ (1.1.8), and R(q) is the Rogers–Ramanujan continued 
 
 *Consequence for v282 §0.* Nothing printed was found. However, the two places where such a form would most likely appear (LN Part II, the fifth-order chapters, and the Gordon–McIntosh survey) are unread. I recommend "not found in Watson, Bajpai et al., Wheeler, Andrews–Garvan VI, Hickerson (L18)" rather than an unqualified novelty claim, until Part II and the survey are checked. No errata.
 
+### L19 — (27 Dec 2026, Opus; from the check of v287). Are the seventh-order functions at 1/q, F₀(1/q) = −Φ₁⁽⁷⁾(q), F₁(1/q) = −Φ₂⁽⁷⁾(q), F₂(1/q) = −qΦ₃⁽⁷⁾(q), in the literature?
+
+Our statement: `docs/addendum-v287.md` Theorem 334 (checked, `psi_star/v287/check_v287_opus.py`). With Ramanujan's F₀ = Σq^{n²}/(q^{n+1};q)_n, F₁ = Σ_{n≥1}q^{n²}/(q^n;q)_n, F₂ = Σq^{n²+n}/(q^{n+1};q)_{n+1}, the defining series converge for |q| > 1, and at 1/q they are unary false theta series: −Φ_j⁽⁷⁾ (Costin–Dunne–Saraeb's (43)), i.e. F₀(1/q) = 1 + q − q⁵ − … = −Σ_{n≥1} χ₁⁽⁷⁾(n) q^{(n²−1)/168} with χ₁⁽⁷⁾ odd mod 84, +1 on n ≡ 13, 41, …; the precise characters are in v287's notation line. v287 Corollary 156 calls order 7 the first family where the defining series themselves equal the continued-law solution with factor 1.
+
+Questions:
+1. Does Costin–Dunne–Saraeb (arXiv:2609.40276, local) state the values of Ramanujan's seventh-order q-series at 1/q, or compare them with their crossing of Theorem 3.28 (3), e.g. in §4.6.1? Give the place.
+2. Are F_j(1/q) as false theta functions in Hikami's papers on seventh-order mock theta functions and quantum invariants (e.g. *Mock (false) theta functions as quantum invariants*, Regul. Chaotic Dyn. 10 (2005); *q-series and L-functions related to half-derivatives of the Andrews–Gordon identity*, Ramanujan J. 11 (2006)), in Lawrence–Zagier, in Bringmann–Folsom–Rhoades (arXiv:1109.6560, local), or in Andrews–Berndt, *Lost Notebook* Part II/V? Give the place.
+3. Is the observation that the 1/q-values coincide with the S-law continuation with factor 1 (unlike order 5, factor 2/3) stated anywhere?
+
+What depends on it: the novelty wording of v287 §0 item 3 and Corollary 156. If printed, v287 gets the reference; the proofs stay.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.

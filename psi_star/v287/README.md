@@ -13,3 +13,7 @@ Python 3 with `sympy` and `mpmath`.
 ```bash
 python verify_orders7_11.py
 ```
+
+## Independent check
+
+Claude Opus 5.5, 27 Dec 2026: `check_v287_opus.py` (own code, nothing imported from `verify_orders7_11.py`; python-flint exact series to q²⁰⁰, mpmath at 35 digits), log `run_log_check_opus.txt`, 16 checks, all pass, 71 s. Lemma P406 for all primes below 60; the S-laws above the axis tested from scratch at orders 5, 7 (raw q-series) and 11 (Zagier's double sum), with N⁽ᵖ⁾ by my own quadrature; the false theta vectors below the axis for p = 5, 7, 11; Lemma P407, the three Bailey pairs and Theorem 334 exactly; Corollary 156 by direct summation at |q| > 1. No gap. Literature for Theorem 334 filed as L19.

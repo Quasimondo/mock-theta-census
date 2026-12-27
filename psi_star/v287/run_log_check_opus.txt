@@ -1,0 +1,18 @@
+[PASS] P406 (1): character factorisation, all primes 5 <= p < 60, all m mod 12p 
+[PASS] (-1)^floor((p+3)/6) = (12/p) for primes 5 <= p < 60 
+[PASS] P406 (2): sine transform = M chi, p <= 23; M^2 = I 
+[PASS] P406 (3): h(-1/z) = (-iz)^{3/2} M h(z), p = 5, 7, 11, 13, two z rel err 2.4e-35
+[PASS] T333 hypothesis: S-law above the axis for order 5 (chi_0, chi_1; v53 normalisation), two tau rel err 2.5e-36
+[PASS] T333 (1): Psi^{(p)}(Q) solves the law below the axis, p = 5, incl. Re tau < 0 rel err 4.3e-36
+[PASS] T333 hypothesis: S-law above the axis for order 7 (raw q-series), two tau rel err 5.9e-36
+[PASS] T333 (1): Psi^{(p)}(Q) solves the law below the axis, p = 7, incl. Re tau < 0 rel err 6.3e-36
+[PASS] T333 hypothesis: S-law above the axis for order 11 (Zagier's double sum), two tau rel err 1.3e-35
+[PASS] T333 (1): Psi^{(p)}(Q) solves the law below the axis, p = 11, incl. Re tau < 0 rel err 1.7e-35
+[PASS] c(tau)c(-1/tau) = -1 for Im tau < 0 (uniqueness step) 
+[PASS] P407: D(N) = 1, C1(N) = 1, C2(N) = q^N, C0(N) = q^N for N <= 9 (to q^200) 
+[PASS] T334: F0(1/q) = -Phi_1, F1(1/q) = -Phi_2, F2(1/q) = -q Phi_3 (to q^200) 
+[PASS] T334: the three Bailey pairs (a = 1, q, q) from C0, C1, C2, n <= 11 
+[PASS] T334: Bailey r-sums equal the three F_i(1/q) (bookkeeping of the families) 
+[PASS] Cor 156: Ramanujan's series summed at |q| > 1 equal G^{(7)}(tau), three tau err 1.4e-35
+
+ALL PASS  (70.5 s)
