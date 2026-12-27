@@ -24859,6 +24859,52 @@
    ]
   },
   {
+   "id": "Corollary 97",
+   "v": 232,
+   "kind": "Corollary",
+   "label": "97",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ag1_C97a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AG1C97a.lean",
+     "line": 121,
+     "scope": "**v232 Corollary 97 (a)**: `F₄(n) = K₄n^{−3/4}e^w[a₊cos(w + 5π/8 − πn/2) + a₋cos(w + π/8 + πn/2)] + O(n^{−5/4}e^w)`, `w = √(Vn)/2`, `K₄ = V^{1/4}/(2^{3/4}√π)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ag1_C97b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AG1C97b.lean",
+     "line": 383,
+     "scope": "**v232 Corollary 97 (b)**: `OE(n) = M_J(n) + (−1)ⁿW_J(n) + O(n^{−3/4}e^{(√V/2)√n})`, and `limsup |OE(n) − M_J(n) − (−1)ⁿW_J(n)|·n^{3/4}e^{−(√V/2)√n} = V^{1/4}/√(2π)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ag1_C97c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AG1C97c.lean",
+     "line": 252,
+     "scope": "**v232 Corollary 97 (c)**: `|M(n) − M_{J(n)}(n)| ≤ Ce^{0.3√n}`; so Theorem 243 and Corollary 97 (b) hold with the full series `M(n)` in the place of `M_{J(n)}(n)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ag1_C97",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AG1C97c.lean",
+     "line": 308,
+     "scope": "**v232 Corollary 97**, (a), (b) and (c) together (see `n77_ag1_C97a`, `n77_ag1_C97b`, `n77_ag1_C97c` for the scope). [formalises: v232 Corollary 97]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P303",
    "v": 232,
    "kind": "Lemma",

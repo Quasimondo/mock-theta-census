@@ -492,6 +492,7 @@ public import QSeries.Analytic.SegmentSmooth
 public import QSeries.Modular.OddCharHatInv
 public import QSeries.Analytic.ConvExpLaplaceInt
 public import QSeries.Analytic.RamanujanPartialTheta
+public import QSeries.Analytic.BesselLaplace
 
 /-!
 # QSeries

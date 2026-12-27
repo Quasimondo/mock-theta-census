@@ -1187,6 +1187,9 @@ RogersRamanujan, never `MockTheta`.
   + Σ (−bQ/a)ⁿQ^{n(n−1)/2}/(a(aQ)_∞(bQ)_∞)` (`hasSum_two`, iterating `b ↦ bQ`), and Andrews'
   identity `Σ Qⁿ/((aQ)_n(Q/a)_n) = (1 − a)Σ (−1)ⁿa^{3n}Q^{n(3n+1)/2}(1 − a²Q^{2n+1})
   + a/((aQ)_∞(Q/a)_∞)·Σ (−1)ⁿa^{2n}Q^{n(n+1)/2}` (`hasSum_andrews`).
+- `BesselLaplace.lean`: the Bessel-type integral at large complex argument, for
+  `Re ξ ≥ c₀|ξ|`, `k ∈ ℤ`: `∫_{−π}^{π} e^{ξ cos s}e^{iks} ds = (2π/ξ)^{1/2}e^ξ +
+  O(|ξ|^{−3/2}|e^ξ|)` (`besselInt_asymp`, by `laplace_amp`), i.e. `I_k(ξ)` to first order.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
