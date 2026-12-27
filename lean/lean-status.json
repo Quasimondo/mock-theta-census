@@ -32651,7 +32651,7 @@
    "v": 281,
    "kind": "Lemma",
    "label": "P389",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "1a": "proved",
@@ -32661,6 +32661,7 @@
     "2a": "proved",
     "2b": "proved",
     "2c": "proved",
+    "3a": "proved",
     "3a on 25° ≤ ε ≤ 45°": "proved",
     "3b": "proved",
     "3c": "proved"
@@ -32753,12 +32754,23 @@
      "file": "lean/MockTheta/N77S13D.lean",
      "line": 374,
      "scope": "**v281 Lemma P389 (3b)**: for `0 < ε_max < 90°` there are `C, r₀ > 0` such that for `45° < arg x ≤ ε_max`, `0 < |x| ≤ r₀` and all real `r ≥ 0` (`ρ = 2π|x|`, `a = rρ`): `|M_{−r/2}| + |N_{−r/2}| ≤ Cρ^{−1/2}(1 + a)·exp(Cl₂(π/3)cos ε/ρ)· exp(max(0, −2Cl₂(π/3)cos ε + sin ε·g(a/sin ε))/ρ)`, `g(u) = sup_{y ≥ 0}(uy/2 − I₂(y))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s14_P389_3a",
+     "part": "3a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S14B.lean",
+     "line": 438,
+     "scope": "**v281 Lemma P389 (3a)**: there are `C, r₀ > 0` such that for `0 < arg x ≤ π/4`, `0 < |x| ≤ r₀` and all real `0 ≤ r ≤ a₁(ε)/ρ` (`ρ = 2π|x|`, `ε = arg x`, `a₁(ε) = π/(2cos ε)`): `|M_{−r/2}| + |N_{−r/2}| ≤ C·exp(Cl₂(π/3)cos ε/ρ)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s14_P389",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77S14B.lean",
+     "line": 461,
+     "scope": "**v281 Lemma P389** (whole): for `0 < ε_max < 90°`, parts (1), (2), (3a), (3b), (3c) as in `n77_s11_P389_1`, `n77_s12_P389_2`, `n77_s14_P389_3a`, `n77_s13_P389_3b`, `n77_s10_P389_3c`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
