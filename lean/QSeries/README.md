@@ -1732,6 +1732,9 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   g_{n,n+p,n}(x, y, q, −1, −1) + θ_{n,p}(x, y, q)/J̄_{0,nD}` for `y` with no common pole of type I
   and II and `x` off the poles (`heckeF_eq_heckeG_add_theta`): pole sets, holomorphy off them,
   residue cancellation, functional equation, `eq_zero_of_mul_pow_dilation_of_removable`.
+- `HeckeThm03Y.lean`: H–M Theorem 0.3 for odd `n` without the genericity hypothesis on `y`
+  (`heckeF_eq_heckeG_add_theta_of_notMem`; `x, y ≠ 0`, `x` off the poles), by continuity in `y`
+  and density of the complement of a countable set.
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
