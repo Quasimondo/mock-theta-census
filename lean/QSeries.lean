@@ -471,6 +471,8 @@ public import QSeries.Analytic.RogersRamanujanProd
 public import QSeries.Analytic.SumIntegralVariation
 public import QSeries.Analytic.LogQuarterIntegrals
 public import QSeries.Analytic.JacobiCubeEval
+public import QSeries.Modular.GaussEval
+public import QSeries.Modular.SignedTheta
 
 /-!
 # QSeries

@@ -1372,6 +1372,13 @@ RogersRamanujan, never `MockTheta`.
   `(−π²gcd(h, k)²/(6k²), −1/2)` (`cuspRate_euler`), `η` (`cuspRate_eta`) and
   `(q^a; q^M)_∞(q^{M−a}; q^M)_∞` with rate `(−2π²g²B₂({ha/g})/(Mk²), 0)`, `g = gcd(hM, k)`
   (`cuspRate_pairProd`).
+- `GaussEval.lean`: evaluation of the quadratic Gauss sum `g(a, 2ᵉm)` for `a ≡ 1 mod 4`, `m` odd,
+  `e ≥ 1`, `a` prime to `m`: `g(a, 2ᵉm) = e^{πi/4}√(2ᵉm)·χ₈(a)^{e+1}·(a/m)` (`gaussQ_eval`), with
+  the twists `gaussQ_two_pow_twist` and `gaussQ_odd_twist`.
+- `SignedTheta.lean`: `S_{K,ν}(w) = Σ(−1)ⁿe^{πi(Kn+ν)²w/K}` (`signedTheta`), its translation law
+  (`signedTheta_add_int`) and its law under `(a b; c d)` with `c = 4KMN`, `N` even, `2K ∣ Mb`,
+  acting on `Mτ`: `S(M·γτ) = ε·X·(cτ + d)^{1/2}·S(Mτ)` with `ε = ±1` from the class of `aν`
+  and `g(a, N) = e^{πi/4}√N·X` (`signedTheta_moebius_eval`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

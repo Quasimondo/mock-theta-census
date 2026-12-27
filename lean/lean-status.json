@@ -33547,6 +33547,35 @@
    ]
   },
   {
+   "id": "Lemma P393",
+   "v": 282,
+   "kind": "Lemma",
+   "label": "P393",
+   "status": "partial",
+   "parts": {
+    "1 holomorphy on ℍ": "proved",
+    "2 for γ = T^b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_u5_differentiableOn",
+     "part": "1 holomorphy on ℍ",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U5Mult.lean",
+     "line": 83,
+     "scope": "**Holomorphy on `ℍ`** of the eight functions `W₁,₁, W₁,₂, T₁,₁, R₁, W₃,₁, W₃,₂, T₃,₁, R₃` (Lemma P393 (1), holomorphy on `ℍ`; the cusp orders are a separate part). [formalises: v282 Lemma P393 (1 holomorphy on ℍ)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_u5_add_int",
+     "part": "2 for γ = T^b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U5Mult.lean",
+     "line": 190,
+     "scope": "**Translations** (Lemma P393 (2), `ν_s(T^b) = e^{2πis²b/40}`): for `s = 1` and `s = 3`, `f(τ + b) = e^{2πis²b/40} f(τ)` for the four functions. Scope: `γ = T^b` only. [formalises: v282 Lemma P393 (2 for γ = T^b)]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P394",
    "v": 282,
    "kind": "Lemma",
