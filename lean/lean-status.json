@@ -33849,6 +33849,26 @@
      "scope": "**v283 Lemma P398**: (1) the involution `M(t) = (π/t)^{1/2}A₁M(π²/t)`, (2) the `φ`/`ψ` representation of `M₀`, `M₁` on `Re t > 0`, (3) `M₀ − 2e^{t/60}φ₀(−e^{−2t})` and `M₁ + 2e^{49t/60}φ₁(−e^{−2t})` are `O(t^{−1/2}e^{−11π²/(60t)})` as real `t → 0⁺`."
     }
    ]
+  },
+  {
+   "id": "Theorem 326",
+   "v": 283,
+   "kind": "Theorem",
+   "label": "326",
+   "status": "partial",
+   "parts": {
+    "for Re t > 0": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_v1_t326_re",
+     "part": "for Re t > 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V1T326.lean",
+     "line": 35,
+     "scope": "**v283 Theorem 326 on `Re t > 0`**: `M₀(t) = B₀(t) = (60t/π)^{1/2}L(1/5, 10t)` and `M₁(t) = B₁(t) = (60t/π)^{1/2}L(2/5, 10t)`; equivalently `J(1/b) = e^{−πi/4}(√15t/π)q^{−1/60}p^{1/24}L(2/5, 10t)` and `J(b + 1/b) = e^{−πi/4}(√15t/π)q^{−19/60}p^{1/24}L(1/5, 10t)`."
+    }
+   ]
   }
  ]
 }
