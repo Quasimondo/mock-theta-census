@@ -33551,12 +33551,13 @@
    "v": 282,
    "kind": "Lemma",
    "label": "P393",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "1 holomorphy on ℍ": "proved",
     "2": "proved",
-    "2 for γ = T^b": "proved"
+    "2 for γ = T^b": "proved",
+    "the η-quotient forms": "proved"
    },
    "decls": [
     {
@@ -33590,6 +33591,22 @@
      "file": "lean/MockTheta/N77U5Nu.lean",
      "line": 527,
      "scope": "**v282 Lemma P393 (2)**: on `Γ = Γ₁(20) ∩ Γ₀(160)` the eight functions `W₁,₁, W₁,₂, T₁,₁, R₁` (`s = 1`) and `W₃,₁, W₃,₂, T₃,₁, R₃` (`s = 3`) satisfy `f(γτ) = ν_s(γ)(cτ + d)^{3/2} f(τ)` (`n77_u5_Law`) with `ν_s(γ) = (40c/d)e^{2πis²bd/40}` for `c, d > 0`, `ν_s(T^b) = e^{2πis²b/40}`, and for every `γ ∈ Γ` with a multiplier `ν_s(γ)` satisfying `ν_s(γ)^{40} = 1`. Scope: for `γ ∈ Γ` with `c < 0` or `d < 0` the text gives no formula for `ν_s(γ)`; there the theorem gives its existence with `ν_s(γ)^{40} = 1`. [formalises: v282 Lemma P393 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_u7_P393_eta",
+     "part": "the η-quotient forms",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U7Eta.lean",
+     "line": 492,
+     "scope": "**v282 Lemma P393, the η-quotient forms**: on `ℍ`, `W₁,₁ = E₃Θ_{10,1}(τ)Θ_{5,2}(4τ)`, `W₁,₂ = 2E₂/Θ_{5,2}(4τ)`, `W₃,₁ = E₃Θ_{10,3}(τ)Θ_{5,1}(4τ)`, `W₃,₂ = 2E₂/Θ_{5,1}(4τ)`, `T₁,₁ = E₁/Θ_{5,1}(τ)`, `T₃,₁ = −E₁/Θ_{5,2}(τ)`, and the theta series `Θ_{5,1}, Θ_{5,2}` (at `τ` and `4τ`), `Θ_{10,1}, Θ_{10,3}` do not vanish on `ℍ`. [formalises: v282 Lemma P393 (the η-quotient forms)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_u7_P393",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77U7Eta.lean",
+     "line": 520,
+     "scope": "**v282 Lemma P393**: the η-quotient forms of `W₁,₁, W₁,₂, W₃,₁, W₃,₂, T₁,₁, T₃,₁` (`n77_u7_P393_eta`), (1) holomorphy on `ℍ` and vanishing at every cusp with invariant order `≥ 1/40` (`n77_u5_P393_1`) and (2) the common weight-`3/2` multiplier `ν_s` on `Γ₁(20) ∩ Γ₀(160)` (`n77_u5_P393_2`). Scope: as in those two theorems (for `γ ∈ Γ` with `c < 0` or `d < 0` only the existence of `ν_s(γ)` with `ν_s(γ)^{40} = 1`). [formalises: v282 Lemma P393]"
     }
    ]
   },
