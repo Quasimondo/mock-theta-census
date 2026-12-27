@@ -32542,6 +32542,40 @@
    ]
   },
   {
+   "id": "Lemma P389",
+   "v": 281,
+   "kind": "Lemma",
+   "label": "P389",
+   "status": "partial",
+   "parts": {
+    "1c": "proved",
+    "3c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_s10_P389_1c",
+     "part": "1c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S10P389.lean",
+     "line": 34,
+     "scope": "**Lemma P389 (1c)**: at `ε = 90°` (`x = iT/(2π)`, `0 < T ≤ 1`), `|Φ_b(w)e^{−w²/(4T)}| ≤ C e^{Re V(w)/T}` on `Γ₋` (with `V(w) = −w²/4 − Li₂(−e^w)`) and on `Γ₊` (with `V(w) = w²/4 + π²/6 + Li₂(−e^{−w})`), directly from `Φ_b = N/D`. [formalises: v281 Lemma P389 (1c)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_s10_P389_3c",
+     "part": "3c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S10P389.lean",
+     "line": 71,
+     "scope": "**Lemma P389 (3c)**: at `ε = 90°` (`x = iT/(2π)`, `0 < T ≤ 1`) and all `r ≥ 0`, `a = rT`: `|A_{−r/2}| = |B_{−r/2}| ≤ 2|M_{−r/2}| ≤ C T^{−1/2}(1 + a)e^{g(a)/T}`. [formalises: v281 Lemma P389 (3c)]"
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P390",
    "v": 281,
    "kind": "Lemma",
@@ -32619,11 +32653,28 @@
    "v": 281,
    "kind": "Theorem",
    "label": "320",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
     "2, given part 1": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_s10_T320_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S10T320.lean",
+     "line": 235,
+     "scope": "**Theorem 320 (1)**: `|G(+1)| + |G(−1)| ≤ C·T^{−1/2}` on the radius for `0 < T < 1`. [formalises: v281 Theorem 320 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_s10_T320",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77S10T320.lean",
+     "line": 269,
+     "scope": "**Theorem 320 (whole)**: on the radius `p = −e^{−T/2}`, (1) `G(±1) = O(T^{−1/2})`, and (2) `G′(−1) = 4e^{π²/(12T)}(1 + O(T))`, `G′(+1) = −4√(2π/(7T)) sin(3π/7) e^{5π²/(84T)}(1 + O(T))`. Supersedes `n77_s9_T320_2` (which assumed part (1)). [formalises: v281 Theorem 320]"
+    },
     {
      "name": "MockTheta.N77.n77_s9_T320_2",
      "part": "2, given part 1",

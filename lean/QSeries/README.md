@@ -1091,6 +1091,9 @@ RogersRamanujan, never `MockTheta`.
 - `CuspAsy.lean`: `CuspAsy f K m x`, i.e. `K > 0` and `f(t) = K·(t^{1/2})^m·e^{x/t}(1 + O(|t|))`
   for `Re t > 0` (`OnePlusO`); closed under products, inverses, quotients, powers, positive
   multiples and sums with the same `(m, x)` (`CuspAsy.add`: the constants add, no cancellation).
+- `QPochMidDilog.lean`: the uniform midpoint estimate for `q = e^{−t}`, `‖z‖ ≤ 1`:
+  `|log‖(ze^{−t/2}; e^{−t})_∞‖ + Re Li₂(z)/t| ≤ 5/4` for all `t > 0`
+  (`abs_log_norm_qPochhammerInf_mid_add_li2_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
