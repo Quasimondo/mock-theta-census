@@ -1171,6 +1171,9 @@ RogersRamanujan, never `MockTheta`.
   `Σ_{n∈ℤ} q^{n(3n+1)/2}(z^{3n} − z^{−3n−1}) = (q, zq, z⁻¹; q)∞(z²q, q/z²; q²)∞`
   (`hasSum_quintuple_an`), by the proof of the formal version (product of two Jacobi triple
   products, coefficients by Euler's pentagonal theorem `hasSum_pent`); integer exponents.
+- `PowerSeriesCauchyExp.lean`: Cauchy's coefficient formula on `|q| = e^{−t}`: if
+  `f(x) = Σ c_m x^m` for `|x| < 1`, then `c_n = (1/2π)∫_a^{a+2π} f(e^{−(t−iθ)})e^{n(t−iθ)}dθ`
+  (`coeff_eq_integral_exp`), with absolute convergence on the circle (`summable_norm_coeff_exp`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

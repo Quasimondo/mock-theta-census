@@ -487,6 +487,7 @@ public import QSeries.Arithmetic.KronTrunc
 public import QSeries.Analytic.RogersFineInf
 public import QSeries.Analytic.QPochReverse
 public import QSeries.Analytic.QuintupleAnalytic
+public import QSeries.Analytic.PowerSeriesCauchyExp
 
 /-!
 # QSeries
