@@ -33809,12 +33809,29 @@
    "v": 283,
    "kind": "Lemma",
    "label": "P396",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
-    "2": "proved"
+    "2": "proved",
+    "3": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_v2_p396_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V2Gev.lean",
+     "line": 138,
+     "scope": "**v283 Lemma P396 (3)**: for every `θ₀ ∈ (0, π)`, with `δ = (π − θ₀)/2` and `r = (π/12)sin δ`, there is `M_δ > 0` such that for both `j`, all `t ∈ ℂ ∖ (−∞, 0]` with `|arg t| ≤ θ₀` and all `N ≥ 0`, `|B_j(t) − Σ_{m<N} 2^m b_{j,m}t^m| ≤ M_δ·N!·(20|t|/(3r²))^N`."
+    },
+    {
+     "name": "MockTheta.N77.n77_v2_p396",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77V2Gev.lean",
+     "line": 303,
+     "scope": "**v283 Lemma P396**: (1) the Gaussian form of `B_j` on `Re t > 0` and its continuation `B̃_j` to `ℂ ∖ (−∞, 0]`, (2) `K_j^{(2m)}(0)/m!·(5/3)^m = 2^m b_{j,m}`, (3) the uniform Gevrey-1 remainder bounds of `B̃_j` on `|arg t| ≤ θ₀ < π`."
+    },
     {
      "name": "MockTheta.N77.n77_v2_p396_two",
      "part": "2",
