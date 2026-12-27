@@ -34897,7 +34897,8 @@
    "status": "partial",
    "parts": {
     "1 and 3, radial limits of C2 inside and of the star series": "proved",
-    "1, radial limit of C2 outside": "proved"
+    "1, radial limit of C2 outside": "proved",
+    "part 2, radial limits": "proved"
    },
    "decls": [
     {
@@ -34915,6 +34916,14 @@
      "file": "lean/MockTheta/N77AD3Cor157a.lean",
      "line": 201,
      "scope": "**v288 Corollary 157 (1)**, the outside radial limit: `𝒞₂(e^{+t}) → 3` as `t → 0⁺` (`e^{+t}` written as `(e^{−t})⁻¹`; `𝒞₂` is its defining series, which converges for `|q| > 1`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad4_cor157_neg",
+     "part": "part 2, radial limits",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD4Neg.lean",
+     "line": 500,
+     "scope": "**v288 Corollary 157 (2)**, the radial limits at `q → −1`: as `t → 0⁺`, `𝒞₁(−e^{−t}) → 1`, `𝒞₁(−e^{+t}) → 1`, `𝒞₂(−e^{−t}) → 1`, `𝒞₂(−e^{+t}) → 1` (`−e^{+t}` is `(−e^{−t})⁻¹`; `𝒞ⱼ` are the defining series, which converge for `|q| ≠ 1`)."
     }
    ]
   },

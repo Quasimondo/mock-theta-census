@@ -3160,3 +3160,4 @@ public import MockTheta.N77AG3Amp
 public import MockTheta.N77AG3Lap
 public import MockTheta.N77AG3Id
 public import MockTheta.N77AG3T328
+public import MockTheta.N77AD4Neg
