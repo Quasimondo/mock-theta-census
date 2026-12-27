@@ -2943,3 +2943,6 @@ public import MockTheta.N77Q13T316JI
 public import MockTheta.N77Q13T317
 public import MockTheta.N77Q13T317C
 public import MockTheta.N77Q13JIh
+public import MockTheta.N77R12Dec
+public import MockTheta.N77R12Near
+public import MockTheta.N77R12Prod

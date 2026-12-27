@@ -1097,6 +1097,16 @@ RogersRamanujan, never `MockTheta`.
 - `HalfStripCauchy.lean`: Cauchy's theorem on a left half-strip: if `f` is holomorphic at every
   point of `Re z ≤ 0`, `a ≤ Im z ≤ b` and `‖f(z)‖ ≤ Me^{−α(Re z)² + β|Re z|}` there (`α > 0`), then
   `∫_{−∞}^0 f(s + ib) ds = ∫_{−∞}^0 f(s + ia) ds + i∫_a^b f(iy) dy` (`halfStrip_cauchy`).
+- `QPochEulerMaclaurin.lean`: Euler–Maclaurin for one class of a q-product:
+  `(ae^{−cτ}; e^{−τ})_∞ = exp(−Li₂(a)/τ + (½ − c)log(1 − a) + E)`, `|E| ≤ |τ|/(12δ) +
+  |τ|/(12κδ²)`, for `|a| ≤ 1`, `0 ≤ c ≤ 1`, `κ|τ| ≤ Re τ` and `|1 − ae^{−yτ}| ≥ δ` on `y ≥ 0`
+  (`qPochhammerInf_em`); `Li₂` is holomorphic on `|z| < 1` (`hasDerivAt_li2`), `Li₂(1) = π²/6`
+  (`li2_one`) and the distribution relation `Σ_{b<k} Li₂(ηᵇy) = Li₂(y^k)/k` (`sum_li2_root_mul`).
+- `QPochRatioNear.lean`: `(e^{−v}q; q)_∞ = (q; q)_∞·e^E`, `|E| ≤ 6√|v|/σ`, for `Re v ≥ 0`,
+  `|q| ≤ e^{−σ}` (`qPochhammerInf_ratio_near`).
+- `RaySumFormula.lean`: `Σ_{j≥1} F(j) = ∫_{1/2}^∞ F` plus the two kernel rays from `½ ∓ iη` with
+  slopes `∓m` and the two kernel segments on `Re z = ½`, for entire `F` with a Gaussian bound
+  `C e^{−κ(Re z − ½)²}` on the region between the rays (`hasSum_eq_ray_contour`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

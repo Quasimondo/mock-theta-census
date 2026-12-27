@@ -460,6 +460,9 @@ public import QSeries.Modular.CuspPair
 public import QSeries.Analytic.CuspAsy
 public import QSeries.Analytic.QPochMidDilog
 public import QSeries.Analytic.HalfStripCauchy
+public import QSeries.Analytic.QPochEulerMaclaurin
+public import QSeries.Analytic.QPochRatioNear
+public import QSeries.Analytic.RaySumFormula
 
 /-!
 # QSeries
