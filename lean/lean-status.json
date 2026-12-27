@@ -35456,10 +35456,11 @@
    "v": 290,
    "kind": "Lemma",
    "label": "P414",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
-    "2": "proved"
+    "2": "proved",
+    "3": "proved"
    },
    "decls": [
     {
@@ -35477,6 +35478,22 @@
      "file": "lean/MockTheta/N77AF6P414.lean",
      "line": 77,
      "scope": "**Lemma P414 (2)** of v290: on each row `(θ, [φ₁, φ₂], κ)` of Table 2, `h_{+,θ,φ}(λ) ≥ κ·min(λ², |λ|)` for all real `λ` and all `φ ∈ [φ₁, φ₂]` (angles in degrees)."
+    },
+    {
+     "name": "MockTheta.N77.n77_af7_P414_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF7P414.lean",
+     "line": 755,
+     "scope": "**Lemma P414 (3)** of v290: for `0 < φ ≤ 0.2°` and `θ = φ/2`, `cos(φ − θ) > 0.9999` and `h_{+,φ/2,φ}(λ) ≥ 0.38φ·min(λ², |λ|)` for all real `λ`."
+    },
+    {
+     "name": "MockTheta.N77.n77_af7_P414",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF7P414.lean",
+     "line": 807,
+     "scope": "**Lemma P414** of v290, all parts: the 14 patches for `I₋` (`n77_af6_P414_one`), the 15 patches for `I₊` (`n77_af6_P414_two`) and the wedge (`n77_af7_P414_three`)."
     }
    ]
   },
