@@ -3011,3 +3011,9 @@ public import MockTheta.N77U1C151
 public import MockTheta.N77U2P394a
 public import MockTheta.N77U2P394
 public import MockTheta.N77U3Bridge
+public import MockTheta.N77U2T325a
+public import MockTheta.N77U2T325
+public import MockTheta.N77U2T325b
+public import MockTheta.N77U2T325w
+public import MockTheta.N77U2C150a
+public import MockTheta.N77U2C150

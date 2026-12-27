@@ -33452,6 +33452,26 @@
    ]
   },
   {
+   "id": "Corollary 150",
+   "v": 282,
+   "kind": "Corollary",
+   "label": "150",
+   "status": "partial",
+   "parts": {
+    "for expansions at the cusp 0": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_u2_cor150",
+     "part": "for expansions at the cusp 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U2C150.lean",
+     "line": 117,
+     "scope": "**v282 Corollary 150.** (1)–(2) For every `a ∈ (0, 1)`, `τ ↦ 𝓑(e^{2πia}; e^{2πiτ})` is not of the form `e^{2πiατ}τ^{−k}Σ_j A_j e^{2πiμ_j(−1/τ)}` (leading exponent `μ₀` with a gap, absolute convergence on `Im τ > 0`); (3) `𝓑(−1; q) = ψ₁*(q) − ½f₁*(q)` is not of this form either, and on `10° ≤ ε ≤ 17°` its ray growth rate is `v₃ cos ε − (π²/3) sin ε > 0`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 151",
    "v": 282,
    "kind": "Corollary",
@@ -33598,6 +33618,43 @@
      "file": "lean/MockTheta/N77U3Bridge.lean",
      "line": 152,
      "scope": "**v282 Theorem 324, the Bajpai bridge identities.** For `0 < |q| < 1`: `ϑ₃(0, q)G(−q) − ϑ₄(0, q)G(q) = 2qψ(q²)H(q⁴)` and `ϑ₃(0, q)H(−q) + ϑ₄(0, q)H(q) = 2ψ(q²)G(q⁴)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 325",
+   "v": 282,
+   "kind": "Theorem",
+   "label": "325",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_u2_theorem325_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U2T325.lean",
+     "line": 368,
+     "scope": "**v282 Theorem 325 (1).** For `a ∈ (0, 1)` and `10° ≤ ε < 90°`, along `x = re^{iε}`: if `r_g > 0` then `𝓑(e^{2πia}; e^{2πix}) = T_grow(1 + O(r))` and `2πr log|𝓑| → r_g`; if `r_k > 0` then `𝓑 = T_ker(1 + O(r))` and `2πr log|𝓑| → r_k`; if `max(r_g, r_k) ≤ 0` then `limsup 2πr log|𝓑| ≤ 0`. On the ray `arg x = 180° − ε` the same holds with `a` replaced by `1 − a` (and `T` by its complex conjugate)."
+    },
+    {
+     "name": "MockTheta.N77.n77_u2_theorem325_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U2T325b.lean",
+     "line": 137,
+     "scope": "**v282 Theorem 325 (2).** For `½ ≤ a < 1` and `10° ≤ ε ≤ 17°`, `r_g(a, ε) ≥ min(v₃ cos ε − (π²/3) sin ε, (π²/60) sin ε) > 0`; for `0 < a ≤ ½` and the same `ε`, `r_g(1 − a, ε) > 0` (the exponent on the ray `arg x = 180° − ε`, Theorem 325 (1))."
+    },
+    {
+     "name": "MockTheta.N77.n77_u2_theorem325",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77U2T325w.lean",
+     "line": 30,
+     "scope": "**v282 Theorem 325.** (1) For `a ∈ (0, 1)`, `10° ≤ ε < 90°`: the ray asymptotics and growth law of `𝓑(e^{2πia}; e^{2πix})` on `arg x = ε` and (with `1 − a`) on `arg x = 180° − ε`; (2) `r_g(a, ε) ≥ min(v₃ cos ε − (π²/3) sin ε, (π²/60) sin ε) > 0` on `[½, 1) × [10°, 17°]`."
     }
    ]
   }
