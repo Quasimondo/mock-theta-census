@@ -3077,3 +3077,10 @@ public import MockTheta.N77AC2T332a
 public import MockTheta.N77AC2T332b
 public import MockTheta.N77AC2T332c
 public import MockTheta.N77AC2C155
+public import MockTheta.N77AA3Lap
+public import MockTheta.N77AA3Line
+public import MockTheta.N77AA3Side
+public import MockTheta.N77AA3T327a
+public import MockTheta.N77AA3Half
+public import MockTheta.N77AA3T327b
+public import MockTheta.N77AA3T327

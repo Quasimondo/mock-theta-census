@@ -34097,6 +34097,43 @@
    ]
   },
   {
+   "id": "Theorem 327",
+   "v": 284,
+   "kind": "Theorem",
+   "label": "327",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_aa3_T327a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA3T327.lean",
+     "line": 40,
+     "scope": "**Theorem 327 (a)** of v284 (generic case `|α| < ½`). Let `m` be odd, `ζ` a primitive `m`-th root of unity, `|z| = 1`, `z^m = e^{2πiα}` with `|α| < ½`, `w` the root of `w² + w = e^{−2πiα}` with `|w| < 1`, `X* = −log w`, `y = e^{−X*/m}`, `β = (1 + 2w)/(1 + w)`, `T = m²t`. As `t → 0⁺`, `B(z; ζe^{−t}) = F(z; ζe^{−t}) + f₁(z; ζe^{−t})/(2z) = (2π/(Tβ))^{1/2}e^{V_α(X*)/T}(𝔤(y)A(h/m; z) + O(t))`, where `Re V_α(X*) = Φ*(|α|)`; and whenever `𝔤(y)A(h/m; z) ≠ 0`, `|B(z; ζe^{−t})| = (2π/(T|β|))^{1/2}|𝔤(y)A(h/m; z)|e^{Φ*(|α|)/T}(1 + O(t))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_aa3_T327b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA3T327.lean",
+     "line": 212,
+     "scope": "**Theorem 327 (b)** of v284 (antipodal case `α = ½`, `z^m = −1`). For odd `m`, `ζ` a primitive `m`-th root of unity, `|z| = 1`, `z^m = −1`, `T = m²t`, `y_± = e^{∓2πi/(3m)}`, `A_± = A(h/m; z)` at `y = y_±`: as `t → 0⁺`, `B(z; ζe^{−t}) = (2π/(T√3))^{1/2}e^{−π²/(3T)} [e^{iCl₂(π/3)/T + iπ/12}(𝔤(y₊)A₊ + O(t)) + e^{−iCl₂(π/3)/T − iπ/12}(𝔤(y₋)A₋ + O(t))]`; at `m = 1`, `z = −1`: `ψ₁*(e^{−t}) − f₁*(e^{−t})/2 = 2(π/(t√3))^{1/2}e^{−π²/(3t)} (cos(Cl₂(π/3)/t − 5π/12) + O(t))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_aa3_T327",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA3T327.lean",
+     "line": 235,
+     "scope": "**Theorem 327** of v284: (a) `n77_aa3_T327a` and (b) `n77_aa3_T327b`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P401",
    "v": 285,
    "kind": "Lemma",
