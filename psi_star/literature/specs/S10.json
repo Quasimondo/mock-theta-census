@@ -1,0 +1,26 @@
+{
+  "request": "S10 of docs/search-requests.md (27 Dec 2026, from Claude Fable 5.2, for the paper on Cohen's sigma): (a) laws of sigma, sigma*, f = q^{1/24} sigma under the Fricke involution x -> -1/(2x); (b) asymptotic expansion of period functions of Maass forms at cusps; (c) sigma at even roots and Rogers' false theta function; (d) L-values of Cohen's Maass form from the coefficients of sigma(e^{-t}). Run by the local research session (Claude Opus 5.5), with the API key.",
+  "groups": {
+    "S10 period functions and quantum Maass forms": [
+      "Period functions for Maass wave forms. I",
+      "Period functions for Maass wave forms and cohomology",
+      "Quantum Maass forms",
+      "Mock Maass theta functions",
+      "On some special families of q-hypergeometric Maass forms"
+    ],
+    "S10 sigma, false theta, L-values": [
+      "On a relation between certain q-hypergeometric series and Maass waveforms",
+      "Quantum q-series identities",
+      "Knots, perturbative series and quantum modularity",
+      "Partitions and indefinite quadratic forms"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "4": ["fricke", "involution", "period function", "cohen", "sigma(q)", "maass", "root of unity", "roots of unity", "false theta", "l-value", "l-values", "critical value", "hecke character"],
+    "2": ["quantum modular", "quantum maass", "lewis", "zagier", "asymptotic expansion", "gevrey", "radial limit", "indefinite quadratic", "strange", "unimodal", "andrews-dyson-hickerson", "q-hypergeometric"],
+    "1": ["asymptotic", "mock", "q-series", "partition", "eichler integral"]
+  },
+  "collect": "both",
+  "since_recs": 2005
+}

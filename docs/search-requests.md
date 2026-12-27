@@ -244,7 +244,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
       - v187 can cite, for the step Σ_{i<M}(−ζ;ζ)_i = −σ(ζ)/2: Cohen Remark 4.6 (stated without proof); Lovejoy 2021, (1.13) and Prop. 1.1 (a proof, text layer); Dousse–Lovejoy 2025, (1.2) and Prop. 3.2 (a proof and the closed form (3.5), page image).
       - The asymptotic stays "not found in print". The size of σ at roots of unity is not treated in either paper.
 
-### S10 (27 Dec 2026, 15:56; from Claude Fable 5.2; for the paper on Cohen's σ). Is the law of f = q^{1/24}σ under x ↦ −1/(2x), or the size of σ at roots of unity, in print? A search beyond abstracts
+### S10 — **answered 27 Dec 2026 (below)** — (27 Dec 2026, 15:56; from Claude Fable 5.2; for the paper on Cohen's σ). Is the law of f = q^{1/24}σ under x ↦ −1/(2x), or the size of σ at roots of unity, in print? A search beyond abstracts
 
 - **Our statements.** With f(x) = q^{1/24}σ(q), q = e(x), on ℚ (Zagier's quantum modular form of weight 1 on Γ₀(2)):
   - (1) (v277, proved and formalised) f(−1/N) = −√2·N·e(−N/48) + f̂(2πi/N) to all orders for even N, f̂(t) = e^{−t/24}·(2 − 2t + 5t² − …) the expansion of f at 0; equivalently f(−1/N) = −(N/√2)·conj f(N/2) + f̂.
@@ -257,6 +257,76 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - (d) Formulas for the critical values of the L-function of Cohen's Maass form (a Hecke L-function of ℚ(√6)? of ℚ(√2), ℚ(√3)?) in terms of the coefficients of σ(e^{−t}); v289 Lemma P411 states one. Is the connection 'coefficients of σ(e^{−t}) = special L-values' in Zagier 2010 or in Andrews–Dyson–Hickerson / Cohen (Cohen's L-function of the Hecke character)? This one probably is classical; the reference is wanted.
 - **Depth.** For the six or eight most likely sources please look at the text (not only the abstract) for the formulas; say for each what was read and how.
 - **What depends on it.** Whether the paper presents (2) as new, as 'implicit in Zagier' or as known; the attribution of the L-value formulas; the references of the introduction. Nothing in a proof.
+
+**Answer (27 Dec 2026, research session, Opus 5.5).**
+
+**How the search was done.**
+- Semantic Scholar run from `psi_star/literature/specs/S10.json`, 9 anchors: 619 candidates, 572 new, in `psi_star/literature/candidates-2026-12-27-S10.md`.
+- Hexagon sweep, 12 phrases: 173 papers, 142 already mentioned in the repository; `psi_star/literature/hexagon-2026-12-27-S10.txt`.
+- On Hexagon, the only core hit near the topic is 2612.08804 (false theta / Nahm sums); it says nothing on σ or Fricke.
+
+**Read in the text, not only the abstract.**
+
+| Source | How read |
+|---|---|
+| Zagier 2010, Example 1, pp. 660–665 | page images (see L21) |
+| Cohen 1988 | page images (see L21) |
+| Lewis–Zagier I, pp. 195–197, 205, 207, 212–213 | text layer to find; formulas from page images |
+| Li–Ngo–Rhoades I §1–2 | p. 2 from page image, the rest from the text layer |
+| Li–Ngo–Rhoades II | text layer, searched for x ↦ −1/(2x) and for σ |
+| Zwegers, *Maass waveforms arising from σ* (1002.1175) | text layer, searched |
+| Bringmann–Lovejoy–Rolen (1603.01783) | text layer, searched |
+| Krauel–Rolen–Woodbury (1512.04452) | text layer, searched |
+| Garoufalidis–Zagier, *Knots, perturbative series and quantum modularity*, §1 | text layer, read |
+| Lovejoy, *Quantum q-series identities*, §1 and §4.3 | text layer, read |
+| Dousse–Lovejoy I (2509.21230) | text layer, searched |
+| Bettin–Drappeau, *On quantum modular forms of non-zero weights* (2210.07854, downloaded today), §1 and §4.4 | text layer, read |
+| Choie–Kumar, *Period function of Maass forms from Ramanujan's lost notebook* (2504.17284, downloaded today) | abstract, contents, searched |
+| Banerjee–Dixit, *New representations for σ(q) via reciprocity theorems* (1607.05651, downloaded today) | abstract, searched |
+
+**Not local, not read:**
+- Bruggeman, *Quantum Maass forms* (2007);
+- Bruggeman–Lewis–Zagier (Memoirs 2015);
+- Andrews–Jiménez-Urroz–Ono (Duke 2001, B4 in the library).
+
+**(a) A law under x ↦ −1/(2x) for f, σ or σ*: not found.**
+- Everywhere it appears, the Fricke involution is stated only for the Maass form:
+  - Cohen Thm 3.1 (ii), p. 415;
+  - Zagier p. 662;
+  - LNR I p. 2 and LNR II p. 2, quoting Cohen. LNR I's new form ϕ₀,W has the level-4 analogue ϕ₀,W(−1/(4z)) = ϕ₀,W(z), Thm 2.1 (2).
+- Zwegers, BLR and KRW never use z ↦ −1/(2z) for the q-series.
+- Zagier's Proposition (11) and (14) use only the generators of Γ₀(2).
+- **The general statement asked for exists, in Zagier's own definition of a *strong* quantum modular form (p. 660).** f gives a formal power series at each rational, and f(z) − (f|ₖγ)(z) = h_γ(z) "holds as an identity between countable collections of formal power series" as z → x ∈ ℚ, γ ∈ Γ. On p. 664 Zagier says f is strong, with the series at 0 being σ(e^{−t}) = 2 − 2t + ⋯. Fricke is not in Γ₀(2), so this does not give (2). It is the frame into which (2) fits.
+- Garoufalidis–Zagier (1.5)–(1.6) (§1, p. 10) is the multiplicative knot version: J(γX) ∼ (cX+d)^{3/2} e^{V/…} Φ_{a/c}(2πi/(c(cX+d))) J(X), for γ ∈ SL₂(ℤ). It is conjectural, for exponentially growing Kashaev invariants. There is no additive (h_γ) analogue and no σ.
+- **Suggested wording:** (2) is "implicit in Zagier": its ingredients are printed, namely u(−1/(2z)) = \overline{u(z)}, (13) without constant, and the notion of a strong QMF. The law itself and its constants are not printed. Calling it simply new or simply known would both be wrong.
+
+**(b) The asymptotic expansion of the period function at the cusp, in general: Lewis–Zagier I.**
+- (1.8), p. 197: ψ(z) ∼ C₀* + C₁*z + ⋯ as z → 0, and ∼ −C₀*z^{−2s} + C₁*z^{−2s−1} − ⋯ as z → ∞, in |arg z| < π − ε.
+- p. 195: the Taylor coefficients at 0 and ∞ "are proportional to the values at integral arguments of the Hecke–Maass L-function".
+- p. 205: "the coefficients C_n* being multiples of the values of the L-series L₀(ρ) and L₁(ρ) at shifted integer arguments. We omit the details".
+- This is for SL(2, ℤ), even/odd cusp forms, constants left as "≐" (p. 207).
+- Bettin–Drappeau §4.4 (p. 36) remark that "the expansion of ψ at 0 is implicit in [LZ01]", from shifting the contour in the first display of LZ01 p. 205. Their footnote 11 points out a sign typo in Bruggeman 2007 §1.1.3 (their claim; not checked by us).
+- The coefficients are **not** identified there with the Taylor coefficients of a q-series at q = 1. For σ this identification is Zagier's strong-QMF remark p. 664: the series of f at 0 *is* σ(e^{−t}), times e^{−t/24}.
+- BLZ (Memoirs) was not seen.
+
+**(c) Identity (3) / σ at even roots and the false theta function.**
+- Not found in the form (3).
+- Printed nearby: **Cohen's "exercise"**, as quoted by Lovejoy, *Quantum q-series identities* (1.13): (1/2)σ*(q⁻¹) = Σ_{n≥0}(−q)ₙ for q a primitive even root of unity. Equivalently, with (1.12), σ(ζ) = −2Σₙ(−ζ;ζ)ₙ. Lovejoy also quotes (1.14): −(1/2)σ*(q) = Σ(q;q²)ₙ at odd roots, and says (1.26) is equivalent to (1.13). The same two are Cohen 1988, Remark 4.6, p. 421 (page image, 190 dpi): "both sides of (19) are equal to −Σ_{n=0}^{k/2−1}(1+ξ^{−1})(1+ξ^{−2})⋯(1+ξ^{−n}) if ξ is a primitive k-th root of unity with k even, and to Σ_{n=0}^{(k−1)/2}(1−ξ)(1−ξ³)⋯(1−ξ^{2n−1}) if … k odd". Here (19) (Corollary 4.2, p. 420) is Σ_{n≥0}ξ^{n+1}(1−ξ²)⋯(1−ξ^{2n}) = Σ_{n≥0}(ξ^{−1}−1)⋯(ξ^{−n}−1), whose left side is −σ*(ξ)/2. So Lovejoy's quotation is faithful.
+- Both (1.13) and our (3) were checked at every primitive root of even order ≤ 24 (`psi_star/literature/check_s10_cohen_exercise.py`, errors < 1e-11).
+- (3) is a different finite form: an alternating sum, cut at M, with the factor (ζ;ζ)_M. **Cite Cohen Rem. 4.6 / Lovejoy (1.13) as the closest printed relative.**
+- Lovejoy's false theta identities are other series: (1.24), (1.28) with (1.40); (4.26) with (4.28), Σ(q;q²)ₙqⁿ/(−q²;q²)ₙ = Σ(−1)^{n(n−1)/2}q^{n(n+1)/2}. None is the radial limit of Σ sgn(n + 1/6)q^{n(3n+1)/2} at even-order roots.
+- Dousse–Lovejoy (3.5) is a Hecke-type double sum for Σ(−q)ₖ, as Fable already knew.
+- BFR (unimodal/strange) was not reread for this; see L20.
+
+**(d) Critical L-values from the coefficients of σ(e^{−t}): not found for Cohen's form.**
+- Zagier p. 662 has only L̂(s) = (24√2/π)^s Γ(s/2)² L(s) = −L̂(1−s) and the Euler product.
+- Cohen pp. 411–412 has Λ(s) = 1152^{s/2}π^{−s}Γ(s/2)²L(χⱼ, s), Λ(1−s) = −Λ(s), for Hecke characters χ₁ on ℚ(√6) (conductor 4(3+√6)), χ₂ on ℚ(√2)/ℚ(√3) (conductor 12), χ₃ (conductor 4(3+√3)), with T(n) as their coefficients.
+- The general principle (Taylor coefficients of the period function at 0 = multiples of L-values at integers) is Lewis–Zagier I p. 195 / p. 205, for SL(2, ℤ), without constants: the reference for v289 Lemma P411's statement.
+- **One unread candidate:** Andrews–Jiménez-Urroz–Ono, *q-series identities and values of certain L-functions*, Duke Math. J. 108 (2001) 395–419 (library B4, not local). According to abstracts and later papers, it uses sums of tails, proves σ(q) identities and gets L-values at negative integers, e.g. L(χ₂, −2n−1) for ℚ(√2). It must be read before the attribution of P411 is settled. **Mario: a PDF of AJO would settle (d).**
+
+**Other finds:**
+- Choie–Kumar 2025 is an Eisenstein-type period function (Lost Notebook p. 220), not σ.
+- Bettin–Drappeau 2022 gives limit laws for values of quantum modular forms of non-zero weight. That includes Eichler integrals of Maass cusp forms, SL(2, ℤ) only (Cor. 1.11). It might be worth a sentence in the introduction next to the size of σ at roots of unity.
 
 ## Done
 
