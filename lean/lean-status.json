@@ -33785,6 +33785,26 @@
    ]
   },
   {
+   "id": "Lemma P395",
+   "v": 283,
+   "kind": "Lemma",
+   "label": "P395",
+   "status": "partial",
+   "parts": {
+    "1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_v1_p395_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V1P395.lean",
+     "line": 523,
+     "scope": "**v283 Lemma P395 (1)**: for `0 < |q| < 1`, with `ψ(q) = Σ_{k≥0} q^{k(k+1)/2}`, `ψ(q)φ₀(−q) = Σ_{n≥0} Σ_{|j|≤n} (−1)^{n+j}q^{5n²+2n−3j²−j}(1 + q^{6n+3})`, `ψ(q)φ₁(−q) = Σ_{n≥0} Σ_{|j|≤n} (−1)^{n+j+1}q^{5n²+4n+1−3j²−j}(1 + q^{2n+1})`; and the two Andrews identities at `+q` behind them, `n77_v1_andrews_phi0` ((6.4)) and `n77_v1_andrews_phi1` (the corrected (6.8): factor `q` and `1 − q^{2n+1}`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P398",
    "v": 283,
    "kind": "Lemma",
