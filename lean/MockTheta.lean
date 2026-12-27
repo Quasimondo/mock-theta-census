@@ -2968,3 +2968,10 @@ public import MockTheta.N77R14Ray
 public import MockTheta.N77R14Rest
 public import MockTheta.N77R14Lap
 public import MockTheta.N77R14P391
+public import MockTheta.N77Q16Shift
+public import MockTheta.N77Q16Gev
+public import MockTheta.N77Q16Rem
+public import MockTheta.N77Q16BentL
+public import MockTheta.N77Q16BentR
+public import MockTheta.N77Q16Jh
+public import MockTheta.N77Q16Refl

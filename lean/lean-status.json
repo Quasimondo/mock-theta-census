@@ -32651,10 +32651,14 @@
    "v": 280,
    "kind": "Theorem",
    "label": "316",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
+    "1, the J identity for ψ₀* on −164° to −19°": "proved",
     "1, the J identity for ψ₁* on −164° to −19°": "proved",
+    "1, the J − I identity for ψ₀* on −16° to −10.5°": "proved",
     "1, the J − I identity for ψ₁* on −16° to −10.5°": "proved",
+    "1, the ψ₀* part": "proved",
     "1, the ψ₁* part": "proved",
     "2": "proved",
     "2 on the patches J-1 to J-6": "proved",
@@ -32708,6 +32712,46 @@
      "file": "lean/MockTheta/N77Q14Refl1.lean",
      "line": 53,
      "scope": "**v280 Theorem 316 (1) for `ψ₁*`** (`Φ₁`, `a = ½`, `z = −1`): Borel summability of `Φ₁` to `PJ` on `[−164°, −19°]` and to `P(J − I)` on `[−16°, −10.5°]` (Theorem 308 form: continuation of the Borel transform to the strips around the rays, Nevanlinna–Sokal bound, `F = 𝒮_θ[B]` on `C_R(θ)`, real-axis identification), and the Schwarz-reflected sectors `[10.5°, 16°]`, `[19°, 164°]` (`B` real on the real axis since `c_k(−1)` is real; `conj F(t̄) = 𝒮_θ[B](t)`). Scope: the `ψ₀*` (`Φ₀`, `H^{(0)}_{1/2}`) identities of the text are not covered. [formalises: v280 Theorem 316 (1, the ψ₁* part)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_thm316_one_J0",
+     "part": "1, the J identity for ψ₀* on −164° to −19°",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16Jh.lean",
+     "line": 251,
+     "scope": "**v280 Theorem 316 (1), `J` part for `ψ₀*`**: for every `θ₀ ∈ [−164°, −19°]` the Borel transform `B` of `Φ₀` (coefficients `n62_s_a0`) continues to the strip of width `1/σ` around the ray with the Nevanlinna–Sokal bound, and `q·ψ₀*`'s `J` part `P q^{1/2} J(b + 1/(2b))` equals `𝒮_{θ₀}[B](t)` on `C_R(θ₀)` (`x = it/(2π)`). Scope: the target is the cut-plane function `n77_q16_GJ` directly (no patch function); the remainder bound on `[149.5°, 161°]` uses the one-bend left contour (`n77_q16_rem_bentL`). The Schwarz reflection is not covered here. [formalises: v280 Theorem 316 (1, the J identity for ψ₀* on −164° to −19°)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_thm316_one_JI0",
+     "part": "1, the J − I identity for ψ₀* on −16° to −10.5°",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16Jh.lean",
+     "line": 264,
+     "scope": "**v280 Theorem 316 (1), `J − I` part for `ψ₀*`**: for every `θ₀ ∈ [−16°, −10.5°]` the Borel transform of `Φ₀` continues with the Nevanlinna–Sokal bound and `P q^{1/2}(J − I)(b + 1/(2b)) = 𝒮_{θ₀}[B](t)` on `C_R(θ₀)`. Scope: the target is the cut-plane function `n77_q16_GJI` directly; on the sector it equals `−P q^{1/2} J(b + 3/(2b))` (`n77_q16_JmI`), the shifted integrand `H_{3/2}·e^{its}`. The Schwarz reflection is not covered here. [formalises: v280 Theorem 316 (1, the J − I identity for ψ₀* on −16° to −10.5°)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_thm316_one_psi0",
+     "part": "1, the ψ₀* part",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16Refl.lean",
+     "line": 131,
+     "scope": "**v280 Theorem 316 (1) for `ψ₀*`** (`Φ₀`, coefficients `a⁰_k`): Borel summability of `Φ₀` to `P q^{1/2} J(b + 1/(2b))` on `[−164°, −19°]` and to `P q^{1/2}(J − I)(b + 1/(2b))` on `[−16°, −10.5°]` (continuation of the Borel transform to the strips around the rays, Nevanlinna–Sokal bound, the function `= 𝒮_θ[B]` on `C_R(θ)`, `x = it/(2π)`), the Schwarz-reflected sectors `[10.5°, 16°]`, `[19°, 164°]`, and `a⁰_k` real. Scope: the targets are the cut-plane functions `n77_q16_GJ`, `n77_q16_GJI` (the `ψ₀*` sums are `q^{1/2}` times the text's `H^{(0)}`-integrals, `n77_q16_shift`); the real-axis identification is the restriction of the cut-plane identity. [formalises: v280 Theorem 316 (1, the ψ₀* part)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_thm316_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16Refl.lean",
+     "line": 144,
+     "scope": "**v280 Theorem 316 (1)**: the `ψ₁*` part (`n77_q14_thm316_one_psi1`) and the `ψ₀*` part (`n77_q16_thm316_one_psi0`). Scope: as in the two parts (patch functions `n77_q10_Fp` for `ψ₁*`, cut-plane targets for `ψ₀*`). [formalises: v280 Theorem 316 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_thm316",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16Refl.lean",
+     "line": 163,
+     "scope": "**v280 Theorem 316**: part (1) (`n77_q16_thm316_one`) and part (2) (`n77_q14_thm316_two`). Scope: as in the parts. [formalises: v280 Theorem 316]"
     }
    ]
   },

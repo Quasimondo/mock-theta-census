@@ -1574,6 +1574,9 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `Conj.lean`: Schwarz reflection of Borel sums: `𝒮_{−θ}[B^*](z) = conj 𝒮_θ[B](z̄)` for
   `B^*(ξ) = conj B(ξ̄)` (`borelSum_conj`), conjugation of `C_R` and of the rotated strips,
   holomorphy of `B^*`, and `B^* = B` near `0` for real coefficients (`hasSum_conj_borel`).
+- `ConjDeriv.lean`: if `f` is holomorphic on an open conjugation-invariant set and
+  `f(ū) = conj f(u)` there, so is every `f^{(k)}` (`iteratedDeriv_conj_symm`); the Taylor
+  coefficients at a real point are real (`iteratedDeriv_real_of_conj_symm`).
 
 ### Holomorphic projection coefficients (`QSeries/HolProj/`)
 

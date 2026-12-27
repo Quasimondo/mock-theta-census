@@ -465,6 +465,7 @@ public import QSeries.Analytic.QPochRatioNear
 public import QSeries.Analytic.RaySumFormula
 public import QSeries.Borel.Conj
 public import QSeries.Analytic.LaplaceHalfUnif
+public import QSeries.Borel.ConjDeriv
 
 /-!
 # QSeries
