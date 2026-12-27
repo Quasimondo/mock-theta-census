@@ -3232,3 +3232,5 @@ public import MockTheta.N77AK5P410
 public import MockTheta.N77AK6P410
 public import MockTheta.N77AJ6Hecke
 public import MockTheta.N77AJ6G
+public import MockTheta.N77AJ6Phi
+public import MockTheta.N77AJ6Theta
