@@ -1712,6 +1712,22 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   `G_{t+a} = G_t − (−y)ᵗq^{c·t(t−1)/2}j(q^{bt}x; q^a)`, the shift in `y`, and the functional
   equation of `g` in `x` (`heckeG_fe_x`), the same as that of `f_{a,b,c}` (`heckeF_fe_x_K`;
   H–M Proposition 5.5 for any constant `z₀`, `z₁` off the poles).
+- `HeckeTheta.lean`: the theta part `heckeTheta h p x y q = θ_{n,p}(x, y, q)` of H–M's Theorem
+  0.3 for odd `n = 2h + 1` (sum of `p²` theta quotients `heckeThetaT`), its terms `p`-periodic
+  in both indices, and H–M Lemma 5.9 `θ(q^D x, y) = κ·θ(x, y)`, `D = p(2n + p)`, with the
+  multiplier of `f_{n,n+p,n}` (`heckeTheta_shift_x`, `heckeK_eq_thetaK`); a tactic `ht_mono` for
+  monomial identities via `q = e^τ`.
+- `JThetaDissect.lean`: the `m`-dissection (H–M (1.2f)) `j(z; q) = Σ_{k<m} (−1)ᵏq^{k(k−1)/2}zᵏ
+  j((−1)^{m+1}q^{m(m−1)/2+km}z^m; q^{m²})` (`jTheta_dissect`), over any `m` consecutive `k`
+  (`jTheta_dissect_shift`).
+- `HeckePoles.lean`: simple poles in `x`: `(x − x₀)/φ(x) → 1/φ′(x₀)`, the residues of
+  `1/j(c(ax)^N; P)` at `c(ax₀)^N = P^ℓ` (`tendsto_sub_div_jTheta_pow`) and of the Appell–Lerch
+  numerator `alSum (c(ax)^N/z) Q z` (`tendsto_sub_mul_alSum_pow`).
+- `HeckeResidue.lean`: the residue identities of H–M Proposition 5.11: at poles of type I and II
+  the summed residues of `θ_{n,p}` equal those of `g_{n,n+p,n}(x, y, q, −1, −1)`
+  (`heckeRes_I`, `heckeRes_II`, termwise from (1.2f)).
+- `HeckeAnalytic.lean`: `f_{a,b,c}(x, y, q)` is holomorphic in `x` and in `y` on `ℂ ∖ {0}`
+  (`differentiableAt_heckeF_x`, `differentiableAt_heckeF_y`; `M`-test on annuli).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

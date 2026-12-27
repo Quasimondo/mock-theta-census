@@ -527,6 +527,11 @@ public import QSeries.AppellLerch.NegDegree
 public import QSeries.AppellLerch.HeckeG
 public import QSeries.Analytic.BinomialRemainder
 public import QSeries.Analytic.BesselKHyperbolic
+public import QSeries.AppellLerch.HeckeTheta
+public import QSeries.AppellLerch.JThetaDissect
+public import QSeries.AppellLerch.HeckePoles
+public import QSeries.AppellLerch.HeckeResidue
+public import QSeries.AppellLerch.HeckeAnalytic
 
 /-!
 # QSeries
