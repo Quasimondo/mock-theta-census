@@ -1134,6 +1134,8 @@ RogersRamanujan, never `MockTheta`.
 - `GevreyMul.lean`: coefficient bounds `‖aₖ‖ ≤ 2A·k!·Bᵏ` from a Gevrey-1 remainder bound at points of
   every small modulus (`gevrey_coeff_le`), and the Gevrey-1 bound for `e^{βt}·f` with the Cauchy
   product coefficients `gevreyExpMul` (`gevrey_exp_mul`).
+- `GaussEvenMoment.lean`: even Gaussian moments `∫₀^∞ u^{2m}e^{−bu²} du = (2m)!/(m!(4b)^m)·√π/(2√b)`
+  and the polar forms `z^{1/2} = √|z|·e^{i·arg z/2}`, `z^{−1/2} = e^{−i·arg z/2}/√|z|`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

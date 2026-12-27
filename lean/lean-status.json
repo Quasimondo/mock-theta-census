@@ -33805,6 +33805,35 @@
    ]
   },
   {
+   "id": "Lemma P396",
+   "v": 283,
+   "kind": "Lemma",
+   "label": "P396",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_v2_p396_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V2K.lean",
+     "line": 248,
+     "scope": "**v283 Lemma P396 (2)**: for every `m ≥ 0` and `j ∈ {0, 1}`, `K_j^{(2m)}(0)/m!·(5/3)^m = 2^m b_{j,m} = −60^m/(m!(2m + 1))·Σ_{a=1}^{59} χ_j(a)B_{2m+1}(a/60)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_v2_p396_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V2P396.lean",
+     "line": 232,
+     "scope": "**v283 Lemma P396 (1)**: for `j ∈ {0, 1}` and `Re t > 0`, `B_j(t) = (3/(5πt))^{1/2}∫₀^∞ e^{−3v²/(20t)}K_j(v) dv`; the rotated integral `B̃_j(t) = (3/(5π|t|))^{1/2}∫₀^∞ e^{−3u²/(20|t|)}K_j(e^{iθ/2}u) du` (`θ = arg t`) is holomorphic on `ℂ ∖ (−∞, 0]` and equals `B_j` on `Re t > 0`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P397",
    "v": 283,
    "kind": "Lemma",
@@ -33876,6 +33905,7 @@
    "status": "partial",
    "parts": {
     "for Re t > 0": "proved",
+    "on −180° < arg t < 90°": "proved",
     "on −180° < arg t < 90°, given the continuation of B_j": "proved"
    },
    "decls": [
@@ -33886,6 +33916,14 @@
      "file": "lean/MockTheta/N77V1T326.lean",
      "line": 35,
      "scope": "**v283 Theorem 326 on `Re t > 0`**: `M₀(t) = B₀(t) = (60t/π)^{1/2}L(1/5, 10t)` and `M₁(t) = B₁(t) = (60t/π)^{1/2}L(2/5, 10t)`; equivalently `J(1/b) = e^{−πi/4}(√15t/π)q^{−1/60}p^{1/24}L(2/5, 10t)` and `J(b + 1/b) = e^{−πi/4}(√15t/π)q^{−19/60}p^{1/24}L(1/5, 10t)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_v2_t326",
+     "part": "on −180° < arg t < 90°",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V2T326.lean",
+     "line": 38,
+     "scope": "**v283 Theorem 326 on `−180° < arg t < 90°`**: `M₀(t) = B₀(t)` and `M₁(t) = B₁(t)` for all `x` with `Re x > 0` or `Im x > 0` (`t = −2πix`), where `B_j` is the continuation to the `t`-cut plane of the Mordell integral `B₀(t) = (60t/π)^{1/2}L(1/5, 10t)`, `B₁(t) = (60t/π)^{1/2}L(2/5, 10t)` given by Lemma P396 (1)."
     },
     {
      "name": "MockTheta.N77.n77_v3_t326_of",
