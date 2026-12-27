@@ -479,6 +479,8 @@ public import QSeries.Modular.WeakForms
 public import QSeries.Analytic.GevreyMul
 public import QSeries.Analytic.GaussEvenMoment
 public import QSeries.Analytic.SectorGevreyZero
+public import QSeries.Analytic.EulerMaclaurinEntire
+public import QSeries.Analytic.GaussTaylor
 
 /-!
 # QSeries

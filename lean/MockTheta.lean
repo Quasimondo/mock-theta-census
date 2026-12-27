@@ -3040,3 +3040,8 @@ public import MockTheta.N77V2Gev
 public import MockTheta.N77V2P395
 public import MockTheta.N77V2C152
 public import MockTheta.N77W1T326
+public import MockTheta.N77W1Gauss
+public import MockTheta.N77W1EM2
+public import MockTheta.N77W1Sq
+public import MockTheta.N77W1P395
+public import MockTheta.N77W1Direct

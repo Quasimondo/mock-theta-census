@@ -33772,6 +33772,7 @@
    "status": "proved",
    "parts": {
     "1": "proved",
+    "1, from the direct Theorem 326": "proved",
     "2": "proved",
     "3": "proved"
    },
@@ -33807,6 +33808,14 @@
      "file": "lean/MockTheta/N77V2C152.lean",
      "line": 136,
      "scope": "**v283 Corollary 152**: (1) the fifth-order transformation laws of `f₀`, `f₁`, `ψ₀`, `ψ₁` and (Q2) of `χ₀`, `χ₁` for `Im x > 0` (`n77_v1_c152_one`), (2) the closed form of `−2e^{−11t/60}𝓕(1; t)` coefficientwise (`n77_v2_c152_two`), (3) `M_j = B_j` on `t = −i|t|` (`n77_v2_c152_three`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_w1_c152_one_direct",
+     "part": "1, from the direct Theorem 326",
+     "status": "proved",
+     "file": "lean/MockTheta/N77W1Direct.lean",
+     "line": 70,
+     "scope": "**v283 Corollary 152 (1), from the direct Theorem 326**: the statement of `n77_v1_c152_one`."
     }
    ]
   },
@@ -33818,7 +33827,8 @@
    "status": "proved",
    "parts": {
     "1": "proved",
-    "2": "proved"
+    "2": "proved",
+    "2, by the text's Euler–Maclaurin route": "proved"
    },
    "decls": [
     {
@@ -33844,6 +33854,14 @@
      "file": "lean/MockTheta/N77V2P395.lean",
      "line": 145,
      "scope": "**v283 Lemma P395**: (1) the corrected Andrews double sums for `ψ(q)φ₀(−q)`, `ψ(q)φ₁(−q)` (`n77_v1_p395_one`), (2) the all-orders expansions of `2e^{s/120}φ₀(−e^{−s})` and `−2e^{49s/120}φ₁(−e^{−s})` with the coefficients `b_{j,m}` (`n77_v2_p395_two`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_w1_p395_two_direct",
+     "part": "2, by the text's Euler–Maclaurin route",
+     "status": "proved",
+     "file": "lean/MockTheta/N77W1P395.lean",
+     "line": 479,
+     "scope": "**Lemma P395 (2), by the text's Euler–Maclaurin route** (no transformation laws). With `q = e^{−s}`, `s → 0⁺`, for every `N`: `2e^{s/120}φ₀(−q) = Σ_{m<N}b_{0,m}s^m + O(s^N)` and `−2e^{49s/120}φ₁(−q) = Σ_{m<N}b_{1,m}s^m + O(s^N)`. The proof: P395 (1), square completion (`n77_w1_sq`), the 2D Euler–Maclaurin formula with corner-pair cancellation (`n77_w1_A_exp`), the Gaussian even part (`n77_w1_I_deriv_even`) and the 1D formula for `ψ` (`n77_w1_G_exp`). [formalises: v283 Lemma P395 (2, by the text's Euler–Maclaurin route)]"
     }
    ]
   },
@@ -33964,6 +33982,7 @@
    "label": "326",
    "status": "proved",
    "parts": {
+    "direct proof without transformation laws": "proved",
     "for Re t > 0": "proved",
     "given Lemma P395 part 2": "proved",
     "on −180° < arg t < 90°, given the continuation of B_j": "proved"
@@ -33992,6 +34011,14 @@
      "file": "lean/MockTheta/N77V3T326.lean",
      "line": 75,
      "scope": "**v283 Theorem 326 on `−180° < arg t < 90°`**, given the continuation of `B_j`: if `B₀`, `B₁` are holomorphic on the `t`-cut plane `ℂ \\ (−∞, 0]` and equal to the Mordell integrals `B₀(t) = (60t/π)^{1/2}L(1/5, 10t)`, `B₁(t) = (60t/π)^{1/2}L(2/5, 10t)` on `Re t > 0`, then `M₀(t) = B₀(t)` and `M₁(t) = B₁(t)` for all `x` with `Re x > 0` or `Im x > 0`, in particular on `Re t > 0` and on the ray `t = −i|t|` (`x > 0`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_w1_t326_direct",
+     "part": "direct proof without transformation laws",
+     "status": "proved",
+     "file": "lean/MockTheta/N77W1Direct.lean",
+     "line": 43,
+     "scope": "**v283 Theorem 326 on `−180° < arg t < 90°`, without the transformation laws**: `M₀(t) = B₀(t)` and `M₁(t) = B₁(t)` for all `x` with `Re x > 0` or `Im x > 0` (`t = −2πix`)."
     },
     {
      "name": "MockTheta.N77.n77_w1_t326_of",

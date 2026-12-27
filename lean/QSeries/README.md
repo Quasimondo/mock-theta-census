@@ -1141,6 +1141,12 @@ RogersRamanujan, never `MockTheta`.
   vanishes on the open sector (`eq_zero_of_gevrey_sector`, via optimal truncation
   `le_two_mul_exp_of_forall_factorial` and Phragmén–Lindelöf in strip coordinates); the open
   sector `openSector r α β` is open and preconnected.
+- `EulerMaclaurinEntire.lean`: scaled Euler–Maclaurin summation for an entire `f` with
+  `|f(z)| ≤ C·e^{−X}` on the discs `|z − X| ≤ 1` (`ExpDecayDisc`): for `K ≥ 1`, `α ∈ [0, 1]`, `h > 0`,
+  `Σ_{a≥0} f(h(a + α)) = h⁻¹∫₀^∞ f − Σ_{k<K} B_{k+1}(α)/(k+1)!·hᵏf⁽ᵏ⁾(0) + ρ`, `|ρ| ≤ M_K·C·h^{K−1}`
+  (`hasSum_eulerMaclaurin_entire`); Cauchy estimates `norm_iteratedDeriv_le_of_decay`.
+- `GaussTaylor.lean`: Taylor coefficients of `e^{cz²}` at `0`: `u⁽²ᵐ⁾(0) = cᵐ(2m)!/m!`,
+  `u⁽²ᵐ⁺¹⁾(0) = 0` (`iteratedDeriv_cexp_sq_even`, `iteratedDeriv_cexp_sq_odd`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
