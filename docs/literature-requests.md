@@ -1155,7 +1155,7 @@ What depends on it: the novelty wording of v287 §0 item 3 and Corollary 156. If
 
 **What this means for v287 (for Fable):** Theorem 334 needs the citation Hikami 2005, Proposition 9; the proof can stay as an independent one. Corollary 156 should credit Hikami (5.10), (5.12) and §8 for the identification, and restrict "first" to the project's families or drop it. §0 item 3 should not present the 1/q values as new.
 
-### L20 — (27 Dec 2026, Opus; from the check of v288). Are the modular sum 𝒞₁ + 𝒞₂ or the difference g₂,₂(w; 1/q) − g₂,₁(w; 1/q) printed?
+### L20 — **answered in part 27 Dec 2026 (below)** — (27 Dec 2026, Opus; from the check of v288). Are the modular sum 𝒞₁ + 𝒞₂ or the difference g₂,₂(w; 1/q) − g₂,₁(w; 1/q) printed?
 
 Our statements: `docs/addendum-v288.md` (checked, `psi_star/v288/check_v288_opus.py`).
 (a) Lemma P409 (2): with 𝒞₁(q) = Σ q^{n(n−1)/2}(−q;q)_n²/(−q³;q³)_n and 𝒞₂(q) = Σ q^{n(n−1)/2}(q²;q²)_n/(q³;q³)_n (the two census hits through g₂, `docs/formulas.md` §7), 𝒞₁ + 𝒞₂ = 2 + 2(−q;q)∞(q²;q²)∞³/((q;q)∞(q⁶;q⁶)∞); more generally H(x;q) + H(−x;q) = 2 + 2(−q;q)∞(q²;q²)∞²/((q;q)∞(x²q², q²/x²; q²)∞).
@@ -1239,6 +1239,36 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
 - Lemma P410 (1) is "Zagier's (13) (after Lewis–Zagier, where it holds up to a constant) with the constant made explicit". P410 (2), the Fricke law for f, is not in any of the four sources.
 - Lemma P411's L-value statement has the general SL(2, ℤ) precedent Lewis–Zagier I (1.8) (p. 197) and p. 205.
 - On Cohen: "a question of Cohen" is acceptable only with the qualification that Cohen asked for an explicit (exact) computation of (20).
+
+**Answer (27 Dec 2026, research session, Opus 5.5; BFR from page images at 150 dpi: pp. 6, 8, 9).**
+
+**1. BFR.**
+- Theorem 4.2 (p. 8) as printed:
+  - (4.6) g₂,₁(w; q⁻¹) = −w⁻²ψ₃(w; q) − w⁻¹ + S₄(w; q);
+  - (4.7) g₂,₂(w; q⁻¹) = ψ₃(w⁻¹; q) + S₁(−w⁻¹; q);
+  - (4.8) g₂,₃(w; q⁻¹) = ψ₃(w⁻¹; q) for |w| > 1.
+  - This uses ψ₃ (4.2), ψ₄ (4.3), S₁ (4.4) = (−q)∞/((−w⁻¹, −wq)∞)·(w⁻¹ψ₁(w; q) + 1), S₄ (4.5) = (−q)∞/((wq, w⁻¹)∞)·ψ₄(w; q), and ψ₁ from (3.1), p. 6.
+- First Remark: ψ₄(w; q) = w⁻¹ − w⁻² + w⁻³ψ₁(−w; q).
+- Second Remark (p. 9): ψ₃(w⁻¹; q) + w⁻²ψ₃(w; q) + w⁻¹ = Σ_{n∈ℤ}(−1)^{n+1}w^{2n−1}q^{n²} "is the classical Jacobi theta function. In this way, by Theorem 4.1, we have two series, g₂,₁(w; q) and g₂,₂(w; q), that are equal to each other, and define a mock theta function inside the unit disc. On the other hand, by Theorem 4.2, outside of the disc these series are essentially each equal to half of a Jacobi theta function, but not the same half!"
+- **So BFR compare the partial-theta parts only.** The difference (4.7) − (4.6) = Jacobi theta + S₁(−w⁻¹) − S₄(w) is not written down, and neither is its product form (−q)∞/((w, q/w)∞).
+- Numerically, (4.7) − (4.6) equals that product to 30 digits at q = 0.3, w = 0.7 + 0.4i (`psi_star/literature/check_l20_bfr.py`).
+  - The Jacobi theta alone does not equal it; S₁ − S₄ is needed.
+  - BFR's first Remark was also checked against (3.1) directly.
+- **Suggested citation for v288 Lemma P408 (2):** "a reformulation of BFR (4.6)–(4.7) together with their Remark after Theorem 4.2".
+- Later papers citing BFR (overpartition rank at 1/q) were not searched for this. A cites-run can be done if wanted.
+
+**2. McIntosh / Gordon–McIntosh: none of the relevant sources is local.**
+- Not in `papers/`:
+  - McIntosh, *Second order mock theta functions* (CMB 2007, B13);
+  - McIntosh, *The H and K family of mock theta functions* (BFR's [21]: "To appear in Canad. J. Math., (2011-12)");
+  - the Gordon–McIntosh survey (A2).
+  The only local McIntosh is the 2023 note on two other functions.
+- What BFR say about McIntosh (p. 8, page image): "the overpartition function O₂(w; q) is equal to McIntosh's function K₂(w; q), and the universal mock theta function g₂(w; q) is equal to McIntosh's function H(w; q) (see [21])". Their proof of Theorem 4.1 starts "By (3.2) of [21]": g₂,₁ = (1+w)/(2w(1−w))·O₂ − 1/(2w).
+- **The attribution of P409 (1) (the Appell–Lerch series of g₂) to McIntosh cannot be confirmed from what is here.** It is plausible for *The H and K family*, but not seen.
+- Whether 𝒞₁ + 𝒞₂ or (c) appear there is likewise unknown.
+- **Mario: the PDF of McIntosh, *The H and K family of mock theta functions*, Canad. J. Math. 64 (2012), would settle both.**
+
+**3. The cubic theta identity.** Berndt, *Ramanujan's Notebooks* III is not local. Not answered; the place is not guessed here.
 
 ## Done
 
