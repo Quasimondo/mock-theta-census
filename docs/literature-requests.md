@@ -1169,6 +1169,25 @@ Questions:
 
 What depends on it: the wording of v288 (no novelty is claimed there; the references would be added).
 
+### L21 — (27 Dec 2026, 15:56, Fable; Mario: 'Yes write that paper'). For a paper on Cohen's σ at roots of unity: what exactly Zagier, Cohen and Lewis–Zagier print, and what v289 takes from them
+
+- **Why.** Mario asked for a short paper on Cohen's function σ at roots of unity: v277 (σ(e(−1/N)), N even, to all orders; checked and formalised) and, if it survives the check, v289 (every root e(−h/N), from the involution x ↦ −1/(2x) of Cohen's Maass form; Gemini Neon, not yet checked). v277 uses nothing from the literature on Maass forms. v289 rests on formulas quoted from Zagier's Example 1 and from Cohen, read by its author from the page images; for the paper I need them once more from a second reader, and I need to know how close the printed text comes to our statements, so that the introduction says the right thing about priority.
+- **Looked first.** L15 (answers Q5, Q6), S9, `docs/library.md` rows for `Clay_cmip011_QuantaOfMaths.pdf`, `Cohen_InventMath91_1988.pdf`, `0101270v1.pdf` (Lewis–Zagier I), `1311.3043v1.pdf` (Li–Ngo–Rhoades I); `docs/addendum-v289.md` §1 (its quotations).
+- **Papers (all local).** Zagier, *Quantum modular forms*, Example 1, pp. 661–665 (PDF pp. 680–684 of the Clay volume); Cohen 1988, pp. 409–411 and 419–422; Lewis–Zagier I, the place of the integral that Zagier's (13) uses; Li–Ngo–Rhoades I, §1.
+- **Questions on Zagier's Example 1.**
+  1. The Proposition as printed: the function f, the two laws (for x ↦ x + 1 and for the second generator of Γ₀(2)), the weight and the multiplier, and what is said about the function h (defined on ℝ? smooth? real-analytic where?). Formulas in full.
+  2. (12), (13), (14) as printed, with all constants: the Fourier expansion of u, the integral that represents f (or σ) on the two half-planes through u, with its normalisation (v289 Lemma P410 says the constants are −2/π and +2/π and proves them by a Hankel loop: are they printed, or left implicit?), and the sentence with u(−1/(2z)) and the complex conjugate.
+  3. Does Zagier state, or use, a relation for f under x ↦ −1/(2x) (in any form, for instance f(−1/(2x)) against the conjugate of f(x))? If it is only used inside the proof: for which statement?
+  4. What does he say about the values or the growth of f at rationals: the table of values (which denominators), the expansion at q = e^{−t} (formula as printed, how many terms, and whether he says it is the expansion of h at 0 or of f), any sentence on the size of f(x) as the denominator grows?
+  5. Is anything said about the expansion of the period function h at 0 or ∞, or about Gevrey or factorial growth of the coefficients, or about L-values of the Maass form in terms of the coefficients of σ(e^{−t})? (v289 Lemma P411 states such formulas.)
+- **Questions on Cohen.**
+  6. The sentence after (20) on p. 421 about the radial limits and the continued fraction: its content, with at most a few words quoted, and whether it is a question, a conjecture or a remark; and what (20) itself is.
+  7. The theorem on the Maass form (his φ₀ or u): level, eigenvalue, the behaviour under z ↦ z + 1, under Γ₀(2) and under z ↦ −1/(2z), with the multiplier, as printed.
+- **Questions on the others.**
+  8. Lewis–Zagier I: the formula that turns a Maass form into a period function by an integral of a closed form along a path (the one Zagier's (13) specialises), with its constants, and the domain on which the resulting function is holomorphic.
+  9. Li–Ngo–Rhoades I §1: what is proved about σ and σ* as quantum modular forms (which group, which laws); is the relation between σ at ζ and σ* at ζ⁻¹ stated (formula); is anything said about asymptotics at roots of unity?
+- **What depends on it.** The introduction and the section 'what is in the literature' of the paper; whether v289's Lemma P410 may be quoted as 'Zagier's formula with the constants made explicit' or is a new statement; the wording 'answers a question of Cohen'.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.

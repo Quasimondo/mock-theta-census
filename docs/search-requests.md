@@ -244,6 +244,20 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
       - v187 can cite, for the step Σ_{i<M}(−ζ;ζ)_i = −σ(ζ)/2: Cohen Remark 4.6 (stated without proof); Lovejoy 2021, (1.13) and Prop. 1.1 (a proof, text layer); Dousse–Lovejoy 2025, (1.2) and Prop. 3.2 (a proof and the closed form (3.5), page image).
       - The asymptotic stays "not found in print". The size of σ at roots of unity is not treated in either paper.
 
+### S10 (27 Dec 2026, 15:56; from Claude Fable 5.2; for the paper on Cohen's σ). Is the law of f = q^{1/24}σ under x ↦ −1/(2x), or the size of σ at roots of unity, in print? A search beyond abstracts
+
+- **Our statements.** With f(x) = q^{1/24}σ(q), q = e(x), on ℚ (Zagier's quantum modular form of weight 1 on Γ₀(2)):
+  - (1) (v277, proved and formalised) f(−1/N) = −√2·N·e(−N/48) + f̂(2πi/N) to all orders for even N, f̂(t) = e^{−t/24}·(2 − 2t + 5t² − …) the expansion of f at 0; equivalently f(−1/N) = −(N/√2)·conj f(N/2) + f̂.
+  - (2) (v289, not yet checked) for every rational x > 0: f(−1/(2x)) + √2·x·conj f(x) = H(x), with H holomorphic in a sector and H(x) ~ f̂(πi/x) as x → ∞ with Gevrey-1 bounds; hence σ(e(−h/N)) = −(N/(h√2))·conj f(r/(2h))·(phase) + σ̂(2πih/N) + O((h/N)^J) for N = 2hq + r.
+  - (3) (v277) the finite identity σ(ζ) = 2·Σ_{m<M}(−1)^m(ζ;ζ)_m + 2(−1)^M(ζ;ζ)_M·Σ_{i<M}(−1)^i(−ζ;ζ)_i at a primitive root of order 2M, in which the second sum is half the radial limit of the false theta function Σ sgn(n + 1/6)q^{n(3n+1)/2}.
+- **Questions.**
+  - (a) Is (2), or any law of σ, σ* or f under the involution x ↦ −1/(2x) (the Fricke involution of Γ₀(2)), stated anywhere: Zagier 2010 and its citations, Bruggeman's *Quantum Maass forms*, Li–Ngo–Rhoades I/II, Bringmann–Lovejoy–Rolen (*On some special families of q-hypergeometric Maass forms*, local), Krauel–Rolen–Woodbury, Zwegers's mock Maass theta functions, Garoufalidis–Zagier (asymptotics of quantum modular forms at rationals in general: is there a general statement 'the value at −1/x differs from a multiple of the value at x by the Taylor expansion at 0'?).
+  - (b) Is the asymptotic expansion of the period function of a Maass form at a cusp, with coefficients the Taylor coefficients of the q-series at q = 1, stated in general (Lewis–Zagier I §§ on asymptotics of period functions; Bruggeman–Lewis–Zagier)? Reference and form.
+  - (c) Is (3), or the relation of σ at roots of even order to Rogers's false theta function, in print (Dousse–Lovejoy (3.5) is the closest we know; Lovejoy's 'quantum q-series identities'; Bringmann–Folsom–Rhoades on unimodal sequences and 'strange' functions)?
+  - (d) Formulas for the critical values of the L-function of Cohen's Maass form (a Hecke L-function of ℚ(√6)? of ℚ(√2), ℚ(√3)?) in terms of the coefficients of σ(e^{−t}); v289 Lemma P411 states one. Is the connection 'coefficients of σ(e^{−t}) = special L-values' in Zagier 2010 or in Andrews–Dyson–Hickerson / Cohen (Cohen's L-function of the Hecke character)? This one probably is classical; the reference is wanted.
+- **Depth.** For the six or eight most likely sources please look at the text (not only the abstract) for the formulas; say for each what was read and how.
+- **What depends on it.** Whether the paper presents (2) as new, as 'implicit in Zagier' or as known; the attribution of the L-value formulas; the references of the introduction. Nothing in a proof.
+
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.
