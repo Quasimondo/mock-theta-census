@@ -34227,7 +34227,7 @@
    "v": 286,
    "kind": "Theorem",
    "label": "330",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -34248,6 +34248,14 @@
      "file": "lean/MockTheta/N77AC1T330.lean",
      "line": 534,
      "scope": "**v286 Theorem 330 (b)**: for `‖q‖ < 1` the series of `f` converges to `f⋆(q)`, so `f⋆(q) = f(q)`. The proof is the text's, through the Rogers–Fine identity at `α = 0` (`QSeries.Analytic.RogersFineZero.hasSum_rf0`, proved for all `‖Q‖ < 1`, `‖τ‖ < 1`). [formalises: v286 Theorem 330 (b)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac1_thm330",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC1T330W.lean",
+     "line": 24,
+     "scope": "**v286 Theorem 330**: for `0 < ‖q‖ < 1`, (a) the defining series of `χ₀`, `χ₁` at `1/q` converge to `2 − A(q)` and `−qB(q)`, and (b) the series of `f` converges to `f⋆(q)`, so `f⋆(q) = f(q)`. Scope: `q ≠ 0` is needed for (a), where `1/q` occurs; (b) holds for all `‖q‖ < 1`. [formalises: v286 Theorem 330]"
     }
    ]
   }
