@@ -32804,9 +32804,11 @@
    "v": 280,
    "kind": "Theorem",
    "label": "317",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
     "1, except the non-vanishing for small t > 0": "proved",
+    "1, the non-vanishing for small t > 0": "proved",
     "1, the ψ₀* part": "proved",
     "1, the ψ₁* part": "proved",
     "2": "proved",
@@ -32860,6 +32862,30 @@
      "file": "lean/MockTheta/N77Q16T317.lean",
      "line": 298,
      "scope": "**v280 Theorem 317 (1)** without the non-vanishing at small `t > 0`: the `ψ₁*` part (`n77_q15_thm317_one_psi1`) and the `ψ₀*` part (`n77_q16_thm317_one_psi0`). Scope: as in the two parts; the claim `PI(1/(2b)) ≠ 0`, `q^{1/2}PI(b + 1/(2b)) ≠ 0` for small `t > 0` (`arg x = 90°`, via v279 Theorem 313 and analytic continuation in the text) is not covered; the singularities in the wedges are derived from the non-vanishing at small real `x > 0`. [formalises: v280 Theorem 317 (1, except the non-vanishing for small t > 0)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q17_nonvanish",
+     "part": "1, the non-vanishing for small t > 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q17T317.lean",
+     "line": 186,
+     "scope": "**The non-vanishing for small `t > 0`** (`arg x = 90°`): for `0 < t ≤ π²`, `PI(1/(2b)) ≠ 0` and `q^{1/2}PI(b + 1/(2b)) ≠ 0` at `x = it/2π`. Scope: the text argues via v279 Theorem 313 and analytic continuation from `ε < 90°`; here the proof is exact (Casoratian `X(q)N₀(q) + N₁(q)Y(q) = 1` with the reality of `X, N₁, E₊, E₊′`). [formalises: v280 Theorem 317 (1, the non-vanishing for small t > 0)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q17_thm317_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q17T317.lean",
+     "line": 205,
+     "scope": "**v280 Theorem 317 (1)**: `n77_q16_thm317_one` (the jumps of `ψ₁*` and `ψ₀*` across `[−19°, −16°]` and `[16°, 19°]`, their `𝓑₂`, `𝓑₁` forms, the non-vanishing at small real `x > 0` and the singularities in both wedges) together with the non-vanishing of `PI(1/(2b))` and `q^{1/2}PI(b + 1/(2b))` for `0 < t ≤ π²` (`n77_q17_nonvanish`). Scope: as in `n77_q16_thm317_one`; supersedes it. [formalises: v280 Theorem 317 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q17_thm317",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q17T317.lean",
+     "line": 237,
+     "scope": "**v280 Theorem 317**: part (1) (`n77_q17_thm317_one`) and part (2) with the literal state integral (`n77_q13_thm317_twoL`). Scope: as in the two parts (part (2) with the corrected pair `(−45°, −13°)`). [formalises: v280 Theorem 317]"
     }
    ]
   },

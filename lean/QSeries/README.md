@@ -1112,6 +1112,11 @@ RogersRamanujan, never `MockTheta`.
   O((1 + Λ²)|t|^{3/2}|e^{V₀/t}|)`, `b = −B/(2t)` (`laplace_half_unif`); the line version
   (`laplace_line_unif`); half-line Gaussian third moment (`lhu_moment3`); `(C₀ log(1/T))³T ≤ 1`
   for small `T` (`lhu_log_cube`).
+- `SqSeriesCasoratian.lean`: `G(y) = Σ yᵐQ^{m²}/(Q⁴; Q⁴)_m` (`sqSeries`, `0 < |Q| < 1`) satisfies
+  `G(y) = G(Q⁴y) + yQ·G(Q²y)` (`sqSeries_shift`) and the Casoratian
+  `G(y)G(−Q²y) + G(−y)G(Q²y) = 2` (`sqSeries_casoratian`); `conj G(Q; y) = G(Q; conj y)` for real
+  `Q`; `‖(q; q)_n‖ ≥ 1 − 2‖q‖` for `‖q‖ ≤ ½`; `Σ sᵐp^{m(m+1)/2}/(p²; p²)_m ≠ 0` for `‖s‖ ≤ 1`,
+  `‖p‖ ≤ ¼` (`halfTri_ne_zero`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
