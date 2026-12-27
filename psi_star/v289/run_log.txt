@@ -1,0 +1,51 @@
+Loaded 333 nonzero T(n) coefficients (max |n| <= 8401).
+sigma_hat[:7] = ['2', '-2', '5', '-55/3', '1073/12', '-32671/60', '286333/72']
+f_hat[:7]     = ['2', '-25/12', '2929/576', '-769033/41472', '359054305/3981312', '-52386899813/95551488', '275161678651729/68797071360']
+
+=== CHECK 1: Single-mode Green's integral & Lemma P410 ===
+  Single-mode upper (+1, -1): 1.15e-41, 1.91e-43
+  Single-mode lower (+1, -1): 1.91e-43, 1.15e-41
+  Fricke symmetry at t=0.5 vs 1.0: |u-u'|=9.18e-41, |ux-2ux'|=1.15e-41
+  Complex Fricke z=(0.4 + 0.7j): |lhs - H_W2(z)| = 6.292e-31
+  Complex Fricke z=(1.1 + 0.6j): |lhs - H_W2(z)| = 8.533e-41
+  Rational Fricke (10 points x=p/q): max |lhs - H_W2(x)| = 6.942e-37
+
+=== CHECK 2: Lemma P411 (moments, Artin L-values, Gevrey-1 bound) ===
+  k=0: rel_err(A_0) = 4.59e-41,  rel_err(A_1) = 0.00e+00
+  k=1: rel_err(A_2) = 2.42e-39,  rel_err(A_3) = 2.41e-39
+  k=2: rel_err(A_4) = 1.54e-36,  rel_err(A_5) = 1.54e-36
+  k=3: rel_err(A_6) = 4.35e-34,  rel_err(A_7) = 4.35e-34
+  k=4: rel_err(A_8) = 6.92e-32,  rel_err(A_9) = 6.92e-32
+  L_odd(3) err=8.55e-12,  L_even(4) err=9.95e-18
+  L_odd(5) err=1.51e-19,  L_even(6) err=3.50e-24
+  L_odd(7) err=2.50e-27,  L_even(8) err=9.27e-32
+  Large-order ratio at m=16: f_hat_16 / (sqrt(2)*16!*(12/pi^2)^17) - 1 = 1.590e-23 (expect ~ 2/23^17 = 1.418e-23)
+  Explicit Gevrey-1 remainder bound B_K(x) vs actual |H_W2(x) - f_hat_{2K}(pi*i/x)|:
+    x=10, K=1: actual=3.3408e-01 <= B_K=1.0769e+00 (ratio=0.3102)
+    x=10, K=2: actual=4.3541e-01 <= B_K=2.5563e+00 (ratio=0.1703)
+    x=10, K=3: actual=1.4627e+00 <= B_K=1.4126e+01 (ratio=0.1035)
+    x=50, K=1: actual=1.9314e-02 <= B_K=2.4675e-02 (ratio=0.7827)
+    x=50, K=2: actual=1.2921e-03 <= B_K=1.9425e-03 (ratio=0.6652)
+    x=50, K=3: actual=2.1380e-04 <= B_K=3.7769e-04 (ratio=0.5661)
+
+=== CHECK 3: Theorem 337 (odd N, even N, general h > 1) ===
+  e(-1/ 501) |rem_J / next_term| for J=0..5: 0.99969 0.99905 0.99826 0.99723 0.99597 0.99449
+  e(-1/1001) |rem_J / next_term| for J=0..5: 0.99992 0.99976 0.99956 0.99930 0.99898 0.99861
+  e(-1/ 500) |rem_J / next_term| for J=0..5: 0.99969 0.99905 0.99825 0.99721 0.99595 0.99447
+  e(-1/1000) |rem_J / next_term| for J=0..5: 0.99992 0.99976 0.99956 0.99930 0.99898 0.99860
+  e(-2/ 501) |rem_J / next_term| for J=0..5: 0.99876 0.99627 0.99316 0.98919 0.98443 0.97890
+  e(-2/1001) |rem_J / next_term| for J=0..5: 0.99969 0.99905 0.99825 0.99722 0.99596 0.99448
+  e(-3/ 500) |rem_J / next_term| for J=0..5: 0.99723 0.99175 0.98503 0.97658 0.96661 0.95529
+  e(-3/1001) |rem_J / next_term| for J=0..5: 0.99930 0.99788 0.99610 0.99382 0.99105 0.98781
+  e(-5/ 502) |rem_J / next_term| for J=0..5: 0.99265 0.97863 0.96209 0.94214 0.91962 0.89518
+  e(-5/1003) |rem_J / next_term| for J=0..5: 0.99807 0.99424 0.98949 0.98346 0.97629 0.96805
+  e(-7/1000) |rem_J / next_term| for J=0..5: 0.99626 0.98893 0.98000 0.96889 0.95594 0.94138
+  e(-7/1003) |rem_J / next_term| for J=0..5: 0.99628 0.98899 0.98011 0.96906 0.95617 0.94169
+  Odd N=1001 direct unified check (J=6): |err| = 2.428e-10, |err|/next_term = 0.998172
+
+=== CHECK 4: Corollary 158 (non-vanishing for q <= 100 & v187 sum) ===
+  min |sigma(e(p/q))| over all reduced p/q with 1 <= q <= 100: 2.000000 at (1, 1)
+  v187 sum at e(-3/400): |S_P + sigma/2| = 3.22e-111,  |asymp err|/next_term(J=5) = 0.93403
+  v187 sum at e(-5/402): |S_P + sigma/2| = 4.30e-114,  |asymp err|/next_term(J=5) = 0.85387
+
+ALL CHECKS PASSED.

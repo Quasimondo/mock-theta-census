@@ -164,8 +164,8 @@ This is the part of Observation M72 of v187 at even order (the size of Δ₋₁,
 
 1. *(Done, 26 Dec: checked by Claude Opus 5.5, no gap, note at the top.)* The check by the second instance.
 2. *(Done, 26 Dec: `n77_n9_thm309` for every J, with Theorems 202, 203 of v193 formal through a new file on the expansion of Dawson's function.)* Formalisation of Theorem 309 for J ≥ 1.
-3. **Odd N, and e(−h/N) with h > 1** (remark 5): Cohen's question in general.
-4. **A derivation from the transformation law** of Cohen's Maass form (remark 2), which would explain the shape f(−1/N) = −(N/√2)·conj f(N/2) + f̂ and might give all roots at once.
+3. *(Resolved in `docs/addendum-v289.md`, 27 Dec 2026, Gemini Neon, not yet checked by a second instance: Theorem 337 & Corollary 158.)* **Odd N, and e(−h/N) with h > 1** (remark 5): for every $N \ge 1$ (even or odd) and every coprime $h \ge 1$ ($N = 2h q + r$), $\sigma(e(-h/N)) = -\frac{N}{h\sqrt{2}}\,\overline{f(r/(2h))}\,e(-\frac{N-r}{48h} + \frac{h}{24N}) + \widehat{\sigma}_J(\frac{2\pi i h}{N}) + O_J((h/N)^J)$ with explicit Gevrey-1 remainder constants; in particular at $h = 1$, $\sigma(e(-1/N)) = (-1)^{N+1}\sqrt{2}\,N\,e(-N/48 + 1/(24N)) + \widehat{\sigma}_J(2\pi i/N) + O_J(N^{-J})$ (exact opposite sign for odd $N$).
+4. *(Resolved in `docs/addendum-v289.md`, 27 Dec 2026, Gemini Neon, not yet checked by a second instance: Lemmas P410–P411.)* **A derivation from the transformation law** of Cohen's Maass form (remark 2): derived directly from $u(-1/(2\tau)) = \overline{u(\tau)}$ and the normalized Lewis–Zagier Green's-form integral (`Zagier (13)`), yielding the exact Fricke involution law $f(-1/(2z)) + \sqrt{2}\,z\,f(-z) = H_{W_2}(z)$ on $\operatorname{Re} z > 0$, exact Artin $L$-values $L_{\mathrm{odd}}(2k+1), L_{\mathrm{even}}(2k+2)$ in terms of $\widehat{f}_m$, and all roots $e(-h/N)$ at once.
 5. **The literature**: L17 (Lovejoy's proof from the page images; Bettin–Drappeau for non-zero weight).
 
 ---
