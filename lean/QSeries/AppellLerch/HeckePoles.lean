@@ -86,7 +86,7 @@ theorem tendsto_sub_div_jTheta_pow {P a c x₀ : ℂ} (hP0 : P ≠ 0) (hP : ‖P
   have hHc : ContinuousAt H x₀ := by
     refine (continuousAt_const.mul ((hwc.zpow₀ (-ℓ) (Or.inl (by simp [hw1]))))).mul
       ?_
-    exact (differentiableAt_jThetaHat hP (by simp [hw1])).continuousAt.comp_of_eq
+    exact (differentiableAt_jThetaHat hP (by simp)).continuousAt.comp_of_eq
       hwc hw1
   have hH0 : H x₀ = (-1) ^ ℓ * P ^ (-zChoose2 ℓ) * qPochhammerInf P P ^ 3 := by
     simp only [H, hw1, one_zpow, mul_one, jThetaHat_one]

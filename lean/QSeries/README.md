@@ -1728,6 +1728,10 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   (`heckeRes_I`, `heckeRes_II`, termwise from (1.2f)).
 - `HeckeAnalytic.lean`: `f_{a,b,c}(x, y, q)` is holomorphic in `x` and in `y` on `ℂ ∖ {0}`
   (`differentiableAt_heckeF_x`, `differentiableAt_heckeF_y`; `M`-test on annuli).
+- `HeckeThm03.lean`: **H–M Theorem 0.3** for odd `n = 2h + 1`: `f_{n,n+p,n}(x, y, q) =
+  g_{n,n+p,n}(x, y, q, −1, −1) + θ_{n,p}(x, y, q)/J̄_{0,nD}` for `y` with no common pole of type I
+  and II and `x` off the poles (`heckeF_eq_heckeG_add_theta`): pole sets, holomorphy off them,
+  residue cancellation, functional equation, `eq_zero_of_mul_pow_dilation_of_removable`.
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

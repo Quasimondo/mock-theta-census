@@ -532,6 +532,7 @@ public import QSeries.AppellLerch.JThetaDissect
 public import QSeries.AppellLerch.HeckePoles
 public import QSeries.AppellLerch.HeckeResidue
 public import QSeries.AppellLerch.HeckeAnalytic
+public import QSeries.AppellLerch.HeckeThm03
 
 /-!
 # QSeries
