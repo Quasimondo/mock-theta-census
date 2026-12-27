@@ -2948,3 +2948,7 @@ public import MockTheta.N77R12Near
 public import MockTheta.N77R12Prod
 public import MockTheta.N77Q13T317L
 public import MockTheta.N77Q14Refl
+public import MockTheta.N77R13Ratio
+public import MockTheta.N77R13Exp
+public import MockTheta.N77R13Saddle
+public import MockTheta.N77R13Grow
