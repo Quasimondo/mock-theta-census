@@ -1689,6 +1689,19 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   (`hasSum_heckeF`), the symmetry `f_{a,b,c}(x, y) = f_{c,b,a}(y, x)` (`heckeF_swap`) and the
   shifts `f(x, y) = −x·f(q^a x, q^b y) + j(y; q^c)` (`heckeF_shift_left`),
   `f(x, y) = −y·f(q^b x, q^c y) + j(x; q^a)` (`heckeF_shift_right`).
+- `HeckeShift.lean`: iterated shifts of `f_{a,b,c}` in `r` and in `s` (H–M (5.5) with `k = 0` or
+  `ℓ = 0`: `heckeF_shift_left_iter`, `heckeF_shift_right_iter`) and the functional equation in
+  `x` for fixed `y`, `f(q^{b²−ac}x, y)` through `f(x, y)` and theta functions (H–M Proposition 5.5,
+  `heckeF_fe_x`).
+- `NegDegree.lean`: a holomorphic `D` on `ℂ ∖ {0}` with `D(Qx) = κ·xⁿ·D(x)`, `n ≥ 1`,
+  `0 < |Q| < 1`, vanishes (`eq_zero_of_mul_pow_dilation`; multiplication by `j(αx; Q)ⁿ` and
+  `eq_of_mul_periodic`): the uniqueness step of H–M's proof of their Theorem 0.3.
+- `HeckeG.lean`: Hickerson–Mortenson's Appell–Lerch expression `heckeG a b c x y q z₁ z₀ =
+  g_{a,b,c}(x, y, q, z₁, z₀)` ((0.5)) from the blocks `heckeGT` (`G_t = (−y)ᵗq^{c·t(t−1)/2}
+  j(q^{bt}x; q^a) m(arg_t, q^{a(b²−ac)}, z)`, `t ∈ ℤ`): `G_t(q^Dx) = K·G_{t+b}`,
+  `G_{t+a} = G_t − (−y)ᵗq^{c·t(t−1)/2}j(q^{bt}x; q^a)`, the shift in `y`, and the functional
+  equation of `g` in `x` (`heckeG_fe_x`), the same as that of `f_{a,b,c}` (`heckeF_fe_x_K`;
+  H–M Proposition 5.5 for any constant `z₀`, `z₁` off the poles).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

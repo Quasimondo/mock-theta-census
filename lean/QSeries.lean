@@ -522,6 +522,9 @@ public import QSeries.Analytic.PeriodRationalFricke
 public import QSeries.Analytic.MaassFPlusDecay
 public import QSeries.AppellLerch.HeckeSum
 public import QSeries.Analytic.MaassPeriodIntegral
+public import QSeries.AppellLerch.HeckeShift
+public import QSeries.AppellLerch.NegDegree
+public import QSeries.AppellLerch.HeckeG
 
 /-!
 # QSeries
