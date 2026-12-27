@@ -34173,7 +34173,7 @@
    "v": 284,
    "kind": "Lemma",
    "label": "P400",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -34194,6 +34194,14 @@
      "file": "lean/MockTheta/N77AA1P400b.lean",
      "line": 264,
      "scope": "**Lemma P400 (b)** of v284. For every `α ∈ [−½, ½]` and `(s, y) ∈ ℝ × [−2π/3, 2π/3]`: `∂²_s Re V_α(s + iy) = −(2 + 3e^s cos y + e^{2s})/(1 + 2e^s cos y + e^{2s}) ≤ −(3/2 − √3/3) < −3/4`; the saddle `X*(α)` satisfies `|y*(α)| ≤ 2π/3`, `X*(±½) = ±2πi/3`, `V_{±1/2}(X*(±½)) = −π²/3 ± i·Cl₂(π/3)`, and `Re V_α(s + iy*) ≤ Φ*(|α|) − (3/8)(s − s*)²`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak1_P400",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK1Whole.lean",
+     "line": 62,
+     "scope": "**Lemma P400** of v284: (a) the bilateral 3-integral summation formula on a horizontal strip; (b) global concavity `∂²_s Re V_α(s + iy) ≤ −(3/2 − √3/3) < −3/4` on `ℝ × [−2π/3, 2π/3]`, the saddle bounds `|y*(α)| ≤ 2π/3`, `X*(±½) = ±2πi/3`, `V_{±1/2}(X*(±½)) = −π²/3 ± iCl₂(π/3)`, and `Re V_α(s + iy*) ≤ Φ*(|α|) − (3/8)(s − s*)²`."
     }
    ]
   },
@@ -35427,7 +35435,7 @@
    "v": 290,
    "kind": "Lemma",
    "label": "P413",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "2": "proved"
@@ -35448,6 +35456,14 @@
      "file": "lean/MockTheta/N77AF5P413b.lean",
      "line": 275,
      "scope": "**Lemma P413 (2)** of v290: if a sector `[φ₁, φ₂]` on which `F₊ = I₊/((2/√3)^{1/2}e^{iV/(2τ)})` has uniform Gevrey-1 bounds with coefficients `γ_j` contains a direction in `[π/12, π/2)`, then `γ_j = β_j` for all `j`; if a sector on which `F₋ = I₋/((2/√3)^{1/2}e^{−iV/(2τ)})` has such bounds contains a direction in `(−π/2, −π/12]`, then `γ_j = conj β_j`; and `β₀ = 1`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak1_P413",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK1Whole.lean",
+     "line": 38,
+     "scope": "**Lemma P413** of v290 (uniform Gevrey-1 Laplace lemma on tilted lines and exact coefficients of `K₋`): on every descent patch, `F₊ = I₊/((2/√3)^{1/2}e^{iV/(2τ)})` and `F₋ = I₋/((2/√3)^{1/2}e^{−iV/(2τ)})` have uniform Gevrey-1 expansions, with coefficients independent of the patch along common directions (part (1)); the coefficients are `β_j` for `F₊` on sectors meeting `[π/12, π/2)` and `conj β_j` for `F₋` on sectors meeting `(−π/2, −π/12]`, with `β₀ = 1` (part (2))."
     }
    ]
   },
