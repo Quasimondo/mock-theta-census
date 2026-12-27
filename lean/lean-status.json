@@ -34856,6 +34856,26 @@
    ]
   },
   {
+   "id": "Corollary 157",
+   "v": 288,
+   "kind": "Corollary",
+   "label": "157",
+   "status": "partial",
+   "parts": {
+    "1 and 3, radial limits of C2 inside and of the star series": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ad2_cor157_limits",
+     "part": "1 and 3, radial limits of C2 inside and of the star series",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD2Cor157a.lean",
+     "line": 276,
+     "scope": "**v288 Corollary 157**, the radial limits reachable without a modular transformation: as `t → 0⁺`, `𝒞₂(e^{−t}) → 3`, `F(e^{−t}) → L(0, χ₆) = −1`, `𝒞₁⋆(e^{+t}) → −1` and `𝒞₂⋆(e^{+t}) → 3` (`e^{+t}` is `(e^{−t})⁻¹`; `ω` either root of `ω² + ω + 1 = 0`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P408",
    "v": 288,
    "kind": "Lemma",
