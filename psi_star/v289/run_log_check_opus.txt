@@ -1,0 +1,22 @@
+[PASS] Notation: both forms of sigma and of sigma* agree (to q^140) 
+[PASS] T(1) = 1 and T(n) = 0 for 1 < |n| < 23 (used for the O(23^-m) claims) 
+[PASS] Fricke law tested: u(it) = u(i/(2t)), u_x(it)/i = u_x(i/(2t))/(i 2t^2), t = 0.5, 0.62, 0.9 max err 1.1e-40
+[PASS] f on H and H_- equals the T(n) Fourier series err 8.5e-43
+[PASS] P410 (2): f(-1/2z) + sqrt2 z f(-z) = H_W2(z) at 2 points in H and 2 in H_- (Re z > 0) max rel err 2.7e-26
+[PASS] P410 (3): the identity at 10 positive rationals (both parities, h = 1..7 in x = N/2h) max rel err 5.7e-23
+[PASS] sigma-hat, f-hat leading coefficients as printed 
+[PASS] P411: moments A_m = (-1)^k pi^m fhat_m, m = 0..6, from u(it) by quadrature max rel err 5.2e-26
+[PASS] P411 (3): L_odd(3,5,7), L_even(4,6,8) from the truncated Dirichlet series (|n| < 3336) vs the closed forms max err 5.9e-12
+[PASS] P411 (3) at k = 0: L_odd(1) = pi^2/(6 sqrt2) is the closed form with fhat_0 = 2; L_even(2) truncated agrees to 1e-3 |diff L_even(2)| 4.2e-07
+   fhat_12 / (law) - 1 = 4.639e-18   (23^-m = 4.563e-17)
+   fhat_16 / (law) - 1 = 1.613e-23   (23^-m = 1.631e-22)
+[PASS] P411 (3): fhat_m ~ (-1)^m sqrt2 m! (12/pi^2)^{m+1} with relative error ~ 23^-m (m = 16) 
+[PASS] P411 (2): the explicit Gevrey-1 bound holds at x = 8, 30 for K = 1, 2, 3 (ratio 0.660 at x = 30, K = 1)
+[PASS] T337 (1): sigma(e(-h/N)) from Cohen's sum minus main term minus sigma-hat_6 is of the size of the next term (1,400): 0.989, (1,401): 0.989, (2,401): 0.959, (3,400): 0.916, (3,401): 0.917, (5,402): 0.821, (7,403): 0.729, (4,401): 0.869
+[PASS] T337 (2): odd N = 401: leading term is +sqrt2 N e(-N/48 + 1/24N) err 5.8e-08
+   sigma(i), sigma(-i), sigma(e(1/3)), sigma(e(-1/3)), sigma(e(1/6)), sigma(e(-1/6)), sigma(-1) = ['(-4.0 - 2.0j)', '(-4.0 + 2.0j)', '(5.0 + 1.7320508j)', '(5.0 - 1.7320508j)', '(-5.0 - 5.1961524j)', '(-5.0 + 5.1961524j)', '(-2.0 + 0.0j)']
+[PASS] T337 (3): the small-h values sigma(+-i) = -4 -+ 2i, sigma(e(+-1/3)) = 5 +- i sqrt3, sigma(e(+-1/6)) = -5 -+ 3i sqrt3, sigma(-1) = -2 
+[PASS] Cor 158 (1): min over q <= 100 of |sigma(e(p/q))| = 2 min 2.000000 at (0, 1)
+[PASS] Cor 158 (2): Cohen's Remark 4.6 at e(-h/N) for h = 3, 5, 7, 9 max err 1.2e-40
+
+ALL PASS  (127.3 s)

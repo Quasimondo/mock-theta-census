@@ -472,7 +472,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      285: 'Odd-even partitions',                                   # the mirror series G(-1; q) = v_5(q): M90 of v224 proved, sharp circle method, sign law
                      286: 'The other side: false theta functions',             # v54 §4 items 1, 2, 4: chi_0, chi_1, omega outside the disc; convergent-both-sides forms of the ten fifth-order functions
                      287: 'The other side: false theta functions',             # orders 7 and 11 below the axis via v53 P7 for all primes p >= 5; seventh-order F_j(1/q) by q-reversed Bailey pairs
-                     288: 'The other side: false theta functions'}             # the g_2 census hits outside the disc (BFR Thm 4.2), modular sum, Zwegers completion, convergent-both-sides forms
+                     288: 'The other side: false theta functions',             # the g_2 census hits outside the disc (BFR Thm 4.2), modular sum, Zwegers completion, convergent-both-sides forms
+                     289: 'The Maass forms of BLR, k = 1'}                    # sigma at e(-h/N) for all N, h via the Fricke law of Cohen's Maass form
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:
