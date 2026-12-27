@@ -481,6 +481,8 @@ public import QSeries.Analytic.GaussEvenMoment
 public import QSeries.Analytic.SectorGevreyZero
 public import QSeries.Analytic.EulerMaclaurinEntire
 public import QSeries.Analytic.GaussTaylor
+public import QSeries.Analytic.BaileyRhoQ
+public import QSeries.Analytic.RogersFineZero
 
 /-!
 # QSeries

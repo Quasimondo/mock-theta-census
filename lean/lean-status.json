@@ -34164,6 +34164,72 @@
      "scope": "**Theorem 328 (2)** of v285."
     }
    ]
+  },
+  {
+   "id": "Lemma P404",
+   "v": 286,
+   "kind": "Lemma",
+   "label": "P404",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac1_A_B_eq",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC1P404.lean",
+     "line": 284,
+     "scope": "**v286 Lemma P404 (1)**, both identities: `A(N) = q^{N²}`, `B(N) = q^{N²+N}`, over every commutative ring (`gz` is the Gaussian binomial, `0` outside `0 ≤ r ≤ M`). [formalises: v286 Lemma P404 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac1_lemmaP404_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC1T330.lean",
+     "line": 44,
+     "scope": "**v286 Lemma P404 (2)**. For `0 < ‖q‖ < 1` and a Bailey pair relative to `a = 1` with `Σ‖α_r‖‖q‖^{r(r−1)/2} < ∞`: `Σ_n (−1)ⁿq^{n(n−1)/2}(q; q)_nβ_n = Σ_r (−1)^r q^{r(r−1)/2}(1 − q^r)α_r` (the term `r = 0` vanishes); relative to `a = q` with `Σ‖α_r‖‖q‖^{r(r+1)/2} < ∞`: `Σ_n (−1)ⁿq^{n(n+1)/2}(q; q)_nβ_n = (1 − q)Σ_r (−1)^r q^{r(r+1)/2}α_r`. Scope: `q ≠ 0` is assumed (at `q = 0` both sides are finite sums). [formalises: v286 Lemma P404 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac1_lemmaP404",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC1T330.lean",
+     "line": 59,
+     "scope": "**v286 Lemma P404**: (1) for every commutative ring and (2) over `ℂ` (`q ≠ 0`). [formalises: v286 Lemma P404]"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 330",
+   "v": 286,
+   "kind": "Theorem",
+   "label": "330",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac1_thm330_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC1T330.lean",
+     "line": 517,
+     "scope": "**v286 Theorem 330 (a)**: `χ₀(1/q) = 2 − A(q)` and `χ₁(1/q) = −qB(q)` for `0 < ‖q‖ < 1`, the defining series converging at `1/q`. Scope: `q ≠ 0` (needed for `1/q`); `A`, `B` are the series of the notation. [formalises: v286 Theorem 330 (a)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac1_thm330_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC1T330.lean",
+     "line": 534,
+     "scope": "**v286 Theorem 330 (b)**: for `‖q‖ < 1` the series of `f` converges to `f⋆(q)`, so `f⋆(q) = f(q)`. The proof is the text's, through the Rogers–Fine identity at `α = 0` (`QSeries.Analytic.RogersFineZero.hasSum_rf0`, proved for all `‖Q‖ < 1`, `‖τ‖ < 1`). [formalises: v286 Theorem 330 (b)]"
+    }
+   ]
   }
  ]
 }

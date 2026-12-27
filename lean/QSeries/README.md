@@ -1147,6 +1147,14 @@ RogersRamanujan, never `MockTheta`.
   `(a; q)∞ = Π_{j<5} (aqʲ; q⁵)∞` (`qPochhammerInf_split_five`), and the Rogers–Ramanujan theta
   series `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+1)/2} = (q², q³, q⁵; q⁵)∞`,
   `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+3)/2} = (q, q⁴, q⁵; q⁵)∞` (`hasSum_rr_theta_one`, `hasSum_rr_theta_two`).
+- `BaileyRhoQ.lean`: Bailey's lemma with `ρ₁ = q`, `ρ₂ → ∞` over `ℂ` (`0 < ‖q‖ < 1`): for pairs
+  relative to `q` with `Σ‖α_r‖‖q‖^{r(r+1)/2} < ∞`, `Σ_n (−1)ⁿq^{n(n+1)/2}(q)_nβ_n =
+  (1 − q)Σ_r (−1)^r q^{r(r+1)/2}α_r` (`hasSum_q_q`); for pairs relative to `1` with
+  `Σ‖α_r‖‖q‖^{r(r−1)/2} < ∞`, `Σ_n (−1)ⁿq^{n(n−1)/2}(q)_nβ_n = Σ_r (−1)^r q^{r(r−1)/2}(1 − q^r)α_r`
+  (`hasSum_one_q`); the inner sums are evaluated by Euler's two expansions.
+- `RogersFineZero.lean`: the Rogers–Fine identity at `α = 0` over `ℂ` for all `‖Q‖ < 1`,
+  `‖τ‖ < 1`, `β ∉ Q^{−ℕ}`: `Σ τⁿ/(β; Q)_n = Σ βⁿτⁿQ^{n(n−1)}/((β; Q)_n(τ; Q)_{n+1})`
+  (`hasSum_rf0`), by iterating the one-step equation (`one_step`, `iterate`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
