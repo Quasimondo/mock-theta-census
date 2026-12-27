@@ -32689,6 +32689,7 @@
    "label": "317",
    "status": "partial",
    "parts": {
+    "1, the ψ₁* part": "proved",
     "2": "proved",
     "2 for small real x": "proved"
    },
@@ -32716,6 +32717,14 @@
      "file": "lean/MockTheta/N77Q13T317L.lean",
      "line": 203,
      "scope": "**v280 Theorem 317 (2)** with the literal state integral: as `n77_q13_thm317_twoC`, where the jump `𝒮_{θ₋}[B₋](t) − 𝒮_{θ₊}[B₊](t)` equals `iPe^{−πia}I(a/b)` at `x = it/2π` for every `t` in the overlap `C_R(θ₋) ∩ C_R(θ₊)`, with `I(u)` the cut-plane state integral `n33_FI x u` (v30 Proposition E: `n21_I` for `Im x > 0`); `I(a/b) ≠ 0` at small real `x > 0`; no continuation of exponential type to a neighbourhood of the closed sector `[θ₋, θ₊]`. Scope: the corrected pair `(−45°, −13°)` is used; \"at least one singularity in the open sector\" is the non-existence of a continuation of exponential type to a neighbourhood of the closed sector; strengthens `n77_q13_thm317_twoC`. [formalises: v280 Theorem 317 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q15_thm317_one_psi1",
+     "part": "1, the ψ₁* part",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q15T317h.lean",
+     "line": 297,
+     "scope": "**v280 Theorem 317 (1) for `ψ₁*`** (`Φ₁`, `a = ½`, Borel transform `B₁ = B(−1; ·)`): there is `R > 0` such that for all Borel continuations along the directions and every `t ∈ C_R(−19°) ∩ C_R(−16°)`, `𝒮_{−19°}[B₁](t) − 𝒮_{−16°}[B₁](t) = PI(1/(2b))` (`x = it/2π`), which is `(κ/2)𝓑₂` when `Re t > 0`; for `t ∈ C_R(16°) ∩ C_R(19°)`, `𝒮_{16°}[B₁](t) − 𝒮_{19°}[B₁](t) = −conj(PI(1/(2b))(t̄))`; the overlaps contain all `0 < t < R cos 19°`, and the first one all `t = −2πix` with `0 < 2πx < R sin 16°`; `I(1/(2b)) ≠ 0` for small real `x > 0`; and `B₁` has no continuation of exponential type to a neighbourhood of `[−19°, −16°]` nor of `[16°, 19°]`. Scope: `I` off the real axis is the cut-plane state integral `n33_FI` (v30 Proposition E); the `𝓑₂` form is stated for `Re t > 0` (`Im x > 0`, where `𝓑₂` is defined by convergent series); \"at least one singularity in the open wedge\" is the non-existence of a continuation of exponential type to a neighbourhood of the closed wedge; the non-vanishing for small `t > 0` and the `ψ₀*` jump are not covered. [formalises: v280 Theorem 317 (1, the ψ₁* part)]"
     }
    ]
   },
