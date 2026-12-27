@@ -32935,6 +32935,24 @@
    ]
   },
   {
+   "id": "Corollary 149",
+   "v": 281,
+   "kind": "Corollary",
+   "label": "149",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_s17_C149",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77S17C149.lean",
+     "line": 375,
+     "scope": "**v281 Corollary 149.** On the ray `x = (h/2π)e^{iε}` (`h = |t| = 4|t_v115|`, `ε = arg x = 90° − α`, `p = −e^{πix}`), for `6° ≤ ε ≤ 174°` (`|α| ≤ 84°`): (1) if `(π²/6)x_± sin ε ≠ 2Cl₂|cos ε|` (i.e. `|α| ≠ α_c^±`), then `2h·log|G′(±1)| → max((π²/6)x_± sin ε, 2Cl₂|cos ε|)` as `h → 0⁺` (`x₋ = 1`, `x₊ = 5/7`); (2) for `ε ≠ 90°`, `2h·log|G(±1)| → 2Cl₂|cos ε|`, and at `ε = 90°`, `limsup 2h·log|G(±1)| ≤ 0`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P388",
    "v": 281,
    "kind": "Lemma",
