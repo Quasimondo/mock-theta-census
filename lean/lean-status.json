@@ -34830,6 +34830,53 @@
    ]
   },
   {
+   "id": "Theorem 335",
+   "v": 288,
+   "kind": "Theorem",
+   "label": "335",
+   "status": "partial",
+   "parts": {
+    "1, given BFR Theorem 4.2": "proved",
+    "2, given BFR Theorem 4.2": "proved",
+    "3": "proved",
+    "given BFR Theorem 4.2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ad1_thm335_one",
+     "part": "1, given BFR Theorem 4.2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1Thm335.lean",
+     "line": 70,
+     "scope": "**v288 Theorem 335 (1)**: for `0 < |q| < 1`, `x ≠ 0`, `x ∉ q^ℤ`, given BFR (4.6) at `x`, `H(x; 1/q) = (1 − x⁻¹) + (1 − x⁻²)ψ₃(x; q) + P·(x − x(1 + x)ψ₄(x; q))`, with `P = (−q; q)_∞/((xq; q)_∞(q/x; q)_∞)`. Scope: BFR Theorem 4.2 `(4.6)` is the hypothesis `h46`, at the point `x` only. [formalises: v288 Theorem 335 (1, given BFR Theorem 4.2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad1_thm335_two",
+     "part": "2, given BFR Theorem 4.2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1Thm335.lean",
+     "line": 452,
+     "scope": "**v288 Theorem 335 (2)**: for `0 < |q| < 1` and `ω² + ω + 1 = 0`, given BFR (4.6) at `ω, ω², −ω, −ω²`: `𝒞₁(1/q) = H(−ω; 1/q) = Σ qⁿ(−q; q)_n²/(−q³; q³)_n = 1/2 + (3/2)F(q) + (1/2)(−q; q)_∞²/(−q³; q³)_∞·(3Ψ₄(q) − 2)`, `𝒞₂(1/q) = H(ω; 1/q) = Σ qⁿ(q²; q²)_n/(q³; q³)_n = 3/2 − (3/2)F(q) − (1/2)(q²; q²)_∞/(q³; q³)_∞·(2 − Ψ₃(q))`; the companions satisfy `𝒞ⱼ⁽²⁾ = 𝒞ⱼ` inside and the stated shifts outside (no hypothesis). Scope: BFR Theorem 4.2 `(4.6)` is assumed at the four points; the text's real parts on `(0, 1)` and analytic continuation are replaced by averaging over `x ↔ x⁻¹`, valid for all `0 < |q| < 1`; `Ψ₃, Ψ₄` in their pentagonal forms (the character forms over `m` prime to `6` are not formalised). [formalises: v288 Theorem 335 (2, given BFR Theorem 4.2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad1_thm335",
+     "part": "given BFR Theorem 4.2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1Thm335.lean",
+     "line": 472,
+     "scope": "**v288 Theorem 335** (whole): parts (1) and (2) given BFR Theorem 4.2 `(4.6)` (at `x`, resp. at `±ω, ±ω²`), and part (3) unconditionally (`n77_ad1_thm335_three`). [formalises: v288 Theorem 335 (given BFR Theorem 4.2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad1_thm335_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1Thm335c.lean",
+     "line": 114,
+     "scope": "**v288 Theorem 335 (3)** (Ramanujan's cubic theta identity): for `0 < |q| < 1`, `(3ϑ₄(q⁹) − ϑ₄(q))/2 = (q²; q²)_∞/(q³; q³)_∞ · Σ_{n∈ℤ} q^{(3n²−n)/2} = (−q; q)_∞²/(−q³; q³)_∞ · (q; q)_∞ = (q²; q²)_∞(−q; q³)_∞(−q²; q³)_∞`. Scope: proved directly (Jacobi triple product), without BFR (4.6) and without the imaginary parts of `H(±ω; 1/q)` used in the text; `q ≠ 0` is assumed (at `q = 0` all four are `1`). [formalises: v288 Theorem 335 (3)]"
+    }
+   ]
+  },
+  {
    "id": "Corollary 158",
    "v": 289,
    "kind": "Corollary",
