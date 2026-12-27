@@ -1,0 +1,15 @@
+[PASS] P412 (3): I_- = K_-, I_+ = K_+ + iK_- on Re tau > 0 (I from the product integrand, K from G(+-i;q), e_j, o_j) max rel err 9.8e-14
+[PASS] P412 (4): e1e2 - o1o2 = 1, J_1 = conj K_-(conj tau), J_-1 = conj K_+(conj tau), and both matrix formulas max err 0.0e+00
+[PASS] P412 (3): I_+, I_- independent of theta in Theta(phi) at arg tau = 120, 150, 200, 255 deg (Re tau < 0) max rel err 1.3e-13
+[PASS] P412 (3): Cauchy's formula on two circles crossing i R_+ reproduces I_+-, I_- on both sides (holomorphic continuation) max rel err 5.5e-12
+[PASS] beta_0 = 1, beta_1 = -17 sqrt3/216 i (from my recipe) beta_1 = 0.000000000000-0.136318813559j
+[PASS] P413 / P414: I_+- / ((2/sqrt3)^{1/2} e^{+-iV/2tau}) minus sum_{j<J} beta_j tau^j (conj for I_-) is at most 3 x the next term (+ the iK_- part of I_+ near arg 0, + double-precision floor); ratios rem/next for J = 3, 5, 7 --80/0.03: 1.10 1.18 1.27; -0/0.07: 0.97 0.93 0.89; -89/0.07: 0.83 0.75 0.68; -180/0.07: 0.97 0.93 0.89; -230/0.07: 1.17 1.27 1.35; -260/0.03: 1.10 1.18 1.27; +10/0.015: 7.69 3012.99 456069.53; +10/0.008: 1.01 1.40 1274.43; +89/0.07: 1.31 1.68 2.32; +170/0.07: 1.00 0.98 0.95; +200/0.07: 0.91 0.85 0.80; +230/0.07: 0.86 0.78 0.72
+   |beta_(j+1)/beta_j|/(j+1), j = 15..28: 0.9242 0.9338 0.9408 0.9461 0.9503   (1/V = 0.9853)
+[PASS] T339: |beta_{j+1}/beta_j| / (j+1) -> about 1/V, consistent with Borel radius V (R_conv <= V) last ratio * V = 0.9657
+[PASS] T339: near tau = iy (arg 89.5 deg) the two lateral functions differ by i K_- = i I_- (here |I_-/I_+| = e^{-V/y} scale) |I_-/I_+| = 2.052e-04, e^(-V/y) = 2.122e-04
+   saddle values: F_+(u_+) = (-0+0.507470803205j)  F_-(u_-) = (-0-0.507470803205j)  iV/2 = 0.507470803205
+   min over each patch of h/(kappa min(l^2,|l|)) on |lambda| <= 3 lambda_1 (I_-, then I_+): 4.56 6.80 3.89 2.24 2.21 2.40 2.30 3.25 4.23 4.60 7.66 7.12 6.15 7.73 2.11 2.10 4.10 4.86 2.34 2.08 1.76 1.88 2.31 2.26 1.79 3.07 3.54 1.82 6.09
+[PASS] P414 (1), (2): all 29 descent patches hold on a dense sample (both endpoints; reduction to endpoints as in v228 P293) 
+[PASS] P414 (3): h(-r) >= 0.38 phi min(r^2, r) at phi = 0.2, 0.1, 0.02 deg, theta = phi/2 (sampled) minima 0.484 0.484 0.485
+
+ALL PASS  (268.9 s)

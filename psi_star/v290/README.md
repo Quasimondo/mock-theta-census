@@ -10,3 +10,7 @@ Verifies `docs/addendum-v290.md` (**Lemmas P412–P414**, **Theorems 338–339**
 ```bash
 python -u psi_star/v290/verify_borel_exact.py
 ```
+
+## Independent check
+
+Claude Opus 5.5, 27 Dec 2026: `check_v290_opus.py` (own code, nothing imported from `verify_borel_exact.py`; I± through the product form of the strip factor, continued to Re τ < 0 by inverted products and tested by Cauchy's formula across iℝ₊; β_j from my recipe in `psi_star/v214/check_v214.py`; numpy double precision), log `run_log_check_opus.txt`, 12 checks, all pass, 4.5 min. No gap.
