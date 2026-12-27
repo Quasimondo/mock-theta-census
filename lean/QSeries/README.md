@@ -1164,6 +1164,9 @@ RogersRamanujan, never `MockTheta`.
   `‖Q‖ < 1`, any `c`, `β ∉ Q^{−ℕ}`: `Σ (−c)ⁿQ^{n(n−1)/2}/(β; Q)_n = Σ (−c)ⁿQ^{3n(n−1)/2}
   ∏_{k<n}(β − cQ^{k+1})(1 − cQ^{2n})/(β; Q)_n` (`hasSum_rfInf`), by iterating the one-step
   equation `G(β, c) = 1 − c − c(β − cQ)/(1 − β)·G(βQ, cQ²)`.
+- `QPochReverse.lean`: finite-product reversal `(u; Q)_k(Q/u; Q)_∞ = (−u)^k Q^{k(k−1)/2}(Q/(uQ^k); Q)_∞`
+  (`qPochhammer_mul_qPochhammerInf_inv`) and `(u; Q)_∞(Q/u; Q)_∞ = (−u)^k Q^{k(k−1)/2}(uQ^k; Q)_∞(Q/(uQ^k); Q)_∞`
+  (`qPochhammerInf_reverse`), which moves an argument `|u| > 1` into the unit disc.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

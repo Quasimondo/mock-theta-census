@@ -485,6 +485,7 @@ public import QSeries.Analytic.BaileyRhoQ
 public import QSeries.Analytic.RogersFineZero
 public import QSeries.Arithmetic.KronTrunc
 public import QSeries.Analytic.RogersFineInf
+public import QSeries.Analytic.QPochReverse
 
 /-!
 # QSeries

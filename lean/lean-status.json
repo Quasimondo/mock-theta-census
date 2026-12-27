@@ -34035,9 +34035,10 @@
    "v": 284,
    "kind": "Lemma",
    "label": "P399",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
     {
@@ -34047,6 +34048,22 @@
      "file": "lean/MockTheta/N77AA1P399a.lean",
      "line": 404,
      "scope": "**Lemma P399 (a)** of v284 (exact bilateral interpolation). For odd `m`, `ζ^m = 1`, `t > 0`, `q = ζe^{−t}`, `|z| = 1`, `z^m = e^{2πiα}` and `0 ≤ r < m`: `f_r` is holomorphic on the strip `|Im x| < π/T`, and for every `j ∈ ℤ`, `n = jm + r`: `f_r(j) = zⁿq^{n(n+1)/2}(−q; q)_n = zⁿq^{n(n+1)/2}(−q; q)_∞/(−q^{n+1}; q)_∞`; for `n = −1 − k`, `(−q; q)_{−1−k}` gives `zⁿq^{n(n+1)/2}(−q; q)_n = z^{−1−k}q^{k²+k}/(2(−q; q)_k)`; and `B(z; q) = F(z; q) + (1/(2z))f₁(z; q) = Σ_{j∈ℤ} Σ_{r<m} f_r(j)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_aa2_P399b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA2P399b.lean",
+     "line": 232,
+     "scope": "**Lemma P399 (b)** of v284 (uniform full-strip asymptotic). Let `m` be odd, `ζ` a primitive `m`-th root of unity, `0 ≤ y₁ < π`. With `𝔞_r(X) = z^r·ζ^{r(r+1)/2}e^{B_r(X)}` (`= ζ^{r(r+1)/2}(zY)^rΠ_{ρ≤r}(1 + ζ^ρY)𝔤(Y)`, `Y = e^{−X/m}`, principal logarithms of `1 + ζ^ρY`): `𝔞_r` is holomorphic on the strip `|Im X| < π` and equals the amplitude of v231 for `Re X ≥ 0`; there are `t₀ > 0`, `C` such that for `0 < t ≤ t₀`, `|z| = 1`, real `α`, `r < m` and `X = m²tx = s + iy` with `s ∈ ℝ`, `|y| ≤ y₁`: `f_r(x) = e^{V_α(X)/T}𝔞_r(X)(1 + η_r)`, `|η_r| ≤ Ct`, and `|𝔞_r(X)| ≤ Ce^{2max(−s, 0)}`."
+    },
+    {
+     "name": "MockTheta.N77.n77_aa2_P399",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA2P399b.lean",
+     "line": 288,
+     "scope": "**Lemma P399** of v284: (a) exact bilateral interpolation (`n77_aa1_P399a`) and (b) the uniform full-strip asymptotic (`n77_aa2_P399b`)."
     }
    ]
   },
