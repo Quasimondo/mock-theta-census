@@ -33554,6 +33554,7 @@
    "status": "partial",
    "parts": {
     "1 holomorphy on ℍ": "proved",
+    "2": "proved",
     "2 for γ = T^b": "proved"
    },
    "decls": [
@@ -33572,6 +33573,14 @@
      "file": "lean/MockTheta/N77U5Mult.lean",
      "line": 190,
      "scope": "**Translations** (Lemma P393 (2), `ν_s(T^b) = e^{2πis²b/40}`): for `s = 1` and `s = 3`, `f(τ + b) = e^{2πis²b/40} f(τ)` for the four functions. Scope: `γ = T^b` only. [formalises: v282 Lemma P393 (2 for γ = T^b)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_u5_P393_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U5Nu.lean",
+     "line": 527,
+     "scope": "**v282 Lemma P393 (2)**: on `Γ = Γ₁(20) ∩ Γ₀(160)` the eight functions `W₁,₁, W₁,₂, T₁,₁, R₁` (`s = 1`) and `W₃,₁, W₃,₂, T₃,₁, R₃` (`s = 3`) satisfy `f(γτ) = ν_s(γ)(cτ + d)^{3/2} f(τ)` (`n77_u5_Law`) with `ν_s(γ) = (40c/d)e^{2πis²bd/40}` for `c, d > 0`, `ν_s(T^b) = e^{2πis²b/40}`, and for every `γ ∈ Γ` with a multiplier `ν_s(γ)` satisfying `ν_s(γ)^{40} = 1`. Scope: for `γ ∈ Γ` with `c < 0` or `d < 0` the text gives no formula for `ν_s(γ)`; there the theorem gives its existence with `ν_s(γ)^{40} = 1`. [formalises: v282 Lemma P393 (2)]"
     }
    ]
   },
