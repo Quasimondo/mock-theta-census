@@ -32996,6 +32996,26 @@
    ]
   },
   {
+   "id": "Theorem 319",
+   "v": 281,
+   "kind": "Theorem",
+   "label": "319",
+   "status": "partial",
+   "parts": {
+    "1 for M_c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_s15_T319_M",
+     "part": "1 for M_c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S15ML.lean",
+     "line": 665,
+     "scope": "**v281 Theorem 319 (1) for `M_c`**: for `0 < ε_max < 90°` and `C₀ ≥ 0`, uniformly for `0 < arg x ≤ ε_max` and real `c` with `|c| ≤ C₀ log(1/|t|)`, as `|t| → 0`: `M_c = κe^{−iπc/3}exp(i·Cl₂/t)(1 + O((1 + c²)|t|))`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 320",
    "v": 281,
    "kind": "Theorem",

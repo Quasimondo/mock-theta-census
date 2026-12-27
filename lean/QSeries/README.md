@@ -1107,6 +1107,11 @@ RogersRamanujan, never `MockTheta`.
 - `RaySumFormula.lean`: `Σ_{j≥1} F(j) = ∫_{1/2}^∞ F` plus the two kernel rays from `½ ∓ iη` with
   slopes `∓m` and the two kernel segments on `Re z = ½`, for entire `F` with a Gaussian bound
   `C e^{−κ(Re z − ½)²}` on the region between the rays (`hasSum_eq_ray_contour`).
+- `LaplaceHalfUnif.lean`: Laplace's method on a half-line with amplitude `e^{ℓs}`, uniformly in
+  `|ℓ| ≤ Λ`, `Λ³|t| ≤ 1`: `∫₀^∞ f = e^{V₀/t}(½(π/b)^{1/2} + ℓ/(2b) + (A₃/t)/(2b²)) +
+  O((1 + Λ²)|t|^{3/2}|e^{V₀/t}|)`, `b = −B/(2t)` (`laplace_half_unif`); the line version
+  (`laplace_line_unif`); half-line Gaussian third moment (`lhu_moment3`); `(C₀ log(1/T))³T ≤ 1`
+  for small `T` (`lhu_log_cube`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
