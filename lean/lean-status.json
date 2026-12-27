@@ -34031,6 +34031,55 @@
    ]
   },
   {
+   "id": "Lemma P399",
+   "v": 284,
+   "kind": "Lemma",
+   "label": "P399",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_aa1_P399a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA1P399a.lean",
+     "line": 404,
+     "scope": "**Lemma P399 (a)** of v284 (exact bilateral interpolation). For odd `m`, `ζ^m = 1`, `t > 0`, `q = ζe^{−t}`, `|z| = 1`, `z^m = e^{2πiα}` and `0 ≤ r < m`: `f_r` is holomorphic on the strip `|Im x| < π/T`, and for every `j ∈ ℤ`, `n = jm + r`: `f_r(j) = zⁿq^{n(n+1)/2}(−q; q)_n = zⁿq^{n(n+1)/2}(−q; q)_∞/(−q^{n+1}; q)_∞`; for `n = −1 − k`, `(−q; q)_{−1−k}` gives `zⁿq^{n(n+1)/2}(−q; q)_n = z^{−1−k}q^{k²+k}/(2(−q; q)_k)`; and `B(z; q) = F(z; q) + (1/(2z))f₁(z; q) = Σ_{j∈ℤ} Σ_{r<m} f_r(j)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P400",
+   "v": 284,
+   "kind": "Lemma",
+   "label": "P400",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_aa1_P400a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA1P400a.lean",
+     "line": 138,
+     "scope": "**Lemma P400 (a)** of v284 (bilateral 3-integral summation formula). Let `η > 0` and `f` holomorphic on an open set containing the closed strip `{|Im x| ≤ η}` with `|f(x)| ≤ C/(1 + (Re x)²)` there. Then for `0 < η₊, η₋ ≤ η` and `−η ≤ η₀ ≤ η`: `Σ_{j∈ℤ} f(j) = ∫_ℝ f(x + iη₀) dx + ∫_ℝ f(x + iη₊)·e^{2πi(x+iη₊)}/(1 − e^{2πi(x+iη₊)}) dx + ∫_ℝ f(x − iη₋)·e^{−2πi(x−iη₋)}/(1 − e^{−2πi(x−iη₋)}) dx`."
+    },
+    {
+     "name": "MockTheta.N77.n77_aa1_P400b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA1P400b.lean",
+     "line": 264,
+     "scope": "**Lemma P400 (b)** of v284. For every `α ∈ [−½, ½]` and `(s, y) ∈ ℝ × [−2π/3, 2π/3]`: `∂²_s Re V_α(s + iy) = −(2 + 3e^s cos y + e^{2s})/(1 + 2e^s cos y + e^{2s}) ≤ −(3/2 − √3/3) < −3/4`; the saddle `X*(α)` satisfies `|y*(α)| ≤ 2π/3`, `X*(±½) = ±2πi/3`, `V_{±1/2}(X*(±½)) = −π²/3 ± i·Cl₂(π/3)`, and `Re V_α(s + iy*) ≤ Φ*(|α|) − (3/8)(s − s*)²`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P401",
    "v": 285,
    "kind": "Lemma",
