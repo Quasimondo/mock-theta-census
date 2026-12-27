@@ -44,7 +44,7 @@
 \title[Cohen's function $\sigma$ at roots of unity]{The size of Cohen's function $\sigma(q)$ at roots of unity}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT of 28 December 2026 (not proofread)}
+\date{28 December 2026}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F03, 11F67}
 \keywords{Cohen's Maass form, quantum modular forms, false theta functions, roots of unity, asymptotic expansions}
 
@@ -56,9 +56,6 @@ Cohen's $q$-series $\sigma(q)=\sum_{n\ge0}q^{n(n+1)/2}/(-q;q)_n$, whose coeffici
 
 \maketitle
 
-\section*{Draft note}
-This is a draft: it has not been proofread by a second reader.
-
 \section{Introduction}\label{sec:intro}
 
 \subsection{The question}
@@ -66,13 +63,13 @@ The $q$-series
 \[
 \sigma(q)=\sum_{n\ge0}\frac{q^{n(n+1)/2}}{(-q;q)_n}=1+q-q^2+2q^3-2q^4+q^5+q^7-2q^8+\cdots
 \]
-of Andrews, Dyson and Hickerson \cite{ADH} (it is in Ramanujan's lost notebook, \cite{A5}) has coefficients that are given by the arithmetic of $\Q(\sqrt6)$, and Cohen \cite{C} showed that, together with a companion $\sigma^*$, it is the set of Fourier coefficients of a Maass wave form $u$ of eigenvalue $\frac14$ on $\Gamma_0(2)$. The second series $\sigma(q)=1+\sum_{n\ge0}(-1)^nq^{n+1}(q;q)_n$ terminates at every root of unity, and Zagier \cite{Z} made the function
+of Andrews, Dyson and Hickerson \cite{ADH} (it is in Ramanujan's lost notebook, \cite{A5}) has coefficients that are given by the arithmetic of $\Q(\sqrt6)$, and Cohen \cite{C} showed that, together with a companion $\sigma^*$, it is the set of Fourier coefficients of a Maass wave form $u$ of eigenvalue $\frac14$ on $\Gamma_0(2)$. A second expression, $\sigma(q)=1+\sum_{n\ge0}(-1)^nq^{n+1}(q;q)_n$, terminates at every root of unity, and Zagier \cite{Z} made the function
 \[
 f(x)=\e(x/24)\,\sigma(\e(x))\qquad(x\in\Q)
 \]
 his first example of a quantum modular form: $f(x+1)=\e(\frac1{24})f(x)$, and $f(x)-\e(-\frac1{24})\,(2x+1)^{-1}f(\frac x{2x+1})$ extends to a smooth function on $\R$.
 
-How large is $\sigma$ at a root of unity? The two laws just quoted do not answer this directly: the element of $\Gamma_0(2)$ that takes $-h/N$ to a point of small denominator, if there is one, has a period function that is a sum of about $N$ terms, and for $h=1$ and even $N$ the point is equivalent to the cusp $\infty$, where $f$ has no value. The natural tool is the involution $x\mapsto-1/(2x)$. It exchanges the two cusps of $\Gamma_0(2)$, the Maass form $u$ goes over into $\bar u$ under it, and it takes $-h/N$ to $N/(2h)$, which a translation brings to a point with a denominator of at most $2h$. In this paper we determine the size of $\sigma$ at $\e(-h/N)$ to all orders in $h/N$, in two ways: by an elementary argument for $h=1$ and even $N$, and through the law of $f$ under the involution for all $h$ and $N$.
+How large is $\sigma$ at a root of unity? The two laws just quoted do not answer this directly: the element of $\Gamma_0(2)$ that takes $-h/N$ to a point of small denominator, if there is one, is a word of length about $N$ in the generators, and its period function is a sum of as many terms, and for $h=1$ and even $N$ the point is equivalent to the cusp $\infty$, where $f$ has no value. The natural tool is the involution $x\mapsto-1/(2x)$. It exchanges the two cusps of $\Gamma_0(2)$, the Maass form $u$ goes over into $\bar u$ under it, and it takes $-h/N$ to $N/(2h)$, which a translation brings to a point with a denominator of at most $2h$. In this paper we determine the size of $\sigma$ at $\e(-h/N)$ to all orders in $h/N$, in two ways: by an elementary argument for $h=1$ and even $N$, and through the law of $f$ under the involution for all $h$ and $N$.
 
 \subsection{Results}
 Let $\shat(t)=2\sum_{m\ge0}(-1)^m(e^{-t};e^{-t})_m=2-2t+5t^2-\frac{55}3t^3+\cdots$, the formal expansion of $\sigma(e^{-t})$ at $t=0$, and let $\shat_J$ be the sum of its terms of degree less than $J$.
@@ -89,7 +86,7 @@ So $|\sigma(\e(-1/N))|=\sqrt2\,N+O(1)$, the main term turns with the period $48$
 \begin{table}[h]
 \begin{tabular}{r|l|lllll}
 $N$&$\sigma(\e(-1/N))$&$J=0$&$J=1$&$J=3$&$J=5$&$J=7$\\\hline
-$50$&$-66.46064+17.71871\,i$&$1.95$&$0.23$&$3.0\cdot10^{-2}$&$1.3\cdot10^{-2}$&$1.1\cdot10^{-2}$\\
+$50$&$-66.46065+17.71871\,i$&$1.95$&$0.23$&$3.0\cdot10^{-2}$&$1.3\cdot10^{-2}$&$1.1\cdot10^{-2}$\\
 $51$&$\phantom{-}68.71315-27.47965\,i$&$1.95$&$0.23$&$2.9\cdot10^{-2}$&$1.1\cdot10^{-2}$&$9.4\cdot10^{-3}$\\
 $200$&$-139.74672+244.70137\,i$&$2.00$&$0.063$&$5.6\cdot10^{-4}$&$1.6\cdot10^{-5}$&$9.7\cdot10^{-7}$
 \end{tabular}
@@ -127,11 +124,11 @@ So $|\sigma(\e(-h/N))|$ is $\frac N{\sqrt2\,h}$ times the absolute value of $\si
 
 The proof of Theorem B follows Zagier's sketch for the generators of $\Gamma_0(2)$: $f$ is an integral of a closed $1$-form made from $u$, and a law of $u$ becomes a law of $f$ with a period integral on the right. Two points need care and are carried out here. The first is the constant in the integral formula and the branches of the square root in it, which decide the constant $\sqrt2$ and the sign in the law (Lemmas \ref{lem:green}, \ref{lem:law}). The second is the passage to the rational points: one of the two points approaches its limit along a circle and not along a vertical line, and we prove the continuity that is needed from the terminating series, with an estimate for finite products near a root of unity (Lemmas \ref{lem:blocks}, \ref{lem:boundary}).
 
-The two routes meet in the coefficients of the expansion of $H$. We do not compute them from the Maass form. We read them off from the elementary Theorem A for even $N$, where the left side of the law is known; this gives $H(x)\sim\fhat(\pi i/x)$ at once. As a by-product one finds the values of the two $L$-series of $u$ at the positive integers in terms of the coefficients of $\fhat$ (Remark \ref{rem:H}), which is a theorem of Andrews, Jim\'enez-Urroz and Ono \cite{AJO} in another form (Section \ref{sec:lit}):
+The two routes meet in the coefficients of the expansion of $H$. We do not compute them from the Maass form. We read them off from the elementary Theorem A for even $N$, where the left side of the law is known; this gives $H(x)\sim\fhat(\pi i/x)$ at once. As a by-product one finds the values of the two $L$-series of $u$ at the positive integers of the appropriate parity (even for the first, odd and at least $3$ for the second) in terms of the coefficients of $\fhat$ (Remark \ref{rem:H}), which is a theorem of Andrews, Jim\'enez-Urroz and Ono \cite{AJO} in another form (Section \ref{sec:lit}):
 \[
 \sum_{n}\frac{T(n)}{|n|^{2k+2}}=-\frac{\pi^{4k+4}}{\sqrt2\;12^{2k+2}\,(2k+1)!}\;\fhat_{2k+1},\qquad\sum_{n}\frac{\sgn(n)\,T(n)}{|n|^{2k+1}}=\frac{\pi^{4k+2}}{\sqrt2\;12^{2k+1}\,(2k)!}\;\fhat_{2k},
 \]
-where $q\,\sigma(q^{24})=\sum_{n>0}T(n)q^n$, $q^{-1}\sigma^*(q^{24})=\sum_{n<0}T(n)q^{|n|}$ and $\fhat_m$ is the coefficient of $t^m$ in $\fhat$.
+where $q\,\sigma(q^{24})=\sum_{n>0}T(n)q^n$, $q^{-1}\sigma^*(q^{24})=\sum_{n<0}T(n)q^{|n|}$ and $\fhat_m$ is the coefficient of $t^m$ in $\fhat$; here $k\ge0$ in the first formula and $k\ge1$ in the second.
 
 \subsection{Relation to the literature}
 The details are in Section \ref{sec:lit}; in short: the law of the Maass form under $z\mapsto-1/(2z)$ is in Cohen's paper, the integral formula for $f$ and the notion of a quantum modular form with expansions at all rationals are in Zagier's, both without the constants; a law for $f$ or $\sigma$ under the involution, and a statement on the size of $\sigma$ at roots of unity, we did not find in print. After his formula for the radial limits of $\sigma$ Cohen remarks that he does not know whether they can be computed explicitly, and that he believes they can, from the continued fraction of the argument \cite[p.~421]{C}. Theorem C is a statement in this direction: it gives the limit at $-h/N$ from the limit at $r/(2h)$, the first step of such an expansion, up to an explicit smooth function.
@@ -603,7 +600,7 @@ $h=1$. For even $N$, $r=0$ and $f(0)=2$. For odd $N$, $r=1$ and $f(\frac12)=\e(\
 
 (ii) The main term does not vanish if the order $d$ of $\e(r/(2h))$ is a power of a prime $p$: then $1-\zeta$ generates the prime ideal above $p$ in $\Z[\zeta]$, and $\frac12\sigma(\zeta)=1+\sum_{1\le n<d}(-1)^n(\zeta;\zeta)_n\equiv1$ modulo it. In a computation, $|\sigma(\zeta)|\ge2$ at all $3044$ roots of unity of order at most $100$, with equality only at $\zeta=\pm1$.
 
-(iii) By Lemma \ref{lem:split} (e), which holds at every primitive root of even order $N=2M$, the theorem gives for odd $h$ coprime to $N$ and $\zeta=\e(-h/N)$: $\ \sum_{i<M}(-\zeta;\zeta)_i=-\frac12\sigma(\zeta)$, with the expansion of Theorem \ref{thm:all}.
+(iii) By Lemma \ref{lem:split} (e), which holds at every primitive root of even order $N=2M$, the theorem gives for $h$ coprime to $N$ and $\zeta=\e(-h/N)$: $\ \sum_{i<M}(-\zeta;\zeta)_i=-\frac12\sigma(\zeta)$, with the expansion of Theorem \ref{thm:all}.
 
 (iv) The law of Proposition \ref{prop:law} computes $f(-h/N)$ from $f$ at $N/(2h)$, that is at $r/(2h)$, up to the function $H$; applied again, with the translation, it runs through an expansion of $h/N$ of the type of a continued fraction, in which the steps are $x\mapsto-1/(2x)$ and $x\mapsto x\pm1$.
 \end{remark}
@@ -645,7 +642,7 @@ The programs and the history of the results are also in the project repository \
 The results of Sections \ref{sec:finite} to \ref{sec:even} are formalised in Lean~4 with Mathlib in the folder \texttt{lean/} of the repository, in the form in which they were first stated there (addendum v277): the declarations \texttt{N77.n77\_n9\_P378}, \texttt{N77.n77\_n9\_P379}, \texttt{N77.n77\_n9\_thm309} and \texttt{N77.n77\_n9\_cor144} in the namespace \texttt{MockTheta}. For Sections \ref{sec:maass} and \ref{sec:all}: the integral formula of Lemma \ref{lem:green}, with its constants, is formalised without a hypothesis (\texttt{N77.n77\_ak6\_P410\_one}). Everything else is formalised under one hypothesis, \texttt{N77.n77\_ak2\_Cohen}: the symmetry of $u$ in (C2) on the imaginary axis, in the form $U_0(1/(2t))=U_0(t)$, $U_1(1/(2t))=2t^2U_1(t)$. Under it, Lemma \ref{lem:law} with the integral \eqref{eq:H} and Proposition \ref{prop:law} are \texttt{N77.n77\_ak6\_P410}, the expansion of $H$ with the bound of Proposition \ref{prop:H} and the formulas of Remark \ref{rem:H} (ii) are \texttt{N77.n77\_ak4\_P411}, and Theorem \ref{thm:all} with Corollary \ref{cor:odd} and the examples of Remark \ref{rem:examples} is \texttt{N77.n77\_ak3\_thm337}. The formal proofs go another way than Section \ref{sec:maass}: the law is obtained from a general theorem on the period functions of Lewis and Zagier. In the place of (C1) the formalisation proves $|T(n)|\le210\,|n|$ from a description of $\sigma$ and $\sigma^*$ by sums over a cone (\texttt{N77.n77\_ak2\_T\_le}). The proofs of this paper for Lemma \ref{lem:blocks}, Lemma \ref{lem:boundary} and for the coefficients in Proposition \ref{prop:H} are not those of the repository and are not formalised as such.
 
 \subsection*{Concordance}
-Lemma \ref{lem:split}, Lemma \ref{lem:ends}, Theorem \ref{thm:even} and Corollary \ref{cor:sum} are Lemmas P378, P379, Theorem 309 and Corollary 144 of the addendum v277 of the repository. Proposition \ref{prop:false} is Corollary 54 (b) of v193 with Theorems 199, 202 and 203 of v191 and v193. Lemmas \ref{lem:green}, \ref{lem:law} and Propositions \ref{prop:law}, \ref{prop:H} are Lemmas P410, P411 of v289, and Theorem \ref{thm:all} with Corollary \ref{cor:odd} and Remark \ref{rem:examples} is Theorem 337 and Corollary 158 of v289.
+Lemma \ref{lem:split}, Lemma \ref{lem:ends}, Theorem \ref{thm:even} and Corollary \ref{cor:sum} are Lemmas P378, P379, Theorem 309 and Corollary 144 of the addendum v277 of the repository. Proposition \ref{prop:false} is Corollary 54 (b) of v193, the case of even $N$, which rests on Theorem 199 of v191 and Theorems 202 and 203 of v193 (Theorem 200 of v191 is the case of odd $N$ and is not used here). Lemmas \ref{lem:green}, \ref{lem:law} and Propositions \ref{prop:law}, \ref{prop:H} are Lemmas P410, P411 of v289, and Theorem \ref{thm:all} with Corollary \ref{cor:odd} and Remark \ref{rem:examples} is Theorem 337 and Corollary 158 of v289.
 
 \section*{Use of AI tools}
 
