@@ -221,6 +221,8 @@ report("c(tau)c(-1/tau) = -1 for Im tau < 0 (uniqueness step)", okc)
 
 # ---------- 3. Lemma P407 exactly ----------
 NP = 200
+import flint
+flint.ctx.cap = NP + 5   # fmpq_series arithmetic is capped at ctx.cap (default 10); without this the 'exact to q^N' checks only reach q^10
 
 
 def S(c=None): return fmpq_series(c or [], prec=NP)

@@ -9,6 +9,8 @@ import mpmath as mp
 
 T0 = time.time()
 N = 160                      # series precision (exponents < N)
+import flint
+flint.ctx.cap = N + 5   # fmpq_series arithmetic is capped at ctx.cap (default 10); without this the 'exact to q^N' checks only reach q^10
 mp.mp.dps = 40
 ok_all = True
 

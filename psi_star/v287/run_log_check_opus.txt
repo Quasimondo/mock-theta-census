@@ -15,4 +15,4 @@
 [PASS] T334: Bailey r-sums equal the three F_i(1/q) (bookkeeping of the families) 
 [PASS] Cor 156: Ramanujan's series summed at |q| > 1 equal G^{(7)}(tau), three tau err 1.4e-35
 
-ALL PASS  (70.5 s)
+ALL PASS  (58.8 s)

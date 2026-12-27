@@ -20,7 +20,7 @@
 [PASS] third column consistent with v53 Thm 35 (iv): psi1-f1 = q chi1(q^2), psi0-f0+2 = chi0(q^2) outside (checked by hand: -1/2 QB(Q^2) - QB(Q^2) = -3/2 QB(Q^2); -1/2 A - A = -3/2 A)
 [PASS] Remark: (h4 - h1)(q) at |q|>1 equals J0(Q) (nonzero) |J0(Q)| = 1.328
 
-ALL PASS  (1.6 s)
+ALL PASS  (2.1 s)
   as printed, with (-q;q)_inf^{-1}: identity FAILS (difference below)
   difference first coefficients: [0, 1, -2, 2, -3, 5, -6, 5]
 [PASS] Remark after T331, corrected: f(1/q) = 2psi(q) - (-q;q)_inf^{-2} sum (-1)^n q^{C(n+1,2)} (to q^160) 

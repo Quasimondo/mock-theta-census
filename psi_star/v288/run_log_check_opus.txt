@@ -20,4 +20,4 @@
 [PASS] Cor 157 (2): C1's outside prefactor decays like e^{-5pi^2/(72t)} as stated 
 [PASS] Cor 157 (2): C2's outside prefactor decays like e^{-5pi^2/(72t)}, NOT e^{-pi^2/(9t)} as printed (correction) 
 
-ALL PASS  (23.1 s)
+ALL PASS  (27.0 s)

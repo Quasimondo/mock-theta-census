@@ -109,6 +109,8 @@ report("P408 (1), (2) [3 identities], BFR (4.6) as quoted, T335 (1): at 4 (x, q)
 
 # ---------------- 2. Theorem 335 (2), (3) exactly ----------------
 NP = 220
+import flint
+flint.ctx.cap = NP + 5   # fmpq_series arithmetic is capped at ctx.cap (default 10); without this the 'exact to q^N' checks only reach q^10
 
 
 def S(c=None): return fmpq_series(c or [], prec=NP)
