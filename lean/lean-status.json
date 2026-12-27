@@ -34203,6 +34203,26 @@
    ]
   },
   {
+   "id": "Lemma P405",
+   "v": 286,
+   "kind": "Lemma",
+   "label": "P405",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac1_lemmaP405_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC1P405.lean",
+     "line": 77,
+     "scope": "**v286 Lemma P405 (a)** on `|Q| < |w| < 1`: the series of `g₃,₁(w; Q)` converges to `g₃,₃(w; Q)`, and `g₃,₃(w; Q) = g₃,₁(w; Q) = g₃,₃(Q/w; Q)`. Scope: the domain `|Q| < |w| < 1` of the text, with `Q ≠ 0` (implicit in the text: `w ∉ Q^ℤ`; at `Q = 0` the last equation fails); the meromorphic continuation to `ℂ ∖ ({0} ∪ Q^ℤ)` mentioned in parentheses is not formalised. [formalises: v286 Lemma P405 (a)]"
+    }
+   ]
+  },
+  {
    "id": "Theorem 330",
    "v": 286,
    "kind": "Theorem",
