@@ -3004,3 +3004,6 @@ public import MockTheta.N77Q20Pat2
 public import MockTheta.N77Q20Pat3
 public import MockTheta.N77Q20Pat4
 public import MockTheta.N77Q20P387
+public import MockTheta.N77U1P392
+public import MockTheta.N77U1P392c
+public import MockTheta.N77U1T323

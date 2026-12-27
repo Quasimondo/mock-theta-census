@@ -33450,6 +33450,98 @@
      "scope": "**v281 Theorem 322** (no hypotheses). For odd `k`, `gcd(h, k) = 1`, `ε = ±1`, on the sector `|arg t| ≤ π/4`: (1) `n77_r14_T322_one`; (2) the log law whenever `C_{h,k,ε} ≠ 0` (`n77_r14_T322_two`), with `C_{h,k,ε} ≠ 0` certified at all odd `k ≤ 45` (`n77_r14_T322_two_45`); the value `C_{h,1,ε}` and its non-vanishing; (3) the laws for `G(∓1)` at `k = 1` (`n77_r14_T322_three_minus`, `n77_r14_T322_three_plus`). Supersedes the tags `(given Lemma P391)` of `n77_r11_T322` and `(given Lemma P391 parts 1 and 2)` of `n77_r11_T322_12`."
     }
    ]
+  },
+  {
+   "id": "Lemma P392",
+   "v": 282,
+   "kind": "Lemma",
+   "label": "P392",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_u1_lemmaP392_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U1P392.lean",
+     "line": 308,
+     "scope": "**v282 Lemma P392 (1).** For `0 < |q| < 1` and `z ≠ 0` both bilateral series converge absolutely, `B₀(z; q) = f(z; q) + (2q/z)F(q/z; q)` and `𝓑(z; q) = B₀(q/z; q)/(2z) = F(z; q) + f(q/z; q)/(2z)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_u1_lemmaP392_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U1P392.lean",
+     "line": 371,
+     "scope": "**v282 Lemma P392 (2).** For `0 < |q| < 1` and `z ≠ 0`: `B₀(z) + B₀(qz) − qzB₀(q²z) = 0`, `𝓑(z) − qz𝓑(qz) − q²z𝓑(q²z) = 0`, and `f(z) + f(qz) − qzf(q²z) = 2`."
+    },
+    {
+     "name": "MockTheta.N77.n77_u1_lemmaP392_3",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U1P392c.lean",
+     "line": 347,
+     "scope": "**v282 Lemma P392 (3).** For `0 < |q| < 1` and `z ≠ 0`, `B₀(z; q) = (Θ₀(z; q)U₀(z; q) + Θ₁(z; q)U₁(z; q))/(−q; q)_∞`. At `z = −1` and `z = −q`: `B₀(−1) = f(−1) − 2qF(−q) = (q; q)_∞/(−q; q)_∞²·Σ_r (−1)^r q^{r²+r}/(q; q)_{2r}` and `B₀(−q) = f(−q) − 2F(−1) = −(q; q)_∞/(−q; q)_∞²·Σ_r (−1)^r q^{r²+r}/(q; q)_{2r+1}`."
+    },
+    {
+     "name": "MockTheta.N77.n77_u1_lemmaP392",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77U1P392c.lean",
+     "line": 378,
+     "scope": "**v282 Lemma P392.** Parts (1), (2), (3) together (see `n77_u1_lemmaP392_1`, `n77_u1_lemmaP392_2`, `n77_u1_lemmaP392_3`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 323",
+   "v": 282,
+   "kind": "Theorem",
+   "label": "323",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_u1_thm323_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U1T323.lean",
+     "line": 80,
+     "scope": "**v282 Theorem 323 (1).** For `|q| < 1`: `U₀(1; q) = (−q; q)_∞G(−q)`, `U₁(1; q) = (−q; q)_∞·qH(q⁴)`, `U₀(q; q) = (−q; q)_∞G(q⁴)`, `U₁(q; q) = (−q; q)_∞·qH(−q)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_u1_thm323_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U1T323.lean",
+     "line": 166,
+     "scope": "**v282 Theorem 323 (2)** (Watson 1937). For `0 < |q| < 1`: `B₀(1; q) = f₀(q) + 2ψ₀(q) = ϑ₃(0, q)G(−q) + 2qψ(q²)H(q⁴)` and `B₀(q; q) = f₁(q) + 2ψ₁(q) = ϑ₃(0, q)H(−q) + 2ψ(q²)G(q⁴)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_u1_thm323_3",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U1T323.lean",
+     "line": 291,
+     "scope": "**v282 Theorem 323 (3).** For `0 < |q| < 1` and every `m ∈ ℤ`: `B₀(qᵐ; q) = P_m(q)B₀(1; q) + Q_m(q)B₀(q; q)` and `𝓑(qᵐ; q) = q^{−m}B₀(q^{1−m}; q)/2`, where `P_m, Q_m ∈ ℤ[q^{±1}]` satisfy `(P₀, P₁) = (1, 0)`, `(Q₀, Q₁) = (0, 1)` and `X_{m+2} = q^{−m−1}(X_m + X_{m+1})` for all `m ∈ ℤ`."
+    },
+    {
+     "name": "MockTheta.N77.n77_u1_thm323",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77U1T323.lean",
+     "line": 330,
+     "scope": "**v282 Theorem 323.** Parts (1), (2), (3) together."
+    }
+   ]
   }
  ]
 }

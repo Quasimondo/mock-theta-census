@@ -1117,6 +1117,10 @@ RogersRamanujan, never `MockTheta`.
   `G(y)G(−Q²y) + G(−y)G(Q²y) = 2` (`sqSeries_casoratian`); `conj G(Q; y) = G(Q; conj y)` for real
   `Q`; `‖(q; q)_n‖ ≥ 1 − 2‖q‖` for `‖q‖ ≤ ½`; `Σ sᵐp^{m(m+1)/2}/(p²; p²)_m ≠ 0` for `‖s‖ ≤ 1`,
   `‖p‖ ≤ ¼` (`halfTri_ne_zero`).
+- `RogersRamanujanProd.lean`: the Rogers–Ramanujan identities in product form over a complete
+  normed field, `(Q; Q⁵)∞(Q⁴; Q⁵)∞ Σ_j Q^{j²}/(Q; Q)_j = 1` and
+  `(Q²; Q⁵)∞(Q³; Q⁵)∞ Σ_j Q^{j²+j}/(Q; Q)_j = 1` for `‖Q‖ < 1` (`rr_first_prod`,
+  `rr_second_prod`), the formal identities of RogersRamanujan evaluated with `LEv`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
