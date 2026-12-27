@@ -34236,6 +34236,44 @@
    ]
   },
   {
+   "id": "Corollary 155",
+   "v": 286,
+   "kind": "Corollary",
+   "label": "155",
+   "status": "partial",
+   "parts": {
+    "given Andrews-Garvan identities": "proved",
+    "inside the disc, given Andrews-Garvan identities": "proved",
+    "outside the disc": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac2_cor155_out",
+     "part": "outside the disc",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2C155.lean",
+     "line": 82,
+     "scope": "**v286 Corollary 155** outside the disc: for `0 < ‖q‖ < 1` the ten representations at `1/q` take the values of the third column (the continued-law values of v53 Theorem 35), with `q` in the role of `Q`; the Euler series `𝓔₁₀(a)`, `𝓔⁻₁₀(a)` (`0 < a < 10`) converge at `q` and `1/q`. Scope: `q ≠ 0`; the convergence of the `h_a` at `q`, `1/q` is in `n77_ac2_theorem332_four_out`. [formalises: v286 Corollary 155 (outside the disc)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_cor155_in",
+     "part": "inside the disc, given Andrews-Garvan identities",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2C155.lean",
+     "line": 236,
+     "scope": "**v286 Corollary 155** inside the disc, given Andrews–Garvan's ten identities (`hA0`, `hA1` for `χ₀`, `χ₁`, `hA8` for the other eight): for `0 < ‖q‖ < 1`, `M⋆(q) = M(q)` for all ten fifth-order functions `M` (`φ₀`, `φ₁` at `−q`, as in the table). Scope: `q ≠ 0`; the ten identities (Andrews–Garvan 1989 (3.1)_R–(3.10)_R, through Hickerson's mock theta conjectures) are hypotheses; everything else is proved. [formalises: v286 Corollary 155 (inside the disc, given Andrews-Garvan identities)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_cor155_given",
+     "part": "given Andrews-Garvan identities",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2C155.lean",
+     "line": 247,
+     "scope": "**v286 Corollary 155**, given Andrews–Garvan's ten identities inside the disc: the representations equal the functions inside and take the continued-law values at `1/q`. Scope: `0 < ‖q‖ < 1`; the ten identities are hypotheses (used only inside the disc). [formalises: v286 Corollary 155 (given Andrews-Garvan identities)]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P404",
    "v": 286,
    "kind": "Lemma",
