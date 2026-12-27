@@ -1155,7 +1155,7 @@ What depends on it: the novelty wording of v287 §0 item 3 and Corollary 156. If
 
 **What this means for v287 (for Fable):** Theorem 334 needs the citation Hikami 2005, Proposition 9; the proof can stay as an independent one. Corollary 156 should credit Hikami (5.10), (5.12) and §8 for the identification, and restrict "first" to the project's families or drop it. §0 item 3 should not present the 1/q values as new.
 
-### L20 — **answered 27 Dec 2026 (below; question 3 open: Berndt III not local)** — (27 Dec 2026, Opus; from the check of v288). Are the modular sum 𝒞₁ + 𝒞₂ or the difference g₂,₂(w; 1/q) − g₂,₁(w; 1/q) printed?
+### L20 — **answered 27 Dec 2026 (below; question 3 answered from Berndt III: not printed there, follows from Ch. 20 Entry 1)** — (27 Dec 2026, Opus; from the check of v288). Are the modular sum 𝒞₁ + 𝒞₂ or the difference g₂,₂(w; 1/q) − g₂,₁(w; 1/q) printed?
 
 Our statements: `docs/addendum-v288.md` (checked, `psi_star/v288/check_v288_opus.py`).
 (a) Lemma P409 (2): with 𝒞₁(q) = Σ q^{n(n−1)/2}(−q;q)_n²/(−q³;q³)_n and 𝒞₂(q) = Σ q^{n(n−1)/2}(q²;q²)_n/(q³;q³)_n (the two census hits through g₂, `docs/formulas.md` §7), 𝒞₁ + 𝒞₂ = 2 + 2(−q;q)∞(q²;q²)∞³/((q;q)∞(q⁶;q⁶)∞); more generally H(x;q) + H(−x;q) = 2 + 2(−q;q)∞(q²;q²)∞²/((q;q)∞(x²q², q²/x²; q²)∞).
@@ -1268,7 +1268,7 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
 - Whether 𝒞₁ + 𝒞₂ or (c) appear there is likewise unknown.
 - **Mario: the PDF of McIntosh, *The H and K family of mock theta functions*, Canad. J. Math. 64 (2012), would settle both.**
 
-**3. The cubic theta identity.** Berndt, *Ramanujan's Notebooks* III is not local. Not answered; the place is not guessed here.
+**3. The cubic theta identity.** Berndt, *Ramanujan's Notebooks* III is not local. Not answered; the place is not guessed here. (Answered in the update below, after Berndt III arrived.)
 
 **Update, same day: McIntosh read.** Mario uploaded R. J. McIntosh, *The H and K family of mock theta functions*, Canad. J. Math. 64 (4) (2012) 935–960, DOI 10.4153/CJM-2011-066-0; now `papers/McIntosh_HK_family_CJM2012.pdf`. Page images at 130 dpi: pp. 937–940, 943. Checked numerically in `psi_star/literature/check_l20_mcintosh.py`, 30 digits at q = 0.35, x = 0.6 + 0.5i.
 - **Notation.** McIntosh's H(x, q) = Σ q^{n(n+1)/2}(−q)ₙ/((x)ₙ₊₁(q/x)ₙ₊₁) (p. 936) is v288's g₂. It is **not** v288's H. Numerically, v288's H(x; q) = (1 − x²)g₂(x; q) + 1 − x.
@@ -1287,6 +1287,18 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
   - P409 (1): "McIntosh [CJM 2012, (2.7)]".
   - P409 (2), general x: "McIntosh's (3.1), in our normalisation H = (1 − x²)g₂ + 1 − x".
   - 𝒞₁ + 𝒞₂ is its case x = ω, not printed there.
+
+**Update, same day: question 3 answered (Berndt III read).** Mario supplied B. C. Berndt, *Ramanujan's Notebooks, Part III*, Springer 1991 (521 PDF pages, text layer; PDF page = book page + 11); now `papers/Berndt_RamanujansNotebooks_PartIII.pdf`. Formulas read from page images at 110–130 dpi: pp. 49, 221–223, 345–350. Checked in `psi_star/literature/check_l20_berndt.py` (all pass, 40 digits, four values of q).
+- **Part III has no chapter on cubic theta functions.** Its chapters are 16–21 (q-series and theta functions; elliptic functions; Jacobian elliptic functions; modular equations of degrees 3, 5, 7; higher and composite degrees; Eisenstein series). The Borweins' cubic theta functions are treated in Part V; Part V is not local and was not searched.
+- **The identity is not printed in Part III in the form of Theorem 335 (3), nor in the equivalent compact form found below.** Searched: Chapter 20, Entries 1–2 (pp. 345–350, page images); Chapter 19, Entries 1–3 (pp. 221–223, page images); Chapter 16, Entry 31 and its Corollary (p. 49, page image); the whole text layer for φ(±q⁹) combined with a factor 3, χ or ψ. The text layer garbles formulas, so this search cannot exclude a place outside the pages read.
+- **In Ramanujan's notation it is 3φ(−q⁹) − φ(−q) = 2ψ(q)χ(−q³).** Here φ(q) = Σq^{n²}, ψ(q) = Σq^{n(n+1)/2}, χ(q) = (−q;q²)∞ (Ch. 16 Entry 22), so ϑ₄(q) = φ(−q). The right side of Theorem 335 (3) equals ψ(q)χ(−q³) by the product formulas.
+- **It follows in two lines from Ramanujan's Entry 1 of Chapter 20 (p. 345).** Entry 1 defines v := q^{1/3}χ(−q)/χ³(−q³). Then:
+  - (ii), second equality: 2v = 1 − φ(−q^{1/3})/φ(−q³). This gives (3φ(−q³) − φ(−q^{1/3}))/2 = φ(−q³)(1 + v).
+  - (i), second equality: 1 + 1/v = ψ(q^{1/3})/(q^{1/3}ψ(q³)). Multiplying by v gives 1 + v = χ(−q)ψ(q^{1/3})/(χ³(−q³)ψ(q³)).
+  - The products give φ(−x) = χ³(−x)ψ(x). So (3φ(−q³) − φ(−q^{1/3}))/2 = χ(−q)ψ(q^{1/3}), and q → q³ gives the identity.
+  - Berndt's proof of (ii) (p. 347) shows that its second equality is Chapter 16, Entry 31, Corollary (i) (p. 49: φ(q) = φ(q⁹) + 2qf(q³, q¹⁵)) combined with (22.3) of Chapter 16.
+- **The ψ-companion is printed:** Chapter 20, Entry 2(ii) (p. 349): ψ(q) − 3qψ(q⁹) = φ(−q)/χ(−q³). Our identity is its φ-counterpart, which Ramanujan does not state there.
+- **Attribution.** "Ramanujan's identity" with a place would claim more than Part III prints. **Suggested wording for v288:** "This follows from Ramanujan's Entry 1 (i), (ii) of Chapter 20 [Berndt, *Ramanujan's Notebooks* III, p. 345] (compare Entry 2(ii), p. 349)". Or state it as a consequence of Chapter 16, Entry 31, Corollary (i) and the product formulas. Part V (cubic theta functions) might print it directly; it was not checked.
 
 ### L22 — (27 Dec 2026, 17:18, Fable; for the paper on Cohen's σ, `papers/cohen-sigma-roots/`). Andrews–Dyson–Hickerson and Cohen on the coefficients T(n): the formula, a bound, and the second series of σ and σ*
 
