@@ -10,3 +10,7 @@ Complete asymptotic theory of the mirror odd–even series $G(-1; q) = \mathcal{
 ```bash
 python verify_mirror_oddeven.py | tee run_log.txt
 ```
+
+## Independent check
+
+Claude Opus 5.5, 27 Dec 2026: `check_v285_opus.py` (own code, nothing imported from `verify_mirror_oddeven.py`; α_j, β_j from my own recipe of `psi_star/v214/check_v214.py`), log `run_log_check_opus.txt`, 13 checks, all pass, 45 s. Lemma P401 (exact supremum in s: 0.0383), Lemma P402, Theorem 328 (O(|τ|⁶) agreement with the Galois-conjugate series, and the control with +τ), the wide-sector bound, Lemma P403, Theorem 329 and Corollary 154 against exact g(n) to 10⁴, Observation M116. No gap found. See the note at the top of the addendum.

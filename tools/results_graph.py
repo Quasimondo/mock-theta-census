@@ -468,7 +468,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      281: 'The remaining relation: double sums, tetrahedron',      # proof of M21 (v113), G(+-1), G'(+-1) away from one ray, at k = 2 and at odd cusps
                      282: 'The z-family, roots of unity',                          # bilateral partner B_0 of f_0, unary-theta forms, non-modularity of the bilateral z-family
                      283: 'The z-family, roots of unity',                          # direct proof of v24 Theorem 17 (the Mordell integrals at z = 1)
-                     284: 'The z-family, roots of unity'}                          # exact decay of the bilateral B(z; zeta e^{-t}) on bounded arcs, two saddles at z^m = -1
+                     284: 'The z-family, roots of unity',                          # exact decay of the bilateral B(z; zeta e^{-t}) on bounded arcs, two saddles at z^m = -1
+                     285: 'Odd-even partitions'}                                   # the mirror series G(-1; q) = v_5(q): M90 of v224 proved, sharp circle method, sign law
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

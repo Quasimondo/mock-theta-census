@@ -1,0 +1,14 @@
+ok   Lemma P401 (1): sup over u, s of (Re Phi_{-1} + s Im Phi_{-1})/(1 + s^2) (computed exactly in s) is 0.038300 at u = 1.488, below the bound 0.052978 < 0.053 < pi^2/180; Re Phi = -pi^2/24 - 3u^2/8 on |u| <= pi
+ok   Lemma P401 (2): Phi(-iL) = -pi^2/20, Phi' = 0, Phi'' = -sqrt5/(2 phi); bottom <= -A0 - v^2/5, vertical and tails <= -A0 - 1/4 (resp. -v^2/4), |sigma| <= 1 (grid; max excess {'bottom': 0.0, 'vert': -0.135, 'tail': -0.135})
+ok   Lemma P402 (1): -log(-e^{-tau/2+iu}; e^{-2tau}) against Li_2/(2tau) - sum_{r<5} B_{r+1}(1/4)-terms at three u in R, |sigma| <= 1 (error O(|tau|^5))  4.2e-14 -> 9.0e-16; 4.8e-13 -> 1.1e-14; 3.6e-13 -> 8.0e-15
+ok   Theorem 328 (1): G(-1; e^{-tau}) against (2/sqrt5)^{1/2} e^{-pi^2/(20 tau)} sum_{j<6} alpha_j (-tau)^j (alpha_j from my recipe): relative error O(|tau|^6) for sigma = 0, +-1, 0.5  sigma=0: 4.25e-11 -> 6.44e-13; sigma=1: 3.39e-10 -> 5.15e-12; sigma=-1: 3.39e-10 -> 5.15e-12; sigma=0.5: 8.30e-11 -> 1.26e-12
+ok   control: with sum alpha_j (+tau)^j the error is of order |alpha_1| tau (2.24e-03 at tau = 0.02); alpha_1 = -sqrt5/40, alpha_2 = 0.0215625 (v224)
+ok   Theorem 328 (2): t log|G(-1; e^{-tau})| < 0.053 on the wide sector (sigma up to 14.9)  sigma=3 t=0.02: -0.0504; sigma=3 t=0.01: -0.0499; sigma=8 t=0.02: -0.0094; sigma=8 t=0.01: -0.0082; sigma=14.9 t=0.02: 0.0015; sigma=14.9 t=0.01: -0.0013
+ok   Lemma P403 (1): G(-1; i e^{-tau}) = -e^{iV/(8 tau)} (i a_+)(1 + O(tau)) for sigma > 0 and +e^{-iV/(8 tau)} a_-(1 + O(tau)) for sigma < 0 (the sign of d_0^+ flipped, d_0^- not)  sigma=1: 0.0269 0.0141 0.0069; sigma=-1: 0.0080 0.0042 0.0020; sigma=2: 0.0634 0.0235 0.0112
+ok   Lemma P403 (2): t log|G(-1; q)| at q = omega e^{-t} and zeta_6 e^{-t} below 0.006 and V/36  order 3: -0.0488, -0.0519, -0.0534 (bound 0.0060); order 6: -0.0021, -0.0009, -0.0004 (bound 0.0282)
+ok   Theorem 329: (g(n) - (-1)^n W~_J(n) - F~_4(n)) n^{5/4} e^{-sqrt(Vn)/2} bounded at 16 n from 900 to 8103 (max 0.07117; at 8100..8103: 0.0711, -0.0644, -0.0712, 0.0642)
+ok   Corollary 154 (1): |g(n) - (-1)^n W~_J(n)| n^{3/4} e^{-w} <= 0.40042 (1 + 3/sqrt n) at the same n (largest 0.39927)
+ok   control: with the unflipped fourth-root term of O (d_0^+ = +i a_+) the remainder is of size n^{1/2} larger (32.5, 5.89, 32.5, 6.08 at n = 8100..8103)
+ok   Corollary 154 (2): two-term asymptotic, |(-1)^n g(n)/(C_0 n^{-3/4} e^{sqrt(Vn)}) - bracket| n bounded on 1000 <= n < 10000 (max 0.1174); kappa_g = -0.117448, Delta_g = -0.23316057
+ok   Observation M116: the 29 same-sign pairs on 70 <= n < 10000 are floor(s_m + Delta_g), m = 4..32 (shifted m: [5, 12, 14, 16, 20, 28, 29]); g(66), g(67), g(68) = 3, 0, -5; dist(2pi^2/V, Z) = 0.448615
+all pass

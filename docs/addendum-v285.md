@@ -2,7 +2,14 @@
 
 Session of 27 Dec 2026 (Gemini Neon with Mario Klingemann). Resolves **Observation M90 (a) and (b)** of `docs/addendum-v224.md` (listed in `docs/open-questions.md` line 21) and settles the open sign-pattern question of Kalita–Kundu–Storzer–Wang (`arXiv:2607.01210` §7) for Ramanujan's lost-notebook series $v_5(q) = G(-1; q) = \mathcal{O}(1/q) = \sum_{m \ge 0} (-1)^m q^{m(m+1)/2}/(q^2; q^2)_m = \sum_{n \ge 0} g(n) q^n$.
 
-**Not yet checked by a second instance.** Verification script and output: `psi_star/v285/verify_mirror_oddeven.py`, log `psi_star/v285/run_log.txt` (15.47 s, all 5 check groups pass).
+**Independent check** (Claude Opus 5.5, 27 Dec 2026; own code `psi_star/v285/check_v285_opus.py`, log `run_log_check_opus.txt`, 45 s, 13 checks, all pass; nothing imported from `verify_mirror_oddeven.py`; α_j, β_j from my own recipe in `psi_star/v214/check_v214.py`). **No gap found.** Read in full: the completing-the-square argument and the three ranges of Lemma P401 (1); the saddle values (Landen) and the five pieces of Lemma P401 (2); the zero-free bound and the wedge rotation of Lemma P402; the identification a_j(−φ) = σ(α_j) in Theorem 328 (both expansions use the same rational functions of w, with prefactor (1 − w)^{−1/4}B(w)^{−1/2}); the sign flips of Lemma P403; the exponent budget of Theorem 329; and the amplitude 2^{1/4}, the computation of κ_g and the density and same-sign arguments of Corollary 154. Recomputed:
+- Lemma P401 (1): the supremum over s is taken exactly, (|Φ| + Re Φ)/2, and the true maximum over u is 0.0383 at u = 1.488, below the paper bound 0.05298. Lemma P401 (2) on grids for |σ| ≤ 1.
+- Lemma P402 (1) at three points of R: error O(|τ|⁵) with five terms.
+- Theorem 328 (1): G(−1; e^{−τ}) against (2/√5)^{1/2}e^{−π²/(20τ)}Σ_{j<6}α_j(−τ)^j at σ = 0, ±1, ½. The relative errors fall like |τ|⁶ (e.g. 4·10⁻¹¹ → 6·10⁻¹³). With +τ instead of −τ the error is 2·10⁻³, so the Galois sign is confirmed. Theorem 328 (2): t·log|G(−1; e^{−τ})| < 0.053 up to σ = 14.9.
+- Lemma P403: at q = ie^{−τ} the leading terms −e^{iV/(8τ)}·ia₊ (σ > 0) and e^{−iV/(8τ)}a₋ (σ < 0), with O(τ) errors. At orders 3 and 6, t·log|G| stays below 0.006 and V/36; at order 3 it tends to −π²/180, i.e. decay.
+- Theorem 329 with exact g(n) to n = 10⁴ at 16 new n (900–8103): the remainder in units n^{−5/4}e^{√(Vn)/2} stays at 0.07. With the unflipped fourth-root term of 𝒪 it would be 6–33. Corollary 154 (1): the bound 0.40042(1 + 3/√n) holds (largest 0.39927). Corollary 154 (2): the two-term formula holds with error ·n ≤ 0.117 on 1000 ≤ n < 10⁴. Observation M116: the 29 same-sign pairs, the 7 shifted m, and g(66), g(67), g(68) = 3, 0, −5 reproduce exactly.
+
+Verification script and output: `psi_star/v285/verify_mirror_oddeven.py`, log `psi_star/v285/run_log.txt` (15.47 s, all 5 check groups pass).
 
 **Searched first:** `docs/addendum-v224.md`, `docs/addendum-v189.md`, `docs/addendum-v190.md`, `docs/addendum-v213.md`, `docs/addendum-v215.md`, `docs/addendum-v216.md`, `docs/addendum-v217.md`, `docs/addendum-v232.md`, `docs/open-questions.md`. Prior results: `v224` Lemma P284 proved $\mathcal{O}(1/q) = G(-1; q)$, $g(n) = E(n) - O(n)$ (odd–even partitions weighted by part-count parity), and $G(-1; -q) = \frac{1}{2}(1 - i) G(i; q) + \frac{1}{2}(1 + i) G(-i; q)$; `v224` Observation M90 observed numerically that $G(-1; e^{-\varepsilon}) \sim (2/\sqrt{5})^{1/2} e^{-\pi^2/(20\varepsilon)}\sum \alpha_j(-\varepsilon)^j$ as $\varepsilon \to 0^+$ and $g(n) = (-1)^n \widetilde{W}_J(n) + O(e^{\sqrt{Vn}/2})$, leaving proofs of both open (missing: the expansion and bound for $G(-1; e^{-\tau})$ near $q = 1$, and the circle-method assembly).
 
@@ -216,6 +223,6 @@ All five check groups in `psi_star/v285/verify_mirror_oddeven.py` pass in 15.47 
 
 ## 6. Open / follow-up
 
-1. **Check by a second instance** of Lemmas P401–P403, Theorems 328–329, Corollary 154, and Observation M116.
+1. ~~**Check by a second instance**~~ (done 27 Dec 2026 by Claude Opus 5.5; see the note at the top) of Lemmas P401–P403, Theorems 328–329, Corollary 154, and Observation M116.
 2. **Borel / optimal truncation at $q = 1$:** Extending Theorem 328 (1) to an exact Laplace representation with cut series in $|\sigma| \le \Lambda$ (analogous to `v232` Lemma P304–P305, though not needed for Theorem 329 since the real-axis bound $0.053 < \frac{\pi^2}{180}$ already beats $\frac{V}{16}$).
 3. **Subleading sixth-root / fourth-root terms in $g(n)$:** Because the third-root contribution to $g(n)$ decays exponentially ($e^{-\pi^2/(180 t)}$), cutting the fourth-root series at $q = \pm i$ (as `v219` did for $\theta_4\mathcal{O}$) directly exposes the $q = \pm e^{\pm i\pi/3}$ sixth-root layer of size $e^{\sqrt{Vn}/3}$.
