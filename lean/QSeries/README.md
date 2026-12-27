@@ -271,6 +271,11 @@ RogersRamanujan, never `MockTheta`.
   domain with a primitive `n`-th root of unity, `Σ_{x primitive} x^k = c_n(k)`
   (`sum_primitiveRoots_pow`) and `Σ_{x primitive} q(x) = trZ n q` for `q ∈ ℤ[X]`
   (`sum_primitiveRoots_eval`; the same integer in characteristic 0 and in characteristic `ℓ ∤ n`).
+- `KronTrunc.lean`: truncated power series with coefficients in `ℕ` packed as one natural number
+  `enc B N c = Σ_{n<N} c(n)Bⁿ` (Kronecker packing) for kernel computations: digits
+  (`enc_digit`), truncated products with a sparse series `Σ_j B^{e(j)}` reduced modulo `B^N`
+  (`enc_mul_mod`, valid while the product coefficients stay below `B`), the closed form of
+  `Σ_j B^{kj}` (`geom_pow`), and a divide-and-conquer digit list (`digs`, `digs_getD`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

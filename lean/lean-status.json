@@ -34146,6 +34146,24 @@
    ]
   },
   {
+   "id": "Observation M116",
+   "v": 285,
+   "kind": "Observation",
+   "label": "M116",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ab1_M116",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AB1M116.lean",
+     "line": 554,
+     "scope": "**v285 Observation M116**, for `n ≤ 10 000`. With `g(n)` the coefficients of `G(−1; q)` (`V224.zf_g`), `s_m = π²(m − 3/8)²/V` (`n77_ab1_s`) and `Δ_g = 17√3/216 − 3/(8V)` (`n77_ab1_Dg`): for `n ≤ 10 000` (so in particular for `70 ≤ n < 10 000`), `g(n)g(n + 1) > 0` holds exactly for `n = ⌊s_m + Δ_g⌋`, `4 ≤ m ≤ 32`; these are the `29` numbers of `n77_ab1_L`; `⌊s_m + Δ_g⌋ ≠ ⌊s_m⌋` for `4 ≤ m ≤ 32` exactly when `m ∈ {5, 12, 14, 16, 20, 28, 29}`; `⌊s_3 + Δ_g⌋ = 66` and `g(66), g(67), g(68) = 3, 0, −5`. The values `g(n)`, `n ≤ 10 001`, are computed in the kernel (`n77_ab1_chk`, about 30 s). [formalises: v285 Observation M116]"
+    }
+   ]
+  },
+  {
    "id": "Theorem 328",
    "v": 285,
    "kind": "Theorem",

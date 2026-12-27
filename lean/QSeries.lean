@@ -483,6 +483,7 @@ public import QSeries.Analytic.EulerMaclaurinEntire
 public import QSeries.Analytic.GaussTaylor
 public import QSeries.Analytic.BaileyRhoQ
 public import QSeries.Analytic.RogersFineZero
+public import QSeries.Arithmetic.KronTrunc
 
 /-!
 # QSeries
