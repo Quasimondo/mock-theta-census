@@ -2936,3 +2936,7 @@ public import MockTheta.N77Q12RemB
 public import MockTheta.N77Q12RemC
 public import MockTheta.N77S14A
 public import MockTheta.N77S14B
+public import MockTheta.N77Q13Gen
+public import MockTheta.N77Q13Bent
+public import MockTheta.N77Q13JI
+public import MockTheta.N77Q13T316JI

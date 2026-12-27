@@ -32615,7 +32615,8 @@
    "label": "316",
    "status": "partial",
    "parts": {
-    "2 on the patches J-1 to J-6": "proved"
+    "2 on the patches J-1 to J-6": "proved",
+    "2 on the patches JI-1 to JI-4": "proved"
    },
    "decls": [
     {
@@ -32625,6 +32626,14 @@
      "file": "lean/MockTheta/N77Q10T316J.lean",
      "line": 31,
      "scope": "**v280 Theorem 316 (2) on the patches `J-1`–`J-6`**: on each patch (`J-1`: `a ∈ [0.05, 0.12]`, directions `[−169°, −138°]`; `J-2`: `[0.10, 0.22]`, `[−167°, −102°]`; `J-3`: `[0.20, 0.40]`, `[−164°, −66°]`; `J-4`: `[0.35, 0.68]`, `[−156°, −42°]`; `J-5`: `[0.64, 0.88]`, `[−128°, −26°]`; `J-6`: `[0.85, 1]`, `[−84°, −18°]`) there are uniform `A, σ, R > 0` such that for every `a` the Borel transform `B` of `Σ c_k(z)tᵏ` (`z = e^{2πia}`) continues holomorphically to the strips of width `1/σ` around the rays of the direction interval, with the exponential bound of Nevanlinna–Sokal on narrower strips, `F(a; t) = 𝒮_{θ₀}[B](t)` on `C_R(θ₀)` for every direction `θ₀` of the interval, and `iPe^{−πia}J(a/b) = 𝒮_{θ₀}[B](t)` at real `0 < 2πx < R cos(θ₀ + 90°)`. Scope: `F(a; ·) = n77_q10_Fp` (the integral over a straight block of the patch, uniquely the continuation of `iPe^{−πia}J(a/b)` from the real axis by `n77_q10_T307FJ1` etc.); the Schwarz reflection at `a = 1` and the patches `JI-1`–`JI-4` (one-bend contours) are not covered here. [formalises: v280 Theorem 316 (2 on the patches J-1 to J-6)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q13_thm316_two_JI",
+     "part": "2 on the patches JI-1 to JI-4",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q13T316JI.lean",
+     "line": 33,
+     "scope": "**v280 Theorem 316 (2) on the patches `JI-1`–`JI-4`**: on each patch (`JI-1`: `a ∈ [0, 0.15]`, directions `[−30°, −16°]`; `JI-2`: `[0.12, 0.30]`, `[−23°, −14°]`; `JI-3`: `[0.28, 0.44]`, `[−18°, −13°]`; `JI-4`: `[0.42, 0.55]`, `[−13°, −11.5°]`) there are uniform `A, σ, R > 0` such that for every `a` the Borel transform `B` of `Σ c_k(z)tᵏ` (`z = e^{2πia}`) continues holomorphically to the strips of width `1/σ` around the rays of the direction interval, with the exponential bound of Nevanlinna–Sokal on narrower strips, `F(a; t) = 𝒮_{θ₀}[B](t)` on `C_R(θ₀)` for every direction `θ₀` of the interval, and `iPe^{−πia}(J(a/b) − I(a/b)) = 𝒮_{θ₀}[B](t)` at real `0 < 2πx < R cos(θ₀ + 90°)`. Scope: `F(a; ·) = n77_q10_Fp (n77_q13_P e₁ e₂) (a + 1)`, the integral of `H̃_a = H_{a+1}` over a straight symmetric block (the unique continuation of `iPe^{−πia}(J − I)(a/b)` from the real axis, `n77_q13_T307FJI1` etc.), whose Gevrey bound on the closed sector is proved on the one-bend right contours of Lemma P387 for `ε ≤ 0` and on V-shaped contours for `ε ≥ −½°`; `JI-1` is taken on the closed range `a ∈ [0, 0.15]`. [formalises: v280 Theorem 316 (2 on the patches JI-1 to JI-4)]"
     }
    ]
   },
