@@ -34728,6 +34728,55 @@
      "scope": "**v287 Theorem 334**: for `0 < ‖q‖ < 1` the defining series of Ramanujan's seventh-order functions converge at `1/q`, and `𝓕₀(1/q) = −Φ₁^{(7)}(q)`, `𝓕₁(1/q) = −Φ₂^{(7)}(q)`, `𝓕₂(1/q) = −qΦ₃^{(7)}(q)`. Scope: `q ≠ 0` (needed for `1/q`); `Φ_j^{(7)}` are the series of the notation, with the characters written out mod 84 (`n77_ac2_chi71`, …). [formalises: v287 Theorem 334]"
     }
    ]
+  },
+  {
+   "id": "Corollary 158",
+   "v": 289,
+   "kind": "Corollary",
+   "label": "158",
+   "status": "partial",
+   "parts": {
+    "1, prime-power part": "proved",
+    "2, given Lemma P410 and Lemma P411": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ae1_cor158_1",
+     "part": "1, prime-power part",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AE1Cor158.lean",
+     "line": 66,
+     "scope": "**v289 Corollary 158 (1)**, prime-power part: `σ(ζ) ≠ 0` at every primitive root `ζ` of prime-power order `p^a` (`a ≥ 0`); `f(x) ≠ 0` when `den x = p^a`; and the leading coefficient `−conj f(r/(2h))/(h√2)` of Theorem 337 (1) is nonzero for `h = 2^m`, and for `h = p^m` at even `N`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ae1_cor158_2",
+     "part": "2, given Lemma P410 and Lemma P411",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AE1Cor158.lean",
+     "line": 89,
+     "scope": "**v289 Corollary 158 (2)**: at `ζ = e(−h/N)`, `N = 2M`, `h` coprime to `N`, `r = N mod 2h`: `Σ_{i<M}(−ζ; ζ)_i = −σ(ζ)/2` and `|Σ_{i<M}(−ζ; ζ)_i − N/(2h√2)·conj f(r/(2h))·e(−(N − r)/(48h) + h/(24N)) + ½σ̂_J(2πih/N)| ≤ C_J(h/N)^J`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 337",
+   "v": 289,
+   "kind": "Theorem",
+   "label": "337",
+   "status": "partial",
+   "parts": {
+    "given Lemma P410 and Lemma P411": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ae1_thm337",
+     "part": "given Lemma P410 and Lemma P411",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AE1Thm337.lean",
+     "line": 749,
+     "scope": "**v289 Theorem 337**. For coprime `N, h ≥ 1`, `N = 2hq + r`, `0 ≤ r < 2h`: (1) `|f(−h/N) + N/(h√2)·conj f(N/(2h)) − f̂_J(2πih/N)| ≤ C_J(h/N)^J`, equivalently `σ(e(−h/N)) = −N/(h√2)·conj f(r/(2h))·e(−(N − r)/(48h) + h/(24N)) + σ̂_J(2πih/N) + O_J((h/N)^J)`; (2) `σ(e(−1/N)) = (−1)^{N+1}√2N·e(−N/48 + 1/(24N)) + σ̂_J(2πi/N) + O_J(N^{−J})` for every `N ≥ 1`; (3) `σ(±i) = ∓2i − 4`, `σ(e(±1/3)) = 5 ± i√3`, `σ(e(±1/6)) = −5 ∓ 3i√3`, and `|σ(e(−2/N))| = √(5/2)N + O(1)` (`N` odd), `|σ(e(−3/N))| = (√14/3)N + O(1)` (`N` even) resp. `(√26/3)N + O(1)` (`N` odd)."
+    }
+   ]
   }
  ]
 }
