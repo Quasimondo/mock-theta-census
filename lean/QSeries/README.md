@@ -1204,6 +1204,10 @@ RogersRamanujan, never `MockTheta`.
   `|∫_{−δ}^{δ} a(λω)e^{−g(λω)/τ}ω dλ − ω(πτ/(G(0)ω²))^{1/2}Σ_{n<N} d_nτ^n| ≤ C·M_a·N!/(X^N√X)`,
   `X = κδ²/|τ|`, whenever `Re(g(λω)/τ) ≥ κλ²/|τ|` on `[−δ, δ]` (`gm_main`; Morse coordinate
   `m = z(G/G(0))^{1/2}` with analytic local inverse).
+- `BesselLaplace2.lean`: the same integral to second order,
+  `(2π/ξ)^{1/2}e^ξ(1 + (1/8 − k²/2)/ξ) + O(|ξ|^{−5/2}|e^ξ|)` (`besselInt_asymp2`, by
+  `lao_laplace_all_orders` with `N = 2`), and the bound `(π³/(2 Re ξ))^{1/2}e^{Re ξ}` uniform in the
+  amplitude `|g| ≤ 1` (`besselInt_norm_le`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

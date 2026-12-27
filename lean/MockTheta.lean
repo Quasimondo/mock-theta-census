@@ -3137,3 +3137,9 @@ public import MockTheta.N77AD2P409c
 public import MockTheta.N77AD2P409d
 public import MockTheta.N77AD2P409e
 public import MockTheta.N77AD2Cor157a
+public import MockTheta.N77AG2Bess2
+public import MockTheta.N77AG2Wtwo
+public import MockTheta.N77AG2Two
+public import MockTheta.N77AG2Sign
+public import MockTheta.N77AG2Pair
+public import MockTheta.N77AG2C154b

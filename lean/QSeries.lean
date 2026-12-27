@@ -500,6 +500,7 @@ public import QSeries.AppellLerch.ZwegersMu
 public import QSeries.Indefinite.ErfcLaplace
 public import QSeries.AppellLerch.ZwegersThetaS
 public import QSeries.AppellLerch.ZwegersMuS
+public import QSeries.Analytic.BesselLaplace2
 
 /-!
 # QSeries

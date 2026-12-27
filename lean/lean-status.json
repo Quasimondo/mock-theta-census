@@ -34239,9 +34239,10 @@
    "v": 285,
    "kind": "Corollary",
    "label": "154",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "1": "proved"
+    "1": "proved",
+    "2": "proved"
    },
    "decls": [
     {
@@ -34251,6 +34252,22 @@
      "file": "lean/MockTheta/N77AG1T329.lean",
      "line": 364,
      "scope": "**v285 Corollary 154 (1)**: `g(n) = (−1)ⁿW̃_{J(n)}(n) + O(n^{−3/4}e^{(√V/2)√n})`, and `limsup |g(n) − (−1)ⁿW̃_{J(n)}(n)|·n^{3/4}e^{−(√V/2)√n} = V^{1/4}/√(2π)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ag2_C154b",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AG2C154b.lean",
+     "line": 296,
+     "scope": "**v285 Corollary 154 (2)**: with `C₀ = (V/(6π²))^{1/4}`, `A(n) = C₀n^{−3/4}e^{√(Vn)}`, `κ_g = 17√(3V)/432 − 3/(16√V)`, `Δ_g = 2κ_g/√V`, `s_m = π²(m − 3/8)²/V`: `g(n) = (−1)ⁿA(n)[(1 + κ_g/√n)sin(√(Vn) + 3π/8) − (κ_g/√n)cos(√(Vn) + 3π/8) + O(1/n)]`, the bracket is `(1 + κ_g/√n)sin(√(Vn) + 3π/8 − κ_g/√n) + O(1/n)`; `g(n)g(n+1) < 0` on a set of natural density `1`; the sign changes of `(−1)ⁿg(n)` lie at `s_m + Δ_g + O(1/m)`; among three consecutive `m` one has `dist(s_m + Δ_g, ℤ) > 0.11`, and then (for large `m`) `g(n)g(n+1) > 0` at `n = ⌊s_m + Δ_g⌋`; so there are infinitely many same-sign pairs."
+    },
+    {
+     "name": "MockTheta.N77.n77_ag2_C154",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AG2C154b.lean",
+     "line": 358,
+     "scope": "**v285 Corollary 154** (both parts): (1) as `n77_ag1_C154a`, (2) as `n77_ag2_C154b`."
     }
    ]
   },
