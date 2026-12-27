@@ -33769,9 +33769,11 @@
    "v": 283,
    "kind": "Corollary",
    "label": "152",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "1": "proved"
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
    },
    "decls": [
     {
@@ -33781,6 +33783,30 @@
      "file": "lean/MockTheta/N77V1C152.lean",
      "line": 52,
      "scope": "**v283 Corollary 152 (1)**. For `Im x > 0`, `q = e(x)`, `t = −2πix`, `p = e(−1/(2x))`, `c_± = (π(5 ± √5)/(10t))^{1/2}`, `M₁ = (60t/π)^{1/2}L(2/5, 10t)`, `M₀ = (60t/π)^{1/2}L(1/5, 10t)`: the four laws of v24 Theorem 16 for `f₁`, `ψ₁`, `f₀`, `ψ₀` with `M₁`, `M₀`, and `q^{−1/60}(χ₀(q²) − 2) = −c₋p^{−1/120}(χ₀(p) − 2) − c₊p^{71/120}χ₁(p) − √(135t/π)L(1/5, 10t)`, `q^{71/60}χ₁(q²) = −c₊p^{−1/120}(χ₀(p) − 2) + c₋p^{71/120}χ₁(p) − √(135t/π)L(2/5, 10t)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_v2_c152_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V2C152.lean",
+     "line": 102,
+     "scope": "**v283 Corollary 152 (2)**: the formal trivial series `𝓕(1; t) = Σ_k c_k(1)tᵏ` of v33 §4 and v276 satisfies, coefficientwise in `t`, `−2e^{−11t/60}𝓕(1; t) = Σ_m (−60^m/(m!(2m + 1))·Σ_{a=1}^{59} χ_B(a)B_{2m+1}(a/60))t^m = Σ_m K₁^{(2m)}(0)/m!·(5t/3)^m`."
+    },
+    {
+     "name": "MockTheta.N77.n77_v2_c152_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V2C152.lean",
+     "line": 122,
+     "scope": "**v283 Corollary 152 (3)**: on the negative imaginary `t`-axis `t = −i|t|` (real `x > 0`), `M₀ = B₀` and `M₁ = B₁`, with `M_j` the cut-plane kernel integrals `2iq^{29/60}PJ(b + 1/b)`, `2iq^{11/60}PJ(1/b)` (`n77_v3_M0`, `n77_v3_M1`) and `B_j` the Mordell integrals continued in the Gaussian form (`n77_v2_Bc`, Lemma P396 (1)): the unit-circle Theorem 17 of v24/v27 §5."
+    },
+    {
+     "name": "MockTheta.N77.n77_v2_c152",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77V2C152.lean",
+     "line": 136,
+     "scope": "**v283 Corollary 152**: (1) the fifth-order transformation laws of `f₀`, `f₁`, `ψ₀`, `ψ₁` and (Q2) of `χ₀`, `χ₁` for `Im x > 0` (`n77_v1_c152_one`), (2) the closed form of `−2e^{−11t/60}𝓕(1; t)` coefficientwise (`n77_v2_c152_two`), (3) `M_j = B_j` on `t = −i|t|` (`n77_v2_c152_three`)."
     }
    ]
   },
