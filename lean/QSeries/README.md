@@ -1566,6 +1566,9 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   inverse Laplace transform of `w⁻²` (`lineInt_inv_sq`).
 - `Line.lean`: vertical line integrals `∫e^{t(a+iy)}G(a+iy)dy` of `G` holomorphic on a half-plane
   with `|G| ≤ C/|w|²`: independence of `a`, vanishing for `t ≤ 0`, differentiation in `t`.
+- `Conj.lean`: Schwarz reflection of Borel sums: `𝒮_{−θ}[B^*](z) = conj 𝒮_θ[B](z̄)` for
+  `B^*(ξ) = conj B(ξ̄)` (`borelSum_conj`), conjugation of `C_R` and of the rotated strips,
+  holomorphy of `B^*`, and `B^* = B` near `0` for real coefficients (`hasSum_conj_borel`).
 
 ### Holomorphic projection coefficients (`QSeries/HolProj/`)
 

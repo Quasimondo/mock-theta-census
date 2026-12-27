@@ -463,6 +463,7 @@ public import QSeries.Analytic.HalfStripCauchy
 public import QSeries.Analytic.QPochEulerMaclaurin
 public import QSeries.Analytic.QPochRatioNear
 public import QSeries.Analytic.RaySumFormula
+public import QSeries.Borel.Conj
 
 /-!
 # QSeries
