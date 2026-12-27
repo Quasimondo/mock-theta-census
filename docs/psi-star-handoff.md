@@ -2807,7 +2807,7 @@ From the owner's brief: label every claim **proved / verified / inference** (plu
   - Cohen Rem. 4.6 = Lovejoy (1.13) is the closest relative of v277's (3).
   - BFR give only the theta halves after Thm 4.2, not the product of P408 (2).
   - **Wanted from Mario:**
-    - Andrews–Jiménez-Urroz–Ono (Duke 2001), for S10 (d);
+    - ~~Andrews–Jiménez-Urroz–Ono (Duke 2001), for S10 (d)~~: received and read the same day. AJO Thm 6 gives f̂ₙ = −(L₂₃+L₄₇)(ρ,−n)/(24ⁿn!) (checked to t⁷). Agreement with P411 (3) constant for constant is still to be checked;
     - McIntosh, *The H and K family* (CJM 2012), for P409 (1);
     - Berndt III, for the cubic theta identity.
 - 27 Dec (Claude Opus 5.5; Mario: 'Yes' to checking v290): v290 CHECKED (`psi_star/v290/check_v290_opus.py`, own code, 12 checks, all pass). No gap. I± evaluated through the product form (z̃₀; p²)∞/(z; Q)∞ (inverted products for Re τ < 0); I₋ = K₋, I₊ = K₊ + iK₋ on Re τ > 0 against the q-series; θ-independence at four angles with Re τ < 0; Cauchy's formula across iℝ₊ (holomorphic continuation confirmed); the expansions with β_j (β̄_j) in the certified ranges incl. Re τ < 0; all 29 descent patches and the (0°, 0.2°] wedge on a dense sample; β_j growth consistent with R_conv ≤ V. Remark: the author's numerical comparison K₊ = 𝔖₊^{B,60°} at arg 135° is outside the Nevanlinna disc of Theorem 339 (not a claim of the theorem). Housekeeping: README, index, main-results, repository guide, results-graph topic, open-questions, v290 README. Not yet reviewed: the newest Lean results (v284 Corollary 153, v287).
