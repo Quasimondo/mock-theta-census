@@ -35392,6 +35392,7 @@
    "status": "partial",
    "parts": {
     "2 without the integral formula, given Cohen 1988 symmetry": "proved",
+    "2, given Cohen 1988 symmetry": "proved",
     "3, given Cohen 1988 symmetry": "proved"
    },
    "decls": [
@@ -35410,6 +35411,14 @@
      "file": "lean/MockTheta/N77AK3P410.lean",
      "line": 289,
      "scope": "**Lemma P410 (3)** (given Cohen's symmetry): for every rational `x > 0`, `f(−1/(2x)) + √2·x·conj f(x) = H_{W₂}(x)`, `f(x) = e(x/24)σ(e(x))` Cohen's terminating value."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak4_P410_two",
+     "part": "2, given Cohen 1988 symmetry",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK4P410.lean",
+     "line": 155,
+     "scope": "**Lemma P410 (2)** (given Cohen's symmetry): the text's integral `H_{W₂}(z) = (√2z/π)∫₀^∞ (√t(z² + t²)^{−1/2}·u_x(it)/i − iz√t(z² + t²)^{−3/2}·u(it)) dt` is holomorphic on `Re z > 0` and `f(−1/(2z)) + √2z·f(−z) = H_{W₂}(z)` for `Re z > 0`, `z ∉ ℝ`."
     }
    ]
   },

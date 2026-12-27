@@ -1237,6 +1237,11 @@ RogersRamanujan, never `MockTheta`.
   (`hasNTLimit_zero_of_sector`).
 - `MaassFPlusDecay.lean`: `|F⁺_k(z)| ≤ Ce^{−2πδ_k Im z}` for `Im z ≥ 1` and the same for `F⁻`
   (`norm_maassFPlus_le_exp`, `norm_maassFMinus_le_exp`).
+- `MaassPeriodIntegral.lean`: the period function at `s = 1/2` as an integral along the imaginary
+  axis, `Φ_k(w) = (i/π)∫₀^∞ w(t² + w²)^{−3/2}tφ₀_k(t)dt + 2∫₀^∞ (t² + w²)^{−1/2}φ₁_k(t)dt` on
+  `Re w > 0` (`maass_period_eq_integral`), via the Mellin convolution theorem (`lineInt_mellin_mul`),
+  `∫₀^∞ u^{2a−1}(1 + u²)^{−(a+b)}du = B(a, b)/2` (`integral_Ioi_cpow_one_add_sq`) and holomorphy of
+  `∫₀^∞ w^m(t² + w²)^{−a}ψ(t)dt` (`differentiableOn_integral_sq_add_sq`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
