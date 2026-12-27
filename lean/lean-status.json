@@ -32604,6 +32604,7 @@
    "status": "partial",
    "parts": {
     "1a, the homotopy": "proved",
+    "1a, the shift identity for H and H̃": "proved",
     "1a, the shift identity for H and H̃ when N|t| ≤ c₁": "proved",
     "1b": "proved",
     "2a": "proved",
@@ -32651,6 +32652,14 @@
      "file": "lean/MockTheta/N77Q14BLR.lean",
      "line": 57,
      "scope": "**The remainder on a contour with a one-bend left half** (v280 Lemma P386 (2)(b), (c)): the left half of `Γ_δ` is turned to `−ue^{i(α₂−ε)}` and translated to `L₂: w = −r_cE(α₁) − uE(α₂)`; on `L₁ ∪ L₂` the integrand obeys `|H_a| ≤ K_B e^{−κ|w|/|t|}` (from the descent inequalities in `n77_q14_BHL`, v15 Lemmas 1′, 2′ and the kernel bound), so `|∫_{Γ_δ} H_a D_N| ≤ (2C/κ + 4K_B/κ)e^{−(log 2 − L(d)c₁)N}` when the right ray carries `|H_a| ≤ Ce^{−κ|s|}`. Scope: `Im x > 0` with `|x| ≤ 1/800`, `Im x ≥ |x|/4` (`n77_q14_Xh`), `μ = 1/20`; the text's condition that `W_L` avoids the poles is proved (`n77_q14_dist`, distance `π cos α₁`) and replaced by `d ≤ π cos α₁ − c₁`; the cone conditions are the hypotheses `μ sin α_i ≤ cos α_i`. [formalises: v280 Lemma P386 (2b and 2c where sin ε ≥ 1/4)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q17_P386_shift",
+     "part": "1a, the shift identity for H and H̃",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q17Shift.lean",
+     "line": 380,
+     "scope": "**Lemma P386 (1)(a), shift identity, under the text's condition on `N`.** For `H_a` and for `H̃_a`, on every decoupled V-shaped contour `Γ_{γ_L,γ_R}` with both rays admissible inside the parameter box of `n77_q10_Par`: `e^{t/8}∫H = Σ_{n<N}(−z^{−n−1})τ_n + z^{−N}e^{t/8}∫H·D_N` for every `N` with `(N − ½)|t| cos γ_L < π cos α_L` and `(N − ½)|t| cos γ_R < π cos α_R`. Scope: `|x| ≤ min(x₀, 1/4)` as in `n77_q11_P386_shift` (which it supersedes); the `ψ₀*` versions (`H^{(0)}_{1/2}`, `H̃^{(0)}_{1/2}`) are not covered. [formalises: v280 Lemma P386 (1a, the shift identity for H and H̃)]"
     },
     {
      "name": "MockTheta.N77.n77_q9_geo_left",
