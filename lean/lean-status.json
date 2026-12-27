@@ -34877,6 +34877,44 @@
    ]
   },
   {
+   "id": "Theorem 336",
+   "v": 288,
+   "kind": "Theorem",
+   "label": "336",
+   "status": "partial",
+   "parts": {
+    "1, given BFR Theorem 4.2": "proved",
+    "2, given BFR Theorem 4.2": "proved",
+    "given BFR Theorem 4.2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ad1_thm336_one",
+     "part": "1, given BFR Theorem 4.2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1Thm336.lean",
+     "line": 100,
+     "scope": "**v288 Theorem 336 (1)**: for `|x| = 1`, `x ≠ ±1`, `0 < |q| < 1`: `H⋆(x; q) = H(x; q)`; the series of `g₃,₃(−x⁻¹; 1/q)` converges; and, given BFR (4.6) at `x`, `H⋆(x; 1/q) = (1 − x⁻¹) + (1 − x⁻²)ψ₃(x; q)`. Scope: BFR Theorem 4.2 `(4.6)` at `x` is a hypothesis; BFR Theorems 3.2 and 4.1 are not needed as inputs (both are formalised: `n77_ac2_lemmaP405_b`, `n77_ad1_g21_eq_g22`). The absolute convergence of the `g₃,₃(−x⁻¹; q)` series inside the disc is not formalised (not used). [formalises: v288 Theorem 336 (1, given BFR Theorem 4.2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad1_thm336_two",
+     "part": "2, given BFR Theorem 4.2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1Thm336.lean",
+     "line": 210,
+     "scope": "**v288 Theorem 336 (2)**: for `0 < |q| < 1` and `ω² + ω + 1 = 0`: `𝒞₁⋆(q) = 𝒞₁(q)`, `𝒞₂⋆(q) = 𝒞₂(q)`, and, given BFR (4.6) at `−ω, −ω²` (resp. `ω, ω²`), `𝒞₁⋆(1/q) = 1/2 + (3/2)F(q)`, `𝒞₂⋆(1/q) = 3/2 − (3/2)F(q)`. Scope: BFR Theorem 4.2 `(4.6)` is a hypothesis at the four points. `ω` is any root of `ω² + ω + 1 = 0` (for `ω = e^{2πi/3}` the factor `ω − ω²` is the text's `i√3`). The identification with the \"canonical continuations\" of Lemma P409 (3) is not formalised; the right-hand sides are the false-theta formulas themselves. [formalises: v288 Theorem 336 (2, given BFR Theorem 4.2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad1_thm336",
+     "part": "given BFR Theorem 4.2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1Thm336.lean",
+     "line": 284,
+     "scope": "**v288 Theorem 336** (whole): parts (1) and (2), given BFR Theorem 4.2 `(4.6)` at the points used (BFR Theorems 3.2 `(3.3)` and 4.1 are formalised and need not be assumed). [formalises: v288 Theorem 336 (given BFR Theorem 4.2)]"
+    }
+   ]
+  },
+  {
    "id": "Corollary 158",
    "v": 289,
    "kind": "Corollary",
