@@ -53,7 +53,7 @@
 \maketitle
 
 \section*{Draft note}
-This is a draft. All sections are written except the subsection on computations in Section \ref{sec:comp}; the programs of the ancillary files are not written yet. Nothing has been proofread by a second reader. Three points of the literature are open: the statement (C1) of Section \ref{sec:maass} is to be confirmed from the printed source; the paper \cite{AJO} has not been seen; the references to \cite{Lo} and \cite{DL} rest on the text of the files, not on the page images.
+This is a draft. All sections are written except the subsection on computations in Section \ref{sec:comp}; the programs of the ancillary files are not written yet. Nothing has been proofread by a second reader. Three points of the literature are open: the statement (C1) of Section \ref{sec:maass} is to be confirmed from the printed source; the paper \cite{AJO} was read in the authors' preprint, and the number of its theorem is to be compared with the printed version; the references to \cite{Lo} and \cite{DL} rest on the text of the files, not on the page images.
 
 \section{Introduction}\label{sec:intro}
 
@@ -123,7 +123,7 @@ So $|\sigma(\e(-h/N))|$ is $\frac N{\sqrt2\,h}$ times the absolute value of $\si
 
 The proof of Theorem B follows Zagier's sketch for the generators of $\Gamma_0(2)$: $f$ is an integral of a closed $1$-form made from $u$, and a law of $u$ becomes a law of $f$ with a period integral on the right. Two points need care and are carried out here. The first is the constant in the integral formula and the branches of the square root in it, which decide the constant $\sqrt2$ and the sign in the law (Lemmas \ref{lem:green}, \ref{lem:law}). The second is the passage to the rational points: one of the two points approaches its limit along a circle and not along a vertical line, and we prove the continuity that is needed from the terminating series, with an estimate for finite products near a root of unity (Lemmas \ref{lem:blocks}, \ref{lem:boundary}).
 
-The two routes meet in the coefficients of the expansion of $H$. We do not compute them from the Maass form. We read them off from the elementary Theorem A for even $N$, where the left side of the law is known; this gives $H(x)\sim\fhat(\pi i/x)$ at once, and as a by-product the values of the two $L$-series of $u$ at the integers in terms of the coefficients of $\fhat$ (Remark \ref{rem:H}):
+The two routes meet in the coefficients of the expansion of $H$. We do not compute them from the Maass form. We read them off from the elementary Theorem A for even $N$, where the left side of the law is known; this gives $H(x)\sim\fhat(\pi i/x)$ at once. As a by-product one finds the values of the two $L$-series of $u$ at the positive integers in terms of the coefficients of $\fhat$ (Remark \ref{rem:H}), which is a theorem of Andrews, Jim\'enez-Urroz and Ono \cite{AJO} in another form (Section \ref{sec:lit}):
 \[
 \sum_{n}\frac{T(n)}{|n|^{2k+2}}=-\frac{\pi^{4k+4}}{\sqrt2\;12^{2k+2}\,(2k+1)!}\;\fhat_{2k+1},\qquad\sum_{n}\frac{\sgn(n)\,T(n)}{|n|^{2k+1}}=\frac{\pi^{4k+2}}{\sqrt2\;12^{2k+1}\,(2k)!}\;\fhat_{2k},
 \]
@@ -561,7 +561,7 @@ It remains to show $A_{2k}x^{-2k}+iA_{2k+1}x^{-2k-1}=\fhat_{2k}(\pi i/x)^{2k}+\f
 \[
 L_{\mathrm{odd}}(2k+1)=\frac{\pi^{4k+2}}{\sqrt2\;12^{2k+1}\,(2k)!}\;\fhat_{2k},\qquad L_{\mathrm{ev}}(2k+2)=-\frac{\pi^{4k+4}}{\sqrt2\;12^{2k+2}\,(2k+1)!}\;\fhat_{2k+1},
 \]
-where $L_{\mathrm{odd}}(s)=\sum_n\sgn(n)T(n)|n|^{-s}$ and $L_{\mathrm{ev}}(s)=\sum_nT(n)|n|^{-s}$; the second formula holds for $k=0$ as well. Since $T(1)=1$ and $T(n)=0$ for $1<|n|<23$, this gives $\fhat_m=(-1)^m\sqrt2\;m!\,(12/\pi^2)^{m+1}\,(1+O(23^{-m}))$: the series $\fhat$ and $\shat$ diverge factorially. That the coefficients of the expansion of a period function at a cusp are values of the $L$-series of the Maass form is stated in general, for the full modular group and without the constants, in \cite[(1.8) and p.~205]{LZ}.
+where $L_{\mathrm{odd}}(s)=\sum_n\sgn(n)T(n)|n|^{-s}$ and $L_{\mathrm{ev}}(s)=\sum_nT(n)|n|^{-s}$; the second formula holds for $k=0$ as well. Since $T(1)=1$ and $T(n)=0$ for $1<|n|<23$, this gives $\fhat_m=(-1)^m\sqrt2\;m!\,(12/\pi^2)^{m+1}\,(1+O(23^{-m}))$: the series $\fhat$ and $\shat$ diverge factorially. By the functional equations of the two $L$-series these formulas are equivalent to a theorem of Andrews, Jim\'enez-Urroz and Ono \cite{AJO}; see Section \ref{sec:lit}.
 \end{remark}
 
 \section{All roots of unity}\label{sec:all}
@@ -614,7 +614,15 @@ We say what is printed in the sources, and where this paper goes beyond them. Th
 
 \emph{The size of $\sigma$.} We found no statement on the size of $\sigma$ at roots of unity. Theorems \ref{thm:even} and \ref{thm:all} seem to be new.
 
-\emph{The $L$-values.} That the expansion of a period function at a cusp has the values of the $L$-series of the Maass form as coefficients is stated in general for the full modular group in \cite[(1.8) and pp.~195, 205]{LZ}, without the constants. The formulas of Remark \ref{rem:H} are the case of Cohen's form, with the constants; here the expansion is that of $\sigma$ itself at $q=1$. We have not been able to see \cite{AJO}, which treats values of $L$-functions and $q$-series of this kind and may contain a statement close to ours.
+\emph{The $L$-values.} That the coefficients of the expansion of $\sigma$ at $q=1$ are values of $L$-series is a theorem of Andrews, Jim\'enez-Urroz and Ono: in our notation, \cite[Theorem 6]{AJO} (the numbering of the authors' preprint) says that
+\[
+\fhat_m=-\frac{L^-(-m)}{24^m\,m!}\qquad(m\ge0),\qquad L^-(s)=\sum_{n<0}T(n)\,|n|^{-s},
+\]
+with the values of the continued series at the negative integers. The formulas of Remark \ref{rem:H} (ii) are equivalent to this. Indeed by (C2) the functions
+\[
+\Lambda_{\mathrm{ev}}(s)=2^{s-2}\Bigl(\frac{12}\pi\Bigr)^s\Gamma\Bigl(\frac s2\Bigr)^2L_{\mathrm{ev}}(s),\qquad\Lambda_{\mathrm{odd}}(s)=2^{s-1}\Bigl(\frac{12}\pi\Bigr)^s\Gamma\Bigl(\frac{s+1}2\Bigr)^2L_{\mathrm{odd}}(s),
+\]
+the Mellin transforms $\int_0^\infty U_0(t)\,t^{s-3/2}dt$ and $\int_0^\infty U_1(t)\,t^{s-1/2}dt$, are entire and satisfy $\Lambda(s)=2^{1/2-s}\Lambda(1-s)$. So $L_{\mathrm{ev}}$ vanishes at $0,-2,-4,\dots$ and $L_{\mathrm{odd}}$ at $-1,-3,\dots$, which gives $L_{\mathrm{ev}}(-2k-1)=2L^-(-2k-1)$ and $L_{\mathrm{odd}}(-2k)=-2L^-(-2k)$, and the functional equations turn the displayed formula into those of the remark, constant for constant. What the present paper adds here is the route: the values come out of the law of $f$ under the involution and the elementary theorem for even $N$. The general statement, that the expansion of a period function at a cusp has the values of the $L$-series of the Maass form as coefficients, is in \cite[(1.8) and pp.~195, 205]{LZ} for the full modular group, without the constants.
 
 \emph{The finite identities.} The identity $\sigma(\zeta)=-2\sum_{i<M}(-\zeta;\zeta)_i$ at roots of even order is \cite[Remark 4.6]{C}, without proof; proofs are in \cite{Lo} and \cite{DL} (these two we read in the text of the files only). The splitting of Lemma \ref{lem:split} (b), which separates the expansion at $q=1$ from the false theta function, we did not find.
 
