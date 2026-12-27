@@ -2996,3 +2996,11 @@ public import MockTheta.N77S17C149
 public import MockTheta.N77Q19R
 public import MockTheta.N77Q19R3
 public import MockTheta.N77Q21L
+public import MockTheta.N77Q20Gen
+public import MockTheta.N77Q20Bent
+public import MockTheta.N77Q20Pdef
+public import MockTheta.N77Q20Pat1
+public import MockTheta.N77Q20Pat2
+public import MockTheta.N77Q20Pat3
+public import MockTheta.N77Q20Pat4
+public import MockTheta.N77Q20P387

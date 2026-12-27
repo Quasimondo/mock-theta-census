@@ -32764,11 +32764,19 @@
    "v": 280,
    "kind": "Lemma",
    "label": "P387",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the descent inequalities on all 12 patches": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_q20_P387",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q20P387.lean",
+     "line": 69,
+     "scope": "**v280 Lemma P387** (certified 12-patch descent atlas): there are `C_U, t₀ > 0` such that on each of the 12 patches `J-half`, `JI-half`, `J-1`–`J-6`, `JI-1`–`JI-4` (with the table's `a`-ranges, `ε`-sectors `[ε₋, ε₊]` and `κ`), assembled from left and right half-blocks of Lemma P386 that cover `[ε₋, ε₊]` with overlaps `≥ ½°`: the integral `F(a; t)` is analytic on `ε₋ < ε < ε₊`, `0 < |t| < t₀`, independent of the choice of half-blocks containing `ε`, equal to `iPe^{−πia}J(a/b)` (`J` patches), resp. `iPe^{−πia}(J − I)(a/b)` (`J − I` patches) on the real axis, and `|H_a(s)| ≤ C_U e^{−κ|s|}` (resp. `|H̃_a(s)| ≤ C_U e^{−κ|s|}`) on every half-block, uniformly in `(a, ε)`; on `J-half` and `JI-half` (`t₀ ≤ κ/2`) the `ψ₀*` integrands obey `|H⁽⁰⁾_{1/2}(s)|, |H̃⁽⁰⁾_{1/2}(s)| ≤ C_U e^{−κ|s|/2}`. Scope: `t = −2πix`, `ε = arg x`, `H̃_a = H_{a+1}`, `H⁽⁰⁾_{1/2} = H_{1/2}e^{its}`, `H̃⁽⁰⁾_{1/2} = H_{3/2}e^{its}`, the half-blocks (`n77_q20_HB`) are Q9's certified blocks, `F(a; ·)` is `n77_q10_Fp P (c a)` (the integral over a straight block of Theorem 316's list `P`), and \"agreeing with the target\" is `n77_q10_T307F` (equality at small real `x > 0` and uniqueness of the continuation). `JI-1` is taken on the closed range `[0, 0.15]` with `r_c = 117965/65536` for `1.8`, and right rays exclude `s = 0` (which lies on the left half). Nothing else is left out. [formalises: v280 Lemma P387]"
+    },
     {
      "name": "MockTheta.N77.n77_q9_P387_descent",
      "part": "the descent inequalities on all 12 patches",
