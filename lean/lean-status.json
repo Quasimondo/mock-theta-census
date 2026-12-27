@@ -34900,7 +34900,8 @@
    "status": "partial",
    "parts": {
     "1": "proved",
-    "2": "proved"
+    "2": "proved",
+    "3, mu form, completion, erfc and Eichler forms, partners": "proved"
    },
    "decls": [
     {
@@ -34918,6 +34919,14 @@
      "file": "lean/MockTheta/N77AD1P409.lean",
      "line": 515,
      "scope": "**v288 Lemma P409 (2)**: for `x ≠ 0`, `x ∉ ±q^ℤ`, `H(x; q) + H(−x; q) = 2 + 2(−q; q)_∞/(q; q)_∞ · (q²; q²)_∞²/((x²q²; q²)_∞(q²/x²; q²)_∞)`, and for a primitive cube root of unity `ω`, `𝒞₁(q) + 𝒞₂(q) = 2 + 2(−q; q)_∞(q²; q²)_∞³/((q; q)_∞(q⁶; q⁶)_∞)`, where `𝒞₁ = H(−ω; ·)`, `𝒞₂ = H(ω; ·)` are given by their series of `formulas.md` §7. Scope: `0 < |q| < 1`; `ω` is any root of `ω² + ω + 1 = 0`. [formalises: v288 Lemma P409 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad2_lemmaP409_three_full",
+     "part": "3, mu form, completion, erfc and Eichler forms, partners",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD2P409e.lean",
+     "line": 220,
+     "scope": "**v288 Lemma P409 (3)**. For `τ ∈ ℍ`, `q = e^{2πiτ}`, `y = Im τ`, with Zwegers' `μ`, `μ̂ = μ + (i/2)R(u − v)` and `R`: * `𝒞₁(q) − 𝒞₂(q) = 2ie^{−πiτ/2}(μ(2/3, τ; 2τ) − μ(1/3, τ; 2τ))`; * `D̂ := (𝒞₁ − 𝒞₂) + 𝓡_D = 2ie^{−πiτ/2}(μ̂(2/3, τ; 2τ) − μ̂(1/3, τ; 2τ))`, with `𝓡_D = −e^{−πiτ/2}(R(2/3 − τ; 2τ) − R(1/3 − τ; 2τ))`; * `𝓡_D = 1 − 3Σ_{n≥1}(−1)ⁿ(n/3)erfc(2n√(πy))e^{−2πin²τ}` (absolutely convergent; `erfc(2n√(πy)) = 1 − E(2n√y)`); * `𝓡_D − 1 = −3√2∫₀^∞ g(−τ̄ + is)/√(2y + s) ds`, the Eichler integral of the text after `z = −τ̄ + is`; * the partners `1 ∓ ½𝓡_D^hol` with `𝓡_D^hol = 1 − 3F` are `½ + (3/2)F`, `3/2 − (3/2)F`."
     }
    ]
   },

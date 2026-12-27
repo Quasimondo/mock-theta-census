@@ -1603,6 +1603,10 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   `eq_zero_of_mul_dilation_eq_of_ne_zpow`; holomorphy in `b` of the three series, a telescoping
   `HasSum` (`hasSum_sub_succ_of_tendsto`). At `a = −1/x`, `b = −x` it is the bilateral identity
   of Jang–Löbrich for `g̃` (`MockTheta.N77.n77_g3_JL7`).
+- `ZwegersMu.lean`: Zwegers' `ϑ(z; τ)`, `μ(u, v; τ)`, `R(u; τ)` (in terms of `erfE`) and
+  `μ̂ = μ + (i/2)R(u − v)` from his general definitions (`zwTheta`, `zwMu`, `zwR`, `zwMuHat`);
+  `ϑ(τ; 2τ) = −ie^{−πiτ/2}ϑ₄(q)` (`zwTheta_two`) and the `q`-series of `μ(u, τ; 2τ)`
+  (`zwMu_two`), `q = e^{2πiτ}`.
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
@@ -1667,6 +1671,9 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   `a` and `a(n) = 0` for `n ≤ 288`, then `a = 0` (`delta_vanish`).
 - `ShadowModesEight.lean`: `Σ_n X(n)·H_{w₀}(τ/8)_n` with bounded `X` is holomorphic only if
   `X = 0` (`H5_modes_eight`; period `40`).
+- `ErfcLaplace.lean`: `∫₀^∞ e^{−πc²s}/√(b + s) ds = e^{πc²b}/c·(1 − E(c√b))` for `b, c > 0`
+  (`integral_exp_div_sqrt_add`, with integrability), the termwise Eichler integral behind erfc
+  series.
 
 ### Borel summation (`QSeries/Borel/`)
 

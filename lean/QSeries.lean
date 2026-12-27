@@ -496,6 +496,8 @@ public import QSeries.Analytic.BesselLaplace
 public import QSeries.Analytic.GaussHalfMoment
 public import QSeries.Analytic.GevreyRadialPrim
 public import QSeries.Analytic.GevreyMorse
+public import QSeries.AppellLerch.ZwegersMu
+public import QSeries.Indefinite.ErfcLaplace
 
 /-!
 # QSeries
