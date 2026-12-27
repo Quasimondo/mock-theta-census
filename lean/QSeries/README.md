@@ -1667,6 +1667,10 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   series (`zwMu_cusp_eq`, `zwR_cusp_eq`, `zwTheta_cusp_eq`), `ϑ(1/2; iY)`, `ϑ(1/2 − iY/2; iY)`
   (`zwTheta_cusp_zero`, `zwTheta_cusp_half`) and the tail bounds beyond the `n = 0` terms
   (`zwCuspS_tail`, `zwCuspRT_tail`, `abs_zwCuspRT_le`).
+- `ThreeTerm.lean`: Weierstrass' three-term relation for `j(z; q)`,
+  `Σ_cyc z₀j(z₁/z₀)j(xz₀z₁)j(z₂)j(xz₂) = 0` for `zᵢ, xzᵢ ∉ q^ℤ` (`jTheta_three_term`, the sum of
+  three changes of `z`), and `qᵃ ∉ (q^N)^ℤ` for `N ∤ a`, `−qᵃ ∉ (q^N)^ℤ` (`zpow_ne_pow_pow`,
+  `neg_zpow_ne_pow_pow`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
