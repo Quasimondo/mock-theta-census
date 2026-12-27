@@ -13,7 +13,7 @@
 
 **Tested for this stage:** `anc/sigma_values.py` (45 s, log beside it, all pass): the values of σ used in Remark 7.3, Lemma 2.1 (a), (e) at all primitive roots of even order ≤ 40, |σ| ≥ 2 at the 3044 roots of order ≤ 100 with equality only at ±1, Lemma 3.1 (a) in 300 cases with complex s, Table 1. The statements of Section 6 and Theorem 7.1 were tested before, in `psi_star/v289/check_v289_fable.py`. **The new proofs of Sections 3 and 6 are not yet checked by a second reader.**
 
-**Still to do:** the programs of `anc/` for Sections 2 to 7 (run from the unpacked ZIP), the subsection on computations, metadata and ZIP, proofreading by Opus. Open in the literature: the exact wording of Cohen's Theorem 1.1 for (C1) (L22; Lean has its own bound |T(n)| ≤ 210|n|); the theorem number of Andrews–Jiménez-Urroz–Ono in the printed Duke version; Bruggeman–Lewis–Zagier (L23); Bruggeman 2007 not available. The draft note at the top of the paper lists the first two and must go before submission.
+**Still to do:** the programs of `anc/` for Sections 2 to 7 (run from the unpacked ZIP), the subsection on computations, metadata and ZIP, proofreading by Opus. Open in the literature: the exact wording of Cohen's Theorem 1.1 for (C1) (L22; Lean has its own bound |T(n)| ≤ 210|n|); Bruggeman–Lewis–Zagier (L23); Bruggeman 2007 not available. The draft note at the top of the paper lists the first and must go before submission. **Decided by Mario (27 Dec): the authors' preprint of Andrews–Jiménez-Urroz–Ono is a sufficient source; the paper cites 'Theorem 6 (the numbering of the authors' preprint)' and nothing further is asked.**
 
 ## What the paper is
 
