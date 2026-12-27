@@ -511,6 +511,7 @@ public import QSeries.Modular.EtaRealAsymp
 public import QSeries.Analytic.QPochNegBase
 public import QSeries.Cyclotomic.ModPrimeCheck
 public import QSeries.Ball.RootOfUnity
+public import QSeries.Borel.RayDiff
 
 /-!
 # QSeries

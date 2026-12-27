@@ -1749,6 +1749,10 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `ConjDeriv.lean`: if `f` is holomorphic on an open conjugation-invariant set and
   `f(ū) = conj f(u)` there, so is every `f^{(k)}` (`iteratedDeriv_conj_symm`); the Taylor
   coefficients at a real point are real (`iteratedDeriv_real_of_conj_symm`).
+- `RayDiff.lean`: two Laplace integrals along nearby rays of functions that agree near the rays
+  with a function holomorphic on a disc differ by `O(e^{−(a−c)R′})` (`laplaceRay_sub_le`, Cauchy
+  through a primitive); a strip function and a disc function with the same series near `0` agree
+  on the ray segment (`eq_on_ray_of_hasSum`).
 
 ### Holomorphic projection coefficients (`QSeries/HolProj/`)
 

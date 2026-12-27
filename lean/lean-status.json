@@ -35514,12 +35514,13 @@
    "v": 290,
    "kind": "Theorem",
    "label": "339",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "1, given Lemma P413 and Lemma P414": "proved",
     "1, given Lemma P414 part 3": "proved",
     "2": "proved",
+    "3": "proved",
     "3 jump": "proved",
     "3 jump, given Lemma P414 part 1 and Theorem 339 parts 1 and 2": "proved",
     "3 jump, given Theorem 338 part 1 and Theorem 339 parts 1, 2": "proved",
@@ -35589,6 +35590,22 @@
      "file": "lean/MockTheta/N77AF7T339.lean",
      "line": 214,
      "scope": "**The Stokes jump of Theorem 339 (3)** of v290: for `ψ₋ ∈ (ψ*, π/2)` and `ψ₊ ∈ (π/2, 145.5°)` there are Borel functions `B₋`, `B₊` with `K₊ = 𝔖₊^{B₋,ψ₋}` on `D(ψ₋, 1/2)` and `I₊ = 𝔖₊^{B₊,ψ₊}` on `D(ψ₊, 1/2)` (Theorem 339 (2), (1)), and for them `𝔖₊^{B₊,ψ₊} − 𝔖₊^{B₋,ψ₋} = iK₋ = i𝔖₋^{B,π/2}` on `D(ψ₋, 1/2) ∩ D(ψ₊, 1/2) ∩ D(π/2, 1/2)` (`n77_af3_stokes`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_af7_T339_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF7T339w.lean",
+     "line": 83,
+     "scope": "**Theorem 339 (3)** of v290: for `ψ₋ ∈ (ψ*, π/2)`, `ψ₊ ∈ (π/2, 145.5°)` (`ψ* = arctan(V/π²)`) there are Borel functions with `K₊ = 𝔖₊^{B₋,ψ₋}`, `I₊ = 𝔖₊^{B₊,ψ₊}` and (a) `𝔖₊^{B₊,ψ₊} − 𝔖₊^{B₋,ψ₋} = iK₋ = i𝔖₋^{B,π/2}` on `D(ψ₋, 1/2) ∩ D(ψ₊, 1/2) ∩ D(π/2, 1/2)` (`n77_af7_stokes`); (b) the conjugate jump across `−π/2`, `𝔖₋^{B₊^*,−ψ₊} − 𝔖₋^{B₋^*,−ψ₋} = −iJ₁ = −i𝔖₊^{B^*,−π/2}` (`n77_af7_stokes_conj`); (c) `R_conv(B₊) ≤ V`: `Σ β_jξ^j/j!` does not converge on any disc of radius `R > V` (`n77_af7_Rconv`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_af7_T339",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF7T339w.lean",
+     "line": 101,
+     "scope": "**Theorem 339** of v290, all parts: (1) `n77_af7_T339_one` (`I₊ = 𝔖₊^{B,ψ}` for `ψ ∈ (π/2, 145.5°)`), (2) `n77_af7_T339_two` (Gevrey bounds of `K₊` on `𝒮(φ₁, φ₂; 1/2)`, `ψ* − π/2 < φ₁`, `φ₂ < π`, and `K₊ = 𝔖₊^{B,ψ}` for `ψ ∈ (ψ*, π/2)`), (3) `n77_af7_T339_three` (the Stokes jumps `+i` across `π/2` and `−i` across `−π/2`, and `R_conv(B₊) ≤ V`)."
     }
    ]
   }
