@@ -34601,6 +34601,70 @@
    ]
   },
   {
+   "id": "Corollary 156",
+   "v": 287,
+   "kind": "Corollary",
+   "label": "156",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac2_corollary156",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2C156.lean",
+     "line": 207,
+     "scope": "**v287 Corollary 156**: for `Im τ < 0`, `q = e^{2πiτ}` (`|q| > 1`) and `Q = 1/q`, Ramanujan's defining series of `𝓕₀(q), 𝓕₁(q), 𝓕₂(q)` converge, and `(−q^{−1/168}𝓕₀(q), −q^{−25/168}𝓕₁(q), −q^{−121/168}·q𝓕₂(q)) = G^{(7)}(τ)`, the unique solution below the axis of the continued law of Theorem 333. Scope: convergence as `HasSum` (absolute convergence is not formalised); `q^{x} = e^{2πiτx}`; `G^{(7)} = n77_ac2_PsiP 7`, characterised by Theorem 333 (1) (`n77_ac2_theorem333_two`). [formalises: v287 Corollary 156]"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P406",
+   "v": 287,
+   "kind": "Lemma",
+   "label": "P406",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac2_lemmaP406_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2P406a.lean",
+     "line": 288,
+     "scope": "**v287 Lemma P406 (1)**: for a prime `p ≥ 5` and `1 ≤ j ≤ ℓ_p`: (a) every `m` with `p ∤ m` has a unique pair `1 ≤ k ≤ ℓ_p`, `ε = ±1` with `m ≡ 6εk (mod p)`; (b) for such a pair, `χ_j(m) = ε(−1)^k(12/p)(12/m)` if `j = k` and `0` otherwise; (c) `χ_j(m) = 0` whenever `gcd(m, 6p) > 1`. Scope: `ℓ_p` appears as `2k < p`; `χ_j^{(p)}` is built from the four residues of the notation. [formalises: v287 Lemma P406 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_lemmaP406_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2P406b.lean",
+     "line": 258,
+     "scope": "**v287 Lemma P406 (2)**: for a prime `p ≥ 5`, `1 ≤ j ≤ ℓ_p` and every integer `m`, `χ̂_j(m) = (2/√p)(12/m) sin(πmj/p) = Σ_{k=1}^{ℓ_p} M_{jk} χ_k(m)`. Scope: `χ̂` is `QSeries.Modular.oddCharHat (12p)`, equal to the text's sine transform for odd `12p`-periodic functions (`QSeries.Modular.oddCharHat_eq_sin`); `ℓ_p = (p − 1)/2`. [formalises: v287 Lemma P406 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_lemmaP406_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2P406c.lean",
+     "line": 195,
+     "scope": "**v287 Lemma P406 (3)**: for a prime `p ≥ 5` and `Im z > 0`, `h^{(p)}(−1/z) = (−iz)^{3/2} M^{(p)} h^{(p)}(z) = −(−iz)^{3/2} ρ_p h^{(p)}(z)` with `ρ_p = −M^{(p)}`, and `ρ_p² = (M^{(p)})² = I`. Scope: `M² = I` is proved from `(χ̂)^ = χ` and parts (1), (2) instead of the linear independence of the `h_j`; principal powers; `n77_ac2_hyp` gives the hypotheses of `v53` Proposition P7. [formalises: v287 Lemma P406 (3)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_lemmaP406",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2P406c.lean",
+     "line": 208,
+     "scope": "**v287 Lemma P406**, parts (1)–(3) for `1 ≤ j ≤ ℓ_p`. [formalises: v287 Lemma P406]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P407",
    "v": 287,
    "kind": "Lemma",
@@ -34615,6 +34679,35 @@
      "file": "lean/MockTheta/N77AC2P407.lean",
      "line": 349,
      "scope": "**v287 Lemma P407**: `D(N) = 1`, `C₁(N) = 1`, `C₂(N) = q^N`, `C₀(N) = q^N` for all `N ≥ 0`, over every commutative ring (`gz` is the Gaussian binomial, `0` outside `0 ≤ r ≤ M`). Scope: proved by q-Pascal recurrences that need no `q⁻¹` (the text replaces `q` by `q⁻¹` in v286 Lemma P404 (1); the recurrences used are the reversed ones), so v286 P404 is not used. [formalises: v287 Lemma P407]"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 333",
+   "v": 287,
+   "kind": "Theorem",
+   "label": "333",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "2, below the axis": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem333_two",
+     "part": "2, below the axis",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2C156.lean",
+     "line": 173,
+     "scope": "**v287 Theorem 333 (2)**, below the axis: for `Im τ < 0`, `Q = e^{−2πiτ}`, the unique solution `G^{(7)}` of the continued law (Theorem 333 (1)) is `(Q^{1/168}Φ₁^{(7)}(Q), Q^{25/168}Φ₂^{(7)}(Q), Q^{121/168}Φ₃^{(7)}(Q))`, and `G^{(11)}` is `(Q^{25/264}Φ₁^{(11)}(Q), Q^{1/264}Φ₂^{(11)}(Q), Q^{49/264}Φ₃^{(11)}(Q), Q^{169/264}Φ₄^{(11)}(Q), Q^{361/264}Φ₅^{(11)}(Q))`. Scope: only the lower half-plane: the given upper-half-plane laws of `V^{(7)}`, `V^{(11)}` (classical, Zagier's `X^{(11)}`) are not formalised and not used; `Q^{x} = e^{−2πiτx}`; `Φ^{(7)}` as in Theorem 334, `Φ^{(11)}` is `n77_ac2_PhiP 11`; order 5 is not restated. [formalises: v287 Theorem 333 (2, below the axis)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem333_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T333.lean",
+     "line": 137,
+     "scope": "**v287 Theorem 333 (1)**: for a prime `p ≥ 5` and `Im τ < 0`, `G = Ψ^{(p)}` solves `G(τ) = c(τ) ρ_p G(−1/τ) + N^{(p)}(τ)`; it equals the Eichler integral `k_p ∫_{−τ}^{−τ+i∞} h^{(p)}(w)(w + τ)^{−1/2} dw`; every solution `H` of the law on the lower half-plane equals `Ψ^{(p)}`; and `Ψ_j^{(p)}(τ) = Q^{Δ(p,j)} Φ_j^{(p)}(Q)`, `Q = e^{−2πiτ}`. Scope: `N^{(p)}(τ)` is taken along the ray from `0` through `−τ` (`QSeries.Modular.eichlerN`), `c(τ) = e^{πi/4}τ^{−1/2}` (`QSeries.Modular.eichlerC`), principal roots; `Q^{Δ}` is `e^{−2πiτΔ}`; `v53` Proposition P7 is used in the form of `QSeries.Modular.eichler_below`. [formalises: v287 Theorem 333 (1)]"
     }
    ]
   },

@@ -1442,6 +1442,10 @@ RogersRamanujan, never `MockTheta`.
   `(r + ρ)² ≤ 4m(n + κ)/N + D₀`); at the cusp `0` both (the latter at real `z = b`) are `≡ 0` or
   `τ^{−k}Σ_j A_j e^{2πiν_j(−1/τ)}` with a leading term and a gap (`*.expansion_zero`);
   `(−1/τ)^k = e^{πik}τ^{−k}` on `ℍ` (`upper_neg_inv_cpow`).
+- `OddCharHatInv.lean`: the transform `ĉ` of `ThetaOddChar.lean` is an involution on odd
+  `M`-periodic functions (`oddCharHat_oddCharHat`), from `Σ_{a<M} e^{2πina/M} = M·[M ∣ n]`
+  (`sum_range_cexp_int`); and the `S`-law with the hat on the right, `F_c(−1/z) =
+  (−iz)^{3/2}F_ĉ(z)` for `Im z > 0` (`oddCharTheta_S_hat`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
