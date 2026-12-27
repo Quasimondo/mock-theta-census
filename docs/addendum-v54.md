@@ -114,10 +114,10 @@ At τ = i: N₃ = (1.032642688, −1.032642688, 0.4526166484).
 
 ## 4. Open
 
-1. **Proofs** of χ₀(1/q) = 2 − A(q) and χ₁(1/q) = −q·B(q) (Bailey pairs, or the literature), and of f⋆ = f inside this project.
-2. **A representation of χ₀, χ₁ whose outside is the law's** (remark above), and the same question for the other fifth-order functions through g₃.
+1. **Proofs** of χ₀(1/q) = 2 − A(q) and χ₁(1/q) = −q·B(q) (Bailey pairs, or the literature), and of f⋆ = f inside this project. **Resolved in `docs/addendum-v286.md`** (Lemma P404 and Theorem 330, self-contained).
+2. **A representation of χ₀, χ₁ whose outside is the law's** (remark above), and the same question for the other fifth-order functions through g₃. **Resolved in `docs/addendum-v286.md`** (Theorem 332 and Corollary 155: explicit convergent-both-sides $q$-hypergeometric representations for $\chi_0, \chi_1$ and all ten fifth-order mock theta functions matching every entry of `v53` Theorem 35 outside).
 3. **Orders 7 and 11** (v38 §7 item 5): Proposition P7 applies as soon as the law is written with a period integral; the laws are in Costin–Dunne–Saraeb (as reported), not in the project.
-4. **ω outside.** The defining series of ω at 1/q is Σ q^{2n+2}/(q;q²)²ₙ₊₁, which converges; its relation to −Q·W(Q) was not examined.
+4. **ω outside.** The defining series of ω at 1/q is Σ q^{2n+2}/(q;q²)²ₙ₊₁, which converges; its relation to −Q·W(Q) was not examined. **Resolved in `docs/addendum-v286.md`** (Lemma P405 and Theorem 331: $\omega(1/q) = -q W(q) + \frac{q}{(q; q^2)_\infty^2}\sum_{n \ge 0} (-1)^n q^{n(n+1)}$, and $\omega^\star(q) = \sum_{n \ge 0} \frac{q^n}{(q; q^2)_{n+1}} = g_{3,3}(q; q^2)$ equals $\omega$ inside and $-q W(q)$ outside).
 5. Unchanged: v53 §5 (general z; the sign twists; Theorems 17, 28 (ii) without the quoted law).
 
 ---

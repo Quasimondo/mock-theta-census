@@ -1,0 +1,36 @@
+========================================================================
+CHECK 1: Lemma P404 & Theorem 330 (chi_0(1/q), chi_1(1/q), f* = f)
+========================================================================
+  [PASS] Lemma P404 (1): A(N) = q^{N^2}, B(N) = q^{N^2+N} exact in Z[q] for N = 0..10
+  [PASS] Lemma P404 (2): S_r = 1 - q^r (a=1) and T_r = 1 - q (a=q) exact to q^60 for r = 0..5
+  [PASS] Theorem 330: chi_0(1/q) = 2 - A(q), chi_1(1/q) = -q B(q), f*(q) = f(q) exact to q^150
+========================================================================
+CHECK 2: Lemma P405 & Theorem 331 (universal g_3 and third-order omega)
+========================================================================
+  [PASS] Lemma P405 at 2 generic complex (w, Q): inside err = 1.074e-45, outside err = 6.67e-46
+  [PASS] Theorem 331: omega* = omega, omega*(1/q) = -q W(q), and omega(1/q) + q W(q) exact to q^150
+         direct complex eval at q = 0.31+0.22i, 1/q: max err = 7.432e-46
+========================================================================
+CHECK 3: Theorem 332 (h_a, quintuple product J_0, J_1, and chi_0*, chi_1*)
+========================================================================
+  [PASS] Theorem 332: h_a, htilde_a, quintuple product J_0 & q^{-1}J_1, and chi_0*, chi_1* exact to q^119
+  [PASS] Direct 45-dps evaluation at q = 0.33+0.21i (inside) and 1/q (outside):
+         inside err = 2.508e-45, outside err (vs 2-3/2 A, -3/2 Q B) = 3.733e-45
+========================================================================
+CHECK 4: Corollary 155 (all 10 fifth-order mock theta functions inside & outside)
+========================================================================
+  [PASS] All 10 representations M*(q) match Ramanujan's defining series exactly to q^99
+    chi0     : inside err =   5.83e-41 | outside err (vs v53 Thm 35) =   9.55e-46
+    chi1     : inside err =   9.76e-41 | outside err (vs v53 Thm 35) =   1.75e-46
+    F0       : inside err =   2.92e-41 | outside err (vs v53 Thm 35) =   1.78e-46
+    F1       : inside err =   4.88e-41 | outside err (vs v53 Thm 35) =   1.71e-46
+    phi0_neg : inside err =   1.21e-43 | outside err (vs v53 Thm 35) =   1.42e-46
+    phi1_neg : inside err =   7.78e-44 | outside err (vs v53 Thm 35) =   9.03e-47
+    psi0     : inside err =   1.43e-42 | outside err (vs v53 Thm 35) =   8.69e-46
+    psi1     : inside err =   2.33e-42 | outside err (vs v53 Thm 35) =   2.45e-47
+    f0       : inside err =    7.2e-43 | outside err (vs v53 Thm 35) =   1.09e-47
+    f1       : inside err =   1.24e-42 | outside err (vs v53 Thm 35) =    2.8e-46
+  [PASS] Corollary 155: all 10 representations match inside (<= 9.76e-41) and v53 Theorem 35 outside (<= 9.55e-46)
+========================================================================
+ALL 4 CHECK GROUPS PASSED in 45.89 s
+========================================================================
