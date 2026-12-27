@@ -1,0 +1,42 @@
+=== CHECK 1: Lemma P408 & BFR Theorem 4.2 (45 dps) ===
+  x=(0.41 + 0.62j), q=(0.23 + 0.17j): max_err = 2.050e-45
+  x=(-0.73 + 0.29j), q=(-0.19 + 0.24j): max_err = 7.061e-46
+  x=(-0.5 + 0.866025j), q=(0.23 + 0.17j): max_err = 1.314e-45
+  x=(0.5 - 0.866025j), q=(0.23 + 0.17j): max_err = 1.871e-45
+
+=== CHECK 2: Theorem 335 exact Z[[q]] verification through q^120 ===
+  All exact Z[[q]] identities of Theorem 335 verified through q^120!
+  C1(q)   [:12] = [2, 3, 3, 3, 3, 3, 6, 6, 6, 6, 6, 9]
+  C2(q)   [:12] = [2, 1, -1, 1, 1, -3, 2, 2, -4, 2, 2, -5]
+  C1(1/q) [:12] = [1, 1, 3, 4, 5, 7, 11, 16, 22, 29, 37, 50]
+  C2(1/q) [:12] = [1, 1, 1, 0, 1, 1, -1, 0, 2, -1, -1, 2]
+
+=== CHECK 3: Lemma P409 (Appell-Lerch, C1+C2, Zwegers completion) ===
+  C1(q) + C2(q) = 2 + 2*(-q;q)_inf/(q;q)_inf * (q^2;q^2)_inf^3/(q^6;q^6)_inf EXACT to q^120!
+  |g2 - Appell-Lerch| (generic x, q) = 9.909e-46
+  |H(x) + H(-x) - eta_quotient|      = 4.294e-45
+  |(C1 - C2) - 2i q^(-1/4)(mu(2/3) - mu(1/3))| = 3.019e-46
+  |R_diff - R_exact|                           = 2.463e-46
+  |(R_exact - 1) - (-3*sqrt(2)*I_Eichler)|     = 4.685e-47
+
+=== CHECK 4: Theorem 336 (H^*, C1^*, C2^* inside and outside |q|=1) ===
+  H^* (generic |x|=1): |in - H| = 8.758e-47, |out - pure_psi3| = 7.833e-46
+  H^* (omega        ): |in - H| = 9.853e-47, |out - pure_psi3| = 8.075e-46
+  H^* (-omega       ): |in - H| = 0.000e+00, |out - pure_psi3| = 2.193e-45
+  C1^* max err (in & out) = 1.891e-45
+  C2^* max err (in & out) = 3.531e-46
+
+=== CHECK 5: Corollary 157 (radial limits, asymptotics & growth) ===
+  t=0.005 (6-term Bernoulli expansion):
+    |C2(e^-t)  - asymp(-t)| = 8.853e-09,  |C2(e^+t)  - asymp(t)| = 1.125e-08
+    |C1(-e^-t) - asymp(-t)| = 1.172e-12,  |C1(-e^+t) - asymp(t)| = 1.244e-12
+    |C2(-e^-t) - asymp(-t)| = 1.172e-12,  |C2(-e^+t) - asymp(t)| = 1.244e-12
+  At t=0.02 (q -> 1):
+    C1(e^-t)     / (sqrt(3pi/t) e^(pi^2/(36t)))      = 0.99999995
+    C1(e^+t)     / ((1/(2sqrt(2))) e^(5pi^2/(36t)))  = 1.01438625
+    C1^(2)(e^+t) / ((3/(2sqrt(2))) e^(5pi^2/(36t)))  = 1.00424009
+    C2_hat(i*0.015)     : |val| = 5.9322e-02, -t*log|val| = 0.266230
+    C1_hat(1/2+i*0.015) : |val| = 5.0691e-06, -t*log|val| = 1.149101
+    C2_hat(1/2+i*0.015) : |val| = 5.0675e-06, -t*log|val| = 1.149131
+
+ALL CHECKS PASSED.

@@ -166,6 +166,10 @@ $$\sum_{n\ge0}\frac{q^{\binom n2}(-q;q)_n^2}{(-q^3;q^3)_n}=H(-\omega),\qquad \su
 \sum_{n\ge0}\frac{q^{\binom n2}(q^2;q^2)_n}{(q^3;q^3)_n}=H(\omega)
 ```
 
+- Modular sum (`docs/addendum-v288.md`, Lemma P409): $\mathcal{C}_1(q) + \mathcal{C}_2(q) = 2 + 2\frac{(-q;q)_\infty (q^2;q^2)_\infty^3}{(q;q)_\infty (q^6;q^6)_\infty}$, and $\mathcal{C}_1(q) - \mathcal{C}_2(q) = 2i q^{-1/4}(\mu(\tfrac{2}{3}, \tau; 2\tau) - \mu(\tfrac{1}{3}, \tau; 2\tau))$.
+- Values outside the unit disc (`docs/addendum-v288.md`, Lemma P408 & Theorems 335–336, from Bringmann–Folsom–Rhoades Theorem 4.2): with $F(q) = \sum_{n \ge 1}(-1)^n(\frac{n}{3}) q^{n^2}$, $\Psi_3(q) = 1 - \sum_{n \ge 1} q^{(3n^2-n)/2}(1 - q^n)$, $\Psi_4(q) = 1 - \sum_{n \ge 1}(-1)^n q^{(3n^2-n)/2}(1 - q^n)$,
+  $$\mathcal{C}_1(1/q) = \frac{1}{2} + \frac{3}{2} F(q) + \frac{1}{2}\frac{(-q;q)_\infty^2}{(-q^3;q^3)_\infty}(3\Psi_4(q) - 2), \qquad \mathcal{C}_2(1/q) = \frac{3}{2} - \frac{3}{2} F(q) - \frac{1}{2}\frac{(q^2;q^2)_\infty}{(q^3;q^3)_\infty}(2 - \Psi_3(q)).$$
+
 ## 8. The double sum d1151 and its identity
 
 $$D(q)=\sum_{m,n\ge0}\frac{q^{m^2-mn+n^2}}{(-q;q)_m\,(-q;q)_n}=\vartheta_4(q)\,f(q)+4R(q),\qquad R(q)=\sum_{d>k\ge0}\frac{(-1)^{d+k+1}q^{d^2}}{(-q;q)_k}$$
