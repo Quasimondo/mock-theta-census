@@ -1155,7 +1155,7 @@ What depends on it: the novelty wording of v287 §0 item 3 and Corollary 156. If
 
 **What this means for v287 (for Fable):** Theorem 334 needs the citation Hikami 2005, Proposition 9; the proof can stay as an independent one. Corollary 156 should credit Hikami (5.10), (5.12) and §8 for the identification, and restrict "first" to the project's families or drop it. §0 item 3 should not present the 1/q values as new.
 
-### L20 — **answered in part 27 Dec 2026 (below)** — (27 Dec 2026, Opus; from the check of v288). Are the modular sum 𝒞₁ + 𝒞₂ or the difference g₂,₂(w; 1/q) − g₂,₁(w; 1/q) printed?
+### L20 — **answered 27 Dec 2026 (below; question 3 open: Berndt III not local)** — (27 Dec 2026, Opus; from the check of v288). Are the modular sum 𝒞₁ + 𝒞₂ or the difference g₂,₂(w; 1/q) − g₂,₁(w; 1/q) printed?
 
 Our statements: `docs/addendum-v288.md` (checked, `psi_star/v288/check_v288_opus.py`).
 (a) Lemma P409 (2): with 𝒞₁(q) = Σ q^{n(n−1)/2}(−q;q)_n²/(−q³;q³)_n and 𝒞₂(q) = Σ q^{n(n−1)/2}(q²;q²)_n/(q³;q³)_n (the two census hits through g₂, `docs/formulas.md` §7), 𝒞₁ + 𝒞₂ = 2 + 2(−q;q)∞(q²;q²)∞³/((q;q)∞(q⁶;q⁶)∞); more generally H(x;q) + H(−x;q) = 2 + 2(−q;q)∞(q²;q²)∞²/((q;q)∞(x²q², q²/x²; q²)∞).
@@ -1269,6 +1269,24 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
 - **Mario: the PDF of McIntosh, *The H and K family of mock theta functions*, Canad. J. Math. 64 (2012), would settle both.**
 
 **3. The cubic theta identity.** Berndt, *Ramanujan's Notebooks* III is not local. Not answered; the place is not guessed here.
+
+**Update, same day: McIntosh read.** Mario uploaded R. J. McIntosh, *The H and K family of mock theta functions*, Canad. J. Math. 64 (4) (2012) 935–960, DOI 10.4153/CJM-2011-066-0; now `papers/McIntosh_HK_family_CJM2012.pdf`. Page images at 130 dpi: pp. 937–940, 943. Checked numerically in `psi_star/literature/check_l20_mcintosh.py`, 30 digits at q = 0.35, x = 0.6 + 0.5i.
+- **Notation.** McIntosh's H(x, q) = Σ q^{n(n+1)/2}(−q)ₙ/((x)ₙ₊₁(q/x)ₙ₊₁) (p. 936) is v288's g₂. It is **not** v288's H. Numerically, v288's H(x; q) = (1 − x²)g₂(x; q) + 1 − x.
+- **P409 (1) is McIntosh's (2.7) with (2.1) inserted. Attribution confirmed.**
+  - (2.1): U_k(x, q) = Σ_{n∈ℤ}(−1)ⁿq^{kn(n+1)/2}/(1 − xqⁿ).
+  - (2.7) (p. 940): H(x, q) = U₂(x, q)/θ₄(0, q), with θ₄(0, q) = (q)∞/(−q)∞ (p. 940).
+  - So g₂(x; q) = ((−q)∞/(q)∞)Σ(−1)ⁿq^{n²+n}/(1 − xqⁿ), exactly as in v288. He proves (2.5)–(2.10) "by the Watson–Whipple transformation".
+  - In BFR's words (p. 8), "the universal mock theta function g₂(w; q) is equal to McIntosh's function H(w; q)".
+- **The general form of P409 (2) is McIntosh's (3.1), up to normalisation.**
+  - (3.1) (p. 943): H(x, q) + H(−x, q) = 2ψ²(q)/j(x², q²), derived from U₂(x, q) + U₂(−x, q) = 2U₁(x², q²) = 2(q²; q²)³∞/j(x², q²). Here ψ(q) = (q²; q²)²∞/(q)∞ and j(x, q) = (x)∞(q/x)∞(q)∞ (p. 939).
+  - With v288's H = (1 − x²)g₂ + 1 − x this becomes exactly v288's H(x) + H(−x) = 2 + 2(−q)∞(q²;q²)²∞/((q)∞(x²q², q²/x²; q²)∞). Checked numerically, together with (2.7) and (3.1) themselves.
+  - Also on p. 943: (3.2) ((1+y)/(1−y))K₂(y, q) = 1 + 2yH(y, q), (3.3), and H(xq, q) = −x²H(x, q) − x.
+  - Also on p. 943: in Gordon–McIntosh's survey, H, K, M, N are denoted g₂, h₂, g₃, h₃.
+- **Not found in McIntosh:** the specialisation at x = ω (𝒞₁ + 𝒞₂), the series 𝒞₁, 𝒞₂ themselves, and any value at 1/q, i.e. (c). These were searched in the text layer of all 26 pages: no cube roots of unity, and no q³-products except in the even-order "conjectures" of §6.
+- **Suggested wording for v288:**
+  - P409 (1): "McIntosh [CJM 2012, (2.7)]".
+  - P409 (2), general x: "McIntosh's (3.1), in our normalisation H = (1 − x²)g₂ + 1 − x".
+  - 𝒞₁ + 𝒞₂ is its case x = ω, not printed there.
 
 ### L22 — (27 Dec 2026, 17:18, Fable; for the paper on Cohen's σ, `papers/cohen-sigma-roots/`). Andrews–Dyson–Hickerson and Cohen on the coefficients T(n): the formula, a bound, and the second series of σ and σ*
 
