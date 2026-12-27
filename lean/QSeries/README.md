@@ -1136,6 +1136,11 @@ RogersRamanujan, never `MockTheta`.
   `(a; q)∞ = Π_{j<5} (aqʲ; q⁵)∞` (`qPochhammerInf_split_five`), and the Rogers–Ramanujan theta
   series `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+1)/2} = (q², q³, q⁵; q⁵)∞`,
   `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+3)/2} = (q, q⁴, q⁵; q⁵)∞` (`hasSum_rr_theta_one`, `hasSum_rr_theta_two`).
+- `SectorGevreyZero.lean`: Watson's uniqueness: a function holomorphic on a closed sector
+  `{0 < |x| ≤ r, α ≤ arg x ≤ β}` of opening `β − α > π` with `|g(x)| ≤ A·K!·(B|x|)ᴷ` for all `K`
+  vanishes on the open sector (`eq_zero_of_gevrey_sector`, via optimal truncation
+  `le_two_mul_exp_of_forall_factorial` and Phragmén–Lindelöf in strip coordinates); the open
+  sector `openSector r α β` is open and preconnected.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

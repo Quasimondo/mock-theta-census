@@ -33965,6 +33965,7 @@
    "status": "proved",
    "parts": {
     "for Re t > 0": "proved",
+    "given Lemma P395 part 2": "proved",
     "on −180° < arg t < 90°, given the continuation of B_j": "proved"
    },
    "decls": [
@@ -33991,6 +33992,14 @@
      "file": "lean/MockTheta/N77V3T326.lean",
      "line": 75,
      "scope": "**v283 Theorem 326 on `−180° < arg t < 90°`**, given the continuation of `B_j`: if `B₀`, `B₁` are holomorphic on the `t`-cut plane `ℂ \\ (−∞, 0]` and equal to the Mordell integrals `B₀(t) = (60t/π)^{1/2}L(1/5, 10t)`, `B₁(t) = (60t/π)^{1/2}L(2/5, 10t)` on `Re t > 0`, then `M₀(t) = B₀(t)` and `M₁(t) = B₁(t)` for all `x` with `Re x > 0` or `Im x > 0`, in particular on `Re t > 0` and on the ray `t = −i|t|` (`x > 0`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_w1_t326_of",
+     "part": "given Lemma P395 part 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77W1T326.lean",
+     "line": 287,
+     "scope": "**v283 Theorem 326 on `−180° < arg t < 90°`, given Lemma P395 (2)**: `M₀(t) = B₀(t)` and `M₁(t) = B₁(t)` for all `x` with `Re x > 0` or `Im x > 0` (`t = −2πix`), with `B_j` continued as in Lemma P396 (1)."
     }
    ]
   }
