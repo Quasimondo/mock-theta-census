@@ -35429,6 +35429,7 @@
    "status": "partial",
    "parts": {
     "1, given Lemma P413 and Lemma P414": "proved",
+    "1, given Lemma P414 part 3": "proved",
     "3 jump, given Lemma P414 part 1 and Theorem 339 parts 1 and 2": "proved",
     "3 jump, given Theorem 338 part 1 and Theorem 339 parts 1, 2": "proved",
     "3 jump, given Theorem 339 parts 1 and 2": "proved"
@@ -35465,6 +35466,14 @@
      "file": "lean/MockTheta/N77AF6P414.lean",
      "line": 146,
      "scope": "**The Stokes jump of Theorem 339 (3)** of v290, given Theorem 339 (1), (2): `n77_af3_stokes` with its hypothesis Theorem 338 (1) discharged."
+    },
+    {
+     "name": "MockTheta.N77.n77_af6_T339_one",
+     "part": "1, given Lemma P414 part 3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF6T339.lean",
+     "line": 53,
+     "scope": "**Theorem 339 (1)** of v290, given the wedge bounds: for every `ψ ∈ (π/2, 145.5°)` the Borel transform `Σ β_jξ^j/j!` continues to a holomorphic `B` on a strip around `e^{iψ}ℝ_{≥0}`, of exponential type `2`, and `I₊ = 𝔖₊^{B,ψ}` on `D(ψ, 1/2)`; there `I₊ = K₊ + iK₋` when `Re τ > 0`."
     }
    ]
   }
