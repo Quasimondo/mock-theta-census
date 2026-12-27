@@ -34084,9 +34084,10 @@
    "v": 285,
    "kind": "Lemma",
    "label": "P401",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "1": "proved"
+    "1": "proved",
+    "2": "proved"
    },
    "decls": [
     {
@@ -34096,6 +34097,22 @@
      "file": "lean/MockTheta/N77AB1P401.lean",
      "line": 185,
      "scope": "**Lemma P401 (1)** of v285."
+    },
+    {
+     "name": "MockTheta.N77.n77_ab2_P401b",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AB2P401b.lean",
+     "line": 567,
+     "scope": "**Lemma P401 (2)** of v285."
+    },
+    {
+     "name": "MockTheta.N77.n77_ab2_P401",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AB2P401b.lean",
+     "line": 585,
+     "scope": "**Lemma P401** of v285 (both parts)."
     }
    ]
   },
