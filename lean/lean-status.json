@@ -35229,6 +35229,26 @@
    ]
   },
   {
+   "id": "Lemma P413",
+   "v": 290,
+   "kind": "Lemma",
+   "label": "P413",
+   "status": "partial",
+   "parts": {
+    "1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_af5_P413_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF5P413a.lean",
+     "line": 169,
+     "scope": "**Lemma P413 (1)** of v290: on every descent patch `(θ, [φ₁, φ₂], κ)` of `h₊` (resp. `h₋`), `I₊/((2/√3)^{1/2}e^{iV/(2τ)})` (resp. `I₋/((2/√3)^{1/2}e^{−iV/(2τ)})`) satisfies uniform Gevrey-1 bounds `|F(τ) − Σ_{j<J}γ_jτ^j| ≤ C·A^J·J!·|τ|^J` for all `τ` with `φ₁ ≤ arg τ ≤ φ₂`, `0 < |τ| ≤ 1/2`, and all `J ≥ 1`; the coefficients of two patches with a common direction are the same."
+    }
+   ]
+  },
+  {
    "id": "Theorem 338",
    "v": 290,
    "kind": "Theorem",

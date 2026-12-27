@@ -3143,3 +3143,9 @@ public import MockTheta.N77AG2Two
 public import MockTheta.N77AG2Sign
 public import MockTheta.N77AG2Pair
 public import MockTheta.N77AG2C154b
+public import MockTheta.N77AF5Amp
+public import MockTheta.N77AF5Sad
+public import MockTheta.N77AF5Pre
+public import MockTheta.N77AF5Patch
+public import MockTheta.N77AF5Gev
+public import MockTheta.N77AF5P413a

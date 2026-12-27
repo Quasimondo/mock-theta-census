@@ -501,6 +501,7 @@ public import QSeries.Indefinite.ErfcLaplace
 public import QSeries.AppellLerch.ZwegersThetaS
 public import QSeries.AppellLerch.ZwegersMuS
 public import QSeries.Analytic.BesselLaplace2
+public import QSeries.Analytic.GevreyMorseRadius
 
 /-!
 # QSeries

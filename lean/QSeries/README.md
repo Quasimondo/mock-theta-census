@@ -1208,6 +1208,8 @@ RogersRamanujan, never `MockTheta`.
   `(2π/ξ)^{1/2}e^ξ(1 + (1/8 − k²/2)/ξ) + O(|ξ|^{−5/2}|e^ξ|)` (`besselInt_asymp2`, by
   `lao_laplace_all_orders` with `N = 2`), and the bound `(π³/(2 Re ξ))^{1/2}e^{Re ξ}` uniform in the
   amplitude `|g| ≤ 1` (`besselInt_norm_le`).
+- `GevreyMorseRadius.lean`: `gm_main` with the extra conclusion `δ < r` (the segment
+  `[−δ, δ]·ω` lies in the disc where the amplitudes are given) (`gm_main_rad`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
