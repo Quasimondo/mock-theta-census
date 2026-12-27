@@ -1180,6 +1180,8 @@ RogersRamanujan, never `MockTheta`.
   derivatives as `iteratedDerivWithin` (`SegmentData.tower`) and Taylor's formula at `a`
   (`SegmentData.taylor`); a tower with quadratic Taylor bounds is a tower of derivatives within
   `[a, b]` (`hasDerivWithinAt_tower`).
+- `ConvExpLaplaceInt.lean`: absolute convergence of `∫₀^∞ e^{−ξx}·convExp K (u, x) dx` for
+  `Re ξ > 0`, `x ↦ K(u, x)` continuous and bounded (`integrableOn_laplace_convExp`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

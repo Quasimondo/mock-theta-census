@@ -490,6 +490,7 @@ public import QSeries.Analytic.QuintupleAnalytic
 public import QSeries.Analytic.PowerSeriesCauchyExp
 public import QSeries.Analytic.SegmentSmooth
 public import QSeries.Modular.OddCharHatInv
+public import QSeries.Analytic.ConvExpLaplaceInt
 
 /-!
 # QSeries
