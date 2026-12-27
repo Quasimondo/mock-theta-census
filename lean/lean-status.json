@@ -33606,7 +33606,7 @@
    "v": 282,
    "kind": "Theorem",
    "label": "324",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "bridge identities": "proved"
    },
@@ -33618,6 +33618,14 @@
      "file": "lean/MockTheta/N77U3Bridge.lean",
      "line": 152,
      "scope": "**v282 Theorem 324, the Bajpai bridge identities.** For `0 < |q| < 1`: `ϑ₃(0, q)G(−q) − ϑ₄(0, q)G(q) = 2qψ(q²)H(q⁴)` and `ϑ₃(0, q)H(−q) + ϑ₄(0, q)H(q) = 2ψ(q²)G(q⁴)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_u4_thm324",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77U4T324.lean",
+     "line": 419,
+     "scope": "**v282 Theorem 324** (unary-theta closed forms). For `0 < |q| < 1`: `Σ_{k∈ℤ} q^{k²}/(−q; q)_k = f₀(q) + 2ψ₀(q) = (q²; q²)_∞/(q; q)_∞³·Σ_{n∈ℤ} (10n + 1)q^{n(5n+1)/2}`, `Σ_{k∈ℤ} q^{k²+k}/(−q; q)_k = f₁(q) + 2ψ₁(q) = (q²; q²)_∞/(q; q)_∞³·Σ_{n∈ℤ} (10n + 3)q^{n(5n+3)/2}`, and the Bajpai bridge identities `ϑ₃(0, q)G(−q) − ϑ₄(0, q)G(q) = 2qψ(q²)H(q⁴)`, `ϑ₃(0, q)H(−q) + ϑ₄(0, q)H(q) = 2ψ(q²)G(q⁴)`."
     }
    ]
   },

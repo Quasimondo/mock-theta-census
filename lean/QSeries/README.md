@@ -1126,6 +1126,11 @@ RogersRamanujan, never `MockTheta`.
 - `LogQuarterIntegrals.lean`: `∫_0^{π/2} log|1 + re^{iθ}| dθ ≥ r − r³/9` for `0 ≤ r < 1`
   (`integral_log_norm_one_add_exp_ge`, termwise integration and the alternating series of
   `Ti₂`); `∫_{π/2}^{π} log sin = ∫_{π}^{3π/2} log sin = −(π/2) log 2`.
+- `JacobiCubeEval.lean`: Jacobi's identity `Σ_n (−1)ⁿ(2n + 1)q^{n(n+1)/2} = (q; q)∞³` over a
+  complete normed field (`hasSum_jacobi_cube`, `LEv` transfer), the five-fold dissection
+  `(a; q)∞ = Π_{j<5} (aqʲ; q⁵)∞` (`qPochhammerInf_split_five`), and the Rogers–Ramanujan theta
+  series `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+1)/2} = (q², q³, q⁵; q⁵)∞`,
+  `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+3)/2} = (q, q⁴, q⁵; q⁵)∞` (`hasSum_rr_theta_one`, `hasSum_rr_theta_two`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

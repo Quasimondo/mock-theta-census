@@ -470,6 +470,7 @@ public import QSeries.Analytic.SqSeriesCasoratian
 public import QSeries.Analytic.RogersRamanujanProd
 public import QSeries.Analytic.SumIntegralVariation
 public import QSeries.Analytic.LogQuarterIntegrals
+public import QSeries.Analytic.JacobiCubeEval
 
 /-!
 # QSeries

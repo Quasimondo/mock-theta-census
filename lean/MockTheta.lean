@@ -3017,3 +3017,5 @@ public import MockTheta.N77U2T325b
 public import MockTheta.N77U2T325w
 public import MockTheta.N77U2C150a
 public import MockTheta.N77U2C150
+public import MockTheta.N77U4Core
+public import MockTheta.N77U4T324
