@@ -3201,3 +3201,4 @@ public import MockTheta.N77AD5Inside
 public import MockTheta.N77AD5Cor157
 public import MockTheta.N77AF7P414
 public import MockTheta.N77AK1Whole
+public import MockTheta.N77AI3Hecke
