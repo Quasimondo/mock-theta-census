@@ -956,6 +956,17 @@ RogersRamanujan, never `MockTheta`.
   (`sector_exp_of_rays`, via `sector_phragmen`); then the two ray integrals agree
   (`ray_rotate_of_rays`); polar form of `ae^{iα} + ce^{i(α+β)}` with `r ≥ (a + c)/2`
   (`sector_coords`).
+- `SectorGevreyZero.lean`: Watson's uniqueness: a function holomorphic on a closed sector
+  `{0 < |x| ≤ r, α ≤ arg x ≤ β}` of opening `β − α > π` with `|g(x)| ≤ A·K!·(B|x|)ᴷ` for all `K`
+  vanishes on the open sector (`eq_zero_of_gevrey_sector`, via optimal truncation
+  `le_two_mul_exp_of_forall_factorial` and Phragmén–Lindelöf in strip coordinates); the open
+  sector `openSector r α β` is open and preconnected.
+- `EulerMaclaurinEntire.lean`: scaled Euler–Maclaurin summation for an entire `f` with
+  `|f(z)| ≤ C·e^{−X}` on the discs `|z − X| ≤ 1` (`ExpDecayDisc`): for `K ≥ 1`, `α ∈ [0, 1]`, `h > 0`,
+  `Σ_{a≥0} f(h(a + α)) = h⁻¹∫₀^∞ f − Σ_{k<K} B_{k+1}(α)/(k+1)!·hᵏf⁽ᵏ⁾(0) + ρ`, `|ρ| ≤ M_K·C·h^{K−1}`
+  (`hasSum_eulerMaclaurin_entire`); Cauchy estimates `norm_iteratedDeriv_le_of_decay`.
+- `GaussTaylor.lean`: Taylor coefficients of `e^{cz²}` at `0`: `u⁽²ᵐ⁾(0) = cᵐ(2m)!/m!`,
+  `u⁽²ᵐ⁺¹⁾(0) = 0` (`iteratedDeriv_cexp_sq_even`, `iteratedDeriv_cexp_sq_odd`).
 - `GaussCotPV.lean`: `sin(nv)cos(v/2) = P_n(v)sin(v/2)`, the kernel `cotK v = 1 + i·cot(v/2)` and its
   Fourier pieces `cotQ` with `∫₀^π cotQ n = ±2π`, the Gaussian `gaussShift β c u = e^{−βu²+icu}` and
   its Poisson coefficients `gaussCoef`.
@@ -1136,17 +1147,6 @@ RogersRamanujan, never `MockTheta`.
   `(a; q)∞ = Π_{j<5} (aqʲ; q⁵)∞` (`qPochhammerInf_split_five`), and the Rogers–Ramanujan theta
   series `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+1)/2} = (q², q³, q⁵; q⁵)∞`,
   `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+3)/2} = (q, q⁴, q⁵; q⁵)∞` (`hasSum_rr_theta_one`, `hasSum_rr_theta_two`).
-- `SectorGevreyZero.lean`: Watson's uniqueness: a function holomorphic on a closed sector
-  `{0 < |x| ≤ r, α ≤ arg x ≤ β}` of opening `β − α > π` with `|g(x)| ≤ A·K!·(B|x|)ᴷ` for all `K`
-  vanishes on the open sector (`eq_zero_of_gevrey_sector`, via optimal truncation
-  `le_two_mul_exp_of_forall_factorial` and Phragmén–Lindelöf in strip coordinates); the open
-  sector `openSector r α β` is open and preconnected.
-- `EulerMaclaurinEntire.lean`: scaled Euler–Maclaurin summation for an entire `f` with
-  `|f(z)| ≤ C·e^{−X}` on the discs `|z − X| ≤ 1` (`ExpDecayDisc`): for `K ≥ 1`, `α ∈ [0, 1]`, `h > 0`,
-  `Σ_{a≥0} f(h(a + α)) = h⁻¹∫₀^∞ f − Σ_{k<K} B_{k+1}(α)/(k+1)!·hᵏf⁽ᵏ⁾(0) + ρ`, `|ρ| ≤ M_K·C·h^{K−1}`
-  (`hasSum_eulerMaclaurin_entire`); Cauchy estimates `norm_iteratedDeriv_le_of_decay`.
-- `GaussTaylor.lean`: Taylor coefficients of `e^{cz²}` at `0`: `u⁽²ᵐ⁾(0) = cᵐ(2m)!/m!`,
-  `u⁽²ᵐ⁺¹⁾(0) = 0` (`iteratedDeriv_cexp_sq_even`, `iteratedDeriv_cexp_sq_odd`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
