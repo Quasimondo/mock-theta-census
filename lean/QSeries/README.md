@@ -1745,6 +1745,8 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   into `S(x³, q³, q³) + x·S(x³/q, q³, q⁴) + x²·S(x³/q², q³, q⁵)`
   (`qPochhammerInf_mul_g3Ser_eq_alSum`); functional equations of the holomorphic numerators and
   `eq_zero_of_mul_pow_dilation`.
+- `JThetaParity.lean`: even and odd parts in `z`: `j(z; q) + j(−z; q) = 2j(−qz²; q⁴)`
+  (`jTheta_add_neg`), `j(z; q) − j(−z; q) = −2z·j(−q³z²; q⁴)` (`jTheta_sub_neg`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
