@@ -3019,3 +3019,4 @@ public import MockTheta.N77U2C150a
 public import MockTheta.N77U2C150
 public import MockTheta.N77U4Core
 public import MockTheta.N77U4T324
+public import MockTheta.N77U6C151

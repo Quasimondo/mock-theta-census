@@ -33478,7 +33478,8 @@
    "label": "151",
    "status": "partial",
    "parts": {
-    "for |z| ≥ 1": "proved"
+    "for |z| ≥ 1": "proved",
+    "for |z| ≥ 1 or ζ = −1, |z| > 1/2; false for z = i/10": "proved"
    },
    "decls": [
     {
@@ -33488,6 +33489,14 @@
      "file": "lean/MockTheta/N77U1C151.lean",
      "line": 160,
      "scope": "**v282 Corollary 151, for `|z| ≥ 1`.** Let `k ≥ 1`, `gcd(h, 2k) = 1`, `ζ = e^{2πih/(2k)}` and `|z| ≥ 1`. As `q = ζe^{−t}`, `t → 0⁺`, `f(z; q) − B₀(z; q) → −(2ζ/z)Σ_{n=0}^{k−1}(ζ/z)ⁿζ^{n(n+1)/2}(−ζ; ζ)_n`."
+    },
+    {
+     "name": "MockTheta.N77.n77_u6_cor151",
+     "part": "for |z| ≥ 1 or ζ = −1, |z| > 1/2; false for z = i/10",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U6C151.lean",
+     "line": 440,
+     "scope": "**v282 Corollary 151, proved range and counterexample.** Let `k ≥ 1`, `gcd(h, 2k) = 1`, `ζ = e^{2πih/(2k)}`. If `|z| ≥ 1`, or `k = 1` (`ζ = −1`) and `|z| > 1/2`, then `f(z; q) − B₀(z; q) → −(2ζ/z)Σ_{n<k}(ζ/z)ⁿζ^{n(n+1)/2}(−ζ; ζ)_n` as `q = ζe^{−t}`, `t → 0⁺`; but at `ζ = −1`, `z = i/10` it has no radial limit (it is unbounded)."
     }
    ]
   },
