@@ -32834,7 +32834,9 @@
    "status": "partial",
    "parts": {
     "1, given Lemma P391": "proved",
+    "2, given Lemma P391": "proved",
     "2, given Lemma P391 and C ≠ 0": "proved",
+    "given Lemma P391": "proved",
     "given Lemma P391 and C ≠ 0": "proved",
     "given Lemma P391 and C ≠ 0, real t in 3": "proved"
    },
@@ -32870,6 +32872,22 @@
      "file": "lean/MockTheta/N77R10T322.lean",
      "line": 702,
      "scope": "**v281 Theorem 322, given Lemma P391.** For `p = e(h/k)e^{−t}` (`cuspQ h k t`), `ε = ±1`, on the sector `|arg t| ≤ 45°` (`n77_r10_Sec`), given the statement of Lemma P391 at `h/k` (`n77_r10_P391 h k`): (1) `G′(ε) = C_{h,k,ε}t^{δ_{k,1}}e^{π²/(20k²t)} + O(|t|^{1+δ_{k,1}}exp(π² cos α/(20k²|t|)))` (`n77_r10_T322_one`); (2) if `C_{h,k,ε} ≠ 0`, `log|G′(ε)| = π² cos α/(20k²|t|) + δ_{k,1} log|t| + log|C_{h,k,ε}| + O(|t|)` (`n77_r10_T322_two`); at `k = 1`, `C_{h,1,ε} = −ε2^{1/2}5^{−1/4}φ^{−1} ≠ 0` (`n77_r10_C_one`, `n77_r10_C_one_ne`); (3) at `k = 1`: `log|G(−1)| = π² cos α/(20|t|) + log|t| + log(2^{1/2}5^{−1/4}φ^{−1}) + O(|t|)` on the sector (`n77_r10_T322_three_minus`) and `log|G(+1)| = 5π²/(42t) + ½ log t + O(1)` for `t > 0` (`n77_r10_T322_three_plus`, from Theorem 318 (2c): `α₊ℋ(+1)`, `β₊ℋ(+1/p)` are positive with exponent `5/7`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_r11_T322_two",
+     "part": "2, given Lemma P391",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R11T322g.lean",
+     "line": 25,
+     "scope": "**v281 Theorem 322 (2) given Lemma P391**: the log law whenever `C_{h,k,ε} ≠ 0` (`n77_r10_T322_two`), and `C_{h,k,ε} ≠ 0` at all odd cusps `1 ≤ k ≤ 45`, `gcd(h, k) = 1`, `ε = ±1` (`n77_r11_C_ne`, by ball arithmetic; the text's Arb certificate)."
+    },
+    {
+     "name": "MockTheta.N77.n77_r11_T322",
+     "part": "given Lemma P391",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R11T322g.lean",
+     "line": 37,
+     "scope": "**v281 Theorem 322 given Lemma P391.** As `n77_r10_T322_sec` ((1); (2) whenever `C_{h,k,ε} ≠ 0`; `C_{h,1,ε} ≠ 0`; (3) for `G(±1)` on the sector), together with `C_{h,k,ε} ≠ 0` at all 423 odd cusps `k ≤ 45` (`n77_r11_C_ne`). Supersedes the tag `(given Lemma P391 and C ≠ 0)` of `n77_r10_T322_sec`."
     }
    ]
   }

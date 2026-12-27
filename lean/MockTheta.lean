@@ -2903,3 +2903,14 @@ public import MockTheta.N77Q10P386
 public import MockTheta.N77S11C
 public import MockTheta.N77S11D
 public import MockTheta.N77S11E
+public import MockTheta.N77R11CDefs
+public import MockTheta.N77R11CA
+public import MockTheta.N77R11CB
+public import MockTheta.N77R11CC
+public import MockTheta.N77R11CD
+public import MockTheta.N77R11CE
+public import MockTheta.N77R11CF
+public import MockTheta.N77R11CG
+public import MockTheta.N77R11CH
+public import MockTheta.N77R11Cne
+public import MockTheta.N77R11T322g
