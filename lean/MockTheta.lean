@@ -3093,3 +3093,7 @@ public import MockTheta.N77AB3Minus
 public import MockTheta.N77AB3Minus2
 public import MockTheta.N77AB3Minus3
 public import MockTheta.N77AB3T329
+public import MockTheta.N77AA3F1Smooth
+public import MockTheta.N77AA3C153a
+public import MockTheta.N77AA3C153b
+public import MockTheta.N77AA3C153

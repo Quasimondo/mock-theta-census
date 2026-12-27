@@ -488,6 +488,7 @@ public import QSeries.Analytic.RogersFineInf
 public import QSeries.Analytic.QPochReverse
 public import QSeries.Analytic.QuintupleAnalytic
 public import QSeries.Analytic.PowerSeriesCauchyExp
+public import QSeries.Analytic.SegmentSmooth
 
 /-!
 # QSeries

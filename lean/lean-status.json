@@ -34031,6 +34031,43 @@
    ]
   },
   {
+   "id": "Corollary 153",
+   "v": 284,
+   "kind": "Corollary",
+   "label": "153",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_aa3_C153",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA3C153.lean",
+     "line": 26,
+     "scope": "**Corollary 153** of v284: (a) `n77_aa3_C153a` and (b) `n77_aa3_C153b`."
+    },
+    {
+     "name": "MockTheta.N77.n77_aa3_C153a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA3C153a.lean",
+     "line": 175,
+     "scope": "**Corollary 153 (a)** of v284 (all-orders perturbative antiquantum identity). Let `m` be odd, `ζ` a primitive `m`-th root of unity, `|z| = 1`, `z^m = e^{2πiα}` with `−½ < α ≤ ½` and `a₀ < |α|`. Then there is `t₀ > 0` with `t ↦ f₁(z; ζe^{−t})` in `C^∞([0, t₀])`, its derivatives within `[0, t₀]` being the termwise derivatives `Σ_n u_n⁽ᵏ⁾(t)` (absolutely convergent), `u_n(τ) = z^{−n}q^{n²+n}/(−q; q)_n`, `q = ζe^{−τ}`; `Φ*(|α|) < 0`; `B(z; ζe^{−t}) = O(t^{−1/2}e^{Φ*(|α|)/(m²t)})`; and for every `K`, `F(z; ζe^{−t}) = −(1/(2z))Σ_{k<K} f₁⁽ᵏ⁾(z; ζ)tᵏ/k! + O(tᴷ)`, `f₁⁽ᵏ⁾(z; ζ) = Σ_n u_n⁽ᵏ⁾(0)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_aa3_C153b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AA3C153b.lean",
+     "line": 182,
+     "scope": "**Corollary 153 (b)** of v284. At `(m, h, z) = (3, 1, e^{iπ/3})` (`ζ = e^{2πi/3}`, `z³ = −1`): `A₊(1/3; e^{iπ/3}) = 0` while `A₋(1/3; e^{iπ/3}) = −ω⁵ + ω³ − ω² + 1 ≠ 0` (`ω = e^{iπ/9}`), and `|B(e^{iπ/3}; e^{2πi/3}e^{−t})| = (2π/(9t√3))^{1/2}|𝔤(e^{2πi/9})A₋| e^{−π²/(27t)}(1 + O(t))`; symmetrically at `(3, 2, e^{−iπ/3})`: `A₋ = 0`, `A₊ = −ω¹³ + ω¹⁵ − ω¹⁶ + 1 ≠ 0` and the same law with `𝔤(e^{−2πi/9})A₊`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P399",
    "v": 284,
    "kind": "Lemma",

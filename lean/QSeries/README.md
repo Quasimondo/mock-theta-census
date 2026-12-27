@@ -1174,6 +1174,12 @@ RogersRamanujan, never `MockTheta`.
 - `PowerSeriesCauchyExp.lean`: Cauchy's coefficient formula on `|q| = e^{−t}`: if
   `f(x) = Σ c_m x^m` for `|x| < 1`, then `c_n = (1/2π)∫_a^{a+2π} f(e^{−(t−iθ)})e^{n(t−iθ)}dθ`
   (`coeff_eq_integral_exp`), with absolute convergence on the circle (`summable_norm_coeff_exp`).
+- `SegmentSmooth.lean`: one-sided smoothness of a series of holomorphic functions on a real
+  segment `[a, b]`: if `τ n` is bounded by `M n` on discs of radius `ρ n` about `[a, b]` with
+  `Σ M n/ρ nᵏ < ∞` for every `k`, then `t ↦ Σ τ n (t)` is `C^∞` on `[a, b]` with the termwise
+  derivatives as `iteratedDerivWithin` (`SegmentData.tower`) and Taylor's formula at `a`
+  (`SegmentData.taylor`); a tower with quadratic Taylor bounds is a tower of derivatives within
+  `[a, b]` (`hasDerivWithinAt_tower`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
