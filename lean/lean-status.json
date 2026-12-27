@@ -32806,6 +32806,8 @@
    "label": "317",
    "status": "partial",
    "parts": {
+    "1, except the non-vanishing for small t > 0": "proved",
+    "1, the ψ₀* part": "proved",
     "1, the ψ₁* part": "proved",
     "2": "proved",
     "2 for small real x": "proved"
@@ -32842,6 +32844,22 @@
      "file": "lean/MockTheta/N77Q15T317h.lean",
      "line": 297,
      "scope": "**v280 Theorem 317 (1) for `ψ₁*`** (`Φ₁`, `a = ½`, Borel transform `B₁ = B(−1; ·)`): there is `R > 0` such that for all Borel continuations along the directions and every `t ∈ C_R(−19°) ∩ C_R(−16°)`, `𝒮_{−19°}[B₁](t) − 𝒮_{−16°}[B₁](t) = PI(1/(2b))` (`x = it/2π`), which is `(κ/2)𝓑₂` when `Re t > 0`; for `t ∈ C_R(16°) ∩ C_R(19°)`, `𝒮_{16°}[B₁](t) − 𝒮_{19°}[B₁](t) = −conj(PI(1/(2b))(t̄))`; the overlaps contain all `0 < t < R cos 19°`, and the first one all `t = −2πix` with `0 < 2πx < R sin 16°`; `I(1/(2b)) ≠ 0` for small real `x > 0`; and `B₁` has no continuation of exponential type to a neighbourhood of `[−19°, −16°]` nor of `[16°, 19°]`. Scope: `I` off the real axis is the cut-plane state integral `n33_FI` (v30 Proposition E); the `𝓑₂` form is stated for `Re t > 0` (`Im x > 0`, where `𝓑₂` is defined by convergent series); \"at least one singularity in the open wedge\" is the non-existence of a continuation of exponential type to a neighbourhood of the closed wedge; the non-vanishing for small `t > 0` and the `ψ₀*` jump are not covered. [formalises: v280 Theorem 317 (1, the ψ₁* part)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_thm317_one_psi0",
+     "part": "1, the ψ₀* part",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16T317.lean",
+     "line": 234,
+     "scope": "**v280 Theorem 317 (1) for `ψ₀*`** (`Φ₀`, coefficients `a⁰_k`): there is `R > 0` such that for all Borel continuations along the directions and every `t ∈ C_R(−19°) ∩ C_R(−16°)`, `𝒮_{−19°}[B₀](t) − 𝒮_{−16°}[B₀](t) = q^{1/2}PI(b + 1/(2b))` (`x = it/2π`), which is `−i q^{1/4}(κ/2)𝓑₁` when `Re t > 0`; for `t ∈ C_R(16°) ∩ C_R(19°)` the jump `𝒮_{16°}[B₀](t) − 𝒮_{19°}[B₀](t)` is `−conj(q^{1/2}PI(b + 1/(2b))(t̄))`; the overlaps contain all `0 < t < R cos 19°`, and the first one all `t = −2πix` with `0 < 2πx < R sin 16°`; `I(b + 1/(2b)) ≠ 0` for small real `x > 0`; and `B₀` has no continuation of exponential type to a neighbourhood of `[−19°, −16°]` nor of `[16°, 19°]`. Scope: `I` off the real axis is the cut-plane state integral `n33_FI`; the `𝓑₁` form is stated for `Re t > 0`; \"at least one singularity in the open wedge\" is the non-existence of a continuation of exponential type to a neighbourhood of the closed wedge; the non-vanishing for small `t > 0` (via v279 Theorem 313) is not covered. [formalises: v280 Theorem 317 (1, the ψ₀* part)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_thm317_one",
+     "part": "1, except the non-vanishing for small t > 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16T317.lean",
+     "line": 298,
+     "scope": "**v280 Theorem 317 (1)** without the non-vanishing at small `t > 0`: the `ψ₁*` part (`n77_q15_thm317_one_psi1`) and the `ψ₀*` part (`n77_q16_thm317_one_psi0`). Scope: as in the two parts; the claim `PI(1/(2b)) ≠ 0`, `q^{1/2}PI(b + 1/(2b)) ≠ 0` for small `t > 0` (`arg x = 90°`, via v279 Theorem 313 and analytic continuation in the text) is not covered; the singularities in the wedges are derived from the non-vanishing at small real `x > 0`. [formalises: v280 Theorem 317 (1, except the non-vanishing for small t > 0)]"
     }
    ]
   },
