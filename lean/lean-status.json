@@ -32626,6 +32626,7 @@
    "parts": {
     "1, the J identity for ψ₁* on −164° to −19°": "proved",
     "1, the J − I identity for ψ₁* on −16° to −10.5°": "proved",
+    "1, the ψ₁* part": "proved",
     "2": "proved",
     "2 on the patches J-1 to J-6": "proved",
     "2 on the patches JI-1 to JI-4": "proved"
@@ -32670,6 +32671,14 @@
      "file": "lean/MockTheta/N77Q14Refl.lean",
      "line": 231,
      "scope": "**v280 Theorem 316 (2)**: on the ten general-`a` patches `J-1`–`J-6` (`F(a; ·)` the continuation of `iPe^{−πia}J(a/b)`) and `JI-1`–`JI-4` (`F(a; ·)` the continuation of `iPe^{−πia}(J − I)(a/b)`) the Borel transform `B(z; ξ)` (`z = e^{2πia}`) continues to the strips of width `1/σ` around the directions of the patch with the Nevanlinna–Sokal exponential bound and `F(a; t) = 𝒮_{θ₀}[B](t)` on `C_R(θ₀)`; at `a = 1` the coefficients `c_k(1)` are real and `𝓕(1; t)` is Borel summable on `[18°, 84°]` with `𝒮_{θ₀}[B](t) = conj F(1; t̄)`. Scope: the patches as in `n77_q10_thm316_two_J`, `n77_q13_thm316_two_JI` (`JI-1` on the closed range `a ∈ [0, 0.15]`); the reflected statement is `n77_q14_T308R` with one `B` per patch. [formalises: v280 Theorem 316 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q14_thm316_one_psi1",
+     "part": "1, the ψ₁* part",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q14Refl1.lean",
+     "line": 53,
+     "scope": "**v280 Theorem 316 (1) for `ψ₁*`** (`Φ₁`, `a = ½`, `z = −1`): Borel summability of `Φ₁` to `PJ` on `[−164°, −19°]` and to `P(J − I)` on `[−16°, −10.5°]` (Theorem 308 form: continuation of the Borel transform to the strips around the rays, Nevanlinna–Sokal bound, `F = 𝒮_θ[B]` on `C_R(θ)`, real-axis identification), and the Schwarz-reflected sectors `[10.5°, 16°]`, `[19°, 164°]` (`B` real on the real axis since `c_k(−1)` is real; `conj F(t̄) = 𝒮_θ[B](t)`). Scope: the `ψ₀*` (`Φ₀`, `H^{(0)}_{1/2}`) identities of the text are not covered. [formalises: v280 Theorem 316 (1, the ψ₁* part)]"
     }
    ]
   },
