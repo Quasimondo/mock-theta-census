@@ -520,6 +520,7 @@ public import QSeries.Modular.EtaGamma0
 public import QSeries.AppellLerch.ThreeTerm
 public import QSeries.Analytic.PeriodRationalFricke
 public import QSeries.Analytic.MaassFPlusDecay
+public import QSeries.AppellLerch.HeckeSum
 
 /-!
 # QSeries

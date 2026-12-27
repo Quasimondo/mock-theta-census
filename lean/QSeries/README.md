@@ -1678,6 +1678,12 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   `Σ_cyc z₀j(z₁/z₀)j(xz₀z₁)j(z₂)j(xz₂) = 0` for `zᵢ, xzᵢ ∉ q^ℤ` (`jTheta_three_term`, the sum of
   three changes of `z`), and `qᵃ ∉ (q^N)^ℤ` for `N ∤ a`, `−qᵃ ∉ (q^N)^ℤ` (`zpow_ne_pow_pow`,
   `neg_zpow_ne_pow_pow`).
+- `HeckeSum.lean`: the Hecke-type double sum of Hickerson–Mortenson,
+  `heckeF a b c x y q = f_{a,b,c}(x, y, q) = Σ_{sg r = sg s} sg(r)(−1)^{r+s}x^r y^s
+  q^{a·r(r−1)/2 + brs + c·s(s−1)/2}`: absolute convergence for `a, c ≥ 1`, `b ≥ 0`
+  (`hasSum_heckeF`), the symmetry `f_{a,b,c}(x, y) = f_{c,b,a}(y, x)` (`heckeF_swap`) and the
+  shifts `f(x, y) = −x·f(q^a x, q^b y) + j(y; q^c)` (`heckeF_shift_left`),
+  `f(x, y) = −y·f(q^b x, q^c y) + j(x; q^a)` (`heckeF_shift_right`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
