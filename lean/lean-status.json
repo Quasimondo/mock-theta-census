@@ -34730,6 +34730,72 @@
    ]
   },
   {
+   "id": "Lemma P408",
+   "v": 288,
+   "kind": "Lemma",
+   "label": "P408",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ad1_lemmaP408_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1P408.lean",
+     "line": 429,
+     "scope": "**v288 Lemma P408 (1)**: inside the disc `H⁽²⁾(x; q) = H(x; q)`, and `H⁽²⁾ = (1 − x²)g₂,₂ + 1 − x`. Scope: `0 < |q| < 1`, `x ≠ 0`, `x ∉ q^ℤ`. The text takes `H⁽²⁾ = H` from BFR Theorem 4.1; here it is proved directly by the second telescoping identity of the proof of (2), whose boundary term `q^{n(n+1)/2}(−q; q)_n/((xq; q)_n(q/x; q)_n)` tends to `0` inside the disc. [formalises: v288 Lemma P408 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad1_lemmaP408_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1P408.lean",
+     "line": 488,
+     "scope": "**v288 Lemma P408 (2)**: under `q ↦ 1/q` the series of `H`, `O₂` and `g₂,₁` converge (also in the form with the terms `qⁿ(−q; q)_n/((xq; q)_n(q/x; q)_n)`, `qⁿ(−1; q)_n/(…)` and `q^{n+1}(−q; q)_n/((x⁻¹; q)_{n+1}(xq; q)_{n+1})`), and `H(x; 1/q) = (1 − x²)g₂,₁(x; 1/q) + (1 − x) + x·P`, `H⁽²⁾(x; 1/q) − H(x; 1/q) = P`, `g₂,₂(x; 1/q) − g₂,₁(x; 1/q) = (−q; q)_∞/((x; q)_∞(q/x; q)_∞)`, with `P = (−q; q)_∞/((xq; q)_∞(q/x; q)_∞)`. Scope: `0 < |q| < 1`, `x ≠ 0`, `x ∉ q^ℤ`, as in the text; `x = −1` is treated separately in the last identity (the text divides by `1 + x`). [formalises: v288 Lemma P408 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad1_lemmaP408",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1P408.lean",
+     "line": 525,
+     "scope": "**v288 Lemma P408** (both parts). Scope: `0 < |q| < 1`, `x ≠ 0`, `x ∉ q^ℤ`; see `n77_ad1_lemmaP408_one`, `n77_ad1_lemmaP408_two`. [formalises: v288 Lemma P408]"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P409",
+   "v": 288,
+   "kind": "Lemma",
+   "label": "P409",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ad1_lemmaP409_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1P409.lean",
+     "line": 300,
+     "scope": "**v288 Lemma P409 (1)** (McIntosh's Appell–Lerch representation of `g₂`): `g₂(x; q) = (−q; q)_∞/(q; q)_∞ · Σ_{n∈ℤ} (−1)ⁿq^{n²+n}/(1 − xqⁿ)`, the series converging. Scope: `0 < |q| < 1`, `x ≠ 0`, `x ∉ q^ℤ`, as in the text. The uniqueness step is done with `F = (g₂ − A)·j(x; q)²` (holomorphic, `F(qx) = −F(x)`) instead of residues and Laurent series. [formalises: v288 Lemma P409 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad1_lemmaP409_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD1P409.lean",
+     "line": 515,
+     "scope": "**v288 Lemma P409 (2)**: for `x ≠ 0`, `x ∉ ±q^ℤ`, `H(x; q) + H(−x; q) = 2 + 2(−q; q)_∞/(q; q)_∞ · (q²; q²)_∞²/((x²q²; q²)_∞(q²/x²; q²)_∞)`, and for a primitive cube root of unity `ω`, `𝒞₁(q) + 𝒞₂(q) = 2 + 2(−q; q)_∞(q²; q²)_∞³/((q; q)_∞(q⁶; q⁶)_∞)`, where `𝒞₁ = H(−ω; ·)`, `𝒞₂ = H(ω; ·)` are given by their series of `formulas.md` §7. Scope: `0 < |q| < 1`; `ω` is any root of `ω² + ω + 1 = 0`. [formalises: v288 Lemma P409 (2)]"
+    }
+   ]
+  },
+  {
    "id": "Corollary 158",
    "v": 289,
    "kind": "Corollary",
