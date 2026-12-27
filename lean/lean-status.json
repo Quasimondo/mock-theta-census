@@ -32638,6 +32638,26 @@
    ]
   },
   {
+   "id": "Theorem 317",
+   "v": 280,
+   "kind": "Theorem",
+   "label": "317",
+   "status": "partial",
+   "parts": {
+    "2 for small real x": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_q13_thm317_two",
+     "part": "2 for small real x",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q13T317.lean",
+     "line": 244,
+     "scope": "**v280 Theorem 317 (2)**: for every `a ∈ [0.05, 0.55]`, with `(θ₋, θ₊) = (−150°, −25°)` on `[0.05, 0.12]`, `(−110°, −20°)` on `[0.12, 0.22]`, `(−70°, −15°)` on `[0.20, 0.40]` and `(−45°, −13°)` on `[0.35, 0.55]`: for small real `x > 0` (`2πx < R cos(θ_± + 90°)`) and any Borel continuations `B_±` of `Σ c_k(z)ξᵏ/k!` along `θ_±`, `𝒮_{θ₋}[B₋](t) − 𝒮_{θ₊}[B₊](t) = iPe^{−πia}I(a/b)`; `I(a/b) ≠ 0` for small real `x > 0`; and `B(z; ·)` has no continuation of exponential type to a neighbourhood of `θ₋ ≤ arg ξ ≤ θ₊`. Scope: the jump is stated at small real `x > 0` (the text's `C_R(θ₋) ∩ C_R(θ₊)` statement off the real axis, and the remark on small `t > 0`, are not formalised); the Borel sums are those of Theorem 316 (2) (`n77_q10_thm316_two_J`, `n77_q13_thm316_two_JI`); the corrected last pair `(−45°, −13°)` of the check instance is used; `I(a/b) ≠ 0` is v19 Theorem 7 (`n77_m9_FI_ne`); \"at least one singularity in the open sector\" is stated as the non-existence of a continuation to a neighbourhood of the closed sector. [formalises: v280 Theorem 317 (2 for small real x)]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P388",
    "v": 281,
    "kind": "Lemma",
