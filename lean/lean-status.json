@@ -32633,6 +32633,44 @@
      "scope": "**Theorem 320 (2), given part (1).** On the radius `p = −e^{−T/2}` (`n77_r9_pk`), if `|G(+1)| + |G(−1)| ≤ C T^{−1/2}` for small `T > 0`, then `G′(−1) = 4 e^{π²/(12T)}(1 + O(T))` and `G′(+1) = −4 √(2π/(7T)) sin(3π/7) e^{5π²/(84T)}(1 + O(T))` (principal square root). [formalises: v281 Theorem 320 (2, given part 1)]"
     }
    ]
+  },
+  {
+   "id": "Theorem 322",
+   "v": 281,
+   "kind": "Theorem",
+   "label": "322",
+   "status": "partial",
+   "parts": {
+    "1, given Lemma P391": "proved",
+    "2, given Lemma P391 and C ≠ 0": "proved",
+    "given Lemma P391 and C ≠ 0, real t in 3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_r10_T322_one",
+     "part": "1, given Lemma P391",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R10T322.lean",
+     "line": 221,
+     "scope": "**v281 Theorem 322 (1) given Lemma P391**: at the cusp `h/k`, for `ε = ±1`, `G′(ε) = C_{h,k,ε}·t^{δ_{k,1}}·e^{π²/(20k²t)} + O(|t|^{1+δ_{k,1}}·exp(π² cos α/(20k²|t|)))` uniformly on the sector `|arg t| ≤ 45°` as `t → 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_r10_T322_two",
+     "part": "2, given Lemma P391 and C ≠ 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R10T322.lean",
+     "line": 393,
+     "scope": "**v281 Theorem 322 (2) given Lemma P391**: if `C_{h,k,ε} ≠ 0` (i.e. `A_ε(h, k) ≠ 0`), then on the sector `|arg t| ≤ 45°`, `log|G′(ε)| = π² cos α/(20k²|t|) + δ_{k,1} log|t| + log|C_{h,k,ε}| + O(|t|)` (with `Re(π²/(20k²t)) = π² cos α/(20k²|t|)`). [formalises: v281 Theorem 322 (2, given Lemma P391 and C ≠ 0)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_r10_T322",
+     "part": "given Lemma P391 and C ≠ 0, real t in 3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R10T322.lean",
+     "line": 702,
+     "scope": "**v281 Theorem 322, given Lemma P391.** For `p = e(h/k)e^{−t}` (`cuspQ h k t`), `ε = ±1`, on the sector `|arg t| ≤ 45°` (`n77_r10_Sec`), given the statement of Lemma P391 at `h/k` (`n77_r10_P391 h k`): (1) `G′(ε) = C_{h,k,ε}t^{δ_{k,1}}e^{π²/(20k²t)} + O(|t|^{1+δ_{k,1}}exp(π² cos α/(20k²|t|)))` (`n77_r10_T322_one`); (2) if `C_{h,k,ε} ≠ 0`, `log|G′(ε)| = π² cos α/(20k²|t|) + δ_{k,1} log|t| + log|C_{h,k,ε}| + O(|t|)` (`n77_r10_T322_two`); at `k = 1`, `C_{h,1,ε} = −ε2^{1/2}5^{−1/4}φ^{−1} ≠ 0` (`n77_r10_C_one`, `n77_r10_C_one_ne`); (3) at `k = 1`: `log|G(−1)| = π² cos α/(20|t|) + log|t| + log(2^{1/2}5^{−1/4}φ^{−1}) + O(|t|)` on the sector (`n77_r10_T322_three_minus`) and `log|G(+1)| = 5π²/(42t) + ½ log t + O(1)` for `t > 0` (`n77_r10_T322_three_plus`, from Theorem 318 (2c): `α₊ℋ(+1)`, `β₊ℋ(+1/p)` are positive with exponent `5/7`)."
+    }
+   ]
   }
  ]
 }
