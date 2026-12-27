@@ -1,0 +1,31 @@
+=== CHECK 1: Lemma P412 (Faddeev identity, continuation, matrix conjugation) ===
+  1a. Faddeev Phi_b vs Pochhammer ratio (incl. shifted x): max rel err = 5.29e-26
+  1b. Matrix & conjugation identities: max err = 0.00e+00
+  1c. I_- == K_- on Re(tau) > 0 (phi = -30, 0, 45, 85 deg): max rel err = 2.02e-14
+  1d. I_+ == K_+ + i K_- on Re(tau) > 0 (phi = 45, 85 deg): max rel err = 2.04e-20
+
+=== CHECK 2: Lemma P414 (128-bit Arb descent patches + pure-paper (0, 0.2 deg]) ===
+  I_- (K_-): 14 patches [-88.0 deg, 268.0 deg] CERTIFIED (10352 intervals in 0.22s)
+  I_+ (K_+ + i K_-): 15 patches [0.2 deg, 235.5 deg] CERTIFIED (151302 intervals in 3.36s)
+  Pure-paper I_+ on (0, 0.2 deg] with theta=phi/2: min h(-r)/(phi*min(r^2,r)) = 0.4850 (> 0.38 proved)
+
+=== CHECKS 3-5: Theorems 338-339 & Corollary 159 (Borel sums, analytic continuation, Stokes jump) ===
+  -- Check 3 (Theorem 338: K_- all-orders & exact Borel sum across 45..225 deg) --
+    I_- at |tau|=0.08, phi= 90 deg: |rem_J / next_term| (J=1..6) = 0.9296 0.8638 0.8157 0.7691 0.7271 0.6892
+    I_- at |tau|=0.08, phi=135 deg: |rem_J / next_term| (J=1..6) = 0.9450 0.8915 0.8496 0.8078 0.7688 0.7327
+    phi= 45 deg (psi= 45 deg): |I_- / S_-^B - 1| = 2.46e-20
+    phi= 90 deg (psi= 90 deg): |I_- / S_-^B - 1| = 2.14e-20
+    phi=135 deg (psi=135 deg): |I_- / S_-^B - 1| = 2.54e-20
+    phi=180 deg (psi=135 deg): |I_- / S_-^B - 1| = 6.40e-18
+    phi=225 deg (psi=165 deg): |I_- / S_-^B - 1| = 2.10e-19
+  -- Check 4 (Theorem 339: I_+ == S_+^{B,135}, K_+ == S_+^{B,45/60}, Stokes jump = +i) --
+    phi= 85 deg: |I_+ / S_+^{B,135} - 1| = 8.51e-16,  |K_+ / S_+^{B,45} - 1| = 2.67e-17,  jump/K_- = 0.000000000000+1.000000000000j
+    phi= 90 deg: |I_+ / S_+^{B,135} - 1| = 1.46e-16,  |K_+ / S_+^{B,45} - 1| = 1.46e-16,  jump/K_- = 0.000000000000+1.000000000000j
+    phi=135 deg: |I_+ / S_+^{B,135} - 1| = 2.43e-20,  |K_+ / S_+^{B,60} - 1| = 7.81e-09,  jump/K_- = 0.000000042639+0.999999713382j
+    phi=180 deg: |I_+ / S_+^{B,135} - 1| = 4.17e-20
+  -- Check 5 (Corollary 159: Exact resurgent dual-factor law & lower half-plane) --
+    phi=+85 deg (|p|=0.0136): rel err G(i)=2.67e-17, G(-i)=3.32e-17, O(-q)=2.67e-17
+    phi=+87 deg (|p|=0.0756): rel err G(i)=5.22e-17, G(-i)=5.50e-17, O(-q)=5.23e-17
+    phi=-85 deg (|p|=0.0136): |J_1 / S_+^{B,-45} - 1| = 5.83e-35, |J_{-1} / S_-^{B,-45} - 1| = 2.67e-17
+
+ALL CHECKS PASSED in 138.15s.

@@ -170,9 +170,9 @@ The last column is 2.6 to 2.8 times |τ|, as the lemma says (|ε| ≤ C|τ|e^{�
 
 ## 6. Open
 
-1. **The exact Borel sums** (Observations M94, M95). What is missing is now specific: the continuation of 𝔟_i along a ray beyond the disc, with a bound of exponential type, that is the lifts of the whole ray instead of the two straight rays Γ_±. This needs the coordinate 𝗌 = (2f)^{1/2} one-to-one on a domain that contains those lifts, a global statement about f (v222 has it on the rectangle G′ only).
-2. **A larger certified disc for 𝗌**, which would raise the rate 0.362 (remark 2).
-3. **The directions below ψ₀** uniformly (remark 3), and K₋ beyond its leading term.
+1. *(Resolved in `docs/addendum-v290.md`, 27 Dec 2026, Gemini Neon, not yet checked by a second instance: Lemmas P412–P414, Theorems 338–339, Corollary 159.)* **The exact Borel sums** (Observations M94, M95): proved without tracing steepest-descent lifts to infinity, via analytic continuation of $I_\pm(\tau)$ to $\mathbb{C} \setminus i\mathbb{R}_{\le 0}$ across overlapping tilted strips, uniform Gevrey-1 Laplace bounds on certified patches, and Nevanlinna–Sokal (giving $K_- = \mathfrak{S}_-^{B,\psi}$ on $(2^\circ, 178^\circ)$, $K_+ = \mathfrak{S}_+^{B,\psi}$ on $(\arctan(V/\pi^2), \frac{\pi}{2})$, $K_+ + i K_- = \mathfrak{S}_+^{B,\psi}$ on $(\frac{\pi}{2}, 145.5^\circ)$, exact Stokes multiplier $+i$, and $R_{\mathrm{conv}}(B_+) \le V$).
+2. **A larger certified disc for 𝗌**, which would raise the rate 0.362 (remark 2; `v290` Theorem 339 (3) proves the matching upper bound $R_{\mathrm{conv}}(B_+) \le V$).
+3. *(Resolved in `docs/addendum-v290.md`, 27 Dec 2026, Gemini Neon: Lemma P413 & Theorems 338–339.)* **The directions below ψ₀** uniformly (remark 3), and K₋ beyond its leading term: uniform Gevrey-1 bounds now hold on $[-88^\circ, 268^\circ]$ for $K_-$ (with coefficients $\overline{\beta_j}$) and on every compact subinterval of $(0^\circ, 235.5^\circ]$ for $K_+ + i K_-$ and of $(-84.13^\circ, 180^\circ)$ for $K_+$.
 4. **The counts**, the other roots of unity: as in v228 §8. **The literature:** searched on 14 Dec 2026 (v228 §8 item 6; `docs/novelty-markers.md`). For item 1 the method of Fantini–Wheeler (arXiv:2410.20973), which proves the corresponding statement for integer parameters by following the steepest descent curves on a Riemann surface of the dilogarithm and replacing their pieces by contours of state integrals, is the first thing to try; it gives remainders with factorials in a sector of opening larger than π, which Theorem 239 does not.
 
 ---
