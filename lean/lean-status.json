@@ -32534,7 +32534,8 @@
     "1a, the shift identity for H and H̃ when N|t| ≤ c₁": "proved",
     "1b": "proved",
     "2a": "proved",
-    "3a": "proved"
+    "3a": "proved",
+    "3b and 3c": "proved"
    },
    "decls": [
     {
@@ -32560,6 +32561,14 @@
      "file": "lean/MockTheta/N77Q11P386.lean",
      "line": 31,
      "scope": "**Lemma P386 (1)(a), shift identity.** Scope: on every decoupled V-shaped contour `Γ_{γ_L,γ_R}` with both rays admissible inside the parameter box of `n77_q10_Par`, for `H_a` and for `H̃_a`, for every `N` with `N|t| ≤ c₁` and `0 < d ≤ min(1, π cos α_max − c₁)` (a stronger condition on `N` than the text's); the `ψ₀*` versions are not covered. [formalises: v280 Lemma P386 (1a, the shift identity for H and H̃ when N|t| ≤ c₁)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q12_rem_bent",
+     "part": "3b and 3c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q12RemC.lean",
+     "line": 92,
+     "scope": "Scope: the homotopy and the integrand bound of the one-bend right contour, in the form used for Borel summability. For `ε = arg x ≤ 0`, the straight-contour remainder `∫_{Γ_δ} H̃_a(s)D_N(w) ds` equals the integral over `Γ_{γ_L} ∪ R₁ ∪ R₂` (`R₁ : w = ρe^{i(ε−γ₀)}`, `0 ≤ ρ ≤ r_c`; `R₂ : w = w_c + ue^{iψ_R}`): the right half is turned to the ray `ue^{iψ_R}` and translated across the swept region, on which `H̃_a·D_N` is holomorphic (`dist ≥ X₀` from `iπ(2ℤ + 1)`). On `R₁ ∪ R₂` the uniform `Φ_b` bound with `G` on the strip and `G₊` beyond `u_c` gives `|H̃_a(s)| ≤ K_B e^{−κ|w|/|t|}` from the descent inequalities in `n77_q12_BH`, so `|∫_{Γ_δ} H̃_a D_N| ≤ (2C/κ + 4K_B/κ)e^{−(log 2 − L(d)c₁)N}` when the left ray carries `|H̃_a| ≤ Ce^{−κ|s|}`. The hypotheses of (3) are replaced by the geometric conditions of `n77_q12_BRg` (`Re w ≥ X₀` where `Im w < −(π − ½)`). [formalises: v280 Lemma P386 (3b and 3c)]"
     },
     {
      "name": "MockTheta.N77.n77_q9_geo_left",
