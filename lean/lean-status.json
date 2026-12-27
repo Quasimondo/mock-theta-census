@@ -34235,6 +34235,26 @@
    ]
   },
   {
+   "id": "Corollary 154",
+   "v": 285,
+   "kind": "Corollary",
+   "label": "154",
+   "status": "partial",
+   "parts": {
+    "1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ag1_C154a",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AG1T329.lean",
+     "line": 364,
+     "scope": "**v285 Corollary 154 (1)**: `g(n) = (−1)ⁿW̃_{J(n)}(n) + O(n^{−3/4}e^{(√V/2)√n})`, and `limsup |g(n) − (−1)ⁿW̃_{J(n)}(n)|·n^{3/4}e^{−(√V/2)√n} = V^{1/4}/√(2π)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P401",
    "v": 285,
    "kind": "Lemma",
@@ -34378,7 +34398,7 @@
    "v": 285,
    "kind": "Theorem",
    "label": "329",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "without the leading form of F4": "proved"
    },
@@ -34390,6 +34410,14 @@
      "file": "lean/MockTheta/N77AB3T329.lean",
      "line": 322,
      "scope": "**v285 Theorem 329** (asymptotic of `g(n)`, the coefficients of `G(−1; q) = v₅(q)`): with `J = J(n) = ⌊√n/2⌋`, for large `n`, `|g(n) − (−1)ⁿW̃_J(n) − F̃₄(n)| ≤ K·n^{−5/4}e^{√(Vn)/2}`, `W̃_J(n) = Re[(1 − i)(2/√3)^{1/2}Σ_{j<J} β_jB_j(A₁, n)]` (`n77_ab3_W`) and `F̃₄(n) = 2Re{i^{−n}[−ia₊B₀(iV/8, n) + a₋B₀(−iV/8, n)]}` (`n77_ab3_F4`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ag1_T329",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AG1T329.lean",
+     "line": 246,
+     "scope": "**v285 Theorem 329** (asymptotic of `g(n)`, the coefficients of `G(−1; q) = v₅(q)`), both displays: with `J = ⌊√n/2⌋`, `g(n) = (−1)ⁿW̃_J(n) + F̃₄(n) + O(n^{−5/4}e^{√(Vn)/2})` and `F̃₄(n) = K₄n^{−3/4}e^w[a₊cos(w − 3π/8 − πn/2) + a₋cos(w + π/8 + πn/2)] + O(n^{−5/4}e^w)`, `w = √(Vn)/2`, `K₄ = V^{1/4}/(2^{3/4}√π)`."
     }
    ]
   },
