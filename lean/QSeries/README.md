@@ -1190,6 +1190,20 @@ RogersRamanujan, never `MockTheta`.
 - `BesselLaplace.lean`: the Bessel-type integral at large complex argument, for
   `Re ξ ≥ c₀|ξ|`, `k ∈ ℤ`: `∫_{−π}^{π} e^{ξ cos s}e^{iks} ds = (2π/ξ)^{1/2}e^ξ +
   O(|ξ|^{−3/2}|e^ξ|)` (`besselInt_asymp`, by `laplace_amp`), i.e. `I_k(ξ)` to first order.
+- `GaussHalfMoment.lean`: Gaussian moments on the half line with a complex parameter
+  (`Re b > 0`): `∫₀^∞ t^{2n}e^{−bt²} = (2n − 1)!!/(2b)^n·(π/b)^{1/2}/2` (`ghm_even`),
+  `∫₀^∞ t^{2n+1}e^{−bt²} = n!/(2b^{n+1})` (`ghm_odd`), and the Gevrey bounds
+  `∫₀^∞ t^{2N}e^{−Xt²} ≤ N!/(X^N√X)`, `∫₁^∞ t^me^{−Xt²} ≤ N!/(X^N√X)` for `m ≤ 2N`.
+- `GevreyRadialPrim.lean`: Gevrey-1 expansion of the radial primitive
+  `Φ(v) = ∫₀¹ b(tv)e^{−c(tv)²}v dt` between two points `s±` of opposite decay sectors
+  (`Re(cs±²) ≥ X`, `|s±| ≤ R/2`, `b` holomorphic with `|b| ≤ M` on `|s| ≤ R`):
+  `|Φ(s₊) − Φ(s₋) − q(s₊)Σ_{n<N} b_{2n}(2n − 1)!!/(2c)^n| ≤ 4MR·N!/(X^N√X)` (`grp_main`).
+- `GevreyMorse.lean`: uniform Gevrey-1 Laplace expansion at a nondegenerate critical point: for
+  `g = z²G(z)`, `G(0) ≠ 0`, there are `δ, r, C` such that every amplitude `a` holomorphic on
+  `|z| < r` with `|a| ≤ M_a` has numbers `d_n` with
+  `|∫_{−δ}^{δ} a(λω)e^{−g(λω)/τ}ω dλ − ω(πτ/(G(0)ω²))^{1/2}Σ_{n<N} d_nτ^n| ≤ C·M_a·N!/(X^N√X)`,
+  `X = κδ²/|τ|`, whenever `Re(g(λω)/τ) ≥ κλ²/|τ|` on `[−δ, δ]` (`gm_main`; Morse coordinate
+  `m = z(G/G(0))^{1/2}` with analytic local inverse).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

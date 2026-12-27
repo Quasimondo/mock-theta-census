@@ -493,6 +493,9 @@ public import QSeries.Modular.OddCharHatInv
 public import QSeries.Analytic.ConvExpLaplaceInt
 public import QSeries.Analytic.RamanujanPartialTheta
 public import QSeries.Analytic.BesselLaplace
+public import QSeries.Analytic.GaussHalfMoment
+public import QSeries.Analytic.GevreyRadialPrim
+public import QSeries.Analytic.GevreyMorse
 
 /-!
 # QSeries
