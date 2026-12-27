@@ -1,0 +1,41 @@
+==========================================================================
+ADDENDUM v285 VERIFICATION: MIRROR ODD-EVEN SERIES G(-1; q) = v_5(q)
+==========================================================================
+
+[CHECK 1] Lemma P401: real-axis bound & U-contour geometry
+  Global real-axis max on R^2 = 0.0383004 < analytic bound 0.0529783 < 0.053 < pi^2/180
+  U-contour (|sigma|<=1): bot excess <= 0.0, vert <= -0.38505 < -0.25, tail <= -0.38505 < -0.25
+
+[CHECK 2] Lemma P402 & Theorem 328: Euler-Maclaurin, Galois identity, q=1 expansion
+  Shifted Euler-Maclaurin on R (|z|=phi>1, M=6, sigma=0.8): |err|/|next| = 1.0001
+  Exact Q(sqrt(5)) Galois identity a_j(-phi) = (-1)^j alpha_j for j = 0..10: EXACT
+  Theorem 328 (1) at sigma=  0 (J=6): |R - S_6|/|alpha_6 tau^6| at t=(0.04, 0.02) = (1.0657, 1.0316)
+  Theorem 328 (1) at sigma=0.5 (J=6): |R - S_6|/|alpha_6 tau^6| at t=(0.04, 0.02) = (1.0649, 1.0315)
+  Theorem 328 (1) at sigma=1.0 (J=6): |R - S_6|/|alpha_6 tau^6| at t=(0.04, 0.02) = (1.0625, 1.0309)
+
+[CHECK 3] Lemma P403: fourth roots q = +-i and orders 3, 6
+  q = i e^-tau at sigma=   0: normalized O(|tau|) coeff at t=(0.02, 0.01) = (0.60771, 0.55781)
+  q = i e^-tau at sigma= 0.8: normalized O(|tau|) coeff at t=(0.02, 0.01) = (1.0914, 0.98727)
+  q = i e^-tau at sigma=-0.8: normalized O(|tau|) coeff at t=(0.02, 0.01) = (0.31995, 0.29314)
+  Order 3 at q = omega e^-0.04: |G(-1; q)| = 0.34886, t*log|G| = -0.042123 (vs -pi^2/180 = -0.054831)
+  Order 3 at q = omega e^-0.02: |G(-1; q)| = 0.087337, t*log|G| = -0.04876 (vs -pi^2/180 = -0.054831)
+  Exact character decompositions at orders 4, 3, 6 (m = 0..39): EXACT
+
+[CHECK 4] Theorem 329: sharp circle-method theorem against exact g(n) up to n = 6403
+  n= 400 (J=10): (g-(-1)^n W~)/sc= -0.3222655, F4~/sc= -0.3278564, rem*n^(5/4)e^(-w)=0.11182
+  n=1600 (J=20): (g-(-1)^n W~)/sc=  0.1369205, F4~/sc=  0.1348805, rem*n^(5/4)e^(-w)=0.081602
+  n=3600 (J=30): (g-(-1)^n W~)/sc=  0.1163801, F4~/sc=  0.1174161, rem*n^(5/4)e^(-w)=-0.06216
+  n=6400 (J=40): (g-(-1)^n W~)/sc= -0.3232843, F4~/sc= -0.3236347, rem*n^(5/4)e^(-w)=0.028036
+  n=6401 (J=40): (g-(-1)^n W~)/sc=  0.1312363, F4~/sc=   0.131125, rem*n^(5/4)e^(-w)=0.0089089
+  n=6402 (J=40): (g-(-1)^n W~)/sc=  0.3247476, F4~/sc=   0.325093, rem*n^(5/4)e^(-w)=-0.027631
+  n=6403 (J=40): (g-(-1)^n W~)/sc=  -0.133609, F4~/sc= -0.1334917, rem*n^(5/4)e^(-w)=-0.0093832
+  Max |(g - (-1)^n W~_J - F~_4) * n^(5/4) e^(-sqrt(Vn)/2)| across all 14 n = 0.28403 < 0.35
+
+[CHECK 5] Corollary 154 & Observation M116: two-term law & all sign pairs < 10000
+  Two-term formula error * n across n in [1000..9999]: max = 0.11558 < 0.2
+  Exact constants: kappa_g = -0.117448, Delta_g = -0.23316057, dist(2*pi^2/V, Z) = 0.448615
+  Observation M116: exact match on all 29 same-sign pairs in [70, 10000), incl. 7 shifted m=[5, 12, 14, 16, 20, 28, 29]; g(67)=0
+
+==========================================================================
+ALL 5 CHECK GROUPS PASSED in 15.47 s
+==========================================================================
