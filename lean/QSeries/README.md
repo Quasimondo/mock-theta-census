@@ -1094,6 +1094,9 @@ RogersRamanujan, never `MockTheta`.
 - `QPochMidDilog.lean`: the uniform midpoint estimate for `q = e^{−t}`, `‖z‖ ≤ 1`:
   `|log‖(ze^{−t/2}; e^{−t})_∞‖ + Re Li₂(z)/t| ≤ 5/4` for all `t > 0`
   (`abs_log_norm_qPochhammerInf_mid_add_li2_le`).
+- `HalfStripCauchy.lean`: Cauchy's theorem on a left half-strip: if `f` is holomorphic at every
+  point of `Re z ≤ 0`, `a ≤ Im z ≤ b` and `‖f(z)‖ ≤ Me^{−α(Re z)² + β|Re z|}` there (`α > 0`), then
+  `∫_{−∞}^0 f(s + ib) ds = ∫_{−∞}^0 f(s + ia) ds + i∫_a^b f(iy) dy` (`halfStrip_cauchy`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

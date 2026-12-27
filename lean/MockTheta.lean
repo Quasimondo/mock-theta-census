@@ -2918,3 +2918,6 @@ public import MockTheta.N77Q11Rot
 public import MockTheta.N77Q11V
 public import MockTheta.N77Q11Phi
 public import MockTheta.N77Q11P386
+public import MockTheta.N77S12Ctr
+public import MockTheta.N77S12Def
+public import MockTheta.N77S12Def2

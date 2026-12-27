@@ -32648,6 +32648,7 @@
     "1a": "proved",
     "1b": "proved",
     "1c": "proved",
+    "2": "proved",
     "2a": "proved",
     "2b": "proved",
     "2c": "proved",
@@ -32717,6 +32718,14 @@
      "file": "lean/MockTheta/N77S11E.lean",
      "line": 32,
      "scope": "**v281 Lemma P389 (1)**: (a) the descent of `E_ε` on `Γ₊` (`20° ≤ ε ≤ 90°`) and `Γ₋` (`0 ≤ ε ≤ 90°`); (b) the `Φ_b` asymptotics on `Γ₋` and bound on `Γ₊` for `0 < arg x ≤ ε_max < 90°`; (c) the bound on `Γ` at `ε = 90°`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s12_P389_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S12Def2.lean",
+     "line": 275,
+     "scope": "**v281 Lemma P389 (2)** (pure-paper contours for `N_c` on `[25°, ε_max]`): for `0 < ε_max < 90°`: (deformation) for `25° ≤ arg x ≤ ε_max`, `0 < |x| ≤ min(¼, ½cos ε_max)` and every real `c`, deforming `v120`'s `Λ` to `Λ_L ∪ Λ_R` gives `e^{A − iπ/2 − π²/t}N_c = (2πb)⁻¹K(T₁ + T₂ + T₃)` with `T₁ = ∫_{L″}E₀`, `T₂ = −∫_{Λ_L}E₀ξ²/(1 + ξ²)`, `T₃ = ∫_{Λ_R}E₀/(1 + ξ²)`; (a) the descent on `L″`; (b) the bounds on `Λ_L`; (c) the bounds on `Λ_R` (as `n77_s11_P389_2a`, `n77_s11_P389_2b`, `n77_s11_P389_2c`)."
     }
    ],
    "parts_stated": [

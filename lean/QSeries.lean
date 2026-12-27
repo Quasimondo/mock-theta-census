@@ -459,6 +459,7 @@ public import QSeries.Modular.BernTwoSum
 public import QSeries.Modular.CuspPair
 public import QSeries.Analytic.CuspAsy
 public import QSeries.Analytic.QPochMidDilog
+public import QSeries.Analytic.HalfStripCauchy
 
 /-!
 # QSeries
