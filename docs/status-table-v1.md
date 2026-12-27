@@ -395,7 +395,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 323 | v282 | proved, given | proved, given `v281` Lemma P388, Bailey's lemma, and Watson's quintuple product identity | Lemma P388 (v281) |  | Lean: proved ([file](../lean/MockTheta/N77U1T323.lean#L330); [review](../docs/lean-review.md#v282-theorem-323)) |
 | Theorem 324 | v282 | proved, given | proved, given Theorem 323, Lemma P393, and Sturm's valence formula; exact integer $q$-series verified to $q^{180}$ | Theorem 323 (v282), Lemma P393 (v282) |  | Lean: proved ([file](../lean/MockTheta/N77U4T324.lean#L419); [review](../docs/lean-review.md#v282-theorem-324)) |
 | Theorem 325 | v282 | proved, given | proved, given Lemma P392, Lemma P394, and `v279` Lemma P383, Theorem 315, and Corollary 147 | Lemma P392 (v282), Lemma P394 (v282), Lemma P383 (v279), Theorem 315 (v279) |  | Lean: proved ([file](../lean/MockTheta/N77U2T325w.lean#L30); [review](../docs/lean-review.md#v282-theorem-325)) |
-| Theorem 326 | v283 | proved, given | direct proof of `v24` Theorem 17; proved, given Lemmas P395–P398 | Lemma P395 (v283), Lemma P396 (v283), Lemma P397 (v283), Lemma P398 (v283) |  | Lean: in part (for Re t > 0; on −180° < arg t < 90°; on −180° < arg t < 90°, given the continuation of B_j) ([file](../lean/MockTheta/N77V1T326.lean#L35); [review](../docs/lean-review.md#v283-theorem-326)) |
+| Theorem 326 | v283 | proved, given | direct proof of `v24` Theorem 17; proved, given Lemmas P395–P398 | Lemma P395 (v283), Lemma P396 (v283), Lemma P397 (v283), Lemma P398 (v283) | a note at the top of v283 | Lean: in part (for Re t > 0; on −180° < arg t < 90°; on −180° < arg t < 90°, given the continuation of B_j) ([file](../lean/MockTheta/N77V1T326.lean#L35); [review](../docs/lean-review.md#v283-theorem-326)) |
 | Theorem 327 | v284 | proved, given | proved, given Lemmas P399–P400 and `v189` Lemma P188 | Lemma P399 (v284), Lemma P400 (v284), Lemma P188 (v189) |  | — |
 
 ## 4. All statements, by addendum
@@ -3433,16 +3433,16 @@ Check: check note, `psi_star/v282/check_v282_opus.py`. In the consolidated docum
 
 ### v283. addendum v283 (a direct, self-contained proof of Theorem 17 from the kernel integral, and a new proof of Ramanujan's fifth-order transformation laws)
 
-Check: check note, `psi_star/v283/check_v283_opus.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v283/check_v283_opus.py`; 1 correction. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 326 | proved, given | direct proof of `v24` Theorem 17; proved, given Lemmas P395–P398 | Lemma P395 (v283), Lemma P396 (v283), Lemma P397 (v283), Lemma P398 (v283) |  | Lean: in part (for Re t > 0; on −180° < arg t < 90°; on −180° < arg t < 90°, given the continuation of B_j) ([file](../lean/MockTheta/N77V1T326.lean#L35); [review](../docs/lean-review.md#v283-theorem-326)) |
+| Theorem 326 | proved, given | direct proof of `v24` Theorem 17; proved, given Lemmas P395–P398 | Lemma P395 (v283), Lemma P396 (v283), Lemma P397 (v283), Lemma P398 (v283) | a note at the top of v283 | Lean: in part (for Re t > 0; on −180° < arg t < 90°; on −180° < arg t < 90°, given the continuation of B_j) ([file](../lean/MockTheta/N77V1T326.lean#L35); [review](../docs/lean-review.md#v283-theorem-326)) |
 | Lemma P395 | proved, given | proved, given Andrews 1986 Thm. 4 `(4.7)`, Lem. 7 `(5.10)–(5.11)`, and Bailey's Lemma `(2.4)` |  |  | Lean: proved ([file](../lean/MockTheta/N77V2P395.lean#L145); [review](../docs/lean-review.md#v283-lemma-p395)) |
 | Lemma P396 | proved | proved |  |  | Lean: proved ([file](../lean/MockTheta/N77V2Gev.lean#L303); [review](../docs/lean-review.md#v283-lemma-p396)) |
 | Lemma P397 | proved, given | proved, given `v276` Lemmas P375, P377 and Theorem 307 | Lemma P375 (v276), Lemma P377 (v276), Theorem 307 (v276) |  | Lean: proved ([file](../lean/MockTheta/N77V3P397.lean#L414); [review](../docs/lean-review.md#v283-lemma-p397)) |
 | Lemma P398 | proved, given | proved, given `v24` Theorem 16 and the elementary $q$-series identities `(R1)–(R4)` of Watson 1937 / `v30` §1 | Theorem 16 (v24) |  | Lean: proved ([file](../lean/MockTheta/N77V1P398.lean#L409); [review](../docs/lean-review.md#v283-lemma-p398)) |
-| Corollary 152 | proved, given | proved, given Theorem 326, `v24` Theorem 16, `(R1)–(R4)`, and `v276` Theorem 307 | Theorem 326 (v283), Theorem 16 (v24), Theorem 307 (v276) |  | Lean: proved ([file](../lean/MockTheta/N77V2C152.lean#L136); [review](../docs/lean-review.md#v283-corollary-152)) |
+| Corollary 152 | proved, given | proved, given Theorem 326, `v24` Theorem 16, `(R1)–(R4)`, and `v276` Theorem 307 | Theorem 326 (v283), Theorem 16 (v24), Theorem 307 (v276) | a note at the top of v283 | Lean: proved ([file](../lean/MockTheta/N77V2C152.lean#L136); [review](../docs/lean-review.md#v283-corollary-152)) |
 
 ### v284. addendum v284 (exact exponential decay of the bilateral series $B(z; \zeta e^{-t})$ on all bounded arcs, all-orders antiquantum agreement, and two-saddle oscillations at $z^m = -1$)
 

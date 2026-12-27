@@ -1,0 +1,14 @@
+B_0
+  ok    the rotated ray gives the Mordell integral at t = 0.7 + 0.4i
+  ok    the Taylor series at arg t = -160 deg reproduces B at arg t = -172 deg   8.17e-26
+  ok    arg t = 176 deg: continued from below (1.0999185 + 0.81192205j), principal value (1.1364871 - 0.77011012j)   they differ by 1.5825
+  ok    arg t = 172 deg: continued from below (1.0790949 + 0.83294807j), principal value (1.1524723 - 0.7493463j)   they differ by 1.584
+  ok    arg t = 168 deg: continued from below (1.0564116 + 0.8540471j), principal value (1.1670755 - 0.72869543j)   they differ by 1.5866
+B_1
+  ok    the rotated ray gives the Mordell integral at t = 0.7 + 0.4i
+  ok    the Taylor series at arg t = -160 deg reproduces B at arg t = -172 deg   2.89e-26
+  ok    arg t = 176 deg: continued from below (0.47884588 + 1.318706j), principal value (0.53910822 - 1.2391988j)   they differ by 2.5586
+  ok    arg t = 172 deg: continued from below (0.44569613 + 1.3589541j), principal value (0.56642362 - 1.2001097j)   they differ by 2.5619
+  ok    arg t = 168 deg: continued from below (0.4103957 + 1.3993838j), principal value (0.59199375 - 1.1615481j)   they differ by 2.5674
+
+ALL CHECKS PASSED: B_j is not single-valued around t = 0, so M_j = B_j fails on 90 deg < arg t < 180 deg

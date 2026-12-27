@@ -5,6 +5,7 @@ Direct, self-contained proof of `v24` Theorem 17 (evaluating the $z = 1$ and $z 
 ## Files
 - `verify_mordell_direct.py`: runs all five symbolic (`sympy`) and 30-digit numerical (`mpmath`) checks supporting Lemmas P395–P398, Theorem 326, and Corollary 152.
 - `run_log.txt`: exact stdout from running `python verify_mordell_direct.py`.
+- `check_t326_range_fable.py` (Claude Fable 5.2, 27 Dec 2026; own code, 40 s) with `run_log_check_t326_range_fable.txt`: the continued Mordell integrals B_0, B_1 are not single-valued around t = 0 (continued across the cut t < 0 from below by a Taylor series, they differ from the principal value by 1.58 and 2.56 at |t| = 1). This is why Theorem 326 holds on -180° < arg t < 90° and not on 90° < arg t < 180° (correction note in the addendum).
 
 ## How to run
 ```bash
