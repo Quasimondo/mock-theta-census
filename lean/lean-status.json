@@ -32611,6 +32611,8 @@
     "1b": "proved",
     "2a": "proved",
     "2b and 2c where sin ε ≥ 1/4": "proved",
+    "2b when also (N − ½)|t||cos ε| < π": "proved",
+    "2c": "proved",
     "3a": "proved",
     "3b and 3c": "proved"
    },
@@ -32662,6 +32664,22 @@
      "file": "lean/MockTheta/N77Q17Shift.lean",
      "line": 380,
      "scope": "**Lemma P386 (1)(a), shift identity, under the text's condition on `N`.** For `H_a` and for `H̃_a`, on every decoupled V-shaped contour `Γ_{γ_L,γ_R}` with both rays admissible inside the parameter box of `n77_q10_Par`: `e^{t/8}∫H = Σ_{n<N}(−z^{−n−1})τ_n + z^{−N}e^{t/8}∫H·D_N` for every `N` with `(N − ½)|t| cos γ_L < π cos α_L` and `(N − ½)|t| cos γ_R < π cos α_R`. Scope: `|x| ≤ min(x₀, 1/4)` as in `n77_q11_P386_shift` (which it supersedes); the `ψ₀*` versions (`H^{(0)}_{1/2}`, `H̃^{(0)}_{1/2}`) are not covered. [formalises: v280 Lemma P386 (1a, the shift identity for H and H̃)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q18_P386_twoc",
+     "part": "2c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q18L.lean",
+     "line": 169,
+     "scope": "**v280 Lemma P386 (2)(c)**: for `95° < ε₁`, `ε₂ < 175°`, `0 < α₂ < α₁ < 89°`, `r_c > 0` there are `C_U, x₀ > 0` depending only on `(α₁, ε₁, ε₂)` such that for `0 < |x| ≤ x₀` (`|t| = 2π|x|`), `ε = arg x ∈ [ε₁, ε₂]` with `γ₁ = ε − α₁ ∈ (0°, 88°)`, `α₂ < γ₂ = ε − α₂ < 88°`, every real `a` and every `s` with `w = its` on `L₁ ∪ L₂` (indeed on the whole swept region `W_L`): `|H_a(s)| ≤ C_U exp((Re(ie^{−iε}G(w)) + 2πa Re(we^{−iε}))/|t|)`, `G(w) = −w²/2 + Li₂(−e^w) + π²/12`. Scope: the exponent is `n77_q9_psiL ε a w`; `L₁ ∪ L₂` is the set `w = −c r_cE(α₁) − uE(α₂)` with `c ∈ [0, 1]`, `u ≥ 0`, `u = 0 ∨ c = 1`; the bound is proved for all `(c, u)`. [formalises: v280 Lemma P386 (2c)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q18_P386_twob",
+     "part": "2b when also (N − ½)|t||cos ε| < π",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q18L.lean",
+     "line": 730,
+     "scope": "**v280 Lemma P386 (2)(b)**, with the extra condition `(N − ½)|t||cos ε| < π` for the shift identity: for `95° < ε₁ ≤ ε₂ < 175°`, `0 < α₂ < α₁ < 89°`, `r_c > 0` there is `x₀ > 0` such that for `0 < |x| ≤ x₀`, `ε = arg x ∈ [ε₁, ε₂]` with `γ₁ = ε − α₁ ∈ (0°, 88°)`, `α₂ < γ₂ = ε − α₂ < 88°`, every straight right ray `Γ_{γ_R}` with `|α_R|, |γ_R| ≤ 89°`, `α_R < γ_R`, and every real `a`: `∫_{Γ_L^{bent} ∪ Γ_{γ_R}} = ∫_{Γ_{γ₂,γ_R}}` for `H_a` and `H^{(0)}_{1/2} = H_{1/2}e^{w}`; for every `N` with `(N − ½)|t| cos γ₁ < π cos α₁`, `(N − ½)|t| cos γ_R < π cos α_R` and `(N − ½)|t||cos ε| < π` the shift identity of (1)(a) holds on `Γ_L^{bent} ∪ Γ_{γ_R}` for `H_a` and `H^{(0)}_{1/2}`; and for `N|t| ≤ c₁` every segment `[0, ω_j]`, `w ∈ Γ_L^{bent}`, stays at distance `≥ π cos α₁ − c₁` from `iπ(2ℤ + 1)`. Scope: the bent integral is `n77_q18_IBL` (right half of `Γ_{δ_R}` minus the outward integral over `L₁ ∪ L₂`), the V-integral `n77_q10_IV`; `|x| ≤ 1/4`; the extra condition `(N − ½)|t||cos ε| < π` (not in the text) keeps the poles `iπ(2m + 1) − t(j + ½)` of `D_N` off the swept region, where `H_a` vanishes (true for `N|t| ≤ c₁ < 3`, the case used in Lemma P387 and Theorem 316). [formalises: v280 Lemma P386 (2b when also (N − ½)|t||cos ε| < π)]"
     },
     {
      "name": "MockTheta.N77.n77_q18_P386_psi0",
