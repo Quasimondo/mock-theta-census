@@ -35420,7 +35420,8 @@
    "label": "P411",
    "status": "partial",
    "parts": {
-    "1, given Cohen 1988 symmetry": "proved"
+    "1, given Cohen 1988 symmetry": "proved",
+    "3, given Cohen 1988 symmetry": "proved"
    },
    "decls": [
     {
@@ -35430,6 +35431,14 @@
      "file": "lean/MockTheta/N77AK3P411.lean",
      "line": 429,
      "scope": "**Lemma P411 (1)** (given Cohen's symmetry): `H_{W₂}` is holomorphic on `ℂ ∖ (−∞, 0]` (in particular across `iℝ_{>0}`), and on every sector `|arg z| ≤ π − δ`, `H_{W₂}(z) = Σ_{m<N} f̂_m(πi/z)^m + O(|z|^{−N})` for `|z| ≥ 1/2`, every `N`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak4_P411_three",
+     "part": "3, given Cohen 1988 symmetry",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK4LValues.lean",
+     "line": 259,
+     "scope": "**Lemma P411 (3)** (given Cohen's symmetry): for every `k ≥ 0`, `L_odd(2k + 1) = π^{4k+2}/(√2·12^{2k+1}(2k)!)·f̂_{2k}` and `L_even(2k + 2) = −π^{4k+4}/(√2·12^{2k+2}(2k+1)!)·f̂_{2k+1}`; and the large-order law `|f̂_m − (−1)^m√2·m!(12/π²)^{m+1}| ≤ 529·L_{|T|}(3)·23^{−m}·|(−1)^m√2·m!(12/π²)^{m+1}|`, `m ≥ 2`."
     }
    ]
   },
