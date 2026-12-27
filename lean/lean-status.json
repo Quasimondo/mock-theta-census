@@ -34542,6 +34542,42 @@
      "scope": "**v286 Theorem 332**, given the Andrews–Garvan identities for `χ₀`, `χ₁` inside the disc: parts (1)–(4) together. Scope: `0 < ‖q‖ < 1`; the two identities are hypotheses (used only in part (4) inside the disc). [formalises: v286 Theorem 332 (given Andrews-Garvan identities)]"
     }
    ]
+  },
+  {
+   "id": "Lemma P407",
+   "v": 287,
+   "kind": "Lemma",
+   "label": "P407",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac2_lemmaP407",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2P407.lean",
+     "line": 349,
+     "scope": "**v287 Lemma P407**: `D(N) = 1`, `C₁(N) = 1`, `C₂(N) = q^N`, `C₀(N) = q^N` for all `N ≥ 0`, over every commutative ring (`gz` is the Gaussian binomial, `0` outside `0 ≤ r ≤ M`). Scope: proved by q-Pascal recurrences that need no `q⁻¹` (the text replaces `q` by `q⁻¹` in v286 Lemma P404 (1); the recurrences used are the reversed ones), so v286 P404 is not used. [formalises: v287 Lemma P407]"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 334",
+   "v": 287,
+   "kind": "Theorem",
+   "label": "334",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem334",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T334.lean",
+     "line": 612,
+     "scope": "**v287 Theorem 334**: for `0 < ‖q‖ < 1` the defining series of Ramanujan's seventh-order functions converge at `1/q`, and `𝓕₀(1/q) = −Φ₁^{(7)}(q)`, `𝓕₁(1/q) = −Φ₂^{(7)}(q)`, `𝓕₂(1/q) = −qΦ₃^{(7)}(q)`. Scope: `q ≠ 0` (needed for `1/q`); `Φ_j^{(7)}` are the series of the notation, with the characters written out mod 84 (`n77_ac2_chi71`, …). [formalises: v287 Theorem 334]"
+    }
+   ]
   }
  ]
 }
