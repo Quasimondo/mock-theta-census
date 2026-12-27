@@ -1230,6 +1230,13 @@ RogersRamanujan, never `MockTheta`.
   `periodicL_odd_eq_zero`), applied to `f(z) = e^{z²}erfc(√(2/π)z)` (`erfcGauss`):
   `Σσ_k e^{t(k+1)²}erfc(√(2t/π)(k+1)) = Σ_{j<K}L(−2j, σ)tʲ/j! + O(t^K)`
   (`periodic_erfc_expansion`).
+- `PeriodRationalFricke.lean`: the level-2 (Fricke) version: from `G_k(w) = Ψ_k(w) +
+  w⁻¹Σ_j N_{kj}G_j(−1/w)` with `G_k(w + √2) = d_kG_k(w)`, decay, `N² = 1` and a sector bound for
+  `Ψ`, `G` has limits inside every double cone at every point `√2·x`, `x ∈ ℚ`
+  (`ntlim_rational_fricke`); scaling of cone limits (`NTP.comp_mul`), sector bound ⇒ cone limit
+  (`hasNTLimit_zero_of_sector`).
+- `MaassFPlusDecay.lean`: `|F⁺_k(z)| ≤ Ce^{−2πδ_k Im z}` for `Im z ≥ 1` and the same for `F⁻`
+  (`norm_maassFPlus_le_exp`, `norm_maassFMinus_le_exp`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
