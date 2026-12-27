@@ -1242,6 +1242,11 @@ RogersRamanujan, never `MockTheta`.
   `Re w > 0` (`maass_period_eq_integral`), via the Mellin convolution theorem (`lineInt_mellin_mul`),
   `∫₀^∞ u^{2a−1}(1 + u²)^{−(a+b)}du = B(a, b)/2` (`integral_Ioi_cpow_one_add_sq`) and holomorphy of
   `∫₀^∞ w^m(t² + w²)^{−a}ψ(t)dt` (`differentiableOn_integral_sq_add_sq`).
+- `BinomialRemainder.lean`: the alternating remainder bound
+  `|(1 + w)^{−a} − Σ_{k<K}(−1)^k((a)_k/k!)w^k| ≤ ((a)_K/K!)w^K` for `a > 0`, `w ≥ 0`
+  (`abs_binRem_le`), with `(1/2)_k/k! = (2k)!/(4^k k!²)` (`binR_half`); `K₀` is real and
+  nonnegative on `(0, ∞)` (`besselK_zero_ofReal`) and `∫₀^∞ t^{2k+1}K₀(at)dt = 4^k k!²/a^{2k+2}`
+  (`integral_rpow_besselKZero`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

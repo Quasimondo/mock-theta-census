@@ -35430,7 +35430,9 @@
    "status": "partial",
    "parts": {
     "1, given Cohen 1988 symmetry": "proved",
-    "3, given Cohen 1988 symmetry": "proved"
+    "2, given Cohen 1988 symmetry": "proved",
+    "3, given Cohen 1988 symmetry": "proved",
+    "given Cohen 1988 symmetry": "proved"
    },
    "decls": [
     {
@@ -35448,6 +35450,22 @@
      "file": "lean/MockTheta/N77AK4LValues.lean",
      "line": 259,
      "scope": "**Lemma P411 (3)** (given Cohen's symmetry): for every `k ≥ 0`, `L_odd(2k + 1) = π^{4k+2}/(√2·12^{2k+1}(2k)!)·f̂_{2k}` and `L_even(2k + 2) = −π^{4k+4}/(√2·12^{2k+2}(2k+1)!)·f̂_{2k+1}`; and the large-order law `|f̂_m − (−1)^m√2·m!(12/π²)^{m+1}| ≤ 529·L_{|T|}(3)·23^{−m}·|(−1)^m√2·m!(12/π²)^{m+1}|`, `m ≥ 2`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak4_P411_two",
+     "part": "2, given Cohen 1988 symmetry",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK4P411.lean",
+     "line": 547,
+     "scope": "**Lemma P411 (2)** (given Cohen's symmetry): for every real `x > 0` and every `K ≥ 1`, `|H_{W₂}(x) − f̂_{2K}(πi/x)| ≤ B_K(x) = √2(2K)!(12/(πx))^{2K}(12/π²)(L_{|T|}(2K+1) + 12(2K+1)/(πx)·L_{|T|}(2K+2))`; for the odd truncation `J = 2K + 1` the same bound holds with `2K` replaced by `J`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak4_P411",
+     "part": "given Cohen 1988 symmetry",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK4P411.lean",
+     "line": 565,
+     "scope": "**Lemma P411** (given Cohen's symmetry), parts (1)–(3): analytic continuation and the expansion `H_{W₂}(z) ~ f̂(πi/z)`, the explicit Gevrey-1 bound, and the critical `L`-values with the large-order law of `f̂_m`."
     }
    ]
   },
