@@ -1155,6 +1155,20 @@ What depends on it: the novelty wording of v287 §0 item 3 and Corollary 156. If
 
 **What this means for v287 (for Fable):** Theorem 334 needs the citation Hikami 2005, Proposition 9; the proof can stay as an independent one. Corollary 156 should credit Hikami (5.10), (5.12) and §8 for the identification, and restrict "first" to the project's families or drop it. §0 item 3 should not present the 1/q values as new.
 
+### L20 — (27 Dec 2026, Opus; from the check of v288). Are the modular sum 𝒞₁ + 𝒞₂ or the difference g₂,₂(w; 1/q) − g₂,₁(w; 1/q) printed?
+
+Our statements: `docs/addendum-v288.md` (checked, `psi_star/v288/check_v288_opus.py`).
+(a) Lemma P409 (2): with 𝒞₁(q) = Σ q^{n(n−1)/2}(−q;q)_n²/(−q³;q³)_n and 𝒞₂(q) = Σ q^{n(n−1)/2}(q²;q²)_n/(q³;q³)_n (the two census hits through g₂, `docs/formulas.md` §7), 𝒞₁ + 𝒞₂ = 2 + 2(−q;q)∞(q²;q²)∞³/((q;q)∞(q⁶;q⁶)∞); more generally H(x;q) + H(−x;q) = 2 + 2(−q;q)∞(q²;q²)∞²/((q;q)∞(x²q², q²/x²; q²)∞).
+(b) Lemma P408 (2): g₂,₂(w; 1/q) − g₂,₁(w; 1/q) = (−q;q)∞/((w, q/w; q)∞), in the notation of Bringmann–Folsom–Rhoades (arXiv:1109.6560, local), Theorems 4.1–4.2.
+(c) Theorem 335 (2): the values of 𝒞₁, 𝒞₂ at 1/q as false theta series plus a product term.
+
+Questions:
+1. Is (b), or an equivalent comparison of the two outside formulas of BFR Theorem 4.2, in BFR (the Remark after Theorem 4.2) or in later papers citing it (for example on the overpartition rank function at 1/q)? Give the place.
+2. Are (a) or (c), or the series 𝒞₁, 𝒞₂ themselves, in Gordon–McIntosh's survey, in McIntosh's papers on second-order mock theta functions (g₂ and its Appell–Lerch form, which v288 Lemma P409 (1) attributes to McIntosh), or in the literature on the overpartition rank? Give the place, and confirm the attribution of P409 (1).
+3. Is the cubic theta identity of Theorem 335 (3), (3ϑ₄(q⁹) − ϑ₄(q))/2 = (q²;q²)∞(−q;q³)∞(−q²;q³)∞, attributed correctly to Ramanujan, and where is it (Berndt, *Ramanujan's Notebooks* III, chapter on cubic theta functions)?
+
+What depends on it: the wording of v288 (no novelty is claimed there; the references would be added).
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.

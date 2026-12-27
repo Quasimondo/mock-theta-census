@@ -17,3 +17,7 @@ Verification scripts for [`docs/addendum-v288.md`](../../docs/addendum-v288.md) 
 ```bash
 python psi_star/v288/verify_g2_census_outside.py | tee psi_star/v288/run_log.txt
 ```
+
+## Independent check
+
+Claude Opus 5.5, 27 Dec 2026: `check_v288_opus.py` (own code, nothing imported from `verify_g2_census_outside.py`; Zwegers' μ, ϑ, R from his general definitions; python-flint exact series to q²²⁰, mpmath at 35 digits), log `run_log_check_opus.txt`, 18 checks, all pass, 23 s. Every series is summed directly at the point, including at |q| > 1. No gap. Correction: in Corollary 157 (2) the outside prefactor of 𝒞₂ at q → −1 decays like e^{−5π²/(72t)}, not e^{−π²/(9t)}; the conclusion stands. Literature filed as L20.
