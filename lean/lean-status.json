@@ -33580,6 +33580,26 @@
      "scope": "**v282 Theorem 323.** Parts (1), (2), (3) together."
     }
    ]
+  },
+  {
+   "id": "Theorem 324",
+   "v": 282,
+   "kind": "Theorem",
+   "label": "324",
+   "status": "partial",
+   "parts": {
+    "bridge identities": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_u3_bridges",
+     "part": "bridge identities",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U3Bridge.lean",
+     "line": 152,
+     "scope": "**v282 Theorem 324, the Bajpai bridge identities.** For `0 < |q| < 1`: `ϑ₃(0, q)G(−q) − ϑ₄(0, q)G(q) = 2qψ(q²)H(q⁴)` and `ϑ₃(0, q)H(−q) + ϑ₄(0, q)H(q) = 2ψ(q²)G(q⁴)`."
+    }
+   ]
   }
  ]
 }
