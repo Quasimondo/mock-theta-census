@@ -32524,6 +32524,55 @@
    ]
   },
   {
+   "id": "Lemma P386",
+   "v": 280,
+   "kind": "Lemma",
+   "label": "P386",
+   "status": "partial",
+   "parts": {
+    "2a": "proved",
+    "3a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_q9_geo_left",
+     "part": "2a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q9Geo.lean",
+     "line": 55,
+     "scope": "**v280 Lemma P386 (2)(a)**: on the one-bend left contour `L₁ ∪ L₂ ∖ {0}` (`L₁: w = −ρe^{iα₁}`, `0 < ρ ≤ r_c`; `L₂: w = −r_c e^{iα₁} − ue^{iα₂}`, `u ≥ 0`), with `0 < α₂ < α₁ < 89°`, `γ₁ = ε − α₁ ∈ (0°, 88°)`, `α₂ < γ₂ = ε − α₂ < 88°`: `Re w < 0`; `σ = we^{−iε}` (a positive multiple of `s`) has `Re σ < 0` and `−σ` lies in the sector `−max(γ₁, γ₂) ≤ arg ≤ 0`; and `Im(we^{−iα₁}) ≥ 0`. Scope: angles in radians; the sector claim `|arg(−s)| ≤ max(γ₁, γ₂)` is stated as the two inequalities `Im σ ≥ 0`, `Im(σe^{iγ_m}) ≤ 0` (`γ_m = max(γ₁, γ₂)`). [formalises: v280 Lemma P386 (2a)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q9_geo_right",
+     "part": "3a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q9Geo.lean",
+     "line": 124,
+     "scope": "**v280 Lemma P386 (3)(a)**: on the one-bend right contour `R₁ ∪ R₂ ∖ {0}` (`R₁: w = ρe^{i(ε−γ₀)}`, `0 < ρ ≤ r_c`; `R₂: w = r_c e^{i(ε−γ₀)} + ue^{iψ_R}`, `u ≥ 0`), with `0 < γ₀ < 88.5°` and `cos(ψ_R − ε) ≥ c_s > 0`: `σ = we^{−iε}` (a positive multiple of `s`) has `Re σ > 0` and lies in the sector between the arguments `−γ₀` and `ψ_R − ε`, so that `|arg s| ≤ max(γ₀, arccos c_s)`. Scope: angles in radians, `ψ_R − ε ∈ (−π/2, π/2)` in place of `cos(ψ_R − ε) ≥ c_s > 0`; the sector is stated as `Im(σe^{iγ₀}) ≥ 0` and `Im(σe^{−i(ψ_R−ε)}) ≤ 0` when `−γ₀ ≤ ψ_R − ε` (as on all blocks of Lemma P387), and the bound `|arg σ| ≤ max(γ₀, |ψ_R − ε|)` follows. [formalises: v280 Lemma P386 (3a)]"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P387",
+   "v": 280,
+   "kind": "Lemma",
+   "label": "P387",
+   "status": "partial",
+   "parts": {
+    "the descent inequalities on all 12 patches": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_q9_P387_descent",
+     "part": "the descent inequalities on all 12 patches",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q9Pt.lean",
+     "line": 494,
+     "scope": "**v280 Lemma P387, the certified descent inequalities.** On each of the 12 patches `J-half`, `JI-half`, `J-1`–`J-6`, `JI-1`–`JI-4` (with their `a`-ranges, `ε`-sectors and `κ`), for every `(a, ε)` there are a left contour (a straight admissible ray with `ψ⁻ ≤ −κρ`, or on `J-half` the one-bend contour `L₁ ∪ L₂` with `ψ_L ≤ −κ|w|`) and a right contour (a straight admissible ray with `ψ⁺ ≤ −κρ`, or on the `J − I` patches the one-bend contour `R₁ ∪ R₂` with `ψ_L`, resp. `ψ_R` beyond `u_c`, `≤ −κ|w|`), from `w = 0` to `∞`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P388",
    "v": 281,
    "kind": "Lemma",
