@@ -32643,9 +32643,18 @@
    "parts": {
     "1, given Lemma P391": "proved",
     "2, given Lemma P391 and C ≠ 0": "proved",
+    "given Lemma P391 and C ≠ 0": "proved",
     "given Lemma P391 and C ≠ 0, real t in 3": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_r10_T322_sec",
+     "part": "given Lemma P391 and C ≠ 0",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R10K1.lean",
+     "line": 360,
+     "scope": "**v281 Theorem 322 given Lemma P391, with (3) on the whole sector.** As `n77_r10_T322`, but the `G(+1)` law of (3) holds for complex `t` with `|arg t| ≤ 45°` (`n77_r10_T322_three_plus_sec`)."
+    },
     {
      "name": "MockTheta.N77.n77_r10_T322_one",
      "part": "1, given Lemma P391",

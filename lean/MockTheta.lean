@@ -2851,3 +2851,4 @@ public import MockTheta.N77R10Exp
 public import MockTheta.N77R10Beta
 public import MockTheta.N77R10Thm318
 public import MockTheta.N77R10T322
+public import MockTheta.N77R10K1

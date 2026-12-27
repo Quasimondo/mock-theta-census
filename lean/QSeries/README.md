@@ -1088,6 +1088,9 @@ RogersRamanujan, never `MockTheta`.
   summation `‖Σ_j χ(j)e^{−f(j)t}‖ ≤ B‖t‖/Re t` for partial sums of `χ` bounded by `B` and `f`
   nondecreasing (`norm_tsum_mul_cexp_le`); antiperiodic `χ(j + m) = −χ(j)` have partial sums
   `≤ 2m` (`norm_sum_range_le_of_antiperiodic`).
+- `CuspAsy.lean`: `CuspAsy f K m x`, i.e. `K > 0` and `f(t) = K·(t^{1/2})^m·e^{x/t}(1 + O(|t|))`
+  for `Re t > 0` (`OnePlusO`); closed under products, inverses, quotients, powers, positive
+  multiples and sums with the same `(m, x)` (`CuspAsy.add`: the constants add, no cancellation).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
