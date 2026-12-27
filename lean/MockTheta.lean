@@ -2984,3 +2984,11 @@ public import MockTheta.N77Q17T317
 public import MockTheta.N77Q17Shift
 public import MockTheta.N77Q18V
 public import MockTheta.N77Q18L
+public import MockTheta.N77S17Head
+public import MockTheta.N77S17C
+public import MockTheta.N77S17Bulk
+public import MockTheta.N77S17Mid
+public import MockTheta.N77S17MidB
+public import MockTheta.N77S17T321
+public import MockTheta.N77S17T321B
+public import MockTheta.N77S17Lim

@@ -33282,6 +33282,24 @@
    ]
   },
   {
+   "id": "Theorem 321",
+   "v": 281,
+   "kind": "Theorem",
+   "label": "321",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_s17_T321",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77S17T321B.lean",
+     "line": 102,
+     "scope": "**v281 Theorem 321.** Let `π/30 ≤ ε₀` (`6°`) and `ε_max < π/2`; write `t = −2πix`, `p = −e^{πix}` (`k = 2`), `𝔄_±` (`n74_d_A`) and `exp(−i·Cl₂/t)` (`n74_d_fC`). (1) For `ε = ±1` there are `K`, `r₀` such that for `ε₀ ≤ arg x ≤ ε_max`, `0 < |x| ≤ r₀`, `G(ε) = 𝔄_ε exp(−i·Cl₂/t)(1 + u)` with `|u| ≤ K|t|`. (2) There are `g₋`, `g₊` with `g(t) = 1 + O(|t|)` uniformly on every sector `κ|t| ≤ Re t` (`OnePlusO`) such that, with the same `u` as in (1), `G′(−1) = 𝔄₋ exp(−i·Cl₂/t)(1 + u) + 4 e^{π²/(12t)} g₋(t)` and `G′(+1) = 𝔄₊ exp(−i·Cl₂/t)(1 + u) − 4√(2π/(7t)) sin(3π/7) e^{5π²/(84t)} g₊(t)` (principal square root); on `ε₀ ≤ arg x` one has `Re t ≥ sin ε₀·|t|`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 322",
    "v": 281,
    "kind": "Theorem",
