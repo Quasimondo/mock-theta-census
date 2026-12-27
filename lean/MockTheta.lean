@@ -3117,3 +3117,8 @@ public import MockTheta.N77AF2Line
 public import MockTheta.N77AF2Rot
 public import MockTheta.N77AF2Khol
 public import MockTheta.N77AF2P412c
+public import MockTheta.N77AG1Frame
+public import MockTheta.N77AG1SecI
+public import MockTheta.N77AG1OneK
+public import MockTheta.N77AG1One
+public import MockTheta.N77AG1T243
