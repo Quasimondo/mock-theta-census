@@ -32652,6 +32652,8 @@
     "2a": "proved",
     "2b": "proved",
     "2c": "proved",
+    "3a on 25° ≤ ε ≤ 45°": "proved",
+    "3b": "proved",
     "3c": "proved"
    },
    "decls": [
@@ -32726,6 +32728,22 @@
      "file": "lean/MockTheta/N77S12Def2.lean",
      "line": 275,
      "scope": "**v281 Lemma P389 (2)** (pure-paper contours for `N_c` on `[25°, ε_max]`): for `0 < ε_max < 90°`: (deformation) for `25° ≤ arg x ≤ ε_max`, `0 < |x| ≤ min(¼, ½cos ε_max)` and every real `c`, deforming `v120`'s `Λ` to `Λ_L ∪ Λ_R` gives `e^{A − iπ/2 − π²/t}N_c = (2πb)⁻¹K(T₁ + T₂ + T₃)` with `T₁ = ∫_{L″}E₀`, `T₂ = −∫_{Λ_L}E₀ξ²/(1 + ξ²)`, `T₃ = ∫_{Λ_R}E₀/(1 + ξ²)`; (a) the descent on `L″`; (b) the bounds on `Λ_L`; (c) the bounds on `Λ_R` (as `n77_s11_P389_2a`, `n77_s11_P389_2b`, `n77_s11_P389_2c`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_s13_P389_3a",
+     "part": "3a on 25° ≤ ε ≤ 45°",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S13D.lean",
+     "line": 259,
+     "scope": "**v281 Lemma P389 (3a)** on `25° ≤ ε ≤ 45°`: there are `C, r₀ > 0` such that for `5π/36 ≤ arg x ≤ π/4`, `0 < |x| ≤ r₀` and all real `0 ≤ r ≤ a₁(ε)/ρ` (`ρ = 2π|x|`, `a₁(ε) = π/(2cos ε)`): `|M_{−r/2}| + |N_{−r/2}| ≤ C·exp(Cl₂(π/3)cos ε/ρ)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s13_P389_3b",
+     "part": "3b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S13D.lean",
+     "line": 374,
+     "scope": "**v281 Lemma P389 (3b)**: for `0 < ε_max < 90°` there are `C, r₀ > 0` such that for `45° < arg x ≤ ε_max`, `0 < |x| ≤ r₀` and all real `r ≥ 0` (`ρ = 2π|x|`, `a = rρ`): `|M_{−r/2}| + |N_{−r/2}| ≤ Cρ^{−1/2}(1 + a)·exp(Cl₂(π/3)cos ε/ρ)· exp(max(0, −2Cl₂(π/3)cos ε + sin ε·g(a/sin ε))/ρ)`, `g(u) = sup_{y ≥ 0}(uy/2 − I₂(y))`."
     }
    ],
    "parts_stated": [
