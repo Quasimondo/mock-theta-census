@@ -35326,6 +35326,26 @@
    ]
   },
   {
+   "id": "Lemma P410",
+   "v": 289,
+   "kind": "Lemma",
+   "label": "P410",
+   "status": "partial",
+   "parts": {
+    "2 without the integral formula, given Cohen 1988 symmetry": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ak2_P410_two",
+     "part": "2 without the integral formula, given Cohen 1988 symmetry",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK2Maass.lean",
+     "line": 293,
+     "scope": "**The Fricke law** `f(−1/(2z)) + √2z·f(−z) = H_{W₂}(z)` off the real axis, with `H_{W₂}` holomorphic on `ℂ ∖ (−∞, 0]` (in particular across `iℝ_{>0}` and on `ℝ_{>0}`)."
+    }
+   ]
+  },
+  {
    "id": "Theorem 337",
    "v": 289,
    "kind": "Theorem",
