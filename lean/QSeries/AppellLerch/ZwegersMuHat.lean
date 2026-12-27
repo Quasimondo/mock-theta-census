@@ -12,6 +12,7 @@ For Zwegers' completed Appell–Lerch function `μ̂ = zwMuHat` (`μ̂ = μ + (i
 * `zwMuHat_add_one`: `μ̂(u + 1, v) = −μ̂(u, v)`;
 * `zwMuHat_add_tau`: `μ̂(u + τ, v) = −e^{2πi(u−v)+πiτ}μ̂(u, v)` (for `u`, `v` off the lattice
   `ℤ + τℤ`);
+* `zwMuHat_add_one_right`: `μ̂(u, v + 1) = −μ̂(u, v)` (and `zwMu_add_one_right`);
 * `zwMuHat_T`: `μ̂(u, v; τ + 1) = e^{−πi/4}μ̂(u, v; τ)`;
 * `zwMuHat_S`: `μ̂(u/τ, v/τ; −1/τ) = −s·e^{−πi(u−v)²/τ}·μ̂(u, v; τ)` (for `u`, `v` off the
   lattice).
@@ -45,6 +46,25 @@ theorem zwMuHat_add_tau {u v τ : ℂ} (hτ : 0 < τ.im) (hu : ZwOff τ u) (hv :
   rw [zwMuHat, zwMuHat, zwMu_add_tau hτ hu hv, show u + τ - v = u - v + τ by ring]
   set F := cexp (2 * π * I * (u - v) + π * I * τ)
   linear_combination (I / 2 * F) * hR - (I / 2 * zwR (u - v + τ) τ) * hF + I * he
+
+/-- `μ(u, v + 1) = −μ(u, v)`. -/
+theorem zwMu_add_one_right (u v τ : ℂ) : zwMu u (v + 1) τ = -zwMu u v τ := by
+  have h : ∀ n : ℤ, cexp (π * I * ((n : ℂ) ^ 2 + n) * τ + 2 * π * I * n * (v + 1)) =
+      cexp (π * I * ((n : ℂ) ^ 2 + n) * τ + 2 * π * I * n * v) := by
+    intro n
+    rw [show π * I * ((n : ℂ) ^ 2 + n) * τ + 2 * π * I * n * (v + 1) =
+      (π * I * ((n : ℂ) ^ 2 + n) * τ + 2 * π * I * n * v) + n * (2 * π * I) by ring,
+      Complex.exp_add, Complex.exp_int_mul_two_pi_mul_I, mul_one]
+  simp only [zwMu, zwTheta_add_one, h]
+  rw [div_neg]
+  ring
+
+/-- `μ̂(u, v + 1) = −μ̂(u, v)`. -/
+theorem zwMuHat_add_one_right (u v τ : ℂ) : zwMuHat u (v + 1) τ = -zwMuHat u v τ := by
+  have h := zwR_add_one (u - v - 1) τ
+  rw [sub_add_cancel] at h
+  rw [zwMuHat, zwMuHat, zwMu_add_one_right, show u - (v + 1) = u - v - 1 by ring]
+  linear_combination (I / 2) * h
 
 /-- **Theorem 1.11**, `T`: `μ̂(u, v; τ + 1) = e^{−πi/4}μ̂(u, v; τ)`. -/
 theorem zwMuHat_T (u v τ : ℂ) : zwMuHat u v (τ + 1) = cexp (-(π * I / 4)) * zwMuHat u v τ := by
