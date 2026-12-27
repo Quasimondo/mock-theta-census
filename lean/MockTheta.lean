@@ -2893,3 +2893,9 @@ public import MockTheta.N77Q9Pt
 public import MockTheta.N77Q9Geo
 public import MockTheta.N77S11A
 public import MockTheta.N77S11B
+public import MockTheta.N77Q10Rot
+public import MockTheta.N77Q10Blk
+public import MockTheta.N77Q10Gev
+public import MockTheta.N77Q10Sec
+public import MockTheta.N77Q10J
+public import MockTheta.N77Q10T316J

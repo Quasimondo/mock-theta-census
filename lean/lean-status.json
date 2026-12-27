@@ -32573,6 +32573,26 @@
    ]
   },
   {
+   "id": "Theorem 316",
+   "v": 280,
+   "kind": "Theorem",
+   "label": "316",
+   "status": "partial",
+   "parts": {
+    "2 on the patches J-1 to J-6": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_q10_thm316_two_J",
+     "part": "2 on the patches J-1 to J-6",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q10T316J.lean",
+     "line": 31,
+     "scope": "**v280 Theorem 316 (2) on the patches `J-1`–`J-6`**: on each patch (`J-1`: `a ∈ [0.05, 0.12]`, directions `[−169°, −138°]`; `J-2`: `[0.10, 0.22]`, `[−167°, −102°]`; `J-3`: `[0.20, 0.40]`, `[−164°, −66°]`; `J-4`: `[0.35, 0.68]`, `[−156°, −42°]`; `J-5`: `[0.64, 0.88]`, `[−128°, −26°]`; `J-6`: `[0.85, 1]`, `[−84°, −18°]`) there are uniform `A, σ, R > 0` such that for every `a` the Borel transform `B` of `Σ c_k(z)tᵏ` (`z = e^{2πia}`) continues holomorphically to the strips of width `1/σ` around the rays of the direction interval, with the exponential bound of Nevanlinna–Sokal on narrower strips, `F(a; t) = 𝒮_{θ₀}[B](t)` on `C_R(θ₀)` for every direction `θ₀` of the interval, and `iPe^{−πia}J(a/b) = 𝒮_{θ₀}[B](t)` at real `0 < 2πx < R cos(θ₀ + 90°)`. Scope: `F(a; ·) = n77_q10_Fp` (the integral over a straight block of the patch, uniquely the continuation of `iPe^{−πia}J(a/b)` from the real axis by `n77_q10_T307FJ1` etc.); the Schwarz reflection at `a = 1` and the patches `JI-1`–`JI-4` (one-bend contours) are not covered here. [formalises: v280 Theorem 316 (2 on the patches J-1 to J-6)]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P388",
    "v": 281,
    "kind": "Lemma",
