@@ -2900,3 +2900,6 @@ public import MockTheta.N77Q10Sec
 public import MockTheta.N77Q10J
 public import MockTheta.N77Q10T316J
 public import MockTheta.N77Q10P386
+public import MockTheta.N77S11C
+public import MockTheta.N77S11D
+public import MockTheta.N77S11E

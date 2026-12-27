@@ -32635,9 +32635,13 @@
    "label": "P389",
    "status": "partial",
    "parts": {
+    "1": "proved",
     "1a": "proved",
     "1b": "proved",
     "1c": "proved",
+    "2a": "proved",
+    "2b": "proved",
+    "2c": "proved",
     "3c": "proved"
    },
    "decls": [
@@ -32670,8 +32674,40 @@
      "part": "1b",
      "status": "proved",
      "file": "lean/MockTheta/N77S11B.lean",
-     "line": 261,
+     "line": 288,
      "scope": "**Lemma P389 (1b)**: for `0 < ε_max < 90°` there are `C`, `r₀ > 0` such that for `0 < arg x ≤ ε_max`, `0 < |x| ≤ r₀` (`t = −2πix`, `P(w) = Φ_b(w/(2πb))`): on `Γ₋ = {r + 2πi/3 : r ≤ 0}`, `P(w) = exp(−Li₂(−e^w)/t)(1 + O(|t|))`, i.e. `|P(w) − exp(−Li₂(−e^w)/t)| ≤ C|t||exp(−Li₂(−e^w)/t)|`; on `Γ₊ = {2πi/3 + se^{iπ/4} : s ≥ 0}`, `|P(w)| ≤ Ce^{Cs}|exp((w²/2 + π²/6 + Li₂(−e^{−w}))/t)|`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s11_P389_2a",
+     "part": "2a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S11C.lean",
+     "line": 148,
+     "scope": "**v281 Lemma P389 (2a)**: on `L''`, `E_ε(v) − E_ε(v₋) ≤ −0.04 cos ε·min(ℓ², ℓ)`, `ℓ` the arclength from `v₋ = −2πi/3` along `L''`: on the imaginary axis `v = iη`, `−π ≤ η ≤ 2π/3`, `ℓ = |η + 2π/3|`; on the ray `v = r + 2πi/3`, `r ≤ 0`, `ℓ = 4π/3 + |r|`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s11_P389_2b",
+     "part": "2b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S11C.lean",
+     "line": 403,
+     "scope": "**v281 Lemma P389 (2b)**: for `25° ≤ arg x ≤ ε_max < 90°`, `0 < |x| ≤ r₀`, on `Λ_L = {−i(π + s) : 0 ≤ s ≤ π} ∪ {−r − 2πi : r ≥ 0}`, with `ξ² = e^{(v + iπ)/x}`, `t = −2πix`, `ε = arg x`, `E_tot(v) = E_ε(V(v)) + |t|·log|ξ²|`: `|1 + ξ²| ≥ ½` on both pieces; `|Φ_b(v)| ≤ C|exp(−Li₂(−e^v)/t)|` (on all of `Re v ≤ 0`, `−2π ≤ Im v ≤ −π`); `E_tot(−i(π + s)) = (π²/12)sin ε − πs·sin ε − Cl₂(s)cos ε ≤ E_ε(v₋) − Cl₂(π/3)cos ε − πs·sin ε`; `E_tot(−r − 2πi) ≤ −πr·cos ε − (11π²/12)sin ε − (r²/4)sin ε`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s11_P389_2c",
+     "part": "2c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S11D.lean",
+     "line": 396,
+     "scope": "**v281 Lemma P389 (2c)**: for `0 < arg x ≤ ε_max < 90°`, `0 < |x| ≤ r₀`, on `Λ_R = {−iπ + se^{iπ/4} : s ≥ 0}`, with `ξ² = e^{(v + iπ)/x}`, `t = −2πix`, `ε = arg x`: `|1 + ξ²| ≥ 0.79|ξ²|`, `|Φ_b(v)| ≤ Ce^{Cs}|exp((v²/2 + π²/6 + Li₂(−e^{−v}))/t)|`, and `E_tot(v) = E_ε(V₊(v)) − |t|log|ξ²| ≤ E_ε(v₋) − 0.13 Cl₂(π/3)cos ε − c₁s`, `c₁ = 0.84`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s11_P389_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S11E.lean",
+     "line": 32,
+     "scope": "**v281 Lemma P389 (1)**: (a) the descent of `E_ε` on `Γ₊` (`20° ≤ ε ≤ 90°`) and `Γ₋` (`0 ≤ ε ≤ 90°`); (b) the `Φ_b` asymptotics on `Γ₋` and bound on `Γ₊` for `0 < arg x ≤ ε_max < 90°`; (c) the bound on `Γ` at `ε = 90°`."
     }
    ],
    "parts_stated": [

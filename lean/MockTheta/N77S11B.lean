@@ -13,7 +13,7 @@ With `P(w) = Φ_b(w/(2πb))` (`n74_f_P`), `t = −2πix`, on the sector `0 < arg
 `|x| ≤ min(¼, ½cos ε_max)`:
 
 * `n77_s11_P_right`: for `Re w ≥ 0`, `Im w ≥ 0` with `Re w ≥ π/3` whenever `Im w ≥ π`,
-  `|P(w)| ≤ e^{(30κ+3)π}e^{1 + Im w}|exp((w²/2 + π²/6 + Li₂(−e^{−w}))/t)|` — the inversion
+  `|P(w)| ≤ e^{(30κ+3)π}e^{π + Im w}|exp((w²/2 + π²/6 + Li₂(−e^{−w}))/t)|` — the inversion
   relation, `N` shifts `P(z − 2πi) = P(z)(1 − aD(z))` with `|aD| ≤ e^{−2π/3} ≤ ½`, and
   v279 Lemma P382 (3)(i) in the strip;
 * `n77_s11_P389_1b` (tagged): on `Γ₋`, `P(w) = exp(−Li₂(−e^w)/t)(1 + O(|t|))` (from v279
@@ -83,13 +83,58 @@ lemma n77_s11_norm_aD_le (hxi : 0 < x.im) (hx0 : x ≠ 0) (h : 2 * ‖x‖ ^ 2 �
   have hpi := Real.pi_pos
   nlinarith
 
+/-- `D(v) ≠ 0` on `Re v ≤ 0`, `Im v ≤ π` (for `Re x, Im x > 0`). -/
+lemma n77_s11_fadD_ne (hxi : 0 < x.im) (hxr : 0 < x.re) {v : ℂ} (hre : v.re ≤ 0)
+    (him : v.im ≤ π) : fadD x v ≠ 0 := by
+  have hx0 : x ≠ 0 := fun h ↦ by rw [h, zero_im] at hxi; exact lt_irrefl _ hxi
+  have hn := norm_pos_iff.2 hx0
+  have hQ := z9_norm_Qt_lt_one hxi
+  rw [n74_f_fadD_eq]
+  refine qPochhammerInf_ne_zero _ hQ fun i h ↦ ?_
+  have hA : ‖n74_f_aD x v‖ ≤ 1 := by
+    rw [n74_f_norm_aD, n74_f_div_re, Real.exp_le_one_iff]
+    apply div_nonpos_of_nonpos_of_nonneg _ (by positivity)
+    simp only [sub_re, sub_im, mul_re, mul_im, ofReal_re, ofReal_im, I_re, I_im, mul_zero,
+      sub_zero, mul_one, add_zero]
+    have : (v.im - π) * x.im ≤ 0 := mul_nonpos_of_nonpos_of_nonneg (by linarith) hxi.le
+    nlinarith
+  rcases Nat.eq_zero_or_pos i with hi | hi
+  · subst hi
+    rw [pow_zero, mul_one] at h
+    -- `|aD| = 1` forces `v = iπ`, where `aD = −1`
+    have h1 := congrArg norm h
+    rw [norm_one, n74_f_norm_aD, n74_f_div_re] at h1
+    have h2 : (v - π * I).re * x.re + (v - π * I).im * x.im = 0 := by
+      have := Real.exp_eq_one_iff _ |>.1 h1
+      rwa [div_eq_zero_iff, or_iff_left (by positivity)] at this
+    simp only [sub_re, sub_im, mul_re, mul_im, ofReal_re, ofReal_im, I_re, I_im, mul_zero,
+      sub_zero, mul_one, add_zero] at h2
+    have hv1 : v.re = 0 := by
+      have : (v.im - π) * x.im ≤ 0 := mul_nonpos_of_nonpos_of_nonneg (by linarith) hxi.le
+      have : v.re * x.re ≤ 0 := mul_nonpos_of_nonpos_of_nonneg hre hxr.le
+      nlinarith
+    have hv2 : v.im = π := by
+      rw [hv1, zero_mul, zero_add] at h2
+      rcases mul_eq_zero.1 h2 with h3 | h3
+      · linarith
+      · linarith
+    have hv : v = π * I := Complex.ext (by simp [hv1]) (by simp [hv2])
+    rw [n74_f_aD, hv, neg_mul, ← Complex.exp_add, show -(π * I / x) + π * I / x = 0 by ring,
+      Complex.exp_zero] at h
+    norm_num at h
+  · have h1 := congrArg norm h
+    rw [norm_mul, norm_pow, norm_one] at h1
+    have : ‖z9_Qt x‖ ^ i < 1 := pow_lt_one₀ (norm_nonneg _) hQ hi.ne'
+    have := mul_le_mul hA this.le (by positivity) zero_le_one
+    nlinarith [norm_nonneg (n74_f_aD x v), pow_nonneg (norm_nonneg (z9_Qt x)) i]
+
 /-- **The bound to the right of the poles** on `0 < arg x ≤ ε_max`:
-`|P(w)| ≤ e^{(30κ+3)π}e^{1 + Im w}|exp((w²/2 + π²/6 + Li₂(−e^{−w}))/t)|` for `Re w ≥ 0`,
-`Im w ≥ 0`, `Re w ≥ π/3` if `Im w ≥ π`. -/
+`|P(w)| ≤ e^{(30κ+3)π}e^{π + Im w}|exp((w²/2 + π²/6 + Li₂(−e^{−w}))/t)|` for `Re w ≥ 0`,
+`Im w ≥ −π`, `Re w ≥ π/3` if `Im w ≥ π`. -/
 theorem n77_s11_P_right {εm : ℝ} (hεm : εm < π / 2) (hx0 : x ≠ 0) (h0 : 0 < arg x)
     (h1 : arg x ≤ εm) (hx : ‖x‖ ≤ min (1 / 4) (Real.cos εm / 2)) {w : ℂ} (hre : 0 ≤ w.re)
-    (him : 0 ≤ w.im) (hfar : π ≤ w.im → π / 3 ≤ w.re) :
-    ‖n74_f_P x w‖ ≤ Real.exp ((30 * n77_p9_kap εm + 3) * π) * Real.exp (1 + w.im) *
+    (him : -π ≤ w.im) (hfar : π ≤ w.im → π / 3 ≤ w.re) :
+    ‖n74_f_P x w‖ ≤ Real.exp ((30 * n77_p9_kap εm + 3) * π) * Real.exp (π + w.im) *
       ‖cexp ((w ^ 2 / 2 + (π : ℂ) ^ 2 / 6 + Li2c (-cexp (-w))) / (-2 * π * I * x))‖ := by
   obtain ⟨hxi, hxr, hx2, harg⟩ := n77_s11_sec hεm hx0 h0 h1 hx
   have hcx := n77_s11_half_lt_inv_re hx0 hx2
@@ -99,11 +144,8 @@ theorem n77_s11_P_right {εm : ℝ} (hεm : εm < π / 2) (hx0 : x ≠ 0) (h0 : 
   by_cases hD : fadD x w = 0
   · rw [n74_f_P_eq hxi, hD, div_zero, norm_zero]; positivity
   set y := w / (2 * π * z9_b x) with hy
-  have hDm : fadD x (-w) ≠ 0 := n74_f_fadD_ne hxi (by
-    simp only [neg_re, neg_im]
-    have : 0 ≤ w.im * x.im := mul_nonneg him hxi.le
-    have : 0 ≤ w.re * x.re := mul_nonneg hre hxr.le
-    nlinarith)
+  have hDm : fadD x (-w) ≠ 0 := n77_s11_fadD_ne hxi hxr (by simp; linarith)
+    (by simp; linarith)
   have hinv := z9_inversion hxi y
   have hy' : -y = (-w) / (2 * π * z9_b x) := by rw [hy]; ring
   have hDy : z9_D x y ≠ 0 := by rw [← n74_f_D, n74_f_D_eq hxi]; exact hD
@@ -113,7 +155,8 @@ theorem n77_s11_P_right {εm : ℝ} (hεm : εm < π / 2) (hx0 : x ≠ 0) (h0 : 
       div_eq_iff (mul_ne_zero hDy hDy'), hinv]
   -- the shift to the strip
   set N : ℕ := ⌊(w.im + π) / (2 * π)⌋₊ with hN
-  have hN1 : (N : ℝ) ≤ (w.im + π) / (2 * π) := Nat.floor_le (by positivity)
+  have hN1 : (N : ℝ) ≤ (w.im + π) / (2 * π) :=
+    Nat.floor_le (div_nonneg (by linarith) (by positivity))
   have hN2 : (w.im + π) / (2 * π) < N + 1 := Nat.lt_floor_add_one _
   set w₀ := -w + 2 * π * I * N with hw₀
   have hw₀re : w₀.re = -w.re := by simp [hw₀]
@@ -126,28 +169,12 @@ theorem n77_s11_P_right {εm : ℝ} (hεm : εm < π / 2) (hx0 : x ≠ 0) (h0 : 
   have hNre : 1 ≤ N → π / 3 ≤ w.re := fun hN0 ↦ hfar (by
     have : (1 : ℝ) ≤ N := by exact_mod_cast hN0
     rw [le_div_iff₀ (by positivity)] at hN1; nlinarith)
-  have hDj : ∀ j : ℕ, fadD x (w₀ - 2 * π * I * j) ≠ 0 := fun j ↦ n74_f_fadD_ne hxi (by
-    simp only [sub_re, sub_im, mul_re, mul_im, ofReal_re, ofReal_im, I_re, I_im, re_ofNat,
-      im_ofNat, natCast_re, natCast_im, mul_zero, zero_mul, sub_zero, mul_one, add_zero,
-      hw₀re]
-    have hj := Nat.cast_nonneg (α := ℝ) j
-    rcases hre.lt_or_eq with hr | hr
-    · have : 0 < w.re * x.re := mul_pos hr hxr
-      have : (w₀.im - 2 * π * j) * x.im ≤ π * x.im :=
-        mul_le_mul_of_nonneg_right (by nlinarith) hxi.le
-      nlinarith
-    · have hN0 : N = 0 := by
-        by_contra hne
-        have := hNre (Nat.one_le_iff_ne_zero.2 hne)
-        linarith
-      have : w₀.im < π := by
-        rw [hw₀im, hN0]; simp
-        rcases (le_or_gt π w.im) with h | h
-        · have := hfar h; linarith
-        · linarith
-      have : (w₀.im - 2 * π * j) * x.im < π * x.im :=
-        mul_lt_mul_of_pos_right (by nlinarith) hxi
-      rw [← hr]; linarith)
+  have hDj : ∀ j : ℕ, fadD x (w₀ - 2 * π * I * j) ≠ 0 := fun j ↦ n77_s11_fadD_ne hxi hxr
+    (by simp [hw₀re]; linarith) (by
+      simp only [sub_im, mul_im, mul_re, ofReal_re, ofReal_im, I_re, I_im, re_ofNat,
+        im_ofNat, natCast_re, natCast_im, mul_zero, zero_mul, sub_zero, mul_one, add_zero,
+        zero_add]
+      have := Nat.cast_nonneg (α := ℝ) j; nlinarith)
   have hiter := n74_f_P_iter hxi hDj N
   have hmw : w₀ - 2 * π * I * N = -w := by rw [hw₀]; ring
   rw [hmw] at hiter
@@ -207,11 +234,11 @@ theorem n77_s11_P_right {εm : ℝ} (hεm : εm < π / 2) (hx0 : x ≠ 0) (h0 : 
       ‖cexp ((w ^ 2 / 2 + (π : ℂ) ^ 2 / 6 + L) / t)‖ * ‖cexp (-L / t)‖ := by
     rw [← norm_mul, ← norm_mul, ← Complex.exp_add, ← Complex.exp_add]
     congr 2; field_simp; ring
-  have h2N : (2 : ℝ) ^ N ≤ Real.exp (1 + w.im) := by
+  have h2N : (2 : ℝ) ^ N ≤ Real.exp (π + w.im) := by
     calc (2 : ℝ) ^ N ≤ Real.exp 1 ^ N :=
           pow_le_pow_left₀ (by norm_num) (by have := Real.add_one_le_exp 1; linarith) N
       _ = Real.exp N := by rw [← Real.exp_nat_mul, mul_one]
-      _ ≤ Real.exp (1 + w.im) := Real.exp_le_exp.2 (by
+      _ ≤ Real.exp (π + w.im) := Real.exp_le_exp.2 (by
           rw [le_div_iff₀ (by positivity)] at hN1
           have := Real.pi_gt_three
           nlinarith)
@@ -228,7 +255,7 @@ theorem n77_s11_P_right {εm : ℝ} (hεm : εm < π / 2) (hx0 : x ≠ 0) (h0 : 
     field_simp
   rw [e4] at h3
   calc ‖n74_f_P x w‖ ≤ K * 2 ^ N * E := h3
-    _ ≤ K * Real.exp (1 + w.im) * E := by gcongr
+    _ ≤ K * Real.exp (π + w.im) * E := by gcongr
 
 /-- `‖B⁻¹ − A⁻¹‖ ≤ 2δ‖A⁻¹‖` from `‖B − A‖ ≤ δ‖A‖`, `δ ≤ ½`. -/
 lemma n77_s11_inv_sub {A B : ℂ} {δ : ℝ} (hA : A ≠ 0) (hδ : δ ≤ 1 / 2)
@@ -272,7 +299,7 @@ theorem n77_s11_P389_1b {εm : ℝ} (hεm0 : 0 < εm) (hεm : εm < π / 2) :
   have hc : 0 < Real.cos εm := Real.cos_pos_of_mem_Ioo ⟨by linarith, hεm⟩
   set r₀ := min (min (1 / 4) (Real.cos εm / 2)) (1 / (4 * π * C₁)) with hr₀
   have hr₀0 : 0 < r₀ := lt_min (lt_min (by norm_num) (by positivity)) (by positivity)
-  set C := 2 * C₁ + K * Real.exp (1 + 2 * π / 3) + 1 with hC
+  set C := 2 * C₁ + K * Real.exp (π + 2 * π / 3) + 1 with hC
   refine ⟨C, r₀, hr₀0, fun x hx0 h0 h1 hxr ↦ ⟨fun r hr w hw ↦ ?_, fun s hs w hw ↦ ?_⟩⟩
   · have hx : ‖x‖ ≤ min (1 / 4) (Real.cos εm / 2) := hxr.trans (min_le_left _ _)
     obtain ⟨hxi, hxre, hx2, harg⟩ := n77_s11_sec hεm hx0 h0 h1 hx
@@ -304,7 +331,7 @@ theorem n77_s11_P389_1b {εm : ℝ} (hεm0 : 0 < εm) (hεm : εm < π / 2) :
     have hn := norm_nonneg (cexp (-Li2c (-cexp w) / (-2 * π * I * x)))
     have ht := norm_nonneg (-2 * π * I * x)
     have : 2 * C₁ ≤ C := by
-      have : 0 ≤ K * Real.exp (1 + 2 * π / 3) := by positivity
+      have : 0 ≤ K * Real.exp (π + 2 * π / 3) := by positivity
       linarith
     rw [← mul_assoc]
     exact mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_right this ht) hn
@@ -318,16 +345,17 @@ theorem n77_s11_P389_1b {εm : ℝ} (hεm0 : 0 < εm) (hεm : εm < π / 2) :
     have hwim : w.im = 2 * π / 3 + s * (√2 / 2) := by
       rw [hw, n77_s11_exp_pi_four]; simp [n74_f_ws_im]
     have hb := n77_s11_P_right hεm hx0 h0 h1 hx (w := w) (by rw [hwre]; positivity)
-      (by rw [hwim]; positivity) (fun h ↦ by rw [hwim] at h; rw [hwre]; linarith)
+      (by rw [hwim]; have : 0 ≤ s * (√2 / 2) := by positivity
+          linarith) (fun h ↦ by rw [hwim] at h; rw [hwre]; linarith)
     refine hb.trans ?_
     have hE := norm_nonneg
       (cexp ((w ^ 2 / 2 + (π : ℂ) ^ 2 / 6 + Li2c (-cexp (-w))) / (-2 * π * I * x)))
     refine mul_le_mul_of_nonneg_right ?_ hE
-    have hC1 : K * Real.exp (1 + 2 * π / 3) ≤ C := by linarith
-    have hK0 : 0 ≤ K * Real.exp (1 + 2 * π / 3) := by positivity
+    have hC1 : K * Real.exp (π + 2 * π / 3) ≤ C := by linarith
+    have hK0 : 0 ≤ K * Real.exp (π + 2 * π / 3) := by positivity
     have hC2 : 1 ≤ C := by linarith
     have hs2 : s * (√2 / 2) ≤ C * s := by nlinarith
-    rw [hwim, show 1 + (2 * π / 3 + s * (√2 / 2)) = (1 + 2 * π / 3) + s * (√2 / 2) by ring,
+    rw [hwim, show π + (2 * π / 3 + s * (√2 / 2)) = (π + 2 * π / 3) + s * (√2 / 2) by ring,
       Real.exp_add, ← mul_assoc]
     gcongr
 
