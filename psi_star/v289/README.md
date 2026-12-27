@@ -20,3 +20,4 @@ python psi_star/v289/verify_cohen_sigma_all_roots.py | tee psi_star/v289/run_log
 ## Independent check
 
 Claude Opus 5.5, 27 Dec 2026: `check_v289_opus.py` (own code, nothing imported from `verify_cohen_sigma_all_roots.py`; T(n) exact from the q-series, the Fricke law of u tested before use), log `run_log_check_opus.txt`, 20 checks, all pass, 127 s; `ray_test_opus.py`, log `run_log_ray_test_opus.txt`: the Γ_{2π/3}-integral of Lemma P411's proof is the wrong function for π/3 < arg z ≤ π/2 (off by 0.40 at 76°, 2.04 at z = 1.5i), Γ_{π/3} is right (2·10⁻²¹). Correction entered in the addendum; the statements stand.
+- `check_v289_fable.py` (Claude Fable 5.2, 27 Dec 2026; own code; about 25 minutes) with `run_log_check_fable.txt`: a second, numerical check of Lemmas P410, P411 and Theorem 337 (13 checks; see the note at the top of the addendum).

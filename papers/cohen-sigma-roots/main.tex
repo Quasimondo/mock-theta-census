@@ -1,0 +1,339 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\erfc}{\operatorname{erfc}}
+\newcommand{\e}{\mathbf{e}}
+\newcommand{\shat}{\widehat{\sigma}}
+\newcommand{\fhat}{\widehat{f}}
+\newcommand{\Phat}{\widehat{\Psi}}
+\newcommand{\lhat}{\widehat{\lambda}}
+\newcommand{\w}{\omega}
+
+\title[Cohen's function $\sigma$ at roots of unity]{The size of Cohen's function $\sigma(q)$ at roots of unity}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{DRAFT of 27 December 2026 (Sections 2 to 4; Sections 1, 5, 6, 7 not yet written)}
+\subjclass[2020]{Primary 11F37; Secondary 33D15, 11F03, 11F67}
+\keywords{Cohen's Maass form, quantum modular forms, false theta functions, roots of unity, asymptotic expansions}
+
+\begin{document}
+
+\maketitle
+
+\section*{Draft note}
+This is a draft in work. Written so far: Section \ref{sec:finite} (the finite identities), Section \ref{sec:false} (the false theta function at $\e(-1/N)$) and Section \ref{sec:even} (the theorem for even $N$). The introduction, the section on the Maass form and all roots of unity, the consequences and the section on computations are to come; statements that are announced here and proved there are marked.
+
+\section*{Notation}
+$\e(x)=e^{2\pi ix}$ and $\w=e^{\pi i/4}$. $(x;q)_n=\prod_{0\le k<n}(1-xq^k)$. For $|q|<1$,
+\[
+\sigma(q)=\sum_{n\ge0}\frac{q^{n(n+1)/2}}{(-q;q)_n}=1+\sum_{n\ge0}(-1)^nq^{n+1}(q;q)_n
+\]
+is the function of Andrews, Dyson and Hickerson and of Cohen; the second series terminates at every root of unity $\zeta$, and $\sigma(\zeta)$ denotes its value there. For $x\in\Q$ let $f(x)=\e(x/24)\,\sigma(\e(x))$. Two formal power series with rational coefficients are used throughout:
+\[
+\begin{aligned}
+\shat(t)&=2\sum_{m\ge0}(-1)^m\,(e^{-t};e^{-t})_m=2-2t+5t^2-\tfrac{55}3t^3+\tfrac{1073}{12}t^4-\cdots,\\
+\fhat(t)&=e^{-t/24}\,\shat(t)=2-\tfrac{25}{12}\,t+\tfrac{2929}{576}\,t^2-\cdots .
+\end{aligned}
+\]
+The $m$-th term of $\shat$ is divisible by $t^m$, so every coefficient is a finite sum. For a formal series $\widehat g(t)=\sum_jg_jt^j$ and $J\ge0$ we write $\widehat g_J(t)=\sum_{j<J}g_jt^j$.
+
+\section{The finite identities}\label{sec:finite}
+
+Throughout this section $N=2M$ is even and $\zeta$ is a primitive $N$-th root of unity, so that $\zeta^M=-1$ and $1+\zeta^j\ne0$ for $0<j<M$. Let
+\[
+P_i=(-\zeta;\zeta)_i,\qquad a_k(q)=\frac{(-1)^kq^{k(k+1)/2}}{(-q;q)_k},
+\]
+and
+\[
+S=\sum_{m<M}(-1)^m(\zeta;\zeta)_m,\qquad B=\sum_{i<M}(-1)^iP_i,\qquad A=\sum_{i<M}P_i,\qquad R=\sum_{k<M}a_k(\zeta).
+\]
+
+\begin{lemma}\label{lem:split}
+\begin{itemize}
+\item[(a)] $\sigma(\zeta)=2\sum_{n<N}(-1)^n(\zeta;\zeta)_n$.
+\item[(b)] $\sigma(\zeta)=2S+2\,(-1)^M\,(\zeta;\zeta)_M\,B$.
+\item[(c)] $(\zeta;\zeta)_M=2\,(\zeta;\zeta)_{M-1}$, and $(\zeta;\zeta)_{M-1-k}=(\zeta;\zeta)_{M-1}\,\zeta^{k(k+1)/2}/P_k$ for $0\le k<M$. Hence for every $0\le K\le M$
+\[
+S=\sum_{m<M-K}(-1)^m(\zeta;\zeta)_m+(-1)^{M-1}(\zeta;\zeta)_{M-1}\sum_{k<K}a_k(\zeta).
+\]
+\item[(d)] For $\zeta=\e(-1/N)$: $(\zeta;\zeta)_{M-1}=\sqrt M\;\e\bigl(\tfrac{M-1}8\bigr)$.
+\item[(e)] $\sigma(\zeta)=-2A$, and $A=(-1)^M\,\zeta^{-M(M+1)/2}\,P_{M-1}\,(2B-R)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(a) Since $(\zeta;\zeta)_{n+1}=(1-\zeta^{n+1})(\zeta;\zeta)_n$, we have $\zeta^{n+1}(\zeta;\zeta)_n=(\zeta;\zeta)_n-(\zeta;\zeta)_{n+1}$, and
+\[
+\begin{aligned}
+\sum_{n<N}(-1)^n\zeta^{n+1}(\zeta;\zeta)_n&=\sum_{n<N}(-1)^n(\zeta;\zeta)_n+\sum_{1\le n\le N}(-1)^n(\zeta;\zeta)_n\\
+&=2\sum_{n<N}(-1)^n(\zeta;\zeta)_n-1+(\zeta;\zeta)_N ,
+\end{aligned}
+\]
+and $(\zeta;\zeta)_N=0$.
+
+(b) For $0\le i<M$ we have $\zeta^{M+j}=-\zeta^j$, so $(\zeta;\zeta)_{M+i}=(\zeta;\zeta)_M\prod_{1\le j\le i}(1+\zeta^j)=(\zeta;\zeta)_MP_i$, and the terms $M\le n<N$ of (a) add up to $(-1)^M(\zeta;\zeta)_MB$.
+
+(c) $1-\zeta^M=2$. For $1\le j<M$, $\zeta^{M-j}=-\zeta^{-j}$, so $1-\zeta^{M-j}=\zeta^{-j}(1+\zeta^j)$ and
+\[
+(\zeta;\zeta)_{M-1}=(\zeta;\zeta)_{M-1-k}\prod_{1\le j\le k}(1-\zeta^{M-j})=(\zeta;\zeta)_{M-1-k}\;\zeta^{-k(k+1)/2}\,P_k .
+\]
+With $m=M-1-k$ this says $(-1)^m(\zeta;\zeta)_m=(-1)^{M-1}(\zeta;\zeta)_{M-1}\,a_k(\zeta)$; sum over $k<K$.
+
+(d) For $0<\theta<1$, $1-\e(-\theta)=2\sin(\pi\theta)\,\e(\frac14-\frac\theta2)$. So $(\zeta;\zeta)_{M-1}=\prod_{1\le j<M}2\sin\frac{\pi j}N\cdot\e\bigl(\frac{M-1}4-\frac{M(M-1)}{4N}\bigr)$, and the exponent is $\frac{M-1}8$. Further $\prod_{1\le j<N}2\sin\frac{\pi j}N=N$ (the absolute value of $\prod_{1\le j<N}(1-\e(j/N))=N$); the factor with $j=M$ is $2$, and the factors with $j$ and $N-j$ are equal, so $\bigl(\prod_{1\le j<M}2\sin\frac{\pi j}N\bigr)^2=M$.
+
+(e) Let $\mathcal P(y)=\sum_{i<M}P_iy^i$. Since $P_i-P_{i-1}=\zeta^iP_{i-1}$ for $1\le i\le M$, with $P_M=0$, we have $(1-y)\mathcal P(y)=1+\zeta y\,\mathcal P(\zeta y)$. At $y=\zeta^{-k-1}$ this is $\mathcal P(\zeta^{-k})=\zeta^k\bigl[(1-\zeta^{-k-1})\mathcal P(\zeta^{-k-1})-1\bigr]$. By induction on $k$,
+\[
+\mathcal P(1)=c_k\,\mathcal P(\zeta^{-k})-\sum_{i<k}c_i\zeta^i,\qquad c_i=\prod_{j<i}\zeta^j(1-\zeta^{-j-1})=(-1)^i\zeta^{-i}(\zeta;\zeta)_i .
+\]
+For $k=N$ we have $c_N=0$, so $A=\mathcal P(1)=-\sum_{i<N}(-1)^i(\zeta;\zeta)_i=-\sigma(\zeta)/2$ by (a). For the second formula: by (c) with $K=M$, $S=(-1)^{M-1}(\zeta;\zeta)_{M-1}R$, so by (b), $\sigma(\zeta)=2(-1)^M(\zeta;\zeta)_{M-1}(2B-R)$; and by (c) with $k=M-1$, $(\zeta;\zeta)_{M-1}=\zeta^{-M(M-1)/2}P_{M-1}=-\zeta^{-M(M+1)/2}P_{M-1}$.
+\end{proof}
+
+\begin{remark}\label{rem:split}
+(i) The identity $\sigma(\zeta)=-2A$ of (e) is Remark 4.6 of Cohen's paper, stated there without proof. Proofs are in print (Lovejoy; Dousse and Lovejoy), by other methods; see Section \ref{sec:lit}. Parts (a) to (d) are all that the proof of Theorem \ref{thm:even} uses.
+
+(ii) Part (c) says that the terms of Cohen's sum with index just below $M$ are, up to the factor $(-1)^{M-1}(\zeta;\zeta)_{M-1}$ of absolute value $\sqrt M$ at $\zeta=\e(-1/N)$, the first terms $1,-\frac12,\frac14,\dots$ (approximately) of the series $\sum_ka_k$ of the false theta function of Section \ref{sec:false}; and part (b) says that the second half of Cohen's sum is $(\zeta;\zeta)_M$ times a sum $B$ which, by Lemma \ref{lem:radial}, is half the value of the same false theta function at $\zeta$. The two cancel to all orders (Section \ref{sec:even}); what is left is the lower end of $S$, where the terms are those of $\shat$.
+\end{remark}
+
+\section{Rogers's false theta function at $\e(-1/N)$}\label{sec:false}
+
+For $|q|<1$ and $z\in\C$ let
+\[
+\mathcal A(z)=\mathcal A(z;q)=\sum_{m\ge0}\frac{(-z)^mq^{m(m+1)/2}}{(-q;q)_m},\qquad\Psi(q)=\mathcal A(1;q)=\sum_{k\ge0}a_k(q).
+\]
+
+\begin{lemma}\label{lem:rogers}
+For $|q|<1$ and $z\in\C$:
+\begin{itemize}
+\item[(a)] $\mathcal A(z)=2-(1+zq)\,\mathcal A(zq)$;
+\item[(b)] $\mathcal A(z)=1-z\sum_{j\ge0}(-1)^jq^{j+1}(-zq;q)_j$;
+\item[(c)] $\displaystyle\mathcal A(z)=\sum_{n\ge0}\frac{(-zq;q)_n}{(-q;q)_n}\;z^n\,q^{n(3n+1)/2}\,\bigl(1-zq^{2n+1}\bigr)$.
+\end{itemize}
+In particular
+\begin{equation}\label{eq:Psi}
+\Psi(q)=1-\sum_{j\ge0}(-1)^jq^{j+1}(-q;q)_j=\sum_{n\ge0}q^{n(3n+1)/2}\bigl(1-q^{2n+1}\bigr)=\sum_{n\in\Z}\sgn\bigl(n+\tfrac16\bigr)\,q^{n(3n+1)/2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+(a) Let $\alpha_m(z)$ be the $m$-th term of $\mathcal A(z)$. Then $(1+q^m)\alpha_m(z)=-zq^m\alpha_{m-1}(z)$ for $m\ge1$ and $q^m\alpha_m(z)=\alpha_m(zq)$. Summing over $m\ge0$ gives $\mathcal A(z)+\mathcal A(zq)=2-zq\,\mathcal A(zq)$.
+
+(b) Let $p_k=(-zq;q)_k$. By $K$ applications of (a), $\mathcal A(z)=2\sum_{k<K}(-1)^kp_k+(-1)^Kp_K\,\mathcal A(zq^K)$. Since $p_k-p_{k-1}=zq^kp_{k-1}$,
+\begin{equation}\label{eq:fin}
+2\sum_{k<K}(-1)^kp_k+(-1)^Kp_K=1+z\sum_{k=1}^{K}(-1)^kq^kp_{k-1}.
+\end{equation}
+So $\mathcal A(z)=1+z\sum_{k=1}^K(-1)^kq^kp_{k-1}+(-1)^Kp_K(\mathcal A(zq^K)-1)$, the $p_K$ are bounded, and $\mathcal A(zq^K)-1\to0$ for $K\to\infty$.
+
+(c) Let $r_n(z)=\frac{(-zq;q)_n}{(-q;q)_n}z^nq^{n(3n+1)/2}$ and $\mathcal R(z)=\sum_nr_n(z)(1-zq^{2n+1})$. Then $(1+zq)\,r_n(zq)=q^n(1+zq^{n+1})\,r_n(z)$ and $zq^{3n+2}(1+zq^{n+1})\,r_n(z)=(1+q^{n+1})\,r_{n+1}(z)$, so
+\[
+\begin{aligned}
+r_n(z)(1-zq^{2n+1})+(1+zq)\,r_n(zq)(1-zq^{2n+2})&=r_n(z)\bigl[(1+q^n)-zq^{3n+2}(1+zq^{n+1})\bigr]\\
+&=(1+q^n)\,r_n(z)-(1+q^{n+1})\,r_{n+1}(z).
+\end{aligned}
+\]
+The sum over $n$ telescopes to $2r_0=2$: $\mathcal R$ satisfies the equation (a). An entire function $\sum_kc_kz^k$ with this equation has $c_0=1$ and $(1+q^k)c_k=-q^kc_{k-1}$, so it is unique, and $\mathcal R=\mathcal A$. In \eqref{eq:Psi} the term $-q^{n(3n+1)/2+2n+1}$ is the term of the index $-n-1$, since $n(3n+1)/2+2n+1=(n+1)(3n+2)/2$.
+\end{proof}
+
+Part (c) at $z=1$ is an identity of Rogers; in general it is a case of the Rogers--Fine identity.
+
+\begin{lemma}\label{lem:radial}
+Let $\zeta$ be a primitive root of unity of even order $N=2M$, and $q=\zeta e^{-t}$ with $t>0$. Let $c_N=\sin(2\pi/N)$ for $N\ge4$ and $c_2=1$, and $K_N=2^{N-1}e^{(N-1)/c_N}$.
+\begin{itemize}
+\item[(a)] For all integers $a\ge0$ and $0\le b<N$: $\ \bigl|(-q;q)_{aN+b}\bigr|\le K_N\prod_{k=1}^{a}\min(1,\,tN^2k)$.
+\item[(b)] For $0<t\le1/(2N^2)$: $\ \sum_{j\ge N}\bigl|q^{j+1}(-q;q)_j\bigr|\le 20\,N^4K_N\,t$.
+\item[(c)] $\displaystyle\lim_{t\to0+}\Psi(\zeta e^{-t})=2B$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(a) Let $x_i=e^{-ti}$, so that $(-q;q)_j=\prod_{i\le j}(1+\zeta^ix_i)$. For $0\le k<a$ consider the block of the indices $kN<i\le kN+N$ and let $\bar x=x_{kN+M}$. For $0\le x\le1$, $\prod_{i}(1+\zeta^ix)=1-x^N$, the product over one block. If $i\not\equiv M$ modulo $N$, then $\zeta^i\ne-1$ and $|1+\zeta^ix|\ge c_N$ for $0\le x\le1$, because the argument of $\zeta^i$ differs from $\pi$ by at least $2\pi/N$. For $i$ in the block, $|x_i-\bar x|\le\bar x\,(e^{tM}-1)$. So
+\[
+\begin{aligned}
+\prod_{kN<i\le kN+N}|1+\zeta^ix_i|&\le(1-\bar x^N)\Bigl(1+\frac{\bar x\,(e^{tM}-1)}{c_N}\Bigr)^{N-1}\\
+&\le\min\bigl(1,tN^2(k+1)\bigr)\,\exp\Bigl(\frac{(N-1)(e^{tM}-1)}{c_N}\;e^{-t(kN+M)}\Bigr),
+\end{aligned}
+\]
+where the factor with $i=kN+M$ is $1-\bar x$ on both sides and $1-\bar x^N=1-e^{-tN(kN+M)}\le tN^2(k+1)$. Since $(e^{tM}-1)\sum_{k\ge0}e^{-t(kN+M)}=(1-e^{-tM})/(1-e^{-tN})=1/(1+e^{-tM})\le1$, the product of the exponential factors over all blocks is at most $e^{(N-1)/c_N}$. The remaining $b<N$ factors are at most $2$ each.
+
+(b) Let $\theta=tN^2\le\frac12$, $\pi_a=\prod_{k\le a}\min(1,\theta k)$ and $a_0=\lfloor1/(2\theta)\rfloor\ge1$. By (a) the sum is at most $NK_N\sum_{a\ge1}e^{-tNa}\pi_a$. For $a\le a_0$, $\pi_a/\pi_{a-1}=\theta a\le\frac12$, so $\sum_{1\le a\le a_0}\pi_a\le2\theta$. For $a>a_0$, $\pi_a\le\pi_{a_0}\le2^{-a_0}\le2\cdot2^{-1/(2\theta)}$ and $\sum_ae^{-tNa}\le1/(tN)=N/\theta$; since $y^2\,2^{-y/2}\le9$ for $y>0$, this part is at most $18N\theta$. Together the sum is at most $NK_N(2\theta+18N\theta)\le20N^4K_Nt$.
+
+(c) By \eqref{eq:Psi} and (b), $\Psi(\zeta e^{-t})=1-\sum_{j<N}(-1)^jq^{j+1}(-q;q)_j+O(t)$. The finite sum is a polynomial in $q$; at $q=\zeta$ its terms with $j\ge M$ vanish, and by \eqref{eq:fin} with $z=1$, $K=M$ and $p_M=P_M=0$ its value is $1-\sum_{j<M}(-1)^j\zeta^{j+1}P_j=2\sum_{k<M}(-1)^kP_k$.
+\end{proof}
+
+For the size of $\Psi$ at the root we use the third form of \eqref{eq:Psi}. Since $n(3n+1)/2=\frac32(n+\frac16)^2-\frac1{24}$,
+\begin{equation}\label{eq:theta}
+e^{-\tau/24}\,\Psi(e^{-\tau})=\sum_{n\in\Z}\sgn\bigl(n+\tfrac16\bigr)\,e^{-\alpha(n+1/6)^2},\qquad\alpha=\tfrac32\tau,\quad\re\tau>0 .
+\end{equation}
+Let $s_k=\sin(\pi k/3)$ and $L_s=\sum_{k\ge1}s_kk^{-s}$; the series $L_1$ converges conditionally, and $L_1=\pi/3$.
+
+\begin{lemma}\label{lem:erfc}
+For $w\ne0$ with $\frac\pi4\le\arg w\le\frac\pi2$ and every $J\ge0$,
+\[
+e^{w^2}\erfc(w)=\frac1{\sqrt\pi\,w}\sum_{m<J}\frac{(-1)^m(2m-1)!!}{(2w^2)^m}+\rho_J(w),\qquad|\rho_J(w)|\le C_J\,|w|^{-2J-1},
+\]
+with $C_J=\frac{2}{\sqrt\pi}\,\frac{(2J)!}{J!}\,\bigl(2\cos\frac{3\pi}8\bigr)^{-2J-1}$.
+\end{lemma}
+
+\begin{proof}
+For $\re w>0$, $e^{w^2}\erfc(w)=\frac2{\sqrt\pi}\int_0^\infty e^{-s^2-2ws}\,ds$. The path may be turned to the ray $s=re^{-i\pi/8}$, $r\ge0$: there $\re s^2=r^2\cos\frac\pi4>0$, and $\re(ws)=|w|r\cos(\arg w-\frac\pi8)\ge|w|r\cos\frac{3\pi}8$ for the $w$ of the lemma; this also continues the formula to $\arg w=\frac\pi2$. On the ray, $|e^{-s^2}-\sum_{m<J}(-s^2)^m/m!|\le|s|^{2J}/J!$ because $\re s^2\ge0$, and $\int s^{2m}e^{-2ws}ds=(2m)!/(2w)^{2m+1}$. This gives the terms, with $(2m)!/(m!\,4^m)=(2m-1)!!/2^m$, and the bound for the remainder.
+\end{proof}
+
+\begin{lemma}\label{lem:poisson}
+For $\re\tau>0$, with $\alpha=\frac32\tau$, the principal root $\sqrt\alpha$ and $w_k=i\pi k/\sqrt\alpha$,
+\begin{equation}\label{eq:poisson}
+e^{-\tau/24}\,\Psi(e^{-\tau})=\frac{2\sqrt\pi}{\sqrt\alpha}\Bigl[-i\sum_{k\ge1}s_k\,e^{-\pi^2k^2/\alpha}+i\sum_{k\ge1}s_k\,e^{w_k^2}\erfc(w_k)\Bigr],
+\end{equation}
+where the first series converges absolutely and the second as the limit of its partial sums.
+\end{lemma}
+
+\begin{proof}
+Let $g(x)=\sgn(x)e^{-\alpha x^2}$. It is integrable and of bounded variation, and continuous except at $0$; so $\sum_ng(n+x)$ is a function of period $1$ and of bounded variation, and at $x=\frac16$, where it is continuous, it is the sum of its Fourier series (the theorem of Dirichlet and Jordan): $\sum_ng(n+\frac16)=\lim_{K\to\infty}\sum_{|k|\le K}\hat g(k)\,\e(k/6)$ with $\hat g(k)=\int_\R g(x)\e(-kx)dx=-2i\int_0^\infty e^{-\alpha x^2}\sin(2\pi kx)\,dx$. For $c\in\C$, $\int_0^\infty e^{-\alpha x^2-cx}dx=\frac{\sqrt\pi}{2\sqrt\alpha}\,e^{c^2/(4\alpha)}\erfc\bigl(\frac c{2\sqrt\alpha}\bigr)$; with $c=\mp2\pi ik$ and $\erfc(-w)=2-\erfc(w)$,
+\[
+\int_0^\infty e^{-\alpha x^2}\sin(2\pi kx)\,dx=\frac{\sqrt\pi}{2i\sqrt\alpha}\Bigl[e^{-\pi^2k^2/\alpha}-e^{w_k^2}\erfc(w_k)\Bigr].
+\]
+This is odd in $k$, so $\hat g(0)=0$ and $\hat g(k)\e(k/6)+\hat g(-k)\e(-k/6)=2i\,s_k\,\hat g(k)$. With \eqref{eq:theta} this is \eqref{eq:poisson}; the first series converges absolutely because $\re(1/\alpha)>0$.
+\end{proof}
+
+\begin{lemma}\label{lem:abel}
+Let $(\varsigma_k)_{k\ge1}$ be a sequence of period $P$ with $\sum_{r\le P}\varsigma_r=0$. Then, for $E\to0$ in the sector $|\arg E|\le\frac\pi4$,
+\[
+\sum_{k\ge1}\varsigma_k\,e^{-Ek^2}\;\longrightarrow\;-\frac1P\sum_{r=1}^{P}r\,\varsigma_r .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\Sigma_k=\sum_{j\le k}\varsigma_j$, a sequence of period $P$ with the mean $\mu=\frac1P\sum_{r\le P}(P+1-r)\varsigma_r=-\frac1P\sum_rr\varsigma_r$, and $g(x)=e^{-Ex^2}$, $\Delta_k=g(k)-g(k+1)$. By partial summation $\sum_k\varsigma_kg(k)=\sum_k\Sigma_k\Delta_k=\mu\,g(1)+\sum_k(\Sigma_k-\mu)\Delta_k$. In a block of $P$ consecutive indices beginning with $k_0$, $\sum(\Sigma_k-\mu)\Delta_k=\sum(\Sigma_k-\mu)(\Delta_k-\Delta_{k_0})$, and $|\Delta_k-\Delta_{k_0}|$ is at most the sum of the $|\Delta_j-\Delta_{j+1}|$ over the block. So the last sum is at most $P\max_k|\Sigma_k-\mu|\cdot\sum_j|\Delta_j-\Delta_{j+1}|\le2P\max_k|\Sigma_k-\mu|\int_0^\infty|g''(x)|\,dx$, and $\int_0^\infty|g''|\le\int_0^\infty(4|E|^2x^2+2|E|)e^{-\re(E)x^2}dx\le C\,|E|^{1/2}$ in the sector.
+\end{proof}
+
+\begin{proposition}\label{prop:false}
+Let $N$ be even and $\zeta=\e(-1/N)$. For $y>0$ let
+\[
+\Lambda(y)=2\w\,\Bigl(\frac y3\Bigr)^{1/2}\sum_{k\ge1}s_k\,e^{w_k^2}\erfc(w_k),\qquad w_k=k\,\Bigl(\frac{\pi y}3\Bigr)^{1/2}\w,
+\]
+the series being the limit of its partial sums. Then:
+\begin{itemize}
+\item[(a)] $\displaystyle2B=\lim_{t\to0+}\Psi(\zeta e^{-t})=\zeta^{-1/24}\Bigl[-\w\,\sqrt N\,e^{i\pi N/3}+\Lambda(N)\Bigr]$, where $\zeta^{-1/24}=\e\bigl(\frac1{24N}\bigr)$;
+\item[(b)] for every $J\ge0$, $\ \bigl|\Lambda(y)-\lhat_J(2\pi i/y)\bigr|\le C_J'\,y^{-J}$ for $y\ge1$, where
+\[
+\lhat(\tau)=\sum_{m\ge0}\frac2\pi\,(2m-1)!!\,L_{2m+1}\Bigl(\frac{3\tau}{4\pi^2}\Bigr)^m=\frac23+\frac5{108}\,\tau+\cdots;
+\]
+\item[(c)] $\lhat(\tau)=e^{-\tau/24}\,\Phat(\tau)$ as formal power series, where $\Phat(\tau)=\sum_{k\ge0}a_k(e^{-\tau})$, the sum of the Taylor series of the functions $\tau\mapsto a_k(e^{-\tau})$ at $\tau=0$, which converges coefficient by coefficient (Lemma \ref{lem:ends} (b)).
+\end{itemize}
+\end{proposition}
+
+\begin{proof}
+(a) The first equality is Lemma \ref{lem:radial} (c). Let $\tau_0=2\pi i/N$ and $\tau=t+\tau_0$, so that $e^{-\tau}=\zeta e^{-t}$, and let $\alpha_0=\frac32\tau_0=3\pi i/N$. We let $t\to0+$ in \eqref{eq:poisson}.
+
+\emph{The first sum.} $\pi^2/\alpha_0=-i\pi N/3$, so $e^{-\pi^2k^2/\alpha}=\e(Nk^2/6)\,e^{-Ek^2}$ with $E=\pi^2(1/\alpha-1/\alpha_0)=\frac{2\pi^2}3\,t/(|\tau_0|^2-i|\tau_0|t)$; for $t\to0+$, $E\to0$ and $\arg E\to0$. The sequence $\varsigma_k=s_k\,\e(Nk^2/6)$ has the period $6$, and $\varsigma_{6-k}=-\varsigma_k$, so its sum over a period is $0$. By Lemma \ref{lem:abel} the first sum tends to $-\frac16\sum_{r\le6}r\varsigma_r$. Now $s_1=s_2=-s_4=-s_5=\frac{\sqrt3}2$, $s_3=s_6=0$, and for even $N$, $\e(Nr^2/6)=\e(N/6)$ for $r=1,2,4,5$. So $\sum_rr\varsigma_r=\frac{\sqrt3}2(1+2-4-5)\e(N/6)$ and the limit is $\frac{\sqrt3}2\,\e(N/6)$.
+
+\emph{The second sum.} For $0<t\le|\tau_0|$ the numbers $w_k=i\pi k/\sqrt\alpha$ have $\arg w_k=\frac\pi2-\frac12\arg\tau\in(\frac\pi4,\frac{3\pi}8]$, because $\frac\pi4\le\arg\tau<\frac\pi2$, and $|w_k|\ge ck$. By Lemma \ref{lem:erfc} with $J=1$, $\sum_ks_ke^{w_k^2}\erfc(w_k)=\frac{\sqrt\alpha}{i\pi\sqrt\pi}L_1+\sum_ks_k\rho_1(w_k)$, and the last series converges absolutely and uniformly in $t$; so the second sum is continuous at $t=0$, where $w_k=k(\pi N/3)^{1/2}\w$.
+
+\emph{Together.} $\sqrt{\alpha_0}=(3\pi/N)^{1/2}\w$, so $2\sqrt\pi/\sqrt{\alpha_0}=2(N/3)^{1/2}\w^{-1}$, and $-i\w^{-1}=-\w$, $i\w^{-1}=\w$. The limit of \eqref{eq:poisson} is $-2\w(N/3)^{1/2}\frac{\sqrt3}2\e(N/6)+\Lambda(N)=-\w\sqrt N\,e^{i\pi N/3}+\Lambda(N)$, and $e^{-\tau/24}\to\zeta^{1/24}$.
+
+(b) By Lemma \ref{lem:erfc} with $J$ terms, and $1/w_k=\w^{-1}k^{-1}(3/(\pi y))^{1/2}$, $1/w_k^2=-3i/(\pi yk^2)$:
+\[
+\begin{aligned}
+\Lambda(y)={}&2\w\Bigl(\frac y3\Bigr)^{1/2}\frac1{\sqrt\pi}\sum_{m<J}(-1)^m(2m-1)!!\,2^{-m}\,L_{2m+1}\,\w^{-1}\Bigl(\frac3{\pi y}\Bigr)^{1/2}\Bigl(\frac{-3i}{\pi y}\Bigr)^m\\
+&+2\w\Bigl(\frac y3\Bigr)^{1/2}\sum_ks_k\rho_J(w_k).
+\end{aligned}
+\]
+The $m$-th term is $\frac2\pi(2m-1)!!\,L_{2m+1}\,(3i/(2\pi y))^m$, and $3i/(2\pi y)=\frac{3}{4\pi^2}\cdot\frac{2\pi i}y$. The remainder is at most $2(y/3)^{1/2}C_J\sum_k(k^2\pi y/3)^{-J-1/2}$. The first coefficients are $\frac2\pi L_1=\frac23$ and $\frac2\pi L_3\frac3{4\pi^2}=\frac5{108}$, since $L_3=5\pi^3/162$.
+
+(c) Let $\tau=t>0$ be real. Then $\alpha>0$, $w_k=i\pi k/\sqrt\alpha$ has the argument $\frac\pi2$, the first sum of \eqref{eq:poisson} is $O(e^{-\pi^2/\alpha})$, and the computation of (b), with $1/w_k^2=-\alpha/(\pi^2k^2)$, gives $e^{-t/24}\Psi(e^{-t})=\lhat_J(t)+O(t^J)$ for every $J$. On the other hand $\Psi(e^{-t})=\Phat_J(t)+O(t^J)$ for $t\to0+$ by Lemma \ref{lem:ends} (b$'$). An asymptotic expansion is unique.
+\end{proof}
+
+\begin{remark}
+This is the classical way from a false theta function to an integral of Mordell's type: the sign function is written as a Fourier integral. The kernel that appears is $\sin(u/3)/\sin(u/2)$; its value $\frac23$ at $u=0$ is the limit of $\Psi$ at $q=1$, and its poles carry the values at the roots of unity.
+\end{remark}
+
+\section{The theorem for even $N$}\label{sec:even}
+
+\begin{lemma}\label{lem:ends}
+Let $N=2M$, $\zeta=\e(-1/N)$, $\tau=2\pi i/N$ and $K=\lceil M/2\rceil$. For every $J\ge0$ there is $C_J$ such that for all even $N$:
+\begin{itemize}
+\item[(a)] $\displaystyle\Bigl|\sum_{m<M-K}(-1)^m(\zeta;\zeta)_m-\tfrac12\shat_J(\tau)\Bigr|\le C_JN^{-J}$;
+\item[(b)] the series $\Phat(\tau)=\sum_ka_k(e^{-\tau})$ converges coefficient by coefficient, and $\displaystyle\Bigl|\sum_{k<K}a_k(\zeta)-\Phat_J(\tau)\Bigr|\le C_JN^{-J}$;
+\item[(b$'$)] for real $t\to0+$: $\ \Psi(e^{-t})=\Phat_J(t)+O_J(t^J)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+$T_J$ denotes the Taylor polynomial at $0$ before the power $J$. There are finitely many $N$ with $M-K=\lfloor M/2\rfloor<J$; for these all quantities are bounded, and $C_J$ is enlarged to cover them. Let $\lfloor M/2\rfloor\ge J$.
+
+(a) The function $g_m(\tau)=\prod_{1\le l\le m}(1-e^{-l\tau})$ is entire, does not depend on $N$, and is divisible by $\tau^m$. For $m<J$, $|g_m(\tau)-T_Jg_m(\tau)|\le c_{m,J}|\tau|^J$ on $|\tau|\le\pi$. For $m\ge J$, $T_Jg_m=0$, and at $\tau=2\pi i/N$, $|g_m(\tau)|=\prod_{l\le m}2\sin\frac{\pi l}N$. Pairing $l$ with $m+1-l$ and using $\sin x\sin y\le\sin^2\frac{x+y}2$ gives $\prod_{l\le m}2\sin\frac{\pi l}N\le\bigl(2\sin\frac{\pi(m+1)}{2N}\bigr)^m$. For $m<\lfloor M/2\rfloor$ we have $m+1\le N/4$, so $2\sin\frac{\pi(m+1)}{2N}\le\min\bigl(\frac{\pi(m+1)}N,\,2\sin\frac\pi8\bigr)$ and $2\sin\frac\pi8<0.77$. Hence $|g_m(\tau)|\le(\pi(m+1)/N)^J\,0.77^{m-J}$, and $\sum_{m\ge J}(\pi(m+1))^J0.77^{m-J}$ is finite. Finally $\frac12\shat_J=\sum_{m<J}(-1)^mT_Jg_m$.
+
+(b) Let $h_k(\tau)=a_k(e^{-\tau})=(-1)^ke^{-\tau k(k+1)/2}\prod_{1\le j\le k}(1+e^{-j\tau})^{-1}$, $h_0=1$. Let $k\ge1$ and $|\tau|\le1/(4k)$. Then $|j\tau|\le\frac14$ for $j\le k$, so $|1+e^{-j\tau}|\ge1+e^{-1/4}\cos\frac14>1.75$, and $|e^{-\tau k(k+1)/2}|\le e^{(k+1)/8}$. So $h_k$ is holomorphic in this disc with $|h_k|\le e^{1/8}(e^{1/8}/1.75)^k\le1.14\cdot0.65^k$. By Cauchy's estimate its Taylor coefficients satisfy $|h_{k,j}|\le1.14\cdot0.65^k(4k)^j$; so $\sum_kh_{k,j}$ converges absolutely, which is the first statement, and
+\begin{equation}\label{eq:hk}
+|h_k(\tau)-T_Jh_k(\tau)|\le2.28\cdot0.65^k\,(4k|\tau|)^J\qquad\text{for }|\tau|\le1/(8k).
+\end{equation}
+Now let $\tau=2\pi i/N$. For $1\le k\le N/(16\pi)$, \eqref{eq:hk} gives the bound $2.28\cdot0.65^k(8\pi k/N)^J$. For $N/(16\pi)<k<K$ we have $j\le k\le K-1\le(M-1)/2<N/4$, so $|h_k(\tau)|=\prod_{j\le k}(2\cos\frac{\pi j}N)^{-1}\le2^{-k/2}\le2^J\,0.71^k(8\pi k/N)^J$ and $|T_Jh_k(\tau)|\le\sum_{j<J}1.14\cdot0.65^k(8\pi k/N)^j\le1.14\,J\,2^J\,0.65^k(8\pi k/N)^J$, both because $8\pi k/N>\frac12$. So $|h_k(\tau)-T_Jh_k(\tau)|\le c_J\,0.71^k(8\pi k/N)^J$ for $1\le k<K$, and the sum over $k$ is $O(N^{-J})$. The rest of the formal series, $\sum_{k\ge K}T_Jh_k(\tau)$, is at most $\sum_{k\ge K}1.14\,J\,0.65^k(8\pi k/N)^J$ in modulus (here $8\pi k/N\ge2\pi$), which is $O(N^{-J})$ as well.
+
+(b$'$) $\Psi(e^{-t})=\sum_kh_k(t)$. For $1\le k\le1/(8t)$ use \eqref{eq:hk}. For $k>1/(8t)$: $|h_k(t)|\le e^{-tk(k+1)/2}\le e^{-k/16}$, and $|T_Jh_k(t)|\le1.14\,J\,2^J\,0.65^k(4kt)^J$ since $4kt>\frac12$. The sums over $k$ are $O(t^J)$: $\sum_{k>1/(8t)}e^{-k/16}\le17\,e^{-1/(128t)}$.
+\end{proof}
+
+\begin{theorem}\label{thm:even}
+For every $J\ge0$ there is a constant $C_J$ such that for all even $N$
+\[
+\Bigl|\sigma\bigl(\e(-\tfrac1N)\bigr)+\sqrt2\,N\,\e\Bigl(-\frac N{48}+\frac1{24N}\Bigr)-\shat_J\Bigl(\frac{2\pi i}N\Bigr)\Bigr|\le C_J\,N^{-J}.
+\]
+Equivalently $f(-\frac1N)=-\sqrt2\,N\,\e(-\frac N{48})+\fhat_J(\frac{2\pi i}N)+O(N^{-J})$. In particular
+\[
+\sigma\bigl(\e(-\tfrac1N)\bigr)=-\sqrt2\,N\,\e\bigl(-\tfrac N{48}\bigr)+2-\frac{\sqrt2\,\pi i}{12}\,\e\bigl(-\tfrac N{48}\bigr)+O\bigl(\tfrac1N\bigr).
+\]
+\end{theorem}
+
+\begin{proof}
+Let $\zeta=\e(-1/N)$, $\tau=2\pi i/N$ and $K=\lceil M/2\rceil$. By Lemma \ref{lem:split} (b), (c), (d),
+\[
+\sigma(\zeta)=2\sum_{m<M-K}(-1)^m(\zeta;\zeta)_m-2(-1)^M\sqrt M\,\e\bigl(\tfrac{M-1}8\bigr)\sum_{k<K}a_k(\zeta)+2(-1)^M\sqrt M\,\e\bigl(\tfrac{M-1}8\bigr)\cdot2B .
+\]
+Insert Proposition \ref{prop:false} (a):
+\begin{multline*}
+\sigma(\zeta)=2\sum_{m<M-K}(-1)^m(\zeta;\zeta)_m-2(-1)^M\w\sqrt{MN}\,\e\bigl(\tfrac{M-1}8\bigr)e^{i\pi N/3}\,\zeta^{-1/24}\\
++2(-1)^M\sqrt M\,\e\bigl(\tfrac{M-1}8\bigr)\Bigl[\zeta^{-1/24}\Lambda(N)-\sum_{k<K}a_k(\zeta)\Bigr].
+\end{multline*}
+In the middle term $2\sqrt{MN}=\sqrt2\,N$, and the phase is $(-1)^M\,\e(\frac18)\,\e(\frac{M-1}8)\,\e(\frac M3)=\e(\frac M2+\frac M8+\frac M3)=\e(\frac{23M}{24})=\e(-\frac N{48})$; with $\zeta^{-1/24}=\e(\frac1{24N})$ it is $-\sqrt2\,N\,\e(-\frac N{48}+\frac1{24N})$. By Proposition \ref{prop:false} (b), (c), $\zeta^{-1/24}\Lambda(N)=e^{\tau/24}\lhat_{J+1}(\tau)+O(N^{-J-1})=\Phat_{J+1}(\tau)+O(N^{-J-1})$, so by Lemma \ref{lem:ends} (b) the bracket is $O(N^{-J-1})$ and the last term is $O(N^{-J-1/2})$. The first term is $\shat_J(\tau)+O(N^{-J})$ by Lemma \ref{lem:ends} (a). The last statement is the case $J=1$ with $\e(\frac1{24N})=1+\frac{\pi i}{12N}+O(N^{-2})$.
+\end{proof}
+
+\begin{corollary}\label{cor:sum}
+For even $N=2M$, $\zeta=\e(-1/N)$ and every $J\ge0$,
+\[
+\sum_{i<M}(-\zeta;\zeta)_i=\frac N{\sqrt2}\;\e\Bigl(-\frac N{48}+\frac1{24N}\Bigr)-\frac12\,\shat_J\Bigl(\frac{2\pi i}N\Bigr)+O(N^{-J}).
+\]
+\end{corollary}
+
+\begin{proof}
+Lemma \ref{lem:split} (e) and Theorem \ref{thm:even}.
+\end{proof}
+
+\section{To come}\label{sec:lit}
+Sections on the Maass form and all roots of unity, on the consequences, on the literature and on the computations.
+
+\end{document}

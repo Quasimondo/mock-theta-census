@@ -1,0 +1,41 @@
+A. The objects
+  ok    the two series for sigma agree to q^59
+  ok    the two series for sigma* agree to q^59
+  ok    T(1) = 1, T(-23) = -2, T(n) = 0 for 1 < |n| < 23; sigma = 1 + q - q^2 + 2q^3 - ...
+  ok    sigma(zeta) = -sigma*(1/zeta) at all roots of order <= 12 (Zagier (9))   1.35e-27
+  ok    sigma(1) = 2, sigma(-1) = -2, sigma(i) = -4 - 2i
+B. Lemma P410 (1): the constant of the Green's-form integral, for one Fourier mode sqrt(y) K_0(alpha y) e^{i eps alpha x}
+  ok    -(2/pi) int_{iy0}^{i inf} [u_mode, r_{iy0}] = e^{-alpha y0} for eps = +1 and 0 for eps = -1 (12 cases)   worst 9.86e-32
+C. Lemma P410 (2), (3)
+  ok    (2) at six complex z with Re z > 0 (both half-planes)   worst 6.31e-31
+  ok    (3) at nine rationals x: f(-1/(2x)) + sqrt2 x conj f(x) = H(x)   worst 1.18e-28
+D. Lemma P411
+  ok    f^ = 2 - (25/12) t + (2929/576) t^2 - (769033/41472) t^3
+  ok    (2): |H(x) - f^_{2K}(pi i/x)| <= the bound, x = 6, 12, 25, K = 1, 2, 3   e.g. x = 25, K = 3: 0.0108 <= 0.0326
+  ok    (3): L_odd(2k+1), L_even(2k+2) from the coefficients of f^, k = 1..4 (Dirichlet series cut at |n| < 1440)   worst relative difference 2.66e-9
+E. Theorem 337: sigma(e(-h/N)) against the formula with J terms; N^J/h^J times the error
+        h      N     r   |main|/N      J=0        J=2        J=4        J=6
+        1     41     1    1.41421     1.9286     167.24  1.0126e+5  1.5132e+8
+        1    201     1    1.41421     1.9962     195.33  1.3607e+5  2.3466e+8
+        1   1001     1    1.41421     1.9998     197.31  1.3922e+5  2.4424e+8
+        1    400     0    1.41421      1.999     196.85  1.3848e+5  2.4196e+8
+        2     41     1    1.58114     1.8061     132.53    70107.0  9.4837e+7
+        2    201     1    1.58114     1.9853     189.92  1.2818e+5  2.1279e+8
+        2   1001     1    1.58114     1.9994     197.05   1.388e+5  2.4293e+8
+        3     40     4    1.24722     1.6812     106.64    51544.0  6.6203e+7
+        3    200     2    1.24722     1.9688     182.52  1.1852e+5  1.8886e+8
+        3   1001     5    1.69967     1.9986     196.62  1.3811e+5  2.4081e+8
+        3   2000     2    1.24722     1.9996      197.2  1.3904e+5  2.4369e+8
+        4    201     1    1.79682     1.9489      174.6   1.092e+5  1.6789e+8
+        4   1001     1    1.79682     1.9975     196.04  1.3719e+5  2.3799e+8
+        5     42     2    1.17922     1.5087     79.565    35175.0  4.3389e+7
+        5    202     2    1.17922     1.9269     166.65  1.0065e+5  1.5009e+8
+        5   1001     1    1.87809     1.9961     195.31  1.3604e+5  2.3459e+8
+        6    205     1    1.94543      1.905     159.45    93463.0    1.36e+8
+        6   1001     5    1.56126     1.9945     194.44  1.3471e+5  2.3072e+8
+        7    200     4    1.21781     1.8762     150.79    85398.0  1.2105e+8
+    limit                                     2.0     197.39  1.3936e+5  2.4469e+8   (= |s_J| (2 pi)^J)
+  ok    for N >= 300 h the scaled error is within 3 per cent of |s_J| (2 pi)^J for J = 0, 2, 4 and within 6 per cent for J = 6
+  ok    odd N: sigma(e(-1/N)) = +sqrt2 N e(-N/48 + 1/(24N)) + 2 + O(1/N) at N = 1001   0.0126
+
+ALL CHECKS PASSED
