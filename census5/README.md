@@ -60,3 +60,16 @@ Run on Mario's desktop by the research session (Claude Opus 5.5), 27 Dec 2026. P
 - There are no zero-volume classes beyond the four in `medium` or `large` (sign-twist type, no coupling). So there is nothing new to reduce.
 - The list of volumes grows from 43 to 119.
 - The rule "growth = largest volume" holds in the 20-class sample.
+
+## Proposed check F: Nahm-type duality A ↔ A⁻¹ (not run yet)
+
+Added 27 Dec 2026 at Mario's word. It is queued after census 4 and Run D and goes into the plan only if Fable agrees. The idea came up while we read a non-mathematical archive.org text (Lis, "Formal simulations…"), whose list of dualities includes the Legendre transform. Nothing in that text is used here.
+
+- **Not done before.** On 27 Dec we searched the repository (docs, psi_star, census*, lean, literature lists). Every "duality" there is the modular one (q against the dual point; v35 Theorem 27, v83 Theorem 82), and the A⁻¹ hits are Siegel theta inversions (v209, Lean). No census class was ever compared with its Nahm dual, and nothing like it was set aside. The only related paper, hexagon:2612.06784 (failures of Zagier's duality conjecture; mixed authorship), appeared in S8 as a near miss for another question and was not read for this.
+- **Question.** Does the classical duality of Nahm sums, (A, B, C) ↔ (A⁻¹, A⁻¹B, ½BᵀA⁻¹B − rk/24 − C), with Legendre-dual q → 1 exponents, have an analogue for the sign-twist sums of the census? If it does, what are the duals of the four zero-volume classes A, B, C and d1151?
+- **Difficulty.** The factors are (−q)_n = (q²;q²)_n/(q;q)_n and 1/(−q)_n, not 1/(q)_n, so the standard dual does not apply as it stands. The analogue has to be set up on the saddle equations first. For Nahm sums, 1 − x = ∏ x^A becomes 1 − x′ = ∏ x′^{A⁻¹} with x′ = 1 − x. Here s₁x^a y^b = (1+x)^{e₁}, s₂x^b y^c = (1+y)^{e₂}, so the roles of x and 1+x are exchanged and A = [[a, b], [b, c]] is replaced by A⁻¹. Signs and the e's go along. For d1151 (A₂ Cartan matrix), A⁻¹ = ⅓[[2, 1], [1, 2]] is not integral, so its dual lies outside the census family and needs a q^{1/3} or q³ rescaling.
+- **Steps.**
+  1. Dual saddle system for every class of `runC_medium_classes.jsonl`. Is the set of volumes |e₁D(−x) + e₂D(−y)| preserved under the map (expected from 2612.06784: A and A⁻¹ have the same Bloch-group classes even where the dual is not modular)? This takes minutes with `volfilter.py`.
+  2. Is the dual of each zero-volume class again zero-volume?
+  3. Only if 1 and 2 are clean: for the classes whose dual is integral after rescaling, write the dual q-series. Compare its first coefficients with census2 (`report2.json`) and with the known mock and modular lists.
+- **Rules.** As in the brief: no novelty claims, no numbered results, one handoff entry when it is done.
