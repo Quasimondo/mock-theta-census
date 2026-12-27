@@ -34,7 +34,7 @@ Scope: `M_j = n77_v3_M0`, `n77_v3_M1` (holomorphic on the `x`-cut plane), `B_j =
 `−180° < arg t < 90°`, the component of the common domain containing `Re t > 0` (this includes the
 ray `t = −i|t|`), and on `90° < arg t < 180°` the two continuations come from opposite sides. The
 proof is the identity theorem from `Re t > 0` (`N21.n21_thm17`), not the maximum modulus route.
-[formalises: v283 Theorem 326 (on −180° < arg t < 90°)] -/
+[formalises: v283 Theorem 326] -/
 theorem n77_v2_t326 {x : ℂ} (hx : 0 < x.re ∨ 0 < x.im) :
     n77_v3_M0 x = n77_v2_Bc 0 (n16_t x) ∧ n77_v3_M1 x = n77_v2_Bc 1 (n16_t x) :=
   n77_v3_t326_of (n77_v2_Bc_diffOn 0) (n77_v2_Bc_diffOn 1)

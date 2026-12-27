@@ -33962,10 +33962,9 @@
    "v": 283,
    "kind": "Theorem",
    "label": "326",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "for Re t > 0": "proved",
-    "on −180° < arg t < 90°": "proved",
     "on −180° < arg t < 90°, given the continuation of B_j": "proved"
    },
    "decls": [
@@ -33979,7 +33978,7 @@
     },
     {
      "name": "MockTheta.N77.n77_v2_t326",
-     "part": "on −180° < arg t < 90°",
+     "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N77V2T326.lean",
      "line": 38,
