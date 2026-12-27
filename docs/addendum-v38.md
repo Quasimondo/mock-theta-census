@@ -156,7 +156,7 @@ This answers the point "not checked" in the note (§"Where it meets the project"
 2. **The other side for general z.** 𝒥(a) below the axis is entire in a, satisfies the two difference equations of Proposition U, and is a false theta function at a = 1. Is it a "false" Appell-type function of two variables? Answered in v55 (Theorem 37).
 3. **The sign twists.** ψ₁\* (z = −1) is not mock modular (Theorem 19). What is its other side? The trivial row is available there too, but the dual series are not known functions. Treated in v39: there the continued law does not select an other side. Its double is a reflection, with one rigid and one free direction on each side of the axis.
 4. **F₀ and χ₀.** Their other sides (§2, last remark), which would connect with Ẑ(±Σ(2,3,5)) as quoted in the note. Done in v53: (χ₀ − 2)° = −(3/2)A(1/q) and (F₀ − 1)° = −½A(1/q).
-5. **Orders 7 and 11.** Costin–Dunne–Saraeb treat them; the project has no state-integral family for them.
+5. **Orders 7 and 11.** Costin–Dunne–Saraeb treat them; the project has no state-integral family for them. **Resolved in `docs/addendum-v287.md`** (Lemma P406 and Theorem 333 via `v53` Proposition P7 for all primes $p \ge 5$, plus self-contained $q$-reversal Bailey-pair proofs of $\mathcal{F}_0(1/q), \mathcal{F}_1(1/q), \mathcal{F}_2(1/q)$ in Lemma P407, Theorem 334, and Corollary 156).
 6. Unchanged: the items of v37 §6.
 
 ---

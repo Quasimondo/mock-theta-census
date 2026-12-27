@@ -1,0 +1,26 @@
+========================================================================
+CHECK 1: Lemma P406 (character identity, sine sum, theta law for primes p >= 5)
+========================================================================
+  [PASS] Exact character identity verified for all 1 <= m < 12p, p in {5, 7, 11, 13, 17, 19}
+  [PASS] M^(p)^2 = I (err <= 1.58e-35) and sine-sum identity (err <= 5.88e-35) for p <= 17
+  [PASS] Direct theta law h^(p)(-1/z) = (-iz)^(3/2) M^(p) h^(p)(z) for p in {5,7,11,13}: err <= 2.14e-35
+========================================================================
+CHECK 2: Theorem 333 (Orders 7 and 11 above and below the real axis)
+========================================================================
+  [PASS] Order 7 S-law above axis (3 tau): err <= 1.55e-33
+  [PASS] Order 7 Proposition P7 below axis (3 tau, incl. Re tau < 0): err <= 3.86e-33
+  [PASS] Order 11 Zagier M_11 q-series matches CDS Table 1 exactly in all 5 components
+  [PASS] Order 11 S-law above axis (3 tau): err <= 2.7e-33
+  [PASS] Order 11 Proposition P7 below axis (3 tau, incl. Re tau < 0): err <= 1.74e-32
+========================================================================
+CHECK 3: Lemma P407 (symbolic proof in Z[q] of D, C_0, C_1, C_2)
+========================================================================
+  [PASS] Lemma P407: D(N) = 1, C_1(N) = 1, C_2(N) = q^N, C_0(N) = q^N exact in Z[q] for N = 0..10
+========================================================================
+CHECK 4: Theorem 334 & Corollary 156 (F_0, F_1, F_2 outside the disc)
+========================================================================
+  [PASS] Theorem 334: F_0(1/q) = -Phi_1^(7), F_1(1/q) = -Phi_2^(7), F_2(1/q) = -q Phi_3^(7) & Bailey r-sums exact to q^150
+  [PASS] Corollary 156: defining series F_0, F_1, F_2 evaluated directly on |q| > 1 match G^(7)(tau): err <= 3.46e-36
+========================================================================
+ALL 4 CHECK GROUPS PASSED in 71.83 s
+========================================================================
