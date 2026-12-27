@@ -3180,3 +3180,6 @@ public import MockTheta.N77AH1SigB
 public import MockTheta.N77AH1SigC
 public import MockTheta.N77AH1SigD
 public import MockTheta.N77AH1Cor158
+public import MockTheta.N77AD4Psi4
+public import MockTheta.N77AD4Grow2
+public import MockTheta.N77AD4Cor157c

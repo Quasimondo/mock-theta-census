@@ -34919,6 +34919,8 @@
     "part 1, outside expansions and obstructions": "proved",
     "part 2, outside expansions and obstructions": "proved",
     "part 2, radial limits": "proved",
+    "part 3": "proved",
+    "part 3, growth of C1 and C1two outside": "proved",
     "part 3, growth of C1 inside": "proved"
    },
    "decls": [
@@ -34939,12 +34941,28 @@
      "scope": "**v288 Corollary 157 (1)**, the outside radial limit: `𝒞₂(e^{+t}) → 3` as `t → 0⁺` (`e^{+t}` written as `(e^{−t})⁻¹`; `𝒞₂` is its defining series, which converges for `|q| > 1`)."
     },
     {
+     "name": "MockTheta.N77.n77_ad4_cor157_three",
+     "part": "part 3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD4Cor157c.lean",
+     "line": 30,
+     "scope": "**v288 Corollary 157 (3)**: as `t → 0⁺`, `𝒞₁(e^{−t}) = √(3π/t)e^{π²/(36t)}(1 + O(t^{1/2}e^{−π²/(36t)}))`, `𝒞₁(e^{+t}) = (2√2)^{−1}e^{5π²/(36t)}(1 + O(t))`, `𝒞₁⁽²⁾(e^{+t}) = 3(2√2)^{−1}e^{5π²/(36t)}(1 + O(t))` and `𝒞₁⋆(e^{+t}) → −1` (`e^{+t}` is `(e^{−t})⁻¹`)."
+    },
+    {
      "name": "MockTheta.N77.n77_ad4_cor157_grow_in",
      "part": "part 3, growth of C1 inside",
      "status": "proved",
      "file": "lean/MockTheta/N77AD4Grow.lean",
      "line": 144,
      "scope": "**v288 Corollary 157 (3)**, the inside growth: there is `C` with `|𝒞₁(e^{−t})/(√(3π/t)e^{π²/(36t)}) − 1| ≤ C·t^{1/2}e^{−π²/(36t)}` for `0 < t ≤ 1/2`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad4_cor157_grow_out",
+     "part": "part 3, growth of C1 and C1two outside",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD4Grow2.lean",
+     "line": 243,
+     "scope": "**v288 Corollary 157 (3)**, the outside growth: there is `C` with `|𝒞₁(e^{+t})/N − 1| ≤ Ct` and `|𝒞₁⁽²⁾(e^{+t})/(3N) − 1| ≤ Ct` for `0 < t ≤ 1/2`, where `N = e^{5π²/(36t)}/(2√2)`."
     },
     {
      "name": "MockTheta.N77.n77_ad4_cor157_neg",
