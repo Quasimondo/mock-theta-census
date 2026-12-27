@@ -1,0 +1,13 @@
+ok   Lemma P395 (1): Andrews (6.4) for phi_0(q) and the corrected (6.8) for phi_1(q) (factor q, 1 - q^{2n+1}), exact to q^240
+ok   the form of (6.8) quoted in docs/errata.md item 23 (no factor q, 1 + q^{2n+1}) is false as an identity (exact series)
+ok   Lemma P395 (1): psi(q) phi_0(-q) and psi(q) phi_1(-q) as the stated double sums (exact)
+ok   Lemma P396 (2): K_j^{(2m)}(0)/m! (5/3)^m = 2^m b_{j,m} for m <= 7 (mpmath Taylor), K_j even, and K_j(v) = sum chi_j(a) e^{-av/10}/(1 - e^{-6v})  b_0 = ['2.0', '-1.98333', '8.9834', '-68.2584']; b_1 = ['2.0', '-3.18333', '14.5334', '-110.444']
+ok   Lemma P395 (2): 2e^{s/120} phi_0(-e^{-s}) and -2e^{49s/120} phi_1(-e^{-s}) against sum_{m<6} b_{j,m} s^m (error of size b_{j,6} s^6)  1.8e-02 3.9e-04 2.9e-02 6.3e-04
+ok   Lemma P396 (1): the rotated integral v = e^{i theta/2}u agrees with the plain Gaussian form on Re t > 0 (three points)
+ok   Lemma P398 (2) with Theorem 326: the phi/psi representation of M_0, M_1 equals the Mordell integrals B_0, B_1 (four t with Re t > 0, one real pair)  max difference 4.7e-41
+ok   Lemma P398 (1): the involution M(t) = sqrt(pi/t) A_1 M(pi^2/t), with A_1^2 = I and s_1^2 + s_2^2 = 5/4  max difference 1.0e-41
+ok   Theorem 326 / Corollary 152 (2): the residue series of M_0 (e^{t/60} sum q^{n^2}/(-q;q)_n termwise) and of M_1 (-2e^{-11t/60} F(1; t)) equal sum 2^m b_{j,m} t^m to t^8; F(1; t) = -1 + 3t - 57/2 t^2 + 873/2 t^3  F(1;t): ['-1.0', '3.0', '-28.5', '436.5', '-9319.375']
+ok   Corollary 152 (1): the transformation laws of chi_0, chi_1 with sqrt(135t/pi) L = (3/2) B_j (t = 1, 1.4 + 0.5i)  max difference 1.0e-39
+ok   Lemma P396 (1), (3): on arg t = -90, -155 degrees the continuation does not depend on the rotation angle, and B_1 - sum_{m<4} 2^m b_{1,m} t^m = O(|t|^4)  -90 deg: 2.6e-03 -> 1.8e-04; -155 deg: 4.8e-03 -> 2.5e-04
+ok   Lemma P397: lambda = 0.79044, B_0 = 15.91, d = 0.21861, L(d) = 7.11283, nu = 0.65758; L(d) c_1 < kappa'/2 = 0.045; c_1 < pi cos 82 - d
+all pass
