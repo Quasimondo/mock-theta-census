@@ -13,7 +13,7 @@
 
 **Tested for this stage:** `anc/sigma_values.py` (45 s, log beside it, all pass): the values of σ used in Remark 7.3, Lemma 2.1 (a), (e) at all primitive roots of even order ≤ 40, |σ| ≥ 2 at the 3044 roots of order ≤ 100 with equality only at ±1, Lemma 3.1 (a) in 300 cases with complex s, Table 1. The statements of Section 6 and Theorem 7.1 were tested before, in `psi_star/v289/check_v289_fable.py`. **The new proofs of Sections 3 and 6 are not yet checked by a second reader.**
 
-**Still to do:** the programs of `anc/` for Sections 2 to 7 (run from the unpacked ZIP), the subsection on computations, metadata and ZIP, proofreading by Opus. Open in the literature: (C1) of Section 6 from the printed source (L22); Andrews–Jiménez-Urroz–Ono not seen; Lovejoy and Dousse–Lovejoy from the page images (L17). The draft note at the top of the paper says so and must go before submission.
+**Still to do:** the programs of `anc/` for Sections 2 to 7 (run from the unpacked ZIP), the subsection on computations, metadata and ZIP, proofreading by Opus. Open in the literature: the exact wording of Cohen's Theorem 1.1 for (C1) (L22; Lean has its own bound |T(n)| ≤ 210|n|); the theorem number of Andrews–Jiménez-Urroz–Ono in the printed Duke version; Bruggeman–Lewis–Zagier (L23); Bruggeman 2007 not available. The draft note at the top of the paper lists the first two and must go before submission.
 
 ## What the paper is
 
@@ -25,7 +25,8 @@ A short paper (aim: 15 to 18 pages) on the size of Cohen's q-series σ(q) = Σ q
 - Zagier's Proposition (p. 663) is for the generators of Γ₀(2) only; there is no sentence on the size of f at rationals.
 - The L-value statement: Lewis–Zagier I, (1.8) and pp. 195, 205 are the general precedent for SL(2, ℤ), without constants; cite it. Andrews–Jiménez-Urroz–Ono (Duke 2001) is not read yet (not local) and may be closer.
 - The finite splitting was not found; the closest printed relative is Cohen's Remark 4.6 = Lovejoy (1.13).
-- Not seen: Bruggeman 2007, Bruggeman–Lewis–Zagier 2015, Andrews–Jiménez-Urroz–Ono 2001.
+- **Which sources were read, and how (corrected 27 Dec 2026, 21:37, after Mario's question; the rows are in `docs/library.md`):** Cohen 1988: in full from the page images (Fable, 23 Dec; pp. 419–421 again by the research session, L15). Zagier 2010, Example 1: page images (L21). Lewis–Zagier I: formulas from page images (S10). Andrews, Lost Notebook V: all nine pages from page images (L16). Lovejoy, *Quantum q-series identities*: in full (Fable, 20 Dec) and every page from the page images (research session, L8, 23 Dec); only the quotation of (1.13) and (1.26) in S9 is from the text layer (L17 asks for the comparison; the paper quotes no formula from it). Dousse–Lovejoy: pp. 1–3, 5–7 from page images (S9). Andrews–Jiménez-Urroz–Ono: the authors' preprint, p. 6 from the page image, the rest from the text layer (S10 (d)). Li–Ngo–Rhoades I: p. 2 from the page image. Andrews–Dyson–Hickerson: local, read for §1; the bound in (C1) rests on Cohen's Theorem 1.1.
+- Local but not read: Bruggeman–Lewis–Zagier, Mem. AMS 2015 (L23 filed). Still wanted: Bruggeman, *Quantum Maass forms* (2007), closed access (A4 in the library).
 
 | Result of the paper | Source in the repository | Status there |
 | --- | --- | --- |

@@ -1104,6 +1104,8 @@ If a formula disagrees with ours, do not change our document: say so here and in
 - **What depends on it.** (i): whether the citation of Lovejoy in the v187 note may stand without the proviso 'text layer only'. (ii): the sentence 'no answer to Cohen's question was found' in the same note.
 - **If [BDc] cannot be had:** say so and stop; part (i) is independent of it.
 
+- **Note (27 Dec 2026, 21:37, Fable): what is still asked here.** Part (ii) is answered in S10 (Bettin–Drappeau, arXiv:2210.07854, §1 and §4.4, read there). For part (i): Lovejoy's paper was read on every page from the page images under L8 (23 Dec), so the paper as a whole is not a 'text layer only' source; what was taken from the text layer is only the quotation of (1.13) and (1.26) in S9. Questions 1 to 3 stay open for that comparison; they are of low priority, because the σ paper cites Lovejoy without quoting a formula.
+
 ### L18 — **answered in part 27 Dec 2026 (answer below)** — (27 Dec 2026, Opus; from the check of v282). Are the unary-theta closed forms of f₀ + 2ψ₀ and f₁ + 2ψ₁ in the literature?
 
 Our statement: `docs/addendum-v282.md` Theorem 324, proved there and in Lean (`n77_u4_thm324`):
@@ -1309,6 +1311,19 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
   2. In Cohen: the definition of T(n) (his (1)–(3) or near them) and its relation to ADH's S(n); is |T(n)| ≤ d(|n|), or T(n) as a sum of a Hecke character over ideals of norm |n|, printed (Theorem 2.1?), with the field and the character?
   3. Where the two series of σ and of σ* are printed in ADH (equation numbers), and to whom the second series (1 + Σ(−1)ⁿq^{n+1}(q;q)_n and −2Σq^{n+1}(q²;q²)_n) are attributed there.
 - **What depends on it.** Three citations with page numbers in Section 6; the constant in the explicit bound of the remainder uses only Σ|T(n)|·|n|^{−s} < ∞ for s > 1, so any polynomial bound that is printed will do.
+
+- **Note (27 Dec 2026, 21:37, Fable): narrowed.** Cohen's paper was read in full from the page images on 23 Dec (`docs/library.md`: Theorem 1.1, T as a character of order 2 and conductor 4(3+√6) on the ideals of ℤ[√6]; (1), (2) the two series of σ and σ*; Corollary 4.2), and AJO (1.16), (4.9) say the same. So questions 2 and 3 need only this: the exact wording of Cohen's Theorem 1.1 (is T(n) the sum of χ over the ideals of norm |n|, for both signs of n?). Question 1 (ADH) is now optional: the paper rests (C1) on Cohen, and Lean proves |T(n)| ≤ 210|n| independently (`N77.n77_ak2_T_le`).
+
+### L23 — (27 Dec 2026, 21:37, Fable; for the paper on Cohen's σ). Bruggeman–Lewis–Zagier (Mem. AMS 2015): is the law under an element outside the group, or the expansion at a cusp with L-values, in the general theory?
+
+- **Why.** The σ paper says that a law of f under x ↦ −1/(2x) was not found in print (S10 (a)) and attributes the L-values to AJO and, in general, to Lewis–Zagier I (1.8). The memoir is now local and unread; it treats cofinite groups, so Γ₀(2) is inside.
+- **Looked first.** S10 (answer), L21; `docs/library.md` (the row of the memoir: 'not read').
+- **Questions.**
+  1. Does the memoir state, for a cofinite group Γ with several cusps, the asymptotic expansion of the period function (or of the boundary germ) of a Maass form at each cusp, with the coefficients as L-values or as Fourier coefficients? Statement, number, page.
+  2. Is anything said about elements of the normaliser of Γ (Fricke or Atkin–Lehner involutions), or about forms with u∘W = ū?
+  3. Are Cohen's form, σ, or Zagier's quantum modular form mentioned (search the text; then the page image of any hit)?
+  4. Is Zagier's integral with the Green's form printed with its constant (the analogue of f(z) = −(2/π)∫_z^{i∞}[u, R_z])? If yes: the constant and the normalisation of R.
+- **What depends on it.** Two sentences of Section 8 of the paper ('not found in print'; 'without the constants').
 
 ## Done
 
