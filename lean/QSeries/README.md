@@ -1160,6 +1160,10 @@ RogersRamanujan, never `MockTheta`.
 - `RogersFineZero.lean`: the Rogers–Fine identity at `α = 0` over `ℂ` for all `‖Q‖ < 1`,
   `‖τ‖ < 1`, `β ∉ Q^{−ℕ}`: `Σ τⁿ/(β; Q)_n = Σ βⁿτⁿQ^{n(n−1)}/((β; Q)_n(τ; Q)_{n+1})`
   (`hasSum_rf0`), by iterating the one-step equation (`one_step`, `iterate`).
+- `RogersFineInf.lean`: the Rogers–Fine identity in the limit `α → ∞` (`ατ = c`) over `ℂ` for
+  `‖Q‖ < 1`, any `c`, `β ∉ Q^{−ℕ}`: `Σ (−c)ⁿQ^{n(n−1)/2}/(β; Q)_n = Σ (−c)ⁿQ^{3n(n−1)/2}
+  ∏_{k<n}(β − cQ^{k+1})(1 − cQ^{2n})/(β; Q)_n` (`hasSum_rfInf`), by iterating the one-step
+  equation `G(β, c) = 1 − c − c(β − cQ)/(1 − β)·G(βQ, cQ²)`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

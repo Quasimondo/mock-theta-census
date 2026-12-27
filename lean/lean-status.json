@@ -34244,7 +34244,10 @@
    "label": "P405",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c, first identity": "proved",
+    "c, given Entry 9.5.1": "proved"
    },
    "decls": [
     {
@@ -34254,6 +34257,30 @@
      "file": "lean/MockTheta/N77AC1P405.lean",
      "line": 77,
      "scope": "**v286 Lemma P405 (a)** on `|Q| < |w| < 1`: the series of `g₃,₁(w; Q)` converges to `g₃,₃(w; Q)`, and `g₃,₃(w; Q) = g₃,₁(w; Q) = g₃,₃(Q/w; Q)`. Scope: the domain `|Q| < |w| < 1` of the text, with `Q ≠ 0` (implicit in the text: `w ∉ Q^ℤ`; at `Q = 0` the last equation fails); the meromorphic continuation to `ℂ ∖ ({0} ∪ Q^ℤ)` mentioned in parentheses is not formalised. [formalises: v286 Lemma P405 (a)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_lemmaP405_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2P405b.lean",
+     "line": 76,
+     "scope": "**v286 Lemma P405 (b)**: `g₃,₃(w⁻¹; Q⁻¹) = Σ_n (−1)^{n+1}w^{2n+1}Q^{n(n−1)/2}/(w; Q)_{n+1} = ψ₁(w; Q)`, with both series convergent (and termwise equal) and the series of `ψ₁` convergent. Scope: `0 < ‖Q‖ < 1`, `w ≠ 0` and `wQ^k ≠ 1` for `k ≥ 0` (the text excludes all of `Q^ℤ`); `g₃,₃(w⁻¹; Q⁻¹)` is `n77_ac1_g33 w⁻¹ Q⁻¹`, and the sums are stated as `HasSum`. [formalises: v286 Lemma P405 (b)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_lemmaP405_c_one",
+     "part": "c, first identity",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2P405c.lean",
+     "line": 109,
+     "scope": "**v286 Lemma P405 (c)**, first identity: `g₃,₁(w⁻¹; Q⁻¹) − g₃,₂(w⁻¹; Q⁻¹) = w/((w; Q)_∞(Q/w; Q)_∞)`, with the series of `g₃,₁(w⁻¹; Q⁻¹)` convergent to `Σ_n Q^{n+1}/((w; Q)_{n+1}(Q/w; Q)_{n+1})` and the series in `g₃,₂(w⁻¹; Q⁻¹)` convergent. Scope: `0 < ‖Q‖ < 1`, `w ≠ 0`, `wQ^k ≠ 1` and `(Q/w)Q^k ≠ 1` for `k ≥ 0` (the text excludes all of `Q^ℤ`); the consequence for `g₃,₁(w⁻¹; Q⁻¹)` is `n77_ac2_lemmaP405_c_given`. [formalises: v286 Lemma P405 (c, first identity)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_lemmaP405_c_given",
+     "part": "c, given Entry 9.5.1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2P405c.lean",
+     "line": 192,
+     "scope": "**v286 Lemma P405 (c)**, given the formula of Ramanujan's Lost Notebook Entry 9.5.1 (Bringmann–Folsom–Rhoades Theorem 3.2 (3.2)) `g₃,₂(w⁻¹; Q⁻¹) = ψ₁(w; Q) + w/((w; Q)_∞(Q/w; Q)_∞)·Σ_{n≥1}(−1)ⁿw^{2n}Q^{n(n−1)/2}` as the hypothesis `hE`: `g₃,₁(w⁻¹; Q⁻¹) = ψ₁(w; Q) + w/((w; Q)_∞(Q/w; Q)_∞)·Σ_{n≥0}(−1)ⁿw^{2n}Q^{n(n−1)/2}`. Scope: as `n77_ac2_lemmaP405_c_one`; Entry 9.5.1 is not formalised (hypothesis). [formalises: v286 Lemma P405 (c, given Entry 9.5.1)]"
     }
    ]
   },
@@ -34291,6 +34318,53 @@
      "file": "lean/MockTheta/N77AC1T330W.lean",
      "line": 24,
      "scope": "**v286 Theorem 330**: for `0 < ‖q‖ < 1`, (a) the defining series of `χ₀`, `χ₁` at `1/q` converge to `2 − A(q)` and `−qB(q)`, and (b) the series of `f` converges to `f⋆(q)`, so `f⋆(q) = f(q)`. Scope: `q ≠ 0` is needed for (a), where `1/q` occurs; (b) holds for all `‖q‖ < 1`. [formalises: v286 Theorem 330]"
+    }
+   ]
+  },
+  {
+   "id": "Theorem 331",
+   "v": 286,
+   "kind": "Theorem",
+   "label": "331",
+   "status": "partial",
+   "parts": {
+    "1, first equality": "proved",
+    "1, given Entry 9.5.1": "proved",
+    "2": "proved",
+    "given Entry 9.5.1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem331_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T331.lean",
+     "line": 116,
+     "scope": "**v286 Theorem 331 (2)**: for `0 < ‖q‖ < 1`, `ω⋆(q) = ω(q)`; the defining series of `ω⋆` converges at `1/q`, and `ω⋆(1/q) = −q·Σ_n (−1)ⁿq^{n²+n}/(q; q²)_{n+1} = −q·W(q)` (the continued-law value `−QW(Q)` of v54 Theorem 36, `W = N73.n73a_W`). Scope: `q ≠ 0`; convergence at `1/q` is stated as `HasSum` (over `ℂ` equivalent to absolute convergence). [formalises: v286 Theorem 331 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem331_one_first",
+     "part": "1, first equality",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T331.lean",
+     "line": 159,
+     "scope": "**v286 Theorem 331 (1)**, first equality: for `0 < ‖q‖ < 1` the defining series of `ω` converges at `1/q`, and `ω(1/q) = Σ_n q^{2n+2}/(q; q²)²_{n+1}`. Scope: the second equality is `n77_ac2_theorem331_one_given` (given Entry 9.5.1). [formalises: v286 Theorem 331 (1, first equality)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem331_one_given",
+     "part": "1, given Entry 9.5.1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T331.lean",
+     "line": 180,
+     "scope": "**v286 Theorem 331 (1)**, given Entry 9.5.1 at `w = q`, `Q = q²` (`hE`): for `0 < ‖q‖ < 1`, `ω(1/q) = −q·W(q) + q/(q; q²)²_∞·Σ_n (−1)ⁿq^{n(n+1)}`. Scope: Entry 9.5.1 of the Lost Notebook (Bringmann–Folsom–Rhoades (3.2)) is not formalised. [formalises: v286 Theorem 331 (1, given Entry 9.5.1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem331_given",
+     "part": "given Entry 9.5.1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T331.lean",
+     "line": 197,
+     "scope": "**v286 Theorem 331**, given Entry 9.5.1 at `w = q`, `Q = q²`: parts (1) and (2) together. Scope: `0 < ‖q‖ < 1`; Entry 9.5.1 of the Lost Notebook is not formalised (hypothesis `hE`). [formalises: v286 Theorem 331 (given Entry 9.5.1)]"
     }
    ]
   }
