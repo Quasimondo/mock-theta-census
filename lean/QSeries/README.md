@@ -1247,6 +1247,11 @@ RogersRamanujan, never `MockTheta`.
   (`abs_binRem_le`), with `(1/2)_k/k! = (2k)!/(4^k k!²)` (`binR_half`); `K₀` is real and
   nonnegative on `(0, ∞)` (`besselK_zero_ofReal`) and `∫₀^∞ t^{2k+1}K₀(at)dt = 4^k k!²/a^{2k+2}`
   (`integral_rpow_besselKZero`).
+- `BesselKHyperbolic.lean`: `∫₀^∞ v^{−1/2}e^{−v−b²/v} dv = √π·e^{−2b}`, `K₀`, `K₁` as integrals of
+  `e^{−v−x²/(4v)}`, `∫₀^∞ K₀(α√(w² + a²)) dw = ∫₀^∞ aK₁(α√(w² + a²))/√(w² + a²) dw = (π/(2α))e^{−αa}`,
+  the substitutions `v ↦ c/v`, `v = ceˢ`, `y = √(w² + a²)`, and the one-mode Green's-form integral of
+  `√y·K₀(αy)e^{±iαx}` along a vertical ray, `∫_a^∞ besselKMode s α a = −(π/4)(1 + s/α)e^{−αa}`
+  (`integral_besselKMode`), with a bound for its absolute value uniform in `α ≥ α₀`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

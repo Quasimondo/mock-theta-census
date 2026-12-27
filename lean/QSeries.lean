@@ -526,6 +526,7 @@ public import QSeries.AppellLerch.HeckeShift
 public import QSeries.AppellLerch.NegDegree
 public import QSeries.AppellLerch.HeckeG
 public import QSeries.Analytic.BinomialRemainder
+public import QSeries.Analytic.BesselKHyperbolic
 
 /-!
 # QSeries
