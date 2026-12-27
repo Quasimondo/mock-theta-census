@@ -28,7 +28,7 @@
   "citationsConfirmed": true,
   "license": "CC BY 4.0",
   "rightsConfirmed": true,
-  "comments": "30 pages. Part I: hexagon:2612.07757. Ancillary files: seven verification programs (Python 3 with mpmath) and their logs. Lean 4 formalisation: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.N27.n27_theorem20, MockTheta.N54.n54_f_theorem23, MockTheta.N58.n58_theorem24, MockTheta.N58.n58_theorem25, MockTheta.N58.n58_theorem30, MockTheta.N54.n54_y_thmYp, MockTheta.N58.n58_y_thm29, MockTheta.N77.n77_oo_T306, MockTheta.N77.n77_y1_cor109_cocycle, MockTheta.N73.n73a_thm28)",
+  "comments": "31 pages. Part I: hexagon:2612.07757. Ancillary files: seven verification programs (Python 3 with mpmath) and their logs. Lean 4 formalisation: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.N27.n27_theorem20, MockTheta.N54.n54_f_theorem23, MockTheta.N58.n58_theorem24, MockTheta.N58.n58_theorem25, MockTheta.N58.n58_theorem30, MockTheta.N54.n54_y_thmYp, MockTheta.N58.n58_y_thm29, MockTheta.N77.n77_oo_T306, MockTheta.N77.n77_y2_cor109_cocycle, MockTheta.N73.n73a_thm28)",
   "tags": [
     "mock theta functions",
     "state integrals",
