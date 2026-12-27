@@ -1,0 +1,1 @@
+admissible saddles 74  max | |Im V| - |D(w)+2D(-w)| | = 1.47533184183661167890316252903e-16

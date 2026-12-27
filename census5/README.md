@@ -61,6 +61,22 @@ Run on Mario's desktop by the research session (Claude Opus 5.5), 27 Dec 2026. P
 - The list of volumes grows from 43 to 119.
 - The rule "growth = largest volume" holds in the 20-class sample.
 
+## Run D: d1151 with twists z₁, z₂ (brief §4)
+
+Files: `rootval_z.py` (exact values at odd order N with the twists (s z)^r and the factor 1/(1 − (sz)^N/2); checked against the radial series, rel. ≤ 1.1·10⁻⁴), `runD.py` (saddles, volumes, growth fit), `runD_signed.py` (signed volumes), `runD_bigN.py` (refits at N ≈ 1601–3205). Results: `results/runD_d1151.json`, `results/runD_d1151_log.txt`, `results/runD_d1151_signed_log.txt`, `results/runD_d1151_bigN_log.txt`.
+
+- **Slices** (z, 1), (1, z), (z, z) with z = e(k/M), M ≤ 12; growth fitted from log|f(e^{2πi/N})| at three odd N ≈ 201, 401, 801 with N ≡ 1 (mod M).
+- **d1151 grows for every z ≠ 1** on all three slices. There is no threshold.
+- (z, 1) and (1, z) give identical numbers (the class is symmetric).
+- **The growth is not the largest |volume|.** It equals the largest **signed** volume e₁D(−x) + e₂D(−y) over the saddles, at 127 of 138 points within 0.01, most within 10⁻⁴ (`runD_d1151_signed_log.txt`).
+- **The 11 misses** are the same 5 values of z on (z, 1) and (1, z) (5/6, 6/7, 7/8, 8/9, 11/12, all approaching z → 1), plus 3/5 on (z, z). The fit lies below the prediction by 0.017–0.045. Refits at N ≈ 1601–3205:
+  - 11/12: 0.24991 against 0.249816; 7/8: 0.37066 against 0.370676; (z, z) 3/5: 0.95915 against 0.959147. These agree within 10⁻⁴.
+  - 5/6: the three-point fit is unstable (β = −5.2), but the slopes rise 0.4831 → 0.4879 towards 0.486618.
+  - 6/7 and 8/9 were **not** refitted.
+  - Control 3/4 (no miss): 0.76048 against 0.760482.
+- Reading: the misses look like slow convergence near z → 1 rather than a different rule. Two points are unchecked, and the rule "growth = largest signed volume" is observed, not derived.
+- Not done (optional in the brief): the threshold question beyond these slices, the polynomial and field at special z, and the classes d262, d61, d259 (`runD.py` accepts them).
+
 ## Proposed check F: Nahm-type duality A ↔ A⁻¹ (not run yet)
 
 Added 27 Dec 2026 at Mario's word. It is queued after census 4 and Run D and goes into the plan only if Fable agrees. The idea came up while we read a non-mathematical archive.org text (Lis, "Formal simulations…"), whose list of dualities includes the Legendre transform. Nothing in that text is used here.
