@@ -474,7 +474,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      287: 'The other side: false theta functions',             # orders 7 and 11 below the axis via v53 P7 for all primes p >= 5; seventh-order F_j(1/q) by q-reversed Bailey pairs
                      288: 'The other side: false theta functions',             # the g_2 census hits outside the disc (BFR Thm 4.2), modular sum, Zwegers completion, convergent-both-sides forms
                      289: 'The Maass forms of BLR, k = 1',
-                     290: 'Odd-even partitions'}                                   # q = -1: continuation of K+, K- to the cut plane, exact Borel sums, Stokes multiplier +i                    # sigma at e(-h/N) for all N, h via the Fricke law of Cohen's Maass form
+                     290: 'Odd-even partitions',
+                     291: 'Odd-even partitions'}                                   # q = 1 twin of v290: exact Borel sums, half-turn involution, Stokes jumps, M86, R_conv(B_1) = 2pi^2/5                                   # q = -1: continuation of K+, K- to the cut plane, exact Borel sums, Stokes multiplier +i                    # sigma at e(-h/N) for all N, h via the Fricke law of Cohen's Maass form
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

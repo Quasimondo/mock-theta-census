@@ -183,9 +183,9 @@ Needed: (a) Theorem 3.4 for j = −½ and m ∈ ½ + ℤ, by an argument that th
 
 ## 7. Open
 
-1. The rate V of the β_j and the rate 2π²/5 of the α_j; Observation M86 as a theorem. The steps (a) to (e) of §5, first at q = 1. The numerical test of §5 (J₀, J₂ against their series in the cut plane, the jumps ±2i) agrees with the prediction; the same test at q = −1 with the integrals J_{±1} of Proposition K is not made.
+1. *(q = 1 half resolved unconditionally in `docs/addendum-v291.md`, 27 Dec 2026, Gemini Neon, not yet checked by a second instance: Lemmas P415–P416, Theorems 340–341, Corollary 160; q = −1 upper bound $R_{\mathrm{conv}}(B_+) \le V$ and Stokes multiplier $+i$ proved in `docs/addendum-v290.md`.)* **The rate $2\pi^2/5$ of $\alpha_j$ and Observation M86 at $q = 1$ are now proved unconditionally** (computer-assisted via 128-bit Arb certification of $5 + 5$ descent patches, executing all five steps `(a)–(e)` of §5 self-containedly without Fantini–Wheeler: exact half-turn involution $\widetilde{J}_0(e^{i\pi}r) = J_2(r)$, Borel summability on every non-real ray, exact all-instanton Stokes jumps across both real half-axes, Cauchy–Borel integral on the maximal doubly-cut plane $\mathbb{C} \setminus ((-\infty, -\frac{2\pi^2}{5}] \cup [\frac{8\pi^2}{5}, \infty))$, exact $R_{\mathrm{conv}}(B_1) = \frac{2\pi^2}{5}$, and Observation M86 for $\alpha_j$ to every fixed order $K$). Still open: the sharp lower bound $R_{\mathrm{conv}}(B_+) \ge V$ and Observation M86 for $\beta_j$ at $q = -1$.
 2. The same at q = −1, where the sheet label is a half-integer and the first Stokes ray is the imaginary axis.
-3. With either: cuts of the two series at their smallest terms (the clause on optimal truncation in Conjecture 1), and the convergence of the Bessel series for fixed n (v49).
+3. *(Convergence of the primary Bessel series at $q = 1$ for fixed $n$ proved unconditionally in `docs/addendum-v291.md` Theorem 340 (4), with term ratio $\to -\frac{1}{8}$.)* Open: optimal-truncation cuts of the two series (Conjecture 1) and convergence of the $q = -1$ Bessel series.
 4. For the second instance: Lemma P255 (the sign and parity bookkeeping); that the recursion of part A is the recipe (S); the reading of §3.
 
 ---

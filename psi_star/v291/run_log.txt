@@ -1,0 +1,68 @@
+Verification of addendum v291 (q = 1 exact Borel summability, Stokes jumps, M86, dual-factor law)
+
+=== CHECK 1: Lemma P415 (single integrals, LHP product, half-turn involution) ===
+  1a. Prop K' det & A,B,C dictionary: max err = 7.52e-37
+  1b. J0t strip integral vs Prop K' (phi=-30,0,45,80): max rel err = 6.77e-16
+  1c. J2t strip integral vs Prop K' (phi=-30,0,45,80): max rel err = 7.59e-22
+  1d. Clean-strip identity I0c = J0t + i p^(-1/2) J2t at phi=150: rel err = 9.71e-20
+  1e. LHP Faddeev product formula (Re(tau)<0): max rel err = 2.11e-26
+  1f. Half-turn involution J2t(e^(i*pi)r) == J0(r): max rel err = 4.53e-24
+  1g. Half-turn involution J0t(e^(i*pi)r) == J2(r): max rel err = 4.28e-25
+
+=== CHECK 2: Lemma P416 (128-bit Arb certification of 5 + 5 descent patches) ===
+  J0t patch 1: th=12.0, [ -5.0,  45.0], kap=0.05, margin=0.471, boxes=84
+  J0t patch 2: th=35.0, [ 45.0, 100.0], kap=0.10, margin=0.394, boxes=88
+  J0t patch 3: th=60.0, [100.0, 145.0], kap=0.10, margin=0.241, boxes=71
+  J0t patch 4: th=80.0, [145.0, 166.0], kap=0.08, margin=0.084, boxes=53
+  J0t patch 5: th=87.0, [166.0, 176.0], kap=0.05, margin=0.025, boxes=44
+  J2t patch 1: th=12.0, [ -5.0,  35.0], kap=0.03, margin=0.182, boxes=124
+  J2t patch 2: th=30.0, [ 35.0,  90.0], kap=0.05, margin=1.154, boxes=124
+  J2t patch 3: th=60.0, [ 90.0, 145.0], kap=0.05, margin=2.480, boxes=96
+  J2t patch 4: th=80.0, [145.0, 166.0], kap=0.05, margin=3.010, boxes=70
+  J2t patch 5: th=98.0, [166.0, 186.0], kap=0.05, margin=3.044, boxes=74
+  Certified 5 J0t patches (340 Arb boxes) + 5 J2t patches (488 Arb boxes) = 828 total.
+
+=== CHECK 3: Theorem 340 (a) (exact Borel summability vs [40/40] Pade-Borel) ===
+  phi=  0 deg (psi= 45 deg): |J0t/S1^B - 1|=6.71e-20, |J2t/S2^B - 1|=6.68e-20
+  phi= 45 deg (psi= 45 deg): |J0t/S1^B - 1|=6.34e-21, |J2t/S2^B - 1|=6.71e-21
+  phi= 90 deg (psi= 90 deg): |J0t/S1^B - 1|=6.48e-21, |J2t/S2^B - 1|=6.48e-21
+  phi=135 deg (psi=135 deg): |J0t/S1^B - 1|=5.99e-21, |J2t/S2^B - 1|=6.34e-21
+  phi=180 deg (psi=135 deg): |J0t/S1^B - 1|=6.68e-20, |J2t/S2^B - 1|=6.71e-20
+  phi= -45 deg (psi= -45 deg): |J0/S1^B - 1|=6.34e-21, |J2/S2^B - 1|=6.71e-21
+  phi= -90 deg (psi= -90 deg): |J0/S1^B - 1|=6.48e-21, |J2/S2^B - 1|=6.48e-21
+  phi=-135 deg (psi=-135 deg): |J0/S1^B - 1|=5.99e-21, |J2/S2^B - 1|=6.34e-21
+  3c. Optimal truncation at |tau|=0.14, phi=90 deg (J=28): |rem|=6.04e-14, |rem/term_J|=0.7093
+
+=== CHECK 4: Theorem 340 (b) (exact Stokes jumps across R_{>0} and R_{<0}) ===
+  r=0.25: neg-axis Stokes multiplier (J0-J0t)/leading = (0.0 + 1.99999996953j) (exact +2i)
+  r=0.35: neg-axis Stokes multiplier (J0-J0t)/leading = (0.0 + 1.99999599163j) (exact +2i)
+  r=0.50: neg-axis Stokes multiplier (J0-J0t)/leading = (0.0 + 1.99931290417j) (exact +2i)
+  r=0.70: neg-axis Stokes multiplier (J0-J0t)/leading = (0.0 + 1.91760561649j) (exact +2i)
+  4a. Positive-axis all-instanton jump check: max rel err = 0.00e+00
+  4b. Positive-axis median Borel sum check:   max rel err = 0.00e+00
+  4c. Negative-axis all-instanton jump check: max rel err = 1.87e-19
+
+=== CHECK 5: Theorem 340 (c)-(d) (Cauchy dispersion, B_1 integral, M86, Bessel) ===
+  5a. alpha_ 1: rel err = 6.30e-16
+  5a. alpha_ 2: rel err = 1.73e-14
+  5a. alpha_ 3: rel err = 3.69e-14
+  5a. alpha_ 5: rel err = 5.28e-13
+  5a. alpha_10: rel err = 4.13e-11
+  5a. alpha_15: rel err = 2.83e-12
+  5a. alpha_20: rel err = 5.87e-14
+  5b. B_1(1.0): |B_int/B_ser - 1| = 1.85e-13
+  5b. B_1(-1.0): |B_int/B_ser - 1| = 8.50e-14
+  5b. B_1(2.5): |B_int/B_ser - 1| = 2.67e-11
+  5b. B_1((0.5 + 2.0j)): |B_int/B_ser - 1| = 2.35e-12
+  5c. M86 at j=40 (K=20): |kappa - 1/pi|/(1/pi) = 1.15e-13
+  5c. M86 at j=60 (K=30): |kappa - 1/pi|/(1/pi) = 8.94e-20
+  5c. M86 at j=80 (K=40): |kappa - 1/pi|/(1/pi) = 7.38e-26
+  5d. Bessel series term ratio t_80/t_79 at n=100: -0.121025 (limit E/S = -0.125000)
+
+=== CHECK 6: Theorem 341 & Corollary 160 (resurgent dual-factor law on both sides) ===
+  phi= -80 deg (|P|=5.37e-09): |O_pred/O - 1|=6.06e-21, |Gm1_pred/Gm1 - 1|=6.00e-21
+  phi= -86 deg (|P|=4.76e-04): |O_pred/O - 1|=6.09e-21, |Gm1_pred/Gm1 - 1|=5.71e-21
+  phi= +80 deg (|P|=5.37e-09): |O_pred/O - 1|=6.06e-21, |Gm1_pred/Gm1 - 1|=6.00e-21
+  phi= +86 deg (|P|=4.76e-04): |O_pred/O - 1|=6.09e-21, |Gm1_pred/Gm1 - 1|=5.71e-21
+
+ALL CHECKS PASSED in 307.15s.
