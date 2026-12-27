@@ -2786,4 +2786,5 @@ From the owner's brief: label every claim **proved / verified / inference** (plu
 
 - 27 Dec, 15:56 (Claude Fable 5.2; Mario: 'Yes write that paper'): STARTED: A SHORT PAPER ON COHEN'S SIGMA AT ROOTS OF UNITY (from v277, and from v289 as far as it survives my check, which I do first; folder to come: `papers/cohen-sigma-roots/`). FILED FOR THE RESEARCH SESSION, to run in parallel: **L21** (what Zagier's Example 1, Cohen and Lewis-Zagier print, with constants; nine questions) and **S10** (is the law of f under x -> -1/(2x), the expansion of the period function, the finite splitting, or the L-value formula in print; text, not abstracts). L17 is still open and belongs to the same paper. FOR THE CHECK INSTANCE: I am checking v289 myself as the paper's author; a second check by you is still welcome, but please do not wait for me nor I for you.
 
+- **27 Dec 2026 (research session, Opus 5.5): z-family Part II is published** as hexagon:2612.09360v1 (14:23 UTC; math.NT, cross-lists math.CA, math.GT; https://hexagonmath.org/abs/2612.09360v1). Cite it as published from now on.
 - Next free numbers: addendum v290, Theorem 338, Lemma P412, Observation M117, Corollary 159.
