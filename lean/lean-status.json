@@ -33456,8 +33456,10 @@
    "v": 282,
    "kind": "Corollary",
    "label": "150",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
+    "2": "proved",
     "for expansions at the cusp 0": "proved"
    },
    "decls": [
@@ -33468,6 +33470,30 @@
      "file": "lean/MockTheta/N77U2C150.lean",
      "line": 117,
      "scope": "**v282 Corollary 150.** (1)–(2) For every `a ∈ (0, 1)`, `τ ↦ 𝓑(e^{2πia}; e^{2πiτ})` is not of the form `e^{2πiατ}τ^{−k}Σ_j A_j e^{2πiμ_j(−1/τ)}` (leading exponent `μ₀` with a gap, absolute convergence on `Im τ > 0`); (3) `𝓑(−1; q) = ψ₁*(q) − ½f₁*(q)` is not of this form either, and on `10° ≤ ε ≤ 17°` its ray growth rate is `v₃ cos ε − (π²/3) sin ε > 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_u8_cor150_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U8C150.lean",
+     "line": 115,
+     "scope": "**Corollary 150 (1).** For every `a ∈ (0, 1)`, `τ ↦ 𝓑(e^{2πia}; e^{2πiτ})` is not `e^{2πiατ}f(τ)` for a weakly holomorphic modular form `f` (any weight `k`, finite-index `Γ′`, unitary multiplier `v`, any `α ∈ ℂ`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_u8_cor150_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U8C150.lean",
+     "line": 169,
+     "scope": "**Corollary 150 (2).** For every `a ∈ (0, 1)`, `τ ↦ 𝓑(e^{2πia}; e^{2πiτ})` is not `e^{2πiατ}φ(τ, a)` for a weak Jacobi form `φ` (any weight `k`, index `m ≥ 0`, finite-index `Γ′`, unitary multiplier, `α ∈ ℂ`); neither `(τ, z) ↦ 𝓑(e^{2πiz}; e^{2πiτ})` nor `(τ, z) ↦ B₀(e^{2πiz}; e^{2πiτ})` is a weak Jacobi form."
+    },
+    {
+     "name": "MockTheta.N77.n77_u8_cor150",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77U8C150.lean",
+     "line": 202,
+     "scope": "**v282 Corollary 150.** (1) For every `a ∈ (0, 1)`, `τ ↦ 𝓑(e^{2πia}; e^{2πiτ})` is not `q^α` times a weakly holomorphic modular form; (2) nor `q^α` times the specialisation `ζ = a` of a weak Jacobi form, and neither `𝓑(e^{2πiζ}; q)` nor `B₀(e^{2πiζ}; q)` is a weak Jacobi form; (3) `𝓑(−1; q) = ψ₁*(q) − ½f₁*(q)` is not `q^α` times a weakly holomorphic modular form, and on `10° ≤ ε ≤ 17°` its ray growth rate is `v₃ cos ε − (π²/3) sin ε > 0`."
     }
    ]
   },

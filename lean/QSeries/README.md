@@ -1383,6 +1383,16 @@ RogersRamanujan, never `MockTheta`.
   (`norm_thetaChar_le_decay`) and, for `γ ∈ SL₂(ℤ)`, `Im τ ≥ B`,
   `‖Θ_{(A/2B, 0)}(B·γτ)‖ ≤ e⁶‖cτ + d‖^{1/2}e^{−π Im τ D²/(4B)}` with `D` the distance from `Aa` to
   the odd multiples of `gcd(B, c)` (`hermDist`, `norm_thetaChar_scaled_decay`).
+- `ExpGrouping.lean`: grouping equal exponents in `Σ_i b_i e^{2πiμ_i w}` (countable index,
+  absolutely convergent on `ℍ`, finitely many nonzero terms below each bound): either `≡ 0` on `ℍ`
+  or `Σ_j A_j e^{2πiν_j w}` with `A₀ ≠ 0` and a gap `ν_j ≥ ν₀ + δ` (`expSeries_group`).
+- `WeakForms.lean`: definitions of weakly holomorphic modular forms
+  (`IsWeaklyHolomorphicModularForm`: complex weight, finite-index `Γ ⊆ SL₂(ℤ)`, unitary
+  multiplier, expansions `Σ_{n≥n₀} c(n)e^{2πi(n+κ)τ/N}` at every cusp) and weak Jacobi forms
+  (`IsWeakJacobiForm`: index `m ≥ 0`, modular and elliptic laws, cusp expansions with
+  `(r + ρ)² ≤ 4m(n + κ)/N + D₀`); at the cusp `0` both (the latter at real `z = b`) are `≡ 0` or
+  `τ^{−k}Σ_j A_j e^{2πiν_j(−1/τ)}` with a leading term and a gap (`*.expansion_zero`);
+  `(−1/τ)^k = e^{πik}τ^{−k}` on `ℍ` (`upper_neg_inv_cpow`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

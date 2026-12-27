@@ -474,6 +474,8 @@ public import QSeries.Analytic.JacobiCubeEval
 public import QSeries.Modular.GaussEval
 public import QSeries.Modular.SignedTheta
 public import QSeries.Modular.ThetaCuspDecay
+public import QSeries.Modular.ExpGrouping
+public import QSeries.Modular.WeakForms
 
 /-!
 # QSeries

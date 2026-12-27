@@ -3025,3 +3025,4 @@ public import MockTheta.N77U5Mult
 public import MockTheta.N77U5Nu
 public import MockTheta.N77U5Cusp
 public import MockTheta.N77U7Eta
+public import MockTheta.N77U8C150
