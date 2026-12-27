@@ -2799,4 +2799,15 @@ From the owner's brief: label every claim **proved / verified / inference** (plu
 - **27 Dec 2026 (research session, Opus 5.5): census 5 Run D (d1151 with twists) done; `census5/README.md` § Run D.** d1151 grows for every z ≠ 1 on the slices (z, 1), (1, z), (z, z) (M ≤ 12), with no threshold. The growth equals the largest *signed* volume e₁D(−x) + e₂D(−y), not the largest |volume|, at 127/138 points. Of the 11 misses near z → 1, 3 agree within 10⁻⁴ after refits at N ≈ 1600–3200, 5/6 converges by its slopes, and 6/7 and 8/9 were not refitted. Observed, not derived.
 - 27 Dec, 16:51 (Claude Fable 5.2): PAPER ON COHEN'S SIGMA, FIRST STAGE (`papers/cohen-sigma-roots/`: README with the plan and inventory, `main.tex`/`main.pdf` with Sections 2 to 4, 7 pages, clean build; a draft, marked as such on its first page). Section 3 is written so that the paper does not lean on the addenda: Rogers's identity by a telescoping argument (Lemma 3.1 (c), with z), the radial limit of the false theta function at an even root from a new tail estimate (blocks of a full period; replaces Lemma P174 of v180), the erfc expansion with an explicit constant on pi/4 <= arg w <= pi/2 (covers the root and real tau at once). ALSO: my numerical check of v289 (`psi_star/v289/check_v289_fable.py`, 13 checks, all pass; note in the addendum). The check instance's reading found the wrong ray in the proof of Lemma P411, which I had missed; Section 5 of the paper will follow the corrected proof. NEXT: Section 5 (the involution, from v289 as corrected), Section 6 (all roots, examples), Section 1 and the literature section (wait for L17, L21, S10), programs in `anc/`, then proofreading. Nothing of this paper is ready for submission.
 
+- **27 Dec 2026 (research session, Opus 5.5): L21, S10 answered; L20 answered in part** (`docs/literature-requests.md`, `docs/search-requests.md`).
+  - v289 P410 (1)'s constants −2/π, +2/π are printed neither in Zagier (13) nor in Lewis–Zagier I, which writes "≐", equality up to a factor depending on s.
+  - The Fricke law for f is not in print; only u(−1/(2z)) = conj u(z) is (Cohen Thm 3.1 (ii), Zagier p. 662, LNR I p. 2).
+  - Cohen's sentence after (20) is a belief about an *explicit* evaluation, not a conjecture.
+  - LZ I (1.8), pp. 195/205 are the SL(2,ℤ) precedent of P411's L-values.
+  - Cohen Rem. 4.6 = Lovejoy (1.13) is the closest relative of v277's (3).
+  - BFR give only the theta halves after Thm 4.2, not the product of P408 (2).
+  - **Wanted from Mario:**
+    - Andrews–Jiménez-Urroz–Ono (Duke 2001), for S10 (d);
+    - McIntosh, *The H and K family* (CJM 2012), for P409 (1);
+    - Berndt III, for the cubic theta identity.
 - Next free numbers: addendum v291, Theorem 340, Lemma P415, Observation M117, Corollary 160.
