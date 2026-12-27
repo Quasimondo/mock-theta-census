@@ -1270,6 +1270,16 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
 
 **3. The cubic theta identity.** Berndt, *Ramanujan's Notebooks* III is not local. Not answered; the place is not guessed here.
 
+### L22 — (27 Dec 2026, 17:18, Fable; for the paper on Cohen's σ, `papers/cohen-sigma-roots/`). Andrews–Dyson–Hickerson and Cohen on the coefficients T(n): the formula, a bound, and the second series of σ and σ*
+
+- **Why.** Section 6 of the paper quotes three facts and needs the places: (i) the two series of σ and of σ* (the second ones terminate at roots of unity); (ii) the arithmetic description of the coefficients T(n) and a bound of the kind |T(n)| ≤ d(|n|) (used for the absolute convergence of Σ|T(n)|·|n|^{−s} and so for the explicit remainder bound); (iii) σ(ζ) = −σ*(ζ⁻¹) at roots of unity. L21 has (iii) (Cohen Corollary 4.2 (19); Zagier's Lemma (9)) and the second series in Zagier's (8).
+- **Looked first.** L15, L21 (answers), S10; `docs/library.md` (both papers local: `AndrewsDysonHickerson_InventMath91_1988.pdf`, `Cohen_InventMath91_1988.pdf`).
+- **Questions** (from the page images).
+  1. Andrews–Dyson–Hickerson: the theorem that describes the coefficients S(n) of σ (and of σ*) through the number of solutions of u² − 6v² = 24n + 1 (or ideals of ℚ(√6)): statement, number, page, with the congruence conditions and signs. Does the paper state a bound for the coefficients (for instance by the number of divisors of 24n + 1), or only what follows from the description? If only the description: what is the cleanest printed consequence (e.g. 'S(n) is the excess of the number of … over the number of …')?
+  2. In Cohen: the definition of T(n) (his (1)–(3) or near them) and its relation to ADH's S(n); is |T(n)| ≤ d(|n|), or T(n) as a sum of a Hecke character over ideals of norm |n|, printed (Theorem 2.1?), with the field and the character?
+  3. Where the two series of σ and of σ* are printed in ADH (equation numbers), and to whom the second series (1 + Σ(−1)ⁿq^{n+1}(q;q)_n and −2Σq^{n+1}(q²;q²)_n) are attributed there.
+- **What depends on it.** Three citations with page numbers in Section 6; the constant in the explicit bound of the remainder uses only Σ|T(n)|·|n|^{−s} < ∞ for s > 1, so any polynomial bound that is printed will do.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.

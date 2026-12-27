@@ -6,7 +6,15 @@
 
 ## What the paper is
 
-A short paper (aim: 15 to 18 pages) on the size of Cohen's q-series σ(q) = Σ q^{n(n+1)/2}/(−q; q)_n at roots of unity, a question that Cohen left open in 1988 (the sentence after his (20), p. 421; reading of the research session, L15).
+A short paper (aim: 15 to 18 pages) on the size of Cohen's q-series σ(q) = Σ q^{n(n+1)/2}/(−q; q)_n at roots of unity.
+
+**How the literature must be described (L21, S10, answered 27 Dec by the research session from the page images):**
+- NOT 'answers a question of Cohen'. After his (20), p. 421, Cohen writes that he does not know whether the radial limit can be computed explicitly and believes that it can, from the continued fraction of a/c. That is a remark of belief about an exact evaluation; the paper gives an asymptotic expansion along x ↦ −1/(2x). Wording: 'in the direction Cohen suggests'.
+- The law of f under x ↦ −1/(2x) is not in print. Printed are: u(−1/(2z)) = conj u(z) for the Maass form (Cohen Theorem 3.1 (ii); Zagier p. 662), Zagier's integral (13) WITHOUT a constant (Lewis–Zagier I write '≐', equality up to a factor), and Zagier's notion of a strong quantum modular form with the series σ(e^{−t}) at 0 (pp. 660, 664). Wording: 'implicit in Zagier: the ingredients are printed, the law and its constants are not'. The constants −2/π, +2/π are ours.
+- Zagier's Proposition (p. 663) is for the generators of Γ₀(2) only; there is no sentence on the size of f at rationals.
+- The L-value statement: Lewis–Zagier I, (1.8) and pp. 195, 205 are the general precedent for SL(2, ℤ), without constants; cite it. Andrews–Jiménez-Urroz–Ono (Duke 2001) is not read yet (not local) and may be closer.
+- The finite splitting was not found; the closest printed relative is Cohen's Remark 4.6 = Lovejoy (1.13).
+- Not seen: Bruggeman 2007, Bruggeman–Lewis–Zagier 2015, Andrews–Jiménez-Urroz–Ono 2001.
 
 | Result of the paper | Source in the repository | Status there |
 | --- | --- | --- |
