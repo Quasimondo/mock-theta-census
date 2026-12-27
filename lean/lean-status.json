@@ -34134,6 +34134,24 @@
    ]
   },
   {
+   "id": "Lemma P402",
+   "v": 285,
+   "kind": "Lemma",
+   "label": "P402",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ab2_P402",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AB2P402.lean",
+     "line": 288,
+     "scope": "**Lemma P402** of v285."
+    }
+   ]
+  },
+  {
    "id": "Lemma P403",
    "v": 285,
    "kind": "Lemma",
