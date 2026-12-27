@@ -33763,6 +33763,72 @@
      "scope": "**v282 Theorem 325.** (1) For `a ∈ (0, 1)`, `10° ≤ ε < 90°`: the ray asymptotics and growth law of `𝓑(e^{2πia}; e^{2πix})` on `arg x = ε` and (with `1 − a`) on `arg x = 180° − ε`; (2) `r_g(a, ε) ≥ min(v₃ cos ε − (π²/3) sin ε, (π²/60) sin ε) > 0` on `[½, 1) × [10°, 17°]`."
     }
    ]
+  },
+  {
+   "id": "Corollary 152",
+   "v": 283,
+   "kind": "Corollary",
+   "label": "152",
+   "status": "partial",
+   "parts": {
+    "1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_v1_c152_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V1C152.lean",
+     "line": 52,
+     "scope": "**v283 Corollary 152 (1)**. For `Im x > 0`, `q = e(x)`, `t = −2πix`, `p = e(−1/(2x))`, `c_± = (π(5 ± √5)/(10t))^{1/2}`, `M₁ = (60t/π)^{1/2}L(2/5, 10t)`, `M₀ = (60t/π)^{1/2}L(1/5, 10t)`: the four laws of v24 Theorem 16 for `f₁`, `ψ₁`, `f₀`, `ψ₀` with `M₁`, `M₀`, and `q^{−1/60}(χ₀(q²) − 2) = −c₋p^{−1/120}(χ₀(p) − 2) − c₊p^{71/120}χ₁(p) − √(135t/π)L(1/5, 10t)`, `q^{71/60}χ₁(q²) = −c₊p^{−1/120}(χ₀(p) − 2) + c₋p^{71/120}χ₁(p) − √(135t/π)L(2/5, 10t)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P398",
+   "v": 283,
+   "kind": "Lemma",
+   "label": "P398",
+   "status": "proved",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_v1_p398_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V1P398.lean",
+     "line": 157,
+     "scope": "**v283 Lemma P398 (1)**: `M(t) = (π/t)^{1/2}A₁M(π²/t)`, `A₁ = (2/√5)(s₁ s₂; s₂ −s₁)`, `M = (M₀, M₁)ᵀ`."
+    },
+    {
+     "name": "MockTheta.N77.n77_v1_p398_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V1P398.lean",
+     "line": 197,
+     "scope": "**v283 Lemma P398 (2)**: with `e^{t/60} = qOf(−x/60)`, `e^{49t/60} = qOf(−49x/60)`, `e^{−2t} = qOf(2x)`, `q′ = qOf(x′) = e^{−π²/t}`, `q′^α = qOf(αx′)`: `M₀ = 2e^{t/60}φ₀(−e^{−2t}) − 2(π/t)^{1/2}(2/√5)(s₁q′^{−1/60}ψ₀(q′) + s₂q′^{11/60}ψ₁(q′))`, `M₁ = −2e^{49t/60}φ₁(−e^{−2t}) − 2(π/t)^{1/2}(2/√5)(s₂q′^{−1/60}ψ₀(q′) − s₁q′^{11/60}ψ₁(q′))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_v1_p398_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77V1P398.lean",
+     "line": 366,
+     "scope": "**v283 Lemma P398 (3)**: as real `t → 0⁺`, `M₀(t) = 2e^{t/60}φ₀(−e^{−2t}) + O(t^{−1/2}e^{−11π²/(60t)})` and `M₁(t) = −2e^{49t/60}φ₁(−e^{−2t}) + O(t^{−1/2}e^{−11π²/(60t)})`."
+    },
+    {
+     "name": "MockTheta.N77.n77_v1_p398",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77V1P398.lean",
+     "line": 409,
+     "scope": "**v283 Lemma P398**: (1) the involution `M(t) = (π/t)^{1/2}A₁M(π²/t)`, (2) the `φ`/`ψ` representation of `M₀`, `M₁` on `Re t > 0`, (3) `M₀ − 2e^{t/60}φ₀(−e^{−2t})` and `M₁ + 2e^{49t/60}φ₁(−e^{−2t})` are `O(t^{−1/2}e^{−11π²/(60t)})` as real `t → 0⁺`."
+    }
+   ]
   }
  ]
 }
