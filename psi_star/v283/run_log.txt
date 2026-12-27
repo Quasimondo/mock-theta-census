@@ -1,0 +1,39 @@
+========================================================================
+ADDENDUM v283 VERIFICATION: DIRECT PROOF OF v24 THEOREM 17
+========================================================================
+
+[CHECK 1] Bailey pairs & Andrews double sums (6.4), corrected (6.8)
+  Bailey pair verification (alpha'_r, 1) for a=1 and a=q (n=0..5): EXACT
+  psi(q)*phi_0(-q) == double sum (Andrews 6.4): EXACT to q^150
+  psi(q)*phi_1(-q) == double sum (corrected Andrews 6.8): EXACT to q^150
+  2D shift decomposition & corner symmetry for phi_0 (chi_A): EXACT
+  2D shift decomposition & corner symmetry for -phi_1 (chi_B): EXACT
+
+[CHECK 2] 2D Euler-Maclaurin vs phi_0, phi_1, K_0, K_1, and F(1; t)
+  Three-way exact match [phi_j(-e^{-s}) == 2D-EM Bernoulli == K_j^(2m)(0)] for m=0..8: EXACT
+  -2*e^{-11t/60}*F(1; t) == B_1(t) formal series (m=0..8): EXACT
+  K_0(v) = sum chi_A(n) e^{-nv/10}, K_1(v) = sum chi_B(n) e^{-nv/10}: <= 1e-28
+  1D Poisson summation for psi(e^{-s}) at s=0.05: diff = 1.5777e-30
+  Even-part Gaussian identity (I(X)+I(-X))/2 = (1/2)sqrt(pi/2)e^{30 X^2}: <= 1e-28
+
+[CHECK 3] Mordell integral B_j(t) contour rotation & Gevrey-1 remainder
+  Contour rotation B_j(t) matches original L(r_j, 10t) on Re t > 0: <= 1e-26
+  theta=  +0 deg, |t|=0.01: |B_0-S_6|/|c_6 t^6| = 0.72519, |B_1-S_6|/|c_6 t^6| = 0.72519
+  theta= +45 deg, |t|=0.01: |B_0-S_6|/|c_6 t^6| = 0.76798, |B_1-S_6|/|c_6 t^6| = 0.76798
+  theta= -90 deg, |t|=0.01: |B_0-S_6|/|c_6 t^6| = 0.91778, |B_1-S_6|/|c_6 t^6| = 0.91778
+  theta=-155 deg, |t|=0.01: |B_0-S_6|/|c_6 t^6| = 1.4982, |B_1-S_6|/|c_6 t^6| = 1.4982
+
+[CHECK 4] Shift identity, Patch D constants & residue series for M_0(t)
+  Patch D constants: kappa'=0.09, d=0.218613, L(d)=7.11283, c1=0.005, nu=0.657583, lam(0.3)=0.79044
+  x=(0.08 + 0.15j) (gamma=50 deg): shift identity for J(b+1/b) (N=1,2) <= 1.9722e-31
+  x=(0.03 + 0.18j) (gamma=75 deg): shift identity for J(b+1/b) (N=1,2) <= 3.3691e-29
+  M_0(t) residue-series Taylor coeffs (k=0..6) vs B_0(t): max err = 1.6544e-23
+
+[CHECK 5] Exact involution M(t) = sqrt(pi/t) A_1 M(pi^2/t) & phi_0, phi_1 identity
+  x=(0.0 + 0.25j): involution err=5.607e-31, phi/psi id err=1.972e-31, |M-B|=9.861e-32
+  x=(0.08 + 0.15j): involution err=1.249e-28, phi/psi id err=2.789e-31, |M-B|=9.861e-32
+  Uniqueness sector: width=210 deg, phi_0=105 deg, rho=9/10, cos(rho*phi_0)=-0.0784591 < 0
+
+========================================================================
+ALL 5 CHECK GROUPS PASSED in 90.83 s
+========================================================================
