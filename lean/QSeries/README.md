@@ -1225,6 +1225,11 @@ RogersRamanujan, never `MockTheta`.
 - `QPochNegBase.lean`: `(b; −b)_∞(b²; b²)_∞² = (b; b)_∞(b⁴; b⁴)_∞` and
   `(−b; −b)_∞(b; b)_∞(b⁴; b⁴)_∞ = (b²; b²)_∞³` for `‖b‖ < 1` (`qPochhammerInf_neg_base`,
   `qPochhammerInf_neg_neg_base`).
+- `PeriodicErfcExpansion.lean`: the same for any entire `f` with `ExpDecayDisc` and odd
+  `L`-values zero (`periodic_entire_expansion`; `L(−(2j+1), σ) = 0` for `σ` odd about `P − 1`,
+  `periodicL_odd_eq_zero`), applied to `f(z) = e^{z²}erfc(√(2/π)z)` (`erfcGauss`):
+  `Σσ_k e^{t(k+1)²}erfc(√(2t/π)(k+1)) = Σ_{j<K}L(−2j, σ)tʲ/j! + O(t^K)`
+  (`periodic_erfc_expansion`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -1656,6 +1661,10 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `ZwegersMuHat.lean`: Theorem 1.11 for `μ̂ = μ + (i/2)R(u − v)`: `zwMuHat_add_one`,
   `zwMuHat_add_tau`, the `T`-law `μ̂(τ + 1) = e^{−πi/4}μ̂` (`zwMuHat_T`) and the `S`-law
   `μ̂(u/τ, v/τ; −1/τ) = −(−iτ)^{1/2}e^{−πi(u−v)²/τ}μ̂(u, v; τ)` (`zwMuHat_S`).
+- `ZwegersMuCusp.lean`: `μ` and `R` at `τ = iY` with `u = −aiY`, `v = 1/2 − βiY` as real
+  series (`zwMu_cusp_eq`, `zwR_cusp_eq`, `zwTheta_cusp_eq`), `ϑ(1/2; iY)`, `ϑ(1/2 − iY/2; iY)`
+  (`zwTheta_cusp_zero`, `zwTheta_cusp_half`) and the tail bounds beyond the `n = 0` terms
+  (`zwCuspS_tail`, `zwCuspRT_tail`, `abs_zwCuspRT_le`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

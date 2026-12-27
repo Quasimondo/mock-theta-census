@@ -3194,3 +3194,8 @@ public import MockTheta.N77AI2Phi
 public import MockTheta.N77AI2Corr
 public import MockTheta.N77AI2Hol
 public import MockTheta.N77AI2Law11
+public import MockTheta.N77AD5RD
+public import MockTheta.N77AD5Mu
+public import MockTheta.N77AD5Chat
+public import MockTheta.N77AD5Inside
+public import MockTheta.N77AD5Cor157

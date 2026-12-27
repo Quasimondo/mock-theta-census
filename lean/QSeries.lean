@@ -514,6 +514,8 @@ public import QSeries.Ball.RootOfUnity
 public import QSeries.Borel.RayDiff
 public import QSeries.IndefTwo.CosetSum
 public import QSeries.Modular.ThetaEichlerUp
+public import QSeries.Analytic.PeriodicErfcExpansion
+public import QSeries.AppellLerch.ZwegersMuCusp
 
 /-!
 # QSeries

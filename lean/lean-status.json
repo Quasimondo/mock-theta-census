@@ -34929,11 +34929,13 @@
    "v": 288,
    "kind": "Corollary",
    "label": "157",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1 and 3, radial limits of C2 inside and of the star series": "proved",
     "1, radial limit of C2 outside": "proved",
+    "part 1": "proved",
     "part 1, outside expansions and obstructions": "proved",
+    "part 2": "proved",
     "part 2, outside expansions and obstructions": "proved",
     "part 2, radial limits": "proved",
     "part 3": "proved",
@@ -35004,6 +35006,30 @@
      "file": "lean/MockTheta/N77AD4Out.lean",
      "line": 513,
      "scope": "**v288 Corollary 157 (2)** outside the disc, all orders: with `n77_ad4_c3 j = (−1)ʲL(−2j, χ₃)/j!`, each of `𝒞₁⋆(−e^{+t})`, `𝒞₁(−e^{+t})`, `𝒞₁⁽²⁾(−e^{+t})` is `1/2 + (3/2)Σ_{j<K}(−1)ʲL(−2j, χ₃)tʲ/j! + O(t^K)`, and each of `𝒞₂⋆(−e^{+t})`, `𝒞₂(−e^{+t})`, `𝒞₂⁽²⁾(−e^{+t})` is `3/2 − (3/2)Σ_{j<K}(…) + O(t^K)`, i.e. `2 −` the former (`−e^{+t}` is `(−e^{−t})⁻¹`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad5_cor157_one",
+     "part": "part 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD5Cor157.lean",
+     "line": 70,
+     "scope": "**v288 Corollary 157 (1)**: `𝒞₂(e^{∓t}) → 3`; outside, the `S₄`-obstruction `𝒞₂(e^{+t}) − 𝒞₂⋆(e^{+t})` is `O(t^{−1}e^{−π²/(36t)})` and the companion shift `𝒞₂⁽²⁾(e^{+t}) − 𝒞₂(e^{+t}) = (q²; q²)_∞/(q³; q³)_∞` is `≤ 40e^{−π²/(36t)}`; inside, `𝒞̂₂(it/(2π)) = O(t^{−1/2}e^{−π²/(36t)})`; to all orders, `𝒞₂(e^{−t}) ∼ 3/2 − (3/2)Σ L(−2j, χ₆)tʲ/j!` and `𝒞₂(e^{+t}), 𝒞₂⁽²⁾(e^{+t}), 𝒞₂⋆(e^{+t}) ∼ 3/2 − (3/2)Σ (−1)ʲL(−2j, χ₆)tʲ/j!`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad5_cor157_two",
+     "part": "part 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD5Cor157.lean",
+     "line": 119,
+     "scope": "**v288 Corollary 157 (2)**: `𝒞₁(−e^{∓t}) → 1`, `𝒞₂(−e^{∓t}) → 1`; outside, the obstructions `𝒞₁(−e^{+t}) − 𝒞₁⋆(−e^{+t})`, `𝒞₂(−e^{+t}) − 𝒞₂⋆(−e^{+t})` are `O(t^{−1}e^{−5π²/(72t)})` and the companion shifts `O(e^{−5π²/(72t)})`; inside, `𝒞̂₁(1/2 + it/(2π))`, `𝒞̂₂(1/2 + it/(2π))` are `O(t^{−1/2}e^{−π²/(9t)})`; to all orders, `𝒞₁(−e^{−t}) ∼ 1/2 + (3/2)Σ L(−2j, χ₃)tʲ/j!`, `𝒞₂(−e^{−t}) ∼ 3/2 − (3/2)Σ L(−2j, χ₃)tʲ/j!`, and `𝒞₁(−e^{+t}), 𝒞₁⁽²⁾(−e^{+t}), 𝒞₁⋆(−e^{+t}) ∼ 1/2 + (3/2)Σ (−1)ʲL(−2j, χ₃)tʲ/j!`, with `𝒞₂, 𝒞₂⁽²⁾, 𝒞₂⋆` at `−e^{+t}` `∼ 2 −` that."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad5_cor157",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD5Cor157.lean",
+     "line": 188,
+     "scope": "**v288 Corollary 157**, whole: parts (1), (2) and (3)."
     }
    ]
   },
