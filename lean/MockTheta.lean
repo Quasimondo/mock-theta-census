@@ -3190,3 +3190,7 @@ public import MockTheta.N77AF7K
 public import MockTheta.N77AF7T339
 public import MockTheta.N77AF7Rconv
 public import MockTheta.N77AF7T339w
+public import MockTheta.N77AI2Phi
+public import MockTheta.N77AI2Corr
+public import MockTheta.N77AI2Hol
+public import MockTheta.N77AI2Law11

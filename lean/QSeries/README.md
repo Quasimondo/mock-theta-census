@@ -1495,6 +1495,10 @@ RogersRamanujan, never `MockTheta`.
   `(e^{−s}; e^{−s})_∞ = √(2π/s)e^{s/24 − π²/(6s)}(e^{−4π²/s}; e^{−4π²/s})_∞`
   (`qPochhammerInf_exp_neg`); for `s ≤ 8` the dual factor is within `2e²e^{−4π²/s} ≤ 1/2` of `1`
   (`norm_etaDual_sub_one_le`, `etaDual_bounds`).
+- `ThetaEichlerUp.lean`: the termwise Eichler integral from `−τ̄` above the axis
+  (`integral_theta_vert_up`): for `Im τ > 0`,
+  `∫_0^∞ i(−τ̄+is+τ)^{−1/2}Σ n·a(n)e^{πin²(−τ̄+is)/M}ds = e^{πi/4}√M·Σ a(n)(1 − E(n√(2Im τ/M)))
+  e^{−πin²τ/M}` (erfc series).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
@@ -1795,6 +1799,9 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `MoebiusGauss.lean`: `K = e^{−πia(ε₁²c/N₁ − ε₂²c/N₂)/4}·(N₁N₂/a)` (`moebKpos_eq`); on
   `Γ₀(4N₁N₂)` with `8Nᵢ ∣ εᵢ²c`: `Θ̂_w(0, ν; γτ) = (N₁N₂/±d)(cτ + d)²Θ̂_w(0, ν; τ)`
   (`thetaHatLin_moebius_chi`), a function of `d mod 4N₁N₂`.
+- `CosetSum.lean`: `Θ̂_w(a,b) = e(B(a,b))Θ̂_w(a,0)` for integral `B(ℤ², b)` (`thetaHatLin_twist`);
+  for `χ` periodic mod `(N₁, N₂)` and bounded, `Σ_{j,l}χ(j,l)Σ_n T(a_{jl}+n) = Σ_{x∈ℤ²}χ(x)T(x/N)`
+  (`tsum_coset_char`, `summable_coset_char`, `summable_of_coset`).
 
 ### Class numbers (`QSeries/ClassNumber/`)
 
