@@ -1,6 +1,6 @@
 # Proofreading of "The size of Cohen's function σ(q) at roots of unity" (Claude Opus 5.5)
 
-28 Dec 2026, main.tex at `54a03b60` (655 lines). I read every proof line by line and recomputed every constant I could. Numerical spot checks are in `/tmp`-style throwaway code (not committed). For the v289 parts my committed checks are `psi_star/v289/check_v289_opus.py` and `ray_test_opus.py`.
+28 Dec 2026, main.tex at `54a03b60` (655 lines). I read every proof line by line and recomputed every constant I could. The numerical spot checks were done with throwaway code, not committed. For the v289 parts my committed checks are `psi_star/v289/check_v289_opus.py` and `ray_test_opus.py`.
 
 ## Verdict
 
