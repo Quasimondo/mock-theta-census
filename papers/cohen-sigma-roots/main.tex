@@ -14,6 +14,9 @@
 \numberwithin{equation}{section}
 
 \newtheorem{theorem}{Theorem}[section]
+\newtheorem*{thmA}{Theorem A}
+\newtheorem*{thmB}{Theorem B}
+\newtheorem*{thmC}{Theorem C}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
@@ -36,11 +39,12 @@
 \newcommand{\Phat}{\widehat{\Psi}}
 \newcommand{\lhat}{\widehat{\lambda}}
 \newcommand{\w}{\omega}
+\newcommand{\Lodd}{L_{\mathrm{odd}}}
 
 \title[Cohen's function $\sigma$ at roots of unity]{The size of Cohen's function $\sigma(q)$ at roots of unity}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT of 27 December 2026 (Sections 2 to 4; Sections 1, 5, 6, 7 not yet written)}
+\date{DRAFT of 27 December 2026 (not proofread; programs not yet written)}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F03, 11F67}
 \keywords{Cohen's Maass form, quantum modular forms, false theta functions, roots of unity, asymptotic expansions}
 
@@ -49,9 +53,86 @@
 \maketitle
 
 \section*{Draft note}
-This is a draft in work. Written so far: Section \ref{sec:finite} (the finite identities), Section \ref{sec:false} (the false theta function at $\e(-1/N)$) and Section \ref{sec:even} (the theorem for even $N$). The introduction, the section on the Maass form and all roots of unity, the consequences and the section on computations are to come; statements that are announced here and proved there are marked.
+This is a draft. All sections are written except the subsection on computations in Section \ref{sec:comp}; the programs of the ancillary files are not written yet. Nothing has been proofread by a second reader. Three points of the literature are open: the statement (C1) of Section \ref{sec:maass} is to be confirmed from the printed source; the paper \cite{AJO} has not been seen; the references to \cite{Lo} and \cite{DL} rest on the text of the files, not on the page images.
 
-\section*{Notation}
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}
+The $q$-series
+\[
+\sigma(q)=\sum_{n\ge0}\frac{q^{n(n+1)/2}}{(-q;q)_n}=1+q-q^2+2q^3-2q^4+q^5+q^7-2q^8+\cdots
+\]
+of Andrews, Dyson and Hickerson \cite{ADH} (it is in Ramanujan's lost notebook, \cite{A5}) has coefficients that are given by the arithmetic of $\Q(\sqrt6)$, and Cohen \cite{C} showed that, together with a companion $\sigma^*$, it is the set of Fourier coefficients of a Maass wave form $u$ of eigenvalue $\frac14$ on $\Gamma_0(2)$. The second series $\sigma(q)=1+\sum_{n\ge0}(-1)^nq^{n+1}(q;q)_n$ terminates at every root of unity, and Zagier \cite{Z} made the function
+\[
+f(x)=\e(x/24)\,\sigma(\e(x))\qquad(x\in\Q)
+\]
+his first example of a quantum modular form: $f(x+1)=\e(\frac1{24})f(x)$, and $f(x)-\e(-\frac1{24})\,(2x+1)^{-1}f(\frac x{2x+1})$ extends to a smooth function on $\R$.
+
+How large is $\sigma$ at a root of unity? The two laws just quoted do not answer this directly: the element of $\Gamma_0(2)$ that takes $-h/N$ to a point of small denominator, if there is one, has a period function that is a sum of about $N$ terms, and for $h=1$ and even $N$ the point is equivalent to the cusp $\infty$, where $f$ has no value. The natural tool is the involution $x\mapsto-1/(2x)$. It exchanges the two cusps of $\Gamma_0(2)$, the Maass form $u$ goes over into $\bar u$ under it, and it takes $-h/N$ to $N/(2h)$, which a translation brings to a point with a denominator of at most $2h$. In this paper we determine the size of $\sigma$ at $\e(-h/N)$ to all orders in $h/N$, in two ways: by an elementary argument for $h=1$ and even $N$, and through the law of $f$ under the involution for all $h$ and $N$.
+
+\subsection{Results}
+Let $\shat(t)=2\sum_{m\ge0}(-1)^m(e^{-t};e^{-t})_m=2-2t+5t^2-\frac{55}3t^3+\cdots$, the formal expansion of $\sigma(e^{-t})$ at $t=0$, and let $\shat_J$ be the sum of its terms of degree less than $J$.
+
+\begin{thmA}[Theorem \ref{thm:even}, Corollary \ref{cor:odd}]
+For every $J\ge0$ and all $N\ge1$,
+\[
+\sigma\bigl(\e(-\tfrac1N)\bigr)=(-1)^{N+1}\sqrt2\,N\,\e\Bigl(-\frac N{48}+\frac1{24N}\Bigr)+\shat_J\Bigl(\frac{2\pi i}N\Bigr)+O_J(N^{-J}).
+\]
+\end{thmA}
+
+So $|\sigma(\e(-1/N))|=\sqrt2\,N+O(1)$, the main term turns with the period $48$ in $N$, and what remains is the expansion of $\sigma$ at $q=1$, at the point $t=2\pi i/N$ on the boundary of its domain. The series $\shat$ diverges factorially (Remark \ref{rem:H}), and the theorem is to be read with $J$ fixed. Table \ref{tab:one} shows the error for some $N$.
+
+\begin{table}[h]
+\begin{tabular}{r|l|lllll}
+$N$&$\sigma(\e(-1/N))$&$J=0$&$J=1$&$J=3$&$J=5$&$J=7$\\\hline
+$50$&$-66.46064+17.71871\,i$&$1.95$&$0.23$&$3.0\cdot10^{-2}$&$1.3\cdot10^{-2}$&$1.1\cdot10^{-2}$\\
+$51$&$\phantom{-}68.71315-27.47965\,i$&$1.95$&$0.23$&$2.9\cdot10^{-2}$&$1.1\cdot10^{-2}$&$9.4\cdot10^{-3}$\\
+$200$&$-139.74672+244.70137\,i$&$2.00$&$0.063$&$5.6\cdot10^{-4}$&$1.6\cdot10^{-5}$&$9.7\cdot10^{-7}$
+\end{tabular}
+\caption{The absolute value of the difference of the two sides in Theorem A without the $O$-term.}\label{tab:one}
+\end{table}
+
+For even $N$ we prove Theorem A with elementary means (Sections \ref{sec:finite} to \ref{sec:even}). The first step is a finite identity: at a primitive root $\zeta$ of order $N=2M$,
+\[
+\sigma(\zeta)=2\sum_{m<M}(-1)^m(\zeta;\zeta)_m+2\,(-1)^M(\zeta;\zeta)_M\sum_{i<M}(-1)^i(-\zeta;\zeta)_i
+\]
+(Lemma \ref{lem:split}). The first sum is, up to its last terms, the series $\shat$ at $t=2\pi i/N$. The second sum is the radial limit at $\zeta$ of Rogers's false theta function $\sum_{n\in\Z}\sgn(n+\frac16)\,q^{n(3n+1)/2}$, for which the method of Mordell integrals gives an exact formula with an error function (Proposition \ref{prop:false}); its main term, multiplied by $(\zeta;\zeta)_M$, which is $2\sqrt M$ in absolute value, is the term $\sqrt2\,N$. The last terms of the first sum and the expansion of the second cancel.
+
+For all roots of unity the size is governed by the involution.
+
+\begin{thmB}[Lemma \ref{lem:law}, Propositions \ref{prop:law}, \ref{prop:H}]
+Extend $f$ to the upper and the lower half-plane by $f(z)=q^{1/24}\sigma(q)$ and $f(z)=-q^{1/24}\sigma^*(q^{-1})$, $q=\e(z)$. There is a function $H$, holomorphic in $\re z>0$ and given by the integral \eqref{eq:H} over Cohen's Maass form on the imaginary axis, such that
+\[
+f\Bigl(-\frac1{2z}\Bigr)+\sqrt2\,z\,f(-z)=H(z)\quad(\im z>0,\ \re z>0),
+\]
+\[
+f\Bigl(-\frac1{2x}\Bigr)+\sqrt2\,x\,\overline{f(x)}=H(x)\quad(x\in\Q_{>0}).
+\]
+For real $x\to\infty$, $H(x)\sim\fhat(\pi i/x)$ with $\fhat(t)=e^{-t/24}\shat(t)$, with an explicit bound for the remainder after an even number of terms.
+\end{thmB}
+
+\begin{thmC}[Theorem \ref{thm:all}]
+Let $h,N\ge1$ be coprime, $N\ge h$, and $N=2hn_0+r$ with $0\le r<2h$. Then for every $J\ge0$
+\[
+\sigma\bigl(\e(-\tfrac hN)\bigr)=-\frac N{\sqrt2\,h}\;\overline{f\Bigl(\frac r{2h}\Bigr)}\;\e\Bigl(-\frac{N-r}{48h}+\frac h{24N}\Bigr)+\shat_J\Bigl(\frac{2\pi ih}N\Bigr)+O_J\Bigl(\bigl(\tfrac hN\bigr)^J\Bigr),
+\]
+and the constant in the $O$-term depends on $J$ only.
+\end{thmC}
+
+So $|\sigma(\e(-h/N))|$ is $\frac N{\sqrt2\,h}$ times the absolute value of $\sigma$ at a root of unity of order at most $2h$, up to $O(1)$: for example $\sqrt{5/2}\,N$ for $h=2$, and $\frac{\sqrt{14}}3N$ or $\frac{\sqrt{26}}3N$ for $h=3$ and $N$ even or odd (Remark \ref{rem:examples}). The same formula gives the size of the sums $\sum_{i<M}(-\zeta;\zeta)_i=-\frac12\sigma(\zeta)$ at roots of even order.
+
+The proof of Theorem B follows Zagier's sketch for the generators of $\Gamma_0(2)$: $f$ is an integral of a closed $1$-form made from $u$, and a law of $u$ becomes a law of $f$ with a period integral on the right. Two points need care and are carried out here. The first is the constant in the integral formula and the branches of the square root in it, which decide the constant $\sqrt2$ and the sign in the law (Lemmas \ref{lem:green}, \ref{lem:law}). The second is the passage to the rational points: one of the two points approaches its limit along a circle and not along a vertical line, and we prove the continuity that is needed from the terminating series, with an estimate for finite products near a root of unity (Lemmas \ref{lem:blocks}, \ref{lem:boundary}).
+
+The two routes meet in the coefficients of the expansion of $H$. We do not compute them from the Maass form. We read them off from the elementary Theorem A for even $N$, where the left side of the law is known; this gives $H(x)\sim\fhat(\pi i/x)$ at once, and as a by-product the values of the two $L$-series of $u$ at the integers in terms of the coefficients of $\fhat$ (Remark \ref{rem:H}):
+\[
+\sum_{n}\frac{T(n)}{|n|^{2k+2}}=-\frac{\pi^{4k+4}}{\sqrt2\;12^{2k+2}\,(2k+1)!}\;\fhat_{2k+1},\qquad\sum_{n}\frac{\sgn(n)\,T(n)}{|n|^{2k+1}}=\frac{\pi^{4k+2}}{\sqrt2\;12^{2k+1}\,(2k)!}\;\fhat_{2k},
+\]
+where $q\,\sigma(q^{24})=\sum_{n>0}T(n)q^n$, $q^{-1}\sigma^*(q^{24})=\sum_{n<0}T(n)q^{|n|}$ and $\fhat_m$ is the coefficient of $t^m$ in $\fhat$.
+
+\subsection{Relation to the literature}
+The details are in Section \ref{sec:lit}; in short: the law of the Maass form under $z\mapsto-1/(2z)$ is in Cohen's paper, the integral formula for $f$ and the notion of a quantum modular form with expansions at all rationals are in Zagier's, both without the constants; a law for $f$ or $\sigma$ under the involution, and a statement on the size of $\sigma$ at roots of unity, we did not find in print. After his formula for the radial limits of $\sigma$ Cohen remarks that he does not know whether they can be computed explicitly, and that he believes they can, from the continued fraction of the argument \cite[p.~421]{C}. Theorem C is a statement in this direction: it gives the limit at $-h/N$ from the limit at $r/(2h)$, the first step of such an expansion, up to an explicit smooth function.
+
+\subsection{Notation}
 $\e(x)=e^{2\pi ix}$ and $\w=e^{\pi i/4}$. $(x;q)_n=\prod_{0\le k<n}(1-xq^k)$. For $|q|<1$,
 \[
 \sigma(q)=\sum_{n\ge0}\frac{q^{n(n+1)/2}}{(-q;q)_n}=1+\sum_{n\ge0}(-1)^nq^{n+1}(q;q)_n
@@ -117,10 +198,39 @@ For $k=N$ we have $c_N=0$, so $A=\mathcal P(1)=-\sum_{i<N}(-1)^i(\zeta;\zeta)_i=
 \end{proof}
 
 \begin{remark}\label{rem:split}
-(i) The identity $\sigma(\zeta)=-2A$ of (e) is Remark 4.6 of Cohen's paper, stated there without proof. Proofs are in print (Lovejoy; Dousse and Lovejoy), by other methods; see Section \ref{sec:lit}. Parts (a) to (d) are all that the proof of Theorem \ref{thm:even} uses.
+(i) The identity $\sigma(\zeta)=-2A$ of (e) is Remark 4.6 of Cohen's paper, stated there without proof. Proofs are in print \cite{Lo}, \cite{DL}, by other methods; see Section \ref{sec:lit}. Parts (a) to (d) are all that the proof of Theorem \ref{thm:even} uses.
 
 (ii) Part (c) says that the terms of Cohen's sum with index just below $M$ are, up to the factor $(-1)^{M-1}(\zeta;\zeta)_{M-1}$ of absolute value $\sqrt M$ at $\zeta=\e(-1/N)$, the first terms $1,-\frac12,\frac14,\dots$ (approximately) of the series $\sum_ka_k$ of the false theta function of Section \ref{sec:false}; and part (b) says that the second half of Cohen's sum is $(\zeta;\zeta)_M$ times a sum $B$ which, by Lemma \ref{lem:radial}, is half the value of the same false theta function at $\zeta$. The two cancel to all orders (Section \ref{sec:even}); what is left is the lower end of $S$, where the terms are those of $\shat$.
 \end{remark}
+
+\section{Products near a root of unity}\label{sec:blocks}
+
+The terms of the series in this paper are finite products $\prod_{i\le n}(1-\kappa q^i)$ with $\kappa=\pm1$. Near a root of unity they are controlled by the following estimate, in which the product over a full period of the root is compared with $1-x^k$.
+
+\begin{lemma}\label{lem:blocks}
+Let $k\ge1$, let $\xi$ be a primitive $k$-th root of unity, $\kappa^k=1$, and $C\ge0$. There are $s_0>0$ and constants $K,K'$, depending on $k$ and $C$ only, such that for all $s\in\C$ with $0<\re s\le s_0$ and $|\im s|\le C(\re s)^2$, and $q=\xi e^{-s}$:
+\begin{itemize}
+\item[(a)] $\displaystyle\Bigl|\prod_{i=1}^{ak+b}(1-\kappa q^i)\Bigr|\le K\prod_{l=1}^{a}\min\bigl(1,\,2k^2l\,\re s\bigr)$ for all integers $a\ge0$ and $0\le b<k$;
+\item[(b)] for every $0<c\le1$: $\displaystyle\ \sum_{n\ge k}e^{-cn\re s}\,\Bigl|\prod_{i=1}^{n}(1-\kappa q^i)\Bigr|\le\frac{K'}c\,\re s$.
+\end{itemize}
+For real $s=t$ (the case $C=0$) one may take $s_0=1/(4k^2)$.
+\end{lemma}
+
+\begin{proof}
+Let $\sigma_0=\re s$; we take $s_0$ so small that $4k^2s_0\le1$, $Cs_0\le1$ and the two further conditions below hold; in particular $\sigma_0k\le\frac14$. Then $|s|\le2\sigma_0$. Let $x_i=e^{-si}$, and let $1\le i_0\le k$ be the index with $\kappa\xi^{i_0}=1$. For $l\ge1$ the $l$-th block consists of the indices $(l-1)k<i\le lk$; it contains $m_l=(l-1)k+i_0$, and we put $\bar x=x_{m_l}$. For every $X\in\C$ the product of $1-\kappa\xi^iX$ over a block is $1-X^k$.
+
+\emph{A lower bound.} Let $k\ge2$, $i\not\equiv i_0$ modulo $k$, and $\delta_k=\min(\frac12,\sin\frac\pi k)$. Then $|1-\kappa\xi^i\bar x|\ge\delta_k$. Indeed $\kappa\xi^i=\e(j/k)$ with $j\not\equiv0$, $|\bar x|=e^{-\sigma_0m_l}$ and $|\arg\bar x|=|\im s|\,m_l\le C\sigma_0\cdot\sigma_0m_l$. If $|\arg\bar x|\ge\pi/k$, then $\sigma_0m_l\ge\pi/(kC\sigma_0)$, so $|\bar x|\le\frac12$ once $e^{-\pi/(kCs_0)}\le\frac12$. Otherwise the argument of $\kappa\xi^i\bar x$ differs from $0$ by at least $\pi/k$, and $|1-\rho e^{i\psi}|\ge\sin\frac\pi k$ for $0\le\rho\le1$ and $\frac\pi k\le|\psi|\le\pi$.
+
+\emph{One block.} For $i$ in the block, $|x_i-\bar x|\le|\bar x|\,(e^{|s|k}-1)$. With the lower bound, and since the factor with $i=m_l$ is $1-\bar x$ exactly,
+\[
+\prod_{(l-1)k<i\le lk}|1-\kappa\xi^ix_i|\le\bigl|1-\bar x^k\bigr|\;\exp\Bigl(\frac{(k-1)(e^{|s|k}-1)}{\delta_k}\,|\bar x|\Bigr).
+\]
+Here $\sum_{l\ge1}|\bar x|\le1/(1-e^{-\sigma_0k})$ and $(e^{2\sigma_0k}-1)/(1-e^{-\sigma_0k})\le5$ for $\sigma_0k\le\frac14$; so the product of the exponential factors over all blocks is at most $e^{5(k-1)/\delta_k}$. (For $k=1$ a block is the single factor $1-\bar x$, and there is no such factor.)
+
+\emph{The factors $1-\bar x^k$.} Let $w=skm_l$, so that $\bar x^k=e^{-w}$, $\re w=\sigma_0km_l$ and $|\im w|\le C\sigma_0\re w$. First, $|1-e^{-w}|\le|w|\le2\sigma_0k^2l$. Secondly, $|1-e^{-w}|^2=1-e^{-\re w}(2\cos\im w-e^{-\re w})\le1$ if $|\im w|\le\frac\pi3$. Thirdly, $|1-e^{-w}|\le1+e^{-\re w}$ always, and $|\im w|>\frac\pi3$ forces $\re w>W=\pi/(3C\sigma_0)$; the values $\re w$ of different blocks differ by multiples of $\sigma_0k^2$, so the product of the factors $1+e^{-\re w}$ over the blocks with $\re w>W$ is at most $\exp\bigl(e^{-W}/(1-e^{-\sigma_0k^2})\bigr)\le e$, if $s_0$ is so small that $e^{-\pi/(3C\sigma)}\le1-e^{-\sigma k^2}$ for $0<\sigma\le s_0$. In these blocks $2\sigma_0k^2l\ge2\re w>1$, because $C\sigma_0\le1$, so the minimum in (a) is $1$ there. (For $C=0$ the second case always applies.) Together with at most $k-1$ further factors, each at most $2$, this gives (a) with $K=e\,2^{k-1}e^{5(k-1)/\delta_k}$.
+
+(b) Let $\theta=2k^2\sigma_0\le\frac12$, $\pi_a=\prod_{l\le a}\min(1,\theta l)$ and $a_0=\lfloor1/(2\theta)\rfloor\ge1$. By (a) the sum is at most $kK\sum_{a\ge1}e^{-ck\sigma_0a}\pi_a$. For $a\le a_0$, $\pi_a/\pi_{a-1}=\theta a\le\frac12$, so $\sum_{1\le a\le a_0}\pi_a\le2\theta$. For $a>a_0$, $\pi_a\le\pi_{a_0}\le2^{-a_0}\le2\cdot2^{-1/(2\theta)}$, and $\sum_ae^{-ck\sigma_0a}\le1/(ck\sigma_0)=2k/(c\theta)$; since $y^2\,2^{-y/2}\le9$ for $y>0$, this part is at most $36k\theta/c$. So the sum is at most $kK(2+36k/c)\,\theta$.
+\end{proof}
 
 \section{Rogers's false theta function at $\e(-1/N)$}\label{sec:false}
 
@@ -164,27 +274,11 @@ The sum over $n$ telescopes to $2r_0=2$: $\mathcal R$ satisfies the equation (a)
 Part (c) at $z=1$ is an identity of Rogers; in general it is a case of the Rogers--Fine identity.
 
 \begin{lemma}\label{lem:radial}
-Let $\zeta$ be a primitive root of unity of even order $N=2M$, and $q=\zeta e^{-t}$ with $t>0$. Let $c_N=\sin(2\pi/N)$ for $N\ge4$ and $c_2=1$, and $K_N=2^{N-1}e^{(N-1)/c_N}$.
-\begin{itemize}
-\item[(a)] For all integers $a\ge0$ and $0\le b<N$: $\ \bigl|(-q;q)_{aN+b}\bigr|\le K_N\prod_{k=1}^{a}\min(1,\,tN^2k)$.
-\item[(b)] For $0<t\le1/(2N^2)$: $\ \sum_{j\ge N}\bigl|q^{j+1}(-q;q)_j\bigr|\le 20\,N^4K_N\,t$.
-\item[(c)] $\displaystyle\lim_{t\to0+}\Psi(\zeta e^{-t})=2B$.
-\end{itemize}
+Let $\zeta$ be a primitive root of unity of even order $N=2M$. Then $\displaystyle\lim_{t\to0+}\Psi(\zeta e^{-t})=2B$.
 \end{lemma}
 
 \begin{proof}
-(a) Let $x_i=e^{-ti}$, so that $(-q;q)_j=\prod_{i\le j}(1+\zeta^ix_i)$. For $0\le k<a$ consider the block of the indices $kN<i\le kN+N$ and let $\bar x=x_{kN+M}$. For $0\le x\le1$, $\prod_{i}(1+\zeta^ix)=1-x^N$, the product over one block. If $i\not\equiv M$ modulo $N$, then $\zeta^i\ne-1$ and $|1+\zeta^ix|\ge c_N$ for $0\le x\le1$, because the argument of $\zeta^i$ differs from $\pi$ by at least $2\pi/N$. For $i$ in the block, $|x_i-\bar x|\le\bar x\,(e^{tM}-1)$. So
-\[
-\begin{aligned}
-\prod_{kN<i\le kN+N}|1+\zeta^ix_i|&\le(1-\bar x^N)\Bigl(1+\frac{\bar x\,(e^{tM}-1)}{c_N}\Bigr)^{N-1}\\
-&\le\min\bigl(1,tN^2(k+1)\bigr)\,\exp\Bigl(\frac{(N-1)(e^{tM}-1)}{c_N}\;e^{-t(kN+M)}\Bigr),
-\end{aligned}
-\]
-where the factor with $i=kN+M$ is $1-\bar x$ on both sides and $1-\bar x^N=1-e^{-tN(kN+M)}\le tN^2(k+1)$. Since $(e^{tM}-1)\sum_{k\ge0}e^{-t(kN+M)}=(1-e^{-tM})/(1-e^{-tN})=1/(1+e^{-tM})\le1$, the product of the exponential factors over all blocks is at most $e^{(N-1)/c_N}$. The remaining $b<N$ factors are at most $2$ each.
-
-(b) Let $\theta=tN^2\le\frac12$, $\pi_a=\prod_{k\le a}\min(1,\theta k)$ and $a_0=\lfloor1/(2\theta)\rfloor\ge1$. By (a) the sum is at most $NK_N\sum_{a\ge1}e^{-tNa}\pi_a$. For $a\le a_0$, $\pi_a/\pi_{a-1}=\theta a\le\frac12$, so $\sum_{1\le a\le a_0}\pi_a\le2\theta$. For $a>a_0$, $\pi_a\le\pi_{a_0}\le2^{-a_0}\le2\cdot2^{-1/(2\theta)}$ and $\sum_ae^{-tNa}\le1/(tN)=N/\theta$; since $y^2\,2^{-y/2}\le9$ for $y>0$, this part is at most $18N\theta$. Together the sum is at most $NK_N(2\theta+18N\theta)\le20N^4K_Nt$.
-
-(c) By \eqref{eq:Psi} and (b), $\Psi(\zeta e^{-t})=1-\sum_{j<N}(-1)^jq^{j+1}(-q;q)_j+O(t)$. The finite sum is a polynomial in $q$; at $q=\zeta$ its terms with $j\ge M$ vanish, and by \eqref{eq:fin} with $z=1$, $K=M$ and $p_M=P_M=0$ its value is $1-\sum_{j<M}(-1)^j\zeta^{j+1}P_j=2\sum_{k<M}(-1)^kP_k$.
+Let $q=\zeta e^{-t}$. By Lemma \ref{lem:blocks} (b) with $\xi=\zeta$, $\kappa=-1$ (which is an $N$-th root of unity because $N$ is even), $C=0$ and $c=1$, $\sum_{j\ge N}|q^{j+1}(-q;q)_j|=O(t)$. So by \eqref{eq:Psi}, $\Psi(\zeta e^{-t})=1-\sum_{j<N}(-1)^jq^{j+1}(-q;q)_j+O(t)$. The finite sum is a polynomial in $q$; at $q=\zeta$ its terms with $j\ge M$ vanish, and by \eqref{eq:fin} with $z=1$, $K=M$ and $p_M=P_M=0$ its value is $1-\sum_{j<M}(-1)^j\zeta^{j+1}P_j=2\sum_{k<M}(-1)^kP_k$.
 \end{proof}
 
 For the size of $\Psi$ at the root we use the third form of \eqref{eq:Psi}. Since $n(3n+1)/2=\frac32(n+\frac16)^2-\frac1{24}$,
@@ -249,7 +343,7 @@ the series being the limit of its partial sums. Then:
 \end{proposition}
 
 \begin{proof}
-(a) The first equality is Lemma \ref{lem:radial} (c). Let $\tau_0=2\pi i/N$ and $\tau=t+\tau_0$, so that $e^{-\tau}=\zeta e^{-t}$, and let $\alpha_0=\frac32\tau_0=3\pi i/N$. We let $t\to0+$ in \eqref{eq:poisson}.
+(a) The first equality is Lemma \ref{lem:radial}. Let $\tau_0=2\pi i/N$ and $\tau=t+\tau_0$, so that $e^{-\tau}=\zeta e^{-t}$, and let $\alpha_0=\frac32\tau_0=3\pi i/N$. We let $t\to0+$ in \eqref{eq:poisson}.
 
 \emph{The first sum.} $\pi^2/\alpha_0=-i\pi N/3$, so $e^{-\pi^2k^2/\alpha}=\e(Nk^2/6)\,e^{-Ek^2}$ with $E=\pi^2(1/\alpha-1/\alpha_0)=\frac{2\pi^2}3\,t/(|\tau_0|^2-i|\tau_0|t)$; for $t\to0+$, $E\to0$ and $\arg E\to0$. The sequence $\varsigma_k=s_k\,\e(Nk^2/6)$ has the period $6$, and $\varsigma_{6-k}=-\varsigma_k$, so its sum over a period is $0$. By Lemma \ref{lem:abel} the first sum tends to $-\frac16\sum_{r\le6}r\varsigma_r$. Now $s_1=s_2=-s_4=-s_5=\frac{\sqrt3}2$, $s_3=s_6=0$, and for even $N$, $\e(Nr^2/6)=\e(N/6)$ for $r=1,2,4,5$. So $\sum_rr\varsigma_r=\frac{\sqrt3}2(1+2-4-5)\e(N/6)$ and the limit is $\frac{\sqrt3}2\,\e(N/6)$.
 
@@ -333,7 +427,222 @@ For even $N=2M$, $\zeta=\e(-1/N)$ and every $J\ge0$,
 Lemma \ref{lem:split} (e) and Theorem \ref{thm:even}.
 \end{proof}
 
-\section{To come}\label{sec:lit}
-Sections on the Maass form and all roots of unity, on the consequences, on the literature and on the computations.
+\section{The involution $x\mapsto-1/(2x)$}\label{sec:maass}
+
+\subsection{Cohen's Maass form}
+Let $\sigma^*(q)=2\sum_{n\ge1}(-1)^nq^{n^2}/(q;q^2)_n=-2\sum_{n\ge0}q^{n+1}(q^2;q^2)_n$ for $|q|<1$; the second series terminates at every root of unity, and $\sigma^*(\zeta)$ denotes its value there. Define $T(n)$ for $n\equiv1$ modulo $24$ by
+\[
+q\,\sigma(q^{24})=\sum_{n>0}T(n)\,q^n,\qquad q^{-1}\sigma^*(q^{24})=\sum_{n<0}T(n)\,q^{|n|}.
+\]
+We quote three facts.
+\begin{itemize}
+\item[(C1)] The $T(n)$ are integers, and $|T(n)|\le d(|n|)$, the number of divisors \cite{ADH}.
+\item[(C2)] The function
+\[
+u(\tau)=\sqrt y\sum_{n\equiv1\ (24)}T(n)\,K_0\Bigl(\frac{2\pi|n|y}{24}\Bigr)\,\e\Bigl(\frac{nx}{24}\Bigr)\qquad(\tau=x+iy\in\HH)
+\]
+satisfies $-y^2(u_{xx}+u_{yy})=\frac14u$, $u(\tau+1)=\e(\frac1{24})\,u(\tau)$ and $u(-1/(2\tau))=\overline{u(\tau)}$ \cite[Theorem 3.1]{C}, \cite[(7)]{Z}.
+\item[(C3)] $\sigma(\zeta)=-\sigma^*(\zeta^{-1})$ for every root of unity $\zeta$ \cite[Corollary 4.2]{C}, \cite[(9)]{Z}.
+\end{itemize}
+Since the $T(n)$ are real, $\overline{u(\tau)}=u(-\bar\tau)$. As in \cite{Z} we extend $f$ to the two half-planes: with $q=\e(z)$,
+\[
+f(z)=q^{1/24}\sigma(q)=\sum_{n>0}T(n)\,\e\Bigl(\frac{nz}{24}\Bigr)\quad(z\in\HH),\]
+\[
+f(z)=-q^{1/24}\sigma^*(q^{-1})=-\sum_{n<0}T(n)\,\e\Bigl(\frac{nz}{24}\Bigr)\quad(z\in\HH^-).
+\]
+
+\begin{lemma}\label{lem:boundary}
+Let $x\in\Q$ and $C\ge0$. If $z\to x$ in $\HH$ or in $\HH^-$ with $|\re(z-x)|\le C\,(\im z)^2$, then $f(z)\to f(x)$. Moreover $f(-x)=\overline{f(x)}$.
+\end{lemma}
+
+\begin{proof}
+Let $\zeta=\e(x)$, of order $k$. For $z\in\HH$ write $\e(z)=\zeta e^{-s}$ with $s=-2\pi i(z-x)$; then $\re s=2\pi\im z$ and $|\im s|\le\frac C{2\pi}(\re s)^2$. By Lemma \ref{lem:blocks} (b) with $\xi=\zeta$, $\kappa=1$ and $c=1$, the terms with $n\ge k$ of $\sigma(q)=1+\sum_n(-1)^nq^{n+1}(q;q)_n$ add up to $O(\re s)$; the others are polynomials in $q$. So $\sigma(\zeta e^{-s})\to\sigma(\zeta)$. For $z\in\HH^-$ write $\e(-z)=\zeta^{-1}e^{-s}$ with $s=2\pi i(z-x)$. The products $(q^2;q^2)_n$ at $q=\zeta^{-1}e^{-s}$ are those of the lemma for the root $\zeta^{-2}$, of order $k'=k/\gcd(k,2)$, and for $2s$ in the place of $s$; with $c=\frac12$ the terms with $n\ge k'$ of $\sigma^*(q)=-2\sum_nq^{n+1}(q^2;q^2)_n$ add up to $O(\re s)$. So $\sigma^*(\zeta^{-1}e^{-s})\to\sigma^*(\zeta^{-1})$, and $-\e(x/24)\,\sigma^*(\zeta^{-1})=f(x)$ by (C3). The last statement holds because $\sigma(\bar\zeta)=\overline{\sigma(\zeta)}$.
+\end{proof}
+
+\subsection{Zagier's integral, with its constant}
+For smooth functions $u,v$ on $\HH$ let $[u,v]=u_\tau\,v\,d\tau+u\,v_{\bar\tau}\,d\bar\tau$, with $\partial_\tau=\frac12(\partial_x-i\partial_y)$, $\partial_{\bar\tau}=\frac12(\partial_x+i\partial_y)$. Then $d[u,v]=(u\,v_{\tau\bar\tau}-u_{\tau\bar\tau}\,v)\,d\tau\wedge d\bar\tau$, and $-y^2(\partial_x^2+\partial_y^2)=-4y^2\partial_\tau\partial_{\bar\tau}$; so $[u,v]$ is closed if $u$ and $v$ are eigenfunctions of the Laplacian with the same eigenvalue. Under a holomorphic map $\tau'=W(\tau)$ the form is natural, $[u\circ W,v\circ W]=W^*[u,v]$, and under $w=-\bar\tau$ it changes the order of its arguments: $[u(-\bar\tau),v(-\bar\tau)]_\tau=[v,u]_w$.
+
+For $z\in\C$ and $\tau\in\HH$ let
+\[
+r_z(\tau)=\Bigl(\frac{\im\tau}{(\tau-z)(\bar\tau-z)}\Bigr)^{1/2}.
+\]
+For real $z$ this is $(\im\gamma\tau)^{1/2}$ with $\gamma\tau=-1/(\tau-z)$, an eigenfunction with the eigenvalue $\frac14$; by analytic continuation in $z$, every branch of $r_z$ is one. For $z\in\HH$ the branch is fixed on $\HH$ without the vertical segment below $z$ by $r_z>0$ on the vertical ray above $z$, where $(\tau-z)(\bar\tau-z)=(\im\tau)^2-(\im z)^2$; for $z\in\HH^-$, on $\HH$ without the vertical segment below $\bar z$ by $r_z>0$ on the ray above $\bar z$. Then $r_z(-\bar w)=r_{-z}(w)$.
+
+\begin{lemma}\label{lem:green}
+For $z\in\HH$ and $z'\in\HH^-$,
+\[
+f(z)=-\frac2\pi\int_z^{i\infty}[u,r_z],\qquad f(z')=\frac2\pi\int_{\bar z'}^{i\infty}[r_{z'},u],
+\]
+along any path in the domain of the branch.
+\end{lemma}
+
+This is \cite[(13)]{Z}, where no constant is printed; in the general theory of \cite[Chapter II, \S2]{LZ} the corresponding formulas are stated up to a factor.
+
+\begin{proof}
+Let $\alpha>0$, $\varepsilon=\pm1$ and $u_{\alpha,\varepsilon}(x+iy)=\sqrt y\,K_0(\alpha y)\,e^{i\varepsilon\alpha x}$, an eigenfunction with the eigenvalue $\frac14$. Let $g(z)=-\frac2\pi\int_z^{i\infty}[u_{\alpha,\varepsilon},r_z]$ for $z\in\HH$; the integrand is $O(|\tau-z|^{-1/2})$ at $z$ and decays exponentially at $i\infty$. A turn around $z$ changes the sign of $r_z$, and the form is closed; so $g(z)=-\frac1\pi\int_{\gamma}[u_{\alpha,\varepsilon},r_z]$ for a loop $\gamma$ that comes from $i\infty$, turns once around $z$ and goes back to $i\infty$, with the branch that is positive on the way back (on the way to $z$ the branch is the negative one, and the direction is reversed). For a fixed loop the integrand is holomorphic in $z$ inside the loop, so $g$ is holomorphic. Since $r_{z+c}(\tau+c)=r_z(\tau)$ for real $c$, $g(z+c)=e^{i\varepsilon\alpha c}g(z)$; so $g(z)e^{-i\varepsilon\alpha z}$ is holomorphic and depends on $\im z$ only, hence is a constant $c_{\alpha,\varepsilon}$. On the ray $\tau=iy$, $y>y_0$, above $z=iy_0$ we have $r_z=(y/(y^2-y_0^2))^{1/2}$ and $\partial_{\bar\tau}\log r_z=\frac{i(y_0-y)}{4y(y+y_0)}$, and with $U(y)=\sqrt yK_0(\alpha y)$,
+\[
+g(iy_0)=-\frac2\pi\int_{y_0}^\infty\Bigl[-\frac12\bigl(\varepsilon\alpha\,U(y)-U'(y)\bigr)+\frac{y_0-y}{4y(y+y_0)}\,U(y)\Bigr]\Bigl(\frac y{y^2-y_0^2}\Bigr)^{1/2}dy .
+\]
+For $y_0\to\infty$, $U(y)=\sqrt{\pi/(2\alpha)}\,e^{-\alpha y}(1+O(1/y))$ and $U'=-\alpha U(1+O(1/y))$. So $g(iy_0)=O(e^{-\alpha y_0})$, which for $\varepsilon=-1$ forces $c_{\alpha,-1}=0$; and for $\varepsilon=+1$, with $y=y_0+r$,
+\[
+g(iy_0)\sim\frac2\pi\,\alpha\sqrt{\frac\pi{2\alpha}}\;e^{-\alpha y_0}\int_0^\infty\frac{e^{-\alpha r}}{\sqrt{2r}}\,dr=e^{-\alpha y_0},
+\]
+so $c_{\alpha,1}=1$. Summing over $n$ with $\alpha=\pi|n|/12$ and $\varepsilon=\sgn n$, which is allowed because the series of $u$ and of its derivatives converge uniformly with exponential decay on $\im\tau\ge\im z$, gives the first formula. For the second let $z=-z'\in\HH$ and $\tilde u(\tau)=u(-\bar\tau)$, whose Fourier coefficients are those of $u$ with $n$ replaced by $-n$. By the rule for $w=-\bar\tau$ and $r_z(-\bar w)=r_{z'}(w)$, $\int_{\bar z'}^{i\infty}[r_{z'},u]_w=\int_z^{i\infty}[\tilde u,r_z]_\tau=-\frac\pi2\sum_{n<0}T(n)\,\e(|n|z/24)$ by what was shown, and $|n|z=nz'$.
+\end{proof}
+
+\subsection{The law on the half-plane and on $\Q$}
+For $\re z>0$ let
+\begin{equation}\label{eq:H}
+H(z)=\frac{\sqrt2\,z}\pi\int_0^\infty\Bigl(\frac{\sqrt t}{\sqrt{z^2+t^2}}\;U_1(t)-\frac{i\,z\sqrt t}{(z^2+t^2)^{3/2}}\;U_0(t)\Bigr)dt,
+\end{equation}
+with the principal roots and the real functions
+\[
+U_0(t)=u(it)=\sqrt t\sum_nT(n)\,K_0\Bigl(\frac{\pi|n|t}{12}\Bigr),\qquad U_1(t)=\frac{u_x(it)}i=\sqrt t\sum_nT(n)\,\frac{\pi n}{12}\,K_0\Bigl(\frac{\pi|n|t}{12}\Bigr).
+\]
+By (C2), $U_0(t)=U_0(1/(2t))$ and $U_1(t)=U_1(1/(2t))/(2t^2)$; so $U_0$ and $U_1$ decay exponentially for $t\to\infty$ and for $t\to0$, and $H$ is holomorphic in $\re z>0$.
+
+\begin{lemma}\label{lem:law}
+For $z\in\HH$ with $\re z>0$: $\ f\bigl(-\tfrac1{2z}\bigr)+\sqrt2\,z\,f(-z)=H(z)$.
+\end{lemma}
+
+\begin{proof}
+Let $W(\tau)=-1/(2\tau)$, an involution of $\HH$. A computation gives $r_{Wz}(W\tau)^2=2z^2\,r_z(\tau)^2$. We claim that $r_{Wz}(W\tau)=+\sqrt2\,z\,r_z(\tau)$ for all $\tau\in\HH$ with $\re\tau<\re z$. For real $z>0$ the functions $r_z$ and $r_{Wz}$ are positive on $\HH$, and the equation holds for all $\tau$. Fix $\tau$ and let $z$ move upwards from $x_0=\re z$ on the vertical line. Then $r_z(\tau)$ is continued analytically in $z$ and stays the branch chosen above as long as $\tau$ is not on the segment from $x_0$ to $z$. The point $Wz$ moves on an arc, and $r_{Wz}(W\tau)$ stays the chosen branch if $W\tau$ is not in the closed region between this arc, the vertical segment below $Wz$ and the real axis; that is, if $\tau$ is not in the closed region bounded by the segment from $x_0$ to $z$, the real segment from $x_0$ to $p=|z|^2/x_0$ and the image under $W$ of the vertical segment below $Wz$, which is the arc from $z$ to $p$ of the circle through $0$, $z$ and $p$ with its centre $p/2$ on the real axis. This region lies in $\re\tau\ge x_0$, which proves the claim. In particular the equation holds on the segment from $z$ to $0$, without $z$; its image under $W$ is the ray from $Wz$ to $\infty$ in the direction of $Wz$, which does not meet the vertical segment below $Wz$.
+
+By Lemma \ref{lem:green} at $Wz\in\HH$, taken along this ray (on which $u$ decays exponentially, because $\im\tau'\to\infty$), by the substitution $\tau'=W\tau$ and by $u\circ W=\bar u=u(-\bar\tau)$ from (C2),
+\[
+f(Wz)=-\frac2\pi\int_{Wz}^{i\infty}[u,r_{Wz}]=-\frac{2\sqrt2\,z}\pi\int_z^0\bigl[u(-\bar\tau),r_z(\tau)\bigr]_\tau=-\frac{2\sqrt2\,z}\pi\int_{-\bar z}^0[r_{-z},u]_w .
+\]
+The form $[r_{-z},u]$ is closed on $\HH$ without the vertical segment below $-\bar z$. The triangle with the sides from $-\bar z$ to $0$, from $0$ to $i\infty$ along the imaginary axis, and from $i\infty$ down to $-\bar z$ does not contain this segment, and $u$ with its derivatives decays exponentially at $i\infty$ and, by (C2), at $0$ inside the triangle. So $\int_{-\bar z}^0=\int_{-\bar z}^{i\infty}-\int_0^{i\infty}$, and by Lemma \ref{lem:green} at $z'=-z\in\HH^-$, for which $\bar z'=-\bar z$,
+\[
+f(Wz)=-\sqrt2\,z\,f(-z)+\frac{2\sqrt2\,z}\pi\int_0^{i\infty}[r_{-z},u].
+\]
+On $w=it$ we have $[v,u]=\frac i2(v_xu-vu_x)\,dt+\frac12\,d(vu)$ for any $v$; the second part integrates to $0$. For $v=r_{-z}$, $v(x+it)=\sqrt t\,((x+z)^2+t^2)^{-1/2}$ near the axis, with the principal root (it is positive above $-\bar z$ and is continued along horizontal lines, on which $(x+z)^2+t^2$ has a positive real part above the height $\im z$, and then down the axis); so $v(it)=\sqrt t/\sqrt{z^2+t^2}$ and $v_x(it)=-z\sqrt t/(z^2+t^2)^{3/2}$, and the last term is $H(z)$.
+\end{proof}
+
+\begin{proposition}\label{prop:law}
+For every rational $x>0$,
+\[
+f\Bigl(-\frac1{2x}\Bigr)+\sqrt2\,x\;\overline{f(x)}=H(x).
+\]
+\end{proposition}
+
+\begin{proof}
+Let $z=x+i\eta$ with $\eta\to0+$ in Lemma \ref{lem:law}. Then $H(z)\to H(x)$. The point $-z$ tends to $-x$ vertically in $\HH^-$, so $f(-z)\to f(-x)=\overline{f(x)}$ by Lemma \ref{lem:boundary}. The point $-1/(2z)=(-x+i\eta)/(2(x^2+\eta^2))$ lies in $\HH$ at the height $\eta'=\eta/(2(x^2+\eta^2))$, and its real part differs from $-1/(2x)$ by $\eta^2/(2x(x^2+\eta^2))\le C\eta'^2$; so $f(-1/(2z))\to f(-1/(2x))$ by the same lemma.
+\end{proof}
+
+\subsection{The expansion of $H$}
+
+Let $L_{|T|}(s)=\sum_n|T(n)|\,|n|^{-s}$, which converges for $s>1$ by (C1).
+
+\begin{proposition}\label{prop:H}
+For every real $x>0$ and every integer $K\ge1$,
+\[
+\Bigl|H(x)-\fhat_{2K}\Bigl(\frac{\pi i}x\Bigr)\Bigr|\le\sqrt2\,\frac{12}{\pi^2}\,(2K)!\,\Bigl(\frac{12}{\pi x}\Bigr)^{2K}\Bigl(L_{|T|}(2K+1)+\frac{12\,(2K+1)}{\pi x}\,L_{|T|}(2K+2)\Bigr).
+\]
+In particular $H(x)=\fhat_J(\pi i/x)+O_J(x^{-J})$ for $x\ge\frac12$ and every $J\ge0$.
+\end{proposition}
+
+\begin{proof}
+For $w\ge0$ and $K\ge1$, Taylor's formula with Lagrange's remainder gives $(1+w)^{-1/2}=\sum_{k<K}\binom{-1/2}kw^k+R$ with $|R|\le|\binom{-1/2}K|\,w^K$, and the same for the exponent $-\frac32$. With $w=t^2/x^2$ in \eqref{eq:H},
+\begin{gather*}
+H(x)=\sum_{k<K}\bigl(A_{2k}\,x^{-2k}+i\,A_{2k+1}\,x^{-2k-1}\bigr)+E_K(x),\\
+A_{2k}=\frac{\sqrt2}\pi\binom{-1/2}k\int_0^\infty t^{2k+1/2}\,U_1(t)\,dt,\qquad A_{2k+1}=-\frac{\sqrt2}\pi\binom{-3/2}k\int_0^\infty t^{2k+1/2}\,U_0(t)\,dt,\\
+|E_K(x)|\le\frac{\sqrt2}\pi\Bigl|\binom{-1/2}K\Bigr|x^{-2K}\!\int_0^\infty\!t^{2K+1/2}|U_1|\,dt+\frac{\sqrt2}\pi\Bigl|\binom{-3/2}K\Bigr|x^{-2K-1}\!\int_0^\infty\!t^{2K+1/2}|U_0|\,dt .
+\end{gather*}
+With $\int_0^\infty t^{s-1}K_0(at)\,dt=2^{s-2}a^{-s}\Gamma(s/2)^2$ at $s=2K+2$, with the series of $U_0$, $U_1$ and with $|\binom{-1/2}K|=\frac{(2K)!}{4^KK!^2}$, $|\binom{-3/2}K|=\frac{(2K+1)!}{4^KK!^2}$, the bound for $E_K$ is the right side of the proposition.
+
+It remains to show $A_{2k}x^{-2k}+iA_{2k+1}x^{-2k-1}=\fhat_{2k}(\pi i/x)^{2k}+\fhat_{2k+1}(\pi i/x)^{2k+1}$. Let $N$ be even and $x=N/2$. Then $f(N/2)=\e(N/48)\,\sigma(1)=2\,\e(N/48)$, and by Proposition \ref{prop:law} and Theorem \ref{thm:even}, $H(N/2)=f(-\frac1N)+\sqrt2\,N\,\e(-\frac N{48})=\fhat_J(\frac{2\pi i}N)+O(N^{-J})$ for every $J$. Comparing with the expansion of $H(N/2)$ in powers of $2/N$ for $N\to\infty$ gives the claim.
+\end{proof}
+
+\begin{remark}\label{rem:H}
+(i) The coefficients of the expansion of $H$ at infinity are thus found from the elementary Theorem \ref{thm:even}. They can also be found within the theory of the Maass form: $H$ extends holomorphically across the positive imaginary axis (turn the path of integration in \eqref{eq:H} to a ray $\arg w=\theta$ with $0<\theta<\frac\pi2$), the law of Lemma \ref{lem:law} extends with it, and at $z=\pi i/t$ with $t\to0+$ it compares the expansion of $H$ with that of $e^{-t/24}\sigma(e^{-t})$. We do not use this.
+
+(ii) By (C2) the integrals in the proof are Mellin transforms of $u$ on the imaginary axis. Termwise, for $k\ge1$,
+\[
+L_{\mathrm{odd}}(2k+1)=\frac{\pi^{4k+2}}{\sqrt2\;12^{2k+1}\,(2k)!}\;\fhat_{2k},\qquad L_{\mathrm{ev}}(2k+2)=-\frac{\pi^{4k+4}}{\sqrt2\;12^{2k+2}\,(2k+1)!}\;\fhat_{2k+1},
+\]
+where $L_{\mathrm{odd}}(s)=\sum_n\sgn(n)T(n)|n|^{-s}$ and $L_{\mathrm{ev}}(s)=\sum_nT(n)|n|^{-s}$; the second formula holds for $k=0$ as well. Since $T(1)=1$ and $T(n)=0$ for $1<|n|<23$, this gives $\fhat_m=(-1)^m\sqrt2\;m!\,(12/\pi^2)^{m+1}\,(1+O(23^{-m}))$: the series $\fhat$ and $\shat$ diverge factorially. That the coefficients of the expansion of a period function at a cusp are values of the $L$-series of the Maass form is stated in general, for the full modular group and without the constants, in \cite[(1.8) and p.~205]{LZ}.
+\end{remark}
+
+\section{All roots of unity}\label{sec:all}
+
+\begin{theorem}\label{thm:all}
+Let $h\ge1$ and $N\ge1$ be coprime integers, and write $N=2h\,n_0+r$ with $0\le r<2h$. For every $J\ge0$ there is a constant $C_J$, which does not depend on $h$ and $N$, such that for $N\ge h$
+\[
+\Bigl|f\Bigl(-\frac hN\Bigr)+\frac N{\sqrt2\,h}\;\overline{f\Bigl(\frac N{2h}\Bigr)}-\fhat_J\Bigl(\frac{2\pi ih}N\Bigr)\Bigr|\le C_J\Bigl(\frac hN\Bigr)^J .
+\]
+Equivalently
+\[
+\sigma\bigl(\e(-\tfrac hN)\bigr)=-\frac N{\sqrt2\,h}\;\overline{f\Bigl(\frac r{2h}\Bigr)}\;\e\Bigl(-\frac{N-r}{48h}+\frac h{24N}\Bigr)+\shat_J\Bigl(\frac{2\pi ih}N\Bigr)+O_J\Bigl(\bigl(\tfrac hN\bigr)^J\Bigr).
+\]
+\end{theorem}
+
+\begin{proof}
+Propositions \ref{prop:law} and \ref{prop:H} at $x=N/(2h)$, where $-1/(2x)=-h/N$ and $\pi i/x=2\pi ih/N$. Further $f(x+1)=\e(\frac1{24})f(x)$, so $f(\frac N{2h})=\e(\frac{n_0}{24})f(\frac r{2h})$ and $\frac{n_0}{24}=\frac{N-r}{48h}$; and $f(-\frac hN)=\e(-\frac h{24N})\,\sigma(\e(-\frac hN))$, $e^{\tau/24}\fhat_J(\tau)=\shat_J(\tau)+O(|\tau|^J)$ at $\tau=2\pi ih/N$.
+\end{proof}
+
+So the size of $\sigma$ at $\e(-h/N)$ is $N/h$ times the absolute value of $f$ at the point $r/(2h)$, whose denominator divides $2h$, and the rest is the expansion of $\sigma$ at $q=1$, at $t=2\pi ih/N$.
+
+\begin{corollary}\label{cor:odd}
+For every $N\ge1$, even or odd, and every $J\ge0$,
+\[
+\sigma\bigl(\e(-\tfrac1N)\bigr)=(-1)^{N+1}\sqrt2\,N\,\e\Bigl(-\frac N{48}+\frac1{24N}\Bigr)+\shat_J\Bigl(\frac{2\pi i}N\Bigr)+O_J(N^{-J}).
+\]
+\end{corollary}
+
+\begin{proof}
+$h=1$. For even $N$, $r=0$ and $f(0)=2$. For odd $N$, $r=1$ and $f(\frac12)=\e(\frac1{48})\,\sigma(-1)=-2\,\e(\frac1{48})$, so the main term is $+\sqrt2\,N\,\e(-\frac{N-1}{48}-\frac1{48}+\frac1{24N})$.
+\end{proof}
+
+\begin{remark}\label{rem:examples}
+(i) For $h=2$ and odd $N$, $r\in\{1,3\}$ and $\sigma(\pm i)=-4\mp2i$, so $|\sigma(\e(-2/N))|=\sqrt{5/2}\,N+O(1)$. For $h=3$: if $N$ is even, $r\in\{2,4\}$ and $|\sigma(\e(\pm\frac13))|=2\sqrt7$, so $|\sigma(\e(-3/N))|=\frac{\sqrt{14}}3N+O(1)$; if $N$ is odd, $r\in\{1,5\}$ and $|\sigma(\e(\pm\frac16))|=2\sqrt{13}$, so $|\sigma(\e(-3/N))|=\frac{\sqrt{26}}3N+O(1)$.
+
+(ii) The main term does not vanish if the order $d$ of $\e(r/(2h))$ is a power of a prime $p$: then $1-\zeta$ generates the prime ideal above $p$ in $\Z[\zeta]$, and $\frac12\sigma(\zeta)=1+\sum_{1\le n<d}(-1)^n(\zeta;\zeta)_n\equiv1$ modulo it. In a computation, $|\sigma(\zeta)|\ge2$ at all $3044$ roots of unity of order at most $100$, with equality only at $\zeta=\pm1$.
+
+(iii) By Lemma \ref{lem:split} (e), which holds at every primitive root of even order $N=2M$, the theorem gives for odd $h$ coprime to $N$ and $\zeta=\e(-h/N)$: $\ \sum_{i<M}(-\zeta;\zeta)_i=-\frac12\sigma(\zeta)$, with the expansion of Theorem \ref{thm:all}.
+
+(iv) The law of Proposition \ref{prop:law} computes $f(-h/N)$ from $f$ at $N/(2h)$, that is at $r/(2h)$, up to the function $H$; applied again, with the translation, it runs through an expansion of $h/N$ of the type of a continued fraction, in which the steps are $x\mapsto-1/(2x)$ and $x\mapsto x\pm1$.
+\end{remark}
+
+\section{The literature}\label{sec:lit}
+
+We say what is printed in the sources, and where this paper goes beyond them. The statements about printed pages were read from the page images of the papers, except where the text says otherwise.
+
+\emph{The function and the Maass form.} The series $\sigma$ is the function $R(q)$ of \cite{A5}, where also its second series is given; \cite{ADH} determine its coefficients. Cohen \cite[Theorem 3.1]{C} proves that $u$ is a Maass form with $u(-1/(2\tau))=\overline{u(\tau)}$; the same law is quoted in \cite[p.~662]{Z} and in \cite[p.~2]{LNR}. Cohen's Corollary 4.2 has the radial limits of $\sigma$ and $\sigma^*$ at roots of unity as finite sums, our (C3); the remark on their computation that we quoted in the introduction follows it.
+
+\emph{The quantum modular form.} Zagier \cite[Example 1]{Z} proves the two laws of $f$ for the generators of $\Gamma_0(2)$, with a period function that is smooth on $\R$ and real-analytic outside one point, by the integral formula of our Lemma \ref{lem:green}; the formula is printed without its constant, and in \cite{LZ} the corresponding formulas hold up to a factor. He lists the values $\sigma(1)=2$, $\sigma(-1)=-2$, $\sigma(\e(\frac13))$, $\sigma(\pm i)$ and the expansion of $\sigma(e^{-t})$ to the order $t^6$, and he observes that $f$ is a quantum modular form in the strong sense: it has a formal expansion at every rational point, and the laws hold between these expansions. The involution $x\mapsto-1/(2x)$ is not in $\Gamma_0(2)$, and we found no law for $f$, $\sigma$ or $\sigma^*$ under it, in \cite{Z} or in the later papers on $\sigma$ that we searched (by their text; among them \cite{LNR} and the papers that cite \cite{C} or \cite{Z} together with radial limits or roots of unity). Proposition \ref{prop:law} is such a law. Its ingredients are thus all in \cite{C} and \cite{Z}; the law itself, the constant $\sqrt2$, the function $H$ as an explicit integral and its expansion with a bound are new, as far as we know.
+
+\emph{The size of $\sigma$.} We found no statement on the size of $\sigma$ at roots of unity. Theorems \ref{thm:even} and \ref{thm:all} seem to be new.
+
+\emph{The $L$-values.} That the expansion of a period function at a cusp has the values of the $L$-series of the Maass form as coefficients is stated in general for the full modular group in \cite[(1.8) and pp.~195, 205]{LZ}, without the constants. The formulas of Remark \ref{rem:H} are the case of Cohen's form, with the constants; here the expansion is that of $\sigma$ itself at $q=1$. We have not been able to see \cite{AJO}, which treats values of $L$-functions and $q$-series of this kind and may contain a statement close to ours.
+
+\emph{The finite identities.} The identity $\sigma(\zeta)=-2\sum_{i<M}(-\zeta;\zeta)_i$ at roots of even order is \cite[Remark 4.6]{C}, without proof; proofs are in \cite{Lo} and \cite{DL} (these two we read in the text of the files only). The splitting of Lemma \ref{lem:split} (b), which separates the expansion at $q=1$ from the false theta function, we did not find.
+
+\section{Computations, formalisation, concordance}\label{sec:comp}
+
+\subsection*{Computations}
+To be written with the programs of the ancillary files. So far the statements were tested as follows (programs in the project repository \url{https://github.com/Quasimondo/mock-theta-census}): Lemma \ref{lem:split}, Proposition \ref{prop:false}, Lemma \ref{lem:ends}, Theorem \ref{thm:even} and Corollary \ref{cor:sum} in \texttt{psi\_star/v277/}; Lemma \ref{lem:green} for single Fourier modes, Lemma \ref{lem:law} at six complex points, Proposition \ref{prop:law} at nine rational points, the bound of Proposition \ref{prop:H}, the formulas of Remark \ref{rem:H} for $k\le4$ and Theorem \ref{thm:all} for $h\le7$, $N\le2000$ in \texttt{psi\_star/v289/check\_v289\_fable.py}; Lemma \ref{lem:blocks} (a) for $k\le8$ and the statements of Remark \ref{rem:examples} in \texttt{papers/cohen-sigma-roots/anc/sigma\_values.py}.
+
+\subsection*{Formalisation}
+The results of Sections \ref{sec:finite} to \ref{sec:even} are formalised in Lean~4 with Mathlib in the folder \texttt{lean/} of the repository, in the form in which they were first stated there (addendum v277): the declarations \texttt{N77.n77\_n9\_P378}, \texttt{N77.n77\_n9\_P379}, \texttt{N77.n77\_n9\_thm309} and \texttt{N77.n77\_n9\_cor144} in the namespace \texttt{MockTheta}. Theorem \ref{thm:all} and Corollary \ref{cor:odd} are formalised as \texttt{N77.n77\_ae1\_thm337} under a hypothesis that states Lemma \ref{lem:green}, the law of Proposition \ref{prop:law} and the expansion of Proposition \ref{prop:H}; these three are not formalised. The proofs of this paper for Lemma \ref{lem:blocks}, Lemma \ref{lem:boundary} and for the coefficients in Proposition \ref{prop:H} are not those of the repository and are not formalised.
+
+\subsection*{Concordance}
+Lemma \ref{lem:split}, Lemma \ref{lem:ends}, Theorem \ref{thm:even} and Corollary \ref{cor:sum} are Lemmas P378, P379, Theorem 309 and Corollary 144 of the addendum v277 of the repository. Proposition \ref{prop:false} is Corollary 54 (b) of v193 with Theorems 199, 202 and 203 of v191 and v193. Lemmas \ref{lem:green}, \ref{lem:law} and Propositions \ref{prop:law}, \ref{prop:H} are Lemmas P410, P411 of v289, and Theorem \ref{thm:all} with Corollary \ref{cor:odd} and Remark \ref{rem:examples} is Theorem 337 and Corollary 158 of v289.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems. The results of Sections \ref{sec:finite} to \ref{sec:even} and the text are by Claude Fable 5.2 (Anthropic). The law under the involution and the theorem for all roots of unity (Sections \ref{sec:maass} and \ref{sec:all}) were first obtained by Gemini Neon (Google) and then checked by Claude Opus 5.5 and Claude Fable 5.2 (Anthropic), which found and repaired one step; the proofs given here were written anew. The formalisation, the programs and the literature search are by the Anthropic systems. The author directed the project and is responsible for the content.
+
+\begin{thebibliography}{ADH}
+\bibitem{A5} G. E. Andrews, Ramanujan's ``lost'' notebook. V. Euler's partition identity, Adv. Math. 61 (1986), 156--164.
+\bibitem{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
+\bibitem{AJO} G. E. Andrews, J. Jim\'enez-Urroz, K. Ono, $q$-series identities and values of certain $L$-functions, Duke Math. J. 108 (2001), 395--419.
+\bibitem{C} H. Cohen, $q$-identities for Maass waveforms, Invent. Math. 91 (1988), 409--422.
+\bibitem{DL} J. Dousse, J. Lovejoy, Bailey pairs and quantum $q$-series identities. I, arXiv:2509.21230 (2025).
+\bibitem{LNR} Y. Li, H. T. Ngo, R. C. Rhoades, Renormalization and quantum modular forms, part I: Maass wave forms, arXiv:1311.3043 (2013).
+\bibitem{LZ} J. Lewis, D. Zagier, Period functions for Maass wave forms. I, Ann. of Math. (2) 153 (2001), 191--258.
+\bibitem{Lo} J. Lovejoy, Quantum $q$-series identities, Hardy--Ramanujan J. 44 (2021), 61--73.
+\bibitem{Z} D. Zagier, Quantum modular forms, in: Quanta of Maths, Clay Math. Proc. 11, Amer. Math. Soc., Providence, 2010, 659--675.
+\end{thebibliography}
 
 \end{document}

@@ -2,7 +2,18 @@
 
 **Status (27 Dec 2026): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Yes write that paper'). Not ready, not proofread, not submitted.**
 
-**Progress (27 Dec 2026, 16:51).** Written and built (`main.tex`, `main.pdf`, 7 pages, clean build): Section 2 (the finite identities), Section 3 (Rogers's false theta function at e(−1/N): Lemma 3.1 with a telescoping proof of Rogers's identity in a form with z, a new tail estimate by blocks of a full period and the radial limit, the erfc expansion with an explicit constant, Poisson summation, a lemma on periodic sequences, Proposition 3.6) and Section 4 (the two ends, the theorem for even N, the sum Σ(−ζ; ζ)_i). Tested ad hoc: Lemma 3.1 (a), (b), (c) at four complex (z, q) to 10⁻³⁰; the block bound of Lemma 3.2 (a) at N = 2, 4, 6, 10, 16 for j < 6000 (no violation; largest ratio 0.5); Lemma 3.5 at three E. Not yet written: Sections 1, 5, 6, 7; the programs of `anc/`. v289 is now checked twice (Opus: one error in a proof, corrected, statements stand; my numerical check: all pass): Section 5 will use the corrected ray and must treat the approach to the rational point in Lemma P410 (3) with care (Opus's point (i)).
+**Progress (27 Dec 2026, 17:31).** All sections are written with their proofs; `main.tex` builds clean, `main.pdf` has 15 pages. Sections: 1 introduction (Theorems A, B, C, a table), 2 finite identities, 3 products near a root of unity (new Lemma 3.1, for complex s with |Im s| ≤ C(Re s)²), 4 the false theta function at e(−1/N), 5 the theorem for even N, 6 the involution x ↦ −1/(2x) (Lemmas 6.1 to 6.3, Propositions 6.4, 6.5, Remark 6.6), 7 all roots of unity (Theorem 7.1, Corollary 7.2, Remark 7.3), 8 literature, 9 computations (stub), formalisation, concordance; use of AI tools; nine references.
+
+**What is new against the addenda (so a checker knows where to look):**
+- Lemma 3.1 replaces the tail estimate of the first draft and Lemma P174 of v180; it also gives the continuity of f at a rational point along paths with |Re(z − x)| ≤ C(Im z)² (Lemma 6.1), which the passage to ℚ needs for the point −1/(2z) (the check note of Opus on v289, point (i)).
+- Lemma 6.2 proves the constants −2/π, +2/π of Zagier's integral by single Fourier modes (holomorphy in z, translation, the limit y₀ → ∞).
+- Lemma 6.3 fixes the sign in r_{Wz}(Wτ) = +√2·z·r_z(τ) by continuation in z from the real axis; valid for Re τ < Re z.
+- **Proposition 6.5: the coefficients of H at infinity are not computed from the Maass form. They are read off from the elementary theorem for even N** (at x = N/2 the left side of the law is known). So the wrong ray in the proof of v289 Lemma P411 plays no role, and the paper needs no continuation of H beyond Re z > 0 (Remark 6.6 (i) mentions the other route, unused). The explicit bound is by Taylor's formula with Lagrange's remainder, as in v289.
+- Remark 6.6 (ii): the L-values and the factorial growth of the coefficients of f̂.
+
+**Tested for this stage:** `anc/sigma_values.py` (45 s, log beside it, all pass): the values of σ used in Remark 7.3, Lemma 2.1 (a), (e) at all primitive roots of even order ≤ 40, |σ| ≥ 2 at the 3044 roots of order ≤ 100 with equality only at ±1, Lemma 3.1 (a) in 300 cases with complex s, Table 1. The statements of Section 6 and Theorem 7.1 were tested before, in `psi_star/v289/check_v289_fable.py`. **The new proofs of Sections 3 and 6 are not yet checked by a second reader.**
+
+**Still to do:** the programs of `anc/` for Sections 2 to 7 (run from the unpacked ZIP), the subsection on computations, metadata and ZIP, proofreading by Opus. Open in the literature: (C1) of Section 6 from the printed source (L22); Andrews–Jiménez-Urroz–Ono not seen; Lovejoy and Dousse–Lovejoy from the page images (L17). The draft note at the top of the paper says so and must go before submission.
 
 ## What the paper is
 
