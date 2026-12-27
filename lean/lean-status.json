@@ -34852,9 +34852,11 @@
    "v": 288,
    "kind": "Theorem",
    "label": "335",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
     "1, given BFR Theorem 4.2": "proved",
+    "2": "proved",
     "2, given BFR Theorem 4.2": "proved",
     "3": "proved",
     "given BFR Theorem 4.2": "proved"
@@ -34891,6 +34893,30 @@
      "file": "lean/MockTheta/N77AD1Thm335c.lean",
      "line": 114,
      "scope": "**v288 Theorem 335 (3)** (Ramanujan's cubic theta identity): for `0 < |q| < 1`, `(3ϑ₄(q⁹) − ϑ₄(q))/2 = (q²; q²)_∞/(q³; q³)_∞ · Σ_{n∈ℤ} q^{(3n²−n)/2} = (−q; q)_∞²/(−q³; q³)_∞ · (q; q)_∞ = (q²; q²)_∞(−q; q³)_∞(−q²; q³)_∞`. Scope: proved directly (Jacobi triple product), without BFR (4.6) and without the imaginary parts of `H(±ω; 1/q)` used in the text; `q ≠ 0` is assumed (at `q = 0` all four are `1`). [formalises: v288 Theorem 335 (3)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad2_thm335_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD2Thm335.lean",
+     "line": 41,
+     "scope": "**v288 Theorem 335 (1)**: for `0 < |q| < 1`, `x ≠ 0`, `x ∉ q^ℤ`, `H(x; 1/q) = (1 − x⁻¹) + (1 − x⁻²)ψ₃(x; q) + P·(x − x(1 + x)ψ₄(x; q))`, with `P = (−q; q)_∞/((xq; q)_∞(q/x; q)_∞)`. Scope: as in the text; BFR Theorem 4.2 `(4.6)` is proved (`n77_ad2_bfr46`). [formalises: v288 Theorem 335 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad2_thm335_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD2Thm335.lean",
+     "line": 57,
+     "scope": "**v288 Theorem 335 (2)**: for `0 < |q| < 1` and `ω² + ω + 1 = 0`: `𝒞₁(1/q) = H(−ω; 1/q) = Σ qⁿ(−q; q)_n²/(−q³; q³)_n = 1/2 + (3/2)F(q) + (1/2)(−q; q)_∞²/(−q³; q³)_∞·(3Ψ₄(q) − 2)`, `𝒞₂(1/q) = H(ω; 1/q) = Σ qⁿ(q²; q²)_n/(q³; q³)_n = 3/2 − (3/2)F(q) − (1/2)(q²; q²)_∞/(q³; q³)_∞·(2 − Ψ₃(q))`; the companions satisfy `𝒞ⱼ⁽²⁾ = 𝒞ⱼ` inside and the stated shifts outside. Scope: the text's real parts on `(0, 1)` and analytic continuation are replaced by averaging over `x ↔ x⁻¹`, valid for all `0 < |q| < 1`; `Ψ₃, Ψ₄` are taken in their pentagonal forms (the notation's equality with the character forms over `m` prime to `6` is not formalised here). [formalises: v288 Theorem 335 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad2_thm335",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD2Thm335.lean",
+     "line": 76,
+     "scope": "**v288 Theorem 335** (whole): parts (1), (2) (`n77_ad2_thm335_one`, `n77_ad2_thm335_two`) and (3) (`n77_ad1_thm335_three`), without hypotheses. Scope: `0 < |q| < 1`; in (2) the averaging over `x ↔ x⁻¹` replaces real parts, and `Ψ₃, Ψ₄` are in their pentagonal forms. [formalises: v288 Theorem 335]"
     }
    ]
   },
@@ -34899,9 +34925,11 @@
    "v": 288,
    "kind": "Theorem",
    "label": "336",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
     "1, given BFR Theorem 4.2": "proved",
+    "2": "proved",
     "2, given BFR Theorem 4.2": "proved",
     "given BFR Theorem 4.2": "proved"
    },
@@ -34929,6 +34957,30 @@
      "file": "lean/MockTheta/N77AD1Thm336.lean",
      "line": 284,
      "scope": "**v288 Theorem 336** (whole): parts (1) and (2), given BFR Theorem 4.2 `(4.6)` at the points used (BFR Theorems 3.2 `(3.3)` and 4.1 are formalised and need not be assumed). [formalises: v288 Theorem 336 (given BFR Theorem 4.2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad2_thm336_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD2Thm336.lean",
+     "line": 49,
+     "scope": "**v288 Theorem 336 (1)**: for `|x| = 1`, `x ≠ ±1`, `0 < |q| < 1`: every series in `H⋆(x; q)` converges absolutely inside (`H`, `O₂`, `g₃,₃(−x⁻¹; q)`) and outside (the same at `1/q`, the `H`, `O₂` terms in the form of `n77_ad1_Ht`, `n77_ad1_Ot` at `q⁻¹`); `H⋆(x; q) = H(x; q)`; and `H⋆(x; 1/q) = (1 − x⁻¹) + (1 − x⁻²)ψ₃(x; q)`. Scope: as in the text; BFR Theorem 4.2 `(4.6)` is proved (`n77_ad2_bfr46`). [formalises: v288 Theorem 336 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad2_thm336_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD2Thm336.lean",
+     "line": 72,
+     "scope": "**v288 Theorem 336 (2)**: for `0 < |q| < 1` and `ω² + ω + 1 = 0`: `𝒞₁⋆(q) = 𝒞₁(q)`, `𝒞₂⋆(q) = 𝒞₂(q)`, `𝒞₁⋆(1/q) = 1/2 + (3/2)F(q)`, `𝒞₂⋆(1/q) = 3/2 − (3/2)F(q)`. Scope: `ω` is any root of `ω² + ω + 1 = 0` (for `ω = e^{2πi/3}` the factor `ω − ω²` in `n77_ad1_C1star` is the text's `i√3`); the right-hand sides are the false-theta formulas, which Lemma P409 (3) calls `𝒞ⱼ^cont` by definition. [formalises: v288 Theorem 336 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ad2_thm336",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD2Thm336.lean",
+     "line": 83,
+     "scope": "**v288 Theorem 336** (whole): parts (1) and (2) without hypotheses. Scope: `0 < |q| < 1`; see `n77_ad2_thm336_one`, `n77_ad2_thm336_two`. [formalises: v288 Theorem 336]"
     }
    ]
   },
