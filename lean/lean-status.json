@@ -34402,6 +34402,71 @@
      "scope": "**v286 Theorem 331**, given Entry 9.5.1 at `w = q`, `Q = q²`: parts (1) and (2) together. Scope: `0 < ‖q‖ < 1`; Entry 9.5.1 of the Lost Notebook is not formalised (hypothesis `hE`). [formalises: v286 Theorem 331 (given Entry 9.5.1)]"
     }
    ]
+  },
+  {
+   "id": "Theorem 332",
+   "v": 286,
+   "kind": "Theorem",
+   "label": "332",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "2": "proved",
+    "3": "proved",
+    "4, given Andrews-Garvan identities": "proved",
+    "4, outside the disc": "proved",
+    "given Andrews-Garvan identities": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem332_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T332a.lean",
+     "line": 54,
+     "scope": "**v286 Theorem 332 (1)**: for `0 < ‖q‖ < 1`, `h₁ = h₄ = Φ` and `h₂ = h₃ = Ψ`. Scope: `q ≠ 0` (the series of `h_a` is written as `q·g₃,₃(q^a; q⁵)`). [formalises: v286 Theorem 332 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem332_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T332a.lean",
+     "line": 148,
+     "scope": "**v286 Theorem 332 (2)**: for `0 < ‖q‖ < 1`, `h̃₁(q) + h̃₄(q) = −A(q)` and `h̃₂(q) + h̃₃(q) = −qB(q)`; the series of every `h_a` (`1 ≤ a ≤ 4`) converges at `1/q`, and `h̃_a(q) = q⁻¹ψ₁(q^a; q⁵)`. Scope: `q ≠ 0`; the explicit exponents of the text are the terms of `n77_ac2_psi1t (q^a) (q^5)`. [formalises: v286 Theorem 332 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem332_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T332b.lean",
+     "line": 214,
+     "scope": "**v286 Theorem 332 (3)**: for `0 < ‖q‖ < 1`, `J₀(q) = (q², q³, q⁵; q⁵)_∞/(q, q⁴; q⁵)_∞` and `q⁻¹J₁(q) = (q, q⁴, q⁵; q⁵)_∞/(q², q³; q⁵)_∞`, while `J₀(1/q) = h₄(q) − h₁(q) = 0` and `J₁(1/q) = h₃(q) − h₂(q) = 0`. Scope: `q ≠ 0`; Watson's quintuple product is `QSeries.Analytic.Quintuple.hasSum_quintuple_an`. [formalises: v286 Theorem 332 (3)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem332_four_out",
+     "part": "4, outside the disc",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T332c.lean",
+     "line": 132,
+     "scope": "**v286 Theorem 332 (4)** outside the disc: for `0 < ‖q‖ < 1`, `χ₀⋆(1/q) = 2 − (3/2)A(q)` and `χ₁⋆(1/q) = −(3/2)qB(q)` (the continued-law values of v53 Theorem 35 (i)); the constituent series of `h_a` and `𝓔₅(a)` converge at `q` and at `1/q`. Scope: `q ≠ 0`; the values of `𝓔₅(a; 1/q)` are not needed (the factor `J₀(1/q) = 0`). [formalises: v286 Theorem 332 (4, outside the disc)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem332_four_in",
+     "part": "4, given Andrews-Garvan identities",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T332c.lean",
+     "line": 156,
+     "scope": "**v286 Theorem 332 (4)** inside the disc, given the Andrews–Garvan identities for `χ₀`, `χ₁` (`hA0`, `hA1`): for `0 < ‖q‖ < 1`, `χ₀⋆(q) = χ₀(q)` and `χ₁⋆(q) = χ₁(q)`. Scope: `q ≠ 0`; the two identities (Andrews–Garvan 1989, proved through Hickerson 1988) are hypotheses; `χ₀`, `χ₁` are the defining series `n77_ac1_chi0`, `n77_ac1_chi1`. [formalises: v286 Theorem 332 (4, given Andrews-Garvan identities)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ac2_theorem332_given",
+     "part": "given Andrews-Garvan identities",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AC2T332c.lean",
+     "line": 184,
+     "scope": "**v286 Theorem 332**, given the Andrews–Garvan identities for `χ₀`, `χ₁` inside the disc: parts (1)–(4) together. Scope: `0 < ‖q‖ < 1`; the two identities are hypotheses (used only in part (4) inside the disc). [formalises: v286 Theorem 332 (given Andrews-Garvan identities)]"
+    }
+   ]
   }
  ]
 }

@@ -1167,6 +1167,10 @@ RogersRamanujan, never `MockTheta`.
 - `QPochReverse.lean`: finite-product reversal `(u; Q)_k(Q/u; Q)_∞ = (−u)^k Q^{k(k−1)/2}(Q/(uQ^k); Q)_∞`
   (`qPochhammer_mul_qPochhammerInf_inv`) and `(u; Q)_∞(Q/u; Q)_∞ = (−u)^k Q^{k(k−1)/2}(uQ^k; Q)_∞(Q/(uQ^k); Q)_∞`
   (`qPochhammerInf_reverse`), which moves an argument `|u| > 1` into the unit disc.
+- `QuintupleAnalytic.lean`: the **quintuple product identity over `ℂ`** for `0 < ‖q‖ < 1`, `z ≠ 0`:
+  `Σ_{n∈ℤ} q^{n(3n+1)/2}(z^{3n} − z^{−3n−1}) = (q, zq, z⁻¹; q)∞(z²q, q/z²; q²)∞`
+  (`hasSum_quintuple_an`), by the proof of the formal version (product of two Jacobi triple
+  products, coefficients by Euler's pentagonal theorem `hasSum_pent`); integer exponents.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

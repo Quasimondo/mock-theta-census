@@ -3073,3 +3073,6 @@ public import MockTheta.N77AA2P399b
 public import MockTheta.N77AB2EM
 public import MockTheta.N77AB2P402
 public import MockTheta.N77AB2C154num
+public import MockTheta.N77AC2T332a
+public import MockTheta.N77AC2T332b
+public import MockTheta.N77AC2T332c
