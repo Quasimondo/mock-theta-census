@@ -32530,10 +32530,28 @@
    "label": "P386",
    "status": "partial",
    "parts": {
+    "1a, the homotopy": "proved",
+    "1b": "proved",
     "2a": "proved",
     "3a": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_q10_P386_oneb",
+     "part": "1b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q10P386.lean",
+     "line": 178,
+     "scope": "**v280 Lemma P386 (1)(b)**: for `0 < α_max, γ_max < 90°` and `0 < ε_max < 180°` there are `C_U, x₀ > 0` such that for `0 < |x| ≤ x₀` (`|t| = 2π|x|`), `|arg x| ≤ ε_max`, every V-shaped contour `Γ_{γ_L, γ_R}` with `|α_{L,R}| ≤ α_max`, `|γ_{L,R}| ≤ γ_max`, `α < γ` on both halves, and every real `a`: `|H_a(s)| ≤ C_U e^{ψ⁻(|w|)/|t|}` on the left ray, `≤ C_U e^{ψ⁺(|w|)/|t|}` on the right ray, with `(c₊, c₋) = (1 − a, a)`, and the same for `H̃_a` with `(c₊, c₋) = (−a, 1 + a)`; moreover every segment `[0, ω_j]`, `ω_j = w + t(j − ½)`, `1 ≤ j ≤ N`, `N|t| ≤ c₁`, stays at distance `≥ π cos α_max − c₁` from `iπ(2ℤ + 1)`. Scope: `ψ^∓` are `n77_m9_EL`, `n77_m9_ER` (v15 Proposition 1's exponent, equal to the text's `ψ^∓`) at `ρ = |w| = |t||r|`, the rays `s = r e^{−iγ}` (`r ≤ 0` resp. `r ≥ 0`) with `γ = arg x/2 + δ`, `δ > 0`; the segment is `σω_j`, `σ ∈ [0, 1]`, for `w` on either ray. [formalises: v280 Lemma P386 (1b)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q10_P386_onea_hom",
+     "part": "1a, the homotopy",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q10P386.lean",
+     "line": 251,
+     "scope": "**v280 Lemma P386 (1)(a), the homotopy**: for `0 < α_max, γ_max < 90°`, `0 < ε_max < 180°` there is `x₀ > 0` such that for `0 < |x| ≤ x₀`, `|arg x| ≤ ε_max`, every V-shaped contour `Γ_{γ_L, γ_R}` and every straight contour `Γ_γ` with `|α| ≤ α_max`, `|γ| ≤ γ_max`, `α < γ` (on both halves), `∫_{Γ_{γ_L, γ_R}} H_a = ∫_{Γ_γ} H_a` and `∫_{Γ_{γ_L, γ_R}} H̃_a = ∫_{Γ_γ} H̃_a` for every real `a`. Scope: the V-integral is `n77_q10_IV` (two half-ray integrals); `x₀` is that of Lemma P377 (2); the shift identity of (1)(a) on V-shaped contours and the `ψ₀*` integrands are not covered. [formalises: v280 Lemma P386 (1a, the homotopy)]"
+    },
     {
      "name": "MockTheta.N77.n77_q9_geo_left",
      "part": "2a",
