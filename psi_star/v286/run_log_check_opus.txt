@@ -1,0 +1,27 @@
+[PASS] P404 (1): A(N)=q^{N^2}, B(N)=q^{N^2+N}, N<=8 (to q^160) 
+[PASS] Bailey pairs (a=1 for chi_0, a=q for chi_1) from A(N), B(N), n<=11 
+[PASS] (dagger) at 4 random complex (q, b, c) 
+[PASS] T330 (a) chi_0(1/q) = sum_r (-1)^r q^C(r,2)(1-q^r) alpha_r = 2 - A(q) 
+[PASS] T330 (a) chi_1(1/q) = -q sum_r (-1)^r q^C(r+1,2) alpha_r = -q B(q) 
+[PASS] T330 (a) numerically (defining series at 1/q, q=0.35+0.27i) errs 1.1e-41, 5.7e-42
+[PASS] T330 (b) f* = f (to q^160) 
+[PASS] (RF) at 3 random complex parameter sets 
+[PASS] P405 (a), (b), (c) and Entry 9.5.1 as quoted, at 3 complex (w, Q) incl. |Q|<|w|<1 off the annulus too max err 6.7e-41
+[PASS] T331: omega* = omega, omega*(1/q) = -qW(q), omega(1/q) = -qW + q tail/(q;q^2)^2 (to q^160) 
+[PASS] W(q) = sum_{n>=0}(-1)^n q^{n(3n+2)}(1+q^{2n+1}) equals bilateral sum_{n in Z}(-1)^n sgn(3n+1) q^{n(3n+2)} (v54) 
+[PASS] T332 (1): h1 = h4, h2 = h3 inside (to q^160) 
+[PASS] T332 (1): h1 = Phi, h2 = Psi 
+[PASS] T332 (2): htilde_a closed forms; htilde1+htilde4 = -A, htilde2+htilde3 = -qB 
+[PASS] T332 (3): J0 and q^{-1}J1 equal the quintuple-product quotients 
+[PASS] Euler series E_10(3), E_10^-(3) = (q^3;q^10)^{-1}, (q^3;q^10) inside 
+[PASS] T332 (4) inside: chi0* = chi0, chi1* = chi1 (to q^160) 
+[PASS] Cor 155 inside: all ten M* = M (exact to q^160) 
+[PASS] Cor 155 outside: all ten M*(q) summed directly at |q|>1 equal the third column (3 points); J0, J1 vanish there max err 2.4e-41
+[PASS] third column consistent with v53 Thm 35 (iv): psi1-f1 = q chi1(q^2), psi0-f0+2 = chi0(q^2) outside (checked by hand: -1/2 QB(Q^2) - QB(Q^2) = -3/2 QB(Q^2); -1/2 A - A = -3/2 A)
+[PASS] Remark: (h4 - h1)(q) at |q|>1 equals J0(Q) (nonzero) |J0(Q)| = 1.328
+
+ALL PASS  (1.6 s)
+  as printed, with (-q;q)_inf^{-1}: identity FAILS (difference below)
+  difference first coefficients: [0, 1, -2, 2, -3, 5, -6, 5]
+[PASS] Remark after T331, corrected: f(1/q) = 2psi(q) - (-q;q)_inf^{-2} sum (-1)^n q^{C(n+1,2)} (to q^160) 
+ALL PASS (with corrected remark)

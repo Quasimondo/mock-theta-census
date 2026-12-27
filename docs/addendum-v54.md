@@ -72,7 +72,7 @@ Proof. Proposition P7 of v53 with h₃, ρ₃, k₃ (hypothesis (a) is Lemma P8,
 
 Proof. With m = n − 1 the sum is Σ_{m≥0} (−1)^m q^{m(m+1)/2}/(−q;q)_{m+1}. And 1/(−q;q)_m − 1/(−q;q)_{m+1} = q^{m+1}/(−q;q)_{m+1}, so ψ(q) − Σ_m (−1)^m q^{m(m+1)/2}/(−q;q)_{m+1} = Σ_m (−1)^m q^{(m+1)(m+2)/2}/(−q;q)_{m+1} = 1 − ψ(q). ∎
 
-That f⋆ = f for |q| < 1 is in Bringmann–Folsom–Rhoades (as reported); here it is verified as an identity of power series to q¹⁵⁰. By the same report f(1/q), from the defining series of f, is 2ψ(q) − S(q) with a partial theta function S over (−q;q)∞.
+That f⋆ = f for |q| < 1 is in Bringmann–Folsom–Rhoades (as reported); here it is verified as an identity of power series to q¹⁵⁰. By the same report f(1/q), from the defining series of f, is 2ψ(q) − S(q) with a partial theta function S over (−q;q)²∞: f(1/q) = 2ψ(q) − (−q;q)∞⁻² Σ_{n≥0}(−1)ⁿq^{n(n+1)/2} *[Check instance, 27 Dec 2026: denominator squared, verified to q¹⁶⁰ in `psi_star/v286/check_v286_opus.py`; v286 had quoted it with the first power.]*
 
 **χ₀, χ₁ (verified to q¹⁵⁰).** χ₀(q) = Σ qⁿ/(q^{n+1};q)ₙ and χ₁(q) = Σ qⁿ/(q^{n+1};q)ₙ₊₁. At 1/q, term by term (|q| < 1):
 
