@@ -34898,6 +34898,8 @@
    "parts": {
     "1 and 3, radial limits of C2 inside and of the star series": "proved",
     "1, radial limit of C2 outside": "proved",
+    "part 1, outside expansions and obstructions": "proved",
+    "part 2, outside expansions and obstructions": "proved",
     "part 2, radial limits": "proved"
    },
    "decls": [
@@ -34924,6 +34926,22 @@
      "file": "lean/MockTheta/N77AD4Neg.lean",
      "line": 500,
      "scope": "**v288 Corollary 157 (2)**, the radial limits at `q → −1`: as `t → 0⁺`, `𝒞₁(−e^{−t}) → 1`, `𝒞₁(−e^{+t}) → 1`, `𝒞₂(−e^{−t}) → 1`, `𝒞₂(−e^{+t}) → 1` (`−e^{+t}` is `(−e^{−t})⁻¹`; `𝒞ⱼ` are the defining series, which converge for `|q| ≠ 1`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad4_cor157_out_one",
+     "part": "part 1, outside expansions and obstructions",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD4Out.lean",
+     "line": 446,
+     "scope": "**v288 Corollary 157 (1)** outside the disc, all orders: with `L(−2j, χ₆)` the Bernoulli values (`n77_ad4_c6 j = (−1)ʲL(−2j, χ₆)/j!`), each of `𝒞₂⋆(e^{+t})`, `𝒞₂(e^{+t})`, `𝒞₂⁽²⁾(e^{+t})` is `3/2 − (3/2)Σ_{j<K}(−1)ʲL(−2j, χ₆)tʲ/j! + O(t^K)` for every `K`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad4_cor157_out_two",
+     "part": "part 2, outside expansions and obstructions",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD4Out.lean",
+     "line": 513,
+     "scope": "**v288 Corollary 157 (2)** outside the disc, all orders: with `n77_ad4_c3 j = (−1)ʲL(−2j, χ₃)/j!`, each of `𝒞₁⋆(−e^{+t})`, `𝒞₁(−e^{+t})`, `𝒞₁⁽²⁾(−e^{+t})` is `1/2 + (3/2)Σ_{j<K}(−1)ʲL(−2j, χ₃)tʲ/j! + O(t^K)`, and each of `𝒞₂⋆(−e^{+t})`, `𝒞₂(−e^{+t})`, `𝒞₂⁽²⁾(−e^{+t})` is `3/2 − (3/2)Σ_{j<K}(…) + O(t^K)`, i.e. `2 −` the former (`−e^{+t}` is `(−e^{−t})⁻¹`)."
     }
    ]
   },

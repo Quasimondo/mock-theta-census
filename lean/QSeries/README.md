@@ -1210,6 +1210,13 @@ RogersRamanujan, never `MockTheta`.
   amplitude `|g| ≤ 1` (`besselInt_norm_le`).
 - `GevreyMorseRadius.lean`: `gm_main` with the extra conclusion `δ < r` (the segment
   `[−δ, δ]·ω` lies in the disc where the amplitudes are given) (`gm_main_rad`).
+- `PeriodicGaussExpansion.lean`: for `σ` of period `P` with mean zero, the all-orders expansion
+  `Σσ_k e^{−t(k+1)²} = Σ_{j<K}(−1)ʲL(−2j, σ)tʲ/j! + O(t^K)` on `0 < t ≤ 1`
+  (`periodic_gauss_expansion`, by `hasSum_eulerMaclaurin_entire` with `f = e^{−z²}` in residue
+  classes), `L(−k, σ) = −Pᵏ/(k + 1)Σ_{r<P}σ_r B_{k+1}((r + 1)/P)` (`periodicL`).
+- `QPochNegBase.lean`: `(b; −b)_∞(b²; b²)_∞² = (b; b)_∞(b⁴; b⁴)_∞` and
+  `(−b; −b)_∞(b; b)_∞(b⁴; b⁴)_∞ = (b²; b²)_∞³` for `‖b‖ < 1` (`qPochhammerInf_neg_base`,
+  `qPochhammerInf_neg_neg_base`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -1476,6 +1483,10 @@ RogersRamanujan, never `MockTheta`.
   `M`-periodic functions (`oddCharHat_oddCharHat`), from `Σ_{a<M} e^{2πina/M} = M·[M ∣ n]`
   (`sum_range_cexp_int`); and the `S`-law with the hat on the right, `F_c(−1/z) =
   (−iz)^{3/2}F_ĉ(z)` for `Im z > 0` (`oddCharTheta_S_hat`).
+- `EtaRealAsymp.lean`: for `s > 0`,
+  `(e^{−s}; e^{−s})_∞ = √(2π/s)e^{s/24 − π²/(6s)}(e^{−4π²/s}; e^{−4π²/s})_∞`
+  (`qPochhammerInf_exp_neg`); for `s ≤ 8` the dual factor is within `2e²e^{−4π²/s} ≤ 1/2` of `1`
+  (`norm_etaDual_sub_one_le`, `etaDual_bounds`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

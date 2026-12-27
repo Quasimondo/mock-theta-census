@@ -506,6 +506,9 @@ public import QSeries.Indefinite.ErfcComplex
 public import QSeries.AppellLerch.ZwegersR
 public import QSeries.AppellLerch.ZwegersRS
 public import QSeries.AppellLerch.ZwegersMuHat
+public import QSeries.Analytic.PeriodicGaussExpansion
+public import QSeries.Modular.EtaRealAsymp
+public import QSeries.Analytic.QPochNegBase
 
 /-!
 # QSeries
