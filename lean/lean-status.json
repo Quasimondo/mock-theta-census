@@ -33553,11 +33553,20 @@
    "label": "P393",
    "status": "partial",
    "parts": {
+    "1": "proved",
     "1 holomorphy on ℍ": "proved",
     "2": "proved",
     "2 for γ = T^b": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.N77.n77_u5_P393_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77U5Cusp.lean",
+     "line": 272,
+     "scope": "**v282 Lemma P393 (1)**: the eight functions `W₁,₁, W₁,₂, T₁,₁, R₁, W₃,₁, W₃,₂, T₃,₁, R₃` are holomorphic on `ℍ`, and at every cusp `γ∞` (`γ = (a b; c d) ∈ SL₂(ℤ)`) they vanish with invariant order `≥ 1/40`: `(cτ + d)^{−3/2} f(γτ) = O(e^{−2π Im τ/40})` uniformly for `Im τ ≥ 20`. [formalises: v282 Lemma P393 (1)]"
+    },
     {
      "name": "MockTheta.N77.n77_u5_differentiableOn",
      "part": "1 holomorphy on ℍ",

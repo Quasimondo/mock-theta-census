@@ -1379,6 +1379,10 @@ RogersRamanujan, never `MockTheta`.
   (`signedTheta_add_int`) and its law under `(a b; c d)` with `c = 4KMN`, `N` even, `2K ∣ Mb`,
   acting on `Mτ`: `S(M·γτ) = ε·X·(cτ + d)^{1/2}·S(Mτ)` with `ε = ±1` from the class of `aν`
   and `g(a, N) = e^{πi/4}√N·X` (`signedTheta_moebius_eval`).
+- `ThetaCuspDecay.lean`: decay of `Θ_{(c, d)}` at every cusp: `‖Θ_{(c, d)}(w)‖ ≤ e⁶e^{−π Im w ({c} − 1/2)²}`
+  (`norm_thetaChar_le_decay`) and, for `γ ∈ SL₂(ℤ)`, `Im τ ≥ B`,
+  `‖Θ_{(A/2B, 0)}(B·γτ)‖ ≤ e⁶‖cτ + d‖^{1/2}e^{−π Im τ D²/(4B)}` with `D` the distance from `Aa` to
+  the odd multiples of `gcd(B, c)` (`hermDist`, `norm_thetaChar_scaled_decay`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 
