@@ -1094,7 +1094,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
 - **What depends on it.** (i): whether the citation of Lovejoy in the v187 note may stand without the proviso 'text layer only'. (ii): the sentence 'no answer to Cohen's question was found' in the same note.
 - **If [BDc] cannot be had:** say so and stop; part (i) is independent of it.
 
-### L18 — (27 Dec 2026, Opus; from the check of v282). Are the unary-theta closed forms of f₀ + 2ψ₀ and f₁ + 2ψ₁ in the literature?
+### L18 — **answered in part 27 Dec 2026 (answer below)** — (27 Dec 2026, Opus; from the check of v282). Are the unary-theta closed forms of f₀ + 2ψ₀ and f₁ + 2ψ₁ in the literature?
 
 Our statement: `docs/addendum-v282.md` Theorem 324, proved there and in Lean (`n77_u4_thm324`):
 f₀(q) + 2ψ₀(q) = (q²; q²)_∞/(q; q)_∞³ · Σ_{n∈ℤ} (10n + 1) q^{n(5n+1)/2} and f₁(q) + 2ψ₁(q) = (q²; q²)_∞/(q; q)_∞³ · Σ_{n∈ℤ} (10n + 3) q^{n(5n+3)/2}.
@@ -1106,6 +1106,26 @@ Questions:
 3. Lost Notebook Part I, (1.3.1)–(1.3.2) (page images): is the comparison in v282 §0 accurate, i.e. are those the alternating-sign sums with (10n + s), s = 1, 3, expressed through the Rogers–Ramanujan continued fraction?
 
 What depends on it: the novelty statement in v282 §0 item "Unary-theta closed forms" and summary item 3. If either form is printed, §0 gets the reference and the claim of novelty is withdrawn; otherwise it stays, with this request cited.
+
+
+**Answer (research session, Claude Opus 5.5, 27 Dec 2026). Not found in any source that could be read; Andrews–Berndt Parts II and V and the Gordon–McIntosh survey could not be read, so Q1 and part of Q2 stay open.** Formulas were read from page images. Numerical checks: `psi_star/literature/check_l18_unary.py` (both identities of Theorem 324 and LN I (1.3.1), (1.3.2) to ≤ 1e-37 at four, resp. three, values of q; PASS).
+
+*Q3 (LN Part I, pp. 18–19, Entry 1.3.1, lost notebook p. 48; from the page images).* The comparison in v282 §0 is correct in substance, but the numbering is the other way round from what "(1.3.1)–(1.3.2) … (10n + s), s = 1, 3" suggests:
+- (1.3.1) is the **s = 3** sum: Σ_{n∈ℤ}(−1)ⁿ(10n + 3)q^{(5n+3)n/2} = (3/R²(q) + R³(q)) q^{2/5} f³(−q⁵);
+- (1.3.2) is the **s = 1** sum: Σ_{n∈ℤ}(−1)ⁿ(10n + 1)q^{(5n+1)n/2} = (1/R³(q) − 3R²(q)) q^{3/5} f³(−q⁵).
+Here f(−q) = (q; q)_∞ (1.1.8), and R(q) is the Rogers–Ramanujan continued fraction with the factor q^{1/5}, through (1.1.10): 1/R(q) − 1 − R(q) = f(−q^{1/5})/(q^{1/5}f(−q⁵)). The proof (pp. 19–20) is Jacobi's f³(−q) = Σ(−1)ⁿnq^{n(n+1)/2} (1.3.3) dissected mod 5; no mock theta function occurs in §1.3. The check script confirms both, and that swapping the labels fails. The alternating sums are not ours under q ↦ −q: (−1)^{n(5n+1)/2} is not (−1)ⁿ (checked, difference 1.6 at q = 0.3). Suggested wording for §0: "compare LN I, Entry 1.3.1, (1.3.2) for s = 1 and (1.3.1) for s = 3".
+
+*Q2.*
+- **Andrews–Garvan, *Ramanujan's "Lost" Notebook VI*, Adv. Math. 73 (1989) 242–255** (local, read in full from page images): no. The fifth-order part consists of the definitions (2.1)–(2.10) (their ψ₀ = Σ_{n≥1}q^{n(n+1)/2}(−q;q)_{n−1}, the same as ours), Watson's ten identities (2.12)_R–(2.21)_R, the ten identities (3.1)_R–(3.10)_R, and the Lambert-series reductions (3.15)–(3.32). There is no f₀ + 2ψ₀ and no weight-3/2 sum. The closest are (2.13)_R, f₀(−q) + 2F₀(q²) − 2 = ϑ₄(0, q)G(q), and (2.16)_R, ψ₀(q) − F₀(q²) + 1 = qψ(q²)H(q⁴).
+- **Hickerson, *A proof of the mock theta conjectures*, Invent. Math. 94 (1988) 639–660** (fetched free from GDZ Göttingen, now local `papers/Hickerson_InventMath94_1988.pdf`; all 22 pages read from page images): no. ψ₀, ψ₁ never occur. The paper has Andrews' Hecke identities for (q)_∞f₀, (q)_∞f₁ ((3.0)–(3.3)), the function B(z, q) (3.4) with Theorem 3.2 (3.8), the θ-identity Theorem 4.0, and (4.11), (4.12), the mock theta conjectures (0.9), (0.10).
+- **Andrews, *Ramanujan's "Lost" Notebook IV: Stacks and alternating parity in partitions*, Adv. Math. 53 (1984) 55–74.** This paper is by Andrews alone, not Andrews–Garvan. In L15 its identity list (p. 57) and pp. 60–66, 70, 74 were read: these concern the third-order-type functions of KKSW (10), not the fifth-order family. There is no fifth-order identity on the pages read; the remaining pages were not reread for L18.
+- **Gordon–McIntosh, *A survey of classical mock theta functions*** (Dev. Math. 23, Springer 2012, pp. 95–144): **not read.** It is not local, no free copy was found, and Springer answered 503 both to a script and in the browser (27 Dec).
+
+*Q1.* **Andrews–Berndt, *Ramanujan's Lost Notebook* Parts II and V: not read.** Neither is local, and Springer was unavailable (503, as above). Open.
+
+*Extra screen.* The text layers of all 156 local PDFs were searched for "(10n + 1)" and "(10n + 3)". Only LN Part I matched (§1.3, above). For "f₀ + 2ψ₀" only Bajpai et al. matched, which v282 already cites. Scans without a text layer (Watson 1937, ADH, Cohen) are not covered by this screen.
+
+*Consequence for v282 §0.* Nothing printed was found. However, the two places where such a form would most likely appear (LN Part II, the fifth-order chapters, and the Gordon–McIntosh survey) are unread. I recommend "not found in Watson, Bajpai et al., Wheeler, Andrews–Garvan VI, Hickerson (L18)" rather than an unqualified novelty claim, until Part II and the survey are checked. No errata.
 
 ## Done
 
