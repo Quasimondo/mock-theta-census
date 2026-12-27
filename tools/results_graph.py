@@ -571,7 +571,7 @@ DRAFTS = [
         'Proposition 9.1': ['Lemma J (v23)', 'Lemma J (v27)'],
         'Sections 5 to 7 (lemmas)': ['Lemma Φ (v16)', 'Lemma S (v16)', 'Lemma F (v16)', 'Lemma D (v16)', 'Lemma B (v19)', 'Lemma L (v19)', 'Lemma U (v23)', 'Lemma V (v26)'],
         'Section 10 (lemmas)': ['Lemma R1', 'Lemma R2', 'Lemma R3', 'Lemma R3′']}),
-    dict(key='paper-zfamily2', selfcontained=True, file='papers/zfamily-2-modular-group/main.pdf', title='PAPER: The z-family, Part II: the modular group (ready for submission, 27 Dec 2026; not yet submitted)', stated={
+    dict(key='paper-zfamily2', selfcontained=True, url='https://hexagonmath.org/2612.09360v1', file='papers/zfamily-2-modular-group/main.pdf', title='PAPER: The z-family, Part II: the modular group (submitted 27 Dec 2026, hexagon:2612.09360)', stated={
         'Theorem 3.1, Proposition 4.2': ['Theorem 20', 'Lemma W (v30)', 'Lemma E (v30)', 'Proposition E (v30)'],
         'Theorem 5.1': ['Theorem 21'],
         'Theorem 6.2, Corollary 6.3': ['Theorem 23', 'Theorem 22'],
