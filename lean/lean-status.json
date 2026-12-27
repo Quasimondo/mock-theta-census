@@ -35300,7 +35300,7 @@
    "v": 290,
    "kind": "Corollary",
    "label": "159",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Lemma P414 part 1 and Theorem 339 part 2": "proved",
     "given Theorem 338 part 1 and Theorem 339 part 2": "proved",
@@ -35330,6 +35330,14 @@
      "file": "lean/MockTheta/N77AF6P414.lean",
      "line": 136,
      "scope": "**Corollary 159** of v290, given Theorem 339 (2): `n77_af3_C159` with its hypothesis Theorem 338 (1) discharged."
+    },
+    {
+     "name": "MockTheta.N77.n77_af7_C159",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF7T339.lean",
+     "line": 194,
+     "scope": "**Corollary 159** of v290: for `ψ ∈ (ψ*, π/2)`, `ψ* = arctan(V/π²)`, there is `B₊` with `K₊ = 𝔖₊^{B₊,ψ}` on `D(ψ, 1/2)` (Theorem 339 (2)), and for every such `B₊` the conclusions of `n77_af3_C159` hold: the exact dual-factor law `G(i) = e₁𝔖₊ − o₂𝔖₋`, `G(−i) = −o₁𝔖₊ + e₂𝔖₋`, `𝒪(−q) = ½(1 + i)𝒪(−p)𝔖₊ + ½(1 − i)A₃(p)𝔖₋`, `(J₁, J₋₁)ᵀ = WWᵀ(𝔖₊, 𝔖₋)ᵀ` on `D(ψ, 1/2) ∩ {Re τ > 0}`, and the reflected formulas on `D(−ψ, 1/2) ∩ {Re τ > 0}`."
     }
    ]
   },
@@ -35508,8 +35516,11 @@
    "label": "339",
    "status": "partial",
    "parts": {
+    "1": "proved",
     "1, given Lemma P413 and Lemma P414": "proved",
     "1, given Lemma P414 part 3": "proved",
+    "2": "proved",
+    "3 jump": "proved",
     "3 jump, given Lemma P414 part 1 and Theorem 339 parts 1 and 2": "proved",
     "3 jump, given Theorem 338 part 1 and Theorem 339 parts 1, 2": "proved",
     "3 jump, given Theorem 339 parts 1 and 2": "proved"
@@ -35554,6 +35565,30 @@
      "file": "lean/MockTheta/N77AF6T339.lean",
      "line": 53,
      "scope": "**Theorem 339 (1)** of v290, given the wedge bounds: for every `ψ ∈ (π/2, 145.5°)` the Borel transform `Σ β_jξ^j/j!` continues to a holomorphic `B` on a strip around `e^{iψ}ℝ_{≥0}`, of exponential type `2`, and `I₊ = 𝔖₊^{B,ψ}` on `D(ψ, 1/2)`; there `I₊ = K₊ + iK₋` when `Re τ > 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_af7_T339_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF7T339.lean",
+     "line": 106,
+     "scope": "**Theorem 339 (2)** of v290: (a) for `ψ* − π/2 < φ₁`, `φ₂ < π` (`ψ* = arctan(V/π²)`), `K₊ = I₊ − iI₋` satisfies uniform Gevrey-1 bounds `|K₊/((2/√3)^{1/2}e^{iV/(2τ)}) − Σ_{j<J}β_jτ^j| ≤ C·A^J·J!·|τ|^J` on `𝒮(φ₁, φ₂; 1/2)`; (b) for every `ψ ∈ (ψ*, π/2)` the Borel transform `Σ β_jξ^j/j!` continues to a holomorphic `B` on a strip around `e^{iψ}ℝ_{≥0}`, of exponential type `2`, and `K₊ = 𝔖₊^{B,ψ}` on `D(ψ, 1/2)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_af7_T339_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF7T339.lean",
+     "line": 164,
+     "scope": "**Theorem 339 (1)** of v290: for every `ψ ∈ (π/2, 145.5°)` the Borel transform `Σ β_jξ^j/j!` continues to a holomorphic `B` on a strip around `e^{iψ}ℝ_{≥0}`, of exponential type `2`, and `I₊ = 𝔖₊^{B,ψ}` on `D(ψ, 1/2)`; there `I₊ = K₊ + iK₋` when `Re τ > 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_af7_stokes",
+     "part": "3 jump",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF7T339.lean",
+     "line": 214,
+     "scope": "**The Stokes jump of Theorem 339 (3)** of v290: for `ψ₋ ∈ (ψ*, π/2)` and `ψ₊ ∈ (π/2, 145.5°)` there are Borel functions `B₋`, `B₊` with `K₊ = 𝔖₊^{B₋,ψ₋}` on `D(ψ₋, 1/2)` and `I₊ = 𝔖₊^{B₊,ψ₊}` on `D(ψ₊, 1/2)` (Theorem 339 (2), (1)), and for them `𝔖₊^{B₊,ψ₊} − 𝔖₊^{B₋,ψ₋} = iK₋ = i𝔖₋^{B,π/2}` on `D(ψ₋, 1/2) ∩ D(ψ₊, 1/2) ∩ D(π/2, 1/2)` (`n77_af3_stokes`)."
     }
    ]
   }

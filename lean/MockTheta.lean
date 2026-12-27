@@ -3184,3 +3184,7 @@ public import MockTheta.N77AD4Psi4
 public import MockTheta.N77AD4Grow2
 public import MockTheta.N77AD4Cor157c
 public import MockTheta.N77AI1T333
+public import MockTheta.N77AF7Gev
+public import MockTheta.N77AF7Dual
+public import MockTheta.N77AF7K
+public import MockTheta.N77AF7T339
