@@ -1182,6 +1182,11 @@ RogersRamanujan, never `MockTheta`.
   `[a, b]` (`hasDerivWithinAt_tower`).
 - `ConvExpLaplaceInt.lean`: absolute convergence of `∫₀^∞ e^{−ξx}·convExp K (u, x) dx` for
   `Re ξ > 0`, `x ↦ K(u, x)` continuous and bounded (`integrableOn_laplace_convExp`).
+- `RamanujanPartialTheta.lean`: Ramanujan's two-parameter partial theta identity over `ℂ` for
+  `‖Q‖ < 1`, `a ≠ 0`, `a, b ∉ Q^{−ℕ_{>0}}`: `Σ Qⁿ/((aQ)_n(bQ)_n) = (1 − a⁻¹)Σ (−bQ/a)ⁿQ^{n(n−1)/2}/(bQ)_n
+  + Σ (−bQ/a)ⁿQ^{n(n−1)/2}/(a(aQ)_∞(bQ)_∞)` (`hasSum_two`, iterating `b ↦ bQ`), and Andrews'
+  identity `Σ Qⁿ/((aQ)_n(Q/a)_n) = (1 − a)Σ (−1)ⁿa^{3n}Q^{n(3n+1)/2}(1 − a²Q^{2n+1})
+  + a/((aQ)_∞(Q/a)_∞)·Σ (−1)ⁿa^{2n}Q^{n(n+1)/2}` (`hasSum_andrews`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
