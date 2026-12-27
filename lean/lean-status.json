@@ -32528,9 +32528,13 @@
    "v": 280,
    "kind": "Corollary",
    "label": "148",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
+    "1, the ψ₀* formula": "proved",
     "1, the ψ₁* formula": "proved",
+    "2": "proved",
+    "2, the ψ₀* formula": "proved",
     "2, the ψ₁* formula": "proved"
    },
    "decls": [
@@ -32549,6 +32553,46 @@
      "file": "lean/MockTheta/N77Q15C148.lean",
      "line": 200,
      "scope": "**v280 Corollary 148 (2) for `ψ₁*`**: there are `R > 0` and the Borel transform `B₁` of `Φ₁` (continued to the strips around the rays `[−16°, −10.5°]`) such that for `0 < |t| < R`, `−16° ≤ arg t ≤ −10.5°`: `ψ₁*(q) = 𝒮_{arg t}[B₁](t) + (κ/2)[𝓑₂(1 + p·W₃(p)) − 𝓑₄·W(p)]`. Scope: `ψ₁*(q) = n21_F q (−1)`; the Borel transform is the one of Theorem 316 (1) (`n77_q13_thm316_one_JIh`); the `ψ₀*` formula is not covered. [formalises: v280 Corollary 148 (2, the ψ₁* formula)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_cor148_one_psi0",
+     "part": "1, the ψ₀* formula",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16C148.lean",
+     "line": 81,
+     "scope": "**v280 Corollary 148 (1) for `ψ₀*`**: there are `R > 0` and the Borel transform `B₀` of `Φ₀` (continued to the strips around the rays `[−164°, −19°]`) such that for `0 < |t| < R`, `−90° < arg t ≤ −19°` (`x = it/2π`, `q = e(x)`, `p = e(−1/(2x))`): `ψ₀*(q) = 𝒮_{arg t}[B₀](t) − i q^{1/4}(κ/2)[𝓑₁·p·W₃(p) + 𝓑₃·W(p)]`. Scope: `ψ₀*(q) = q·Ψ(−q)` is `qOf x * n21_F q (−q)`; the Borel transform is the one of Theorem 316 (1) for `ψ₀*` (`n77_q16_thm316_one_J0`). [formalises: v280 Corollary 148 (1, the ψ₀* formula)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_cor148_two_psi0",
+     "part": "2, the ψ₀* formula",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16C148.lean",
+     "line": 105,
+     "scope": "**v280 Corollary 148 (2) for `ψ₀*`**: there are `R > 0` and the Borel transform `B₀` of `Φ₀` (continued to the strips around the rays `[−16°, −10.5°]`) such that for `0 < |t| < R`, `−16° ≤ arg t ≤ −10.5°`: `ψ₀*(q) = 𝒮_{arg t}[B₀](t) − i q^{1/4}(κ/2)[𝓑₁(1 + p·W₃(p)) + 𝓑₃·W(p)]`. Scope: `ψ₀*(q) = qOf x * n21_F q (−q)`; the Borel transform is the one of Theorem 316 (1) for `ψ₀*` (`n77_q16_thm316_one_JI0`). [formalises: v280 Corollary 148 (2, the ψ₀* formula)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_cor148_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16C148.lean",
+     "line": 130,
+     "scope": "**v280 Corollary 148 (1)**: the `ψ₁*` and the `ψ₀*` three-sector formulas. Scope: as in `n77_q15_cor148_one` and `n77_q16_cor148_one_psi0`. [formalises: v280 Corollary 148 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_cor148_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16C148.lean",
+     "line": 156,
+     "scope": "**v280 Corollary 148 (2)**: the `ψ₁*` and the `ψ₀*` central-sector formulas. Scope: as in `n77_q15_cor148_two` and `n77_q16_cor148_two_psi0`. [formalises: v280 Corollary 148 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q16_cor148",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q16C148.lean",
+     "line": 182,
+     "scope": "**v280 Corollary 148**: parts (1) and (2) for `ψ₁*` and `ψ₀*`. Scope: as in the parts. [formalises: v280 Corollary 148]"
     }
    ]
   },
