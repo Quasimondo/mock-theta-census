@@ -671,6 +671,11 @@ RogersRamanujan, never `MockTheta`.
 - `GevreyTail.lean`: elementary bounds for factorial remainders: `Σ nᴷrⁿ ≤ K!/(1 − r)^{K+1}`,
   `e^{−a/x} ≤ K!(x/a)ᴷ`, tails of geometrically bounded series, and
   `Σ_{k<K} uᵏ ≤ (u/u₀)ᴷ/(1 − u₀)`.
+- `GaussEvenMoment.lean`: even Gaussian moments `∫₀^∞ u^{2m}e^{−bu²} du = (2m)!/(m!(4b)^m)·√π/(2√b)`
+  and the polar forms `z^{1/2} = √|z|·e^{i·arg z/2}`, `z^{−1/2} = e^{−i·arg z/2}/√|z|`.
+- `GevreyMul.lean`: coefficient bounds `‖aₖ‖ ≤ 2A·k!·Bᵏ` from a Gevrey-1 remainder bound at points of
+  every small modulus (`gevrey_coeff_le`), and the Gevrey-1 bound for `e^{βt}·f` with the Cauchy
+  product coefficients `gevreyExpMul` (`gevrey_exp_mul`).
 - `CoshSectorBound.lean`: `e^{|Re z|} ≤ e·|2cosh z|` and `|1/(2cosh z)| ≤ e·e^{−|Re z|}` on the
   double sector `|Im z| ≤ |Re z|`.
 - `RayShiftNonneg.lean`: moving the base point of a ray integral forward by `t ≥ 0`, with
@@ -1131,11 +1136,6 @@ RogersRamanujan, never `MockTheta`.
   `(a; q)∞ = Π_{j<5} (aqʲ; q⁵)∞` (`qPochhammerInf_split_five`), and the Rogers–Ramanujan theta
   series `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+1)/2} = (q², q³, q⁵; q⁵)∞`,
   `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+3)/2} = (q, q⁴, q⁵; q⁵)∞` (`hasSum_rr_theta_one`, `hasSum_rr_theta_two`).
-- `GevreyMul.lean`: coefficient bounds `‖aₖ‖ ≤ 2A·k!·Bᵏ` from a Gevrey-1 remainder bound at points of
-  every small modulus (`gevrey_coeff_le`), and the Gevrey-1 bound for `e^{βt}·f` with the Cauchy
-  product coefficients `gevreyExpMul` (`gevrey_exp_mul`).
-- `GaussEvenMoment.lean`: even Gaussian moments `∫₀^∞ u^{2m}e^{−bu²} du = (2m)!/(m!(4b)^m)·√π/(2√b)`
-  and the polar forms `z^{1/2} = √|z|·e^{i·arg z/2}`, `z^{−1/2} = e^{−i·arg z/2}/√|z|`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
