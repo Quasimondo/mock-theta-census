@@ -32613,6 +32613,7 @@
     "2b and 2c where sin ε ≥ 1/4": "proved",
     "2b when also (N − ½)|t||cos ε| < π": "proved",
     "2c": "proved",
+    "3": "proved",
     "3a": "proved",
     "3b and 3c": "proved"
    },
@@ -32696,6 +32697,14 @@
      "file": "lean/MockTheta/N77Q18V.lean",
      "line": 411,
      "scope": "**v280 Lemma P386 (1)(a)** (whole): for `0 < α_max, γ_max < 90°`, `0 < ε_max < 180°` there is `x₀ > 0` such that for `0 < |x| ≤ x₀`, `|arg x| ≤ ε_max`, every V-shaped contour `Γ_{γ_L,γ_R}` and straight `Γ_γ` with `|α|, |γ|` in the box and `α < γ`: the homotopy `∫_{Γ_{γ_L,γ_R}} = ∫_{Γ_γ}` for `H_a`, `H̃_a` (real `a`), `H^{(0)}_{1/2}`, `H̃^{(0)}_{1/2}`, and for every `N` with `(N − ½)|t| cos γ_{L,R} < π cos α_{L,R}` the shift identity for all four. Scope: `|x| ≤ min(x₀, 1/4)`, `x₀` that of Lemma P377 (2); `H^{(0)}_{1/2} = H_{1/2}e^{w}` with prefactor `e^{t/8 − t/2}`, `z = −1`, `τ⁰ₙ`, `D⁰_N = e^{tN}D_N`; combines `n77_q10_IV_hom`, `n77_q17_P386_shift` and `n77_q18_P386_psi0`. [formalises: v280 Lemma P386 (1a)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q19_P386_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q19R3.lean",
+     "line": 179,
+     "scope": "**v280 Lemma P386 (3)**: let `−60° ≤ ε₁ ≤ ε₂ ≤ 0°`, `0 < γ₀ < 88.5°`, `0 < r_c ≤ 2.15`, `−45° ≤ ψ_R < 0`, `c_s, δ_q > 0`. There are `C_U, x₀ > 0` such that for `0 < |x| ≤ x₀` (`|t| = 2π|x|`), `ε = arg x ∈ [ε₁, ε₂]` with `cos(ψ_R − ε) ≥ c_s`, `sin(2ψ_R − ε) ≤ −δ_q`, `Im w_c > −(π − 0.9)` and `Re w ≥ 0.8` at the point of `R₂` where `Im w = −(π − ½)`: (a) `Re s > 0`, `|arg s| ≤ max(γ₀, arccos c_s)` on `R₁ ∪ R₂ ∖ {0}`; (b) `∫_{Γ_{γ_L} ∪ R₁ ∪ R₂} = ∫_{Γ_{γ_L, ε − ψ_R}}` for `H̃_a` and `H̃⁽⁰⁾_{1/2}`; the shift identity of (1)(a) on `Γ_{γ_L} ∪ R₁ ∪ R₂` for `H̃_a` and `H̃⁽⁰⁾_{1/2}` whenever `(N − ½)|t| cos γ_L < π cos α_L` and `N|t| < ½`; for `N|t| ≤ c₁` every segment `[0, ω_j]`, `w ∈ R₁ ∪ R₂` (indeed `w ∈ W`), stays at distance `≥ ½ − c₁` from `iπ(2ℤ + 1)`; (c) on `R₁ ∪ R₂`, `|H̃_a(s)| ≤ C_U exp((Re(ie^{−iε}G_⋆(w)) + 2πa Re(we^{−iε}))/|t|)`, with `G_⋆ = G` where `|Im w| ≤ π − ½` and `G_⋆ = G₊` where `Re w ≥ ½`. Scope: `H̃_a = H_{a+1}`, `H̃⁽⁰⁾_{1/2} = H_{3/2}e^{w}`; `R₁ ∪ R₂` is `w = c r_cE(ε − γ₀) + uE(ψ_R)` with `u = 0 ∨ c = 1`; the bent integral is `n77_q19_IBR` (the homotopy holds for every `δ_L`, the shift identity for `|α_L|, |γ_L| ≤ 89°`); the `G₊` case is stated where `Re w ≥ ½` (every point of `R₁ ∪ R₂` with `Im w < −(π − ½)` has `Re w ≥ 0.8`); `r_c ≤ 2.15` is not needed. [formalises: v280 Lemma P386 (3)]"
     },
     {
      "name": "MockTheta.N77.n77_q9_geo_left",
