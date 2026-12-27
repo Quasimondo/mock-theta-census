@@ -1121,6 +1121,11 @@ RogersRamanujan, never `MockTheta`.
   normed field, `(Q; Q⁵)∞(Q⁴; Q⁵)∞ Σ_j Q^{j²}/(Q; Q)_j = 1` and
   `(Q²; Q⁵)∞(Q³; Q⁵)∞ Σ_j Q^{j²+j}/(Q; Q)_j = 1` for `‖Q‖ < 1` (`rr_first_prod`,
   `rr_second_prod`), the formal identities of RogersRamanujan evaluated with `LEv`.
+- `SumIntegralVariation.lean`: for `f` with continuous derivative and a step `h > 0`,
+  `Σ_{j<k} f((j + 1)h) ≤ (1/h)∫_0^{kh} f + ∫_0^{kh} |f′|` (`sum_le_integral_div_add_variation`).
+- `LogQuarterIntegrals.lean`: `∫_0^{π/2} log|1 + re^{iθ}| dθ ≥ r − r³/9` for `0 ≤ r < 1`
+  (`integral_log_norm_one_add_exp_ge`, termwise integration and the alternating series of
+  `Ti₂`); `∫_{π/2}^{π} log sin = ∫_{π}^{3π/2} log sin = −(π/2) log 2`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

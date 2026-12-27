@@ -468,6 +468,8 @@ public import QSeries.Analytic.LaplaceHalfUnif
 public import QSeries.Borel.ConjDeriv
 public import QSeries.Analytic.SqSeriesCasoratian
 public import QSeries.Analytic.RogersRamanujanProd
+public import QSeries.Analytic.SumIntegralVariation
+public import QSeries.Analytic.LogQuarterIntegrals
 
 /-!
 # QSeries

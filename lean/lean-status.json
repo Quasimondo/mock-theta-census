@@ -33518,6 +33518,24 @@
    ]
   },
   {
+   "id": "Lemma P394",
+   "v": 282,
+   "kind": "Lemma",
+   "label": "P394",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_u2_lemmaP394",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77U2P394.lean",
+     "line": 250,
+     "scope": "**v282 Lemma P394.** For `10° ≤ ε ≤ 90°`, `r = |x| > 0`, `x = re^{iε}` and `|w| ≤ 1`: `|f(w; e^{2πix})| ≤ e^{V(ε)}(1 + √5/(2√(r sin ε)))`; for `90° ≤ ε ≤ 170°` the same with `V(180° − ε)`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 323",
    "v": 282,
    "kind": "Theorem",

@@ -3008,3 +3008,5 @@ public import MockTheta.N77U1P392
 public import MockTheta.N77U1P392c
 public import MockTheta.N77U1T323
 public import MockTheta.N77U1C151
+public import MockTheta.N77U2P394a
+public import MockTheta.N77U2P394
