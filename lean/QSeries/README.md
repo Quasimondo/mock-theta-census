@@ -1607,6 +1607,16 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   `μ̂ = μ + (i/2)R(u − v)` from his general definitions (`zwTheta`, `zwMu`, `zwR`, `zwMuHat`);
   `ϑ(τ; 2τ) = −ie^{−πiτ/2}ϑ₄(q)` (`zwTheta_two`) and the `q`-series of `μ(u, τ; 2τ)`
   (`zwMu_two`), `q = e^{2πiτ}`.
+- `ZwegersThetaS.lean`: Zwegers' Proposition 1.3 for `ϑ(z; τ)`: the forms through `jacobiTheta₂`
+  and `j(e^{2πiz}; q)` (`zwTheta_eq_jTheta`), `ϑ(z + 1) = −ϑ(z)`, `ϑ(z + τ) = −e^{−πiτ−2πiz}ϑ(z)`,
+  zeros only on `ℤ + ℤτ` (`zwTheta_ne_zero`, predicate `ZwOff`), the `T`-law `zwTheta_T` and the
+  `S`-law `ϑ(z/τ; −1/τ) = −i(−iτ)^{1/2}e^{πiz²/τ}ϑ(z; τ)` (`zwTheta_S`).
+- `ZwegersMuS.lean`: Zwegers' Propositions 1.4 (1), (2) and 1.5 for `μ(u, v; τ)`: `μ` as a
+  Hickerson–Mortenson sum (`zwMu_eq_alSum`), `zwMu_add_one`, `zwMu_add_tau`, the `T`-law
+  `zwMu_T` and the `S`-law `μ(u, v; τ) + (−iτ)^{−1/2}e^{πi(u−v)²/τ}μ(u/τ, v/τ; −1/τ) =
+  (1/2i)h(u − v; τ)` for `u, v ∉ ℤ + ℤτ` (`zwMu_S`, with the Mordell integral `mordellH`);
+  uniqueness of entire `E` with `E(u + 1) = E(u)`, `E(u + τ) = e^{−2πiv}E(u)`
+  (`eq_zero_of_periodic_mul`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

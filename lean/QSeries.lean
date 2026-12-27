@@ -498,6 +498,8 @@ public import QSeries.Analytic.GevreyRadialPrim
 public import QSeries.Analytic.GevreyMorse
 public import QSeries.AppellLerch.ZwegersMu
 public import QSeries.Indefinite.ErfcLaplace
+public import QSeries.AppellLerch.ZwegersThetaS
+public import QSeries.AppellLerch.ZwegersMuS
 
 /-!
 # QSeries
