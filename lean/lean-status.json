@@ -32615,6 +32615,7 @@
    "label": "316",
    "status": "partial",
    "parts": {
+    "1, the J − I identity for ψ₁* on −16° to −10.5°": "proved",
     "2 on the patches J-1 to J-6": "proved",
     "2 on the patches JI-1 to JI-4": "proved"
    },
@@ -32626,6 +32627,14 @@
      "file": "lean/MockTheta/N77Q10T316J.lean",
      "line": 31,
      "scope": "**v280 Theorem 316 (2) on the patches `J-1`–`J-6`**: on each patch (`J-1`: `a ∈ [0.05, 0.12]`, directions `[−169°, −138°]`; `J-2`: `[0.10, 0.22]`, `[−167°, −102°]`; `J-3`: `[0.20, 0.40]`, `[−164°, −66°]`; `J-4`: `[0.35, 0.68]`, `[−156°, −42°]`; `J-5`: `[0.64, 0.88]`, `[−128°, −26°]`; `J-6`: `[0.85, 1]`, `[−84°, −18°]`) there are uniform `A, σ, R > 0` such that for every `a` the Borel transform `B` of `Σ c_k(z)tᵏ` (`z = e^{2πia}`) continues holomorphically to the strips of width `1/σ` around the rays of the direction interval, with the exponential bound of Nevanlinna–Sokal on narrower strips, `F(a; t) = 𝒮_{θ₀}[B](t)` on `C_R(θ₀)` for every direction `θ₀` of the interval, and `iPe^{−πia}J(a/b) = 𝒮_{θ₀}[B](t)` at real `0 < 2πx < R cos(θ₀ + 90°)`. Scope: `F(a; ·) = n77_q10_Fp` (the integral over a straight block of the patch, uniquely the continuation of `iPe^{−πia}J(a/b)` from the real axis by `n77_q10_T307FJ1` etc.); the Schwarz reflection at `a = 1` and the patches `JI-1`–`JI-4` (one-bend contours) are not covered here. [formalises: v280 Theorem 316 (2 on the patches J-1 to J-6)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q13_thm316_one_JIh",
+     "part": "1, the J − I identity for ψ₁* on −16° to −10.5°",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q13JIh.lean",
+     "line": 93,
+     "scope": "**v280 Theorem 316 (1), `J − I` part for `ψ₁*`**: on the patch `JI-half` (`a = ½`), for every `θ₀ ∈ [−16°, −10.5°]` the Borel transform `B₁` of `Φ₁` (`z = e^{2πi·½} = −1`) continues to the strip of width `1/σ` around the ray with the Nevanlinna–Sokal bound, `F(½; t) = 𝒮_{θ₀}[B₁](t)` on `C_R(θ₀)`, and `P(J − I)(1/(2b)) = 𝒮_{θ₀}[B₁](t)` at real `0 < 2πx < R cos(θ₀ + 90°)` (`n77_q13_tgtJI_half`). Scope: `F(½; ·) = n77_q10_Fp (n77_q13_P (−32) 339) (3/2)`; the `J` part on `[−164°, −19°]` (one-bend left block), the `ψ₀*` identities and the Schwarz reflection are not covered here. [formalises: v280 Theorem 316 (1, the J − I identity for ψ₁* on −16° to −10.5°)]"
     },
     {
      "name": "MockTheta.N77.n77_q13_thm316_two_JI",
@@ -32644,6 +32653,7 @@
    "label": "317",
    "status": "partial",
    "parts": {
+    "2": "proved",
     "2 for small real x": "proved"
    },
    "decls": [
@@ -32654,6 +32664,14 @@
      "file": "lean/MockTheta/N77Q13T317.lean",
      "line": 244,
      "scope": "**v280 Theorem 317 (2)**: for every `a ∈ [0.05, 0.55]`, with `(θ₋, θ₊) = (−150°, −25°)` on `[0.05, 0.12]`, `(−110°, −20°)` on `[0.12, 0.22]`, `(−70°, −15°)` on `[0.20, 0.40]` and `(−45°, −13°)` on `[0.35, 0.55]`: for small real `x > 0` (`2πx < R cos(θ_± + 90°)`) and any Borel continuations `B_±` of `Σ c_k(z)ξᵏ/k!` along `θ_±`, `𝒮_{θ₋}[B₋](t) − 𝒮_{θ₊}[B₊](t) = iPe^{−πia}I(a/b)`; `I(a/b) ≠ 0` for small real `x > 0`; and `B(z; ·)` has no continuation of exponential type to a neighbourhood of `θ₋ ≤ arg ξ ≤ θ₊`. Scope: the jump is stated at small real `x > 0` (the text's `C_R(θ₋) ∩ C_R(θ₊)` statement off the real axis, and the remark on small `t > 0`, are not formalised); the Borel sums are those of Theorem 316 (2) (`n77_q10_thm316_two_J`, `n77_q13_thm316_two_JI`); the corrected last pair `(−45°, −13°)` of the check instance is used; `I(a/b) ≠ 0` is v19 Theorem 7 (`n77_m9_FI_ne`); \"at least one singularity in the open sector\" is stated as the non-existence of a continuation to a neighbourhood of the closed sector. [formalises: v280 Theorem 317 (2 for small real x)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q13_thm317_twoC",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q13T317C.lean",
+     "line": 156,
+     "scope": "**v280 Theorem 317 (2)**: for every `a ∈ [0.05, 0.55]`, with `(θ₋, θ₊) = (−150°, −25°)` on `[0.05, 0.12]`, `(−110°, −20°)` on `[0.12, 0.22]`, `(−70°, −15°)` on `[0.20, 0.40]` and `(−45°, −13°)` on `[0.35, 0.55]`, there is `R > 0` such that for every `t ∈ C_R(θ₋) ∩ C_R(θ₊)` and all Borel continuations `B_±` of `Σ c_k(z)ξᵏ/k!` along `θ_±`, `𝒮_{θ₋}[B₋](t) − 𝒮_{θ₊}[B₊](t) = D(t)`, where `D` is holomorphic on the overlap and equals `iPe^{−πia}I(a/b)` at real `x > 0`; `I(a/b) ≠ 0` for small real `x > 0`; and `B(z; ·)` has no continuation of exponential type to a neighbourhood of the closed sector `θ₋ ≤ arg ξ ≤ θ₊`. Scope: `iPe^{−πia}I(a/b)` off the real axis is its continuation `D = F_J − F_{J−I}` (patch functions of Theorem 316 (2)); the corrected pair `(−45°, −13°)` is used; \"at least one singularity in the open sector\" is the non-existence of a continuation of exponential type to a neighbourhood of the closed sector; supersedes `n77_q13_thm317_two` (small real `x` only). [formalises: v280 Theorem 317 (2)]"
     }
    ]
   },
