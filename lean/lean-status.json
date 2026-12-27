@@ -32753,6 +32753,26 @@
    ]
   },
   {
+   "id": "Lemma P391",
+   "v": 281,
+   "kind": "Lemma",
+   "label": "P391",
+   "status": "partial",
+   "parts": {
+    "3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_r11_P391_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R11P3.lean",
+     "line": 310,
+     "scope": "**v281 Lemma P391 (3)**: for odd `k`, `gcd(h, k) = 1`, `p = e(h/k)e^{−t}` and `M = (k + 1)/2`, there are `C, δ > 0` with `Σ_{n<N} |p^{n+M}(p; p²)_{n+M}| ≤ C|t|` for all `N` and all `t` with `|arg t| ≤ 45°`, `0 < |t| < δ`. [formalises: v281 Lemma P391 (3)]"
+    }
+   ]
+  },
+  {
    "id": "Theorem 318",
    "v": 281,
    "kind": "Theorem",
@@ -32856,7 +32876,8 @@
     "2, given Lemma P391 and C ≠ 0": "proved",
     "given Lemma P391": "proved",
     "given Lemma P391 and C ≠ 0": "proved",
-    "given Lemma P391 and C ≠ 0, real t in 3": "proved"
+    "given Lemma P391 and C ≠ 0, real t in 3": "proved",
+    "given Lemma P391 parts 1 and 2": "proved"
    },
    "decls": [
     {
@@ -32906,6 +32927,14 @@
      "file": "lean/MockTheta/N77R11T322g.lean",
      "line": 37,
      "scope": "**v281 Theorem 322 given Lemma P391.** As `n77_r10_T322_sec` ((1); (2) whenever `C_{h,k,ε} ≠ 0`; `C_{h,1,ε} ≠ 0`; (3) for `G(±1)` on the sector), together with `C_{h,k,ε} ≠ 0` at all 423 odd cusps `k ≤ 45` (`n77_r11_C_ne`). Supersedes the tag `(given Lemma P391 and C ≠ 0)` of `n77_r10_T322_sec`."
+    },
+    {
+     "name": "MockTheta.N77.n77_r11_T322_12",
+     "part": "given Lemma P391 parts 1 and 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77R11T322h.lean",
+     "line": 37,
+     "scope": "**v281 Theorem 322 given Lemma P391 (1), (2).** `n77_r11_T322` (Theorem 322 given the hypothesis `n77_r10_P391 h k`, with `C_{h,k,ε} ≠ 0` for all odd `k ≤ 45`), together with `n77_r11_P391_of_12`: at odd `k`, `gcd(h, k) = 1`, that hypothesis follows from parts (1) and (2) of Lemma P391, part (3) being `n77_r11_P391_three`."
     }
    ]
   }
