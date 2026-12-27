@@ -32531,6 +32531,7 @@
    "status": "partial",
    "parts": {
     "1a, the homotopy": "proved",
+    "1a, the shift identity for H and H̃ when N|t| ≤ c₁": "proved",
     "1b": "proved",
     "2a": "proved",
     "3a": "proved"
@@ -32551,6 +32552,14 @@
      "file": "lean/MockTheta/N77Q10P386.lean",
      "line": 251,
      "scope": "**v280 Lemma P386 (1)(a), the homotopy**: for `0 < α_max, γ_max < 90°`, `0 < ε_max < 180°` there is `x₀ > 0` such that for `0 < |x| ≤ x₀`, `|arg x| ≤ ε_max`, every V-shaped contour `Γ_{γ_L, γ_R}` and every straight contour `Γ_γ` with `|α| ≤ α_max`, `|γ| ≤ γ_max`, `α < γ` (on both halves), `∫_{Γ_{γ_L, γ_R}} H_a = ∫_{Γ_γ} H_a` and `∫_{Γ_{γ_L, γ_R}} H̃_a = ∫_{Γ_γ} H̃_a` for every real `a`. Scope: the V-integral is `n77_q10_IV` (two half-ray integrals); `x₀` is that of Lemma P377 (2); the shift identity of (1)(a) on V-shaped contours and the `ψ₀*` integrands are not covered. [formalises: v280 Lemma P386 (1a, the homotopy)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q11_P386_shift",
+     "part": "1a, the shift identity for H and H̃ when N|t| ≤ c₁",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q11P386.lean",
+     "line": 31,
+     "scope": "**Lemma P386 (1)(a), shift identity.** Scope: on every decoupled V-shaped contour `Γ_{γ_L,γ_R}` with both rays admissible inside the parameter box of `n77_q10_Par`, for `H_a` and for `H̃_a`, for every `N` with `N|t| ≤ c₁` and `0 < d ≤ min(1, π cos α_max − c₁)` (a stronger condition on `N` than the text's); the `ψ₀*` versions are not covered. [formalises: v280 Lemma P386 (1a, the shift identity for H and H̃ when N|t| ≤ c₁)]"
     },
     {
      "name": "MockTheta.N77.n77_q9_geo_left",
