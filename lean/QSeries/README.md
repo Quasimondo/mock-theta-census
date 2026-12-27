@@ -1623,6 +1623,16 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   (1/2i)h(u − v; τ)` for `u, v ∉ ℤ + ℤτ` (`zwMu_S`, with the Mordell integral `mordellH`);
   uniqueness of entire `E` with `E(u + 1) = E(u)`, `E(u + τ) = e^{−2πiv}E(u)`
   (`eq_zero_of_periodic_mul`).
+- `ZwegersR.lean`: Zwegers' `R(u; τ)`: absolute convergence (`hasSum_zwRTerm`), Proposition
+  1.9 (1), (2), (5) (`zwR_add_one`, `zwR_add_tau`, `zwR_T`), and the two-variable function
+  `zwR2 τ z w` with `R(u) = zwR2 τ u ū` (`zwR_eq_zwR2`), holomorphic in `z` and in `w`
+  (`differentiable_zwR2_left`, `differentiable_zwR2_right`) with `∂_w zwR2 =
+  −(√(2y)/y)e^{π(z−w)²/(2y)}ϑ(−w; −τ̄)` (`hasDerivAt_zwR2_right`).
+- `ZwegersRS.lean`: Proposition 1.9 (7), `(−iτ)^{−1/2}e^{πiu²/τ}R(u/τ; −1/τ) + R(u; τ) =
+  h(u; τ)` for all `u` (`zwR_S`); `ϑ(−z) = −ϑ(z)` (`zwTheta_neg`).
+- `ZwegersMuHat.lean`: Theorem 1.11 for `μ̂ = μ + (i/2)R(u − v)`: `zwMuHat_add_one`,
+  `zwMuHat_add_tau`, the `T`-law `μ̂(τ + 1) = e^{−πi/4}μ̂` (`zwMuHat_T`) and the `S`-law
+  `μ̂(u/τ, v/τ; −1/τ) = −(−iτ)^{1/2}e^{−πi(u−v)²/τ}μ̂(u, v; τ)` (`zwMuHat_S`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
@@ -1690,6 +1700,9 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `ErfcLaplace.lean`: `∫₀^∞ e^{−πc²s}/√(b + s) ds = e^{πc²b}/c·(1 − E(c√b))` for `b, c > 0`
   (`integral_exp_div_sqrt_add`, with integrability), the termwise Eichler integral behind erfc
   series.
+- `ErfcComplex.lean`: the entire complementary error function `erfcC x = 2∫₀^∞ e^{−π(x+t)²}dt`
+  with `erfcC' = −2e^{−πx²}` (`hasDerivAt_erfcC`), `erfcC x + erfcC (−x) = 2`, `erfcC r =
+  1 − E(r)` on ℝ (`erfcC_ofReal`) and the Gaussian bound `norm_erfcC_le`.
 
 ### Borel summation (`QSeries/Borel/`)
 

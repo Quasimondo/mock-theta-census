@@ -502,6 +502,10 @@ public import QSeries.AppellLerch.ZwegersThetaS
 public import QSeries.AppellLerch.ZwegersMuS
 public import QSeries.Analytic.BesselLaplace2
 public import QSeries.Analytic.GevreyMorseRadius
+public import QSeries.Indefinite.ErfcComplex
+public import QSeries.AppellLerch.ZwegersR
+public import QSeries.AppellLerch.ZwegersRS
+public import QSeries.AppellLerch.ZwegersMuHat
 
 /-!
 # QSeries
