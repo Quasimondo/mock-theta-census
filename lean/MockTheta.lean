@@ -3113,3 +3113,7 @@ public import MockTheta.N77AC3E951
 public import MockTheta.N77AD1Thm335c
 public import MockTheta.N77AD1Thm335
 public import MockTheta.N77AD1Thm336
+public import MockTheta.N77AF2Line
+public import MockTheta.N77AF2Rot
+public import MockTheta.N77AF2Khol
+public import MockTheta.N77AF2P412c

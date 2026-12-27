@@ -34968,10 +34968,11 @@
    "v": 290,
    "kind": "Lemma",
    "label": "P412",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "2": "proved",
+    "3": "proved",
     "4": "proved"
    },
    "decls": [
@@ -34998,6 +34999,22 @@
      "file": "lean/MockTheta/N77AF1P412d.lean",
      "line": 58,
      "scope": "**Lemma P412 (4)** of v290: for `Re τ > 0`, `J₁(τ) = conj K₋(τ̄)`, `J₋₁(τ) = conj K₊(τ̄)`, `K₊ = (e₂² + o₂²)J₁ + (e₂o₁ + o₂e₁)J₋₁` and `K₋ = (o₁e₂ + e₁o₂)J₁ + (o₁² + e₁²)J₋₁` (all `e_j, o_j` at `p = e^{−π²/τ}`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_af2_P412_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF2P412c.lean",
+     "line": 352,
+     "scope": "**Lemma P412 (3)** of v290: for `φ ∈ (−π/2, 3π/2)` the set `Θ(φ) = {θ ∈ (0, π) : cos(φ − θ) > 0, cos(2θ − φ) > 0}` is the nonempty open interval `(max(0, φ − π/2), min(π, (φ + π/2)/2))`; for `τ = |τ|e^{iφ}` in the cut plane `ℂ ∖ iℝ_{≤0}` and every `θ ∈ Θ(φ)` the integrals over `𝔏_θ = π/3 + e^{iθ}ℝ` and `ℒ′_θ = 5π/3 + e^{iθ}ℝ` converge absolutely and give `I₊(τ)`, `I₋(τ)` independently of `θ`; `I₊`, `I₋` are holomorphic on the cut plane, and on `Re τ > 0`: `I₊ = K₊ + iK₋`, `I₋ = K₋`, `I₊ − iI₋ = K₊`."
+    },
+    {
+     "name": "MockTheta.N77.n77_af2_P412",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF2P412c.lean",
+     "line": 420,
+     "scope": "**Lemma P412** of v290 (all four parts): (1) `n77_af1_P412_one`, (2) `n77_af1_P412_two`, (3) `n77_af2_P412_three`, (4) `n77_af1_P412_four`, each with its full statement."
     }
    ]
   }
