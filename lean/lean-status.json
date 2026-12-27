@@ -35054,6 +35054,30 @@
      "file": "lean/MockTheta/N77AD5Cor157.lean",
      "line": 188,
      "scope": "**v288 Corollary 157**, whole: parts (1), (2) and (3)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad7_cor157_one",
+     "part": "part 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD7Cor157.lean",
+     "line": 83,
+     "scope": "**v288 Corollary 157 (1)**, sharp: `𝒞₂(e^{∓t}) → 3`; outside, the `S₄`-obstruction `𝒞₂(e^{+t}) − 𝒞₂⋆(e^{+t})` is `O(e^{−π²/(36t)})` and the companion shift `𝒞₂⁽²⁾(e^{+t}) − 𝒞₂(e^{+t}) = (q²; q²)_∞/(q³; q³)_∞` is `≤ 40e^{−π²/(36t)}`; inside, `𝒞̂₂(it/(2π)) = O(t^{−1/2}e^{−π²/(36t)})`; to all orders, `𝒞₂(e^{−t}) ∼ 3/2 − (3/2)Σ L(−2j, χ₆)tʲ/j!` and `𝒞₂(e^{+t}), 𝒞₂⁽²⁾(e^{+t}), 𝒞₂⋆(e^{+t}) ∼ 3/2 − (3/2)Σ (−1)ʲL(−2j, χ₆)tʲ/j!`. Supersedes `n77_ad5_cor157_one` (which has an extra `t^{−1}` in the obstruction bound)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad7_cor157_two",
+     "part": "part 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD7Cor157.lean",
+     "line": 128,
+     "scope": "**v288 Corollary 157 (2)**, sharp: `𝒞₁(−e^{∓t}) → 1`, `𝒞₂(−e^{∓t}) → 1`; outside, the obstructions `𝒞₁(−e^{+t}) − 𝒞₁⋆(−e^{+t})`, `𝒞₂(−e^{+t}) − 𝒞₂⋆(−e^{+t})` and the companion shifts are `O(e^{−5π²/(72t)})`; inside, `𝒞̂₁(1/2 + it/(2π))`, `𝒞̂₂(1/2 + it/(2π))` are `O(t^{−1/2}e^{−π²/(9t)})`; to all orders, `𝒞₁(−e^{−t}) ∼ 1/2 + (3/2)Σ L(−2j, χ₃)tʲ/j!`, `𝒞₂(−e^{−t}) ∼ 3/2 − (3/2)Σ L(−2j, χ₃)tʲ/j!`, and `𝒞₁(−e^{+t}), 𝒞₁⁽²⁾(−e^{+t}), 𝒞₁⋆(−e^{+t}) ∼ 1/2 + (3/2)Σ (−1)ʲL(−2j, χ₃)tʲ/j!`, with `𝒞₂, 𝒞₂⁽²⁾, 𝒞₂⋆` at `−e^{+t}` `∼ 2 −` that. Supersedes `n77_ad5_cor157_two` (which has an extra `t^{−1}` in the obstruction bounds)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad7_cor157",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD7Cor157.lean",
+     "line": 195,
+     "scope": "**v288 Corollary 157**, whole, with the sharp outside obstructions: parts (1), (2), (3). Supersedes `n77_ad5_cor157`."
     }
    ]
   },
