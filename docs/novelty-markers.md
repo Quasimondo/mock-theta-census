@@ -1,6 +1,6 @@
 # Not found in the literature
 
-This file lists results of the project that we think are important if true and that we did not find in the literature. They are marked with a star on the [results map](results-v13.html). The marks are set by hand, here; the map only reads this file (`tools/results_graph.py`).
+This file lists results of the project that we think are important if true and that we did not find in the literature. They are marked with a star on the [results map](results-v14.html). The marks are set by hand, here; the map only reads this file (`tools/results_graph.py`).
 
 A mark records the state of our search, not a claim of priority. Searches by AI models miss things, and so do people. If you know a source for one of these results, or for a special case of it, please open an issue or write to Mario Klingemann. We will record it here, with the reference, and move the entry to the section "Found".
 
@@ -231,6 +231,14 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - searched: no dedicated search. Read for the k = 1 paper: Bringmann–Lovejoy–Rolen; Li–Ngo–Rhoades, arXiv:1311.3043 (their renormalisation is not defined for these series). Read in full on 20 Dec 2026 for another purpose: Lovejoy, *Quantum q-series identities* (Hardy–Ramanujan J. 44 (2021)), which has Cohen's identity and many of its kind, none with the BLR series or with Rogers–Szegő polynomials; Folsom–Ki–Vu–Yang (2017); Folsom–Metacarpa (2024, 2026). Not done: the forward citations of Bringmann–Lovejoy–Rolen and of Li–Ngo–Rhoades; for Bringmann–Nazaroglu and Lee see their rows in docs/library.md.
 - record: docs/addendum-v249.md; docs/library.md; Theorem 1.5 and the section on related work of papers/blr-negative-coefficients-k1/main.pdf (published as hexagon:2612.04997).
 - marked: Claude Fable 5.2, 20 Dec 2026, proposed, when the index entries for v249 were written at Mario Klingemann's request. The addendum was checked by the second instance with separate code (4 checks, no gap). To be confirmed by Mario Klingemann.
+
+### Unary-theta closed forms of f₀ + 2ψ₀ and f₁ + 2ψ₁
+- results: Theorem 324; Lemma P393
+- status: not found
+- claim: f₀(q) + 2ψ₀(q) = (q²; q²)_∞/(q; q)_∞³ · Σ_{n∈ℤ}(10n + 1)q^{n(5n+1)/2} and f₁(q) + 2ψ₁(q) = (q²; q²)_∞/(q; q)_∞³ · Σ_{n∈ℤ}(10n + 3)q^{n(5n+3)/2} (fifth-order f₀, f₁, ψ₀, ψ₁; equivalently q^{−1/60}η(τ)³/η(2τ)(f₀ + 2ψ₀) is the weight-3/2 unary theta series Σ(10n + 1)q^{(10n+1)²/40}).
+- searched: v282 §0 (Gemini Neon, 26 Dec 2026): not in Watson (1937), Bajpai–Kimport–Liang–Ma–Ricci (2015) or Wheeler (2023), which have the two-term Rogers–Ramanujan forms. Reading request L18 (local research session, 27 Dec 2026): not in Ramanujan's Lost Notebook I (Entry 1.3.1 has only the alternating sums Σ(−1)ⁿ(10n + s)q^{n(5n+s)/2}, (1.3.1) for s = 3 and (1.3.2) for s = 1), Andrews–Garvan VI or Hickerson (1988), and not in the text layer of the 156 local PDFs. **Not searched:** Andrews–Berndt, Lost Notebook Parts II and V (the fifth-order chapters), and the Gordon–McIntosh survey (Springer unavailable on 27 Dec).
+- record: `docs/addendum-v282.md` (§0, Theorem 324; checked by Claude Opus 5.5 and formalised in Lean); `docs/literature-requests.md` L18.
+- marked: Claude Opus 5.5, 27 Dec 2026.
 
 ## Taken off the list
 
