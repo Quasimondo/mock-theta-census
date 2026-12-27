@@ -32597,6 +32597,8 @@
    "label": "P389",
    "status": "partial",
    "parts": {
+    "1a": "proved",
+    "1b": "proved",
     "1c": "proved",
     "3c": "proved"
    },
@@ -32616,6 +32618,22 @@
      "file": "lean/MockTheta/N77S10P389.lean",
      "line": 71,
      "scope": "**Lemma P389 (3c)**: at `ε = 90°` (`x = iT/(2π)`, `0 < T ≤ 1`) and all `r ≥ 0`, `a = rT`: `|A_{−r/2}| = |B_{−r/2}| ≤ 2|M_{−r/2}| ≤ C T^{−1/2}(1 + a)e^{g(a)/T}`. [formalises: v281 Lemma P389 (3c)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_s11_P389_1a",
+     "part": "1a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S11A.lean",
+     "line": 511,
+     "scope": "**Lemma P389 (1a)**: with `w₊ = 2πi/3`, `E_ε(Z) = sin ε·Re Z − cos ε·Im Z`, `V(w) = −w²/4 − Li₂(−e^w)` and `V₊(w) = w²/4 + π²/6 + Li₂(−e^{−w})`: on `Γ₊ = {w₊ + s e^{iπ/4} : s ≥ 0}`, `E_ε(V₊(w)) − E_ε(V(w₊)) ≤ −0.02·min(s², s)` for all `ε ∈ [20°, 90°]`; on `Γ₋ = {r + w₊ : r ≤ 0}`, `E_ε(V(w)) − E_ε(V(w₊)) ≤ −0.3374·cos ε·min(r², |r|) − sin ε·I₂(|r|)` for all `ε ∈ [0°, 90°]` (`I₂(x) = ∫₀ˣ ½ ln(2 cosh u − 1) du`, `n77_s10_I2`). [formalises: v281 Lemma P389 (1a)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_s11_P389_1b",
+     "part": "1b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S11B.lean",
+     "line": 261,
+     "scope": "**Lemma P389 (1b)**: for `0 < ε_max < 90°` there are `C`, `r₀ > 0` such that for `0 < arg x ≤ ε_max`, `0 < |x| ≤ r₀` (`t = −2πix`, `P(w) = Φ_b(w/(2πb))`): on `Γ₋ = {r + 2πi/3 : r ≤ 0}`, `P(w) = exp(−Li₂(−e^w)/t)(1 + O(|t|))`, i.e. `|P(w) − exp(−Li₂(−e^w)/t)| ≤ C|t||exp(−Li₂(−e^w)/t)|`; on `Γ₊ = {2πi/3 + se^{iπ/4} : s ≥ 0}`, `|P(w)| ≤ Ce^{Cs}|exp((w²/2 + π²/6 + Li₂(−e^{−w}))/t)|`."
     }
    ],
    "parts_stated": [
