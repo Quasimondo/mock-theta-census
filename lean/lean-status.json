@@ -33123,9 +33123,12 @@
    "v": 281,
    "kind": "Theorem",
    "label": "319",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "1 for M_c": "proved"
+    "1": "proved",
+    "1 for M_c": "proved",
+    "1 for N_c": "proved",
+    "2": "proved"
    },
    "decls": [
     {
@@ -33135,6 +33138,38 @@
      "file": "lean/MockTheta/N77S15ML.lean",
      "line": 665,
      "scope": "**v281 Theorem 319 (1) for `M_c`**: for `0 < ε_max < 90°` and `C₀ ≥ 0`, uniformly for `0 < arg x ≤ ε_max` and real `c` with `|c| ≤ C₀ log(1/|t|)`, as `|t| → 0`: `M_c = κe^{−iπc/3}exp(i·Cl₂/t)(1 + O((1 + c²)|t|))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s16_T319_N",
+     "part": "1 for N_c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S16B.lean",
+     "line": 297,
+     "scope": "**v281 Theorem 319 (1) for `N_c`**: for `0 < ε_max < 90°` and `C₀ ≥ 0`, uniformly for `0 < arg x ≤ ε_max` and real `c` with `|c| ≤ C₀ log(1/|t|)`, as `|t| → 0`: `N_c = κe^{iπc/3}exp(−i·Cl₂/t)(1 + O((1 + c²)|t|))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s16_T319_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S16B.lean",
+     "line": 432,
+     "scope": "**v281 Theorem 319 (1)**: for `0 < ε_max < 90°` and `C₀ > 0`, uniformly for `0 < arg x ≤ ε_max` and real `c` with `|c| ≤ C₀ log(1/|t|)`, as `|t| → 0`: `M_c = κe^{−iπc/3}exp(i·Cl₂/t)(1 + O((1 + c²)|t|))` and `N_c = κe^{iπc/3}exp(−i·Cl₂/t)(1 + O((1 + c²)|t|))`."
+    },
+    {
+     "name": "MockTheta.N77.n77_s16_T319_2",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77S16C.lean",
+     "line": 457,
+     "scope": "**v281 Theorem 319 (2)**: for `0 < ε₀ ≤ ε_max < 90°` and `C₀ ≥ 0`, uniformly for `ε₀ ≤ arg x ≤ ε_max` as `|t| → 0`: v120 Corollary 13 (i), (ii) with error `O((1 + c²)|t|)` for all real `|c| ≤ C₀ log(1/|t|)`, and (iii) `ω₀(±p^{n+1}) = ½(1 ∓ (−1)^{n+1}i)κe^{iπ(n+1)/6}exp(−i·Cl₂/t)(1 + O((1 + n²)|t|))` for all integers `|n| ≤ C₀ log(1/|t|)`; each `ω₀(±p^{n+1})` lacks modular growth at `p = −1` and is not in the classes of the Lemma of v28."
+    },
+    {
+     "name": "MockTheta.N77.n77_s16_T319",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77S16C.lean",
+     "line": 667,
+     "scope": "**v281 Theorem 319**: (1) and (2) — see `n77_s16_T319_1` and `n77_s16_T319_2`."
     }
    ]
   },
