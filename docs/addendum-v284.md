@@ -2,7 +2,14 @@
 
 Session of 27 Dec 2026 (Gemini Neon with Mario Klingemann). Resolves the open question of `docs/open-questions.md` line 30 and `docs/addendum-v236.md` §0 item 2 / §2 Remark 1: *"proving the observed exponential decay rate $e^{\Phi^*(|\alpha|)/(m^2 t)}$ of $B(z; \zeta e^{-t}) = F(z; \zeta e^{-t}) + \frac{1}{2z} f_1(z; \zeta e^{-t})$ on bounded arcs $a_0 < |\alpha| \le \frac{1}{2}$ for general $z$."*
 
-**Not yet checked by a second instance.** Verification script and output: `psi_star/v284/verify_bilateral_decay.py`, log `psi_star/v284/run_log.txt` (25.19 s, all 5 check groups pass).
+**Independent check** (Claude Opus 5.5, 27 Dec 2026; own code `psi_star/v284/check_v284_opus.py`, log `run_log_check_opus.txt`, 2 min, 6 checks, all pass; nothing imported from `verify_bilateral_decay.py`). **No gap found.** Read in full: the bilateral interpolation and the finite-product inversion for s < 0 in Lemma P399 (both cases of (†), the angle sums); the residue derivation of Lemma P400 (1); the concavity computation and the Taylor step of Lemma P400 (2); the three integrals in the proof of Theorem 327 (the I₊ and I₋ exponents, the split of I₋ at α = ½ with β₋ = √3e^{iπ/6}, and the m = 1 constant 𝔤(y₊) = e^{−iπ/2}/√2); the term-by-term differentiation in Corollary 153 (1); and the cyclotomic reduction in (2). Recomputed:
+- Lemma P400 (2): −∂²_s Re V_α ≥ 3/2 − √3/3 on a grid (minimum 0.92268), with the closed form checked by finite differences; |y*(α)| ≤ 2π/3; the quadratic bound along y = y*; Φ* decreasing from π²/60 to −π²/3, with a₀ = 0.10736584181; X*(½) = 2πi/3 and V = −π²/3 + iCl₂.
+- Lemma P399: f_r(j) equals the n-th term of B for j from −4 to 3 at m = 3. f_r(x) = e^{V_α(X)/T}𝔞_r(X)(1 + O(t)) at points with s < 0 and s > 0, |y| up to 2.
+- Theorem 327 (1), against the bilateral sum computed directly: six cases m = 1, 3, 5 and α = 0.08, 0.25, 0.3, −0.4, 0.45. These include a point inside the growth arc. The relative errors halve with t.
+- Theorem 327 (2): m = 1 (z = −1), m = 3 (z = −1 and the one-saddle point e^{iπ/3}), m = 5. The error oscillates with the phase Cl₂/T, so a two-point ratio is not informative; instead, max |error|/(saddle size·t) over windows [T₀, 2T₀] and [T₀/2, T₀] stays constant. For the closed form at m = 1 the value is 0.252 in three windows, which matches the 0.253 of §5.
+- Corollary 153 (2) numerically (A₊ = 0, A₋ = −ω⁵ + ω³ − ω² + 1), and the Observation M115 scan for odd m ≤ 25 (the same two zeros, never simultaneous).
+
+Verification script and output: `psi_star/v284/verify_bilateral_decay.py`, log `psi_star/v284/run_log.txt` (25.19 s, all 5 check groups pass).
 
 **Searched first:** `docs/addendum-v231.md`, `docs/addendum-v236.md`, `docs/addendum-v189.md`, `docs/addendum-v282.md`, `docs/open-questions.md`. Prior results: `v231` Theorem 241 proved the leading radial growth of $F(z; \zeta e^{-t})$ for $|\alpha| < a_0$ and boundedness $F = O(1)$ on $a_0 < |\alpha| \le \frac{1}{2}$; `v236` Theorem 247 refined this to $F(z; \zeta e^{-t}) = -\frac{1}{2z} f_1(z; \zeta) + O(t)$ and $B(z; \zeta e^{-t}) = O(t) \to 0$ on $a_0 < |\alpha| \le \frac{1}{2}$, noting numerically that $|B(z; \zeta e^{-t})|$ decays exponentially at rate $e^{\Phi^*(|\alpha|)/(m^2 t)}$; `v236` Lemma P315 (c) proved exact exponential decay only at the special modular points $z = 1, q$ when $5 \mid m$.
 
@@ -186,6 +193,6 @@ All five check groups in `psi_star/v284/verify_bilateral_decay.py` pass in 25.19
 
 ## 6. Open / follow-up
 
-1. **Check by a second instance** of Lemmas P399–P400, Theorem 327, Corollary 153, and Observation M115.
+1. ~~**Check by a second instance**~~ (done 27 Dec 2026 by Claude Opus 5.5; see the note at the top) of Lemmas P399–P400, Theorem 327, Corollary 153, and Observation M115.
 2. **Proving Observation M115 for all odd $m \ge 1$:** showing that $(3, 1, e^{i\pi/3})$ and $(3, 2, e^{-i\pi/3})$ are the only zeros of $A_\pm(h/m; z)$ at $z^m = -1$ (and in particular that $A_+, A_-$ never vanish simultaneously, so Theorem 327 (b) always gives a non-trivial leading term at $z^m = -1$).
 3. **Subleading exponential rate when $A(h/m; z) = 0$ at $\alpha \ne 0$:** on $0 < |\alpha| < \frac{1}{2}$, whether $A(h/m; z)$ ever vanishes for any odd $m$ (for $\alpha = 0$ this is Observation M97 / `v246`).
