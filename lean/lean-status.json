@@ -34865,9 +34865,10 @@
    "v": 287,
    "kind": "Theorem",
    "label": "333",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
+    "2": "proved",
     "2, below the axis": "proved"
    },
    "decls": [
@@ -34886,6 +34887,22 @@
      "file": "lean/MockTheta/N77AC2T333.lean",
      "line": 137,
      "scope": "**v287 Theorem 333 (1)**: for a prime `p ≥ 5` and `Im τ < 0`, `G = Ψ^{(p)}` solves `G(τ) = c(τ) ρ_p G(−1/τ) + N^{(p)}(τ)`; it equals the Eichler integral `k_p ∫_{−τ}^{−τ+i∞} h^{(p)}(w)(w + τ)^{−1/2} dw`; every solution `H` of the law on the lower half-plane equals `Ψ^{(p)}`; and `Ψ_j^{(p)}(τ) = Q^{Δ(p,j)} Φ_j^{(p)}(Q)`, `Q = e^{−2πiτ}`. Scope: `N^{(p)}(τ)` is taken along the ray from `0` through `−τ` (`QSeries.Modular.eichlerN`), `c(τ) = e^{πi/4}τ^{−1/2}` (`QSeries.Modular.eichlerC`), principal roots; `Q^{Δ}` is `e^{−2πiτΔ}`; `v53` Proposition P7 is used in the form of `QSeries.Modular.eichler_below`. [formalises: v287 Theorem 333 (1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ai1_theorem333_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AI1T333.lean",
+     "line": 250,
+     "scope": "**v287 Theorem 333 (2)**. Order 7: given the law `V^{(7)}(τ) = c(τ)ρ₇V^{(7)}(−1/τ) + N^{(7)}(τ)` on `Im τ > 0` for `V^{(7)} = (−q^{−1/168}𝓕₀(q), −q^{−25/168}𝓕₁(q), −q^{−121/168}q𝓕₂(q))`, the difference `V^{(7)} − k₇∫_{−τ̄}^{i∞}h^{(7)}(w)(w + τ)^{−1/2}dw` satisfies the homogeneous law above the axis and the function equal to `V^{(7)}` above and to `G^{(7)} = Ψ^{(7)}` below satisfies the law on `ℂ ∖ ℝ`; below the axis `G^{(7)}` is the unique solution, and `G^{(7)} = (Q^{1/168}Φ₁^{(7)}(Q), Q^{25/168}Φ₂^{(7)}(Q), Q^{121/168}Φ₃^{(7)}(Q))`, `Q = e^{−2πiτ}` (`𝓕₀ ↦ −Φ₁^{(7)}(Q)`, `𝓕₁ ↦ −Φ₂^{(7)}(Q)`, `𝓕₂ ↦ −QΦ₃^{(7)}(Q)`). Order 11: the same for `V^{(11)} = (M_{11,5}, M_{11,1}, M_{11,4}, M_{11,2}, M_{11,3})` (Zagier) and `G^{(11)} = (Q^{Δ(11,j)}Φ_j^{(11)}(Q))_j`, `Δ = 25/264, 1/264, 49/264, 169/264, 361/264`. Order 5: `G^{(5)} = (Q^{1/120}A(Q), Q^{49/120}B(Q))`, `ρ₅ = P·𝒮J₀·P` and `G^{(5)} = −(2/3)·P·Ξ°` with `Ξ°` the solution of v53 Theorem 35 (i) (`P` the swap), i.e. v53 Theorem 35 (i) is recovered. Scope: the upper-half-plane laws of `V^{(7)}`, `V^{(11)}` are hypotheses, as in the text (\"Given the upper-half-plane S-law\"; classical, not formalised here); `N^{(p)}` is continued to the cut plane by `eichlerP`; `q^{x} = e^{2πiτx}`, `Q^{x} = e^{−2πiτx}`; `η` is Mathlib's `ModularForm.eta`; `Φ^{(7)}` as in Theorem 334, `Φ^{(11)}` is `n77_ac2_PhiP 11`; for order 5 the kernels `N^{(5)}` and `N_χ` of v53 are not compared. [formalises: v287 Theorem 333 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ai1_theorem333",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AI1T333.lean",
+     "line": 312,
+     "scope": "**v287 Theorem 333**: (1) for every prime `p ≥ 5` (`n77_ac2_theorem333_one`) and (2) (`n77_ai1_theorem333_two`). Scope: as in `n77_ac2_theorem333_one` and `n77_ai1_theorem333_two` (the upper-half-plane laws of `V^{(7)}`, `V^{(11)}` are hypotheses of (2), as in the text). [formalises: v287 Theorem 333]"
     }
    ]
   },
