@@ -476,6 +476,7 @@ public import QSeries.Modular.SignedTheta
 public import QSeries.Modular.ThetaCuspDecay
 public import QSeries.Modular.ExpGrouping
 public import QSeries.Modular.WeakForms
+public import QSeries.Analytic.GevreyMul
 
 /-!
 # QSeries

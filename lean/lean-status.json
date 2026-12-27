@@ -33805,6 +33805,24 @@
    ]
   },
   {
+   "id": "Lemma P397",
+   "v": 283,
+   "kind": "Lemma",
+   "label": "P397",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_v3_p397",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77V3P397.lean",
+     "line": 414,
+     "scope": "**v283 Lemma P397**: `M₁(t) = 2iq^{11/60}PJ(1/b)` and `M₀(t) = 2iq^{29/60}PJ(b + 1/b)` are holomorphic on `S_D`, agree with the v24 kernel integrals above the axis, and for some `A, B, t₁` and all `t ∈ S_D` (`0 < |t| ≤ t₁`, `−162° ≤ arg t ≤ 48°`, i.e. `−72° ≤ arg x ≤ 138°`) and `K ≥ 0`, `|M_j(t) − Σ_{k<K} μ_{j,k}tᵏ| ≤ A·K!·(B|t|)ᴷ`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P398",
    "v": 283,
    "kind": "Lemma",

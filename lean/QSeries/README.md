@@ -1131,6 +1131,9 @@ RogersRamanujan, never `MockTheta`.
   `(a; q)∞ = Π_{j<5} (aqʲ; q⁵)∞` (`qPochhammerInf_split_five`), and the Rogers–Ramanujan theta
   series `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+1)/2} = (q², q³, q⁵; q⁵)∞`,
   `Σ_{n∈ℤ} (−1)ⁿq^{n(5n+3)/2} = (q, q⁴, q⁵; q⁵)∞` (`hasSum_rr_theta_one`, `hasSum_rr_theta_two`).
+- `GevreyMul.lean`: coefficient bounds `‖aₖ‖ ≤ 2A·k!·Bᵏ` from a Gevrey-1 remainder bound at points of
+  every small modulus (`gevrey_coeff_le`), and the Gevrey-1 bound for `e^{βt}·f` with the Cauchy
+  product coefficients `gevreyExpMul` (`gevrey_exp_mul`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
