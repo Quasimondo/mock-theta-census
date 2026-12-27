@@ -32534,6 +32534,7 @@
     "1a, the shift identity for H and H̃ when N|t| ≤ c₁": "proved",
     "1b": "proved",
     "2a": "proved",
+    "2b and 2c where sin ε ≥ 1/4": "proved",
     "3a": "proved",
     "3b and 3c": "proved"
    },
@@ -32569,6 +32570,14 @@
      "file": "lean/MockTheta/N77Q12RemC.lean",
      "line": 92,
      "scope": "Scope: the homotopy and the integrand bound of the one-bend right contour, in the form used for Borel summability. For `ε = arg x ≤ 0`, the straight-contour remainder `∫_{Γ_δ} H̃_a(s)D_N(w) ds` equals the integral over `Γ_{γ_L} ∪ R₁ ∪ R₂` (`R₁ : w = ρe^{i(ε−γ₀)}`, `0 ≤ ρ ≤ r_c`; `R₂ : w = w_c + ue^{iψ_R}`): the right half is turned to the ray `ue^{iψ_R}` and translated across the swept region, on which `H̃_a·D_N` is holomorphic (`dist ≥ X₀` from `iπ(2ℤ + 1)`). On `R₁ ∪ R₂` the uniform `Φ_b` bound with `G` on the strip and `G₊` beyond `u_c` gives `|H̃_a(s)| ≤ K_B e^{−κ|w|/|t|}` from the descent inequalities in `n77_q12_BH`, so `|∫_{Γ_δ} H̃_a D_N| ≤ (2C/κ + 4K_B/κ)e^{−(log 2 − L(d)c₁)N}` when the left ray carries `|H̃_a| ≤ Ce^{−κ|s|}`. The hypotheses of (3) are replaced by the geometric conditions of `n77_q12_BRg` (`Re w ≥ X₀` where `Im w < −(π − ½)`). [formalises: v280 Lemma P386 (3b and 3c)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q14_rem_bentL",
+     "part": "2b and 2c where sin ε ≥ 1/4",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q14BLR.lean",
+     "line": 57,
+     "scope": "**The remainder on a contour with a one-bend left half** (v280 Lemma P386 (2)(b), (c)): the left half of `Γ_δ` is turned to `−ue^{i(α₂−ε)}` and translated to `L₂: w = −r_cE(α₁) − uE(α₂)`; on `L₁ ∪ L₂` the integrand obeys `|H_a| ≤ K_B e^{−κ|w|/|t|}` (from the descent inequalities in `n77_q14_BHL`, v15 Lemmas 1′, 2′ and the kernel bound), so `|∫_{Γ_δ} H_a D_N| ≤ (2C/κ + 4K_B/κ)e^{−(log 2 − L(d)c₁)N}` when the right ray carries `|H_a| ≤ Ce^{−κ|s|}`. Scope: `Im x > 0` with `|x| ≤ 1/800`, `Im x ≥ |x|/4` (`n77_q14_Xh`), `μ = 1/20`; the text's condition that `W_L` avoids the poles is proved (`n77_q14_dist`, distance `π cos α₁`) and replaced by `d ≤ π cos α₁ − c₁`; the cone conditions are the hypotheses `μ sin α_i ≤ cos α_i`. [formalises: v280 Lemma P386 (2b and 2c where sin ε ≥ 1/4)]"
     },
     {
      "name": "MockTheta.N77.n77_q9_geo_left",
@@ -32615,6 +32624,7 @@
    "label": "316",
    "status": "partial",
    "parts": {
+    "1, the J identity for ψ₁* on −164° to −19°": "proved",
     "1, the J − I identity for ψ₁* on −16° to −10.5°": "proved",
     "2": "proved",
     "2 on the patches J-1 to J-6": "proved",
@@ -32644,6 +32654,14 @@
      "file": "lean/MockTheta/N77Q13T316JI.lean",
      "line": 33,
      "scope": "**v280 Theorem 316 (2) on the patches `JI-1`–`JI-4`**: on each patch (`JI-1`: `a ∈ [0, 0.15]`, directions `[−30°, −16°]`; `JI-2`: `[0.12, 0.30]`, `[−23°, −14°]`; `JI-3`: `[0.28, 0.44]`, `[−18°, −13°]`; `JI-4`: `[0.42, 0.55]`, `[−13°, −11.5°]`) there are uniform `A, σ, R > 0` such that for every `a` the Borel transform `B` of `Σ c_k(z)tᵏ` (`z = e^{2πia}`) continues holomorphically to the strips of width `1/σ` around the rays of the direction interval, with the exponential bound of Nevanlinna–Sokal on narrower strips, `F(a; t) = 𝒮_{θ₀}[B](t)` on `C_R(θ₀)` for every direction `θ₀` of the interval, and `iPe^{−πia}(J(a/b) − I(a/b)) = 𝒮_{θ₀}[B](t)` at real `0 < 2πx < R cos(θ₀ + 90°)`. Scope: `F(a; ·) = n77_q10_Fp (n77_q13_P e₁ e₂) (a + 1)`, the integral of `H̃_a = H_{a+1}` over a straight symmetric block (the unique continuation of `iPe^{−πia}(J − I)(a/b)` from the real axis, `n77_q13_T307FJI1` etc.), whose Gevrey bound on the closed sector is proved on the one-bend right contours of Lemma P387 for `ε ≤ 0` and on V-shaped contours for `ε ≥ −½°`; `JI-1` is taken on the closed range `a ∈ [0, 0.15]`. [formalises: v280 Theorem 316 (2 on the patches JI-1 to JI-4)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q14_thm316_one_Jh",
+     "part": "1, the J identity for ψ₁* on −164° to −19°",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q14Jh.lean",
+     "line": 205,
+     "scope": "**v280 Theorem 316 (1), `J` part for `ψ₁*`**: on the patch `J-half` (`a = ½`), for every `θ₀ ∈ [−164°, −19°]` the Borel transform `B` of `Φ` at `z = e^{2πi·½} = −1` continues to the strip of width `1/σ` around the ray with the Nevanlinna–Sokal bound, `F(½; t) = 𝒮_{θ₀}[B](t)` on `C_R(θ₀)`, and `iPe^{−πi/2}J(1/(2b)) = 𝒮_{θ₀}[B](t)` at real `0 < 2πx < R cos(θ₀ + 90°)`. Scope: `F(½; ·) = n77_q10_Fp n77_q14_PJ (1/2)`; the remainder bound on `[149.5°, 161°]` uses the one-bend left contour of Lemma P386 (2) (`n77_q14_rem_bentL`) with Q9's certified block `n77_q9_Jh_L6_blk`; the `ψ₀*` identities and the Schwarz reflection are not covered here. [formalises: v280 Theorem 316 (1, the J identity for ψ₁* on −164° to −19°)]"
     },
     {
      "name": "MockTheta.N77.n77_q14_thm316_two",
