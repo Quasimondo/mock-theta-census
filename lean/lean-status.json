@@ -34198,6 +34198,24 @@
    ]
   },
   {
+   "id": "Observation M115",
+   "v": 284,
+   "kind": "Observation",
+   "label": "M115",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_ah1_M115",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AH1M115.lean",
+     "line": 299,
+     "scope": "**Observation M115** of v284. For odd `1 ≤ m ≤ 25`, every primitive `m`-th root of unity `ζ` (`ζ = e^{2πih/m}`, `gcd(h, m) = 1`) and every antipodal point `z^m = −1`: `A₊(h/m; z) = 0` only at `(m, ζ, z) = (3, e^{2πi/3}, e^{iπ/3})`, `A₋(h/m; z) = 0` only at `(3, e^{4πi/3}, e^{−iπ/3})` (and there they do vanish), and `A₊`, `A₋` never vanish together."
+    }
+   ]
+  },
+  {
    "id": "Theorem 327",
    "v": 284,
    "kind": "Theorem",
@@ -35182,6 +35200,8 @@
    "label": "158",
    "status": "partial",
    "parts": {
+    "1": "proved",
+    "1, numerical part": "proved",
     "1, prime-power part": "proved",
     "2, given Lemma P410 and Lemma P411": "proved"
    },
@@ -35201,6 +35221,22 @@
      "file": "lean/MockTheta/N77AE1Cor158.lean",
      "line": 89,
      "scope": "**v289 Corollary 158 (2)**: at `ζ = e(−h/N)`, `N = 2M`, `h` coprime to `N`, `r = N mod 2h`: `Σ_{i<M}(−ζ; ζ)_i = −σ(ζ)/2` and `|Σ_{i<M}(−ζ; ζ)_i − N/(2h√2)·conj f(r/(2h))·e(−(N − r)/(48h) + h/(24N)) + ½σ̂_J(2πih/N)| ≤ C_J(h/N)^J`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ah1_cor158_1_num",
+     "part": "1, numerical part",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AH1Cor158.lean",
+     "line": 79,
+     "scope": "**v289 Corollary 158 (1)**, numerical part: `min_{1 ≤ q ≤ 100, gcd(p, q) = 1}|σ(e(p/q))| = 2` (attained at `p/q = 0/1`); hence `σ(ζ) ≠ 0` at every primitive root of unity of order `≤ 100`, and the leading coefficient `−conj f(r/(2h))/(h√2)` of Theorem 337 (1) (`r = N mod 2h`) is nonzero for every `1 ≤ h ≤ 50` and every `N`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ah1_cor158_1",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AH1Cor158.lean",
+     "line": 113,
+     "scope": "**v289 Corollary 158 (1)**: `σ(ζ) ≠ 0` at every primitive root of unity of prime-power order, hence `f(x) ≠ 0` when `den x` is a prime power, and the leading coefficient `−conj f(r/(2h))/(h√2)` of Theorem 337 (1) is nonzero for `h = 2^m`, and for `h = p^m` at even `N`; `min_{1 ≤ q ≤ 100, gcd(p, q) = 1}|σ(e(p/q))| = 2`, so the leading coefficient is nonzero for every `1 ≤ h ≤ 50` (and every `N`)."
     }
    ]
   },

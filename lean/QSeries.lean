@@ -509,6 +509,8 @@ public import QSeries.AppellLerch.ZwegersMuHat
 public import QSeries.Analytic.PeriodicGaussExpansion
 public import QSeries.Modular.EtaRealAsymp
 public import QSeries.Analytic.QPochNegBase
+public import QSeries.Cyclotomic.ModPrimeCheck
+public import QSeries.Ball.RootOfUnity
 
 /-!
 # QSeries

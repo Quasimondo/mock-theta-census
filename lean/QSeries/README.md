@@ -75,6 +75,9 @@ RogersRamanujan, never `MockTheta`.
   Newton candidates (`sqrtNewton`, `logNewton`); real intervals as balls (`realB`); `e^z` on wide
   balls as `e^c·e^h` (`expC`) and the matching `Li₂(e^{iw})` (`li2eC`, geometric tail at
   `ρ = |centre| + rad`).
+- `RootOfUnity.lean`: a ball of `e^{2πi/q}` at scale `2¹²⁸` (`rootB128`, `mem_rootB128`) and a
+  `Bool` loop over the balls of its powers `e^{2πik/q}`, `i ≤ k < i + n` (`powLoop`, sound by
+  `powLoop_spec`), for kernel checks at all roots of unity of one order.
 
 ### Classical q-series identities (`QSeries/Identities/`)
 
@@ -313,6 +316,11 @@ RogersRamanujan, never `MockTheta`.
 - `SqrtFive.lean`: `√5 ∉ ℚ(ζ_N)` and `φ ∉ ℚ(ζ_N)` for `5 ∤ N` (by degrees: `ζ_N ζ_5` has degree
   `4φ(N)`, while `ζ_5` would be quadratic over `ℚ(ζ_N)`), and the conjugation `√5 ↦ −√5` as an
   `F`-algebra map `F(√5) → ℂ` whenever `√5 ∉ F` (`exists_sqrt_five_conj`).
+- `ModPrimeCheck.lean`: `P(ω) ≠ 0` at every primitive `N`-th root of unity in characteristic `0`
+  from one value `P(g) ≢ 0 (mod p)` at a primitive `N`-th root `g` of `ZMod p`
+  (`aeval_ne_zero_of_modp`); the kernel-checkable form with `primCheck p g N` (a `Bool` on `ℕ`
+  certifying that `g` has order `N` modulo `p`) and a natural number `v ≡ P(g)`
+  (`aeval_ne_zero_of_natCast`).
 
 ### Analytic q-series (`QSeries/Analytic/`)
 
