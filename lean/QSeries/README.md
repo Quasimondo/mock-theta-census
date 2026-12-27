@@ -1504,6 +1504,8 @@ RogersRamanujan, never `MockTheta`.
   (`integral_theta_vert_up`): for `Im τ > 0`,
   `∫_0^∞ i(−τ̄+is+τ)^{−1/2}Σ n·a(n)e^{πin²(−τ̄+is)/M}ds = e^{πi/4}√M·Σ a(n)(1 − E(n√(2Im τ/M)))
   e^{−πin²τ/M}` (erfc series).
+- `EtaGamma0.lean`: `η(Mτ)` on `Γ₀(M)`: for `M ∣ c`, `η(M·γτ) = κ(cτ + d)^{1/2}η(Mτ)` with
+  `κ²⁴ = 1` (`eta_mul_transform`, from `eta_transform` for `(a Mb; c/M d)`, `sl2Scale`).
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

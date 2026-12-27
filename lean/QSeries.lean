@@ -516,6 +516,7 @@ public import QSeries.IndefTwo.CosetSum
 public import QSeries.Modular.ThetaEichlerUp
 public import QSeries.Analytic.PeriodicErfcExpansion
 public import QSeries.AppellLerch.ZwegersMuCusp
+public import QSeries.Modular.EtaGamma0
 
 /-!
 # QSeries

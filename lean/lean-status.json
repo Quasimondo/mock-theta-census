@@ -35099,11 +35099,13 @@
    "v": 288,
    "kind": "Lemma",
    "label": "P409",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "2": "proved",
+    "3": "proved",
     "3, Consequently: completed T and S laws of D̂, shadows": "proved",
+    "3, Consequently: modularity, closure, xi, g": "proved",
     "3, mu form, completion, erfc and Eichler forms, partners": "proved"
    },
    "decls": [
@@ -35138,6 +35140,30 @@
      "file": "lean/MockTheta/N77AD3P409.lean",
      "line": 162,
      "scope": "**v288 Lemma P409 (3)**, the \"Consequently\" sentence, as completed transformation laws. For `τ ∈ ℍ`, `q = e^{2πiτ}`, `y = Im τ`, `D̂ = (𝒞₁ − 𝒞₂) + 𝓡_D`, `𝒞̂₁ = (𝒞₁ − 1) + ½𝓡_D`, `𝒞̂₂ = (𝒞₂ − 1) − ½𝓡_D`, `E = (−q; q)_∞(q²; q²)_∞³/((q; q)_∞(q⁶; q⁶)_∞)`: * `𝒞̂₁ = E + ½D̂` and `𝒞̂₂ = E − ½D̂`; * the non-holomorphic parts of `𝒞̂₁`, `𝒞̂₂` over `𝒞₁ − ½`, `𝒞₂ − 3/2` are `±½(𝓡_D − 1)`, with `𝓡_D − 1 = −3√2∫₀^∞ g(−τ̄ + is)/√(2y + s) ds` (shadows `±½g`, up to the normalisation of the Eichler integral in the text); * `D̂(τ + 1) = D̂(τ)`, `𝒞̂₁(τ + 1) = 𝒞̂₁(τ)`, `𝒞̂₂(τ + 1) = 𝒞̂₂(τ)`; * `D̂(τ) = −2i(−2iτ)^{−1/2}(e^{2πi/(9τ)−2πi/3}μ̂(1/(3τ), ½; −1/(2τ)) − e^{πi/(18τ)−πi/3}μ̂(1/(6τ), ½; −1/(2τ)))` (Zwegers' Theorem 1.11 at `2τ`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad6_lemmaP409_three_modular",
+     "part": "3, Consequently: modularity, closure, xi, g",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD6P409.lean",
+     "line": 53,
+     "scope": "**v288 Lemma P409 (3)**, the modularity in the \"Consequently\" sentence: `E` on `Γ₀(6)` (`ε²⁴ = 1`), the `S`-law of `E`, the 24-dimensional `S`, `T`-closed family `Φ_p` of completed Appell functions with `D̂(τ) = 2i(Φ_{0,2,1,0} − Φ_{0,1,1,0})(2τ)`, the `S`-laws of `𝒞̂₁`, `𝒞̂₂`, `ξ_{1/2}𝒞̂₁ = 3g`, `ξ_{1/2}𝒞̂₂ = −3g` (with `ξ_{1/2}F = 2iy^{1/2}·conj(∂_τ̄F)`, `∂_τ̄ = ½(∂_x + i∂_y)` from the directional derivatives), and `g` a weight-`3/2` unary theta cusp form (`T`-law, Fricke law at level `144`, decay `O(e^{−2π Im z})`); the statements are those of the quoted theorems, quantified over all their arguments."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad6_lemmaP409_three",
+     "part": "3",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD6P409.lean",
+     "line": 71,
+     "scope": "**v288 Lemma P409 (3)**, whole: the `μ`-representation of `𝒞₁ − 𝒞₂`, the completion `D̂`, the erfc and Eichler-integral forms of `𝓡_D` and the partners (`n77_ad2_lemmaP409_three_full`), the completed `T`- and `S`-laws and shadows (`n77_ad3_lemmaP409_three_consequently`), and the modularity statements (`n77_ad6_lemmaP409_three_modular`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_ad6_lemmaP409",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AD6P409.lean",
+     "line": 84,
+     "scope": "**v288 Lemma P409**, whole: parts (1) (`n77_ad1_lemmaP409_one`), (2) (`n77_ad1_lemmaP409_two`) and (3) (`n77_ad6_lemmaP409_three`), quantified over all their arguments."
     }
    ]
   },
