@@ -1740,6 +1740,11 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `HeckeThm03Y.lean`: H–M Theorem 0.3 for odd `n` without the genericity hypothesis on `y`
   (`heckeF_eq_heckeG_add_theta_of_notMem`; `x, y ≠ 0`, `x` off the poles), by continuity in `y`
   and density of the complement of a countable set.
+- `G3Lambert.lean`: the Lambert series of the universal mock theta function: `(q; q)_∞ g₃(x, q) =
+  Σ_n (−1)ⁿq^{3n(n+1)/2}/(1 − qⁿx)` for `x ∉ q^ℤ` (`qPochhammerInf_mul_g3Ser`) and its split
+  into `S(x³, q³, q³) + x·S(x³/q, q³, q⁴) + x²·S(x³/q², q³, q⁵)`
+  (`qPochhammerInf_mul_g3Ser_eq_alSum`); functional equations of the holomorphic numerators and
+  `eq_zero_of_mul_pow_dilation`.
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
