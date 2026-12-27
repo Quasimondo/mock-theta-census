@@ -35035,6 +35035,46 @@
      "scope": "**Lemma P412** of v290 (all four parts): (1) `n77_af1_P412_one`, (2) `n77_af1_P412_two`, (3) `n77_af2_P412_three`, (4) `n77_af1_P412_four`, each with its full statement."
     }
    ]
+  },
+  {
+   "id": "Theorem 338",
+   "v": 290,
+   "kind": "Theorem",
+   "label": "338",
+   "status": "partial",
+   "parts": {
+    "2 and 3, given Theorem 338 part 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_af3_T338",
+     "part": "2 and 3, given Theorem 338 part 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF3Sokal.lean",
+     "line": 236,
+     "scope": "**Theorem 338 (2), (3)** of v290, given Theorem 338 (1): (2) there is one `B₋`, holomorphic on the union of the strips of width `1/σ` around the rays `e^{iψ}ℝ_{≥0}`, `2° < ψ < 178°`, equal to `Σ conj(β_j)ξ^j/j!` near `0`, with `|B₋(ξ)| ≤ K·e^{2|ξ|}` on the narrower strips (exponential type `2`), such that `I₋ = 𝔖₋^{B,ψ}` on `D(ψ, 1/2)`; there `I₋ = K₋` when `Re τ > 0`. (3) `B₊(ξ) = conj B₋(ξ̄)` is holomorphic on the reflected strips (`−178° < ψ < −2°`), equals `Σ β_jξ^j/j!` near `0`, and `J₁ = 𝔖₊^{B,ψ}` on `D(ψ, 1/2)`, with `J₁(τ) = conj I₋(τ̄)` (`= e₁G(i) − o₁G(−i)` when `Re τ > 0`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 339",
+   "v": 290,
+   "kind": "Theorem",
+   "label": "339",
+   "status": "partial",
+   "parts": {
+    "1, given Lemma P413 and Lemma P414": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_af3_T339_one",
+     "part": "1, given Lemma P413 and Lemma P414",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF3Sokal.lean",
+     "line": 333,
+     "scope": "**Theorem 339 (1)** of v290, given the Gevrey-1 bounds of `I₊` on `𝒮(δ, 235.5°; 1/2)`: for every `ψ ∈ (π/2, 145.5°)` the Borel transform `Σ β_jξ^j/j!` continues to a holomorphic `B` on a strip around `e^{iψ}ℝ_{≥0}`, of exponential type `2`, and `I₊ = 𝔖₊^{B,ψ}` on `D(ψ, 1/2)`; there `I₊ = K₊ + iK₋` when `Re τ > 0`."
+    }
+   ]
   }
  ]
 }

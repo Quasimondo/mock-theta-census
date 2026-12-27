@@ -3122,3 +3122,4 @@ public import MockTheta.N77AG1SecI
 public import MockTheta.N77AG1OneK
 public import MockTheta.N77AG1One
 public import MockTheta.N77AG1T243
+public import MockTheta.N77AF3Sokal
