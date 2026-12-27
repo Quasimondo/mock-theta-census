@@ -1,0 +1,10 @@
+functions of sign-twist type in report2: 916 {'R type': 300, 'neither': 361, 'quantum type': 254, 'mock': 1}
+T1  no volume: 24 functions; equal to the 24 known ids: True
+    extra: []  missing: []
+    quantum type: 43 distinct saddle volumes (all saddles), 17 distinct largest volumes
+    largest volumes: [0.791583, 0.846406, 0.942707, 1.328182, 1.362985, 1.414061, 1.45902, 1.481811, 1.533904, 1.588647, 1.700343, 1.738087, 1.828721, 1.831931, 1.885415, 1.948712, 1.962738]
+    agreement with psi_star/v160/classes.jsonl: 916 of 916 equal; differ: []
+T2  classes: 93; classes whose volume list depends on (d, e): 0 []
+    classes with no volume: [(1, -1, 2, -1, 1, '1/(-q)', '1/(-q)'), (1, 1, 2, 1, 1, '(-q)', '1/(-q)'), (1, 1, 2, 1, 1, '1/(-q)', '1/(-q)'), (2, -1, 2, 1, 1, '1/(-q)', '1/(-q)')]
+T3  seconds per call: median 0.057, max 1.277, mean 0.137; wall 16 s with 8 workers
+    volfilter == v159 candidates() on 40 classes: True

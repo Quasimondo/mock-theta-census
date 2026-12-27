@@ -1,0 +1,28 @@
+== small: 1552 sign-twist forms, 152 classes, 6 without volume [3 s]
+   (1, -1, 2, -1, 1, '1/(-q)', '1/(-q)')    A      forms   6, distinct functions   6, trivial (constant) 0
+   (1, 1, 2, 1, 1, '(-q)', '1/(-q)')        C      forms   6, distinct functions   6, trivial (constant) 0
+   (1, 1, 2, 1, 1, '1/(-q)', '1/(-q)')      B      forms   6, distinct functions   6, trivial (constant) 0
+   (2, -1, 2, 1, 1, '1/(-q)', '1/(-q)')     d1151  forms   9, distinct functions   6, trivial (constant) 0
+   (2, 1, 1, 1, 1, '1/(-q)', '(-q)')        NEW    forms   6, distinct functions   6, trivial (constant) 0
+   (2, 1, 1, 1, 1, '1/(-q)', '1/(-q)')      NEW    forms   6, distinct functions   6, trivial (constant) 0
+   distinct largest volumes: 43; of these in the 17 of small: 17; new: 26
+   missing among known four: []
+== medium: 7752 sign-twist forms, 552 classes, 6 without volume [26 s]
+   (1, -1, 2, -1, 1, '1/(-q)', '1/(-q)')    A      forms   6, distinct functions   6, trivial (constant) 0
+   (1, 1, 2, 1, 1, '(-q)', '1/(-q)')        C      forms   6, distinct functions   6, trivial (constant) 0
+   (1, 1, 2, 1, 1, '1/(-q)', '1/(-q)')      B      forms   6, distinct functions   6, trivial (constant) 0
+   (2, -1, 2, 1, 1, '1/(-q)', '1/(-q)')     d1151  forms   9, distinct functions   6, trivial (constant) 0
+   (2, 1, 1, 1, 1, '1/(-q)', '(-q)')        NEW    forms   6, distinct functions   6, trivial (constant) 0
+   (2, 1, 1, 1, 1, '1/(-q)', '1/(-q)')      NEW    forms   6, distinct functions   6, trivial (constant) 0
+   distinct largest volumes: 119; of these in the 17 of small: 17; new: 102
+   missing among known four: []
+== large: 10336 sign-twist forms, 736 classes, 7 without volume [38 s]
+   (1, -1, 2, -1, 1, '1/(-q)', '1/(-q)')    A      forms   6, distinct functions   6, trivial (constant) 0
+   (1, 1, 2, 1, 1, '(-q)', '1/(-q)')        C      forms   6, distinct functions   6, trivial (constant) 0
+   (1, 1, 2, 1, 1, '1/(-q)', '1/(-q)')      B      forms   6, distinct functions   6, trivial (constant) 0
+   (2, -1, 1, 1, -1, '1/(-q)', '1/(-q)')    NEW    forms   6, distinct functions   6, trivial (constant) 0
+   (2, -1, 2, 1, 1, '1/(-q)', '1/(-q)')     d1151  forms   9, distinct functions   6, trivial (constant) 0
+   (2, 1, 1, 1, 1, '1/(-q)', '(-q)')        NEW    forms   6, distinct functions   6, trivial (constant) 0
+   (2, 1, 1, 1, 1, '1/(-q)', '1/(-q)')      NEW    forms   6, distinct functions   6, trivial (constant) 0
+   distinct largest volumes: 119; of these in the 17 of small: 17; new: 102
+   missing among known four: []

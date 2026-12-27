@@ -1,0 +1,31 @@
+small  forms    8442 | sign-twist forms   1552 | sign-twist classes  152 | all classes (incl. other factors, couplings)   846
+medium forms  111840 | sign-twist forms   7752 | sign-twist classes  552 | all classes (incl. other factors, couplings)  8160
+large  forms  456768 | sign-twist forms  10336 | sign-twist classes  736 | all classes (incl. other factors, couplings) 33408
+
+modular class (19) and the trivial mock members:
+  d253   Σ q^((1m²+2mn+2n²+1m+0n)/2) · 1/(q)_m · 1/(q)_n · 1/(q)_{m+n}          not of sign-twist type (f1=1/(q) f2=1/(q) cp='1/(q)_{m+n}'): filter does not apply
+  d1149  Σ q^((2m²-2mn+2n²+0m+0n)/2) · 1/(q)_m · 1/(q)_n · 1/(q)_{m+n}          not of sign-twist type (f1=1/(q) f2=1/(q) cp='1/(q)_{m+n}'): filter does not apply
+  d1172  Σ q^((2m²-2mn+2n²+0m+2n)/2) · 1/(q)_m · 1/(q)_n                        not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d3555  Σ (−1)^m q^((3m²+4mn+2n²+1m+0n)/2) · 1/(q)_m · 1/(q)_n · 1/(q)_{m+n}   not of sign-twist type (f1=1/(q) f2=1/(q) cp='1/(q)_{m+n}'): filter does not apply
+  d1349  Σ q^((2m²+0mn+2n²+0m+0n)/2) · 1/(q)_m · 1/(q)_n · 1/(q)_{m+n}          not of sign-twist type (f1=1/(q) f2=1/(q) cp='1/(q)_{m+n}'): filter does not apply
+  d264   Σ (−1)^m q^((1m²+2mn+2n²+1m+0n)/2) · 1/(q)_m · 1/(-q)_n                not of sign-twist type (f1=1/(q) f2=1/(-q) cp=''): filter does not apply
+  d3623  Σ (−1)^m q^((3m²+4mn+2n²+3m+2n)/2) · 1/(q)_m · 1/(q)_n · 1/(q)_{m+n}   not of sign-twist type (f1=1/(q) f2=1/(q) cp='1/(q)_{m+n}'): filter does not apply
+  d1080  Σ (−1)^m q^((2m²+2mn+1n²+2m+1n)/2) · 1/(q)_m · 1/(q)_n · 1/(q)_{m+n}   not of sign-twist type (f1=1/(q) f2=1/(q) cp='1/(q)_{m+n}'): filter does not apply
+  d252   Σ q^((1m²+2mn+2n²+1m+0n)/2) · 1/(q)_m · 1/(q)_n                        not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d1457  Σ q^((2m²+2mn+2n²+0m+0n)/2) · 1/(q)_m · 1/(q)_n · 1/(q)_{m+n}          not of sign-twist type (f1=1/(q) f2=1/(q) cp='1/(q)_{m+n}'): filter does not apply
+  d280   Σ q^((1m²+2mn+2n²+1m+2n)/2) · 1/(q)_m · 1/(q)_n                        not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d1148  Σ q^((2m²-2mn+2n²+0m+0n)/2) · 1/(q)_m · 1/(q)_n                        not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d284   Σ q^((1m²+2mn+2n²+1m+2n)/2) · 1/(q)_m · (-q)_n                         not of sign-twist type (f1=1/(q) f2=(-q) cp=''): filter does not apply
+  d55    Σ (−1)^m q^((1m²-2mn+2n²+1m+0n)/2) · 1/(q)_m · 1/(q)_n                 not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d1479  Σ q^((2m²+2mn+2n²+0m+2n)/2) · 1/(q)_m · 1/(q)_n · 1/(q)_{m+n}          not of sign-twist type (f1=1/(q) f2=1/(q) cp='1/(q)_{m+n}'): filter does not apply
+  d50    Σ q^((1m²-2mn+2n²+1m+0n)/2) · 1/(q)_m · 1/(q)_n                        not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d732   Σ q^((1m²+2mn+3n²+1m+3n)/2) · 1/(q)_m · (-q)_n                         not of sign-twist type (f1=1/(q) f2=(-q) cp=''): filter does not apply
+  d293   Σ (−1)^m q^((1m²+2mn+2n²+1m+2n)/2) · 1/(q)_m · 1/(-q)_n                not of sign-twist type (f1=1/(q) f2=1/(-q) cp=''): filter does not apply
+  d3622  Σ (−1)^m q^((3m²+4mn+2n²+3m+2n)/2) · 1/(q)_m · 1/(q)_n                 not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d2341  Σ (−1)^m q^((2m²+4mn+3n²+0m+1n)/2) · 1/(q)_m · 1/(q)_n                 not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d2587  Σ (−1)^m q^((2m²+4mn+3n²+4m+5n)/2) · 1/(q)_m · 1/(q)_n                 not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d1130  Σ (−1)^m q^((2m²+2mn+1n²+4m+3n)/2) · 1/(q)_m · 1/(q)_n                 not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d1151  Σ q^((2m²-2mn+2n²+0m+0n)/2) · 1/(-q)_m · 1/(-q)_n                      no volume []
+  d2587  Σ (−1)^m q^((2m²+4mn+3n²+4m+5n)/2) · 1/(q)_m · 1/(q)_n                 not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d2341  Σ (−1)^m q^((2m²+4mn+3n²+0m+1n)/2) · 1/(q)_m · 1/(q)_n                 not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
+  d1130  Σ (−1)^m q^((2m²+2mn+1n²+4m+3n)/2) · 1/(q)_m · 1/(q)_n                 not of sign-twist type (f1=1/(q) f2=1/(q) cp=''): filter does not apply
