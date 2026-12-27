@@ -32672,6 +32672,14 @@
      "file": "lean/MockTheta/N77Q13T317C.lean",
      "line": 156,
      "scope": "**v280 Theorem 317 (2)**: for every `a ∈ [0.05, 0.55]`, with `(θ₋, θ₊) = (−150°, −25°)` on `[0.05, 0.12]`, `(−110°, −20°)` on `[0.12, 0.22]`, `(−70°, −15°)` on `[0.20, 0.40]` and `(−45°, −13°)` on `[0.35, 0.55]`, there is `R > 0` such that for every `t ∈ C_R(θ₋) ∩ C_R(θ₊)` and all Borel continuations `B_±` of `Σ c_k(z)ξᵏ/k!` along `θ_±`, `𝒮_{θ₋}[B₋](t) − 𝒮_{θ₊}[B₊](t) = D(t)`, where `D` is holomorphic on the overlap and equals `iPe^{−πia}I(a/b)` at real `x > 0`; `I(a/b) ≠ 0` for small real `x > 0`; and `B(z; ·)` has no continuation of exponential type to a neighbourhood of the closed sector `θ₋ ≤ arg ξ ≤ θ₊`. Scope: `iPe^{−πia}I(a/b)` off the real axis is its continuation `D = F_J − F_{J−I}` (patch functions of Theorem 316 (2)); the corrected pair `(−45°, −13°)` is used; \"at least one singularity in the open sector\" is the non-existence of a continuation of exponential type to a neighbourhood of the closed sector; supersedes `n77_q13_thm317_two` (small real `x` only). [formalises: v280 Theorem 317 (2)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_q13_thm317_twoL",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77Q13T317L.lean",
+     "line": 203,
+     "scope": "**v280 Theorem 317 (2)** with the literal state integral: as `n77_q13_thm317_twoC`, where the jump `𝒮_{θ₋}[B₋](t) − 𝒮_{θ₊}[B₊](t)` equals `iPe^{−πia}I(a/b)` at `x = it/2π` for every `t` in the overlap `C_R(θ₋) ∩ C_R(θ₊)`, with `I(u)` the cut-plane state integral `n33_FI x u` (v30 Proposition E: `n21_I` for `Im x > 0`); `I(a/b) ≠ 0` at small real `x > 0`; no continuation of exponential type to a neighbourhood of the closed sector `[θ₋, θ₊]`. Scope: the corrected pair `(−45°, −13°)` is used; \"at least one singularity in the open sector\" is the non-existence of a continuation of exponential type to a neighbourhood of the closed sector; strengthens `n77_q13_thm317_twoC`. [formalises: v280 Theorem 317 (2)]"
     }
    ]
   },
