@@ -35223,7 +35223,8 @@
    "status": "partial",
    "parts": {
     "given Lemma P414 part 1 and Theorem 339 part 2": "proved",
-    "given Theorem 338 part 1 and Theorem 339 part 2": "proved"
+    "given Theorem 338 part 1 and Theorem 339 part 2": "proved",
+    "given Theorem 339 part 2": "proved"
    },
    "decls": [
     {
@@ -35241,6 +35242,14 @@
      "file": "lean/MockTheta/N77AF5T338.lean",
      "line": 305,
      "scope": "**Corollary 159** of v290, given the patch inequalities of Lemma P414 (1) and Theorem 339 (2): `n77_af3_C159` with its hypothesis Theorem 338 (1) discharged by `n77_af5_T338one`."
+    },
+    {
+     "name": "MockTheta.N77.n77_af6_C159",
+     "part": "given Theorem 339 part 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF6P414.lean",
+     "line": 136,
+     "scope": "**Corollary 159** of v290, given Theorem 339 (2): `n77_af3_C159` with its hypothesis Theorem 338 (1) discharged."
     }
    ]
   },
@@ -35329,12 +35338,42 @@
    ]
   },
   {
+   "id": "Lemma P414",
+   "v": 290,
+   "kind": "Lemma",
+   "label": "P414",
+   "status": "partial",
+   "parts": {
+    "1": "proved",
+    "2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_af6_P414_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF6P414.lean",
+     "line": 39,
+     "scope": "**Lemma P414 (1)** of v290: on each row `(θ, [φ₁, φ₂], κ)` of Table 1, `h_{−,θ,φ}(λ) ≥ κ·min(λ², |λ|)` for all real `λ` and all `φ ∈ [φ₁, φ₂]` (angles in degrees)."
+    },
+    {
+     "name": "MockTheta.N77.n77_af6_P414_two",
+     "part": "2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF6P414.lean",
+     "line": 77,
+     "scope": "**Lemma P414 (2)** of v290: on each row `(θ, [φ₁, φ₂], κ)` of Table 2, `h_{+,θ,φ}(λ) ≥ κ·min(λ², |λ|)` for all real `λ` and all `φ ∈ [φ₁, φ₂]` (angles in degrees)."
+    }
+   ]
+  },
+  {
    "id": "Theorem 338",
    "v": 290,
    "kind": "Theorem",
    "label": "338",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "1": "proved",
     "1, given Lemma P414 part 1": "proved",
     "2 and 3, given Theorem 338 part 1": "proved",
     "given Lemma P414 part 1": "proved"
@@ -35363,6 +35402,22 @@
      "file": "lean/MockTheta/N77AF5T338.lean",
      "line": 294,
      "scope": "**Theorem 338** of v290, given the patch inequalities of Lemma P414 (1): (1) is `n77_af5_T338one`; (2), (3) are the conclusions of `n77_af3_T338` (Borel summability of `K₋` in the directions `ψ ∈ (2°, 178°)` and of `J₁` in the directions `ψ ∈ (−178°, −2°)`)."
+    },
+    {
+     "name": "MockTheta.N77.n77_af6_T338one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF6P414.lean",
+     "line": 117,
+     "scope": "**Theorem 338 (1)** of v290: `I₋/((2/√3)^{1/2}e^{−iV/(2τ)})` satisfies uniform Gevrey-1 bounds with the coefficients `conj β_j` on `𝒮(−88°, 268°; 1/2)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_af6_T338",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF6P414.lean",
+     "line": 126,
+     "scope": "**Theorem 338** of v290: (1) is `n77_af6_T338one`; (2), (3) are the conclusions of `n77_af3_T338` (Borel summability of `K₋` in the directions `ψ ∈ (2°, 178°)` and of `J₁` in the directions `ψ ∈ (−178°, −2°)`)."
     }
    ]
   },
@@ -35375,7 +35430,8 @@
    "parts": {
     "1, given Lemma P413 and Lemma P414": "proved",
     "3 jump, given Lemma P414 part 1 and Theorem 339 parts 1 and 2": "proved",
-    "3 jump, given Theorem 338 part 1 and Theorem 339 parts 1, 2": "proved"
+    "3 jump, given Theorem 338 part 1 and Theorem 339 parts 1, 2": "proved",
+    "3 jump, given Theorem 339 parts 1 and 2": "proved"
    },
    "decls": [
     {
@@ -35401,6 +35457,14 @@
      "file": "lean/MockTheta/N77AF5T338.lean",
      "line": 317,
      "scope": "**The Stokes jump of Theorem 339 (3)** of v290, given the patch inequalities of Lemma P414 (1) and Theorem 339 (1), (2): `n77_af3_stokes` with its hypothesis Theorem 338 (1) discharged by `n77_af5_T338one`."
+    },
+    {
+     "name": "MockTheta.N77.n77_af6_stokes",
+     "part": "3 jump, given Theorem 339 parts 1 and 2",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AF6P414.lean",
+     "line": 146,
+     "scope": "**The Stokes jump of Theorem 339 (3)** of v290, given Theorem 339 (1), (2): `n77_af3_stokes` with its hypothesis Theorem 338 (1) discharged."
     }
    ]
   }
