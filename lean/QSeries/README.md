@@ -1252,6 +1252,11 @@ RogersRamanujan, never `MockTheta`.
   the substitutions `v ↦ c/v`, `v = ceˢ`, `y = √(w² + a²)`, and the one-mode Green's-form integral of
   `√y·K₀(αy)e^{±iαx}` along a vertical ray, `∫_a^∞ besselKMode s α a = −(π/4)(1 + s/α)e^{−αa}`
   (`integral_besselKMode`), with a bound for its absolute value uniform in `α ≥ α₀`.
+- `SlitClosedForm.lean`: closed 1-forms `P dx + Q dy` on the upper half-plane slit along
+  `{a} × (0, b]`: an explicit primitive (`slitPrim_hasFDerivAt`, limits at the tip and at `i∞`),
+  path independence for paths from the tip to `i∞` (`slitDom_path_integral`), and closedness of the
+  Lewis–Zagier Green's form of two solutions of `Δ₀f = kf` (`greenForm_closed`,
+  `greenForm_slit_path_integral`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

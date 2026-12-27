@@ -35391,11 +35391,13 @@
    "label": "P410",
    "status": "partial",
    "parts": {
+    "1": "proved",
     "1 on vertical paths": "proved",
     "1 on vertical paths, 2 and 3, given Cohen 1988 symmetry": "proved",
     "2 without the integral formula, given Cohen 1988 symmetry": "proved",
     "2, given Cohen 1988 symmetry": "proved",
-    "3, given Cohen 1988 symmetry": "proved"
+    "3, given Cohen 1988 symmetry": "proved",
+    "given Cohen 1988 symmetry": "proved"
    },
    "decls": [
     {
@@ -35437,6 +35439,22 @@
      "file": "lean/MockTheta/N77AK5P410.lean",
      "line": 783,
      "scope": "**Lemma P410** (given Cohen's symmetry): (1) the Green's-form integrals along vertical rays, (2) the exact Fricke law `f(−1/(2z)) + √2z·f(−z) = H_{W₂}(z)` with the text's integral `H_{W₂}` (`n77_ak4_Hint`), holomorphic on `Re z > 0`, and (3) its value at rational `x > 0`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak6_P410_one",
+     "part": "1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK6P410.lean",
+     "line": 1603,
+     "scope": "**Lemma P410 (1)**: for `z ∈ ℍ`, `f(z) = −(2/π)∫_z^{i∞}[u, r_z]`, and for `z ∈ ℍ₋`, `f(z) = (2/π)∫_{z̄}^{i∞}[r_z, u]`, along any path in `ℍ` from `z` (resp. `z̄`) to `i∞` that does not cross the branch cut of `r_z`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak6_P410",
+     "part": "given Cohen 1988 symmetry",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK6P410.lean",
+     "line": 1637,
+     "scope": "**Lemma P410** (given Cohen's symmetry): (1) the Green's-form integrals along arbitrary paths not crossing the branch cut, (2) the exact Fricke law `f(−1/(2z)) + √2z·f(−z) = H_{W₂}(z)` with the text's integral `H_{W₂}` (`n77_ak4_Hint`), holomorphic on `Re z > 0`, and (3) its value at rational `x > 0`."
     }
    ]
   },

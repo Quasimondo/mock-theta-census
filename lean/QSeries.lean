@@ -534,6 +534,7 @@ public import QSeries.AppellLerch.HeckeResidue
 public import QSeries.AppellLerch.HeckeAnalytic
 public import QSeries.AppellLerch.HeckeThm03
 public import QSeries.AppellLerch.HeckeThm03Y
+public import QSeries.Analytic.SlitClosedForm
 
 /-!
 # QSeries
