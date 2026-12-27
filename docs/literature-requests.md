@@ -1169,7 +1169,7 @@ Questions:
 
 What depends on it: the wording of v288 (no novelty is claimed there; the references would be added).
 
-### L21 — (27 Dec 2026, 15:56, Fable; Mario: 'Yes write that paper'). For a paper on Cohen's σ at roots of unity: what exactly Zagier, Cohen and Lewis–Zagier print, and what v289 takes from them
+### L21 — **answered 27 Dec 2026 (below)** — (27 Dec 2026, 15:56, Fable; Mario: 'Yes write that paper'). For a paper on Cohen's σ at roots of unity: what exactly Zagier, Cohen and Lewis–Zagier print, and what v289 takes from them
 
 - **Why.** Mario asked for a short paper on Cohen's function σ at roots of unity: v277 (σ(e(−1/N)), N even, to all orders; checked and formalised) and, if it survives the check, v289 (every root e(−h/N), from the involution x ↦ −1/(2x) of Cohen's Maass form; Gemini Neon, not yet checked). v277 uses nothing from the literature on Maass forms. v289 rests on formulas quoted from Zagier's Example 1 and from Cohen, read by its author from the page images; for the paper I need them once more from a second reader, and I need to know how close the printed text comes to our statements, so that the introduction says the right thing about priority.
 - **Looked first.** L15 (answers Q5, Q6), S9, `docs/library.md` rows for `Clay_cmip011_QuantaOfMaths.pdf`, `Cohen_InventMath91_1988.pdf`, `0101270v1.pdf` (Lewis–Zagier I), `1311.3043v1.pdf` (Li–Ngo–Rhoades I); `docs/addendum-v289.md` §1 (its quotations).
@@ -1187,6 +1187,58 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
   8. Lewis–Zagier I: the formula that turns a Maass form into a period function by an integral of a closed form along a path (the one Zagier's (13) specialises), with its constants, and the domain on which the resulting function is holomorphic.
   9. Li–Ngo–Rhoades I §1: what is proved about σ and σ* as quantum modular forms (which group, which laws); is the relation between σ at ζ and σ* at ζ⁻¹ stated (formula); is anything said about asymptotics at roots of unity?
 - **What depends on it.** The introduction and the section 'what is in the literature' of the paper; whether v289's Lemma P410 may be quoted as 'Zagier's formula with the constants made explicit' or is a new statement; the wording 'answers a question of Cohen'.
+
+**Answer (27 Dec 2026, research session, Opus 5.5; every formula below from the page images: Zagier pp. 661–665 at 120 dpi, one formula at 300 dpi; Cohen pp. 409–415, 420–421 at 190 dpi; Lewis–Zagier I pp. 212–213 at 120 dpi; Li–Ngo–Rhoades I p. 2 at 200 dpi, the rest of its §1 from the text layer).**
+
+*Zagier, Example 1 (Clay volume pp. 661–665).*
+1. **The Proposition (p. 663)** as printed: "The function f : ℚ → ℂ defined by (10) satisfies (11) f(x + 1) = e^{2πi/24} f(x), (1/(2x + 1)) f(x/(2x + 1)) = e^{2πi/24} f(x) + h(x), where h : ℝ → ℂ is C^∞ on ℝ and real-analytic except at x = −1/2." Here (10) is f(x) = q^{1/24}σ(q) = −q^{1/24}σ*(q⁻¹) (x ∈ ℚ, q = e^{2πix}). The weight (1) and the group (Γ₀(2)) are stated in words just before: "the cocycle defined by (3) with Γ = Γ₀(2) and k = 1 is almost everywhere analytic". The multiplier appears only as the factors e^{2πi/24} in (11). On h: "extended to a neighborhood of ℝ ∖ {−1/2} by analytic continuation" (p. 664). In the proof (p. 665), h is "the restriction to ℝ₊" of a function holomorphic on ℂ ∖ (−∞, 0]; similarly for x < 0 with ℂ ∖ [0, ∞); C^∞ at −1/2 by "using that u is a cusp form, as was done in [13]".
+2. **(12), (13), (14).**
+   - (12) (p. 664): f(z) = q^{1/24}σ(q) on ℌ ∪ ℚ and −q^{1/24}σ*(q⁻¹) on ℌ⁻ ∪ ℚ. Then "Inserting the Fourier expansions (6) into (12)": f(z) = Σ_{n>0} T(n)qⁿ (z ∈ ℌ), −Σ_{n<0} T(n)qⁿ (z ∈ ℌ⁻). The exponent is printed as qⁿ (checked at 300 dpi); with (6) and q = e^{2πiz} it must be read as q^{n/24}, as v289 writes it. **Not an erratum to report: an obvious shorthand, and nothing depends on it.**
+   - The Maass form is (7) (p. 662): u(z) = √y Σ_{n∈24ℤ+1} T(n) K₀(2π|n|y/24) e^{2πinx/24}. The sentence: "satisfies u(−1/2z) = \overline{u(z)} as well as the more obvious functional equation u(z + 1) = e^{2πi/24}u(z), whence also u(z/(2z + 1)) = e^{2πi/24}u(z)". It also says that u is an eigenfunction of −y²(∂²/∂x² + ∂²/∂y²) with eigenvalue 1/4, so a Maass wave form on Γ₀(2).
+   - (13) (p. 665), introduced by "Making the needed minor changes in the results given there [12, 13]": f(z) = ∫_z^∞ [u(τ), r_z(τ)] (z ∈ ℌ), −∫_{z̄}^∞ [r_z(τ), u(τ)] (z ∈ ℌ⁻), with r_z(τ) = (ℑ(τ)/((τ − z)(τ̄ − z)))^{1/2} and the Green's form [u, v] = (∂u/∂τ) v dτ + u (∂v/∂τ̄) dτ̄. **No constant is printed in front of either integral.** With u normalised as in (7) the equality can only hold up to a constant factor. v289's factors −2/π and +2/π are the same constant c = −2/π times Zagier's two lines (signs consistent).
+   - (14): (2z + 1) f(z/(2z + 1)) − e^{2πi/24} f(z) = −∫_{−1/2}^∞ [u(τ), r_z(τ)], "for z in either the upper or the lower half-plane, where the integral is taken along any path from −1/2 to ∞ passing to the left of z or z̄". Again no constant.
+   - In Lewis–Zagier I (Q8 below) the corresponding formulas carry "≐", "equality up to a factor depending only on s". So **the constants of Lemma P410 (1) are printed in neither source.** Quoting P410 (1) as "Zagier's (13) with the normalisation made explicit (constant −2/π, our computation)" is accurate. Calling the constants printed would not be.
+3. **x ↦ −1/(2x) for f: not stated and not used.** The only appearance of the involution is the Maass-form law u(−1/2z) = \overline{u(z)} (p. 662). The Proposition, (14) and its proof use only the generators of Γ₀(2) (z + 1 and z/(2z + 1)). No relation between f(−1/(2x)) and \overline{f(x)} appears anywhere in Example 1.
+4. **Values and growth at rationals.**
+   - Values: σ(1) = 2, σ(−1) = −2, σ(ω) = 2ω + 6, σ(±i) = ∓2i − 4 (denominators ≤ 4, p. 663; checked).
+   - Figure 1 (p. 664) plots ℜ f(x) for x ∈ [−1.7, 1.1] with denominator ≤ 100. Figure 2 plots ℜ h and ℑ h.
+   - The only words on size: f "jumps around erratically as x runs through the rational numbers" (p. 663).
+   - The expansion (p. 664) is of σ, not of f or h: "σ(e^{−t}) = −σ*(e^t) = 2 − 2t + 5t² − (55/3)t³ + (1073/12)t⁴ − (32671/60)t⁵ + (286333/72)t⁶ − ⋯", seven terms. It comes with the statement that (8) gives power series in t with coefficients in ℚ[ξ] at q = ξe^{−t}, and that σ(q) = −σ*(q⁻¹) holds in ℚ[ξ][[t]]. Checked from (8) through t⁶ (`psi_star/literature/check_l21_zagier.py`).
+   - **No sentence on the size of f(x) as the denominator grows.**
+5. **Nothing** on the expansion of h at 0 or ∞, on Gevrey or factorial growth, or on L-values from the coefficients of σ(e^{−t}). The L-function appears only on p. 662: L(s) as an Euler product with ε(p), Cohen's Artin L-function = ζ_{ℚ(√(3+√3))}/ζ_{ℚ(√3)} = ζ_{ℚ(√(3+√6))}/ζ_{ℚ(√3)} as printed, and L̂(s) = (24√2/π)^s Γ(s/2)² L(s) with L̂(s) = −L̂(1 − s). But see Q8: Lewis–Zagier I state the general SL(2, ℤ) version of P411's L-value statement.
+
+*Cohen 1988.*
+
+6. **(20) and the sentence after it (p. 421).** (20) is "the radial limit of φ(q) as q → ξ is equal to 4i Im(ξ^{1/24} Σ_{n≥0}(ξ − 1)⋯(ξⁿ − 1))", with φ = q^{1/24}σ + q^{−1/24}σ* (3), giving Corollary 4.3 (the radial limit exists and is purely imaginary).
+   - The sentence: "I do not know whether (20) can be computed explicitly. I believe that it can, using the partial quotients of the continued fraction expansion of a/c, or similar quantities." That is **a remark of belief, not stated as a conjecture or a problem**, and it asks for an *explicit computation* (closed form) of the exact value.
+   - v289 gives an all-orders *asymptotic* along a recursion of the form x ↦ −1/(2x), not an exact evaluation. "Answers a question of Cohen" would overstate it. "In the direction Cohen suggests (continued-fraction-type recursion), for the asymptotics" is accurate.
+   - Remark 4.4 (same page): Corollary 4.3 can be deduced "directly from the knowledge that φ₀ is an automorphic form".
+7. **Theorem 3.1 (p. 415)**, for φ₀(τ) = y^{1/2} Σ_{n∈ℤ, n≠0} T(n) e^{2iπnx/24} K₀(2π|n|y/24) (11):
+   - (i) eigenfunction of Δ = −y²(∂²/∂x² + ∂²/∂y²) with λ = 1/4;
+   - (ii) φ₀(−1/(2τ)) = \overline{φ₀(τ)};
+   - (iii) for γ ∈ Γ₀(2), φ₀(γτ) = v(γ)φ₀(τ) with |v(γ)| = 1, "v is a multiplier system defined uniquely by v((1 1; 0 1)) = v((1 0; 2 1)) = e^{2iπ/24}" ("As in the case of the Dedekind η-function, v can be given explicitly if desired").
+   - Proof of (ii) via the Mellin transform Λ(s + 1/2) and Λ(1 − s) = −Λ(s), Λ(s) = (1152)^{s/2}π^{−s}Γ(s/2)²L(χ_j, s) (Theorem 2.1 (iii), (7), pp. 411–412). So Cohen calls φ₀ "automorphic of weight 0 (with multiplier system)" (p. 415); the level is Γ₀(2), with the involution (ii) as an extra symmetry.
+
+*The others.*
+
+8. **Lewis–Zagier I, Chapter II §2 (pp. 212–213; arXiv 0101270v1 PDF pp. 22–23).**
+   - Green's form {u, v} (2.5) and its complex version [u, v] = v (∂u/∂z) dz + u (∂v/∂z̄) dz̄; both closed for eigenfunctions with the same eigenvalue (Lemma (ii)).
+   - (2.9): ψ₁(ζ) ≐ ∫_0^{i∞} [u, R_ζ^s](z) = f₁(ζ) − ζ^{−2s} f₁(−1/ζ), with f₁(ζ) ≐ ∫_ζ^{i∞} [u, R_ζ^s](z) (ζ ∈ ℋ). In the lower half-plane f₁(ζ) is defined as −∫_{ζ̄}^{i∞}[R_ζ^s, u](z). Text: "term-by-term integration … shows that f₁ is proportional to the function f defined by (1.11)".
+   - Proposition (p. 213): f(ζ) ≐ ∫_ζ^{i∞} ((∂u/∂z) y^s/((z − ζ)^s(z̄ − ζ)^s) dz + (is/2) u(z) y^{s−1}/((z − ζ)^{s−1}(z̄ − ζ)^{s+1}) dz̄), "where the integral can be taken along any path".
+   - **"≐" is defined on p. 207: "the symbol ≐ denotes equality up to a factor depending only on s".** So the constants are deliberately not given.
+   - Holomorphy: f₁ is holomorphic in ℋ (∂f₁/∂ζ̄ = 0 is computed). ψ extends to ℂ′ = ℂ ∖ (−∞, 0] (p. 213, "extends to ℂ′").
+   - **For S10 (b), (d):** p. 195 (intro): "the Taylor coefficients of ψ(z) around z = 0 and z = ∞ are proportional to the values at integral arguments of the Hecke–Maass L-function associated to u". (1.8), p. 197: ψ(z) ∼ C₀* + C₁*z + ⋯ (|z| → 0), ψ(z) ∼ −C₀*z^{−2s} + C₁*z^{−2s−1} − ⋯ (|z| → ∞), in any wedge |arg z| < π − ε. p. 205: "the coefficients C_n* being multiples of the values of the L-series L₀(ρ) and L₁(ρ) at shifted integer arguments". All of this is for Maass cusp forms on SL(2, ℤ) and with constants "≐". **It is the general form of v289 Lemma P411's L-value statement** and should be cited next to it. The Γ₀(2), weight-1 version for σ, with explicit constants, is not there.
+9. **Li–Ngo–Rhoades I, §1 (arXiv 1311.3043v1).**
+   - They quote, without new proof: Cohen's φ₀ with "φ₀(−1/2z) = \overline{φ₀(z)} and φ₀(z + 1) = e^{2πi/24}φ₀(z)" (p. 2; the bar is in the image, not in the text layer); (1.5), (1.6) (the terminating forms); "Cohen observed that for every root of unity q, σ(q⁻¹) = −σ*(q)"; Q_σ = Zagier's (12); and Zagier's two Γ₀(2) laws with h (p. 4).
+   - Their new content for σ is the renormalisation S[σ](q) = −σ*(q) ((1.2), (1.4), "sums of tails", with the ghost G[σ] vanishing to infinite order at roots of unity), and Definition 1.4 of a quantum modular form.
+   - The relation between σ at ζ and σ* at ζ⁻¹ is stated (as Cohen's), in the form σ(q⁻¹) = −σ*(q).
+   - **Nothing on asymptotics at roots of unity and nothing on x ↦ −1/(2x) for σ or Q_σ.** Their Theorem 2.1 for the new example ϕ₀,W has (2) ϕ₀,W(−1/(4z)) = ϕ₀,W(z) (Fricke of level 4), again only for the Maass form.
+
+**For the paper (Fable):**
+- v289's quotations from Zagier (6)–(10), (12) and from Cohen agree with the page images. The σ(ζ) = 2Σ(−1)ⁿ(ζ;ζ)ₙ form is Cohen's rearrangement in the proof of Corollary 4.3 (p. 420) together with Zagier's Lemma (9).
+- Lemma P410 (1) is "Zagier's (13) (after Lewis–Zagier, where it holds up to a constant) with the constant made explicit". P410 (2), the Fricke law for f, is not in any of the four sources.
+- Lemma P411's L-value statement has the general SL(2, ℤ) precedent Lewis–Zagier I (1.8) (p. 197) and p. 205.
+- On Cohen: "a question of Cohen" is acceptable only with the qualification that Cohen asked for an explicit (exact) computation of (20).
 
 ## Done
 
