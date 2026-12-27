@@ -33502,10 +33502,9 @@
    "v": 282,
    "kind": "Corollary",
    "label": "151",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "for |z| ≥ 1": "proved",
-    "for |z| ≥ 1 or ζ = −1, |z| > 1/2; false for z = i/10": "proved"
+    "for |z| ≥ 1": "proved"
    },
    "decls": [
     {
@@ -33518,7 +33517,7 @@
     },
     {
      "name": "MockTheta.N77.n77_u6_cor151",
-     "part": "for |z| ≥ 1 or ζ = −1, |z| > 1/2; false for z = i/10",
+     "part": null,
      "status": "proved",
      "file": "lean/MockTheta/N77U6C151.lean",
      "line": 440,

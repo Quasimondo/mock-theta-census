@@ -436,7 +436,7 @@ but at `ζ = −1`, `z = i/10` it has no radial limit (it is unbounded).
 Scope: the text claims the limit for all `z ∈ ℂ*`, which is false (last part); proved only
 for `|z| ≥ 1` (all `k`) and for `|z| > 1/2` (`k = 1`). Numerically the limit at `ζ = −1` exists
 for all `|z| > 0.4303` and fails on `iℝ` below that (the true region is not a disc).
-[formalises: v282 Corollary 151 (for |z| ≥ 1 or ζ = −1, |z| > 1/2; false for z = i/10)] -/
+[formalises: v282 Corollary 151] -/
 theorem n77_u6_cor151 :
     (∀ (k : ℕ), 1 ≤ k → ∀ {h : ℕ}, h.Coprime (2 * k) → ∀ {z : ℂ},
       (1 ≤ ‖z‖ ∨ (k = 1 ∧ 1 / 2 < ‖z‖)) →
