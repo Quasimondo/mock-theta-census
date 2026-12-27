@@ -1,0 +1,20 @@
+ok   Lemma P392 (1) at z = 1, q: B_0 = f_0 + 2 psi_0 and f_1 + 2 psi_1 from the bilateral definition (exact to q^260)
+ok   Theorem 323 (2): B_0(1) = th3 G(-q) + 2q psi(q^2) H(q^4), B_0(q) = th3 H(-q) + 2 psi(q^2) G(q^4)
+ok   Theorem 324: f_0 + 2psi_0 = (q^2;q^2)/(q;q)^3 sum (10n+1) q^{n(5n+1)/2}, f_1 + 2psi_1 likewise with (10n+3) (exact to q^260, beyond the Sturm bound 144)
+ok   Theorem 324: the two Bajpai bridge identities (exact)
+ok   Theorem 323 (1): U_0(1) = (-q;q) G(-q), U_1(1) = (-q;q) q H(q^4), U_0(q) = (-q;q) G(q^4), U_1(q) = (-q;q) q H(-q)
+ok   Theorem 323 proof: Pair C (a = 1) and Pair D (a = q) are Bailey pairs for n <= 10 (exact)
+ok   Theorem 323 (3): B_0(q^m; q) = P_m B_0(1) + Q_m B_0(q) with the recursion X_{m+2} = q^{-m-1}(X_m + X_{m+1}), -4 <= m <= 6 (exact)
+ok   Lemma P393: the six eta/theta rewritings of W_{1,1}, W_{1,2}, W_{3,1}, W_{3,2}, T_{1,1}, T_{3,1} (exact, offsets included)
+ok   notation: psi_0^*(q) = +q F(-q; q) (docs/formulas.md), so the notation line of v282 ("-q F(-q; q) = psi_0^*") has the wrong sign; B_0(-1) = f_0^* - 2psi_0^* is right with +
+ok   Lemma P392 (1)-(3) at three random (z, q), including |z| small and large: splitting, duality, the three q-difference equations, the theta-U decomposition; the z = -1, -q single sums  max residual 7.1e-38; 1.2e-40, 1.3e-40
+ok   Lemma P393 (1): the 54 invariant cusp orders of the table, measured as slopes of log|(c tau + d)^{-3/2} f(gamma tau)| at Im tau = 10, 20 (all >= 1/40)  max deviation 0.0010; []
+ok   Lemma P393 (2): W, T and R_s transform with nu_s(gamma) = (40c/d) e^{2 pi i s^2 bd/40} for 6 matrices of Gamma_1(20) cap Gamma_0(160) (c up to 480)  max relative error 1.7e-11
+ok   Lemma P393 (1): minimum measured invariant order over all 133 cusps a/c with c <= 20 and five with c = 40, 160: >= 1/40  min 0.0250 at (13, 16, 'T31')
+ok   Lemma P394 step 1: the total variation of phi(v) = -log|1 + e^{(-s+ic)v}| is <= V(eps) (eps from 10 to 89 degrees, numerical)
+ok   Lemma P394 step 2: g_2(u; eps) <= (9/10) u^2 sin(eps) for all u (grid)  max of g_2 - 0.9u^2 s: 0.00e+00
+ok   Lemma P394: |f(w; e^{2 pi i x})| <= e^{V(eps)}(1 + sqrt5/(2 sqrt(|x| sin eps))) on 90 sample points (ratio well below 1)  max ratio 0.1370
+ok   Theorem 325 (2): r_g(1/2, 17) = 0.008729, r_g(1, 10) = pi^2/60 sin 10 = 0.028564, critical angle 17.1453; r_g concave in a and > 0 on [1/2, 1) x [10, 17] (grid min 0.00873)
+ok   Theorem 325 (1): B(e^{2 pi i a}; e^{2 pi i x}) = T_grow(1 + O(|x|)) on four rays (|x| = 0.02, 0.01, 0.005; relative errors)  a=0.50, 12 deg: 0.0324 0.0160 0.0080; a=0.70, 15 deg: 0.0245 0.0122 0.0061; a=0.90, 10 deg: 0.0231 0.0116 0.0058; a=0.25, 168 deg: 0.0238 0.0119 0.0060
+ok   Corollary 151: radial limits of f(z; q) - B_0(z; q) at zeta = e(1/4), e(1/6), e(3/8), -1 for |z| >= 1 and z = 0.6 at zeta = -1 (errors at r = 0.99, 0.999, 0.9999); at zeta = -1, z = i/10 the difference grows (6.2e+09, 8.8e+97, inf)  zeta = e(1/4), z = (-0.685 + 0.729j): 2.0e-01 2.1e-02 2.1e-03; zeta = e(1/6), z = (-0.685 + 0.729j): 5.5e-01 8.5e-02 8.9e-03; zeta = e(1/4), z = 1.7: 4.8e-02 5.2e-03 5.2e-04; zeta = e(3/8), z = (0.3 + 1.2j): 2.2e-01 2.7e-02 2.8e-03; zeta = e(1/2), z = 0.6: 1.4e-01 1.6e-02 1.6e-03
+all pass

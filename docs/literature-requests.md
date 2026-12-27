@@ -1094,6 +1094,19 @@ If a formula disagrees with ours, do not change our document: say so here and in
 - **What depends on it.** (i): whether the citation of Lovejoy in the v187 note may stand without the proviso 'text layer only'. (ii): the sentence 'no answer to Cohen's question was found' in the same note.
 - **If [BDc] cannot be had:** say so and stop; part (i) is independent of it.
 
+### L18 — (27 Dec 2026, Opus; from the check of v282). Are the unary-theta closed forms of f₀ + 2ψ₀ and f₁ + 2ψ₁ in the literature?
+
+Our statement: `docs/addendum-v282.md` Theorem 324, proved there and in Lean (`n77_u4_thm324`):
+f₀(q) + 2ψ₀(q) = (q²; q²)_∞/(q; q)_∞³ · Σ_{n∈ℤ} (10n + 1) q^{n(5n+1)/2} and f₁(q) + 2ψ₁(q) = (q²; q²)_∞/(q; q)_∞³ · Σ_{n∈ℤ} (10n + 3) q^{n(5n+3)/2}.
+v282 §0 says that neither Watson (1937), nor Bajpai–Kimport–Liang–Ma–Ricci (2015), nor Wheeler (2023) records them. It compares only Ramanujan's Lost Notebook Part I, (1.3.1)–(1.3.2), which have the alternating-sign sums Σ(−1)ⁿ(10n + s)q^{n(5n+s)/2}.
+
+Questions:
+1. Do these two identities, or the equivalent weight-3/2 statements (q^{−1/60}·η(τ)³/η(2τ)·(f₀ + 2ψ₀) = Σ(10n + 1)q^{(10n+1)²/40}, and the same with 3), appear in Andrews–Berndt, *Ramanujan's Lost Notebook* Part II (the chapters on the fifth-order functions) or Part V? Give the entry and the page.
+2. Do they appear in Andrews–Garvan, *Ramanujan's "lost" notebook IV: stacks and alternating parity in partitions* or *VI: the mock theta conjectures*, in Hickerson's *A proof of the mock theta conjectures* (Invent. Math. 94, 1988), or in Gordon–McIntosh's survey *A survey of classical mock theta functions*? Give the place.
+3. Lost Notebook Part I, (1.3.1)–(1.3.2) (page images): is the comparison in v282 §0 accurate, i.e. are those the alternating-sign sums with (10n + s), s = 1, 3, expressed through the Rogers–Ramanujan continued fraction?
+
+What depends on it: the novelty statement in v282 §0 item "Unary-theta closed forms" and summary item 3. If either form is printed, §0 gets the reference and the claim of novelty is withdrawn; otherwise it stays, with this request cited.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
