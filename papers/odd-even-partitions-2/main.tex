@@ -37,7 +37,7 @@
 \title[Odd-even partitions, II]{The number of odd-even partitions, II: the two series cut at $\sqrt n/2$ terms, and the fourth roots of unity}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 28 December 2026 (in work: Sections 2--9 written, not proofread)}
+\date{DRAFT, 28 December 2026 (in work: Sections 2--13 written, not proofread)}
 \subjclass[2020]{Primary 11P82; Secondary 05A17, 33D15, 41A60, 40G10}
 
 \begin{document}
@@ -412,41 +412,352 @@ For $0\le i\le j$: $\Gamma(i+\frac12)\le2\,\Gamma(j+\frac12)$ (the smallest valu
 Numerically $(|a_j|/j!)^{1/j}$ approaches $5/(2\pi^2)=0.2533$ from below ($0.2058$, $0.2244$, $0.2321$, $0.2364$ at $j=20,40,60,80$): the true radius of $\sum\mathfrak b_j\varsigma^j$ should be $2\pi^2/5=3.948$, and $\rho_1$ is about half of it. Any $\rho_1>\gamma_0$ makes the next section work; the value $1.95$ decides how many terms may be kept.
 \end{remark}
 
-\section{The series at $q=1$, cut at $J$ terms}\label{sec:cut1}
+\section{Cutting a Laplace integral, and the series at $q=1$}\label{sec:cut1}
+
+The step from a Laplace integral of a function with a known radius to a bound for the cut series is the same at $q=1$ and at $q=-1$, on the real axis and on a tilted ray. We state it once.
+
+\begin{lemma}\label{lem:cut}
+Let $0<\gamma<\rho$, $K>0$, and $\mathfrak b(\varsigma)=\sum_{j\ge0}\mathfrak b_j\varsigma^j$ with $|\mathfrak b_j|\le K\rho^{-j}$. Let $\re\tau>0$ and $|\omega|<\frac\pi2$ with $\varkappa':=\re(e^{i\omega}/\tau)>0$, and for $J\ge1$
+\[
+\mathfrak M_J(\varkappa')=\max\bigl\{\Gamma(j+\tfrac12)\,(\rho\varkappa')^{-j}:\ j\ \text{real},\ \min(J,0.9\,\gamma\varkappa')\le j\le J\bigr\}.
+\]
+\textup{(a)} For every $J\ge1$:
+\[
+\Bigl|\int_0^{\gamma e^{i\omega}}e^{-\varsigma/\tau}\varsigma^{-1/2}\mathfrak b(\varsigma)\,d\varsigma-\sum_{j<J}\mathfrak b_j\Gamma(j+\tfrac12)\tau^{j+1/2}\Bigr|\le\frac K{1-\gamma/\rho}\Bigl[\frac{10\,e^{-\gamma\varkappa'}}{\gamma^{1/2}\varkappa'}+\frac{2J\,\mathfrak M_J(\varkappa')}{\varkappa'^{1/2}}\Bigr].
+\]
+\textup{(b)} Let $c_i=(2\pi)^{-1/2}\mathfrak b_i\Gamma(i+\frac12)$ and $\sum_ja^\circ_j\tau^j=e^{\tau/8}\sum_ic_i\tau^i$ as formal series. Then $|a^\circ_j|\le K\,e^{\rho/8}\,j!\,\rho^{-j}$, and for every $J\ge1$ and $|\tau|\le1$:
+\[
+\Bigl|e^{\tau/8}\sum_{i<J}c_i\tau^i-\sum_{j<J}a^\circ_j\tau^j\Bigr|\le K\,e^{(1+\rho)/8}\,J!\,(|\tau|/\rho)^J\le C\,K\,e^{(1+\rho)/8}\,J\,\mathfrak M_J(\varkappa'),
+\]
+with an absolute constant $C$.
+\end{lemma}
+
+For $\omega=0$, $\varkappa'=\varkappa$; for $\omega=\arg\tau$, $\varkappa'=1/|\tau|$. For fixed $J$ and small $\tau$ the maximum is at $j=J$, and $\mathfrak M_J=\Gamma(J+\frac12)(\rho\varkappa')^{-J}$. For $J$ of the order $\varkappa'$ and below $\rho\varkappa'$, Stirling's formula makes $\mathfrak M_J$ exponentially small in $\varkappa'$.
+
+\begin{proof}
+(a) On the ray $\varsigma=re^{i\omega}$: $|e^{-\varsigma/\tau}|=e^{-r\varkappa'}$, and $\int_0^{\infty e^{i\omega}}e^{-\varsigma/\tau}\varsigma^{j-1/2}d\varsigma=\Gamma(j+\frac12)\tau^{j+1/2}$. So the difference is
+\[
+\int_0^{\gamma e^{i\omega}}e^{-\varsigma/\tau}\varsigma^{-1/2}\Bigl(\mathfrak b(\varsigma)-\sum_{j<J}\mathfrak b_j\varsigma^j\Bigr)d\varsigma-\sum_{j<J}\mathfrak b_j\int_{\gamma e^{i\omega}}^{\infty e^{i\omega}}e^{-\varsigma/\tau}\varsigma^{j-1/2}\,d\varsigma .
+\]
+\emph{First term.} For $|\varsigma|\le\gamma$: $|\mathfrak b(\varsigma)-\sum_{j<J}\mathfrak b_j\varsigma^j|\le K(|\varsigma|/\rho)^J/(1-\gamma/\rho)$, so the term is at most $K(1-\gamma/\rho)^{-1}\rho^{-J}\Gamma(J+\frac12)\varkappa'^{-J-1/2}$, which is $K(1-\gamma/\rho)^{-1}\varkappa'^{-1/2}$ times the value $j=J$ in $\mathfrak M_J$.
+
+\emph{Second term.} Always $\int_\gamma^\infty e^{-r\varkappa'}r^{j-1/2}dr\le\Gamma(j+\frac12)\varkappa'^{-j-1/2}$. If $j-\frac12\le0.9\gamma\varkappa'$: $r^{j-1/2}\le\gamma^{j-1/2}e^{(j-1/2)(r-\gamma)/\gamma}$ for $r\ge\gamma$ (concavity of the logarithm; for $j=0$ simply $r^{-1/2}\le\gamma^{-1/2}$), so the integral is at most $\gamma^{j-1/2}e^{-\gamma\varkappa'}/(\varkappa'-(j-\frac12)/\gamma)\le10\,\gamma^{j-1/2}e^{-\gamma\varkappa'}/\varkappa'$; with $|\mathfrak b_j|\le K\rho^{-j}$ and $\sum_j(\gamma/\rho)^j=(1-\gamma/\rho)^{-1}$ these terms give the first term of the bound. The other terms have $0.9\gamma\varkappa'<j<J$; each is at most $K\varkappa'^{-1/2}\mathfrak M_J(\varkappa')$, and there are fewer than $J$.
+
+(b) $|c_i|\le K\,i!\,\rho^{-i}$, as $\Gamma(i+\frac12)\le\sqrt{2\pi}\,i!$. So $|a^\circ_j|=|\sum_{i+m=j}c_i/(8^mm!)|\le K\,j!\,\rho^{-j}\sum_m(\rho/8)^m/m!$. The difference is $\sum_{i<J}c_i\tau^i\sum_{m\ge J-i}(\tau/8)^m/m!$, at most
+\[
+\sum_{i<J}K\,i!\,\rho^{-i}|\tau|^i\,\frac{(|\tau|/8)^{J-i}e^{|\tau|/8}}{(J-i)!}\le K\,e^{|\tau|/8}\,J!\,\Bigl(\frac{|\tau|}\rho\Bigr)^J\sum_m\frac{(\rho/8)^m}{m!}.
+\]
+Finally $|\tau|\varkappa'=\cos(\arg\tau-\omega)\le1$ and $J!\le C\,J^{1/2}\Gamma(J+\frac12)$.
+\end{proof}
 
 \begin{proposition}\label{prop:cut1}
 For every $\Lambda>0$ there are $t_0,C>0$ such that for $\tau=t(1+i\sigma)$ with $0<t\le t_0$, $|\sigma|\le\Lambda$, and every $J\ge1$:
 \[
 \Bigl|g_1(\tau)-(2/\sqrt5)^{1/2}\,e^{A_0/\tau}\sum_{j<J}a_j\tau^j\Bigr|\le C\,t^{-1/2}\,e^{0.032/t}+C\,e^{A_0\varkappa}\,J\,\mathfrak M_J(\varkappa),
 \]
+with $\mathfrak M_J$ of Lemma \ref{lem:cut} for $\rho=\rho_1=1.95$ and $\gamma=\gamma_0=A_0$.
+\end{proposition}
+
+For fixed $J$ this is the remainder $O(|\tau|^J)$ of \cite[Proposition 7.1 (c)]{I}, now for every $\sigma$.
+
+\begin{proof}
+Let $D_J$ be the difference in Lemma \ref{lem:cut} (a) for the function $\mathfrak b$ of \eqref{eq:b}, with $\omega=0$, $\gamma=\gamma_0$, $\rho=\rho_1$ (Theorem \ref{thm:radius} (a)); $(1-\gamma_0/\rho_1)^{-1}<1.34$. By Proposition \ref{prop:laplace1} with $\gamma=\gamma_0$:
 \[
-\mathfrak M_J(\varkappa)=\max\bigl\{\Gamma(j+\tfrac12)\,(\rho_1\varkappa)^{-j}:\ j\ \text{real},\ \min(J,0.9\,\gamma_0\varkappa)\le j\le J\bigr\}.
+g_1(\tau)=\frac{e^{\tau/8}e^{A_0/\tau}}{\sqrt{2\pi}}\sum_{j<J}\mathfrak b_j\Gamma(j+\tfrac12)\tau^j+\frac{e^{\tau/8}e^{A_0/\tau}}{\sqrt{2\pi\tau}}\,(D_J+\varepsilon_1)+\varepsilon_2 .
+\]
+By Lemma \ref{lem:bfun} (b), the series $a^\circ$ of Lemma \ref{lem:cut} (b) is $(2/\sqrt5)^{1/2}\sum a_j\tau^j$; so the first term differs from $(2/\sqrt5)^{1/2}e^{A_0/\tau}\sum_{j<J}a_j\tau^j$ by at most $C\,e^{A_0\varkappa}J\,\mathfrak M_J(\varkappa)$. Further $|(2\pi\tau)^{-1/2}e^{\tau/8}e^{A_0/\tau}|\le C|\tau|^{-1/2}e^{A_0\varkappa}$, and $|\tau|\varkappa=(1+\sigma^2)^{-1/2}\ge(1+\Lambda^2)^{-1/2}$, so $|\tau|^{-1/2}\varkappa^{-1/2}\le C$ and $|\tau|^{-1/2}\varkappa^{-1}\le Ct^{1/2}$. As $\gamma_0=A_0$, the terms with $e^{A_0\varkappa}e^{-\gamma_0\varkappa}=1$ (from $D_J$ and from $\varepsilon_1$) are at most $Ct^{-1/2}$, which is below the bound for $\varepsilon_2$.
+\end{proof}
+
+\section{The function near $q=-1$: the wider sector, and the side where it is small}\label{sec:minus1}
+
+Near $q=-1$ the function is $\Oc(-e^{-\tau})=\frac12(1+i)g_i(\tau)+\frac12(1-i)g_{-i}(\tau)$ \cite[Section 2]{I}, and $g_{-i}(\tau)=\overline{g_i(\bar\tau)}$. We use the notation of \cite{I} for $c=i$:
+\[
+\Phi_i(u)=-\frac{u^2}2+\frac12\mathrm{Li}_2(i\,e^{iu}),\qquad x_0=-\frac\pi6,\qquad A_1=\frac{iV}2=\Phi_i(x_0),\qquad f=A_1-\Phi_i,
+\]
+and write $\hat u=u+\frac\pi2$, so that $i\,e^{iu}=e^{i\hat u}$; $A_i(u)=e^{iu/2}(1-e^{i\hat u})^{-1/2}$. In the variable $\hat u$ on the strip $\mathbb S$ this is a setting of Section \ref{sec:universal}, with the critical point $\hat u^*=\frac\pi3$, $y^*=e^{2\pi i/3}$, $\beta=f''(x_0)=\frac{\sqrt3}2e^{i\pi/6}$. For real $x$ \cite[Lemma 5.1 (a)]{I}:
+\begin{equation}\label{eq:freal}
+\re f(x)\ge\tfrac38(x-x_0)^2\ \text{ with equality for }-\tfrac\pi2\le x\le\tfrac{3\pi}2,\qquad\im f(x)=\tfrac12\bigl(V-\mathrm{Cl}_2(\hat x)\bigr)\ge0 .
+\end{equation}
+For $\tau=t(1+i\sigma)$ we write $\omega=\arg\tau=\arctan\sigma$; $|e^{A_1/\tau}|=\exp\bigl(\frac{V\sigma}{2t(1+\sigma^2)}\bigr)=\exp\bigl(\frac V{2t}\sin\omega\cos\omega\bigr)$.
+
+\begin{lemma}[the wider sector]\label{lem:wider}
+Let $\Lambda\ge\lambda$ and $\mathcal S_\Lambda=\{t(1+i\sigma):t>0,\ |\sigma|\le\Lambda\}$. With constants that depend on $\Lambda$:
+\begin{itemize}
+\item[(a)] \cite[Lemma 3.1 (b), (c)]{I} hold for $\tau\in\mathcal S_\Lambda$;
+\item[(b)] for $\tau\in\mathcal S_\Lambda$ and $u$ on the line $\im u=t/2$, with $x=\re u$, the integrand $\mathfrak i_c(u)=e^{iu/2}e^{-u^2/(2\tau)}/(c\,e^{iu};Q)_\infty$ of \eqref{eq:int} satisfies $|\mathfrak i_c(u)|\le C\,t^{-C}\exp\bigl(\re(\Phi_c(x)/\tau)+\Lambda|x|\bigr)$, where $\Phi_c(x)=-\frac{x^2}2+\frac12\mathrm{Li}_2(c\,e^{ix})$;
+\item[(c)] \cite[Proposition 7.1 (a)]{I} holds for $0\le\sigma\le\Lambda$: for every $J\ge1$, $g_i(\tau)=e^{A_1/\tau}(2/\sqrt3)^{1/2}(\sum_{j<J}b_j\tau^j+\varepsilon)$ with $|\varepsilon|\le C|\tau|^J$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+The proofs in \cite{I} use of the sector $\mathcal S$ only that it is a closed sector inside the right half-plane. In \cite[Lemma 3.1]{I}: the functions $r_K$ and $\rho_1$ are analytic in the closed sector $|\arg y|\le\arctan\Lambda$ with the same bounds (their poles are on the imaginary axis), and $\re y\ge|y|(1+\Lambda^2)^{-1/2}$, $t/|\tau|\ge(1+\Lambda^2)^{-1/2}$ take the place of the constant $\frac14$. (b) is the pointwise form of the bound that leads to \cite[(7.3)]{I}, where $|t\sigma/\tau|\le\Lambda$ now. In the proof of \cite[Proposition 7.1 (a)]{I}, $1+\sigma^2\le1+\Lambda^2$ takes the place of $1+\sigma^2\le16$: on the interval $I$, $\re((\Phi_i(x_0+v)-A_1)/\tau)\le-\frac38v^2/((1+\Lambda^2)t)$, and the segments and the rest of the line get the same constant in their exponents.
+\end{proof}
+
+\begin{lemma}\label{lem:small}
+For all real $u$ and all $s\ge0$: $\ \re\Phi_i(u)-s\,\im\Phi_i(u)\le0.035\,(1+s^2)$.
+\end{lemma}
+
+In \cite[Lemma 5.1 (b)]{I} the constant was $V/8=0.127$, for $s\le\lambda$.
+
+\begin{proof}
+$\im\Phi_i(u)=\frac12\mathrm{Cl}_2(\hat u)$ and $\re\Phi_i(u)\le-\frac38(\hat u-\frac\pi3)^2\le0$, with equality for $0\le\hat u\le2\pi$ \eqref{eq:freal}. If $\mathrm{Cl}_2(\hat u)\ge0$ the left side is at most $0$. Otherwise $\hat u=2\pi j-y$ with an integer $j$ and $0<y<\pi$, and the left side is $\re\Phi_i(u)+\frac s2\mathrm{Cl}_2(y)$.
+
+\emph{$j=0$.} $\re\mathrm{Li}_2(e^{i\hat u})=\frac{\pi^2}6-\frac{y(2\pi-y)}4$, so $\re\Phi_i(u)=-\frac12(y+\frac\pi2)^2+\frac{\pi^2}{12}-\frac{y(2\pi-y)}8=-\frac38y^2-\frac{3\pi}4y-\frac{\pi^2}{24}$, and the left side is at most $-\frac{\pi^2}{24}+\max_{0<y<\pi}[\frac s2\mathrm{Cl}_2(y)-\frac{3\pi}4y]$. $\mathrm{Cl}_2$ is concave on $(0,\pi)$, so the maximum is at the point $y^\circ$ with $2\sin(y^\circ/2)=e^{-3\pi/(2s)}$, and it equals $\frac s2\int_0^{y^\circ}\log\frac{\sin(y^\circ/2)}{\sin(x/2)}dx\le\frac s2\int_0^{y^\circ}\log\frac{y^\circ}x\,dx=\frac s2y^\circ\le\frac\pi6\,s\,e^{-3\pi/(2s)}$ ($\sin(x/2)/x$ decreases; $\arcsin x\le\frac\pi3x$ on $[0,\frac12]$). So it suffices that $\ell(s)\,s\le0.035s^2+0.4462$, where $\ell(s)=\frac\pi6e^{-3\pi/(2s)}$ is increasing and $0.4462<0.035+\frac{\pi^2}{24}$. For $s\le6.3$: $\ell(s)\le0.5236\,e^{-0.748}<0.2479$, and $0.035s^2+0.4462\ge2(0.035\cdot0.4462)^{1/2}s>0.2499\,s$. For $s\ge6.3$ it suffices that $\ell(s)\le r(s)=0.035s+0.4462/s$, which is increasing there; on $[6.3,7.5]$, $[7.5,9.5]$, $[9.5,12.5]$, $[12.5,15]$ the value of $\ell$ at the right end is below $0.2794$, $0.3189$, $0.3592$, $0.3825$, and $r$ at the left end is above $0.2913$, $0.3219$, $0.3794$, $0.4731$. For $s\ge15$: $\ell(s)\le0.5236\le0.035\cdot15$.
+
+\emph{$j=1$.} Here $\hat u=2\pi-y\in(\pi,2\pi)$ and $\re\Phi_i(u)=-\frac38(\frac{5\pi}3-y)^2$. ($\alpha$) With $\mathrm{Cl}_2(y)\le V$ and $\frac{5\pi}3-y\ge\frac{2\pi}3$ the left side is at most $\frac{sV}2-\frac{\pi^2}6$. ($\beta$) $\mathrm{Cl}_2$ is concave with $\mathrm{Cl}_2(\pi)=0$, $\mathrm{Cl}_2'(\pi)=-\log2$, so $\mathrm{Cl}_2(y)\le(\pi-y)\log2$; with $z=\pi-y$ the left side is at most $-\frac38(\frac{2\pi}3+z)^2+\frac{s\log2}2z\le-\frac{\pi^2}6+\frac23(\frac{s\log2}2-\frac\pi2)_+^2$. For $s\le10$, ($\beta$) gives at most $-\frac{\pi^2}6$ for $s\le\pi/\log2=4.53$, and beyond at most its value $0.749$ at $s=10$, while $0.035(1+s^2)\ge0.753$ for $s\ge4.53$. For $s\ge10$, ($\alpha$): $0.035s^2-\frac V2s+0.035+\frac{\pi^2}6\ge0$ for $s\ge9.39$.
+
+\emph{$j\ne0,1$.} Then $|\hat u-\frac\pi3|\ge\frac{7\pi}3$, $\re\Phi_i(u)<-20.1$, and $\frac{sV}2-20.1\le0.035(1+s^2)$ for all $s$ (the discriminant is negative).
+\end{proof}
+
+\begin{corollary}\label{cor:small}
+For every $\Lambda\ge\lambda$ there are $t_0,C$ such that for $0<t\le t_0$ and $-\Lambda\le\sigma\le0$: $\ |g_i(\tau)|\le C\,t^{-C}e^{0.035/t}$.
+\end{corollary}
+
+\begin{proof}
+By Lemma \ref{lem:wider} (b), $|g_i(\tau)|\le Ct^{-C}\int_\R\exp(\re(\Phi_i(x)/\tau)+\Lambda|x|)dx$, and $t\,\re(\Phi_i(x)/\tau)=(\re\Phi_i-s\,\im\Phi_i)/(1+s^2)$ with $s=-\sigma\ge0$. This is at most $0.035$ by Lemma \ref{lem:small}; for $|x|\ge8+2\Lambda$, by \eqref{eq:freal}, $\re\Phi_i-s\,\im\Phi_i\le-\frac38(x-x_0)^2+\frac{\Lambda V}2\le-\frac{x^2}8$.
+\end{proof}
+
+\section{The Borel function at $q=-1$, and the Laplace form on the real axis}\label{sec:borelminus}
+
+Constants of this section and the next:
+\begin{gather*}
+G_i=\{u:\ -1.42<\re u<0.55,\ -1.1<\im u<1.0\},\\
+\rho_G=0.3855,\qquad R=0.385,\qquad s_1=0.4,\qquad\gamma_1=0.2 .
+\end{gather*}
+
+\begin{lemma}[computer-assisted]\label{lem:Gi}
+\textup{(a)} $f$ is analytic on a neighbourhood of the closure of $G_i$, $|f'|\le6$ there, $|f|>\rho_G$ on the boundary of $G_i$, and $x_0$ is the only zero of $f$ in $G_i$, a double zero.
+
+\textup{(b)} There is an analytic $\mathsf s$ on $G_i$ with $\mathsf s^2/2=f$, $\mathsf s(x_0)=0$, $\mathsf s'(x_0)=(\frac{\sqrt3}2)^{1/2}e^{i\pi/12}$; it maps a subdomain of $G_i$ one-to-one onto the disc $|\mathsf s|^2/2<\rho_G$; the inverse $u(\mathsf s)$ is analytic there with values in $G_i$, and $\Phi_i(u(\mathsf s))=A_1-\mathsf s^2/2$. Every $u\in G_i$ with $|f(u)|<\rho_G$ is $u(\mathsf s(u))$.
+
+\textup{(c)} $\re\hat u\ge0.1507$ on the closure of $G_i$. Hence $E_i(u,s):=E(\hat u,s)$ is analytic and bounded on a neighbourhood of $\overline{G_i}\times\{|s|\le s_1\}$.
+
+\textup{(d)} The function $\mathfrak b_i=\mathfrak b^*$ of Section \ref{sec:universal} for this setting, formed with $u(\mathsf s)$ of \textup{(b)}, is analytic and bounded on $|\varsigma|\le R$; so $\mathfrak b_i(\varsigma)=\sum_j\mathfrak b_{i,j}\varsigma^j$ with $|\mathfrak b_{i,j}|\le K\,R^{-j}$. Further $\mathfrak b_i(0)\,\Gamma(\frac12)(2\pi)^{-1/2}=(2/\sqrt3)^{1/2}$.
+\end{lemma}
+
+\begin{proof}
+(a) On $\overline{G_i}$: $0.1507\le\re\hat u\le2.1208$ and $|\im\hat u|\le1.1$, inside $\mathbb S$. $f'=u+\frac i2\log(1-e^{i\hat u})$ and $1-e^{i\hat u}=-2i\sin(\hat u/2)e^{i\hat u/2}$. On $\overline{G_i}$: $|e^{i\hat u/2}|\in[e^{-0.5},e^{0.55}]$ and $|\sin\frac{\hat u}2|^2=\sin^2\frac{\re\hat u}2+\sinh^2\frac{\im\hat u}2\in[\sin^2(0.0753),\ \sin^2(1.0604)+\sinh^2(0.55)]$, so $0.091\le|1-e^{i\hat u}|\le3.7$; the imaginary part of the logarithm is $-\frac\pi2+\arg\sin\frac{\hat u}2+\frac{\re\hat u}2$ with $|\arg\sin\frac{\hat u}2|<\frac\pi2$, so it lies in $(-\pi,1.07)$. Hence $|\log(1-e^{i\hat u})|\le(2.4^2+\pi^2)^{1/2}<4$ and $|f'|\le(1.42^2+1.1^2)^{1/2}+2<6$. The program \texttt{oe2\_geometry.py} (part B1) evaluates $f$ in ball arithmetic at the $40\,700$ points of spacing $2\cdot10^{-4}$ on the boundary: the smallest $|f|$ is $0.3866$, so $|f|\ge0.3866-6\cdot10^{-4}>\rho_G$ on the boundary; and the sum of the principal arguments of the quotients of consecutive values is $2\cdot2\pi$. As in Lemma \ref{lem:conjugate} (a), $f$ has exactly two zeros in $G_i$; $f(x_0)=f'(x_0)=0$, $f''(x_0)\ne0$.
+
+(b) As Lemma \ref{lem:conjugate} (b). For the last sentence: $\mathsf s(u)$ lies in the disc, and $u(\mathsf s(u))$ and $u$ are two points of $G_i$ with the same value of $\mathsf s$, which is taken once.
+
+(c) $\re\hat u\ge\frac\pi2-1.42=0.150796$. For $u\in\overline{G_i}$ the nearest point of $2\pi\Z$ to $\hat u$ is $0$, so $\pi\,\mathrm{dist}(\hat u,2\pi\Z)\ge0.4734>s_1$, and $(\hat u,s)\in\Omega$ for $|s|\le s_1$, with a margin; Lemma \ref{lem:E} (a).
+
+(d) For $|\varsigma|\le R$ and $0\le\vartheta\le1$: $|\vartheta\varsigma|\le R<\rho_G$, so $u(\pm(2\vartheta\varsigma)^{1/2})$ lies in a compact subset of $G_i$, and $|(1-\vartheta)\varsigma|\le R<s_1$; so the integrand in the definition of $\mathfrak b^*$ is analytic in $\varsigma$ and bounded, by (c). $\mathfrak b_i(0)=\sqrt2A_i(x_0)u'(0)$ with $A_i(x_0)=e^{-i\pi/12}(1-e^{i\pi/3})^{-1/2}=e^{i\pi/12}$ and $u'(0)=(2/\sqrt3)^{1/2}e^{-i\pi/12}$.
+\end{proof}
+
+\begin{lemma}[computer-assisted]\label{lem:realaxis}
+\textup{(a)} On $(-\frac\pi2,\frac{7\pi}6)$ the real and the imaginary part of $f(x)$ are non-negative, and each increases strictly with $|x-x_0|$.
+
+\textup{(b)} There are exactly two real points $x^-<x_0<x^+$ in $(-\frac\pi2,\frac{7\pi}6)$ with $|f(x^\pm)|=\gamma_1$: $x^-=-1.170830807\dots$, $x^+=0.172992335\dots$; both lie in $G_i$. With $2\alpha^\pm=\arg f(x^\pm)$: $2\alpha^-=0.66737\dots$, $2\alpha^+=0.42794\dots$, and $\mathsf s(x^+)=\mathsf s_1e^{i\alpha^+}$, $\mathsf s(x^-)=-\mathsf s_1e^{i\alpha^-}$, $\mathsf s_1=(2\gamma_1)^{1/2}$. Further $\delta:=x_0-x^-=0.64723\dots<x^+-x_0$ and
+\[
+\kappa_0:=\tfrac38\delta^2=\gamma_1\cos(2\alpha^-)=0.15709\dots .
+\]
+\textup{(c)} For $\mathsf s=\pm\mathsf s_1e^{i\alpha}$ with $0\le\alpha\le\alpha^\pm$, and $0\le\sigma\le\lambda$: $\ \re((\Phi_i(u(\mathsf s))-A_1)/\tau)\le-\kappa_0\varkappa$.
+
+\textup{(d)} For real $x$ outside $(x^-,x^+)$ and $0\le\sigma\le\lambda$: $\ \re(\Phi_i(x)/\tau)\le\re(A_1/\tau)-\kappa_0\varkappa$.
+\end{lemma}
+
+\begin{proof}
+(a) \eqref{eq:freal}; $\mathrm{Cl}_2'(x)=-\log(2\sin\frac x2)$ is positive on $(0,\frac\pi3)$ and negative on $(\frac\pi3,\frac{5\pi}3)$, so $\mathrm{Cl}_2$ has its maximum $V$ at $\frac\pi3$ and $V-\mathrm{Cl}_2(\hat x)$ increases with $|\hat x-\frac\pi3|$ on $(0,\frac{5\pi}3)$.
+
+(b) By (a), $|f(x)|$ increases strictly with $|x-x_0|$ from $0$, and $f(x)$ lies in the closed first quadrant. The program (part C2) brackets each of the two points in an interval of the length $10^{-12}$ by bisection, with the comparisons $|f|\lessgtr\gamma_1$ certified in ball arithmetic, and encloses the arguments. The real part of $f(x^-)$ is $\frac38\delta^2$ and equals $\gamma_1\cos(2\alpha^-)$. The signs: $\mathsf s(x)^2=2f(x)$ has its argument in $[0,\frac\pi2]$, $\mathsf s(x)$ is continuous without zero on each side of $x_0$, and near $x_0$ it is $(x-x_0)(\frac{\sqrt3}2)^{1/2}e^{i\pi/12}(1+o(1))$.
+
+(c) $\Phi_i-A_1=-\gamma_1e^{2i\alpha}$ and $1/\tau=e^{-i\omega}\cos\omega/t$ with $0\le\omega<\frac\pi2$; so the left side is $-\gamma_1\cos(2\alpha-\omega)\cos\omega/t=-\gamma_1\varkappa\cos(2\alpha-\omega)/\cos\omega$. If $2\alpha\le2\omega$, then $|2\alpha-\omega|\le\omega$ and the quotient is at least $1\ge\cos(2\alpha^-)$. Otherwise $0\le\omega<\alpha$ and $0<2\alpha-\omega\le2\alpha\le2\alpha^-<\frac\pi2$ ($\alpha^+<\alpha^-$), so the quotient is at least $\cos(2\alpha^-)$.
+
+(d) $t\,\re(\Phi_i(x)/\tau)=(\re\Phi_i+\sigma\,\im\Phi_i)/(1+\sigma^2)$; by \eqref{eq:freal}, $\re\Phi_i(x)\le-\frac38\delta^2$ outside $(x^-,x^+)$ and $\im\Phi_i(x)\le\frac V2$ for all real $x$, and $\sigma\ge0$; $\re(A_1/\tau)=\frac{V\sigma}{2t(1+\sigma^2)}$.
+\end{proof}
+
+\begin{proposition}[the Laplace form on the real axis]\label{prop:laplacei}
+There are $t_0,C$ such that for $0<t\le t_0$ and $0\le\sigma\le\lambda$:
+\[
+g_i(\tau)=\frac{e^{\tau/8}\,e^{A_1/\tau}}{\sqrt{2\pi\tau}}\Bigl[\int_0^{\gamma_1}e^{-\varsigma/\tau}\,\varsigma^{-1/2}\,\mathfrak b_i(\varsigma)\,d\varsigma+\varepsilon\Bigr],\qquad|\varepsilon|\le C\,t^{-C}e^{-\kappa_0\varkappa}.
 \]
 \end{proposition}
 
-For fixed $J$ and small $t$ the maximum is at $j=J$ and this is the remainder $O(|\tau|^J)$ of \cite[Proposition 7.1 (c)]{I}, now for every $\sigma$. For $J$ of the order $\varkappa$ and below $\rho_1\varkappa$, Stirling's formula makes $\mathfrak M_J$ exponentially small in $\varkappa$.
+\begin{proof}
+By \eqref{eq:int}, $g_i(\tau)=(2\pi\tau)^{-1/2}e^{\tau/8}\int\mathfrak i(u)\,du$ over the line $\im u=t/2$, with $\mathfrak i=\mathfrak i_i$ of Lemma \ref{lem:wider} (b), $z=e^{i\hat u}$.
+
+\emph{The integrand on the line, inside $G_i$.} There $|z|=e^{-t/2}$. By Lemma \ref{lem:borel} (b), $\log(1/(z;Q)_\infty)=\frac{\mathrm{Li}_2(z)}{2\tau}-\frac12\log(1-z)+\int_0^{s_1}e^{-s/\tau}\hat\rho(\hat u,s)ds+\eta_2$, and by Lemma \ref{lem:borel} (a), $|\eta_2|\le\int_{s_1}^\infty e^{-s\varkappa}\frac{ds}{2t}\le e^{-s_1\varkappa}/(2t\varkappa)\le8e^{-s_1\varkappa}$ ($1-e^{-t/2}\ge t/3$; $t\varkappa\ge\frac1{16}$). Let $c_1$ be a bound for $|\hat\rho(\hat u,s)|$ on $\overline{G_i}\times[0,s_1]$ and $\hat\rho^\circ=\hat\rho\cdot1_{[0,s_1]}$. As in Lemma \ref{lem:E}: $\exp(\int_0^{s_1}e^{-s/\tau}\hat\rho\,ds)=1+\int_0^\infty e^{-s/\tau}E^\circ ds$ with the convolution exponential $E^\circ$ of $\hat\rho^\circ$; $|E^\circ(s)|\le c_1e^{2(c_1s)^{1/2}}$, and $E^\circ=E_i$ on $[0,s_1]$, because a convolution on $[0,s]$ uses only the values on $[0,s]$. With $2(c_1s)^{1/2}\le ts\varkappa+c_1/(t\varkappa)$: $|\int_{s_1}^\infty e^{-s/\tau}E^\circ ds|\le Ce^{-s_1\varkappa}$. So
+\begin{equation}\label{eq:ibracket}
+\mathfrak i(u)=e^{\Phi_i(u)/\tau}A_i(u)\Bigl[1+\int_0^{s_1}e^{-s/\tau}E_i(u,s)\,ds+\eta\Bigr],\qquad|\eta|\le C\,e^{-s_1\varkappa},
+\end{equation}
+and the bracket without $\eta$ is bounded on $\overline{G_i}$.
+
+\emph{The far part,} $\re u\notin(x^-,x^+)$. By Lemma \ref{lem:wider} (b) and Lemma \ref{lem:realaxis} (d), $|\mathfrak i(u)|\le Ct^{-C}|e^{A_1/\tau}|e^{-\kappa_0\varkappa}e^{8\lambda}$ for $|x|\le8$; for $|x|\ge8$, $\re\Phi_i+\sigma\im\Phi_i\le-\frac38(x-x_0)^2+\frac{\lambda V}2\le-\frac{x^2}8$ and $|\mathfrak i|\le Ct^{-C}e^{-x^2/(128t)+\lambda|x|}$, which is smaller. So this part of the integral is at most $Ct^{-C}|e^{A_1/\tau}|e^{-\kappa_0\varkappa}$.
+
+\emph{The near part,} the segment from $x^-+\frac{it}2$ to $x^++\frac{it}2$, inside $G_i$. On it $|\Phi_i(u)-\Phi_i(\re u)|\le3t$ and $|\tau|\ge t$, so $|e^{\Phi_i(u)/\tau}|\le C|e^{A_1/\tau}|$, and the term with $\eta$ in \eqref{eq:ibracket} contributes at most $C|e^{A_1/\tau}|e^{-s_1\varkappa}$. The rest is the integral of the model
+\[
+\mathfrak m(u)=e^{\Phi_i(u)/\tau}A_i(u)\Bigl[1+\int_0^{s_1}e^{-s/\tau}E_i(u,s)\,ds\Bigr],
+\]
+which is analytic on a neighbourhood of $\overline{G_i}$ (Lemma \ref{lem:Gi} (c)): the unit circle is no boundary for $\mathfrak m$, because the product itself does not occur in it. By Cauchy's theorem the integral of $\mathfrak m$ over the segment equals the integral over the path: from $x^-+\frac{it}2$ down to $x^-$; the image under $u(\cdot)$ of the arc from $\mathsf s(x^-)=-\mathsf s_1e^{i\alpha^-}$ to $-\mathsf s_1$ on $|\mathsf s|=\mathsf s_1$; the image of $[-\mathsf s_1,\mathsf s_1]$; the image of the arc from $\mathsf s_1$ to $\mathsf s_1e^{i\alpha^+}=\mathsf s(x^+)$; from $x^+$ up to $x^++\frac{it}2$. (The images lie in $G_i$ as $\gamma_1<\rho_G$, and end at $x^\pm$ by Lemma \ref{lem:Gi} (b).) On the two arcs $|\mathfrak m|\le C|e^{A_1/\tau}|e^{-\kappa_0\varkappa}$ by Lemma \ref{lem:realaxis} (c); on the two vertical pieces the same with another $C$. On the image of $[-\mathsf s_1,\mathsf s_1]$, $\Phi_i=A_1-\mathsf s^2/2$, and as in the proof of Proposition \ref{prop:laplace1}, with $r=\mathsf s^2/2$,
+\[
+\int\mathfrak m\,du=e^{A_1/\tau}\Bigl[\int_0^{\gamma_1}e^{-r/\tau}r^{-1/2}\tilde a_i(r)\,dr+\int_0^{\gamma_1}\!\!\int_0^{s_1}e^{-(r+s)/\tau}r^{-1/2}\tilde e_i(r,s)\,ds\,dr\Bigr],
+\]
+where $\tilde a_i$, $\tilde e_i$ are the functions $\tilde a$, $\tilde e$ of \eqref{eq:b} for this setting. The part $r+s\le\gamma_1$ of the double integral (it lies in $s\le s_1$) gives, with the first integral, $\int_0^{\gamma_1}e^{-\varsigma/\tau}\varsigma^{-1/2}\mathfrak b_i(\varsigma)d\varsigma$; the part $r+s>\gamma_1$ is at most $Ce^{-\gamma_1\varkappa}/\varkappa$.
+
+Dividing by $|e^{A_1/\tau}|$ gives $\varepsilon$, with the exponents $\kappa_0$, $s_1$ and $\gamma_1$, of which $\kappa_0$ is the smallest.
+\end{proof}
+
+\begin{remark}
+For $\mathsf s>0$ the path of steepest descent has $\im u<0$, that is $|z|>1$, where Lemma \ref{lem:borel} (b) does not hold and the product has poles. The proof never uses the product there: on the line $\im u=t/2$ the product is replaced by the model $\mathfrak m$, where Lemma \ref{lem:borel} is exact, and only $\mathfrak m$ is moved.
+\end{remark}
+
+\begin{corollary}\label{cor:bj}
+\textup{(a)} As formal series, $(2/\sqrt3)^{1/2}\sum_jb_j\tau^j=(2\pi)^{-1/2}e^{\tau/8}\sum_j\mathfrak b_{i,j}\Gamma(j+\frac12)\tau^j$.
+
+\textup{(b)} There is $K$ with $|b_j|\le K\,j!\,R^{-j}$ for all $j\ge0$, $R=0.385$.
+
+\textup{(c)} For $0<t\le t_0$, $0\le\sigma\le\lambda$ and every $J\ge1$, with $\mathfrak M_J$ of Lemma \ref{lem:cut} for $\rho=R$, $\gamma=\gamma_1$:
+\[
+\Bigl|g_i(\tau)-(2/\sqrt3)^{1/2}e^{A_1/\tau}\sum_{j<J}b_j\tau^j\Bigr|\le C\,t^{-C}\,|e^{A_1/\tau}|\,\bigl(e^{-\kappa_0\varkappa}+J\,\mathfrak M_J(\varkappa)\bigr).
+\]
+\end{corollary}
 
 \begin{proof}
-For $\re\tau>0$: $\int_0^{\gamma_0}e^{-\varsigma/\tau}\varsigma^{j-1/2}d\varsigma=\Gamma(j+\frac12)\tau^{j+1/2}-\int_{\gamma_0}^\infty e^{-\varsigma/\tau}\varsigma^{j-1/2}d\varsigma$. So
-\begin{multline*}
-D_J:=\int_0^{\gamma_0}e^{-\varsigma/\tau}\varsigma^{-1/2}\mathfrak b(\varsigma)\,d\varsigma-\sum_{j<J}\mathfrak b_j\Gamma(j+\tfrac12)\tau^{j+1/2}\\
-=\int_0^{\gamma_0}e^{-\varsigma/\tau}\varsigma^{-1/2}\Bigl(\mathfrak b(\varsigma)-\sum_{j<J}\mathfrak b_j\varsigma^j\Bigr)d\varsigma-\sum_{j<J}\mathfrak b_j\int_{\gamma_0}^\infty e^{-\varsigma/\tau}\varsigma^{j-1/2}\,d\varsigma .
-\end{multline*}
-\emph{First term.} By Theorem \ref{thm:radius} (a) it is at most $1.34K\rho_1^{-J}\Gamma(J+\frac12)\varkappa^{-J-1/2}$.
+(a) For $\sigma=0$ and fixed $J$, Proposition \ref{prop:laplacei} and Watson's lemma give $g_i(t)=e^{A_1/t}(2\pi)^{-1/2}e^{t/8}(\sum_{j<J}\mathfrak b_{i,j}\Gamma(j+\frac12)t^j+O(t^J))$; compare with \cite[Proposition 7.1 (a)]{I} at $\sigma=0$. (b) Lemma \ref{lem:cut} (b) and Lemma \ref{lem:Gi} (d). (c) Lemma \ref{lem:cut} (a), (b) with $\omega=0$ in Proposition \ref{prop:laplacei}, as in the proof of Proposition \ref{prop:cut1}; $(1-\gamma_1/R)^{-1}<2.1$, and $\gamma_1\ge\kappa_0$.
+\end{proof}
 
-\emph{Second term.} Always $\int_{\gamma_0}^\infty e^{-\varsigma\varkappa}\varsigma^{j-1/2}d\varsigma\le\Gamma(j+\frac12)\varkappa^{-j-1/2}$. If $j-\frac12\le0.9\gamma_0\varkappa$: $\varsigma^{j-1/2}\le\gamma_0^{j-1/2}e^{(j-1/2)(\varsigma-\gamma_0)/\gamma_0}$ for $\varsigma\ge\gamma_0$ (concavity of the logarithm; for $j=0$ simply $\varsigma^{-1/2}\le\gamma_0^{-1/2}$), so the integral is at most $\gamma_0^{j-1/2}e^{-\gamma_0\varkappa}/(\varkappa-(j-\frac12)/\gamma_0)\le10\,\gamma_0^{j-1/2}e^{-\gamma_0\varkappa}/\varkappa$; with $|\mathfrak b_j|\le K\rho_1^{-j}$ and $\sum_j(\gamma_0/\rho_1)^j<1.34$ these terms contribute at most $C\,e^{-\gamma_0\varkappa}/\varkappa$. The other terms have $0.9\gamma_0\varkappa<j<J$ and contribute at most $K\varkappa^{-1/2}J\,\mathfrak M_J(\varkappa)$.
+\section{The dual factor}\label{sec:dual}
 
-So $|D_J|\le C[\varkappa^{-1}e^{-\gamma_0\varkappa}+\varkappa^{-1/2}J\,\mathfrak M_J(\varkappa)]$ (the first term of $D_J$ is the value $j=J$ in $\mathfrak M_J$). By Proposition \ref{prop:laplace1} with $\gamma=\gamma_0$:
-\begin{equation}\label{eq:g1D}
-g_1(\tau)=\frac{e^{\tau/8}e^{A_0/\tau}}{\sqrt{2\pi}}\sum_{j<J}\mathfrak b_j\Gamma(j+\tfrac12)\tau^j+\frac{e^{\tau/8}e^{A_0/\tau}}{\sqrt{2\pi\tau}}\,(D_J+\varepsilon_1)+\varepsilon_2 .
-\end{equation}
-\emph{From $\mathfrak b_j$ to $a_j$.} With $c_i=(2\pi)^{-1/2}\mathfrak b_i\Gamma(i+\frac12)$ as in the proof of Theorem \ref{thm:radius} (b), the difference between $e^{\tau/8}\sum_{i<J}c_i\tau^i$ and $(2/\sqrt5)^{1/2}\sum_{j<J}a_j\tau^j$ is $\sum_{i<J}c_i\tau^i\sum_{m\ge J-i}(\tau/8)^m/m!$, at most
+On the real axis of the Borel plane the gain at the end of the integral is $e^{-\gamma\varkappa}$, with $\varkappa=\cos\omega/|\tau|$. For $\sigma$ of the size $1$ and more this is not enough. The integral has to be taken in the direction of $\tau$, where the gain is $e^{-\gamma/|\tau|}$; and turning the ray of Lemma \ref{lem:borel} from the real axis to that direction crosses poles of $\hat\rho$. What they contribute is a second product, in the dual variable.
+
+For fixed $\hat u\notin2\pi\Z$ the function $\hat\rho(\hat u,\cdot)$ of Lemma \ref{lem:borel} is meromorphic in $\C$, with poles only at the points $\pm\pi n(\hat u-2\pi k)$, $n\ge1$, $k\in\Z$; and $E(\hat u,\cdot)$ is analytic in the plane cut along the rays from these points away from $0$ (the proof of Lemma \ref{lem:E} (a): the domain is star-shaped).
+
+\begin{lemma}\label{lem:dual}
+Let $\tau=|\tau|e^{i\omega}$ with $0<\omega<\frac\pi2$, $z=e^{i\hat u}$, and $\tilde z_k=e^{-\pi(\hat u-2\pi k)/\tau}$ for $k\in\Z$.
+
+\textup{(a)} Let $\im\hat u>0$ and $\arg(\hat u-2\pi k)\ne\omega$ for all $k$, and $\mathcal K=\{k:0<\arg(\hat u-2\pi k)<\omega\}$. Then $|\tilde z_k|<1$ for $k\in\mathcal K$ and
 \[
-\sum_{i<J}K\,i!\,\rho_1^{-i}|\tau|^i\,\frac{(|\tau|/8)^{J-i}e^{|\tau|/8}}{(J-i)!}\le K\,e^{|\tau|/8}\,J!\,\Bigl(\frac{|\tau|}{\rho_1}\Bigr)^J\sum_m\frac{(\rho_1/8)^m}{m!};
+\int_0^\infty e^{-s/\tau}\hat\rho(\hat u,s)\,ds=\int_0^{\infty e^{i\omega}}e^{-s/\tau}\hat\rho(\hat u,s)\,ds-\sum_{k\in\mathcal K}\log(1-\tilde z_k).
 \]
-and $|\tau|\le1/\varkappa$, $J!\le C\,J^{1/2}\Gamma(J+\frac12)$, so this is at most $C\,J\,\mathfrak M_J(\varkappa)$.
+\textup{(b)} Let $D_\omega=\{\hat u:\ 0<\re\hat u<2\pi,\ \im(\hat ue^{-i\omega})<0<\im((\hat u-2\pi)e^{-i\omega})\}$, the part of the strip $\mathbb S$ between the lines $e^{i\omega}\R$ and $2\pi+e^{i\omega}\R$. The function $\mathfrak B_\omega(\hat u)=1+\int_0^{\infty e^{i\omega}}e^{-s/\tau}E(\hat u,s)\,ds$ is analytic on $D_\omega$, and for $\hat u\in D_\omega$, with $\mathrm{Li}_2(e^{i\hat u})$ and $(1-e^{i\hat u})^{-1/2}$ continued to $\mathbb S$ as in Section \ref{sec:conjugate},
+\[
+\frac{\prod_{k\le0}(1-\tilde z_k)}{(z;Q)_\infty}=(1-z)^{-1/2}\,e^{\mathrm{Li}_2(z)/(2\tau)}\,\mathfrak B_\omega(\hat u).
+\]
+\textup{(c)} If the line $\hat u+e^{i\omega}\R$ has the distance at least $\ell>0$ from $2\pi\Z$, then $|\hat\rho(\hat u,re^{i\omega})|\le c_\ell$ and $|E(\hat u,re^{i\omega})|\le c_\ell e^{2(c_\ell r)^{1/2}}$ for all $r\ge0$, with $c_\ell$ depending on $\ell$ only; and $|\mathfrak B_\omega(\hat u)|\le C_\ell$ for $|\tau|\le1$.
+\end{lemma}
 
-\emph{Together.} $|(2\pi\tau)^{-1/2}e^{\tau/8}e^{A_0/\tau}|\le C|\tau|^{-1/2}e^{A_0\varkappa}$, and $|\tau|\varkappa=(1+\sigma^2)^{-1/2}\ge(1+\Lambda^2)^{-1/2}$, so $|\tau|^{-1/2}\varkappa^{-1/2}\le C$ and $|\tau|^{-1/2}\varkappa^{-1}\le Ct^{1/2}$. As $\gamma_0=A_0$, the terms with $e^{A_0\varkappa}e^{-\gamma_0\varkappa}=1$ (from $D_J$ and from $\varepsilon_1$) are at most $Ct^{-1/2}$, which is below the bound for $\varepsilon_2$.
+\begin{proof}
+(c) For $\zeta=\xi+i\eta$ with $\mathrm{dist}(\zeta,2\pi\Z)\ge\ell$: $|1-e^{i\zeta}|^2=(1-e^{-\eta})^2+4e^{-\eta}\sin^2\frac\xi2$; if $|\eta|\ge\ell/2$ the first term is at least $(1-e^{-\ell/2})^2$, otherwise $\mathrm{dist}(\xi,2\pi\Z)\ge\ell/2$ and the second is at least $4e^{-\ell/2}\sin^2\frac\ell4$ (for $\ell\le2\pi$). So $|y(e^{i\zeta})|\le1+1/|1-e^{i\zeta}|\le C_\ell'$. The points $\hat u\pm re^{i\omega}/(\pi n)$ lie on the line, so $|\hat\rho|\le C_\ell'/6=:c_\ell$ on the ray, and the bound for $E$ is Lemma \ref{lem:E} (a). On the ray $|e^{-s/\tau}|=e^{-r/|\tau|}$, and $2(c_\ell r)^{1/2}\le\frac r2+2c_\ell$: $|\mathfrak B_\omega|\le1+c_\ell e^{2c_\ell}/(1/|\tau|-\frac12)\le1+2c_\ell e^{2c_\ell}$.
+
+(a) $\hat\rho(\hat u,s)=\sum_{n\ge1}(\pi^2n^2)^{-1}F_n(s)$, $F_n(s)=\frac12[y(e^{i(\hat u+s/(\pi n))})+y(e^{i(\hat u-s/(\pi n))})]$. The first term has no pole with $\im s\ge0$, since $|e^{i(\hat u+s/(\pi n))}|\le e^{-\im\hat u}<1$ there. The second has simple poles at $s_{n,k}=\pi n(\hat u-2\pi k)$, where $1-e^{i(\hat u-s/(\pi n))}=\frac i{\pi n}(s-s_{n,k})+\cdots$, so the residue of $y$ is $-i\pi n$. The poles in the sector $0<\arg s<\omega$ are those with $k\in\mathcal K$. On the arcs $|s|=r$, $0\le\arg s\le\omega$: $|e^{-s/\tau}|\le e^{-r\cos\omega/|\tau|}$, and $F_n$ is bounded on arcs whose radii stay away from the $|s_{n,k}|$. Cauchy's theorem for the sector gives
+\[
+\int_0^\infty e^{-s/\tau}F_n\,ds-\int_0^{\infty e^{i\omega}}e^{-s/\tau}F_n\,ds=2\pi i\sum_{k\in\mathcal K}\tfrac12(-i\pi n)\,e^{-s_{n,k}/\tau}=\pi^2n\sum_{k\in\mathcal K}\tilde z_k^{\,n}.
+\]
+Here $|\tilde z_k|=\exp(-\pi|\hat u-2\pi k|\cos(\arg(\hat u-2\pi k)-\omega)/|\tau|)<1$, and the $|\tilde z_k|$, $k\in\mathcal K$, decrease geometrically. By (c) the sum over $n$ with the weights $(\pi^2n^2)^{-1}$ may be taken under the integral over the ray; and $\sum_n\tilde z_k^{\,n}/n=-\log(1-\tilde z_k)$.
+
+(b) By (c) the integral converges locally uniformly on $D_\omega$ (for $\hat u\in D_\omega$ the line $\hat u+e^{i\omega}\R$ meets no point of $2\pi\Z$), so $\mathfrak B_\omega$ is analytic there; and $E$ along the ray is the convolution exponential of $\hat\rho$ along the ray, so $\mathfrak B_\omega=\exp(\int_0^{\infty e^{i\omega}}e^{-s/\tau}\hat\rho\,ds)$ as in Lemma \ref{lem:E} (b). For $\hat u\in D_\omega$ with $\im\hat u>0$: $\arg\hat u\in(0,\omega)$, hence $\arg(\hat u-2\pi k)\in(0,\omega)$ for all $k\le0$, and $\arg(\hat u-2\pi k)\in(\omega,\pi)$ for $k\ge1$; so $\mathcal K=\{k\le0\}$, and (a) with Lemma \ref{lem:borel} (b) gives the formula. Its right side is analytic on $D_\omega$, the left side is meromorphic, and $D_\omega$ is convex; so the formula holds on $D_\omega$.
+\end{proof}
+
+\begin{remark}\label{rem:duallit}
+Parts (a) and (b) are known, up to the base point. The quotient in (b) with the whole dual product is Faddeev's quantum dilogarithm, and (b) is Theorem 1.3 of Garoufalidis and Kashaev \cite{GK}, read for complex $\hat u$; the jump across a line of poles, part (a), is in their formulas (22), (23). For real $\hat u$ and the base point $z$, (b) is formula (3.10) of Aljanabi and Mondal \cite{AM}. The bound (c) on a tilted line is of the same kind as Theorem 1.2 of \cite{GK}, which treats a strip around the central ray. The poles of $1/(z;Q)_\infty$ in $\mathbb S$ are the points $\hat u=-2ij\tau$, $j\ge0$; they lie in $D_\omega$ for small $j$, and $\tilde z_0=1$ exactly there.
+\end{remark}
+
+\section{The Laplace form in the direction of $\tau$}\label{sec:tilted}
+
+Let, for $0.4\le\sigma\le8$ (so $21.8^\circ\le\omega\le82.9^\circ$),
+\[
+\gamma(\sigma)=\max\Bigl(0,\ \frac V2\sin\omega-\frac V{16\cos\omega}\Bigr)+0.02 .
+\]
+This is what the circle method will need: $|e^{A_1/\tau}|\,e^{-\gamma/|\tau|}=\exp\bigl((\frac V2\sin\omega-\gamma)\frac{\cos\omega}t\bigr)\le\exp\bigl((\frac V{16}-0.02\cos\omega)/t\bigr)$. We write $\Xi$ for the values of $f$, and for $\Xi$ in the disc $|\Xi|<\rho_G$ cut along the negative axis, $u_\pm(\Xi)=u(\pm(2\Xi)^{1/2})$ with the principal root; a lift of a set of the $\Xi$-plane is its image under $u_+$ or $u_-$. Let
+\begin{align*}
+Y^{(1)}_\omega&=\{\Xi\ne0:\ \omega\le\arg\Xi\le90^\circ,\ \re(e^{-i\omega}\Xi)\le\gamma(\sigma)\},\\
+Y^{(2)}_\omega&=\{\Xi\ne0:\ \theta^*\le\arg\Xi\le\omega,\ \re(e^{-i\omega}\Xi)\le\gamma(\sigma)\}
+\end{align*}
+(the second for $\omega>\theta^*$; $\theta^*$ below), and $Z=\{u\in\overline{G_i}:\ \im\hat u\ge\tan20^\circ\cdot\re\hat u\}$.
+
+\begin{lemma}[computer-assisted]\label{lem:geometry}
+\textup{(a)} $x_\flat:=-\frac\pi2+0.19$ has $|f(x_\flat)|\le0.3752$. The point $p:=0.369790446711+0.304340200999\,i$ lies in $G_i$; $\Xi^*:=f(p)=\rho^*e^{i\theta^*}$ with $|\rho^*-0.375|<10^{-9}$ and $|\theta^*-\frac\pi3|<10^{-9}$; $\re\hat p>\frac\pi3$ and $\arg\hat p=8.91^\circ$.
+
+\textup{(b)} On the ray $\Gamma_R=\{p+re^{i\pi/6}:r\ge0\}$: $|f|\ge0.37$ and $55^\circ\le\arg f\le68^\circ$; for $r\ge14$, $f=\frac{r^2}2e^{i\pi/3}(1+\delta)$ with $|\delta|\le0.075$.
+
+\textup{(c)} For $u\in Z$ and $0.4\le\sigma\le8$: $f(u)\notin Y^{(1)}_\omega\cup Y^{(2)}_\omega$.
+
+\textup{(d)} For $0.4\le\sigma\le8$:
+\begin{itemize}
+\item[(d1)] $\re(e^{-i\omega}f(x_\flat))\ge\gamma+0.016$;
+\item[(d2)] $\rho^*\cos(\theta^*-\omega)\ge\gamma+0.04$;
+\item[(d3)] $0.37\min(\cos(55^\circ-\omega),\cos(68^\circ-\omega))\ge\gamma+0.03$;
+\item[(d4)] $\frac{\pi^2}3\cos\omega\ge\gamma+0.38$;
+\item[(d5)] $\re(e^{-i\omega}f(x))+\pi\,\hat x\cos\omega\ge\gamma+0.18$ for real $x$ with $0.19\le\hat x\le\frac\pi3$;
+\end{itemize}
+and $\gamma\le0.334$.
+\end{lemma}
+
+\begin{proof}
+The program \texttt{oe2\_geometry.py}, parts B2 to B5. (a) Ball arithmetic at the two points; $p$ was found by Newton's method and then rounded to 12 digits, and $\Xi^*$ is defined as $f(p)$. (b) Ball arithmetic at the $14\,001$ points $r=k\cdot10^{-3}\le14$; on $\Gamma_R$, $\im\hat u\ge0.30$, so $|f'(u)|\le|u|+\frac12|\log(1-e^{-0.3})|\le|u|+0.676$, and the values with this Lipschitz bound give $|f|\ge0.3738$ and $59.72^\circ\le\arg f\le66.52^\circ$. For $r\ge14$: $f=A_1+\frac{u^2}2-\frac12\mathrm{Li}_2(e^{i\hat u})$, $u^2=r^2e^{i\pi/3}+2pre^{i\pi/6}+p^2$ and $|\mathrm{Li}_2(e^{i\hat u})|\le1.1\,e^{-\im\hat u}$; so $|\delta|\le2|p|/r+(|p|^2+V+0.01)/r^2\le0.075$. (c) Put $\mathcal D(\Xi,\omega)=\min$ over the two sets of $\max(\re(e^{-i\omega}\Xi)-\gamma,\ d(\Xi,\text{sector}))$, where $d$ is the distance from the sector of the set. $\mathcal D>0$ implies $\Xi\notin Y^{(1)}_\omega\cup Y^{(2)}_\omega$; $\mathcal D$ is $1$-Lipschitz in $\Xi$ and $(|\Xi|+4.3)$-Lipschitz in $\omega$ ($|d\gamma/d\omega|\le4.3$ for $\omega\le\arctan8$). The program evaluates $\mathcal D(f(u),\omega)$ at the $73\,140$ points of a grid of the spacing $0.004$ that covers $Z$ and at the $1\,067$ values $\omega=\arctan0.4+k\cdot10^{-3}$: the values exceed the sum of the two Lipschitz allowances ($6\cdot0.004/\sqrt2=0.0170$ in $u$, at most $0.0027$ in $\omega$) by more than $0.01$; the smallest value is $0.0502$. (d) Grids of the spacing $10^{-4}$ in $\sigma$ (all the functions have derivatives below $1$ in $\sigma$) and $0.0025$ in $\hat x$ (derivative at most $6+\pi$); the smallest values of the differences are $0.0171$, $0.0418$, $0.0336$, $0.3881$, $0.1988$, and the largest $\gamma$ is below $0.334$. In (c) and (d) the values of $f$ are computed in ball arithmetic and the comparisons over the grids in floating point; the margins ($0.01$ and more) are far above the rounding.
+\end{proof}
+
+\begin{lemma}\label{lem:facts}
+\textup{(i)} For real $x\in G_i$: $30^\circ\le\arg f(x)<45^\circ$ for $x<x_0$, and $0<\arg f(x)\le30^\circ$ for $x>x_0$.
+
+\textup{(ii)} For $-\frac\pi2<x<x_0$ the derivative of $f(x)$ in the direction of decreasing $x$ lies in the open first quadrant.
+
+\textup{(iii)} For $0<y\le1$: $\re(e^{-i\theta^*}f(x_0+iy))<0$.
+
+\textup{(iv)} For real $x\le x_\flat$ and $0.4\le\sigma\le8$: $\re(e^{-i\omega}f(x))\ge\gamma+0.016$.
+\end{lemma}
+
+\begin{proof}
+(i) By \eqref{eq:freal}, $\tan\arg f(x)=\frac43(V-\mathrm{Cl}_2(\hat x))/(x-x_0)^2$. With $\delta=|x-x_0|$ and $\mathrm{Cl}_2'(\frac\pi3)=0$, $\mathrm{Cl}_2''(x)=-\frac12\cot\frac x2$: $(V-\mathrm{Cl}_2(\frac\pi3\mp\delta))/\delta^2=\int_0^1(1-v)\frac12\cot\frac{\pi/3\mp\delta v}2\,dv$. For $x<x_0$ this increases with $\delta$, from $\frac{\sqrt3}4$, and at the left edge $\delta=\frac\pi3-0.1507$ it is below $0.73$, because $\mathrm{Cl}_2(x)\ge x(1-\log x)$ gives $\mathrm{Cl}_2(0.1507)>0.43$; so the tangent lies in $[\frac1{\sqrt3},0.98)$. For $x>x_0$ the cotangent is at most $\sqrt3$ and positive. (ii) $-f'(x)=\frac34|x-x_0|+\frac i2|\log(2\sin\frac{\hat x}2)|$. (iii) $f''(u)=1+\frac12w/(1-w)$, $w=e^{i\hat u}$; at $u=x_0+iy$, $w=ae^{i\pi/3}$ with $a=e^{-y}$, and $\re(e^{-i\pi/3}f'')=\frac12+\frac12a(1-\frac a2)/(1-a+a^2)\ge\frac12$. So $h(y)=\re(e^{-i\theta^*}f(x_0+iy))$ has $h(0)=h'(0)=0$ and $h''=-\re(e^{-i\theta^*}f'')\le-0.49$. (iv) On $(-\frac\pi2,x_\flat]$ both parts of $f(x)$ increase as $x$ decreases (Lemma \ref{lem:realaxis} (a)), and (d1). For $x\le-\frac\pi2$: $\re f(x)\ge\frac38(\frac\pi3)^2=0.411$ and $\im f(x)\ge0$; for $-\frac{3\pi}2\le x\le-\frac\pi2$, $\mathrm{Cl}_2(\hat x)\le0$, so $\im f\ge\frac V2$ and $\re(e^{-i\omega}f)\ge0.653\cos(\omega-51^\circ)\ge0.55$; for $x\le-\frac{3\pi}2$, $\re f\ge6.5$ and $6.5\cos\omega\ge0.8$.
+\end{proof}
+
+\begin{proposition}[the Laplace form in the direction of $\tau$]\label{prop:tilted}
+There are $t_0,C$ such that for $0<t\le t_0$ and $0.4\le\sigma\le8$, with $\gamma=\gamma(\sigma)$:
+\[
+g_i(\tau)=\frac{e^{\tau/8}\,e^{A_1/\tau}}{\sqrt{2\pi\tau}}\Bigl[\int_0^{\gamma e^{i\omega}}e^{-\xi/\tau}\,\xi^{-1/2}\,\mathfrak b_i(\xi)\,d\xi+\varepsilon\Bigr],\qquad|\varepsilon|\le C\,t^{-C}e^{-\gamma/|\tau|}.
+\]
+\end{proposition}
+
+\begin{proof}
+Write $g(u)=\re(e^{-i\omega}f(u))$, so that $|e^{\Phi_i(u)/\tau}|=|e^{A_1/\tau}|\,e^{-g(u)/|\tau|}$.
+
+\emph{1. The curve.} Let $\Lambda_R=u_+([0,\Xi^*])$, the lift of the chord from $0$ to $\Xi^*$ ($|\Xi^*|<\rho_G$). By Lemma \ref{lem:facts} (i) no real point of $G_i$ other than $x_0$ has $f$ on the ray of the argument $\theta^*$, so $\Lambda_R\smallsetminus\{x_0\}$ lies in one open half-plane; it leaves $x_0$ in the direction $15^\circ$, so it is the upper one. In the same way $u_-([0,\Xi^*])\smallsetminus\{x_0\}$ lies in the lower half-plane; so the point $p$, which is $u_+(\Xi^*)$ or $u_-(\Xi^*)$ by Lemma \ref{lem:Gi} (b) and has $\im p>0$, is the end point of $\Lambda_R$. By Lemma \ref{lem:facts} (iii), $\Lambda_R$ does not meet the segment from $x_0$ to $x_0+i$, which separates the upper part of $G_i$; so $\re\hat u\ge\frac\pi3$ on $\Lambda_R$. Let
+\[
+\mathfrak C=(-\infty,x_0]\cup\Lambda_R\cup\Gamma_R,
+\]
+a curve from $-\infty$ to $\infty$ that does not depend on $\tau$, and $\mathfrak C_t=\mathfrak C+\frac{it}2$. By \eqref{eq:int}, $g_i(\tau)=(2\pi\tau)^{-1/2}e^{\tau/8}\int\mathfrak i(u)du$ over the line $\im u=\frac t2$. $\mathfrak i$ is analytic for $\im u>0$, and for fixed $\tau$ it is $O(e^{-c|u|^2})$ in the sector $0\le\arg u\le31^\circ$ (there $\re(u^2/\tau)\ge|u|^2\cos83^\circ/|\tau|$, and the product is bounded for $|z|\le e^{-t/2}$); so the line may be replaced by $\mathfrak C_t$.
+
+\emph{2. The integrand on $\mathfrak C_t$.} By \cite[Lemma 3.1 (b), (c)]{I} with $K=1$, in the sector $\mathcal S_8$ (Lemma \ref{lem:wider} (a)): for $|z|\le e^{-t/2}$, $\mathfrak i(u)=e^{\Phi_i(u)/\tau}e^{iu/2}(1-z)^{-1/2}e^{R_1(z,\tau)}$ with $|R_1|\le C$. For $u'=u+\frac{it}2$ with $u\in\mathfrak C$:
+\begin{equation}\label{eq:starstar}
+|\mathfrak i(u')|\le C\,t^{-C}\,|e^{A_1/\tau}|\,e^{-g(u)/|\tau|+C|u|}
+\end{equation}
+(on $\Lambda_R\cup\Gamma_R$, $|1-z|$ is bounded below and $|\Phi_i(u+\frac{it}2)-\Phi_i(u)|\le Ct(1+|u|)$; on the real part this is Lemma \ref{lem:wider} (b)).
+
+\emph{3. The far parts.} Let $x^-=x^-(\sigma)$ be the real point of $[x_\flat,x_0)$ with $g(x^-)=\gamma$; it exists and is unique, because $g$ increases with $x_0-x$ on $(-\frac\pi2,x_0)$ (both parts of $f$ do, and $0<\omega<\frac\pi2$) and $g(x_\flat)>\gamma$ by (d1). Let $\Xi^+=(\gamma/\cos(\theta^*-\omega))e^{i\theta^*}$, the point of the chord $[0,\Xi^*]$ with $\re(e^{-i\omega}\Xi^+)=\gamma$ (it lies on the chord by (d2)), and $P^+=u_+(\Xi^+)\in\Lambda_R$. On $\mathfrak C$ to the left of $x^-$: $g\ge\gamma$ (Lemma \ref{lem:facts} (iv) and the monotonicity). On $\Lambda_R$ between $P^+$ and $p$: $g=|f|\cos(\theta^*-\omega)\ge\gamma$. On $\Gamma_R$: $g\ge0.37\min(\cos(55^\circ-\omega),\cos(68^\circ-\omega))\ge\gamma+0.03$ by Lemma \ref{lem:geometry} (b) and (d3), and $g\ge c\,r^2$ for $r\ge14$. With \eqref{eq:starstar} these parts of $\int_{\mathfrak C_t}\mathfrak i$ are at most $Ct^{-C}|e^{A_1/\tau}|e^{-\gamma/|\tau|}$.
+
+\emph{4. The near part and the model.} Let $N=[x^-,x_0]\cup\Lambda_R[x_0,P^+]$ and
+\[
+\mathfrak m_\omega(u)=e^{\Phi_i(u)/\tau}\,A_i(u)\,\mathfrak B_\omega(\hat u).
+\]
+By Lemma \ref{lem:dual} (b), $\mathfrak m_\omega$ is analytic on the convex set $G_i\cap\{\hat u\in D_\omega\}$, and $\mathfrak i=\mathfrak m_\omega/\prod_{k\le0}(1-\tilde z_k)$ for $\im\hat u>0$ there. On $N+\frac{it}2$: $0<\arg\hat u<20^\circ\le\omega-1.8^\circ$ (on the real part $\re\hat u\ge0.19$ and $t$ is small; on $\Lambda_R$ by step 5), so $\hat u\in D_\omega$, and $|\tilde z_0|=\exp(-\pi\re(\hat ue^{-i\omega})/|\tau|)$ with $\re(\hat ue^{-i\omega})\ge0.19\cos83^\circ>0$, $|\tilde z_k|\le|\tilde z_0|e^{-2\pi^2|k|\cos\omega/|\tau|}$. So $|\mathfrak i-\mathfrak m_\omega|=|\mathfrak i|\,|1-\prod(1-\tilde z_k)|\le C|\mathfrak i||\tilde z_0|$, and by \eqref{eq:starstar} this is at most $Ct^{-C}|e^{A_1/\tau}|\exp(-[g(u)+\pi\re(\hat ue^{-i\omega})]/|\tau|)$, $u$ the point of $N$ below. On $[x^-,x_0]$: $g(x)+\pi\hat x\cos\omega\ge\gamma$ by (d5). On $\Lambda_R$: $g\ge0$ and $\pi\re(\hat ue^{-i\omega})\ge\pi\cdot\frac\pi3\cos\omega\ge\gamma$ by (d4). So $\int_{N+it/2}\mathfrak i=\int_{N+it/2}\mathfrak m_\omega+O(t^{-C}|e^{A_1/\tau}|e^{-\gamma/|\tau|})$.
+
+\emph{5. The polygon.} Let $v=\gamma e^{i\omega}$ and $w=f(x^-)$. Both $|w|\le|f(x_\flat)|\le0.3752$ and $|\Xi^+|\le\rho^*$ are below $\rho_G$, and so is $|v|$. Let $\mathfrak P$ be the path: from $x^-+\frac{it}2$ to $x^-$; $u_-([w,v])$; $u_-([v,0])$; $u_+([0,v])$; $u_+([v,\Xi^+])$; from $P^+$ to $P^++\frac{it}2$. The segments $[w,v]$ and $[v,\Xi^+]$ lie on the line $\re(e^{-i\omega}\Xi)=\gamma$. We show that every point $u$ of $\mathfrak P$ and of $N$ has
+\[
+\ell(u):=-\im(\hat ue^{-i\omega})=\re\hat u\sin\omega-\im\hat u\cos\omega\ge\ell_0:=0.004,
+\]
+and $\re\hat u\ge0.15$ (the points lie in $G_i$). If $\im\hat u\le0$, then $\ell\ge0.15\sin\omega\ge0.05$. Let $\im\hat u>0$. If $f(u)\in Y^{(1)}_\omega\cup Y^{(2)}_\omega$, then $u\notin Z$ by Lemma \ref{lem:geometry} (c), so $\arg\hat u<20^\circ$ and $\ell=|\hat u|\sin(\omega-\arg\hat u)\ge0.15\sin1.8^\circ$. Now $f(u)\in Y^{(1)}_\omega\cup Y^{(2)}_\omega$ on: the two lifts of $[0,v]$ (argument $\omega$, $\re(e^{-i\omega}\Xi)\le\gamma$); $\Lambda_R[x_0,P^+]$ and $u_+([v,\Xi^+])$ (arguments between $\omega$ and $\theta^*$, $\re(e^{-i\omega}\Xi)\le\gamma$); and $u_-([w,v])$ if $\arg w\ge\omega$ (arguments between $\omega$ and $\arg w<45^\circ$). If $\arg w<\omega$, the lift $u_-([w,v])$ lies in $\im u\le0$: $v-w$ is a positive multiple of $ie^{i\omega}$, so the segment leaves $w$ in the direction $\omega+90^\circ$, to the left of the curve $x\mapsto f(x)$ traversed with decreasing $x$, whose direction at $w$ lies in $(0^\circ,90^\circ)$ by Lemma \ref{lem:facts} (ii); $f$ is conformal, so the lift leaves $x^-$ into the lower half-plane; and it cannot return to the real axis, because $[w,v]$ meets the image of the left real axis only at $w$ ($g(x)=\gamma$ only at $x^-$), and $u_-$ takes no real values to the right of $x_0$. The points of $N+\frac{it}2$ and of the two vertical pieces change $\ell$ by $O(t)$.
+
+So $N+\frac{it}2$ and $\mathfrak P$ lie in the convex set $G_i\cap\{\hat u\in D_\omega\}$, and $\int_{N+it/2}\mathfrak m_\omega=\int_{\mathfrak P}\mathfrak m_\omega$. On $\mathfrak P$, by Lemma \ref{lem:dual} (c) with $\ell=\ell_0/2$ (the distance of the line from $2\pi$ is at least $0.4$ on $G_i$): $|\mathfrak B_\omega|\le C$ and $|E(\hat u,re^{i\omega})|\le c\,e^{2(cr)^{1/2}}$.
+
+\emph{6. The pieces of $\mathfrak P$.} On the two lifted segments of the line $\re(e^{-i\omega}\Xi)=\gamma$ and on the two vertical pieces: $|\mathfrak m_\omega|\le C|e^{A_1/\tau}|e^{-\gamma/|\tau|}$. On the lifts of $[0,v]$: $\mathsf s=\pm(2\xi)^{1/2}$, $\xi=re^{i\omega}$, $0\le r\le\gamma$, and as in the proof of Proposition \ref{prop:laplacei},
+\[
+\int\mathfrak m_\omega\,du=e^{A_1/\tau}\Bigl[\int_0^ve^{-\xi/\tau}\xi^{-1/2}\tilde a_i(\xi)\,d\xi+\int_0^v\!\!\int_0^{\infty e^{i\omega}}e^{-(\xi+s)/\tau}\xi^{-1/2}\tilde e_i(\xi,s)\,ds\,d\xi\Bigr],
+\]
+where both variables run on the ray of the direction $\omega$, so $|e^{-(\xi+s)/\tau}|=e^{-(|\xi|+|s|)/|\tau|}$. The part of the double integral with $|\xi|+|s|\le\gamma$ gives, with the first integral, $\int_0^ve^{-\xi/\tau}\xi^{-1/2}\mathfrak b_i(\xi)d\xi$ (the definition of $\mathfrak b_i$ for an argument on the ray; there $|s|\le\gamma<s_1$). The part with $|\xi|+|s|>\gamma$ is at most $C\int_0^\gamma r^{-1/2}\int_{\gamma-r}^\infty e^{-(r+r')/|\tau|}e^{r'+c}dr'dr\le Ce^{-\gamma/|\tau|}$.
+
+Steps 3 to 6, divided by $|e^{A_1/\tau}|$, give $\varepsilon$.
+\end{proof}
+
+\begin{corollary}\label{cor:tilted}
+For $0<t\le t_0$, $0.4\le\sigma\le8$ and every $J\ge1$, with $\mathfrak M_J$ of Lemma \ref{lem:cut} for $\rho=R$ and $\gamma=\gamma(\sigma)$:
+\[
+\Bigl|g_i(\tau)-(2/\sqrt3)^{1/2}e^{A_1/\tau}\sum_{j<J}b_j\tau^j\Bigr|\le C\,t^{-C}\,|e^{A_1/\tau}|\,\bigl(e^{-\gamma/|\tau|}+J\,\mathfrak M_J(1/|\tau|)\bigr).
+\]
+\end{corollary}
+
+\begin{proof}
+Lemma \ref{lem:cut} (a), (b) with $\omega=\arg\tau$, $\varkappa'=1/|\tau|$, in Proposition \ref{prop:tilted}, with Corollary \ref{cor:bj} (a); the constants $(1-\gamma/R)^{-1}\le7.6$ and $\gamma^{-1/2}\le7.1$ are bounded ($0.02\le\gamma\le0.334$).
 \end{proof}
 
 \begin{thebibliography}{KKSW}

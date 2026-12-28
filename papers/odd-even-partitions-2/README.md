@@ -1,6 +1,6 @@
 # The number of odd-even partitions, II: the two series cut at √n/2 terms and the fourth roots of unity
 
-**Status (28 Dec 2026, 22:27 CET): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Okay do the second odd-even paper'). Stages 1 and 2 of 6 written: `main.tex` Sections 2–9 (11 pages): setting; the remainder of the product as a Laplace integral; the path of steepest descent at q = 1 as a graph (no computer); the Laplace form of g₁ in every direction; the saddle series is the same at every saddle; the parity of the a_j (expansion from the sum at s = 1, symmetry of that recipe); the conjugate saddle (computer-assisted; program `anc/oe2_conjugate.py`, **to be run by the local research session, see below**) and the radius 1.95 of the Borel function; the series at q = 1 cut at J terms. Not proofread. Introduction, title and abstract are placeholders. Next: stage 3 (q = −1).**
+**Status (28 Dec 2026, 22:52 CET): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Okay do the second odd-even paper'). Stages 1 to 3 of 6 written: `main.tex` Sections 2–13 (19 pages). q = 1: Sections 2–9 (the Laplace form of the product; steepest descent as a graph; g₁ in every direction; the universal saddle series; the parity of the a_j; the conjugate saddle, certificate `anc/oe2_conjugate.py` run on the desktop: 5 checks passed; the radius 1.95; cutting a Laplace integral, one lemma for all three uses). q = −1: Sections 10–13 (the wider sector and the bound 0.035; the Borel function 𝔟_i with the radius 0.385 and the Laplace form on the real axis; the dual factor; the Laplace form in the direction of τ for 0.4 ≤ σ ≤ 8). Certificate for q = −1: `anc/oe2_geometry.py`, **to be run by the local research session, see below**. Not proofread. Introduction, title and abstract are placeholders. Next: stage 4 (fourth roots of unity, the rest of the circle).**
 
 ## To run on a machine with python-flint (request to the local research session, 28 Dec 2026, 22:40 CET; Mario: 'Let's have the local instance do the test')
 
@@ -11,7 +11,14 @@
 
 Expected: a title line, five lines beginning with `ok` (A1 to A5), then `5 checks, all passed; … seconds`, exit code 0. The values of the earlier run of the same code for v230 (`psi_star/v230/run_log.txt`): A1 smallest |f~| 2.01045 over 103 004 points, 2.00973 after the subtraction; A2 winding number [2.000000000 ± 1.5e-21], largest step 0.00065; A3 |f~|, |f~'| below 1e-20 at the saddle, f~'' = 0.6909830056; A4 2.17270; A5 7.1773 < 7.2. Please commit `run_log_oe2_conjugate.txt` as it comes out (the name must not end in `.log`: those are git-ignored), remove `__pycache__`, and add one line to `docs/psi-star-handoff.md` with the result. If a line says FAILED or a value differs from the ones above beyond the last digit, please do not change the program: report it in the handoff.
 
-Two more programs of this kind will come with stage 3 (from `psi_star/v212/explicit.py` and `psi_star/v218/cut.py`); they will be added to this section.
+**Done 28 Dec 2026 by the research session: `run_log_oe2_conjugate.txt`, 5 checks, all passed.**
+
+**Second program (added 28 Dec 2026, 22:52 CET): `anc/oe2_geometry.py`**, for the computer-assisted lemmas at q = −1: Lemma 11.1 (a) (part B1), Lemma 11.2 (b) (part C2), Lemma 13.1 (a)–(d) (parts B2 to B5). It is part B of `psi_star/v218/cut.py` and part C2 of `psi_star/v212/explicit.py` in one file, unchanged except for the header, the names of the statements, a title line and the closing lines; C2 is written with the function `fhat` of part B (the same f). It needs python-flint, numpy and mpmath, takes no arguments and a few minutes. Not run by the session that wrote it (no python-flint there).
+
+    cd papers/odd-even-partitions-2/anc
+    python3 oe2_geometry.py > run_log_oe2_geometry.txt 2>&1; echo exit code $?
+
+Expected: a title line, six lines beginning with `ok` (B1, C2, B2, B3, B4, B5), then `6 checks, all passed; … seconds`, exit code 0. Values of the earlier runs of the same code (`psi_star/v218/run_log.txt`, `psi_star/v212/run_log.txt`): B1 40 700 points, smallest |f| 0.3866, winding number 2; C2 x⁻ = −1.170830807…, x⁺ = 0.172992335…, 2α⁻ = 0.66737, 2α⁺ = 0.42794, δ ≥ 0.6472, κ₀ ≥ 0.157; B2 |f(x_♭)| ≤ 0.3752, p = 0.369790446711 + 0.304340200999 i, |Ξ*| = 0.375, arg Ξ* = 60° to 10⁻⁹; B3 |f| ≥ 0.3738, arg f in [59.72°, 66.52°], |δ| ≤ 0.075; B4 73 140 points, smallest value 0.0502; B5 the five differences 0.0171, 0.0418, 0.0336, 0.3881, 0.1988, largest γ below 0.334. Please commit `run_log_oe2_geometry.txt` as it comes out, remove `__pycache__`, and add one line to the handoff. If a line says FAIL or a value differs beyond the last digit, please do not change the program: report it in the handoff.
 
 ## The theorem to be proved
 
