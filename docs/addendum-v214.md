@@ -13,7 +13,7 @@ Notation. As in v213: α_j = 2^j·a_j(½, ¼; (√5 − 1)/2) and β_j = 2^j·a_
 ## 0. Summary
 
 1. **What was known (v48 §5, v50 §4; verified there).** The coefficients grow like Γ(j)·|S|^{−j} with S = −2π²/5 at q = 1 and S = i·Cl₂ at q = −1, and satisfy c_j ≈ (±1/(2πi))·Σ_k c_k′·Γ(j − k)/S^{j−k} with the coefficients c_k′ of a partner saddle, with the constants 1/π and 1/(2π) (to 10⁻¹⁴, 70 and 46 terms). At q = 1 the partner series was found to be the series at −w (v50 §4).
-2. **Observation M86 (verified to 4·10⁻²⁰ and 9·10⁻²⁰ at j = 60; §1).** By Corollary 76 of v213 the partner coefficients are (−1)^k times the coefficients themselves, at both points. So the relation is one of each series with itself:
+2. **Observation M86 (verified to 4·10⁻²⁰ and 9·10⁻²⁰ at j = 60; §1; its half at q = 1 proved in v291, Theorem 340 (4)).** By Corollary 76 of v213 the partner coefficients are (−1)^k times the coefficients themselves, at both points. So the relation is one of each series with itself:
 
        β_j ≈ (1/(2π))·Σ_{k≥0} (−1)^k·β_k·Γ(j − k)/(iV)^{j−k},        α_j ≈ (1/π)·Σ_{k≥0} (−1)^k·α_k·Γ(j − k)/(−2π²/5)^{j−k}.
 
@@ -29,7 +29,7 @@ Notation. As in v213: α_j = 2^j·a_j(½, ¼; (√5 − 1)/2) and β_j = 2^j·a_
 
 **The data.** The script computes α_j and β_j exactly to the order 60 (4 and 8 seconds) by the recipe (S) in the form e^{S(√h·x, h)} = Σ_n h^{n/2}·E_n(x), n·E_n = Σ_{k=1}^n k·P_k·E_{n−k}, with polynomials in x over the field ℚ[y]/(y² + y ∓ 1); the moments are ⟨x^{2m}⟩ = (2m − 1)!!/D^m with D² = ¼ ± 1 rational. They agree with `formal.py` of v45 for j ≤ 10, and the parity of Corollary 76 of v213 holds for j ≤ 60.
 
-**Observation M86 (verified at the orders j ≤ 60).** Let c_j = β_j, S = iV, κ = 1/(2π), or c_j = α_j, S = −2π²/5, κ = 1/π. Then, as j → ∞, for every fixed K,
+**Observation M86 (verified at the orders j ≤ 60; the case c_j = α_j, at q = 1, is now a theorem: Theorem 340 (4) of `docs/addendum-v291.md`, checked 28 Dec 2026; the case c_j = β_j, at q = −1, is still an observation).** Let c_j = β_j, S = iV, κ = 1/(2π), or c_j = α_j, S = −2π²/5, κ = 1/π. Then, as j → ∞, for every fixed K,
 
     c_j = κ·Σ_{k<K} (−1)^k·c_k·Γ(j − k)/S^{j−k}·(1 + O(j^{−K})).
 
@@ -183,7 +183,7 @@ Needed: (a) Theorem 3.4 for j = −½ and m ∈ ½ + ℤ, by an argument that th
 
 ## 7. Open
 
-1. *(q = 1 half resolved unconditionally in `docs/addendum-v291.md`, 27 Dec 2026, Gemini Neon, not yet checked by a second instance: Lemmas P415–P416, Theorems 340–341, Corollary 160; q = −1 upper bound $R_{\mathrm{conv}}(B_+) \le V$ and Stokes multiplier $+i$ proved in `docs/addendum-v290.md`.)* **The rate $2\pi^2/5$ of $\alpha_j$ and Observation M86 at $q = 1$ are now proved unconditionally** (computer-assisted via 128-bit Arb certification of $5 + 5$ descent patches, executing all five steps `(a)–(e)` of §5 self-containedly without Fantini–Wheeler: exact half-turn involution $\widetilde{J}_0(e^{i\pi}r) = J_2(r)$, Borel summability on every non-real ray, exact all-instanton Stokes jumps across both real half-axes, Cauchy–Borel integral on the maximal doubly-cut plane $\mathbb{C} \setminus ((-\infty, -\frac{2\pi^2}{5}] \cup [\frac{8\pi^2}{5}, \infty))$, exact $R_{\mathrm{conv}}(B_1) = \frac{2\pi^2}{5}$, and Observation M86 for $\alpha_j$ to every fixed order $K$). Still open: the sharp lower bound $R_{\mathrm{conv}}(B_+) \ge V$ and Observation M86 for $\beta_j$ at $q = -1$.
+1. *(q = 1 half resolved unconditionally in `docs/addendum-v291.md`, 27 Dec 2026, Gemini Neon; checked by Claude Opus 5.5 on 28 Dec 2026, no gap: Lemmas P415–P416, Theorems 340–341, Corollary 160; q = −1 upper bound $R_{\mathrm{conv}}(B_+) \le V$ and Stokes multiplier $+i$ proved in `docs/addendum-v290.md`.)* **The rate $2\pi^2/5$ of $\alpha_j$ and Observation M86 at $q = 1$ are now proved unconditionally** (computer-assisted via 128-bit Arb certification of $5 + 5$ descent patches, executing all five steps `(a)–(e)` of §5 self-containedly without Fantini–Wheeler: exact half-turn involution $\widetilde{J}_0(e^{i\pi}r) = J_2(r)$, Borel summability on every non-real ray, exact all-instanton Stokes jumps across both real half-axes, Cauchy–Borel integral on the maximal doubly-cut plane $\mathbb{C} \setminus ((-\infty, -\frac{2\pi^2}{5}] \cup [\frac{8\pi^2}{5}, \infty))$, exact $R_{\mathrm{conv}}(B_1) = \frac{2\pi^2}{5}$, and Observation M86 for $\alpha_j$ to every fixed order $K$). Still open: the sharp lower bound $R_{\mathrm{conv}}(B_+) \ge V$ and Observation M86 for $\beta_j$ at $q = -1$.
 2. The same at q = −1, where the sheet label is a half-integer and the first Stokes ray is the imaginary axis.
 3. *(Convergence of the primary Bessel series at $q = 1$ for fixed $n$ proved unconditionally in `docs/addendum-v291.md` Theorem 340 (4), with term ratio $\to -\frac{1}{8}$.)* Open: optimal-truncation cuts of the two series (Conjecture 1) and convergence of the $q = -1$ Bessel series.
 4. For the second instance: Lemma P255 (the sign and parity bookkeeping); that the recursion of part A is the recipe (S); the reading of §3.
