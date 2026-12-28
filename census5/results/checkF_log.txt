@@ -1,0 +1,22 @@
+Part 1, det 1: 48 classes; volfilter on the dual gives the same 2d volume set for 48; dual of dual = class for 48; dual is itself a class of the list for 32
+Part 1, det > 1: 504 classes; images of all stored 2d saddles are critical points of the dual potential (some coset of Z^2 + A'Z^2) with flipped signed volume for 504 (max |V + V'| = 9.86e-31)
+Part 2, class [2, -1, 2, 1, 1, '1/(-q)', '1/(-q)'] (d1151), det 3: A' = E A^-1 E = [['2/3', '1/3'], ['1/3', '2/3']], t' = ['0', '0']
+   original 2d saddles: 2; their images are among the genuine dual points: True
+   k-th power system: 8 solutions; genuine critical points of the dual potential: 2
+     branch (0, 0)  x' = (-0.5 - 0.5j)  y' = (-0.5 + 0.5j)  signed volume 0.0
+     branch (0, 0)  x' = (-0.5 + 0.5j)  y' = (-0.5 - 0.5j)  signed volume 0.0
+   dual edge saddles (one index at 0): 6 genuine
+     index 0  z = -0.43015971  D(-z) = 0.0
+     index 0  z = (-0.78492015 - 1.3071413j)  D(-z) = 0.94270736
+     index 0  z = (-0.78492015 + 1.3071413j)  D(-z) = -0.94270736
+     index 1  z = -0.43015971  D(-z) = 0.0
+     index 1  z = (-0.78492015 - 1.3071413j)  D(-z) = 0.94270736
+     index 1  z = (-0.78492015 + 1.3071413j)  D(-z) = -0.94270736
+   nonzero volumes: [0.942707]
+Part 3, A [1, -1, 2, -1, 1, '1/(-q)', '1/(-q)'] -> dual [2, 1, 1, 1, 1, '1/(-q)', '1/(-q)']: a class of the list, transpose; volumes []
+Part 3, C [1, 1, 2, 1, 1, '(-q)', '1/(-q)'] -> dual [2, 1, 1, 1, -1, '(-q)', '1/(-q)']: not in the list; volumes [0.942707]
+Part 3, B [1, 1, 2, 1, 1, '1/(-q)', '1/(-q)'] -> dual [2, -1, 1, 1, -1, '1/(-q)', '1/(-q)']: not in the list; volumes []
+Part 3, transpose [2, 1, 1, 1, 1, '1/(-q)', '(-q)'] -> dual [1, 1, 2, -1, 1, '1/(-q)', '(-q)']: a class of the list, not one of the zero-volume classes; volumes [0.942707]
+Part 3, transpose [2, 1, 1, 1, 1, '1/(-q)', '1/(-q)'] -> dual [1, -1, 2, -1, 1, '1/(-q)', '1/(-q)']: a class of the list, A; volumes []
+Step 1 (consistency): passed
+Step 2 (duals of zero-volume classes zero-volume?): NO, see Part 2

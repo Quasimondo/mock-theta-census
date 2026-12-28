@@ -17,6 +17,7 @@ Run on Mario's desktop by the research session (Claude Opus 5.5), 27 Dec 2026. P
 | `runC.py` | Run C: every sign-twist class of `small`, `medium` and `large` through the filter. The members of the zero-volume classes are deduplicated exactly with `gen2.coeffs`/`canon`, as in census2 → `results/runC_<size>_classes.jsonl`, `runC_<size>_zero.json`, `runC_log.txt` |
 | `runC_check.py` | are the "NEW" zero-volume classes transposes (m ↔ n) of the known four? Also the volume counts up to transposition |
 | `runC_sample.py` | control C4: 20 random new classes of `medium` (seed 20261227), with log\|f°(e^{2πi/N})\| fitted at N = 201, 401, 801 by the exact values of `rootval.py` → `results/runC_sample.json`, `runC_sample_log.txt` |
+| `checkF.py`, `checkF_growth.py` | check F (Nahm-type duality A ↔ EA⁻¹E): the dual saddle systems of all `medium` classes and of the zero-volume classes; growth fits of the duals of A, B, C → `results/checkF_log.txt`, `results/checkF_growth_log.txt` |
 
 `gen2` is only imported, never run as a script, so `census2/cands2.json` is untouched.
 
@@ -77,9 +78,9 @@ Files: `rootval_z.py` (exact values at odd order N with the twists (s z)^r and t
 - Reading: the misses look like slow convergence near z → 1 rather than a different rule. Two points are unchecked, and the rule "growth = largest signed volume" is observed, not derived.
 - Not done (optional in the brief): the threshold question beyond these slices, the polynomial and field at special z, and the classes d262, d61, d259 (`runD.py` accepts them).
 
-## Proposed check F: Nahm-type duality A ↔ A⁻¹ (not run yet)
+## Check F: Nahm-type duality A ↔ A⁻¹ (run 28 Dec 2026; results at the end of this section)
 
-Added 27 Dec 2026 at Mario's word. It is queued after census 4 and Run D and goes into the plan only if Fable agrees. The idea came up while we read a non-mathematical archive.org text (Lis, "Formal simulations…"), whose list of dualities includes the Legendre transform. Nothing in that text is used here.
+Added 27 Dec 2026 at Mario's word and run on 28 Dec at Mario's word ("Yes run it"); the earlier line that it waited for Fable's agreement was the research session's own addition and is withdrawn. The idea came up while we read a non-mathematical archive.org text (Lis, "Formal simulations…"), whose list of dualities includes the Legendre transform. Nothing in that text is used here.
 
 - **Not done before.** On 27 Dec we searched the repository (docs, psi_star, census*, lean, literature lists). Every "duality" there is the modular one (q against the dual point; v35 Theorem 27, v83 Theorem 82), and the A⁻¹ hits are Siegel theta inversions (v209, Lean). No census class was ever compared with its Nahm dual, and nothing like it was set aside. The only related paper, hexagon:2612.06784 (J. Helminen, failures of Zagier's duality conjecture; Hexagon: mixed authorship), appeared in S8 as a near miss for another question. It was read on 27 Dec; see the next item.
 - **Question.** Does the classical duality of Nahm sums, (A, B, C) ↔ (A⁻¹, A⁻¹B, ½BᵀA⁻¹B − rk/24 − C), with Legendre-dual q → 1 exponents, have an analogue for the sign-twist sums of the census? If it does, what are the duals of the four zero-volume classes A, B, C and d1151?
@@ -90,3 +91,20 @@ Added 27 Dec 2026 at Mario's word. It is queued after census 4 and Run D and goe
   2. Is the dual of each zero-volume class again zero-volume?
   3. Only if 1 and 2 are clean: for the classes whose dual is integral after rescaling, write the dual q-series. Compare its first coefficients with census2 (`report2.json`) and with the known mock and modular lists.
 - **Rules.** As in the brief: no novelty claims, no numbered results, one handoff entry when it is done.
+
+### Check F: results (28 Dec 2026)
+
+Files: `checkF.py` (exact saddle systems at 30 digits, no series) → `results/checkF_log.txt`, 30 s; `checkF_growth.py` (numerical growth fits, as `runC_sample.py`) → `results/checkF_growth_log.txt`, 2 s.
+
+- **The duality, made precise.** With L = (log x, log y), M = (log(1+x), log(1+y)), E = diag(e₁, e₂) and the signs as σ = iπt, the saddle equations read AL + σ = EM. The map x′ = −(1+x), y′ = −(1+y) (Nahm's u ↦ 1 − u for u = −x) turns them into A′L′ + σ′ = EM′ with **A′ = EA⁻¹E**, t′ = E𝟙 − EA⁻¹(t + E𝟙), the same factor types. For |det A| = k > 1 the dual potential is a function of L′, and its critical points are the solutions with A′L′ + σ′ − EM′ ∈ 2πi(ℤ² + A′ℤ²) (k cosets).
+- **Step 1 (consistency): passed for all 552 classes of `runC_medium_classes.jsonl`.**
+  - det 1 (48 classes): the dual is again a census-type class; `volfilter` run on it independently gives the same set of 2d volumes for all 48; the dual of the dual is the class itself; 32 of the 48 duals are in the list (the others have the sign pair (+, −) of `large`).
+  - det > 1 (504 classes): the images of all stored 2d saddles are critical points of the dual potential, and every signed volume changes sign (|V + V′| ≤ 10⁻³⁰). For d1151 the dual system (cubed equations, filtered by the coset condition) has exactly the 2 images of its 2 saddles as genuine critical points.
+  - So the 2d part of the volume list is kept by the duality, as expected (D(1 + x) = −D(−x)).
+- **Step 2: is the dual of a zero-volume class again zero-volume? For A and B yes; for C and d1151 no.**
+  - **A and B are each other's duals** (up to the transposition m ↔ n): dual(A) = (2, 1, 1; +, +; 1/(−q), 1/(−q)), the transpose of B; dual(B) = (2, −1, 1; +, −; 1/(−q), 1/(−q)), the transpose of A. Both have no volume, edges included.
+  - **dual(C) = (2, 1, 1; +, −; (−q), 1/(−q))**, the transpose of the `medium` class (1, 1, 2; −, +; 1/(−q), (−q)), has largest volume **0.942707**. Its 2d saddles still have volume 0; the volume comes from an **edge saddle** (one index fixed at 0), which the duality does not carry over: the dual's edge equation has the diagonal entry (A⁻¹)ᵢᵢ, not 1/aᵢᵢ.
+  - **dual(d1151)**: A′ = ⅓[[2, 1], [1, 2]], t′ = (0, 0), so the dual is a q^{1/3}-series outside the census family. Its 2d critical points have volume 0, but its edge equation x^{2/3} = 1 + x, i.e. x² = (1 + x)³, has the roots −0.785 ± 1.307i with |D(−x)| = **0.942707**, the same number as for dual(C) (same cubic field, discriminant −23). This is a prediction from the saddle count only: no dual series was built.
+  - **Numerical control (`checkF_growth.py`), fit of log|f(e^{2πi/N})| at N = 201, 401, 801:** dual(C) grows with 2πc = 0.942762, 0.942734, 0.942762 (three members/orientations; volume 0.942707; log|f| ≈ 123 at N = 801). The controls C, dual(A) and dual(B) do not grow (2πc between −0.0015 and +0.0013, log|f| ≤ 7.3 at N = 801).
+- **Step 3: not run.** Step 2 is not clean (it was the condition). The one clean case, A ↔ B, maps two known census classes onto each other, so there is no new series to compare.
+- **Reading.** For these sign-twist sums the duality A ↔ EA⁻¹E keeps the 2d saddles and their volumes up to sign, but not the edge saddles, and "no volume" depends on the edges. So "no volume" is not invariant under the duality: it holds for the pair A, B and fails for C and d1151. Whether A ↔ B is also an identity between the q-series (with suitable linear terms), as for Nahm sums, was not tested. Observed, not derived; no numbered results.

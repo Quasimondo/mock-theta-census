@@ -1,0 +1,6 @@
+dual of C, (d,e)=(0,1)                       (2, 1, 1, 0, 1, 1, -1, '(-q)', '1/(-q)')  largest volume 0.942707  fit 2 pi c = 0.942762  beta = 0.492  log|f| at N=801: 122.87
+dual of C, (d,e)=(2,1)                       (2, 1, 1, 2, 1, 1, -1, '(-q)', '1/(-q)')  largest volume 0.942707  fit 2 pi c = 0.942734  beta = 0.496  log|f| at N=801: 123.01
+dual of C, transposed, (d,e)=(1,0)           (1, 1, 2, 1, 0, -1, 1, '1/(-q)', '(-q)')  largest volume 0.942707  fit 2 pi c = 0.942762  beta = 0.492  log|f| at N=801: 122.87
+C itself (control, no volume), (d,e)=(1,0)   (1, 1, 2, 1, 0, 1, 1, '(-q)', '1/(-q)')  largest volume 0.000000  fit 2 pi c = -0.001326  beta = 0.500  log|f| at N=801: 3.77
+dual of A = transposed B, (d,e)=(0,1)        (2, 1, 1, 0, 1, 1, 1, '1/(-q)', '1/(-q)')  largest volume 0.000000  fit 2 pi c = 0.001264  beta = 0.788  log|f| at N=801: 7.32
+dual of B = transposed A, (d,e)=(0,1)        (2, -1, 1, 0, 1, 1, -1, '1/(-q)', '1/(-q)')  largest volume 0.000000  fit 2 pi c = -0.001466  beta = 0.610  log|f| at N=801: 5.15
