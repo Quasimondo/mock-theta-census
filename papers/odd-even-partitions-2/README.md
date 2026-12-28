@@ -1,6 +1,6 @@
 # The number of odd-even partitions, II: the two series cut at √n/2 terms and the fourth roots of unity
 
-**Status (28 Dec 2026, 22:12): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Okay do the second odd-even paper'). Stage 0: inventory and plan. Nothing written. Working title.**
+**Status (28 Dec 2026, 22:21 UTC): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Okay do the second odd-even paper'). Stage 1 of 6 written: `main.tex` Sections 2–5 (5 pages: setting; the remainder of the product as a Laplace integral; the path of steepest descent at q = 1 as a graph, no computer; the Laplace form of g₁ in every direction). Not proofread. Introduction, title and abstract are placeholders.**
 
 ## The theorem to be proved
 
@@ -25,7 +25,7 @@ M_J, W_J the two Bessel series of the first paper cut after J terms, F₄ the ex
 | D | The rest of the circle: the majorant near every root; the roots of the orders 3 and 6 (where the majorant is not enough): |𝒪(q)| ≤ exp(π²/(180t) + …) outside the four sectors | v217 Lemma P265, Theorem 230 (a); v216 (product in the base ξQ, expansions at the orders 3, 6, bounds) | no |
 | E | The circle method with four sectors and closed contours for the Bessel terms | v232 §4 (Theorem 243), §5 (Corollary 97) | no |
 
-Not needed: v213 (the coefficients are defined by the recipe of the first paper; that they are the α_j, β_j of the note is not used), v214 (large orders), v219–v229 (θ₄·𝒪 and resurgence), v231. To be decided when reading v230: Theorem 240 quotes Theorem 226 and Corollary 76 of v213; if the proof needs the duality of v213 (Lemma P254), that part comes in.
+Not needed: v214 (large orders), v219–v229 (θ₄·𝒪 and resurgence), v231. **Decided on reading v230 (28 Dec):** the analyticity of 𝔟 in |σ| < 1.95 (Theorem 240) needs the parity of the coefficients (a_j rational for even j, in ℚ·√5 for odd j; Corollary 76 of v213), because the conjugate saddle gives a bound for the Galois conjugates of the coefficients, and only the parity turns it into a bound for the coefficients. So from v213 the paper takes: the expansion of g₁ on the sum side at s = 1 (Lemma P252, Poisson summation), the duality of that recipe (Lemma P254, formal) and the parity. Theorem 226 for general s (the two recipes agree as rational functions) is not needed: the coefficients are defined by the recipe of the first paper, the comparison is made at s = 1 only, and ϱ_j(−1/φ) is the conjugate of ϱ_j(φ) because ϱ_j has rational coefficients.
 
 Size of the sources: about 330 KB of addenda (v210, v211, v212, v215, v216, v217, v218, v230, v232). **Expected length of the paper: 55 to 70 pages** — the longest of the project.
 
