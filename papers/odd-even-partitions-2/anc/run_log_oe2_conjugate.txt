@@ -1,0 +1,7 @@
+Lemma 8.1 (a): the conjugate saddle (python-flint, 90 bits)
+ok     A1 |f~| on the boundary of G~  min over 103004 points 2.01045; minus 7.2*delta/2: 2.00973 > 2.0
+ok     A2 winding number of f~  [2.000000000 +/- 1.5e-21]; largest step of f~ between grid points 0.00065
+ok     A3 the saddle  u-hat* = pi - i log(phi), z = -phi; |f~| <= 8.9e-27, |f~'| <= 6.5e-27; f~'' = 1 - 1/(2 phi) = 0.6909830056
+ok     A4 the distance of G~ from 2 pi Z  pi - 2.45 = 0.69159; pi times it = 2.17270 > 2.0
+ok     A5 the Lipschitz constant  |uh - pi| <= 4.0302, |1 - z| >= 0.6378, |log| <= 2.2639; |f~'| <= 7.1773 < 7.2
+5 checks, all passed; 2 seconds
