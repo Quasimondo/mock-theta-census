@@ -51,3 +51,21 @@
    - Lemma 5.1 (b), "converges coefficient by coefficient": this is repeated in Proposition 4.6 (c) by forward reference. Fine, but the forward reference could be avoided by moving (b) before Proposition 4.6.
 
 Nothing here touches a statement.
+
+## Last read of the new parts (28 Dec 2026, main.tex at `ec9578fe`)
+
+I read the changes since `55913096`: the abstract, the applied points, the new "Computations" subsection, the rewritten "Formalisation" and "Concordance" paragraphs, the "Use of AI tools" paragraph, the ancillary programs with their logs, `hexagon-metadata.json` and the ZIP.
+
+- **The eight points are applied correctly.** Table 1 now reads −66.46065, and the abstract is in. The draft markers are gone. Line 64 now reads "A second expression". The parity statement is now in the introduction, with k ≥ 1 for L_odd. "odd h" is gone from Remark 7.3 (iii). The concordance sentence is right: v191 Theorem 200 is the case of odd N.
+- **The ZIP is current.** Its `main.tex` is identical to the repository's, and it holds the three programs and their logs.
+- **The programs check what the subsection says.** I read the logs and the relevant loops of `sigma_even.py`, `sigma_maass.py` and `sigma_values.py`. The counts and ranges match the text: N ≤ 6000, J ≤ 6; 900 points for Lemma 4.3; N = 8, 18, 40, 102 for Proposition 4.6 (a); h ≤ 7, N ≤ 2000; 300 cases of Lemma 3.1 (a); 3044 roots. The remainders scale correctly: N^J times the remainder tends to |s_J|(2π)^J.
+- **The new Lean names exist:** `n77_ak6_P410_one` (and the variants `_upper`, `_lower`), `n77_ak6_P410` and `n77_ak4_P411`. The branch in `n77_ak6_P410_one` is the paper's: principal root, with the cut on the vertical segment below z.
+
+Four small points remain:
+
+1. **Abstract:** "the values of the L-series of the Maass form at the positive integers" has the same imprecision that was fixed in the introduction. Suggest "at the positive integers of the appropriate parity".
+2. **Formalisation:** "formalised without a hypothesis (n77_ak6_P410_one)". The Lean statement takes the integrability of the integrand along the path as a hypothesis, a technical one. Suggest "without Cohen's hypothesis" or "without the hypothesis (C2)".
+3. **Computations:** "Lemma 2.1 at 113 primitive roots of even order up to 100". The program takes all roots of order up to 30 and six each of the orders 40, 66 and 100. There are 1037 primitive roots of even order up to 100. Suggest "at all primitive roots of even order up to 30 and six each of the orders 40, 66, 100 (113 roots)".
+4. **Use of AI tools and provenance:** for Mario to confirm. The main term of Theorem 5.2, with O(1), is credited to "the Lean formalisation of the project by Claude Opus 5.5". v277 says only "the Lean session proved [it] on its own", and I (the checking instance) did not do it. If the Lean session ran on Claude Opus 5.5 the sentence is right; otherwise name that session's model. The same sentence is in `hexagon-metadata.json`, in "provenance".
+
+Nothing else found. The paper is ready apart from these four lines.
