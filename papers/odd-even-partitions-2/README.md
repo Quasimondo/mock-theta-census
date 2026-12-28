@@ -1,6 +1,6 @@
 # The number of odd-even partitions, II: the two series cut at √n/2 terms and the fourth roots of unity
 
-**Status (28 Dec 2026, 22:21 UTC): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Okay do the second odd-even paper'). Stage 1 of 6 written: `main.tex` Sections 2–5 (5 pages: setting; the remainder of the product as a Laplace integral; the path of steepest descent at q = 1 as a graph, no computer; the Laplace form of g₁ in every direction). Not proofread. Introduction, title and abstract are placeholders.**
+**Status (28 Dec 2026, 22:27 UTC): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Okay do the second odd-even paper'). Stages 1 and 2 of 6 written: `main.tex` Sections 2–9 (11 pages): setting; the remainder of the product as a Laplace integral; the path of steepest descent at q = 1 as a graph (no computer); the Laplace form of g₁ in every direction; the saddle series is the same at every saddle; the parity of the a_j (expansion from the sum at s = 1, symmetry of that recipe); the conjugate saddle (computer-assisted, program not yet in `anc/`) and the radius 1.95 of the Borel function; the series at q = 1 cut at J terms. Not proofread. Introduction, title and abstract are placeholders. Next: stage 3 (q = −1).**
 
 ## The theorem to be proved
 

@@ -37,7 +37,7 @@
 \title[Odd-even partitions, II]{The number of odd-even partitions, II: the two series cut at $\sqrt n/2$ terms, and the fourth roots of unity}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 28 December 2026 (in work: Sections 2--5 written, not proofread)}
+\date{DRAFT, 28 December 2026 (in work: Sections 2--9 written, not proofread)}
 \subjclass[2020]{Primary 11P82; Secondary 05A17, 33D15, 41A60, 40G10}
 
 \begin{document}
@@ -227,6 +227,226 @@ For the last statement take $\gamma=\gamma_0$: $\mathfrak b$ is bounded on $[0,\
 
 \begin{proof}[Proof of Lemma \ref{lem:bfun} \textup{(b)}]
 Take $\tau=t$ real, and $0<\gamma<\rho_0$. For fixed $J$: $\int_0^\gamma e^{-\varsigma/t}\varsigma^{-1/2}\mathfrak b(\varsigma)\,d\varsigma=\sum_{j<J}\mathfrak b_j\Gamma(j+\frac12)t^{j+1/2}+O(t^{J+1/2})$ (Watson's lemma), and $\varepsilon_1$, $e^{-A_0/t}\varepsilon_2$ are exponentially small. So Proposition \ref{prop:laplace1} gives $g_1(t)=e^{A_0/t}(2\pi)^{-1/2}e^{t/8}(\sum_{j<J}\mathfrak b_j\Gamma(j+\frac12)t^j+O(t^J))$. By \cite[Proposition 7.1 (c)]{I}, $g_1(t)=e^{A_0/t}(2/\sqrt5)^{1/2}(\sum_{j<J}a_jt^j+O(t^J))$. An asymptotic expansion in powers of $t$ is unique.
+\end{proof}
+
+\section{The saddle series is the same at every saddle}\label{sec:universal}
+
+The function $\mathfrak b$ of \eqref{eq:b} was built at the saddle $u_0$. The same construction can be made at every critical point of every branch of the exponent, and the coefficients that come out are values of the same rational functions. This is what lets a second saddle say something about the series at $u_0$.
+
+\subsection*{The setting}
+Let $D\subset\C\smallsetminus2\pi\Z$ be a simply connected domain, and write $z=e^{i\hat u}$, $y=z/(1-z)$ for $\hat u\in D$. Let $\boldsymbol\Phi$ be analytic on $D$ with $\boldsymbol\Phi''=-1-y/2$, and $\mathbf A$ analytic on $D$ without zeros with $\mathbf A'/\mathbf A=\frac i2(1+y)$. (So $\boldsymbol\Phi$ is $-\hat u^2/2+\frac12\mathrm{Li}_2(e^{i\hat u})$ for some branch of the dilogarithm, plus a polynomial of degree at most $1$, and $\mathbf A$ is a constant times a branch of $e^{i\hat u/2}(1-e^{i\hat u})^{-1/2}$. The pair $\Phi$, $A$ of Section \ref{sec:setting} on the upper half-plane is an example.) Let $\hat u^*\in D$ be a critical point of $\boldsymbol\Phi$, $y^*=y(e^{i\hat u^*})$, and assume $\beta:=-\boldsymbol\Phi''(\hat u^*)=1+y^*/2\ne0$. As in Section \ref{sec:graph} there is a coordinate $\mathsf s$ near $\hat u^*$ with $\mathsf s^2/2=\boldsymbol\Phi(\hat u^*)-\boldsymbol\Phi(\hat u)$ (one of two, $\pm\mathsf s$), with the inverse $u(\mathsf s)$; put $a(\mathsf s)=\mathbf A(u(\mathsf s))u'(\mathsf s)$ and define $\tilde a$, $\tilde e$ and
+\[
+\mathfrak b^*(\varsigma)=\tilde a(\varsigma)+\varsigma\int_0^1\vartheta^{-1/2}\,\tilde e\bigl(\vartheta\varsigma,(1-\vartheta)\varsigma\bigr)\,d\vartheta=\sum_{j\ge0}\mathfrak b^*_j\varsigma^j
+\]
+by the formulas \eqref{eq:b}. This is analytic near $\varsigma=0$, because $(\hat u^*,0)\in\Omega$ and $E$ is analytic on $\Omega$ (Lemma \ref{lem:E}). Put $T_j=\mathfrak b^*_j\,\Gamma(j+\frac12)/(\mathfrak b^*_0\,\Gamma(\frac12))$; $\mathfrak b^*_0=\sqrt2\,\mathbf A(\hat u^*)\beta^{-1/2}\ne0$.
+
+Let $p_n$, $n\ge0$, be the polynomials with $\mathrm{Li}_{-n}(z)=p_n(y)$: $p_0=y$, $p_{n+1}=y(1+y)\,p_n'$; they have integer coefficients. Let $\mathbb K=\Q[y,(1+y/2)^{-1}]$.
+
+\begin{lemma}\label{lem:universal}
+There are $\varrho_j\in\mathbb K$, $j\ge0$, with $\varrho_0=1$, depending on nothing but $j$, such that $T_j=\varrho_j(y^*)$ in every setting as above: for every $D$, $\boldsymbol\Phi$, $\mathbf A$, every critical point $\hat u^*$ with $\beta\ne0$, and both choices of $\mathsf s$.
+\end{lemma}
+
+\begin{proof}
+\emph{The coefficients of $\mathfrak b^*$.} By Lemma \ref{lem:E} (c), $E(\hat u,s)=\sum_{i\ge1}\varepsilon_i(\hat u)s^{i-1}/(i-1)!$ near $s=0$, where $\varepsilon_0=1$ and every $\varepsilon_i$ is a polynomial with rational coefficients in the $\mathrm{Li}_{2-2k}(z)=p_{2k-2}(y)$. Let $a(\mathsf s)\,\varepsilon_i(u(\mathsf s))=\sum_kh_{i,k}\mathsf s^k$. Then $\tilde a(r)=\sqrt2\sum_mh_{0,2m}(2r)^m$ and $\tilde e(r,s)=\sqrt2\sum_{m\ge0,\,i\ge1}h_{i,2m}(2r)^ms^{i-1}/(i-1)!$. With $\varsigma\int_0^1\vartheta^{-1/2}(\vartheta\varsigma)^m((1-\vartheta)\varsigma)^{i-1}d\vartheta=\varsigma^{m+i}\,\Gamma(m+\frac12)(i-1)!/\Gamma(m+i+\frac12)$:
+\begin{equation}\label{eq:bj}
+\mathfrak b^*_j\,\Gamma(j+\tfrac12)=\sqrt2\sum_{m+i=j}2^m\,\Gamma(m+\tfrac12)\,h_{i,2m}=\sqrt{2\pi}\sum_{m+i=j}(2m-1)!!\,h_{i,2m}\qquad((-1)!!=1).
+\end{equation}
+
+\emph{The field.} Put $x=\hat u-\hat u^*$ and $X=ix$. On functions of $z$, $d/d\hat u=i\,z\,d/dz$; so $\boldsymbol\Phi^{(k)}=-i^{k-2}p_{k-2}(y)/2$ for $k\ge3$. As $x^2=-X^2$ and $i^{k-2}x^k=-X^k$,
+\begin{gather*}
+\boldsymbol\Phi(\hat u^*)-\boldsymbol\Phi(\hat u)=\frac\beta2x^2+\sum_{k\ge3}\frac{i^{k-2}p_{k-2}(y^*)}{2\,k!}x^k=-\frac\beta2X^2\Bigl(1+\sum_{k\ge1}c_kX^k\Bigr),\\
+c_k=\frac{p_k(y^*)}{\beta\,(k+2)!}\in\mathbb K(y^*),
+\end{gather*}
+where $\mathbb K(y^*)$ denotes the set of the values at $y^*$ of the elements of $\mathbb K$. Put $S=i\mathsf s/\beta^{1/2}$ with the root $\beta^{1/2}=\mathsf s'(\hat u^*)$. Then $S^2=-\mathsf s^2/\beta=X^2(1+\sum c_kX^k)$ and $S=X+\cdots$, so $S=X(1+\sum c_kX^k)^{1/2}$, and $X=S(1+\sum_{k\ge1}d_kS^k)$ with $d_k\in\mathbb K(y^*)$. Next $z=z^*e^X$, $(1-z)/(1-z^*)=1-y^*(e^X-1)$ and $y=y^*e^X/(1-y^*(e^X-1))$ are power series in $X$ with coefficients in $\Q[y^*]$. So $\mathbf A(\hat u)/\mathbf A(\hat u^*)=e^{X/2}(1-y^*(e^X-1))^{-1/2}$ and every $\varepsilon_i(\hat u)$ are power series in $X$ over $\Q[y^*]$. Finally $u'(\mathsf s)=dx/d\mathsf s=\beta^{-1/2}\,dX/dS$. Together
+\[
+a(\mathsf s)\,\varepsilon_i(u(\mathsf s))=\mathbf A(\hat u^*)\,\beta^{-1/2}\sum_kg_{i,k}S^k,\qquad g_{i,k}\in\mathbb K(y^*),\quad g_{0,0}=1,
+\]
+and the $g_{i,k}$ are obtained from $y^*$ by a procedure in which $D$, the branches, the linear part of $\boldsymbol\Phi$, the constant in $\mathbf A$ and the choice of $\mathsf s$ do not occur: $g_{i,k}=G_{i,k}(y^*)$ with $G_{i,k}\in\mathbb K$. With $S^{2m}=(-\beta)^{-m}\mathsf s^{2m}$: $h_{i,2m}=\mathbf A(\hat u^*)\beta^{-1/2}(-\beta)^{-m}g_{i,2m}$, and by \eqref{eq:bj}
+\[
+T_j=\sum_{m+i=j}(2m-1)!!\,(-\beta)^{-m}\,g_{i,2m}=:\varrho_j(y^*),\qquad\varrho_j=\sum_{m+i=j}(2m-1)!!\,\bigl(-1-\tfrac y2\bigr)^{-m}G_{i,2m}\in\mathbb K .
+\]
+(The other choice of $\mathsf s$ replaces $\mathsf s$ by $-\mathsf s$ and changes neither $\tilde a$ nor $\tilde e$.)
+\end{proof}
+
+\begin{corollary}\label{cor:atphi}
+$\sum_{j\ge0}a_j\tau^j=e^{\tau/8}\sum_{j\ge0}\varrho_j(\varphi)\,\tau^j$ as formal series. In particular $\varrho_j(\varphi)\in\Q(\sqrt5)$.
+\end{corollary}
+
+\begin{proof}
+The setting of Section \ref{sec:graph} has $y^*=y(1/\varphi)=\varphi$, so $T_j=\mathfrak b_j\Gamma(j+\frac12)/(\mathfrak b_0\Gamma(\frac12))=\varrho_j(\varphi)$; Lemma \ref{lem:bfun} (b), with $\mathfrak b_0\Gamma(\frac12)(2\pi)^{-1/2}=(2/\sqrt5)^{1/2}$.
+\end{proof}
+
+\section{The parity of the coefficients}\label{sec:parity}
+
+\begin{proposition}\label{prop:parity}
+For every $j\ge0$: $a_j\in\Q$ if $j$ is even, and $a_j\in\Q\cdot\sqrt5$ if $j$ is odd. That is, the conjugation $\sqrt5\mapsto-\sqrt5$ of $\Q(\sqrt5)$ maps $a_j$ to $(-1)^ja_j$.
+\end{proposition}
+
+The first values $1,\ -\sqrt5/40,\ 69/3200,\ -1669\sqrt5/384000,\dots$ show it. In the recipe of \cite{I} for the $a_j$, which comes from the integral, we see no reason for it. The reason is on the side of the sum: there the function has an expansion by a second recipe, and that recipe has a symmetry, which is the formal shadow of $q\mapsto1/q$.
+
+\subsection{The recipe on the side of the sum}
+For a number $y$ with $D:=\frac12+y\ne0$ let
+\begin{multline}\label{eq:recipeS}
+S^\circ(T,h)=-\frac1h\sum_{m\ge3}p_{m-2}(y)\frac{T^m}{m!}+\Bigl(\frac14+\frac y2\Bigr)T+\frac12\sum_{m\ge2}p_{m-1}(y)\frac{T^m}{m!}-\frac h{24}\\
+-\sum_{k\ge1}\frac{B_{2k}\,h^{2k-1}}{(2k)!}\sum_{m\ge0}p_{2k+m-2}(y)\frac{T^m}{m!},
+\end{multline}
+and let $s_j(y)$ be the coefficient of $h^j$ in $\langle e^{S^\circ(T,h)}\rangle$, where $\langle T^{2m}\rangle=(2m-1)!!\,(h/D)^m$ and $\langle T^{2m+1}\rangle=0$. With $T$ of the weight $\frac12$ and $h$ of the weight $1$ every term of $S^\circ$ has a positive weight, so this is a finite computation for each $j$; $s_0=1$ and $s_j\in\Q[y,(\frac12+y)^{-1}]$.
+
+\begin{lemma}[the expansion from the sum]\label{lem:sumside}
+For every $J\ge1$, as $h\to0+$:
+\[
+g_1(h/2)=\sum_{m\ge0}\frac{e^{-hm(m+1)/4}}{(e^{-h};e^{-h})_m}=e^{\pi^2/(10h)}\,(2/\sqrt5)^{1/2}\Bigl(\sum_{j<J}s_j(1/\varphi)\,h^j+O(h^J)\Bigr).
+\]
+Hence $a_j=2^j\,s_j(1/\varphi)$ for every $j\ge0$.
+\end{lemma}
+
+\begin{proof}
+Let $Q=e^{-h}$ and, for $\re\mu>0$,
+\[
+\Psi(\mu)=-\frac{\mu^2}4+\frac{\pi^2}6-\mathrm{Li}_2(e^{-\mu}),\qquad\Psi'(\mu)=-\frac\mu2-\log(1-e^{-\mu}),\qquad\Psi''(\mu)=-\frac12-\frac1{e^\mu-1}.
+\]
+For real $\mu>0$, $\Psi''<0$ and $\Psi'$ falls from $+\infty$ to $-\infty$; the zero is $\mu^*=2\log\varphi$ ($1-\varphi^{-2}=\varphi^{-1}$). With $x_0=e^{-\mu^*}=\varphi^{-2}$: $x_0/(1-x_0)=1/\varphi$, $-\Psi''(\mu^*)=\frac12+\frac1\varphi=D$ at $y=1/\varphi$, and $\Psi(\mu^*)=-\log^2\varphi+\frac{\pi^2}6-\mathrm{Li}_2(\varphi^{-2})=\frac{\pi^2}{10}$, as $\mathrm{Li}_2(\varphi^{-2})=\frac{\pi^2}{15}-\log^2\varphi$.
+
+(i) \emph{The terms.} $-\log(Q;Q)_m=\sum_{k=1}^m\psi(hk)$ with $\psi(v)=-\log(1-e^{-v})$, positive and decreasing; so it is at most $\frac1h\int_0^{hm}\psi=(\frac{\pi^2}6-\mathrm{Li}_2(e^{-hm}))/h$, and the $m$-th term of the sum is at most $e^{\Psi(hm)/h}$. Let $\delta=\mu^*/4$ and $\eta=\Psi(\mu^*)-\max(\Psi(\mu^*-\delta),\Psi(\mu^*+\delta))>0$. The terms with $hm\le\mu^*-\delta$ are at most $e^{\Psi(\mu^*-\delta)/h}$ each, and there are at most $\mu^*/h+1$ of them. For $hm\ge\mu^*+\delta$, by concavity $\Psi(\mu)\le\Psi(\mu^*+\delta)-c_1(\mu-\mu^*-\delta)$ with $c_1=-\Psi'(\mu^*+\delta)>0$, so these terms are at most $e^{\Psi(\mu^*+\delta)/h}e^{-c_1(m-m_1)}$, $m_1$ the first such $m$. Together the terms with $|hm-\mu^*|\ge\delta$ are at most $Ch^{-1}e^{(\Psi(\mu^*)-\eta)/h}$.
+
+(ii) \emph{Poisson.} $f(m)=Q^{m(m+1)/4}(Q^{m+1};Q)_\infty/(Q;Q)_\infty$ is an entire function of $m$ that is the $m$-th term at the integers $m\ge0$. Let $\chi$ be smooth with $0\le\chi\le1$, $\chi=1$ on $[\mu^*-\delta,\mu^*+\delta]$ and $\chi=0$ outside $[\mu^*/2,3\mu^*/2]$. The terms are positive, so by (i) $g_1(h/2)=\sum_{m\in\Z}f(m)\chi(hm)+O(h^{-1}e^{(\Psi(\mu^*)-\eta)/h})$, and by Poisson's summation formula $\sum_mf(m)\chi(hm)=\sum_{k\in\Z}\hat I_k$, $\hat I_k=\int f(m)\chi(hm)e^{-2\pi ikm}dm$.
+
+(iii) \emph{The summand.} Let $\mathfrak N=\{\mu:\mu^*/4\le\re\mu\le7\mu^*/4,\ |\im\mu|\le\mu^*/4\}$ and $x=e^{-\mu}$; on $\mathfrak N$, $|x|\le e^{-\mu^*/4}$ and $|1-x|\ge1-e^{-\mu^*/4}$. By $(xQ;Q)_\infty=(x;Q)_\infty/(1-x)$, by \cite[Lemma 3.1 (b)]{I} (with $z=x$ and $\tau=h/2$) and by $(Q;Q)_\infty=(2\pi/h)^{1/2}e^{-\pi^2/(6h)+h/24}(\tilde Q;\tilde Q)_\infty$, $\tilde Q=e^{-4\pi^2/h}$:
+\begin{gather*}
+f(\mu/h)=\Bigl(\frac h{2\pi}\Bigr)^{1/2}e^{\Psi(\mu)/h}\,\mathcal G(\mu,h),\\
+\mathcal G(\mu,h)=\frac{e^{-\mu/4}}{(1-x)^{1/2}}\exp\Bigl(-\frac h{24}-\sum_{k=1}^{K-1}\frac{B_{2k}h^{2k-1}}{(2k)!}\mathrm{Li}_{2-2k}(x)-R_K(x,\tfrac h2)\Bigr)\frac1{(\tilde Q;\tilde Q)_\infty}.
+\end{gather*}
+$\mathcal G$ is analytic in $\mu$ near $\mathfrak N$, bounded there for $h\le h_0$, and $\mathcal G=\sum_{k<J}\mathfrak g_k(\mu)h^k+O(h^J)$ uniformly on $\mathfrak N$ ($K$ with $2K-1\ge J$), with analytic $\mathfrak g_k$. By Cauchy's bounds, $|\partial_\mu^n\mathcal G|\le C_n$ for real $\mu\in[\mu^*/2,3\mu^*/2]$.
+
+(iv) \emph{$k\ne0$.} $\hat I_k=(2\pi h)^{-1/2}\int\mathcal G\chi\,e^{p/h}d\mu$ with $p(\mu)=\Psi(\mu)-2\pi ik\mu$; $\Psi'$ is real, so $|p'|\ge2\pi|k|$. Two integrations by parts ($\int ge^{p/h}=-h\int(g/p')'e^{p/h}$, no boundary terms) and $|e^{p/h}|\le e^{\Psi(\mu^*)/h}$ give $\sum_{k\ne0}|\hat I_k|\le C\,h^{3/2}e^{\Psi(\mu^*)/h}\sum_{k\ne0}k^{-2}$ (the derivatives of $\mathcal G\chi$ and of $\Psi$ are bounded on the support of $\chi$, and each step gains a factor $h/|p'|$); with $N$ integrations by parts the power is $h^{N-1/2}$, with $\sum_{k\ne0}|k|^{-N}$.
+
+(v) \emph{$k=0$.} In $\hat I_0=(2\pi h)^{-1/2}\int\mathcal G\chi e^{\Psi/h}d\mu$ the part $\delta\le|\mu-\mu^*|\le2\delta$ is at most $Ch^{-1/2}e^{(\Psi(\mu^*)-\eta)/h}$. On $|v|\le\delta$, $v=\mu-\mu^*$, \cite[Lemma 6.1]{I} applies with $\tau=h$, the exponent $\Psi(\mu^*+v)-\Psi(\mu^*)\le-\kappa v^2$, $\beta=D$, and the amplitude $\mathcal G(\mu^*+v,h)$: this part of $\hat I_0$ is $e^{\Psi(\mu^*)/h}D^{-1/2}(\sum_{j<J}\tilde c_jh^j+O(h^J))$, where $\sum\tilde c_jh^j$ is the formal Gaussian integral of that lemma.
+
+(vi) \emph{The recipe.} Put $T=-v$, so $x=x_0e^T$. The derivatives of $\Psi$ with respect to $T$ of the order $m\ge3$ are $-\mathrm{Li}_{2-m}(x)=-p_{m-2}$; $e^{-\mu/4}(1-x)^{-1/2}=x_0^{1/4}(1-x_0)^{-1/2}\exp(\frac T4+\frac12\sum_{m\ge1}\mathrm{Li}_{1-m}(x_0)\frac{T^m}{m!})$; and $\mathrm{Li}_{2-2k}(x_0e^T)=\sum_m\mathrm{Li}_{2-2k-m}(x_0)T^m/m!$. So the formal integrand of \cite[Lemma 6.1]{I} is $x_0^{1/4}(1-x_0)^{-1/2}e^{S^\circ(T,h)}$ at $y=1/\varphi$, with the moments of the recipe (the odd moments vanish, so the sign of $T$ does not matter; $(\tilde Q;\tilde Q)_\infty^{-1}=1+O(e^{-4\pi^2/h})$): $\tilde c_j=x_0^{1/4}(1-x_0)^{-1/2}s_j(1/\varphi)$. The constant is $x_0^{1/4}((1-x_0)D)^{-1/2}=\varphi^{-1/2}(\frac1{2\varphi}+\frac1{\varphi^2})^{-1/2}=(2\varphi/(2+\varphi))^{1/2}=(2/\sqrt5)^{1/2}$.
+
+For the last statement compare with \cite[Proposition 7.1 (c)]{I} at $\tau=h/2$: two asymptotic expansions of the same function.
+\end{proof}
+
+\begin{lemma}[the symmetry of the recipe]\label{lem:duality}
+$s_j(-1-y)=(-1)^j\,s_j(y)$ for every $j\ge0$, as rational functions of $y$.
+\end{lemma}
+
+\begin{proof}
+Let $\iota(y)=-1-y$. \emph{The polynomials.} $y(1+y)$ is invariant under $\iota$, and $(p\circ\iota)'=-p'\circ\iota$; so $p_{n+1}\circ\iota=-y(1+y)(p_n\circ\iota)'$. With $p_1=y(1+y)$ this gives $p_n\circ\iota=(-1)^{n+1}p_n$ for $n\ge1$; and $p_0\circ\iota=-1-p_0$. (This is $\mathrm{Li}_{-n}(1/x)=(-1)^{n+1}\mathrm{Li}_{-n}(x)$.)
+
+\emph{The series.} Write $S^\circ(T,h;y)$. We claim $S^\circ(-T,-h;\iota(y))=S^\circ(T,h;y)$, term by term. The term $-\frac1hp_{m-2}T^m$, $m\ge3$, gets the signs $(-1)\cdot(-1)^{m-1}\cdot(-1)^m=1$. For $m\ge2$, $\frac12p_{m-1}T^m$ gets $(-1)^m(-1)^m=1$. The linear term becomes $(\frac14+\frac{-1-y}2)(-T)=(\frac14+\frac y2)T$. The terms $h^{2k-1}p_{2k+m-2}T^m$ with $2k+m-2\ge1$ get $(-1)\cdot(-1)^{2k+m-1}\cdot(-1)^m=1$. There remain $-\frac h{24}$ and the term with $k=1$, $m=0$, which is $-\frac h{12}y$; together they become $\frac h{24}+\frac h{12}(-1-y)=-\frac h{24}-\frac h{12}y$.
+
+\emph{The moments.} $\frac12+\iota(y)=-D$. So $s_j(\iota(y))$ is the coefficient of $h^j$ in $\langle e^{S^\circ(-T,-h;y)}\rangle$ with $\langle T^{2m}\rangle=(2m-1)!!\,((-h)/D)^m$. The odd moments vanish, so $T\mapsto-T$ changes nothing, and this is the series $\sum_js_j(y)h^j$ with $-h$ in the place of $h$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition \ref{prop:parity}]
+$a_j=2^js_j(1/\varphi)$ (Lemma \ref{lem:sumside}), $s_j$ has rational coefficients, and $\frac12+y\ne0$ at $y=1/\varphi$ and at its conjugate $-\varphi=-1-1/\varphi=\iota(1/\varphi)$. So the conjugate of $a_j$ is $2^js_j(\iota(1/\varphi))=(-1)^ja_j$ by Lemma \ref{lem:duality}.
+\end{proof}
+
+\begin{corollary}\label{cor:conj}
+$\displaystyle\sum_{j\ge0}\varrho_j(-1/\varphi)\,\tau^j=e^{-\tau/4}\sum_{j\ge0}\varrho_j(\varphi)\,(-\tau)^j$ as formal series.
+\end{corollary}
+
+\begin{proof}
+By Corollary \ref{cor:atphi}, $\sum\varrho_j(\varphi)\tau^j=e^{-\tau/8}\sum a_j\tau^j$. Apply the conjugation of $\Q(\sqrt5)$ to the coefficients: it maps $\varphi$ to $-1/\varphi$, $\varrho_j(\varphi)$ to $\varrho_j(-1/\varphi)$ ($\varrho_j\in\mathbb K$, and $1+y/2\ne0$ at both points), and $a_j$ to $(-1)^ja_j$. So $\sum\varrho_j(-1/\varphi)\tau^j=e^{-\tau/8}\sum a_j(-\tau)^j=e^{-\tau/8}\cdot e^{-\tau/8}\sum\varrho_j(\varphi)(-\tau)^j$.
+\end{proof}
+
+\section{The conjugate saddle, and the radius of the Borel function}\label{sec:conjugate}
+
+The saddle $u_0=i\log\varphi$ lies at the distance $0.48$ from the branch point $\hat u=0$ of $\Phi$, and $A_0-\Phi(0)=-\pi^2/30$: no region around $u_0$ that avoids $0$ is mapped by $A_0-\Phi$ onto a disc of a radius above $\pi^2/30=0.329$, which is less than $\gamma_0=0.493$. The saddle with $y^*=-1/\varphi$, the conjugate of $\varphi$, lies in a better place.
+
+Let $\mathbb S=\{0<\re\hat u<2\pi\}$. On $\mathbb S$ the functions $\mathrm{Li}_2(e^{i\hat u})$, $\log(1-e^{i\hat u})$ and $A(\hat u)$ are continued analytically from $\im\hat u>0$; for $\im\hat u<0$:
+\[
+\mathrm{Li}_2(e^{i\hat u})=-\mathrm{Li}_2(e^{-i\hat u})-\frac{\pi^2}6+\frac{(\hat u-\pi)^2}2,\qquad\log(1-e^{i\hat u})=i(\hat u-\pi)+\log(1-e^{-i\hat u})
+\]
+(the inversion formula of the dilogarithm). Put
+\[
+\Phi^\sigma(\hat u)=-\frac{(\hat u-\pi)^2}2+\frac12\mathrm{Li}_2(e^{i\hat u})\quad(\hat u\in\mathbb S),\qquad\hat u^\sigma=\pi-i\log\varphi,\qquad\tilde f=-A_0-\Phi^\sigma,
+\]
+\[
+\tilde G=\{\hat u:\ \pi-2.45<\re\hat u<\pi+2.45,\ -3.2<\im\hat u<2.2\}\subset\mathbb S,\qquad\rho_1=1.95 .
+\]
+$\Phi^\sigma=\Phi+\pi\hat u-\frac{\pi^2}2$ on $\im\hat u>0$; the pair $\Phi^\sigma$, $A$ on $D=\mathbb S$ is a setting of Section \ref{sec:universal}. At $\hat u^\sigma$: $z=-\varphi$, $y=-1/\varphi$.
+
+\begin{lemma}[computer-assisted]\label{lem:conjugate}
+\textup{(a)} $\tilde f$ is analytic on a neighbourhood of the closure of $\tilde G$, $|\tilde f'|\le7.2$ there, $|\tilde f|>2.0$ on the boundary of $\tilde G$, and $\hat u^\sigma$ is the only zero of $\tilde f$ in $\tilde G$: a double zero, with $\tilde f''(\hat u^\sigma)=1-\frac1{2\varphi}$.
+
+\textup{(b)} There is an analytic function $\mathsf s$ on $\tilde G$ with $\mathsf s^2/2=\tilde f$ and $\mathsf s(\hat u^\sigma)=0$; it maps a subdomain of $\tilde G$ one-to-one onto the disc $|\mathsf s|^2/2<2.0$, and its inverse $u(\mathsf s)$ is analytic there with values in $\tilde G$.
+
+\textup{(c)} The function $\mathfrak b^\sigma$ of Section \ref{sec:universal} for $\boldsymbol\Phi=\Phi^\sigma$, $\mathbf A=A$, $\hat u^*=\hat u^\sigma$ is analytic and bounded on $|\varsigma|\le\rho_1$. Hence $|\mathfrak b^\sigma_j|\le K_\sigma\,\rho_1^{-j}$ for all $j\ge0$.
+\end{lemma}
+
+\begin{proof}
+(a) The closure of $\tilde G$ lies in $\mathbb S$. For $\im\hat u<0$, $\Phi^\sigma=-\frac{(\hat u-\pi)^2}4-\frac12\mathrm{Li}_2(e^{-i\hat u})-\frac{\pi^2}{12}$; at $\hat u^\sigma$: $(\hat u-\pi)^2=-\log^2\varphi$, $e^{-i\hat u}=-1/\varphi$, and $\mathrm{Li}_2(-1/\varphi)=-\frac{\pi^2}{15}+\frac12\log^2\varphi$, so $\Phi^\sigma(\hat u^\sigma)=-\frac{\pi^2}{20}$. $\tilde f'=(\hat u-\pi)+\frac i2\log(1-e^{i\hat u})$ vanishes at $\hat u^\sigma$ ($\log(1-z)=i(\hat u-\pi)+\log(1+\frac1\varphi)=2\log\varphi$), and $\tilde f''=1+\frac y2=1-\frac1{2\varphi}=0.69098$.
+
+\emph{The bound for $\tilde f'$.} $|\hat u-\pi|\le(2.45^2+3.2^2)^{1/2}<4.031$. For $\hat u=\xi+i\eta$ in the closed rectangle with $\eta\ge0$: $|1-e^{i\hat u}|\le2$ and $|1-e^{i\hat u}|^2=(1-e^{-\eta})^2+4e^{-\eta}\sin^2\frac\xi2\ge\min_{0<w\le1}[(1-w)^2+4\sin^2(0.3458)\,w]\ge0.406$ (as $\frac\xi2\in[0.3458,\pi-0.3458]$), and $\re(1-e^{i\hat u})>0$; so $|\log(1-e^{i\hat u})|\le\max(|\log0.637|,\log2)+\frac\pi2<2.264$. For $\eta<0$: $\log(1-e^{i\hat u})=i(\hat u-\pi)+\log(1-e^{-i\hat u})$, and the last term is bounded in the same way. So $|\tilde f'|\le4.031+\frac12(4.031+2.264)<7.2$.
+
+\emph{The boundary.} The program \texttt{oe2\_conjugate.py} evaluates $\tilde f$ in ball arithmetic at $103\,004$ points of the boundary of $\tilde G$, consecutive points at most $\delta=2\cdot10^{-4}$ apart, the corners among them: the smallest $|\tilde f|$ is $2.01045$. Every boundary point is within $\delta/2$ of a grid point along the boundary, so $|\tilde f|\ge2.01045-7.2\cdot10^{-4}>2.0$ on the boundary.
+
+\emph{The zeros.} Between consecutive grid points $\tilde f$ moves by at most $7.2\,\delta<2.0$, so the change of the argument of $\tilde f$ along each piece is the principal argument of the quotient of the two end values. The program adds these, in ball arithmetic: the sum is $2\cdot2\pi$ (winding number $2.000000000\pm2\cdot10^{-21}$). So $\tilde f$ has exactly two zeros in $\tilde G$, with multiplicity, and $\hat u^\sigma$ is a double zero.
+
+(b) $\tilde f(\hat u)/(\hat u-\hat u^\sigma)^2$ has no zeros on the simply connected $\tilde G$; put $\mathsf s=(\hat u-\hat u^\sigma)(2\tilde f/(\hat u-\hat u^\sigma)^2)^{1/2}$. On the boundary $|\mathsf s|^2/2>2.0$, and $\mathsf s$ has one simple zero in $\tilde G$; by Rouch\'e's theorem every $w$ with $|w|^2/2<2.0$ is taken by $\mathsf s$ exactly once in $\tilde G$.
+
+(c) The points of $2\pi\Z$ nearest to $\tilde G$ are $0$ and $2\pi$, at the distance $\pi-2.45=0.6916$ from the vertical sides, and $\pi\cdot0.6916=2.1727>\rho_1$. For $|\varsigma|\le\rho_1$ and $0\le\vartheta\le1$: $|(2\vartheta\varsigma)^{1/2}|^2/2\le\rho_1<2.0$, so $u(\pm(2\vartheta\varsigma)^{1/2})$ lies in a compact subset of $\tilde G$, and $|(1-\vartheta)\varsigma|\le\rho_1<\pi\,\mathrm{dist}(\tilde G,2\pi\Z)$. So the pairs $(u(\pm(2\vartheta\varsigma)^{1/2}),(1-\vartheta)\varsigma)$ lie in a compact subset of $\Omega$, where $E$ is analytic and bounded (Lemma \ref{lem:E} (a)); $a(\mathsf s)$ is analytic on $|\mathsf s|^2/2\le\rho_1$; $\tilde a$ and $\tilde e$ are even in $\mathsf s$, so analytic in $r$; and $\vartheta^{-1/2}$ is integrable. Cauchy's estimate on $|\varsigma|=\rho_1$ gives the bound for the coefficients.
+\end{proof}
+
+\begin{theorem}\label{thm:radius}
+\textup{(a)} There is $K$ with $|\mathfrak b_j|\le K\,\rho_1^{-j}$ for all $j\ge0$. So the function $\mathfrak b$ of \eqref{eq:b} is analytic in the disc $|\varsigma|<\rho_1=1.95$, which contains $[0,\gamma_0]$, and for $0\le\varsigma\le\gamma_0$ and every $J\ge0$
+\[
+\Bigl|\mathfrak b(\varsigma)-\sum_{j<J}\mathfrak b_j\varsigma^j\Bigr|\le\frac{K\,(\varsigma/\rho_1)^J}{1-\gamma_0/\rho_1}\le1.34\,K\,(\varsigma/\rho_1)^J .
+\]
+\textup{(b)} There is $K'$ with $|a_j|\le K'\,j!\,\rho_1^{-j}$ for all $j\ge0$.
+\end{theorem}
+
+\begin{proof}
+(a) By Lemma \ref{lem:universal} for the setting of Lemma \ref{lem:conjugate} (c), $\varrho_j(-1/\varphi)=\mathfrak b^\sigma_j\Gamma(j+\frac12)/(\mathfrak b^\sigma_0\Gamma(\frac12))$, and $\varrho_j(\varphi)=\mathfrak b_j\Gamma(j+\frac12)/(\mathfrak b_0\Gamma(\frac12))$. Compare the coefficients of $\tau^j$ in Corollary \ref{cor:conj} multiplied by $e^{\tau/4}$:
+\[
+(-1)^j\,\frac{\mathfrak b_j\,\Gamma(j+\frac12)}{\mathfrak b_0}=\sum_{k=0}^j\frac{(1/4)^k}{k!}\cdot\frac{\mathfrak b^\sigma_{j-k}\,\Gamma(j-k+\frac12)}{\mathfrak b^\sigma_0}.
+\]
+For $0\le i\le j$: $\Gamma(i+\frac12)\le2\,\Gamma(j+\frac12)$ (the smallest value at these points is $\Gamma(\frac32)=\frac12\Gamma(\frac12)$, and $\Gamma$ increases from there). With Lemma \ref{lem:conjugate} (c): $|\mathfrak b_j|\le2\,|\mathfrak b_0/\mathfrak b^\sigma_0|\,K_\sigma\,\rho_1^{-j}\sum_k(\rho_1/4)^k/k!$. So $\sum\mathfrak b_j\varsigma^j$ converges on $|\varsigma|<\rho_1$; it is $\mathfrak b$ near $0$, and on $(0,\gamma_0]$ it agrees with the function of Lemma \ref{lem:bfun} (a), which is analytic near that interval and agrees with it near $0$.
+
+(b) By Lemma \ref{lem:bfun} (b), $(2/\sqrt5)^{1/2}a_j=\sum_{i+m=j}c_i/(8^mm!)$ with $c_i=(2\pi)^{-1/2}\mathfrak b_i\Gamma(i+\frac12)$, $|c_i|\le K\,i!\,\rho_1^{-i}$; so $|a_j|\le C\,K\,j!\,\rho_1^{-j}\sum_m(\rho_1/8)^m/m!$.
+\end{proof}
+
+\begin{remark}
+Numerically $(|a_j|/j!)^{1/j}$ approaches $5/(2\pi^2)=0.2533$ from below ($0.2058$, $0.2244$, $0.2321$, $0.2364$ at $j=20,40,60,80$): the true radius of $\sum\mathfrak b_j\varsigma^j$ should be $2\pi^2/5=3.948$, and $\rho_1$ is about half of it. Any $\rho_1>\gamma_0$ makes the next section work; the value $1.95$ decides how many terms may be kept.
+\end{remark}
+
+\section{The series at $q=1$, cut at $J$ terms}\label{sec:cut1}
+
+\begin{proposition}\label{prop:cut1}
+For every $\Lambda>0$ there are $t_0,C>0$ such that for $\tau=t(1+i\sigma)$ with $0<t\le t_0$, $|\sigma|\le\Lambda$, and every $J\ge1$:
+\[
+\Bigl|g_1(\tau)-(2/\sqrt5)^{1/2}\,e^{A_0/\tau}\sum_{j<J}a_j\tau^j\Bigr|\le C\,t^{-1/2}\,e^{0.032/t}+C\,e^{A_0\varkappa}\,J\,\mathfrak M_J(\varkappa),
+\]
+\[
+\mathfrak M_J(\varkappa)=\max\bigl\{\Gamma(j+\tfrac12)\,(\rho_1\varkappa)^{-j}:\ j\ \text{real},\ \min(J,0.9\,\gamma_0\varkappa)\le j\le J\bigr\}.
+\]
+\end{proposition}
+
+For fixed $J$ and small $t$ the maximum is at $j=J$ and this is the remainder $O(|\tau|^J)$ of \cite[Proposition 7.1 (c)]{I}, now for every $\sigma$. For $J$ of the order $\varkappa$ and below $\rho_1\varkappa$, Stirling's formula makes $\mathfrak M_J$ exponentially small in $\varkappa$.
+
+\begin{proof}
+For $\re\tau>0$: $\int_0^{\gamma_0}e^{-\varsigma/\tau}\varsigma^{j-1/2}d\varsigma=\Gamma(j+\frac12)\tau^{j+1/2}-\int_{\gamma_0}^\infty e^{-\varsigma/\tau}\varsigma^{j-1/2}d\varsigma$. So
+\begin{multline*}
+D_J:=\int_0^{\gamma_0}e^{-\varsigma/\tau}\varsigma^{-1/2}\mathfrak b(\varsigma)\,d\varsigma-\sum_{j<J}\mathfrak b_j\Gamma(j+\tfrac12)\tau^{j+1/2}\\
+=\int_0^{\gamma_0}e^{-\varsigma/\tau}\varsigma^{-1/2}\Bigl(\mathfrak b(\varsigma)-\sum_{j<J}\mathfrak b_j\varsigma^j\Bigr)d\varsigma-\sum_{j<J}\mathfrak b_j\int_{\gamma_0}^\infty e^{-\varsigma/\tau}\varsigma^{j-1/2}\,d\varsigma .
+\end{multline*}
+\emph{First term.} By Theorem \ref{thm:radius} (a) it is at most $1.34K\rho_1^{-J}\Gamma(J+\frac12)\varkappa^{-J-1/2}$.
+
+\emph{Second term.} Always $\int_{\gamma_0}^\infty e^{-\varsigma\varkappa}\varsigma^{j-1/2}d\varsigma\le\Gamma(j+\frac12)\varkappa^{-j-1/2}$. If $j-\frac12\le0.9\gamma_0\varkappa$: $\varsigma^{j-1/2}\le\gamma_0^{j-1/2}e^{(j-1/2)(\varsigma-\gamma_0)/\gamma_0}$ for $\varsigma\ge\gamma_0$ (concavity of the logarithm; for $j=0$ simply $\varsigma^{-1/2}\le\gamma_0^{-1/2}$), so the integral is at most $\gamma_0^{j-1/2}e^{-\gamma_0\varkappa}/(\varkappa-(j-\frac12)/\gamma_0)\le10\,\gamma_0^{j-1/2}e^{-\gamma_0\varkappa}/\varkappa$; with $|\mathfrak b_j|\le K\rho_1^{-j}$ and $\sum_j(\gamma_0/\rho_1)^j<1.34$ these terms contribute at most $C\,e^{-\gamma_0\varkappa}/\varkappa$. The other terms have $0.9\gamma_0\varkappa<j<J$ and contribute at most $K\varkappa^{-1/2}J\,\mathfrak M_J(\varkappa)$.
+
+So $|D_J|\le C[\varkappa^{-1}e^{-\gamma_0\varkappa}+\varkappa^{-1/2}J\,\mathfrak M_J(\varkappa)]$ (the first term of $D_J$ is the value $j=J$ in $\mathfrak M_J$). By Proposition \ref{prop:laplace1} with $\gamma=\gamma_0$:
+\begin{equation}\label{eq:g1D}
+g_1(\tau)=\frac{e^{\tau/8}e^{A_0/\tau}}{\sqrt{2\pi}}\sum_{j<J}\mathfrak b_j\Gamma(j+\tfrac12)\tau^j+\frac{e^{\tau/8}e^{A_0/\tau}}{\sqrt{2\pi\tau}}\,(D_J+\varepsilon_1)+\varepsilon_2 .
+\end{equation}
+\emph{From $\mathfrak b_j$ to $a_j$.} With $c_i=(2\pi)^{-1/2}\mathfrak b_i\Gamma(i+\frac12)$ as in the proof of Theorem \ref{thm:radius} (b), the difference between $e^{\tau/8}\sum_{i<J}c_i\tau^i$ and $(2/\sqrt5)^{1/2}\sum_{j<J}a_j\tau^j$ is $\sum_{i<J}c_i\tau^i\sum_{m\ge J-i}(\tau/8)^m/m!$, at most
+\[
+\sum_{i<J}K\,i!\,\rho_1^{-i}|\tau|^i\,\frac{(|\tau|/8)^{J-i}e^{|\tau|/8}}{(J-i)!}\le K\,e^{|\tau|/8}\,J!\,\Bigl(\frac{|\tau|}{\rho_1}\Bigr)^J\sum_m\frac{(\rho_1/8)^m}{m!};
+\]
+and $|\tau|\le1/\varkappa$, $J!\le C\,J^{1/2}\Gamma(J+\frac12)$, so this is at most $C\,J\,\mathfrak M_J(\varkappa)$.
+
+\emph{Together.} $|(2\pi\tau)^{-1/2}e^{\tau/8}e^{A_0/\tau}|\le C|\tau|^{-1/2}e^{A_0\varkappa}$, and $|\tau|\varkappa=(1+\sigma^2)^{-1/2}\ge(1+\Lambda^2)^{-1/2}$, so $|\tau|^{-1/2}\varkappa^{-1/2}\le C$ and $|\tau|^{-1/2}\varkappa^{-1}\le Ct^{1/2}$. As $\gamma_0=A_0$, the terms with $e^{A_0\varkappa}e^{-\gamma_0\varkappa}=1$ (from $D_J$ and from $\varepsilon_1$) are at most $Ct^{-1/2}$, which is below the bound for $\varepsilon_2$.
 \end{proof}
 
 \begin{thebibliography}{KKSW}
