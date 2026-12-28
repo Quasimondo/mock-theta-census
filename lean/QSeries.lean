@@ -550,6 +550,7 @@ public import QSeries.Analytic.PentagonalConjPair
 public import QSeries.AppellLerch.HeckeNat
 public import QSeries.AppellLerch.ALSplitTwo
 public import QSeries.AppellLerch.ALSplitTwoZ
+public import QSeries.Analytic.ChiMaster
 
 /-!
 # QSeries

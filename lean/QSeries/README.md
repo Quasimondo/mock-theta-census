@@ -1266,6 +1266,13 @@ RogersRamanujan, never `MockTheta`.
   `δₙ = qⁿ(q; q)ₙ`, `γₙ = (1 − q)/(q)_∞·Σ_t (−1)^t q^{n+3nt+3t(t−1)/2+4t}(1 + q^{n+1+t})`
   relative to `a = q` (`hasSum_conj`), and Bailey's transform `Σαγ = Σβδ`
   (`hasSum_bailey_transform`).
+- `ChiMaster.lean`: for `‖q‖ < 1` and `s ∈ ℕ`, the master identity behind Watson's relations
+  for the fifth-order `χ₀`, `χ₁` (`hasSum_chiMaster`):
+  `Σ (−1)ᵐq^{m²+2sm}(q; q²)_m = 2Σ q^{2n²+2sn}/(q; q²)_{n+s} − Σ qⁿ/((q; q²)_{n+s}(−q; q)_n)`,
+  with `K_r = Σ q^{rn}/(−q; q)_n` (`K_1 = 2 − (q; q²)_∞`, `K_{r+1} = 2 − (1 − q^r)K_r`) and
+  `(q^{n+1}; q)_n = (q; q²)_n(−q; q)_n`; an analytic version of `chi_master_identity` of the
+  Ramanujan Lost Notebook Lean 4 project (github.com/sneed-and-feed/ramanujan-lost-notebook-lean,
+  Apache 2.0).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

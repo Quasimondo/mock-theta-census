@@ -3252,3 +3252,5 @@ public import MockTheta.N77AJFWatson
 public import MockTheta.N77AJGBase
 public import MockTheta.N77AJGII0
 public import MockTheta.N77AJGII1
+public import MockTheta.N77AJLWatsonChi
+public import MockTheta.N77AJLWhole

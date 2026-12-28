@@ -34486,11 +34486,12 @@
    "v": 286,
    "kind": "Corollary",
    "label": "155",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Andrews-Garvan identities": "proved",
     "given Watson relations for chi0 and chi1": "proved",
     "given theta identities TI0 and TI1": "proved",
+    "inside the disc": "proved",
     "inside the disc, given Andrews-Garvan identities": "proved",
     "inside the disc, given Watson relations for chi0 and chi1": "proved",
     "inside the disc, given theta identities TI0 and TI1": "proved",
@@ -34552,6 +34553,22 @@
      "file": "lean/MockTheta/N77AJFWatson.lean",
      "line": 135,
      "scope": "**v286 Corollary 155**, given the theta identities `TI0`, `TI1`: the representations equal the functions inside the disc and take the continued-law values at `1/q`. Scope: `0 < ‖q‖ < 1`; the theta identities `n77_ajf_TI0`, `n77_ajf_TI1` on the punctured disc are a hypothesis (used only inside the disc); everything else is proved. [formalises: v286 Corollary 155 (given theta identities TI0 and TI1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ajl_cor155",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJLWhole.lean",
+     "line": 74,
+     "scope": "**v286 Corollary 155**: the representations equal the functions inside the disc and take the continued-law values at `1/q`, for `0 < ‖q‖ < 1`. Scope: `0 < ‖q‖ < 1`; Watson's relations for `χ₀`, `χ₁` follow the proof of `chi_master_identity` in the Ramanujan Lost Notebook Lean 4 project (Apache 2.0). [formalises: v286 Corollary 155]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ajl_cor155_in",
+     "part": "inside the disc",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJLWhole.lean",
+     "line": 89,
+     "scope": "**v286 Corollary 155** inside the disc: for `0 < ‖q‖ < 1`, `M⋆(q) = M(q)` for all ten fifth-order functions `M`. Scope: `0 < ‖q‖ < 1`; Watson's relations for `χ₀`, `χ₁` follow the proof of `chi_master_identity` in the Ramanujan Lost Notebook Lean 4 project (Apache 2.0). [formalises: v286 Corollary 155 (inside the disc)]"
     }
    ]
   },
@@ -34762,11 +34779,12 @@
    "v": 286,
    "kind": "Theorem",
    "label": "332",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "2": "proved",
     "3": "proved",
+    "4": "proved",
     "4, given Andrews-Garvan identities": "proved",
     "4, given Watson relations for chi0 and chi1": "proved",
     "4, outside the disc": "proved",
@@ -34855,6 +34873,22 @@
      "file": "lean/MockTheta/N77AJFWatson.lean",
      "line": 105,
      "scope": "**v286 Theorem 332**, given the theta identities `TI0`, `TI1`: parts (1)–(4) together. Scope: `0 < ‖q‖ < 1`; the theta identities `n77_ajf_TI0`, `n77_ajf_TI1` on the punctured disc are a hypothesis (used only in part (4) inside the disc); everything else is proved. [formalises: v286 Theorem 332 (given theta identities TI0 and TI1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ajl_theorem332",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJLWhole.lean",
+     "line": 36,
+     "scope": "**v286 Theorem 332**: parts (1)–(4) together, for `0 < ‖q‖ < 1`. Scope: `0 < ‖q‖ < 1`; Watson's relations for `χ₀`, `χ₁` (`n77_ajl_WatsonChi`) follow the proof of `chi_master_identity` in the Ramanujan Lost Notebook Lean 4 project (Apache 2.0). [formalises: v286 Theorem 332]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ajl_theorem332_four",
+     "part": "4",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJLWhole.lean",
+     "line": 57,
+     "scope": "**v286 Theorem 332 (4)**: for `0 < ‖q‖ < 1`, `χ₀⋆(q) = χ₀(q)`, `χ₁⋆(q) = χ₁(q)` inside the disc and `χ₀⋆(1/q) = 2 − (3/2)A(q)`, `χ₁⋆(1/q) = −(3/2)qB(q)` outside, where the constituent series of `h_a` and `𝓔₅(a)` converge at `q` and at `1/q`. Scope: `0 < ‖q‖ < 1`; Watson's relations for `χ₀`, `χ₁` follow the proof of `chi_master_identity` in the Ramanujan Lost Notebook Lean 4 project (Apache 2.0). [formalises: v286 Theorem 332 (4)]"
     }
    ]
   },
