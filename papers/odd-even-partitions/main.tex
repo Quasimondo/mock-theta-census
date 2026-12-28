@@ -1,0 +1,518 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem*{thmA}{Theorem A}
+\newtheorem*{thmB}{Theorem B}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\Oc}{\mathcal{O}}
+\newcommand{\NOE}{\mathrm{OE}}
+\newcommand{\Bt}{\mathfrak{B}}
+\newcommand{\Bh}{\mathfrak{B}^{1/2}}
+
+\title[Odd-even partitions]{The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{DRAFT of 28 December 2026 (Sections 2 to 9; not proofread)}
+\subjclass[2020]{Primary 11P82; Secondary 05A17, 33D15, 41A60}
+
+\begin{document}
+
+\maketitle
+
+\section*{Draft note}
+This is a draft in work. Written: Sections \ref{sec:integral} to \ref{sec:theta}, with all proofs. Not yet written: the introduction, the section on what is known beyond and on the literature, the section on computations and formalisation. Nothing has been proofread.
+
+\section{Introduction}\label{sec:intro}
+To come. Here $\NOE(n)$ is the number of partitions of $n$ whose parts alternate in parity, with the smallest part odd \cite{A}, and $\Oc(q)=\sum_{m\ge0}q^{m(m+1)/2}/(q^2;q^2)_m=\sum_{n\ge0}\NOE(n)q^n$.
+
+\section{Notation and the integral formula}\label{sec:integral}
+
+Throughout, $q=e^{-\tau}$ with $\re\tau>0$, $Q=q^2=e^{-2\tau}$ and
+\[
+\tau=t-i\theta=t(1+i\sigma),\qquad t>0 .
+\]
+For $|c|=1$ let
+\[
+g_c(\tau)=\sum_{n\ge0}\frac{c^n\,e^{-\tau n(n+1)/2}}{(Q;Q)_n},\qquad\Phi_c(u)=-\frac{u^2}2+\frac12\,\mathrm{Li}_2(c\,e^{iu}).
+\]
+So $g_1(\tau)=\Oc(e^{-\tau})$, and because $(-1)^{n(n+1)/2}=\frac12(1+i)\,i^n+\frac12(1-i)(-i)^n$,
+\begin{equation}\label{eq:split}
+\Oc(-e^{-\tau})=\tfrac12(1+i)\,g_i(\tau)+\tfrac12(1-i)\,g_{-i}(\tau),\qquad g_{-i}(\tau)=\overline{g_i(\bar\tau)} .
+\end{equation}
+We write $V=\mathrm{Cl}_2(\pi/3)=1.0149416\ldots$, where $\mathrm{Cl}_2(x)=\sum_{k\ge1}\sin(kx)/k^2$ is Clausen's function; $V$ is the volume of the regular ideal tetrahedron in hyperbolic space. Further
+\[
+\lambda=\sqrt{15},\qquad\mathcal S=\{t(1+i\sigma):\ t>0,\ |\sigma|\le\lambda\},\qquad\varphi=\tfrac12(1+\sqrt5),\quad L=\log\varphi,
+\]
+\[
+A_0=\frac{\pi^2}{20},\qquad A_1=\frac{iV}2,\qquad t_n=\Bigl(\frac V{4n}\Bigr)^{1/2},\qquad C_0=\Bigl(\frac V{6\pi^2}\Bigr)^{1/4}.
+\]
+The letter $C$ denotes positive constants, not always the same, which do not depend on $\tau$, $n$ and the variables of integration; they may depend on the number $J$ of terms of an expansion. All roots and logarithms are principal values.
+
+\begin{lemma}[the integral formula]\label{lem:integral}
+For $\re\tau>0$ and $|c|=1$,
+\[
+g_c(\tau)=\frac1{\sqrt{2\pi\tau}}\int_{\R}\frac{e^{-u^2/(2\tau)}}{(c\,e^{-\tau/2+iu};Q)_\infty}\,du .
+\]
+With $\tilde u=u+i\tau/2$ the same formula reads
+\begin{equation}\label{eq:shifted}
+g_c(\tau)=\frac{e^{\tau/8}}{\sqrt{2\pi\tau}}\int_{\R+i\tau/2}\frac{e^{i\tilde u/2}\,e^{-\tilde u^2/(2\tau)}}{(c\,e^{i\tilde u};Q)_\infty}\,d\tilde u ;
+\end{equation}
+the line $\R+i\tau/2$ is horizontal, at the height $t/2$.
+\end{lemma}
+
+\begin{proof}
+$c^ne^{-\tau n(n+1)/2}=e^{-\tau n^2/2}z^n$ with $z=c\,e^{-\tau/2}$, and $e^{-\tau n^2/2}=(2\pi\tau)^{-1/2}\int_\R e^{-u^2/(2\tau)+inu}\,du$, the Fourier transform of a Gaussian with $\re(1/\tau)>0$. So the $n$-th term of $g_c$ is $(2\pi\tau)^{-1/2}\int e^{-u^2/(2\tau)}(ze^{iu})^n/(Q;Q)_n\,du$. Sum and integral may be exchanged, because $|ze^{iu}|=e^{-t/2}<1$, $|(Q;Q)_n|\ge(|Q|;|Q|)_\infty>0$ and $\int|e^{-u^2/(2\tau)}|\,du<\infty$. By Euler's identity, $\sum_nw^n/(Q;Q)_n=1/(w;Q)_\infty$ for $|w|<1$. For \eqref{eq:shifted} expand $(\tilde u-i\tau/2)^2$.
+\end{proof}
+
+\section{The product in a sector}\label{sec:product}
+
+\begin{lemma}\label{lem:product}
+\textup{(a)} For $|Q|<1$ and $|z|<1$: $\ \log\dfrac1{(z;Q)_\infty}=\displaystyle\sum_{m\ge1}\frac{z^m}{m(1-Q^m)}$. Hence, for $|z|=e^{-t/2}$ and $Q=e^{-2t+i\beta}$ with real $\beta$,
+\[
+\log\Bigl|\frac1{(z;Q)_\infty}\Bigr|\le S(t,\beta):=\sum_{m\ge1}\frac{e^{-mt/2}}{m\,|1-e^{-2mt+im\beta}|}.
+\]
+\textup{(b)} Let $K\ge1$ and $0<\delta_0\le1$. For $\tau\in\mathcal S$ with $|\tau|\le1/(4K)$, $Q=e^{-2\tau}$, and $|z|\le1$, $|1-z|\ge\delta_0$:
+\[
+\log\frac1{(z;Q)_\infty}=\frac{\mathrm{Li}_2(z)}{2\tau}-\frac12\log(1-z)+\sum_{k=1}^{K-1}\frac{B_{2k}\,(2\tau)^{2k-1}}{(2k)!}\,\mathrm{Li}_{2-2k}(z)+R_K(z,\tau),
+\]
+with $|R_K(z,\tau)|\le C\,|\tau|^{2K-1}/\delta_0^{2K-1}$; the $B_{2k}$ are the Bernoulli numbers, and $C$ depends on $K$ only.
+
+\textup{(c)} For $\tau\in\mathcal S$ and $|z|\le e^{-t/2}$: $\ |R_1(z,\tau)|\le C$.
+\end{lemma}
+
+\begin{proof}
+(a) $-\log(1-zQ^j)=\sum_mz^mQ^{jm}/m$, and the double series converges absolutely; sum over $j$.
+
+(b) Let $r_K(y)=\frac1{1-e^{-y}}-\frac1y-\frac12-\sum_{k=1}^{K-1}B_{2k}y^{2k-1}/(2k)!$. This is the remainder of the Laurent series of $1/(1-e^{-y})$ at $0$, so $r_K(y)=O(y^{2K-1})$ at $0$, and $r_K$ is analytic in the closed sector $|\arg y|\le\arctan\lambda$, because the poles of $1/(1-e^{-y})$ other than $0$ are on the imaginary axis. For $|z|<1$, by (a) and $\sum_mm^{2k-2}z^m=\mathrm{Li}_{2-2k}(z)$, the formula holds with
+\[
+R_K(z,\tau)=\sum_{m\ge1}z^mf(m),\qquad f(x)=\frac{r_K(2\tau x)}x,
+\]
+all series converging absolutely. For $|z|<1$ and a sequence with $\sum|z|^m|f(m)|<\infty$, summation by parts gives $(1-z)\sum_{m\ge1}z^mf(m)=zf(1)+z\sum_{m\ge1}z^m\Delta f(m)$, $\Delta f(m)=f(m+1)-f(m)$. Applied $N=2K-1$ times, with $\zeta=z/(1-z)$:
+\[
+R_K=\sum_{i=0}^{N-1}\zeta^{i+1}\Delta^if(1)+\zeta^N\sum_{m\ge1}z^m\Delta^Nf(m).
+\]
+For $1\le m\le N+1$ we have $|2\tau m|\le1$, so $|f(m)|\le C|\tau|^{2K-1}$ and $|\Delta^if(1)|\le2^iC|\tau|^{2K-1}$. Further $\Delta^Nf(m)=\int_{[0,1]^N}f^{(N)}(m+s_1+\dots+s_N)\,ds$, so $\sum_{m\ge1}|\Delta^Nf(m)|\le\int_1^\infty|f^{(N)}(x)|\,dx$. With $\rho(y)=r_K(y)/y$ we have $f(x)=2\tau\rho(2\tau x)$, $f^{(N)}(x)=(2\tau)^{N+1}\rho^{(N)}(2\tau x)$, and $\int_1^\infty|f^{(N)}|\,dx\le|2\tau|^N\int_0^\infty|\rho^{(N)}(e^{i\arg\tau}s)|\,ds$. Now $\rho(y)=\rho_1(y)-\sum_{k<K}B_{2k}y^{2k-2}/(2k)!$ with $\rho_1(y)=\frac1{y(1-e^{-y})}-\frac1{y^2}-\frac1{2y}$, and the polynomial has the degree $2K-4<N$, so $\rho^{(N)}=\rho_1^{(N)}$. The function $\rho_1$ is analytic in the closed sector, and $\rho_1(y)=\frac1{2y}-\frac1{y^2}+\frac{e^{-y}}{y(1-e^{-y})}$ there, with $\re y\ge|y|/4$; so $|\rho_1^{(N)}(y)|\le C\min(1,|y|^{-N-1})$ in the sector, and the integral is at most $C$. Together, since $|\zeta|\le1/\delta_0$, we get $|R_K|\le C|\tau|^{2K-1}\delta_0^{-N}$ for $|z|<1$, $|1-z|\ge\delta_0$. Both sides of the formula are continuous on $|z|\le1$, $z\ne1$ (the zeros of $(z;Q)_\infty$ are $1$ and the points $Q^{-j}$ outside the unit disc, and the $\mathrm{Li}_{2-2k}$ with $k\ge1$ are rational with the only pole at $1$), so formula and bound hold there.
+
+(c) Here $r=r_1$ satisfies $|r(y)|\le C\min(|y|,1)$ in the sector, so $\sum_m|z|^m|r(2m\tau)|/m\le C\sum_{m\le1/|\tau|}2|\tau|+C\sum_{m>1/|\tau|}e^{-mt/2}/m\le2C+C\bigl(1+\int_{1/|\tau|}^\infty e^{-xt/2}\,dx/x\bigr)$, and the integral is bounded because $t/|\tau|\ge(1+\lambda^2)^{-1/2}=\frac14$.
+\end{proof}
+
+\section{The circle away from $q=\pm1$}\label{sec:circle}
+
+\begin{lemma}\label{lem:circle}
+Let $0<t\le\frac14$, $N=\lfloor t^{-1/2}\rfloor$, $\beta$ real, and let $h,k$ be coprime integers with $1\le k\le N$ and $|\beta/(2\pi)-h/k|\le1/(kN)$; they exist by Dirichlet's theorem.
+\begin{itemize}
+\item[(a)] If $k\ge2$: $\ S(t,\beta)\le\dfrac{\pi^2}{12k^2t}+C\,t^{-1/2}\log(1/t)$.
+\item[(b)] If $k=1$: $\ S(t,\beta)\le\dfrac{\pi^2}{6\,|2t-i\beta_0|}+C\,t^{-1/2}\log(1/t)$, with $\beta_0=\beta-2\pi h$.
+\item[(c)] For $q=e^{-t+i\theta}$ with $\lambda t\le|\theta|\le\pi-\lambda t$:
+\[
+|\Oc(q)|\le2\,t^{-1/2}\exp\Bigl(\frac{\pi^2}{48\,t}+C\,t^{-1/2}\log(1/t)\Bigr).
+\]
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+Put $\alpha=\beta/(2\pi)$ and $Q=e^{-2t+i\beta}$. For every $m$, $|1-Q^m|\ge1-e^{-2mt}$, and $1/(1-e^{-x})\le1/x+1$ for $x>0$. Hence the terms of $S$ with $m>N/2$ contribute at most $\sum_{m>N/2}\bigl(\frac1{2m^2t}+\frac{e^{-mt/2}}m\bigr)\le\frac2{Nt}+\log(4/t)\le4t^{-1/2}+\log(4/t)$, because $\sum_{m>N/2}m^{-2}\le4/N$ and $N\ge t^{-1/2}/2$.
+
+(a) Let $m\le N/2$. If $k$ divides $m$, $m=kj$: the term is at most $\frac1{2k^2j^2t}+\frac1{kj}$, and the sum over $j$ is at most $\frac{\pi^2}{12k^2t}+1+\log N$. If $k$ does not divide $m$: the distance $\|m\alpha\|$ of $m\alpha$ from the integers satisfies $\|m\alpha\|\ge\|mh/k\|-m|\alpha-h/k|\ge\frac1k-\frac1{2k}=\frac1{2k}$, and $|1-Q^m|^2=(1-|Q|^m)^2+4|Q|^m\sin^2(\pi m\alpha)$ gives $|1-Q^m|\ge4e^{-mt}\|m\alpha\|\ge\frac1k$, as $mt\le\frac12$. These terms contribute at most $k\sum_{m\le N/2}\frac1m\le N(1+\log N)$.
+
+(b) Let $m\le N/2$ and $y=2t-i\beta_0$, so that $Q^m=e^{-my}$ and $|\im(my)|\le\frac N2\cdot\frac{2\pi}N=\pi$. The function $\frac1{1-e^{-w}}-\frac1w$ is bounded on $\re w\ge0$, $|\im w|\le\pi$ (it is continuous there and tends to $1$ at infinity), so $1/|1-Q^m|\le1/(m|y|)+C$, and these terms contribute at most $\pi^2/(6|y|)+C(1+\log N)$.
+
+(c) By Lemma \ref{lem:integral} with $c=1$ and Lemma \ref{lem:product} (a),
+\[
+|\Oc(q)|\le(2\pi|\tau|)^{-1/2}\,e^{S(t,2\theta)}\int_\R e^{-u^2t/(2|\tau|^2)}\,du=(|\tau|/t)^{1/2}\,e^{S(t,2\theta)},
+\]
+and $|\tau|\le(t^2+\pi^2)^{1/2}<4$. Take $\beta=2\theta$. If $k\ge2$, (a) gives $S\le\pi^2/(48t)+\dots$. If $k=1$, then $|\beta_0|$ is twice the distance of $\theta$ from the multiples of $\pi$, at least $2\lambda t$, so $|2t-i\beta_0|\ge2t(1+\lambda^2)^{1/2}=8t$, and (b) gives the same bound.
+\end{proof}
+
+\begin{remark}\label{rem:circle}
+$\lambda=\sqrt{15}$ is the value for which the two cases give the same constant $\pi^2/48$. What the proofs below need is a constant below $V/4=0.2537$, and $\pi^2/48=0.2056$. The majorant $S$ forgets all signs; it is small enough once the two arcs are removed, because the next largest contribution to $S$ comes from the roots of unity of order $4$ of $q$ ($k=2$) and is a quarter of the one at $k=1$.
+\end{remark}
+
+\section{The two exponents}\label{sec:exponents}
+
+We use the classical Fourier series: for $0\le x\le2\pi$,
+\begin{equation}\label{eq:fourier}
+\re\mathrm{Li}_2(e^{ix})=\frac{\pi^2}6-\frac{x(2\pi-x)}4,\qquad\im\mathrm{Li}_2(e^{ix})=\mathrm{Cl}_2(x);
+\end{equation}
+$\mathrm{Cl}_2$ is odd and $2\pi$-periodic, $\mathrm{Cl}_2'(x)=-\log(2\sin\frac x2)$ on $(0,2\pi)$, with the maximum $V$ at $\pi/3$.
+
+\begin{lemma}\label{lem:exponents}
+\textup{(a)} For real $u$: $\re\Phi_i(u)\le-\frac38(u+\frac\pi6)^2$, with equality for $-\frac\pi2\le u\le\frac{3\pi}2$, and $\im\Phi_i(u)=\frac12\mathrm{Cl}_2(u+\frac\pi2)$, so $|\im\Phi_i(u)|\le V/2$. Further
+\[
+\Phi_i(-\tfrac\pi6)=\tfrac{iV}2,\qquad\Phi_i'(-\tfrac\pi6)=0,\qquad\Phi_i''(-\tfrac\pi6)=-\tfrac{\sqrt3}2\,e^{i\pi/6}.
+\]
+\textup{(b)} For real $u$ and $0\le s\le\lambda$: $\ \re\Phi_i(u)-s\,\im\Phi_i(u)\le(1+s^2)\,V/8$.
+
+\textup{(c)} For real $v$ and $|s|\le1$ let $F=\re\Phi_1(v+iL)-s\,\im\Phi_1(v+iL)$. Then $F\le A_0-0.14\,v^2$ for $|v|\le1$, $F\le A_0-0.24$ for $1\le|v|\le3$, and $F\le A_0-v^2/4$ for $|v|\ge3$. Further
+\[
+\Phi_1(iL)=A_0=\frac{\pi^2}{20},\qquad\Phi_1'(iL)=0,\qquad\Phi_1''(iL)=-\Bigl(1+\frac\varphi2\Bigr).
+\]
+\textup{(d)} For real $u$: $\ \dfrac{\re\Phi_1(u)-s\,\im\Phi_1(u)}{1+s^2}\le\begin{cases}0.483&(1\le|s|\le\lambda),\\0.482&(1\le|s|\le2),\\0.305&(2\le|s|\le\lambda).\end{cases}$ For $|u|\ge2\pi$ and $|s|\le\lambda$: $\ \re\Phi_1(u)-s\,\im\Phi_1(u)\le-u^2/4$.
+\end{lemma}
+
+\begin{proof}
+(a) Let $x=u+\frac\pi2$. For $0\le x\le2\pi$, by \eqref{eq:fourier}, $\re\Phi_i=-\frac12(x-\frac\pi2)^2+\frac{\pi^2}{12}-\frac{x(2\pi-x)}8=-\frac38(x-\frac\pi3)^2$. For $u$ outside $[-\frac\pi2,\frac{3\pi}2]$ use $\re\mathrm{Li}_2\le\frac{\pi^2}6$: $\re\Phi_i(u)+\frac38(u+\frac\pi6)^2\le-\frac18(u+\frac\pi2)(u-\frac{3\pi}2)\le0$. At $u=-\frac\pi6$: $x=\frac\pi3$, $\mathrm{Li}_2(e^{i\pi/3})=\frac{\pi^2}{36}+iV$, so $\Phi_i=-\frac{\pi^2}{72}+\frac{\pi^2}{72}+\frac{iV}2$. With $w=ie^{iu}$: $\Phi_i'(u)=-u-\frac i2\log(1-w)$ and $\Phi_i''(u)=-1-\frac w{2(1-w)}$; at $w=e^{i\pi/3}$, $1-w=e^{-i\pi/3}$, so $\Phi_i'=\frac\pi6-\frac\pi6=0$ and $\Phi_i''=-1-\frac12e^{2\pi i/3}=-\frac34-\frac{i\sqrt3}4$.
+
+(b) If $\mathrm{Cl}_2(u+\frac\pi2)\ge-V/2$, the left side is at most $sV/4\le(1+s^2)V/8$. Otherwise write $u+\frac\pi2=2\pi j-y$ with $0<y<\pi$ and $\mathrm{Cl}_2(y)>V/2$. Since $\mathrm{Cl}_2(y)\le y(1+\log\frac\pi{2y})$ (from $2\sin\frac x2\ge\frac{2x}\pi$), and this is below $V/2$ at $y=0.15$ and increasing there, $y>0.15$. Then $|u+\frac\pi6|=|2\pi j-y-\frac\pi3|\ge\frac\pi3+0.15$, so $\re\Phi_i\le-\frac38(1.197)^2<-0.537$, and the left side is at most $-0.537+sV/2\le(1+s^2)V/8$, because $\frac V8s^2-\frac V2s+\frac V8+0.537$ has the discriminant $\frac{V^2}4-\frac V2(\frac V8+0.537)<0$.
+
+(c) Let $r=1/\varphi$, so that $1-r=r^2$ and $(1+r)/(1-r)=\varphi^3$. Then
+\[
+\re\Phi_1(v+iL)=-\frac{v^2-L^2}2+\frac12\sum_{k\ge1}\frac{r^k\cos(kv)}{k^2}\le\frac{L^2}2+\frac12\mathrm{Li}_2(r)-\frac{v^2}2-\frac r2(1-\cos v),
+\]
+and $\frac{L^2}2+\frac12\mathrm{Li}_2(1/\varphi)=\frac{\pi^2}{20}$ by the classical value $\mathrm{Li}_2(1/\varphi)=\frac{\pi^2}{10}-L^2$. The derivative of $\im\Phi_1(v+iL)$ in $v$ is $-L-\frac12\log|1-re^{iv}|=-\frac14\log\bigl(1+\frac{2r(1-\cos v)}{(1-r)^2}\bigr)$, which lies between $-\frac32L$ and $0$ and is at least $-\frac{\varphi^3}4v^2$. So $|\im\Phi_1(v+iL)|\le\min(\frac{\varphi^3}{12}|v|^3,\frac{3L}2|v|)$, with $\frac{\varphi^3}{12}<0.354$ and $\frac{3L}2<0.722$. Hence
+\[
+F-A_0\le-\frac{v^2}2-0.309\,(1-\cos v)+\min\bigl(0.354\,|v|^3,\ 0.722\,|v|\bigr).
+\]
+For $|v|\le1$: $0.354|v|^3\le0.354v^2$ and $1-\cos v\ge\frac{11}{24}v^2$, total at most $-(0.146+0.141)v^2$. For $1\le|v|\le1.45$ the function $-\frac{v^2}2-0.309(1-\cos v)+0.354v^3$ is convex (its second derivative $-1-0.309\cos v+2.124v$ is positive), with values below $-0.288$ and $-0.2438$ at the ends. For $|v|\ge1.45$ the function $-\frac{v^2}2-0.309(1-\cos v)+0.722v$ is decreasing, with the value $-0.276$ at $1.45$, and it is at most $-v^2/4$ for $v\ge3$. At $\tilde u=iL$: $e^{i\tilde u}=r$, $\Phi_1'=-iL-\frac i2\log(1-r)=0$, $\Phi_1''=-1-\frac r{2(1-r)}=-1-\frac\varphi2$.
+
+(d) By the symmetry $\Phi_1(-u)=\overline{\Phi_1(u)}$ let $s\ge1$. For $|u|\le2\pi$, by \eqref{eq:fourier}, $\re\Phi_1(u)=\frac{\pi^2}{12}-\frac\pi4|u|-\frac38u^2$, and $-s\,\im\Phi_1(u)=-\frac s2\mathrm{Cl}_2(u)$ is positive only for $-\pi<u<0$ and for $\pi<u<2\pi$. In the second case the left side is at most $\frac{\pi^2}{12}-\frac{\pi^2}4-\frac{3\pi^2}8+\frac{\lambda V}2<0$. For the other $u$ in $[-2\pi,2\pi]$ outside $(-\pi,0)$ it is at most $\frac{\pi^2}{12}$. In the first case it is at most $\frac{\pi^2}{12}+m(s)$, $m(s)=\max_{0<y<\pi}[\frac s2\mathrm{Cl}_2(y)-\frac\pi4y]$. $\mathrm{Cl}_2$ is concave on $(0,\pi)$, so the maximum is at the point $y^*$ with $2\sin\frac{y^*}2=e^{-\pi/(2s)}$, and
+\[
+m(s)=\frac s2\int_0^{y^*}\log\frac{\sin(y^*/2)}{\sin(x/2)}\,dx\le\frac s2\int_0^{y^*}\log\frac{y^*}x\,dx=\frac s2\,y^*\le\frac\pi6\,s\,e^{-\pi/(2s)}
+\]
+($\sin(x/2)/x$ decreases; $\arcsin x\le\frac\pi3x$ on $[0,\frac12]$). So the left side, divided by $1+s^2$, is at most $\frac{\pi^2}{12(1+s^2)}+\frac\pi6\cdot\frac s{1+s^2}\,e^{-\pi/(2s)}$: for $1\le s\le1.2$ at most $0.41124+0.26180\cdot0.27010<0.4820$; for $1.2\le s\le2$ at most $0.3371+0.5236\cdot0.4919\cdot0.4560<0.455$; for $2\le s\le\lambda$ at most $0.1645+0.5236\cdot0.4\cdot0.6666<0.305$. For $|u|\ge2\pi$: $\re\Phi_1\le-\frac{u^2}2+\frac{\pi^2}{12}$ and $|s\,\im\Phi_1|\le\frac{\lambda V}2<2$, total at most $-u^2/4$; divided by $1+s^2$ this is negative, so the three bounds hold for all real $u$.
+\end{proof}
+
+\section{Laplace's method with a complex parameter}\label{sec:laplace}
+
+\begin{lemma}\label{lem:laplace}
+Let $\delta>0$, and let $\Psi$ and $\mathfrak a_0,\mathfrak a_1,\mathfrak a_2,\dots$ be continuous on $[-\delta,\delta]$ and analytic in a neighbourhood of $0$, with $\Psi(0)=\Psi'(0)=0$, $\Psi''(0)=-\beta\ne0$. Let $T$ be a set of complex $\tau\ne0$ and $\kappa>0$ such that $\re(\Psi(v)/\tau)\le-\kappa v^2/|\tau|$ for real $|v|\le\delta$ and $\tau\in T$. Let $A(v,\tau)$ be continuous in $v$ with $|A(v,\tau)-\sum_{k<K}\mathfrak a_k(v)\tau^k|\le C_K|\tau|^K$ for every $K$, $|v|\le\delta$, $\tau\in T$. Put $\chi(v)=\Psi(v)+\beta v^2/2=O(v^3)$, and for $j\ge0$
+\[
+c_j=\sum\ [v^p]\Bigl(\frac{\chi(v)^l\,\mathfrak a_k(v)}{l!}\Bigr)\,\frac{(p-1)!!}{\beta^{p/2}},
+\]
+the sum over $l,k\ge0$ and even $p\ge0$ with $p/2+k-l=j$; here $[v^p]$ is the coefficient of $v^p$ in the Taylor series at $0$ and $(-1)!!=1$, and the sum is finite, because $p\ge3l$ gives $l\le2j$, $k\le j$, $p\le6j$. Then for every $J\ge1$ and $\tau\in T$, $\tau\to0$,
+\[
+\int_{-\delta}^{\delta}A(v,\tau)\,e^{\Psi(v)/\tau}\,dv=\Bigl(\frac{2\pi\tau}\beta\Bigr)^{1/2}\Bigl(\sum_{j<J}c_j\tau^j+O(|\tau|^J)\Bigr),
+\]
+the root with positive real part; the constant in $O$ depends on $J$, $\delta$, $\kappa$, the $C_K$ and on bounds for $\Psi$ and the $\mathfrak a_k$.
+\end{lemma}
+
+In words: $c_j$ is the coefficient of $\tau^j$ in the formal Gaussian integral $\langle e^{\chi(v)/\tau}\sum_k\mathfrak a_k(v)\tau^k\rangle$ with $\langle v^p\rangle=(p-1)!!\,(\tau/\beta)^{p/2}$ for even $p$ and $0$ for odd $p$.
+
+\begin{proof}
+Letting $v\to0$ in the hypothesis: $\re(\beta/\tau)\ge2\kappa/|\tau|$, so $|\arg(\tau/\beta)|<\frac\pi2$, $|e^{-\beta v^2/(2\tau)}|\le e^{-\kappa v^2/|\tau|}$, and $\int_\R e^{-\beta v^2/(2\tau)}v^p\,dv=(2\pi\tau/\beta)^{1/2}(p-1)!!\,(\tau/\beta)^{p/2}$ for even $p$, $0$ for odd $p$. Let $\varrho=|\tau|^{2/5}$. The part $\varrho\le|v|\le\delta$ of the integral is $O(e^{-\kappa|\tau|^{-1/5}})$, and so is the part $|v|\ge\varrho$ of every Gaussian moment. For $|v|\le\varrho$: $|\chi(v)/\tau|\le C|\tau|^{1/5}$. Take $K=J$, $L_0=5J$, $P=2J+2L_0$. Then
+\[
+A\,e^{\chi/\tau}=\sum_{k<K}\sum_{l<L_0}\tau^{k-l}\,\frac{\mathfrak a_k(v)\chi(v)^l}{l!}+O(|\tau|^K)+O(|\tau|^{L_0/5}),
+\]
+and $\mathfrak a_k\chi^l/l!=\sum_{p<P}[v^p](\mathfrak a_k\chi^l/l!)\,v^p+O(|v|^P)$, where only $p\ge3l$ occurs. Integrated against $e^{-\beta v^2/(2\tau)}$, the term with $(k,l,p)$ gives $(2\pi\tau/\beta)^{1/2}[v^p](\mathfrak a_k\chi^l/l!)(p-1)!!\,\beta^{-p/2}\,\tau^{p/2+k-l}$ for even $p$ and $0$ for odd $p$; the exponent $p/2+k-l$ is an integer $\ge l/2+k\ge0$. The three remainders give $O(|\tau|^{K+1/2})$, $O(|\tau|^{L_0/5+1/2})$ and $O(|\tau|^{P/2+k-l+1/2})$ with $P/2-l\ge J$. Collecting the terms with $p/2+k-l=j<J$ gives the $c_j$ (all their terms have $l<L_0$, $k<K$, $p<P$), and the finitely many terms with $p/2+k-l\ge J$ are $O(|\tau|^{J+1/2})$.
+\end{proof}
+
+\section{The function near $q=1$ and $q=-1$}\label{sec:sector}
+
+\subsection{The coefficients}
+For $w_0\ne0,1$ put $y_0=w_0/(1-w_0)$, $\Phi''=-1-y_0/2$ and
+\begin{multline}\label{eq:recipe}
+S(X,\tau)=\frac1\tau\sum_{m\ge3}\frac{\mathrm{Li}_{2-m}(w_0)}2\,\frac{X^m}{m!}+\frac X2+\frac12\sum_{m\ge1}\mathrm{Li}_{1-m}(w_0)\,\frac{X^m}{m!}+\frac\tau8\\
++\sum_{k\ge1}\frac{B_{2k}(2\tau)^{2k-1}}{(2k)!}\sum_{m\ge0}\mathrm{Li}_{2-2k-m}(w_0)\,\frac{X^m}{m!}.
+\end{multline}
+With $X$ of the weight $\frac12$ and $\tau$ of the weight $1$ every term of $S$ has a positive weight, so $e^S$ is a formal series whose part of each weight is a polynomial in $X$ and $\tau^{\pm1}$. Let $c_j(w_0)$ be the coefficient of $\tau^j$ in $\langle e^{S(X,\tau)}\rangle$, where $\langle X^{2m}\rangle=(2m-1)!!\,(\tau/\Phi'')^m$ and $\langle X^{2m+1}\rangle=0$. All $\mathrm{Li}_{-k}(w_0)$, $k\ge0$, are polynomials in $y_0$ with integer coefficients ($\mathrm{Li}_0=y_0$, and $w\frac d{dw}$ acts on polynomials in $y=w/(1-w)$ by $y\mapsto y(1+y)$), so $c_j(w_0)\in\Q(y_0)$, and $c_0=1$. We define
+\begin{equation}\label{eq:ab}
+a_j=c_j(1/\varphi)\quad\bigl(y_0=\varphi,\ \Phi''=-(1+\tfrac\varphi2)\bigr),\qquad b_j=c_j(e^{i\pi/3})\quad\bigl(y_0=e^{2\pi i/3},\ \Phi''=-\tfrac{\sqrt3}2e^{i\pi/6}\bigr).
+\end{equation}
+So $a_j\in\Q(\sqrt5)$ and $b_j\in\Q(\sqrt{-3})$. The first values are
+\[
+a=1,\ -\frac{\sqrt5}{40},\ \frac{69}{3200},\ -\frac{1669\sqrt5}{384000},\ \frac{155187}{20480000},\dots;
+\]
+\[
+b=1,\ -\frac{17\sqrt3}{216}\,i,\ -\frac{4321}{31104},\ \frac{16874869\sqrt3}{100776960}\,i,\ \frac{25218124997}{29023764480},\dots
+\]
+
+\subsection{The expansions}
+
+\begin{proposition}\label{prop:sector}
+For every $J\ge1$ there are $t_0,C>0$ such that for $\tau=t(1+i\sigma)$ with $0<t\le t_0$:
+\begin{itemize}
+\item[(a)] for $0\le\sigma\le\lambda$: $\ g_i(\tau)=e^{iV/(2\tau)}\,(2/\sqrt3)^{1/2}\bigl(\sum_{j<J}b_j\tau^j+\varepsilon\bigr)$, $|\varepsilon|\le C|\tau|^J$; here $|e^{iV/(2\tau)}|=\exp\bigl(\frac{\sigma V}{2t(1+\sigma^2)}\bigr)$;
+\item[(b)] for $-\lambda\le\sigma\le0$: $\ |g_i(\tau)|\le C\,t^{-C}e^{V/(8t)}$;
+\item[(c)] for $|\sigma|\le1$: $\ g_1(\tau)=e^{\pi^2/(20\tau)}\,(2/\sqrt5)^{1/2}\bigl(\sum_{j<J}a_j\tau^j+\varepsilon\bigr)$, $|\varepsilon|\le C|\tau|^J$;
+\item[(d)] for $1\le|\sigma|\le\lambda$: $\ |g_1(\tau)|\le C\,t^{-C}e^{0.483/t}$; more precisely $|g_1(\tau)|\le C\,t^{-C}e^{0.482/t}$ for $1\le|\sigma|\le2$ and $|g_1(\tau)|\le C\,t^{-C}e^{0.305/t}$ for $2\le|\sigma|\le\lambda$.
+\end{itemize}
+\end{proposition}
+
+\begin{proof}
+\emph{A general bound.} In Lemma \ref{lem:integral} let $z=c\,e^{-\tau/2+iu}=e^{-t/2}c\,e^{iu'}$, $u'=u-t\sigma/2$. By Lemma \ref{lem:product} (b) with $K=1$ and (c), the integrand is $\exp\bigl((-\frac{u^2}2+\frac12\mathrm{Li}_2(z))/\tau\bigr)(1-z)^{-1/2}e^{R_1}$, with $|1-z|^{-1/2}\le2t^{-1/2}$ and $|e^{R_1}|\le C$. Further $|\mathrm{Li}_2(z)-\mathrm{Li}_2(c\,e^{iu'})|\le\sum_k(1-e^{-kt/2})/k^2\le t(1+\log(1/t))$, and $-\frac{u^2}2=-\frac{u'^2}2-\frac{u't\sigma}2-\frac{t^2\sigma^2}8$, with $|t\sigma/\tau|\le\lambda$. Since $|\tau|\ge t$, this gives
+\begin{equation}\label{eq:star}
+|g_c(\tau)|\le C\,t^{-C}\int_\R\exp\bigl(\re(\Phi_c(u')/\tau)+\lambda|u'|\bigr)\,du',\qquad\re\frac{\Phi_c}\tau=\frac{\re\Phi_c+\sigma\,\im\Phi_c}{t(1+\sigma^2)}.
+\end{equation}
+(b) follows from \eqref{eq:star} and Lemma \ref{lem:exponents} (b) with $s=-\sigma$ for $|u'|\le8$, and Lemma \ref{lem:exponents} (a) for $|u'|\ge8$, where $\re\Phi_i-s\,\im\Phi_i\le-\frac38(u'+\frac\pi6)^2+\frac{\lambda V}2\le-u'^2/8$. (d) follows in the same way from Lemma \ref{lem:exponents} (d).
+
+\emph{The form used for} (a) \emph{and} (c). By \eqref{eq:shifted} and Lemma \ref{lem:product} (b), with $w=c\,e^{i\tilde u}$ and any $K$,
+\[
+g_c(\tau)=\frac1{\sqrt{2\pi\tau}}\int\mathcal A(\tilde u,\tau)\,e^{\Phi_c(\tilde u)/\tau}\,d\tilde u,
+\]
+\[
+\mathcal A(\tilde u,\tau)=e^{\tau/8}\,\frac{e^{i\tilde u/2}}{(1-w)^{1/2}}\exp\Bigl(\sum_{k=1}^{K-1}\frac{B_{2k}(2\tau)^{2k-1}}{(2k)!}\mathrm{Li}_{2-2k}(w)+R_K(w,\tau)\Bigr),
+\]
+on every path on which $|w|\le1$, $w\ne1$, and to which the line $\R+i\tau/2$ can be moved; the integrand is analytic in $\tilde u$ where $|w|\le1$, $w\ne1$.
+
+(a) Here $c=i$, the saddle is $\tilde u_0=-\frac\pi6$, $w_0=e^{i\pi/3}$, $\Phi_i(\tilde u_0)=\frac{iV}2$. With $\delta=\frac12$, replace the part of the line $\ell=\R+i\tau/2$ over $|\re\tilde u+\frac\pi6|\le\delta$ by the two vertical segments down to the real axis and the real interval $I=[-\frac\pi6-\delta,-\frac\pi6+\delta]$. On $I$ and on the segments, $|w|\le1$ and $\arg w\in[\frac\pi3-\delta,\frac\pi3+\delta]$, so $|1-w|\ge\frac12$, and by Lemma \ref{lem:product} (b) with $2K-1\ge J$, $\mathcal A(\tilde u,\tau)=\sum_{k<J}\mathfrak a_k(\tilde u)\tau^k+O(|\tau|^J)$ uniformly, with functions $\mathfrak a_k$ analytic near $\tilde u_0$ (products of $e^{i\tilde u/2}(1-w)^{-1/2}$ with polynomials in the $\mathrm{Li}_{2-2k}(w)$). On $I$, by Lemma \ref{lem:exponents} (a) and $\sigma\ge0$,
+\[
+\re\frac{\Phi_i(-\frac\pi6+v)-\frac{iV}2}\tau=\frac{\re\Phi_i+\sigma(\im\Phi_i-\frac V2)}{t(1+\sigma^2)}\le-\frac38\cdot\frac{v^2}{16\,t}\le-\frac3{128}\cdot\frac{v^2}{|\tau|},
+\]
+so the hypothesis of Lemma \ref{lem:laplace} holds with $\Psi(v)=\Phi_i(-\frac\pi6+v)-\frac{iV}2$, $\beta=-\Phi_i''(\tilde u_0)=\frac{\sqrt3}2e^{i\pi/6}$ and $\kappa=\frac3{128}$. It gives $\int_I=e^{iV/(2\tau)}(2\pi\tau/\beta)^{1/2}(\sum_{j<J}c_j\tau^j+O(|\tau|^J))$. On the two segments, $|\Phi_i(\tilde u)-\Phi_i(\re\tilde u)|\le Ct$, so the integrand is at most $C|e^{iV/(2\tau)}|e^{-3\delta^2/(128t)}$, on a length $t/2$. On the rest of $\ell$, the bound that led to \eqref{eq:star}, with Lemma \ref{lem:exponents} (a), gives at most $C\,t^{-C}|e^{iV/(2\tau)}|\exp\bigl(-\frac38(u'+\frac\pi6)^2/(16t)+\lambda|u'|\bigr)$ with $u'=\re\tilde u$, $|u'+\frac\pi6|\ge\delta$, and the integral of this is $O(t^{-C}e^{-c/t})\,|e^{iV/(2\tau)}|$ with a $c>0$. Finally $c_0=\mathfrak a_0(\tilde u_0)=e^{-i\pi/12}(e^{-i\pi/3})^{-1/2}=e^{i\pi/12}$, and $(2\pi\tau)^{-1/2}(2\pi\tau/\beta)^{1/2}=\beta^{-1/2}=(2/\sqrt3)^{1/2}e^{-i\pi/12}$ (the arguments of $\tau$ and of $\tau/\beta$ are in $(-\frac\pi2,\frac\pi2)$). So the statement holds with the coefficients $c_j/c_0$.
+
+(c) Here $c=1$, and the whole line is moved to $\R+iL$ (the integrand is analytic for $|w|<1$ and tends to $0$ at both ends, uniformly in the strip). The saddle is $\tilde u_0=iL$, $w_0=1/\varphi$, $\Phi_1(iL)=A_0$. On the line $|w|=1/\varphi$ and $|1-w|\ge1-1/\varphi$, so Lemma \ref{lem:product} (b) applies. By Lemma \ref{lem:exponents} (c) with $s=-\sigma$: $\re((\Phi_1(v+iL)-A_0)/\tau)\le-0.14v^2/(2t)$ for $|v|\le1$, $\le-0.12/t$ for $1\le|v|\le3$ and $\le-v^2/(8t)$ beyond. Lemma \ref{lem:laplace} on $|v|\le0.2$ ($\Phi_1(iL+v)$ is analytic for $|v|<L$), with $\beta=1+\frac\varphi2$, gives $\int=e^{A_0/\tau}(2\pi\tau/\beta)^{1/2}(\sum_{j<J}c_j\tau^j+O(|\tau|^J))$, the rest is smaller by $e^{-c/t}$, and $c_0\beta^{-1/2}=\varphi^{-1/2}\varphi\,(1+\frac\varphi2)^{-1/2}=(2\varphi/(2+\varphi))^{1/2}=(2/\sqrt5)^{1/2}$.
+
+\emph{That $c_j/c_0$ is the $c_j(w_0)$ of \eqref{eq:ab}.} Let $\tilde u=\tilde u_0+v$ and $X=iv$. A function of $w=w_0e^X$ has the Taylor series $F(w_0e^X)=\sum_m(w\frac d{dw})^mF(w_0)\,X^m/m!$. So $\Phi_c(\tilde u_0+v)-\Phi_c(\tilde u_0)=\Phi''v^2/2+\sum_{m\ge3}\frac12\mathrm{Li}_{2-m}(w_0)X^m/m!$ (the term $-\tilde u^2/2$ ends at the order $2$, and $(w\frac d{dw})^m\mathrm{Li}_2=\mathrm{Li}_{2-m}$), which is $-\beta v^2/2+\chi(v)$ with $\beta=-\Phi''$; $e^{i\tilde u/2}=e^{i\tilde u_0/2}e^{X/2}$; $(1-w)^{-1/2}=e^{\frac12\mathrm{Li}_1(w)}=(1-w_0)^{-1/2}\exp(\frac12\sum_{m\ge1}\mathrm{Li}_{1-m}(w_0)X^m/m!)$; and $\mathrm{Li}_{2-2k}(w_0e^X)=\sum_m\mathrm{Li}_{2-2k-m}(w_0)X^m/m!$. Hence $e^{\chi(v)/\tau}\sum_k\mathfrak a_k(v)\tau^k=c_0\,e^{S(X,\tau)}$ as formal series, with $c_0=e^{i\tilde u_0/2}(1-w_0)^{-1/2}$, and $\langle v^{2m}\rangle=(2m-1)!!(\tau/\beta)^m$ becomes $\langle X^{2m}\rangle=(-1)^m(2m-1)!!(\tau/\beta)^m=(2m-1)!!(\tau/\Phi'')^m$.
+\end{proof}
+
+\begin{corollary}[the two sums on the radius]\label{cor:radius}
+For every $J\ge1$, as $t\to0+$:
+\begin{align*}
+\sum_{n\ge0}(-1)^n\,\NOE(n)\,e^{-nt}&=(2/\sqrt3)^{1/2}\,\re\Bigl[(1+i)\,e^{iV/(2t)}\sum_{j<J}b_jt^j\Bigr]+O(t^J),\\
+\sum_{n\ge0}\NOE(n)\,e^{-nt}&=(2/\sqrt5)^{1/2}\,e^{\pi^2/(20t)}\Bigl(\sum_{j<J}a_jt^j+O(t^J)\Bigr).
+\end{align*}
+In particular $\sum_n(-1)^n\NOE(n)e^{-nt}=2\cdot3^{-1/4}\cos\bigl(\frac V{2t}+\frac\pi4\bigr)+O(t)$.
+\end{corollary}
+
+\begin{proof}
+Proposition \ref{prop:sector} at $\sigma=0$; by \eqref{eq:split}, $\Oc(-e^{-t})=\re[(1+i)g_i(t)]$, and $(2/\sqrt3)^{1/2}\sqrt2=2\cdot3^{-1/4}$.
+\end{proof}
+
+So the alternating sum of the $\NOE(n)$ with the weights $e^{-nt}$ is bounded and oscillates with the frequency $V/2$ in $1/t$, although the sum without signs is of the size $e^{\pi^2/(20t)}$.
+
+\section{The Bessel terms}\label{sec:bessel}
+
+For complex $A$, $n\ge1$ and $j\ge0$ let
+\begin{align*}
+\Bt_j(A,n)&=\Bigl(\frac An\Bigr)^{(j+1)/2}I_{j+1}\bigl(2\sqrt{An}\bigr)=\sum_{m\ge0}\frac{A^{m+j+1}\,n^m}{m!\,(m+j+1)!},\\
+\Bh_j(A,n)&=\Bigl(\frac An\Bigr)^{(2j+1)/4}I_{-j-1/2}\bigl(2\sqrt{An}\bigr)=\sum_{m\ge0}\frac{A^m\,n^{m-j-1/2}}{m!\,\Gamma(m-j+\frac12)} .
+\end{align*}
+
+\begin{lemma}\label{lem:bessel}
+Let $j\ge0$.
+\begin{itemize}
+\item[(a)] For every complex $A$ and $n\ge1$,
+\[
+\frac1{2\pi i}\int_He^{A/\tau+n\tau}\,\tau^j\,d\tau=\Bt_j(A,n),\qquad\frac1{2\pi i}\int_He^{A/\tau+n\tau}\,\tau^{j-1/2}\,d\tau=\Bh_j(A,n),
+\]
+for every contour $H$ from $-\infty$ to $-\infty$ once around $0$ in the positive sense that does not cross the negative real axis and on which the integral converges absolutely.
+\item[(b)] Let $t=t_n$ and $\Gamma^+$ the segment from $t$ to $t(1+i\lambda)$. Then
+\[
+\frac1{2\pi i}\int_{\Gamma^+}e^{A_1/\tau+n\tau}\tau^j\,d\tau=\Bt_j(A_1,n)+O\bigl(e^{0.7421\sqrt{Vn}}\bigr),
+\]
+\[
+\frac1{2\pi i}\int_{\Gamma^+}e^{A_1/\tau+n\tau}\tau^{j-1/2}\,d\tau=\Bh_j(A_1,n)+O\bigl(e^{0.7422\sqrt{Vn}}\bigr).
+\]
+\item[(c)] Let $t_1=\pi/(20n)^{1/2}$ and $\Gamma_1$ the segment from $t_1(1-i)$ to $t_1(1+i)$. Then
+\[
+\frac1{2\pi i}\int_{\Gamma_1}e^{A_0/\tau+n\tau}\tau^j\,d\tau=\Bt_j(A_0,n)+O\bigl(e^{1.0538\sqrt n}\bigr).
+\]
+\item[(d)] $\Bh_0(A,n)=\cosh(2\sqrt{An})/\sqrt{\pi n}$, and for every $j$
+\[
+\Bh_j(A,n)-\Bigl(\frac An\Bigr)^{(2j+1)/4}I_{j+1/2}\bigl(2\sqrt{An}\bigr)=\frac2\pi(-1)^j\Bigl(\frac An\Bigr)^{(2j+1)/4}K_{j+1/2}\bigl(2\sqrt{An}\bigr),
+\]
+which at $A=A_1$ is $O(e^{-\sqrt{Vn}})$ for fixed $j$.
+\end{itemize}
+\end{lemma}
+
+So every $\Bh_j(A,n)$ is an elementary function of $\sqrt n$: $I_{-j-1/2}(x)$ is $e^x$ and $e^{-x}$ times polynomials in $1/x$, divided by $\sqrt x$.
+
+\begin{proof}
+(a) Expand $e^{A/\tau}=\sum_mA^m\tau^{-m}/m!$ (uniformly convergent on $H$, with the sum of the absolute values integrable against $|e^{n\tau}\tau^j|$) and use Hankel's formula $\frac1{2\pi i}\int_He^{n\tau}\tau^{-s}d\tau=n^{s-1}/\Gamma(s)$ for real $s$, which is $0$ for integers $s\le0$. With $s=m-j$ the terms with $m\ge j+1$ give $A^mn^{m-j-1}/(m!\,(m-j-1)!)$, and with $s=m-j+\frac12$ all terms give $A^mn^{m-j-1/2}/(m!\,\Gamma(m-j+\frac12))$; the series of $I_{-\nu}(x)$ is $\sum_m(x/2)^{2m-\nu}/(m!\,\Gamma(m-\nu+1))$.
+
+(b) $\re(A_1/\tau)=\frac V2\im\tau/|\tau|^2$. Complete $\Gamma^+$ to a contour $H$ by the ray $\im\tau=-t$ from $-\infty-it$ to $t-it$, the segment from $t-it$ to $t$, and the ray $\im\tau=\lambda t$ from $t+i\lambda t$ to $-\infty+i\lambda t$; it does not cross the negative real axis. On the first two pieces $\im\tau\le0$, so $|e^{A_1/\tau}|\le1$, $|e^{n\tau}|\le e^{n\re\tau}$, and their integrals are at most $Ce^{nt}$. On the last ray, $\tau=x+i\lambda t$ with $x\le t$, the exponent is $E(x)=nx+\frac V2\lambda t/(x^2+\lambda^2t^2)$; $E'(x)\ge n-V\lambda t\,x/(\lambda t)^4\ge n-V/(\lambda^3t^2)=n(1-4/\lambda^3)\ge n/2$, so $E(x)\le E(t)-\frac n2(t-x)$, and the integral is at most $Ce^{E(t)}$ with $E(t)=nt+\frac{V\lambda}{32t}=\frac V{4t}(1+\frac\lambda8)=0.74206\sqrt{Vn}$. For the second integral, $|\tau|\ge t$ on $H$, so $|\tau^{j-1/2}|\le t^{-1/2}|\tau|^j$, and the same bounds give $O(t^{-1/2}e^{0.74206\sqrt{Vn}})$.
+
+(c) $\re(A_0/\tau)=A_0\re\tau/|\tau|^2$. Complete $\Gamma_1$ by the rays $\im\tau=\pm t_1$, $\re\tau\le t_1$. On them the exponent is $nx+A_0x/(x^2+t_1^2)$, which is at most $nx$ for $x\le0$ and increasing on $[0,t_1]$ with the derivative $\ge n$; so the integrals are at most $Ce^{nt_1+A_0/(2t_1)}=Ce^{(3/2)nt_1}$, and $\frac32nt_1=\frac{3\pi}{4\sqrt5}\sqrt n=1.05372\sqrt n$.
+
+(d) $I_{-1/2}(x)=(2/(\pi x))^{1/2}\cosh x$ and $I_{-\nu}-I_\nu=\frac2\pi\sin(\nu\pi)K_\nu$, with $K_\nu(x)=O(|x|^{-1/2}e^{-\re x})$ and $\re2\sqrt{A_1n}=\sqrt{Vn}$.
+\end{proof}
+
+\section{The coefficients $\NOE(n)$}\label{sec:OE}
+
+Let $M^*(n)$ and $W^*(n)$ be the parts of Cauchy's integral for $\NOE(n)$ on the circle $|q|=e^{-t_n}$ over the arcs within the angle $\lambda t_n=1.95\,n^{-1/2}$ of $q=1$ and of $q=-1$:
+\[
+M^*(n)=\frac1{2\pi}\int_{|\theta|\le\lambda t_n}\Oc(e^{-t_n+i\theta})\,e^{n(t_n-i\theta)}\,d\theta,
+\]
+\[
+(-1)^nW^*(n)=\frac1{2\pi}\int_{|\theta-\pi|\le\lambda t_n}\Oc(e^{-t_n+i\theta})\,e^{n(t_n-i\theta)}\,d\theta .
+\]
+
+\begin{theorem}[the parity term]\label{thm:parity}
+\textup{(a)} $\NOE(n)=M^*(n)+(-1)^nW^*(n)+O(e^{0.912\sqrt n})$, and $0.912<\sqrt V=1.00744$.
+
+\textup{(b)} For every $J\ge1$, as $n\to\infty$,
+\[
+\NOE(n)=M^*(n)+(-1)^n\,\re\Bigl[(1+i)\,(2/\sqrt3)^{1/2}\sum_{j<J}b_j\,\Bt_j(A_1,n)\Bigr]+O\bigl(n^{-3/4-J/2}\,e^{\sqrt{Vn}}\bigr).
+\]
+\textup{(c)} In particular
+\[
+\NOE(n)=M^*(n)+(-1)^n\,C_0\,n^{-3/4}\,e^{\sqrt{Vn}}\Bigl[\cos\Bigl(\sqrt{Vn}+\frac{3\pi}8\Bigr)+O(n^{-1/2})\Bigr].
+\]
+\end{theorem}
+
+\begin{proof}
+Let $t=t_n$, so that $nt^2=V/4$ and $nt=V/(4t)=\sqrt{Vn}/2$. Cauchy's formula on $|q|=e^{-t}$: $\NOE(n)=\frac1{2\pi}\int_{-\pi}^\pi\Oc(e^{-t+i\theta})e^{n(t-i\theta)}d\theta$.
+
+\emph{The rest of the circle.} For $\lambda t\le|\theta|\le\pi-\lambda t$, by Lemma \ref{lem:circle} (c), the integrand is at most $2t^{-1/2}\exp(nt+\frac{\pi^2}{48t}+Ct^{-1/2}\log(1/t))$, and $nt+\frac{\pi^2}{48t}=(\frac12+\frac{\pi^2}{24V})\sqrt{Vn}=0.91192\sqrt n$. So this part is $O(e^{0.912\sqrt n})$, which is (a).
+
+\emph{The arc at $q=-1$.} Put $\theta=\pi+\theta'$, $|\theta'|\le\lambda t$, and $\tau=t-i\theta'=t(1+i\sigma)$. Then $e^{-t+i\theta}=-e^{-\tau}$ and $e^{n(t-i\theta)}=(-1)^ne^{n\tau}$, so by \eqref{eq:split}
+\[
+W^*(n)=\re\bigl[(1+i)\,\mathcal J\bigr],\qquad\mathcal J=\frac1{2\pi i}\int g_i(\tau)\,e^{n\tau}\,d\tau
+\]
+over the segment from $t(1-i\lambda)$ to $t(1+i\lambda)$, because the term with $g_{-i}(\tau)=\overline{g_i(\bar\tau)}$ is the complex conjugate of the term with $g_i$ after $\sigma\to-\sigma$. For $\sigma\le0$, by Proposition \ref{prop:sector} (b), the integrand is at most $Ct^{-C}e^{nt+V/(8t)}=Ct^{-C}e^{0.75\sqrt{Vn}}$. On $\Gamma^+$ ($\sigma\ge0$), by Proposition \ref{prop:sector} (a),
+\[
+g_i(\tau)\,e^{n\tau}=(2/\sqrt3)^{1/2}\,e^{A_1/\tau+n\tau}\Bigl(\sum_{j<J}b_j\tau^j+\varepsilon\Bigr),
+\]
+\[
+e^{A_1/\tau+n\tau}=e^{\frac V{4t}h(\sigma)},\qquad h(\sigma)=1+i\sigma+\frac2{\sigma-i},
+\]
+since $n\tau=\frac V{4t}(1+i\sigma)$ and $\frac{iV}{2\tau}=\frac V{4t}\cdot\frac{2i}{1+i\sigma}$. Here $\re h(\sigma)=2-\frac{(1-\sigma)^2}{1+\sigma^2}\le2-\frac{(1-\sigma)^2}{16}$. So $|e^{A_1/\tau+n\tau}|\le e^{V/(2t)}e^{-\frac V{64t}(1-\sigma)^2}$, and with $|\varepsilon|\le Ct^J$ the term with $\varepsilon$ contributes at most $Ct^{J+1}e^{V/(2t)}\int e^{-\frac V{64t}(1-\sigma)^2}d\sigma=O(t^{J+3/2}e^{V/(2t)})=O(n^{-3/4-J/2}e^{\sqrt{Vn}})$. The other terms are given by Lemma \ref{lem:bessel} (b). So
+\[
+(1+i)\,\mathcal J=(1+i)\,(2/\sqrt3)^{1/2}\sum_{j<J}b_j\,\Bt_j(A_1,n)+O\bigl(n^{-3/4-J/2}e^{\sqrt{Vn}}\bigr),
+\]
+the exponentially smaller terms $e^{0.75\sqrt{Vn}}$, $e^{0.7421\sqrt{Vn}}$ and $e^{0.912\sqrt n}=e^{0.9053\sqrt{Vn}}$ being absorbed. This is (b).
+
+(c) $2\sqrt{A_1n}=\sqrt{Vn}\,(1+i)$ and $I_1(x)=e^x(2\pi x)^{-1/2}(1+O(1/x))$, so $(1+i)(2/\sqrt3)^{1/2}\Bt_0(A_1,n)=C_0\,n^{-3/4}e^{\sqrt{Vn}}e^{i(\sqrt{Vn}+3\pi/8)}(1+O(n^{-1/2}))$: the modulus is $(2/\sqrt3)^{1/2}\sqrt2\,(\frac V{2n})^{1/2}(2\pi)^{-1/2}(2Vn)^{-1/4}=C_0n^{-3/4}$, and the phase is $\frac\pi4+\frac\pi4-\frac\pi8$.
+\end{proof}
+
+\begin{theorem}[the arc at $q=1$]\label{thm:arc}
+For every $J\ge1$, as $n\to\infty$,
+\[
+M^*(n)=(2/\sqrt5)^{1/2}\sum_{j<J}a_j\,\Bt_j(A_0,n)+O\bigl(n^{-3/4-J/2}\,e^{\pi\sqrt{n/5}}\bigr).
+\]
+In particular $M^*(n)=\dfrac{e^{\pi\sqrt{n/5}}}{2\sqrt5\,n^{3/4}}\bigl(1+O(n^{-1/2})\bigr)$, and $M^*(n)=\NOE(n)\bigl(1+O(e^{-0.39\sqrt n})\bigr)$.
+\end{theorem}
+
+\begin{proof}
+$M^*(n)=\frac1{2\pi i}\int_\Gamma g_1(\tau)e^{n\tau}d\tau$ over the segment $\Gamma$ from $t_n(1-i\lambda)$ to $t_n(1+i\lambda)$. Let $t_1=\pi/(20n)^{1/2}$, so that $nt_1=A_0/t_1=\frac\pi{2\sqrt5}\sqrt n$, and $t_1>t_n$. Since $g_1$ is analytic in $\re\tau>0$, $\Gamma$ may be replaced by the path from $t_n(1-i\lambda)$ along the ray $\sigma=-\lambda$ to $t_1(1-i\lambda)$, then along $\re\tau=t_1$ to $t_1(1+i\lambda)$, and back along the ray $\sigma=\lambda$.
+
+On the two rays, Lemma \ref{lem:circle} (c) applies with $t=\re\tau\in[t_n,t_1]$ and $|\theta|=\lambda t$: $|g_1(\tau)e^{n\tau}|\le\exp(n\re\tau+\frac{\pi^2}{48\re\tau}+Cn^{1/4}\log n)$. The exponent is convex in $\re\tau$; at $t_n$ it is $0.912\sqrt n$ and at $t_1$ it is $(0.7025+0.2927)\sqrt n<\sqrt n$. On $\re\tau=t_1$ with $1\le|\sigma|\le\lambda$, by Proposition \ref{prop:sector} (d), $|g_1(\tau)e^{n\tau}|\le Ct_1^{-C}\exp(nt_1+0.483/t_1)\le Ct_1^{-C}e^{1.3901\sqrt n}$, and $\pi/\sqrt5=1.4050$.
+
+On $\Gamma_1$ ($\re\tau=t_1$, $|\sigma|\le1$), by Proposition \ref{prop:sector} (c),
+\[
+g_1(\tau)\,e^{n\tau}=(2/\sqrt5)^{1/2}\,e^{A_0/\tau+n\tau}\Bigl(\sum_{j<J}a_j\tau^j+\varepsilon\Bigr),
+\]
+\[
+e^{A_0/\tau+n\tau}=e^{\frac{A_0}{t_1}h_1(\sigma)},\qquad h_1(\sigma)=1+i\sigma+\frac1{1+i\sigma},
+\]
+with $\re h_1=2-\frac{\sigma^2}{1+\sigma^2}\le2-\frac{\sigma^2}2$. So the term with $\varepsilon$ is $O(t_1^{J+3/2}e^{2A_0/t_1})=O(n^{-3/4-J/2}e^{\pi\sqrt{n/5}})$, since $2A_0/t_1=\pi\sqrt{n/5}$. The other terms are given by Lemma \ref{lem:bessel} (c), and $1.3901$ and $1.0538$ are below $\pi/\sqrt5$. For $J=1$: $2\sqrt{A_0n}=\pi\sqrt{n/5}$, and $(2/\sqrt5)^{1/2}(A_0/n)^{1/2}(2\pi)^{-1/2}(\pi\sqrt{n/5})^{-1/2}=\frac1{2\sqrt5}n^{-3/4}$. The last statement follows with Theorem \ref{thm:parity} (c): $\sqrt V-\pi/\sqrt5<-0.39$.
+\end{proof}
+
+The leading term of $M^*(n)$, and so of $\NOE(n)$, is Jang's theorem \cite{J}; the proof here is another one.
+
+\begin{remark}\label{rem:Mstar}
+(i) \emph{What $M^*$ is.} For any other bounded $\lambda'\ge\lambda$ in the definition, $M^*$ changes by $O(e^{0.912\sqrt n})$, by Lemma \ref{lem:circle} (c). So Theorem \ref{thm:parity} separates the two points $q=1$ and $q=-1$ on the circle, and it gives the contribution of $q=-1$ to every order. It does not give $\NOE(n)$ in closed terms: by Theorem \ref{thm:arc} the first $J$ Bessel terms represent $M^*(n)$ with a relative error $O(n^{-J/2})$, which is far above the parity term, of the relative size $e^{-0.39\sqrt n}$. To replace $M^*(n)$ by the series one must cut it after a number of terms that grows with $n$, with a bound that is explicit in $J$; see Section \ref{sec:beyond}.
+
+(ii) \emph{The ends of the arc.} $W^*(n)$ itself, the integral over the arc at $q=-1$ with its sharp ends, does not have the expansion to every order: the end $\sigma=\lambda$ of the arc contributes terms of the relative size $e^{-0.26\sqrt n}$ (Lemma \ref{lem:bessel} (b): $0.7421$ against $1$). In $\NOE(n)-M^*(n)$ these terms are cancelled by the neighbouring piece of the circle. So the statement to every order is about $\NOE(n)-M^*(n)$, not about $W^*(n)$.
+\end{remark}
+
+\section{The coefficients of $\theta_4\cdot\Oc$}\label{sec:theta}
+
+Let $\theta_3(q)=\sum_{k\in\Z}q^{k^2}$, $\theta_4(q)=\sum_{k\in\Z}(-1)^kq^{k^2}=\theta_3(-q)$, and
+\[
+\theta_4(q)\,\Oc(q)=\sum_{n\ge0}c(n)\,q^n,\qquad c(n)=\sum_{k\in\Z}(-1)^k\,\NOE(n-k^2),
+\]
+with $\NOE(m)=0$ for $m<0$; the first values are $c(n)=1,-1,-2,2,-2,4,-3,5,-5,3,\dots$
+
+\begin{lemma}\label{lem:theta}
+For $\re\tau>0$:
+\[
+\theta_3(e^{-\tau})=\Bigl(\frac\pi\tau\Bigr)^{1/2}\sum_{k\in\Z}e^{-\pi^2k^2/\tau},\qquad\theta_4(e^{-\tau})=\Bigl(\frac\pi\tau\Bigr)^{1/2}\sum_{k\in\Z}e^{-\pi^2(k+\frac12)^2/\tau}.
+\]
+Hence, with $y=\re(1/\tau)\ge1$: $\theta_3(e^{-\tau})=(\pi/\tau)^{1/2}(1+\vartheta)$ with $|\vartheta|\le3e^{-\pi^2y}$, and $|\theta_4(e^{-\tau})|\le3\,|\pi/\tau|^{1/2}e^{-\pi^2y/4}$. For $\tau=t(1+i\sigma)$, $y=1/(t(1+\sigma^2))$.
+\end{lemma}
+
+\begin{proof}
+Poisson's summation formula for the Gaussians $e^{-\tau x^2}$ and $e^{-\tau x^2+\pi ix}$ (Jacobi's transformation). The bounds: $\sum_{k\ge1}2e^{-\pi^2k^2y}\le3e^{-\pi^2y}$ and $\sum_ke^{-\pi^2(k+\frac12)^2y}\le3e^{-\pi^2y/4}$ for $y\ge1$.
+\end{proof}
+
+\begin{theorem}\label{thm:theta}
+For every $J\ge1$, as $n\to\infty$,
+\[
+c(n)=(-1)^n\sqrt\pi\;\re\Bigl[(1+i)\,(2/\sqrt3)^{1/2}\sum_{j<J}b_j\,\Bh_j(A_1,n)\Bigr]+O\bigl(n^{-(J+1)/2}\,e^{\sqrt{Vn}}\bigr).
+\]
+In particular
+\[
+c(n)=(-1)^n\,3^{-1/4}\,n^{-1/2}\,e^{\sqrt{Vn}}\Bigl[\cos\Bigl(\sqrt{Vn}+\frac\pi4\Bigr)+O(n^{-1/2})\Bigr].
+\]
+\end{theorem}
+
+\begin{proof}
+Let $t=t_n$. By Cauchy's formula on $|q|=e^{-t}$, $c(n)=\frac1{2\pi}\int_{-\pi}^\pi\theta_4(q)\Oc(q)e^{n(t-i\theta)}d\theta$, $q=e^{-t+i\theta}$. The circle is cut as before.
+
+\emph{The rest of the circle.} $|\theta_4(q)|\le\theta_3(e^{-t})\le1+(\pi/t)^{1/2}$, and by Lemma \ref{lem:circle} (c) this part is $O(e^{0.912\sqrt n})=O(e^{0.9053\sqrt{Vn}})$.
+
+\emph{The arc at $q=1$.} Here $q=e^{-\tau}$, $|\sigma|\le\lambda$, and the integrand is $\theta_4(e^{-\tau})g_1(\tau)e^{n\tau}$. By Lemma \ref{lem:theta}, $|\theta_4(e^{-\tau})|\le Ct^{-1/2}\exp(-\frac{\pi^2}{4t(1+\sigma^2)})$. For $|\sigma|\le1$: $|g_1(\tau)|\le C\exp(\frac{A_0}{t(1+\sigma^2)})$ by Proposition \ref{prop:sector} (c), and $A_0=\frac{\pi^2}{20}<\frac{\pi^2}4$, so $|\theta_4g_1|\le Ct^{-1/2}$. For $1\le|\sigma|\le2$: $|g_1(\tau)|\le Ct^{-C}e^{0.482/t}$ by Proposition \ref{prop:sector} (d), $\frac1{1+\sigma^2}\ge\frac15$ and $\frac{\pi^2}{20}=0.4935>0.482$, so $|\theta_4g_1|\le Ct^{-C}$. For $2\le|\sigma|\le\lambda$: $|g_1(\tau)|\le Ct^{-C}e^{0.305/t}$, $\frac1{1+\sigma^2}\ge\frac1{16}$, $\frac{\pi^2}{64}=0.1542$, so $|\theta_4g_1|\le Ct^{-C}e^{0.151/t}$. With $|e^{n\tau}|=e^{V/(4t)}$ and $\frac V4+0.151<0.4048$, the arc at $q=1$ contributes $O(t^{-C}e^{0.4048/t})=O(t^{-C}e^{0.798\sqrt{Vn}})$. The main term of $\NOE(n)$ is gone: $\theta_4$ is of the size $e^{-\pi^2/(4t)}$ where $\Oc$ is of the size $e^{\pi^2/(20t)}$.
+
+\emph{The arc at $q=-1$.} Here $q=-e^{-\tau}$, $\theta_4(q)=\theta_3(e^{-\tau})$, and as in the proof of Theorem \ref{thm:parity} this part is $(-1)^n\re[(1+i)\mathcal J_\theta]$ with $\mathcal J_\theta=\frac1{2\pi i}\int\theta_3(e^{-\tau})g_i(\tau)e^{n\tau}d\tau$ over the segment from $t(1-i\lambda)$ to $t(1+i\lambda)$ ($\theta_3(e^{-\bar\tau})$ is the conjugate of $\theta_3(e^{-\tau})$, so the term with $g_{-i}$ is again the conjugate of the term with $g_i$). For $\sigma\le0$: $|\theta_3|\le Ct^{-1/2}$ and $|g_i|\le Ct^{-C}e^{V/(8t)}$, which gives $O(t^{-C}e^{0.75\sqrt{Vn}})$. On $\Gamma^+$: $\theta_3(e^{-\tau})=(\pi/\tau)^{1/2}(1+\vartheta)$ with $|\vartheta|\le3e^{-\pi^2/(16t)}$ (Lemma \ref{lem:theta}, $y\ge1/(16t)$), and by Proposition \ref{prop:sector} (a)
+\[
+\theta_3(e^{-\tau})\,g_i(\tau)\,e^{n\tau}=\sqrt\pi\,(2/\sqrt3)^{1/2}\,e^{A_1/\tau+n\tau}\,\tau^{-1/2}\Bigl(\sum_{j<J}b_j\tau^j+\varepsilon\Bigr)(1+\vartheta),\qquad|\varepsilon|\le Ct^J .
+\]
+As before $|e^{A_1/\tau+n\tau}|\le e^{V/(2t)}e^{-\frac V{64t}(1-\sigma)^2}$. The term with $\varepsilon$ contributes at most $Ct^{J-1/2}\,t\,e^{V/(2t)}\int e^{-\frac V{64t}(1-\sigma)^2}d\sigma=O(t^{J+1}e^{V/(2t)})=O(n^{-(J+1)/2}e^{\sqrt{Vn}})$; the terms with $\vartheta$ are smaller than $e^{V/(2t)}$ by $e^{-\pi^2/(16t)}$; and the others are given by Lemma \ref{lem:bessel} (b). All exponentially smaller terms ($0.9053$, $0.798$, $0.75$, $0.7422$ in units of $\sqrt{Vn}$) are absorbed.
+
+\emph{$J=1$.} By Lemma \ref{lem:bessel} (d), $\sqrt\pi\,(2/\sqrt3)^{1/2}\re[(1+i)\cosh(\sqrt{Vn}(1+i))]/\sqrt{\pi n}=(2/\sqrt3)^{1/2}n^{-1/2}\bigl(\frac12e^{\sqrt{Vn}}\re[(1+i)e^{i\sqrt{Vn}}]+O(e^{-\sqrt{Vn}})\bigr)$, and $\re[(1+i)e^{ix}]=\sqrt2\cos(x+\frac\pi4)$, $(2/\sqrt3)^{1/2}/\sqrt2=3^{-1/4}$.
+\end{proof}
+
+\begin{corollary}\label{cor:rate}
+\textup{(a)} $\displaystyle\limsup_{n\to\infty}\frac{\log|c(n)|}{\sqrt n}=\sqrt V=\bigl(\mathrm{Cl}_2(\pi/3)\bigr)^{1/2}$: the square root of the volume of the regular ideal tetrahedron is the exponential rate of growth of the integer sequence $c(n)$.
+
+\textup{(b)} $(-1)^nc(n)$ changes its sign infinitely often, with the frequency $\sqrt V/(2\pi)$ in $\sqrt n$.
+\end{corollary}
+
+\begin{proof}
+Let $x_n=\sqrt{Vn}+\frac\pi4$. Then $x_{n+1}-x_n\to0$ and $x_n\to\infty$, so for every interval of length $1$ far enough out some $x_n$ lies in it; in particular there are infinitely many $n$ with $\cos x_n\ge\frac12$ and infinitely many with $\cos x_n\le-\frac12$. By Theorem \ref{thm:theta} with $J=1$, $\log|c(n)|/\sqrt n\le\sqrt V+o(1)$ for all $n$ and $\ge\sqrt V-o(1)$ for these $n$; and $(-1)^nc(n)$ is positive for the first kind and negative for the second, for large $n$. The sign of $\cos x_n$ changes when $\sqrt{Vn}$ grows by $\pi$.
+\end{proof}
+
+\subsection{Ramanujan's function $P$}
+Let
+\[
+v_1(q)=\sum_{m\ge0}\frac{q^{m(m+1)/2}}{(-q^2;q^2)_m}=\sum_nV_1(n)q^n,\qquad P(q)=\sum_{n\ge1}\frac{(-1)^{n-1}q^{2n^2}}{(-q;q^2)_{2n}}=\sum_np(n)q^n .
+\]
+We quote two results.
+\begin{itemize}
+\item[(L1)] $\theta_4(q)\,\Oc(q)=v_1(-q)-2P(q)$, that is $c(n)=(-1)^nV_1(n)-2p(n)$: the sum of two identities of Ramanujan proved by Andrews \cite{A}.
+\item[(L2)] $|V_1(n)|\le Ce^{c'\sqrt n}$ with a $c'<\sqrt V$: by the theorem of Folsom, Males, Rolen and Storzer \cite{FMRS} on the main term of $V_1(n)$, which is of the size $e^{(\sqrt V/2)\sqrt n}$.
+\end{itemize}
+
+\begin{corollary}\label{cor:P}
+Given \textup{(L1)} and \textup{(L2)}: for every $J\ge1$,
+\[
+-2\,p(n)=(-1)^n\sqrt\pi\;\re\Bigl[(1+i)\,(2/\sqrt3)^{1/2}\sum_{j<J}b_j\,\Bh_j(A_1,n)\Bigr]+O\bigl(n^{-(J+1)/2}\,e^{\sqrt{Vn}}\bigr).
+\]
+\end{corollary}
+
+\begin{proof}
+$-2p(n)=c(n)-(-1)^nV_1(n)$ by (L1), and the last term is absorbed by (L2).
+\end{proof}
+
+So $c(n)$ and $-2p(n)$ have the same expansion to every order; their difference is $(-1)^nV_1(n)$, the sequence of \cite{FMRS}, whose rate $\sqrt V/2$ is that of the roots of unity of order $4$.
+
+\section{Beyond: the series in the place of the arc integral}\label{sec:beyond}
+To come.
+
+\section{Computations, formalisation, concordance}\label{sec:comp}
+To come.
+
+\begin{thebibliography}{FMRS}
+\bibitem{A} G. E. Andrews, Ramanujan's ``lost'' notebook. IV. Stacks and alternating parity in partitions, Adv. Math. 53 (1984), 55--74.
+\bibitem{FMRS} A. Folsom, J. Males, L. Rolen, M. Storzer, Oscillating asymptotics and conjectures of Andrews, arXiv:2305.16654.
+\bibitem{J} M.-J. Jang, Asymptotic behavior of odd-even partitions, Electron. J. Combin. 24 (2017), Paper 3.62.
+\bibitem{KKSW} B. Kalita, G. Kundu, M. Storzer, L. Wang, On a conjecture of Andrews and almost alternating sign patterns, arXiv:2607.01210.
+\end{thebibliography}
+
+\end{document}

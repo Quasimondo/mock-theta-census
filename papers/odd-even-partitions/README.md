@@ -1,6 +1,10 @@
 # The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron
 
-**Status (28 Dec 2026, 17:04): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Yes go for the odd even paper'). Stage 0: plan and requests. Nothing written yet; not ready, not proofread, not submitted.**
+**Status (28 Dec 2026, 17:10): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Yes go for the odd even paper'). Stage 1 done: the mathematical core is written. Not ready, not proofread, not submitted.**
+
+**Progress.** `main.tex` builds clean, `main.pdf` has 12 pages. Written with all proofs: Sections 2 (notation, the integral formula), 3 (the product in a sector, every order), 4 (the circle away from q = ±1), 5 (the two exponents), 6 (Laplace's method to every order), 7 (the function near q = 1 and q = −1: coefficients, Proposition 7.1, the sums on the radius), 8 (the Bessel terms), 9 (Theorem 9.1 the parity term, Theorem 9.2 the arc at q = 1), 10 (Theorem 10.2 the coefficients of θ₄·𝒪, Corollary 10.3, Ramanujan's P). The proofs are those of v189, v190, v192, merged: the first-order lemmas of v189 (P188, P189) are replaced by their every-order forms of v190 (P190, P192), Lemma P185 (b) by P191. Nothing new was proved for the paper so far, so the checks of the addenda apply to the statements; the LaTeX text has had no second reader.
+
+**Still to do:** Section 1 (introduction with Theorems A, B and a table), Section 11 (what is proved beyond: the cut series and the fourth roots, Theorem 243 of v232, stated only; literature after S11, L24), Section 12 (computations, formalisation, concordance), programs in `anc/`, metadata, ZIP, proofreading by Opus.
 
 ## What the paper is
 
