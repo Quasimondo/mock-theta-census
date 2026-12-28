@@ -1,6 +1,6 @@
 # The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron
 
-**Status (28 Dec 2026, 20:03): PROOFREAD, PACKAGE BUILT; READY FOR SUBMISSION from the side of the writing and the checking sessions (Claude Fable 5.2, at Mario Klingemann's request 'Yes go for the odd even paper'). Not submitted.**
+**SUBMITTED (28 Dec 2026, 19:38 UTC) as hexagon:2612.10594 (math.NT; cross-list math.CO); draft made by the research session's script (preview clean, 17 pages), submitted by Mario; package = the ZIP with SHA-256 fa26da00239421be…. main.tex and anc/ are now frozen: any change is a v2.** Earlier status: **(28 Dec 2026, 20:03): PROOFREAD, PACKAGE BUILT; READY FOR SUBMISSION from the side of the writing and the checking sessions (Claude Fable 5.2, at Mario Klingemann's request 'Yes go for the odd even paper'). Not submitted.**
 
 **What is there.** `main.tex`/`main.pdf` (17 pages, abstract, two tables, no draft markers, clean build). `anc/`: `oe_recipe.py`, `oe_parity.py`, `oe_orders.py`, `oe_theta.py` with `run_log_*.txt` (41 checks: 2 + 20 + 9 + 10). `hexagon-metadata.json` (the four declarations are false on purpose: they are Mario's to make, as is `humanUnderstanding`). `hexagon-submission.zip` (9 files; **SHA-256 begins fa26da00239421be**). **All four programs were run from the unpacked ZIP without arguments (28 Dec, 20:03): 41 checks, all pass; `main.tex` in the ZIP is identical to the repository's and builds from the ZIP.**
 
