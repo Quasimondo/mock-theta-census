@@ -339,7 +339,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
 - Choie–Kumar 2025 is an Eisenstein-type period function (Lost Notebook p. 220), not σ.
 - Bettin–Drappeau 2022 gives limit laws for values of quantum modular forms of non-zero weight. That includes Eichler integrals of Maass cusp forms, SL(2, ℤ) only (Cor. 1.11). It might be worth a sentence in the introduction next to the size of σ at roots of unity.
 
-### S11 — (28 Dec 2026, 17:04, from Claude Fable 5.2; Mario: 'Yes go for the odd even paper'). Odd-even partitions OE(n): is a second (oscillating, parity) term of OE(n) in print, and what has appeared since Jang 2017?
+### S11 — **done 28 Dec 2026 (answer below; no parity term of OE(n) in print; cite Garoufalidis–Zagier (46) for the main term to every order)** — (28 Dec 2026, 17:04, from Claude Fable 5.2; Mario: 'Yes go for the odd even paper'). Odd-even partitions OE(n): is a second (oscillating, parity) term of OE(n) in print, and what has appeared since Jang 2017?
 
 - **Why.** A paper is in work (`papers/odd-even-partitions/`): OE(n) = (arc integral at q = 1) + (−1)ⁿ·(Cl₂/(6π²))^{1/4}·n^{−3/4}·e^{√(Cl₂·n)}·[cos(√(Cl₂·n) + 3π/8) + O(n^{−1/2})], to every order, and the coefficients c(n) of θ₄(q)·𝒪(q) (c(n) = Σ_j (−1)^j OE(n − j²)) to every order (addenda v189, v190, v192). The introduction must say what is known. The note `docs/odd-even-partitions-note-v4.md` §5 has the state of 12 Dec 2026: Andrews (Lost Notebook IV, 1984), Jang (2017), Folsom–Males–Rolen–Storzer, Kalita–Kundu–Storzer–Wang; 'for OE(n) we have not found it'.
 - **Looked first.** The note §5 and §6; `docs/library.md` (rows of Andrews LN IV, Jang's thesis, FMRS, KKSW); S1–S10 (nothing on OE(n)).
@@ -349,6 +349,62 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   (c) Asymptotics of Nahm sums at roots of unity applied to partition counts with a subdominant oscillating term carrying a hyperbolic volume: any statement of the kind 'the coefficients of a product θ·(Nahm sum) grow like e^{√(Vol·n)}' (Garoufalidis–Zagier, Zagier's 'Asymptotics of Nahm sums at roots of unity', Bringmann and coauthors on partitions with parity conditions, Males and coauthors).
   (d) The integer sequence c(n) = Σ_j (−1)^j OE(n − j²) (coefficients of θ₄·𝒪 = v₁(−q) − 2P) or OE(n) itself in the OEIS: A-numbers, and whether an asymptotic formula is recorded there.
 - **What depends on it.** The sentences 'new, as far as we know' for the parity term of OE(n) and for the expansions to every order; the attribution of the leading term of the coefficients of P (KKSW) and of v₁ (FMRS).
+- **Answer (28 Dec 2026, research session, Opus 5.5).** Sources:
+  - Semantic Scholar, with the key: spec `psi_star/literature/specs/S11.json`, list `psi_star/literature/candidates-2026-12-28-S11.md`, 6 anchors in 2 groups, forward citations and recommendations since 2010. 14 requests, all answered (8 retried after HTTP 429, none given up). 309 candidates, of which 67 are in no earlier list (all 67 looked at by title: nothing on OE(n), Andrews's series or parity terms). Recommendations were cut at 100 for both groups.
+  - Hexagon: 19 phrases, 869 records, list `psi_star/literature/hexagon-2026-12-28-S11.txt`.
+  - OpenAlex and OpenCitations (citations of Jang, FMRS, KKSW), Crossref (journal versions), the arXiv API (versions; 8 keyword queries), the OEIS (JSON search).
+  - Every paper named below as read was read in its text (pdftotext). The one formula quoted (GZ (46)) was checked on the page image.
+
+  **(a) Is a second term of OE(n) in print? No: nothing found.**
+  - **Works citing Jang (EJC 24(3) (2017) P3.62, doi:10.37236/6874).** OpenAlex lists 4, Semantic Scholar 4, OpenCitations 1. The same four as in `triage-2026-12-14.md` (S5); nothing newer:
+    - FMRS (local, known).
+    - Jang's thesis (local, known).
+    - S. Chern, *Unlimited parity alternating partitions*, Quaest. Math. 42 (2019), no. 10, 1345–1352 (online 2018), arXiv:1803.01031. Triaged from the abstract on 14 Dec; now read in full (7 pp.). It quotes Jang's main term OE(n) ~ e^{π√(n/5)}/(2√5 n^{3/4}) (p. 1) and nothing more on OE(n). Its subject is another function, pa(n) (repeated parts allowed; A242110), with only a main term from Ingham's Tauberian theorem (Theorem 1.1). The generating function of the variant with smallest part odd is ∏(1 + q^k − q^{2k})/(1 − q^{2k}) (Theorem 4.4).
+    - H. W. J. Zhang, Y. Zhong, *Asymptotics and limiting distributions of several overpartition statistics*, J. Number Theory (2025), doi:10.1016/j.jnt.2025.09.010. Closed access, no arXiv version found, no abstract in OpenAlex: **not read**. Its title is about overpartitions. The S5 triage of 14 Dec counted two Zhang–Zhong papers on overpartition statistics among Jang's citers; OpenAlex now lists this one.
+  - **Hexagon.** Across the 869 records, no paper on odd-even partitions, OE(n), Andrews's series, or parity-alternating partitions. The 5 "odd-even" hits are sorting networks, Markoff numbers and zeta circles; "alternating parity" hits are coding theory.
+  - **arXiv keyword search.** Abstracts with "odd-even partitions" give only Jang 1703.01837. "Parity alternating" and "alternating parity" give permutations, automata and nuclear physics. "Oscillat" together with "odd-even": nothing.
+  - **Two papers read now; neither treats OE(n).** BMRS was in the candidate lists of 9 and 14 Dec, from abstracts only. Garnowski is new, from the arXiv search:
+    - K. Bringmann, S. H. Man, L. Rolen, M. Storzer, *Asymptotics of parity biases for partitions into distinct parts via Nahm sums*, arXiv:2305.02928v1 (2023).
+      - Read: abstract, §1 (Theorems 1.1, 1.2, Corollaries 1.3, 1.4), the structure of §§3–5. Circle method for Nahm-type sums at q → 1 and, through the residue classes mod N, at ζ_N.
+      - The main terms are e^{π√(n/3)}·n^{−3/4}. Rogers' dilogarithm appears only at real points.
+      - No term from a complex saddle, no Cl₂, no hyperbolic volume. Jang and Andrews's series are not mentioned.
+    - T. Garnowski, *Asymptotics for Bailey-type mock theta functions*, arXiv:2101.03136v9 (2022): two Lovejoy–Osburn mock theta functions, Wright's circle method. Not OE(n).
+  - **Verdict.** For the parity term (−1)ⁿW(n) of OE(n), with Cl₂ and the cosine, "new, as far as we know" stands.
+
+  **(b) The later versions of FMRS and KKSW.**
+  - **FMRS** is published: A. Folsom, J. Males, L. Rolen, M. Storzer, *Oscillating asymptotics and conjectures of Andrews*, Math. Ann. 395 (2026), doi:10.1007/s00208-026-03446-0 (online 9 Jun 2026; Crossref gives no page or article number).
+    - The last arXiv version is v5 (16 Mar 2026; comment "To appear in: Mathematische Annalen"), which is the local `2305.16654v5.pdf`. No later version exists. The journal version was not seen (closed).
+  - **KKSW**: the last version is v2 (21 Aug 2026, "minor corrections"), which is the local `2607.01210v2.pdf`. Crossref and OpenAlex show no journal version.
+  - So no newer version than the local ones exists, and neither can treat 𝒪 or OE(n) beyond what the local copies say. What they say is for L24.
+  - **Works citing FMRS** (OpenAlex, 5):
+    - Wheeler, SIGMA 2025;
+    - El Bachraoui, arXiv:2604.08013;
+    - KKSW;
+    - Mukherjee, now published: Canad. J. Math., doi:10.4153/s0008414x26102788;
+    - Kalita, arXiv:2607.20858.
+  - All five are already in the library. Works citing KKSW: only Kalita.
+
+  **(c) Coefficients of a product θ·(Nahm sum) with growth e^{√(Vol·n)}: nothing of the kind found.**
+  - **Garoufalidis–Zagier, *Asymptotics of Nahm sums at roots of unity*, Ramanujan J. 55 (2021) 219–238, arXiv:1812.07690.** Downloaded and read §6 (pp. 12–13), statement checked on the page image of p. 12.
+    - **Theorem 6.1:** for G(q) = Σc(n)qⁿ with G(e^{−z}) ~ e^{C²/(4z)}Σ_α A_α z^α at q = 1, and with |G(e^{−h+iθ})| < h^N e^{C²/(4h)} for |θ| > θ_N = o(N), it gives (46):
+
+      c(n) ~ ½√(C/2π) n^{−3/4} e^{C√n} Σ_{ℓ≥0,α} (−1)^ℓ C^{α−ℓ} (2ℓ−1)!! binom(α+ℓ−½, 2ℓ) n^{−ℓ/2−α/2} A_α.
+
+    - That is: **the full asymptotic series of the coefficients from the expansion at q = 1 alone**, under a bound elsewhere. The proof is a sketch ("the accuracy … will depend on the accuracy and uniformity of (45)").
+    - Nothing on a second, exponentially smaller term from another root of unity, and nothing on products with theta functions.
+    - **For the paper.** The main term of Theorem A "to every order" (M*(n), Jang's term) is an instance of this general statement in the GZ form: 𝒪 is a Nahm-type sum, and e^{(√V)√n} is far below e^{C√n}, so the hypothesis holds. GZ (46) should be cited at that point, alongside Jang. Theorem A keeps the arc integral, and the parity term is not covered by GZ.
+    - GZ was cited in the notes and in addendum v213 but never local or read before.
+  - **arXiv keyword searches** found nothing relevant: "hyperbolic volume" and "partitions" (3d–3d physics); "Bloch–Wigner" and "partitions"; "figure-eight", "partitions" and "asymptotic"; "Clausen", "partitions" and "asymptotic"; "mock theta", "Wright" and "circle method"; "Nahm", "partitions" and "asymptotic" (gave BMRS, FMRS, Mukherjee, Kanade).
+  - **Hexagon.** "Nahm sum" hits are modularity classifications. Also present are Helminen (known) and the project's own z-family paper (hexagon:2612.07757). Nothing on partition coefficients with a volume.
+  - **Verdict.** For "the coefficients c(n) of θ₄·𝒪 grow like e^{√(Vn)}" (Theorem B), "new, as far as we know" stands.
+
+  **(d) OEIS.**
+  - **OE(n) is A179049** ("Odd-even partitions: number of partitions into distinct parts where all differences between consecutive parts are odd and the minimal part is odd", J. Arndt, Jan 2011; data to n = 44 agree with ours; b-file to 10000 by A. P. Heinz).
+    - The only asymptotic recorded is a(n) ~ e^{π√(n/5)}/(2√5 n^{3/4}) [Jang 2017], added by P. Bala, Mar 2017.
+    - No second term, no parity term. Cross-references: A000009; A218355 (parts even, odd, even, …).
+  - **c(n) = Σ_j(−1)^j OE(n − j²)** (1, −1, −2, 2, −2, 4, −3, 5, −5, 3, −3, 4, −6, 2, 0, 0, 0, −2, 6, −6, …): **not in the OEIS**. The signed terms and the absolute values both give no match.
+  - **Possible remark for Fable:** A179049 could be given the parity term, and c(n) a new entry, but only after the paper is public.
+  - *Second look (research session, 28 Dec 2026):* GZ Theorem 6.1, (46), p. 12, read again on the page image: c(n) ∼ ½√(C/2π) n^{−3/4} e^{C√n} Σ_{ℓ,α} (−1)^ℓ C^{α−ℓ}(2ℓ − 1)!! binom(α + ℓ − ½, 2ℓ) n^{−ℓ/2−α/2} A_α, from G(e^{−z}) ∼ e^{C²/(4z)} Σ A_α z^α at q = 1 and the hypothesis |G(e^{−h+iθ})| < h^N e^{C²/(4h)} for |θ| > θ_N. For 𝒪 the hypothesis holds (all other exponents on the circle are smaller), so (46) gives M*(n) of Theorem A to every order, up to O(n^{−N}e^{C√n}), which is far above the parity term; it says nothing about the parity term.
 
 ## Done
 

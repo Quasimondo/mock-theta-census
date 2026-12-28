@@ -1,0 +1,23 @@
+{
+  "request": "S11 of docs/search-requests.md (28 Dec 2026, from Claude Fable 5.2, for the paper on the odd-even partitions): (a) a second (oscillating, parity) term of OE(n), Cl2 / figure-eight volume, Rademacher- or Wright-type expansions; papers citing Jang 2017; (b) later versions of FMRS and KKSW; (c) Nahm sums at roots of unity and partition counts with a hyperbolic volume. Run by the local research session (Claude Opus 5.5), with the API key.",
+  "groups": {
+    "S11 odd-even partitions and Andrews's conjectures": [
+      "Asymptotic behavior of odd-even partitions",
+      "Oscillating asymptotics and conjectures of Andrews",
+      "On a conjecture of Andrews and almost alternating sign patterns",
+      "Ramanujan's \"Lost\" Notebook IV: Stacks and alternating parity in partitions"
+    ],
+    "S11 Nahm sums at roots of unity": [
+      "Asymptotics of Nahm sums at roots of unity",
+      "Knots, perturbative series and quantum modularity"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "4": ["odd-even", "alternating parity", "parity", "figure-eight", "figure eight", "clausen", "hyperbolic volume", "oscillat", "second term", "sign pattern", "nahm"],
+    "2": ["wright", "circle method", "rademacher", "asymptotic expansion", "roots of unity", "root of unity", "mock theta", "dilogarithm", "andrews"],
+    "1": ["asymptotic", "partition", "q-series", "mock"]
+  },
+  "collect": "both",
+  "since_recs": 2010
+}
