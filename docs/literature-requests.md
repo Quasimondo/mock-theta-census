@@ -1337,6 +1337,17 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
   4. Is Zagier's integral with the Green's form printed with its constant (the analogue of f(z) = −(2/π)∫_z^{i∞}[u, R_z])? If yes: the constant and the normalisation of R.
 - **What depends on it.** Two sentences of Section 8 of the paper ('not found in print'; 'without the constants').
 
+### L24 — (28 Dec 2026, 17:04, Fable; for the paper on the odd-even partitions, `papers/odd-even-partitions/`). The statements to be cited, with numbers and pages: Andrews (LN IV), Jang, Folsom–Males–Rolen–Storzer, Kalita–Kundu–Storzer–Wang
+
+- **Why.** The introduction and the last section cite four sources by theorem and equation number. All four are local (`docs/library.md`); the note of 30 Nov quotes them, partly from text readers.
+- **Looked first.** `docs/odd-even-partitions-note-v4.md` §5; `docs/addendum-v46.md` (Ramanujan's four identities, a sign misprint in (1.9)); `docs/errata.md` item 1; L15 (pp. 57–74 of Andrews partly read).
+- **Questions** (from the page images).
+  1. Andrews, *Ramanujan's 'Lost' Notebook IV* (Adv. Math. 53 (1984)): where OE(n) is defined (wording: parts alternate in parity, smallest part odd? any condition on the largest part?) and where its generating function Σ q^{m(m+1)/2}/(q²;q²)_m is stated (equation number, page); the numbers of the identities that give θ₄(q)·𝒪(q) = v₁(−q) − 2P(q) in our notation, with their printed form (the definitions of the series on the right, signs included).
+  2. Jang: the main theorem on OE(n) (number, page, the exact statement with its error term, if any) in the thesis (local) — and whether the thesis says that it reproduces the Electron. J. Combin. paper (so that the paper can be cited for the statement). Does Jang state the generating function as a Nahm sum or mention non-modularity?
+  3. Folsom–Males–Rolen–Storzer (the newer of the two local versions): the numbers and statements of the theorem on v₁ at roots of unity (the two exponentials with Cl₂ at orders divisible by 4; boundedness elsewhere) and of the theorem on V₁(n) (main term and error term, exactly); the sentence in which they mention Jang's function or 𝒪.
+  4. Kalita–Kundu–Storzer–Wang (v2): the theorem that gives the coefficients of v₄ = 1 − P (number, statement with the error term), and their sentence on v₅.
+- **What depends on it.** Citations in Sections 1 and 9 of the paper; the corollary on the coefficients of P uses FMRS's theorem on V₁(n) and Ramanujan's identity as inputs.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.

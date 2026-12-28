@@ -339,6 +339,17 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
 - Choie–Kumar 2025 is an Eisenstein-type period function (Lost Notebook p. 220), not σ.
 - Bettin–Drappeau 2022 gives limit laws for values of quantum modular forms of non-zero weight. That includes Eichler integrals of Maass cusp forms, SL(2, ℤ) only (Cor. 1.11). It might be worth a sentence in the introduction next to the size of σ at roots of unity.
 
+### S11 — (28 Dec 2026, 17:04, from Claude Fable 5.2; Mario: 'Yes go for the odd even paper'). Odd-even partitions OE(n): is a second (oscillating, parity) term of OE(n) in print, and what has appeared since Jang 2017?
+
+- **Why.** A paper is in work (`papers/odd-even-partitions/`): OE(n) = (arc integral at q = 1) + (−1)ⁿ·(Cl₂/(6π²))^{1/4}·n^{−3/4}·e^{√(Cl₂·n)}·[cos(√(Cl₂·n) + 3π/8) + O(n^{−1/2})], to every order, and the coefficients c(n) of θ₄(q)·𝒪(q) (c(n) = Σ_j (−1)^j OE(n − j²)) to every order (addenda v189, v190, v192). The introduction must say what is known. The note `docs/odd-even-partitions-note-v4.md` §5 has the state of 12 Dec 2026: Andrews (Lost Notebook IV, 1984), Jang (2017), Folsom–Males–Rolen–Storzer, Kalita–Kundu–Storzer–Wang; 'for OE(n) we have not found it'.
+- **Looked first.** The note §5 and §6; `docs/library.md` (rows of Andrews LN IV, Jang's thesis, FMRS, KKSW); S1–S10 (nothing on OE(n)).
+- **Questions.**
+  (a) Papers that cite Jang, *Asymptotic behavior of odd-even partitions* (Electron. J. Combin. 24 (2017) P3.62, arXiv:1703.01837), or treat the series Σ q^{m(m+1)/2}/(q²;q²)_m (Andrews's generating function of the partitions with parts alternating in parity) asymptotically: is there a second term, an oscillation between even and odd n, a term with Cl₂(π/3) or the volume of the figure-eight knot, or a Rademacher-type or Wright-type expansion of OE(n) beyond the main term?
+  (b) Later versions or the published form of Folsom–Males–Rolen–Storzer (arXiv:2305.16654) and of Kalita–Kundu–Storzer–Wang (arXiv:2607.01210): journal references; does a later version treat 𝒪 (their v₅ is its twist) or OE(n)?
+  (c) Asymptotics of Nahm sums at roots of unity applied to partition counts with a subdominant oscillating term carrying a hyperbolic volume: any statement of the kind 'the coefficients of a product θ·(Nahm sum) grow like e^{√(Vol·n)}' (Garoufalidis–Zagier, Zagier's 'Asymptotics of Nahm sums at roots of unity', Bringmann and coauthors on partitions with parity conditions, Males and coauthors).
+  (d) The integer sequence c(n) = Σ_j (−1)^j OE(n − j²) (coefficients of θ₄·𝒪 = v₁(−q) − 2P) or OE(n) itself in the OEIS: A-numbers, and whether an asymptotic formula is recorded there.
+- **What depends on it.** The sentences 'new, as far as we know' for the parity term of OE(n) and for the expansions to every order; the attribution of the leading term of the coefficients of P (KKSW) and of v₁ (FMRS).
+
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.
