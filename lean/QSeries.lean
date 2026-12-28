@@ -541,6 +541,10 @@ public import QSeries.AppellLerch.ThetaZeroCount
 public import QSeries.AppellLerch.ThetaHM19
 public import QSeries.AppellLerch.JThetaProdSq
 public import QSeries.AppellLerch.KroneckerDissect
+public import QSeries.AppellLerch.HeckeThetaEven
+public import QSeries.AppellLerch.HeckeResidueEven
+public import QSeries.AppellLerch.HeckeThm03Even
+public import QSeries.AppellLerch.HeckeThm03EvenY
 
 /-!
 # QSeries

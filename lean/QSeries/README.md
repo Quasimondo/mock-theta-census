@@ -1762,6 +1762,17 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `KroneckerDissect.lean`: the `n`-dissection of Kronecker's quotient,
   `(p; p)∞³j(xy; p)/(j(x; p)j(y; p)) = Σ_{k<n} xᵏ(pⁿ; pⁿ)∞³j(xⁿypᵏ; pⁿ)/(j(xⁿ; pⁿ)j(ypᵏ; pⁿ))`
   for `0 < |p| < |x| < 1` (`kronecker_dissect`; residue classes of `hasSum_kronecker`).
+- `HeckeThetaEven.lean`: the theta part `heckeEvTheta h p x y q = θ_{n,p}(x, y, q)` of H–M's
+  Theorem 0.3 for **even** `n = 2h` (half-integral `r*, s*` shifted to integers: `R = r − h + 1`,
+  `S = s + h + 1`, `E = 3ph + p²`), its periodicity and H–M Lemma 5.9 `θ(q^D x) = κθ(x)`
+  (`heckeEvTheta_shift_x`, `heckeEvK_eq_thetaK`).
+- `HeckeResidueEven.lean`: the residue identities of H–M Proposition 5.11 for even `n`
+  (`heckeEvRes_I`, `heckeEvRes_II`).
+- `HeckeThm03Even.lean`: **H–M Theorem 0.3** for even `n = 2h`, `h ≥ 1`: `f_{n,n+p,n}(x, y, q) =
+  g_{n,n+p,n}(x, y, q, −1, −1) + θ_{n,p}(x, y, q)/J̄_{0,nD}` for generic `y` and `x` off the pole
+  sets `heckeEvPoleI`, `heckeEvPoleII` (`heckeEvF_eq_heckeG_add_theta`).
+- `HeckeThm03EvenY.lean`: H–M Theorem 0.3 for even `n` without the genericity hypothesis on `y`
+  (`heckeEvF_eq_heckeG_add_theta_of_notMem`; `x, y ≠ 0`, `x` off the poles).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
