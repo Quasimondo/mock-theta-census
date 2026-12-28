@@ -1784,6 +1784,8 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   (`heckeEvF_eq_heckeG_add_theta_of_notMem`; `x, y ≠ 0`, `x` off the poles).
 - `HeckeNat.lean`: `f_{a,b,c}(x, y, q)` as the sum over `r, s ≥ 0` of
   `C(r, s) − C(−1 − r, −1 − s)`, `C` the uncut term (`hasSum_heckeF_nat`).
+- `ALSplitTwo.lean`: the `2`-splitting of an Appell–Lerch sum, `m(x, q, z)` through
+  `m(−qx², q⁴, ·)` and `m(−x²/q, q⁴, ·)` (H–M Theorem 3.5 for `n = 2`, before the change of `z`)
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

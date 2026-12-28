@@ -548,6 +548,7 @@ public import QSeries.AppellLerch.HeckeThm03EvenY
 public import QSeries.Identities.BaileyPairA2
 public import QSeries.Analytic.PentagonalConjPair
 public import QSeries.AppellLerch.HeckeNat
+public import QSeries.AppellLerch.ALSplitTwo
 
 /-!
 # QSeries
