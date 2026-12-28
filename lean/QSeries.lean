@@ -540,6 +540,7 @@ public import QSeries.AppellLerch.JThetaParity
 public import QSeries.AppellLerch.ThetaZeroCount
 public import QSeries.AppellLerch.ThetaHM19
 public import QSeries.AppellLerch.JThetaProdSq
+public import QSeries.AppellLerch.KroneckerDissect
 
 /-!
 # QSeries

@@ -1759,6 +1759,9 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
 - `JThetaProdSq.lean`: `j(x; q)j(y; q²) = Σ_{k<3} (−1)ᵏq^{k(k−1)/2}xᵏ j(−qᵏxy; q³)
   j(q^{3−2k}y/x²; q⁶)` (`jTheta_mul_jTheta_sq`, H–M (1.4f) type) and the quintuple product in
   `j`-form `j(−p²z³; p³) − j(−p²z⁻³; p³)/z = (p, zp, z⁻¹; p)∞(z²p, p/z²; p²)∞` (`jTheta_quintuple`).
+- `KroneckerDissect.lean`: the `n`-dissection of Kronecker's quotient,
+  `(p; p)∞³j(xy; p)/(j(x; p)j(y; p)) = Σ_{k<n} xᵏ(pⁿ; pⁿ)∞³j(xⁿypᵏ; pⁿ)/(j(xⁿ; pⁿ)j(ypᵏ; pⁿ))`
+  for `0 < |p| < |x| < 1` (`kronecker_dissect`; residue classes of `hasSum_kronecker`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 

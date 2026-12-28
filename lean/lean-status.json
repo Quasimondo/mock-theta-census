@@ -34489,7 +34489,9 @@
    "status": "partial",
    "parts": {
     "given Andrews-Garvan identities": "proved",
+    "given Watson relations for chi0 and chi1": "proved",
     "inside the disc, given Andrews-Garvan identities": "proved",
+    "inside the disc, given Watson relations for chi0 and chi1": "proved",
     "outside the disc": "proved"
    },
    "decls": [
@@ -34516,6 +34518,22 @@
      "file": "lean/MockTheta/N77AC2C155.lean",
      "line": 247,
      "scope": "**v286 Corollary 155**, given Andrews–Garvan's ten identities inside the disc: the representations equal the functions inside and take the continued-law values at `1/q`. Scope: `0 < ‖q‖ < 1`; the ten identities are hypotheses (used only inside the disc). [formalises: v286 Corollary 155 (given Andrews-Garvan identities)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_aja_cor155_in",
+     "part": "inside the disc, given Watson relations for chi0 and chi1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJAAG.lean",
+     "line": 84,
+     "scope": "**v286 Corollary 155** inside the disc, given Watson's relations for `χ₀`, `χ₁`: for `0 < ‖q‖ < 1`, `M⋆(q) = M(q)` for all ten fifth-order functions `M`. Scope: `q ≠ 0`; Watson's relations for the defining series of `χ₀`, `χ₁` on the punctured disc are a hypothesis; everything else is proved. [formalises: v286 Corollary 155 (inside the disc, given Watson relations for chi0 and chi1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_aja_cor155",
+     "part": "given Watson relations for chi0 and chi1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJAAG.lean",
+     "line": 95,
+     "scope": "**v286 Corollary 155**, given Watson's relations for `χ₀`, `χ₁`: the representations equal the functions inside the disc and take the continued-law values at `1/q`. Scope: `0 < ‖q‖ < 1`; Watson's relations for the defining series of `χ₀`, `χ₁` on the punctured disc are a hypothesis (used only inside the disc); everything else is proved. [formalises: v286 Corollary 155 (given Watson relations for chi0 and chi1)]"
     }
    ]
   },
@@ -34732,8 +34750,10 @@
     "2": "proved",
     "3": "proved",
     "4, given Andrews-Garvan identities": "proved",
+    "4, given Watson relations for chi0 and chi1": "proved",
     "4, outside the disc": "proved",
-    "given Andrews-Garvan identities": "proved"
+    "given Andrews-Garvan identities": "proved",
+    "given Watson relations for chi0 and chi1": "proved"
    },
    "decls": [
     {
@@ -34783,6 +34803,22 @@
      "file": "lean/MockTheta/N77AC2T332c.lean",
      "line": 184,
      "scope": "**v286 Theorem 332**, given the Andrews–Garvan identities for `χ₀`, `χ₁` inside the disc: parts (1)–(4) together. Scope: `0 < ‖q‖ < 1`; the two identities are hypotheses (used only in part (4) inside the disc). [formalises: v286 Theorem 332 (given Andrews-Garvan identities)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_aja_theorem332_four_in",
+     "part": "4, given Watson relations for chi0 and chi1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJAAG.lean",
+     "line": 54,
+     "scope": "**v286 Theorem 332 (4)** inside the disc, given Watson's relations for `χ₀`, `χ₁`: for `0 < ‖q‖ < 1`, `χ₀⋆(q) = χ₀(q)` and `χ₁⋆(q) = χ₁(q)`. Scope: `q ≠ 0`; Watson's relations `χ₀ = 2F₀ − φ₀(−q)`, `χ₁ = 2F₁ + φ₁(−q)/q` for the defining series on the punctured disc (`n77_aj1_WatsonChi`) are a hypothesis; Andrews–Garvan's identities, the mock theta conjectures and the theta identities are proved. [formalises: v286 Theorem 332 (4, given Watson relations for chi0 and chi1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_aja_theorem332",
+     "part": "given Watson relations for chi0 and chi1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJAAG.lean",
+     "line": 63,
+     "scope": "**v286 Theorem 332**, given Watson's relations for `χ₀`, `χ₁`: parts (1)–(4) together. Scope: `0 < ‖q‖ < 1`; Watson's relations for the defining series of `χ₀`, `χ₁` on the punctured disc are a hypothesis (used only in part (4) inside the disc); everything else is proved. [formalises: v286 Theorem 332 (given Watson relations for chi0 and chi1)]"
     }
    ]
   },
