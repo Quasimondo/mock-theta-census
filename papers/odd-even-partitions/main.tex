@@ -37,18 +37,118 @@
 \title[Odd-even partitions]{The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT of 28 December 2026 (Sections 2 to 9; not proofread)}
+\date{DRAFT of 28 December 2026 (not proofread)}
 \subjclass[2020]{Primary 11P82; Secondary 05A17, 33D15, 41A60}
 
 \begin{document}
 
+\begin{abstract}
+Let $\NOE(n)$ be the number of partitions of $n$ whose parts alternate in parity, the smallest part being odd (Andrews). Jang proved $\NOE(n)\sim e^{\pi\sqrt{n/5}}/(2\sqrt5\,n^{3/4})$. We show that behind this main term there is a term with the sign $(-1)^n$, governed by the volume $V=\mathrm{Cl}_2(\pi/3)$ of the regular ideal tetrahedron: $\NOE(n)=M^*(n)+(-1)^n(V/(6\pi^2))^{1/4}n^{-3/4}e^{\sqrt{Vn}}[\cos(\sqrt{Vn}+3\pi/8)+O(n^{-1/2})]$, where $M^*(n)$ is the part of Cauchy's integral over a short arc at $q=1$; the parity term has an expansion to every order in Bessel functions with coefficients in $\Q(\sqrt{-3})$, and $M^*(n)$ one with coefficients in $\Q(\sqrt5)$, which begins with Jang's term. For the integers $c(n)=\sum_k(-1)^k\NOE(n-k^2)$, the coefficients of $\theta_4$ times the generating function, no integral is left: $c(n)=(-1)^n3^{-1/4}n^{-1/2}e^{\sqrt{Vn}}[\cos(\sqrt{Vn}+\pi/4)+O(n^{-1/2})]$, again to every order, so that $\sqrt V$ is the exponential rate of growth of this sequence in $\sqrt n$. By identities of Ramanujan the same expansion holds for the coefficients of a third series of the lost notebook. The proofs use the circle method with two arcs and an exact integral formula for the generating function; they need no modular transformation and no computer-assisted estimate. The results are formalised in Lean~4.
+\end{abstract}
+
 \maketitle
 
 \section*{Draft note}
-This is a draft in work. Written: Sections \ref{sec:integral} to \ref{sec:theta}, with all proofs. Not yet written: the introduction, the section on what is known beyond and on the literature, the section on computations and formalisation. Nothing has been proofread.
+This is a draft: it has not been proofread by a second reader.
 
 \section{Introduction}\label{sec:intro}
-To come. Here $\NOE(n)$ is the number of partitions of $n$ whose parts alternate in parity, with the smallest part odd \cite{A}, and $\Oc(q)=\sum_{m\ge0}q^{m(m+1)/2}/(q^2;q^2)_m=\sum_{n\ge0}\NOE(n)q^n$.
+
+\subsection{Odd-even partitions}
+Let $\NOE(n)$ be the number of partitions of $n$ whose parts, in ascending order, alternate in parity and begin with an odd part. Andrews \cite{A} found this function behind an entry of Ramanujan's lost notebook: its generating function is
+\[
+\Oc(q)=\sum_{n\ge0}\NOE(n)\,q^n=\sum_{m\ge0}\frac{q^{m(m+1)/2}}{(q^2;q^2)_m}=1+q+2q^3+2q^5+q^6+3q^7+\cdots
+\]
+\cite[(1.1)]{A}. The series is of Nahm's type, and it is not modular (this is noted in \cite{J}, from Zagier's list of such sums). Jang \cite{J} determined the main term,
+\begin{equation}\label{eq:jang}
+\NOE(n)\sim\frac{e^{\pi\sqrt{n/5}}}{2\sqrt5\,n^{3/4}}\qquad(n\to\infty),
+\end{equation}
+by a Tauberian theorem; the exponent $\pi/\sqrt5=1.405$ comes from the point $q=1$, where $\Oc(e^{-t})$ grows like $e^{\pi^2/(20t)}$.
+
+This paper is about the second point of the unit circle that matters, $q=-1$. There $\Oc$ does not grow on the radius: it is bounded and oscillates (Corollary \ref{cor:radius}),
+\[
+\sum_{n\ge0}(-1)^n\,\NOE(n)\,e^{-nt}=2\cdot3^{-1/4}\cos\Bigl(\frac V{2t}+\frac\pi4\Bigr)+O(t)\qquad(t\to0+),
+\]
+where
+\[
+V=\mathrm{Cl}_2(\pi/3)=\sum_{k\ge1}\frac{\sin(k\pi/3)}{k^2}=1.0149416\ldots
+\]
+is the volume of the regular ideal tetrahedron in hyperbolic $3$-space. Off the radius each of its two halves in \eqref{eq:split} is exponentially large on one side, of the size $e^{V/(4t)}$ at the best angle. This produces a term of the size $e^{\sqrt{Vn}}$ in $\NOE(n)$ with the sign $(-1)^n$ and a cosine: the numbers $\NOE(n)$ for even and for odd $n$ lie alternately above and below a common smooth main term, and the roles change with the frequency $\sqrt V/(2\pi)$ in $\sqrt n$.
+
+\subsection{Results}
+Let $M^*(n)$ be the part of Cauchy's integral for $\NOE(n)$ on the circle $|q|=e^{-t_n}$, $t_n=(V/(4n))^{1/2}$, over the arc within the angle $\sqrt{15}\,t_n=1.95\,n^{-1/2}$ of $q=1$ (Section \ref{sec:OE}).
+
+\begin{thmA}[Theorems \ref{thm:parity}, \ref{thm:arc}]
+As $n\to\infty$,
+\[
+\NOE(n)=M^*(n)+(-1)^n\Bigl(\frac V{6\pi^2}\Bigr)^{1/4}n^{-3/4}\,e^{\sqrt{Vn}}\Bigl[\cos\Bigl(\sqrt{Vn}+\frac{3\pi}8\Bigr)+O(n^{-1/2})\Bigr],
+\]
+and more precisely, for every $J\ge1$,
+\[
+\NOE(n)=M^*(n)+(-1)^n\,\re\Bigl[(1+i)\,(2/\sqrt3)^{1/2}\sum_{j<J}b_j\,\Bt_j(\tfrac{iV}2,n)\Bigr]+O\bigl(n^{-3/4-J/2}e^{\sqrt{Vn}}\bigr),
+\]
+with $\Bt_j(A,n)=(A/n)^{(j+1)/2}I_{j+1}(2\sqrt{An})$ and explicit numbers $b_j\in\Q(\sqrt{-3})$, $b_0=1$, $b_1=-\frac{17\sqrt3}{216}i$. The arc integral has the expansion $M^*(n)=(2/\sqrt5)^{1/2}\sum_{j<J}a_j\,\Bt_j(\frac{\pi^2}{20},n)+O(n^{-3/4-J/2}e^{\pi\sqrt{n/5}})$ with $a_j\in\Q(\sqrt5)$, whose first term is \eqref{eq:jang}.
+\end{thmA}
+
+The first formula says where the parity term comes from and what it is; it does not express $\NOE(n)$ in closed terms, because $M^*(n)$ is an integral. One cannot replace $M^*(n)$ by a fixed number of terms of its expansion: the error would be far above the parity term, whose relative size is $e^{-0.39\sqrt n}$. We come back to this in Section \ref{sec:beyond}. There is, however, a statement in which no integral is left. The theta function $\theta_4(q)=\sum_{k\in\Z}(-1)^kq^{k^2}$ is exponentially small at $q=1$ and removes the main term.
+
+\begin{thmB}[Theorem \ref{thm:theta}, Corollary \ref{cor:rate}]
+Let $c(n)=\sum_{k\in\Z}(-1)^k\,\NOE(n-k^2)$, the coefficients of $\theta_4(q)\,\Oc(q)$. Then
+\[
+c(n)=(-1)^n\,3^{-1/4}\,n^{-1/2}\,e^{\sqrt{Vn}}\Bigl[\cos\Bigl(\sqrt{Vn}+\frac\pi4\Bigr)+O(n^{-1/2})\Bigr],
+\]
+and for every $J\ge1$
+\[
+c(n)=(-1)^n\sqrt\pi\;\re\Bigl[(1+i)\,(2/\sqrt3)^{1/2}\sum_{j<J}b_j\,\Bh_j(\tfrac{iV}2,n)\Bigr]+O\bigl(n^{-(J+1)/2}e^{\sqrt{Vn}}\bigr),
+\]
+where $\Bh_j(A,n)=(A/n)^{(2j+1)/4}I_{-j-1/2}(2\sqrt{An})$ are elementary functions. In particular
+\[
+\limsup_{n\to\infty}\frac{\log|c(n)|}{\sqrt n}=\sqrt{\mathrm{Cl}_2(\pi/3)}\,,
+\]
+and $(-1)^nc(n)$ changes its sign infinitely often.
+\end{thmB}
+
+So the square root of the volume of the ideal tetrahedron is the rate of growth of an integer sequence that is made from the numbers of odd-even partitions by an alternating sum over the squares. Tables \ref{tab:A} and \ref{tab:B} show both theorems at work.
+
+\begin{table}[h]
+\small
+\begin{tabular}{r|l|l|l|r}
+$n$&$\NOE(n)$&$M^*(n)$&$W^*(n)$&$\NOE-M^*-(-1)^nW^*$\\\hline
+$100$&$8736$&$8661.544$&$75.873$&$-1.42$\\
+$101$&$9136$&$9222.665$&$92.377$&$5.71$\\
+$400$&$3930015413$&$3931807069.2$&$-1791828.8$&$173$\\
+$401$&$4066601880$&$4064732918.8$&$-1869257.8$&$-297$\\
+$1600$&$2.23750713046\cdot10^{21}$&$2.23750749357\cdot10^{21}$&$-3.631124\cdot10^{14}$&$6.92\cdot10^8$\\
+$1601$&$2.27608253654\cdot10^{21}$&$2.27608217246\cdot10^{21}$&$-3.640804\cdot10^{14}$&$-6.63\cdot10^8$
+\end{tabular}
+\caption{Theorem A. $W^*(n)$ is the integral over the arc at $q=-1$, which is the parity term up to exponentially smaller terms; the two integrals were computed numerically.}\label{tab:A}
+\end{table}
+
+\begin{table}[h]
+\begin{tabular}{r|r|r}
+$n$&$c(n)$&$\bigl(c(n)/((-1)^n3^{-1/4}n^{-1/2}e^{\sqrt{Vn}})-\cos(\sqrt{Vn}+\frac\pi4)\bigr)\sqrt n$\\\hline
+$100$&$-240$&$0.022$\\
+$101$&$174$&$-0.069$\\
+$400$&$-10487763$&$0.026$\\
+$401$&$11221324$&$0.023$\\
+$1600$&$-5.8584161271\cdot10^{15}$&$-0.083$\\
+$1601$&$5.9119895987\cdot10^{15}$&$-0.084$\\
+$6400$&$9.1227547583\cdot10^{32}$&$0.045$\\
+$6401$&$-9.1974445886\cdot10^{32}$&$0.046$
+\end{tabular}
+\caption{Theorem B. The left column is an integer; nothing is subtracted.}\label{tab:B}
+\end{table}
+
+By two identities of Ramanujan, proved by Andrews, $\theta_4(q)\Oc(q)=v_1(-q)-2P(q)$ with two further series of the lost notebook (Section \ref{sec:theta}). The coefficients of $v_1$ were determined by Folsom, Males, Rolen and Storzer \cite{FMRS}; they are of the size $e^{(\sqrt V/2)\sqrt n}$. Hence the coefficients of $-2P$ have the same expansion as $c(n)$ to every order (Corollary \ref{cor:P}).
+
+\subsection{Method}
+The proofs use the circle method with two arcs, and one exact formula (Lemma \ref{lem:integral}):
+\[
+\Oc(e^{-\tau})=\frac1{\sqrt{2\pi\tau}}\int_\R\frac{e^{-u^2/(2\tau)}}{(e^{-\tau/2+iu};e^{-2\tau})_\infty}\,du\qquad(\re\tau>0),
+\]
+and the same with a factor $\pm i$ in the product for the two halves of $\Oc(-e^{-\tau})$. The integrand is a Gaussian times the reciprocal of an infinite product. Near $q=\pm1$ the product is $\exp(\mathrm{Li}_2/(2\tau))$ times explicit corrections, to every order (Lemma \ref{lem:product}), and the integral is of Laplace's type with a complex parameter: at $q=1$ the saddle lies on the imaginary axis at $i\log\frac{1+\sqrt5}2$, with the critical value $\pi^2/20$; at $q=-1$ it lies on the real axis, at the point where the dilogarithm is taken at $e^{i\pi/3}$, with the critical value $\frac i2\mathrm{Cl}_2(\pi/3)$. This is where the volume enters. On the rest of the circle the absolute value of the integrand is bounded by a classical majorant, which gives $|\Oc|\le\exp(\pi^2/(48t)+\dots)$ there (Lemma \ref{lem:circle}); and $\pi^2/48<V/4$ is all that is needed. No modular transformation is used, and no computer-assisted estimate.
+
+\subsection{What is known}
+The main term \eqref{eq:jang} is Jang's theorem \cite[Theorem 1.1]{J}; it is stated there without an error term. That the coefficients of a function with an expansion of this kind at $q=1$ have a full asymptotic series is a general statement of Garoufalidis and Zagier \cite[Theorem 6.1]{GZ}, which covers the expansion of the main term; it says nothing about a second, exponentially smaller term. Folsom, Males, Rolen and Storzer \cite{FMRS} proved oscillating asymptotics, with the same constant $V$, for the coefficients of $v_1$, where the roots of unity of order $4$ lead; they note that $v_1$ is close to Jang's function and do not treat it. Kalita, Kundu, Storzer and Wang \cite[Theorem B]{KKSW} proved the leading term for the coefficients of three more of Andrews's series, among them $1-P$; this is the first term of Corollary \ref{cor:P}, and with \cite{FMRS} and Ramanujan's identities it gives the first term of Theorem B. We did not find the parity term of $\NOE(n)$, nor the expansions to every order, in the literature; the sequence $\NOE(n)$ is A179049 in the OEIS, where only \eqref{eq:jang} is recorded, and the sequence $c(n)$ is not in the OEIS. Details are in Section \ref{sec:beyond}.
 
 \section{Notation and the integral formula}\label{sec:integral}
 
@@ -485,8 +585,8 @@ v_1(q)=\sum_{m\ge0}\frac{q^{m(m+1)/2}}{(-q^2;q^2)_m}=\sum_nV_1(n)q^n,\qquad P(q)
 \]
 We quote two results.
 \begin{itemize}
-\item[(L1)] $\theta_4(q)\,\Oc(q)=v_1(-q)-2P(q)$, that is $c(n)=(-1)^nV_1(n)-2p(n)$: the sum of two identities of Ramanujan proved by Andrews \cite{A}.
-\item[(L2)] $|V_1(n)|\le Ce^{c'\sqrt n}$ with a $c'<\sqrt V$: by the theorem of Folsom, Males, Rolen and Storzer \cite{FMRS} on the main term of $V_1(n)$, which is of the size $e^{(\sqrt V/2)\sqrt n}$.
+\item[(L1)] $\theta_4(q)\,\Oc(q)=v_1(-q)-2P(q)$, that is $c(n)=(-1)^nV_1(n)-2p(n)$: half of the sum of the identities (1.10) and (1.11) of \cite{A}, which are Ramanujan's and are proved there.
+\item[(L2)] $|V_1(n)|\le Ce^{c'\sqrt n}$ with a $c'<\sqrt V$: by \cite[Theorem 1.3]{FMRS}, which gives the main term of $V_1(n)$, which is of the size $e^{(\sqrt V/2)\sqrt n}$.
 \end{itemize}
 
 \begin{corollary}\label{cor:P}
@@ -502,17 +602,68 @@ $-2p(n)=c(n)-(-1)^nV_1(n)$ by (L1), and the last term is absorbed by (L2).
 
 So $c(n)$ and $-2p(n)$ have the same expansion to every order; their difference is $(-1)^nV_1(n)$, the sequence of \cite{FMRS}, whose rate $\sqrt V/2$ is that of the roots of unity of order $4$.
 
-\section{Beyond: the series in the place of the arc integral}\label{sec:beyond}
-To come.
+\section{Beyond: the series in the place of the arc integral, and the literature}\label{sec:beyond}
+
+\subsection{The sharper statement}
+Theorem \ref{thm:parity} keeps the arc integral $M^*(n)$. The statement that one would like to have is the one with the two series: let
+\[
+M_J(n)=(2/\sqrt5)^{1/2}\sum_{j<J}a_j\,\Bt_j(A_0,n),\qquad W_J(n)=\re\Bigl[(1+i)\,(2/\sqrt3)^{1/2}\sum_{j<J}b_j\,\Bt_j(A_1,n)\Bigr].
+\]
+For fixed $J$ the error of $M_J$ is above the parity term (Remark \ref{rem:Mstar}). The coefficients grow factorially ($a_{j+1}/a_j\approx-j/3.95$ and $|b_{j+1}/b_j|\approx0.986\,j$, numerically), so the series must be cut at a number of terms that grows with $n$, and one needs bounds for the remainders in Proposition \ref{prop:sector} that are explicit in $J$. This has been carried out in the notes of the project (see Section \ref{sec:comp}; addenda v210 to v232 of the repository), with the following result, which we state without proof.
+
+\medskip
+\noindent\textbf{Statement} (proved in the repository, with certified numerical estimates at some steps; not proved in this paper). \emph{With $J=J(n)=\lfloor\sqrt n/2\rfloor$, as $n\to\infty$,
+\[
+\NOE(n)=M_J(n)+(-1)^nW_J(n)+F_4(n)+O\bigl(n^{-5/4}\,e^{(\sqrt V/2)\sqrt n}\bigr),
+\]
+where $F_4(n)=2\,\re\bigl\{i^{-n}\bigl[i\,a_+\,\Bt_0(\tfrac{iV}8,n)+a_-\,\Bt_0(-\tfrac{iV}8,n)\bigr]\bigr\}$, $a_\pm=(3(2\pm\sqrt3))^{-1/4}$, is the contribution of the points $q=\pm i$, of the size $n^{-3/4}e^{(\sqrt V/2)\sqrt n}$.}
+
+\medskip
+So the difference $\NOE(n)-M_J(n)-(-1)^nW_J(n)$ is of the exact order $n^{-3/4}e^{(\sqrt V/2)\sqrt n}$, with $\sqrt V/2=0.5037$; the last column of Table \ref{tab:A} is of this size. A paper with the proof is planned. The numbers $\gamma^\pm=a_\pm/2$ and the exponents $\pm iV/8$ are those of the theorem of Folsom, Males, Rolen and Storzer for $v_1$ at $q=\pm i$ \cite[Theorem 1.2]{FMRS}.
+
+\subsection{The literature}
+We say what the sources contain; the statements about printed pages were read from the page images.
+
+\emph{Andrews} \cite{A} defines $\NOE(n)$ on p.~55 and gives the generating function as (1.1). The two identities of Ramanujan that we use are (1.10) and (1.11) there; half of their sum is (L1) of Section \ref{sec:theta}. (The same sum is stated in terms of coefficients as Theorem 4 of \cite{A}; as printed, the last term of that theorem has the wrong sign.) The paper contains no asymptotics.
+
+\emph{Jang} \cite[Theorem 1.1]{J} proves \eqref{eq:jang}, without an error term, by Ingham's Tauberian theorem, and remarks that the circle method would need bounds for $\Oc$ near all roots of unity. Lemma \ref{lem:circle} is such a bound; it is crude, but it is below the two exponents that matter. Theorem \ref{thm:arc} gives \eqref{eq:jang} with an error term and to every order. That $\Oc$ is not modular is noted in \cite{J} with reference to Zagier's list of Nahm sums of rank one.
+
+\emph{Garoufalidis and Zagier} \cite[Theorem 6.1]{GZ} derive, for a function with an expansion $e^{C^2/(4z)}\sum A_\alpha z^\alpha$ at $q=1$ and a suitable bound on the rest of the circle, the full asymptotic series of the coefficients. For $\Oc$ this is the expansion of $M^*(n)$ in Theorem \ref{thm:arc}; the parity term is beyond all its orders.
+
+\emph{Folsom, Males, Rolen and Storzer} \cite{FMRS} treat $v_1(q)=\sum q^{m(m+1)/2}/(-q^2;q^2)_m$: it is bounded on rays at roots of unity of order not divisible by $4$ and has two exponentials with $\mathrm{Cl}_2(\pi/3)$ at those of order divisible by $4$ (their Theorem 1.2), and the main term of its coefficients follows by the circle method (their Theorem 1.3). They remark that $v_1$ is closely related to $\Oc$. Our (L2) is their Theorem 1.3. Their method is different from ours (an integral of Watson's type for each residue class and the asymptotics of Nahm sums at roots of unity).
+
+\emph{Kalita, Kundu, Storzer and Wang} \cite[Theorem B]{KKSW} prove the leading term, with a relative error $O(n^{-1/2})$, for the coefficients of three more series of \cite{A}, among them $v_4=1-P$: in our notation $-p(n)=(-1)^n(2\cdot3^{1/4})^{-1}n^{-1/2}e^{\sqrt{Vn}}\cos(\sqrt{Vn}+\frac\pi4)(1+O(n^{-1/2}))+O(n^{-1/2}e^{(\sqrt V/2)\sqrt n})$. This is the case $J=1$ of Corollary \ref{cor:P}, proved there without the use of $\theta_4\Oc$; with (L1) and (L2) it gives the case $J=1$ of Theorem \ref{thm:theta}. They do not treat $\Oc$ or $\NOE(n)$.
+
+\emph{What we did not find}: a second term of $\NOE(n)$, an oscillation between even and odd $n$, or the expansions to every order of Theorems \ref{thm:parity}, \ref{thm:theta} and Corollary \ref{cor:P}. We searched the papers that cite \cite{J}, \cite{FMRS} and \cite{KKSW}, and the OEIS: $\NOE(n)$ is the sequence A179049, with \eqref{eq:jang} as the only asymptotic statement, and $c(n)$ is not in the OEIS (December 2026).
 
 \section{Computations, formalisation, concordance}\label{sec:comp}
-To come.
+
+\subsection*{Computations}
+The ancillary files contain four programs in Python, which run without arguments, and their output. They test the statements of the paper numerically; exact values of $\NOE(n)$ are computed from the generating function and, for $n\le30$, by counting partitions.
+\begin{itemize}
+\item \texttt{oe\_recipe.py} (standard library): the coefficients $a_j$, $b_j$ of \eqref{eq:ab} in exact arithmetic in $\Q(\sqrt5)$ and $\Q(\sqrt{-3})$.
+\item \texttt{oe\_parity.py} (\texttt{mpmath}, \texttt{numpy}): Lemmas \ref{lem:integral}, \ref{lem:product}, \ref{lem:circle}, \ref{lem:exponents} on grids and at random points; Proposition \ref{prop:sector} and Corollary \ref{cor:radius} to the first order; Theorems \ref{thm:parity} and \ref{thm:arc} with the arc integrals computed numerically (Table \ref{tab:A}).
+\item \texttt{oe\_orders.py} (\texttt{mpmath}): Lemma \ref{lem:product} (b) for $K\le3$; Proposition \ref{prop:sector} to the order $5$; Corollary \ref{cor:radius} for $J\le5$; Theorems \ref{thm:parity} (b) and \ref{thm:arc} against exact values, up to ten orders at $n=6400$.
+\item \texttt{oe\_theta.py} (\texttt{mpmath}): the integers $c(n)$, $V_1(n)$, $p(n)$ for $n\le6401$ and the identity (L1); Lemmas \ref{lem:theta} and \ref{lem:bessel}; Theorem \ref{thm:theta} with up to ten terms (Table \ref{tab:B}); Corollary \ref{cor:P}.
+\end{itemize}
+The programs and the history of the results are also in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{papers/odd-even-partitions}.
+
+\subsection*{Formalisation}
+The results are formalised in Lean~4 with Mathlib in the folder \texttt{lean/} of the repository, in the form in which they were first stated there (addenda v189, v190, v192). In the namespace \texttt{MockTheta}: Lemma \ref{lem:integral} is \texttt{V189.lemmaP184}; Lemmas \ref{lem:product} to \ref{lem:laplace}, Proposition \ref{prop:sector} and Lemma \ref{lem:bessel} are in the files \texttt{LemmaP185} to \texttt{LemmaP194} and \texttt{N65DP199}; Theorem \ref{thm:parity} is \texttt{V210.theorem195} (parts (a), (c)) and \texttt{V210.theorem197} (part (b)); Theorem \ref{thm:arc} is \texttt{V210.theorem196} and \texttt{V210.theorem198}; Theorem \ref{thm:theta} for $J=1$ is \texttt{N60.n60\_theorem201}, and Corollary \ref{cor:rate} is \texttt{N60.n60\_corollary52}. In the formal statements of the theorems to every order the terms $\Bt_j$ are the contour integrals of Lemma \ref{lem:bessel} (a) and the coefficients are those of Lemma \ref{lem:laplace}; their Bessel form and the identification with \eqref{eq:ab} are not part of these statements. Theorem \ref{thm:theta} for $J\ge2$ and Corollary \ref{cor:P}, which rests on two results of the literature, are not formalised.
+
+\subsection*{Concordance}
+The sections follow the addenda v189, v190 and v192 of the repository. Lemmas \ref{lem:integral}, \ref{lem:circle}, \ref{lem:exponents} are Lemmas P184, P186, P187 of v189; Lemma \ref{lem:product} is Lemma P185 of v189 with Lemma P191 of v190; Lemma \ref{lem:laplace} is Lemma P190 of v190; Proposition \ref{prop:sector} is Lemma P189 of v189 with Lemmas P192, P193 of v190; Corollary \ref{cor:radius} is Corollaries 49 and 50; Lemma \ref{lem:bessel} is Lemma P194 of v190 with Lemma P199 of v192; Theorem \ref{thm:parity} is Theorems 195 and 197, Theorem \ref{thm:arc} is Theorems 196 and 198; Lemma \ref{lem:theta}, Theorem \ref{thm:theta} and Corollaries \ref{cor:rate}, \ref{cor:P} are Lemma P198, Theorem 201 and Corollaries 52, 53 of v192. The statement of Section \ref{sec:beyond} is Theorem 243 of v232.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems. The results and the text are by Claude Fable 5.2 (Anthropic); the addenda on which the paper rests were checked by Claude Opus 5.5 (Anthropic) with programs of its own and stress-tested by Gemini Neon (Google); the formalisation, the programs and the literature search are by the Anthropic systems. The author directed the project and is responsible for the content.
 
 \begin{thebibliography}{FMRS}
 \bibitem{A} G. E. Andrews, Ramanujan's ``lost'' notebook. IV. Stacks and alternating parity in partitions, Adv. Math. 53 (1984), 55--74.
-\bibitem{FMRS} A. Folsom, J. Males, L. Rolen, M. Storzer, Oscillating asymptotics and conjectures of Andrews, arXiv:2305.16654.
-\bibitem{J} M.-J. Jang, Asymptotic behavior of odd-even partitions, Electron. J. Combin. 24 (2017), Paper 3.62.
-\bibitem{KKSW} B. Kalita, G. Kundu, M. Storzer, L. Wang, On a conjecture of Andrews and almost alternating sign patterns, arXiv:2607.01210.
+\bibitem{FMRS} A. Folsom, J. Males, L. Rolen, M. Storzer, Oscillating asymptotics and conjectures of Andrews, Math. Ann. 395 (2026); arXiv:2305.16654v5.
+\bibitem{GZ} S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021), 219--238.
+\bibitem{J} M.-J. Jang, Asymptotic behavior of odd-even partitions, Electron. J. Combin. 24 (2017), no. 3, Paper 3.62; arXiv:1703.01837.
+\bibitem{KKSW} B. Kalita, G. Kundu, M. Storzer, L. Wang, On a conjecture of Andrews and almost alternating sign patterns, arXiv:2607.01210v2 (2026).
 \end{thebibliography}
 
 \end{document}

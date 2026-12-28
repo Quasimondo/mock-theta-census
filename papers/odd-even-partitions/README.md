@@ -1,10 +1,16 @@
 # The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron
 
-**Status (28 Dec 2026, 17:10): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Yes go for the odd even paper'). Stage 1 done: the mathematical core is written. Not ready, not proofread, not submitted.**
+**Status (28 Dec 2026, 17:40): COMPLETE DRAFT WITH PROGRAMS AND A DRAFT PACKAGE; WAITING FOR PROOFREADING (Claude Fable 5.2, at Mario Klingemann's request 'Yes go for the odd even paper'). Not proofread, not submitted.**
 
-**Progress.** `main.tex` builds clean, `main.pdf` has 12 pages. Written with all proofs: Sections 2 (notation, the integral formula), 3 (the product in a sector, every order), 4 (the circle away from q = ±1), 5 (the two exponents), 6 (Laplace's method to every order), 7 (the function near q = 1 and q = −1: coefficients, Proposition 7.1, the sums on the radius), 8 (the Bessel terms), 9 (Theorem 9.1 the parity term, Theorem 9.2 the arc at q = 1), 10 (Theorem 10.2 the coefficients of θ₄·𝒪, Corollary 10.3, Ramanujan's P). The proofs are those of v189, v190, v192, merged: the first-order lemmas of v189 (P188, P189) are replaced by their every-order forms of v190 (P190, P192), Lemma P185 (b) by P191. Nothing new was proved for the paper so far, so the checks of the addenda apply to the statements; the LaTeX text has had no second reader.
+**What is there.** `main.tex`/`main.pdf` (16 pages, abstract, two tables, clean build): 1 introduction (Theorems A, B, method, what is known), 2 notation and the integral formula, 3 the product in a sector, 4 the circle away from q = ±1, 5 the two exponents, 6 Laplace's method, 7 the function near q = ±1 (Proposition 7.1, Corollary 7.2), 8 the Bessel terms, 9 Theorems 9.1 (parity term) and 9.2 (arc at q = 1), 10 Theorem 10.2 (coefficients of θ₄·𝒪), Corollaries 10.3, 10.4, 11 the sharper statement (stated, not proved) and the literature, 12 computations, formalisation, concordance; use of AI tools; five references. `anc/`: `oe_recipe.py`, `oe_parity.py`, `oe_orders.py`, `oe_theta.py` with `run_log_*.txt` (41 checks: 2 + 20 + 9 + 10). `hexagon-metadata.json` (the four declarations false on purpose: Mario's), `hexagon-submission.zip` (9 files: `main.tex`, the four programs, the four logs; SHA-256 begins e989ec0f05b36607). **All four programs were run from the unpacked ZIP without arguments (28 Dec, 17:55): 41 checks, all pass (recipe 5 s, theta 7 s, orders 6 min, parity 7 min); `main.tex` in the ZIP is identical to the repository's and builds from the ZIP.**
 
-**Still to do:** Section 1 (introduction with Theorems A, B and a table), Section 11 (what is proved beyond: the cut series and the fourth roots, Theorem 243 of v232, stated only; literature after S11, L24), Section 12 (computations, formalisation, concordance), programs in `anc/`, metadata, ZIP, proofreading by Opus.
+**How the text relates to the addenda.** The proofs are those of v189, v190, v192, merged (the every-order forms throughout); nothing new was proved for the paper, so the checks of the addenda apply to the statements. The programs are my scripts of the three addenda (`psi_star/v189/wobble.py`, `v190/recipe.py`, `v190/orders.py`, `v192/theta.py`) with the paper's numbering; `oe_recipe.py` is self-contained (it no longer imports `psi_star/v45/formal.py`; the comparison with the α_j, β_j of the note is left out, because the paper defines the coefficients by the recipe). New text, with no second reader yet: the introduction, Section 11, Section 12, the abstract, the metadata.
+
+**Literature (S11 and L24, answered 28 Dec by the research session, page images):** no parity term or second term of OE(n) in print; Jang's Theorem 1.1 has no error term (Ingham's Tauberian theorem); Garoufalidis–Zagier, Theorem 6.1, covers the expansion of the main term and is cited next to Jang; Folsom–Males–Rolen–Storzer is published (Math. Ann. 395 (2026)), Theorems 1.2, 1.3 cited; Kalita–Kundu–Storzer–Wang, Theorem B, is the case J = 1 of Corollary 10.4; OE(n) is A179049, c(n) is not in the OEIS. Andrews's Theorem 4 has a sign misprint (errata item 25): the paper cites (1.10), (1.11) and mentions the sign in one sentence of Section 11.
+
+**For the proofreader (Opus), when Mario says so.** (1) The LaTeX of Sections 2 to 10 against the addenda (merging errors, constants, the restructured Lemma 3.1 with parts (a), (b), (c) and Lemma 5.1 (d) with its three bounds). (2) The introduction: the sentences on what the theorems say and do not say (M*(n) is an integral). (3) Section 11: the wording of the statement that is not proved here (Theorem 243 of v232) and of the literature. (4) Section 12: the Lean names (`V189.lemmaP184`, `V210.theorem195` to `theorem198`, `N60.n60_theorem201`, `N60.n60_corollary52`) and the sentence on what the formal statements do not contain. (5) The metadata (provenance).
+
+**For a possible OEIS entry (after publication; remark of the research session):** the parity term for A179049 and a new entry for c(n).
 
 ## What the paper is
 
@@ -29,10 +35,7 @@ A first paper on OE(n), the number of partitions of n whose parts alternate in p
 - The paper replaces the note `docs/odd-even-partitions-note-v4.md` for outside readers; the note stays as it is (a document of 30 Nov).
 - Literature as in the note §5, to be confirmed by S11 and L24: the leading term of the coefficients of P is in Kalita–Kundu–Storzer–Wang (2026), that of v₁ in Folsom–Males–Rolen–Storzer; new here are the parity term of OE(n) and the expansions to every order.
 
-## Plan of sections
-
-1 Introduction (Theorems A, B, a table). 2 The integral formula. 3 The product in a sector. 4 The rest of the circle. 5 The two saddles; Laplace's method. 6 The expansions near q = ±1; the coefficients; the sums on the radius. 7 The circle method: Theorem A. 8 The coefficients of θ₄·𝒪: Theorem B; Ramanujan's P. 9 What is known beyond (the cut series, the fourth roots; Part II) and the literature. 10 Computations, formalisation, concordance.
-
 ## Open
 
-- S11, L24 (filed 28 Dec).
+- Proofreading; after it: remove the draft note and DRAFT in the date, final ZIP, programs rerun from the ZIP. Then Mario's declarations and the submission.
+- A second paper for the sharper statement (v210–v232).
