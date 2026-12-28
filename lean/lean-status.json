@@ -34490,8 +34490,10 @@
    "parts": {
     "given Andrews-Garvan identities": "proved",
     "given Watson relations for chi0 and chi1": "proved",
+    "given theta identities TI0 and TI1": "proved",
     "inside the disc, given Andrews-Garvan identities": "proved",
     "inside the disc, given Watson relations for chi0 and chi1": "proved",
+    "inside the disc, given theta identities TI0 and TI1": "proved",
     "outside the disc": "proved"
    },
    "decls": [
@@ -34534,6 +34536,22 @@
      "file": "lean/MockTheta/N77AJAAG.lean",
      "line": 95,
      "scope": "**v286 Corollary 155**, given Watson's relations for `χ₀`, `χ₁`: the representations equal the functions inside the disc and take the continued-law values at `1/q`. Scope: `0 < ‖q‖ < 1`; Watson's relations for the defining series of `χ₀`, `χ₁` on the punctured disc are a hypothesis (used only inside the disc); everything else is proved. [formalises: v286 Corollary 155 (given Watson relations for chi0 and chi1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ajf_cor155_in",
+     "part": "inside the disc, given theta identities TI0 and TI1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJFWatson.lean",
+     "line": 125,
+     "scope": "**v286 Corollary 155** inside the disc, given the theta identities `TI0`, `TI1`: for `0 < ‖q‖ < 1`, `M⋆(q) = M(q)` for all ten fifth-order functions `M`. Scope: `q ≠ 0`; the theta identities `n77_ajf_TI0`, `n77_ajf_TI1` on the punctured disc are a hypothesis; everything else is proved. [formalises: v286 Corollary 155 (inside the disc, given theta identities TI0 and TI1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ajf_cor155",
+     "part": "given theta identities TI0 and TI1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJFWatson.lean",
+     "line": 135,
+     "scope": "**v286 Corollary 155**, given the theta identities `TI0`, `TI1`: the representations equal the functions inside the disc and take the continued-law values at `1/q`. Scope: `0 < ‖q‖ < 1`; the theta identities `n77_ajf_TI0`, `n77_ajf_TI1` on the punctured disc are a hypothesis (used only inside the disc); everything else is proved. [formalises: v286 Corollary 155 (given theta identities TI0 and TI1)]"
     }
    ]
   },
@@ -34753,7 +34771,9 @@
     "4, given Watson relations for chi0 and chi1": "proved",
     "4, outside the disc": "proved",
     "given Andrews-Garvan identities": "proved",
-    "given Watson relations for chi0 and chi1": "proved"
+    "given Watson relations for chi0 and chi1": "proved",
+    "given theta identities TI0 and TI1": "proved",
+    "part 4, given theta identities TI0 and TI1": "proved"
    },
    "decls": [
     {
@@ -34819,6 +34839,22 @@
      "file": "lean/MockTheta/N77AJAAG.lean",
      "line": 63,
      "scope": "**v286 Theorem 332**, given Watson's relations for `χ₀`, `χ₁`: parts (1)–(4) together. Scope: `0 < ‖q‖ < 1`; Watson's relations for the defining series of `χ₀`, `χ₁` on the punctured disc are a hypothesis (used only in part (4) inside the disc); everything else is proved. [formalises: v286 Theorem 332 (given Watson relations for chi0 and chi1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ajf_theorem332_four_in",
+     "part": "part 4, given theta identities TI0 and TI1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJFWatson.lean",
+     "line": 97,
+     "scope": "**v286 Theorem 332 (4)** inside the disc, given the theta identities `TI0`, `TI1`: for `0 < ‖q‖ < 1`, `χ₀⋆(q) = χ₀(q)` and `χ₁⋆(q) = χ₁(q)`. Scope: `q ≠ 0`; the theta identities `n77_ajf_TI0`, `n77_ajf_TI1` on the punctured disc are a hypothesis (they are equivalent to Watson's relations for `χ₀`, `χ₁` given the proved Appell–Lerch reductions); everything else is proved. [formalises: v286 Theorem 332 (part 4, given theta identities TI0 and TI1)]"
+    },
+    {
+     "name": "MockTheta.N77.n77_ajf_theorem332",
+     "part": "given theta identities TI0 and TI1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AJFWatson.lean",
+     "line": 105,
+     "scope": "**v286 Theorem 332**, given the theta identities `TI0`, `TI1`: parts (1)–(4) together. Scope: `0 < ‖q‖ < 1`; the theta identities `n77_ajf_TI0`, `n77_ajf_TI1` on the punctured disc are a hypothesis (used only in part (4) inside the disc); everything else is proved. [formalises: v286 Theorem 332 (given theta identities TI0 and TI1)]"
     }
    ]
   },

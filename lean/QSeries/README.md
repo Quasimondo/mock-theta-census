@@ -1786,6 +1786,9 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   `C(r, s) − C(−1 − r, −1 − s)`, `C` the uncut term (`hasSum_heckeF_nat`).
 - `ALSplitTwo.lean`: the `2`-splitting of an Appell–Lerch sum, `m(x, q, z)` through
   `m(−qx², q⁴, ·)` and `m(−x²/q, q⁴, ·)` (H–M Theorem 3.5 for `n = 2`, before the change of `z`)
+- `ALSplitTwoZ.lean`: the `2`-splitting with `z = −1`: `m(x, q, z) = m(−qx², q⁴, −1)
+  − (x/q)m(−x²/q, q⁴, −1) + D(q, x, z)` with an explicit theta remainder (`alSplitTwoCorr`, built
+  from the change of `z` `alZDelta`) (`appellLerch_split_two_neg_one`)
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
