@@ -537,6 +537,8 @@ public import QSeries.AppellLerch.HeckeThm03Y
 public import QSeries.Analytic.SlitClosedForm
 public import QSeries.AppellLerch.G3Lambert
 public import QSeries.AppellLerch.JThetaParity
+public import QSeries.AppellLerch.ThetaZeroCount
+public import QSeries.AppellLerch.ThetaHM19
 
 /-!
 # QSeries

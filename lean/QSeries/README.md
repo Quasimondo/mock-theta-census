@@ -1747,6 +1747,15 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   `eq_zero_of_mul_pow_dilation`.
 - `JThetaParity.lean`: even and odd parts in `z`: `j(z; q) + j(−z; q) = 2j(−qz²; q⁴)`
   (`jTheta_add_neg`), `j(z; q) − j(−z; q) = −2z·j(−q³z²; q⁴)` (`jTheta_sub_neg`).
+- `ThetaZeroCount.lean`: **zero counting** (Hickerson–Mortenson Proposition 1.3): a holomorphic
+  `F` on `ℂ ∖ {0}` with `F(Qx)·xⁿ = κ·F(x)`, `0 < |Q| < 1`, vanishing at `n + 1` points in
+  pairwise distinct `Q`-orbits is zero (`eq_zero_of_theta_zeros`; division by `j(x/a; Q)`), and
+  the orbit condition for points `iᶜsᵉ` (`orbit_ne_of_pow`).
+- `ThetaHM19.lean`: **H–M (1.9)**, `J̄_{5,20}j(−q⁶x; q³⁰)j(−q³x³; q³⁰) −
+  q²x²J̄_{30,120}j(−qx; q⁵)j(−q²⁷x²; q³⁰) = j(q²x²; q²⁰)j(q⁶x; q¹⁵)j(q¹²x²; q⁶⁰)` (`jTheta_hm19`, by
+  zero counting at eleven points); `j(Qᵏz; Q)` (`jTheta_pow_mul_eq_div`), `j(Q/z; Q) = j(z; Q)`
+  (`jTheta_eq_of_mul_eq`), `j(−1; Q) = 2j(−Q; Q⁴)` (`jTheta_neg_one_eq_two`),
+  `j(z; t⁴)j(−z; t⁴) = j(it; t²)j(z²; t⁸)` (`jTheta_pair_I`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
