@@ -1,0 +1,61 @@
+Independent check of addendum v291 by Claude Opus 5.5, 28 Dec 2026: python psi_star/v291/check_v291_opus.py <part>, parts run in parallel
+
+=== part 1
+PASS 1  Prop K' dictionary E2 = A(P), O2 = i p^(1/2) C(P), O0 = i P^(3/4) B(P), det = 1  max err 1.15e-41 (5 points, |tau| up to 2.5)
+ALL PASS (1 checks) in 0 s
+
+=== part 2
+PASS 2  Thm 340 (1), Re tau > 0: S1^psi = Jt0 / J0, S2^psi = Jt2 / J2 (psi on the correct side)  max rel err 1.6e-25 over 24 (tau, psi)
+     control: S1 along the wrong side (psi = -20 deg) against Jt0 at tau = 0.5 e^{30 deg i}: rel diff 2.77e-12, predicted |2 O0 G(-1)|/|Jt0| = 2.77e-12 (the jump; far above the accuracy of the right side)
+PASS 2b Thm 341 (1), (2): O(e^-tau), G(-1; e^-tau) as dual-factor combinations of Borel sums  max rel err 2.16e-29 at arg tau = +-50 deg
+ALL PASS (2 checks) in 60 s
+
+=== part 3
+PASS 3  Lemma P415 (3) through Borel sums: Jt0(tau) = J2(e^{-i pi} tau), Jt2(tau) = J0(e^{-i pi} tau), arg tau = 100..230 deg  max rel err 7.8e-19 for arg <= 190 deg, 3.3e-10 overall (beyond 190 deg the error is that of the [40/40] Pade-Borel sum: independent of the ray, it decreases with the Pade order; see the README of this check)
+     per angle (r = 0.5 row last): 100:1.9e-30/3.1e-31 120:5.6e-29/2.9e-31 150:1.6e-25/9.7e-30 170:1.9e-22/1.6e-27 180:1.0e-20/5.3e-26 190:7.8e-19/3.3e-24 210:1.0e-14/1.0e-19 230:3.3e-10/3.6e-14
+ALL PASS (1 checks) in 43 s
+
+=== part 4
+PASS 4  Thm 340 (2): jumps across R>0 (2i P^(3/4) B G(-1), 2i p^(1/2) C O) as Borel-sum differences  max rel err 8.92e-11
+PASS 4b Thm 340 (2): jumps across R<0 (swapped: S1 jump = 2i p^(1/2) C O(e^-r), S2 jump = 2i P^(3/4) B G(-1))  max rel err 8.92e-11
+     r=0.4: |jump S1 at R+|/|S1| = 1.5e-17, rel errs 1.5e-12 9.1e-19 9.1e-19 1.5e-12
+     r=0.7: |jump S1 at R+|/|S1| = 3.48e-10, rel errs 1.0e-11 1.8e-15 1.8e-15 1.0e-11
+     r=1.0: |jump S1 at R+|/|S1| = 3.15e-7, rel errs 8.9e-11 4.3e-14 4.3e-14 8.9e-11
+ALL PASS (2 checks) in 34 s
+
+=== part 5
+PASS 5  Pade poles of B1: none in the strip -2pi^2/5 < Re xi < 8pi^2/5 (Thm 340 (3)); off-axis poles only beyond the endpoints  40 poles: 25 on (-inf, -2pi^2/5], 9 on [8pi^2/5, inf), 6 off-axis (max residue 0.24), 0 inside
+     nearest poles: negative side -3.9478408, positive side 15.791615 (expected -2pi^2/5 = -3.9478418, 8pi^2/5 = 15.791367)
+     off-axis pole (34.5671 + 1.51802j) (|xi| = 34.6), residue 0.236
+     off-axis pole (34.5671 - 1.51802j) (|xi| = 34.6), residue 0.236
+     off-axis pole (-11.5662 - 2.96655j) (|xi| = 11.94), residue 8.53e-6
+     off-axis pole (-11.5662 + 2.96655j) (|xi| = 11.94), residue 8.53e-6
+     off-axis pole (-46.2847 + 36.9287j) (|xi| = 59.21), residue 0.0175
+     off-axis pole (-46.2847 - 36.9287j) (|xi| = 59.21), residue 0.0175
+ALL PASS (1 checks) in 19 s
+
+=== part 6
+     j = 80, K =  1: rel err with the S- series only 0.00275; with S- and S+ 0.00275
+     j = 80, K =  5: rel err with the S- series only 2.55e-9; with S- and S+ 2.55e-9
+     j = 80, K = 20: rel err with the S- series only 4.47e-21; with S- and S+ 4.47e-21
+     j = 80, K = 40: rel err with the S- series only 7.38e-26; with S- and S+ 7.38e-26
+PASS 6  Thm 340 (4): alpha_j = (1/pi) sum (-1)^k alpha_k Gamma(j-k)/(-2pi^2/5)^{j-k} + O(.), with M86 kappa = 1/pi  j = 80: K = 1 0.00275, K = 20 4.47e-21
+     pi*B1(S- + eta) + 1/eta - alpha_1 log eta at eta = .8, .4, .2, .1: 0.081573 0.065796 0.055671 0.04937
+     pi*B1(S+ - eta) - 1/eta - alpha_1 log eta at eta = .8, .4, .2, .1: 0.0868 0.097086 0.10521 0.10768
+PASS 6b Thm 340 (3): both endpoints carry residue 1/pi and log coefficient alpha_1 (remainder bounded, < 0.2)
+ALL PASS (2 checks) in 16 s
+
+=== part 7
+PASS 7a saddles: Phi_0(u_0) = +pi^2/20, Phi_2(u_2) = -pi^2/20, both stationary
+PASS 7  Lemma P416 (1) by dense sampling (double precision): h >= kappa min(lambda^2,|lambda|) on all 10 patches (23000 lambda up to |lambda| = 200, 61 phi per patch)
+     k=0 theta=12 [  -5,  45]: strip margin 0.471, min h/(kappa min(l^2,|l|)) = 11.471
+     k=0 theta=35 [  45, 100]: strip margin 0.394, min h/(kappa min(l^2,|l|)) = 5.214
+     k=0 theta=60 [ 100, 145]: strip margin 0.241, min h/(kappa min(l^2,|l|)) = 5.512
+     k=0 theta=80 [ 145, 166]: strip margin 0.084, min h/(kappa min(l^2,|l|)) = 8.694
+     k=0 theta=87 [ 166, 176]: strip margin 0.025, min h/(kappa min(l^2,|l|)) = 14.333
+     k=2 theta=12 [  -5,  35]: strip margin 0.182, min h/(kappa min(l^2,|l|)) = 9.606
+     k=2 theta=30 [  35,  90]: strip margin 1.154, min h/(kappa min(l^2,|l|)) = 5.932
+     k=2 theta=60 [  90, 145]: strip margin 2.480, min h/(kappa min(l^2,|l|)) = 5.615
+     k=2 theta=80 [ 145, 166]: strip margin 3.010, min h/(kappa min(l^2,|l|)) = 6.312
+     k=2 theta=98 [ 166, 186]: strip margin 3.044, min h/(kappa min(l^2,|l|)) = 5.694
+ALL PASS (2 checks) in 1 s
