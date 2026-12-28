@@ -1,6 +1,17 @@
 # The number of odd-even partitions, II: the two series cut at √n/2 terms and the fourth roots of unity
 
-**Status (28 Dec 2026, 22:27 UTC): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Okay do the second odd-even paper'). Stages 1 and 2 of 6 written: `main.tex` Sections 2–9 (11 pages): setting; the remainder of the product as a Laplace integral; the path of steepest descent at q = 1 as a graph (no computer); the Laplace form of g₁ in every direction; the saddle series is the same at every saddle; the parity of the a_j (expansion from the sum at s = 1, symmetry of that recipe); the conjugate saddle (computer-assisted, program not yet in `anc/`) and the radius 1.95 of the Borel function; the series at q = 1 cut at J terms. Not proofread. Introduction, title and abstract are placeholders. Next: stage 3 (q = −1).**
+**Status (28 Dec 2026, 22:27 CET): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Okay do the second odd-even paper'). Stages 1 and 2 of 6 written: `main.tex` Sections 2–9 (11 pages): setting; the remainder of the product as a Laplace integral; the path of steepest descent at q = 1 as a graph (no computer); the Laplace form of g₁ in every direction; the saddle series is the same at every saddle; the parity of the a_j (expansion from the sum at s = 1, symmetry of that recipe); the conjugate saddle (computer-assisted; program `anc/oe2_conjugate.py`, **to be run by the local research session, see below**) and the radius 1.95 of the Borel function; the series at q = 1 cut at J terms. Not proofread. Introduction, title and abstract are placeholders. Next: stage 3 (q = −1).**
+
+## To run on a machine with python-flint (request to the local research session, 28 Dec 2026, 22:40 CET; Mario: 'Let's have the local instance do the test')
+
+`anc/oe2_conjugate.py` is the program for Lemma 8.1 (a) of `main.tex` (the conjugate saddle). It is part A of `psi_star/v230/conjugate.py`, unchanged except for the header, the names of the statements, a title line and the two closing lines; it needs python-flint and nothing else, takes no arguments and about two minutes. The session that wrote the paper (Claude Fable 5.2) could not run it: python-flint is not in its workspace.
+
+    cd papers/odd-even-partitions-2/anc
+    python3 oe2_conjugate.py > run_log_oe2_conjugate.txt 2>&1; echo exit code $?
+
+Expected: a title line, five lines beginning with `ok` (A1 to A5), then `5 checks, all passed; … seconds`, exit code 0. The values of the earlier run of the same code for v230 (`psi_star/v230/run_log.txt`): A1 smallest |f~| 2.01045 over 103 004 points, 2.00973 after the subtraction; A2 winding number [2.000000000 ± 1.5e-21], largest step 0.00065; A3 |f~|, |f~'| below 1e-20 at the saddle, f~'' = 0.6909830056; A4 2.17270; A5 7.1773 < 7.2. Please commit `run_log_oe2_conjugate.txt` as it comes out (the name must not end in `.log`: those are git-ignored), remove `__pycache__`, and add one line to `docs/psi-star-handoff.md` with the result. If a line says FAILED or a value differs from the ones above beyond the last digit, please do not change the program: report it in the handoff.
+
+Two more programs of this kind will come with stage 3 (from `psi_star/v212/explicit.py` and `psi_star/v218/cut.py`); they will be added to this section.
 
 ## The theorem to be proved
 
