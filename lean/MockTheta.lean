@@ -3249,3 +3249,6 @@ public import MockTheta.N77AJFBase
 public import MockTheta.N77AJFChi
 public import MockTheta.N77AJFPhi
 public import MockTheta.N77AJFWatson
+public import MockTheta.N77AJGBase
+public import MockTheta.N77AJGII0
+public import MockTheta.N77AJGII1
