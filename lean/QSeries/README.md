@@ -193,6 +193,9 @@ RogersRamanujan, never `MockTheta`.
   (`aSum_eq_one`) and `Σ_j (−1)ʲq^{j(3j−1)/2}[N; m(N, j)] = 1 − q^N` (`sSum_eq`), by q-Pascal and
   telescoping; Slater's Bailey pairs `βₙ = 1/(q; q)_{2n}` relative to `a = q` (`baileyPairA`) and
   `βₙ = (1 − q)/(q; q)_{2n+1}` relative to `a = q²` (`baileyPairB`) over a field.
+- `BaileyPairA2.lean`: Slater's Bailey pair `A(2)` relative to `a = q` over a field:
+  `βₙ = 1/(q²; q)_{2n}`, `α_{3k} = q^{6k²+k}`, `α_{3k+1} = −q^{6k²+5k+1} − q^{6k²+7k+2}`,
+  `α_{3k+2} = q^{6k²+11k+5}` (`baileyPairA2`), from `aSum_eq_one` with `N = 2n + 1`.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
@@ -1257,6 +1260,12 @@ RogersRamanujan, never `MockTheta`.
   path independence for paths from the tip to `i∞` (`slitDom_path_integral`), and closedness of the
   Lewis–Zagier Green's form of two solutions of `Δ₀f = kf` (`greenForm_closed`,
   `greenForm_slit_path_integral`).
+- `PentagonalConjPair.lean`: over `ℂ`, `0 < ‖q‖ < 1`: the q-binomial theorem
+  (`hasSum_qbinomial`), the Heine sum `Σ q^k(b)_k(b²q^k)_∞/(q)_k = (b)_∞/(q)_∞·Σ(b)_m b^m`
+  (`hasSum_heine`), Andrews' Exercise 10 at `x = qⁿ` (`pcH_eq`), Garvan's conjugate Bailey pair
+  `δₙ = qⁿ(q; q)ₙ`, `γₙ = (1 − q)/(q)_∞·Σ_t (−1)^t q^{n+3nt+3t(t−1)/2+4t}(1 + q^{n+1+t})`
+  relative to `a = q` (`hasSum_conj`), and Bailey's transform `Σαγ = Σβδ`
+  (`hasSum_bailey_transform`).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -1773,6 +1782,8 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   sets `heckeEvPoleI`, `heckeEvPoleII` (`heckeEvF_eq_heckeG_add_theta`).
 - `HeckeThm03EvenY.lean`: H–M Theorem 0.3 for even `n` without the genericity hypothesis on `y`
   (`heckeEvF_eq_heckeG_add_theta_of_notMem`; `x, y ≠ 0`, `x` off the poles).
+- `HeckeNat.lean`: `f_{a,b,c}(x, y, q)` as the sum over `r, s ≥ 0` of
+  `C(r, s) − C(−1 − r, −1 − s)`, `C` the uncut term (`hasSum_heckeF_nat`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
