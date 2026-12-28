@@ -539,6 +539,7 @@ public import QSeries.AppellLerch.G3Lambert
 public import QSeries.AppellLerch.JThetaParity
 public import QSeries.AppellLerch.ThetaZeroCount
 public import QSeries.AppellLerch.ThetaHM19
+public import QSeries.AppellLerch.JThetaProdSq
 
 /-!
 # QSeries

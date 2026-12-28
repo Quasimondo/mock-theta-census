@@ -1756,6 +1756,9 @@ Over a complete normed field (`Theta`, `Basic`, `Special`, the products of `Half
   zero counting at eleven points); `j(Qᵏz; Q)` (`jTheta_pow_mul_eq_div`), `j(Q/z; Q) = j(z; Q)`
   (`jTheta_eq_of_mul_eq`), `j(−1; Q) = 2j(−Q; Q⁴)` (`jTheta_neg_one_eq_two`),
   `j(z; t⁴)j(−z; t⁴) = j(it; t²)j(z²; t⁸)` (`jTheta_pair_I`).
+- `JThetaProdSq.lean`: `j(x; q)j(y; q²) = Σ_{k<3} (−1)ᵏq^{k(k−1)/2}xᵏ j(−qᵏxy; q³)
+  j(q^{3−2k}y/x²; q⁶)` (`jTheta_mul_jTheta_sq`, H–M (1.4f) type) and the quintuple product in
+  `j`-form `j(−p²z³; p³) − j(−p²z⁻³; p³)/z = (p, zp, z⁻¹; p)∞(z²p, p/z²; p²)∞` (`jTheta_quintuple`).
 
 ### Indefinite theta series (`QSeries/Indefinite/`)
 
