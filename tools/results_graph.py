@@ -590,6 +590,22 @@ DRAFTS = [
         'Theorem 10.8': ['Theorem 306', 'Lemma P372', 'Lemma P373', 'Lemma P374', 'Theorem 27'],
         'Corollary 10.9': ['Corollary 142'],
         'Theorem 11.2': ['Theorem 28']}),
+    # The sigma paper and the odd-even paper (both published 28 Dec 2026; added by Claude Opus 5.5 from the
+    # concordances of their last sections).
+    dict(key='paper-sigma', selfcontained=True, url='https://hexagonmath.org/2612.10167v1', file='papers/cohen-sigma-roots/main.pdf', title="PAPER: The size of Cohen's function sigma at roots of unity (published 28 Dec 2026, hexagon:2612.10167)", stated={
+        'Lemma 2.1': ['Lemma P378'], 'Lemma 5.1': ['Lemma P379'],
+        'Theorem 5.2, Corollary 5.3': ['Theorem 309', 'Corollary 144'],
+        'Proposition 4.6': ['Corollary 54', 'Theorem 199', 'Theorem 202', 'Theorem 203'],
+        'Lemmas 6.2, 6.3, Propositions 6.4, 6.5': ['Lemma P410', 'Lemma P411'],
+        'Theorem 7.1, Corollary 7.2': ['Theorem 337', 'Corollary 158']}),
+    dict(key='paper-oddeven', selfcontained=True, url='https://hexagonmath.org/2612.10594v1', file='papers/odd-even-partitions/main.pdf', title='PAPER: The number of odd-even partitions (published 28 Dec 2026, hexagon:2612.10594)', stated={
+        'Lemma 2.1': ['Lemma P184'], 'Lemma 3.1': ['Lemma P185', 'Lemma P191'],
+        'Lemmas 4.1, 5.1': ['Lemma P186', 'Lemma P187'], 'Lemma 6.1': ['Lemma P188', 'Lemma P190'],
+        'Proposition 7.1': ['Lemma P189', 'Lemma P192', 'Lemma P193'], 'Corollary 7.2': ['Corollary 49', 'Corollary 50'],
+        'Lemma 8.1': ['Lemma P194', 'Lemma P199'],
+        'Theorem 9.1': ['Theorem 195', 'Theorem 197'], 'Theorem 9.2': ['Theorem 196', 'Theorem 198'],
+        'Lemma 10.1, Theorem 10.2': ['Lemma P198', 'Theorem 201'],
+        'Corollaries 10.3, 10.4': ['Corollary 52', 'Corollary 53']}),
     dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],

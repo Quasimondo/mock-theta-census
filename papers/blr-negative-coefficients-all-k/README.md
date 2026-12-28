@@ -1,4 +1,4 @@
-# The negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for every k (submitted)
+# The negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for every k (published)
 
 **Published on Hexagon as [hexagon:2612.06736v1](https://hexagonmath.org/2612.06736v1)** (submitted by Mario Klingemann on 23 Dec 2026, 21:36 CET; published the same night). What was uploaded is `hexagon-submission.zip` of this folder at commit `94433be` (`main.tex`, 44 pages, and the 14 files of `anc/`), with the fields of `hexagon-metadata.json`. Do not submit again, and do not change `main.tex` or `anc/` without a note here: a change after this point is a new version. The public address is to be added here when the paper is published.
 
