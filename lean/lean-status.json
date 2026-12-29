@@ -36215,9 +36215,11 @@
    "v": 293,
    "kind": "Theorem",
    "label": "344",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
    },
    "decls": [
     {
@@ -36227,12 +36229,31 @@
      "file": "lean/MockTheta/N77AL2T344.lean",
      "line": 35,
      "scope": "**Theorem 344 (i)** (v293): `C_{−1}(1) = P^{1/4}·L(−P)/(P²; P²)_∞`, `L` the left side of Theorem 342."
+    },
+    {
+     "name": "MockTheta.N77.n77_al4_theorem344_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL4T344.lean",
+     "line": 258,
+     "scope": "**Theorem 344 (iii)** (v293): for `|h| < 1` (`h = Q^{1/2}`), `(−Q; Q)_∞·(Q^{1/2}; Q)_∞·[G(Q)H(Q) + Q^{1/2}G(Q)U₁ − H(Q)U₀] = ½[H(Q)A(−Q^{1/2}) + G(Q)B(−Q^{1/2})] = L(−Q^{1/2})`, with `Q = h²`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al4_theorem344_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL4T344.lean",
+     "line": 280,
+     "scope": "**Theorem 344 (ii)** (v293): for `Im x < 0` and the kernel integrals `J₀ = J(·; −1)` on any line `b·(L* + iη)`, `−½ < η < 0`, `[Q^{1/2}H(Q)·J₀(1/b) − G(Q)·J₀(b + 1/b)]/b = −i·P^{−1/24}Q^{1/3}·[λ(x) + c(x)·λ(−1/x)]`, and the term with `λ(−1/x)` is `C_{−1}(1)·ℬ`, `ℬ = Q^{3/8}(Q; Q)_∞`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al4_theorem344",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL4T344.lean",
+     "line": 336,
+     "scope": "**Theorem 344** (v293), all parts: (i) `C_{−1}(1) = P^{1/4}L(−P)/(P²; P²)_∞`; (ii) the relation of the kernel integrals at the fixed point `c₀ = −x/2`, with the term `C_{−1}(1)·ℬ`; (iii) the formula for `L(−Q^{1/2})`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {

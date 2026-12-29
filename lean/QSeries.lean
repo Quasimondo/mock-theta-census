@@ -558,6 +558,7 @@ public import QSeries.Bloch.MaresChallenge
 public import QSeries.Bloch.MaresCycle
 public import QSeries.Analytic.RootNear
 public import QSeries.Analytic.DiscTsumHolo
+public import QSeries.Analytic.DiscConeSqHolo
 
 /-!
 # QSeries

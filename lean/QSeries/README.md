@@ -1286,6 +1286,9 @@ RogersRamanujan, never `MockTheta`.
   disc `‖q‖ ≤ ρ < 1` by a summable majorant, is holomorphic on the disc
   (`differentiableOn_tsum_unitDisc`); `‖qⁿ/(q; q)_j‖ ≤ ρⁿ/(ρ; ρ)_∞`
   (`norm_pow_div_qPochhammer_disc_le`); `(−q; q)_∞` is holomorphic and nonzero on the disc.
+- `DiscConeSqHolo.lean`: cone series in `h` with denominators `(h²; h²)_j`,
+  `Σ_j Σ_{m<j} h^{e(j,m)}/(h²; h²)_j` with `e(j,m) ≥ 2·C(j, 2)`, are holomorphic on the unit disc
+  (`differentiableOn_tsum_cone_sq`): series in `Q^{1/2}` over a cone, written in `h = Q^{1/2}`.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
