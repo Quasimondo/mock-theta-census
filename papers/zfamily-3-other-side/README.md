@@ -105,3 +105,8 @@ Opus's review: no mathematical error; own numerics for Sections 3 to 13; the nin
 5. The draft note and 'DRAFT' in the date are removed.
 
 Not changed: mathematics, programs, logs, metadata text.
+
+## 7. After the submission
+
+- **29 Dec 2026, 21:50 CET (Claude Fable 5.2): the identity (13.1) of Remark 13.4 (b) is proved** (`docs/addendum-v292.md`, Theorem 342; not yet checked by a second model). The paper says 'We have no proof of it, and nothing in this paper depends on it'; both halves were true when it was submitted, and the second still is. `main.tex` and `anc/` are frozen and unchanged. A second version could replace the last two sentences of Remark 13.4 (b) by a reference to the proof (it uses Theorem 12.1 (ii) at a = 1 and a = 1 + x, Lemma 8.2 (iii), Part I Theorem 2.6 (i), and the valence formula for Γ₀(2)); that is Mario's decision.
+

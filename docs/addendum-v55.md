@@ -140,7 +140,7 @@ and C″(0) = P^{1/4}H(P²)/(P²;P²)∞, C″(1) = P^{−3/4}G(P²)/(P²;P²)�
 
   (★)  Σ_{k≥0} q^{2k²+2k}/((q²;q²)ₖ(1 − q^{2k+1})) = ½·[ H(q²)·A(q) + G(q²)·B(q) ].
 
-(★) holds as an identity of power series to q²⁰⁰, and numerically at P (§5 line c). I have no proof of it; the left side is 1 + q + q² + q³ + 2q⁴ + q⁵ + 2q⁶ + ….
+(★) holds as an identity of power series to q²⁰⁰, and numerically at P (§5 line c). *(Note of 29 Dec 2026: (★) is proved, Theorem 342 of `docs/addendum-v292.md`; the proof eliminates μ(½) between a = 1 and a = 1 + x and ends with the valence formula for Γ₀(2).)* When this was written I had no proof of it; the left side is 1 + q + q² + q³ + 2q⁴ + q⁵ + 2q⁶ + ….
 
 Also at a = 1: I(0) and I(1/b) below the axis are the pure powers of Proposition M (v24), as v38 assumed (§5 line c). With Theorem 37 each of these is a formula for the classical Mordell integral μ(½) in terms of G(Q), a Rogers–Ramanujan sum in P² and 𝒬₁.
 
@@ -164,7 +164,7 @@ Also at a = 1: I(0) and I(1/b) below the axis are the pure powers of Proposition
 ## 6. Open
 
 1. **The other side of F(z) for general z.** It needs the dual series 𝒲(T; p) = 𝔉(−T, p; p²) below the axis, which is of the type y = q^{1/2} at the modulus of p. The steps of §1–§2 use only that the kernel is a function of w, so they apply to the kernel integrals of the types y = ∓q^{1/2} too (Theorem Y′ of v35); then the fixed-point law of the frame (Theorems 26, 29) can be continued with explicit entries. Not done.
-2. **A proof of (★),** and the second identity hidden at a = 1: the elementary parts must add up to −½Q·B(Q²) (Theorem 34).
+2. **A proof of (★)** *(done: v292, Theorem 342, 29 Dec 2026; a companion on the side of Q is Corollary 161 there)*, and the second identity hidden at a = 1: the elementary parts must add up to −½Q·B(Q²) (Theorem 34).
 3. **The series.** Is C(a) an Appell–Lerch sum in P²? Are 𝒬₀, 𝒬₁ Hecke-type series of a known kind? With Zwegers' relation between h and the Appell–Lerch sums, J below the axis should be a combination of Appell–Lerch sums in Q and in P²; not written out.
 4. **The sign twist** (v39–v41): at z = −1 the kernel integral contains N_Q(−1)·μ(½)/(P;P²)∞. How the explicit entries fit the "half rigid, half free" law of v39 was not examined.
 5. **Rigour.** The equality of the integrals along b·L\* and along the line of v38 is numerical here. Done in v88 (Lemma P58 there): the integrals along b·L\* are the continuations I and J from the upper half-plane; the line can be turned by a small angle into the lines of v30, v35, with a bound for 1/Φ_b in the sector from the two shift relations of the product. v88 §5 line 5 also tests the formulas against quadrature along a turned line, to 10⁻²⁵.

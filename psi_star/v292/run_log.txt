@@ -1,0 +1,36 @@
+PASS  A1  Theorem 342 as power series in q to q^300
+PASS  A2  Lemma P418: Q^{1/2} H S0 + G H + Q^{1/2} G S1 = (Q;Q)_inf to Q^150
+PASS  A3  Corollary 161: -Q^{1/2} H T0 + G H + Q^{1/2} G T1 = (-Q;Q)_inf [G A(Q^2) - Q H B(Q^2)] to Q^150
+PASS  B1  Lemma P417 (a) at x = (0.3 - 0.8j)   [6.51e-27]
+PASS  B1  Lemma P417 (b)   [1.27e-25]
+PASS  B1  the state integrals I(1/b), I(b+1/b) are the pure powers of Part I, Theorem 2.6 (i)   [1.97e-25]
+PASS  B1  Lemma P418 numerically: B = Q^{3/8}(Q;Q)_inf   [0.0]
+PASS  B2  M from the kernel integrals = (Theta_B, Theta_A)(4x) + c0 S Theta^{AB}(-1/x)   [7.61e-26]
+PASS  B2  known_a + known_b = the left side of Lemma P417 (a)   [8.89e-27]
+PASS  B2  P-side: known_b Q^{-1/3} P^{1/24} = -(1/2) e^{-pi i/4} x^{-1/2} P^{3/8} [G(P^2)B(P) + H(P^2)A(P)]   [1.03e-26]
+PASS  B2  P-side: C(1) B Q^{-1/3} P^{1/24} = -e^{-pi i/4} x^{-1/2} P^{3/8} L(P)   [6.46e-27]
+PASS  B2  Q-side: known_a Q^{-1/3} P^{1/24} = (1/(i sqrt2)) [Q H(Q) B(Q^2) - G(Q) A(Q^2)]   [1.58e-26]
+PASS  B2  Q-side: r0 A Q^{-1/3} P^{1/24} = (i/sqrt2) [..]/(-Q;Q)_inf   [2.59e-26]
+PASS  B2  Psi = 0 in both forms (Theorem 342 and Corollary 161 at this point)   [1.54e-26]
+PASS  B3  (eta_G, eta_H)(Q) = S (eta_G, eta_H)(P^2)   [7.14e-26]
+PASS  B3  1/(P;P^2)_inf = P^{-1/24} Q^{-1/24}/(sqrt2 (-Q;Q)_inf)   [2.02e-27]
+PASS  B3  Q^{1/24}(Q;Q)_inf = (ix)^{-1/2} P^{1/12}(P^2;P^2)_inf   [1.3e-26]
+PASS  B1  Lemma P417 (a) at x = (-0.2 - 0.6j)   [4.57e-27]
+PASS  B1  Lemma P417 (b)   [2.75e-25]
+PASS  B1  the state integrals I(1/b), I(b+1/b) are the pure powers of Part I, Theorem 2.6 (i)   [3.1e-25]
+PASS  B1  Lemma P418 numerically: B = Q^{3/8}(Q;Q)_inf   [3.61e-27]
+PASS  B2  M from the kernel integrals = (Theta_B, Theta_A)(4x) + c0 S Theta^{AB}(-1/x)   [4.38e-26]
+PASS  B2  known_a + known_b = the left side of Lemma P417 (a)   [4.57e-27]
+PASS  B2  P-side: known_b Q^{-1/3} P^{1/24} = -(1/2) e^{-pi i/4} x^{-1/2} P^{3/8} [G(P^2)B(P) + H(P^2)A(P)]   [1.69e-26]
+PASS  B2  P-side: C(1) B Q^{-1/3} P^{1/24} = -e^{-pi i/4} x^{-1/2} P^{3/8} L(P)   [9.83e-27]
+PASS  B2  Q-side: known_a Q^{-1/3} P^{1/24} = (1/(i sqrt2)) [Q H(Q) B(Q^2) - G(Q) A(Q^2)]   [2.75e-26]
+PASS  B2  Q-side: r0 A Q^{-1/3} P^{1/24} = (i/sqrt2) [..]/(-Q;Q)_inf   [2.63e-26]
+PASS  B2  Psi = 0 in both forms (Theorem 342 and Corollary 161 at this point)   [3.52e-26]
+PASS  B3  (eta_G, eta_H)(Q) = S (eta_G, eta_H)(P^2)   [2.18e-26]
+PASS  B3  1/(P;P^2)_inf = P^{-1/24} Q^{-1/24}/(sqrt2 (-Q;Q)_inf)   [2.59e-26]
+PASS  B3  Q^{1/24}(Q;Q)_inf = (ix)^{-1/2} P^{1/12}(P^2;P^2)_inf   [1.34e-26]
+31 checks, 31 passed
+
+real	0m12.888s
+user	0m12.832s
+sys	0m0.016s
