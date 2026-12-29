@@ -49,7 +49,7 @@
 \title[A two-variable family containing the fifth-order mock theta functions, III]{A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 29 December 2026 (stage 2 of 4)}
+\date{DRAFT, 29 December 2026 (stage 3 of 4)}
 \subjclass[2020]{Primary 11F37; Secondary 11F27, 33D15, 11F67, 39A13}
 \keywords{mock theta functions, false theta functions, state integrals, Faddeev's quantum dilogarithm, Eichler integrals, period integrals, Mordell integrals}
 
@@ -61,7 +61,7 @@
 
 \maketitle
 
-\noindent\textbf{Draft note.} Stage 2 of 4: Sections \ref{sec:setting}--\ref{sec:ten}. Not yet written: the introduction with the related work, the family below the axis, the computations and the concordance. Not proofread.
+\noindent\textbf{Draft note.} Stage 3 of 4: Sections \ref{sec:setting}--\ref{sec:meaning}. Not yet written: the introduction with the related work, the computations, the formalisation and the concordance. Not proofread.
 
 \section{Introduction}\label{sec:intro}
 
@@ -598,8 +598,234 @@ Watson's relations. The left column holds by Definition \ref{def:other} (b). In 
 (c) \emph{The multiplicities.} In units of $\frac12A$ the five functions $\varphi_0(-q)$, $F_0-1$, $\chi_0-2$ (at $Q$) and $\psi_0$, $f_0$ (at $Q^2$) have the entries $1,-1,-3$ and $-1,2$.
 \end{remark}
 
+\section{Below the axis: Faddeev's function, a line, and a Mordell integral}\label{sec:below}
+
+We turn to the family itself. In Sections \ref{sec:below}--\ref{sec:meaning}, $\im x<0$; $b=\sqrt x$ with $-\pi/2<\arg b<0$; and
+\[
+Q=1/q=e^{-2\pi ix},\qquad\mathsf P=1/p=e^{\pi i/x},
+\]
+both of modulus less than $1$, with the powers $Q^\alpha=e^{-2\pi ix\alpha}$, $\mathsf P^\alpha=e^{\pi i\alpha/x}$. (The sans-serif letter distinguishes the nome from the factor $P$ of \cite[(2.3)]{I}, which does not occur in these sections.) A point of the family is a triple $(a,c_0,x)$ as in \cite[Section 9]{II}, with
+\[
+z=e^{2\pi ia},\quad y=-q\,e^{2\pi ic_0},\quad\kappa=c_0+\tfrac x2,\quad a_1=a-c_0,\quad z_1=e^{2\pi ia_1},\quad\tilde w=e^{2\pi ic_0/x};
+\]
+the type $y=-q$ of \cite{I} is $c_0=0$, where $a_1=a$ and $\tilde w=1$. The integrals are those of \cite{II}: the state integral $I(u)$, holomorphic on the cut plane \cite[Proposition 4.2]{II}, and the kernel integral $J_0(v)=J_0(v;\tilde w)$ with the kernel $1/(1+e^{2\pi s/b}/\tilde w)$ over a line admissible for the strip $0$ \cite[(9.3), Lemma 9.1]{II}; for $c_0=0$ it is $J$.
+
+\subsection{Faddeev's function}
+$\Phi_b=\Phi_{1/b}$, and $1/x$ lies in the upper half-plane, so the product \cite[(2.1)]{I} at the modulus $1/x$ gives, in the variable $s$ with $bs$ the argument of $\Phi_b$ and with $w=e^{2\pi s}$,
+\begin{equation}\label{eq:phi}
+\phi(s):=\frac1{\Phi_b(bs)}=\frac{(-Q^{1/2}e^{2\pi xs};Q)_\infty}{(-\mathsf Pw;\mathsf P^2)_\infty}.
+\end{equation}
+So below the axis the side of $q$ is in the numerator. With $u=a/b$ and $v=a_1/b$ the integrals are
+\[
+I(a/b)=b\int e^{-\pi ixs^2+2\pi as}\,\phi(s)\,ds,\qquad J_0(a_1/b)=b\int\frac{e^{-\pi ixs^2+2\pi a_1s}\,\phi(s)}{1+w/\tilde w}\,ds .
+\]
+
+\subsection{The line}
+Let $\sigma=-i/(2x)$; then $\re\sigma>0$ and $x\sigma=-\frac i2$. Every complex number is $t\sigma+i\eta$ with real $t$, $\eta$; we call $\eta$ its \emph{height}; the height of $s$ is $-\re(xs)/\im x$. Let $L^*=\sigma\R$. On the line $L^*+i\eta$:
+\begin{itemize}
+\item $|e^{2\pi xs}|=e^{-2\pi\eta\im x}$ is constant, and $|e^{-\pi ixs^2}|=e^{-\pi\re\sigma\,t^2/2+O(|t|)}$ decays like a Gaussian;
+\item $\mathsf P^\nu w=e^{2\pi(s-\nu\sigma)}$ for real $\nu$, so the translation by $\nu\sigma$ along the line multiplies $w$ by $\mathsf P^{-\nu}$.
+\end{itemize}
+The poles of $\phi$ are at $s=(2k+1)\sigma-i(m-\frac12)$ with $k\ge0$, $m\ge1$: the zeros of the denominator at the heights $\ge\frac12$ are cancelled by zeros of the numerator, which lie at $t$ odd and the heights $j+\frac12$, $j\ge0$. The poles of the kernel are at $s=i(n+\frac12)+ic_0/x$, $n\in\Z$, at the heights $n+\hat\kappa$, where
+\[
+\hat\kappa=\im\kappa/\im x .
+\]
+For $y=-q$ we have $\hat\kappa=\frac12$, and for $y=\mp q^{1/2}$, $\hat\kappa=0$.
+
+\begin{lemma}[the turn of the line]\label{lem:turn}
+\textup{(i)} For $\eta>-\frac12$ and all $a$: $\ I(a/b)=b\int_{L^*+i\eta}e^{-\pi ixs^2+2\pi as}\,\phi(s)\,ds$.
+
+\textup{(ii)} For $\hat\kappa>-\frac12$, $\max(\hat\kappa-1,-\frac12)<\eta<\hat\kappa$ and all $a$: $\ J_0(a_1/b)=b\int_{L^*+i\eta}e^{-\pi ixs^2+2\pi a_1s}\,\phi(s)\,(1+w/\tilde w)^{-1}\,ds$.
+\end{lemma}
+
+Here $I$ and $J_0$ are the functions of \cite{II}, the continuations from the upper half-plane. The lines there have the directions $e^{-i\delta}$ with $0<\delta<\pi/2-|\arg b|$; the line $b\,(L^*+i\eta)$ has the direction $e^{-i\delta^*}$ with $\delta^*=\pi/2-|\arg b|$, the end point of this interval. The lemma says that the end point is allowed.
+
+\begin{proof}
+Let $p_0$ be the point of the height $\eta$ on the line of the kernel poles (in (ii)), or the point $i\eta$ (in (i)), and for small $\theta_1>0$ let $S$ be the double sector of the points $s=p_0+r\,e^{i\theta}\sigma$, $r\in\R$, $0\le\theta\le\theta_1$. Write $s=t\sigma+i\eta'$. On $S$:
+\[
+t-t(p_0)=r\,\bigl(\cos\theta+\sin\theta\,\tfrac{\re x}{|\im x|}\bigr),\qquad\eta'=\eta+\frac{r\sin\theta}{2|\im x|},\qquad|e^{2\pi xs}|=|e^{2\pi xp_0}|\,e^{\pi r\sin\theta}.
+\]
+For small $\theta_1$ the first has the sign of $r$.
+
+\emph{No poles in $S$.} For $r>0$ the heights are $\ge\eta>-\frac12$. For $r<0$ only the finitely many columns $t=2k+1<t(p_0)$ matter, and the heights there are $\ge\eta-C\theta_1>-\frac12$ for small $\theta_1$. The kernel poles lie on the line $t=t(p_0)$, which $S$ meets in $p_0$ only, and $p_0$ lies strictly between the poles of the heights $\hat\kappa-1$ and $\hat\kappa$.
+
+\emph{The bound for $r\ge0$.} From \eqref{eq:phi}, $\phi(s)=(1+Q^{1/2}e^{2\pi xs})\,\phi(s-i)$ and $\phi(s+2\sigma)=\phi(s)/(1+w/\mathsf P)$. Let $k$ be the integer part of $r\sin\theta/(2|\im x|)$ and $s'=s-ik$, of a height in $[\eta,\eta+1)$. Then $\phi(s)=\phi(s')\prod_{j<k}(1+Q^{j+1/2}e^{2\pi xs})$. On the half-strip of the heights in $[\eta,\eta+1]$ and $t\ge t(p_0)$, $\phi$ is bounded: it is continuous there, and $|\phi(s+2\sigma)|\le|\phi(s)|$ once $|w/\mathsf P|\ge2$, which holds for large $t$ because $|w|=e^{2\pi t\re\sigma}$. The product is at most $\prod_{j\ge0}(1+|Q|^{j+1/2}X)$ with $X=|e^{2\pi xs}|$, which is at most $C\,X^C\exp\bigl((\log X)^2/(2\log(1/|Q|))\bigr)$ for $X\ge1$. With $\log(1/|Q|)=2\pi|\im x|$,
+\[
+|\phi(s)|\le C\exp\Bigl(\frac{\pi r^2\sin^2\theta}{4|\im x|}+Cr\Bigr).
+\]
+\emph{The bound for $r\le0$.} There $|e^{2\pi xs}|\le|e^{2\pi xp_0}|$, so the numerator of $\phi$ is bounded; the denominator tends to $1$ for $t\to-\infty$, and on the remaining compact part $\phi$ is continuous. So $\phi$ is bounded.
+
+\emph{The Gaussian.} On the ray of the angle $\theta$, $|e^{-\pi ixs^2}|=\exp\bigl(-\pi r^2(|\im x|\cos2\theta+\re x\sin2\theta)/(4|x|^2)+O(|r|)\bigr)$. For small $\theta_1$ this beats the bound for $\phi$, uniformly in $0\le\theta\le\theta_1$. The kernel is bounded on $S$: it is a function of $w$ with the limits $1$ and $0$ at the two ends, and $S$ stays away from its poles.
+
+So the integrand is bounded on $S$ by a Gaussian in $r$ times $e^{C|r|}$, and by Cauchy's theorem the integrals along the rays $\theta=0$ and $\theta=\theta_1$ agree. The image under $s\mapsto bs$ of the line $\theta=\theta_1$ has the direction $e^{-i(\delta^*-\theta_1)}$, inside the interval. In (i) it is, for $\eta=0$, a line of \cite[Proposition 4.2]{II}; the lines $L^*+i\eta$ with $\eta>-\frac12$ give the same integral, by the bound on the half-strip. In (ii) it passes between the kernel poles $s_{-1}$ and $s_0$ of \cite[Section 9.2]{II}, and above the pole $-c_b$ of $1/\Phi_b$ for small $\theta_1$ because $\eta>-\frac12$: it is admissible for the strip $0$.
+\end{proof}
+
+\subsection{The Mordell integral}
+For $c\in\C$ let
+\[
+\mu(c)=\int_\R\frac{e^{-\pi ixs^2+2\pi cs}}{1+e^{2\pi s}}\,ds,\qquad\gamma(c)=(ix)^{-1/2}\,e^{-\pi ic^2/x}=\int_\R e^{-\pi ixs^2+2\pi cs}\,ds ;
+\]
+$\mu$ is entire in $c$. Since $e^{2\pi cs}/(1+e^{2\pi s})=e^{2\pi(c-\frac12)s}/(2\cosh\pi s)$, it is the Mordell integral, $\mu(c)=\frac12h(\frac12-c;-x)$ in the notation $h(z;\tau)=\int_\R e^{\pi i\tau s^2-2\pi zs}/\cosh(\pi s)\,ds$ of Zwegers \cite[Definition 1.1]{Zw}; the second argument is the place where a Jacobi variable enters.
+
+\begin{lemma}\label{lem:mu}
+\textup{(i)} $\mu(c)+\mu(c+1)=\gamma(c)$.
+
+\textup{(ii)} $\mu(c+x)=Q^{1/2}e^{-2\pi ic}\,\mu(c)+i\,Q^{3/8}e^{-\pi ic}$. Hence for $j\ge0$
+\[
+\mu(c+jx)=Q^{j^2/2}e^{-2\pi ijc}\,\mu(c)+\varepsilon_j(c),\qquad\varepsilon_j(c)=i\,Q^{3/8}e^{-\pi ic}\sum_{m=0}^{j-1}e^{-2\pi imc}\,Q^{(2jm+j-1-m-m^2)/2}.
+\]
+\textup{(iii)} For $k\ge0$: $\ \mu(c-k)=(-1)^k\mu(c)+\sum_{i=1}^k(-1)^{k-i}\gamma(c-i)$.
+
+\textup{(iv)} For $-\frac12<\eta<\frac12$ and real $\nu$:
+\[
+\int_{L^*+i\eta}\frac{e^{-\pi ixs^2+2\pi cs}}{1+\mathsf P^\nu w}\,ds=\mathsf P^{\nu^2/4}\,e^{-\pi ic\nu/x}\,\mu\bigl(c-\tfrac\nu2\bigr).
+\]
+\textup{(v)} For real $0<c<1$: $\ \mu(c)=e^{-\pi i/4}\displaystyle\int_0^{i\infty}\vartheta_{c-\frac12}(z')\,(z'-x)^{-1/2}\,dz'$, with the theta function $\vartheta_c$ of Lemma \ref{lem:mordell}.
+\end{lemma}
+
+\begin{proof}
+(i) The two kernels add up to $1$. (ii) The integrand $f_c$ satisfies $f_{c+x}(s)=e^{2\pi xs}f_c(s)=Q^{1/2}e^{-2\pi ic}f_c(s+i)$, and $\int_\R f_c(s+i)\,ds=\mu(c)-2\pi i\Res_{s=i/2}f_c=\mu(c)+i\,Q^{-1/8}e^{\pi ic}$. The formula for $\mu(c+jx)$ follows by induction, with $\varepsilon_{j+1}(c)=Q^{1/2+j}e^{-2\pi ic}\varepsilon_j(c)+i\,Q^{3/8+j/2}e^{-\pi ic}$. (iii) Induction with (i) in the form $\mu(c-1)=\gamma(c-1)-\mu(c)$.
+
+(iv) First, $\mu(c)$ is also the integral of $f_c$ over $L^*+i\eta$: the poles of $f_c$ are the points $i(n+\frac12)$, the two lines pass between $-\frac i2$ and $\frac i2$, and $e^{-\pi ixs^2}$ decays in the sectors between them. Now substitute $s=s'+\nu\sigma$, which maps $L^*+i\eta$ to itself; $1+\mathsf P^\nu w=1+e^{2\pi s'}$, and with $x\sigma=-\frac i2$
+\[
+-\pi ix(s'+\nu\sigma)^2+2\pi c(s'+\nu\sigma)=-\pi ixs'^2+2\pi\bigl(c-\tfrac\nu2\bigr)s'+\frac{\pi i\nu^2}{4x}-\frac{\pi ic\nu}x .
+\]
+(v) $\mu(c)=\frac12\int_\R e^{\pi i(-x)s^2}\cosh(2\pi(c-\frac12)s)/\cosh(\pi s)\,ds$, and Lemma \ref{lem:mordell} at the point $-x$ of the upper half-plane (in the place of the $\sigma$ there).
+\end{proof}
+
+By (ii), (iii) and $\mu(0)=\mu(1)=\frac12\gamma(0)$, $\mu(a)$ is a finite sum of Gaussians for $a\in\Z+\Z x$, and for $a\in\frac12+\Z+\Z x$ it reduces to the classical Mordell integral $\mu(\frac12)=\frac12\int_\R e^{-\pi ixs^2}/\cosh(\pi s)\,ds$. In (v) the point $-x$ lies above the axis: these period integrals are on their own mock side.
+
+\section{The state integrals and the kernel integrals below the axis}\label{sec:T37}
+
+\subsection{The series}
+Let $e_j=Q^{j^2/2}/(Q;Q)_j$, so that $(-Q^{1/2}X;Q)_\infty=\sum_{j\ge0}e_jX^j$ (Euler), and
+\[
+N_Q(v)=\sum_{j\ge0}\frac{Q^{j^2}\,v^j}{(Q;Q)_j},
+\]
+the Rogers--Ramanujan sum with a variable; $N_Q(1)=G(Q)$ and $N_Q(Q)=H(Q)$ are the Rogers--Ramanujan functions. On the side of $\mathsf P$ let
+\begin{gather*}
+r_0=\frac1{(\mathsf P\tilde w;\mathsf P^2)_\infty},\qquad r_k=\frac{(-1)^{k+1}\,\tilde w\,\mathsf P^{k^2+3k+1}}{(\mathsf P^2;\mathsf P^2)_\infty(\mathsf P^2;\mathsf P^2)_k\,(1-\tilde w\,\mathsf P^{2k+1})},\\
+r''_k=\frac{(-1)^k\,\mathsf P^{k^2+k}}{(\mathsf P^2;\mathsf P^2)_\infty(\mathsf P^2;\mathsf P^2)_k}\qquad(k\ge0),
+\end{gather*}
+and for a sequence $r=(r_k)$ or $r''=(r''_k)$
+\begin{align*}
+C[r](a)&=\sum_{k\ge0}(-1)^k\,r_k\,\mathsf P^{(k+\frac12)^2}\,e^{-2\pi ia(k+\frac12)/x},\\
+E[r](a)&=\sum_{k\ge1}r_k\,\mathsf P^{(k+\frac12)^2}\,e^{-2\pi ia(k+\frac12)/x}\sum_{i=1}^k(-1)^{k-i}\,\gamma\bigl(a-\tfrac12-i\bigr).
+\end{align*}
+We write $C_{\tilde w}=C[r]$, $E_{\tilde w}=E[r]$, $C''=C[r'']$, $E''=E[r'']$. Explicitly
+\begin{align*}
+C''(a)&=\frac{\mathsf P^{1/4}e^{-\pi ia/x}}{(\mathsf P^2;\mathsf P^2)_\infty}\sum_{k\ge0}\frac{\mathsf P^{2k^2+2k}\,e^{-2\pi iak/x}}{(\mathsf P^2;\mathsf P^2)_k},\\
+C_{\tilde w}(a)&=-\frac{\tilde w\,\mathsf P^{5/4}e^{-\pi ia/x}}{(\mathsf P^2;\mathsf P^2)_\infty}\sum_{k\ge0}\frac{\mathsf P^{2k^2+4k}\,e^{-2\pi iak/x}}{(\mathsf P^2;\mathsf P^2)_k\,(1-\tilde w\,\mathsf P^{2k+1})} ;
+\end{align*}
+$C''$ is a sum of the Rogers--Ramanujan type in $\mathsf P^2$ with the Jacobi variable $e^{-2\pi ia/x}$, and $C_{\tilde w}$ has in addition the denominators $1-\tilde w\mathsf P^{2k+1}$. On the side of $Q$ let
+\begin{align*}
+\mathcal Q_0^{c_0}(a)&=i\,Q^{3/8}e^{-\pi ia}\sum_{j>m\ge0}e_j\,e^{2\pi ijc_0}\,z^{-m}\,Q^{(2jm+j-1-m-m^2)/2},\\
+\mathcal Q_1(a)&=-Q^{3/8}e^{-\pi ia}\sum_{j>m\ge0}(-1)^j\,e_j\,(-z)^{-m}\,Q^{(2jm+j-1-m-m^2)/2}.
+\end{align*}
+With $e_j$ the exponent of $Q$ is $(j^2+2jm-m^2+j-m-1)/2$: an indefinite quadratic form on the cone $j>m\ge0$. All these series converge absolutely for every $a$.
+
+\subsection{The theorem}
+
+\begin{theorem}\label{thm:below}
+Let $\im x<0$ and $a\in\C$.
+
+\textup{(i)} \emph{The state integral.}
+\[
+I(a/b)=b\,\Bigl\{N_Q(1/z)\,\bigl[C''(a)\,\mu(a-\tfrac12)+E''(a)\bigr]+C''(a)\,\mathcal Q_1(a)\Bigr\}.
+\]
+\textup{(ii)} \emph{The kernel integral.} Let $-\frac12<\hat\kappa<\frac32$ and $\tilde w\,\mathsf P^{2k+1}\ne1$ for all $k\ge0$. With $\hat r_0=r_0\,e^{\pi ic_0^2/x+2\pi ia_1c_0/x}$,
+\[
+J_0(a_1/b)=b\,\Bigl\{N_Q(1/z_1)\,\bigl[\hat r_0\,\mu(a)+C_{\tilde w}(a_1)\,\mu(a_1-\tfrac12)+E_{\tilde w}(a_1)\bigr]+\hat r_0\,\mathcal Q_0^{c_0}(a)+C_{\tilde w}(a_1)\,\mathcal Q_1(a_1)\Bigr\}.
+\]
+In particular for $y=-q$ ($c_0=0$), with $r_0=1/(\mathsf P;\mathsf P^2)_\infty$ and $C=C_1$, $E=E_1$, $\mathcal Q_0=\mathcal Q_0^0$:
+\[
+J(a/b)=b\,\Bigl\{N_Q(1/z)\,\bigl[r_0\,\mu(a)+C(a)\,\mu(a-\tfrac12)+E(a)\bigr]+r_0\,\mathcal Q_0(a)+C(a)\,\mathcal Q_1(a)\Bigr\}.
+\]
+\end{theorem}
+
+So below the axis every entry of the matrix of state integrals of the family is explicit: a Rogers--Ramanujan sum in $Q$ with the Jacobi variable $1/z_1$, times series in $\mathsf P$, times Mordell integrals whose second argument is a Jacobi variable ($z$ for $\mu(a)$, and $z_1=-zq/y$ for $\mu(a_1-\frac12)$), plus explicit series. The structure is bilinear, as for the state integrals above the axis: three functions on the side of $Q$, namely $N_Q(1/z_1)$, $\mathcal Q_0^{c_0}$, $\mathcal Q_1$, against three on the side of $\mathsf P$.
+
+\begin{proof}
+\emph{Step 1: Euler's series.} Choose $\eta$ with $\max(\hat\kappa-1,-\frac12)<\eta<\min(\hat\kappa,\frac12)$ in (ii), and $\eta=0$ in (i). By Lemma \ref{lem:turn} the integrals are those along $L^*+i\eta$. There $|e^{2\pi xs}|$ is constant, so the series $\sum_je_je^{2\pi jxs}$ of the numerator of $\phi$ is dominated by a convergent series of constants; the rest of the integrand is bounded by a Gaussian times an exponential (there is no pole on the line, and $1/((1+w/\tilde w)(-\mathsf Pw;\mathsf P^2)_\infty)$ has finite limits at both ends). So the sum can be integrated term by term:
+\[
+J_0(a_1/b)=b\sum_{j\ge0}e_j\,\mathcal K(a_1+jx),\qquad\mathcal K(c)=\int_{L^*+i\eta}\frac{e^{-\pi ixs^2+2\pi cs}}{(1+w/\tilde w)\,(-\mathsf Pw;\mathsf P^2)_\infty}\,ds,
+\]
+and $I(a/b)=b\sum_je_j\,\mathcal K''(a+jx)$ with $\mathcal K''$ the same integral without the factor $1+w/\tilde w$.
+
+\emph{Step 2: partial fractions in $w$.}
+\[
+\frac1{(1+w/\tilde w)\,(-\mathsf Pw;\mathsf P^2)_\infty}=\frac{r_0}{1+w/\tilde w}+\sum_{k\ge0}\frac{r_k}{1+\mathsf P^{2k+1}w},\qquad\frac1{(-\mathsf Pw;\mathsf P^2)_\infty}=\sum_{k\ge0}\frac{r''_k}{1+\mathsf P^{2k+1}w}.
+\]
+Both functions tend to $0$ on the circles $|w|=|\mathsf P|^{-2N}$, so they are the sums of their principal parts. At $w=-\mathsf P^{-(2k+1)}$ the other factors of $(-\mathsf Pw;\mathsf P^2)_\infty$ give $(\mathsf P^{-2k};\mathsf P^2)_k(\mathsf P^2;\mathsf P^2)_\infty=(-1)^k\mathsf P^{-k(k+1)}(\mathsf P^2;\mathsf P^2)_k(\mathsf P^2;\mathsf P^2)_\infty$, and $1/(1+w/\tilde w)$ is $-\tilde w\mathsf P^{2k+1}/(1-\tilde w\mathsf P^{2k+1})$ there.
+
+\emph{Step 3: Mordell integrals.} On the line, $1+\mathsf P^{2k+1}w$ is bounded away from $0$ uniformly in $k$, and $\sum|r_k|<\infty$; so the sums of Step 2 can be integrated term by term. By Lemma \ref{lem:mu} (iv) with $\nu=2k+1$ the term $k$ gives $r_k\,\mathsf P^{(k+\frac12)^2}e^{-2\pi ic(k+\frac12)/x}\mu(c-k-\frac12)$. In the first term, $w/\tilde w=e^{2\pi(s-ic_0/x)}$; substitute $s=s'+ic_0/x$. The height of $ic_0/x$ is $\hat\kappa-\frac12$, so $s'$ runs over the line of the height $\eta-\hat\kappa+\frac12\in(-\frac12,\frac12)$, and the exponent is $-\pi ixs'^2+2\pi(c+c_0)s'+\pi ic_0^2/x+2\pi icc_0/x$. Hence
+\[
+\mathcal K(c)=r_0\,e^{\pi ic_0^2/x+2\pi icc_0/x}\,\mu(c+c_0)+\sum_{k\ge0}r_k\,\mathsf P^{(k+\frac12)^2}e^{-2\pi ic(k+\frac12)/x}\,\mu\bigl(c-k-\tfrac12\bigr),
+\]
+and $\mathcal K''(c)$ is the sum alone, with $r''_k$.
+
+\emph{Step 4: the shifts.} Put $c=a_1+jx$. In the first term $e^{2\pi icc_0/x}=e^{2\pi ia_1c_0/x}e^{2\pi ijc_0}$ and, by Lemma \ref{lem:mu} (ii), $\mu(c+c_0)=\mu(a+jx)=Q^{j^2/2}z^{-j}\mu(a)+\varepsilon_j(a)$. Since $\sum_je_je^{2\pi ijc_0}Q^{j^2/2}z^{-j}=N_Q(1/z_1)$ and $\sum_je_je^{2\pi ijc_0}\varepsilon_j(a)=\mathcal Q_0^{c_0}(a)$, the first term contributes $\hat r_0\,[N_Q(1/z_1)\mu(a)+\mathcal Q_0^{c_0}(a)]$.
+
+In the term $k$: $e^{-2\pi ic(k+\frac12)/x}=(-1)^je^{-2\pi ia_1(k+\frac12)/x}$. With $c'=a_1-k-\frac12$ we have $e^{-2\pi ic'}=-1/z_1$ and $e^{-\pi ic'}=i(-1)^ke^{-\pi ia_1}$, so by Lemma \ref{lem:mu} (ii)
+\[
+(-1)^j\mu(c'+jx)=Q^{j^2/2}z_1^{-j}\,\mu(c')-(-1)^k\,Q^{3/8}e^{-\pi ia_1}\,(-1)^j\sum_{m=0}^{j-1}(-z_1)^{-m}Q^{(2jm+j-1-m-m^2)/2},
+\]
+and the sum over $j$ with $e_j$ is $N_Q(1/z_1)\,\mu(a_1-\frac12-k)+(-1)^k\mathcal Q_1(a_1)$. By Lemma \ref{lem:mu} (iii), $\mu(a_1-\frac12-k)=(-1)^k\mu(a_1-\frac12)+\sum_{i=1}^k(-1)^{k-i}\gamma(a_1-\frac12-i)$. Summing over $k$ with $r_k\mathsf P^{(k+\frac12)^2}e^{-2\pi ia_1(k+\frac12)/x}$ gives the three parts $C_{\tilde w}(a_1)N_Q(1/z_1)\mu(a_1-\frac12)$, $N_Q(1/z_1)E_{\tilde w}(a_1)$ and $C_{\tilde w}(a_1)\mathcal Q_1(a_1)$. This is (ii). For (i) the same with $r''$, with $a$ in the place of $a_1$, and without the first term.
+\end{proof}
+
+\begin{corollary}\label{cor:EF}
+\textup{(i)} \emph{The Mordell integrals are state integrals up to series.} Where the denominators do not vanish,
+\[
+\mu(a-\tfrac12)=\frac{I(a/b)/b-C''(a)\,\mathcal Q_1(a)}{N_Q(1/z)\,C''(a)}-\frac{E''(a)}{C''(a)} .
+\]
+\textup{(ii)} \emph{The kernel integral through state integrals.} Under the assumptions of Theorem \ref{thm:below} (ii), and where the denominators do not vanish,
+\[
+J_0(a_1/b)=\frac{C_{\tilde w}(a_1)}{C''(a_1)}\,I(a_1/b)+\frac{\hat r_0\,N_Q(1/z_1)}{N_Q(-1/z)\,C''(a+\frac12)}\,I\bigl((a+\tfrac12)/b\bigr)+b\,\mathcal V,
+\]
+\[
+\mathcal V=N_Q(1/z_1)\Bigl[E_{\tilde w}(a_1)-\frac{C_{\tilde w}(a_1)\,E''(a_1)}{C''(a_1)}-\frac{\hat r_0\,E''(a+\frac12)}{C''(a+\frac12)}\Bigr]+\hat r_0\Bigl[\mathcal Q_0^{c_0}(a)-\frac{N_Q(1/z_1)\,\mathcal Q_1(a+\frac12)}{N_Q(-1/z)}\Bigr].
+\]
+\textup{(iii)} \emph{Neighbouring state integrals.}
+\begin{multline*}
+C''(a)\,I\bigl((a-1)/b\bigr)+C''(a-1)\,I(a/b)\\
+=b\,N_Q(1/z)\,\bigl[C''(a)\,C''(a-1)\,\gamma(a-\tfrac32)+C''(a)\,E''(a-1)+C''(a-1)\,E''(a)\bigr].
+\end{multline*}
+\end{corollary}
+
+\begin{proof}
+(i) is Theorem \ref{thm:below} (i) solved for the Mordell integral. (ii) Insert (i) at the points $a_1$ and $a+\frac12$ (where $z$ is replaced by $z_1$ and by $-z$) into Theorem \ref{thm:below} (ii); the terms $C_{\tilde w}(a_1)\mathcal Q_1(a_1)$ cancel. (iii) Theorem \ref{thm:below} (i) at $a-1$ and at $a$: $z$ is the same, $\mu(a-\frac32)=\gamma(a-\frac32)-\mu(a-\frac12)$ by Lemma \ref{lem:mu} (i), and $\mathcal Q_1(a-1)=-\mathcal Q_1(a)$.
+\end{proof}
+
+So below the axis the first row of the matrix of state integrals, the row of the kernel integrals, is a combination of two entries of the other rows, with coefficients that are quotients of explicit series; and the two state integrals of the formula of \cite[Theorem 2.1]{I} satisfy one linear relation. Nothing like (ii) holds above the axis.
+
+\section{What stands on the other side for general $z$}\label{sec:meaning}
+
+\begin{remark}[why below and not above]\label{rem:whybelow}
+Below the axis the side of $q$ of Faddeev's function is in the numerator \eqref{eq:phi}; on the line where $e^{2\pi xs}$ has a constant modulus Euler's series can be integrated term by term, and what is left has poles in the one variable $w$, so that partial fractions turn it into Mordell integrals. Above the axis $1/\Phi_b=(-p\,w;p^2)_\infty/(-q^{1/2}e^{2\pi xs};q)_\infty$: the side of $q$ is in the denominator together with the kernel, and the same steps give integrals with two kernels, one in each variable. These are not Mordell integrals; above the axis they carry the hyperbolic volume \cite[Theorem 2.3]{I}. So for general $z$ the two sides of the real axis are of different kinds.
+\end{remark}
+
+\begin{remark}[there is no function $F(z)$ below the axis]\label{rem:noF}
+Above the axis the first row of the frame is $(1,F(z;q),F(zq;q))$, and $F$ is the solution of the $q$-difference equation $F(z)-zq\,F(zq)-zq^2F(zq^2)=1$ that is entire in $z$. For $|q|>1$ this equation has no solution that is a Laurent series in $z$ convergent on an annulus \cite[Lemma 6.6]{II}; we know no reference for this elementary fact other than the proof given there. So below the axis there is no $F(z)$. What continues is the matrix of state integrals \cite[Theorem 3.1, Sections 4 and 6]{II}, holomorphic in $(a,x)$ for $x$ in the cut plane, and Theorem \ref{thm:below} gives all its entries below the axis in closed form.
+
+A function on the other side exists where the Jacobi variable is tied to $x$ so that finitely many values close under a law. This is the case at the classical points, $z\in\{1,q\}$ for $y=-q$ and $z_1\in\{1,q\}$ for $y=-q^{1/2}$: there the law has a unique solution below the axis, or the formula of the family has a meaning (Sections \ref{sec:crossing}--\ref{sec:ten}), and the functions are false theta functions.
+\end{remark}
+
+\begin{remark}[a Mordell integral does not tell the kind]\label{rem:kind}
+In Theorem \ref{thm:below} (ii), $\mu(a)$ occurs with the coefficient $b\,\hat r_0N_Q(1/z_1)$, which does not vanish identically. One should not conclude that the kernel integral is ``not a false theta function'' unless the Mordell integrals are elementary. At the fixed point $y=-q^{1/2}$ and $z_1=1$, $q$ (the points $(a,c_0)=(1\mp\frac\tau2,-\frac\tau2)$ at the modulus $\tau$), Theorem \ref{thm:below} (ii) expresses the pair $N(\tau)$ by the Mordell integrals $\mu(1\mp\frac\tau2)$, $\mu(\frac12)$, $\mu(\frac12+\tau)$ at half-periods with coefficients like $\hat r_0\,G(Q)$, none of them zero; and by Theorem \ref{thm:period} and Lemma \ref{lem:LZ} (ii) the same pair is $\frac12[\widehat\Theta(\tau)-c(\tau)\,\cS\,\widehat\Theta(-1/\tau)]$, a combination of false theta functions. (The two expressions were compared numerically, Section \ref{sec:comp}.) By Corollary \ref{cor:EF} (i) a Mordell integral of this kind is itself a state integral up to explicit series.
+\end{remark}
+
+\begin{remark}[two forms of the state integral; an identity]\label{rem:star}
+(a) For the state integral below the axis there is a second formula, bilinear in theta-like series in $Q$ and $\mathsf P^2$ and without a Mordell integral \cite[Remark 6.10 (b)]{II}. Comparing it with Theorem \ref{thm:below} (i) expresses $\mu(a-\frac12)$, a Mordell integral with a Jacobi variable, by series in the two nomes; this is of the type of Zwegers' relation between $h$ and the Appell--Lerch sums \cite[Chapter 1]{Zw}. We have not written it out.
+
+(b) At the classical point $a=1$ of the type $y=-q$ the formula of \cite[Theorem 2.1]{I}, continued as in Definition \ref{def:other}, contains $\mu(\frac12)$ through $J(1/b)$, $I(0)$ and $I(1/b)$, with the total coefficient $b\,G(Q)$ times $C(1)+\frac12C''(0)A(\mathsf P)+\frac12\mathsf P\,C''(1)B(\mathsf P)$. This coefficient vanishes if and only if
+\begin{equation}\label{eq:star}
+\sum_{k\ge0}\frac{q^{2k^2+2k}}{(q^2;q^2)_k\,(1-q^{2k+1})}=\tfrac12\,\bigl[H(q^2)\,A(q)+G(q^2)\,B(q)\bigr]
+\end{equation}
+as power series in $q$, with the Rogers--Ramanujan functions $G$, $H$ and the false theta functions $A$, $B$. The identity \eqref{eq:star} was found in this way and is true to the order $q^{1500}$ (exact integer arithmetic). We have no proof of it, and nothing in this paper depends on it.
+\end{remark}
+
 \section{Further sections (not yet written)}\label{sec:comp}
-\emph{Stage 3:} the family and its Jacobi variable below the axis. \emph{Stage 4:} the introduction, computations, formalisation, concordance with the project repository.
+\emph{Stage 4:} the introduction, computations, formalisation, concordance with the project repository.
 
 \begin{thebibliography}{99}
 \bibitem{CDS} O. Costin, G. V. Dunne, A. Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034 (2026).
