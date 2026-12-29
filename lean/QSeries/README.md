@@ -1273,6 +1273,12 @@ RogersRamanujan, never `MockTheta`.
   `(q^{n+1}; q)_n = (q; q²)_n(−q; q)_n`; an analytic version of `chi_master_identity` of the
   Ramanujan Lost Notebook Lean 4 project (github.com/sneed-and-feed/ramanujan-lost-notebook-lean,
   Apache 2.0).
+- `ConeCasoratian.lean`: for `‖t‖ < 1`, `Q = t²`, the Rogers–Ramanujan sum with a Jacobi variable
+  `N(u) = Σ Q^{j²}uʲ/(Q; Q)_j` (`rrSq`) and the alternating cone sum
+  `s(u) = Σ_{j>m≥0} (−1)^{j+m}uᵐt^{j²+2jm−m²+j−m−1}/(Q; Q)_j` (`coneSum`): the recursions
+  `N(u) = N(Qu) + Qu·N(Q²u)` (`rrSq_shift`), `t·s(Q²u) + (1 − Qu)N(Q²u) = N(Qu) + t·s(Qu) +
+  tu·s(u)` (`coneSum_shift`), and the Casoratian `N(u)N(Qu) + t[N(u)s(Qu) + uN(Qu)s(u)] =
+  (Q; Q)_∞` for every `u` (`rrSq_coneSum_casoratian`; elementary, by Euler's series).
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

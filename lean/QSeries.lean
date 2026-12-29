@@ -552,6 +552,7 @@ public import QSeries.AppellLerch.ALSplitTwo
 public import QSeries.AppellLerch.ALSplitTwoZ
 public import QSeries.Analytic.ChiMaster
 public import QSeries.Indefinite.SiegelQuad
+public import QSeries.Analytic.ConeCasoratian
 
 /-!
 # QSeries

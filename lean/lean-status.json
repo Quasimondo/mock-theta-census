@@ -36010,6 +36010,42 @@
      "scope": "**Theorem 339** of v290, all parts: (1) `n77_af7_T339_one` (`I₊ = 𝔖₊^{B,ψ}` for `ψ ∈ (π/2, 145.5°)`), (2) `n77_af7_T339_two` (Gevrey bounds of `K₊` on `𝒮(φ₁, φ₂; 1/2)`, `ψ* − π/2 < φ₁`, `φ₂ < π`, and `K₊ = 𝔖₊^{B,ψ}` for `ψ ∈ (ψ*, π/2)`), (3) `n77_af7_T339_three` (the Stokes jumps `+i` across `π/2` and `−i` across `−π/2`, and `R_conv(B₊) ≤ V`)."
     }
    ]
+  },
+  {
+   "id": "Lemma P418",
+   "v": 292,
+   "kind": "Lemma",
+   "label": "P418",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al1_lemmaP418",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL1Cas.lean",
+     "line": 167,
+     "scope": "**Lemma P418** (v292): `ℬ(Q) = Q^{3/8}·(Q; Q)_∞`, that is `Q^{1/2}H(Q)·S₀ + G(Q)·H(Q) + Q^{1/2}G(Q)·S₁ = (Q; Q)_∞`; in the form used in Lemma P417 (b), `Q^{1/2}H·𝒬₁(1) + G·H·Q^{3/8} + G·𝒬₁(1 + x) = Q^{3/8}(Q; Q)_∞`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 343",
+   "v": 293,
+   "kind": "Theorem",
+   "label": "343",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al1_theorem343",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL1Cas.lean",
+     "line": 111,
+     "scope": "**Theorem 343** (v293): for `|Q| < 1`, `t² = Q` and every `u ∈ ℂ`, `N(u)·N(uQ) + t·[N(u)·s(uQ) + u·N(uQ)·s(u)] = (Q; Q)_∞`, with `N(u) = Σ Q^{j²}uʲ/(Q; Q)_j` and `s(u) = Σ_{j>m≥0} (−1)^{j+m}uᵐQ^{e(j,m)}/(Q; Q)_j`, `Q^{e(j,m)} = t^{2e(j,m)}`."
+    }
+   ]
   }
  ]
 }
