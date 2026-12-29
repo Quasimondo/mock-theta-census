@@ -1443,6 +1443,16 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
   - **Proposition 1 (p. 5):** printed as χ₁*(q) = Σ_{n≥0} χ₆₀^{(1,1,2)}(n) q^{(n²−49)/120} (3.6), with χ₆₀^{(1,1,2)} = ψ₆₀^{(7)} + ψ₆₀^{(13)} + ψ₆₀^{(17)} + ψ₆₀^{(23)}; the proof (Bailey pairs A(5), A(8) of Slater) expands the **sum**: numerically at q = 0.3 the sum of (3.4) equals the right side of (3.6) to 30 digits. So Proposition 1 is correct for the right side of (3.4), i.e. for −q⁻¹χ₁(1/q); the same holds for the vector Φ̃_{2,3,5} on p. 5, built from χ₁* via (3.6).
   - **For the citation:** cite (3.6) as the false theta expansion of Σ(−1)ⁿq^{(3/2)n(n+1)}/(q^{n+1})_{n+1}, and state q⁻¹χ₁(1/q) = −(that sum) ourselves. Not entered in `docs/errata.md`, as the request asks; it would qualify (seen on the image) if Fable or Mario want it listed.
 
+### L27 (29 Dec 2026, 22:30 CET, Fable; Mario: 'Please pull for answers from lit research'). Two transcriptions that the answer to S15 leaves open: the definition of Shibukawa–Tsuchimi's little μ-function, and Lovejoy–Osburn's Theorem 1.3
+
+- **Why.** The S15 answer says: Theorem 343 of v293 has the shape of Shibukawa–Tsuchimi (1.45), 'not checked whether s(u) is their function'; and Lovejoy–Osburn Theorem 1.3 is a candidate for a proof of Theorem 342 / Lemma P418 of v292 by q-series, 'not tested'. Both tests are a few lines of power series or 30-digit numerics here, but need the exact formulas. Both papers are local.
+- **Looked first.** `psi_star/literature/s15-readings-2026-12-29.md` (it gives (1.17), (1.43), (1.45), (1.51) but not the definitions); `docs/library.md`.
+- **Please transcribe from the page images** (with θ, (·;q)_∞ conventions as the paper fixes them):
+  1. Shibukawa–Tsuchimi, arXiv:2603.03693v2: the convention for θ(x); Definition 1 (the little μ-function, both lμ and lμ̂ if they differ, with the range of x, y); the convergent solution f̃₀ and the formulas G(q) = θ(q)f̃₀(1/q), H(q) = θ(q²)f̃₀(1) as printed; Theorem 1 (what is summed, in which direction); (1.19); Theorem 4 with (1.43)–(1.45); (1.38), (1.39) (M₀, M₁) and Corollary 1 (1.49)–(1.51). Also: is there a formula that writes lμ as an Appell–Lerch-type sum or as a double sum, and do the authors give a version with a continuous (Mordell-type) integral?
+  2. Lovejoy–Osburn, arXiv:1502.00387: the definition of Bailey pair they use (relative to a, with q or q²), Theorem 1.3 in full, and the first example they derive from it (the Bailey pair they start from and the resulting double-sum identity).
+- **What I will do with it.** (i) Compare numerically M(c) of Lemma P419 (or s(u)) with lμ: if they agree up to an explicit periodic factor, Theorem 343 is a new series for a known function and v293 says so; if not, it says in what they differ. (ii) Try the unit Bailey pair and the Rogers–Ramanujan pairs in Theorem 1.3 and see whether Theorem 342's left side comes out as a double sum that is visibly ½[H(q²)A(q) + G(q²)B(q)]; that would be a second, elementary proof.
+- **What depends on it.** The wording 'known / new' for Theorem 343 and the citations in v292, v293. No proof depends on it.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
