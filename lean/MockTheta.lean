@@ -3277,3 +3277,5 @@ public import MockTheta.N77AL2Cont
 public import MockTheta.N77AL2Ser
 public import MockTheta.N77AL2Alg
 public import MockTheta.N77AL2T342
+public import MockTheta.N77AL3P421
+public import MockTheta.N77AL3Cor

@@ -36098,6 +36098,14 @@
      "file": "lean/MockTheta/N77AL2T342.lean",
      "line": 450,
      "scope": "**Theorem 342** (v292; the identity (★) of v55). For `|q| < 1`, `Σ_{k≥0} q^{2k²+2k}/((q²; q²)_k(1 − q^{2k+1})) = ½·[H(q²)·A(q) + G(q²)·B(q)]`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al3_theorem342",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL3Cor.lean",
+     "line": 132,
+     "scope": "**Theorem 342** (v292), the identity (★) of v55: for `|q| < 1`, `Σ_{k≥0} q^{2k²+2k}/((q²; q²)ₖ(1 − q^{2k+1})) = ½[H(q²)A(q) + G(q²)B(q)]`, with `G(Q) = Σ Q^{k²}/(Q; Q)ₖ`, `H(Q) = Σ Q^{k²+k}/(Q; Q)ₖ` and the false theta functions `A`, `B`."
     }
    ]
   },
@@ -36191,6 +36199,24 @@
    ]
   },
   {
+   "id": "Corollary 163",
+   "v": 294,
+   "kind": "Corollary",
+   "label": "163",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al3_cor163",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL3Cor.lean",
+     "line": 108,
+     "scope": "**Corollary 163** (v294): for `|q| < 1`, `Σ_{k≥0} q^{2k²+2k}/((q²; q²)ₖ(1 − q^{2k+1})) = ½[H(q²)A(q) + G(q²)B(q)]`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P420",
    "v": 294,
    "kind": "Lemma",
@@ -36224,6 +36250,24 @@
      "file": "lean/MockTheta/N77AL3Pair.lean",
      "line": 247,
      "scope": "**Lemma P420** (v294), both parts."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P421",
+   "v": 294,
+   "kind": "Lemma",
+   "label": "P421",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al3_lemmaP421",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL3P421.lean",
+     "line": 532,
+     "scope": "**Lemma P421** (v294): `Σ_{n≥0} (−1)ⁿq^{3n²+2n}(1 + q^{2n+1})Sₙ = ½[θ_H(q²)A(q) + θ_G(q²)B(q)]`."
     }
    ]
   },
