@@ -606,6 +606,26 @@ DRAFTS = [
         'Theorem 9.1': ['Theorem 195', 'Theorem 197'], 'Theorem 9.2': ['Theorem 196', 'Theorem 198'],
         'Lemma 10.1, Theorem 10.2': ['Lemma P198', 'Theorem 201'],
         'Corollaries 10.3, 10.4': ['Corollary 52', 'Corollary 53']}),
+    # Odd-even paper II (published 29 Dec 2026) and z-family Part III (submitted 29 Dec 2026); concordances of their
+    # last sections (added by Claude Opus 5.5).
+    dict(key='paper-oddeven2', selfcontained=True, url='https://hexagonmath.org/2612.11089v1', file='papers/odd-even-partitions-2/main.pdf', title='PAPER: The number of odd-even partitions, II: the two series cut at sqrt(n)/2 terms, and the fourth roots of unity (published 29 Dec 2026, hexagon:2612.11089)', stated={
+        'Lemmas 3.1, 3.3': ['Lemma P238', 'Lemma P239'], 'Lemma 4.1, Proposition 5.1': ['Lemma P303', 'Lemma P304'],
+        'Lemma 6.1': ['Lemma P298'], 'Lemmas 7.2, 7.3, Proposition 7.1': ['Lemma P252', 'Lemma P254', 'Corollary 76'],
+        'Lemma 8.1, Theorem 8.2': ['Lemma P299', 'Theorem 240'], 'Proposition 9.2': ['Lemma P305', 'Lemma P243'],
+        'Lemmas 10.1, 10.2, Corollary 10.3': ['Lemma P266', 'Lemma P267'],
+        'Lemmas 11.1, 11.2, Proposition 11.3, Corollary 11.4': ['Lemma P248', 'Lemma P249', 'Lemma P250', 'Lemma P269', 'Lemma P271'],
+        'Lemmas 12.1, 13.1, 13.2, Proposition 13.3, Corollary 13.4': ['Lemma P268', 'Lemma P269', 'Lemma P270', 'Lemma P271'],
+        'Lemma 14.2, Theorem 14.3': ['Lemma P256', 'Lemma P259', 'Theorem 227', 'Theorem 230'],
+        'Lemma 14.1, Proposition 14.5': ['Lemma P260', 'Lemma P264', 'Corollary 80'],
+        'Lemma 15.1, Proposition 15.2': ['Lemma P265', 'Theorem 230'],
+        'Theorem 16.1, Corollary 16.3': ['Theorem 243', 'Corollary 97']}),
+    dict(key='paper-zfamily3', selfcontained=True, file='papers/zfamily-3-other-side/main.pdf', title='PAPER: The z-family, Part III: the other side of the real axis (submitted 29 Dec 2026, hexagon:2612.11533, in moderation)', stated={
+        'Proposition 3.1': ['Proposition X (v38)'], 'Lemma 4.1 and the remark after it': ['Lemma P1', 'Observation W (v38)'],
+        'Lemma 4.2': ['Lemma P2'], 'Lemma 4.4, Corollary 6.4': ['Corollary C (v51)'], 'Theorem 5.1': ['Theorem 33'],
+        'Lemma 6.1': ['Lemma P3'], 'Corollaries 6.2, 6.3': ['Corollary A (v51)', 'Corollary B (v51)'],
+        'Proposition 7.1': ['Proposition P7'], 'Lemma 8.1': ['Lemma P4'], 'Lemma 8.2': ['Lemma P6'],
+        'Theorems 9.1, 10.2': ['Theorem 34', 'Theorem 35'], 'Lemma 11.1': ['Lemma P58'],
+        'Theorem 12.1': ['Theorem 37', 'Theorem 38'], 'Corollary 12.2': ['Corollary E (v56)', 'Corollary F (v56)']}),
     dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],
