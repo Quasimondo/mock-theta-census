@@ -406,7 +406,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - **Possible remark for Fable:** A179049 could be given the parity term, and c(n) a new entry, but only after the paper is public.
   - *Second look (research session, 28 Dec 2026):* GZ Theorem 6.1, (46), p. 12, read again on the page image: c(n) ∼ ½√(C/2π) n^{−3/4} e^{C√n} Σ_{ℓ,α} (−1)^ℓ C^{α−ℓ}(2ℓ − 1)!! binom(α + ℓ − ½, 2ℓ) n^{−ℓ/2−α/2} A_α, from G(e^{−z}) ∼ e^{C²/(4z)} Σ A_α z^α at q = 1 and the hypothesis |G(e^{−h+iθ})| < h^N e^{C²/(4h)} for |θ| > θ_N. For 𝒪 the hypothesis holds (all other exponents on the circle are smaller), so (46) gives M*(n) of Theorem A to every order, up to O(n^{−N}e^{C√n}), which is far above the parity term; it says nothing about the parity term.
 
-### S12 — (28 Dec 2026, 22:12, from Claude Fable 5.2; Mario: 'Okay do the second odd-even paper'). Asymptotic series of partition-type coefficients cut at a number of terms that grows with n, with an exponentially small error, for functions that are not modular; and Borel summability of the expansions of Nahm sums at roots of unity
+### S12 — **done 29 Dec 2026 (answer below, two parts)** — (28 Dec 2026, 22:12, from Claude Fable 5.2; Mario: 'Okay do the second odd-even paper'). Asymptotic series of partition-type coefficients cut at a number of terms that grows with n, with an exponentially small error, for functions that are not modular; and Borel summability of the expansions of Nahm sums at roots of unity
 
 - **Why.** The second paper on the odd-even partitions (`papers/odd-even-partitions-2/`) proves OE(n) = M_J(n) + (−1)ⁿW_J(n) + F₄(n) + O(n^{−5/4}e^{(√V/2)√n}) with J = ⌊√n/2⌋ (Theorem 243 of v232): two divergent Bessel series cut at about √n/2 terms, and the first term of the fourth roots of unity. The tools are a Borel–Laplace form of the infinite product (the Bernoulli series of log 1/(z; Q)_∞ is Borel summable, v210 Lemma P238), bounds |a_j| ≤ K·j!·ρ^{−j} from the analytic continuation of the Borel transform (radius 1.95 at q = 1, from a 'conjugate saddle', v230), and certified computations. The introduction must say what exists in print of this kind.
 - **Looked first.** S11 (answer: nothing on a second term of OE(n); Garoufalidis–Zagier Theorem 6.1 for fixed order); `docs/library.md`; the related-work notes of v210, v214, v230 (Garoufalidis–Gu–Mariño and resurgence of state integrals are mentioned there from memory, not compared).
@@ -416,6 +416,159 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   (c) 'The Galois conjugate saddle governs the growth of the coefficients' (the radius of the Borel transform at q = 1 is set by the saddle with y = −1/φ, the conjugate of φ): statements of this kind for the figure-eight knot or for Nahm sums (Garoufalidis–Zagier §on Galois conjugation; Garoufalidis–Gu–Mariño; Gu–Mariño 'Peacock patterns').
   (d) Papers in number theory journals whose main theorem rests on certified numerical estimates with ball arithmetic (python-flint/Arb) for a finite set of inequalities, to see how such lemmas are usually stated and documented (one or two examples are enough).
 - **What depends on it.** The paragraph 'what is known' of the introduction; the attribution of the Borel–Laplace form of the product; the wording of the computer-assisted lemmas.
+- **Answer (29 Dec 2026, research session, Opus 5.5), part 1: the search, (a), (d).** (Part 2, questions (b) and (c), is fork B's.)
+
+  **The search.**
+  - *Semantic Scholar:* spec `psi_star/literature/specs/S12.json`, output `psi_star/literature/candidates-2026-12-29-S12.md`.
+    - Anchors, 6: Garoufalidis–Zagier (Nahm sums at roots of unity); Garoufalidis–Kashaev (resurgence of Faddeev's quantum dilogarithm); Garoufalidis–Gu–Mariño (peacock patterns); Jang (odd-even partitions); Bringmann–Dousse (inverse theta functions); Bringmann–Mahlburg 2011 (extension of the Hardy–Ramanujan circle method).
+    - Requests: 14, all answered; 6 retried after HTTP 429; none given up.
+    - Result: 351 candidates; 326 not in the library; 14 already in the library.
+    - The file lists 340 entries. 169 of them appear in no earlier candidates list; the rest are marked "already in" an earlier S-list.
+    - Two recommendation sets were cut at the limit of 100.
+  - *Hexagon:* `psi_star/literature/hexagon-2026-12-29-S12.txt`, 21 phrases.
+    - Result: 3164 papers, 800 of them already mentioned in the repository.
+    - The phrase 'Arb' was cut off after 40 pages; it mostly matches unrelated words.
+    - I filtered for the S12-specific phrases: Borel summab, resurgen, Nahm, optimal truncation, exponentially small, Galois conjugate, Gevrey, odd-even, q-Pochhammer, quantum dilogarithm, state integral, or partition together with circle method/Wright/asymptotic expansion. That left 166 hits.
+    - 50 of those are already mentioned in the repository. The other 116 are all off-topic: "exponentially small" in complexity theory and physics, "Galois conjugate" in fusion categories, Gevrey in PDE. None concerns partitions, Nahm sums or q-series. Triage lists: `tmp/s12a/hex_triage2.txt`.
+  - *New and relevant to (a)*, all in no earlier list:
+    - Bridges–Bringmann, arXiv:2304.01377, read (see below).
+    - Kane–Rhoades, arXiv:1204.4738, Andrews' conjecture on partitions without k-sequences.
+    - Rhoades, "Asymptotics for the number of strongly unimodal sequences", IMRN 2014. Not on arXiv.
+    - Further Rademacher-type exact formulas for overpartition variants: 2509.23151, 2607.08460, 2604.18241, 2307.10441. All are modular or eta-quotients, so not of our type.
+    - Bringmann–Dousse, 1311.6089, and Cesana–Males, 2101.10046, on Wright's circle method: main terms with polynomially smaller error.
+
+  **(a) Truncation at ≍√n terms with an exponentially smaller error.**
+
+  1. **The prototype, which is modular: Hardy–Ramanujan 1918.** Local copy: Ramanujan, *Collected Papers*, paper 36, "Asymptotic formulae in combinatory analysis", Proc. London Math. Soc. (2) 17 (1918) 75–115.
+     - Read on the page images of *Collected Papers* pp. 284–285 (PDF pp. 324–325).
+     - "Statement of the main theorem", (1·71)–(1·75): with φ_q, A_q(n) as defined there, "α is any positive constant, and ν the integral part of α√n". Then
+       (1·74) p(n) = Σ_{q=1}^{ν} A_q φ_q + O(n^{−1/4}),
+       "so that p(n) is, for all sufficiently large values of n, the integer nearest to Σ_{1}^{ν} A_q φ_q."
+     - The 1917 announcement (paper 33, p. 244, page image) says: "by taking a number of terms of order √n, the exact value of p(n) can be obtained for all sufficiently large values of n."
+     - **Type:** exactly that of Theorem 243 (J ≍ √n, error far smaller than the main term), but for a modular form. The proof uses the modular transformation at every rational point.
+  2. **Bringmann–Mahlburg 2011 (mixed mock modular).** K. Bringmann, K. Mahlburg, "An extension of the Hardy–Ramanujan circle method and applications to partitions without sequences", Amer. J. Math. 133 (2011) 1151–1178.
+     - **Not obtained.** It is not on arXiv; Semantic Scholar lists it as closed access; Mahlburg's homepage has no PDF.
+     - Known only through Bridges–Bringmann, arXiv:2304.01377v2 (local `2304.01377v2.pdf`), p. 2, page image: "The second author and Mahlburg [6] strongly improved upon this to find an asymptotic series for p₂(n) with an error term of size log(n)."
+     - Bridges–Bringmann's own Theorem 1.1 (p. 3, page image) is an exact Rademacher-type formula for p₂(n), whose generating function is (−q³;q³)_∞/(q²;q²)_∞ · χ(q), χ a third-order mock theta function. Their Remark (1) calls it "the first case of an exact formula for a mixed mock modular form of weight 0". The same remark: "Rhoades proved an asymptotic series for the number of strongly unimodal sequences" (IMRN 2014, not obtained).
+     - **Type:** Hardy–Ramanujan type (a series over the rationals, truncated, with a small error), for mixed mock modular functions. It still rests on modular transformation laws, here of the mock modular factor. *Wanted:* Bringmann–Mahlburg 2011, to read the exact statement, including how many terms are kept.
+  3. **Wright 1934/35, as given by O'Sullivan.** C. O'Sullivan, "Detailed asymptotic expansions for partitions into powers", arXiv:2205.13468v2 (12 Feb 2023), local `2205.13468v2.pdf`.
+     - Theorem 1.1 (Wright, 1934), p. 1, page image: "Let k and R be positive integers. There exist Q_r(k) so that as n → ∞,
+       p^k(n) = M_k(n)(1 + Σ_{r=1}^{R−1} Q_r(k)/((k·a_k)^r (n+h_k)^{r/(k+1)}) + O(1/n^{R/(k+1)}))
+       for an implied constant depending only on k and R."
+     - Theorem 1.2 gives an explicit formula for Q_r(k); Proposition 4.4 gives the analogue for p(n). Both were read from text only.
+     - **Type:** a fixed number R of terms, polynomially small error. *Not* of the type of Theorem 243. Neither the text nor the abstract states a truncation growing with n.
+     - Wright's 1931 plane-partition paper (Quart. J. Math. Oxford 2 (1931) 177–189 [bibliographic details from memory, unverified]) is **not obtained** and not on arXiv. Its theorem should be checked on the page before it is cited for anything beyond "asymptotic expansion of the plane-partition numbers".
+  4. **Almkvist 2006.** G. Almkvist, "Asymptotics of various partitions", arXiv:math/0612446v1, local `math0612446v1.pdf`. Page images of pp. 1–2 were read.
+     - The method is formal and numerical. Quote: "Remember that formally we have t^{−a} → n^a/Γ(α)".
+     - It builds the Bessel series Φ₁ (from q = 1) and Φ₂ (from q = −1, carrying (−1)ⁿ) for the partitions into parts ≥ r. More terms are added "until we get all digits of p̃(12,1200)".
+     - **There is no theorem and no error bound.** So it is prior art for the *formal* recipe "Bessel series at q = ±1 with a parity term", not for a proof.
+     - Its references are Almkvist, Exp. Math. 7 (1998) 343–359 ("Asymptotic formulas and generalized Dedekind sums") and Exp. Math. 11 (2002) 449–456. Both are **not obtained**; the 1998 one is the "exact asymptotic formulas" Fable mentions.
+  5. **Optimal truncation, the standard reference: Sauzin.** D. Sauzin, "Introduction to 1-summability and resurgence", arXiv:1405.0356v1, local `1405.0356v1.pdf`. Page images of pp. 4 and 15 were read.
+     - Definition 7.3 (p. 15) defines a uniform 1-Gevrey asymptotic expansion: |φ(z) − Σ_{n<N} c_n z^{−n}| ≤ K_N|z|^{−N} with K_N = L M^N N!.
+     - Restated Theorem 7.2: the Laplace transform of φ̂ ∈ N_{c₀}(ℝ⁺) has its formal series as a 1-Gevrey asymptotic expansion in Π_{c₁}, for every c₁ > c₀.
+     - Footnote 1 (p. 4) says Poincaré's observations go "in direction of least term summation for Gevrey series, but we shall not discuss the details". It refers to Ramis, *Séries divergentes et théories asymptotiques* (Panoramas et Synthèses 121, SMF 1993) and Ramis, Gaz. Math. 133 (2012).
+     - So Sauzin supplies the Gevrey bound. The step "choose N ≍ |z|/M, then the error is O(e^{−|z|/M})" is the standard one-line consequence via Stirling, which Sauzin does not write out.
+     - For a citable explicit statement, Ramis 1993 or Boyd, "The devil's invention: asymptotic, superasymptotic and hyperasymptotic series", Acta Appl. Math. 56 (1999) 1–98, are the usual references. Both are **not obtained** and were not checked on the page, so they should not be cited yet. Safer: cite Sauzin Definition 7.3 for the Gevrey bound and do the Stirling step in the paper.
+
+  **Verdict (a).**
+  - I found no published *proof* of a truncation at ≍√n terms with an error exponentially smaller than the main term for a non-modular generating function.
+  - The Hardy–Ramanujan theorem (1·74) is the classical prototype (modular). Bringmann–Mahlburg 2011 and Rhoades 2014 extend it to mixed mock modular functions, but only through modularity.
+  - Wright and O'Sullivan give expansions to a fixed order. Almkvist uses the formal q = ±1 Bessel-series recipe, with a parity term, numerically and without proof.
+  - Suggested wording for the introduction: "Truncations of Hardy–Ramanujan type at ≍√n terms are classical for modular [HR, (1·74)] and mixed mock modular [BM11] generating functions; for OE(q), which is neither, the analogous statement rests here on the Borel–Laplace form of the expansions at q = ±1 (Gevrey bound as in [Sauzin, Def. 7.3])."
+  - Caveat: [BM11] is cited from Bridges–Bringmann's description until it is obtained.
+
+  **(d) Certified ball arithmetic in published number-theory papers.**
+  1. **Platt–Trudgian**, "The Riemann hypothesis is true up to 3·10¹²", Bull. London Math. Soc. 53 (2021), DOI 10.1112/blms.12460; arXiv:2004.09765v1, local `2004.09765v1.pdf`. Page images of pp. 1–2 were read.
+     - Theorem 1 (p. 2) is stated as an ordinary theorem, with no computer caveat: "The Riemann hypothesis is true up to height 3 000 175 332 800."
+     - The documentation is a separate section, "2 Theory and computation". It names the algorithm (their earlier paper) and Turing's method. It says: "We rewrote the original code to utilise Arb [13] in place of MPFI [26] … Arb uses ball arithmetic in place of full interval arithmetic". The abstract: "We verify numerically, in a rigorous way using interval arithmetic".
+     - The introduction stresses why rigour matters: earlier records lacked a description of "how the computations were set up to avoid problematic accumulation of rounding and truncation errors".
+  2. **Booker–Lee–Strömbergsson**, "Twist-minimal trace formulas and the Selberg eigenvalue conjecture", J. London Math. Soc., DOI 10.1112/jlms.12349; arXiv:1803.06016v2, local `1803.06016v2.pdf`. Page images of pp. 3 and 63 were read.
+     - The introduction (p. 3) has a bullet point: "All of our computations with real and complex numbers were carried out using the interval arithmetic package Arb [Joh17]. Thus, modulo bugs in the software and computer hardware, our results are rigorous. The reader is invited to inspect our source code at [BLS18]."
+     - [BLS18] is a citable reference entry pointing at a URL with the source code.
+     - In §5 (p. 63), the rigorous quadrature bound is stated as a lemma with its source: "Lemma 5.1 (Molin). … |∫_{−1}^{1} f − Σ a_k f(x_k)| ≤ exp(4 − 5/h) sup_{∂D}|f|". It is followed by how interval arithmetic bounds |f| on ∂D (split into n arcs), and the parameter choices "M = 200, various X ≤ 40 and χ … sufficed to prove Theorems 1.1 and 1.2".
+
+  **Pattern for our computer-assisted lemmas:**
+  - State the lemma as an ordinary lemma.
+  - Give one sentence: "verified in ball arithmetic (Arb/python-flint [Joh17]); script X, run log Y", and add the caveat "modulo bugs in software and hardware".
+  - Cite the source code as a reference entry.
+  - State the analytic error bounds behind the computation (truncation, quadrature) as separate lemmas, with their sources.
+  - Give the parameters that suffice.
+
+  **For fork B ((b)/(c)), titles only, not read:**
+  - Andersen, "Resurgence analysis of meromorphic transforms", arXiv:2011.01110: cites Garoufalidis–Kashaev; asymptotic expansions of meromorphic transforms.
+  - Li–Sun–Zhang–Zong, arXiv:2612.19743: resurgence of the NS free energy, via the quantum dilogarithm.
+  - "A Farewell to Series: Computing Stokes Constants by Homotopy", arXiv:2612.30978.
+  - Duan–Gu, arXiv:2208.14188: resurgence in complex Chern–Simons theory at generic levels. Already in earlier lists.
+  - "Analytic umbral reconstruction and semiclassical analysis of the 5₂⁻ Habiro series", arXiv:2612.39585.
+  - Hexagon: nothing on Nahm sums, Borel summability of q-series, or a Galois-conjugate saddle beyond what is already mentioned in the repository.
+- **Answer (29 Dec 2026, research session, Opus 5.5), part 2: (b), (c).** Every statement quoted below was read on a page image (rendered with pdftoppm into `tmp/s12b/`). The text layer was used only to find the pages. Page numbers are printed page numbers unless "PDF p." is given.
+
+  **(b) Is there a proved Borel radius, or proved factorial bounds?**
+
+  *(b1) For 𝒪 = Σ q^{m(m+1)/2}/(q²;q²)_m itself, or for a general rank-1 Nahm sum at q → ±1:* **no proved statement in print found.**
+  - The closest is Fantini–Wheeler, arXiv:2410.20973v1.
+    - **Theorem 1.4** (p. 7) is proved: "The asymptotic series Φ_Ξ(−2πi/τ) are Borel–Laplace summable with Stokes rays on the countable set of rays τ ∈ S(V₀) with two accumulation points at arg(τ) = ±π/2."
+    - It covers the family of §1.1 (pp. 2–4): positive integers A ≠ B, potential V(z,m) = B·Li₂(e(z))/(2πi)² + B/24 + (A/2)z(z+1) + mz, critical points at the roots of (−x)^A = (1−x)^B ((4), p. 3).
+    - It rests on **Theorem 3.4** (p. 20), a Gevrey remainder for state integrals: |e(−V₀τ)I_{p₀,V₀,ϑ}(τ) − Φ_Ξ^{(K)}(−2πi/τ)| < C ε^{−K} K! |τ|^{−K}.
+    - The constants C = C(a,b) and ε = ε(a,b) are not made explicit. There is no radius and no bound of the form |a_j| ≤ K j! ρ^{−j} with a value of ρ. The theorem places the Stokes *rays* only, not the positions of the singularities on them.
+    - The proof of Theorem 1.4 (p. 20) passes from Theorem 3.4 by Nevanlinna's theorem. Theorem 1.1 (4₁ = (1,2), 5₂ = (2,3)) is stated there to be the specialisation.
+  - Our series is the case (A,B) = (2,1) (golden-ratio roots of x² = 1 − x), but with j = −½ and, at q = −1, m ∈ ½ + ℤ. That is outside the stated hypotheses. This repeats the finding of `docs/addendum-v214.md` §5, re-checked here against Theorems 1.4 and 3.4 on the page images. It was not re-derived.
+  - Also checked, with nothing found:
+    - Garoufalidis–Zagier, *Asymptotics of Nahm sums at roots of unity* (`1812.07690.pdf`): the text layer has no "Borel", "resurg", "radius" or "factorial".
+    - McSpirit–Rolen, arXiv:2505.00799v2, Theorem 1.5 (p. 6): Borel–Laplace sums only for cusp forms, Eichler integrals, Maass and Eisenstein period functions. No Nahm sums.
+    - Wheeler's thesis (PDF p. 145, printed p. 139, Ch. 3 intro): "The key point, which is currently in most cases conjectural, is that the Borel transform of series we are interested in has endless analytic continuation."
+  - So in print the q = 1 radius 1.95 and the q = −1 data used by the paper are results of this project (v230, v290, v291). They are not citable from the literature.
+
+  *(b2) For the q-Pochhammer remainder: yes, proved, in three forms. None is literally P238 (a) with |z| < 1 complex and the unshifted product.*
+  1. **Garoufalidis–Kashaev, arXiv:2008.12465v2.**
+     - Series (3), p. 2: φ̂_τ(z) = Σ_{n≥1}(2πi)^{2n−1} B_{2n}(1/2)/(2n)! ∂_z^{2n}Li₂(−e^z) τ^{2n−1}.
+     - **Theorem 1.1** (p. 4): for |Im z| < π and |ξ| < π − |Im z|, G(ξ,z) = (1/2πi) Σ_{n≥1} (−1)ⁿ/n² (1/(1+e^{ξ/n−z}) + 1/(1+e^{−ξ/n−z})). This holds "with radius of convergence π − |Im(z)|". G is meromorphic with simple poles at ξ = nξ_m(z), where ξ_m(z) = z + (2m+1)πi, with residues (−1)ⁿ/(2πin) ((10)).
+     - **Theorem 1.2** (p. 4), explicit and proved:
+       - (a) |G(ξ,z)| ≤ max{2, π²/(3 sin(|Im z| + δ))} on S_δ = {dist(ξ,[0,∞)) < δ}.
+       - (b) |(LG)(τ,z) − Σ_{n≤N}(…)τ^{2n−1}| ≤ L M^{2N}(2N)! Re(τ)|τ|^{2N}, with M = 2/δ and L = max{2, π²/(3 sin(|Im z| + δ))}.
+       - This is a factorial bound with explicit constants.
+     - **(24)** (p. 6): (L^{π/2}G)(τ,z) = log(−q^{1/2}e^z; q)_∞, "in agreement with the result of Marmi–Sauzin … Thm. 4.3 of [MS03]".
+     - This is the **half-shifted** product (−q^{1/2}e^z;q)_∞, with B_{2n}(1/2). Our P238 has (z;Q)_∞ with B_{2k} and the extra −½log(1−z). The kernel has the same shape as our ρ̂: a sum over n of 1/n² times two Möbius terms at e^{±ξ/n}. The change of variables between the two was not checked here.
+  2. **Fantini–Rella, arXiv:2506.08265v2** (Lett. Math. Phys. 116 (2026) 39; new local copy).
+     - (3.2)–(3.3), p. 11: f̃_{k,N}(y) = ½log(1 − ζ_N^k) + Li₂(ζ_N^k)/(2πiy) + ψ_k(y), with ψ_k(y) = Σ_{n≥1}(2πiy)^{2n−1} B_{2n}/(2n)! Li_{2−2n}(ζ_N^k). This is **exactly the Bernoulli series of P238**, for log(ζ_N^k; q)_∞.
+     - **Proposition 3.1** (p. 11, proof via Appendix A): ψ_k is Gevrey-1 and simple resurgent. B[ψ_k](ζ) = (1/2πi) Σ_{m≥1} (1/m²)(1/(1 − ζ_N^{−k}e^{−ζ/m}) + 1/(1 − ζ_N^{−k}e^{ζ/m})), "well-defined … for |ζ| < 2πk/N", with simple poles at 2πim(±k/N + ℓ) ((3.7)).
+     - Only for z = ζ_N^k, a root of unity on the unit circle.
+  3. **Aljanabi–Mondal, arXiv:2611.36965v1.**
+     - **Lemma 2.1** (p. 5), quoting [19, p. 178] (Wheeler's thesis) and [14, Thm. 1] (Katsurada, Acta Arith. 107 (2003)): the expansion of f_r(τ) = log*(e(r₂τ − r₁); e(τ))_∞ with ψ_r(τ) = Σ_k B_{k+2}(r₂)Li_{−k}(e(−r₁))(2πiτ)^{k+1}/(k+2)!.
+     - **Proposition 3.1** (p. 14): the Borel transform is (1/2πi) Σ_{n≠0} e(nr₂)/(n²(1 − e(r₁)e^{−ξ/n})), meromorphic, with poles in {2πin(k + r₁)}.
+     - The hypothesis is r ∈ (ℝ∖ℤ) × [0,1], so **z on the unit circle only**, as the triage of 14 Dec said.
+
+  *(b3) Fixed-x Gevrey bounds in Zhang.* C. Zhang, arXiv:0905.1343v2 (local; Ramanujan J. 46 (2018)):
+  - **Theorem 2.11** (p. 12) completes Ramanujan's Entry 6′, quoted on p. 2 as (3)–(4) with θ = Σ B_{2n}/(2n)! (log q)^{2n−1}(…), to an exact formula (47). The formula involves (x*; q*)_∞ and a function P.
+  - It proves the bound (48): |P(τ,ν) + Σ_{n≤N} B_{2n}A_n(2πiν)/(2n)! (2πiτ)^{2n−1}| ≤ C_ε K_N(ν)/(2π − ε)^{2N} |τ|^{2N+1}, for (τ,ν) ∈ S(ε, π−ε) × ℂ with |Re ν| < 1. Here K_N(ν) = ∫₀^∞ |sh(νt)| t^{2N+1} dt/(eᵗ − 1).
+  - So x = e^{2πiν} is fixed with |Re ν| < 1, which covers complex x off the unit circle, with an explicit factorial rate.
+  - Theorem 2.1 (p. 5) is the real case x = q^{1+ξ}, a Binet-type integral.
+  - The short note arXiv:1112.4979v1 (7 pp., new local copy, not read beyond the abstract) announces the same.
+  - This is the nearest printed statement to P238 (a) for complex z. It gives the remainder bound, not ρ̂ in closed form.
+
+  *Not obtained:*
+  - Katsurada, *Asymptotic expansions of certain q-series and a formula of Ramanujan for specific values of the Riemann zeta function*, Acta Arith. 107 (2003) 269–298, DOI 10.4064/aa107-3-5: not on arXiv (author search finds nothing relevant), and the DOI resolver returned 502.
+  - McIntosh, *Some asymptotic formulae for q-shifted factorials*, Ramanujan J. 3 (1999): not local, and not open as far as checked.
+  - Both are listed as wanted. The Fantini–Rella paper cites [1, 2] for earlier resurgence of q-Pochhammer symbols; those were not followed.
+
+  **(c) Does the Galois-conjugate saddle set the growth? Stated for 4₁, numerical and conjectural; not proved anywhere found. Nothing for Nahm sums.**
+  - **Garoufalidis–Zagier, arXiv:2111.06645v3, §3.4, pp. 20–21.**
+    - For 4₁ at σ₁, "Calculating many coefficients and using a standard numerical extrapolation method … we find that A(n) grows factorially like (n−1)! λ^{−n}(c₀ + c₁n^{−1} + …)", with λ = 2V(4₁) and c₀ = 3A(0)/2π "easily recognized". Hence (3.16).
+    - 2V(4₁) = V(σ₁) − V(σ₂), with σ₂ the Galois-conjugate connection. The coupled formulas for A₀^{(σ₁)}, A₀^{(σ₂)} have denominators ±2V. The formula (3.17) for σ₀ has denominators V(σ₀) − V(σ_{1,2}).
+    - The "uniform conjectural statement" (3.18) uses the matrix M_{4₁} = [[0,1,−1],[0,0,−3],[0,3,0]].
+    - Remark 1 calls it "still conjectural".
+    - Remark 6 derives from (3.18) the estimate A^{(σ)}(n) = O(n^{κ_σ−1} n! Δ(σ)^{−n}), with Δ(σ) = min_{M(σ,σ′)≠0}|V(σ) − V(σ′)|.
+    - So for 4₁ the radius 2·Vol is attributed to the conjugate connection, by numerics, as a conjecture. 5₂ and (−2,3,7) are further experiments (p. 21).
+  - **Garoufalidis–Gu–Mariño, arXiv:2012.00062v3.**
+    - Abstract (p. 1): they "conjecture that these perturbative series are resurgent", give proofs only for the q-difference equations (Theorems 1, 2), and illustrate the Stokes conjectures numerically for 4₁ and 5₂.
+    - Conjecture 3 (a) (p. 6) puts the Borel singularities of Φ_σ inside {(V(σ) − V(σ′))/(2πi) + 2πik + ℓ log x}.
+  - **Garoufalidis–Gu–Mariño–Wheeler, arXiv:2111.04763v2.**
+    - Abstract (p. 1): "illustrate our definitions, theorems, numerical calculations and conjectures with the two simplest hyperbolic knots".
+    - The Borel–Stokes identification for 4₁ is **Conjecture 5** (p. 14), with Fig. 2 showing the Stokes rays and cones; Conjectures 1 and 2 are on pp. 4–5.
+  - **Fantini–Wheeler** Theorems 1.1 and 1.4 (pp. 2, 7) prove summability for 4₁ and 5₂, with Stokes rays among the directions of the critical-value differences, conjugate saddle included. They do not prove that the conjugate difference is the *nearest singularity*, nor any growth rate.
+  - **For Nahm sums:** nothing found that states the conjugate-saddle mechanism for the coefficients. This holds for GZ's Nahm-sums paper, Wheeler's thesis (Galois conjugates appear there only as a numerical aid: text lines ≈ 8680, 9248, not read on images) and McSpirit–Rolen.
+  - **Conclusion:** the paper can cite GZ (3.16)–(3.18) and Remark 6 for the 4₁ analogue *as an observation and conjecture*, and Fantini–Wheeler Theorem 1.4 for the location of the Stokes rays (proved). Its own proof of the radius from y = −1/φ (v230) is not anticipated in print.
+  - *Second look (research session, 29 Dec 2026):* Garoufalidis–Kashaev Theorems 1.1, 1.2 (p. 4) re-read on the page image: radius π − |Im z|, bound (15) L·M^{2N}(2N)!·Re(τ)|τ|^{2N} with B_{2n}(1/2), i.e. the half-shifted product; Garoufalidis–Zagier p. 21, Remark 1: '(still conjectural) asymptotic formula (3.18)'. Both as stated above.
 
 ## Done
 

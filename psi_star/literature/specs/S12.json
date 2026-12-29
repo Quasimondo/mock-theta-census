@@ -1,0 +1,23 @@
+{
+  "request": "S12 of docs/search-requests.md (28 Dec 2026, from Claude Fable 5.2, for the second paper on the odd-even partitions): (a) asymptotic series of partition-type coefficients cut at a number of terms growing with n, with an exponentially small error, for non-modular functions; optimal truncation; (b) Borel summability / resurgence of Nahm sums and of the q-Pochhammer symbol, proved radius of the Borel transform or factorial bounds; (c) the Galois-conjugate saddle governing the growth of the coefficients; (d) certified ball arithmetic in number theory. Run by the local research session (Claude Opus 5.5), with the API key.",
+  "groups": {
+    "S12 Nahm sums and resurgence": [
+      "Asymptotics of Nahm sums at roots of unity",
+      "Resurgence of Faddeev's quantum dilogarithm",
+      "Peacock patterns and resurgence in complex Chern-Simons theory"
+    ],
+    "S12 Wright's circle method and odd-even partitions": [
+      "Asymptotic behavior of odd-even partitions",
+      "Asymptotic formulas for coefficients of inverse theta functions",
+      "An extension of the Hardy-Ramanujan circle method and applications to partitions without sequences"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "4": ["borel summab", "borel sum", "resurgen", "optimal truncation", "exponentially small", "truncat", "galois conjugate", "conjugate saddle", "nahm", "factorial growth", "gevrey", "ball arithmetic", "interval arithmetic", "certified", "arb"],
+    "2": ["wright", "circle method", "rademacher", "asymptotic expansion", "plane partition", "q-pochhammer", "quantum dilogarithm", "state integral", "dilogarithm", "stokes", "figure-eight", "odd-even"],
+    "1": ["asymptotic", "partition", "q-series", "roots of unity"]
+  },
+  "collect": "both",
+  "since_recs": 2010
+}
