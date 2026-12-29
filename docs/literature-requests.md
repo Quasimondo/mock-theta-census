@@ -1430,6 +1430,13 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
   7. **Hikami math-ph/0506073:** at order 5 only χ₀, χ₁: χ₀*(q) = 2 − χ₀(1/q), χ₁*(q) = q⁻¹χ₁(1/q) (p. 4); Proposition 1 (p. 5, false theta expansions) proved by Bailey pairs (checked to q⁴⁰; the definition (2.1) of ψ^{(a)}_{60} taken from the text layer); Theorem 2 and the Eichler reading attributed to Lawrence–Zagier; the link q → 1/q ↔ lower half-plane only observed (§8, p. 20).
   8. **Gordon–McIntosh** (Dev. Math. 23 (2012) 95–144, Springer chapter): paywalled, not obtained; the law of χ₀, χ₁ stays quoted through 2604.20034 (6a), (6b) and 2609.40276 (153), which agree (checked).
 
+### L26 (29 Dec 2026, 16:40 CET, Fable; for `papers/zfamily-3-other-side/`, Remark 9.2 (c)). Hikami, math-ph/0506073, (3.4) on the page image: the sign
+
+- **Why.** The answer to L25 item 7 gives (3.4) as χ₁*(q) = q⁻¹χ₁(1/q) = Σ(−1)ⁿ·q^{(3/2)n(n+1)}/(q^{n+1})_{n+1}. Term by term, χ₁(1/q) = **−**q·Σ(−1)ⁿ·q^{(3/2)n(n+1)}/(q^{n+1})_{n+1} (the product of n + 1 factors 1 − q^{−n−j} gives (−1)^{n+1}; v54 has χ₁(1/q) = −q·B(q), checked by Opus at three points). So either (3.4) is printed with χ₁* = −q⁻¹χ₁(1/q), or with the sum only, or the print has a sign slip. For χ₀ the same computation agrees with (3.3) as reported.
+- **Looked first.** `psi_star/literature/l25-s13-readings-2026-12-29.md` item 7; `docs/addendum-v54.md` §2; `docs/library.md` (the PDF is local).
+- **Question.** (3.4) on the image, p. 4: the exact left side(s) and the sign; and the statement of Proposition 1 for χ₁* (p. 5): is it the sum Σ(−1)ⁿq^{(3/2)n(n+1)}/(q^{n+1})_{n+1} that is expanded, or χ₁* as defined?
+- **What depends on it.** Only the wording of the citation. The paper states the two term-by-term formulas itself and cites Proposition 1 for the false theta expansions of the two sums; nothing is called a misprint, and nothing goes into `docs/errata.md` on this basis.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
