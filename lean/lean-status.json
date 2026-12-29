@@ -36030,6 +36030,24 @@
    ]
   },
   {
+   "id": "Corollary 161",
+   "v": 292,
+   "kind": "Corollary",
+   "label": "161",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al2_cor161",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL2T342.lean",
+     "line": 467,
+     "scope": "**Corollary 161** (v292). For `|Q| < 1`, `−U₀H(Q) + G(Q)H(Q) + G(Q)U₁ = (−Q; Q)_∞·[G(Q)·A(Q²) − Q·H(Q)·B(Q²)]`, where `U₀ = Q^{1/2}T₀`, `U₁ = Q^{1/2}T₁` (`n77_al2_U0`, `n77_al2_U1`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P417",
    "v": 292,
    "kind": "Lemma",
@@ -36062,6 +36080,24 @@
      "file": "lean/MockTheta/N77AL1Cas.lean",
      "line": 167,
      "scope": "**Lemma P418** (v292): `ℬ(Q) = Q^{3/8}·(Q; Q)_∞`, that is `Q^{1/2}H(Q)·S₀ + G(Q)·H(Q) + Q^{1/2}G(Q)·S₁ = (Q; Q)_∞`; in the form used in Lemma P417 (b), `Q^{1/2}H·𝒬₁(1) + G·H·Q^{3/8} + G·𝒬₁(1 + x) = Q^{3/8}(Q; Q)_∞`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 342",
+   "v": 292,
+   "kind": "Theorem",
+   "label": "342",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al2_theorem342",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL2T342.lean",
+     "line": 450,
+     "scope": "**Theorem 342** (v292; the identity (★) of v55). For `|q| < 1`, `Σ_{k≥0} q^{2k²+2k}/((q²; q²)_k(1 − q^{2k+1})) = ½·[H(q²)·A(q) + G(q²)·B(q)]`."
     }
    ]
   },

@@ -1282,6 +1282,10 @@ RogersRamanujan, never `MockTheta`.
 - `RootNear.lean`: a monic `p ∈ ℂ[X]` of degree `n ≥ 1` has a root `r` with
   `|c − r|ⁿ ≤ |p(c)|` for every `c` (`exists_isRoot_norm_sub_pow_le`), so `|p(c)| ≤ δⁿ` puts a
   root within `δ` of `c` (`exists_isRoot_norm_sub_le`): certified enclosures of algebraic numbers.
+- `DiscTsumHolo.lean`: a series of functions holomorphic on the unit disc, dominated on each closed
+  disc `‖q‖ ≤ ρ < 1` by a summable majorant, is holomorphic on the disc
+  (`differentiableOn_tsum_unitDisc`); `‖qⁿ/(q; q)_j‖ ≤ ρⁿ/(ρ; ρ)_∞`
+  (`norm_pow_div_qPochhammer_disc_le`); `(−q; q)_∞` is holomorphic and nonzero on the disc.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 

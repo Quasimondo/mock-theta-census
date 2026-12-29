@@ -557,6 +557,7 @@ public import QSeries.Modular.HalfWeightCuspVanish
 public import QSeries.Bloch.MaresChallenge
 public import QSeries.Bloch.MaresCycle
 public import QSeries.Analytic.RootNear
+public import QSeries.Analytic.DiscTsumHolo
 
 /-!
 # QSeries
