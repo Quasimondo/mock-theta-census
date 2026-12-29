@@ -27,7 +27,7 @@
   "citationsConfirmed": false,
   "license": "CC BY 4.0",
   "rightsConfirmed": false,
-  "comments": "30 pages, 1 table. Ancillary files: five programs (Python 3; two of them, part of the proofs of four lemmas, need python-flint; the others mpmath or the standard library) and their logs. Lean 4 formalisation: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.N77.n77_ag1_T243, MockTheta.N77.n77_ag1_C97, MockTheta.N76.n76_thm240_full, MockTheta.N71.n71_gp_P270, MockTheta.N48.n48_T227)",
+  "comments": "31 pages, 1 table. Ancillary files: five programs (Python 3; two of them, part of the proofs of four lemmas, need python-flint; the others mpmath or the standard library) and their logs. Lean 4 formalisation: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.N77.n77_ag1_T243, MockTheta.N77.n77_ag1_C97, MockTheta.N76.n76_thm240_full, MockTheta.N71.n71_gp_P270, MockTheta.N48.n48_T227)",
   "tags": [
     "odd-even partitions",
     "partition asymptotics",
