@@ -1,0 +1,31 @@
+--- Sections 4 to 6
+PASS  Lemma 4.1 (ii): ghat(-1/z) = -(-iz)^{3/2} S ghat(z), from the series   [4.0e-26]
+PASS  Lemma 4.1 (ii): ghat(z - 2) = diag ghat(z)   [1.03e-25]
+PASS  Lemma 4.3 (Mordell integral = period integral) at two (sigma, c)   [2.01e-20]
+PASS  Corollary 6.4: the Mordell pair L(alpha) as a period integral of gAB, two alpha   [5.78e-26]
+PASS  Theorem 5.1 above the axis: N from the q-series of phi_0, phi_1 equals P, three tau   [5.73e-26]
+      N(i) = (0.07827368345, -0.275534873646)
+PASS  Lemma 6.1 (ii): Thetahat - c S Thetahat(-1/tau) = 2 P, three tau (one in the third quadrant)   [9.61e-22]
+PASS  Theorem 5.1 and Corollary 6.2 below the axis: the kernel integrals (2.2) by quadrature equal P and (1/2)[Thetahat - c S Thetahat(-1/tau)], two tau   [1.58e-20]
+PASS  Corollary 6.3 (i): Phitilde - R satisfies the homogeneous law   [4.34e-26]
+--- Sections 8 to 10
+PASS  Lemma 8.1: gAB(z) = (-iz/2)^{-3/2} S J0 gAB(-4/z), from the series   [1.45e-26]
+PASS  Lemma 8.2 (i): c0 S Pi(-1/x) = J0 Pi(4x), two x   [3.73e-25]
+PASS  Lemma 8.2 (iii): Pi(4x) = E(4x) + Y(4x) and 2 kappa_0 J0 Y(4x) = c0 S ThetaAB(-1/x), three x   [7.64e-20]
+PASS  Lemma 8.2 (ii), (iii) and Theorem 10.2 below the axis: M(x) from the kernel integrals by quadrature equals 2 kappa_0 J0 Pi(4x) and (Theta_B, Theta_A)(4x) + c0 S ThetaAB(-1/x), three x   [7.64e-20]
+PASS  Lemma 8.2 (ii) above the axis: M from the q-series of psi, phi equals 2 kappa_0 J0 Pi(4x), two x   [2.76e-26]
+PASS  (9.1) with Theorem 9.1 (i): the law of chi_0, chi_1 from the q-series, N_chi = -3 kappa_0 J0 Pi(2u), two u   [5.18e-26]
+PASS  Theorem 9.1 (ii): -(3/2)(Theta_B, Theta_A)(2u) satisfies the continued law, two u   [1.8e-19]
+--- Sections 11 to 13
+PASS  Lemma 11.2 (i), (ii): the two rules of mu   [3.33e-26]
+PASS  Lemma 11.2 (v): mu(c) as a period integral with the characteristic c - 1/2   [2.42e-27]
+PASS  Theorem 12.1 (i): the state integral below the axis, four points   [2.89e-26]
+PASS  Theorem 12.1 (ii): the kernel integral below the axis (y = -q twice, y = -q^{1/2}, generic y)   [8.08e-27]
+PASS  Corollary 12.2 (ii): the kernel integral through two state integrals   [1.94e-26]
+PASS  Corollary 12.2 (iii): neighbouring state integrals   [1.03e-25]
+PASS  Remark 13.3: N(tau) by Theorem 12.1 (ii), with Mordell integrals at half-periods, equals the false theta form, two tau   [1.07e-25]
+22 checks, 22 passed
+
+real	3m41.612s
+user	3m41.111s
+sys	0m0.099s

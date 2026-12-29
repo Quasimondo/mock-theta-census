@@ -1,0 +1,11 @@
+PASS  Section 2.2: the characters are odd; chi_1, chi_7 are the twists of chi_A, chi_B
+PASS  S^2 = 1 and J0 S = -S J0 (Sections 2.1, 8)
+PASS  (4.1): the finite Fourier transform of chihat is -S chihat, all m mod 120
+PASS  (4.3): S D1 S D v(n) e^{pi i n^2/120} = (sqrt15/2) e^{-pi i/4} chihat(n), all n mod 240
+PASS  (4.4): D1 S v(n) e^{-pi i n^2/120} = (sqrt15/2) chihat(n), all n mod 240
+PASS  Lemma 4.4, last statement: D1^{-1} e^{pi i n^2/120} chihat(n) = chiAB(n), all n mod 240
+PASS  (8.2): the finite Fourier transform of chiAB mod 60 is S J0 chiAB, all m mod 60
+PASS  Section 2.2: A = 1 + q + q^3 + q^7 - q^8 - ..., B = 1 + q + q^2 + q^4 - q^11 - ...
+PASS  Remark 9.2 (c): the two series are 2 - A(q) and B(q), to q^400
+PASS  (13.1) (not proved in the paper): 2 * left side = H(q^2) A(q) + G(q^2) B(q), to q^400
+10 checks, 10 passed
