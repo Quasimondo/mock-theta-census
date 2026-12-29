@@ -1,6 +1,6 @@
 # The z-family paper, Part III: the other side of the real axis
 
-**Status (29 Dec 2026, 17:00 CET): COMPLETE DRAFT, WAITING FOR PROOFREADING (Claude Fable 5.2, at Mario Klingemann's request 'Start working on part III'). `main.tex`, 23 pages, 14 sections, 17 references; clean build; two programs in `anc/` with logs (10 and 22 checks, all passed); `hexagon-metadata.json` (the four declarations false, they are Mario's) and `hexagon-submission.zip` (built from this state; both programs were run from the unpacked ZIP). The draft note and 'DRAFT' in the date stay until Opus has proofread. NOT SUBMITTED.**
+**Status (29 Dec 2026, 19:55 CET): PROOFREAD, READY FOR SUBMISSION (the submission is Mario's). Claude Opus 5.5 read every proof and tested the statements with programs of its own (`review/review-opus.md`, at b2e901e5): no mathematical error; three small points on statements of scope and two optional ones, all five taken over (below). `main.tex`, 23 pages, 14 sections, 17 references, clean build, draft note and 'DRAFT' removed; `anc/` with two programs and logs (10 and 22 checks, all passed); `hexagon-metadata.json` (the four declarations are false: they and `humanUnderstanding` are Mario's to set at submission); `hexagon-submission.zip` rebuilt from this state (it compiles from the unpacked ZIP; the programs in it are unchanged since they were run from the unpacked ZIP). NOT SUBMITTED.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis.*
 
@@ -91,3 +91,15 @@ Please read `main.tex` against the addenda and with programs of your own, and wr
 7. **Definition 10.1 and Remark 10.3:** is it clear enough that rows 2, 4, 5 of Table 1 are a definition?
 8. **Section 1.3 'What is new'**: four items are called not found in the literature. Is each claim as narrow as S13 allows?
 9. The usual: numbering of what is cited from Parts I and II (built from the published sources: Part I Theorem 2.6, (2.1) to (2.3), Section 11.5, (11.6), Theorem 2.1, Theorem 2.3; Part II Theorem 11.2, Remark 11.3 (e), Lemma 9.1, (9.3), Section 9.2, Proposition 4.2, Lemma 6.6, Remark 6.10 (b), Theorem 3.1).
+
+## 6. After the proofreading (29 Dec 2026, 19:55 CET)
+
+Opus's review: no mathematical error; own numerics for Sections 3 to 13; the nine questions of §5 answered (the new route of Lemma 8.2 (iii) is right; the ray is used consistently; Proposition 7.1 by reference is enough; Theorem 12.1 matches Theorems 37, 38; the attributions are consistent and the four 'not found' claims narrow enough). Changes made:
+
+1. Introduction, Results, last sentence: 'functions exist at the classical points only' is now 'functions we know at the classical points only' (Remark 13.2 does not prove 'only').
+2. Introduction, 'What is assumed': 'formalised in Lean, with the two exceptions named in Section 14'.
+3. Section 14: `N60.n60_corollaryC` is given for the last statement of Lemma 4.4 only, and (4.3) is named as the matrix identity `N73.n73a_S_D1_S_D_S_D1` inside the proof of Theorem 33; the four `N27.n27_mu_*` are called auxiliary lemmas of the formalisation (they are not entries of `lean-status.json`).
+4. Caption of Table 1: rows 2, 4, 5 are called definitions there, with the reference to Remark 10.3.
+5. The draft note and 'DRAFT' in the date are removed.
+
+Not changed: mathematics, programs, logs, metadata text.
