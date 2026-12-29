@@ -592,7 +592,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - **(b) Existence is in print, uniqueness of type P7 is not.** *3d modularity* Theorem 6 (p. 91): a weight-½ mock form given by a Rademacher sum continues below the axis as the Eichler integral of its shadow (generalising Rhoades, Theorem 1.1 p. 3, order 3). Cheng–Ferrari–Sgroi Lemma 2.6 (p. 10) and *3d modularity* Lemma 5 (p. 85): only equal limits / asymptotic series at the rationals. Lawrence–Zagier: the Poincaré-sphere false theta functions as Eichler integrals of weight-3/2 theta functions (L25 item 6). For P7 the nearest citations are *3d modularity* Theorem 6 (existence) and Costin–Dunne–Saraeb Theorem 3.25 with Lemma 2.9 (uniqueness for the distinguished vectors); a general uniqueness statement for any S-law with a period-integral remainder was not found. *3d modularity* (7.17)–(7.18) p. 78 (order 5 on the other side) seen only in the text layer.
   - **(c) Not found.** Closest: Bringmann–Folsom–Rhoades Theorems 3.2 (p. 6), 4.2 (p. 8): g₃, g₂ at q⁻¹ as two-variable partial theta functions, without Mordell integrals; nothing with a Rogers–Ramanujan sum in a Jacobi variable times Mordell integrals.
   - **(d) No standard reference found** (a Ramis 1992 candidate is from memory, not seen); prove it in the paper.
-  - **Hexagon:** sweep run (mock theta, false theta, Eichler integral, quantum dilogarithm, state integral, other side); nothing beyond the project's own papers.
+  - **Hexagon:** sweep run (mock theta, false theta, Eichler integral, quantum dilogarithm, state integral, other side, Appell): 40 papers, 26 already mentioned in the repository, the other 14 off-topic.
 
 ## Done
 
