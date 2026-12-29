@@ -1555,6 +1555,10 @@ RogersRamanujan, never `MockTheta`.
   e^{−πin²τ/M}` (erfc series).
 - `EtaGamma0.lean`: `η(Mτ)` on `Γ₀(M)`: for `M ∣ c`, `η(M·γτ) = κ(cτ + d)^{1/2}η(Mτ)` with
   `κ²⁴ = 1` (`eta_mul_transform`, from `eta_transform` for `(a Mb; c/M d)`, `sl2Scale`).
+- `HalfWeightCuspVanish.lean`: if `D`, `K` are holomorphic on the unit disc, `κ ≠ 0` and
+  `D(e^{−2πix}) = κ·x^{−1/2}·e^{3πi/(8x)}·K(e^{πi/x})` for all `Im x < 0`, then `D = K = 0`
+  (`eq_zero_of_halfWeight_cusp`): `e^{12πiτ}K(e^{2πiτ})¹⁶` is a weight-8 form for `Γ₀(2)` with
+  too many zeros, by `eq_zero_of_gamma0Two`.
 
 ### Linear algebra (`QSeries/LinearAlgebra/`)
 

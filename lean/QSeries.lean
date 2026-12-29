@@ -553,6 +553,7 @@ public import QSeries.AppellLerch.ALSplitTwoZ
 public import QSeries.Analytic.ChiMaster
 public import QSeries.Indefinite.SiegelQuad
 public import QSeries.Analytic.ConeCasoratian
+public import QSeries.Modular.HalfWeightCuspVanish
 
 /-!
 # QSeries
