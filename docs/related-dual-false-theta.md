@@ -148,3 +148,11 @@ G. Adams, O. Costin, G. V. Dunne, S. Gukov, O. Öner, *Orientation reversal and 
 - **Checked:** (4.27)–(4.30) and (5.22) to 10⁻²⁷ (`psi_star/literature/check_acdgo.py`).
 - **Not checked:** the numerical duals for p ≥ 7 and for Σ(2, 3, 11) and beyond. Their remark that Zagier's p = 11 vector agrees with theirs and that Cheng–Duncan's optimal mock Jacobi forms reproduce p = 9, 13 is reported, not checked.
 - **Companion, c_eff (arXiv:2508.10112v3, read in full 6 Dec 2026).** The growth of the dual coefficients follows from the same decomposition: b_n ∼ −(B/2)n^{−1/2}e^{2π√(Δ̃n)}, with Δ̃ the most negative q̃-exponent left after the first nonzero terms; checked for −qω(q) and −⅔(χ₀ − 2) against exact coefficients to n = 4000 (`psi_star/literature/check_ceff.py`). Optimality in the sense of Cheng–Duncan is Δ̃ = 1/4p. This is the c_eff criterion asked for in question 3 above, in a form that can be applied: of two duals differing by a weakly holomorphic form, compare their Δ̃.
+
+## Corrections after the readings of 29 Dec 2026 (L25; research session)
+
+Full report: `psi_star/literature/l25-s13-readings-2026-12-29.md`.
+1. **Costin–Dunne–Saraeb:** the proof of Theorems 3.25, 3.28 is on p. 21, right after the statements, not in §4–§5 (which were never needed). The argument is G = −G from M² = 1 **and** from the factor ±i√(π/|t|) on the Stokes line ((−i)² = −1); the remainder is not used. Their (49) gives X⁽⁵⁾ = (−⅔(χ₀ − 2), −⅔Qχ₁), the constants of v53. Lemma 2.9 (p. 11) writes the Mordell vector as an Eichler-type period integral of a weight-3/2 theta vector; 'shadow' does not occur. Appendix C of 2604.20034 has ψ, f, φ combinations satisfying the χ-law only as series in √Q.
+2. **Jagadale:** the identity on p. 15 is Ẑ^{η³}(Σ̄(2,3,5), q) = χ₀(q) − 2 (η³-regularised; stated, not derived).
+3. **ACDGÖ (5.31):** quote −(2/3)qχ₁; the last expression printed there lacks the factor q.
+4. **Lawrence–Zagier** (now local): there is no function called B; the second false theta function is Θ̃₋ (A₋ in §5).
