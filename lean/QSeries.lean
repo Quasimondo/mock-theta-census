@@ -554,6 +554,9 @@ public import QSeries.Analytic.ChiMaster
 public import QSeries.Indefinite.SiegelQuad
 public import QSeries.Analytic.ConeCasoratian
 public import QSeries.Modular.HalfWeightCuspVanish
+public import QSeries.Bloch.MaresChallenge
+public import QSeries.Bloch.MaresCycle
+public import QSeries.Analytic.RootNear
 
 /-!
 # QSeries

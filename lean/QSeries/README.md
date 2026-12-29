@@ -1279,6 +1279,9 @@ RogersRamanujan, never `MockTheta`.
   `N(u) = N(Qu) + Qu·N(Q²u)` (`rrSq_shift`), `t·s(Q²u) + (1 − Qu)N(Q²u) = N(Qu) + t·s(Qu) +
   tu·s(u)` (`coneSum_shift`), and the Casoratian `N(u)N(Qu) + t[N(u)s(Qu) + uN(Qu)s(u)] =
   (Q; Q)_∞` for every `u` (`rrSq_coneSum_casoratian`; elementary, by Euler's series).
+- `RootNear.lean`: a monic `p ∈ ℂ[X]` of degree `n ≥ 1` has a root `r` with
+  `|c − r|ⁿ ≤ |p(c)|` for every `c` (`exists_isRoot_norm_sub_pow_le`), so `|p(c)| ≤ δⁿ` puts a
+  root within `δ` of `c` (`exists_isRoot_norm_sub_le`): certified enclosures of algebraic numbers.
 
 ### Modular transformations of theta functions (`QSeries/Modular/`)
 
@@ -2031,6 +2034,22 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
   series `oddTh = (θ(τ) − θ(4τ))/2` on `Γ₀(16M)` (`oddTh_scale_moebius`); Jacobi-symbol helpers.
 - `OddThetaProduct.lean`: `Π oddTh(aᵢτ) = Σ oddCount·q^D` for four factors (`hasSum_oddTh_four`)
   and the `√D` box for kernel evaluation (`oddCount_eq_sqrt`).
+
+### Bloch groups (`QSeries/Bloch/`)
+
+- `MaresChallenge.lean`: the definitions of `Challenge.lean` of B. Mares,
+  *degree-three-ramakrishnan* (github.com/maresb/degree-three-ramakrishnan, commit `d623bac`,
+  hexagon:2612.03158; this file is under the Apache License 2.0 of that repository): Mares'
+  dilogarithm `complexLi2` (the straight-path integral), Rogers `complexRogers`, Bloch–Wigner
+  `blochWigner`, the rational Bloch group `BlochGroup K` (cycles `BlochCycle K` modulo the
+  five-term relations), the regulator data `RegulatorData`; the statements of its four theorems
+  as `Prop`s `MaresTheorem1` (injectivity and transcendence of the regulator), `MaresCorollary2`,
+  `MaresBorel`, `MaresVolumeEq`, not proved here (to be used as explicit hypotheses).
+- `MaresCycle.lean`: `1 ∧ x = 0` in `ℂ ⊗_ℚ ℂ` only for rational `x` (`wedgeQ_one_eq_zero_iff`,
+  `oneWedgeNegTwo_injective`); one-point cycles `n[z]` with `z = gᵃ`, `1 − z = gᵇ`
+  (`single_mem_blochCycle`) and their Neumann–Yang element; given `MaresTheorem1`, a cycle with a
+  nonzero Bloch–Wigner volume at some embedding has transcendental regulator representatives
+  (`transcendental_of_bwPre_ne_zero`, `transcendental_rogers_single`: `−n·R(s(z))/(4π²)`).
 
 ## Licence
 

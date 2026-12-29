@@ -15424,9 +15424,11 @@
    "label": "41",
    "status": "partial",
    "parts": {
+    "given the census table and Mares 2026 Theorem 1": "proved",
     "given the census table, except irrationality": "proved",
     "given the census table, except irrationality and 1/240": "proved",
     "given the census table, the value 1/240": "proved",
+    "irrationality, given Mares 2026 Theorem 1": "proved",
     "the analytic part": "proved",
     "the hypotheses of Theorems 176 and 177": "proved",
     "the limits at q = 1 for the 19 forms": "proved"
@@ -15447,6 +15449,22 @@
      "file": "lean/MockTheta/N75DC42.lean",
      "line": 68,
      "scope": "**Corollary 41** of v176, the limits: for each of the 19 forms and all `d`, `e`, the functions `(−, +; (−q)_m, 1/(−q)_n)` tend to `2/3` at `q = 1`, and the functions `(−, +; (−q)_m, (−q)_n)` satisfy `f/ψ → 1/(1 + 2e^{−b v_c})` and `t·log|f| → k_c(v_c)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak8_cor41_irr",
+     "part": "irrationality, given Mares 2026 Theorem 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK8Cor41.lean",
+     "line": 151,
+     "scope": "**The three dilogarithm exponents of v176 Corollary 41 are transcendental, given Mares' Theorem 1** (so not rational multiples of `π²` after division by `4π²`, i.e. irrational): (a) the closed forms `κ₁ = (−log²y + Li₂(−y) + π²/12)/(4π²)` (`y³ + y² = 1`), `κ₂ = (−(3/2)log²y + Li₂(−y) + π²/12)/(4π²)` (`y⁴ + y³ = 1`), `κ₃ = (−3log²y + 2(π²/6 − Li₂(y)))/(4π²)` (`y³ + y = 1`), `y > 0`, are transcendental and irrational; (b) the exponents `k_c(v_c)/(4π²)` of Theorem 176 (any `v` with `cv = log(1 + e^{−v})`) and of Theorem 169 (`n74_b_kc c (n74_b_vc c)`) for `c = 2, 3`, and `max H_even/(4π²)` of `(2, 1, 2)` at every even order (Theorem 170), are transcendental."
+    },
+    {
+     "name": "MockTheta.N77.n77_ak8_cor41",
+     "part": "given the census table and Mares 2026 Theorem 1",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AK8Cor41.lean",
+     "line": 197,
+     "scope": "**v176 Corollary 41, with the census table, given Mares' Theorem 1.** `n77_uu_cor41` (the analytic part, the census counts, the statements for every census function of the families of Theorems 176, 177, 169, 168 and with two factors `1/(−q)`, the value `1/240`) together with `n77_ak8_cor41_irr`: the exponents `0.0024569`, `0.0017469` (at `q = 1`) and `0.0286958` (at `q = −1`) of the class \"neither\" are transcendental, hence not rational."
     },
     {
      "name": "MockTheta.N77.n77_hh_cor41",
