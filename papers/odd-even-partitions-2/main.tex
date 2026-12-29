@@ -37,7 +37,7 @@
 \title[Odd-even partitions, II]{The number of odd-even partitions, II: the two series cut at $\sqrt n/2$ terms, and the fourth roots of unity}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 28 December 2026 (in work: Sections 2--13 written, not proofread)}
+\date{DRAFT, 28 December 2026 (in work: Sections 2--15 written, not proofread)}
 \subjclass[2020]{Primary 11P82; Secondary 05A17, 33D15, 41A60, 40G10}
 
 \begin{document}
@@ -760,9 +760,174 @@ For $0<t\le t_0$, $0.4\le\sigma\le8$ and every $J\ge1$, with $\mathfrak M_J$ of 
 Lemma \ref{lem:cut} (a), (b) with $\omega=\arg\tau$, $\varkappa'=1/|\tau|$, in Proposition \ref{prop:tilted}, with Corollary \ref{cor:bj} (a); the constants $(1-\gamma/R)^{-1}\le7.6$ and $\gamma^{-1/2}\le7.1$ are bounded ($0.02\le\gamma\le0.334$).
 \end{proof}
 
+\section{The roots of unity of the orders $4$, $3$ and $6$}\label{sec:roots}
+
+Near a root of unity $\zeta$ other than $\pm1$ the base $q^2$ of the product is $\zeta^2Q$, and the function is a combination of sums
+\[
+G^\xi_c(\tau)=\sum_{m\ge0}\frac{c^m\,e^{-\tau m(m+1)/2}}{(\xi Q;\xi Q)_m}\qquad(\xi\ \text{a root of unity},\ |c|=1,\ \re\tau>0),
+\]
+of which $g_c=G^1_c$ is the case $\xi=1$. We write $\zeta_N=e^{2\pi i/N}$, and for $|\kappa|=1$ and $N'\ge1$
+\[
+\Phi_\kappa(u)=-\frac{u^2}2+\frac12\mathrm{Li}_2(\kappa\,e^{iu}),\qquad\Phi^{(N')}_\kappa(u)=-\frac{u^2}2+\frac{\mathrm{Li}_2(\kappa\,e^{iN'u})}{2N'^2}=\frac1{N'^2}\,\Phi_\kappa(N'u).
+\]
+
+\begin{lemma}\label{lem:xi}
+Let $\xi$ be a primitive $N'$-th root of unity, $|c|=1$, $\kappa=c^{N'}$, and $\re\tau>0$.
+
+\textup{(a)} $G^\xi_c(\tau)=\dfrac{e^{\tau/8}}{\sqrt{2\pi\tau}}\displaystyle\int_{\im\tilde u=t/2}\mathfrak i^\xi_c(\tilde u)\,d\tilde u$, $\ \mathfrak i^\xi_c(\tilde u)=\dfrac{e^{i\tilde u/2}\,e^{-\tilde u^2/(2\tau)}}{(c\,e^{i\tilde u};\xi Q)_\infty}$; and $G^{\bar\xi}_{\bar c}(\bar\tau)=\overline{G^\xi_c(\tau)}$.
+
+\textup{(b)} $(w;\xi Q)_\infty=\prod_{r=0}^{N'-1}(z_r;Q^{N'})_\infty$ with $z_r=w\,\xi^rQ^r$. For $\tau\in\mathcal S$ and $|w|\le e^{-t/2}$:
+\[
+\log\frac1{(w;\xi Q)_\infty}=\sum_{r=0}^{N'-1}\Bigl[\frac{\mathrm{Li}_2(z_r)}{2N'\tau}-\frac12\log(1-z_r)+R_1(z_r,N'\tau)\Bigr],\qquad|R_1(z_r,N'\tau)|\le C .
+\]
+\textup{(c)} For $\tau\in\mathcal S$ and $\tilde u$ on the line $\im\tilde u=t/2$, with $x=\re\tilde u$:
+\[
+|\mathfrak i^\xi_c(\tilde u)|\le C\,t^{-C}\exp\bigl(\re(\Phi^{(N')}_\kappa(x)/\tau)+\lambda|x|\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+(a) The proof of \cite[Lemma 2.1]{I} with the base $\xi Q$: $c^me^{-\tau m(m+1)/2}=e^{-\tau m^2/2}\varsigma^m$ with $\varsigma=c\,e^{-\tau/2}$, $e^{-\tau m^2/2}=(2\pi\tau)^{-1/2}\int e^{-u^2/(2\tau)+imu}du$; sum and integral may be exchanged because $|\varsigma e^{iu}|=e^{-t/2}<1$ and $|(\xi Q;\xi Q)_m|\ge(|Q|;|Q|)_\infty>0$; and $\sum_mx^m/(\xi Q;\xi Q)_m=1/(x;\xi Q)_\infty$ for $|x|<1$ (Euler). Then $\tilde u=u+i\tau/2$. The second statement: the coefficients of the series are conjugated.
+
+(b) For $n=N'j+r$: $(\xi Q)^n=\xi^rQ^r(Q^{N'})^j$. $Q^{N'}=e^{-2N'\tau}$ and $N'\tau\in\mathcal S$, so \cite[Lemma 3.1 (a), (b)]{I} gives the formula for each pair $(z_r,N'\tau)$, with $R_1(z,N'\tau)=\sum_mz^mr_1(2N'\tau m)/m$. The bound: the proof of \cite[Lemma 3.1 (c)]{I} uses $|r_1(y)|\le C\min(|y|,1)$ in the sector and $|z|\le e^{-t/2}$ only, and $|z_r|\le e^{-t/2}$.
+
+(c) Let $w=c\,e^{i\tilde u}=e^{-t/2}c\,e^{ix}$. By (b), $\mathfrak i^\xi_c=\exp((-\frac{\tilde u^2}2+\sum_r\frac{\mathrm{Li}_2(z_r)}{2N'})/\tau)\,e^{i\tilde u/2}\prod_r(1-z_r)^{-1/2}e^{\sum R_1}$, with $|1-z_r|^{-1/2}\le2t^{-1/2}$. The points $z_r$ and $c\,e^{ix}\xi^r$ differ by the factor $e^{-t/2-2r\tau}$, so $|\mathrm{Li}_2(z_r)-\mathrm{Li}_2(c\,e^{ix}\xi^r)|\le\sum_k\min(k|\frac t2+2r\tau|,2)/k^2\le C|\tau|(1+\log(1/|\tau|))$. Further $\sum_r\mathrm{Li}_2(c\,e^{ix}\xi^r)=\mathrm{Li}_2(\kappa e^{iN'x})/N'$, and $-\frac{\tilde u^2}2=-\frac{x^2}2-\frac{ixt}2+\frac{t^2}8$ with $|t/\tau|\le1$.
+\end{proof}
+
+\subsection{The order $4$}
+
+For $q=i\,e^{-\tau}$ the base is $q^2=-Q$; write $G_c=G^{-1}_c$.
+
+\begin{lemma}\label{lem:order4}
+\textup{(a)} For $\re\tau>0$:
+\[
+\Oc(i\,e^{-\tau})=\tfrac12\bigl[\zeta_8\,G_{\zeta_8}(\tau)+G_{\zeta_8^3}(\tau)-\zeta_8\,G_{-\zeta_8}(\tau)+G_{-\zeta_8^3}(\tau)\bigr],
+\]
+and $G_{\zeta_8^3}(\tau)=\overline{G_{-\zeta_8}(\bar\tau)}$, $G_{-\zeta_8^3}(\tau)=\overline{G_{\zeta_8}(\bar\tau)}$; $\ \Oc(-i\,e^{-\tau})=\overline{\Oc(i\,e^{-\bar\tau})}$.
+
+\textup{(b)} For $\tau\in\mathcal S$, $|\tau|\le\frac18$, and $|w|\le1$, $w\ne\pm1$:
+\begin{gather*}
+\log\frac1{(w;-Q)_\infty}=\frac{\mathrm{Li}_2(w^2)}{8\tau}-\frac12\log(1-w)+R^{(4)}(w,\tau),\\
+R^{(4)}(w,\tau)=R_1(w,2\tau)+R_1(-w,\tau)-R_1(-w,2\tau).
+\end{gather*}
+If $|1-w|\ge\delta_0$ and $|1+w|\ge\delta_0$, then for every $K\ge1$ and $|\tau|\le1/(8K)$, $R^{(4)}(w,\tau)=\sum_{k=1}^{K-1}\tau^{2k-1}\mathfrak r_k(w)+O(|\tau|^{2K-1})$ uniformly, with rational functions $\mathfrak r_k$ whose only poles are $\pm1$.
+
+\textup{(c)} Let $c=\pm\zeta_8$, $w_\pm=\pm e^{i\pi/6}$ and $\mathfrak c_\pm=(2/\sqrt3)^{1/2}e^{-i\pi/8}(1-w_\pm)^{-1/2}$ (principal root). For every $J\ge1$ there are numbers $b^\pm_j$ ($b^\pm_0=1$) and $t_0$, $C$ such that for $0<t\le t_0$:
+\begin{align*}
+&\text{for }0\le\sigma\le\lambda:&G_c(\tau)&=e^{iV/(8\tau)}\,\mathfrak c_\pm\Bigl(\sum_{j<J}b^\pm_j\tau^j+\varepsilon\Bigr),\quad|\varepsilon|\le C|\tau|^J;\\
+&\text{for }-\lambda\le\sigma\le0:&|G_c(\tau)|&\le C\,t^{-C}e^{0.00875/t}.
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+(a) $i^{m(m+1)/2}$ is $\zeta_8^{3m}$ for even $m$ and $\zeta_8^{m+1}$ for odd $m$ ($m=2k$: $i^{k(2k+1)}=(-1)^ki^k=\zeta_8^{6k}$; $m=2k+1$: $i^{(2k+1)(k+1)}=i^{k+1}=\zeta_8^{2k+2}$). So the coefficient is $\frac12(\zeta_8^{3m}+(-\zeta_8^3)^m)+\frac12\zeta_8(\zeta_8^m-(-\zeta_8)^m)$. The rest is Lemma \ref{lem:xi} (a), with $\bar\zeta_8^3=-\zeta_8$; $\NOE(n)$ is real.
+
+(b) $(-Q)^n$ is $Q^n$ for even and $-Q^n$ for odd $n$; so $(w;-Q)_\infty=(w;Q^2)_\infty(-wQ;Q^2)_\infty$ and $(-w;Q)_\infty=(-w;Q^2)_\infty(-wQ;Q^2)_\infty$, hence $1/(w;-Q)_\infty=(-w;Q^2)_\infty/((w;Q^2)_\infty(-w;Q)_\infty)$. Apply \cite[Lemma 3.1 (b)]{I} to the three pairs $(w,2\tau)$, $(-w,\tau)$, $(-w,2\tau)$. The main terms are $\frac{\mathrm{Li}_2(w)}{4\tau}+\frac{\mathrm{Li}_2(-w)}{2\tau}-\frac{\mathrm{Li}_2(-w)}{4\tau}=\frac{\mathrm{Li}_2(w^2)}{8\tau}$ (the duplication formula) and $-\frac12\log(1-w)-\frac12\log(1+w)+\frac12\log(1+w)$; the $\mathfrak r_k$ are combinations of $\mathrm{Li}_{2-2k}(\pm w)$.
+
+(c) Here $\kappa=c^2=i$ and $\Phi^{(2)}_i(u)=\frac14\Phi_i(2u)$; by \eqref{eq:freal} at $2u$: for real $u$, $\re\Phi^{(2)}_i(u)\le-\frac38(u+\frac\pi{12})^2$ with equality for $-\frac\pi4\le u\le\frac{3\pi}4$, $\im\Phi^{(2)}_i(u)\le\frac V8$, and $\Phi^{(2)}_i(-\frac\pi{12})=\frac{iV}8$, $(\Phi^{(2)}_i)'(-\frac\pi{12})=0$, $(\Phi^{(2)}_i)''(-\frac\pi{12})=-\frac{\sqrt3}2e^{i\pi/6}$.
+
+\emph{$\sigma\le0$.} By Lemma \ref{lem:xi} (c) and Lemma \ref{lem:small} at $2x$, with $s=-\sigma$: $t\,\re(\Phi^{(2)}_i(x)/\tau)=\frac14(\re\Phi_i(2x)-s\,\im\Phi_i(2x))/(1+s^2)\le0.035/4$; and for $|x|\ge8$, $\re\Phi^{(2)}_i-s\,\im\Phi^{(2)}_i\le-\frac38(x+\frac\pi{12})^2+\frac{\lambda V}8\le-\frac{x^2}8$.
+
+\emph{$\sigma\ge0$.} This is the proof of \cite[Proposition 7.1 (a)]{I} with (b) in the place of \cite[Lemma 3.1]{I}. On the line, $w=c\,e^{i\tilde u}$ and $\mathfrak i^{-1}_c=A(\tilde u,\tau)e^{\Phi^{(2)}_i(\tilde u)/\tau}$ with $A=e^{i\tilde u/2}(1-w)^{-1/2}e^{R^{(4)}(w,\tau)}$; the integrand is analytic where $|w|\le1$, $w\ne1$, and it has this form where also $w\ne-1$. Let $\tilde u_0=-\frac\pi{12}$ and $\delta=\frac14$; replace the part of the line over $|\re\tilde u-\tilde u_0|\le\delta$ by the two vertical segments down to the real axis and the interval $I=[\tilde u_0-\delta,\tilde u_0+\delta]$. There $|w|\le1$ and $\arg(\pm w)\in[\frac\pi6-\frac14,\frac\pi6+\frac14]$, so $|1-w|\ge\frac14$, $|1+w|\ge\frac14$, and by (b) $e^{\tau/8}A=\sum_{k<K}\mathfrak a_k(\tilde u)\tau^k+O(|\tau|^K)$ uniformly, for every $K$, with $\mathfrak a_k$ analytic near $\tilde u_0$. On $I$, as $\sigma\ge0$: $\re((\Phi^{(2)}_i(v)-\frac{iV}8)/\tau)\le-\frac38(v-\tilde u_0)^2/(16t)\le-\frac3{128}(v-\tilde u_0)^2/|\tau|$, and \cite[Lemma 6.1]{I} with $\beta=\frac{\sqrt3}2e^{i\pi/6}$ gives $\int_I=e^{iV/(8\tau)}(2\pi\tau/\beta)^{1/2}(\sum_{j<J}\tilde c_j\tau^j+O(|\tau|^J))$. On the two segments the integrand is at most $C|e^{iV/(8\tau)}|e^{-3\delta^2/(128t)}$, and on the rest of the line, by Lemma \ref{lem:xi} (c), at most $Ct^{-C}|e^{iV/(8\tau)}|\exp(-\frac38(x-\tilde u_0)^2/(16t)+\lambda|x|)$ with $|x-\tilde u_0|\ge\delta$. The constant: $w_0=c\,e^{i\tilde u_0}=w_\pm$, $\tilde c_0=e^{i\tilde u_0/2}(1-w_\pm)^{-1/2}$, and $(2\pi\tau)^{-1/2}(2\pi\tau/\beta)^{1/2}\tilde c_0=(2/\sqrt3)^{1/2}e^{-i\pi/12}e^{-i\pi/24}(1-w_\pm)^{-1/2}=\mathfrak c_\pm$; $b^\pm_j=\tilde c_j/\tilde c_0$.
+\end{proof}
+
+\begin{theorem}[the fourth roots of unity]\label{thm:fourth}
+Let
+\[
+d^+_0=i\,\bigl(3(2+\sqrt3)\bigr)^{-1/4}=0.5466795\,i,\qquad d^-_0=\bigl(3(2-\sqrt3)\bigr)^{-1/4}=1.0561037 .
+\]
+For every $J\ge1$ there are numbers $d^\pm_j$, $1\le j<J$, and $t_0$, $C$ such that for $\tau=t(1+i\sigma)$, $0<t\le t_0$:
+\begin{itemize}
+\item[(a)] for $0\le\sigma\le\lambda$: $\ \Oc(i\,e^{-\tau})=e^{iV/(8\tau)}\bigl(\sum_{j<J}d^+_j\tau^j+\varepsilon\bigr)+\mathfrak E$;
+\item[(b)] for $-\lambda\le\sigma\le0$: $\ \Oc(i\,e^{-\tau})=e^{-iV/(8\tau)}\bigl(\sum_{j<J}d^-_j\tau^j+\varepsilon\bigr)+\mathfrak E$;
+\end{itemize}
+with $|\varepsilon|\le C|\tau|^J$ and $|\mathfrak E|\le C\,t^{-C}e^{0.00875/t}$; and $\Oc(-i\,e^{-\tau})=\overline{\Oc(i\,e^{-\bar\tau})}$. In particular, as $t\to0+$,
+\[
+\Oc(i\,e^{-t})=d^+_0\,e^{iV/(8t)}+d^-_0\,e^{-iV/(8t)}+O(t):
+\]
+the function is bounded on the radius at $q=i$, and oscillates.
+\end{theorem}
+
+\begin{proof}
+By Lemma \ref{lem:order4} (a): $\Oc(i\,e^{-\tau})=\frac{\zeta_8}2(G_{\zeta_8}(\tau)-G_{-\zeta_8}(\tau))+\frac12\overline{(G_{-\zeta_8}(\bar\tau)+G_{\zeta_8}(\bar\tau))}$. (a) Lemma \ref{lem:order4} (c) for the first bracket; $\bar\tau$ has $-\lambda\le\sigma\le0$, so the second bracket is in $\mathfrak E$. So $d^+_j=\frac{\zeta_8}2(\mathfrak c_+b^+_j-\mathfrak c_-b^-_j)$. (b) Now $\bar\tau$ has $\sigma\ge0$, and $\overline{G_c(\bar\tau)}=e^{-iV/(8\tau)}\overline{\mathfrak c_\pm}(\sum\overline{b^\pm_j}\tau^j+O(|\tau|^J))$; the first bracket is in $\mathfrak E$. So $d^-_j=\frac12\overline{(\mathfrak c_+b^+_j+\mathfrak c_-b^-_j)}$. At $\sigma=0$ both hold.
+
+\emph{The constants.} With $s=\sin\frac\pi{12}$, $c=\cos\frac\pi{12}$: $1-e^{i\pi/6}=2s\,e^{-5\pi i/12}$, $1+e^{i\pi/6}=2c\,e^{i\pi/12}$, $2s\cdot2c=1$ and $(2s)^2=2-\sqrt3$. So $\mathfrak c_+=(2/\sqrt3)^{1/2}(2s)^{-1/2}e^{i\pi/12}$ and $\mathfrak c_-=(2/\sqrt3)^{1/2}(2s)^{1/2}e^{-i\pi/6}$. Then $d^+_0=\frac12(2/\sqrt3)^{1/2}[(2s)^{-1/2}e^{i\pi/3}-(2s)^{1/2}e^{i\pi/12}]$; the real part of the bracket is $(2s)^{-1/2}(\frac12-2sc)=0$ and its imaginary part $(2s)^{-1/2}(\frac{\sqrt3}2-2s^2)=(2s)^{-1/2}(\sqrt3-1)$, so $|d^+_0|^4=(\sqrt3-1)^4/(12(2-\sqrt3))=(2-\sqrt3)/3$. And $d^-_0=\frac12(2/\sqrt3)^{1/2}[(2s)^{-1/2}e^{-i\pi/12}+(2s)^{1/2}e^{i\pi/6}]$; the imaginary part of the bracket is $(2s)^{-1/2}(-s+s)=0$ and the real part $(2s)^{-1/2}(c+\sqrt3s)=(2s)^{-1/2}\sqrt2$, so $d^-_0=3^{-1/4}(2-\sqrt3)^{-1/4}$.
+\end{proof}
+
+\begin{remark}\label{rem:fourth}
+In (a) the first term is the larger one where $\frac{\sigma V}{8(1+\sigma^2)}>0.00875$, that is for $0.07<\sigma<14.4$. The characters with $c^2=\pm1$ do not occur in $i^{m(m+1)/2}$; for them the same analysis would give a saddle with the real value $\frac14\cdot\frac{\pi^2}{20}$, and their absence is what makes $\Oc$ bounded on the radius. The further coefficients $d^\pm_j$ come from a recipe like \cite[(7.1)]{I}; we do not need them. For the function $v_1(q)=\sum q^{m(m+1)/2}/(-q^2;q^2)_m$, where the fourth roots of unity lead, the asymptotics there are due to Folsom, Males, Rolen and Storzer \cite[Theorem 1.2]{FMRS}.
+\end{remark}
+
+\subsection{The orders $3$ and $6$}
+
+Here only bounds are needed.
+
+\begin{proposition}\label{prop:order36}
+There are $t_0,C$ such that for $0<t\le t_0$ and $|\sigma|\le\lambda$:
+\[
+|\Oc(\zeta\,e^{-\tau})|\le C\,t^{-C}e^{\pi^2/(180t)}\ \text{ for }\zeta=\zeta_3^{\pm1},\qquad|\Oc(\zeta\,e^{-\tau})|\le C\,t^{-C}e^{V/(36t)}\ \text{ for }\zeta=\zeta_6^{\pm1}.
+\]
+\end{proposition}
+
+\begin{proof}
+\emph{Order $6$.} $\zeta_6^{m(m+1)/2}=(-1)^{m(m+1)/2}\zeta_3^{m(m+1)}$. The first factor is $(1,-1,-1,1)$ with the period $4$, which is $\frac12(1+i)i^m+\frac12(1-i)(-i)^m$; the second is $(1,\zeta_3^2,1)$ with the period $3$, a combination of $\zeta_3^{km}$, $k=0,1,2$. With $q=\zeta_6e^{-\tau}$, $q^2=\zeta_3Q$: $\Oc(\zeta_6e^{-\tau})$ is a combination of the six functions $G^{\zeta_3}_c(\tau)$ with $c=\pm i\,\zeta_3^k$, for which $c^3=\mp i$. For $\kappa=i$ and $N'=3$, by Lemma \ref{lem:xi} (c) and \eqref{eq:freal} at $3x$: $t\,\re(\Phi^{(3)}_i(x)/\tau)=(\re\Phi^{(3)}_i+\sigma\im\Phi^{(3)}_i)/(1+\sigma^2)\le\frac{|\sigma|V}{18(1+\sigma^2)}\le\frac V{36}$, and for $|x|\ge8$ the numerator is at most $-\frac38(x+\frac\pi{18})^2+\frac{\lambda V}{18}\le-\frac{x^2}8$. So $|G^\xi_c(\tau)|\le Ct^{-C}e^{V/(36t)}$ for both $\xi=\zeta_3^{\pm1}$ and $c^3=i$; for $c^3=-i$ use $G^\xi_c(\tau)=\overline{G^{\bar\xi}_{\bar c}(\bar\tau)}$, where $\bar c^3=i$. And $\Oc(\bar\zeta_6e^{-\tau})=\overline{\Oc(\zeta_6e^{-\bar\tau})}$.
+
+\emph{Order $3$.} $\zeta_3^{m(m+1)/2}$ has the period $3$, so with $q=\zeta_3e^{-\tau}$, $q^2=\zeta_3^2Q$: $\Oc(\zeta_3e^{-\tau})$ is a combination of the $G^\xi_c(\tau)$ with $\xi=\zeta_3^2$ and $c^3=1$; here $\kappa=1$, $N'=3$, $\Phi^{(3)}_1(u)=\frac19\Phi_1(3u)$.
+
+For $1\le|\sigma|\le\lambda$: by Lemma \ref{lem:xi} (c) and \cite[Lemma 5.1 (d)]{I} at $3x$, with $s=-\sigma$: $t\,\re(\Phi^{(3)}_1(x)/\tau)\le0.483/9<0.0537$, and for $|x|\ge\frac{2\pi}3$ the numerator is at most $-x^2/4$. So $|G^\xi_c(\tau)|\le Ct^{-C}e^{0.0537/t}$, and $0.0537<\frac{\pi^2}{180}=0.0548$.
+
+For $|\sigma|\le1$ the line of Lemma \ref{lem:xi} (a) is moved to $\im\tilde u=L/3$, $L=\log\varphi$: for $t/2\le\im\tilde u\le L/3$, $w=c\,e^{i\tilde u}$ has $|w|\le e^{-t/2}$, the integrand is analytic and tends to $0$ at both ends, uniformly. On the new line $|w|=\varphi^{-1/3}$, so $|z_r|\le\varphi^{-1/3}<0.86$ for $z_r=w\xi^rQ^r$. The formula of Lemma \ref{lem:xi} (b) holds there, with $|R_1(z_r,3\tau)|\le C|\tau|$ by \cite[Lemma 3.1 (b)]{I}; $|1-z_r|\ge0.14$; and $|\mathrm{Li}_2(z_r)-\mathrm{Li}_2(w\xi^r)|\le C|\tau|$, as $|z_r-w\xi^r|\le|1-e^{-2r\tau}|$ and $\mathrm{Li}_2$ is Lipschitz on $|x|\le0.86$. With $\sum_r\mathrm{Li}_2(w\xi^r)=\frac13\mathrm{Li}_2(w^3)$: $|\mathfrak i^\xi_c(\tilde u)|\le C\,|e^{\Phi^{(3)}_1(\tilde u)/\tau}|$ on the line. For $\tilde u=v+\frac{iL}3$, by \cite[Lemma 5.1 (c)]{I} at $3v$ with $s=-\sigma$, $|s|\le1$: $\re\Phi^{(3)}_1-s\,\im\Phi^{(3)}_1\le\frac19A_0$ for all $v$, and $\le\frac19A_0-\frac{v^2}4$ for $|v|\ge1$; so $t\,\re(\Phi^{(3)}_1/\tau)\le\frac{\pi^2}{180}$, and $\le(\frac{\pi^2}{180}-\frac{v^2}4)/2$ for $|v|\ge1$. Hence $|G^\xi_c(\tau)|\le Ct^{-1/2}e^{\pi^2/(180t)}$. And $\Oc(\bar\zeta_3e^{-\tau})=\overline{\Oc(\zeta_3e^{-\bar\tau})}$.
+\end{proof}
+
+\begin{remark}
+At the order $3$ the bound is the true size for $\sigma=0$: the saddle of $\Phi^{(3)}_1$ at $\frac{iL}3$ has the value $\frac19\cdot\frac{\pi^2}{20}$, and $\Oc(\zeta_3e^{-t})$ grows like $e^{\pi^2/(180t)}$. At the order $6$ the characters with $c^3=\pm1$ are absent, as were $c^2=\pm1$ at the order $4$.
+\end{remark}
+
+\section{The rest of the circle}\label{sec:rest}
+
+From here on
+\[
+\Lambda=\sqrt{224},\qquad\text{so that}\quad(1+\Lambda^2)^{1/2}=15 .
+\]
+
+\begin{lemma}[the majorant near every fraction]\label{lem:majorant}
+Let $0<t\le\frac14$, $N=\lfloor t^{-1/2}\rfloor$, $\beta$ real, and let $h,k$ be coprime integers with $1\le k\le N$ and $|\beta/(2\pi)-h/k|\le1/(kN)$. Put $\beta_0=\beta-2\pi h/k$ and $y=2t-i\beta_0$. Then, with the function $S$ of \cite[Lemma 3.1 (a)]{I},
+\[
+S(t,\beta)\le\frac{\pi^2}{6\,k^2\,|y|}+C\,t^{-1/2}\log(1/t).
+\]
+\end{lemma}
+
+For $k=1$ this is \cite[Lemma 4.1 (b)]{I}, and since $|y|\ge2t$ it contains \cite[Lemma 4.1 (a)]{I}.
+
+\begin{proof}
+With $Q=e^{-2t+i\beta}$: as in \cite[Lemma 4.1]{I}, the terms of $S$ with $m>N/2$ contribute at most $4t^{-1/2}+\log(4/t)$, and the terms with $m\le N/2$ and $k\nmid m$ at most $N(1+\log N)$. If $m=kj\le N/2$: $Q^m=e^{-2tm+im\beta_0}e^{2\pi ijh}=e^{-kjy}$ and $|\im(kjy)|=m|\beta_0|\le\frac N2\cdot\frac{2\pi}{kN}\le\pi$. The function $\frac1{1-e^{-w}}-\frac1w$ is bounded on $\re w\ge0$, $|\im w|\le\pi$, so $1/|1-Q^m|\le1/(kj|y|)+C$, and these terms contribute at most $\sum_j[\frac1{k^2j^2|y|}+\frac C{kj}]\le\frac{\pi^2}{6k^2|y|}+C(1+\log N)$.
+\end{proof}
+
+\begin{proposition}[the rest of the circle]\label{prop:rest}
+There are $t_0,C$ such that for $0<t\le t_0$ and $q=e^{-t+i\theta}$, where $\theta$ has the distance at least $\Lambda t$ from $0$ and from $\pi$, and at least $\lambda t$ from $\pm\frac\pi2$ (modulo $2\pi$):
+\[
+|\Oc(q)|\le\exp\Bigl(\frac{\pi^2}{180\,t}+C\,t^{-1/2}\log(1/t)\Bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+For every $q$ on the circle $|\Oc(q)|\le2t^{-1/2}e^{S(t,2\theta)}$ (the proof of \cite[Lemma 4.1 (c)]{I}). Let $N=\lfloor t^{-1/2}\rfloor$ and, by Dirichlet's theorem, $h/k$ with $1\le k\le N$, $(h,k)=1$ and $|\theta/\pi-h/k|\le1/(kN)$. Lemma \ref{lem:majorant} applies with $\beta=2\theta$, $\beta_0=2(\theta-\pi h/k)$, $|y|=2(t^2+(\theta-\pi h/k)^2)^{1/2}$.
+
+$k=1$: $\pi h$ is $0$ or $\pi$ modulo $2\pi$, so $|y|\ge2t(1+\Lambda^2)^{1/2}=30t$ and $S\le\frac{\pi^2}{180t}+\cdots$.
+
+$k=2$: $\frac{\pi h}2$ is $\pm\frac\pi2$, $|y|\ge2t(1+\lambda^2)^{1/2}=8t$, and $S\le\frac{\pi^2}{192t}+\cdots$.
+
+$k=3$: $\zeta=e^{i\pi h/3}$ is a root of unity of the order $3$ or $6$. If $|\theta-\frac{\pi h}3|\ge\lambda t$: $S\le\frac{\pi^2}{432t}+\cdots$. Otherwise $q=\zeta e^{-\tau}$ with $|\sigma|\le\lambda$, and Proposition \ref{prop:order36} gives $|\Oc(q)|\le Ct^{-C}e^{\pi^2/(180t)}$ ($\frac V{36}<\frac{\pi^2}{180}$).
+
+$k\ge4$: $|y|\ge2t$, and $S\le\frac{\pi^2}{12k^2t}+\cdots\le\frac{\pi^2}{192t}+\cdots$.
+\end{proof}
+
+So on the circle of the radius $e^{-t}$ the function has, in the scale $e^{x/t}$: $x=\frac{\pi^2}{20}=0.493$ at $q=1$, $x=\frac V4=0.254$ at $q=-1$, $x=\frac V{16}=0.0634$ at $q=\pm i$, and at most $\frac{\pi^2}{180}=0.0548$ outside the four sectors. The majorant alone would give $\frac{\pi^2}{48}=0.206$ at $\pm i$ and $\frac{\pi^2}{108}=0.091$ at the orders $3$ and $6$; this is why these roots needed their own analysis.
+
 \begin{thebibliography}{KKSW}
 \bibitem{I} M. Klingemann, The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron, hexagon:2612.10594 (2026).
 \bibitem{AM} M. Aljanabi, K. Mondal, Quantum modularity and resurgence of the $q$-Pochhammer symbol, arXiv:2611.36965v1 (2026).
+\bibitem{FMRS} A. Folsom, J. Males, L. Rolen, M. Storzer, Oscillating asymptotics and conjectures of Andrews, Math. Ann. 395 (2026); arXiv:2305.16654v5.
 \bibitem{GK} S. Garoufalidis, R. Kashaev, Resurgence of Faddeev's quantum dilogarithm, arXiv:2008.12465v2 (2020).
 \end{thebibliography}
 
