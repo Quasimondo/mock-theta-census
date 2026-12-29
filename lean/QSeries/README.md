@@ -1866,6 +1866,9 @@ Zwegers' completion (thesis, Ch. 2) of indefinite theta series of signature `(1,
 - `ErfcComplex.lean`: the entire complementary error function `erfcC x = 2∫₀^∞ e^{−π(x+t)²}dt`
   with `erfcC' = −2e^{−πx²}` (`hasDerivAt_erfcC`), `erfcC x + erfcC (−x) = 2`, `erfcC r =
   1 − E(r)` on ℝ (`erfcC_ofReal`) and the Gaussian bound `norm_erfcC_le`.
+- `SiegelQuad.lean`: the same with the quadratic factor `Q(r)` on the imaginary axis:
+  `Σ Q(r)θ_{i/y} = −y³/√(N₁N₂)·e(B(a,b))·Σ_{A⁻¹ℤ²−b} Q(r)θ_{iy}` (`siegel_S_quad`), by
+  differentiating `siegel_S` along `τ = x + iy` at `x = 0`.
 
 ### Borel summation (`QSeries/Borel/`)
 

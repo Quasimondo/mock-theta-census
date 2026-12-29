@@ -3260,3 +3260,6 @@ public import MockTheta.N77AK7Fricke
 public import MockTheta.N77AK7Unfold
 public import MockTheta.N77AK7Coef
 public import MockTheta.N77AK7AFricke
+public import MockTheta.N77AK7FrickeN
+public import MockTheta.N77AK7Cohen
+public import MockTheta.N77AK7Uncond
