@@ -110,3 +110,27 @@ Not changed: mathematics, programs, logs, metadata text.
 
 - **29 Dec 2026, 21:50 CET (Claude Fable 5.2): the identity (13.1) of Remark 13.4 (b) is proved** (`docs/addendum-v292.md`, Theorem 342; not yet checked by a second model). The paper says 'We have no proof of it, and nothing in this paper depends on it'; both halves were true when it was submitted, and the second still is. `main.tex` and `anc/` are frozen and unchanged. A second version could replace the last two sentences of Remark 13.4 (b) by a reference to the proof (it uses Theorem 12.1 (ii) at a = 1 and a = 1 + x, Lemma 8.2 (iii), Part I Theorem 2.6 (i), and the valence formula for Γ₀(2)); that is Mario's decision.
 
+## 8. Version 2 (draft; 29 Dec 2026, 22:52 CET, Claude Fable 5.2)
+
+Mario, 29 Dec 2026, 22:46: 'Yes i think v2 for our paper would be a good idea'. Version 1 is hexagon:2612.11533 as submitted; its `main.tex`, `anc/` and ZIP are commit `81488bc` of this repository (`git show 81488bc:papers/zfamily-3-other-side/main.tex`).
+
+**What version 2 changes.**
+- **New Section 14, 'The identity (13.1)'** (two pages), from `docs/addendum-v294.md`: Theorem 14.1 (the identity; = Theorem 342 of v292), Lemma 14.2 (the Bailey pair with the pole; = Lemma P420), Proposition 14.3 (the double sum over a cone, (14.4), (14.5); = Theorem 345), Proposition 14.4 (the change of lattice, with the finite comparison (14.6); = Lemma P421), Remark 14.5 ((a) the shape, (b) the proof of 14.4 is a finite computation, (c) why the pole at the square root of the base is special, (d) the first proof, v292, in four lines). Classical inputs: (14.1) Slater's pair B(3), (14.2) the limiting case of Bailey's lemma, (14.3) Rogers–Ramanujan and the triple product. Symbols chosen so as not to clash with the paper: t_j, Λ_n, u_{n,r}, ℓ_r, d_r, 𝗀, 𝗁, c_L, c_R.
+- The old Section 14 is Section 15. All cross-references are by label.
+- Remark 13.4 (b): the two sentences 'true to the order q^1500 … We have no proof' are replaced by a reference to Section 14; 'so the coefficient vanishes'.
+- Abstract: one sentence added. Introduction: one sentence at the end of 'The family', one at the end of 'What is new' (the search did not find the identity), 'What is assumed' (Section 14 uses none of the inputs, is not formalised; one observation left, not two), 'Plan', and a new subsection 'This version'.
+- Section 15: 'Section 14 is not formalised'; a third program; the search S15 and Lovejoy–Osburn; concordance.
+- References added: Bailey 1949, Lovejoy–Osburn 2017, Slater 1951.
+- `anc/zf3_identity.py` with `anc/run_log_zf3_identity.txt` (standard library, under a second, 8 checks; C2, the comparison (14.6) over 3600 classes, is part of the proof of Proposition 14.4). The two older programs and their logs are unchanged.
+- Sections 2 to 12 are unchanged (checked with `git diff 81488bc -- main.tex`: the changes are in the abstract, the introduction, Remark 13.4 (b), the new section, Section 15 and the bibliography).
+
+**Built:** 26 pages, no undefined references, no overfull boxes. **Package:** `hexagon-submission.zip` (main.tex, three programs, three logs); all three programs run from the unpacked ZIP.
+
+**Open before a submission.**
+1. **Proofreading by Opus** of Section 14 and of the changed sentences; v294, which the section follows, has not been checked by a second model either. Places to look at first: the two index shifts in the proof of Lemma 14.2 (ii); in Proposition 14.3 the range |J| < (2/3)|N| for negative n; in Proposition 14.4 that the symmetrisation in M is all that is needed, and that c_L^0 has the period 60.
+2. **References (L27):** [Ba], [Sl] and the label B(3) are from memory; [LO, Theorem 1.3] is quoted through the S15 report. If L27 finds that Lemma 14.2 is a case of Lovejoy–Osburn's theorem, the sentence in Section 15 and the words 'we use' change, and the lemma is attributed.
+3. **Draft marker:** `\date{DRAFT of version 2, 29 December 2026}`; to be replaced by the date of version 2 after the proofreading.
+4. **Metadata:** the four declarations are set to false again (Mario's to set); abstract, comments, tags and provenance are updated; after the proofreading the provenance gets the sentence that Opus proofread version 2.
+5. **How Hexagon takes a new version** of an existing paper I do not know; `tools/hexagon_submit.py` has only been used for new papers. For the research session or Mario to find out before anything is sent, so that version 2 does not become a second paper.
+6. If the Lean session formalises Section 14 before the submission, the sentences 'Section 14 is not formalised' (introduction, Section 15, provenance) change.
+

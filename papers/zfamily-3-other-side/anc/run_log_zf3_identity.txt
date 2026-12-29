@@ -1,0 +1,10 @@
+PASS  A1 the pair (14.1), exact at q = 1/3, 2/5, -3/7, n <= 14
+PASS  A2 Lemma 14.2 (i), exact at the same q, 0 <= r <= n <= 14
+PASS  A3 Lemma 14.2 (ii), exact at the same q, n <= 14
+PASS  B1 (14.4) to q^400   first terms [1, 1, 0, 0, 0, -1, -1, 0, -2, -1, 0, -1]
+PASS  B2 (14.5) to q^400
+PASS  B3 Proposition 14.4 to q^400   A = [1, 1, 0, 1, 0, 0, 0, 1, -1], B = [1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, -1]
+PASS  C1 periods: c_L^0 has period 60 in M and in b; c_R period 20 in M, 60 in b
+PASS  C2 (14.6): c_L(M,b) + c_L(-M,b) = c_R(M,b) + c_R(-M,b) on a full period (3600 classes)   192 classes with a non-zero value
+      classes where terms of the left side cancel: 24
+8 checks, 8 passed; 0.3 s
