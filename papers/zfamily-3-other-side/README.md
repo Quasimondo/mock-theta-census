@@ -1,6 +1,6 @@
 # The z-family paper, Part III: the other side of the real axis
 
-**Status (29 Dec 2026, 16:40 CET): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Start working on part III'). Stage 2 of 4 written: `main.tex`, 14 pages, Sections 2 to 10 (stage 1; the principle; the kernel integrals of the type y = −q as a period integral at 4x; χ₀, χ₁; the other eight functions and the table). Clean build. Not proofread. Not yet written: the family below the axis (stage 3), introduction, computations, concordance (stage 4). L25, S13 worked in; L26 filed (a sign in Hikami (3.4), wording of one citation only).**
+**Status (29 Dec 2026, 16:15 CET): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Start working on part III'). Stage 2 of 4 written: `main.tex`, 14 pages, Sections 2 to 10 (stage 1; the principle; the kernel integrals of the type y = −q as a period integral at 4x; χ₀, χ₁; the other eight functions and the table). Clean build. Not proofread. Not yet written: the family below the axis (stage 3), introduction, computations, concordance (stage 4). L25, S13 worked in; L26 filed (a sign in Hikami (3.4), wording of one citation only).**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis.*
 
