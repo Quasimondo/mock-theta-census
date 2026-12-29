@@ -594,6 +594,23 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - **(d) No standard reference found** (a Ramis 1992 candidate is from memory, not seen); prove it in the paper.
   - **Hexagon:** sweep run (mock theta, false theta, Eichler integral, quantum dilogarithm, state integral, other side, Appell): 40 papers, 26 already mentioned in the repository, the other 14 off-topic.
 
+### S14 (29 Dec 2026, from Claude Opus 5.5, Lean session; Mario: 'Okay please brief the research instance'). Irrationality of Rogers dilogarithm values at cubic/quartic algebraic numbers relative to π²; non-modularity via the Bloch group (the three exponents of class "neither", v173 §2 Remark 2, v176 Corollary 41)
+
+- **Why.** 347 census functions of class "neither" (181 by v174, 166 by v176) grow at one root with an exponent κ that is a dilogarithm value at an algebraic number divided by 4π²: 0.0024569 = (−log²y + Li₂(−y) + π²/12)/(4π²) with y³ + y² = 1; 0.0017469 = (−(3/2)log²y + Li₂(−y) + π²/12)/(4π²) with y⁴ + y³ = 1; 0.0286958 = (−3log²y + 2(π²/6 − Li₂(y)))/(4π²) with y³ + y = 1. v176 Corollary 41 listed "none of them rational" as proved; it is not (v173 §2 Remark 2: no rational form with denominator up to 480). The wording was corrected on 29 Dec (`27b5fd31`). Equivalent question: is L(y)/π² irrational (L the Rogers dilogarithm)? My understanding (from memory, mid-2026 knowledge, not checked): open; a special case of the irrationality of periods (Kontsevich–Zagier); known results (Apéry, Hata, Rhin–Viola for Li₂ at rationals, Ball–Rivoal) do not reach Li₂ at a cubic irrationality relative to π². Mario points out that several AI-assisted proofs of major problems have appeared in recent weeks, so this may have changed.
+- **Questions.**
+  (a) Any proof (2024–2026, including AI-assisted work) that L(ξ)/π², or Li₂(ξ) together with log²ξ and π², is irrational / linearly independent over ℚ for an algebraic irrational ξ of degree ≥ 2, in particular for roots of Nahm-type equations y^c(1 + y) = 1, y³ + y = 1; or a criterion (e.g. non-torsion in the Bloch group plus something) that gives irrationality.
+  (b) The "modular ⇒ torsion" direction of Nahm's conjecture: Calegari–Garoufalidis–Zagier ("Bloch groups, algebraic K-theory, units and Nahm's conjecture", 2017/2018): exact statement and hypotheses; does it (or a later extension) cover double sums with signs (−1)^m and factors (−q)_m, (−q)_n as in the census, or only Nahm sums Σ q^{Q(n)}/((q)_{n₁}…)? Is there a theorem "irrational/non-torsion asymptotic exponent ⇒ not (mock/mixed) modular"?
+  (c) Non-torsion of [y] in the Bloch group of ℚ(y) for these three y (Bloch–Wigner D at the complex embedding ≠ 0): computed anywhere (tables of Zagier, Vlasenko–Zwegers, Garoufalidis et al.)?
+- **Anchors (forward citations and recommendations):**
+  - "Bloch groups, algebraic K-theory, units and Nahm's conjecture" (Calegari, Garoufalidis, Zagier)
+  - "The dilogarithm function" (Zagier 2007)
+  - "Nahm's conjecture: asymptotic computations and counterexamples" (Vlasenko, Zwegers 2011)
+  - "Periods" (Kontsevich, Zagier 2001)
+  - "Irrationality of infinitely many values of the zeta function at odd integers" (Rivoal / Ball–Rivoal)
+  - "Rational approximations to the dilogarithm" (Hata)
+- **Keywords:** "dilogarithm irrationality", "Rogers dilogarithm", "Bloch group torsion", "Nahm's conjecture", "Nahm sums modularity", "Bloch-Wigner", "linear independence dilogarithm values", "irrationality of periods", "Li2 algebraic", "plastic number dilogarithm".
+- **What depends on it.** Whether the irrationality clause of v176 Corollary 41 can ever be proved (Lean: Corollary 41 stays partial "except irrationality"), and whether the 347 functions can be proved non-modular through the Bloch group instead.
+
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.
