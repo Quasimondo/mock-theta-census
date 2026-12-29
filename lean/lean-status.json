@@ -36151,9 +36151,10 @@
    "v": 293,
    "kind": "Lemma",
    "label": "P419",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "c": "proved"
    },
    "decls": [
@@ -36172,12 +36173,23 @@
      "file": "lean/MockTheta/N77AL1P419.lean",
      "line": 99,
      "scope": "**Lemma P419 (c)** (v293): `M(c + 2x) = Q^{1/2}·M(c + x) + Q·u·M(c)`, `u = −e^{−2πic}`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al2_lemmaP419b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL2P419.lean",
+     "line": 72,
+     "scope": "**Lemma P419 (b)** (v293): for `Im x < 0` and every `c`, `M(c) = ∫_{L*} e^{−πixs²+2πcs}·(Q^{1/2}e^{2πxs}; Q)_∞/(1 + e^{2πs}) ds`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al2_lemmaP419",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL2P419.lean",
+     "line": 129,
+     "scope": "**Lemma P419** (v293), all parts: for `Im x < 0` and every `c`, with `u = −e^{−2πic}`, (a) `M(c) = N(u)·μ(c) + iQ^{3/8}e^{−πic}·s(u)`; (b) `M(c) = ∫_{L*} e^{−πixs²+2πcs}·(Q^{1/2}e^{2πxs}; Q)_∞/(1 + e^{2πs}) ds`; (c) `M(c + 2x) = Q^{1/2}·M(c + x) + Q·u·M(c)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -36196,6 +36208,31 @@
      "line": 111,
      "scope": "**Theorem 343** (v293): for `|Q| < 1`, `t² = Q` and every `u ∈ ℂ`, `N(u)·N(uQ) + t·[N(u)·s(uQ) + u·N(uQ)·s(u)] = (Q; Q)_∞`, with `N(u) = Σ Q^{j²}uʲ/(Q; Q)_j` and `s(u) = Σ_{j>m≥0} (−1)^{j+m}uᵐQ^{e(j,m)}/(Q; Q)_j`, `Q^{e(j,m)} = t^{2e(j,m)}`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 344",
+   "v": 293,
+   "kind": "Theorem",
+   "label": "344",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al2_theorem344_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL2T344.lean",
+     "line": 35,
+     "scope": "**Theorem 344 (i)** (v293): `C_{−1}(1) = P^{1/4}·L(−P)/(P²; P²)_∞`, `L` the left side of Theorem 342."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {
