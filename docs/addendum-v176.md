@@ -35,7 +35,7 @@ Notation of v173 and v174: f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{(am²+2bmn+cn²+
    - the 194 functions with (−, +; (−q)_m, (−q)_n) have the exponents of Theorem 176, which are the measured ones; the 166 of them with c = 2, 3 are of the class "neither";
    - the 194 functions with (−, +; (−q)_m, 1/(−q)_n) tend to 2/3;
    - so all 916 functions of sign-twist type are settled at q = 1: 300 with two factors 1/(−q) converge (Lemma P155), 228 grow with κ_term (v173, v174), 194 with the boundary exponent, and 194 tend to 2/3;
-   - each of the 361 functions of the class "neither" has a proved exponent at one root: 181 by v174 and 166 here, none of them rational, and 14 with 1/240 by Theorem 168.
+   - each of the 361 functions of the class "neither" has a proved exponent at one root: 181 by v174 and 166 here, none of them with a rational form of denominator up to 480 (that they are not rational multiples of π² is not proved; v173, §2, Remark 2), and 14 with 1/240 by Theorem 168.
 6. **Observation M52 (verified; §4).** (a) For four samples, I_n computed as an alternating sum (terms up to 2·10⁴) and L_n by quadrature agree to between 10⁻¹² and 10⁻²⁰, within the bound for T_n or the accuracy of the quadrature. (b) For all 194 functions of Theorem 176, f/ψ^{(c,e)} extrapolates to 1/(1 + 2y_c^b) within 2·10⁻⁴. (c) For all 194 functions of Theorem 177, |f(e^{−t}) − 2/3| ≤ 0.022 at t = 0.005 and the extrapolated value is within 9·10⁻⁴ of 2/3; (f − 2/3)/t is between −4.5 and 0.8 there.
 
 The rule at q = 1 for a sum of sign-twist type is now complete (Remark 1 of §5): each variable contributes its own factor or maximum.
