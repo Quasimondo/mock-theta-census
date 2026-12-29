@@ -619,7 +619,7 @@ DRAFTS = [
         'Lemma 14.1, Proposition 14.5': ['Lemma P260', 'Lemma P264', 'Corollary 80'],
         'Lemma 15.1, Proposition 15.2': ['Lemma P265', 'Theorem 230'],
         'Theorem 16.1, Corollary 16.3': ['Theorem 243', 'Corollary 97']}),
-    dict(key='paper-zfamily3', selfcontained=True, file='papers/zfamily-3-other-side/main.pdf', title='PAPER: The z-family, Part III: the other side of the real axis (submitted 29 Dec 2026, hexagon:2612.11533, in moderation)', stated={
+    dict(key='paper-zfamily3', selfcontained=True, url='https://hexagonmath.org/2612.11533v1', file='papers/zfamily-3-other-side/main.pdf', title='PAPER: The z-family, Part III: the other side of the real axis (published 29 Dec 2026, hexagon:2612.11533)', stated={
         'Proposition 3.1': ['Proposition X (v38)'], 'Lemma 4.1 and the remark after it': ['Lemma P1', 'Observation W (v38)'],
         'Lemma 4.2': ['Lemma P2'], 'Lemma 4.4, Corollary 6.4': ['Corollary C (v51)'], 'Theorem 5.1': ['Theorem 33'],
         'Lemma 6.1': ['Lemma P3'], 'Corollaries 6.2, 6.3': ['Corollary A (v51)', 'Corollary B (v51)'],
