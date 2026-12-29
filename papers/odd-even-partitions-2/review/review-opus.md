@@ -264,3 +264,15 @@ Suggested wording:
 **ZIP and README.** The README states that `anc/` is unchanged and that the ZIP was rebuilt. I did not repeat the byte comparison for this commit.
 
 **Verdict of the second reading:** no mathematical error in the new parts. There is one wording point (optimal truncation), and the citation [Joh] is confirmed.
+
+## Third reading (29 Dec 2026, against `c3ac8a11`)
+
+I read the diff from `0e031888` to `c3ac8a11`: four passages of main.tex, one new reference, the metadata and the README.
+
+- **Introduction, "optimal truncation": now accurate.** A cut at a multiple of 1/t leaves an exponentially small error; Boyd's terms are cited for the regime; the text says the cut is not at the smallest term.
+- **Related work: consistent.** Bringmann–Mahlburg is now cited directly for the partitions without sequences (a mock theta function times a modular product), with the fractions h/k, k ≤ √n, and the error O(log n). Bridges–Bringmann is cited for the exact formula. These are the research session's readings, and I did not reread the sources. The bibliographic entry, Amer. J. Math. 133 (2011), 1151–1178, matches what I know of the paper.
+- **Computer-assisted steps and the formalisation paragraph.** The Lean nuance is now stated: the formal statements carry the uniqueness of the zero instead of the winding number. This is the Lean session's statement. It is consistent with how the winding number is used in Lemma 8.1 (b) and Lemma 11.1 (b).
+- **Text after Lemma 9.1: one sentence is slightly off.** The sentence is "at q = −1 and σ near 8 it is even beyond ρϰ′, and there only the first entry of (c) is used, with a base J/(eρϰ′) below 1". At σ = 8 the second entry occurs too: γ(8) = 0.02, so 0.9γϰ′ = 0.0022/t < J = 0.126/t. The proof of Theorem 16.1 (3) does use it, through c_* ≥ 1.12. What is not used there is the "in particular" of (c), which needs J ≤ ρϰ′. Suggested: "… and there (c) is used directly, not its 'in particular': the first entry with the base J/(eρϰ′) ≤ 0.9701, the second with c_* ≥ 1.12." This is a minor point. The proof itself is right as written.
+- **Package.** main.tex and all nine `anc/` files in `hexagon-submission.zip` are byte-identical to the repository's. The metadata says 31 pages and four computer-assisted lemmas, and the README says 20 references. These agree with main.tex.
+
+**Verdict:** ready, apart from the one sentence after Lemma 9.1, which Fable can change or leave.
