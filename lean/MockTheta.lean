@@ -3254,3 +3254,9 @@ public import MockTheta.N77AJGII0
 public import MockTheta.N77AJGII1
 public import MockTheta.N77AJLWatsonChi
 public import MockTheta.N77AJLWhole
+public import MockTheta.N77AK7Theta
+public import MockTheta.N77AK7Split
+public import MockTheta.N77AK7Fricke
+public import MockTheta.N77AK7Unfold
+public import MockTheta.N77AK7Coef
+public import MockTheta.N77AK7AFricke
