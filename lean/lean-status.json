@@ -36012,6 +36012,24 @@
    ]
   },
   {
+   "id": "Lemma P417",
+   "v": 292,
+   "kind": "Lemma",
+   "label": "P417",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al1_lemmaP417",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL1Elim.lean",
+     "line": 278,
+     "scope": "**Lemma P417** (v292), the elimination between the two classical points: for `Im x < 0`,"
+    }
+   ]
+  },
+  {
    "id": "Lemma P418",
    "v": 292,
    "kind": "Lemma",
@@ -36026,6 +36044,43 @@
      "file": "lean/MockTheta/N77AL1Cas.lean",
      "line": 167,
      "scope": "**Lemma P418** (v292): `ℬ(Q) = Q^{3/8}·(Q; Q)_∞`, that is `Q^{1/2}H(Q)·S₀ + G(Q)·H(Q) + Q^{1/2}G(Q)·S₁ = (Q; Q)_∞`; in the form used in Lemma P417 (b), `Q^{1/2}H·𝒬₁(1) + G·H·Q^{3/8} + G·𝒬₁(1 + x) = Q^{3/8}(Q; Q)_∞`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 162",
+   "v": 293,
+   "kind": "Corollary",
+   "label": "162",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al1_cor162a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL1Elim.lean",
+     "line": 115,
+     "scope": "**Corollary 162 (a)** (v293), the state integral: for `Im x < 0`, every `a` and every line `b·(L* + iη)`, `−½ < η < ½`, `(Q^{1/2}/z)·N(Q/z)·I(a/b) − N(1/z)·I((a + x)/b) = −b·C″(a)·e^{−πia}·Q^{3/8}·(Q; Q)_∞`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al1_cor162b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL1Elim.lean",
+     "line": 148,
+     "scope": "**Corollary 162 (b)** (v293), the kernel integral: for `Im x < 0`, `c₀ ∈ ℂ` with the conditions of Theorem 38 of v56 (on the line `b·(L* + iη)`), every `a₁` and `a = a₁ + c₀`, `(Q^{1/2}/z₁)·N(Q/z₁)·J₀(a₁/b) − N(1/z₁)·J₀((a₁ + x)/b) = b·[r̂₀·𝒜 − C_{w̃}(a₁)·e^{−πia₁}·Q^{3/8}·(Q; Q)_∞]`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al1_cor162",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL1Elim.lean",
+     "line": 193,
+     "scope": "**Corollary 162** (v293), both parts: under the hypotheses of Theorem 38 of v56 at `c₀` (on the line `b·(L* + iη)`), the eliminations (a) for `I` (at every `a`) and (b) for `J₀` (at every `a₁`) hold; see `n77_al1_cor162a`, `n77_al1_cor162b`."
     }
    ]
   },
