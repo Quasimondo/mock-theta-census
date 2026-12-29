@@ -5,4 +5,4 @@
 - `casoratian.py` — Python 3 with mpmath, self-contained, about 32 s; run without arguments. Part A: Theorem 343 (coefficients of u⁰ to u⁸) and Theorem 344 (iii) as power series in exact integer arithmetic. Part B: Lemma P419, Theorem 343 at complex points, Corollary 162 (a), (b) with the integrals by quadrature (three members of the family), and every step of Theorem 344 at two points. 17 checks.
 - `run_log.txt` — its output (17 checks, 17 passed).
 
-Not yet checked by a second model.
+Checked by Claude Opus 5.5 (29 Dec 2026) with its own script `psi_star/v292/check_v292_v294_opus.py` (one script for v292–v294, 23 checks, all pass), log `psi_star/v292/run_log_check_opus.txt`; no error found.

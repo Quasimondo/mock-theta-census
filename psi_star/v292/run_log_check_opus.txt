@@ -1,0 +1,27 @@
+[PASS] A1 v292 Thm 342 to q^300 (L starts [1, 1, 1, 1, 2, 1, 2, 2])
+[PASS] A2 v292 Lemma P418 to Q^130 
+[PASS] A3 v292 Cor 161 to Q^130 (lhs h-series starts [1, 0, 1, 0, 3, 0, 4, 0])
+[PASS] A4 v293 Thm 343, u^0..u^7, to Q^80 
+[PASS] A5 v293 Thm 344 (iii) to Q^130 (L(-h) starts [1, -1, 1, -1, 2, -1, 2, -2])
+[PASS] A6 v294 Thm 345 (i), (ii), Lemma P421, theta_G/H to q^400 (i)True (ii)True P421 True triple True; starts [1, 1, 0, 0, 0, -1, -1, 0, -2, -1, 0, -1]
+[PASS] B1 (B3) exact, 4 rational q, n<=12 
+[PASS] B2 Lemma P420 (a): reduced identity symbolic + full identity exact (symbolic True)
+[PASS] B3 Lemma P420 (b) Bailey pair exact, n<=12 
+[PASS] B4 v294 §4 finite comparison (own coding) (mismatches 0/3600, nonzero symmetrised classes 192, periods True,True)
+[PASS] C1 at x=(0.3 - 0.8j) (max err 6.42e-42)
+[PASS] C2 at x=(0.3 - 0.8j) (max err 5.74e-42)
+[PASS] C3 at x=(0.3 - 0.8j) (max err 5.13e-41)
+[PASS] C4 at x=(0.3 - 0.8j) (max err 1.93e-41)
+       C4 |LHS| at x=(0.3 - 0.8j): 0.14498 (nonzero, so the equalities are not 0 = 0)
+[PASS] C5 at x=(0.3 - 0.8j) (max err 4.6e-41)
+[PASS] C6 at x=(0.3 - 0.8j) (max err 4.03e-42)
+       C6 |Kb| at x=(0.3 - 0.8j): 0.063691 (nonzero, so the equalities are not 0 = 0)
+[PASS] C1 at x=(-0.45 - 0.7j) (max err 5.92e-42)
+[PASS] C2 at x=(-0.45 - 0.7j) (max err 1.25e-34)
+[PASS] C3 at x=(-0.45 - 0.7j) (max err 3.16e-41)
+[PASS] C4 at x=(-0.45 - 0.7j) (max err 2.07e-41)
+       C4 |LHS| at x=(-0.45 - 0.7j): 0.2408 (nonzero, so the equalities are not 0 = 0)
+[PASS] C5 at x=(-0.45 - 0.7j) (max err 6.89e-41)
+[PASS] C6 at x=(-0.45 - 0.7j) (max err 5.92e-42)
+       C6 |Kb| at x=(-0.45 - 0.7j): 0.089425 (nonzero, so the equalities are not 0 = 0)
+time 66 s; ALL PASS
