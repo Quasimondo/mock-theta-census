@@ -213,3 +213,54 @@
 4. **Theorem 14.3, "In particular":** in (a) and (b) the other oscillating term is put into 𝔈, whose bound C·t^{−C}e^{0.00875/t} grows as t → 0. The formula on the radius needs both brackets expanded at σ = 0, which is what "At σ = 0 both hold" in the proof means. One more clause would make it explicit, for example: "at σ = 0 Lemma 14.2 (c) applies to both brackets, and the two terms appear with the error O(t)".
 5. **Proof of Proposition 5.1, the decay on the strip:** "Re(Φ/τ) ≤ (−(Re u)²/2 + C(1 + |Re u|))/((1 + Λ²)t)". The division by 1 + Λ² is right for the negative part only. The positive part should be divided by t. This is harmless; optional.
 6. **Draft markers:** the date line "DRAFT … (complete, not proofread)". Open point (3) of the README (the Lean wording of the certificates) and S12 are for the Lean session and the research session.
+
+## Second reading: the updated parts (29 Dec 2026, against `74960248`)
+
+I read the diff from `effaad19` to `74960248`.
+
+**The six items of the first reading are all done correctly:**
+
+- "Four lemmas" (abstract, introduction).
+- The radius √V/(4√n) is described as half that of [I], with the reason.
+- Remark 12.2 now has j ≥ 1, with 2jtσ < 2π. These points lie in D_ω.
+- Proof of Theorem 14.3: the statement on the radius is now derived from Lemma 14.2 (c) for both brackets at σ = 0.
+- Proof of Proposition 5.1: the decay is now t·Re(Φ/τ) ≤ −(Re u)²/(2(1+Λ²)) + C(1+|Re u|). This is right.
+- The draft note is removed.
+
+**Lemma 9.1 (c), new: correct.**
+
+- log Γ is convex, so the maximum is at an end.
+- Γ(j + ½) ≤ C₀j^je^{−j} for all j > 0. Stirling gives it at infinity, and the left side is bounded near 0.
+- At j₁ = 0.9γϰ′: (j₁/(eρϰ′))^{j₁} = exp(−j₁(1 + log(ρ/(0.9γ)))) = e^{−c_*γϰ′}, and c_* > 0.9 since ρ > γ.
+- For J ≤ ρϰ′: (J/(eρϰ′))^J ≤ e^{−J}.
+- "In particular" follows.
+- The three places in the proof of Theorem 16.1 that now cite (c) keep their numbers: c_* = 2.23 at q = 1, and c_* ≥ 1.1253 at q = −1 for γ ≤ 0.334. (Dropping the factor J^{1/2} is fine, since C₀ is a constant.)
+
+**Remark 3.2 and the related-work paragraphs.**
+
+These are statements about the literature, taken from the answer to S12. I did not reread the sources; by the project's rule the local research session's readings stand. The mathematical content is consistent with the paper:
+
+- "Gevrey order 1" holds, since |a_j| ≤ K·j!·1.95^{−j} and |b_j| ≤ K·j!·0.385^{−j}.
+- Theorem 8.2 is indeed a proved bound coming from the Galois-conjugate saddle.
+
+**Reference [Joh]: confirmed.** The README's open point (1) says this citation was written from memory. Its details are right: F. Johansson, "Arb: efficient arbitrary-precision midpoint-radius interval arithmetic", IEEE Trans. Comput. 66 (2017), no. 8, 1281–1292, DOI 10.1109/TC.2017.2690633, arXiv:1611.02831. (Checked against the HAL record of the University of Bordeaux and arXiv.)
+
+**One wording point: "the cut is an optimal truncation".**
+
+The introduction says: "… and the cut is an optimal truncation, in Boyd's terminology a superasymptotic approximation". The text after Lemma 9.1 says: "a cut there, or at a fixed fraction of it, is what is called an optimal truncation".
+
+In the usual sense, optimal truncation means cutting at the smallest term (j ≈ ρϰ′ for the bounds of Lemma 9.1). The cut J = ⌊√n/2⌋ = κ_J/t is a single number of terms for every direction of τ, and it is not at that point:
+
+- At q = 1, σ = 0, the smallest term of the bound is near j ≈ 1.95/t, and that of the actual coefficients near j ≈ 3.95/t (Remark 8.3). J = 0.126/t is about one fifteenth of the former.
+- At q = −1, σ = 8, the smallest term of the bound is near j ≈ R/|τ|. J is about 2.6 R/|τ|, beyond it. The proof needs only J|τ|/(eR) ≤ 0.9701 there.
+
+What the proof uses, and what Lemma 9.1 (c) proves, is that a cut proportional to 1/t gives exponentially small errors. That is the superasymptotic regime, not the optimal truncation itself.
+
+Suggested wording:
+
+- **Introduction:** "… the cut, at a number of terms proportional to 1/t, is of the kind that Boyd calls optimal truncation, though not at the smallest term itself [Boyd, Definitions 2, 3]".
+- **After Lemma 9.1:** "a cut there is what is called an optimal truncation, and the result a superasymptotic approximation [Boyd]; a cut at a fixed fraction of it, as below, still gives an exponentially small error, by part (c)". (If Boyd's Definition 2, as the research session read it on p. 10, explicitly allows a cut near the smallest term up to a factor, the present text is fine. I have not seen the page.)
+
+**ZIP and README.** The README states that `anc/` is unchanged and that the ZIP was rebuilt. I did not repeat the byte comparison for this commit.
+
+**Verdict of the second reading:** no mathematical error in the new parts. There is one wording point (optimal truncation), and the citation [Joh] is confirmed.
