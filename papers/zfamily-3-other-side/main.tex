@@ -49,7 +49,7 @@
 \title[A two-variable family containing the fifth-order mock theta functions, III]{A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 29 December 2026 (stage 1 of 4)}
+\date{DRAFT, 29 December 2026 (stage 1 of 4, with the literature of L25, S13)}
 \subjclass[2020]{Primary 11F37; Secondary 11F27, 33D15, 11F67, 39A13}
 \keywords{mock theta functions, false theta functions, state integrals, Faddeev's quantum dilogarithm, Eichler integrals, period integrals, Mordell integrals}
 
@@ -125,7 +125,7 @@ both are odd. For $|Q|<1$ let
 A(Q)&=\sum_{n\ge1}\chi_A(n)\,Q^{(n^2-1)/120}=1+Q+Q^3+Q^7-Q^8-\cdots,\\
 B(Q)&=\sum_{n\ge1}\chi_B(n)\,Q^{(n^2-49)/120}=1+Q+Q^2+Q^4-Q^{11}-\cdots .
 \end{align*}
-These are the false theta functions that occur for the Poincar\'e homology sphere; they are not modular. In the variable $r$ a twist occurs. Let $\chi_1,\chi_7$ be the odd functions with the period $120$ that on $1\le n\le59$ are
+These are the false theta functions of the Poincar\'e homology sphere: $\chi_A$ is the function $\chi_+$ and $A$ the series of Lawrence and Zagier \cite[(5), (11)]{LZ}, $\chi_B$ is their $\chi_-$, and $Q^{1/120}A(Q)$, $Q^{49/120}B(Q)$ are their Eichler integrals $\widetilde\Theta_+$, $\widetilde\Theta_-$ \cite[Section 4]{LZ}; in \cite[(43)]{CDS2} the two series are called $\Phi^{(5)}_1$, $\Phi^{(5)}_2$. They are not modular. In the variable $r$ a twist occurs. Let $\chi_1,\chi_7$ be the odd functions with the period $120$ that on $1\le n\le59$ are
 \[
 \chi_1=\begin{cases}+1&\text{on }1,59,\\-1&\text{on }11,19,29,31,41,49,\end{cases}\qquad\chi_7=\begin{cases}+1&\text{on }7,17,23,37,43,53,\\-1&\text{on }13,47,\end{cases}
 \]
@@ -133,7 +133,7 @@ and $0$ otherwise; so $\chi_1(n)=\chi_A(n)(-1)^{(n^2-1)/120}$ and $\chi_7(n)=\ch
 \[
 \widehat\Theta(\tau)=\sum_{n\ge1}\hat\chi(n)\,R^{n^2/120}=\begin{pmatrix}R^{1/120}\,A(-R)\\-R^{49/120}\,B(-R)\end{pmatrix},
 \]
-with $R^\alpha=e^{-\pi i\tau\alpha}$. The theta functions of the weight $\frac32$ that belong to them are, for $z\in\HH$,
+with $R^\alpha=e^{-\pi i\tau\alpha}$. The theta functions of the weight $\frac32$ that belong to them are, for $z\in\HH$ (the components of $g^{AB}$ are $\Theta_+(z/2)$ and $-\Theta_-(z/2)$ in the notation of \cite[Section 4]{LZ}),
 \[
 \hat g(z)=\sum_{n\ge1}n\,\hat\chi(n)\,e^{\pi in^2z/120},\qquad g^{AB}(z)=\sum_{n\ge1}n\,\chi^{AB}(n)\,e^{\pi in^2z/120}.
 \]
@@ -168,7 +168,7 @@ Above the axis this is a relation for $N$ (it holds, because $\widetilde\Phi$ is
 \end{proof}
 
 \begin{remark}\label{rem:CDS}
-This is the argument by which Costin, Dunne and Saraeb cross the unit circle for the pair $(\chi_0,\chi_1)$ and for the mock theta functions of the orders $3$, $7$ and $11$ \cite{CDS2}: a law with an involution as its matrix has homogeneous solutions inside the disc and none outside, because the automorphy factor changes its sign. What the family adds at this point is Lemma \ref{lem:Nhol}: the remainder of the law is a state integral, known to be holomorphic across the positive real axis, so the solution below the axis is given by the same integrals as the remainder above it.
+This is the argument of Costin, Dunne and Saraeb \cite[Theorem 3.25, with the proof that follows it]{CDS2}, who cross the unit circle in this way for the pair $(\chi_0,\chi_1)$ and for the distinguished vectors of the orders $7$ and $11$: a law whose matrix is an involution has homogeneous solutions inside the disc and none outside, because the product of the two factors in front changes from $+1$ to $-1$. For the order $3$ the uniqueness outside the disc was proved before by Costin, Dunne, Gruen and Gukov \cite[Theorem 4.116]{CDGG}. The pair $(\varphi_0,\varphi_1)$ is not treated in these papers. The argument needs nothing about the remainder of the law. What the family adds at this point is Lemma \ref{lem:Nhol}: the remainder is a state integral, holomorphic across the positive real axis, so the solution below the axis is given by the same two integrals as the remainder above it, and the law below the axis is the continuation of the law above it and not a second law.
 \end{remark}
 
 \section{Theta functions of the weight $\frac32$, and Mordell integrals as period integrals}\label{sec:period}
@@ -212,7 +212,7 @@ For $\im\sigma>0$ and $|c|<\frac12$:
 \]
 \end{lemma}
 
-That a Mordell integral is a period integral of a unary theta function of the weight $\frac32$ is the mechanism of Zwegers' thesis \cite{Zw}; we write the proof out for this kernel.
+That a Mordell integral is a period integral of a unary theta function of the weight $\frac32$ is a theorem of Zwegers: Lemma \ref{lem:mordell} is the case $a=0$, $b=c$ of \cite[Theorem 1.16 (2)]{Zw}, whose theta function $g_{\frac12,c+\frac12}$ is $2i\,\vartheta_c$. We include the short proof for this kernel.
 
 \begin{proof}
 Write $a=n+\frac12$.
@@ -306,7 +306,7 @@ $\frac12\widehat\Theta(-i/y)=\kappa_0\int_{i/y}^{i\infty}\hat g(z)(z-i/y)^{-1/2}
 Hence $\frac12\widehat\Theta(\tau)-c(\tau)\cS\cdot\frac12\widehat\Theta(-1/\tau)=\frac12\widehat\Theta(\tau)+\kappa_0e^{3\pi i/4}X=\mathcal P(\tau)$.
 \end{proof}
 
-This is the computation of Lawrence and Zagier for false theta functions \cite{LZ}, in the present normalisation.
+That $Q^{1/120}A(Q)$ and $Q^{49/120}B(Q)$ are Eichler integrals of theta functions of the weight $\frac32$, and therefore nearly modular of the weight $\frac12$, is due to Lawrence and Zagier \cite[Section 4]{LZ}. Lemma \ref{lem:LZ} is this statement in the lower half-plane for the twisted pair, with the defect of modularity as an explicit period integral.
 
 \begin{corollary}[below the axis]\label{cor:A}
 For $\im\tau<0$ the unique solution of the continued law $G(\tau)=c(\tau)\,\cS\,G(-1/\tau)+N(\tau)$ is
@@ -344,6 +344,14 @@ For $\re\alpha>0$,
 \eqref{eq:Lv} with the last statement of Lemma \ref{lem:finite}; $\frac\pi{3\alpha}\cdot\frac1{\sqrt{30}}\cdot\frac{\sqrt{15}}2=\frac\pi{6\sqrt2\,\alpha}$.
 \end{proof}
 
+\begin{remark}[what is known]\label{rem:known}
+(a) Corollary \ref{cor:B} is known: it is Zwegers' theorem \cite[Proposition 4.13, with Proposition 4.2]{Zw} for the fifth and the sixth component of his vector $F_{5,2}$, which are the components of $\widetilde\Phi$; the non-holomorphic part there is the function $\mathcal R$ here, in the same normalisation (compared numerically, Section \ref{sec:comp}). What is added is the form of the period function: by Theorem \ref{thm:period} it is the pair of kernel integrals of Faddeev's function.
+
+(b) For the Mordell integrals of the law of $\chi_0$, $\chi_1$, in a form with kernels $\sinh/\sinh$, a period integral over the theta pair of the characters $\chi_A$, $\chi_B$ is \cite[Lemma 2.9]{CDS2}. Corollary \ref{cor:C} is the statement of this type for the pair $L(\frac25,\alpha)$, $L(\frac15,\alpha)$ of \cite{I}; we have not derived one form from the other.
+
+(c) For $(\chi_0,\chi_1)$ the solution outside the disc is $-\frac32$ times the pair $A$, $B$ (up to the constant $2$ and a power of $Q$) by \cite[Theorem 3.28]{CDS2}. Corollary \ref{cor:A} is the statement for the pair $(\varphi_0,\varphi_1)$, with the factor $\frac12$ and the twist; we have not found it in the literature.
+\end{remark}
+
 \begin{remark}\label{rem:picture}
 \emph{The picture.} $N$ is one holomorphic function on the cut plane: the integral of the differential $\kappa_0\,\hat g(z)(z+\tau)^{-1/2}dz$ from $0$ to $i\infty$. Above the axis it is the obstruction to the modularity of the mock pair, and the correcting term $\mathcal R$ is the integral of the same differential from $-\bar\tau$. Below the axis the point $-\tau$ is in the upper half-plane, the integral from $-\tau$ converges, and it is the solution. So ``mock above, false below'' is: the non-holomorphic Eichler integral above, the holomorphic Eichler integral below, of one theta pair; and the function that joins them across the real axis is a state integral.
 
@@ -357,10 +365,11 @@ For $\re\alpha>0$,
 
 \begin{thebibliography}{99}
 \bibitem{CDS} O. Costin, G. V. Dunne, A. Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034 (2026).
+\bibitem{CDGG} O. Costin, G. V. Dunne, A. Gruen, S. Gukov, Going to the other side via the resurgent bridge, arXiv:2310.12317 (2023).
 \bibitem{CDS2} O. Costin, G. V. Dunne, A. Saraeb, Resurgent rigidity of mock theta functions: uniqueness and natural boundary crossing, arXiv:2609.40276 (2026).
 \bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
 \bibitem{II} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, II: the modular group, hexagon:2612.09360 (2026).
-\bibitem{LZ} R. Lawrence, D. Zagier, Modular forms and quantum invariants of $3$-manifolds, Asian J. Math. 3 (1999), 93--107.
+\bibitem{LZ} R. Lawrence, D. Zagier, Modular forms and quantum invariants of $3$-manifolds, Asian J. Math. 3 (1999), 93--108.
 \bibitem{Zw} S. Zwegers, Mock theta functions, Dissertation, Universiteit Utrecht, 2002; arXiv:0807.4834.
 \end{thebibliography}
 

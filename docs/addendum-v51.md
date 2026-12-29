@@ -78,7 +78,7 @@ For |c| < ½ let ϑ_c(z) = Σ_{n≥0} (−1)ⁿ·(n + ½)·cos(2πc(n + ½))·e^
 
   ∫_ℝ e^{πiσw²}·cosh(2πcw)/cosh(πw) dw = 2e^{−πi/4}·∫₀^{i∞} ϑ_c(z)·(z + σ)^{−1/2} dz.
 
-This is the mechanism of Zwegers' thesis for the Mordell integral (from memory; the thesis is not at hand, so the proof is written out).
+This is Zwegers' theorem for the Mordell integral: the case a = 0, b = c of Theorem 1.16 (2), p. 18 of his thesis (arXiv:0807.4834), where g_{1/2, c+1/2} = 2i·ϑ_c (read from the page image by the research session, 29 Dec 2026, request L25; the proof was written out here before the thesis was at hand).
 
 Proof. Write a = n + ½.
 
@@ -153,7 +153,7 @@ Proof. (i) Termwise, with z = −τ + is: ∫ e^{πin²z/120}(z + τ)^{−1/2}dz
 - ½Θ̂(−i/y) = κ·∫_{i/y}^{i∞} ĝ(z)·(z − i/y)^{−1/2} dz by (i). Put z = i/v, v from y to 0: ĝ(i/v) = −v^{3/2}·𝒮·ĝ(iv), (z − i/y)^{−1/2} = e^{−πi/4}(vy)^{1/2}(y − v)^{−1/2}, dz = −i·v^{−2}dv. So ½Θ̂(−i/y) = −i·κ·e^{−πi/4}·y^{1/2}·𝒮·X, and c(τ)·𝒮·½Θ̂(−1/τ) = κ·e^{−πi/4}·X = −κ·e^{3πi/4}·X.
 - Hence ½Θ̂(τ) − c(τ)𝒮·½Θ̂(−1/τ) = ½Θ̂(τ) + κe^{3πi/4}X = P(τ). ∎
 
-This is the computation of Lawrence and Zagier for false theta functions (from memory), in the present normalisation.
+That q^{1/120}A(q) and q^{49/120}B(q) are Eichler integrals of weight-3/2 theta functions, modular of weight ½ up to smooth functions at the rationals, is Lawrence–Zagier, Asian J. Math. 3 (1999), §4, pp. 101–104 (read from the page images by the research session, 29 Dec 2026, L25; their names are Θ̃₊, Θ̃₋, there is no function called B). The lemma is this statement in the lower half-plane for the twisted pair.
 
 **Corollary A (Observation F1 of v38; proved, given Theorem 33).** For Im τ < 0 the unique solution of the continued law G(τ) = c(τ)·𝒮·G(−1/τ) + N(τ) is
 
@@ -176,7 +176,7 @@ Remarks.
 
 - **The picture.** N is one holomorphic function on the cut plane, the integral of κ·ĝ(z)(z + τ)^{−1/2}dz from 0 to i∞. Above the axis it is the obstruction to modularity of the mock pair, and the correction term R is the integral of the same differential from −τ̄. Below the axis the point −τ is in the upper half-plane, the integral from −τ converges, and it is the solution. So v38's "mock above, false below" is: non-holomorphic Eichler integral above, holomorphic Eichler integral below, of one theta pair.
 - **The factor ½.** v38 had no explanation for the ½ in G = ½Θ̂. It is the constant κ: with the normalisation in which the period integral equals N, the Eichler integral from −τ is ½Θ̂ (Lemma P3 (i)). Equivalently, the period function of Θ̂ is 2P, because the two terms of Θ̂ − c𝒮Θ̂∘(−1/τ) contribute equally.
-- **The literature.** That the shadows of the fifth-order functions are unary theta series of weight 3/2 is Zwegers' theorem (thesis, 2002; from memory, not read). The other instance's notes report that (2 − χ₀, χ₁) are the theta coefficients of the index-30 form Q₃₀ of Dabholkar–Murthy–Zagier with the unsigned classes χ_A, χ_B. Here the pair is (φ₀, φ₁) in the variable r = e^{πiτ}, and the characters are χ_A, χ_B twisted by (−1)^{(n²−1)/120}, (−1)^{(n²−49)/120}, which is the shift τ → τ + 1 (Corollary C shows the untwisted pair behind the Mordell integrals). I did not compare normalisations with either source.
+- **The literature.** That the shadows of the fifth-order functions f₀, f₁, F₀, F₁, ψ₀, ψ₁, φ₀, φ₁ are unary theta series of weight 3/2 is Zwegers' theorem (thesis, Propositions 4.10 and 4.13 with Proposition 4.2; read from the page images 29 Dec 2026, L25). χ₀, χ₁ are not treated in the thesis (§4.5, p. 83). The other instance's notes report that (2 − χ₀, χ₁) are the theta coefficients of the index-30 form Q₃₀ of Dabholkar–Murthy–Zagier with the unsigned classes χ_A, χ_B. Here the pair is (φ₀, φ₁) in the variable r = e^{πiτ}, and the characters are χ_A, χ_B twisted by (−1)^{(n²−1)/120}, (−1)^{(n²−49)/120}, which is the shift τ → τ + 1 (Corollary C shows the untwisted pair behind the Mordell integrals). I did not compare normalisations with either source.
 - **Garvan's indefinite series.** The lead asked whether ½(Θ₁, −Θ₇) is the false theta function "attached to the b-part" of Garvan's Hecke–Rogers series. What is shown here is the statement in terms of shadows. The link to the b-part of the indefinite series was not examined.
 
 ---
