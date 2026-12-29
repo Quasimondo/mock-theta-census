@@ -37,20 +37,88 @@
 \title[Odd-even partitions, II]{The number of odd-even partitions, II: the two series cut at $\sqrt n/2$ terms, and the fourth roots of unity}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 28 December 2026 (in work: Sections 2--16 written, not proofread)}
+\date{DRAFT, 29 December 2026 (complete, not proofread)}
 \subjclass[2020]{Primary 11P82; Secondary 05A17, 33D15, 41A60, 40G10}
 
 \begin{document}
 
 \begin{abstract}
-DRAFT. Let $\NOE(n)$ be the number of partitions of $n$ whose parts alternate in parity, the smallest part being odd. In the first paper the two asymptotic series of $\NOE(n)$, at $q=1$ and at $q=-1$, were established to every fixed order. Here the two series are cut at $\lfloor\sqrt n/2\rfloor$ terms, and it is shown that what remains is the contribution of the fourth roots of unity, with an error of the order $n^{-5/4}e^{(\sqrt V/2)\sqrt n}$, $V=\mathrm{Cl}_2(\pi/3)$.
+Let $\NOE(n)$ be the number of partitions of $n$ whose parts alternate in parity, the smallest part being odd. In the first paper its main term and a term with the sign $(-1)^n$, governed by the volume $V=\mathrm{Cl}_2(\pi/3)$ of the regular ideal tetrahedron, were given asymptotic series $M(n)$, $W(n)$ in Bessel functions, valid to every fixed order. Here the series are cut after $J=\lfloor\sqrt n/2\rfloor$ terms, and we prove $\NOE(n)=M_J(n)+(-1)^nW_J(n)+F_4(n)+O(n^{-5/4}e^{(\sqrt V/2)\sqrt n})$, where $F_4(n)$, of the exact order $n^{-3/4}e^{(\sqrt V/2)\sqrt n}$, is the explicit contribution of the fourth roots of unity; the series $M(n)$ converges. The proof writes the remainder of the infinite product as a Laplace integral, bounds the coefficients by $K\,j!\,\rho^{-j}$ through a saddle at the Galois conjugate point and a parity property of the coefficients, and at $q=-1$ turns the Laplace integral into the direction of $\tau$, which brings in the dual product of Faddeev's quantum dilogarithm. Three lemmas are computer-assisted, with certified arithmetic; the results are formalised in Lean.
 \end{abstract}
 
 \maketitle
 
 \section{Introduction}\label{sec:intro}
 
-\emph{(To be written in the last stage. The statement to be proved is the one announced in \cite[Section 11]{I}.)}
+Let $\NOE(n)$ be the number of partitions of $n$ in which the parities of the parts alternate, the smallest part being odd (Andrews \cite{A}); its generating function is
+\[
+\Oc(q)=\sum_{m\ge0}\frac{q^{m(m+1)/2}}{(q^2;q^2)_m}=\sum_{n\ge0}\NOE(n)\,q^n .
+\]
+Jang \cite{J} proved $\NOE(n)\sim e^{\pi\sqrt{n/5}}/(2\sqrt5\,n^{3/4})$. In the first paper \cite{I} it was shown that behind this main term there is a term with the sign $(-1)^n$, of the size $e^{\sqrt{Vn}}$ with $V=\mathrm{Cl}_2(\pi/3)=1.01494$, the volume of the regular ideal tetrahedron; that both terms have asymptotic series
+\[
+M(n)\ \text{``$=$''}\ (2/\sqrt5)^{1/2}\sum_{j\ge0}a_j\,\Bt_j(A_0,n),\qquad W(n)\ \text{``$=$''}\ \re\Bigl[(1+i)\,(2/\sqrt3)^{1/2}\sum_{j\ge0}b_j\,\Bt_j(A_1,n)\Bigr]
+\]
+in Bessel functions, $\Bt_j(A,n)=(A/n)^{(j+1)/2}I_{j+1}(2\sqrt{An})$, $A_0=\frac{\pi^2}{20}$, $A_1=\frac{iV}2$, with coefficients $a_j\in\Q(\sqrt5)$ and $b_j\in\Q(\sqrt{-3})$ given by a recipe; and that these series describe $\NOE(n)$ to every fixed order, in a sense that needed an integral over a short arc at $q=1$ for the main term. What happens when the number of terms grows with $n$ was left open, and stated without proof \cite[Section 11]{I}. This paper proves that statement.
+
+\begin{thmA}[Theorem \ref{thm:main}]
+Let $M_J$ and $W_J$ be the two series cut after $J$ terms. With $J=J(n)=\lfloor\sqrt n/2\rfloor$, as $n\to\infty$,
+\[
+\NOE(n)=M_J(n)+(-1)^nW_J(n)+F_4(n)+O\bigl(n^{-5/4}e^{(\sqrt V/2)\sqrt n}\bigr),
+\]
+where
+\[
+F_4(n)=2\,\re\Bigl\{i^{-n}\bigl[i\,a_+\Bt_0(\tfrac{iV}8,n)+a_-\Bt_0(-\tfrac{iV}8,n)\bigr]\Bigr\},\qquad a_\pm=\bigl(3(2\pm\sqrt3)\bigr)^{-1/4},
+\]
+is the contribution of the fourth roots of unity.
+\end{thmA}
+
+\begin{thmB}[Corollary \ref{cor:consequences}]
+\textup{(a)} With $w=\sqrt{Vn}/2$ and $K_4=(2V)^{1/4}/(2\sqrt\pi)$,
+\[
+F_4(n)=K_4\,n^{-3/4}e^{w}\bigl[a_+\cos(w+\tfrac{5\pi}8-\tfrac{\pi n}2)+a_-\cos(w+\tfrac\pi8+\tfrac{\pi n}2)\bigr]+O(n^{-5/4}e^{w}).
+\]
+\textup{(b)} $\ \displaystyle\limsup_{n\to\infty}\bigl|\NOE(n)-M_{J(n)}(n)-(-1)^nW_{J(n)}(n)\bigr|\,n^{3/4}e^{-(\sqrt V/2)\sqrt n}=\frac{V^{1/4}}{\sqrt{2\pi}}=0.40042$.
+
+\textup{(c)} The series $M(n)$ converges, and Theorem A holds with $M(n)$ in the place of $M_{J(n)}(n)$.
+\end{thmB}
+
+So the two series account for $\NOE(n)$ up to a term of the exact order $n^{-3/4}e^{(\sqrt V/2)\sqrt n}$, the square root of the size of the parity term, and this term is known: it comes from $q=\pm i$, where $\Oc$ is bounded on the radius and oscillates, $\Oc(i\,e^{-t})=i\,a_+e^{iV/(8t)}+a_-e^{-iV/(8t)}+O(t)$ (Theorem \ref{thm:fourth}). Table \ref{tab:main} shows the three levels at numbers with $10$ and $22$ digits.
+
+\begin{table}[h]
+\begin{tabular}{rrrrr}
+$n$&$J$&$(\NOE-M_J-(-1)^nW_J)/s_n$&$F_4/s_n$&difference $\cdot\sqrt n$\\\hline
+$400$&$10$&$-0.03220$&$-0.01227$&$-0.399$\\
+$401$&$10$&$0.08826$&$0.22091$&$-2.66$\\
+$402$&$10$&$0.16496$&$0.00240$&$3.26$\\
+$403$&$10$&$-0.24180$&$-0.22900$&$-0.257$\\
+$1600$&$20$&$-0.23913$&$-0.22675$&$-0.495$\\
+$1601$&$20$&$-0.44182$&$-0.37393$&$-2.72$\\
+$1602$&$20$&$0.31181$&$0.23083$&$3.24$\\
+$1603$&$20$&$0.36370$&$0.37557$&$-0.475$
+\end{tabular}
+\smallskip
+\caption{Theorem A, with $s_n=n^{-3/4}e^{(\sqrt V/2)\sqrt n}$. The last column is the remainder of Theorem A divided by $n^{-5/4}e^{(\sqrt V/2)\sqrt n}$. At $n=1600$, $\NOE(n)$ has $22$ digits and $s_n=2.2\cdot10^{6}$.}\label{tab:main}
+\end{table}
+
+\subsection*{How the proof goes}
+The frame is the circle method on $|q|=e^{-t}$ with $t=\sqrt V/(4\sqrt n)$, as in \cite{I}. What is new is needed in three places.
+
+\emph{The remainder of a cut series.} In \cite{I} the expansions of $\Oc$ near $q=\pm1$ had remainders $O(|\tau|^J)$ with constants that were not followed in $J$. Here the remainder of the infinite product, a divergent series in Bernoulli numbers, is written as a Laplace integral (Section \ref{sec:borel}; this Borel--Laplace form is known, \cite{GK,AM}). Then the function near $q=1$ is itself a Laplace integral $\int_0^{\gamma}e^{-\varsigma/\tau}\varsigma^{-1/2}\mathfrak b(\varsigma)\,d\varsigma$ of an explicit analytic function $\mathfrak b$, up to exponentially small terms, in every direction of $\tau$ (Sections \ref{sec:graph}, \ref{sec:laplace1}), and the remainder after $J$ terms is controlled by the radius of convergence of $\mathfrak b$ (Lemma \ref{lem:cut}).
+
+\emph{The radius.} At the saddle of $q=1$ a direct estimate gives a radius too small to be of use, because a branch point is near. The coefficients of $\mathfrak b$ are, however, values at $y=\varphi$ of rational functions over $\Q$ that do not depend on the saddle (Section \ref{sec:universal}); at the Galois conjugate $y=-1/\varphi$ they belong to a second saddle, in another sheet, around which there is room (Section \ref{sec:conjugate}); and the $a_j$ are rational for even $j$ and rational multiples of $\sqrt5$ for odd $j$ (Section \ref{sec:parity}), so that the bound for the conjugates is a bound for the $a_j$: $|a_j|\le K\,j!\,1.95^{-j}$. The parity comes from a symmetry of the expansion on the side of the sum, the formal shadow of $q\mapsto1/q$.
+
+\emph{The direction of $\tau$.} Near $q=-1$ the function is large in the directions $0<\sigma<\infty$ of $\tau=t(1+i\sigma)$, with the maximum at $\sigma=1$, and has to be controlled up to $\sigma=8$. A Laplace integral over real $\varsigma$ gains $e^{-\gamma\re(1/\tau)}$ at its end, which is not enough there; the integral has to run in the direction of $\tau$. Turning the ray crosses poles of the Borel transform, whose contribution is a product in the dual variable $e^{-\pi\hat u/\tau}$, the other half of Faddeev's quantum dilogarithm (Section \ref{sec:dual}; known, \cite{GK}); and the path of integration in the $u$-plane has to be led around the region where that factor matters (Section \ref{sec:tilted}).
+
+The rest is as one expects: the expansion at $q=\pm i$ (Section \ref{sec:roots}), bounds at the roots of unity of the orders $3$ and $6$, where the majorant of \cite{I} is not small enough, and a majorant for the rest of the circle (Section \ref{sec:rest}). The number $\sqrt n/2$ of terms is explained in Remark \ref{rem:whyJ}.
+
+\subsection*{Computer-assisted steps}
+Three lemmas are proved with the help of a computer: Lemma \ref{lem:conjugate} (a) (a function has no zero on the boundary of a rectangle, and winding number $2$), Lemmas \ref{lem:Gi} (a) and \ref{lem:realaxis} (b) (the same at $q=-1$, and two real roots), and Lemma \ref{lem:geometry} (a finite list of inequalities for one explicit function on explicit sets). The values of the functions are computed in ball arithmetic, and the statements for all points follow by Lipschitz bounds that are proved in the text. The two programs and their output are in the ancillary files. Independently of these programs, the same lemmas are proved in the Lean formalisation of the project with certificates that are checked by the kernel (Section \ref{sec:comp}).
+
+\subsection*{Related work}
+Besides \cite{A,J}, the fixed-order expansions at $q=1$ are an instance of the theorem of Garoufalidis and Zagier on Nahm sums \cite[Theorem 6.1]{GZ}. Folsom, Males, Rolen and Storzer \cite{FMRS} proved oscillating asymptotics with the constant $V$ for the coefficients of $v_1(q)=\sum q^{m(m+1)/2}/(-q^2;q^2)_m$, where the fourth roots of unity lead, and Kalita, Kundu, Storzer and Wang \cite[Theorem B]{KKSW} proved the leading term for three more of Andrews's series. We do not know of a result in which the asymptotic series of such coefficients are cut at a number of terms growing with $n$, with the next contribution identified.
+
+\subsection*{Organisation}
+Sections \ref{sec:borel} to \ref{sec:cut1} treat $q=1$, Sections \ref{sec:minus1} to \ref{sec:tilted} treat $q=-1$, Sections \ref{sec:roots} and \ref{sec:rest} the other roots of unity and the rest of the circle, and Section \ref{sec:theorem} proves the theorem. Section \ref{sec:comp} describes the programs, the formalisation, and the relation to the notes in which the results were first written down.
 
 \section{Notation, and what is used from the first paper}\label{sec:setting}
 
@@ -66,7 +134,7 @@ and for $\im u\ge0$, $u\notin2\pi\Z$,
 \[
 \Phi(u)=-\frac{u^2}2+\frac12\,\mathrm{Li}_2(e^{iu}),\qquad\Phi'(u)=-u-\frac i2\log(1-e^{iu}),\qquad A(u)=\frac{e^{iu/2}}{(1-e^{iu})^{1/2}},
 \]
-with principal values ($\re(1-e^{iu})>0$ is not needed: $1-e^{iu}$ avoids the negative real axis for $\im u>0$). The point $u_0=i\log\varphi$ is the saddle of $\Phi$ on the imaginary axis: $\Phi(u_0)=A_0$, $\Phi'(u_0)=0$, $\Phi''(u_0)=-(1+\frac\varphi2)$ \cite[Lemma 5.1 (c)]{I}. Further $\Phi(-\bar u)=\overline{\Phi(u)}$ and $A(-\bar u)=\overline{A(u)}$.
+with principal values; on the real axis, $u\notin2\pi\Z$, they are the limits from $\im u>0$. The point $u_0=i\log\varphi$ is the saddle of $\Phi$ on the imaginary axis: $\Phi(u_0)=A_0$, $\Phi'(u_0)=0$, $\Phi''(u_0)=-(1+\frac\varphi2)$ \cite[Lemma 5.1 (c)]{I}. Further $\Phi(-\bar u)=\overline{\Phi(u)}$ and $A(-\bar u)=\overline{A(u)}$.
 
 The numbers $a_j\in\Q(\sqrt5)$ and $b_j\in\Q(\sqrt{-3})$ are those of \cite[(7.2)]{I}: $a_j=c_j(1/\varphi)$, $b_j=c_j(e^{i\pi/3})$, where $c_j(w_0)$ is the coefficient of $\tau^j$ in the formal Gaussian integral $\langle e^{S(X,\tau)}\rangle$ of \cite[(7.1)]{I}; $c_j$ is a rational function with rational coefficients of $y_0=y(w_0)$, with poles at most at $y_0=-2$. The Bessel terms are $\Bt_j(A,n)=(A/n)^{(j+1)/2}I_{j+1}(2\sqrt{An})=\frac1{2\pi i}\int_He^{A/\tau+n\tau}\tau^j\,d\tau$ \cite[Lemma 8.1]{I}, and
 \[
@@ -1012,11 +1080,41 @@ with $w^{1/2}=V^{1/4}n^{1/4}/\sqrt2$.
 
 So the statement $\NOE(n)=M(n)+(-1)^nW_J(n)+O(e^{c\sqrt n})$ holds for every $c>\sqrt V/2$ and for no $c<\sqrt V/2$. The series for $W$ itself, $\sum_jb_j\Bt_j(A_1,n)$, is not known to converge or diverge by what is proved here; the bound of Corollary \ref{cor:bj} (b) bounds its terms by a multiple of $(|A_1|/R)^j$ only, and $|A_1|/R=1.32>1$.
 
+\section{Computations, formalisation, concordance}\label{sec:comp}
+
+\subsection*{Computations}
+The ancillary files contain five programs in Python, which run without arguments, and their output.
+\begin{itemize}
+\item \texttt{oe2\_conjugate.py} (\texttt{python-flint}): part of the proof of Lemma \ref{lem:conjugate} (a). Ball arithmetic; $103\,004$ points on the boundary of $\tilde G$.
+\item \texttt{oe2\_geometry.py} (\texttt{python-flint}, \texttt{numpy}, \texttt{mpmath}): part of the proofs of Lemmas \ref{lem:Gi} (a), \ref{lem:realaxis} (b) and \ref{lem:geometry}. The values of $f$ are computed in ball arithmetic; the comparisons over the grids of Lemma \ref{lem:geometry} (c), (d) are made in floating point, with margins of $0.01$ and more.
+\item \texttt{oe2\_exponents.py} (standard library): the exponents in the proof of Theorem \ref{thm:main}, in floating point, and the conditions used on the way.
+\item \texttt{oe2\_numbers.py} (\texttt{mpmath}) with \texttt{oe\_recipe.py} (the program of \cite{I} for the $a_j$, $b_j$ in exact arithmetic): numerical tests of the statements, not part of any proof. Lemma \ref{lem:borel} (b) at a point; Lemma \ref{lem:graph} on a grid; Propositions \ref{prop:laplace1} and \ref{prop:cut1} (for $3\le\sigma\le14.9$ and $t=0.01$, $0.005$ the quotient $|g_1(\tau)|/e^{A_0\varkappa}$ lies between $0.943$ and $0.946$); Lemmas \ref{lem:sumside}, \ref{lem:duality} for $j\le4$ and Proposition \ref{prop:parity} for $j<20$; Lemma \ref{lem:small} on a grid (largest value $0.0263$); Corollaries \ref{cor:bj} (c) and \ref{cor:tilted}; Theorem \ref{thm:fourth}; Theorem \ref{thm:main} and Corollary \ref{cor:consequences} against exact values of $\NOE(n)$ at twelve $n$ between $400$ and $1603$ (Table \ref{tab:main}).
+\end{itemize}
+The programs and the history of the results are also in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{papers/odd-even-partitions-2}. There the same remainder is computed up to $n=6403$ ($J=40$), with values between $-1.41$ and $1.64$ in the unit of the last column of Table \ref{tab:main} at $n=6400,\dots,6403$.
+
+\subsection*{Formalisation}
+The results are formalised in Lean~4 with Mathlib in the folder \texttt{lean/} of the repository, in the form in which they were first stated there (the addenda named below), and with the status ``proved'' in the list \texttt{lean/lean-status.json}, which is generated from the axioms that each declaration uses. In the namespace \texttt{MockTheta}: Theorem \ref{thm:main} is \texttt{N77.n77\_ag1\_T243} and Corollary \ref{cor:consequences} is \texttt{N77.n77\_ag1\_C97}. Lemmas \ref{lem:borel}, \ref{lem:E} are \texttt{V210.lemmaP238}, \texttt{V210.lemmaP239}; Lemma \ref{lem:graph} is \texttt{N52.n52\_ift\_P303\_whole}; Proposition \ref{prop:laplace1} is \texttt{N76.n76\_lemP304}; Lemma \ref{lem:universal} is \texttt{N77.n77\_lemP298}; the parity (Proposition \ref{prop:parity}) is \texttt{V213.corollary76\_fields}, with \texttt{V213.P252.lemmaP252\_half} and \texttt{V213.lemmaP254}; Lemma \ref{lem:conjugate} is \texttt{N76.n76\_lemP299} and Theorem \ref{thm:radius} is \texttt{N76.n76\_thm240\_full}; Proposition \ref{prop:cut1} is \texttt{N76.n76\_lemP305}. Lemma \ref{lem:small} is \texttt{N48.n48\_eP266}, Lemma \ref{lem:wider} and Corollary \ref{cor:small} are \texttt{N75.n75\_i\_P267}; Lemmas \ref{lem:Gi}, \ref{lem:realaxis} are \texttt{N71.n71\_b\_P248\_a} to \texttt{\_c}, \texttt{N71.n71\_b\_P269\_a} and \texttt{N77.n77\_qq\_P249}; Proposition \ref{prop:laplacei} and Corollary \ref{cor:bj} are \texttt{N71.n71\_h\_P250}; Lemma \ref{lem:dual} is \texttt{N52.n52\_rot\_P268\_whole}; Lemma \ref{lem:geometry} is \texttt{N71.n71\_z\_P269}; Proposition \ref{prop:tilted} is \texttt{N71.n71\_gp\_P270} and Corollary \ref{cor:tilted} is \texttt{N71.n71\_z\_P271b}. Theorem \ref{thm:fourth} is \texttt{N48.n48\_T227} with \texttt{N71.n71\_d\_T230b}; Proposition \ref{prop:order36} is \texttt{N48.n48\_C80}; Lemma \ref{lem:majorant} is \texttt{N44.n44\_P265} and Proposition \ref{prop:rest} is \texttt{N71.n71\_d\_T230a}.
+
+Two remarks. First, the formal proofs of the computer-assisted lemmas do not use the programs of this paper: their numerical parts are certificates that the kernel of Lean checks (the declarations depend on the three standard axioms only). Second, the formal proofs follow the addenda, not this paper: where the route of the paper differs (see the concordance), the formal statement is that of the addendum; the statement of Theorem \ref{thm:main} is the same in both.
+
+\subsection*{Concordance}
+The results were first written down in the addenda v210 to v218, v230 and v232 of the repository. Lemmas \ref{lem:borel}, \ref{lem:E} are Lemmas P238, P239 of v210. Lemma \ref{lem:graph} and Proposition \ref{prop:laplace1} are Lemmas P303, P304 of v232 (which replaced a computer-assisted lemma of v210). Lemma \ref{lem:universal} is Lemma P298 (a) of v230; Lemmas \ref{lem:sumside}, \ref{lem:duality} and Proposition \ref{prop:parity} are Lemmas P252, P254 and Corollary 76 of v213; Lemma \ref{lem:conjugate} and Theorem \ref{thm:radius} are Lemma P299 and Theorem 240 of v230; Proposition \ref{prop:cut1} is Lemma P305 of v232 with Lemma P243 of v210. Lemma \ref{lem:small}, Lemma \ref{lem:wider} and Corollary \ref{cor:small} are Lemmas P266, P267 of v217. Lemmas \ref{lem:Gi}, \ref{lem:realaxis}, Proposition \ref{prop:laplacei} and Corollary \ref{cor:bj} are Lemmas P248, P249, P250 of v212 (with Lemmas P244 to P247 of v211) and Lemmas P269 (a), P271 (a) of v218. Lemma \ref{lem:dual}, Lemmas \ref{lem:geometry}, \ref{lem:facts}, Proposition \ref{prop:tilted} and Corollary \ref{cor:tilted} are Lemmas P268, P269, P270, P271 of v218. Lemma \ref{lem:order4} and Theorem \ref{thm:fourth} are Lemmas P256 to P259 and Theorem 227 of v215 with Theorem 230 (b) of v217; Lemma \ref{lem:xi} and Proposition \ref{prop:order36} are from Lemmas P260 to P264 and Corollary 80 of v216. Lemma \ref{lem:majorant} and Proposition \ref{prop:rest} are Lemma P265 and Theorem 230 (a) of v217. Theorem \ref{thm:main} and Corollary \ref{cor:consequences} are Theorem 243 and Corollary 97 of v232.
+
+The paper differs from the addenda in these points. (1) The step from a Laplace integral to a cut series is one lemma (Lemma \ref{lem:cut}). (2) The parity of the $a_j$ is obtained from the expansion on the side of the sum at one point only, and the conjugation of Corollary \ref{cor:conj} directly; the addenda prove more, that the two recipes agree as rational functions (Theorem 226 of v213). (3) On the real axis at $q=-1$ the radius is $R=0.385$ from the start, and the exponents of the proof of Theorem \ref{thm:main} are computed with it. (4) At the orders $3$ and $6$ only the bounds are proved, and at the order $4$ the coefficients beyond the first are not named; the addenda give the expansions with recipes.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems. The results and the text are by Claude Fable 5.2 (Anthropic); the addenda on which the paper rests were checked by Claude Opus 5.5 (Anthropic) with programs of its own and stress-tested by Gemini Neon (Google); the formalisation, the programs and the literature search are by the Anthropic systems. The author directed the project and is responsible for the content.
+
 \begin{thebibliography}{KKSW}
 \bibitem{I} M. Klingemann, The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron, hexagon:2612.10594 (2026).
+\bibitem{A} G. E. Andrews, Ramanujan's ``lost'' notebook. IV. Stacks and alternating parity in partitions, Adv. Math. 53 (1984), 55--74.
 \bibitem{AM} M. Aljanabi, K. Mondal, Quantum modularity and resurgence of the $q$-Pochhammer symbol, arXiv:2611.36965v1 (2026).
 \bibitem{FMRS} A. Folsom, J. Males, L. Rolen, M. Storzer, Oscillating asymptotics and conjectures of Andrews, Math. Ann. 395 (2026); arXiv:2305.16654v5.
 \bibitem{GK} S. Garoufalidis, R. Kashaev, Resurgence of Faddeev's quantum dilogarithm, arXiv:2008.12465v2 (2020).
+\bibitem{GZ} S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021), 219--238.
+\bibitem{J} M.-J. Jang, Asymptotic behavior of odd-even partitions, Electron. J. Combin. 24 (2017), no. 3, Paper 3.62; arXiv:1703.01837.
+\bibitem{KKSW} B. Kalita, G. Kundu, M. Storzer, L. Wang, On a conjecture of Andrews and almost alternating sign patterns, arXiv:2607.01210v2 (2026).
 \end{thebibliography}
 
 \end{document}
