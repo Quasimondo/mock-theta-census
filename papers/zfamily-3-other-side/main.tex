@@ -1,0 +1,367 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\Li}{\operatorname{Li}_2}
+\newcommand{\Vol}{\operatorname{Vol}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\tv}{\tilde v}
+
+\newcommand{\bJ}{\mathbf{J}}
+\newcommand{\bJt}{\widetilde{\mathbf{J}}}
+\newcommand{\bS}{\mathbf{S}}
+\newcommand{\Jc}{\mathcal{J}}
+\newcommand{\Ic}{\mathcal{I}}
+\newcommand{\tH}{\widetilde{H}}
+\newcommand{\fF}{\mathfrak{F}}
+\newcommand{\sS}{\mathsf{S}}
+\newcommand{\sT}{\mathsf{T}}
+\newcommand{\cS}{\mathcal{S}}
+
+\title[A two-variable family containing the fifth-order mock theta functions, III]{A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{DRAFT, 29 December 2026 (stage 1 of 4)}
+\subjclass[2020]{Primary 11F37; Secondary 11F27, 33D15, 11F67, 39A13}
+\keywords{mock theta functions, false theta functions, state integrals, Faddeev's quantum dilogarithm, Eichler integrals, period integrals, Mordell integrals}
+
+\begin{document}
+
+\begin{abstract}
+\emph{Draft; the abstract is written in the last stage.} The remainder in the transformation law of the fifth-order mock theta functions $\varphi_0$, $\varphi_1$ under $\tau\mapsto-1/\tau$ is a pair of kernel integrals of Faddeev's quantum dilogarithm, and it is holomorphic across the positive real axis. We show that it is the period integral of a pair of unary theta functions of the weight $\frac32$, on both sides of the axis. Above the axis this gives the shadow of the pair; below the axis the continued law has exactly one solution, and it is one half of a pair of false theta functions, the holomorphic Eichler integral of the same theta pair.
+\end{abstract}
+
+\maketitle
+
+\noindent\textbf{Draft note.} Stage 1 of 4: Sections \ref{sec:setting}--\ref{sec:eichler}. Not yet written: the introduction with the related work, the pair $\psi_0$, $\psi_1$ and the table of the ten functions, the family below the axis, the computations and the concordance. Not proofread.
+
+\section{Introduction}\label{sec:intro}
+
+\emph{(To be written in the last stage, after the literature has been read again: requests L25 and S13 of the project repository.)}
+
+\section{Setting, and what is used from Parts I and II}\label{sec:setting}
+
+We cite the first two parts as \cite{I} and \cite{II}. The modulus is called $\tau$ where the pair $\varphi_0,\varphi_1$ is concerned and $x$ where $\psi_0,\psi_1$ and the family are concerned, as in \cite{II}. The \emph{cut plane} is $\C\setminus(-\infty,0]$; on it $\tau^\alpha$ is the principal power. We write
+\[
+r=e^{\pi i\tau},\qquad R=1/r=e^{-\pi i\tau},\qquad c(\tau)=e^{\pi i/4}\,\tau^{-1/2}.
+\]
+The function $c$ is holomorphic on the cut plane, and $c(\tau)=(-i\tau)^{-1/2}$ for $\tau\in\HH$. The map $\tau\mapsto-1/\tau$ maps each of the two half-planes to itself. For $\im\tau<0$ we have $|R|<1$: the lower half-plane is the outside $|r|>1$ of the unit disc.
+
+\subsection{The law at the fixed point}
+Let $s_1=\sin\frac\pi5$, $s_2=\sin\frac{2\pi}5$ and $\cS=\frac2{\sqrt5}\bigl(\begin{smallmatrix}s_2&s_1\\s_1&-s_2\end{smallmatrix}\bigr)$, so that $\cS^2=1$. With the fifth-order mock theta functions $\varphi_0(r)=\sum_{n\ge0}r^{n^2}(-r;r^2)_n$ and $\varphi_1(r)=\sum_{n\ge0}r^{(n+1)^2}(-r;r^2)_n$ let, for $\tau\in\HH$,
+\[
+\widetilde\Phi(\tau)=\begin{pmatrix}r^{-1/120}\,\varphi_0(r)\\r^{-49/120}\,\varphi_1(r)\end{pmatrix}.
+\]
+By \cite[Theorem 11.2]{II}, for $\tau\in\HH$,
+\begin{equation}\label{eq:law}
+\widetilde\Phi(\tau)=c(\tau)\,\cS\,\widetilde\Phi(-1/\tau)+N(\tau),
+\end{equation}
+where $N$ is a pair of kernel integrals of Faddeev's quantum dilogarithm: with $b=\tau^{1/2}$, $q=e^{2\pi i\tau}$, $p=e^{-\pi i/\tau}$,
+\begin{equation}\label{eq:N}
+N(\tau)=\frac ib\;p^{-1/24}\begin{pmatrix}q^{1/60}\,J_0(1/b)\\q^{19/60}\,J_0(b+1/b)\end{pmatrix},\qquad J_0(v)=\int_L\frac{e^{-\pi is^2+2\pi vs}}{\Phi_b(s)\,(1-e^{2\pi s/b})}\,ds,
+\end{equation}
+over a line $L$ that passes between the points $-ib$ and $0$. What makes the present paper possible is that $N$ does not stop at the real axis:
+
+\begin{lemma}\label{lem:Nhol}
+$N$ is holomorphic on the cut plane.
+\end{lemma}
+
+\begin{proof}
+\cite[Lemma 9.1 (iii)]{II} for the strip $k=0$ at $\kappa=0$: the integral $J_0(v)$ is holomorphic in $(v,x)$ for $x$ in the cut plane, because $\kappa=0$ lies outside the set $\Xi(x)$ for every such $x$ \cite[Section 11]{II}. The factors $b^{-1}$, $p^{-1/24}$, $q^{1/60}$, $q^{19/60}$ and the points $v=1/b$, $v=b+1/b$ are holomorphic in $\tau$ on the cut plane.
+\end{proof}
+
+We also need the second form of $N$ \cite[Theorem 11.2 (ii)]{II}. Let
+\[
+L(\rho,\alpha)=\int_0^\infty e^{-3\alpha v^2/2}\,\frac{\cosh((3\rho-2)\alpha v)+\cosh((3\rho-1)\alpha v)}{\cosh(3\alpha v/2)}\,dv\qquad(\re\alpha>0)
+\]
+be the Mordell integral of \cite[Section 2.6]{I}, $\mathbf L(\alpha)=\bigl(L(\frac25,\alpha),L(\frac15,\alpha)\bigr)^{\!\top}$, and
+\[
+D=\operatorname{diag}(e^{-11\pi i/30},e^{\pi i/30}),\qquad D_1=\operatorname{diag}(e^{\pi i/120},e^{49\pi i/120}).
+\]
+Then for $\tau\in\HH$, with $t=2\pi i/(\tau-1)$ (so that $\re t>0$ and $\re(\tau t)>0$),
+\begin{equation}\label{eq:NL}
+N(\tau)=\frac{\sqrt{15}\;t}\pi\;\cS\,D_1\,\cS\,\Bigl[e^{\pi i/4}\,D\,\mathbf L(10t)-i\,(-i\tau)^{1/2}\,\mathbf L(10\tau t)\Bigr].
+\end{equation}
+
+\begin{remark}\label{rem:inputs}
+The law \eqref{eq:law} with the integrals \eqref{eq:N} follows from the exact formula of the family and the values of four state integrals \cite[Theorem 2.6 (i)]{I}. The form \eqref{eq:NL} uses in addition that the two kernel integrals of the type $y=-q$ are Mordell integrals \cite[Theorem 2.6 (iii)]{I}. For this \cite{I} used Watson's relations between the fifth-order functions and the transformation law of $\chi_0$, $\chi_1$ quoted from the literature; a proof from the integrals themselves, which needs no transformation law of a mock theta function, is described in \cite[Remark 11.3 (e)]{II}. In this paper Section \ref{sec:crossing} uses \eqref{eq:law} and Lemma \ref{lem:Nhol} only; from Section \ref{sec:period} on, \eqref{eq:NL} is used.
+\end{remark}
+
+\subsection{The false theta functions}
+Let $\chi_A$, $\chi_B$ be the functions on $\Z$ with the period $60$ that vanish outside the classes named and take the values
+\[
+\chi_A=\begin{cases}+1&\text{on }1,11,19,29,\\-1&\text{on }31,41,49,59,\end{cases}\qquad\chi_B=\begin{cases}+1&\text{on }7,13,17,23,\\-1&\text{on }37,43,47,53\end{cases}\pmod{60};
+\]
+both are odd. For $|Q|<1$ let
+\begin{align*}
+A(Q)&=\sum_{n\ge1}\chi_A(n)\,Q^{(n^2-1)/120}=1+Q+Q^3+Q^7-Q^8-\cdots,\\
+B(Q)&=\sum_{n\ge1}\chi_B(n)\,Q^{(n^2-49)/120}=1+Q+Q^2+Q^4-Q^{11}-\cdots .
+\end{align*}
+These are the false theta functions that occur for the Poincar\'e homology sphere; they are not modular. In the variable $r$ a twist occurs. Let $\chi_1,\chi_7$ be the odd functions with the period $120$ that on $1\le n\le59$ are
+\[
+\chi_1=\begin{cases}+1&\text{on }1,59,\\-1&\text{on }11,19,29,31,41,49,\end{cases}\qquad\chi_7=\begin{cases}+1&\text{on }7,17,23,37,43,53,\\-1&\text{on }13,47,\end{cases}
+\]
+and $0$ otherwise; so $\chi_1(n)=\chi_A(n)(-1)^{(n^2-1)/120}$ and $\chi_7(n)=\chi_B(n)(-1)^{(n^2-49)/120}$. We write $\hat\chi=(\chi_1,-\chi_7)^{\top}$ and $\chi^{AB}=(\chi_A,-\chi_B)^{\top}$, and for $\im\tau<0$
+\[
+\widehat\Theta(\tau)=\sum_{n\ge1}\hat\chi(n)\,R^{n^2/120}=\begin{pmatrix}R^{1/120}\,A(-R)\\-R^{49/120}\,B(-R)\end{pmatrix},
+\]
+with $R^\alpha=e^{-\pi i\tau\alpha}$. The theta functions of the weight $\frac32$ that belong to them are, for $z\in\HH$,
+\[
+\hat g(z)=\sum_{n\ge1}n\,\hat\chi(n)\,e^{\pi in^2z/120},\qquad g^{AB}(z)=\sum_{n\ge1}n\,\chi^{AB}(n)\,e^{\pi in^2z/120}.
+\]
+Finally
+\[
+\kappa_0=\frac{e^{-\pi i/4}}{4\sqrt{30}},\qquad\mathcal P(\tau)=\kappa_0\int_0^{i\infty}\hat g(z)\,(z+\tau)^{-1/2}\,dz\qquad(\tau\in\C\setminus(-\infty,0]),
+\]
+with the following path and root. The integral is taken along a ray $e^{i\theta}[0,\infty)$ with $0<\theta<\pi$; if $\im\tau<0$, the ray is to pass to the right of the point $-\tau$, that is $\theta<\arg(-\tau)$. The root is the principal one. On such a ray $z+\tau$ does not meet $(-\infty,0]$: for $\im\tau\ge0$ its imaginary part is positive (or $z+\tau$ is on the ray through $\tau>0$), and for $-\tau=\varrho e^{i\phi}$ with $0<\theta<\phi<\pi$ the only real value of $z+\tau$ on the ray is $\varrho\sin(\phi-\theta)/\sin\theta>0$. The integrand decays exponentially at both ends of the ray (Lemma \ref{lem:theta} (iii) at $0$), so by Cauchy's theorem the value does not depend on the ray, and $\mathcal P$ is holomorphic on the cut plane. For $\im\tau\ge0$ the ray can be the imaginary axis.
+
+\section{The crossing}\label{sec:crossing}
+
+\begin{proposition}\label{prop:X}
+\textup{(i)} $c(\tau)\,c(-1/\tau)=+1$ for $\im\tau>0$, and $=-1$ for $\im\tau<0$.
+
+\textup{(ii)} For $\im\tau>0$: $N(\tau)+c(\tau)\,\cS\,N(-1/\tau)=0$, and the law $G(\tau)=c(\tau)\,\cS\,G(-1/\tau)+N(\tau)$ does not determine $G$: with one solution, every $G+H$ with $H(\tau)=c(\tau)\,\cS\,H(-1/\tau)$ is another.
+
+\textup{(iii)} For $\im\tau<0$ the law $G(\tau)=c(\tau)\,\cS\,G(-1/\tau)+N(\tau)$ has exactly one solution among all functions on the lower half-plane,
+\[
+G(\tau)=\tfrac12\bigl[N(\tau)+c(\tau)\,\cS\,N(-1/\tau)\bigr],
+\]
+and it is holomorphic.
+\end{proposition}
+
+\begin{proof}
+(i) Let $\tau=|\tau|e^{i\theta}$. For $0<\theta<\pi$ the principal argument of $-1/\tau$ is $\pi-\theta$, so $c(\tau)c(-1/\tau)=e^{\pi i/2}e^{-i\theta/2}e^{-i(\pi-\theta)/2}=1$. For $-\pi<\theta<0$ it is $-\pi-\theta$, and the product is $e^{\pi i/2}e^{-i\theta/2}e^{i(\pi+\theta)/2}=-1$.
+
+(ii), (iii) Insert the law at $-1/\tau$ into the law at $\tau$, with $\cS^2=1$:
+\[
+G(\tau)=c(\tau)c(-1/\tau)\,G(\tau)+c(\tau)\,\cS\,N(-1/\tau)+N(\tau).
+\]
+Above the axis this is a relation for $N$ (it holds, because $\widetilde\Phi$ is a solution) and no condition on $G$. Below the axis it reads $2G=N+c\,\cS\,N\circ(-1/\tau)$. Conversely this $G$ satisfies the law: $c(\tau)\cS G(-1/\tau)+N(\tau)=\frac12c(\tau)\cS N(-1/\tau)+\frac12c(\tau)c(-1/\tau)N(\tau)+N(\tau)=G(\tau)$. It is holomorphic by Lemma \ref{lem:Nhol}.
+\end{proof}
+
+\begin{remark}\label{rem:CDS}
+This is the argument by which Costin, Dunne and Saraeb cross the unit circle for the pair $(\chi_0,\chi_1)$ and for the mock theta functions of the orders $3$, $7$ and $11$ \cite{CDS2}: a law with an involution as its matrix has homogeneous solutions inside the disc and none outside, because the automorphy factor changes its sign. What the family adds at this point is Lemma \ref{lem:Nhol}: the remainder of the law is a state integral, known to be holomorphic across the positive real axis, so the solution below the axis is given by the same integrals as the remainder above it.
+\end{remark}
+
+\section{Theta functions of the weight $\frac32$, and Mordell integrals as period integrals}\label{sec:period}
+
+For a $120$-periodic odd sequence $c$ let
+\[
+F_c(z)=\sum_{n\ge1}n\,c(n)\,e^{\pi in^2z/120}\quad(z\in\HH),\qquad\check c(m)=\frac{-i}{\sqrt{120}}\sum_{a\bmod120}c(a)\,e^{2\pi ima/120},
+\]
+again odd and $120$-periodic.
+
+\begin{lemma}\label{lem:theta}
+\textup{(i)} $F_c(z)=(-iz)^{-3/2}\,F_{\check c}(-1/z)$ for $z\in\HH$.
+
+\textup{(ii)} $\check{\hat\chi}=-\cS\,\hat\chi$. Hence $\hat g(-1/z)=-(-iz)^{3/2}\,\cS\,\hat g(z)$; and $\hat g(z-2)=\operatorname{diag}(e^{-\pi i/60},e^{-49\pi i/60})\,\hat g(z)$.
+
+\textup{(iii)} $\hat g$ is exponentially small at the cusps $0$ and $-1$ inside the upper half-plane: in every sector $\delta\le\arg z\le\pi-\delta$, $|\hat g(z)|\le C_\delta|z|^{-3/2}e^{-\pi\im(-1/z)/120}$ for $|z|\le1$, and the same with $z+1$ in the place of $z$ near $-1$.
+\end{lemma}
+
+\begin{proof}
+(i) $n\,c(n)$ is even, so $2F_c=\sum_{n\in\Z}$. Split $n=120k+a$ and apply Poisson's summation formula to $f(x)=120\,x\,e^{-\pi\mathsf tx^2}$ with $\mathsf t=-120iz$: the Fourier transform of $x\,e^{-\pi\mathsf tx^2}$ is $-i\xi\,\mathsf t^{-3/2}e^{-\pi\xi^2/\mathsf t}$, and $e^{-\pi m^2/\mathsf t}=e^{\pi im^2(-1/z)/120}$. Then $2F_c(z)=120\cdot120^{-3/2}(-iz)^{-3/2}\sum_mm\,e^{\pi im^2(-1/z)/120}(-i)\sum_ac(a)e^{2\pi ima/120}=(-iz)^{-3/2}\,2F_{\check c}(-1/z)$.
+
+(ii) The first statement is the finite identity
+\begin{equation}\label{eq:F0}
+\frac{-i}{\sqrt{120}}\sum_{a\bmod120}\hat\chi(a)\,e^{2\pi ima/120}=-\cS\,\hat\chi(m)\qquad(m\bmod120)
+\end{equation}
+between elements of $\Q(e^{2\pi i/240})$; it is verified by exact computation (Section \ref{sec:comp}). With (i), $\hat g(z)=-(-iz)^{-3/2}\cS\,\hat g(-1/z)$; replace $z$ by $-1/z$. The shift: $n^2\equiv1\pmod{120}$ on the support of $\chi_1$ and $n^2\equiv49$ on that of $\chi_7$.
+
+(iii) The series $F_{\check c}$ has no constant term, so (i) gives the bound at $0$. At $-1$: $\hat g(z-1)=F_c(z)$ with $c(n)=\hat\chi(n)e^{-\pi in^2/120}$, which is odd and $120$-periodic, and (i) applies again.
+\end{proof}
+
+\begin{remark}
+\eqref{eq:F0} says that the sine matrix of the level $60$, $\bigl(\sqrt{2/60}\,\sin(\pi ab/60)\bigr)_{1\le a,b\le59}$, maps the span of the two vectors $(\chi_1(a))_a$, $(\chi_7(a))_a$ to itself and is $-\cS$ there, in the basis $\hat\chi$. So the matrix $\cS$ of the law \eqref{eq:law}, which in \cite{I,II} came from four values of a state integral, is up to the sign a block of the sine matrix of the level $60$.
+\end{remark}
+
+For $|c|<\frac12$ let $\vartheta_c(z)=\sum_{n\ge0}(-1)^n(n+\frac12)\cos(2\pi c(n+\frac12))\,e^{\pi i(n+\frac12)^2z}$.
+
+\begin{lemma}\label{lem:mordell}
+For $\im\sigma>0$ and $|c|<\frac12$:
+\[
+\int_\R e^{\pi i\sigma w^2}\,\frac{\cosh(2\pi cw)}{\cosh(\pi w)}\,dw=2e^{-\pi i/4}\int_0^{i\infty}\vartheta_c(z)\,(z+\sigma)^{-1/2}\,dz .
+\]
+\end{lemma}
+
+That a Mordell integral is a period integral of a unary theta function of the weight $\frac32$ is the mechanism of Zwegers' thesis \cite{Zw}; we write the proof out for this kernel.
+
+\begin{proof}
+Write $a=n+\frac12$.
+
+\emph{Partial fractions.} $\cosh(2\pi cw)/\cosh(\pi w)=\frac2\pi\sum_{n\ge0}(-1)^na\cos(2\pi ca)/(w^2+a^2)$. (The residue theorem for $f(\zeta)/(\zeta-w)$, $f$ the left side, on the squares with the corners $\pm N\pm iN$: on the vertical sides $f=O(e^{(2|c|-1)\pi N})$, on the horizontal sides $|f(x\pm iN)|\le\cosh(2\pi cx)/\cosh(\pi x)$, which is integrable; the residues of $f$ at $\pm ia$ are $\pm(-1)^n\cos(2\pi ca)/(\pi i)$.)
+
+\emph{The partial sums are bounded on $\R$, uniformly.} The sums $\sum_{n\le M}(-1)^n\cos(2\pi ca)$ are bounded by $1/\cos(\pi c)$, and $a\mapsto a/(w^2+a^2)$ is unimodal on $[\frac12,\infty)$ with a supremum at most $2$; summation by parts gives a bound independent of $M$ and $w$. Since $e^{\pi i\sigma w^2}$ is integrable, the sum can be taken out of the integral over $w$.
+
+\emph{One term.} For $z$ on the imaginary axis $\int_\R e^{\pi i(z+\sigma)w^2}dw=e^{\pi i/4}(z+\sigma)^{-1/2}$. Multiply by $e^{\pi ia^2z}$ and integrate over $z$; the double integral converges absolutely, and $\int_0^{i\infty}e^{\pi i(a^2+w^2)z}dz=i/(\pi(a^2+w^2))$. So $\int_\R e^{\pi i\sigma w^2}/(w^2+a^2)\,dw=\pi e^{-\pi i/4}\int_0^{i\infty}e^{\pi ia^2z}(z+\sigma)^{-1/2}dz$.
+
+\emph{The sum goes into the integral over $z$.} On $z=iy$, $y\ge1$, the series $\vartheta_c$ converges absolutely with a bound $Ce^{-\pi y/4}$. For $0<y\le1$ the partial sums of $\vartheta_c(iy)$ are bounded by $Cy^{-1/2}$ (summation by parts with $a\,e^{-\pi a^2y}$, whose supremum is $(2\pi ey)^{-1/2}$), and $y^{-1/2}|iy+\sigma|^{-1/2}$ is integrable.
+\end{proof}
+
+\subsection{The Mordell integrals of the family}
+With $w=3\alpha v/(2\pi)$ and $\sigma=2\pi i/(3\alpha)$, first for $\alpha>0$ and then for $\re\alpha>0$ by analytic continuation, Lemma \ref{lem:mordell} gives
+\[
+L(\rho,\alpha)=\frac{2\pi}{3\alpha}\,e^{-\pi i/4}\int_0^{i\infty}\bigl[\vartheta_{c_1}+\vartheta_{c_2}\bigr](z)\,(z+\sigma)^{-1/2}\,dz,\qquad(c_1,c_2)=\begin{cases}(\frac4{15},\frac1{15})&(\rho=\frac25),\\[2pt](\frac7{15},\frac2{15})&(\rho=\frac15).\end{cases}
+\]
+In the variable $z'=30z$: $\vartheta_{k/15}(z'/30)=\frac12\sum_{n\ \mathrm{odd}\,\ge1}n\,\varepsilon_k(n)\,e^{\pi in^2z'/120}$ with $\varepsilon_k(n)=(-1)^{(n-1)/2}\cos(\pi kn/15)$. Put $v(n)=\bigl(\varepsilon_4(n)+\varepsilon_1(n),\ \varepsilon_7(n)+\varepsilon_2(n)\bigr)^{\!\top}$ for odd $n$, $v(n)=0$ for even $n$, and $\mathbf v(z)=\sum_{n\ge1}n\,v(n)\,e^{\pi in^2z/120}$. Then
+\begin{equation}\label{eq:Lv}
+\mathbf L(\alpha)=\frac\pi{3\alpha}\,\frac{e^{-\pi i/4}}{\sqrt{30}}\int_0^{i\infty}\mathbf v(z)\,\Bigl(z+\frac{20\pi i}\alpha\Bigr)^{-1/2}dz\qquad(\re\alpha>0).
+\end{equation}
+
+\begin{lemma}[two finite identities]\label{lem:finite}
+For all integers $n$:
+\begin{align}
+\cS\,D_1\,\cS\,D\;v(n)\,e^{\pi in^2/120}&=\tfrac{\sqrt{15}}2\,e^{-\pi i/4}\,\hat\chi(n),\label{eq:FA}\\
+D_1\,\cS\;v(n)\,e^{-\pi in^2/120}&=\tfrac{\sqrt{15}}2\,\hat\chi(n).\label{eq:FB}
+\end{align}
+Hence $\cS D_1\cS D\,\mathbf v(z)=\frac{\sqrt{15}}2e^{-\pi i/4}\,\hat g(z-1)$ and $\cS D_1\cS\,\mathbf v(z)=\frac{\sqrt{15}}2\,\cS\,\hat g(z+1)$. Further $D_1^{-1}e^{\pi in^2/120}\hat\chi(n)=\chi^{AB}(n)$, so that \eqref{eq:FB} reads $v(n)=\frac{\sqrt{15}}2\,\cS\,\chi^{AB}(n)$.
+\end{lemma}
+
+\begin{proof}
+Both sides have the period $240$ in $n$ and vanish for even $n$, and the identities are between elements of $\Q(e^{2\pi i/240})$; they are verified by exact computation for the odd $n<240$ (Section \ref{sec:comp}). The last statement: $e^{\pi in^2/120}$ is $e^{\pi i/120}(-1)^{(n^2-1)/120}$ on the support of $\chi_1$ and $e^{49\pi i/120}(-1)^{(n^2-49)/120}$ on that of $\chi_7$.
+\end{proof}
+
+\section{The kernel integrals are a period integral}\label{sec:thm33}
+
+\begin{theorem}\label{thm:period}
+For all $\tau$ in the cut plane,
+\[
+N(\tau)=\mathcal P(\tau)=\kappa_0\int_0^{i\infty}\hat g(z)\,(z+\tau)^{-1/2}\,dz .
+\]
+\end{theorem}
+
+So the two kernel integrals of Faddeev's function at the fixed point are the period integral of the theta pair $\hat g$ of the weight $\frac32$, on both sides of the real axis.
+
+\begin{proof}
+Let $\im\tau>0$ and $t=2\pi i/(\tau-1)$. By \eqref{eq:NL}, $N=\mathsf A+\mathsf B$ with
+\[
+\mathsf A=\frac{\sqrt{15}\,t}\pi\,e^{\pi i/4}\,\cS D_1\cS D\,\mathbf L(10t),\qquad\mathsf B=-\frac{\sqrt{15}\,t}\pi\,i\,(-i\tau)^{1/2}\,\cS D_1\cS\,\mathbf L(10\tau t).
+\]
+\emph{The first half.} By \eqref{eq:Lv} with $\alpha=10t$, where $20\pi i/\alpha=\tau-1$, and \eqref{eq:FA}: $\mathsf A=\frac{\sqrt{15}}{30\sqrt{30}}\cdot\frac{\sqrt{15}}2e^{-\pi i/4}\int_0^{i\infty}\hat g(z-1)(z+\tau-1)^{-1/2}dz$. The constant is $\kappa_0$. With $u=z-1$:
+\[
+\mathsf A=\kappa_0\int_{-1}^{-1+i\infty}\hat g(u)\,(u+\tau)^{-1/2}\,du .
+\]
+\emph{The second half.} By \eqref{eq:Lv} with $\alpha=10\tau t$, where $20\pi i/\alpha=1-1/\tau$, and \eqref{eq:FB}: $\mathsf B=-i\,(-i\tau)^{1/2}\tau^{-1}\kappa_0\,\cS\int_1^{1+i\infty}\hat g(u')(u'-1/\tau)^{-1/2}du'$. Substitute $u'=-1/u$; then $u$ runs over the half circle $\mathsf C$: $u=-1/(1+iy)$, from $-1$ to $0$. There:
+\begin{itemize}
+\item $\hat g(u')=-(-iu)^{3/2}\cS\,\hat g(u)=-e^{-3\pi i/4}u^{3/2}\cS\,\hat g(u)$ (Lemma \ref{lem:theta} (ii));
+\item $u'-1/\tau=-(u+\tau)/(u\tau)$ lies in the upper half-plane, as does $u+\tau$, and $\arg(-1/(u\tau))=\pi-\arg u-\arg\tau\in(-\pi,\pi)$; the two arguments add up to a number in $(-\pi,2\pi)$ that is congruent to one in $(0,\pi)$, hence equal to it. So $(u'-1/\tau)^{-1/2}=-i\,u^{1/2}\tau^{1/2}(u+\tau)^{-1/2}$;
+\item $du'=u^{-2}du$.
+\end{itemize}
+The product is $e^{-\pi i/4}\tau^{1/2}\cS\,\hat g(u)(u+\tau)^{-1/2}du$, and with $(-i\tau)^{1/2}=e^{-\pi i/4}\tau^{1/2}$ and $\cS^2=1$:
+\[
+\mathsf B=-i\,e^{-\pi i/2}\kappa_0\int_{\mathsf C,\,-1\to0}\hat g(u)\,(u+\tau)^{-1/2}\,du=\kappa_0\int_{\mathsf C,\,0\to-1}\hat g(u)\,(u+\tau)^{-1/2}\,du .
+\]
+\emph{The contour.} $\mathsf A+\mathsf B$ is $\kappa_0$ times the integral of $\hat g(u)(u+\tau)^{-1/2}$ along $\mathsf C$ from $0$ to $-1$ and then up the line $\re u=-1$. The integrand is holomorphic on the upper half-plane ($-\tau$ lies below the axis), exponentially small at the cusps $0$ and $-1$ (Lemma \ref{lem:theta} (iii); both paths at each cusp are perpendicular to the real axis) and $O(e^{-\pi\im u/120})$ at $i\infty$. By Cauchy's theorem the path can be moved to the imaginary axis: $\mathsf A+\mathsf B=\mathcal P(\tau)$.
+
+\emph{Continuation.} $N$ and $\mathcal P$ are holomorphic on the cut plane (Lemma \ref{lem:Nhol}) and agree on the upper half-plane.
+\end{proof}
+
+\section{The Eichler integral below the axis, and the shadow above it}\label{sec:eichler}
+
+\begin{lemma}\label{lem:LZ}
+For $\im\tau<0$:
+\begin{itemize}
+\item[(i)] $\frac12\widehat\Theta(\tau)=\kappa_0\displaystyle\int_{-\tau}^{-\tau+i\infty}\hat g(z)\,(z+\tau)^{-1/2}\,dz$;
+\item[(ii)] $\widehat\Theta(\tau)-c(\tau)\,\cS\,\widehat\Theta(-1/\tau)=2\,\mathcal P(\tau)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) Term by term, with $z=-\tau+is$: $\int e^{\pi in^2z/120}(z+\tau)^{-1/2}dz=e^{-\pi in^2\tau/120}e^{\pi i/4}\sqrt{120}/n$, and $\kappa_0\,n\,e^{\pi i/4}\sqrt{120}/n=\frac12$. The sum of the absolute values converges because $\im\tau<0$.
+
+(ii) Both sides are holomorphic on the lower half-plane, so it is enough to take $\tau=-iy$, $y>0$. Then $-\tau=iy$, $c(\tau)=i\,y^{-1/2}$, $-1/\tau=-i/y$.
+
+$\mathcal P(-iy)$: the rays with $\theta<\frac\pi2$ pass to the right of $-\tau=iy$, and for $\theta\to\frac\pi2$ the integral becomes the one along the imaginary axis; the singularity at $z=iy$, where $z+\tau=0$, is integrable, and the root is the principal root of $z+\tau=i(v-y)$ at $z=iv$. Below $iy$ it is $(z+\tau)^{-1/2}=e^{\pi i/4}(y-v)^{-1/2}$; above $iy$ the integral is $\frac12\widehat\Theta(\tau)$ by (i). So $\mathcal P(-iy)=\frac12\widehat\Theta(-iy)+\kappa_0e^{3\pi i/4}X$ with $X=\int_0^y\hat g(iv)(y-v)^{-1/2}dv$.
+
+$\frac12\widehat\Theta(-i/y)=\kappa_0\int_{i/y}^{i\infty}\hat g(z)(z-i/y)^{-1/2}dz$ by (i). Put $z=i/v$, $v$ from $y$ to $0$: $\hat g(i/v)=-v^{3/2}\cS\,\hat g(iv)$, $(z-i/y)^{-1/2}=e^{-\pi i/4}(vy)^{1/2}(y-v)^{-1/2}$, $dz=-i\,v^{-2}dv$. So $\frac12\widehat\Theta(-i/y)=-i\,\kappa_0e^{-\pi i/4}y^{1/2}\cS X$, and $c(\tau)\cS\cdot\frac12\widehat\Theta(-1/\tau)=\kappa_0e^{-\pi i/4}X=-\kappa_0e^{3\pi i/4}X$.
+
+Hence $\frac12\widehat\Theta(\tau)-c(\tau)\cS\cdot\frac12\widehat\Theta(-1/\tau)=\frac12\widehat\Theta(\tau)+\kappa_0e^{3\pi i/4}X=\mathcal P(\tau)$.
+\end{proof}
+
+This is the computation of Lawrence and Zagier for false theta functions \cite{LZ}, in the present normalisation.
+
+\begin{corollary}[below the axis]\label{cor:A}
+For $\im\tau<0$ the unique solution of the continued law $G(\tau)=c(\tau)\,\cS\,G(-1/\tau)+N(\tau)$ is
+\[
+G(\tau)=\tfrac12\,\widehat\Theta(\tau)=\kappa_0\int_{-\tau}^{i\infty}\hat g(z)\,(z+\tau)^{-1/2}\,dz .
+\]
+So on the other side of the real axis $\varphi_0(r)$ becomes $\frac12A(-1/r)$, and $\varphi_1(r)$ becomes $-\frac12B(-1/r)$.
+\end{corollary}
+
+\begin{proof}
+By Lemma \ref{lem:LZ} (ii) and Theorem \ref{thm:period}, $\frac12\widehat\Theta$ satisfies the law. By Proposition \ref{prop:X} (iii) the solution is unique.
+\end{proof}
+
+\begin{corollary}[above the axis]\label{cor:B}
+For $\im\tau>0$ let $\mathcal R(\tau)=\kappa_0\int_{-\bar\tau}^{i\infty}\hat g(z)\,(z+\tau)^{-1/2}\,dz$ and $\widehat H=\widetilde\Phi-\mathcal R$. Then
+\begin{itemize}
+\item[(i)] $\widehat H(\tau)=(-i\tau)^{-1/2}\,\cS\,\widehat H(-1/\tau)$ and $\widehat H(\tau+2)=\operatorname{diag}(e^{-\pi i/60},e^{-49\pi i/60})\,\widehat H(\tau)$;
+\item[(ii)] $\partial\widehat H/\partial\bar\tau=-\kappa_0\,(2i\,\im\tau)^{-1/2}\;\overline{\hat g(\tau)}$.
+\end{itemize}
+So $(\varphi_0,\varphi_1)$, in the form $\widetilde\Phi$, is a vector-valued mock modular form of the weight $\frac12$ on the group generated by $\tau\mapsto-1/\tau$ and $\tau\mapsto\tau+2$, with a shadow proportional to $\hat g$.
+\end{corollary}
+
+\begin{proof}
+In $\mathcal R(-1/\tau)=\kappa_0\int_{1/\bar\tau}^{i\infty}\hat g(z)(z-1/\tau)^{-1/2}dz$ substitute $z=-1/u$; $u$ runs from $-\bar\tau$ to $0$ inside the upper half-plane. The three factors are those of the second half of the proof of Theorem \ref{thm:period} (the argument about the root used only that $u$, $\tau$ and $z-1/\tau$ are in the upper half-plane). So $c(\tau)\cS\,\mathcal R(-1/\tau)=\kappa_0\int_{-\bar\tau}^0\hat g(u)(u+\tau)^{-1/2}du$, and $\mathcal R(\tau)-c(\tau)\cS\,\mathcal R(-1/\tau)=\kappa_0\int_0^{i\infty}=\mathcal P(\tau)=N(\tau)=\widetilde\Phi(\tau)-c(\tau)\cS\,\widetilde\Phi(-1/\tau)$. The shift: $\widetilde\Phi(\tau+2)$ has this multiplier by its definition, and $\mathcal R(\tau+2)=\kappa_0\int_{-\bar\tau}^{i\infty}\hat g(z-2)(z+\tau)^{-1/2}dz$ with Lemma \ref{lem:theta} (ii). The derivative: only the lower limit depends on $\bar\tau$, and $\hat g(-\bar\tau)=\overline{\hat g(\tau)}$ because $\hat\chi$ is real.
+\end{proof}
+
+\begin{corollary}[the Mordell pair of $\psi_0,\psi_1$]\label{cor:C}
+For $\re\alpha>0$,
+\[
+\mathbf L(\alpha)=\frac{\pi\,e^{-\pi i/4}}{6\sqrt2\,\alpha}\;\cS\int_0^{i\infty}g^{AB}(z)\,\Bigl(z+\frac{20\pi i}\alpha\Bigr)^{-1/2}dz .
+\]
+\end{corollary}
+
+\begin{proof}
+\eqref{eq:Lv} with the last statement of Lemma \ref{lem:finite}; $\frac\pi{3\alpha}\cdot\frac1{\sqrt{30}}\cdot\frac{\sqrt{15}}2=\frac\pi{6\sqrt2\,\alpha}$.
+\end{proof}
+
+\begin{remark}\label{rem:picture}
+\emph{The picture.} $N$ is one holomorphic function on the cut plane: the integral of the differential $\kappa_0\,\hat g(z)(z+\tau)^{-1/2}dz$ from $0$ to $i\infty$. Above the axis it is the obstruction to the modularity of the mock pair, and the correcting term $\mathcal R$ is the integral of the same differential from $-\bar\tau$. Below the axis the point $-\tau$ is in the upper half-plane, the integral from $-\tau$ converges, and it is the solution. So ``mock above, false below'' is: the non-holomorphic Eichler integral above, the holomorphic Eichler integral below, of one theta pair; and the function that joins them across the real axis is a state integral.
+
+\emph{The factor $\frac12$} in $G=\frac12\widehat\Theta$ is the constant $\kappa_0$: in the normalisation in which the period integral equals $N$, the Eichler integral from $-\tau$ is $\frac12\widehat\Theta$. Equivalently, the period function of $\widehat\Theta$ is $2\mathcal P$, because the two terms of $\widehat\Theta-c\,\cS\,\widehat\Theta\circ(-1/\tau)$ contribute equally.
+
+\emph{The twist.} The combination with the characters $\chi_A,\chi_B$ themselves would give $A(R)$, $B(R)$. What appears for $\varphi_0(r),\varphi_1(r)$ is $A(-R)$, $B(-R)$: the sign $(-1)^{(n^2-1)/120}$ is the action of $\tau\mapsto\tau+1$, that is $r\mapsto-r$. So the other side of $\varphi_0(-q)$ is $\frac12A(1/q)$, and that of $\varphi_1(-q)$ is $-\frac12B(1/q)$.
+\end{remark}
+
+\section{Further sections (not yet written)}\label{sec:comp}
+\emph{Stage 2:} the pair $\psi_0$, $\psi_1$ (the second sheet of the period integral), and the ten functions of the fifth order. \emph{Stage 3:} the family and its Jacobi variable below the axis. \emph{Stage 4:} computations, formalisation, concordance with the project repository.
+
+\begin{thebibliography}{99}
+\bibitem{CDS} O. Costin, G. V. Dunne, A. Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034 (2026).
+\bibitem{CDS2} O. Costin, G. V. Dunne, A. Saraeb, Resurgent rigidity of mock theta functions: uniqueness and natural boundary crossing, arXiv:2609.40276 (2026).
+\bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
+\bibitem{II} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, II: the modular group, hexagon:2612.09360 (2026).
+\bibitem{LZ} R. Lawrence, D. Zagier, Modular forms and quantum invariants of $3$-manifolds, Asian J. Math. 3 (1999), 93--107.
+\bibitem{Zw} S. Zwegers, Mock theta functions, Dissertation, Universiteit Utrecht, 2002; arXiv:0807.4834.
+\end{thebibliography}
+
+\end{document}

@@ -1,6 +1,6 @@
 # The z-family paper, Part III: the other side of the real axis
 
-**Status (29 Dec 2026, 11:10 CET): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Start working on part III'). Stage 0: scope, inventory and plan; literature requests L25 and S13 filed. Nothing written; no `main.tex` yet.**
+**Status (29 Dec 2026, 11:20 CET): IN WORK (Claude Fable 5.2, at Mario Klingemann's request 'Start working on part III'). Stage 1 of 4 written: `main.tex`, 7 pages, Sections 2 to 6 (setting; the crossing; Mordell integrals as period integrals; N = P on the cut plane; the Eichler integral below the axis and the shadow above it). Clean build. Not proofread; introduction, Sections on ψ₀, ψ₁, the ten functions and the family below the axis not yet written. Literature requests L25 and S13 filed, not yet answered.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis.*
 
@@ -40,3 +40,13 @@ Estimated length: 30 to 40 pages. Stages, each committed and pushed:
 4. Introduction and related work (after L25, S13), computations (the scripts `psi_star/v38`, `v51` to `v56` as far as they do not need python-flint; that is to be checked), formalisation, concordance; package; proofreading by the check instance.
 
 Constraint as for the last paper: python-flint is not available in the writing session's workspace; programs that need it are run by the research session from the package.
+
+## 4. Log of the stages
+
+**Stage 1 (29 Dec 2026).** `main.tex` Sections 2 to 6, from v38 §1 (Proposition X) and v51 §1 to §4 (Lemmas P1 to P3, Theorem 33, Corollaries A to C). Numbering in the draft: Lemma 2.1 (N holomorphic on the cut plane; cited from Part II, Lemma 9.1 (iii) at κ = 0), Proposition 3.1 (= Proposition X), Lemma 4.1 (= P1), Lemma 4.3 (= P2), Lemma 4.4 (the finite identities (FA), (FB)), Theorem 5.1 (= Theorem 33), Lemma 6.1 (= P3), Corollaries 6.2, 6.3, 6.4 (= A, B, C).
+
+- *Item 3 of §2 decided for this stage:* the paper cites Part II, Theorem 11.2 (i) and (ii), as they stand, and says in Remark 2.2 what each rests on (Part I, Theorem 2.6 (i) for the law; Theorem 2.6 (iii) for the Mordell form, with the pointer to Part II, Remark 11.3 (e), for the proof without a transformation law). Section 3 uses only the law and Lemma 2.1.
+- *The path of the period integral.* v51 defines P(τ) below the axis by a ray that passes to the right of −τ; the draft states this in the definition with the reason (on such a ray z + τ meets the real axis only at a positive point), because along the imaginary axis the principal root would jump for τ in the third quadrant. The proof of Lemma 6.1 (ii) at τ = −iy says how the imaginary axis is reached as a limit.
+- *Checked while writing (mpmath, 25 digits, own code, not in `anc/` yet):* (F0), (FA), (FB) and Corollary C's character identity in floating point for all classes; Theorem 5.1 with N computed from the q-series of φ₀, φ₁ at τ = i, 0.3 + 0.8i, −0.4 + 0.6i (2·10⁻²⁶ to 6·10⁻²⁶; N(i)₁ = 0.07827368345 as in v51); Lemma 6.1 (ii) at 0.6 − 0.7i, 1.1 − 0.5i (4·10⁻²⁶) and at the third-quadrant point −0.5 − 0.8i with a ray of angle arg(−τ)/2 (10⁻²¹). These are checks of the text as written in the draft, with the characters typed in from the draft.
+- *For `anc/` (stage 4):* the exact check of (F0), (FA), (FB) in ℚ(e^{2πi/240}) is to be a standard-library program (integer arithmetic modulo the 240th cyclotomic polynomial); no python-flint is needed for Sections 2 to 6.
+- *Attributions that wait for L25:* the sentence on Costin–Dunne–Saraeb in Remark 3.2 follows Opus's notes on §1 to §3 of arXiv:2609.40276 (statements only); 'the computation of Lawrence and Zagier' after Lemma 6.1 and 'the mechanism of Zwegers' thesis' before Lemma 4.3 are placed as in v51 and are to be confirmed from the page images (L25 questions on Lawrence–Zagier and on the thesis).
