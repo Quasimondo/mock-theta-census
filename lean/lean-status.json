@@ -36153,6 +36153,80 @@
      "scope": "**Theorem 343** (v293): for `|Q| < 1`, `t² = Q` and every `u ∈ ℂ`, `N(u)·N(uQ) + t·[N(u)·s(uQ) + u·N(uQ)·s(u)] = (Q; Q)_∞`, with `N(u) = Σ Q^{j²}uʲ/(Q; Q)_j` and `s(u) = Σ_{j>m≥0} (−1)^{j+m}uᵐQ^{e(j,m)}/(Q; Q)_j`, `Q^{e(j,m)} = t^{2e(j,m)}`."
     }
    ]
+  },
+  {
+   "id": "Lemma P420",
+   "v": 294,
+   "kind": "Lemma",
+   "label": "P420",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al3_lemmaP420_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL3Pair.lean",
+     "line": 90,
+     "scope": "**Lemma P420 (a)** (v294): for all `n, r ≥ 0`, `(1 − q^{2n+1})·[U(n, r) − Q^{2r+2}U(n, r + 1)] = (1 − q^{2r+1})·U(n, r) + q^{2r+1}(1 − q^{2r+3})·U(n, r + 1)`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al3_lemmaP420_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL3Pair.lean",
+     "line": 217,
+     "scope": "**Lemma P420 (b)** (v294): `αₙ = (−1)ⁿq^{n²}(1 + q^{2n+1})Sₙ/(1 − q²)` and `βₙ = 1/((q²; q²)ₙ(1 − q^{2n+1}))` form a Bailey pair relative to `a = q²` with base `q²`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al3_lemmaP420",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL3Pair.lean",
+     "line": 247,
+     "scope": "**Lemma P420** (v294), both parts."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 345",
+   "v": 294,
+   "kind": "Theorem",
+   "label": "345",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al3_theorem345_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL3T345.lean",
+     "line": 60,
+     "scope": "**Theorem 345 (i)** (v294): `(q²; q²)_∞·L(q) = Σ_{n≥0} (−1)ⁿq^{3n²+2n}(1 + q^{2n+1})Sₙ`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al3_theorem345_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL3T345.lean",
+     "line": 307,
+     "scope": "**Theorem 345 (ii)** (v294): `D(q) = ½·Σ_{(n,j)∈ℤ²} sg(12n + 1 − 6j)(−1)ⁿq^{3n²+2n+j(j+1)/2}`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al3_theorem345",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL3T345.lean",
+     "line": 342,
+     "scope": "**Theorem 345** (v294), both parts."
+    }
+   ]
   }
  ]
 }
