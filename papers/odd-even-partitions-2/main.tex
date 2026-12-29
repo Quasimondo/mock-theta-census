@@ -37,13 +37,13 @@
 \title[Odd-even partitions, II]{The number of odd-even partitions, II: the two series cut at $\sqrt n/2$ terms, and the fourth roots of unity}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 29 December 2026 (complete, not proofread)}
+\date{29 December 2026}
 \subjclass[2020]{Primary 11P82; Secondary 05A17, 33D15, 41A60, 40G10}
 
 \begin{document}
 
 \begin{abstract}
-Let $\NOE(n)$ be the number of partitions of $n$ whose parts alternate in parity, the smallest part being odd. In the first paper its main term and a term with the sign $(-1)^n$, governed by the volume $V=\mathrm{Cl}_2(\pi/3)$ of the regular ideal tetrahedron, were given asymptotic series $M(n)$, $W(n)$ in Bessel functions, valid to every fixed order. Here the series are cut after $J=\lfloor\sqrt n/2\rfloor$ terms, and we prove $\NOE(n)=M_J(n)+(-1)^nW_J(n)+F_4(n)+O(n^{-5/4}e^{(\sqrt V/2)\sqrt n})$, where $F_4(n)$, of the exact order $n^{-3/4}e^{(\sqrt V/2)\sqrt n}$, is the explicit contribution of the fourth roots of unity; the series $M(n)$ converges. The proof writes the remainder of the infinite product as a Laplace integral, bounds the coefficients by $K\,j!\,\rho^{-j}$ through a saddle at the Galois conjugate point and a parity property of the coefficients, and at $q=-1$ turns the Laplace integral into the direction of $\tau$, which brings in the dual product of Faddeev's quantum dilogarithm. Three lemmas are computer-assisted, with certified arithmetic; the results are formalised in Lean.
+Let $\NOE(n)$ be the number of partitions of $n$ whose parts alternate in parity, the smallest part being odd. In the first paper its main term and a term with the sign $(-1)^n$, governed by the volume $V=\mathrm{Cl}_2(\pi/3)$ of the regular ideal tetrahedron, were given asymptotic series $M(n)$, $W(n)$ in Bessel functions, valid to every fixed order. Here the series are cut after $J=\lfloor\sqrt n/2\rfloor$ terms, and we prove $\NOE(n)=M_J(n)+(-1)^nW_J(n)+F_4(n)+O(n^{-5/4}e^{(\sqrt V/2)\sqrt n})$, where $F_4(n)$, of the exact order $n^{-3/4}e^{(\sqrt V/2)\sqrt n}$, is the explicit contribution of the fourth roots of unity; the series $M(n)$ converges. The proof writes the remainder of the infinite product as a Laplace integral, bounds the coefficients by $K\,j!\,\rho^{-j}$ through a saddle at the Galois conjugate point and a parity property of the coefficients, and at $q=-1$ turns the Laplace integral into the direction of $\tau$, which brings in the dual product of Faddeev's quantum dilogarithm. Four lemmas are computer-assisted, with certified arithmetic; the results are formalised in Lean.
 \end{abstract}
 
 \maketitle
@@ -101,9 +101,9 @@ $1603$&$20$&$0.36370$&$0.37557$&$-0.475$
 \end{table}
 
 \subsection*{How the proof goes}
-The frame is the circle method on $|q|=e^{-t}$ with $t=\sqrt V/(4\sqrt n)$, as in \cite{I}. What is new is needed in three places.
+The frame is the circle method of \cite{I}, on the circle $|q|=e^{-t}$ with $t=\sqrt V/(4\sqrt n)$; this is half the value used there, so that $nt=V/(16t)$ fits the saddles at $q=\pm i$. What is new is needed in three places.
 
-\emph{The remainder of a cut series.} In \cite{I} the expansions of $\Oc$ near $q=\pm1$ had remainders $O(|\tau|^J)$ with constants that were not followed in $J$. Here the remainder of the infinite product, a divergent series in Bernoulli numbers, is written as a Laplace integral (Section \ref{sec:borel}; this Borel--Laplace form is known, \cite{GK,AM}). Then the function near $q=1$ is itself a Laplace integral $\int_0^{\gamma}e^{-\varsigma/\tau}\varsigma^{-1/2}\mathfrak b(\varsigma)\,d\varsigma$ of an explicit analytic function $\mathfrak b$, up to exponentially small terms, in every direction of $\tau$ (Sections \ref{sec:graph}, \ref{sec:laplace1}), and the remainder after $J$ terms is controlled by the radius of convergence of $\mathfrak b$ (Lemma \ref{lem:cut}).
+\emph{The remainder of a cut series.} In \cite{I} the expansions of $\Oc$ near $q=\pm1$ had remainders $O(|\tau|^J)$ with constants that were not followed in $J$. Here the remainder of the infinite product, a divergent series in Bernoulli numbers, is written as a Laplace integral (Section \ref{sec:borel}; this Borel--Laplace form is known in several variants, see Remark \ref{rem:borellit}). Then the function near $q=1$ is itself a Laplace integral $\int_0^{\gamma}e^{-\varsigma/\tau}\varsigma^{-1/2}\mathfrak b(\varsigma)\,d\varsigma$ of an explicit analytic function $\mathfrak b$, up to exponentially small terms, in every direction of $\tau$ (Sections \ref{sec:graph}, \ref{sec:laplace1}), and the remainder after $J$ terms is controlled by the radius of convergence of $\mathfrak b$ (Lemma \ref{lem:cut}): the series is of Gevrey order $1$ \cite[Definition 7.3]{S}, and the cut is its optimal truncation, made explicit.
 
 \emph{The radius.} At the saddle of $q=1$ a direct estimate gives a radius too small to be of use, because a branch point is near. The coefficients of $\mathfrak b$ are, however, values at $y=\varphi$ of rational functions over $\Q$ that do not depend on the saddle (Section \ref{sec:universal}); at the Galois conjugate $y=-1/\varphi$ they belong to a second saddle, in another sheet, around which there is room (Section \ref{sec:conjugate}); and the $a_j$ are rational for even $j$ and rational multiples of $\sqrt5$ for odd $j$ (Section \ref{sec:parity}), so that the bound for the conjugates is a bound for the $a_j$: $|a_j|\le K\,j!\,1.95^{-j}$. The parity comes from a symmetry of the expansion on the side of the sum, the formal shadow of $q\mapsto1/q$.
 
@@ -112,10 +112,14 @@ The frame is the circle method on $|q|=e^{-t}$ with $t=\sqrt V/(4\sqrt n)$, as i
 The rest is as one expects: the expansion at $q=\pm i$ (Section \ref{sec:roots}), bounds at the roots of unity of the orders $3$ and $6$, where the majorant of \cite{I} is not small enough, and a majorant for the rest of the circle (Section \ref{sec:rest}). The number $\sqrt n/2$ of terms is explained in Remark \ref{rem:whyJ}.
 
 \subsection*{Computer-assisted steps}
-Three lemmas are proved with the help of a computer: Lemma \ref{lem:conjugate} (a) (a function has no zero on the boundary of a rectangle, and winding number $2$), Lemmas \ref{lem:Gi} (a) and \ref{lem:realaxis} (b) (the same at $q=-1$, and two real roots), and Lemma \ref{lem:geometry} (a finite list of inequalities for one explicit function on explicit sets). The values of the functions are computed in ball arithmetic, and the statements for all points follow by Lipschitz bounds that are proved in the text. The two programs and their output are in the ancillary files. Independently of these programs, the same lemmas are proved in the Lean formalisation of the project with certificates that are checked by the kernel (Section \ref{sec:comp}).
+Four lemmas are proved with the help of a computer: Lemma \ref{lem:conjugate} (a) (a function has no zero on the boundary of a rectangle, and winding number $2$), Lemmas \ref{lem:Gi} (a) and \ref{lem:realaxis} (b) (the same at $q=-1$, and two real roots), and Lemma \ref{lem:geometry} (a finite list of inequalities for one explicit function on explicit sets). The values of the functions are computed in ball arithmetic (Arb \cite{Joh}, through \texttt{python-flint}), and the statements for all points follow by Lipschitz bounds that are proved in the text; so these lemmas are proved modulo errors in that software and in the hardware. The two programs and their output are in the ancillary files. Independently of these programs, the same lemmas are proved in the Lean formalisation of the project with certificates that are checked by the kernel (Section \ref{sec:comp}).
 
 \subsection*{Related work}
-Besides \cite{A,J}, the fixed-order expansions at $q=1$ are an instance of the theorem of Garoufalidis and Zagier on Nahm sums \cite[Theorem 6.1]{GZ}. Folsom, Males, Rolen and Storzer \cite{FMRS} proved oscillating asymptotics with the constant $V$ for the coefficients of $v_1(q)=\sum q^{m(m+1)/2}/(-q^2;q^2)_m$, where the fourth roots of unity lead, and Kalita, Kundu, Storzer and Wang \cite[Theorem B]{KKSW} proved the leading term for three more of Andrews's series. We do not know of a result in which the asymptotic series of such coefficients are cut at a number of terms growing with $n$, with the next contribution identified.
+Besides \cite{A,J}: the fixed-order expansions at $q=1$ are an instance of the theorem of Garoufalidis and Zagier on Nahm sums \cite[Theorem 6.1]{GZ}. Folsom, Males, Rolen and Storzer \cite{FMRS} proved oscillating asymptotics with the constant $V$ for the coefficients of $v_1(q)=\sum q^{m(m+1)/2}/(-q^2;q^2)_m$, where the fourth roots of unity lead, and Kalita, Kundu, Storzer and Wang \cite[Theorem B]{KKSW} proved the leading term for three more of Andrews's series.
+
+Cutting a series at a number of terms of the order $\sqrt n$ is as old as the circle method: Hardy and Ramanujan \cite[(1.74)]{HR} proved that their series for $p(n)$, cut after $\alpha\sqrt n$ terms, has the error $O(n^{-1/4})$. There, and in the exact formulas for mixed mock modular generating functions (Bridges and Bringmann \cite[Theorem 1.1]{BB}, and the work cited there), the terms belong to the rational points, one term for each, and the proofs use a modular transformation at every point. For generating functions without such transformations the expansions in print are to a fixed order (Wright; see \cite[Theorem 1.1]{OS}); Almkvist \cite{Alm} formed Bessel series from $q=1$ and from $q=-1$, the second with the sign $(-1)^n$, for the partitions into parts $\ge r$, formally and with numerical checks. The situation here is different from that of Hardy and Ramanujan: each of the points $q=\pm1$ carries a divergent series, and the cut is in the order of the expansion at one point. We did not find a proved statement of this kind, with the next contribution identified, for a generating function for which no modular or mock modular transformation law is known.
+
+Borel summability of the perturbative series of state integrals of this shape was proved by Fantini and Wheeler \cite[Theorem 1.4]{FW}, for a family whose stated hypotheses our series does not meet, and without a radius or a rate of growth of the coefficients. For the figure-eight knot Garoufalidis and Zagier observed numerically, and stated as a conjecture, that the growth of the coefficients at one connection is governed by the distance to the Galois conjugate one \cite[(3.16)--(3.18), Remark 6]{GZ2}; Theorem \ref{thm:radius} proves a bound of this origin for the series at hand. We did not find a proved radius, or a proved factorial bound with a rate, for a series of this kind in the literature.
 
 \subsection*{Organisation}
 Sections \ref{sec:borel} to \ref{sec:cut1} treat $q=1$, Sections \ref{sec:minus1} to \ref{sec:tilted} treat $q=-1$, Sections \ref{sec:roots} and \ref{sec:rest} the other roots of unity and the rest of the circle, and Section \ref{sec:theorem} proves the theorem. Section \ref{sec:comp} describes the programs, the formalisation, and the relation to the notes in which the results were first written down.
@@ -174,7 +178,7 @@ For $u\in\C\smallsetminus2\pi\Z$ and $z=e^{iu}$ let
 \end{proof}
 
 \begin{remark}\label{rem:borellit}
-Lemma \ref{lem:borel} is known. With the base point shifted by $Q^{1/2}$ it is formula (24) of Garoufalidis and Kashaev \cite{GK}, and with the base point $z$ it is contained in Proposition 3.1 of Aljanabi and Mondal \cite{AM}; the series in (c) goes back to Katsurada. We give the short proof because the domains $\Omega$, $\Omega'$ and the bound in (a) are used below.
+Lemma \ref{lem:borel} is known in several variants; we did not find it in the form used here (complex $z$ in the open disc, the base point $z$). For the product shifted by $Q^{1/2}$ and complex $z$ it is in Garoufalidis and Kashaev \cite[Theorems 1.1, 1.2 and (24)]{GK}, who refer to Marmi and Sauzin. For the base point $z$ on the unit circle it is in Aljanabi and Mondal \cite[Proposition 3.1]{AM}, and at the roots of unity in Fantini and Rella \cite[Proposition 3.1]{FR}, where the series of (c) appears as here; \cite[Lemma 2.1]{AM} quotes that series from Katsurada and from Wheeler. A bound for the remainder of the series for complex $z$ is in Zhang \cite[Theorem 2.11]{Z}. We give the short proof because the domains $\Omega$, $\Omega'$ and the bound in (a) are used below.
 \end{remark}
 
 \begin{lemma}\label{lem:E}
@@ -275,7 +279,7 @@ By \eqref{eq:int} with $c=1$ and Lemma \ref{lem:E} (b),
 \[
 g_1(\tau)=\frac{e^{\tau/8}}{\sqrt{2\pi\tau}}\int e^{\Phi(u)/\tau}A(u)\Bigl[1+\int_0^\infty e^{-s/\tau}E(u,s)\,ds\Bigr]du
 \]
-over the line $\im u=t/2$. The integrand is analytic in $\im u>0$, and for fixed $\tau$ it tends to $0$ as $|\re u|\to\infty$, uniformly in $t/2\le\im u\le Y$ for every $Y$ (there $\re(\Phi/\tau)\le(-(\re u)^2/2+C(1+|\re u|))/((1+\Lambda^2)t)$, and the bracket is bounded by Lemma \ref{lem:E} (b)). So for small $t$ the line may be replaced by $\Gamma=\Gamma_L\cup\Gamma_1^-\cup\Gamma_0\cup\Gamma_1^+\cup\Gamma_R$ with
+over the line $\im u=t/2$. The integrand is analytic in $\im u>0$, and for fixed $\tau$ it tends to $0$ as $|\re u|\to\infty$, uniformly in $t/2\le\im u\le Y$ for every $Y$ (there $t\,\re(\Phi/\tau)\le-(\re u)^2/(2(1+\Lambda^2))+C(1+|\re u|)$, and the bracket is bounded by Lemma \ref{lem:E} (b)). So for small $t$ the line may be replaced by $\Gamma=\Gamma_L\cup\Gamma_1^-\cup\Gamma_0\cup\Gamma_1^+\cup\Gamma_R$ with
 \begin{gather*}
 \Gamma_0=\{u_\pm(r):0\le r\le\gamma\},\qquad\Gamma_1^\pm=\{u_\pm(r):\gamma\le r\le r_3\},\\
 \Gamma_R=\{x+iy_3:x\ge x_3\},\qquad\Gamma_L=-\overline{\Gamma_R},
@@ -718,7 +722,7 @@ Here $|\tilde z_k|=\exp(-\pi|\hat u-2\pi k|\cos(\arg(\hat u-2\pi k)-\omega)/|\ta
 \end{proof}
 
 \begin{remark}\label{rem:duallit}
-Parts (a) and (b) are known, up to the base point. The quotient in (b) with the whole dual product is Faddeev's quantum dilogarithm, and (b) is Theorem 1.3 of Garoufalidis and Kashaev \cite{GK}, read for complex $\hat u$; the jump across a line of poles, part (a), is in their formulas (22), (23). For real $\hat u$ and the base point $z$, (b) is formula (3.10) of Aljanabi and Mondal \cite{AM}. The bound (c) on a tilted line is of the same kind as Theorem 1.2 of \cite{GK}, which treats a strip around the central ray. The poles of $1/(z;Q)_\infty$ in $\mathbb S$ are the points $\hat u=-2ij\tau$, $j\ge0$; they lie in $D_\omega$ for small $j$, and $\tilde z_0=1$ exactly there.
+Parts (a) and (b) are known, up to the base point. The quotient in (b) with the whole dual product is Faddeev's quantum dilogarithm, and (b) is Theorem 1.3 of Garoufalidis and Kashaev \cite{GK}, read for complex $\hat u$; the jump across a line of poles, part (a), is in their formulas (22), (23). For real $\hat u$ and the base point $z$, (b) is formula (3.10) of Aljanabi and Mondal \cite{AM}. The bound (c) on a tilted line is of the same kind as Theorem 1.2 of \cite{GK}, which treats a strip around the central ray. The poles of $1/(z;Q)_\infty$ in $\mathbb S$ are the points $\hat u=-2ij\tau$, $j\ge1$ (as long as $2jt\sigma<2\pi$); they lie in $D_\omega$, and $\tilde z_0=1$ exactly there.
 \end{remark}
 
 \section{The Laplace form in the direction of $\tau$}\label{sec:tilted}
@@ -917,7 +921,7 @@ the function is bounded on the radius at $q=i$, and oscillates.
 \end{theorem}
 
 \begin{proof}
-By Lemma \ref{lem:order4} (a): $\Oc(i\,e^{-\tau})=\frac{\zeta_8}2(G_{\zeta_8}(\tau)-G_{-\zeta_8}(\tau))+\frac12\overline{(G_{-\zeta_8}(\bar\tau)+G_{\zeta_8}(\bar\tau))}$. (a) Lemma \ref{lem:order4} (c) for the first bracket; $\bar\tau$ has $-\lambda\le\sigma\le0$, so the second bracket is in $\mathfrak E$. So $d^+_j=\frac{\zeta_8}2(\mathfrak c_+b^+_j-\mathfrak c_-b^-_j)$. (b) Now $\bar\tau$ has $\sigma\ge0$, and $\overline{G_c(\bar\tau)}=e^{-iV/(8\tau)}\overline{\mathfrak c_\pm}(\sum\overline{b^\pm_j}\tau^j+O(|\tau|^J))$; the first bracket is in $\mathfrak E$. So $d^-_j=\frac12\overline{(\mathfrak c_+b^+_j+\mathfrak c_-b^-_j)}$. At $\sigma=0$ both hold.
+By Lemma \ref{lem:order4} (a): $\Oc(i\,e^{-\tau})=\frac{\zeta_8}2(G_{\zeta_8}(\tau)-G_{-\zeta_8}(\tau))+\frac12\overline{(G_{-\zeta_8}(\bar\tau)+G_{\zeta_8}(\bar\tau))}$. (a) Lemma \ref{lem:order4} (c) for the first bracket; $\bar\tau$ has $-\lambda\le\sigma\le0$, so the second bracket is in $\mathfrak E$. So $d^+_j=\frac{\zeta_8}2(\mathfrak c_+b^+_j-\mathfrak c_-b^-_j)$. (b) Now $\bar\tau$ has $\sigma\ge0$, and $\overline{G_c(\bar\tau)}=e^{-iV/(8\tau)}\overline{\mathfrak c_\pm}(\sum\overline{b^\pm_j}\tau^j+O(|\tau|^J))$; the first bracket is in $\mathfrak E$. So $d^-_j=\frac12\overline{(\mathfrak c_+b^+_j+\mathfrak c_-b^-_j)}$. At $\sigma=0$ the first statement of Lemma \ref{lem:order4} (c) applies to both brackets, with $J=1$, and the two terms appear together with the error $O(t)$; this is the last statement.
 
 \emph{The constants.} With $s=\sin\frac\pi{12}$, $c=\cos\frac\pi{12}$: $1-e^{i\pi/6}=2s\,e^{-5\pi i/12}$, $1+e^{i\pi/6}=2c\,e^{i\pi/12}$, $2s\cdot2c=1$ and $(2s)^2=2-\sqrt3$. So $\mathfrak c_+=(2/\sqrt3)^{1/2}(2s)^{-1/2}e^{i\pi/12}$ and $\mathfrak c_-=(2/\sqrt3)^{1/2}(2s)^{1/2}e^{-i\pi/6}$. Then $d^+_0=\frac12(2/\sqrt3)^{1/2}[(2s)^{-1/2}e^{i\pi/3}-(2s)^{1/2}e^{i\pi/12}]$; the real part of the bracket is $(2s)^{-1/2}(\frac12-2sc)=0$ and its imaginary part $(2s)^{-1/2}(\frac{\sqrt3}2-2s^2)=(2s)^{-1/2}(\sqrt3-1)$, so $|d^+_0|^4=(\sqrt3-1)^4/(12(2-\sqrt3))=(2-\sqrt3)/3$. And $d^-_0=\frac12(2/\sqrt3)^{1/2}[(2s)^{-1/2}e^{-i\pi/12}+(2s)^{1/2}e^{i\pi/6}]$; the imaginary part of the bracket is $(2s)^{-1/2}(-s+s)=0$ and the real part $(2s)^{-1/2}(c+\sqrt3s)=(2s)^{-1/2}\sqrt2$, so $d^-_0=3^{-1/4}(2-\sqrt3)^{-1/4}$.
 \end{proof}
@@ -1108,13 +1112,23 @@ The proofs and the text of this paper were produced with AI systems. The results
 
 \begin{thebibliography}{KKSW}
 \bibitem{I} M. Klingemann, The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron, hexagon:2612.10594 (2026).
-\bibitem{A} G. E. Andrews, Ramanujan's ``lost'' notebook. IV. Stacks and alternating parity in partitions, Adv. Math. 53 (1984), 55--74.
 \bibitem{AM} M. Aljanabi, K. Mondal, Quantum modularity and resurgence of the $q$-Pochhammer symbol, arXiv:2611.36965v1 (2026).
+\bibitem{Alm} G. Almkvist, Asymptotics of various partitions, arXiv:math/0612446v1 (2006).
+\bibitem{A} G. E. Andrews, Ramanujan's ``lost'' notebook. IV. Stacks and alternating parity in partitions, Adv. Math. 53 (1984), 55--74.
+\bibitem{BB} W. Bridges, K. Bringmann, A Rademacher-type exact formula for partitions without sequences, arXiv:2304.01377v2 (2023).
+\bibitem{FR} V. Fantini, C. Rella, Modular resurgence, $q$-Pochhammer symbols, and quantum operators from mirror curves, Lett. Math. Phys. 116 (2026), 39; arXiv:2506.08265v2.
+\bibitem{FW} V. Fantini, C. Wheeler, Summability for state integrals of hyperbolic knots, arXiv:2410.20973v1 (2024).
 \bibitem{FMRS} A. Folsom, J. Males, L. Rolen, M. Storzer, Oscillating asymptotics and conjectures of Andrews, Math. Ann. 395 (2026); arXiv:2305.16654v5.
 \bibitem{GK} S. Garoufalidis, R. Kashaev, Resurgence of Faddeev's quantum dilogarithm, arXiv:2008.12465v2 (2020).
 \bibitem{GZ} S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021), 219--238.
+\bibitem{GZ2} S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055; arXiv:2111.06645v3.
+\bibitem{HR} G. H. Hardy, S. Ramanujan, Asymptotic formulae in combinatory analysis, Proc. London Math. Soc. (2) 17 (1918), 75--115.
 \bibitem{J} M.-J. Jang, Asymptotic behavior of odd-even partitions, Electron. J. Combin. 24 (2017), no. 3, Paper 3.62; arXiv:1703.01837.
+\bibitem{Joh} F. Johansson, Arb: efficient arbitrary-precision midpoint-radius interval arithmetic, IEEE Trans. Comput. 66 (2017), 1281--1292.
 \bibitem{KKSW} B. Kalita, G. Kundu, M. Storzer, L. Wang, On a conjecture of Andrews and almost alternating sign patterns, arXiv:2607.01210v2 (2026).
+\bibitem{OS} C. O'Sullivan, Detailed asymptotic expansions for partitions into powers, arXiv:2205.13468v2 (2023).
+\bibitem{S} D. Sauzin, Introduction to 1-summability and resurgence, arXiv:1405.0356v1 (2014).
+\bibitem{Z} C. Zhang, A modular-type formula for the infinite product $(1-x)(1-xq)(1-xq^2)\cdots$, arXiv:0905.1343v2 (2011); Ramanujan J. 46 (2018), 269--305.
 \end{thebibliography}
 
 \end{document}
