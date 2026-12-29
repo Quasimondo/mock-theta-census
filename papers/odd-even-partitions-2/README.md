@@ -1,6 +1,6 @@
 # The number of odd-even partitions, II: the two series cut at √n/2 terms and the fourth roots of unity
 
-**SUBMITTED (29 Dec 2026, 09:54 UTC) as hexagon:2612.11089** (Mario: 'Hexagon received this submitted package for hexagon:2612.11089'); draft c334c96c made by the research session's script from the ZIP of commit f406941c (31 pages, final pass clean), Mario pressed submit. Do not submit again.
+**PUBLISHED on Hexagon as hexagon:2612.11089v1 (Mario, 29 Dec 2026: 'Your submission has been published for hexagon:2612.11089v1').** **SUBMITTED (29 Dec 2026, 09:54 UTC) as hexagon:2612.11089** (Mario: 'Hexagon received this submitted package for hexagon:2612.11089'); draft c334c96c made by the research session's script from the ZIP of commit f406941c (31 pages, final pass clean), Mario pressed submit. Do not submit again.
 
 **Status (29 Dec 2026, 10:11 CET): PROOFREAD, READY FOR SUBMISSION (Mario's decision). `main.tex`: 31 pages, 17 sections, 20 references, builds without warnings; the draft note is removed. Proofread by Claude Opus 5.5 on 29 Dec (`review/review-opus.md`: no mathematical error; one item to fix and five minor ones, all done, see below). Literature: S12 answered by the research session on 29 Dec and worked into the introduction and Remark 3.2. Not submitted.**
 
