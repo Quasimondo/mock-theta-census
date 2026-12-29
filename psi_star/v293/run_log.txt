@@ -1,0 +1,22 @@
+PASS  A1  Theorem 343: the coefficient of u^0 is (Q;Q)_inf and those of u^1..u^8 vanish, to h^160
+PASS  A2  Theorem 344 (iii): (-Q;Q)(Q^{1/2};Q)[GH + Q^{1/2}G U1 - H U0] = L(-Q^{1/2}), to h^240
+PASS  B1  Lemma P419: M(c + 2x) = Q^{1/2} M(c + x) + Q u M(c)   [1.29e-27]
+PASS  B1  M(c) = N(u) mu(c) + i Q^{3/8} e^{-pi i c} s(u)   [1.11e-27]
+PASS  B2  Theorem 343 at four complex (u, Q)   [2.52e-26]
+PASS  B3  Corollary 162 (a): (Q^{1/2}/z)N(Q/z)I(a/b) - N(1/z)I((a+x)/b) = -b C''(a) e^{-pi i a} Q^{3/8}(Q;Q)_inf, three a   [1.03e-25]
+PASS  B4  Corollary 162 (b): the elimination for the kernel integral (y = -q, y = -q^{1/2}, generic y)   [4.38e-27]
+PASS  B5  x = (0.3 - 0.6j): the kernel series at the fixed point is C_{-1}(1) = P^{1/4} L(-P)/(P^2;P^2)_inf   [1.94e-26]
+PASS  B5  the known side: [Q^{1/2}H J0(1/b) - G J0(b+1/b)]/b = K_a + K_b (with Theorem 342 at -Q^{1/2} and -P)   [1.41e-26]
+PASS  B5  P-side: C_{-1}(1) B = K_b   [2.02e-27]
+PASS  B5  Q-side: r0 A~ = K_a, with r0 = 1/(-P;P^2)_inf   [4.85e-27]
+PASS  B5  1/(-P;P^2)_inf = P^{-1/24} Q^{1/48} (-Q;Q)_inf (Q^{1/2};Q)_inf   [6.66e-27]
+PASS  B5  x = (-0.2 - 0.5j): the kernel series at the fixed point is C_{-1}(1) = P^{1/4} L(-P)/(P^2;P^2)_inf   [3.23e-27]
+PASS  B5  the known side: [Q^{1/2}H J0(1/b) - G J0(b+1/b)]/b = K_a + K_b (with Theorem 342 at -Q^{1/2} and -P)   [8.63e-27]
+PASS  B5  P-side: C_{-1}(1) B = K_b   [6.06e-28]
+PASS  B5  Q-side: r0 A~ = K_a, with r0 = 1/(-P;P^2)_inf   [6.66e-27]
+PASS  B5  1/(-P;P^2)_inf = P^{-1/24} Q^{1/48} (-Q;Q)_inf (Q^{1/2};Q)_inf   [2.64e-26]
+17 checks, 17 passed
+
+real	0m31.802s
+user	0m31.730s
+sys	0m0.016s
