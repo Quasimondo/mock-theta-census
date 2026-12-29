@@ -37,7 +37,7 @@
 \title[Odd-even partitions, II]{The number of odd-even partitions, II: the two series cut at $\sqrt n/2$ terms, and the fourth roots of unity}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 28 December 2026 (in work: Sections 2--15 written, not proofread)}
+\date{DRAFT, 28 December 2026 (in work: Sections 2--16 written, not proofread)}
 \subjclass[2020]{Primary 11P82; Secondary 05A17, 33D15, 41A60, 40G10}
 
 \begin{document}
@@ -923,6 +923,94 @@ $k\ge4$: $|y|\ge2t$, and $S\le\frac{\pi^2}{12k^2t}+\cdots\le\frac{\pi^2}{192t}+\
 \end{proof}
 
 So on the circle of the radius $e^{-t}$ the function has, in the scale $e^{x/t}$: $x=\frac{\pi^2}{20}=0.493$ at $q=1$, $x=\frac V4=0.254$ at $q=-1$, $x=\frac V{16}=0.0634$ at $q=\pm i$, and at most $\frac{\pi^2}{180}=0.0548$ outside the four sectors. The majorant alone would give $\frac{\pi^2}{48}=0.206$ at $\pm i$ and $\frac{\pi^2}{108}=0.091$ at the orders $3$ and $6$; this is why these roots needed their own analysis.
+
+\section{The theorem}\label{sec:theorem}
+
+\begin{theorem}\label{thm:main}
+Let $J=J(n)=\lfloor\sqrt n/2\rfloor$. As $n\to\infty$,
+\[
+\NOE(n)=M_J(n)+(-1)^nW_J(n)+F_4(n)+O\bigl(n^{-5/4}e^{(\sqrt V/2)\sqrt n}\bigr),
+\]
+\[
+F_4(n)=2\,\re\Bigl\{i^{-n}\bigl[d^+_0\,\Bt_0(\tfrac{iV}8,n)+d^-_0\,\Bt_0(-\tfrac{iV}8,n)\bigr]\Bigr\},
+\]
+with $M_J$, $W_J$ of Section \ref{sec:setting} and $d^+_0=i\,(3(2+\sqrt3))^{-1/4}$, $d^-_0=(3(2-\sqrt3))^{-1/4}$ of Theorem \ref{thm:fourth}.
+\end{theorem}
+
+\begin{proof}
+Let $t=t_n=\sqrt V/(4\sqrt n)$, so that $nt=V/(16t)$ and $e^{V/(8t)}=e^{(\sqrt V/2)\sqrt n}$; and $J=\lfloor\kappa_J/t\rfloor$ with $\kappa_J=\sqrt V/8=0.12593$. In this proof an \emph{exponent} $x$ means a bound $C\,t^{-C}e^{x/t}$ for an integrand, $|e^{n\tau}|=e^{nt}$ included; the limit is $\frac V8=0.12687$. The numbers are those of the program \texttt{oe2\_exponents.py}. By Cauchy's formula on $|q|=e^{-t}$, $\NOE(n)$ is the sum of the integrals over the sectors $|\sigma|\le\Lambda$ at $q=1$ and at $q=-1$ ($q=\pm e^{-\tau}$), the sectors $|\sigma|\le\lambda$ at $q=\pm i$ ($q=\pm i\,e^{-\tau}$), and the rest; in a sector at $\zeta$ the part is $\zeta^{-n}\frac1{2\pi i}\int\Oc(\zeta e^{-\tau})e^{n\tau}d\tau$ over the segment $\tau=t(1+i\sigma)$.
+
+\emph{The rest.} Proposition \ref{prop:rest}: $x=\frac V{16}+\frac{\pi^2}{180}+o(1)=0.11826$.
+
+\emph{The sector at $q=1$.} Here $\Oc(e^{-\tau})=g_1(\tau)$. Let $S_1(\tau)=(2/\sqrt5)^{1/2}e^{A_0/\tau}\sum_{j<J}a_j\tau^j$.
+
+(1) $3\le|\sigma|\le\Lambda$: by Proposition \ref{prop:laplace1}, $|g_1|\le Ct^{-1/2}(e^{A_0\varkappa}+e^{0.032/t})$ with $\varkappa\le\frac1{10t}$: $x=\frac V{16}+\max(\frac{A_0}{10},0.032)=0.11278$.
+
+(2) $|\sigma|\le3$: Proposition \ref{prop:cut1} for $g_1-S_1$. The term $e^{0.032/t}$: $x=0.09543$. The term with $\mathfrak M_J(\varkappa)$: $\log(\Gamma(j+\frac12)(\rho_1\varkappa)^{-j})$ is convex in $j$, so the maximum is at an end. At $j=0.9\gamma_0\varkappa$ (if this is below $J$): $\Gamma(j+\frac12)(\rho_1\varkappa)^{-j}\le C(j/(e\rho_1\varkappa))^j=C\exp(-\gamma_0\varkappa\cdot0.9(1+\log\frac{\rho_1}{0.9\gamma_0}))\le Ce^{-\gamma_0\varkappa}$, as $0.9(1+\log\frac{\rho_1}{0.9\gamma_0})=2.23\ge1$; with $e^{A_0\varkappa}$ this is $x=\frac V{16}$. At $j=J$: $\frac{\kappa_J}t-1\le J\le\frac{\kappa_J}t$ and $\varkappa=\frac1{t(1+\sigma^2)}$, so $J/(e\rho_1\varkappa)\le\mathsf b:=\kappa_J(1+\sigma^2)/(e\rho_1)\le0.2376<1$, and the value is at most $C\,J^{1/2}\mathsf b^J\le C\,J^{1/2}\mathsf b^{\kappa_J/t-1}$: $x=\frac V{16}+\frac{A_0}{1+\sigma^2}+\kappa_J(\log\frac{\kappa_J(1+\sigma^2)}{\rho_1}-1)\le0.08595$ (the largest value is at $\sigma=0$).
+
+(3) There remains $(2/\sqrt5)^{1/2}\sum_{j<J}a_j\frac1{2\pi i}\int_{|\sigma|\le3}e^{A_0/\tau+n\tau}\tau^jd\tau$. Complete the segment to a contour through $-\infty$: after it, the arc $|\tau|=r_1:=\sqrt{10}\,t$ from $t(1+3i)$ to $ir_1$ and the ray $\im\tau=r_1$ from $ir_1$ to $-\infty+ir_1$; before it, the mirror images. On the arcs, $\tau=r_1e^{i\theta}$: $\re(A_0/\tau+n\tau)=(A_0/r_1+nr_1)\cos\theta$, which decreases from its value $\frac{A_0}{10t}+nt$ at the ends of the segment; and $\sum_{j<J}|a_j|r_1^j\le CJ^{3/2}$ by Theorem \ref{thm:radius} (b), because $Jr_1/(e\rho_1)\le\kappa_J\sqrt{10}/(e\rho_1)=0.0751<1$. So $x=\frac V{16}+\frac{A_0}{10}=0.11278$. On the rays, $\tau=\xi\pm ir_1$ with $\xi\le0$: $\re(A_0/\tau)=A_0\xi/|\tau|^2\le0$, $|e^{n\tau}|=e^{n\xi}$, $|\tau|^j\le(|\xi|+r_1)^j\le r_1^je^{j|\xi|/r_1}$, and $n-J/r_1\ge(\frac V{16}-\frac{\kappa_J}{\sqrt{10}})/t^2=0.0236/t^2>0$: $x\le0$. The integral over the closed contour is $\Bt_j(A_0,n)$ \cite[Lemma 8.1]{I}.
+
+So the sector gives $M_J(n)+O(t^{-C}e^{0.11278/t})$.
+
+\emph{The sector at $q=-1$.} $\Oc(-e^{-\tau})=\frac12(1+i)g_i(\tau)+\frac12(1-i)\overline{g_i(\bar\tau)}$, and the second term gives the complex conjugate of the first after $\sigma\mapsto-\sigma$; so the part is $(-1)^n\,2\re\mathfrak J$, $\mathfrak J=\frac1{2\pi i}\int_{|\sigma|\le\Lambda}\frac12(1+i)g_i(\tau)e^{n\tau}d\tau$. Write $|e^{A_1/\tau}|=e^{a(\sigma)/t}$, $a(\sigma)=\frac{V\sigma}{2(1+\sigma^2)}$, and $S_i(\tau)=(2/\sqrt3)^{1/2}e^{A_1/\tau}\sum_{j<J}b_j\tau^j$.
+
+(1) $-\Lambda\le\sigma\le0$: Corollary \ref{cor:small}: $x=\frac V{16}+0.035=0.09843$.
+
+(2) $8\le\sigma\le\Lambda$: $|g_i|\le C|e^{A_1/\tau}|$ (Lemma \ref{lem:wider} (c) with $J=1$), and $a$ decreases for $\sigma\ge1$: $x=\frac V{16}+a(8)=0.12589$.
+
+(3) $0.4\le\sigma\le8$: Corollary \ref{cor:tilted} for $g_i-S_i$. The term $e^{-\gamma/|\tau|}$: by the choice of $\gamma$, $x\le\frac V8-0.02\cos\omega\le0.12435$. The term with $\mathfrak M_J(1/|\tau|)$: at the end $j=0.9\gamma/|\tau|$, as above, at most $C\exp(-\frac\gamma{|\tau|}\cdot0.9(1+\log\frac R{0.9\gamma}))\le Ce^{-\gamma/|\tau|}$, because $0.9(1+\log\frac R{0.9\gamma})\ge1.12$ for $\gamma\le0.334$. At $j=J$, with $|\tau|=t(1+\sigma^2)^{1/2}$: $J|\tau|/(eR)\le\mathsf b:=\kappa_J(1+\sigma^2)^{1/2}/(eR)\le\kappa_J\sqrt{65}/(eR)=0.9701<1$, and the value is at most $C\,J^{1/2}\mathsf b^{\kappa_J/t-1}$: $x=\frac V{16}+a(\sigma)+\kappa_J(\log\frac{\kappa_J(1+\sigma^2)^{1/2}}R-1)\le0.12207$ (the largest value is at $\sigma=8$).
+
+(4) $0\le\sigma\le0.4$: Corollary \ref{cor:bj} (c) for $g_i-S_i$. The term $e^{-\kappa_0\varkappa}$: $x=\frac V{16}+a(\sigma)-\frac{\kappa_0}{1+\sigma^2}\le0.10308$. The term with $\mathfrak M_J(\varkappa)$: $0.9\gamma_1\varkappa\ge0.155/t\ge J$, so only $j=J$ occurs: $x=\frac V{16}+a(\sigma)+\kappa_J(\log\frac{\kappa_J(1+\sigma^2)}R-1)<0$.
+
+(5) There remains $\frac12(1+i)(2/\sqrt3)^{1/2}\sum_{j<J}b_j\frac1{2\pi i}\int_{0\le\sigma\le8}e^{A_1/\tau+n\tau}\tau^jd\tau$. Complete the segment: before it, the ray $\im\tau=-t$ from $-\infty-it$ to $-it$ and the arc $|\tau|=t$ from $-it$ to $t$; after it, the arc $|\tau|=r_2:=\sqrt{65}\,t$ from $t(1+8i)$ to $ir_2$ and the ray $\im\tau=r_2$ from $ir_2$ to $-\infty+ir_2$. On the lower ray and arc $\re(A_1/\tau)=V\im\tau/(2|\tau|^2)\le0$. On the arc $|\tau|=t$, $\re(n\tau)\le nt$ and $\sum|b_j|t^j\le C$. On the lower ray $\int_{-\infty}^0e^{n\xi}(|\xi|+t)^jd\xi\le e^{nt}j!/n^{j+1}$, and $|b_j|\,j!/n^j\le Cj\,(j^2/(e^2Rn))^j\le C$ by Corollary \ref{cor:bj} (b), as $j^2\le n/4$ and $1/(4e^2R)=0.088$. So $x=\frac V{16}$. On the upper arc, $\tau=r_2e^{i\theta}$: $\re(A_1/\tau+n\tau)=\frac V{2r_2}\sin\theta+nr_2\cos\theta$ decreases in $\theta$ from its value at $t(1+8i)$ (its derivative there is $(\frac V{130}-\frac V2)/t<0$, and more negative beyond), and $\sum_{j<J}|b_j|r_2^j\le CJ^{3/2}$ as $Jr_2/(eR)\le0.9701$: $x=\frac V{16}+a(8)=0.12589$. On the upper ray: $\re(A_1/\tau)\le\frac V{2r_2}=0.063/t$, $\re(n\tau)=n\xi\le0$, and $(|\xi|+r_2)^j\le r_2^je^{j|\xi|/r_2}$ with $n-J/r_2\ge0.0478/t^2$: $x\le0.063$. The closed contour gives $\Bt_j(A_1,n)$.
+
+So the sector gives $(-1)^n\re[(1+i)(2/\sqrt3)^{1/2}\sum_{j<J}b_j\Bt_j(A_1,n)]=(-1)^nW_J(n)$, up to $O(t^{-C}e^{0.12589/t})$.
+
+\emph{The sector at $q=i$.} The part is $i^{-n}\frac1{2\pi i}\int_{|\sigma|\le\lambda}\Oc(i\,e^{-\tau})e^{n\tau}d\tau$. By Theorem \ref{thm:fourth} with $J=1$: for $0\le\sigma\le\lambda$, $\Oc(i\,e^{-\tau})=e^{iV/(8\tau)}(d^+_0+\varepsilon)+\mathfrak E$ with $|\varepsilon|\le C|\tau|$, $|\mathfrak E|\le Ct^{-C}e^{0.00875/t}$; for $-\lambda\le\sigma\le0$ the same with $e^{-iV/(8\tau)}$ and $d^-_0$.
+
+(1) $\mathfrak E$: $x=\frac V{16}+0.00875=0.07218$.
+
+(2) $\varepsilon$: $|e^{iV/(8\tau)+n\tau}|=\exp(\frac V{16t}\cdot\frac{(1+\sigma)^2}{1+\sigma^2})\le\exp(\frac V{8t}-\frac V{256t}(1-\sigma)^2)$ for $0\le\sigma\le\lambda$, because $\frac{(1+\sigma)^2}{1+\sigma^2}=2-\frac{(1-\sigma)^2}{1+\sigma^2}$ and $1+\sigma^2\le16$. So $\int C|\tau|\,|e^{iV/(8\tau)+n\tau}|\,t\,d\sigma\le C\,t^2\cdot t^{1/2}e^{V/(8t)}=O(n^{-5/4}e^{(\sqrt V/2)\sqrt n})$. The same for $\sigma\le0$. \emph{This is the term that gives the error of the theorem.}
+
+(3) The main term, $0\le\sigma\le\lambda$: $d^+_0\frac1{2\pi i}\int e^{iV/(8\tau)+n\tau}d\tau$ over the segment from $t$ to $t(1+i\lambda)$. Complete it by the ray $\im\tau=-t$ from $-\infty-it$ to $t-it$, the segment from $t-it$ to $t$, and the ray $\im\tau=\lambda t$ from $t(1+i\lambda)$ to $-\infty+i\lambda t$. Below, $\re(iV/(8\tau))=V\im\tau/(8|\tau|^2)\le0$: $x=\frac V{16}$. On the upper ray $\re(iV/(8\tau))\le\frac V{8\lambda t}$ and $\re(n\tau)\le nt$: $x\le\frac V{16}+\frac V{8\lambda}=0.09619$. So the integral is $\Bt_0(\frac{iV}8,n)$ up to these. For $-\lambda\le\sigma\le0$, with the mirror contour, $\Bt_0(-\frac{iV}8,n)$ with $d^-_0$.
+
+So the sector at $i$ gives $i^{-n}[d^+_0\Bt_0(\frac{iV}8,n)+d^-_0\Bt_0(-\frac{iV}8,n)]+O(n^{-5/4}e^{(\sqrt V/2)\sqrt n})$, and the sector at $-i$ the complex conjugate, as $\Oc$ has real coefficients. The sum is $F_4(n)$.
+
+All exponents of terms that are not kept are at most $0.12589<\frac V8$; in the scale of $\sqrt n$ this is $0.49985<\frac{\sqrt V}2=0.50372$. So these terms are $O(e^{(\sqrt V/2-0.003)\sqrt n})$.
+\end{proof}
+
+\begin{remark}\label{rem:whyJ}
+\emph{Why $\sqrt n/2$ terms.} With $J=\kappa/t$ terms the cut series at $q=-1$ is good on $0\le\sigma\le\sigma_1$ as long as $\kappa(1+\sigma_1^2)^{1/2}<eR$, and the part of the sector beyond $\sigma_1$ costs $e^{a(\sigma_1)/t}$. The choice $\kappa=\sqrt V/8$, $\sigma_1=8$ makes $\frac V{16}+a(8)=0.12589$ fall just below $\frac V8$, with the base $0.9701$ just below $1$: the radius $R=0.385$ of Lemma \ref{lem:Gi} is used almost to its end. At $q=1$ there is much room (base $0.24$).
+
+\emph{What limits the error.} Not the cut series: all their remainders are exponentially smaller than $e^{(\sqrt V/2)\sqrt n}$. The error is the second term of the expansion at $q=\pm i$. The same proof with $J=2$ in Theorem \ref{thm:fourth} gives the theorem with $F_4$ extended by the terms with $d^\pm_1\Bt_1(\pm\frac{iV}8,n)$ and the error $O(n^{-7/4}e^{(\sqrt V/2)\sqrt n})$, and so on; we have not computed $d^\pm_1$ here.
+\end{remark}
+
+\begin{corollary}\label{cor:consequences}
+Let $w=\sqrt{Vn}/2$, $a_+=|d^+_0|$, $a_-=d^-_0$ and $K_4=(2V)^{1/4}/(2\sqrt\pi)=0.33672$.
+
+\textup{(a)} $F_4(n)=K_4\,n^{-3/4}e^{w}\bigl[a_+\cos(w+\frac{5\pi}8-\frac{\pi n}2)+a_-\cos(w+\frac\pi8+\frac{\pi n}2)\bigr]+O(n^{-5/4}e^{w})$.
+
+\textup{(b)} $\NOE(n)=M_{J(n)}(n)+(-1)^nW_{J(n)}(n)+O(n^{-3/4}e^{(\sqrt V/2)\sqrt n})$, and
+\begin{multline*}
+\limsup_{n\to\infty}\bigl|\NOE(n)-M_{J(n)}(n)-(-1)^nW_{J(n)}(n)\bigr|\,n^{3/4}e^{-(\sqrt V/2)\sqrt n}\\
+=K_4\,(a_+^2+a_-^2)^{1/2}=\frac{V^{1/4}}{\sqrt{2\pi}}=0.40042 .
+\end{multline*}
+\textup{(c)} The series $M(n)=(2/\sqrt5)^{1/2}\sum_{j\ge0}a_j\Bt_j(A_0,n)$ converges, and $|M(n)-M_{J(n)}(n)|\le Ce^{0.3\sqrt n}$. So Theorem \ref{thm:main} and \textup{(b)} hold with $M(n)$ in the place of $M_{J(n)}(n)$.
+\end{corollary}
+
+\begin{proof}
+(a) $2\sqrt{\pm iVn/8}=(1\pm i)w$, $(\pm\frac{iV}{8n})^{1/2}=(1\pm i)\frac w{2n}$, and $I_1(\xi)=e^\xi(2\pi\xi)^{-1/2}(1+O(1/|\xi|))$ for $|\arg\xi|\le\frac\pi4$. So $\Bt_0(\pm\frac{iV}8,n)=((1\pm i)w)^{1/2}e^{(1\pm i)w}/(2n(2\pi)^{1/2})\cdot(1+O(n^{-1/2}))$, $((1\pm i)w)^{1/2}=2^{1/4}w^{1/2}e^{\pm i\pi/8}$, and
+\[
+F_4(n)=\frac{2^{1/4}w^{1/2}e^w}{n\,(2\pi)^{1/2}}\,\re\Bigl\{i^{-n}\bigl[i\,a_+e^{i(w+\pi/8)}+a_-e^{-i(w+\pi/8)}\bigr]\Bigr\}\,(1+O(n^{-1/2})),
+\]
+with $w^{1/2}=V^{1/4}n^{1/4}/\sqrt2$.
+
+(b) The first statement is the theorem with (a). With $\vartheta=w+\frac\pi8$ the bracket of (a) is $\pm(a_-\cos\vartheta-a_+\sin\vartheta)$ for even $n$ and $\pm(a_+\cos\vartheta-a_-\sin\vartheta)$ for odd $n$, of the amplitude $(a_+^2+a_-^2)^{1/2}$ in both cases; $w(n+4)-w(n)\to0$ while $w\to\infty$, so along $n\equiv0\pmod4$ the bracket comes arbitrarily close to its amplitude. $a_+^2+a_-^2=3^{-1/2}[(2-\sqrt3)^{1/2}+(2+\sqrt3)^{1/2}]=3^{-1/2}6^{1/2}=\sqrt2$, and $K_4\,2^{1/4}=V^{1/4}/\sqrt{2\pi}$.
+
+(c) $I_\nu(\xi)\le(\xi/2)^\nu e^{\xi^2/(4(\nu+1))}/\Gamma(\nu+1)$ for $\xi>0$ (compare the series term by term), so $0<\Bt_j(A_0,n)\le A_0^{j+1}e^{A_0n/(j+2)}/(j+1)!$, and by Theorem \ref{thm:radius} (b), $|a_j\Bt_j(A_0,n)|\le K(A_0/\rho_1)^je^{A_0n/(j+2)}$; the series converges. For $j\ge J(n)$: $j+2\ge\sqrt n/2$, so the tail is at most $C(A_0/\rho_1)^{\sqrt n/2}e^{2A_0\sqrt n}=Ce^{(2A_0-\frac12\log(\rho_1/A_0))\sqrt n}$, and $2A_0-\frac12\log(\rho_1/A_0)=0.29991$.
+\end{proof}
+
+So the statement $\NOE(n)=M(n)+(-1)^nW_J(n)+O(e^{c\sqrt n})$ holds for every $c>\sqrt V/2$ and for no $c<\sqrt V/2$. The series for $W$ itself, $\sum_jb_j\Bt_j(A_1,n)$, is not known to converge or diverge by what is proved here; the bound of Corollary \ref{cor:bj} (b) bounds its terms by a multiple of $(|A_1|/R)^j$ only, and $|A_1|/R=1.32>1$.
 
 \begin{thebibliography}{KKSW}
 \bibitem{I} M. Klingemann, The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron, hexagon:2612.10594 (2026).
