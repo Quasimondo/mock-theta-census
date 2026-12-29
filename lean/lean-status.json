@@ -36085,6 +36085,40 @@
    ]
   },
   {
+   "id": "Lemma P419",
+   "v": 293,
+   "kind": "Lemma",
+   "label": "P419",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N77.n77_al1_lemmaP419a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL1P419.lean",
+     "line": 82,
+     "scope": "**Lemma P419 (a)** (v293): `M(c) = N(u)·μ(c) + i·Q^{3/8}e^{−πic}·s(u)`, `u = −e^{−2πic}`."
+    },
+    {
+     "name": "MockTheta.N77.n77_al1_lemmaP419c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/N77AL1P419.lean",
+     "line": 99,
+     "scope": "**Lemma P419 (c)** (v293): `M(c + 2x) = Q^{1/2}·M(c + x) + Q·u·M(c)`, `u = −e^{−2πic}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Theorem 343",
    "v": 293,
    "kind": "Theorem",
