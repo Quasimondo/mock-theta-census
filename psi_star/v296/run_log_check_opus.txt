@@ -1,0 +1,14 @@
+[PASS] exponent identity and m(2i-m-1) >= 0 for 0<=m<i<60
+[PASS] x=(0.3 - 0.8j) P423 (a), |z| < 1 and > 1  (err 6.58e-33)
+[PASS] x=(0.3 - 0.8j) P423 (b)  (err 7.7e-33)
+[PASS] x=(0.3 - 0.8j) P423 (c), i = 0..7  (err 8.04e-33)
+[PASS] x=(0.3 - 0.8j) Theorem 348  (err 7.27e-33)
+[PASS] x=(0.3 - 0.8j) Cor 165 (a) = (ST)  (err 7.07e-33)
+[PASS] x=(0.3 - 0.8j) Theorem 343 (Cor 165 (b))  (err 3.08e-33)
+[PASS] x=(0.3 - 0.25j) P423 (a), |z| < 1 and > 1  (err 6.21e-33)
+[PASS] x=(0.3 - 0.25j) P423 (b)  (err 6.16e-33)
+[PASS] x=(0.3 - 0.25j) P423 (c), i = 0..7  (err 1.7e-32)
+[PASS] x=(0.3 - 0.25j) Theorem 348  (err 6.21e-33)
+[PASS] x=(0.3 - 0.25j) Cor 165 (a) = (ST)  (err 1.56e-32)
+[PASS] x=(0.3 - 0.25j) Theorem 343 (Cor 165 (b))  (err 6.21e-33)
+ALL PASS
