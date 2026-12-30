@@ -1,0 +1,41 @@
+--- point 1:  x = (0.3 - 0.8j),  |Q| = 0.00656
+PASS  1  partial fractions of 1/(z;Q)_inf at z = (0.4 + 0.3j)   [1.32e-31]
+PASS  1  partial fractions of 1/(z;Q)_inf at z = (-7.3 + 2.1j)   [1.03e-31]
+PASS  1  partial fractions of 1/(z;Q)_inf at z = (55.0 - 140.0j)   [1.28e-31]
+PASS  2  Lemma P423 at (X, Y) = ((0.6 + 0.35j), (-0.45 + 0.7j))   [8.13e-31]
+PASS  3  the solved recurrence, i = 1..6   [3.16e-31]
+PASS  4  Theorem 348   [7.89e-31]
+PASS  2  Lemma P423 at (X, Y) = ((-2.3 + 0.9j), (1.3 - 0.4j))   [1.97e-31]
+PASS  3  the solved recurrence, i = 1..6   [1.03e-30]
+PASS  4  Theorem 348   [5.58e-31]
+PASS  2  Lemma P423 at (X, Y) = ((0.6 + 0.35j), (0.2 - 1.1j))   [6.0e-31]
+PASS  3  the solved recurrence, i = 1..6   [3.16e-31]
+PASS  4  Theorem 348   [4.07e-31]
+PASS  5  Theorem 343: N(u)N(uQ) + Q^{1/2}[N(u)s(uQ) + u N(uQ)s(u)] = (Q;Q)_inf   [2.07e-31]
+PASS  5  (1.45): N(xy) lmu(x,y) + xy N(xyQ) lmu(x/Q,y) = i Q^{-1/8}   [7.11e-31]
+      6  differences at k = 10, 20, 40: 1.23e-24, 1.77e-29, 4.15e-29;  |Q|^10 = 1.48e-22
+PASS  6  the limit a -> 0 of Definition 1.1 is lmu (difference at k = 40, and decreasing)   [4.15e-29]
+PASS  7  the finite form of Lemma P423 (b), k = 2, 3, 4   [6.65e-33]
+      7  for comparison, with e^{-pi i (k-1)(u-v-tau)} in front, k = 2, 3, 4: 0.0246, 2.87e-5, 8.99e-9
+PASS  7  the limit of the finite form is Lemma P423 (b)   [1.38e-30]
+--- point 2:  x = (0.3 - 0.25j),  |Q| = 0.208
+PASS  1  partial fractions of 1/(z;Q)_inf at z = (0.4 + 0.3j)   [1.31e-31]
+PASS  1  partial fractions of 1/(z;Q)_inf at z = (-7.3 + 2.1j)   [9.75e-32]
+PASS  1  partial fractions of 1/(z;Q)_inf at z = (55.0 - 140.0j)   [9.98e-30]
+PASS  2  Lemma P423 at (X, Y) = ((0.6 + 0.35j), (-0.45 + 0.7j))   [1.97e-31]
+PASS  3  the solved recurrence, i = 1..6   [3.94e-31]
+PASS  4  Theorem 348   [6.24e-31]
+PASS  2  Lemma P423 at (X, Y) = ((-2.3 + 0.9j), (1.3 - 0.4j))   [3.35e-31]
+PASS  3  the solved recurrence, i = 1..6   [5.94e-31]
+PASS  4  Theorem 348   [3.97e-31]
+PASS  2  Lemma P423 at (X, Y) = ((0.6 + 0.35j), (0.2 - 1.1j))   [1.48e-31]
+PASS  3  the solved recurrence, i = 1..6   [3.16e-31]
+PASS  4  Theorem 348   [6.0e-31]
+PASS  5  Theorem 343: N(u)N(uQ) + Q^{1/2}[N(u)s(uQ) + u N(uQ)s(u)] = (Q;Q)_inf   [2.59e-31]
+PASS  5  (1.45): N(xy) lmu(x,y) + xy N(xyQ) lmu(x/Q,y) = i Q^{-1/8}   [2.03e-31]
+      6  differences at k = 10, 20, 40: 2.7e-8, 4.06e-15, 8.61e-29;  |Q|^10 = 1.51e-7
+PASS  6  the limit a -> 0 of Definition 1.1 is lmu (difference at k = 40, and decreasing)   [8.61e-29]
+PASS  7  the finite form of Lemma P423 (b), k = 2, 3, 4   [3.49e-32]
+      7  for comparison, with e^{-pi i (k-1)(u-v-tau)} in front, k = 2, 3, 4: 0.429, 0.0228, 0.00507
+PASS  7  the limit of the finite form is Lemma P423 (b)   [1.01e-30]
+34 checks, 34 passed; 20 s

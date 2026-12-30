@@ -37,6 +37,8 @@ As in v292 §0 and Part III, Sections 11, 12: Im x < 0, Q = e^{−2πix}, P = e^
 
 At u = 1 this is Lemma P418 of v292.
 
+*Note (30 Dec 2026, `addendum-v296.md`, Corollary 165).* Theorem 343 and the relation (1.45) of Shibukawa–Tsuchimi (arXiv:2603.03693) for their little μ-function are the same statement: each follows from the other by the elementary Theorem 348 of v296. So this theorem, proved here through M(c), also proves their (1.45).
+
 **Corollary 162 (the elimination for every a and every member; proved, given Theorems 37, 38).** Let Im x < 0, and for (b) let the point satisfy the conditions of Theorem 38 at a₁ and a₁ + x.
 
 - (a) *The state integral.* (Q^{1/2}/z)·N(Q/z)·I(a/b) − N(1/z)·I((a + x)/b) = −b·C″(a)·e^{−πia}·Q^{3/8}(Q;Q)_∞.

@@ -1494,6 +1494,17 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
     - **Huang, Acta Arith. 80 (1997), Theorem 2.2, p. 51** (supplied by Mario; session read it on the image): P_{m−1}(a) + Q_m(a) = 1 for any a and any primitive m-th root of unity. This is the trace-1 part of Lemma 9.3 (c), with a parameter, and the earliest printed source we have. Checked to 10⁻³⁰.
   - **Cite for Lemma 9.3:** the sums as Schur [1917, (29)], via GIS (3.6) or AKP (4); the values as Schur (GA II p. 134), via Bowman–Mc Laughlin Table 1; trace 1 as Huang Theorem 2.2.
 
+### L29 — (30 Dec 2026, 11:22 CET, Fable; with `docs/addendum-v296.md`, Remark 2). One formula to compare with the page: Shibukawa–Tsuchimi, SIGMA 19 (2023) 014 (local `papers/2206.15137v4.pdf`), **Corollary 1.5 (1.33), p. 7**
+
+The S16 report (`psi_star/literature/s16-readings-2026-12-30.md`) gives (1.33) as μ(u, v; k) = e^{−πi(k−1)(u−v−τ)}·Σ_{j<k} (−1)^{k−1−j}q^{(k−1−j)²/2}/((q)_j(q)_{k−1−j})·μ(u − jτ, v). Tested against Definition 1.1 (as in `s16_checks/st1_317.py`, with ϑ₁₁ = Zwegers' ϑ) this does not hold: the differences are 0.43, 0.023, 0.005 for k = 2, 3, 4 at |q| = 0.21. With **e^{πi(k−1)(u−v+τ)}** in front and everything else unchanged it holds to 30 digits (`psi_star/v296/second_proof.py`, check 7, which prints both; the form with the plus signs is what partial fractions of 1/(z;q)_k give from Definition 1.1).
+
+Please compare with the page image:
+1. What is the factor in front of the sum in (1.33) as printed? (The S16 line may be a summary and not a transcription.)
+2. Is Definition 1.1 as given in the S16 report word for word what is printed (the factor e^{πiα(u−v)}, the half-integer power e^{2πi(n+½)v})?
+3. If the printed (1.33) has the minus signs: are u and v, or τ, used with another convention at that place (for instance μ(u + jτ, v) in the sum)?
+
+Nothing in v296 depends on the answer; it decides only whether the S16 report needs a correction or whether there is something to note about the printed formula. Until the page has been compared, nothing is called a misprint.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
