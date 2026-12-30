@@ -640,6 +640,14 @@ DRAFTS = [
         'Section 9': ['Lemma P308', 'Lemma P309', 'Lemma P310', 'Theorem 245', 'Corollary 99'],
         'Theorems 10.2, 10.5': ['Theorem 282', 'Theorem 283'], 'Lemma 10.4': ['Lemma P344', 'Lemma P350'],
         'Proposition 10.6': ['Theorem 288', 'Corollary 121']}),
+    # z-family Part V (published 30 Dec 2026); concordance of its Section 10 (added by Claude Opus 5.5).
+    dict(key='paper-zfamily5', selfcontained=True, url='https://hexagonmath.org/2612.12569v1', file='papers/zfamily-5-sign-twist/main.pdf', title='PAPER: The z-family, Part V: the sign twist at the fixed point (published 30 Dec 2026, hexagon:2612.12569)', stated={
+        'Proposition 2.1 (ii), Theorem 6.3': ['Proposition T (v39)', 'Proposition T′ (v59)'], 'Proposition 3.1': ['Proposition H (v39)'],
+        'Theorem 4.1': ['Theorem 31'], 'Lemma 5.1, Theorem 5.2': ['Proposition S (v39)', 'Proposition G′ (v41)'],
+        'Corollary 5.3': ['Lemma L (v40)', 'Proposition G (v40)'], 'Lemma 7.1, Theorem 7.2': ['Lemma P12', 'Theorem 40'],
+        'Theorem 8.1 (ii) to (iv)': ['Theorem 42', 'Theorem 43', 'Theorem 44'], 'Theorem 8.1 (iii), proof among q-series': ['Theorem 73'],
+        'Lemmas 8.3, 8.6, 8.7': ['Lemma P14', 'Lemma P15', 'Lemma P16'], 'Theorem 9.1': ['Theorem 45'],
+        'Corollary 9.2': ['Observation S1', 'Observation T (v39)']}),
     dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],
