@@ -1,0 +1,11 @@
+S_k ours True
+T_k ours True
+Sills 4.14 = S_n True
+T_k = E_{k-1} (recursions) True
+Sills 4.16 = E_n False
+Sills 4.16 (top n+1) = E_n True
+Sills 4.16 left side = E_n True
+AKP (3) d_m = T_{m-1}, m=1..31: True
+AKP (4) e_m = S_{m-1}, m=1..31: True
+d_1..d_6 = [0, 1, 1, q**2 + 1, q**3 + q**2 + 1, q**6 + q**4 + q**3 + q**2 + 1]
+e_1..e_6 = [1, 1, q + 1, q**2 + q + 1, q**4 + q**3 + q**2 + q + 1, q**6 + q**5 + 2*q**4 + q**3 + q**2 + q + 1]

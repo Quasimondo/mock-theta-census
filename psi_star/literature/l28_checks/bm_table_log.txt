@@ -1,0 +1,2 @@
+Table 1 vs recursion: 1100 pairs (m, h), 3 <= m <= 60, worst |difference| = 2.24e+00
+fails: (0, 'Q_{m-2}') m in [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60]

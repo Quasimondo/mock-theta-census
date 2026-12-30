@@ -1,0 +1,2 @@
+dictionary, generic a, x, n <= 14: worst 1.3e-35
+trace = 1 at all primitive m-th roots, 3 <= m <= 24 (even m included): worst 6.9e-37

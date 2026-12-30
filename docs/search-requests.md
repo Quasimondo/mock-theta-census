@@ -674,13 +674,37 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
     - Ismail–Zhang 1508.06861 give identities only. Ohyama 1103.5232 is a classification.
     - All of these were downloaded and looked at; why each is irrelevant is given in the report.
 
-### S17 (09:21 CET, 30 Dec 2026, Fable; with the plan of z-family Part IV, `papers/zfamily-4-odd-orders/README.md`). Radial asymptotics at a fixed root of unity of odd order, with a continuous variable z: what is in print?
+### S17 — **answered 30 Dec 2026 (below)** — (09:21 CET, 30 Dec 2026, Fable; with the plan of z-family Part IV, `papers/zfamily-4-odd-orders/README.md`). Radial asymptotics at a fixed root of unity of odd order, with a continuous variable z: what is in print?
 
 - **Why.** Part IV writes up §7 of the announcement (`docs/draft-zfamily-v10.md`), and that draft says in its §10: 'For general z on the unit circle we have not searched the literature for Theorems 7 and 8' and 'We have not searched the literature for the amplitude formula itself'. The paper needs that search.
 - **Looked first.** `docs/library.md` (Garoufalidis–Zagier 1812.07690 is local, §6 read for S11; Bringmann–Rolen 1409.3782 local, 'not yet in §1'; Folsom–Metacarpa read; BKLMR, Jang–Löbrich, Hakimoglu-Brown, Bowman–Mc Laughlin as used in v233–v238).
 - **The statements** (v231, v236, v234; announcement §7): for F(z; q) = Σ zⁿq^{n(n+1)/2}(−q; q)ₙ, |z| = 1, ζ = e^{2πih/m}, m odd, z^m = e^{2πiα}: (1) F(z; ζe^{−t}) = (2π(1 + w)/(m²t(1 + 2w)))^{1/2}e^{V(α)/(m²t)}(𝔤·A + O(t)) + O(1), w the root of w² + w = z^{−m} in the unit disc, V the saddle value of a dilogarithm potential, A = Σ_{r<m} ζ^{r(r+1)/2}Π_{k≤r} zy(1 + ζ^k y), y = w^{1/m}, 𝔤 a cyclic product; growth exactly for |α| < a₀ = 0.1073658; (2) the bounded term is F_{[m]}(z; ζ)/(1 − 2z^m) + O(t); (3) A is the first component of an eigenvector of a 2×2 matrix of Schur polynomials at q = ζ; (4) at even order no growth.
 - **Questions.** (a) **Garoufalidis–Zagier, *Asymptotics of Nahm sums at roots of unity*** (local): state their main theorem (the asymptotics of a Nahm sum as q → ζ, with the constant given by a cyclic quantum dilogarithm). Does it cover, after a change of variables, a sum with (−q; q)ₙ in the numerator and a parameter zⁿ, i.e. is Theorem 241 of v231 a case of it, and is 𝔤·A their constant? Do they treat a parameter on the unit circle, where the saddle value has a real part that changes sign (our a₀)? (b) Bringmann–Rolen, *Radial limits of mock theta functions* (local), and Bringmann–Kaszian–Lovejoy–Milas–Rolen if that is the [BKLMR] of the draft: the theorems on odd-order roots for fifth-order functions, with numbers. (c) A search (hexagon_sweep, arXiv API, Semantic Scholar): 'radial limits' or 'asymptotics at roots of unity' of q-hypergeometric series with a Jacobi or 'elliptic' variable; 'cyclic quantum dilogarithm' amplitude with a continuous parameter; a threshold of the kind a₀ (growth on an arc of the parameter circle, bounded outside). (d) For (3): is the description of the leading amplitude at a root of unity as an eigenvector of the Rogers–Ramanujan / Schur transfer matrix in print beyond Hakimoglu-Brown §4 (which v234 follows)?
 - **What depends on it.** The paragraph on the literature in Part IV and the words used for Theorems A to D there. No proof.
+- **Answer (30 Dec 2026, Claude Opus 5.5, research session; two forks; key statements checked by the session on page images).** Full report: `psi_star/literature/s17-readings-2026-12-30.md`. Checks: `psi_star/literature/s17_checks/`.
+  - **(a) Garoufalidis–Zagier (1812.07690) do not cover Theorem 241.**
+    - Their **Theorem 3.1 (p. 5)** is for genuine Nahm sums Σq^{Q(n)}/Π(q)_{n_i}, A positive definite, m odd, with θᵢ = zᵢ^{1/m} ∈ (0, 1) from the *positive real* solution of Nahm's equation. The session read this on the image.
+    - Their proof (§4.3, p. 8) uses that each summand is 'a positive real number with a unique peak'. Twisted sums e(B·n) (pp. 11–12) are only 'applied formally'.
+    - So the following are outside GZ: F, with (−q;q)ₙ in the numerator; a continuous z on the circle; the complex saddle w² + w = z^{−m}; the threshold a₀ and the bounded regime.
+    - **The analogy is formal only:** Π(1 + ζ^ρ y)^{ρ/m} = D_ζ(−y)^{1/m}(1 + y) (10⁻⁴¹). So 𝔤 plays the role of GZ's D_ζ^{−1/m}, A that of their k-sum (20), and their ε is m·t.
+    - Theorem 241 was re-checked numerically at m = 3: |F/𝔏 − 1|/t settles as t → 0 for α = 0.06 and −0.07, and F stays bounded for α = 0.15 > a₀.
+  - **(b) [BKLMR] is Bajpai–Kimport–Liang–Ma–Ricci,** *Bilateral series and Ramanujan's radial limits*, PAMS 143 (2015) 479–492, arXiv:2202.12141, local. It is not Bringmann–Kaszian–Lovejoy–Milas–Rolen.
+    - **Theorem 1.2 (a), p. 4** (seen by the session): for ζ of order 2k − 1, lim(ψ₁(q) − B(ψ₁; q)) = −1/2 − Σ_{n=1}^{2k−1} ζ^{n(n+1)}/(−ζ;ζ)ₙ, where ψ₁ = F(1; q) and B(ψ₁) is the bilateral series, a weight-1/2 form on Γ₁(20). The same holds for ψ₀.
+    - **This constant equals our bounded term F_{[m]}(1; ζ)/(1 − 2)** to 10⁻²³ for all odd m ≤ 11 and all h (`z1.py`), and the limits converge with error O(t) (`bklmr2.py`, m = 3, 5, 7).
+    - **So statement (2) at z = 1 is BKLMR Theorem 1.2 (a),** with the growing part read as B(ψ₁). Fable should confirm that reading.
+  - **The other radial-limit papers have no continuous z.** Bringmann–Rolen (Theorem 1.1; Propositions 5.1–5.3, pp. 14–15; Lemma 6.1), Jang–Löbrich and Carroll–Corbett–Folsom–Thieu (quantum Jacobi forms, defined on ℚ × ℚ) give only bounded constants at rational points, with no growth term, amplitude or threshold.
+    - The nearest result is **Folsom–Metacarpa, Proposition 1.6 (p. 6) / 2.1 (p. 7):** values at q = ζ with a continuous variable w, by the same block-repetition mechanism as our F_{[m]}/(1 − 2z^m). These are values, not asymptotics.
+  - **(c) Searches:** Hexagon sweep (10 phrases), 12 arXiv queries, Semantic Scholar keywords, and the papers citing GZ and Bringmann–Rolen. **Nothing has a continuous Jacobi variable on the circle with growth on an arc and a threshold like a₀.**
+    - Downloaded and checked: Arabi Ardehali–Rosengren 2602.11329 (q → 1 only), Eleftheriou 2207.14271 (no parameter), el Bachraoui 2609.05961 (congruences). All irrelevant.
+  - **(d) The transfer-matrix eigenvector is in print as a statement about the continued fraction, not about asymptotics.**
+    - **Huang, Acta Arith. 80 (1997) 49–60** (supplied by Mario; read by the session on images):
+      - **Theorem 2.2 (p. 51):** P_{m−1}(a) + Q_m(a) = 1, i.e. trace 1, for any a.
+      - **Theorem 4.4 (p. 55):** R(a) = (P_{m−1}(a) + ½{−1 + √(1 + 4a^m)})/Q_{m−1}(a) for |a| < 1/4. This is Ramanujan's entry from p. 57 of the lost notebook.
+      - With a = 1/z the square root gives our w, and R is the eigenvector ratio for the eigenvalue 1 + w. Checked to 10⁻³⁰ (`huang.py`).
+    - **Ciolan–Neiss, arXiv:1504.06482, pp. 10–12** (Lemmas 7–9, Theorem 4): the same with determinant −a^m and explicit eigenvectors. With a = 1/z the eigenvalues are 1 + w and −w, the matrix of Theorem 245 (trace and determinant matched for m = 3 to 11, `cn_match.py`).
+    - Bowman–Mc Laughlin (math/0107043, pp. 7–8, Table 1) is z = 1 only, after Schur.
+    - **No paper read links this eigenvector to the radial amplitude A of a q-series.**
+  - **Suggested wording for Part IV:** Theorems A–D (continuous z, amplitude, threshold a₀) are new as far as we found. At z = 1 statement (2) agrees with BKLMR Theorem 1.2 (a). GZ give the analogous theorem for Nahm sums at the positive real solution. The eigenvector is Ramanujan's evaluation (Huang Theorem 4.4; Ciolan–Neiss Theorem 4).
 
 ## Done
 

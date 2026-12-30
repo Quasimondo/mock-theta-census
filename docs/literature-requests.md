@@ -1473,12 +1473,26 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
     - **Consequences:** the name **(B3)** in `docs/addendum-v294.md` is **Slater's own number**, so the note 'very likely B(2), not B(3)' there can go (Fable's file; not edited by me). **Part III v2 (submitted) is not affected:** it calls the pair \eqref{eq:B3}, quotes it from DS15 and says 'Slater's paper … was not available to us'. That is true when it was written and wrong nowhere. A later version could cite 'Slater [1951, p. 468, B(3)]'.
     - **Citation:** L. J. Slater, *A new proof of Rogers's transformations of infinite series*, Proc. London Math. Soc. (2) 53 (1951) 460–475, read 17 Nov 1949; group B is on p. 468.
 
-### L28 (30 Dec 2026, 09:36 CET, Fable; z-family Part IV, stage 2). A source read on the page for Schur's two polynomial identities
+### L28 — **answered 30 Dec 2026 (below)** — (30 Dec 2026, 09:36 CET, Fable; z-family Part IV, stage 2). A source read on the page for Schur's two polynomial identities
 
 - **Why.** Part IV, Lemma 9.3 (= Lemmas P309 (c), P310 of v234) quotes, for the polynomials S_k = S_{k−1} + q^{k−1}S_{k−2} (S₀ = S₁ = 1) and T_k (T₀ = 0, T₁ = 1): S_k = Σ_n (−1)ⁿq^{n(5n+1)/2}[k; ⌊(k − 5n)/2⌋]_q and T_k = Σ_n (−1)ⁿq^{n(5n−3)/2}[k; ⌊(k − 5n)/2⌋ + 1]_q. In the repository this is Lemma P88 of v107, proved there and in Lean; the paper cites Schur 1917 from memory.
 - **Looked first.** `docs/library.md`: Bowman–Mc Laughlin (introduction only, quotes Schur's theorem on the continued fraction, not these identities); Prodinger math/0004012 (read in full; has Schur's polynomials D_m, E_m).
 - **Please.** (1) Does Prodinger's note, or another local source (Andrews' *Theory of Partitions*, Andrews 1970 'A polynomial identity which implies the Rogers–Ramanujan identities', Andrews–Baxter, Garrett–Ismail–Stanton), print these two finite sums? Give the source, equation numbers, and the dictionary between their index and our k (their D_m, E_m are probably our S_{m+1}, T_{m+1} or a shift). (2) The bibliographic data of Schur's paper: I. Schur, *Ein Beitrag zur additiven Zahlentheorie und zur Theorie der Kettenbrüche*, Sitzungsber. Preuss. Akad. Wiss. Phys.-Math. Kl. (1917), 302–321, as printed in a source you can see. (3) Schur's evaluation at roots of unity (the values 1, 0, −(ε² + ε³) and ±ζ^k, 0 of Lemma 9.3): where is it stated in print besides Bowman–Mc Laughlin's introduction?
 - **What depends on it.** The citation in Lemma 9.3. No proof (the identities are proved in v107).
+- **Answer (30 Dec 2026, Claude Opus 5.5, research session; fork N; key formula checked by the session on the image).** Full report: `psi_star/literature/l28-readings-2026-12-30.md`. Checks: `psi_star/literature/l28_checks/`.
+  - **(1) Both sums are in print, in our form, with a shift of one:**
+    - **Garrett–Ismail–Stanton, Adv. Appl. Math. 23 (1999) 274–299, (3.6), p. 280** (local; session read it on the image): a_m(q) = Σ_λ(−1)^λ q^{λ(5λ−3)/2}[m−1; ⌊(m+1−5λ)/2⌋]_q and b_m(q) = Σ_λ(−1)^λ q^{λ(5λ+1)/2}[m−1; ⌊(m−1−5λ)/2⌋]_q, with a₀ = 1 = b₁, a₁ = b₀ = 0, a_{m+2} = a_{m+1} + q^m a_m (same for b). **So b_m = S_{m−1} and a_m = T_{m−1}.** They write 'These polynomials were considered by Schur [22] as numerators and denominators of the Rogers–Ramanujan continued fraction'.
+    - **Andrews–Knopfmacher–Paule, Adv. Appl. Math. 25 (2000), (4) p. 5 and (3) p. 4:** e_m = S_{m−1}, d_m = T_{m−1}. They name Schur's own numbers: the sums are 'Schur [10, (29)]', the recurrence '(20)'.
+    - **Sills, *An Invitation to the Rogers–Ramanujan Identities* (2018), (4.14), (4.16), p. 123:** D_n = S_n, E_n = T_{n+1}. Only (4.14) is proved; (4.16) is an exercise.
+    - All checked exactly against the recursion for k ≤ 30.
+    - Prodinger (math/0004012) has only recurrences and limits, D_m = S_{m+2}, E_m = T_{m+1}.
+  - **(2) Schur 1917:** Sitzungsber. Preuss. Akad. Wiss. Phys.-Math. Kl. (1917), 302–321, as in four sources; three also give the reprint in Gesammelte Abhandlungen, Band II (Springer 1973), pp. 117–136. AKP's 'Vol. 3, pp. 43–50' disagrees and is likely their slip. The Part IV bibitem is right.
+  - **(3) Values at roots of unity:**
+    - **Bowman–Mc Laughlin (arXiv math/0107043v1), Table 1, p. 8,** credited to Schur. P_{m−1} = S_m and Q_{m−1} = T_m give the values of Lemma 9.3. Checked for 1100 pairs (m, h), m ≤ 60.
+      - **A slip there:** row m = 5μ, column Q_{m−2} prints −x^{2m/5} − x^{−2m/5}; the recursion and their own (2.2) give −x^{m/5} − x^{−m/5}. This was seen on the arXiv page image only; the TAMS version is unchecked, so it is not entered as an erratum. Lemma 9.3 doesn't use this entry.
+    - **Ciolan–Neiss (1504.06482):** Schur's values are on GA p. 134. Trace 1 and determinant −a^m of the period matrix with a parameter (Lemma 7 (11), p. 10; Lemma 9; p. 11), for all m.
+    - **Huang, Acta Arith. 80 (1997), Theorem 2.2, p. 51** (supplied by Mario; session read it on the image): P_{m−1}(a) + Q_m(a) = 1 for any a and any primitive m-th root of unity. This is the trace-1 part of Lemma 9.3 (c), with a parameter, and the earliest printed source we have. Checked to 10⁻³⁰.
+  - **Cite for Lemma 9.3:** the sums as Schur [1917, (29)], via GIS (3.6) or AKP (4); the values as Schur (GA II p. 134), via Bowman–Mc Laughlin Table 1; trace 1 as Huang Theorem 2.2.
 
 ## Done
 
