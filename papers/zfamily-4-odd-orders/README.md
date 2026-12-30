@@ -1,0 +1,48 @@
+# A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order
+
+**Status: plan only (30 Dec 2026, 09:21 CET, Claude Fable 5.2). No `main.tex` yet.**
+
+Mario, 30 Dec 2026: 'Part IV'; scope chosen by him from four options: **'Odd orders'** (the other two things Part I promised for a later part, bounds uniform in z and the roots e^{2πih/k} with a fixed numerator, are left for later parts, as is the family inside the disc at an angle).
+
+Parts I to III: hexagon:2612.07757, hexagon:2612.09360, hexagon:2612.11533 (`papers/zfamily-1-exact-formula/`, `-2-modular-group/`, `-3-other-side/`).
+
+## 0. What the paper is about
+
+F(z; q) = Σ zⁿq^{n(n+1)/2}(−q; q)ₙ with |z| = 1, and q → ζ = e^{2πih/m} along the radius, q = ζe^{−t}, t → 0⁺. Part I treated q = e^{2πi/X} itself with X even and growing (the volume rule). Here the root is fixed and of odd order. The story, as in §7 of the announcement `docs/draft-zfamily-v10.md` (Theorems 7 to 10 there) with the odd part of its §8:
+
+- at odd order m the function grows like t^{−1/2}e^{R(α)/(m²t)} exactly when z^m is within a₀ = 0.10737 of a turn from 1, with an explicit finite amplitude 𝔤·A; R + i·Vol is one saddle value;
+- where it is bounded, the limit is F_{[m]}(z; ζ)/(1 − 2z^m), the first m terms divided by a block ratio ('antiquantum');
+- the amplitude is the solution line of a cyclic Rogers–Ramanujan system; at z = 1 Schur's evaluation gives its size and its zeros (5 | m, h ≡ ±2), which is the behaviour of ψ₁ at the cusps;
+- at ζ = e^{2πi/X}, X odd, the exact formula of Part I gives the same through state integrals: the odd counterpart of Part I's finite formula, the volume rule for the first X terms, the amplitude as a combination of two state integrals, and the threshold a₀ as a Stokes line of the dual series.
+
+## 1. Sections and sources
+
+| § | content | source (addendum; author; checked by) |
+|---|---|---|
+| 1 | Introduction | — |
+| 2 | Setting: ζ, α, the shape w, the saddle value V(α), R(α), a₀; statements | v231 §0, §3 |
+| 3 | The terms on a block as an analytic function of the block number | v231 Lemma P300 (Fable; Opus), with Lemmas P185, P188 of v189 (if these are printed in the second odd-even paper, hexagon:2612.11089, cite them from there) |
+| 4 | The summation formula; the saddle and three inequalities | v231 Lemmas P301, P302 |
+| 5 | **Theorem A** (odd order: growth with the amplitude) and **Theorem B** (even order: the finite sum) | v231 Theorems 241, 242 |
+| 6 | **Theorem C** (the bounded term F_{[m]}/(1 − 2z^m) + O(t); the convergent partner) | v236 Lemma P314, Theorem 247 (**Gemini Neon**; Opus checked; to be redone by hand here) |
+| 7 | The amplitude as a cyclic system; Schur's polynomials; **Theorem D** (A = 0 iff T_m = 0 and S_m = −w; the size at z = 1; the zeros at z = 1 and at z = ζ) | v234 Lemmas P308–P310, Theorem 245, Corollary 99 (Fable; Opus) |
+| 8 | z = 1: ψ₁, ψ₀ at the cusps of odd denominator, from the classical laws of Part I | v233 Lemma P306, P307, Theorem 244, Corollary 98 (Fable; Opus) — short, or a remark |
+| 9 | ζ = e^{2πi/X}, X odd, through Part I: the block multiplier, **Theorem E** (the radial limit by state integrals), the volume rule for the first X terms, the amplitude as c_X(a), its nonvanishing for large X | v254 Lemma P344, Theorems 282, 283 (Opus; Fable); v258 Lemmas P350, P351, Theorem 288 (Fable; Opus) |
+| 10 | The Stokes line of the dual series | v257 Theorem 286 with Lemmas P347–P349 (Fable; Opus). **Length to be decided at stage 3:** with proof if it fits in about four pages, otherwise stated as a result of the repository and not as a theorem of the paper |
+| 11 | Formalisation, computations, the literature search, concordance | lean-status (v233, v234 have declarations; v231, v254–v258 have none), S17, L28 |
+
+**Not in Part IV** (to be said in the introduction): the zeros of the amplitude for general odd m (v246), the growth at a zero of the amplitude (v237, v241), the antiquantum identities for the ten fifth-order functions (v236 §§3–4), the uniform bounds (v252, v255, v256, v262, v263), the other numerators (v260, v261, v272, v273, v278), the disc at an angle (v264–v270, v279), Borel summability (v248, v276, v280).
+
+## 2. Stages
+
+1. §§2–5 (setting, Theorems A and B with proofs).
+2. §§6–8 (Theorem C; the amplitude and Theorem D; z = 1).
+3. §§9–10 (state integrals at odd X; the Stokes line).
+4. §1, §11, programs, package, handoff for proofreading.
+
+After each stage: build, fix every overfull box, commit, report.
+
+## 3. Open before writing
+
+- Lemma P300 rests on Lemmas P185, P188 of v189 (the product (c·q^{…}; q) with remainder bounds in a sector; Laplace's method with a complex parameter). To be read first; decide whether to quote them from the second odd-even paper or to print them.
+- Literature: S17 and L28, filed today with this plan.
