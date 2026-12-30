@@ -2,6 +2,8 @@
 """Upload a paper to Hexagon (hexagonmath.org) through its submission API, up to the preview.
 
 Tested up to the preview on 20 Dec 2026 (BLR k = 1 paper): draft, upload, expansion and compilation all work.
+New version of a published paper: add --revise (first used on 30 Dec 2026, z-family Part III v2; needs the
+published draft id as "draft" in .hexagon-state.json; it clears the carried-over files and re-sends the metadata).
 --commit has not been used yet. The script prints every answer and stops at the first refusal. A draft expires
 after 24 hours; then delete .hexagon-state.json in the paper's folder and start again.
 
@@ -75,6 +77,25 @@ def main():
         sys.exit("The API takes no draft without the author's declarations. Set humanUnderstanding (all, some or none) and %s "
                  "in hexagon-metadata.json yourself; this script does not set them for you." % (need or "the confirmations"))
     draft_meta = dict(meta)
+    if "--revise" in sys.argv:
+        # New version of a published paper (used first on 30 Dec 2026 for hexagon:2612.11533v2).
+        # POST /submissions/<published draft>/revise opens a revision draft that keeps the identifier;
+        # it starts with the files of the public version and with blank 'comments', so those files are
+        # removed (the archive first, which takes its expanded files with it) and the metadata is sent again.
+        if "revision" not in state:
+            if "draft" not in state: sys.exit("--revise needs the draft id of the published version in .hexagon-state.json")
+            r = call("POST", "/api/v1/submissions/%s/revise" % state["draft"])
+            new = find(r, ["draftId"])
+            if not new: sys.exit("could not find the revision draft id in the answer above")
+            state["published_draft"] = state["draft"]; state["draft"] = new; state["revision"] = True
+            state_file.write_text(json.dumps(state))
+        d = state["draft"]
+        r = call("GET", "/api/v1/submissions/%s" % d)
+        ups = sorted(r.get("uploads", []), key=lambda u: u.get("kind") != "source-archive")
+        for u in ups:
+            left = [x["id"] for x in call("GET", "/api/v1/submissions/%s" % d).get("uploads", [])]
+            if u["id"] in left: call("DELETE", "/api/v1/submissions/%s/uploads/%s" % (d, u["id"]))
+        call("PATCH", "/api/v1/submissions/%s" % d, body=draft_meta)
     if "draft" not in state:
         r = call("POST", "/api/v1/submissions", body=draft_meta, headers={"Idempotency-Key": state["key"]})
         state["draft"] = find(r, ["draftId", "id"])
