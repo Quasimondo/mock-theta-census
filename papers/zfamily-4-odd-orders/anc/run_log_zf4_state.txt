@@ -1,0 +1,22 @@
+--- 1  Theorem 10.2
+PASS  1  X = 3, 5, 7, integrals over L, four real and two complex a   [largest relative difference 1.0e-12]
+PASS  1  X = 9, 15, state integrals over the contours of Part I, four a   [largest relative difference 1.7e-10]
+--- 2  Corollary 10.3
+PASS  2  X = 3, a = 0.45 (alpha = 0.35): |F(z; zeta e^-t) - limit|/t   [1.844, 1.834, 1.829]
+PASS  2  X = 5, a = 0.26 (alpha = 0.30): |F(z; zeta e^-t) - limit|/t   [2.018, 2.001, 1.992]
+PASS  2  X = 5, a = 0.50 (alpha = 0.50): |F(z; zeta e^-t) - limit|/t   [3.374, 3.358, 3.349]
+--- 3  Lemma 10.4
+PASS  3  (a) the shift identity, X = 3, 5, two real and one complex a   [3.8e-12]
+PASS  3  (b) the mode decomposition at n = -1 and the three forms of c_X(a)   [3.8e-12]
+--- 4  Theorem 10.5
+PASS  4  a = 0.50 (Vol = 1.0149)   [X=17: rho_1 X = 1.723, |E_J| = 0.995, |E_dec|/formula = 0.9901, sum 1e-12; X=33: rho_1 X = 1.642, |E_J| = 0.999, |E_dec|/formula = 0.9945, sum 3e-12; X=65: rho_1 X = 1.609, |E_J| = 1.000, |E_dec|/formula = 0.9971, sum 9e-12; X=129: rho_1 X = 1.596, |E_J| = 1.000, |E_dec|/formula = 0.9985, sum 2e-11]
+PASS  4  a = 0.30 (Vol = 0.8038)   [X=17: rho_1 X = 1.620, |E_J| = 0.560, |E_dec|/formula = 0.9894, sum 1e-12; X=33: rho_1 X = 1.455, |E_J| = 0.551, |E_dec|/formula = 0.9943, sum 3e-12; X=65: rho_1 X = 1.449, |E_J| = 1.226, |E_dec|/formula = 0.9970, sum 6e-12; X=129: rho_1 X = 1.450, |E_J| = 1.011, |E_dec|/formula = 0.9985, sum 1e-11]
+PASS  4  a = 0.75 (Vol = 0.6967)   [X=17: rho_1 X = 1.180, |E_J| = 0.892, |E_dec|/formula = 1.0110, sum 6e-13; X=33: rho_1 X = 1.185, |E_J| = 0.938, |E_dec|/formula = 1.0061, sum 1e-12; X=65: rho_1 X = 1.188, |E_J| = 0.967, |E_dec|/formula = 1.0032, sum 8e-12; X=129: rho_1 X = 1.189, |E_J| = 0.983, |E_dec|/formula = 1.0016, sum 2e-11]
+--- 5  Proposition 10.6
+PASS  5  (a) |rho| <= 2 phi e^{-X Vol/pi}   [0.30/17: 1.1e-02 <= 4.2e-02; 0.30/33: 1.9e-04 <= 7.0e-04; 0.30/65: 8.2e-08 <= 1.9e-07; ...]
+PASS  5  (b) c_X(1/X) = closed form for X = 3, 5, 7, 9, 15, 25; zero exactly for 5 | X   [7.1e-07]
+12 checks, 12 passed; 475 s
+
+real	7m55.036s
+user	7m26.683s
+sys	0m27.743s

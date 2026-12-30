@@ -36,20 +36,55 @@
 \title[A two-variable family containing the fifth-order mock theta functions, IV]{A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, stage 3 of 4, 30 December 2026}
+\date{DRAFT, 30 December 2026}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 41A60, 11B65}
 \keywords{mock theta functions, radial limits, roots of unity, saddle point method, Rogers--Ramanujan continued fraction, state integrals}
 
 \begin{document}
 
 \begin{abstract}
-DRAFT (stage 1). The abstract is written in the last stage.
+For the family $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ of the first three parts, with $z$ on the unit circle, we determine the behaviour as $q$ tends radially to a root of unity $\zeta$ of odd order $m$. Let $z^m=e^{2\pi i\alpha}$, $|\alpha|\le\frac12$. For $|\alpha|<a_0=0.10737$ the function grows like $t^{-1/2}e^{R(\alpha)/(m^2t)}$ times an explicit finite amplitude, where $q=\zeta e^{-t}$ and $R(\alpha)$ is the real part of the saddle value of a dilogarithm potential whose imaginary part is the tetrahedron volume of Part~I. For $|\alpha|>a_0$ it is bounded and tends to the first $m$ terms of the series at $\zeta$ divided by $1-2z^m$. At even order there is no growth. The amplitude is the first entry of an eigenvector of the matrix that carries the recurrence of the Rogers--Ramanujan continued fraction once around at $\zeta$; at $z=1$ Schur's evaluation gives its size and its zeros, and so the size of the mock theta function $\psi_1$ at every root of unity of odd order. At $\zeta=e^{2\pi i/X}$ the exact formula of Part~I gives the odd counterparts of its finite formula and of the volume rule, and expresses the radial limit by state integrals of Faddeev's quantum dilogarithm.
 \end{abstract}
 
 \maketitle
 
 \section{Introduction}
-DRAFT. The introduction is written in the last stage. So far: the setting, the two theorems on the growth along a radius (Theorems \ref{thm:odd} and \ref{thm:even}) with their proofs, the bounded term (Theorem \ref{thm:bounded}), the amplitude (Theorem \ref{thm:amp}, Corollary \ref{cor:z1}), and the root $e^{2\pi i/X}$ through the exact formula of \cite{I} (Theorems \ref{thm:finite}, \ref{thm:volume}).
+
+\subsection{The question}
+This is the fourth part of a series on the family
+\[
+F(z;q)=\sum_{n\ge0}z^n\,q^{n(n+1)/2}\,(-q;q)_n ,
+\]
+which contains Ramanujan's fifth-order mock theta functions $\psi_1(q)=F(1;q)$ and $\psi_0(q)=q\,F(q;q)$. In \cite{I} the variable $q$ was a root of unity $e^{2\pi i/X}$ of even order, where the series terminates, and the order went to infinity: for $z$ on the unit circle the finite sum grows at the rate $\Vol(z)/2\pi$, the volume of an ideal tetrahedron. There it was said that the odd orders are a different matter: the series does not terminate, the dual nome tends to $-1$, and $F$ has no radial limit in general.
+
+Here the root of unity $\zeta=e^{2\pi ih/m}$ is fixed and $q=\zeta e^{-t}$ tends to it along the radius, $t\to0^+$, with $z=e^{2\pi ia}$ on the unit circle. Only $z^m=e^{2\pi i\alpha}$, $-\frac12<\alpha\le\frac12$, matters for the size.
+
+\subsection{The results}
+Let $w$ be the root of $w^2+w=z^{-m}$ in the unit disc, and $V_\alpha(X^*)$ the value at its saddle $X^*=-\log w$ of the potential $2\pi i\alpha X-X^2/2+\Li(-e^{-X})+\pi^2/12$; its real part $R(\alpha)$ decreases from $\pi^2/60$ at $\alpha=0$ to $-\pi^2/3$ at $\alpha=\frac12$ and has one zero, $a_0=0.10737$.
+
+\emph{Growth along the radius} (Theorems \ref{thm:odd}, \ref{thm:even}). At odd order $m$,
+\[
+F(z;\zeta e^{-t})=\Bigl(\frac{2\pi\,(1+w)}{m^2t\,(1+2w)}\Bigr)^{1/2}e^{V_\alpha(X^*)/(m^2t)}\,\bigl(\fg\,A+O(t)\bigr)+O(1),
+\]
+with a finite sum $A$ of $m$ terms, the amplitude, and an explicit factor $\fg\ne0$. So $F$ grows like $t^{-1/2}e^{R(\alpha)/(m^2t)}$ when $z^m$ is within $a_0$ of a turn from $1$ and $A\ne0$, and it is bounded when $z^m$ is farther away. At even order it is bounded for every $z$ and tends to the value of the series at $\zeta$, where it terminates (for $h=1$ this is the finite sum of \cite{I}). The imaginary part of the same saddle value is $\pm\Vol(z^m)$: one number carries the rate of \cite{I} in its imaginary part and the rate of the radial growth in its real part.
+
+\emph{The bounded term} (Theorem \ref{thm:bounded}). The term $O(1)$ is $F_{[m]}(z;\zeta)/(1-2z^m)+O(t)$, where $F_{[m]}$ is the sum of the first $m$ terms of the series at $q=\zeta$. So where $F$ is bounded it has a radial limit, which is a finite sum divided by one minus the ratio $2z^m$ of consecutive blocks of the divergent series; the same number is minus the value at $\zeta$ of the other half of the bilateral series, and the bilateral series tends to $0$.
+
+\emph{The amplitude} (Theorem \ref{thm:amp}, Corollary \ref{cor:z1}). $A$ is the first entry of an eigenvector, for the eigenvalue $1+w$, of the $2\times2$ matrix that carries the recurrence of the Rogers--Ramanujan continued fraction with the parameter $1/z$ once around at $q=\zeta$. It vanishes if and only if two polynomial conditions hold, for at most $(m-1)/2$ values of $z$. At $z=1$ Schur's evaluation of his polynomials at roots of unity gives $|\fg A|=(m/2)^{1/2}\cdot(1,\ \varphi^{-1},\ (\sqrt5/\varphi)^{1/2},\ 0)$ according to $m\equiv\pm1$, $m\equiv\pm2$, $5\mid m$ with $h\equiv\pm1$, $5\mid m$ with $h\equiv\pm2$ modulo $5$ ($\varphi$ the golden ratio), and with it the size of $\psi_1$ along the radius at every root of unity of odd order, without the transformation law of $\psi_1$.
+
+\emph{Through the exact formula} (Theorems \ref{thm:finite}, \ref{thm:volume}, Corollary \ref{cor:radial}). At $\zeta=e^{2\pi i/X}$, $X$ odd, the exact formula of \cite{I} gives $F_{[X]}(z;\zeta)$ as the same combination of a kernel integral and two state integrals of Faddeev's quantum dilogarithm as at even $X$, with the kernel integral multiplied by $1-2z^X$. So the first $X$ terms grow with $X$ at the rate $\Vol(z)/2\pi$, as the whole series does at even $X$, and the radial limit of $F$, where it exists, is expressed by state integrals.
+
+\subsection{What is new, and what is not}
+The radial behaviour of mock theta functions at roots of unity has been studied since Ramanujan's last letter; at $z=1$ the statement on the bounded term is in print \cite{BKLMR}, and identities between a series that converges at a root of unity and the first terms of one that diverges there are called antiquantum in \cite{FM}, where values with a continuous variable occur. For genuine Nahm sums, with positive terms, the asymptotics at roots of unity with a constant given by a cyclic quantum dilogarithm are a theorem of Garoufalidis and Zagier \cite{GZ}; our factor $\fg$ corresponds to their constant and $A$ to their finite sum, but their theorem and its proof do not cover $F$, where the terms are complex, the saddle is complex, and there is a regime without growth. The $2\times2$ matrix, its trace, determinant and eigenvalues are known from the theory of the Rogers--Ramanujan continued fraction at roots of unity \cite{Sch,Hu,CN,BM}. A search of the literature (Section \ref{sec:comp}) did not find: the growth with a continuous variable $z$ on the circle; the threshold $a_0$; the limit $F_{[m]}/(1-2z^m)$ for $z\ne1$; the amplitude as an eigenvector of that matrix; or Theorems \ref{thm:finite} and \ref{thm:volume}. This is a statement about a search, not a claim of priority.
+
+\subsection{What is assumed}
+Sections \ref{sec:setting}--\ref{sec:amplitude} use no result of the earlier parts. Section \ref{sec:state} uses \cite{I}: the exact formula, the continuity of the integrals at real $x$, the asymptotics of the two state integrals and the bound for the kernel integral. All statements labelled theorem, proposition, lemma or corollary are proved here given these inputs and two classical facts that are quoted (Schur's polynomial identities in Lemma \ref{lem:schur}, and Euler's partial fractions in the proof of Theorem \ref{thm:bounded}); they are formalised in Lean, with the exceptions named in Section \ref{sec:comp}. No step is computer-assisted. Remarks \ref{rem:amp} and \ref{rem:stokes} report results of the project repository that are not proved in this paper; they are marked as such.
+
+\subsection{What is not in this part}
+The zeros of the amplitude for $z\ne1$ (Remark \ref{rem:amp} (b)); the growth of $F$ at a zero of the amplitude (Remark \ref{rem:amp} (c)); the function $\psi_0$, where $z=q$ moves with $q$; the behaviour of the dual series of \cite{I} as the dual nome tends to $-1$, which shows the threshold $a_0$ as a Stokes phenomenon and identifies the amplitude with a combination of state integrals (Remark \ref{rem:stokes}); bounds that are uniform in $z$; and the roots $e^{2\pi ih/k}$ with $h\ne1$ through the exact formula. These are in the repository and are planned for later parts.
+
+\subsection{Plan}
+Section \ref{sec:setting}: notation, the saddle, the two theorems on growth. Sections \ref{sec:block}--\ref{sec:saddle}: the terms of the series on a block as an analytic function, a summation formula, Laplace's method, and the saddle. Sections \ref{sec:proofodd}, \ref{sec:proofeven}: the proofs of the two theorems. Section \ref{sec:bounded}: the bounded term. Section \ref{sec:amplitude}: the amplitude. Section \ref{sec:state}: the root $e^{2\pi i/X}$ through the exact formula. Section \ref{sec:comp}: formalisation, computations, the literature search, and the concordance with the project repository.
 
 \section{Setting, and the growth along a radius}\label{sec:setting}
 
@@ -708,12 +743,45 @@ which vanishes if and only if $5\mid X$.
 The following is proved in the project repository (addenda v257, v258) and is not part of this paper. As $x=1/X+i\epsilon\to1/X$, the dual series $\cW(T;p)$ and $\cW(p^2T;p)$ of \eqref{eq:exact}, which for real $a$ are not dominated as in the proof of Theorem \ref{thm:finite}, behave like $F$ itself: for $a_0<|\alpha|\le\frac12$ they tend to $1/(1-2z^X)$, and for $|\alpha|<a_0$ they grow like the leading factor of Theorem \ref{thm:odd}, with $\cW(p^2T;p)/\cW(T;p)\to w$. So the threshold $a_0$ is a Stokes phenomenon of the dual series: a saddle point contribution overtakes the contribution of the end point of the sum. Inserted in \eqref{eq:exact}, the growing parts combine to $iPe^{-\pi ia}\,c_X(a)$ times the growing factor; comparison with Theorem \ref{thm:odd} then shows that the amplitude $\fg\,A(1/X;z)$ is $c_X(a)$ times an elementary factor without zeros. Two statements of this paper fit: by Proposition \ref{prop:cX} (b) and Corollary \ref{cor:z1} (b) with $h=1$, both $c_X(1/X)$ and $A(1/X;\zeta)$ vanish exactly when $5\mid X$; and by Proposition \ref{prop:cX} (a), $A(1/X;z)$ then has no zero with $a$ in a compact subset of $(0,1)$ once $X$ is large.
 \end{remark}
 
+\section{Formalisation, computations, the literature search, concordance}\label{sec:comp}
+
+\subsection*{Formalisation}
+The results of this paper are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, in the form in which they were first stated in the addenda of the repository (see the concordance below); the formal proofs depend on the three standard axioms of Lean only. The declarations, in the namespace \texttt{MockTheta}, are:
+\begin{itemize}
+\item Sections \ref{sec:setting}--\ref{sec:proofeven}: \texttt{Z10.theorem241\_text} (Theorem \ref{thm:odd}; \texttt{Z10.theorem241\_a} is part (a)); \texttt{V231.theorem242} (Theorem \ref{thm:even}); \texttt{V189.lemmaP185\_b} (Lemma \ref{lem:product}, there in a sector of complex $\tau$); \texttt{N76.n76\_P300} (Lemma \ref{lem:block}); \texttt{N76.n76\_P301} (Lemma \ref{lem:sum}); \texttt{V189.lemmaP188} (Lemma \ref{lem:laplace}, there with a complex parameter); \texttt{N44.n44\_P302} (Lemma \ref{lem:saddle}).
+\item Section \ref{sec:bounded}: \texttt{N9.n9\_p314} (Lemma \ref{lem:partner}, there for $|z|>2^{-1/m}$ in (a) and $|z|\ge1$ in (b)); \texttt{N76.n76\_thm247} (Theorem \ref{thm:bounded}).
+\item Section \ref{sec:amplitude}: \texttt{Z2.lemmaP308} (Lemma \ref{lem:cyclic}); \texttt{Z2.lemmaP309} (Lemma \ref{lem:schurpoly}, and Schur's identities \eqref{eq:schur}); \texttt{Z2.lemmaP310} (Lemma \ref{lem:schur}); \texttt{Z2.theorem245} (Theorem \ref{thm:amp}); \texttt{Z8.corollary99} (Corollary \ref{cor:z1}).
+\item Section \ref{sec:state}: \texttt{N50.n50\_t282} (Theorem \ref{thm:finite}, there for odd $X\ge1$ and in the form divided by $1-2z^X$); \texttt{N46.n46\_lemmaP344} and \texttt{N46.n46\_lemmaP350} (Lemma \ref{lem:shift}); \texttt{N56.n56\_thm283} (Theorem \ref{thm:volume}); \texttt{N56.n56\_thm288} (Proposition \ref{prop:cX} (a)); \texttt{N50.n50\_cor121\_two} (the relation $\varphi\,I(b)=-e^{3\pi iX/5}I(b+1/b)$ behind Proposition \ref{prop:cX} (b)).
+\end{itemize}
+Not formal declarations of their own: Lemma \ref{lem:cont}, Corollary \ref{cor:radial} (a combination of two declarations), the closed form in Proposition \ref{prop:cX} (b) (a combination of \texttt{N50.n50\_cor121\_two} with the values of \cite[Theorem 2.6]{I}), and the remarks. Each formal statement listed was compared with the statement of the addendum by a second model (file \texttt{docs/lean-review.md} of the repository). The paper differs from the addenda in notation and in two restrictions made here for brevity: $|z|=1$ in Lemma \ref{lem:partner} and $X\ge3$ in Section \ref{sec:state}; in both cases the formal statements are the wider ones.
+
+\subsection*{Computations}
+The ancillary files contain two programs with their logs.
+\begin{itemize}
+\item \texttt{anc/zf4\_series.py} (Python~3 with mpmath, 30 digits, about one minute), for Sections \ref{sec:setting}--\ref{sec:amplitude}: 42 checks. Lemma \ref{lem:saddle} on grids, with $a_0=0.107365841812$; Lemma \ref{lem:product}; Lemma \ref{lem:block} (a) to $10^{-27}$ and (b); Lemma \ref{lem:sum} for a test function; Theorem \ref{thm:odd} from the series itself at five points with $|\alpha|<a_0$ ($|F/\text{leading term}-1|/t$ settles as $t$ is halved twice) and three with $|\alpha|>a_0$; Theorem \ref{thm:even} at four points; Lemma \ref{lem:partner}; Theorem \ref{thm:bounded} at six points, one of them with $0<|\alpha|<a_0$, where the remainder is compared with the saddle term; Lemmas \ref{lem:cyclic}, \ref{lem:schurpoly} and Theorem \ref{thm:amp} (b), (d), (e) at five points to $10^{-27}$; Lemma \ref{lem:schur} and Corollary \ref{cor:z1} (a), (b) for all $136$ fractions $h/m$ with odd $m\le25$, and (c) at three roots.
+\item \texttt{anc/zf4\_state.py} (Python~3 with mpmath and numpy, double precision for the integrals, about eight minutes), for Section \ref{sec:state}: 12 checks. Faddeev's function and the integrals are computed as in the programs of \cite{I}. Theorem \ref{thm:finite} at $X=3,5,7$ for four real and two complex $a$ (relative difference $10^{-12}$) and at $X=9,15$ over the contours of \cite{I}; Corollary \ref{cor:radial} from the series at three points; Lemma \ref{lem:shift}; Theorem \ref{thm:volume} for $X=17,33,65,129$ at $a=\frac12,0.3,0.75$ ($X|\rho_1|$ between $1.2$ and $1.8$, $|E_J|$ below its bound, $|E_{\mathrm{dec}}|$ divided by its formula tending to $1$); Proposition \ref{prop:cX} (a) at nine points and (b) for $X=3,5,7,9,15,25$ (from the second form of \eqref{eq:cX}, which is the stable one numerically).
+\end{itemize}
+In the checks of statements with an error term $O(t)$ the criterion is that the quotient by $t$ changes by less than $15$ per cent between the last two of three values of $t$; this is a test of the statement as it is printed, not of the constant.
+
+\subsection*{The literature search}
+The search was made by a separate session of Claude Opus 5.5 with access to the papers, which read the statements used below from the page images; its reports are \texttt{psi\_star/literature/s17-readings-2026-12-30.md} and \texttt{l28-readings-2026-12-30.md} in the repository (requests S17, L28).
+
+\emph{Asymptotics at roots of unity.} Garoufalidis and Zagier \cite[Theorem 3.1]{GZ} give, for Nahm sums $\sum q^{Q(n)}/\prod(q;q)_{n_i}$ with a positive definite form and odd $m$, the asymptotics as $q\to\zeta$ at the positive real solution of Nahm's equation, with a constant that is a product of a cyclic quantum dilogarithm and a finite sum. Their proof uses that the summands are positive with a unique peak. The correspondence with Theorem \ref{thm:odd} is $\prod_\rho(1+\zeta^\rho y)^{\rho/m}=D_\zeta(-y)^{1/m}(1+y)$ for the factor $\fg$, and their finite sum for $A$. The series $F$, with $(-q;q)_n$ in the numerator, $z$ on the unit circle, a complex saddle and the regime $|\alpha|>a_0$, is outside their theorem.
+
+\emph{Radial limits.} At $z=1$ the bounded term is \cite[Theorem 1.2 (a)]{BKLMR} (see after Lemma \ref{lem:partner}). The other papers on radial limits of mock theta functions that were read (Bringmann--Rolen; Jang--L\"obrich; Carroll--Corbett--Folsom--Thieu) give constants at rational points and have no growth term, amplitude or threshold. Values at a root of unity with a continuous variable, by repetition of blocks, are \cite[Proposition 1.6]{FM}. The search (the Hexagon repository, the arXiv, Semantic Scholar, and the papers citing \cite{GZ}) found nothing with a continuous variable on the circle, growth on an arc and a threshold of the kind of $a_0$.
+
+\emph{The matrix.} See the paragraphs after Lemma \ref{lem:schurpoly}, Lemma \ref{lem:schur} and Theorem \ref{thm:amp}. No paper that was read links the eigenvector to the radial amplitude of a $q$-series. In \cite[Table 1]{BM}, in the version on the arXiv, the entry for $Q_{m-2}$ in the row $m=5\mu$ does not agree with the recursion; it is not used here.
+
+\subsection*{Concordance}
+The repository numbers its notes as addenda. Theorems \ref{thm:odd}, \ref{thm:even} with Lemmas \ref{lem:block}, \ref{lem:sum}, \ref{lem:saddle} are Theorems 241, 242 and Lemmas P300--P302 of v231; Lemmas \ref{lem:product}, \ref{lem:laplace} are Lemmas P185 (b), P188 of v189. Lemma \ref{lem:partner} and Theorem \ref{thm:bounded} are Lemma P314 and Theorem 247 of v236 (written by Gemini Neon; the proof was gone through again for this paper). Section \ref{sec:amplitude} is v234: Lemmas P308--P310, Theorem 245, Corollary 99; Remark \ref{rem:amp} (a) refers to v233 (Theorem 244), (b) to v246, (c) to v237 and v241. In Section \ref{sec:state}: Theorem \ref{thm:finite} and Theorem \ref{thm:volume} are Theorems 282, 283 of v254 (written by Claude Opus 5.5), Lemma \ref{lem:shift} is Lemma P344 of v254 with Lemma P350 of v258, Proposition \ref{prop:cX} is Theorem 288 of v258 with Corollary 121 of v259, and Remark \ref{rem:stokes} refers to Theorem 286 and Corollary 119 of v257. The statements are those of Section 7 and of part of Section 8 of the announcement \texttt{docs/draft-zfamily-v10.md}.
+
 \begin{thebibliography}{99}
 \bibitem{BKLMR} J. Bajpai, S. Kimport, J. Liang, D. Ma, J. Ricci, Bilateral series and Ramanujan's radial limits, Proc. Amer. Math. Soc. 143 (2015), 479--492; arXiv:2202.12141.
 \bibitem{BM} D. Bowman, J. Mc Laughlin, On the divergence of the Rogers--Ramanujan continued fraction on the unit circle, Trans. Amer. Math. Soc. 356 (2004), 3325--3347; arXiv:math/0107043.
 \bibitem{CN} E.-A. Ciolan, R. A. Neiss, Convergence properties of the classical and generalized Rogers--Ramanujan continued fraction, arXiv:1504.06482 (2015).
 \bibitem{FM} A. Folsom, D. Metacarpa, Antiquantum $q$-series identities and mock theta functions, arXiv:2507.03824.
 \bibitem{GIS} K. Garrett, M. E. H. Ismail, D. Stanton, Variants of the Rogers--Ramanujan identities, Adv. Appl. Math. 23 (1999), 274--299.
+\bibitem{GZ} S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021), 219--238; arXiv:1812.07690.
 \bibitem{Hu} S.-S. Huang, Ramanujan's evaluations of Rogers--Ramanujan type continued fractions at primitive roots of unity, Acta Arith. 80 (1997), 49--60.
 \bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
 \bibitem{II} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, II: the modular group, hexagon:2612.09360 (2026).

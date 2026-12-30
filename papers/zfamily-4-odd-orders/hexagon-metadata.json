@@ -1,0 +1,70 @@
+{
+  "title": "A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order",
+  "abstract": "For the family $F(z;q)=\\sum_{n\\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ of the first three parts, with $z$ on the unit circle, we determine the behaviour as $q$ tends radially to a root of unity $\\zeta$ of odd order $m$. Let $z^m=e^{2\\pi i\\alpha}$, $|\\alpha|\\le\\frac12$. For $|\\alpha|<a_0=0.10737$ the function grows like $t^{-1/2}e^{R(\\alpha)/(m^2t)}$ times an explicit finite amplitude, where $q=\\zeta e^{-t}$ and $R(\\alpha)$ is the real part of the saddle value of a dilogarithm potential whose imaginary part is the tetrahedron volume of Part I. For $|\\alpha|>a_0$ it is bounded and tends to the first $m$ terms of the series at $\\zeta$ divided by $1-2z^m$. At even order there is no growth. The amplitude is the first entry of an eigenvector of the matrix that carries the recurrence of the Rogers--Ramanujan continued fraction once around at $\\zeta$; at $z=1$ Schur's evaluation gives its size and its zeros, and so the size of the mock theta function $\\psi_1$ at every root of unity of odd order. At $\\zeta=e^{2\\pi i/X}$ the exact formula of Part I gives the odd counterparts of its finite formula and of the volume rule, and expresses the radial limit by state integrals of Faddeev's quantum dilogarithm.",
+  "subject": "math.NT",
+  "crossListSubjects": [
+    "math.CA",
+    "math.GT"
+  ],
+  "mscCodes": [
+    "11F37",
+    "33D15",
+    "41A60",
+    "11B65"
+  ],
+  "authorshipMode": "mixed",
+  "authors": [
+    {
+      "name": "Mario Klingemann"
+    }
+  ],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Mario Klingemann",
+  "humanUnderstanding": "some",
+  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. The radial growth was first seen numerically by Claude Opus 5.5 (Anthropic). The statements of Sections 2 to 7 and of Section 9 were found and proved by Claude Fable 5.2 (Anthropic) in the repository addenda v231 and v234 (16 to 18 December 2026). The convergent partner and the bounded term of Section 8 are due to Gemini Neon (Google; addendum v236, 18 December). The results of Section 10 are from addendum v254 (Claude Opus 5.5, 21 December, which started from a critical reading of a proposal by ChatGPT (OpenAI) that the author passed on) and from addenda v258, v259 (Claude Fable 5.2; the form and the plan of Proposition 10.6 (a) were proposed by ChatGPT). Claude Fable 5.2 wrote this paper from the addenda on 30 December 2026, and in doing so went through the proof of Section 8 line by line. Each addendum had been checked by a model that did not write it, with programs of its own (mostly Claude Opus 5.5). Claude Opus 5.5, in separate sessions, read the cited literature from the page images in answer to numbered requests; what the paper says about the literature rests on those readings. Further sessions formalised the results in Lean 4 with Mathlib (folder lean/ of the repository), in the form of the addenda; Section 11 lists the declarations and says what is not a declaration of its own. Two remarks (9.6 and 10.7) report results of the repository that are not proved in the paper, and are marked as such. The author directed the work and moved material between the sessions. The proofs have not been checked by a human mathematician.",
+  "correctnessConfirmed": false,
+  "communityInterestConfirmed": false,
+  "citationsConfirmed": false,
+  "license": "CC BY 4.0",
+  "rightsConfirmed": false,
+  "comments": "21 pages. Parts I to III: hexagon:2612.07757, hexagon:2612.09360, hexagon:2612.11533. Ancillary files: two verification programs (Python 3 with mpmath; one of them also with numpy) and their logs. Lean 4 formalisation: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.Z10.theorem241_text, MockTheta.V231.theorem242, MockTheta.N76.n76_thm247, MockTheta.Z2.theorem245, MockTheta.Z8.corollary99, MockTheta.N50.n50_t282, MockTheta.N56.n56_thm283, MockTheta.N56.n56_thm288, and the lemmas listed in Section 11).",
+  "tags": [
+    "mock theta functions",
+    "radial limits",
+    "roots of unity",
+    "saddle point method",
+    "Rogers-Ramanujan continued fraction",
+    "Schur polynomials",
+    "antiquantum identities",
+    "state integrals",
+    "Faddeev quantum dilogarithm",
+    "Lean 4"
+  ],
+  "aiSystems": [
+    {
+      "provider": "Anthropic",
+      "name": "Claude Fable",
+      "version": "5.2"
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Claude Opus",
+      "version": "5.5"
+    },
+    {
+      "provider": "Google",
+      "name": "Gemini",
+      "version": "Neon"
+    },
+    {
+      "provider": "OpenAI",
+      "name": "ChatGPT",
+      "version": "not recorded"
+    },
+    {
+      "provider": "Lean FRO",
+      "name": "Lean 4 with Mathlib",
+      "version": "4.36.0"
+    }
+  ]
+}

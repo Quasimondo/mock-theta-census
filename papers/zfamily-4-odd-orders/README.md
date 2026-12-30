@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order
 
-**Status: stages 1 to 3 of 4 written (30 Dec 2026, 10:03 CET, Claude Fable 5.2): `main.tex` with Sections 2 to 10, 17 pages, clean build; draft, not proofread. Left: the introduction and abstract, the closing section, the programs and the package.**
+**Status: complete draft, ready for proofreading (30 Dec 2026, 10:50 CET, Claude Fable 5.2): `main.tex`, 21 pages, 11 sections, 12 references, clean build; two programs with logs; metadata and ZIP. Not proofread. Nothing is submitted.**
 
 Mario, 30 Dec 2026: 'Part IV'; scope chosen by him from four options: **'Odd orders'** (the other two things Part I promised for a later part, bounds uniform in z and the roots e^{2πih/k} with a fixed numerator, are left for later parts, as is the family inside the disc at an angle).
 
@@ -91,4 +91,23 @@ Note on the history: commit `158e836` carries the message of this step but conta
 **Restriction against v254:** X ≥ 3, not X ≥ 1, because Part I defines the integrals at real x only for 0 < x ≤ 2/3.
 
 **Tested while writing** (with `psi_star/v254/faddeev.py`; to become part of a program of the package only if python with numpy and scipy is acceptable there; otherwise the logs of v254 and v258 are cited): Theorem 10.2 as typed at 25 points (X = 3, 5, 7, 9, 15; a = 0.05 … 0.9): relative difference at most 2.8·10⁻¹¹; Proposition 10.6 (b): the closed form against the integrals for X = 3, 5, 7, 9, 15, 25, differences below 10⁻¹²; Lemma 10.4 (a) at a = 1/X to 10⁻¹²; Part I's value of I(b) at real x to 3·10⁻¹⁴.
+
+## 8. Stage 4 (30 Dec 2026, 10:50 CET): the complete draft
+
+- **§1 Introduction** (the question; the results; what is new and what is not, in the words the S17 answer suggests; what is assumed; what is not in this part; plan) and the **abstract**.
+- **§11** Formalisation (the Lean declarations for every numbered statement except Lemma 10.1, Corollary 10.3 and the closed form in Proposition 10.6 (b); names taken from `lean/lean-status.json` and `docs/lean-review.md`), computations, the literature search (S17, L28), concordance.
+- **Programs** in `anc/`:
+  - `zf4_series.py` (mpmath, 30 digits, about one minute): **42 checks, all pass**; log `run_log_zf4_series.txt`. Sections 2 to 9.
+  - `zf4_state.py` (mpmath and numpy, about eight minutes): **12 checks, all pass**; log `run_log_zf4_state.txt`. Section 10, with Faddeev's function and the integrals computed as in `verify_even.py` of Part I.
+  - Two things the programs taught: (1) at X = 5, a = 0.2 the coefficient c_X(a) is 0 (this is Proposition 10.6 (b)), so a relative test there is meaningless; the check of the three forms of c_X is normalised by the integrals. (2) For Proposition 10.6 (b) the first form −I(b − 1/b) + w·I(b) loses all digits in double precision at X = 25 over the line L; the second form I(b)/w − I(b + 1/b) is stable (7·10⁻⁷ at X = 25, 10⁻¹⁰ and better below), and the program uses it.
+- **Package:** `hexagon-metadata.json` (the four declarations false; `humanUnderstanding` copied from Part III, Mario's to set; provenance names Opus, Gemini Neon and ChatGPT for their parts) and `hexagon-submission.zip` (main.tex, two programs, two logs). Both programs were run from the unpacked ZIP.
+
+**For the proofreader (Opus).** Please read the whole paper; it is new text. Places where I would look first:
+1. Section 8, the proof of Theorem 8.2: the estimate (8.3) on the three vertical segments, and the passage from finite segments to the full rays; this is Gemini Neon's proof rewritten.
+2. Section 10: Lemma 10.1 (the extension of Part I's Lemma 10.3 to complex u is asserted from its proof); the proof of Theorem 10.2 (domination on the left for |2z^X| < 1; the limits of the dual series; continuation in a); Lemma 10.4 (a) from Part I's Proposition 3.3 by continuity; Proposition 10.6 (a) (uniformity on K from 'locally uniform in a' in Part I's Theorem 2.3).
+3. Section 11: that every Lean name listed is the right declaration for the statement next to it, and the sentence 'Each formal statement listed was compared … by a second model'.
+4. The references to Part I by number: Theorems 2.1, 2.3, 2.4, 2.5, 2.6, (2.2), (2.3), (2.8), Sections 2.4, 2.5, 5, Proposition 3.3, Proposition 9.1, Lemmas 10.3, 10.4, Corollary 10.5.
+5. The introduction's paragraph 'What is new, and what is not' against the S17 report.
+
+**Open before a submission.** Proofreading; then the draft marker in the date; the metadata (declarations; a sentence that Opus proofread); the ZIP rebuilt if the text changes.
 
