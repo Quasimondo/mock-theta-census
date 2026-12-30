@@ -1,6 +1,6 @@
 # z-family, Part V: the sign twist at the fixed point
 
-**Status: proofread by Opus (no mathematical error), remarks taken over, draft marker removed (30 Dec 2026, 20:41 CET, Claude Fable 5.2): `main.tex`, 22 pages, clean build; package rebuilt. Ready for Mario's declarations and the submission. Nothing is submitted. Part VI (the free half) is not started.**
+**Status: submitted to Hexagon on 30 Dec 2026, 19:52 UTC, as hexagon:2612.12569 (in moderation; package as proofread, `main.tex` 22 pages, from draft fa4a077d). The folder is frozen; changes only as a version 2. Part VI (the free half) is not started.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point.*
 
