@@ -1,6 +1,6 @@
 # z-family, Part V: the sign twist at the fixed point
 
-**Status: stage 3 of 4 written (30 Dec 2026, 17:36 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 9, 18 pages, clean build; the mathematics of Part V is complete. Open: stage 4 (introduction, abstract, Section 10 with literature, formalisation and computations, the programs, the package), then proofreading by Opus. Not proofread. S18 and L30 are answered (§7).**
+**Status: complete draft, ready for proofreading (30 Dec 2026, 18:03 CET, Claude Fable 5.2): `main.tex`, 22 pages, 10 sections, 10 references, clean build; two programs with logs; metadata and ZIP. Not proofread. Nothing is submitted. Part VI (the free half) is not started.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point.*
 
@@ -133,4 +133,27 @@ Written: Section 8 (Theorem 8.1, the four identities: (i) the product formulas (
 - **Checked now** (`anc/draft_check_identities.py`, mpmath, 25 digits, 13 s): the four identities at two complex t (differences below 6·10⁻²⁶); Theorem 9.1 (i), (ii) with N computed by quadrature (3·10⁻²⁷, 10⁻²⁶); (iii) and N + M·N′ = 𝔱(R)V₋(R) with a second quadrature at −1/τ (3·10⁻²⁷).
 - Three overfull lines were split after the first build.
 - **Page count:** 18 pages before the introduction and Section 10; the plan said about 24 for the whole of Part V.
+
+## 10. Stage 4 (30 Dec 2026, 18:03 CET): the complete draft
+
+- **Abstract and §1 Introduction** (the question; the results; what is new and what is not, from S18; what is assumed: Parts II and III; what is not in this part: the free half, Part VI; plan).
+- **§10** Formalisation (the Lean declarations, from `lean/lean-status.json` through the results graph, with the verdicts of `docs/lean-review.md`: 'matches' for every one; two places where the formal proof goes another way than the paper: Theorem 8.1 (iii) by the q-series proof of v76, and Section 5 from Part I's formula for the state integral instead of Part II, Theorem 10.1), computations, the literature search (S18, L30 and the later readings of Andrews–Berndt I, II), concordance. Then 'Use of AI tools', as in Parts I to III.
+- **Programs** in `anc/` (the three draft programs of stages 1 to 3 are replaced):
+  - `zf5_series.py` (mpmath, 30 digits, half a minute): **38 checks, all pass**. Sections 2, 4, 6, 8; Theorem 4.1 (c) and Corollary 4.3 exactly to order 80.
+  - `zf5_integrals.py` (mpmath, 22 digits, a minute and a half): **32 checks, all pass**. The integrals by quadrature, above the axis from the definitions (this is new: the law of Proposition 2.1 itself, at τ and at −1/τ, to 10⁻²¹), below it as in Part III, Lemma 11.1, at two τ.
+  - One check failed on the first run and was a fault of the check: the third recurrence of Lemma 8.6 has terms of size |ϖ|^{−i(i+1)}, and the absolute tolerance was too small for i = 4; it is now relative.
+- **Package:** `hexagon-metadata.json` (the four declarations false; `humanUnderstanding` 'some' as in the earlier parts, Mario's to set; cross-lists math.CA and math.CO, Mario's to change) and `hexagon-submission.zip` (main.tex, two programs, two logs). Both programs were run from the unpacked ZIP (logs identical), and the PDF builds from the unpacked `main.tex` without warnings.
+- **Corrected when writing §10:** the description of Ramanujan's identity of page 27 (now: a theta function divided by a product, minus a sum over its terms weighted by partial sums of Euler's series), checked against the transcription of L30 item 6.
+
+**For the proofreader (Opus).** Please read the whole paper; it is new text, and several proofs are arranged differently from the addenda. Places where I would look first:
+1. Proposition 2.1: the specialisation of Part II, Theorem 9.3, and the determinant from Part II's det W.
+2. Lemma 5.1 and Theorem 5.2: the block of the frame, k, δ_y, λ_±; the use of Corollary 3.2.
+3. Lemma 6.2 (that I at the modulus τ is I at the modulus 1/τ, from Part II, Proposition 4.2) and the table and the four two-line identities in the proof of Theorem 6.3.
+4. Theorem 7.2: the values of the series of Part III, Theorem 12.1, at the two points; the two cancellations at the second point.
+5. Section 8.4: Lemma 8.4, the constants (8.5), and the argument 'g = c·g′ implies g = 0' (the set where it is applied).
+6. Section 10: that every Lean name stands next to the right statement, the two 'differences in the route', and the list of what is not a declaration of its own.
+7. The numbered references to Parts I to III.
+8. The introduction's 'What is new, and what is not' against the S18 report.
+
+**Open before a submission.** Proofreading; then the draft marker in the date; a sentence on the proofreading in the provenance; the ZIP rebuilt if the text changes; the declarations and `humanUnderstanding` are Mario's.
 
