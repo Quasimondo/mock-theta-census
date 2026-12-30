@@ -54,7 +54,7 @@ A(XQ^i, Y) = iQ^{−1/8} + (−u)^iQ^{(i−1)+(i−1)(i−2)/2}A(X, Y) + iQ^{−
 
 and (i−1) + (i−1)(i−2)/2 = i(i−1)/2, while with m′ = m + 1 the last exponent is m′(i−1) − m′(m′−1)/2 = m′i − m′(m′+1)/2; the first term iQ^{−1/8} is the term m′ = 0. ∎
 
-**Theorem 348.** (The statement is the one that v295 states as its Theorem 346; the proof here uses Lemma P423 and nothing else.) Insert (c) into (b). The terms with A(X, Y) give
+**Theorem 348.** Only Lemma P423 is used. Insert (c) into (b). The terms with A(X, Y) give
 
 A(X, Y)·Σ_{i≥0} (−1)^iQ^{i(i+1)/2}(−u)^iQ^{i(i−1)/2}/(Q;Q)_i = A(X, Y)·Σ_i Q^{i²}u^i/(Q;Q)_i = N(u)·A(X, Y).
 
