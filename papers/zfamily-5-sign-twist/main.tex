@@ -30,6 +30,8 @@
 \newcommand{\fF}{\mathfrak{F}}
 \newcommand{\cT}{\mathcal{T}}
 \newcommand{\cW}{\mathcal{W}}
+\newcommand{\sP}{\mathsf{P}}
+\newcommand{\fN}{\mathfrak{N}}
 \newcommand{\tr}{\tilde r}
 \newcommand{\bh}{\mathbf{h}}
 \newcommand{\eps}{\varepsilon}
@@ -41,7 +43,7 @@
 \title[A two-variable family containing the fifth-order mock theta functions, V]{A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 30 December 2026 (stage 1 of 4: Sections 2 to 5)}
+\date{DRAFT, 30 December 2026 (stage 2 of 4: Sections 2 to 7)}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 33D90}
 \keywords{mock theta functions, false theta functions, state integrals, sums of tails, quantum dilogarithm}
 
@@ -55,7 +57,7 @@
 
 \section{Introduction}
 
-\emph{Draft note. This file is written in stages; Sections 2 to 5 are present. The introduction, the sections on the lower half-plane, and the sections on literature, formalisation and computations follow.}
+\emph{Draft note. This file is written in stages; Sections 2 to 7 are present. The introduction, Sections 8 and 9 (the identities between power series and the two components), and the sections on literature, formalisation and computations follow.}
 
 \section{The sign twist and its law}\label{sec:setting}
 
@@ -209,7 +211,7 @@ By Euler's formula $T_n\to1/(-r;r^2)_\infty$ for $n\to\infty$: the $T_n$ are the
 For $|r|<1$:
 \begin{itemize}
 \item[(a)] $\displaystyle G(ir)\,u-i\,r\,G(i)\,v=\sum_{j\ge0}(-i)^j\,r^{j(j+1)/2}\,G(i\,r^{j+1})=\cT(-i)$.
-\item[(b)] $G(i\,r^J)\,G(-i\,r^{J+1})+G(i\,r^{J+1})\,G(-i\,r^J)=2$ for every $J\ge0$.
+\item[(b)] $G(i\,r^J)\,G(-i\,r^{J+1})+G(i\,r^{J+1})\,G(-i\,r^J)=2$ for every $J\in\Z$.
 \item[(c)] With the notation \eqref{eq:AB}, \eqref{eq:rows} and $w=(u,v)^{\mathsf T}$, let $\mup=m_+w=A_3\,u-r\,B_1\,v$ and $\mum=m_-w=A_2\,u+r\,A_1\,v$. Then
 \begin{gather*}
 \mup=\sum_{n\ge0}\eps'_n\,r^{n(n+1)/2}\,T_n,\qquad\mum=\sum_{n\ge0}\eps_n\,r^{n(n+1)/2}\,T_n,\\
@@ -240,7 +242,7 @@ C_0=\sum_{j<J}r^{j(j+2)}\,h_{j+1}+r^{J(J+2)}\,C_J .
 
 \emph{Step 6.} We have $r^{j(j+2)}h_{j+1}=(-i)^{j+1}r^{j(j+1)/2-1}G(ir^{j+1})$ and $C_0=-(i/r)\,G(ir)\,u-G(i)\,v$. Multiplying by $i\,r$ gives the first equality of (a). For the second, expand $G$: the term with the indices $(j,m)$ is $(-i)^ji^m\,r^{j(j+1)/2+m(m+1)/2+m(j+1)}/(r^2;r^2)_m$; with $n=j+m$ the exponent is $n(n+1)/2+m$ and the sign is $(-i)^n(-1)^m$. The double series converges absolutely.
 
-\emph{(b).} $W_j=h_j\bar h_{j+1}-h_{j+1}\bar h_j$ satisfies $W_j=r^{2j+3}W_{j+1}$ (Step 4 without the inhomogeneous term), so $r^{J(J+2)}W_J$ does not depend on $J$. It equals
+\emph{(b).} $W_j=h_j\bar h_{j+1}-h_{j+1}\bar h_j$ satisfies $W_j=r^{2j+3}W_{j+1}$ for all $j\in\Z$ (Step 4 without the inhomogeneous term; Steps 2 and 3 hold for every integer $j$, since $G$ is entire), so $r^{J(J+2)}W_J$ does not depend on $J\in\Z$. It equals
 \[
 \frac ir\,\bigl[G(ir^J)\,G(-ir^{J+1})+G(ir^{J+1})\,G(-ir^J)\bigr],
 \]
@@ -334,6 +336,229 @@ $r^{-1/12}(r^2;r^2)_\infty=q^{-1/12}\eta(\tau)$ with Dedekind's function, and $\
 
 (c) \emph{Comparison with $\varphi_0$, $\varphi_1$.} For that pair $M$ is $(-i\tau)^{-1/2}$ times the Rogers--Ramanujan involution \cite[Theorem 11.2]{II}, so $E=+1$ above the axis, where both directions are free, and $E=-1$ below, where none is \cite[Section 3]{III}. At $z=-1$ the two cases occur in one pair and on the same side of the axis.
 \end{remark}
+
+\section{The lower half-plane: the two directions}\label{sec:directions}
+
+\subsection{The continued law}
+From here on $\im\tau<0$. The functions $N$ and $M$ of \eqref{eq:NM} are defined there (Proposition \ref{prop:law} (ii)), but the series $u(r)$, $v(r)$ are not: $|r|>1$. As in \cite[Section 11]{III} let
+\[
+R=e^{-\pi i\tau}=1/r,\qquad\sP=e^{\pi i/\tau}=1/\tr,\qquad c(\tau)=e^{\pi i/4}\,\tau^{-1/2},
+\]
+with $|R|<1$, $|\sP|<1$ and the powers $R^\alpha=e^{-\pi i\alpha\tau}$, $\sP^\alpha=e^{\pi i\alpha/\tau}$; the nome $Q$ of \cite{III} is $R^2$. Here $\tau^{-1/2}=1/b$ with $-\pi/2<\arg b<0$, so $(i\tau)^{-1/2}=-i\,c(\tau)$ with the principal root. The map $\tau\mapsto-1/\tau$ maps the lower half-plane to itself and exchanges $R$ and $\sP$; a prime still means the function at $-1/\tau$. Since $\arg b+\arg b'=-\pi/2$,
+\begin{equation}\label{eq:ccprime}
+b\,b'=-i,\qquad c(\tau)\,c(-1/\tau)=-1\qquad(\im\tau<0),
+\end{equation}
+while $b\,b'=i$ and $c\,c'=+1$ above the axis.
+
+\begin{definition}\label{def:continued}
+A \emph{solution of the continued law} is a function $G$ on the lower half-plane with values in $\C^2$ and
+\[
+G(\tau)=N(\tau)+M(\tau)\,G(-1/\tau)\qquad(\im\tau<0).
+\]
+\end{definition}
+
+For a variable $t$ with $|t|<1$ we write $G(x;t)$, $A_1(t)$, $B_1(t)$ for the series \eqref{eq:G}, \eqref{eq:AB} with $t$ in the place of $r$, and
+\begin{equation}\label{eq:A0}
+A_0(t)=\sum_{m\ge0}\frac{\eps'_m\,t^{m(m-1)/2}}{(t^2;t^2)_m},\qquad B_0(t)=\sum_{m\ge0}\frac{\eps_m\,t^{m(m-1)/2}}{(t^2;t^2)_m},
+\end{equation}
+\begin{equation}\label{eq:V}
+V_+(t)=\begin{pmatrix}A_1(t)\\t\,A_0(t)\end{pmatrix},\qquad V_-(t)=\begin{pmatrix}B_1(t)\\-t\,B_0(t)\end{pmatrix}.
+\end{equation}
+As in \eqref{eq:Gi},
+\begin{equation}\label{eq:Git}
+G(\pm i;t)=\tfrac12\bigl[(1\pm i)A_1+(1\mp i)B_1\bigr],\qquad G(\pm i/t;t)=\tfrac12\bigl[(1\pm i)B_0+(1\mp i)A_0\bigr],
+\end{equation}
+and Theorem \ref{thm:single} (b) at $J=-1$ is
+\begin{equation}\label{eq:detV}
+A_1B_0+A_0B_1=2,\qquad\text{so}\qquad\det\bigl(V_+(t),V_-(t)\bigr)=-2t .
+\end{equation}
+
+\subsection{The state integral below the axis}
+Let $H(y;\varrho)=\sum_{m\ge0}y^m\varrho^{m^2/4}/(\varrho;\varrho)_m$ be the function of \cite[Section 2]{II}, with its even and odd parts $H_e$, $H_o$ in $y$; so $H(y;t^2)=G(y\,t^{-1/2};t)$.
+
+\begin{lemma}\label{lem:Ibelow}
+For $\im\tau<0$ and $\alpha\in\C$,
+\[
+I(\alpha b)=c^*\,e^{-\pi i\alpha^2\tau/2}\,\Bigl[H\bigl(e^{\pi i\alpha};\sP^2\bigr)\,H_e\bigl(e^{\pi i\alpha\tau}R;R^2\bigr)-H\bigl(-e^{\pi i\alpha};\sP^2\bigr)\,H_o\bigl(e^{\pi i\alpha\tau}R;R^2\bigr)\Bigr],
+\]
+with $c^*=e^{-\pi i/4}\,2^{-1/2}\,(R/\sP)^{1/12}$.
+\end{lemma}
+
+\begin{proof}
+By \cite[Proposition 4.2]{II}, $I(v)$ is defined on the cut plane by an integral that depends on the modulus only through $\Phi_b$ and through the set of admissible directions $0<\delta_0<\pi/2-|\arg b|$. Both are the same for $b$ and $1/b$, because $\Phi_b=\Phi_{1/b}$. So $I(v)$ at the modulus $\tau$ equals $I(v)$ at the modulus $1/\tau$, which lies in $\HH$. There \cite[(2.2)]{II} holds, in the form used in the proof of \cite[Theorem 3.1]{II}: $I(a/b)=c\,e^{-\pi ia^2/(2x)}[H(\zeta)\tilde H_e(\tilde\zeta p)-H(-\zeta)\tilde H_o(\tilde\zeta p)]$. At $x=1/\tau$ and $a=\alpha$ the quantities of that formula are $b=\tau^{-1/2}$, so $a/b=\alpha\,\tau^{1/2}$; $q=\sP^2$, $p=R$, $\zeta=e^{\pi i\alpha}$, $\tilde\zeta=e^{\pi i\alpha\tau}$ and $c=e^{-\pi i/4}2^{-1/2}q^{-1/24}p^{1/12}$.
+\end{proof}
+
+So below the axis a state integral is still a bilinear form in two series, but now in series in $R$ and in $\sP$, the inverses of $r$ and $\tr$. There is no such formula for the kernel integrals, and no frame: this is why the lower half-plane needs Sections \ref{sec:kernel} to 9.
+
+\subsection{The matrix respects two directions}
+
+\begin{theorem}\label{thm:directions}
+For $\im\tau<0$ let
+\[
+\rho_+(\tau)=i\,c(\tau)\,\Bigl(\frac R\sP\Bigr)^{1/6},\qquad\rho_-(\tau)=c(\tau)\,\Bigl(\frac R\sP\Bigr)^{1/6}.
+\]
+\begin{itemize}
+\item[(i)] $M(\tau)\,V_+(\sP)=\rho_+\,V_+(R)$ and $M(\tau)\,V_-(\sP)=\rho_-\,V_-(R)$.
+\item[(ii)] $\rho_+\rho_+'=+1$ and $\rho_-\rho_-'=-1$. So $E=M\,M'$ is an involution, with $E\,V_\pm(R)=\pm V_\pm(R)$.
+\item[(iii)] Write $N=n_+V_+(R)+n_-V_-(R)$ and $G=g_+V_+(R)+g_-V_-(R)$. Then $G$ is a solution of the continued law if and only if
+\[
+g_+=n_++\rho_+\,g_+',\qquad g_-=n_-+\rho_-\,g_-' .
+\]
+Every solution has $g_-=\frac12(n_-+\rho_-n_-')$. A solution exists if and only if $n_++\rho_+n_+'=0$; then the solutions are given by $g_+=\frac12n_++s$ with the functions $s$ on the lower half-plane that satisfy $s=\rho_+s'$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(i) The four arguments of $I$ in \eqref{eq:NM} are $\alpha b$ with $\alpha=\alpha_-,\alpha_+,\alpha_-+1,\alpha_++1$, where $\alpha_\pm=(1\pm1/\tau)/2$. For these, Lemma \ref{lem:Ibelow} has
+\[
+\begin{array}{c|cccc}
+\alpha&\alpha_-&\alpha_+&\alpha_-+1&\alpha_++1\\\hline
+e^{\pi i\alpha}&i\,\sP^{-1/2}&i\,\sP^{1/2}&-i\,\sP^{-1/2}&-i\,\sP^{1/2}\\
+e^{\pi i\alpha\tau}R&-i\,R^{1/2}&i\,R^{1/2}&-i\,R^{-1/2}&i\,R^{-1/2}\\
+e^{-\pi i\alpha^2\tau/2}\,(\sP/R)^{1/8}&e^{\pi i/4}&e^{-\pi i/4}&R\,e^{3\pi i/4}&R\,e^{-3\pi i/4}
+\end{array}
+\]
+Let $g_\pm=G(\mp i/\sP;\sP)$ and $h_\pm=G(\mp i;\sP)$, so that $H(\pm i\sP^{-1/2};\sP^2)=g_\mp$ and $H(\pm i\sP^{1/2};\sP^2)=h_\mp$; let $e_2,o_2$ be the even and odd parts of $H(\,\cdot\,;R^2)$ at $-iR^{1/2}$ and $e_1,o_1$ those at $-iR^{-1/2}$. With $K=\nu\,c^*(R/\sP)^{1/8}$ and $p=1/\sP$, Lemma \ref{lem:Ibelow} gives
+\begin{align*}
+M_{11}&=K\,e^{\pi i/4}\,(g_-e_2-g_+o_2),&M_{12}&=-\sP^{-1}K\,e^{-\pi i/4}\,(h_-e_2+h_+o_2),\\
+M_{21}&=K\,R\,e^{3\pi i/4}\,(g_+e_1-g_-o_1),&M_{22}&=-\sP^{-1}K\,R\,e^{-3\pi i/4}\,(h_+e_1+h_-o_1).
+\end{align*}
+By \eqref{eq:Git} at $t=\sP$: $A_1=\frac12[(1-i)h_-+(1+i)h_+]$, $B_1=\frac12[(1+i)h_-+(1-i)h_+]$, $A_0=\frac12[(1+i)g_-+(1-i)g_+]$ and $B_0=\frac12[(1-i)g_-+(1+i)g_+]$, all at $\sP$. With $g_+h_-+g_-h_+=2$, which is \eqref{eq:detV} at $t=\sP$, a direct computation gives
+\begin{align*}
+(1+i)\,g_-A_1-(1-i)\,h_-A_0&=2i,&(1+i)\,g_+A_1+(1-i)\,h_+A_0&=2,\\
+(1+i)\,g_-B_1+(1-i)\,h_-B_0&=2,&(1+i)\,g_+B_1-(1-i)\,h_+B_0&=2i .
+\end{align*}
+Since $e^{\pm\pi i/4}=(1\pm i)/\sqrt2$ and $e^{\pm3\pi i/4}=\pm i\,(1\pm i)/\sqrt2$, the two components of $M\,V_+(\sP)$ are
+\[
+\frac K{\sqrt2}\,\bigl(2i\,e_2-2\,o_2\bigr)=\sqrt2\,i\,K\,(e_2+i\,o_2),\qquad\frac{i\,K\,R}{\sqrt2}\,\bigl(2\,e_1-2i\,o_1\bigr)=\sqrt2\,i\,K\,R\,(e_1-i\,o_1),
+\]
+and those of $M\,V_-(\sP)$ are $\sqrt2\,K\,(e_2-i\,o_2)$ and $-\sqrt2\,K\,R\,(e_1+i\,o_1)$. Now $e_2=\frac12[G(-i;R)+G(i;R)]$, $o_2=\frac12[G(-i;R)-G(i;R)]$, and $e_1$, $o_1$ are the same with $G(\mp i/R;R)$. By \eqref{eq:Git} at $t=R$,
+\[
+e_2+i\,o_2=A_1(R),\qquad e_2-i\,o_2=B_1(R),\qquad e_1-i\,o_1=A_0(R),\qquad e_1+i\,o_1=B_0(R).
+\]
+So $M\,V_+(\sP)=\sqrt2\,i\,K\,V_+(R)$ and $M\,V_-(\sP)=\sqrt2\,K\,V_-(R)$. Finally $\nu=(i/b)(\sP/R)^{1/24}$, so
+\[
+\sqrt2\,K=\frac ib\,e^{-\pi i/4}\,\Bigl(\frac R\sP\Bigr)^{-1/24+1/12+1/8}=e^{\pi i/4}\,\tau^{-1/2}\,\Bigl(\frac R\sP\Bigr)^{1/6}=\rho_- .
+\]
+(ii) Under $\tau\mapsto-1/\tau$ the quotient $R/\sP$ is inverted, and $c\,c'=-1$ by \eqref{eq:ccprime}; so $\rho_-\rho_-'=-1$ and $\rho_+\rho_+'=i^2\cdot(-1)=1$. By (i) at $\tau$ and at $-1/\tau$, $E\,V_\pm(R)=M\,\rho_\pm'\,V_\pm(\sP)=\rho_\pm'\rho_\pm\,V_\pm(R)$, and $V_+(R)$, $V_-(R)$ are a basis by \eqref{eq:detV}. (iii) Corollary \ref{cor:scalar} on the lower half-plane with $D_\pm=V_\pm(R)$, $D_\pm'=V_\pm(\sP)$ and $\lambda_\pm=\rho_\pm$; $M$ is invertible by Proposition \ref{prop:law} (ii).
+\end{proof}
+
+\begin{remark}[Free above, rigid below]\label{rem:swap}
+(a) As functions of $\tau$ the multipliers are the same on both sides of the axis: $\rho_-=\lambda_+$ and $\rho_+=\lambda_-$ in \eqref{eq:lambda}, because $R/\sP=\tr/r$. What changes is \eqref{eq:ccprime}: $\lambda_+\lambda_+'=+1$ above the axis and $\rho_-\rho_-'=-1$ below. So the multiplier of the free half above the axis is the multiplier of the rigid half below it, and conversely.
+
+(b) The directions correspond in the same way. Putting $r=1/R$ in every term of a sum of our kind gives
+\[
+\sum_m\frac{s_m\,r^{m(m+k)/2}}{(r^2;r^2)_m}\ \longmapsto\ \sum_m\frac{(-1)^ms_m\,R^{m(m+2-k)/2}}{(R^2;R^2)_m},
+\]
+because $1/(R^{-2};R^{-2})_m=(-1)^mR^{m(m+1)}/(R^2;R^2)_m$; and $(-1)^m\eps_m=\eps'_m$. Term by term this maps $A_1,B_1,A_2,A_3$ at $r$ to $B_1,A_1,B_0,A_0$ at $R$, hence $\Dp(r)$ to $V_-(R)$ and $\Dm(r)$ to $V_+(R)$. The series themselves do not continue across the axis; the statement is about their terms.
+
+(c) For the pair $\varphi_0,\varphi_1$ the continued law has exactly one solution, and it is a pair of false theta functions \cite[Proposition 3.1 and Section 6]{III}. Here, by Theorem \ref{thm:directions} (iii), half of every solution is determined, and the other half is determined up to the solutions of $s=\rho_+s'$, provided the condition $n_++\rho_+n_+'=0$ holds. Sections \ref{sec:kernel} to 9 compute $n_-$ and $n_+$; the condition holds, and the determined half is an explicit sum of tails.
+\end{remark}
+
+\section{The kernel integrals below the axis}\label{sec:kernel}
+
+In this section the two kernel integrals in $N$ are written as sums. The input is the formula of Part~III for the kernel integrals of the whole family below the axis \cite[Theorem 12.1 (ii)]{III}, at the fixed point.
+
+\subsection{Notation}
+As in \cite[Section 11]{III}, with $x=\tau$, let
+\[
+\mu(c)=\int_\R\frac{e^{-\pi i\tau s^2+2\pi cs}}{1+e^{2\pi s}}\,ds,\qquad\gamma(c)=(i\tau)^{-1/2}\,e^{-\pi ic^2/\tau}\qquad(c\in\C).
+\]
+The only value of $\mu$ that will remain is the classical Mordell integral
+\begin{equation}\label{eq:muhalf}
+\mu(\tfrac12)=\mu(\tfrac12;\tau)=\int_0^\infty\frac{e^{-\pi i\tau s^2}}{\cosh\pi s}\,ds .
+\end{equation}
+For a variable $t$, $|t|<1$, let
+\[
+\fN(v)=\fN(v;t)=\sum_{j\ge0}\frac{(-1)^j\,t^{2j^2}\,v^j}{(t^2;t^2)_j},
+\]
+the Rogers--Ramanujan sum $N_Q(-v)$ of \cite[Section 12]{III} with $Q=t^2$; the partial sums
+\[
+\theta_j=\theta_j(t)=\sum_{|n|\le j}t^{-n^2},\qquad\psi_j=\psi_j(t)=\sum_{n=0}^j(-1)^n\,t^{-n(n+1)}\quad(j\ge0),\qquad\psi_{-1}=0,
+\]
+of the divergent series $\sum_{n\in\Z}t^{-n^2}$ and $\sum_{n\ge0}(-1)^nt^{-n(n+1)}$; and, for a sequence $g=(g_k)_{k\ge0}$ of at most the growth of $\theta_k$,
+\begin{equation}\label{eq:S}
+S[g]=S[g](t)=\sum_{k\ge0}\frac{(-1)^k\,t^{2k^2+3k+1}\,g_k}{(t^2;t^2)_k\,(1+t^{2k+1})}.
+\end{equation}
+We use $S[1]$ and $S[\theta]$. Let
+\begin{equation}\label{eq:nq}
+\begin{aligned}
+\mathbf n(t)&=\begin{pmatrix}\fN(t)\\-t^2\,\fN(t^3)\end{pmatrix},\qquad
+\mathbf q_0(t)=\begin{pmatrix}-\sum_j(-1)^j\,t^{2j^2+j}\,\psi_{j-1}/(t^2;t^2)_j\\[2pt]t^2\sum_j(-1)^j\,t^{2j^2+3j}\,\psi_j/(t^2;t^2)_j\end{pmatrix},\\[4pt]
+\mathbf q_1(t)&=\frac12\begin{pmatrix}\sum_j(-1)^j\,t^{2j^2+j}\,(\theta_j-1)/(t^2;t^2)_j\\[2pt]-t^2\sum_j(-1)^j\,t^{2j^2+3j}\,(\theta_{j+1}-1)/(t^2;t^2)_j\end{pmatrix},
+\end{aligned}
+\end{equation}
+the sums over $j\ge0$. The three vectors consist of the terms of $\fN(t)$ and $\fN(t^3)$ with the weights $1$, $\psi$ and $\theta$.
+
+\begin{lemma}\label{lem:muvalues}
+$\mu(\tau/2)=\frac12R^{1/4}\bigl[(i\tau)^{-1/2}+i\bigr]$, $\ \mu(3\tau/2)=R^2\mu(\tau/2)+i\,R^{5/4}$, $\ \mu(\frac12+\tau)=-R\,\mu(\frac12)+R^{3/4}$.
+\end{lemma}
+
+\begin{proof}
+By \cite[Lemma 11.2 (ii)]{III}, $\mu(c+\tau)=R\,e^{-2\pi ic}\mu(c)+i\,R^{3/4}e^{-\pi ic}$. At $c=\frac12$ and $c=\tau/2$ this gives the last two formulas. The substitution $s\mapsto-s$ in the integral shows $\mu(c)=\mu(1-c)$, and $\mu(c)+\mu(c+1)=\gamma(c)$ \cite[Lemma 11.2 (i)]{III}; so $\mu(-c)=\gamma(c)-\mu(c)$. The rule at $c=-\tau/2$ is therefore $\mu(\tau/2)=[\gamma(\tau/2)-\mu(\tau/2)]+i\,R^{1/4}$, and $\gamma(\tau/2)=(i\tau)^{-1/2}R^{1/4}$.
+\end{proof}
+
+\subsection{The theorem}
+
+\begin{theorem}\label{thm:kernel}
+For $\im\tau<0$,
+\[
+N(\tau)=\nu\,b\,\Bigl\{\Lambda\;\mathbf n(R)-\frac{i\,\mathbf q_0(R)}{(-\sP;\sP^2)_\infty}+i\,R^{1/4}\,C(\sP)\,\mathbf q_1(R)\Bigr\},\qquad\nu\,b=i\,\Bigl(\frac\sP R\Bigr)^{1/24},
+\]
+where
+\begin{align*}
+C(\sP)&=-\frac{i\,\sP^{-1/4}\,S[1](\sP)}{(\sP^2;\sP^2)_\infty},\\
+\Lambda&=-\frac{i\,R^{1/4}\,\mu(\frac12;\tau)}{(-\sP;\sP^2)_\infty}+\frac{R^{1/4}\,\sP^{-1/4}}2\cdot\frac{S[1](\sP)-c(\tau)\,S[\theta](\sP)}{(\sP^2;\sP^2)_\infty}.
+\end{align*}
+\end{theorem}
+
+So $N$ is bilinear in three vectors of series in $R$ and three functions of $\sP$, and the only function that is not a series is the Mordell integral \eqref{eq:muhalf}, which occurs once.
+
+\begin{proof}
+We use \cite[Theorem 12.1 (ii)]{III} at the points $(a,c_0,x)=(\frac12,-\frac\tau2,\tau)$ and $(\frac12+\tau,-\frac\tau2,\tau)$. There $\kappa=0$, so $\hat\kappa=0$; $\tilde w=-1$, so $\tilde w\sP^{2k+1}\ne1$; and $J_0(\,\cdot\,;-1)$ is the integral $J$ of \eqref{eq:IJ}. The theorem reads
+\begin{equation}\label{eq:T38}
+J(a_1/b)=b\,\Bigl\{N_Q(1/z_1)\bigl[\hat r_0\,\mu(a)+C_{\tilde w}(a_1)\,\mu(a_1-\tfrac12)+E_{\tilde w}(a_1)\bigr]+\hat r_0\,\mathcal Q_0^{c_0}(a)+C_{\tilde w}(a_1)\,\mathcal Q_1(a_1)\Bigr\},
+\end{equation}
+with the series defined in \cite[Section 12.1]{III}. We evaluate them at the first point, where $a_1=(1+\tau)/2$, and say how they change at the second, where $a$ and $a_1$ are raised by $\tau$.
+
+\emph{The side of $R$.} $z_1=e^{2\pi ia_1}=-1/R$, so $N_Q(1/z_1)=\fN(R)$; at the second point it is $\fN(R^3)$. With $e_j=R^{j^2}/(R^2;R^2)_j$:
+\begin{align*}
+\mathcal Q_0^{c_0}(\tfrac12)&=R^{3/4}\sum_{j>m\ge0}(-1)^m\,e_j\,R^{j}\,R^{2jm+j-1-m-m^2}=-R^{-1/4}\sum_{j\ge0}\frac{(-1)^jR^{2j^2+j}\,\psi_{j-1}}{(R^2;R^2)_j},\\
+\mathcal Q_1(a_1)&=i\,R^{5/4}\sum_{j>m\ge0}(-1)^j\,e_j\,R^{m}\,R^{2jm+j-1-m-m^2}=\frac{i\,R^{1/4}}2\sum_{j\ge0}\frac{(-1)^jR^{2j^2+j}\,(\theta_j-1)}{(R^2;R^2)_j};
+\end{align*}
+in the first line the sum over $m$ is taken with $n=j-1-m$, where $2jm-m-m^2=j^2-j-n(n+1)$, and in the second with $n=j-m$, where $2jm-m^2=j^2-n^2$. In the same way, at the second point,
+\begin{align*}
+\mathcal Q_0^{c_0}(\tfrac12+\tau)&=R^{3/4}\sum_{j\ge0}\frac{(-1)^jR^{2j^2+3j}\,(\psi_j-1)}{(R^2;R^2)_j},\\
+\mathcal Q_1(a_1+\tau)&=\frac{i\,R^{9/4}}2\sum_{j\ge0}\frac{(-1)^jR^{2j^2+3j}\,(\theta_{j+1}-1)}{(R^2;R^2)_j}-i\,R^{5/4}\,\fN(R^3).
+\end{align*}
+
+\emph{The side of $\sP$.} $r_0=1/(-\sP;\sP^2)_\infty$ and $e^{\pi ic_0^2/\tau+2\pi ia_1c_0/\tau}=R^{-1/4}\cdot(-i\,R^{1/2})$, so $\hat r_0=-i\,R^{1/4}/(-\sP;\sP^2)_\infty$; at the second point $\hat r_0$ is multiplied by $e^{2\pi ic_0}=R$. For $\tilde w=-1$ the numbers $r_k$ of \cite{III} are
+\[
+r_k=\frac{(-1)^k\,\sP^{k^2+3k+1}}{(\sP^2;\sP^2)_\infty\,(\sP^2;\sP^2)_k\,(1+\sP^{2k+1})},\qquad\text{so}\qquad\sum_{k\ge0}r_k\,\sP^{k^2}g_k=\frac{S[g](\sP)}{(\sP^2;\sP^2)_\infty}.
+\]
+Since $e^{-2\pi ia_1(k+\frac12)/\tau}=-i\,(-1)^k\,\sP^{-(k+\frac12)}$, we get $C_{\tilde w}(a_1)=-i\,\sP^{-1/4}\sum_kr_k\sP^{k^2}=C(\sP)$, and $\gamma(a_1-\frac12-l)=(i\tau)^{-1/2}R^{1/4}(-1)^l\,\sP^{-l^2}$ gives
+\[
+E_{\tilde w}(a_1)=-c(\tau)\,R^{1/4}\,\sP^{-1/4}\sum_{k\ge1}r_k\,\sP^{k^2}\sum_{l=1}^k\sP^{-l^2}.
+\]
+At the second point $C_{\tilde w}$ is multiplied by $-1$ and $E_{\tilde w}$ by $-R^2$.
+
+\emph{The first point.} With $\mu(a)=\mu(\frac12)$ and $\mu(a_1-\frac12)=\mu(\tau/2)$, \eqref{eq:T38} is
+\[
+\frac{J(a_1/b)}b=\fN(R)\,\bigl[\hat r_0\,\mu(\tfrac12)+C(\sP)\,\mu(\tfrac\tau2)+E_{\tilde w}(a_1)\bigr]+\hat r_0\,\mathcal Q_0^{c_0}(\tfrac12)+C(\sP)\,\mathcal Q_1(a_1).
+\]
+By Lemma \ref{lem:muvalues} and $(i\tau)^{-1/2}=-i\,c$,
+\[
+C(\sP)\,\mu(\tfrac\tau2)+E_{\tilde w}(a_1)=\frac{R^{1/4}\sP^{-1/4}}2\sum_{k\ge0}r_k\,\sP^{k^2}\bigl[1-c\,\theta_k(\sP)\bigr],
+\]
+because $\frac12+\sum_{l=1}^k\sP^{-l^2}=\frac12\theta_k(\sP)$. So the bracket is $\Lambda$, and the first component of the claim follows.
+
+\emph{The second point.} With Lemma \ref{lem:muvalues},
+\begin{align*}
+\frac{J((a_1+\tau)/b)}b={}&\fN(R^3)\,\bigl[R\,\hat r_0\,\bigl(-R\,\mu(\tfrac12)+R^{3/4}\bigr)-C(\sP)\,\bigl(R^2\mu(\tfrac\tau2)+i\,R^{5/4}\bigr)-R^2E_{\tilde w}(a_1)\bigr]\\
+&+R\,\hat r_0\,\mathcal Q_0^{c_0}(\tfrac12+\tau)-C(\sP)\,\mathcal Q_1(a_1+\tau).
+\end{align*}
+The term $R^{7/4}\hat r_0\,\fN(R^3)$ cancels the part of $R\,\hat r_0\,\mathcal Q_0^{c_0}(\frac12+\tau)$ with the weight $-1$, and the term $-i\,R^{5/4}C(\sP)\,\fN(R^3)$ cancels the last term of $-C(\sP)\mathcal Q_1(a_1+\tau)$. What remains is $-R^2\fN(R^3)\,\Lambda$, plus $R^{7/4}\hat r_0=-i\,R^2/(-\sP;\sP^2)_\infty$ times $\sum_j(-1)^jR^{2j^2+3j}\psi_j/(R^2;R^2)_j$, plus $i\,R^{1/4}C(\sP)$ times the second component of $\mathbf q_1(R)$. Multiplying both components by $\nu$ gives the theorem; $\nu\,b=i\,q^{1/48}p^{-1/24}$ with $q=R^{-2}$, $p=\sP^{-1}$.
+\end{proof}
 
 \begin{thebibliography}{9}
 \bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).

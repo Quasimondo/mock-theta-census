@@ -1,6 +1,6 @@
 # z-family, Part V: the sign twist at the fixed point
 
-**Status: stage 1 of 4 written (30 Dec 2026, 16:16 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 5, 7 pages, clean build. Two papers, by Mario's decision (16:10): Part V (this folder: blocks A and B) and Part VI (block C, later, in a folder of its own). Not proofread. Requests S18 and L30 are answered (§7).**
+**Status: stage 2 of 4 written (30 Dec 2026, 17:03 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 7, 12 pages, clean build. Two papers, by Mario's decision: Part V (this folder: blocks A and B) and Part VI (block C, later, in a folder of its own). Not proofread. S18 and L30 are answered (§7).**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point.*
 
@@ -109,4 +109,15 @@ Reports of the research session: `psi_star/literature/s18-readings-2026-12-30.md
 Not obtained (paywalled): Andrews 1981, the Gordon–McIntosh survey, Andrews–Berndt Lost Notebook I, II, Andrews–Jiménez-Urroz–Ono. The papers cite them only through what was read (McIntosh, Kang, Lovejoy–Osburn, Dixit–Kumar), and say so.
 
 Also settled: v63's open point about (K5) (the factor (q⁸; q⁸)∞ is in the numerator in Kang; a reading error of the page reader, no misprint). Notes added to v63 and v64.
+
+## 8. Stage 2 (30 Dec 2026, 17:03 CET)
+
+Written: Section 6 (the lower half-plane: the continued law, Definition 6.1; V_±; Lemma 6.2, the state integral below the axis as a bilinear form in series in R and P; Theorem 6.3 = Propositions T of v39 and T′ of v59 with the splitting of the law; Remark 6.4, free above and rigid below), Section 7 (Lemma 7.1, three values of the Mordell integral; Theorem 7.2 = Theorem 40 of v59, the kernel integrals as sums).
+
+- **Notation below the axis:** R = 1/r and the sans-serif P = 1/r̃, as in Part III (its Q is R²).
+- **The proof of Theorem 6.3 is written differently from v39, v59:** one lemma (the formula (2.2) of Part II at the modulus 1/τ, which applies because the definition of I in Part II, Proposition 4.2, is symmetric under b ↦ 1/b), a table of the four arguments, and four two-line identities that use A₁B₀ + A₀B₁ = 2. The constants were worked out again; ρ₊, ρ₋ agree with the addenda.
+- **Theorem 7.2 was derived again from Part III, Theorem 12.1 (ii)**, at the two points, with every intermediate value (the two cone sums, r̂₀, C, E, the three Mordell values); it agrees with Theorem 40 of v59 term by term. Lemma P12 of v59 is needed only for j = 0, 1 and is proved from Part III, Lemma 11.2.
+- **Small change to stage 1:** Theorem 4.1 (b) is now stated for every integer J (the proof is the same); J = −1 gives A₁B₀ + A₀B₁ = 2.
+- **Checked now by quadrature** (`anc/draft_check_below.py`, a draft of the program of stage 4; mpmath, 22 digits, 16 s; the integrals in the form of Part III, Lemma 11.1, at τ = 0.3 − 0.9i): M·V_±(P) = ρ_±·V_±(R) to 10⁻²²; det M (Proposition 2.1 (ii)) to 3·10⁻²²; Lemma 6.2 at a complex α exactly; Theorem 7.2, both components, to 5·10⁻²⁴. `anc/draft_check_series.py` is the power-series check of Section 4 from stage 1.
+- One citation of Part III was corrected after the first build (a theorem number that does not exist there was replaced by its section).
 
