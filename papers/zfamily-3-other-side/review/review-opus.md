@@ -146,3 +146,32 @@
    - the χ-law.
 
    They are right in content.
+
+---
+
+# Version 2 (draft): proofreading of the changes (Claude Opus 5.5, 30 Dec 2026)
+
+main.tex at `f8d5c788` (1041 lines). I read the diff against version 1 (`81488bc`) line by line: abstract, introduction (What is new, What is assumed, Plan, This version), Remark 13.4 (b), the new Section 14, Section 15, the bibliography. Sections 2–12 are unchanged, as the paper says (checked with `git diff`). The mathematics of Section 14 is v294, which I checked on 29 Dec with my own script (`psi_star/v292/check_v292_v294_opus.py`: exact rationals for (14.1) and Lemma 14.2, exact series to q⁴⁰⁰ for (14.4), (14.5) and Proposition 14.4, and my own coding of the 3600-class comparison (14.6): 0 mismatches, 192 classes non-zero). For the paper I redid the steps in its own notation (base q², u_{n,r}, ℓ_r, d_r, Λ_n):
+
+- (14.1) is v294's pair with Q = q²: Q^{r(3r+1)/2} = q^{3r²+r}, 1 − Q^{2r+1} = 1 − q^{4r+2}. (14.2) with a = q²: a^nQ^{n²} = q^{2n²+2n} and 1/(aQ;Q)_∞ = (1 − q²)/(q²;q²)_∞. 'With (14.1), (14.2) is the second Rogers–Ramanujan identity' is right.
+- Lemma 14.2 (i): the ratio u_{n,r+1}/u_{n,r} = (1 − q^{2n−2r})/(1 − q^{2n+2r+4}); after multiplication the left side is (1 − qX)(1 − q^{4r+4}); constant terms and X-coefficients are as stated; the cases r = n and r > n are right.
+- Lemma 14.2 (ii): the three relations for ℓ_r (also at r = 0 with ℓ_{−1} = 0: Λ₀ − q^{t₀} = 0); the two lines for d_r + q^{2r−1}d_{r−1} and d_r − q^{4r}d_{r−1}; the chain of four equalities with its two index shifts. All correct.
+- Proposition 14.3: (14.4) is (14.2) for the pair; in (14.5) the reflection n′ = −n − 1, the halving of Λ_n by t_{−1−j} = t_j, the exponent with N = 6n + 2, J = 2j + 1, the range |J| < (2/3)|N| for both signs of n (4n + 3 > 4n + 4/3 and 4m + 3 > 4m + 8/3 exclude the next odd J), and the averaging of the two signs. Correct.
+- Proposition 14.4: the map has determinant −5 (the 'index 5' of Remark 14.5 (a)); 6M² + b² = 10N² + 15J²; the periods (shifts 36, 24 and 12, −12 of N, J; the sign depends on N mod 12); b = 2N − 3J is odd, so sg(b) is never 0. Symmetrising in M is enough because the exponent depends on M² only (for M = 0 both sides are doubled). Correct.
+
+**No mathematical error.** Points, in order of weight:
+
+1. **Section 14 is now formalised.** Its formalisation was committed on the night of 29–30 Dec, after the draft. `lean/lean-status.json` has, all *proved*:
+   - `N77.n77_al3_lemmaP420` (Lemma 14.2; (14.1) comes from the RogersRamanujan library, `isBaileyPair_αt₂_βt`, so there is no hypothesis);
+   - `N77.n77_al3_theorem345` (Proposition 14.3; (14.5) is in the form sg(12n + 1 − 6j), which is sg(2N − 3J));
+   - `N77.n77_al3_lemmaP421` (Proposition 14.4, the 3600 classes checked by `decide +kernel`, so no axiom beyond the three standard ones);
+   - `N77.n77_al3_cor163` (Theorem 14.1, for |q| < 1, without hypotheses);
+   - and the first proof, `N77.n77_al2_theorem342` (Remark 14.5 (d)).
+
+   So the sentences 'it is not formalised' (What is assumed) and 'Section 14 is not formalised' (end of Formalisation in Section 15) are out of date, as are the corresponding phrase in the provenance and README §8 item 6. Suggestion: in What is assumed, '…one step of it is a finite computation done by a program (and, in the formalisation, by the kernel); it is formalised too'. In Section 15, an item 'Section 14: `N77.n77_al3_lemmaP420` (Lemma 14.2), `N77.n77_al3_theorem345` (Proposition 14.3), `N77.n77_al3_lemmaP421` (Proposition 14.4), `N77.n77_al3_cor163` (Theorem 14.1); the first proof of Remark 14.5 (d) is `N77.n77_al2_theorem342`'. I have not yet compared these declarations with the statements in `docs/lean-review.md`; I will do so at the next Lean review. Wait for that before saying "compared by a second model" for them.
+2. **Remark 14.5 (c): 'the value c = q … is the one' should be 'c = ±q'.** The last coefficient cq^{2r} − q^{4r+4} = q^{2r}(c − q^{2r+4}) is a multiple of 1 − cq^{2r+2}, the coefficient that the telescoping needs, exactly when c² = q². For c = −q it is −q^{2r+1}(1 + q^{2r+3}), and the same recursion goes through with the pole 1/(1 + q^{2n+1}). I verified the general-c identity of (c) myself (constant terms 1 − q^{4r+4}, X-coefficients −c(1 − q^{4r+4})). Either write 'c = ±q', or keep 'c = q' and say 'with c = −q the same works with the pole 1 + q^{2n+1}'. This may be worth a line, because that pole is the one of L(−q) (Theorem 344 of v293).
+3. **References from memory ([Ba], [Sl], the label B(3)).** These are already in L27. Nothing to add from me: as far as I know, Slater 1951 is the paper with the tables of Bailey pairs (groups A to M), and B(3) is a label of those tables. But I have not seen the page, so the local reading should settle it.
+4. **Draft marker** `\date{DRAFT of version 2, 29 December 2026}`: still to be replaced (README §8 item 3).
+5. Small: the concordance could add 'Theorem 14.1 is also Corollary 163 of v294' (the label v294 itself gives the theorem). Not needed.
+
+The rest of the changed text (abstract sentence, What is new, Plan, This version, Remark 13.4 (b), the third program, the S15 paragraph) is accurate. 'Sections 2–12 are unchanged' and '26 pages' agree with the files. Once point 1 is applied (and point 2 if wanted), version 2 is ready from my side.
