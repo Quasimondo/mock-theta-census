@@ -106,7 +106,9 @@ Reports of the research session: `psi_star/literature/s18-readings-2026-12-30.md
 - **The names (C6) can now be stated from the page:** A, B, μ: McIntosh 2007, p. 285; Andrews' relation: McIntosh's (9), p. 288 = Andrews 1981 (3.28) (Andrews' paper itself not obtained); the Lambert series (AL): Kang 2009 (5.6) at w = −1, also Sun 2112.13482, p. 15; Hickerson–Mortenson: (0.2), (4.1) to (4.3), and Theorem 2.3 (2.7), of which Lemma P22 is the case x = 1, z₀ = −1; m(1, q, −1) itself is not written there.
 - **Uniqueness by growth (Theorem 54):** no paper treats the second order. Nearest method: Costin–Dunne–Saraeb 2604.20034, Theorem 4.2 with Lemmas 4.4, 4.8 (order 3, the group Γ_θ, a growth bound at the cusp 1).
 
-Not obtained (paywalled): Andrews 1981, the Gordon–McIntosh survey, Andrews–Berndt Lost Notebook I, II, Andrews–Jiménez-Urroz–Ono. The papers cite them only through what was read (McIntosh, Kang, Lovejoy–Osburn, Dixit–Kumar), and say so.
+Not obtained (paywalled): Andrews 1981, the Gordon–McIntosh survey, Andrews–Jiménez-Urroz–Ono. The papers cite them only through what was read, and say so.
+
+**Added later the same day (research session, from the handoff, 16:43 to 16:54): Andrews–Berndt, Lost Notebook I, II, III are now local, from Mario.** (1) The Lambert series (AL) is Entry 12.2.1 (12.2.6), p. 264, of **Part I** at c = 1, 'the last formula on page 1 of the lost notebook', identity (3.4) of Andrews 1981; so the credit for (AL) is Ramanujan (Lost Notebook p. 1), Andrews 1981, Andrews–Berndt I; Lovejoy–Osburn's 'Part II' is a slip. (2) Dixit–Kumar (1.1) is Entry 7.2.2 of Part II, p. 153 (Lost Notebook p. 27). (3) The nearest relatives of u, v: Part I, Entry 11.5.1 (11.5.3), (11.5.4), p. 257, false theta identities with (−q; q²)ₙ, the exponents n(n+1)/2 and n(n+3)/2 and the denominator (q^{n+1}; q)_{n+1}; u, v themselves are not there.
 
 Also settled: v63's open point about (K5) (the factor (q⁸; q⁸)∞ is in the numerator in Kang; a reading error of the page reader, no misprint). Notes added to v63 and v64.
 
