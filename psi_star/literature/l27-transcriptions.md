@@ -81,7 +81,7 @@ Everything quoted below was read on page images (100–110 dpi). Checks: `psi_st
 - **Note (not tested further):** S15 states that L(q) = Σ q^{2k(k+1)}(q;q²)ₖ/(q;q)_{2k+1}. In that form the terms are q^{2k²+2k}·(−1)ᵏ·β_k(BK), with β(BK) the Bringmann–Kane pair (1.11) relative to q. Their α (1.9)–(1.10) has the same partial-theta shape as P420's αₙ. The weak Bailey lemma in base q would give q^{n²+n}, not q^{2n²+2n}, so this is a structural resemblance, not a derivation.
 - **Bringmann–Kane** (Trans. AMS 363 (2011) 2191–2209): their two pairs are transcribed by Lovejoy–Osburn (1.6)–(1.11), p. 2, read on the image. Their β's have no pole of our type. Their paper was not downloaded; Lovejoy–Osburn's transcription suffices for this question.
 
-### 2. Slater's pair relative to a = q: B(2), not B(3)
+### 2. Slater's pair relative to a = q: ~~B(2), not B(3)~~ — corrected 30 Dec 2026: **B(3)** (Slater's own table read; see the end of this section)
 
 - **Slater 1951 itself:** *A new proof of Rogers's transformations of infinite series*, Proc. London Math. Soc. (2) 53 (1951) 460–475, doi:10.1112/plms/s2-53.6.460. Bibliographic data are as printed in Lovejoy–Osburn ref. [16] and Andrews 1984 ref. [22], and confirmed by Crossref. **Not obtained:** Wiley returns 403, the paper is paywalled, and no shadow libraries are used. Her table could not be read directly.
 - **Open source:** J. Mc Laughlin, A. V. Sills, P. Zimmer, *Rogers–Ramanujan–Slater type identities*, Electron. J. Combin., Dynamic Survey DS15 (2022 version). Now local as `papers/McLaughlinSillsZimmer_RRSlaterTypeIdentities_EJC_DS15_2022.pdf`.
@@ -89,6 +89,10 @@ Everything quoted below was read on page images (100–110 dpi). Checks: `psi_st
   - **Table 5 (pp. 52–54):** B1 → S18 via (PBL); B2 → S14 (PBL) and S34 (TBL); B3 → S8 only, via (S2BL). DS15 (2.5.1), (2.5.3): S14 is H(q) = Σq^{n²+n}/(q)ₙ (Rogers) and S18 is G(q). p. 54: "the same choice of parameters give rise to pairs B1 and B2, but only B1 follows directly from substituting these values into Equation (4.1) of [42]".
   - The pair above, inserted into the weak lemma with a = q, gives H(q). Checked numerically: Σqⁿ²⁺ⁿβₙ = (1/(q²;q)_∞)Σqⁿ²⁺ⁿαₙ = H(q) = 1/((q²;q⁵)_∞(q³;q⁵)_∞) at q = 0.43, 25 digits (`b2.py`). The Bailey pair relation is checked for n ≤ 9.
   - **Conclusion:** the pair is **Slater's B(2)** (the a = q companion of B(1)). B(3) is a different pair, used only for S8. This is an inference from DS15's table plus the numerical identification, not read in Slater's own table. Cite it as "Slater's B(2) [Slater 1951]; see Mc Laughlin–Sills–Zimmer, DS15, Example 1 with x = q and Table 5", or simply as DS15 Example 1.
+  - **CORRECTION (30 Dec 2026): wrong.** Slater 1951 was supplied by Mario (`papers/Slater_NewProofRogersTransformations_PLMS1951.pdf`).
+    - Her convention (p. 462): βₙ = Σα_r/((x)_{n+r}(q)_{n−r}), so x = q² means relative to a = q.
+    - Group B, p. 468: **B(3) = (βₙ = 1/(q)ₙ, α_r = (−1)^r q^{(3r²+r)/2}(1 − q^{2r+1})/(1 − q), x = q²)** is our pair. B(2) = (qⁿ/(q)ₙ, (−1)^r q^{3r²/2}(q^{3r/2} + q^{−3r/2}), x = q) is relative to a = 1 and also gives H(q); that is what misled the inference.
+    - All four B rows were checked exactly (`l27_checks/slater_B.py`). Details: the correction under L27 in `docs/literature-requests.md`.
 
 ### 3. The weak Bailey lemma Σaⁿqⁿ²βₙ = (1/(aq)_∞)Σaⁿqⁿ²αₙ
 

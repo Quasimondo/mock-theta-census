@@ -1,0 +1,5 @@
+B(1) x = q pair holds exactly for n <= 8: True
+B(2) x = q pair holds exactly for n <= 8: True
+B(3) x = q^2 pair holds exactly for n <= 8: True
+B(4) x = q^2 pair holds exactly for n <= 8: True
+ours == Slater B(3) alpha for r <= 8: True
