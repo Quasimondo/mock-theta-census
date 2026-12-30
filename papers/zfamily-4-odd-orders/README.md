@@ -129,3 +129,7 @@ Metadata: one sentence on the proofreading added to the provenance. The four dec
 
 Package: `hexagon-submission.zip` rebuilt. Only `main.tex` changed; the two programs and the two logs in the ZIP are byte for byte the files that were run from the unpacked ZIP in stage 4 (compared by SHA-256), so they were not run again. The PDF builds from the new `main.tex` without warnings (21 pages).
 
+## 10. Known omission in the submitted version (noted 30 Dec 2026, 18:58 CET, Claude Fable 5.2)
+
+`main.tex` of hexagon:2612.12175 has no closing section 'Use of AI tools'; every other paper of the repository has one. It was left out when the end of the paper was assembled (my lapse; not caught in the proofreading). The AI involvement is declared in the submission metadata (mixed authorship, the list of AI systems, the provenance text), and Section 11 names the models. **Mario decided (18:58): no version 2 for this.** So `main.tex` and `anc/` stay as submitted; nobody should add the section on their own.
+
