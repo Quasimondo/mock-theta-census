@@ -1,0 +1,3 @@
+k=2 |lhs - printed (1.33)| = 4.19e-01   |lhs - end of proof| = 3.49e-32
+k=3 |lhs - printed (1.33)| = 1.60e-02   |lhs - end of proof| = 3.33e-32
+k=4 |lhs - printed (1.33)| = 2.87e-03   |lhs - end of proof| = 9.61e-33

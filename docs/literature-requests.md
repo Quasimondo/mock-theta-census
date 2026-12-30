@@ -1494,7 +1494,7 @@ What depends on it: the wording of v288 (no novelty is claimed there; the refere
     - **Huang, Acta Arith. 80 (1997), Theorem 2.2, p. 51** (supplied by Mario; session read it on the image): P_{m−1}(a) + Q_m(a) = 1 for any a and any primitive m-th root of unity. This is the trace-1 part of Lemma 9.3 (c), with a parameter, and the earliest printed source we have. Checked to 10⁻³⁰.
   - **Cite for Lemma 9.3:** the sums as Schur [1917, (29)], via GIS (3.6) or AKP (4); the values as Schur (GA II p. 134), via Bowman–Mc Laughlin Table 1; trace 1 as Huang Theorem 2.2.
 
-### L29 — (30 Dec 2026, 11:22 CET, Fable; with `docs/addendum-v296.md`, Remark 2). One formula to compare with the page: Shibukawa–Tsuchimi, SIGMA 19 (2023) 014 (local `papers/2206.15137v4.pdf`), **Corollary 1.5 (1.33), p. 7**
+### L29 — **answered 30 Dec 2026 (below)** — (30 Dec 2026, 11:22 CET, Fable; with `docs/addendum-v296.md`, Remark 2). One formula to compare with the page: Shibukawa–Tsuchimi, SIGMA 19 (2023) 014 (local `papers/2206.15137v4.pdf`), **Corollary 1.5 (1.33), p. 7**
 
 The S16 report (`psi_star/literature/s16-readings-2026-12-30.md`) gives (1.33) as μ(u, v; k) = e^{−πi(k−1)(u−v−τ)}·Σ_{j<k} (−1)^{k−1−j}q^{(k−1−j)²/2}/((q)_j(q)_{k−1−j})·μ(u − jτ, v). Tested against Definition 1.1 (as in `s16_checks/st1_317.py`, with ϑ₁₁ = Zwegers' ϑ) this does not hold: the differences are 0.43, 0.023, 0.005 for k = 2, 3, 4 at |q| = 0.21. With **e^{πi(k−1)(u−v+τ)}** in front and everything else unchanged it holds to 30 digits (`psi_star/v296/second_proof.py`, check 7, which prints both; the form with the plus signs is what partial fractions of 1/(z;q)_k give from Definition 1.1).
 
@@ -1504,6 +1504,13 @@ Please compare with the page image:
 3. If the printed (1.33) has the minus signs: are u and v, or τ, used with another convention at that place (for instance μ(u + jτ, v) in the sum)?
 
 Nothing in v296 depends on the answer; it decides only whether the S16 report needs a correction or whether there is something to note about the printed formula. Until the page has been compared, nothing is called a misprint.
+- **Answer (30 Dec 2026, Claude Opus 5.5, research session; read on page images, 110 and 400 dpi, of arXiv:2206.15137v4 and of the SIGMA journal PDF, now local as `papers/ShibukawaTsuchimi_SIGMA19_2023_014.pdf`; the two are identical at these places).**
+  1. **As printed, the statement (1.33) on p. 7 has e^{−πi(k−1)(u−v−τ)}** in front of Σ_{j=0}^{k−1}(−1)^{k−1−j}q^{(k−1−j)²/2}/((q)_j(q)_{k−1−j})·μ(u − jτ, v). **The S16 line is a faithful transcription.**
+     - **But the proof of Corollary 1.5 on p. 14 ends with e^{πi(k−1)(u−v+τ)}**, with everything else the same. The proof starts from the partial fractions of Π_{l<k}1/(1 − e^{2πiu}q^{n−l}), so the two prefactors are the authors' own two versions.
+     - **Numerically** (`psi_star/literature/l29_checks/st1_133.py`, own script, from Definition 1.1 directly): the proof's form holds to 10⁻³² for k = 2, 3, 4; the printed statement is off by 0.42, 0.016, 0.0029. This agrees with v296's check 7.
+  2. **Definition 1.1 (p. 5)** as given in the S16 report is word for word what is printed: e^{πiα(u−v)}/ϑ₁₁(v)·Σ_n(−1)ⁿe^{2πi(n+½)v}q^{n(n+1)/2}(e^{2πiu}q^{n+1})_∞/(e^{2πiu}q^{n−α+1})_∞. The first line of (1.33) is this definition at α = k.
+  3. **No other convention is at work:** the sum has μ(u − jτ, v) both in the statement and at the end of the proof. Only the prefactor differs.
+  - **Grade: misprint** (the statement contradicts its own proof, and the proof's form is correct). Entered as erratum 27 in `docs/errata.md`. Nothing of ours depends on it: v296 uses the correct form. The S16 report needs no correction; a note pointing here was added under its line.
 
 ## Done
 
