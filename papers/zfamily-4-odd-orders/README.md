@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order
 
-**Status: stages 1 and 2 of 4 written (30 Dec 2026, 09:36 CET, Claude Fable 5.2): `main.tex` with Sections 2 to 9, 14 pages, clean build; draft, not proofread.**
+**Status: stages 1 to 3 of 4 written (30 Dec 2026, 10:03 CET, Claude Fable 5.2): `main.tex` with Sections 2 to 10, 17 pages, clean build; draft, not proofread. Left: the introduction and abstract, the closing section, the programs and the package.**
 
 Mario, 30 Dec 2026: 'Part IV'; scope chosen by him from four options: **'Odd orders'** (the other two things Part I promised for a later part, bounds uniform in z and the roots e^{2πih/k} with a fixed numerator, are left for later parts, as is the family inside the disc at an angle).
 
@@ -73,4 +73,22 @@ Reports: `psi_star/literature/s17-readings-2026-12-30.md`, `psi_star/literature/
 **For the introduction and the literature paragraph (stage 4), in the words the answer suggests:** Theorems 2.1, 8.2, 9.4 with a continuous z, the amplitude and the threshold a₀ were not found in print. Garoufalidis–Zagier (arXiv:1812.07690, Theorem 3.1) have the analogous theorem for Nahm sums at the positive real solution of Nahm's equation; their proof uses positive summands with a unique peak, so it does not cover F (a factor (−q; q)ₙ in the numerator, z on the circle, a complex saddle, a regime without growth); the analogy is that 𝔤 corresponds to their D_ζ^{−1/m} (Π(1 + ζ^ρ y)^{ρ/m} = D_ζ(−y)^{1/m}(1 + y)) and A to their finite sum. The other papers on radial limits (Bringmann–Rolen; Jang–Löbrich; Carroll–Corbett–Folsom–Thieu) have constants at rational points, no growth term. [BKLMR] of the announcement is Bajpai et al., not Bringmann et al.
 
 Note on the history: commit `158e836` carries the message of this step but contains only a rebuilt PDF, because the edit script stopped on a syntax error before it changed anything; the changes are in the commit after it.
+
+## 7. Stage 3 (30 Dec 2026, 10:03 CET)
+
+17 pages, clean build. New: **§10 'The root e^{2πi/X} through the exact formula'**, the link to Part I (h = 1, m = X odd, X ≥ 3).
+
+- Lemma 10.1 (continuity of I(u), J(u) at real x for bounded complex u, and entire in u: Part I's Lemma 10.3 with one line added).
+- **Theorem 10.2** (the finite formula at odd order: F_{[X]}(z; ζ) = i·P·e^{−πia}[(1 − 2z^X)J(a/b) − I((a−1)/b) + z^X·I(a/b)] for every complex a; = Theorem 282 of v254, in the form multiplied by 1 − 2z^X, which is entire in a). Proof as in v254: a range of complex a where both sides converge, then continuation.
+- Corollary 10.3 (the radial limit of Theorem 8.2 as state integrals; this replaces Theorem 287 of v257, whose proof went through the dual series).
+- Lemma 10.4 (the shift identity I_{n−1} + z^X·I_n = z^X·I_{n+1} at odd X, here derived from Part I's Proposition 3.3 by continuity; = Lemma P344 of v254; the two modes (1 + w)ⁿ, (−w)ⁿ and c_X(a) = z^X(1 + 2w)·ℬ; = Lemma P350 of v258). The eigenvalues are those of the matrix 𝖭 of Theorem 9.4, which v258 did not say.
+- **Theorem 10.5** (the volume rule for the first X terms at odd X; = Theorem 283 of v254).
+- Proposition 10.6 ((a) c_X(a) ≠ 0 on compact sets for large X; = Theorem 288 of v258; (b) c_X(1/X) in closed form, zero exactly for 5 | X; = Observation M104 of v258 / Corollary 121 of v259, here from Part I's Theorem 2.6 (i) and the shift identity).
+- Remark 10.7: the Stokes line of the dual series and the identification of the amplitude with c_X(a) (v257 Theorem 286, Corollary 119) are **described and attributed to the repository, not proved in the paper.**
+
+**The decision the plan left open:** v257's Theorem 286 (the asymptotics of the dual series as p → −1, with Lemmas P347–P349) is not in the paper. It is 34 KB of its own analysis (a second saddle-point proof, with a complex parameter), and nothing else in the paper needs it: the radial limit comes from Theorem 8.2 and Theorem 10.2. What the paper loses is the statement 'the amplitude 𝔤A(1/X; z) is c_X(a) up to an elementary factor'; it is in Remark 10.7 as a result of the repository. A later part (with the uniform bounds) is the natural place.
+
+**Restriction against v254:** X ≥ 3, not X ≥ 1, because Part I defines the integrals at real x only for 0 < x ≤ 2/3.
+
+**Tested while writing** (with `psi_star/v254/faddeev.py`; to become part of a program of the package only if python with numpy and scipy is acceptable there; otherwise the logs of v254 and v258 are cited): Theorem 10.2 as typed at 25 points (X = 3, 5, 7, 9, 15; a = 0.05 … 0.9): relative difference at most 2.8·10⁻¹¹; Proposition 10.6 (b): the closed form against the integrals for X = 3, 5, 7, 9, 15, 25, differences below 10⁻¹²; Lemma 10.4 (a) at a = 1/X to 10⁻¹²; Part I's value of I(b) at real x to 3·10⁻¹⁴.
 

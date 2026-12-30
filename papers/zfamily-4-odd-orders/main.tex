@@ -31,11 +31,12 @@
 \newcommand{\fg}{\mathfrak{g}}
 \newcommand{\fa}{\mathfrak{a}}
 \newcommand{\fL}{\mathfrak{L}}
+\newcommand{\cW}{\mathcal{W}}
 
 \title[A two-variable family containing the fifth-order mock theta functions, IV]{A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, stage 2 of 4, 30 December 2026}
+\date{DRAFT, stage 3 of 4, 30 December 2026}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 41A60, 11B65}
 \keywords{mock theta functions, radial limits, roots of unity, saddle point method, Rogers--Ramanujan continued fraction, state integrals}
 
@@ -48,7 +49,7 @@ DRAFT (stage 1). The abstract is written in the last stage.
 \maketitle
 
 \section{Introduction}
-DRAFT. The introduction is written in the last stage. So far: the setting, the two theorems on the growth along a radius (Theorems \ref{thm:odd} and \ref{thm:even}) with their proofs, the bounded term (Theorem \ref{thm:bounded}), and the amplitude (Theorem \ref{thm:amp}, Corollary \ref{cor:z1}).
+DRAFT. The introduction is written in the last stage. So far: the setting, the two theorems on the growth along a radius (Theorems \ref{thm:odd} and \ref{thm:even}) with their proofs, the bounded term (Theorem \ref{thm:bounded}), the amplitude (Theorem \ref{thm:amp}, Corollary \ref{cor:z1}), and the root $e^{2\pi i/X}$ through the exact formula of \cite{I} (Theorems \ref{thm:finite}, \ref{thm:volume}).
 
 \section{Setting, and the growth along a radius}\label{sec:setting}
 
@@ -578,6 +579,133 @@ with $\kappa=(\varphi/\sqrt5)^{1/2}=0.85065$ for $m\equiv\pm1$, $\kappa=(\varphi
 (b) \emph{Other zeros.} Theorem \ref{thm:amp} (c) bounds the number of zeros of $A(h/m;\cdot)$. On the unit circle, with $|\alpha|<\frac12$, we know no zeros besides those of Corollary \ref{cor:z1} (b). That there are none is proved in the repository (addendum v246) for every odd prime power $m$, for $m=3p^a$ and $5p^a$ with a prime $p\ge7$, and by an exact computation for every odd $m\le501$; it is not part of this paper, and for general odd $m$ it is open.
 
 (c) \emph{At a zero.} A zero of the amplitude does not by itself make $F$ bounded: at $z=\zeta$, $5\mid m$, $h\equiv\pm1$, with $z$ fixed, $|F(\zeta;\zeta e^{-t})|$ grows like $t^{1/2}e^{\pi^2/(60m^2t)}$ (repository, addenda v237, v241). This too is outside this paper.
+\end{remark}
+
+\section{The root $e^{2\pi i/X}$ through the exact formula}\label{sec:state}
+
+The results so far do not use \cite{I}. In this section the root is $\zeta=e^{2\pi i/X}$ with an odd integer $X\ge3$ (so $h=1$ and $m=X$), and the exact formula of \cite{I} is brought to it. This gives the odd counterpart of the finite formula \cite[Theorem 2.4]{I} and of the volume rule \cite[Theorem 2.5]{I}, and it expresses the radial limit of Theorem \ref{thm:bounded} by state integrals.
+
+\subsection{Notation of \cite{I}}
+For $x$ in the upper half-plane: $q=e^{2\pi ix}$, $b=x^{1/2}$, $p=e^{-\pi i/x}$, $z=e^{2\pi ia}$ with $a\in\C$, $T=e^{\pi i(2a-1)/x}$; $I(u)$ and $J(u)$ are the state integral and the kernel integral \cite[(2.2)]{I}, $P$ is the factor \cite[(2.3)]{I}, and $\cW(T;p)=\sum_{k\ge0}(-T)^kp^{k^2+k}(p;p^2)_k$ is the dual series. The exact formula \cite[Theorem 2.1]{I} is
+\begin{equation}\label{eq:exact}
+F(z;q)=i\,P\,e^{-\pi ia}\Bigl[J(a/b)-I\bigl((a-1)/b\bigr)\,\cW(T;p)+p\,T\,I(a/b)\,\cW(p^2T;p)\Bigr]\qquad(x\in\mathbb H,\ a\in\C).
+\end{equation}
+For real $x$ with $0<x\le\frac23$ the integrals are defined with Faddeev's function at real $b$ \cite[Section 5]{I}, and $|P|=(2x)^{-1/2}$. On the path $x=1/X+i\epsilon$, $\epsilon>0$, we have $q=\zeta e^{-2\pi\epsilon}$: this is the radius of Section \ref{sec:setting} with $t=2\pi\epsilon$. (The letter $t$ of \cite{I} is $-2\pi ix$; it is not used here.)
+
+\begin{lemma}\label{lem:cont}
+Let $x_0$ be real with $0<x_0\le\frac23$, and let $u(x)$ be a bounded continuous complex function near $x_0$. As $x\to x_0$ inside the range of \cite[Section 5]{I} (which contains the points $1/X+i\epsilon$ with small $\epsilon\ge0$ for every integer $X\ge2$), $I(u(x))$ and $J(u(x))$ tend to the integrals at $x_0$ with $u(x_0)$. At a fixed real $x$ in this range, $I(u)$ and $J(u)$ are entire functions of $u$.
+\end{lemma}
+
+\begin{proof}
+For real $u=a'/b$, and for $J$ with $u=a/b$, $0\le a\le1$, the first statement is \cite[Lemma 10.3]{I}. Its proof bounds the integrands on the line $y=r\,e^{-i\delta}$ by an integrable function that does not depend on $x$: $|e^{-\pi iy^2}|=e^{-\pi r^2\sin2\delta}$, $1/|\Phi_b(y)|\le C\,e^{C|r|}$, and (the case $a=0$ there) $|1/(1+e^{2\pi y/b})|\le C$. The factor $e^{2\pi uy}$ has modulus at most $e^{2\pi|u|\,|r|}$, for complex $u$ as well. So for $u$ in a bounded set the integrands of $I(u)$ and $J(u)$ are at most $C'e^{C'|r|-\pi r^2\sin2\delta}$, uniformly in $x$; dominated convergence gives the first statement, and the second follows because the integrands are entire in $u$.
+\end{proof}
+
+\subsection{The finite formula at odd order}
+
+\begin{theorem}\label{thm:finite}
+Let $X\ge3$ be odd, $x=1/X$, $b=X^{-1/2}$, $\zeta=e^{2\pi i/X}$. For every $a\in\C$, with $z=e^{2\pi ia}$,
+\[
+F_{[X]}(z;\zeta)=i\,P\,e^{-\pi ia}\Bigl[(1-2z^X)\,J(a/b)-I\bigl((a-1)/b\bigr)+z^X\,I(a/b)\Bigr].
+\]
+\end{theorem}
+
+For even $X$ the formula of \cite[Theorem 2.4]{I} is the same with the first $X/2$ terms on the left and without the factor $1-2z^X$. The two cases differ in the values of the dual series at the root: $1$ for even $X$, where $p\to1$, and $1/(1-2z^X)$ for odd $X$, where $p\to-1$.
+
+\begin{proof}
+\emph{The block ratio.} The term $\tau_n(z)=z^n\zeta^{n(n+1)/2}(-\zeta;\zeta)_n$ satisfies $\tau_{n+X}=2z^X\tau_n$: $\prod_{i=1}^X(1+\zeta^{n+i})=2$ and $(n+X)(n+X+1)/2-n(n+1)/2=Xn+X(X+1)/2\equiv0\pmod X$. So $\sum_n\tau_n(z)=F_{[X]}(z;\zeta)/(1-2z^X)$ for $|2z^X|<1$.
+
+\emph{A range of $a$.} Fix $a$ with $|2z^X|<1$, that is $\im a>\log2/(2\pi X)$, and let $x=1/X+i\epsilon$, $\epsilon\to0^+$, in \eqref{eq:exact}.
+
+On the left, with $n=kX+r$, $0\le r<X$, and $\lambda_j=e^{-2\pi\epsilon jX}$: $(-q;q)_n$ is the product of the blocks $\prod_{i=1}^X(1+\zeta^i\lambda_je^{-2\pi\epsilon i})$, $j<k$, and of $r$ more factors. As in the proof of Lemma \ref{lem:partner} (b), each factor differs from $1+\zeta^i\lambda_j$ by at most $2\pi\epsilon X$, these have modulus at least $\delta_X>0$, and $\prod_i(1+\zeta^i\lambda_j)=1+\lambda_j^X$ has modulus at most $2$. So the term of $n$ is at most $2^X\vartheta^k$ in modulus, with $\vartheta=2|z|^X(1+2\pi\epsilon X/\delta_X)^X<1$ for small $\epsilon$. By dominated convergence $F(z;q)\to\sum_n\tau_n(z)=F_{[X]}(z;\zeta)/(1-2z^X)$.
+
+On the right, $p\to e^{-\pi iX}=-1$ with $|p|<1$, $T\to e^{\pi i(2a-1)X}=-z^X$, and $pT=e^{2\pi i(a-1)/x}\to z^X$. The terms of $\cW(T;p)$ and of $\cW(p^2T;p)$ are at most $(2|T|)^k$ in modulus, since $|(p;p^2)_k|\le2^k$ and $|p^2T|\le|T|$, and $|T|\to|z|^X<\frac12$. Term by term, $(-T)^k\to z^{kX}$, $p^{k^2+k}\to1$ and $(p;p^2)_k\to2^k$. So both dual series tend to $\sum_k(2z^X)^k=1/(1-2z^X)$. The factor $P$ is continuous, and the three integrals tend to their values at $x=1/X$ by Lemma \ref{lem:cont}. Hence
+\[
+\frac{F_{[X]}(z;\zeta)}{1-2z^X}=i\,P\,e^{-\pi ia}\Bigl[J(a/b)-\frac{I((a-1)/b)-z^X\,I(a/b)}{1-2z^X}\Bigr]\qquad\text{at }x=1/X,
+\]
+which is the claim, for $\im a>\log2/(2\pi X)$.
+
+\emph{All $a$.} Both sides of the claim are entire functions of $a$: the left side is a polynomial in $z$, and on the right the integrals are entire by Lemma \ref{lem:cont}. So the identity holds for all $a\in\C$.
+\end{proof}
+
+\begin{corollary}[the radial limit as state integrals]\label{cor:radial}
+Let $X\ge3$ be odd, $a$ real, and $a_0<|\alpha|\le\frac12$ for $z^X=e^{2\pi i\alpha}$. Then
+\[
+\lim_{t\to0^+}F(z;\zeta e^{-t})=\frac{F_{[X]}(z;\zeta)}{1-2z^X}=i\,P\,e^{-\pi ia}\Bigl[J(a/b)-\frac{I((a-1)/b)-z^X\,I(a/b)}{1-2z^X}\Bigr],
+\]
+with $P$, $b$ and the integrals at $x=1/X$.
+\end{corollary}
+
+\begin{proof}
+Theorem \ref{thm:bounded} (b) and Theorem \ref{thm:finite}.
+\end{proof}
+
+At $z=-1$, where $1-2z^X=3$, this is the formula for the sign twist $\psi_1^*$ at the odd roots of unity, with its factor $\frac13$.
+
+\subsection{The state integrals along $a+\Z$}
+
+\begin{lemma}\label{lem:shift}
+Let $X\ge3$ be odd, $x=1/X$, $a\in\C$, and $I_n=I((a+n)/b)$ for $n\in\Z$.
+
+\textup{(a)} $I_{n-1}+z^X\,I_n=z^X\,I_{n+1}$. (For even $X$ the sign of the second term is the opposite one.)
+
+\textup{(b)} Let $a$ be real with $|\alpha|<\frac12$, and $w$ as in \eqref{eq:shape} for $m=X$. Then $I_n=\mathcal A\,(1+w)^n+\mathcal B\,(-w)^n$ for all $n$, with numbers $\mathcal A$, $\mathcal B$ that depend on $a$ and $X$, and
+\begin{equation}\label{eq:cX}
+c_X(a):=-I\bigl((a-1)/b\bigr)+z^X\,w\,I(a/b)=\frac1w\,I(a/b)-z^X\,I\bigl((a+1)/b\bigr)=z^X\,(1+2w)\,\mathcal B .
+\end{equation}
+\end{lemma}
+
+The numbers $1+w$ and $-w$ are the eigenvalues of the matrix $\mathsf N$ of Theorem \ref{thm:amp}. So $c_X(a)$ measures the part of the sequence $I_n$ in the mode $(-w)^n$, the one that grows as $n\to-\infty$.
+
+\begin{proof}
+(a) For $x\in\mathbb H$, by \cite[Proposition 3.3]{I}, $I(u)=p^{-1}e^{2\pi iu/b}[I(u+1/b)+p^{-1}I(u+2/b)]$. Take $u=(a+n-1)/b$ and let $x\to1/X$: $p\to-1$ and $e^{2\pi iu/b}=e^{2\pi i(a+n-1)/x}\to z^X$, and the integrals converge by Lemma \ref{lem:cont}. So $I_{n-1}=-z^X[I_n-I_{n+1}]$.
+
+(b) By (a), $I_{n+1}=I_n+z^{-X}I_{n-1}$. The equation $\Lambda^2=\Lambda+z^{-X}$ has the roots $1+w$ and $-w$ (proof of Theorem \ref{thm:amp} (b)), which are different since $1+2w\ne0$; this gives the two modes. With $z^Xw=1/(1+w)$: $c_X(a)=-\mathcal A/(1+w)+\mathcal B/w+(\mathcal A+\mathcal B)/(1+w)=\mathcal B\,(1+2w)/(w(1+w))=z^X(1+2w)\,\mathcal B$. The second form of $c_X(a)$ follows from (a) at $n=0$: $-I_{-1}=z^XI_0-z^XI_1$ and $z^X(1+w)=1/w$.
+\end{proof}
+
+\subsection{The volume rule for the first $X$ terms}
+Let $0<a<1$, and let $W$, $\Vol(z)$, $\Pi$ and $\kappa=X\Vol(z)/2\pi$ be as in \cite[Sections 2.4, 2.5]{I}: $W$ is the root of $W^2+W=1/z$ with $\im W>0$, and $|\Pi|=(X/2)^{1/2}|(1+W)/(1+2W)|^{1/2}e^{\kappa}$ at $x=1/X$. (This $W$ belongs to $z$; the root $w$ of \eqref{eq:shape} belongs to $z^X$.)
+
+\begin{theorem}[the volume rule at odd order]\label{thm:volume}
+Let $0<a<1$. For odd $X\ge3$,
+\[
+F_{[X]}(z;e^{2\pi i/X})=\Pi\,(1+\rho_1)+E_J+E_{\mathrm{dec}},
+\]
+where $|\rho_1|\le C(a)/X$, $|E_J|\le3/(2\sqrt2\,\sin\pi a)$, and $|E_{\mathrm{dec}}|=(X/2)^{1/2}(|W|/|1+2W|)^{1/2}e^{-\kappa}(1+\rho_2)$ with $|\rho_2|\le C'(a)/X$. Hence
+\[
+\lim_{X\to\infty,\ X\ \mathrm{odd}}\frac1X\,\log\bigl|F_{[X]}(z;e^{2\pi i/X})\bigr|=\frac{\Vol(z)}{2\pi}.
+\]
+\end{theorem}
+
+\begin{proof}
+By Theorem \ref{thm:finite} the left side is $-iPe^{-\pi ia}I((a-1)/b)+iPe^{-\pi ia}(1-2z^X)J(a/b)+iPe^{-\pi ia}z^XI(a/b)$. This is the decomposition in the proof of \cite[Theorem 2.5]{I} with $J$ replaced by $(1-2z^X)J$, and the three estimates used there are stated for real $x$, without a condition on the parity of $1/x$: \cite[Theorem 2.3 (ii)]{I} with \cite[Lemma 10.4]{I} for the first term, \cite[Proposition 9.1]{I} with $|1-2z^X|\le3$ for the second, and \cite[Theorem 2.3 (i)]{I} for the third.
+\end{proof}
+
+So the first $X$ terms of the series at the root $e^{2\pi i/X}$ grow with $X$ at the rate of the volume, for odd $X$ as for even $X$ (where the first $X/2$ terms are the whole series). By Corollary \ref{cor:radial}, for those odd $X$ for which $z^X$ is farther than $a_0$ of a turn from $1$, the radial limit of $F(z;\cdot)$ at $e^{2\pi i/X}$ is $\Pi\,(1+O(1/X))/(1-2z^X)$.
+
+\subsection{The coefficient $c_X(a)$}
+
+\begin{proposition}\label{prop:cX}
+\textup{(a)} Let $K\subset(0,1)$ be compact. There is $X_0(K)$ such that for all odd $X\ge X_0(K)$ and all $a\in K$ with $|\alpha|<\frac12$,
+\[
+c_X(a)=-I\bigl((a-1)/b\bigr)\,(1+\rho),\qquad|\rho|\le2\varphi\,e^{-X\Vol(z)/\pi}<1;
+\]
+in particular $c_X(a)\ne0$.
+
+\textup{(b)} At $a=1/X$, that is $z=\zeta$:
+\[
+c_X(1/X)=\bigl(1+e^{-3\pi iX/5}\bigr)\,e^{-\pi i/4}\,\tfrac2{\sqrt5}\sin\tfrac{2\pi}5\;e^{-19\pi i/(30X)}\,e^{-\pi iX/30},
+\]
+which vanishes if and only if $5\mid X$.
+\end{proposition}
+
+\begin{proof}
+(a) $\rho=-z^Xw\,I(a/b)/I((a-1)/b)$ and $|w|<1$. By \cite[Theorem 2.3]{I} at real $x=1/X$, whose constants are locally uniform in $a$, the quotient $|I(a/b)|/|I((a-1)/b)|$ is $|W|\,e^{-2\kappa}(1+O(1/X))$ uniformly on $K$ (as in \cite[Corollary 10.5]{I}), and $|W|\le\varphi$ because $|W|^2-|W|\le|W^2+W|=1$. Take $X_0(K)$ so large that the factor $1+O(1/X)$ is at most $2$ and $2\varphi e^{-X\Vol(z)/\pi}<1$ on $K$.
+
+(b) Here $z^X=1$, $\alpha=0$, $w=1/\varphi$, and the three points are $b-1/b$, $b$, $b+1/b$. By Lemma \ref{lem:shift} (a), $I(b-1/b)=-I(b)+I(b+1/b)$, so $c_X(1/X)=(1+w)\,I(b)-I(b+1/b)=\varphi\,I(b)-I(b+1/b)$. By \cite[Theorem 2.6 (i)]{I} and Lemma \ref{lem:cont} (the two points depend continuously on $x$), at $x=1/X$: $I(b)=e^{-\pi i/4}\frac2{\sqrt5}\sin\frac\pi5\,q^{-19/60}p^{1/30}$ and $I(b+1/b)=-e^{-\pi i/4}\frac2{\sqrt5}\sin\frac{2\pi}5\,q^{-19/60}p^{19/30}$, with $q^{-19/60}=e^{-19\pi i/(30X)}$, $p^{1/30}=e^{-\pi iX/30}$ and $p^{19/30}=p^{1/30}e^{-3\pi iX/5}$. With $\varphi\sin\frac\pi5=\sin\frac{2\pi}5$ this is the formula. And $e^{-3\pi iX/5}=-1$ if and only if $3X/5$ is an odd integer, that is $5\mid X$.
+\end{proof}
+
+\begin{remark}[the amplitude and the Stokes line of the dual series]\label{rem:stokes}
+The following is proved in the project repository (addenda v257, v258) and is not part of this paper. As $x=1/X+i\epsilon\to1/X$, the dual series $\cW(T;p)$ and $\cW(p^2T;p)$ of \eqref{eq:exact}, which for real $a$ are not dominated as in the proof of Theorem \ref{thm:finite}, behave like $F$ itself: for $a_0<|\alpha|\le\frac12$ they tend to $1/(1-2z^X)$, and for $|\alpha|<a_0$ they grow like the leading factor of Theorem \ref{thm:odd}, with $\cW(p^2T;p)/\cW(T;p)\to w$. So the threshold $a_0$ is a Stokes phenomenon of the dual series: a saddle point contribution overtakes the contribution of the end point of the sum. Inserted in \eqref{eq:exact}, the growing parts combine to $iPe^{-\pi ia}\,c_X(a)$ times the growing factor; comparison with Theorem \ref{thm:odd} then shows that the amplitude $\fg\,A(1/X;z)$ is $c_X(a)$ times an elementary factor without zeros. Two statements of this paper fit: by Proposition \ref{prop:cX} (b) and Corollary \ref{cor:z1} (b) with $h=1$, both $c_X(1/X)$ and $A(1/X;\zeta)$ vanish exactly when $5\mid X$; and by Proposition \ref{prop:cX} (a), $A(1/X;z)$ then has no zero with $a$ in a compact subset of $(0,1)$ once $X$ is large.
 \end{remark}
 
 \begin{thebibliography}{99}
