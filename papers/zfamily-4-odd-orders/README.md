@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order
 
-**Status: complete draft, ready for proofreading (30 Dec 2026, 10:50 CET, Claude Fable 5.2): `main.tex`, 21 pages, 11 sections, 12 references, clean build; two programs with logs; metadata and ZIP. Not proofread. Nothing is submitted.**
+**Status: proofread by Opus (no mathematical error), remarks taken over, draft marker removed (30 Dec 2026, 11:05 CET, Claude Fable 5.2): `main.tex`, 21 pages, clean build; package rebuilt. Ready for Mario's declarations and the submission. Nothing is submitted.**
 
 Mario, 30 Dec 2026: 'Part IV'; scope chosen by him from four options: **'Odd orders'** (the other two things Part I promised for a later part, bounds uniform in z and the roots e^{2πih/k} with a fixed numerator, are left for later parts, as is the family inside the disc at an angle).
 
@@ -110,4 +110,20 @@ Note on the history: commit `158e836` carries the message of this step but conta
 5. The introduction's paragraph 'What is new, and what is not' against the S17 report.
 
 **Open before a submission.** Proofreading; then the draft marker in the date; the metadata (declarations; a sentence that Opus proofread); the ZIP rebuilt if the text changes.
+
+## 9. After proofreading (30 Dec 2026, 11:05 CET)
+
+Opus's review is `review/review-opus.md` (commit `7595bfc`): every proof read line by line, Sections 2 to 9 tested numerically with code of its own, **no mathematical error**. Its numbers 'Theorem 10.6' and 'Proposition 10.7' are the paper's Theorem 10.5 (volume rule) and Proposition 10.6.
+
+Taken over:
+1. **Formal scope of the volume rule (point 1).** Section 11 now says that `N56.n56_thm283` is the single bound |F_[X] − Π| ≤ (C/X)|Π| + 3/(2√2 sin πa) + C·X^{1/2}e^{−κ} for odd X ≥ X₀ with the limit, and that the asymptotic form of |E_dec| is not part of the formal statement; the opening sentence says 'with the exceptions and in the forms named below'; the last paragraph says that here the formal statement is the narrower one. The theorem itself is unchanged.
+2. **Proposition 10.6 (a) (point 2):** the list says 'there for a closed interval K; that X is odd is not used in its proof'.
+3. **Unused references (point 3):** [II] and [III] are now cited in the first sentence of the introduction.
+4. **Draft marker (point 7):** the date is '30 December 2026'.
+
+Not changed (points 4, 5, 6: the review says no change is needed). Point 4 is worth remembering: in Theorem 2.2 the O(t) regime starts only near t = 0.005 for m = 6, 8.
+
+Metadata: one sentence on the proofreading added to the provenance. The four declarations are still false and `humanUnderstanding` is still the value copied from Part III: both are Mario's.
+
+Package: `hexagon-submission.zip` rebuilt. Only `main.tex` changed; the two programs and the two logs in the ZIP are byte for byte the files that were run from the unpacked ZIP in stage 4 (compared by SHA-256), so they were not run again. The PDF builds from the new `main.tex` without warnings (21 pages).
 

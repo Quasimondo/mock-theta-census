@@ -36,7 +36,7 @@
 \title[A two-variable family containing the fifth-order mock theta functions, IV]{A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 30 December 2026}
+\date{30 December 2026}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 41A60, 11B65}
 \keywords{mock theta functions, radial limits, roots of unity, saddle point method, Rogers--Ramanujan continued fraction, state integrals}
 
@@ -51,7 +51,7 @@ For the family $F(z;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$ of the first three p
 \section{Introduction}
 
 \subsection{The question}
-This is the fourth part of a series on the family
+This is the fourth part of a series (\cite{I}, \cite{II}, \cite{III}) on the family
 \[
 F(z;q)=\sum_{n\ge0}z^n\,q^{n(n+1)/2}\,(-q;q)_n ,
 \]
@@ -746,14 +746,14 @@ The following is proved in the project repository (addenda v257, v258) and is no
 \section{Formalisation, computations, the literature search, concordance}\label{sec:comp}
 
 \subsection*{Formalisation}
-The results of this paper are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, in the form in which they were first stated in the addenda of the repository (see the concordance below); the formal proofs depend on the three standard axioms of Lean only. The declarations, in the namespace \texttt{MockTheta}, are:
+The results of this paper are formalised in Lean~4, with the exceptions and in the forms named below, (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, in the form in which they were first stated in the addenda of the repository (see the concordance below); the formal proofs depend on the three standard axioms of Lean only. The declarations, in the namespace \texttt{MockTheta}, are:
 \begin{itemize}
 \item Sections \ref{sec:setting}--\ref{sec:proofeven}: \texttt{Z10.theorem241\_text} (Theorem \ref{thm:odd}; \texttt{Z10.theorem241\_a} is part (a)); \texttt{V231.theorem242} (Theorem \ref{thm:even}); \texttt{V189.lemmaP185\_b} (Lemma \ref{lem:product}, there in a sector of complex $\tau$); \texttt{N76.n76\_P300} (Lemma \ref{lem:block}); \texttt{N76.n76\_P301} (Lemma \ref{lem:sum}); \texttt{V189.lemmaP188} (Lemma \ref{lem:laplace}, there with a complex parameter); \texttt{N44.n44\_P302} (Lemma \ref{lem:saddle}).
 \item Section \ref{sec:bounded}: \texttt{N9.n9\_p314} (Lemma \ref{lem:partner}, there for $|z|>2^{-1/m}$ in (a) and $|z|\ge1$ in (b)); \texttt{N76.n76\_thm247} (Theorem \ref{thm:bounded}).
 \item Section \ref{sec:amplitude}: \texttt{Z2.lemmaP308} (Lemma \ref{lem:cyclic}); \texttt{Z2.lemmaP309} (Lemma \ref{lem:schurpoly}, and Schur's identities \eqref{eq:schur}); \texttt{Z2.lemmaP310} (Lemma \ref{lem:schur}); \texttt{Z2.theorem245} (Theorem \ref{thm:amp}); \texttt{Z8.corollary99} (Corollary \ref{cor:z1}).
-\item Section \ref{sec:state}: \texttt{N50.n50\_t282} (Theorem \ref{thm:finite}, there for odd $X\ge1$ and in the form divided by $1-2z^X$); \texttt{N46.n46\_lemmaP344} and \texttt{N46.n46\_lemmaP350} (Lemma \ref{lem:shift}); \texttt{N56.n56\_thm283} (Theorem \ref{thm:volume}); \texttt{N56.n56\_thm288} (Proposition \ref{prop:cX} (a)); \texttt{N50.n50\_cor121\_two} (the relation $\varphi\,I(b)=-e^{3\pi iX/5}I(b+1/b)$ behind Proposition \ref{prop:cX} (b)).
+\item Section \ref{sec:state}: \texttt{N50.n50\_t282} (Theorem \ref{thm:finite}, there for odd $X\ge1$ and in the form divided by $1-2z^X$); \texttt{N46.n46\_lemmaP344} and \texttt{N46.n46\_lemmaP350} (Lemma \ref{lem:shift}); \texttt{N56.n56\_thm283} (Theorem \ref{thm:volume}, there as the single bound $|F_{[X]}-\Pi|\le(C/X)\,|\Pi|+3/(2\sqrt2\,\sin\pi a)+C\,X^{1/2}e^{-\kappa}$ for odd $X\ge X_0$, together with the limit; the asymptotic form of $|E_{\mathrm{dec}}|$ is not part of the formal statement); \texttt{N56.n56\_thm288} (Proposition \ref{prop:cX} (a), there for a closed interval $K$; that $X$ is odd is not used in its proof); \texttt{N50.n50\_cor121\_two} (the relation $\varphi\,I(b)=-e^{3\pi iX/5}I(b+1/b)$ behind Proposition \ref{prop:cX} (b)).
 \end{itemize}
-Not formal declarations of their own: Lemma \ref{lem:cont}, Corollary \ref{cor:radial} (a combination of two declarations), the closed form in Proposition \ref{prop:cX} (b) (a combination of \texttt{N50.n50\_cor121\_two} with the values of \cite[Theorem 2.6]{I}), and the remarks. Each formal statement listed was compared with the statement of the addendum by a second model (file \texttt{docs/lean-review.md} of the repository). The paper differs from the addenda in notation and in two restrictions made here for brevity: $|z|=1$ in Lemma \ref{lem:partner} and $X\ge3$ in Section \ref{sec:state}; in both cases the formal statements are the wider ones.
+Not formal declarations of their own: Lemma \ref{lem:cont}, Corollary \ref{cor:radial} (a combination of two declarations), the closed form in Proposition \ref{prop:cX} (b) (a combination of \texttt{N50.n50\_cor121\_two} with the values of \cite[Theorem 2.6]{I}), and the remarks. Each formal statement listed was compared with the statement of the addendum by a second model (file \texttt{docs/lean-review.md} of the repository). The paper differs from the addenda in notation and in two restrictions made here for brevity: $|z|=1$ in Lemma \ref{lem:partner} and $X\ge3$ in Section \ref{sec:state}; in both cases the formal statements are the wider ones. In the other direction, the formal statement of Theorem \ref{thm:volume} is the narrower one, as said in the list: it gives the limit, which is all that is used afterwards, but not the size of $E_{\mathrm{dec}}$.
 
 \subsection*{Computations}
 The ancillary files contain two programs with their logs.
