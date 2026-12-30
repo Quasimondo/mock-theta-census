@@ -135,7 +135,9 @@ Mario, 29 Dec 2026, 22:46: 'Yes i think v2 for our paper would be a good idea'. 
 - **Built:** 27 pages, clean. ZIP rebuilt (only `main.tex` differs from last night's; the three programs and logs are byte-identical to those run from the unpacked ZIP on 29 Dec, and the two fast ones were run again).
 - **Metadata:** provenance updated (Lovejoy's theorem; Opus's check and proofreading; the formalisation; the comparison still to come); 27 pages; **the four declarations are false: Mario's to set.**
 
-**Still open.**
+**Submitted** (30 Dec 2026, 08:03 UTC, by Mario, as a revision of hexagon:2612.11533; see the note at the top of this file). From here on this folder is frozen again: `main.tex`, `anc/` and the ZIP are version 2 as submitted (commit `a33dd160`); a change would be a version 3. Of the list below, item 1 is settled (`tools/hexagon_submit.py --revise`), item 3 did not happen before the submission, and item 2 stays open as the paper itself says.
+
+**Still open (as it stood before the submission, 09:07 CET note above).**
 1. **How Hexagon takes a new version** of an existing paper I do not know; `tools/hexagon_submit.py` has only been used for new papers. For the research session or Mario to find out before anything is sent, so that version 2 does not become a second paper.
 2. Opus's comparison of the four Lean declarations of Section 14 with the statements (`docs/lean-review.md`). The paper says it has not been made; if it is done before the submission, that half-sentence in Section 15 and in the provenance can go.
 3. Optional: a glance by Opus at the sentences listed under 'L27 answered'.
