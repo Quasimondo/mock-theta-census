@@ -32,6 +32,10 @@
 \newcommand{\cW}{\mathcal{W}}
 \newcommand{\sP}{\mathsf{P}}
 \newcommand{\fN}{\mathfrak{N}}
+\newcommand{\ft}{\mathfrak{t}}
+\newcommand{\ff}{\mathfrak{f}}
+\newcommand{\vp}{\varpi}
+\newcommand{\gb}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}}
 \newcommand{\tr}{\tilde r}
 \newcommand{\bh}{\mathbf{h}}
 \newcommand{\eps}{\varepsilon}
@@ -43,7 +47,7 @@
 \title[A two-variable family containing the fifth-order mock theta functions, V]{A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 30 December 2026 (stage 2 of 4: Sections 2 to 7)}
+\date{DRAFT, 30 December 2026 (stage 3 of 4: Sections 2 to 9)}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 33D90}
 \keywords{mock theta functions, false theta functions, state integrals, sums of tails, quantum dilogarithm}
 
@@ -57,7 +61,7 @@
 
 \section{Introduction}
 
-\emph{Draft note. This file is written in stages; Sections 2 to 7 are present. The introduction, Sections 8 and 9 (the identities between power series and the two components), and the sections on literature, formalisation and computations follow.}
+\emph{Draft note. This file is written in stages; Sections 2 to 9 are present: the mathematics is complete. The introduction and the section on literature, formalisation and computations (Section 10) follow.}
 
 \section{The sign twist and its law}\label{sec:setting}
 
@@ -332,7 +336,7 @@ $r^{-1/12}(r^2;r^2)_\infty=q^{-1/12}\eta(\tau)$ with Dedekind's function, and $\
 \begin{remark}[What the theorem says]\label{rem:above}
 (a) \emph{A $q$-series given by integrals.} Part (iv) writes $\mum=\sum\eps_nr^{n(n+1)/2}T_n$, a series with integer coefficients, as a combination of four kernel integrals, two at $\tau$ and two at $-1/\tau$, with coefficients that are sums of the kind \eqref{eq:AB}. A scalar law whose multiplier satisfies $\lambda\lambda'=-1$ has exactly one solution. In Part~III this case occurred below the real axis, and its solutions were false theta functions; here it occurs above the axis, and the leading term of $\mum$ is a false theta series (Corollary \ref{cor:leading}).
 
-(b) \emph{A law of the shape of a mock theta law.} By Corollary \ref{cor:g} the free half satisfies $g(\tau)-g(-1/\tau)=n(\tau)$ with an integral $n$, and $g$ has a multiplier under $\tau\mapsto\tau+2$. Numerically the function $n$ does not have this multiplier, so the splitting of $g$ into $\frac12n$ and a function invariant under $\tau\mapsto-1/\tau$, which Corollary \ref{cor:scalar} (iv) offers, is not compatible with the translation. We do not identify $\mup$ with a known function here; the continuation of its law to the lower half-plane is solved in Sections 6 to 9 and in Part~VI.
+(b) \emph{A law of the shape of a mock theta law.} By Corollary \ref{cor:g} the free half satisfies $g(\tau)-g(-1/\tau)=n(\tau)$ with an integral $n$, and $g$ has a multiplier under $\tau\mapsto\tau+2$. Numerically the function $n$ does not have this multiplier, so the splitting of $g$ into $\frac12n$ and a function invariant under $\tau\mapsto-1/\tau$, which Corollary \ref{cor:scalar} (iv) offers, is not compatible with the translation. We do not identify $\mup$ with a known function here; the continuation of its law to the lower half-plane is solved in Sections \ref{sec:directions} to \ref{sec:components} and in Part~VI.
 
 (c) \emph{Comparison with $\varphi_0$, $\varphi_1$.} For that pair $M$ is $(-i\tau)^{-1/2}$ times the Rogers--Ramanujan involution \cite[Theorem 11.2]{II}, so $E=+1$ above the axis, where both directions are free, and $E=-1$ below, where none is \cite[Section 3]{III}. At $z=-1$ the two cases occur in one pair and on the same side of the axis.
 \end{remark}
@@ -388,7 +392,7 @@ with $c^*=e^{-\pi i/4}\,2^{-1/2}\,(R/\sP)^{1/12}$.
 By \cite[Proposition 4.2]{II}, $I(v)$ is defined on the cut plane by an integral that depends on the modulus only through $\Phi_b$ and through the set of admissible directions $0<\delta_0<\pi/2-|\arg b|$. Both are the same for $b$ and $1/b$, because $\Phi_b=\Phi_{1/b}$. So $I(v)$ at the modulus $\tau$ equals $I(v)$ at the modulus $1/\tau$, which lies in $\HH$. There \cite[(2.2)]{II} holds, in the form used in the proof of \cite[Theorem 3.1]{II}: $I(a/b)=c\,e^{-\pi ia^2/(2x)}[H(\zeta)\tilde H_e(\tilde\zeta p)-H(-\zeta)\tilde H_o(\tilde\zeta p)]$. At $x=1/\tau$ and $a=\alpha$ the quantities of that formula are $b=\tau^{-1/2}$, so $a/b=\alpha\,\tau^{1/2}$; $q=\sP^2$, $p=R$, $\zeta=e^{\pi i\alpha}$, $\tilde\zeta=e^{\pi i\alpha\tau}$ and $c=e^{-\pi i/4}2^{-1/2}q^{-1/24}p^{1/12}$.
 \end{proof}
 
-So below the axis a state integral is still a bilinear form in two series, but now in series in $R$ and in $\sP$, the inverses of $r$ and $\tr$. There is no such formula for the kernel integrals, and no frame: this is why the lower half-plane needs Sections \ref{sec:kernel} to 9.
+So below the axis a state integral is still a bilinear form in two series, but now in series in $R$ and in $\sP$, the inverses of $r$ and $\tr$. There is no such formula for the kernel integrals, and no frame: this is why the lower half-plane needs Sections \ref{sec:kernel} to \ref{sec:components}.
 
 \subsection{The matrix respects two directions}
 
@@ -452,7 +456,7 @@ So $M\,V_+(\sP)=\sqrt2\,i\,K\,V_+(R)$ and $M\,V_-(\sP)=\sqrt2\,K\,V_-(R)$. Final
 \]
 because $1/(R^{-2};R^{-2})_m=(-1)^mR^{m(m+1)}/(R^2;R^2)_m$; and $(-1)^m\eps_m=\eps'_m$. Term by term this maps $A_1,B_1,A_2,A_3$ at $r$ to $B_1,A_1,B_0,A_0$ at $R$, hence $\Dp(r)$ to $V_-(R)$ and $\Dm(r)$ to $V_+(R)$. The series themselves do not continue across the axis; the statement is about their terms.
 
-(c) For the pair $\varphi_0,\varphi_1$ the continued law has exactly one solution, and it is a pair of false theta functions \cite[Proposition 3.1 and Section 6]{III}. Here, by Theorem \ref{thm:directions} (iii), half of every solution is determined, and the other half is determined up to the solutions of $s=\rho_+s'$, provided the condition $n_++\rho_+n_+'=0$ holds. Sections \ref{sec:kernel} to 9 compute $n_-$ and $n_+$; the condition holds, and the determined half is an explicit sum of tails.
+(c) For the pair $\varphi_0,\varphi_1$ the continued law has exactly one solution, and it is a pair of false theta functions \cite[Proposition 3.1 and Section 6]{III}. Here, by Theorem \ref{thm:directions} (iii), half of every solution is determined, and the other half is determined up to the solutions of $s=\rho_+s'$, provided the condition $n_++\rho_+n_+'=0$ holds. Sections \ref{sec:kernel} to \ref{sec:components} compute $n_-$ and $n_+$; the condition holds, and the determined half is an explicit sum of tails.
 \end{remark}
 
 \section{The kernel integrals below the axis}\label{sec:kernel}
@@ -559,6 +563,297 @@ because $\frac12+\sum_{l=1}^k\sP^{-l^2}=\frac12\theta_k(\sP)$. So the bracket is
 \end{align*}
 The term $R^{7/4}\hat r_0\,\fN(R^3)$ cancels the part of $R\,\hat r_0\,\mathcal Q_0^{c_0}(\frac12+\tau)$ with the weight $-1$, and the term $-i\,R^{5/4}C(\sP)\,\fN(R^3)$ cancels the last term of $-C(\sP)\mathcal Q_1(a_1+\tau)$. What remains is $-R^2\fN(R^3)\,\Lambda$, plus $R^{7/4}\hat r_0=-i\,R^2/(-\sP;\sP^2)_\infty$ times $\sum_j(-1)^jR^{2j^2+3j}\psi_j/(R^2;R^2)_j$, plus $i\,R^{1/4}C(\sP)$ times the second component of $\mathbf q_1(R)$. Multiplying both components by $\nu$ gives the theorem; $\nu\,b=i\,q^{1/48}p^{-1/24}$ with $q=R^{-2}$, $p=\sP^{-1}$.
 \end{proof}
+
+\section{Four identities between power series}\label{sec:identities}
+
+In Theorem \ref{thm:kernel} the kernel integrals are combinations of the vectors $\mathbf n$, $\mathbf q_0$, $\mathbf q_1$ and of the sums $S[1]$, $S[\theta]$. This section resolves the three vectors along the two directions $V_+$, $V_-$ of Theorem \ref{thm:directions}. The variable is $t$ with $|t|<1$.
+
+\subsection{Statements}
+Let $\Pi=\Pi(t)=(-t;t^2)_\infty$ and $\phi(t)=\sum_{n\in\Z}t^{n^2}=(t^2;t^2)_\infty\,\Pi^2$. The \emph{sum of tails} is
+\begin{equation}\label{eq:tails}
+\ft(t)=-\sum_{n\ge0}\eps'_n\,t^{-n(n+1)/2}\sum_{m>n}\frac{t^{m^2}}{(t^2;t^2)_m}=-t-t^4+t^7+t^{11}+t^{12}+t^{13}+2t^{14}+\cdots ;
+\end{equation}
+the inner sum is $O(t^{(n+1)^2})$, so the series converges absolutely. By Euler's formula $\sum_{m\ge0}t^{m^2}/(t^2;t^2)_m=\Pi$, so the inner sums are the tails of the series of this product. Let
+\[
+\Theta_1(t)=\sum_{j\ge0}\frac{(-1)^j\,t^{2j^2+j}\,\theta_j}{(t^2;t^2)_j},\qquad\Theta_2(t)=\sum_{j\ge0}\frac{(-1)^j\,t^{2j^2+3j+1}\,\theta_{j+1}}{(t^2;t^2)_j},
+\]
+with the partial sums $\theta_j$ of Section \ref{sec:kernel}.
+
+\begin{theorem}\label{thm:four}
+For $|t|<1$:
+\begin{itemize}
+\item[(i)] $A_1=\Pi\,\fN(t)$ and $A_0=-t\,\Pi\,\fN(t^3)$.
+\item[(ii)] $\ft=-\Pi\,S[1]$, that is
+\[
+\ft(t)=-(-t;t^2)_\infty\sum_{k\ge0}\frac{(-1)^k\,t^{2k^2+3k+1}}{(t^2;t^2)_k\,(1+t^{2k+1})}.
+\]
+\item[(iii)] $\Theta_1=\phi\,B_1/\Pi$ and $\Theta_2=\phi\,B_0/\Pi$.
+\item[(iv)] $\displaystyle\mathbf q_0=\frac{S[\theta]}{2\,(t^2;t^2)_\infty}\,V_++\frac{\ft\,\Pi}2\,V_-$.
+\end{itemize}
+\end{theorem}
+
+\begin{corollary}\label{cor:vectors}
+$\displaystyle\mathbf n=\frac{V_+}{\Pi},\qquad\mathbf q_1=\frac{\phi\,V_--V_+}{2\,\Pi}$.
+\end{corollary}
+
+\begin{proof}
+The first is (i). By the definitions, $\mathbf q_1=\frac12\bigl(\Theta_1-\fN(t),\,-t\,\Theta_2+t^2\fN(t^3)\bigr)^{\mathsf T}$; insert (iii) and (i).
+\end{proof}
+
+In words: $\fN(t)=\sum(-1)^jt^{2j^2+j}/(t^2;t^2)_j$ is a sum of the Rogers--Ramanujan type at a half step, and (i) says that it is $A_1/\Pi$. Weighting its terms with the partial sums $\theta_j$ of the theta series $\sum t^{-n^2}$ gives the second solution $\phi B_1/\Pi$ (iii); weighting them with the partial sums $\psi_j$ of $\sum(-1)^nt^{-n(n+1)}$ gives a mixture whose part along $V_-$ is the sum of tails (iv); and (ii) identifies the sum of tails with the sum $S[1]$ that the side of $\sP$ produces.
+
+\subsection{The base $-t$}
+Let
+\[
+\vp=-t,\quad Q=t^2=\vp^2,\quad h(z)=\sum_{m\ge0}\frac{z^m\,\vp^{m(m+1)/2}}{(Q;Q)_m},\quad n_i=\sum_{j\ge0}\frac{\vp^{2j^2+(2i+1)j}}{(Q;Q)_j}\ \ (i\ge0).
+\]
+In this base the signs of period $4$ disappear: for all $m$,
+\begin{align*}
+\eps_m\,(-1)^{m(m+1)/2}&=(-1)^m,&\eps'_m\,(-1)^{m(m+1)/2}&=1,\\
+\eps'_m\,(-1)^{m(m-1)/2}&=(-1)^m,&\eps_m\,(-1)^{m(m-1)/2}&=1
+\end{align*}
+(all four sides have the period $4$). Hence
+\begin{equation}\label{eq:base}
+\begin{gathered}
+A_1=h(-1),\quad B_1=h(1),\quad A_0=h(-1/\vp),\quad B_0=h(1/\vp),\quad\fN(t)=n_0,\quad\fN(t^3)=n_1,\\
+\Pi=(\vp;\vp^2)_\infty=\frac1{(-\vp;\vp)_\infty},\qquad\ft=-\sum_{n\ge0}\vp^{-n(n+1)/2}\sum_{m>n}\frac{(-1)^m\,\vp^{m^2}}{(Q;Q)_m},\\
+\theta_j=\sum_{|n|\le j}(-1)^n\vp^{-n^2},\qquad\psi_j=\sum_{n=0}^j(-1)^n\vp^{-n(n+1)},\qquad S[g]=-\sum_{k\ge0}\frac{\vp^{2k^2+3k+1}\,g_k}{(Q;Q)_k\,(1-\vp^{2k+1})}.
+\end{gathered}
+\end{equation}
+So the sign twist is the pair $z=-1$, $z=+1$ of the one series $h$ in the base $-t$. Let $\gb Nm$ be the Gaussian binomial coefficient in the base $\vp$.
+
+\begin{lemma}\label{lem:binomial}
+\begin{itemize}
+\item[(i)] Let $|c_m|\le C\,K^m$. Then
+\[
+(-\vp;\vp)_\infty\sum_{m\ge0}\frac{c_m\,\vp^{m(m+1)/2}}{(Q;Q)_m}=\sum_{N\ge0}\frac{\vp^{N(N+1)/2}}{(\vp;\vp)_N}\,G_N,\qquad G_N=\sum_{m=0}^N\gb Nm\,c_m .
+\]
+\item[(ii)] $\sum_m\gb Nm(-1)^m$ is $(\vp;\vp^2)_j$ for $N=2j$ and $0$ for odd $N$; and $\sum_m\gb Nm(-\vp)^m=(\vp;\vp)_N/(Q;Q)_j$ for $N=2j$ and for $N=2j+1$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) $(Q;Q)_m=(\vp;\vp)_m(-\vp;\vp)_m$, and $(-\vp;\vp)_\infty/(-\vp;\vp)_m=(-\vp^{m+1};\vp)_\infty=\sum_k\vp^{k(k+1)/2+km}/(\vp;\vp)_k$ by Euler. The exponents add up to $(m+k)(m+k+1)/2$, and $1/((\vp;\vp)_m(\vp;\vp)_k)=\gb Nm/(\vp;\vp)_N$ with $N=m+k$. The double series converges absolutely. (ii) By two Euler series, $\sum_N\frac{x^N}{(\vp;\vp)_N}\sum_m\gb Nmz^m=1/((x;\vp)_\infty(xz;\vp)_\infty)$. For $z=-1$ this is $1/(x^2;Q)_\infty=\sum_jx^{2j}/(Q;Q)_j$, and $(\vp;\vp)_{2j}/(Q;Q)_j=(\vp;\vp^2)_j$ (Gauss). For $z=-\vp$ it is $(1+x)/(x^2;Q)_\infty$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:four} (i) and (ii)}
+(i) Lemma \ref{lem:binomial} (i) with $c_m=(-1)^m$, and (ii): $(-\vp;\vp)_\infty\,h(-1)=\sum_j\vp^{j(2j+1)}(\vp;\vp^2)_j/(\vp;\vp)_{2j}=n_0$. For $A_0=\sum_m(-1)^m\vp^{m(m-1)/2}/(Q;Q)_m$ the same computation, with the exponents written as $(m+k)(m+k-1)/2+k$, gives
+\begin{align*}
+(-\vp;\vp)_\infty\,A_0&=\sum_N\frac{(-1)^N\vp^{N(N-1)/2}}{(\vp;\vp)_N}\sum_k\gb Nk(-\vp)^k\\
+&=\sum_j\frac{\vp^{2j^2-j}-\vp^{2j^2+j}}{(Q;Q)_j}=\sum_{j\ge1}\frac{\vp^{2j^2-j}}{(Q;Q)_{j-1}}=\vp\,n_1 .
+\end{align*}
+So $A_1=\Pi\,n_0$ and $A_0=\vp\,\Pi\,n_1$, which is (i) by \eqref{eq:base}.
+
+(ii) The double series \eqref{eq:base} for $\ft$ converges absolutely ($m^2-n(n+1)/2\ge m(m+1)/2$ for $n<m$). Summing over $n$ first,
+\[
+\ft=\sum_{m\ge1}\frac{(-1)^{m-1}\,\vp^{m(m+1)/2}\,w_m}{(Q;Q)_m},\qquad w_m=\vp^{m(m-1)/2}\sum_{n=0}^{m-1}\vp^{-n(n+1)/2}\quad(w_0=0),
+\]
+and $w_m$ is a polynomial in $\vp$ with $|w_m|\le m$, and $w_{m+1}=\vp^m\,w_m+1$. Let $G_N=\sum_m\gb Nm(-1)^{m-1}w_m$. With $\gb{N+1}m=\gb N{m-1}+\vp^m\gb Nm$,
+\[
+G_{N+1}=\sum_m\gb Nm(-1)^m\,w_{m+1}-\sum_m\gb Nm(-1)^m\,\vp^m\,w_m=\sum_m\gb Nm(-1)^m ,
+\]
+so by Lemma \ref{lem:binomial} (ii) $G_{2j+1}=(\vp;\vp^2)_j$, and $G_N=0$ for even $N$. By Lemma \ref{lem:binomial} (i) with $c_m=(-1)^{m-1}w_m$,
+\[
+(-\vp;\vp)_\infty\,\ft=\sum_{j\ge0}\frac{\vp^{(2j+1)(j+1)}\,(\vp;\vp^2)_j}{(\vp;\vp)_{2j+1}}=\sum_{j\ge0}\frac{\vp^{2j^2+3j+1}}{(Q;Q)_j\,(1-\vp^{2j+1})}=-S[1],
+\]
+because $(\vp;\vp)_{2j+1}=(\vp;\vp^2)_j\,(1-\vp^{2j+1})\,(Q;Q)_j$. \qed
+
+\subsection{Proof of Theorem \ref{thm:four} (iii): two formulas for the same state integrals}
+The proof compares two formulas for the entries $M_{11}$, $M_{12}$ of the matrix of state integrals below the axis. So in this subsection $\im\tau<0$, with the notation of Sections \ref{sec:directions} and \ref{sec:kernel}, and $t$ stands for $R$ or $\sP$. We need three classical facts. Let $u=-\tau\in\HH$, so $R=e^{\pi iu}$ and $\sP=e^{-\pi i/u}$, and let $\eta$ be Dedekind's function and $\ff(u)=R^{-1/24}(-R;R^2)_\infty$ Weber's. Then $(R^2;R^2)_\infty=R^{-1/12}\eta(u)$, $\Pi(R)=R^{1/24}\ff(u)$, $\phi(R)=\eta(u)\ff(u)^2$, the same at $\sP$ with $-1/u$, and
+\begin{equation}\label{eq:modular}
+\ff(-1/u)=\ff(u),\qquad\eta(u)=-i\,c(\tau)\,\eta(-1/u),\qquad\text{hence}\qquad c(\tau)\,\phi(\sP)=i\,\phi(R);
+\end{equation}
+the second is $\eta(-1/u)=(-iu)^{1/2}\eta(u)$ with $(-iu)^{1/2}=(i\tau)^{1/2}=i/c(\tau)$. With $\nu\,b=i(\sP/R)^{1/24}$ they give
+\begin{equation}\label{eq:consts}
+\nu\,b\,\frac{\Pi(R)}{\Pi(\sP)}=i,\qquad\nu\,b\,\frac{R^{1/4}\,\sP^{-1/4}\,\phi(R)}{(\sP^2;\sP^2)_\infty\,\Pi(R)\,\Pi(\sP)}=\rho_-,\qquad\nu\,b\,R^{1/4}\,\sP^{-1/4}\,\frac{\Pi(\sP)}{\Pi(R)}=i\,\Bigl(\frac R\sP\Bigr)^{1/6}.
+\end{equation}
+
+\begin{lemma}\label{lem:stepA}
+For $\im\tau<0$, with $a_1=(1+\tau)/2$:
+\begin{align*}
+I(a_1/b)&=\frac{b\,R^{1/4}\,\sP^{-1/4}}{2\,(\sP^2;\sP^2)_\infty}\,\Bigl[\fN(\sP;\sP)\,\Theta_1(R)-c(\tau)\,\fN(R;R)\,\Theta_1(\sP)\Bigr],\\
+I\bigl((a_1-1)/b\bigr)&=\frac{b\,R^{1/4}\,\sP^{-1/4}}{2\,(\sP^2;\sP^2)_\infty}\,\Bigl[c(\tau)\,\fN(R;R)\,\Theta_2(\sP)-\sP\,\fN(\sP^3;\sP)\,\Theta_1(R)\Bigr].
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+By \cite[Theorem 12.1 (i)]{III}, $I(a/b)=b\,\{N_Q(1/z)[C''(a)\,\mu(a-\frac12)+E''(a)]+C''(a)\,\mathcal Q_1(a)\}$. At $a=a_1$, as in the proof of Theorem \ref{thm:kernel}: $N_Q(1/z)=\fN(R;R)$, $\mathcal Q_1(a_1)=\frac i2R^{1/4}[\Theta_1(R)-\fN(R;R)]$ and $\mu(\tau/2)=\frac i2R^{1/4}(1-c)$; from the definitions of $C''$, $E''$,
+\[
+C''(a_1)=-\frac{i\,\sP^{-1/4}\,\fN(\sP;\sP)}{(\sP^2;\sP^2)_\infty},\qquad E''(a_1)=-\frac{c\,R^{1/4}\,\sP^{-1/4}}2\cdot\frac{\Theta_1(\sP)-\fN(\sP;\sP)}{(\sP^2;\sP^2)_\infty}.
+\]
+In the sum the products $\fN(R;R)\,\fN(\sP;\sP)$ cancel, and the first formula is left. At $a=a_1-1$: $z$ and $N_Q(1/z)$ are the same, $\mathcal Q_1(a_1-1)=-\mathcal Q_1(a_1)$, $\mu(\tau/2-1)=\gamma(\tau/2-1)-\mu(\tau/2)=i\,c\,R^{1/4}\sP^{-1}-\frac i2R^{1/4}(1-c)$ by \cite[Lemma 11.2 (i)]{III}, and
+\[
+C''(a_1-1)=-\frac{i\,\sP^{3/4}\,\fN(\sP^3;\sP)}{(\sP^2;\sP^2)_\infty},\qquad E''(a_1-1)=\frac{c\,R^{1/4}\,\sP^{3/4}}{(\sP^2;\sP^2)_\infty}\Bigl[\frac{\Theta_2(\sP)}{2\,\sP}-\bigl(\tfrac12+\sP^{-1}\bigr)\fN(\sP^3;\sP)\Bigr],
+\]
+because $\sum_{l=1}^k\sP^{-(l+1)^2}=\frac12(\theta_{k+1}(\sP)-1)-\sP^{-1}$. The products $\fN(R;R)\,\fN(\sP^3;\sP)$ cancel.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:four} (iii)]
+\emph{The other formula.} In the proof of Theorem \ref{thm:directions}, insert $e_2=\frac12[A_1(R)+B_1(R)]$, $o_2=\frac1{2i}[A_1(R)-B_1(R)]$ and the expressions of $g_\pm$, $h_\pm$ by $A_0,B_0,A_1,B_1$ at $\sP$ into $M_{12}$ and $M_{11}$. With $\sqrt2\,K=\rho_-$ this gives
+\begin{equation}\label{eq:stepB}
+\begin{aligned}
+M_{12}&=-\frac{\rho_-}{2\,\sP}\,\bigl[A_1(\sP)\,B_1(R)-i\,A_1(R)\,B_1(\sP)\bigr],\\
+M_{11}&=\frac{\rho_-}2\,\bigl[i\,A_1(R)\,B_0(\sP)+B_1(R)\,A_0(\sP)\bigr].
+\end{aligned}
+\end{equation}
+\emph{$\Theta_1$.} Let $\Xi(t)=\Theta_1(t)-\phi(t)B_1(t)/\Pi(t)$, a power series that converges for $|t|<1$. In $M_{12}=-\nu\,\sP^{-1}I(a_1/b)$ insert the first formula of Lemma \ref{lem:stepA}, $\Theta_1=\phi B_1/\Pi+\Xi$, and $\fN(t;t)=A_1(t)/\Pi(t)$ (part (i)). By \eqref{eq:consts} and \eqref{eq:modular} the terms with $\phi$ are
+\[
+-\frac{\rho_-}{2\,\sP}\Bigl[A_1(\sP)\,B_1(R)-\frac{c\,\phi(\sP)}{\phi(R)}\,A_1(R)\,B_1(\sP)\Bigr]=-\frac{\rho_-}{2\,\sP}\,\bigl[A_1(\sP)\,B_1(R)-i\,A_1(R)\,B_1(\sP)\bigr],
+\]
+which is $M_{12}$ by \eqref{eq:stepB}. So the rest vanishes:
+\[
+\fN(\sP;\sP)\,\Xi(R)-c(\tau)\,\fN(R;R)\,\Xi(\sP)=0\qquad\text{for all }\tau\text{ with }\im\tau<0 .
+\]
+Let $g(\tau)=\Xi(R)/\fN(R;R)$ on the open dense set where $\fN(R;R)\,\fN(\sP;\sP)\ne0$; this set is mapped to itself by $\tau\mapsto-1/\tau$. There $g(\tau)=c(\tau)\,g(-1/\tau)$, and applying this twice, $g=c\,c'\,g=-g$ by \eqref{eq:ccprime}. So $\Xi(R)=0$ on an open set, hence $\Xi=0$.
+
+\emph{$\Theta_2$.} In $M_{11}=\nu\,I((a_1-1)/b)$ insert the second formula of Lemma \ref{lem:stepA}, $\Theta_1=\phi B_1/\Pi$, $\fN(R;R)=A_1(R)/\Pi(R)$ and $\sP\,\fN(\sP^3;\sP)=-A_0(\sP)/\Pi(\sP)$. By \eqref{eq:consts} the term with $\Theta_1(R)$ is $\frac12\rho_-B_1(R)A_0(\sP)$, the second term of \eqref{eq:stepB}. The rest is
+\[
+\frac{\rho_-}2\,i\,A_1(R)\,B_0(\sP)=\frac{\nu\,b\,R^{1/4}\sP^{-1/4}\,c\,A_1(R)\,\Theta_2(\sP)}{2\,(\sP^2;\sP^2)_\infty\,\Pi(R)},
+\]
+and with \eqref{eq:consts}, \eqref{eq:modular} once more, $i\rho_-\Pi(R)=\nu\,b\,R^{1/4}\sP^{-1/4}c\,\phi(\sP)/((\sP^2;\sP^2)_\infty\Pi(\sP))$. So $\Theta_2(\sP)=\phi(\sP)B_0(\sP)/\Pi(\sP)$ wherever $A_1(R)\ne0$, that is on an open dense set of $\tau$, and hence, both sides being power series in $\sP$, for all $\sP$ in the unit disc.
+\end{proof}
+
+\begin{remark}\label{rem:uniq}
+The step `$g=c\,g'$ implies $g=0$' is the uniqueness argument of \cite[Proposition 3.1]{III}. Here it turns the equality of two proved formulas for one function of $\tau$ into an identity between power series in one variable. Part (iii) also has a proof among $q$-series, which is longer: the generating function of the $\theta$-weighted sums over a lattice index is an Appell--Lerch sum that is a theta quotient (Section \ref{sec:components}, last remark).
+\end{remark}
+
+\subsection{Proof of Theorem \ref{thm:four} (iv): a Wronskian of sequences with sources}
+In the base $\vp$, for a sequence $g=(g_j)_{j\ge0}$ and $i\ge0$ let $N_i[g_j]=\sum_{j\ge0}\vp^{2j^2+(2i+1)j}g_j/(Q;Q)_j$, and
+\[
+n_i=N_i[1],\qquad\Upsilon_i=N_i[\theta_j],\qquad\Psi_i=N_i[\psi_{j+i-1}] .
+\]
+For a sequence $Y=(Y_i)_{i\ge0}$ let $L(Y)_i=Y_i-Y_{i+1}-\vp^{2i+3}\,Y_{i+2}$.
+
+\begin{lemma}\label{lem:rec}
+For $i\ge0$: $\ L(n)_i=0$; $\ L(\Upsilon)_i=-2\,\vp^{2i+2}\,(Q;Q)_\infty/(Q;Q)_{i+1}$; $\ L(\Psi)_i=\sigma_i:=-(-1)^i\,\vp^{-i(i+1)}\,\Pi$.
+\end{lemma}
+
+\begin{proof}
+For any weights, the factor $1-\vp^{2j}$ gives $N_i[g_j]-N_{i+1}[g_j]=\sum_{j\ge1}\vp^{2j^2+(2i+1)j}g_j/(Q;Q)_{j-1}=\vp^{2i+3}N_{i+2}[g_{j+1}]$. For $g=1$ this is the first statement. For the second, $L(\Upsilon)_i=\vp^{2i+3}N_{i+2}[\theta_{j+1}-\theta_j]$ with $\theta_{j+1}-\theta_j=-2(-1)^j\vp^{-(j+1)^2}$; the exponents combine to $j(j-1)+(2i+4)j-1$, and $\sum_j(-1)^jQ^{j(j-1)/2}x^j/(Q;Q)_j=(x;Q)_\infty$ at $x=Q^{i+2}$. For the third, $\Psi_i-N_{i+1}[\psi_{j+i-1}]=\vp^{2i+3}N_{i+2}[\psi_{j+i}]$, so with $d_n=\psi_n-\psi_{n-1}=(-1)^n\vp^{-n(n+1)}$,
+\[
+L(\Psi)_i=-N_{i+1}[d_{j+i}]-\vp^{2i+3}N_{i+2}[d_{j+i+1}] .
+\]
+In both sums the exponent of $\vp$ is $j^2+2j$ plus a constant, $-i(i+1)$ in the first and $-i(i+1)+1$ in the second, and the signs are opposite; $\sum_j(-1)^j\vp^{j^2+2j}/(Q;Q)_j=(\vp^3;Q)_\infty$. So $L(\Psi)_i=-(-1)^i\vp^{-i(i+1)}(1-\vp)(\vp^3;Q)_\infty$.
+\end{proof}
+
+\begin{lemma}\label{lem:wronski}
+Let $Y$ be a bounded sequence with $L(Y)_i=r_i$, where $r_i=O(|\vp|^{2i})$, and let $W_i=Y_i\Psi_{i+1}-Y_{i+1}\Psi_i$. Then
+\[
+W_0=\Pi\sum_{i\ge0}\vp^i\,Y_{i+1}+\sum_{i\ge0}(-1)^i\,\vp^{i^2+2i}\,r_i\,\Psi_{i+1} .
+\]
+\end{lemma}
+
+\begin{proof}
+Insert $Y_i=Y_{i+1}+\vp^{2i+3}Y_{i+2}+r_i$ and $\Psi_i=\Psi_{i+1}+\vp^{2i+3}\Psi_{i+2}+\sigma_i$ into $W_i$: $W_i=-\vp^{2i+3}W_{i+1}+r_i\Psi_{i+1}-\sigma_iY_{i+1}$. Iterating, with $\prod_{k<i}(-\vp^{2k+3})=(-1)^i\vp^{i^2+2i}$ and $-(-1)^i\vp^{i^2+2i}\sigma_i=\vp^i\,\Pi$,
+\[
+W_0=\sum_{i<I}\bigl[\vp^i\,\Pi\,Y_{i+1}+(-1)^i\vp^{i^2+2i}r_i\Psi_{i+1}\bigr]+(-1)^I\vp^{I^2+2I}\,W_I .
+\]
+Since $|\psi_m|\le(m+1)|\vp|^{-m(m+1)}$, we have $|\Psi_I|\le C\,I\,|\vp|^{-I(I-1)}$, so $|W_I|\le C'I\,|\vp|^{-I(I+1)}$ and the last term is $O(I\,|\vp|^I)$; the same bound shows that the second series converges.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:four} (iv)]
+\emph{Two Wronskians.} We show
+\begin{align}
+n_0\,\Psi_1-n_1\,\Psi_0&=\Pi\sum_{k\ge0}\frac{\vp^{2k^2+3k}}{(Q;Q)_k\,(1-\vp^{2k+1})},\label{eq:I2m}\\
+N_0[\theta_j]\,\Psi_1-N_1[\theta_{j+1}]\,\Psi_0&=\Pi\sum_{k\ge0}\frac{\vp^{2k^2+3k}\,\theta_k}{(Q;Q)_k\,(1-\vp^{2k+1})}.\label{eq:I2p}
+\end{align}
+For \eqref{eq:I2m}, Lemma \ref{lem:wronski} with $Y=n$, $r=0$: $W_0=\Pi\sum_i\vp^in_{i+1}$; expand $n_{i+1}$ and sum the geometric series in $i$. For \eqref{eq:I2p}, Lemma \ref{lem:wronski} with $Y=\Upsilon$, which is bounded because $|\theta_j|\le(2j+1)|\vp|^{-j^2}$: the first sum is, in the same way, the right side of \eqref{eq:I2p}, so
+\[
+\Upsilon_0\Psi_1-\Upsilon_1\Psi_0=(\text{right side of \eqref{eq:I2p}})-2\,(Q;Q)_\infty\sum_{i\ge0}\frac{(-1)^i\,\vp^{i^2+4i+2}\,\Psi_{i+1}}{(Q;Q)_{i+1}} .
+\]
+The left side of \eqref{eq:I2p} has $N_1[\theta_{j+1}]=\Upsilon_1+N_1[\theta_{j+1}-\theta_j]=\Upsilon_1-2\vp^{-1}(Q;Q)_\infty$ in the place of $\Upsilon_1$. So the difference of the two sides of \eqref{eq:I2p} is $2\vp^{-1}(Q;Q)_\infty\,Z$ with
+\[
+Z=\sum_{k\ge0}\frac{(-1)^k\,\vp^{k^2+2k}\,\Psi_k}{(Q;Q)_k}=\sum_{k,j\ge0}\frac{(-1)^k\,\vp^{k^2+2k+2j^2+(2k+1)j}\,\psi_{j+k-1}}{(Q;Q)_k\,(Q;Q)_j}.
+\]
+The double series converges absolutely: with $s=j+k$ the exponent is $s^2+2s+j^2-j$, and $|\psi_{s-1}|\le s\,|\vp|^{-s(s-1)}$. Grouped by $s$,
+\[
+Z=\sum_{s\ge0}\frac{(-1)^s\,\vp^{s^2+2s}\,\psi_{s-1}}{(Q;Q)_s}\sum_{j=0}^s\gb sj_{Q}(-1)^j\,Q^{j(j-1)/2},
+\]
+and the inner sum is $(1;Q)_s=0$ for $s\ge1$ by the $q$-binomial theorem, while $\psi_{-1}=0$. So $Z=0$.
+
+\emph{The two projections.} By \eqref{eq:base}, $\mathbf q_0=(-\Psi_0,\ \vp^2\Psi_1)^{\mathsf T}$. For a vector $X=\alpha V_++\beta V_-$, \eqref{eq:detV} gives $A_1X_2-t\,A_0X_1=-2t\,\beta$ and $t\,B_0X_1+B_1X_2=2t\,\alpha$. For $X=\mathbf q_0$, with part (i) in the form $A_1=\Pi n_0$, $A_0=\vp\Pi n_1$, and $t=-\vp$:
+\[
+A_1X_2-t\,A_0X_1=\vp^2\,\Pi\,(n_0\Psi_1-n_1\Psi_0)=\vp\,\Pi\,\ft
+\]
+by \eqref{eq:I2m} and part (ii); so $\beta=\frac12\ft\,\Pi$. By part (iii), $\phi B_1/\Pi=N_0[\theta_j]$ and $\phi B_0/\Pi=-\vp N_1[\theta_{j+1}]$, so
+\[
+\frac\phi\Pi\,\bigl(t\,B_0X_1+B_1X_2\bigr)=\vp^2\bigl(N_0[\theta_j]\Psi_1-N_1[\theta_{j+1}]\Psi_0\bigr)=-\vp\,\Pi\,S[\theta]
+\]
+by \eqref{eq:I2p} and \eqref{eq:base}; with $\phi=(Q;Q)_\infty\Pi^2$ this is $2t\,\alpha=t\,S[\theta]/(Q;Q)_\infty$.
+\end{proof}
+
+\section{The two components}\label{sec:components}
+
+\begin{theorem}\label{thm:components}
+Let $\im\tau<0$, $u=-\tau$, $\ff(u)=R^{-1/24}(-R;R^2)_\infty$, and
+\[
+\Delta(t)=\frac{S[\theta](t)}{(-t;t^2)_\infty\,(t^2;t^2)_\infty}.
+\]
+Then $N(\tau)=n_+V_+(R)+n_-V_-(R)$ with
+\begin{itemize}
+\item[(i)] $n_-=\frac12\bigl[\ft(R)-\rho_-\,\ft(\sP)\bigr]$;
+\item[(ii)] $n_+=R^{1/6}\,\ff(u)^{-2}\,\mu(\frac12;\tau)+\frac12\,\Delta(R)-\frac12\,\rho_+\,\Delta(\sP)$;
+\item[(iii)] $n_++\rho_+\,n_+'=0$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+In Theorem \ref{thm:kernel} insert Corollary \ref{cor:vectors}, Theorem \ref{thm:four} (iv) at $t=R$, and Theorem \ref{thm:four} (ii) at $t=\sP$ in the form $C(\sP)=i\,\sP^{-1/4}\ft(\sP)/(\Pi(\sP)(\sP^2;\sP^2)_\infty)$.
+
+\emph{The component along $V_-$.} It is
+\[
+n_-=\nu\,b\,\Bigl\{-\frac i2\,\ft(R)\,\frac{\Pi(R)}{\Pi(\sP)}+\frac{i\,R^{1/4}\,C(\sP)\,\phi(R)}{2\,\Pi(R)}\Bigr\}.
+\]
+By the first formula of \eqref{eq:consts} the first term is $\frac12\ft(R)$, and by the second the other term is $-\frac12\rho_-\ft(\sP)$.
+
+\emph{The component along $V_+$.} It is
+\[
+n_+=\nu\,b\,\Bigl\{\frac\Lambda{\Pi(R)}-\frac{i\,S[\theta](R)}{2\,(R^2;R^2)_\infty\,\Pi(\sP)}-\frac{i\,R^{1/4}\,C(\sP)}{2\,\Pi(R)}\Bigr\}.
+\]
+The last term cancels the part of $\Lambda/\Pi(R)$ with $S[1](\sP)$. Three terms remain. The one with the Mordell integral has the factor $-i\,\nu\,b\,R^{1/4}/(\Pi(R)\Pi(\sP))=R^{1/6}\ff(u)^{-2}$. The one with $S[\theta](R)$ is $\frac12\Delta(R)$ by the first formula of \eqref{eq:consts}. The one with $S[\theta](\sP)$ is $-\frac12c\,\Delta(\sP)$ times the left side of the third formula of \eqref{eq:consts}, that is $-\frac12\rho_+\Delta(\sP)$.
+
+(iii) Under $\tau\mapsto-1/\tau$, $R$ and $\sP$ are exchanged, $\ff$ is unchanged, and $\rho_+\rho_+'=1$; further $\rho_+\sP^{1/6}=i\,c\,R^{1/6}$. So
+\[
+n_++\rho_+n_+'=R^{1/6}\,\ff(u)^{-2}\,\bigl[\mu(\tfrac12;\tau)+i\,c(\tau)\,\mu(\tfrac12;-1/\tau)\bigr],
+\]
+the terms with $\Delta$ cancelling in pairs. The bracket vanishes by Mordell's reciprocity
+\[
+\int_0^\infty\frac{e^{-\pi i\tau s^2}}{\cosh\pi s}\,ds=(i\tau)^{-1/2}\int_0^\infty\frac{e^{\pi is^2/\tau}}{\cosh\pi s}\,ds\qquad(\im\tau<0),
+\]
+which is Parseval's formula for the Gaussian and the function $1/\cosh\pi s$, its own Fourier transform; and $(i\tau)^{-1/2}=-i\,c(\tau)$.
+\end{proof}
+
+\begin{corollary}[The rigid half, and solvability]\label{cor:rigid}
+For $\im\tau<0$:
+\begin{itemize}
+\item[(i)] $N+M\,N'=\ft(R)\,V_-(R)$.
+\item[(ii)] The continued law has solutions. Every solution has the form
+\[
+G(\tau)=\tfrac12\,\ft(R)\,V_-(R)+g_+(\tau)\,V_+(R),
+\]
+and the functions $g_+$ that occur are $g_+=\frac12n_++s$ with $s=\rho_+\,s'$.
+\end{itemize}
+\end{corollary}
+
+\begin{proof}
+By Theorem \ref{thm:directions} (i), $N+MN'=(n_++\rho_+n_+')V_+(R)+(n_-+\rho_-n_-')V_-(R)$. The first bracket is $0$ by Theorem \ref{thm:components} (iii), and $n_-+\rho_-n_-'=\frac12\ft(R)(1-\rho_-\rho_-')=\ft(R)$ by (i) and $\rho_-\rho_-'=-1$. Part (ii) is Theorem \ref{thm:directions} (iii).
+\end{proof}
+
+So half of every solution of the continued law is the series $\frac12\ft(R)V_-(R)$ with integer coefficients up to the factor $\frac12$, and it does not depend on the solution. For the pair $\varphi_0,\varphi_1$ the continued law determined a pair of false theta functions; here it determines one function, the sum of tails \eqref{eq:tails}.
+
+\begin{remark}[The sum of tails]\label{rem:tails}
+(a) \emph{Three descriptions.} $\ft$ is defined by tails of Euler's series for $(-t;t^2)_\infty$, weighted by $\eps'_nt^{-n(n+1)/2}$; it is the product $-(-t;t^2)_\infty$ times a sum of the Rogers--Ramanujan type with the denominators $1+t^{2k+1}$ (Theorem \ref{thm:four} (ii)); and it is the part along $V_-$ of the $\psi$-weighted vector $\mathbf q_0$ (Theorem \ref{thm:four} (iv)).
+
+(b) \emph{The same terms as above the axis.} Put $r=1/R$ in every term of the free half $\mup=\sum\eps'_nr^{n(n+1)/2}T_n$ of Theorem \ref{thm:single}, as in Remark \ref{rem:swap} (b): $T_n$ becomes $\sum_{m\le n}R^{m^2}/(R^2;R^2)_m=(-R;R^2)_\infty-\sum_{m>n}R^{m^2}/(R^2;R^2)_m$, and the result is
+\[
+(-R;R^2)_\infty\sum_{n\ge0}\eps'_n\,R^{-n(n+1)/2}+\ft(R).
+\]
+The first sum diverges; what converges is $\ft(R)$. So the rigid half below the axis consists of the terms of the free half above it, with the theta series removed, in agreement with Remark \ref{rem:swap}. This is a statement about terms, not a continuation.
+
+(c) \emph{The free half.} By Theorem \ref{thm:components} (ii) the function $n_+$ is a Mordell integral plus $\frac12\Delta(R)-\frac12\rho_+\Delta(\sP)$. Part~VI shows that $n_+=\frac12[W(R)-\rho_+W(\sP)]$ with a power series $W$ that contains the tails with the signs $\eps$ and an Appell--Lerch sum, a mock theta function of the second order; so that below the axis $N(\tau)=G(R)-M(\tau)\,G(\sP)$ for an explicit vector $G$ of series, and it determines which solution of $s=\rho_+s'$ is singled out by its growth.
+
+(d) \emph{What was used.} Theorem \ref{thm:components} rests on Parts II and III (the matrix of state integrals, and the integrals below the axis), on the four identities of Theorem \ref{thm:four}, and on classical facts: the transformation of $\eta$ and of Weber's function, Euler's and Gauss's identities, and Mordell's reciprocity. No formula for mock theta functions from the literature enters. The identity (iii) of Theorem \ref{thm:four} is proved here through state integrals; a proof that stays among $q$-series is in the repository of this project (see the section on computations).
+\end{remark}
 
 \begin{thebibliography}{9}
 \bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
