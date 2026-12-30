@@ -1,6 +1,6 @@
 # The z-family paper, Part III: the other side of the real axis
 
-**VERSION 2 SUBMITTED (30 Dec 2026, 08:03 UTC) as a revision of hexagon:2612.11533** (Mario: 'Hexagon received this submitted package for hexagon:2612.11533 on Dec 30, 2026, 8:03 AM UTC'); revision draft 60522c58 made by the research session's script (`--revise`, from the published draft 4edacf74) from the ZIP of commit a33dd160 (27 pages, final pass clean); becomes 2612.11533v2 on publication; v1 stays public. Do not submit again.
+**VERSION 2 PUBLISHED on Hexagon as hexagon:2612.11533v2 (30 Dec 2026; https://hexagonmath.org/2612.11533v2, 27 pages; noted after Mario's remark 'I thought that v2 is already public').** **VERSION 2 SUBMITTED (30 Dec 2026, 08:03 UTC) as a revision of hexagon:2612.11533** (Mario: 'Hexagon received this submitted package for hexagon:2612.11533 on Dec 30, 2026, 8:03 AM UTC'); revision draft 60522c58 made by the research session's script (`--revise`, from the published draft 4edacf74) from the ZIP of commit a33dd160 (27 pages, final pass clean); becomes 2612.11533v2 on publication; v1 stays public. Do not submit again.
 
 **PUBLISHED on Hexagon as hexagon:2612.11533v1 (Mario, 29 Dec 2026: 'Your submission has been published for hexagon:2612.11533v1').** **SUBMITTED (29 Dec 2026, 20:05 UTC) as hexagon:2612.11533** (Mario: 'Hexagon received this submitted package for hexagon:2612.11533'); draft 4edacf74 made by the research session's script from the ZIP of commit 81488bc7 (23 pages, final pass clean), Mario pressed submit. Do not submit again.
 
