@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order
 
-**SUBMITTED (30 Dec 2026, 10:13 UTC) as hexagon:2612.12175** (Mario: 'Hexagon received this submitted package for hexagon:2612.12175 on Dec 30, 2026, 10:13 AM UTC'); draft 57698f78 made by the research session's script from the ZIP of commit 8b2eaaf9 (21 pages, final pass clean); Mario pressed submit. Do not submit again.
+**PUBLISHED on Hexagon as hexagon:2612.12175v1 (Mario, 30 Dec 2026: 'Part IV is published now'; https://hexagonmath.org/2612.12175v1).** **SUBMITTED (30 Dec 2026, 10:13 UTC) as hexagon:2612.12175** (Mario: 'Hexagon received this submitted package for hexagon:2612.12175 on Dec 30, 2026, 10:13 AM UTC'); draft 57698f78 made by the research session's script from the ZIP of commit 8b2eaaf9 (21 pages, final pass clean); Mario pressed submit. Do not submit again.
 
 **Status: proofread by Opus (no mathematical error), remarks taken over, draft marker removed (30 Dec 2026, 11:05 CET, Claude Fable 5.2): `main.tex`, 21 pages, clean build; package rebuilt. Submitted from this state (commit `8b2eaaf9`) as hexagon:2612.12175, see the line above; the folder is frozen: `main.tex` and `anc/` are not changed any more, a change is a new version.**
 

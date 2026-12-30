@@ -630,6 +630,13 @@ DRAFTS = [
         'Proposition 7.1': ['Proposition P7'], 'Lemma 8.1': ['Lemma P4'], 'Lemma 8.2': ['Lemma P6'],
         'Theorems 9.1, 10.2': ['Theorem 34', 'Theorem 35'], 'Lemma 11.1': ['Lemma P58'],
         'Theorem 12.1': ['Theorem 37', 'Theorem 38'], 'Corollary 12.2': ['Corollary E (v56)', 'Corollary F (v56)']}),
+    # z-family Part IV (published 30 Dec 2026); concordance of its Section 11 (added by Claude Opus 5.5).
+    dict(key='paper-zfamily4', selfcontained=True, url='https://hexagonmath.org/2612.12175v1', file='papers/zfamily-4-odd-orders/main.pdf', title='PAPER: The z-family, Part IV: roots of unity of odd order (published 30 Dec 2026, hexagon:2612.12175)', stated={
+        'Theorems 2.1, 2.2, Lemmas 3.2, 4.1, 5.1': ['Theorem 241', 'Theorem 242', 'Lemma P300', 'Lemma P301', 'Lemma P302'],
+        'Lemmas 3.1, 4.2': ['Lemma P185', 'Lemma P188'], 'Lemma 8.1, Theorem 8.2': ['Lemma P314', 'Theorem 247'],
+        'Section 9': ['Lemma P308', 'Lemma P309', 'Lemma P310', 'Theorem 245', 'Corollary 99'],
+        'Theorems 10.2, 10.5': ['Theorem 282', 'Theorem 283'], 'Lemma 10.4': ['Lemma P344', 'Lemma P350'],
+        'Proposition 10.6': ['Theorem 288', 'Corollary 121']}),
     dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],
