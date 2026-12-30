@@ -625,11 +625,14 @@ DRAFTS = [
         'Theorem 16.1, Corollary 16.3': ['Theorem 243', 'Corollary 97']}),
     dict(key='paper-zfamily3', selfcontained=True, url='https://hexagonmath.org/2612.11533v2', file='papers/zfamily-3-other-side/main.pdf', title='PAPER: The z-family, Part III: the other side of the real axis (published 29 Dec 2026, hexagon:2612.11533; version 2 published 30 Dec 2026)', stated={
         'Proposition 3.1': ['Proposition X (v38)'], 'Lemma 4.1 and the remark after it': ['Lemma P1', 'Observation W (v38)'],
-        'Lemma 4.2': ['Lemma P2'], 'Lemma 4.4, Corollary 6.4': ['Corollary C (v51)'], 'Theorem 5.1': ['Theorem 33'],
+        'Lemma 4.3': ['Lemma P2'], 'Lemma 4.4, Corollary 6.4': ['Corollary C (v51)'], 'Theorem 5.1': ['Theorem 33'],
         'Lemma 6.1': ['Lemma P3'], 'Corollaries 6.2, 6.3': ['Corollary A (v51)', 'Corollary B (v51)'],
         'Proposition 7.1': ['Proposition P7'], 'Lemma 8.1': ['Lemma P4'], 'Lemma 8.2': ['Lemma P6'],
         'Theorems 9.1, 10.2': ['Theorem 34', 'Theorem 35'], 'Lemma 11.1': ['Lemma P58'],
-        'Theorem 12.1': ['Theorem 37', 'Theorem 38'], 'Corollary 12.2': ['Corollary E (v56)', 'Corollary F (v56)']}),
+        'Theorem 12.1': ['Theorem 37', 'Theorem 38'], 'Corollary 12.2': ['Corollary E (v56)', 'Corollary F (v56)'],
+        # Section 14 of version 2 (v294; v292 for the first proof), from its concordance and formalisation list (Claude Opus 5.5)
+        'Theorem 14.1': ['Theorem 342', 'Corollary 163'], 'Lemma 14.2': ['Lemma P420'],
+        'Proposition 14.3': ['Theorem 345'], 'Proposition 14.4': ['Lemma P421']}),
     # z-family Part IV (published 30 Dec 2026); concordance of its Section 11 (added by Claude Opus 5.5).
     dict(key='paper-zfamily4', selfcontained=True, url='https://hexagonmath.org/2612.12175v1', file='papers/zfamily-4-odd-orders/main.pdf', title='PAPER: The z-family, Part IV: roots of unity of odd order (published 30 Dec 2026, hexagon:2612.12175)', stated={
         'Theorems 2.1, 2.2, Lemmas 3.2, 4.1, 5.1': ['Theorem 241', 'Theorem 242', 'Lemma P300', 'Lemma P301', 'Lemma P302'],
