@@ -140,7 +140,7 @@ and Δ = S[θ]/(Π·(Q;Q)∞).
 
 ## 5. Consequences
 
-**(AL) (literature (as read): arXiv:2112.13482; verified to q³⁰⁰ here and in v63).** μ(q) = [(q;q²)∞/(q²;q²)∞]·[1 + 4·Σ_{k≥1} q^{2k²+k}/(1 + q^{2k})].
+**(AL) (literature (as read): arXiv:2112.13482; verified to q³⁰⁰ here and in v63; read from the page images on 30 Dec 2026, L30 item 4 and S18 (f): L. H. Sun, p. 15, unnumbered; earlier in print: Kang, Compos. Math. 145 (2009), (5.6) at w = −1; Lovejoy–Osburn credit the bilateral form to Andrews–Berndt, Lost Notebook II, Entry 12.2.1, not obtained).** μ(q) = [(q;q²)∞/(q²;q²)∞]·[1 + 4·Σ_{k≥1} q^{2k²+k}/(1 + q^{2k})].
 
 **(G) (classical).** φ(−q)² = 1 + 4·Σ_{n≥1} (−1)ⁿ q^{n(n+1)/2}/(1 + qⁿ) (checked to q³⁰⁰).
 

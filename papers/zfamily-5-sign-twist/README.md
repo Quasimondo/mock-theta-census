@@ -1,6 +1,6 @@
 # z-family, Part V: the sign twist at the fixed point
 
-**Status: stage 1 of 4 written (30 Dec 2026, 16:16 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 5, 7 pages, clean build. Two papers, by Mario's decision (16:10): Part V (this folder: blocks A and B) and Part VI (block C, later, in a folder of its own). Not proofread. Requests S18 and L30 are filed and not yet answered.**
+**Status: stage 1 of 4 written (30 Dec 2026, 16:16 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 5, 7 pages, clean build. Two papers, by Mario's decision (16:10): Part V (this folder: blocks A and B) and Part VI (block C, later, in a folder of its own). Not proofread. Requests S18 and L30 are answered (§7).**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point.*
 
@@ -88,4 +88,25 @@ Written: Section 2 (the pair u, v; the integrals I and J; N, M; Proposition 2.1,
 - **Re-derived when writing, in the notation of Part II:** the law from Theorem 9.3 at (½, −τ/2, τ); M as the transpose of the block of W(P); k = −i/2, δ_y = (r̃/r)^{1/6}/(b√2), λ_± = (i ± 1)δ_y; det M = −(1/τ)(r̃/r)^{4/3} (it agrees with Proposition T (ii) of v39 below the axis).
 - **Checked now:** Section 4 as exact power series to order 80 (the two single sums, A₁A₃ + A₂B₁ = 2, the inversion), with a script of the moment; the coefficients of μ₊ agree with v40. The integrals are not checked again here (v39 to v41 checked them; the paper's program comes in stage 4).
 - The macro for μ₊ had first been named like the symbol ∓ of LaTeX; renamed before the first build that produced a PDF.
+
+## 7. S18 and L30 answered (30 Dec 2026; taken over 16:35 CET)
+
+Reports of the research session: `psi_star/literature/s18-readings-2026-12-30.md`, `l30-readings-2026-12-30.md`, with checks. What the papers will say, and where:
+
+**Part V (introduction and literature paragraph, stage 4).**
+- **The pair u, v: not found in print** (OEIS with signs: nothing; the unsigned match A376629 is the member z = +1, not ours). Nearest: Ramanujan's false theta identities of Lost Notebook p. 13 (as in Wang, arXiv:1801.07956 (1.1) to (1.5)): the summand of u(−r) over (−q; q)_{2n+1}; u(−r) is not a false theta series.
+- **Theorem 31: its shape was not found.** The sums-of-tails identities located (Dixit–Kumar–Srivastava 2508.04365, Gupta 2002.00447, Folsom–Pratt–Solomon–Tawfeek, Patkowski 1312.0134, Andrews–Jiménez-Urroz–Ono as quoted) take tails of partial products, not theta-weighted partial sums of a series. The comparison with Ramanujan's page 27 stays: Dixit–Kumar (1.1), p. 1, read from the image; 'a generalized modular relation'.
+- **The structure (an involution with both eigenvalues): not found.** Nearest framework: Cheng–Coman–Fantini–Rella, arXiv:2608.08902, where the square of the S-matrix is a scalar ((175), p. 37).
+- **Theorem 42 (the sum of tails as a product times a Nahm sum with Lambert denominators): not found.**
+
+**Part VI.**
+- **Theorem 47: not found.**
+- **The Mordell laws of 𝔪 (Theorems 49, 51): in print in pieces.** Hikami, arXiv:math-ph/0604007, Theorem 1 (19): a Mordell law whose bracket is exactly 2𝔪(q₁²), paired with another function h₁; a relative, not the same statement. McIntosh 2007, p. 285 (unnumbered): the three laws we call (L1), (L), (L3), symbol for symbol; Theorem 51 is the combination ¼(law of μ) − (law of A).
+- **The shadow:** named in print as η³ (Kang–Swisher 2017 (4.2), (4.3), (4.5); Kang 2017 (2.3), (2.4)); our Σ m(−2/m)e^{πim²w/8} = e^{−πi/8}η³((w + 1)/2). The paper should say η³ and give this relation.
+- **The names (C6) can now be stated from the page:** A, B, μ: McIntosh 2007, p. 285; Andrews' relation: McIntosh's (9), p. 288 = Andrews 1981 (3.28) (Andrews' paper itself not obtained); the Lambert series (AL): Kang 2009 (5.6) at w = −1, also Sun 2112.13482, p. 15; Hickerson–Mortenson: (0.2), (4.1) to (4.3), and Theorem 2.3 (2.7), of which Lemma P22 is the case x = 1, z₀ = −1; m(1, q, −1) itself is not written there.
+- **Uniqueness by growth (Theorem 54):** no paper treats the second order. Nearest method: Costin–Dunne–Saraeb 2604.20034, Theorem 4.2 with Lemmas 4.4, 4.8 (order 3, the group Γ_θ, a growth bound at the cusp 1).
+
+Not obtained (paywalled): Andrews 1981, the Gordon–McIntosh survey, Andrews–Berndt Lost Notebook I, II, Andrews–Jiménez-Urroz–Ono. The papers cite them only through what was read (McIntosh, Kang, Lovejoy–Osburn, Dixit–Kumar), and say so.
+
+Also settled: v63's open point about (K5) (the factor (q⁸; q⁸)∞ is in the numerator in Kang; a reading error of the page reader, no misprint). Notes added to v63 and v64.
 

@@ -21,7 +21,7 @@ are the eighth-order mock theta functions of Gordon and McIntosh.
      μ(t²) + 2t·B_o(t) = ½(−t;t²)⁸∞(t²;t²)∞ + ½(t²;t⁴)⁵∞(t⁴;t⁴)∞,
 
    and with μ(q) + 4A(−q) = (q;q²)⁵∞(q²;q²)∞ this is (B) of v62. So the function B can be removed from the proved solution of Theorem 46: Ω₀ = μ(t²)/Π² − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² − ¼Π⁶(t²;t²)∞, and the equivalence of (I4) and (I4′) no longer rests on a power-series check.
-2. **A correction to a formula as read.** In Kang's paper [K], as the page reader returned it, the factor (q⁸;q⁸)∞ of (K5) stands in the denominator. The power series require it in the numerator (exact to q³⁰⁰). Whether this is a misprint or a reading error was not settled; the Gordon–McIntosh survey itself was not read.
+2. **A correction to a formula as read.** In Kang's paper [K], as the page reader returned it, the factor (q⁸;q⁸)∞ of (K5) stands in the denominator. The power series require it in the numerator (exact to q³⁰⁰). Whether this is a misprint or a reading error was not settled; the Gordon–McIntosh survey itself was not read. *[Settled 30 Dec 2026, L30 item 3, from the page image: Kang's (2.5), p. 89, has (q⁸;q⁸)∞ in the numerator. It was a reading error of the page reader; there is no misprint.]*
 3. **The identity with U₀ (verified to t³⁰⁰ here; proved in v64, given the Lambert series of μ; equivalent to (I4′) given μ = 2U₀ − e₂⁸/(e₁³e₄⁴)).**
 
      (I4″)  s₀ − Δ = 2·U₀(t²)/Π² − Π·U₀(−t) − (t;t)²∞(t⁴;t⁴)¹⁰∞/((t²;t²)⁷∞(t⁸;t⁸)⁴∞).
@@ -106,7 +106,7 @@ So U₀(q) = Σ_{r∈ℤ} q^{2r(r+1)}/(1 − q^{4r+1}) / ((−q⁴;q⁴)²∞(q�
 ## 5. Open items
 
 1. (I4″). A possible route, not tried here: find an Appell–Lerch form of the left side. The sum s₀ in its form with Galois numbers has the factors 1/(1 − p^{N+1}), S[θ] has 1/(1 + t^{2k+1}), and the series for U₀ above has 1/(1 − q^{4r+1}). Done in v64: the Appell–Lerch form of the left side exists (Theorem 47 there) and proves (I4′), hence (I4″), given the Lambert series of μ. The route does not use U₀ or the calculus of Hickerson and Mortenson.
-2. Read (K5) at its source (Gordon–McIntosh, survey, §5) and settle the position of (q⁸;q⁸)∞ in [K, (2.5)].
+2. *[Second half done 30 Dec 2026, L30 item 3: numerator, as printed in Kang. The survey itself is behind a paywall and was not read.]* Read (K5) at its source (Gordon–McIntosh, survey, §5) and settle the position of (q⁸;q⁸)∞ in [K, (2.5)].
 3. Unchanged from v62: (L), (L1), (L3) without the literature; a canonical solution; ψ₁\*.
 
 ## References (as read; arXiv numbers and URLs as returned by the searches)
