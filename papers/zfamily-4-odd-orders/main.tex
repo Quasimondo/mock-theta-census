@@ -35,7 +35,7 @@
 \title[A two-variable family containing the fifth-order mock theta functions, IV]{A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, stage 1 of 4, 30 December 2026}
+\date{DRAFT, stage 2 of 4, 30 December 2026}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 41A60, 11B65}
 \keywords{mock theta functions, radial limits, roots of unity, saddle point method, Rogers--Ramanujan continued fraction, state integrals}
 
@@ -48,7 +48,7 @@ DRAFT (stage 1). The abstract is written in the last stage.
 \maketitle
 
 \section{Introduction}
-DRAFT. The introduction is written in the last stage. This stage contains the setting, the two theorems on the growth along a radius (Theorems \ref{thm:odd} and \ref{thm:even}) and their proofs.
+DRAFT. The introduction is written in the last stage. So far: the setting, the two theorems on the growth along a radius (Theorems \ref{thm:odd} and \ref{thm:even}) with their proofs, the bounded term (Theorem \ref{thm:bounded}), and the amplitude (Theorem \ref{thm:amp}, Corollary \ref{cor:z1}).
 
 \section{Setting, and the growth along a radius}\label{sec:setting}
 
@@ -119,7 +119,7 @@ Let $m$ be even and $|z|=1$. There are $t_0>0$ and $C$, depending on $m$ only, s
 So at a root of unity of odd order $m$ the function $F(z;\cdot)$ grows along the radius on $m$ arcs of the $z$-circle, of half-width $a_0/m$ around the $m$-th roots of unity, except at the zeros of the amplitude; outside the closures of these arcs it is bounded. At even order it does not grow for any $z$, and its radial limit is the value of the series at the root of unity itself, where it terminates. For $h=1$ this finite sum is the one of \cite[Theorem 2.4]{I}, whose size for large even $m$ is given by the volume rule \cite[Theorem 2.5]{I}.
 
 \begin{remark}\label{rem:first}
-(a) \emph{The saddle equation.} $(zy)^m(1+y^m)=e^{2\pi i\alpha}\,w\,(1+w)=1$. So the sequence $c_r=\prod_{k=1}^r zy\,\zeta^k(1+\zeta^ky)$, of which $A$ is a sum with $\zeta^{r(r+1)/2}=\prod_{k\le r}\zeta^k$, has the period $m$ in $r$ (Section 9).
+(a) \emph{The saddle equation.} $(zy)^m(1+y^m)=e^{2\pi i\alpha}\,w\,(1+w)=1$. So the sequence $c_r=\prod_{k=1}^r zy\,\zeta^k(1+\zeta^ky)$, of which $A$ is a sum with $\zeta^{r(r+1)/2}=\prod_{k\le r}\zeta^k$, has the period $m$ in $r$ (Lemma \ref{lem:cyclic}).
 
 (b) \emph{Order one.} For $m=1$: $\zeta=1$, $A=1$, $\fg=(w(1+w)/2)^{1/2}$, and the leading term of Theorem \ref{thm:odd} is
 \[
@@ -133,7 +133,7 @@ V_\alpha(X^*)=R(\alpha)\pm i\,\Vol(z^m):
 \]
 the imaginary part is the rate of the growth with the order at the even roots of unity \cite[Theorem 2.5]{I}, the real part is the rate of the growth along the radius at a fixed root of odd order.
 
-(d) \emph{What the theorem does not give.} The term $O(1)$ in (a) is not uniform as $\alpha\to0$ in the proof below; it is evaluated in Section 8. If $A=0$, part (a) gives only $F=O(t^{1/2}e^{R(\alpha)/(m^2t)})+O(1)$; the zeros of $A$ are the subject of Section 9.
+(d) \emph{What the theorem does not give.} The term $O(1)$ in (a) is not uniform as $\alpha\to0$ in the proof below; it is evaluated in Section \ref{sec:bounded}. If $A=0$, part (a) gives only $F=O(t^{1/2}e^{R(\alpha)/(m^2t)})+O(1)$; the zeros of $A$ are the subject of Section \ref{sec:amplitude}.
 \end{remark}
 
 \section{The terms on a block}\label{sec:block}
@@ -322,10 +322,261 @@ Now $(\frac85)^je^{-Tj^2/2}=e^{(\log\frac85)^2/(2T)}\,e^{-T(j-j_0)^2/2}$ with $j
 
 \emph{The terms with $n<m/2$} are finitely many smooth functions of $t$, each within $C\,t$ of its value at $t=0$. \qed
 
+\section{The bounded term}\label{sec:bounded}
+
+Where $F(z;\zeta e^{-t})$ is bounded it has a limit, and the limit is a finite sum. Let
+\[
+F_{[m]}(z;\zeta)=\sum_{n=0}^{m-1}z^n\,\zeta^{n(n+1)/2}\,(-\zeta;\zeta)_n,
+\]
+the first $m$ terms of the series at $q=\zeta$, and for $|q|<1$, $z\ne0$,
+\[
+f_1(z;q)=\sum_{n\ge0}\frac{z^{-n}\,q^{n^2+n}}{(-q;q)_n} .
+\]
+So $f_1(1;q)$ and $f_1(q;q)$ are Ramanujan's fifth-order mock theta functions $f_1(q)$ and $f_0(q)$, and
+\[
+B(z;q)=F(z;q)+\frac1{2z}\,f_1(z;q)=\sum_{n\in\Z}z^n\,q^{n(n+1)/2}\,(-q;q)_n
+\]
+is the bilateral series: with $(-q;q)_{-k-1}=q^{k(k+1)/2}/(2\,(-q;q)_k)$ the term of $n=-k-1$ is $z^{-k-1}q^{k^2+k}/(2(-q;q)_k)$.
+
+\begin{lemma}[the partner at a root of odd order]\label{lem:partner}
+Let $m$ be odd and $|z|=1$.
+
+\textup{(a)} The series $f_1(z;\zeta)=\sum_{n\ge0}z^{-n}\zeta^{n^2+n}/(-\zeta;\zeta)_n$ converges absolutely; from one block of $m$ terms to the next it is multiplied by $1/(2z^m)$; and
+\[
+\frac1{2z}\,f_1(z;\zeta)=\frac{F_{[m]}(z;\zeta)}{2z^m-1}.
+\]
+
+\textup{(b)} $f_1(z;\zeta e^{-t})=f_1(z;\zeta)+O(t)$ as $t\to0^+$.
+\end{lemma}
+
+\begin{proof}
+(a) Since $m$ is odd, $\prod_{k=1}^m(1+\zeta^k)=1-(-1)^m=2$. Hence $(-\zeta;\zeta)_{n+m}=2\,(-\zeta;\zeta)_n$, while $(n+m)^2+(n+m)\equiv n^2+n\pmod m$; so the term of $n+m$ is $1/(2z^m)$ times the term of $n$, and
+\[
+f_1(z;\zeta)=\frac{2z^m}{2z^m-1}\sum_{n=0}^{m-1}\frac{z^{-n}\zeta^{n^2+n}}{(-\zeta;\zeta)_n}.
+\]
+Since $(-\zeta;\zeta)_{m-1}=(-\zeta;\zeta)_m/(1+\zeta^m)=1$, we have $(-\zeta;\zeta)_{m-1-n}=1/\prod_{j=1}^n(1+\zeta^{-j})=\zeta^{n(n+1)/2}/(-\zeta;\zeta)_n$ for $0\le n\le m-1$; and $(m-1-n)(m-n)/2\equiv n(n+1)/2\pmod m$, because $m$ is odd. Replacing $n$ by $m-1-n$ in $F_{[m]}$,
+\[
+F_{[m]}(z;\zeta)=\sum_{n=0}^{m-1}z^{m-1-n}\,\zeta^{n(n+1)/2}\,\frac{\zeta^{n(n+1)/2}}{(-\zeta;\zeta)_n}=z^{m-1}\sum_{n=0}^{m-1}\frac{z^{-n}\zeta^{n^2+n}}{(-\zeta;\zeta)_n},
+\]
+and so $f_1(z;\zeta)=2z\,F_{[m]}(z;\zeta)/(2z^m-1)$.
+
+(b) Let $u_n(t)=z^{-n}\zeta^{n^2+n}e^{-t(n^2+n)}/(-q;q)_n$ with $q=\zeta e^{-t}$, and let $n=Jm+r$ with $0\le r<m$. Let $\delta_m>0$ be the minimum of $|1+\zeta^k\lambda|$ over $0\le\lambda\le1$ and all $k$ (positive since $m$ is odd). In the block $j<J$, with $\lambda_j=e^{-(jm+1)t}$, each factor $1+\zeta^\rho e^{-(jm+\rho)t}$ differs from $1+\zeta^\rho\lambda_j$ by at most $mt$, and $\prod_{\rho=1}^m(1+\zeta^\rho\lambda_j)=1+\lambda_j^m$; so the product of the block has modulus at least $(1+\lambda_j^m)(1-m^2t/\delta_m)$. Let $t_0$ be such that $1-m^2t_0/\delta_m\ge\frac78$. If $e^{-Jm^2t}\ge\frac12$, then $\lambda_j^m\ge\frac12$ for all $j<J$, so $|(-q;q)_{Jm}|\ge(\frac{21}{16})^J$ and $|u_n(t)|\le C\,(\frac{16}{21})^J$. If $e^{-Jm^2t}<\frac12$, then $e^{-t(n^2+n)}\le e^{-J^2m^2t}<2^{-J}$ and $|(-q;q)_{Jm}|\ge(\frac78)^J$, so $|u_n(t)|\le C\,(\frac47)^J$. Thus $|u_n(t)|\le C\,\theta^{n/m}$ with $\theta=\frac{16}{21}$, uniformly for $0\le t\le t_0$. For $n\le N_0:=\lfloor t^{-1/3}\rfloor$ we have $n^2t\le1$, $|e^{-t(n^2+n)}-1|\le Cn^2t$ and $|\prod_{k\le n}(1+\zeta^k)/(1+\zeta^ke^{-kt})-1|\le Cn^2t$, hence $|u_n(t)-u_n(0)|\le Cn^2t\,2^{-n/m}$. The sum over $n\le N_0$ is $O(t)$, and the two tails beyond $N_0$ are $O(\theta^{t^{-1/3}/m})=O(t)$.
+\end{proof}
+
+\begin{theorem}[the bounded term]\label{thm:bounded}
+Let $m$ be odd.
+
+\textup{(a)} For $0<|\alpha|<\frac12$, with the notation of Theorem \ref{thm:odd}, as $t\to0^+$,
+\[
+F(z;\zeta e^{-t})=\Bigl(\frac{2\pi}{m^2t\,\beta}\Bigr)^{1/2}e^{V_\alpha(X^*)/(m^2t)}\,\bigl(\fg\,A+O(t)\bigr)+\frac{F_{[m]}(z;\zeta)}{1-2z^m}+O(t).
+\]
+For $\alpha=\frac12$, that is $z^m=-1$: $F(z;\zeta e^{-t})=\frac13\,F_{[m]}(z;\zeta)+O(t)$.
+
+\textup{(b)} Hence, for $a_0<|\alpha|\le\frac12$,
+\[
+F(z;\zeta e^{-t})=\frac{F_{[m]}(z;\zeta)}{1-2z^m}+O(t)=-\frac1{2z}\,f_1(z;\zeta)+O(t),\qquad B(z;\zeta e^{-t})=O(t).
+\]
+\end{theorem}
+
+So on the arcs where $F$ is bounded, its radial limit is the first $m$ terms of the series at the root of unity, where the series itself diverges, divided by $1-2z^m$; this is minus the value of the other half of the bilateral series, which converges there; and the bilateral series tends to $0$ along the radius. The constant $\frac13$ at $z^m=-1$ is the one of the sign twist $\psi_1^*=F(-1;\cdot)$ of \cite{I}.
+
+\begin{proof}
+By conjugation let $0<\alpha\le\frac12$. In the proof of Theorem \ref{thm:odd},
+\[
+F(z;\zeta e^{-t})=\sum_{r=0}^{m-1}f_r(0)+I_0+I_++I_-,
+\]
+and each of the three integrals has a vertical and a horizontal part. The finite sum is $F_{[m]}(z;\zeta e^{-t})=F_{[m]}(z;\zeta)+O(t)$. The horizontal parts of $I_\pm$ are $O(e^{-c/T})$, and the horizontal part of $I_0$ is the saddle term of (a) up to $e^{R(\alpha)/T}O(e^{-c/T})$, or $O(e^{-c/T})$ for $\alpha=\frac12$. It remains to show that the three vertical parts together are
+\begin{equation}\label{eq:vertical}
+\frac{2z^m}{1-2z^m}\,F_{[m]}(z;\zeta)+O(t)+e^{R(\alpha)/T}\,O(e^{-c/T}).
+\end{equation}
+
+\emph{The linear model.} Let $\lambda=\log2+2\pi i\alpha$, so $e^\lambda=2z^m$, $\re\lambda=\log2$, $0<\im\lambda\le\pi$, and let $f_{\mathrm{lin}}(x)=F_{[m]}(z;\zeta)\,e^{\lambda x}$. The functions $V_\alpha$ and $\fa_r$ are analytic on $|X|\le\frac25$, with $V_\alpha(0)=0$ and $V_\alpha'(0)=2\pi i\alpha+\log2=\lambda$, and $\sum_r\fa_r(0)=F_{[m]}(z;\zeta)$, since $\fg(1)=1$. So on $|X|\le\frac25$
+\[
+|V_\alpha(X)-\lambda X|\le C|X|^2,\qquad\Bigl|\sum_r\fa_r(X)-F_{[m]}(z;\zeta)\Bigr|\le C|X| .
+\]
+On a vertical segment $x=\frac12+i\eta'$ we have $X=Tx=\frac T2+iy$ with $y=T\eta'$, so $|X|^2=T^2(\frac14+\eta'^2)$. By Lemma \ref{lem:block} (b) and $|e^{A}-e^{B}|\le|A-B|\,e^{\max(\re A,\re B)}$, for $|y|\le\frac15$ and small $T$,
+\begin{equation}\label{eq:diff}
+|f(x)-f_{\mathrm{lin}}(x)|\le C\,T\,(1+\eta'^2)\,e^{M(\eta')},\qquad M(\eta')=\max\bigl(\re V_\alpha(Tx)/T,\ \re\lambda x\bigr).
+\end{equation}
+By Lemma \ref{lem:saddle} (d), (e), $\re V_\alpha(Tx)/T\le\frac12\log2-2\pi\alpha\eta'+\frac34y\eta'$, and $\re\lambda x=\frac12\log2-2\pi\alpha\eta'$.
+
+\emph{The part of $I_0$} ($0\le\eta'\le y^*/T$). Let $y_c=\min(y^*,\pi\alpha,\frac15)$. For $0\le y\le y_c$: $M(\eta')\le\frac12\log2-\frac54\pi\alpha\eta'$, and by \eqref{eq:diff} the integral of $|f-f_{\mathrm{lin}}|$ over $0\le\eta'\le y_c/T$ is $O(T)$. On $y_c\le y\le y^*$ (if $y_c<y^*$) the function $\mu(y)=-2\pi\alpha y+\frac34y^2$ of Section \ref{sec:proofodd} is convex with $\mu(y_c)\le-\frac54\pi\alpha y_c<0$ and $\mu(y^*)\le R(\alpha)-\frac25s^{*2}$, so the integral of $|f|$ there is $O(e^{-c/T})+e^{R(\alpha)/T}O(e^{-c/T})$; and $\int_{y_c/T}^\infty|f_{\mathrm{lin}}|\,d\eta'=O(e^{-2\pi\alpha y_c/T})$. So this part is $\int_{1/2}^{1/2+i\infty}f_{\mathrm{lin}}\,dx$ up to the error of \eqref{eq:vertical}.
+
+\emph{The part of $I_+$} ($0\le\eta'\le y_0/T$, $y_0=\frac1{10}$). The kernel $e^{2\pi ix}/(1-e^{2\pi ix})=-e^{-2\pi\eta'}/(1+e^{-2\pi\eta'})$ has modulus at most $e^{-2\pi\eta'}$, and $M(\eta')\le\frac12\log2+\frac34y_0\eta'$. So the difference is at most $CT\int(1+\eta'^2)e^{-(2\pi-3/40)\eta'}d\eta'=O(T)$, and the part of the integral of $f_{\mathrm{lin}}$ beyond $y_0/T$ is $O(e^{-c/T})$.
+
+\emph{The part of $I_-$} ($x=\frac12-i\eta'$, $0\le\eta'\le y_0/T$). The kernel has modulus at most $e^{-2\pi\eta'}$, and $M\le\frac12\log2+(2\pi\alpha+\frac34y_0)\eta'\le\frac12\log2+(\pi+\frac3{40})\eta'$. The difference is $O(T)$ and the tail $O(e^{-c/T})$ as before.
+
+\emph{The three integrals of the model.} With the kernels expanded in geometric series (the partial sums are bounded by $1$, so the series may be integrated term by term; the integrals converge because $\re(i\lambda)=-2\pi\alpha<0$ and $\re(-i(\lambda-2\pi ik))=2\pi\alpha-2\pi k<0$ for $k\ge1$):
+\begin{align*}
+\int_{1/2}^{1/2+i\infty}e^{\lambda x}\,dx&=-\frac{e^{\lambda/2}}{\lambda},\\
+\int_{1/2}^{1/2+i\infty}e^{\lambda x}\,\frac{e^{2\pi ix}}{1-e^{2\pi ix}}\,dx&=\sum_{k\ge1}\int_{1/2}^{1/2+i\infty}e^{(\lambda+2\pi ik)x}dx=-e^{\lambda/2}\sum_{k\ge1}\frac{(-1)^k}{\lambda+2\pi ik},\\
+\int_{1/2}^{1/2-i\infty}e^{\lambda x}\,\frac{e^{-2\pi ix}}{1-e^{-2\pi ix}}\,dx&=\sum_{k\ge1}\int_{1/2}^{1/2-i\infty}e^{(\lambda-2\pi ik)x}dx=-e^{\lambda/2}\sum_{k\ge1}\frac{(-1)^k}{\lambda-2\pi ik}.
+\end{align*}
+By Euler's partial fractions, $1/\lambda+\sum_{k\ge1}(-1)^k\,2\lambda/(\lambda^2+4\pi^2k^2)=1/(2\sinh(\lambda/2))=e^{\lambda/2}/(e^\lambda-1)$. So the three integrals add up to $-e^\lambda/(e^\lambda-1)=2z^m/(1-2z^m)$, which gives \eqref{eq:vertical}. With the finite sum, $1+2z^m/(1-2z^m)=1/(1-2z^m)$; this is (a), the term $e^{R(\alpha)/T}O(e^{-c/T})$ being absorbed in the bracket if $R(\alpha)>0$ and in $O(t)$ otherwise. At $\alpha=\frac12$: $1/(1-2z^m)=\frac13$.
+
+(b) For $a_0<|\alpha|\le\frac12$, $R(\alpha)<0$ and the saddle term is $O(t)$. The second form and the statement on $B$ are Lemma \ref{lem:partner}.
+\end{proof}
+
+\begin{remark}\label{rem:bounded}
+(a) The three vertical integrals are the Abel--Plana form of the divergent geometric series $\sum_{j\ge1}(2z^m)^j$: near the root of unity the blocks of the series are to first order a geometric progression with the ratio $2z^m$, and the value given to its sum is $2z^m/(1-2z^m)$.
+
+(b) At $\alpha=0$, that is $z^m=1$, Theorem \ref{thm:bounded} does not apply: the constant of the term $O(t)$ in (a) is not bounded as $\alpha\to0$, and at $\alpha=0$ a term of order $1$ is below the error $O(t)$ of the growing term unless $A=0$.
+\end{remark}
+
+\section{The amplitude}\label{sec:amplitude}
+
+In this section $m$ is odd, $|\alpha|<\frac12$, and $w$, $y=w^{1/m}$ are as in \eqref{eq:saddle}; $w'=-1-w$ is the other root of \eqref{eq:shape}. The variable of the polynomials is $\xi$, and it will be $\xi=1/z$. (The letter $T$ with an index denotes a polynomial here; $T=m^2t$ does not occur in this section.)
+
+\subsection{The cyclic system}
+Let
+\[
+c_0=1,\qquad c_{r+1}=c_r\,z\,y\,\zeta^{r+1}\,(1+\zeta^{r+1}y)\quad(r\in\Z),\qquad W_j=\sum_{r\bmod m}c_r\,\zeta^{jr}\quad(j\in\Z/m),
+\]
+\[
+\Omega_j=(zy)^j\,\zeta^{j(j+1)/2}\,W_j\quad(j\in\Z).
+\]
+The sum $W_j$ is over a period of $c$ (part (a) of the next lemma). By \eqref{eq:A}, $A(h/m;z)=W_0$, and $W_j=A(h/m;z\zeta^j)$ formed with the same $y$.
+
+\begin{lemma}\label{lem:cyclic}
+\textup{(a)} $c_{r+m}=c_r$ for all $r$.
+
+\textup{(b)} $W_j=zy\,\zeta^{j+1}\,W_{j+1}+zy^2\,\zeta^{j+2}\,W_{j+2}$ for $j\in\Z/m$, and $W$ is not the zero vector.
+
+\textup{(c)} $\Omega_j=\Omega_{j+1}+z^{-1}\zeta^{-(j+1)}\,\Omega_{j+2}$ and $\Omega_{j+m}=\Omega_j/(1+w)$ for $j\in\Z$; and $(\Omega_0,\Omega_1)\ne(0,0)$.
+
+\textup{(d)} $\Omega'_j=(-z)^j\,\zeta^{-j(j-1)/2}\,\Omega_{1-j}$ satisfies $\Omega'_j=\Omega'_{j+1}+z^{-1}\zeta^{j+1}\,\Omega'_{j+2}$ and $\Omega'_{j+m}=z^mw'\,\Omega'_j=\Omega'_j/(1+w')$.
+\end{lemma}
+
+The recurrence in (c) is that of the Rogers--Ramanujan continued fraction at the root of unity $\zeta^{-1}$, with the parameter $1/z$; the one in (d) is the same with $\zeta$ in place of $\zeta^{-1}$, and its factor is the factor of (c) at the other saddle.
+
+\begin{proof}
+(a) The product of the factors $zy\,\zeta^k(1+\zeta^ky)$ over $k=r+1,\dots,r+m$ is $(zy)^m\,\zeta^{mr+m(m+1)/2}\prod_{k\bmod m}(1+\zeta^ky)=z^mw\,(1+y^m)=z^mw(1+w)=1$: $(m+1)/2$ is an integer, and $\prod_{k\bmod m}(1+\zeta^ky)=1-(-y)^m=1+y^m$ for odd $m$.
+
+(b) By (a) the sum over a period may be shifted: $W_j=\sum_rc_{r+1}\zeta^{j(r+1)}=\sum_rc_r\zeta^{jr}\cdot\zeta^j\,zy\,\zeta^{r+1}(1+\zeta^{r+1}y)=zy\,\zeta^{j+1}W_{j+1}+zy^2\,\zeta^{j+2}W_{j+2}$. And $W\ne0$ because $c_r=m^{-1}\sum_jW_j\zeta^{-jr}$ and $c_0=1$.
+
+(c) Multiply (b) by $(zy)^j\zeta^{j(j+1)/2}$. Since $j(j+1)/2+j+1=(j+1)(j+2)/2$, the first term is $\Omega_{j+1}$. The second is $z^{j+1}y^{j+2}\zeta^{(j^2+3j+4)/2}W_{j+2}=\Omega_{j+2}\,z^{-1}\zeta^{((j^2+3j+4)-(j+2)(j+3))/2}=z^{-1}\zeta^{-(j+1)}\Omega_{j+2}$. Next, $\Omega_{j+m}/\Omega_j=(zy)^m\zeta^{mj+m(m+1)/2}=z^mw$, and $z^mw(1+w)=1$. The recurrence determines $\Omega_j$ from $\Omega_{j+1},\Omega_{j+2}$ and $\Omega_{j+2}$ from $\Omega_j,\Omega_{j+1}$; so $\Omega_0=\Omega_1=0$ would give $\Omega=0$ and $W=0$.
+
+(d) By (c) at the index $-1-j$: $\Omega_{-1-j}=\Omega_{-j}+z^{-1}\zeta^{j}\,\Omega_{1-j}$, that is $\Omega_{1-j}=z\zeta^{-j}(\Omega_{-1-j}-\Omega_{-j})$. Insert $\Omega_{1-j}=(-z)^{-j}\zeta^{j(j-1)/2}\Omega'_j$, $\Omega_{-j}=(-z)^{-j-1}\zeta^{j(j+1)/2}\Omega'_{j+1}$, $\Omega_{-1-j}=(-z)^{-j-2}\zeta^{(j+1)(j+2)/2}\Omega'_{j+2}$ and multiply by $(-z)^j\zeta^{-j(j-1)/2}$: $\Omega'_j=z\zeta^{-j}(z^{-2}\zeta^{2j+1}\Omega'_{j+2}+z^{-1}\zeta^{j}\Omega'_{j+1})=\Omega'_{j+1}+z^{-1}\zeta^{j+1}\Omega'_{j+2}$. And $\Omega'_{j+m}/\Omega'_j=(-z)^m\zeta^{-mj-m(m-1)/2}(1+w)=-z^m(1+w)=z^mw'$.
+\end{proof}
+
+\subsection{Schur's polynomials with a parameter}
+For $k\ge-1$ let $S_k,T_k\in\Z[q,\xi]$ be the two solutions of
+\[
+P_k=P_{k-1}+\xi\,q^{k-1}\,P_{k-2}\quad(k\ge1),\qquad(S_{-1},S_0)=(0,1),\quad(T_{-1},T_0)=(1,0),
+\]
+and let $\binom nk_q$ be the Gaussian binomial coefficient.
+
+\begin{lemma}\label{lem:schurpoly}
+\textup{(a)} $S_k(\xi)=\sum_{i\ge0}\xi^i\,q^{i^2}\binom{k-i}{i}_q$ and $T_k(\xi)=\xi\,S_{k-1}(\xi q)$ for $k\ge0$.
+
+\textup{(b)} $S_kT_{k-1}-S_{k-1}T_k=(-\xi)^k\,q^{k(k-1)/2}$ for $k\ge0$.
+
+\textup{(c)} At $q=\zeta$, a primitive $m$-th root of unity with $m$ odd: $S_m(\xi;\zeta)+T_{m-1}(\xi;\zeta)=1$ identically in $\xi$, and $S_mT_{m-1}-S_{m-1}T_m=-\xi^m$. The polynomial $T_m(\xi;\zeta)/\xi$ has the degree $(m-1)/2$ and the constant term $1$.
+\end{lemma}
+
+\begin{proof}
+(a) By $\binom ni_q=\binom{n-1}i_q+q^{n-i}\binom{n-1}{i-1}_q$ with $n=k-i$: $\xi^iq^{i^2}\binom{k-i}i_q=\xi^iq^{i^2}\binom{k-1-i}i_q+\xi q^{k-1}\cdot\xi^{i-1}q^{(i-1)^2}\binom{k-2-(i-1)}{i-1}_q$; the sums over $i$ are $S_{k-1}$ and $\xi q^{k-1}S_{k-2}$, and the initial values are $S_0=S_1=1$. The polynomials $\xi S_{k-1}(\xi q)$ satisfy the same recurrence ($\xi q\cdot q^{k-2}=\xi q^{k-1}$) with the values $0$, $\xi$ at $k=0,1$, which are those of $T_k$. (b) The left side $C_k$ satisfies $C_k=-\xi q^{k-1}C_{k-1}$, by the recurrence for the first factors, and $C_0=1$. (c) The coefficient of $\xi^i$ in $S_m$ is $\zeta^{i^2}\binom{m-i}i_\zeta$, in $T_{m-1}$ it is $\zeta^{i^2-i}\binom{m-1-i}{i-1}_\zeta$, both for $1\le i\le(m-1)/2$. From $\binom nk_q=\prod_{l=1}^k(1-q^{n-k+l})/(1-q^l)$: $\binom{m-i}i_\zeta/\binom{m-1-i}{i-1}_\zeta=(1-\zeta^{-i})/(1-\zeta^i)=-\zeta^{-i}$ (the other factors agree, and no denominator vanishes since $i<m$). So the two coefficients cancel; the constant terms are $1$ and $0$. The second identity is (b) at $k=m$: $(-\xi)^m\zeta^{m(m-1)/2}=-\xi^m$. The last statement: in $T_m=\xi S_{m-1}(\xi q)$ the index $i$ of (a) runs to $(m-1)/2$, with the top coefficient $\binom{(m-1)/2}{(m-1)/2}_q=1$.
+\end{proof}
+
+\begin{lemma}[Schur]\label{lem:schur}
+Let $m$ be odd, $\zeta=e^{2\pi ih/m}$ with $\gcd(h,m)=1$. Then
+\[
+S_m(1;\zeta)=\begin{cases}1&m\equiv\pm1\pmod5,\\0&m\equiv\pm2\pmod5,\\\varphi&5\mid m,\ h\equiv\pm1\pmod5,\\-1/\varphi&5\mid m,\ h\equiv\pm2\pmod5,\end{cases}\qquad T_m(1;\zeta)=\begin{cases}\pm\zeta^{k}\text{ for some }k&5\nmid m,\\0&5\mid m.\end{cases}
+\]
+\end{lemma}
+
+\begin{proof}
+At $\xi=1$ the polynomials are Schur's, and by his identities \cite{Sch}
+\begin{equation}\label{eq:schur}
+\begin{aligned}
+S_k(1)&=\sum_{n\in\Z}(-1)^n\,q^{n(5n+1)/2}\binom{k}{\lfloor(k-5n)/2\rfloor}_q,\\
+T_k(1)&=\sum_{n\in\Z}(-1)^n\,q^{n(5n-3)/2}\binom{k}{\lfloor(k-5n)/2\rfloor+1}_q .
+\end{aligned}
+\end{equation}
+At $q=\zeta$, $\binom mk_\zeta=0$ for $0<k<m$ and $1$ for $k=0,m$. In $S_m(1;\zeta)$ the term $n$ survives only if $\lfloor(m-5n)/2\rfloor\in\{0,m\}$, that is $5n\in\{m,m-1,-m,-m-1\}$. For $m\equiv1$: $n=(m-1)/5$, which is even, and the exponent $n(5n+1)/2=(n/2)\,m$; the term is $1$. For $m\equiv4$: $n=-(m+1)/5$, even, and the term is $1$. For $m\equiv2,3$ there is no term. For $5\mid m$: $n=\pm m/5$, both odd; with $\epsilon=\zeta^{m/5}$ the terms are $-\epsilon^{(m+1)/2}$ and $-\epsilon^{(m-1)/2}$, and $(m\pm1)/2\equiv3,2\pmod5$ because $m\equiv5\pmod{10}$; so $S_m(1;\zeta)=-(\epsilon^2+\epsilon^3)=-2\cos(4\pi h/5)$, which is $\varphi$ for $h\equiv\pm1$ and $-1/\varphi$ for $h\equiv\pm2$. In $T_m(1;\zeta)$ the term $n$ survives only if $\lfloor(m-5n)/2\rfloor\in\{-1,m-1\}$, that is $5n\in\{m+2,m+1,2-m,1-m\}$: exactly one $n$ if $5\nmid m$, none if $5\mid m$.
+\end{proof}
+
+\subsection{The amplitude as an eigenvector}
+Let $\mathsf M=\mathsf X+\mathsf Y$ on functions on $\Z/m$, with $(\mathsf Xf)_j=zy\,\zeta^{j+1}f_{j+1}$ and $(\mathsf Yf)_j=zy^2\,\zeta^{j+2}f_{j+2}$; Lemma \ref{lem:cyclic} (b) says $\mathsf MW=W$. Let $\tilde c$, $\widetilde W_j=\sum_r\tilde c_r\zeta^{-jr}$ be formed with $\zeta^{-1}$ in place of $\zeta$ and the same $z$, $w$, $y$; so $\widetilde W_0=A(-h/m;z)$ with the same $y$. Let
+\[
+\mathsf N=\begin{pmatrix}S_m&T_m\\S_{m-1}&T_{m-1}\end{pmatrix}\quad\text{at }q=\zeta,\ \xi=1/z .
+\]
+
+\begin{theorem}[the amplitude]\label{thm:amp}
+Let $m$ be odd and $|\alpha|<\frac12$.
+
+\textup{(a)} $\mathsf M^m=1$, and the solutions $f$ of $\mathsf Mf=f$ form the line $\C\,W$.
+
+\textup{(b)} $\operatorname{tr}\mathsf N=1$ and $\det\mathsf N=-z^{-m}$; the eigenvalues of $\mathsf N$ are $1+w$ and $-w=1+w'$; and $\mathsf N\binom{\Omega_0}{\Omega_1}=(1+w)\binom{\Omega_0}{\Omega_1}$.
+
+\textup{(c)} $A(h/m;z)=0$ if and only if $T_m(1/z;\zeta)=0$ and $S_m(1/z;\zeta)=-w$. So for each $h/m$ the amplitude vanishes for at most $(m-1)/2$ values of $z$.
+
+\textup{(d)} $W_0\,\widetilde W_0=\dfrac{m\,\bigl(w+S_m(1/z;\zeta)\bigr)}{(1+w)\,z\,y\,(1+y)}$.
+
+\textup{(e)} $W_1$ vanishes if and only if the sum $W_0$ formed with $\zeta^{-1}$, $w'$ and any $m$-th root $y'$ of $w'$ in place of $\zeta$, $w$, $y$ vanishes.
+\end{theorem}
+
+\begin{proof}
+(a) $(\mathsf X\mathsf Yf)_j=zy\,\zeta^{j+1}\,zy^2\,\zeta^{j+3}f_{j+3}$ and $(\mathsf Y\mathsf Xf)_j=zy^2\,\zeta^{j+2}\,zy\,\zeta^{j+3}f_{j+3}$, so $\mathsf Y\mathsf X=\zeta\,\mathsf X\mathsf Y$. By the $q$-binomial theorem, $(\mathsf X+\mathsf Y)^d=\sum_k\binom dk_\zeta\mathsf X^{d-k}\mathsf Y^k$, hence $\mathsf M^m=\mathsf X^m+\mathsf Y^m$. Now $(\mathsf X^mf)_j=(zy)^m\zeta^{mj+m(m+1)/2}f_j=z^mw\,f_j$ and $(\mathsf Y^mf)_j=(zy^2)^m\zeta^{m(j+2)+m(m-1)}f_j=z^mw^2f_j$, so $\mathsf M^m=z^m(w+w^2)=1$. Let $\mathsf P=\sum_{d=0}^{m-1}\mathsf M^d$. Then $\mathsf M\mathsf P=\mathsf P$ and $\mathsf P^2=m\mathsf P$, so $\mathsf P/m$ is a projector onto the solutions of $\mathsf Mf=f$, and their dimension is $\operatorname{tr}\mathsf P/m$. We have $(\mathsf X^i\mathsf Y^kf)_j=\kappa\,\zeta^{(i+k)j}f_{j+i+2k}$ with $\kappa$ independent of $j$. Its trace is zero unless $m\mid i+2k$, and then it is $\kappa\sum_j\zeta^{(i+k)j}$, which is zero unless $m\mid i+k$. For $d=i+k$ with $0<d<m$ this fails, so $\operatorname{tr}\mathsf M^d=0$ and $\operatorname{tr}\mathsf P=m$. And $W$ is a nonzero solution.
+
+(b) $P_k=\Omega_{m-k}$ satisfies $P_k=P_{k-1}+z^{-1}\zeta^{k-1}P_{k-2}$ by Lemma \ref{lem:cyclic} (c) ($\zeta^{-(m-k+1)}=\zeta^{k-1}$), with $P_0=\Omega_m$, $P_{-1}=\Omega_{m+1}$. So $\Omega_{m-k}=\Omega_mS_k+\Omega_{m+1}T_k$ for $k\ge-1$, and with $\Omega_m=\Omega_0/(1+w)$, $\Omega_{m+1}=\Omega_1/(1+w)$:
+\begin{equation}\label{eq:eigen}
+(1+w)\,\Omega_0=S_m\,\Omega_0+T_m\,\Omega_1,\qquad(1+w)\,\Omega_1=S_{m-1}\,\Omega_0+T_{m-1}\,\Omega_1 .
+\end{equation}
+This is the eigenvector statement, and $(\Omega_0,\Omega_1)\ne0$. Trace and determinant are Lemma \ref{lem:schurpoly} (c). The characteristic polynomial $\Lambda^2-\Lambda-z^{-m}$ has the roots $1+w$ and $-w$, since $(1+w)^2-(1+w)=w^2+w=(-w)^2+w$.
+
+(c) If $W_0=0$, then $\Omega_0=0$ and $\Omega_1\ne0$; the first equation of \eqref{eq:eigen} gives $T_m=0$, the second $T_{m-1}=1+w$, so $S_m=1-T_{m-1}=-w$. Conversely, if $T_m=0$ and $S_m=-w$, the first equation is $(1+2w)\,\Omega_0=0$, and $1+2w\ne0$ (proof of Lemma \ref{lem:saddle} (a)). The bound on the number of zeros is the degree in Lemma \ref{lem:schurpoly} (c).
+
+(d) By (a), $\mathsf P=W\ell^0$ with a row vector $\ell^0$, $\ell^0\mathsf M=\ell^0$, $\ell^0W=m$. Put $\ell_k=\zeta^k\widetilde W_{-k}$. Then $(\ell\mathsf M)_k=\ell_{k-1}\,zy\,\zeta^k+\ell_{k-2}\,zy^2\,\zeta^k=\zeta^k(zy\,\zeta^{k-1}\widetilde W_{1-k}+zy^2\,\zeta^{k-2}\widetilde W_{2-k})=\zeta^k\widetilde W_{-k}$ by Lemma \ref{lem:cyclic} (b) for $\zeta^{-1}$ at the index $-k$. So $\ell\mathsf M=\ell$. The left solutions also form a line (same trace), so $\ell^0=m\,\ell/(\ell W)$ provided $\ell W\ne0$. Now $\ell W=\sum_k\zeta^k\sum_{r,s}\tilde c_rc_s\zeta^{k(r+s)}=m\sum_{s\bmod m}c_s\,\tilde c_{-s-1}$. For $0\le s<m$: $c_s=(zy)^s\zeta^{s(s+1)/2}\prod_{k=1}^s(1+\zeta^ky)$, and from the recurrence of $\tilde c$ backwards, $\tilde c_{-s-1}=\prod_{k=0}^s(zy\,\zeta^k(1+\zeta^ky))^{-1}$. The product is $1/(zy(1+y))$ for every $s$. So $\ell W=m^2/(zy(1+y))\ne0$ and
+\[
+\mathsf P_{00}=W_0\,\ell^0_0=W_0\,\widetilde W_0\,\frac{zy\,(1+y)}{m}.
+\]
+On the other side $\mathsf P_{00}=\sum_d(\mathsf M^d)_{00}$. A word $\mathsf X^i\mathsf Y^k$ with $i+k=d<m$ has a diagonal entry only if $m\mid i+2k$, and $0\le i+2k=d+k<2m$, so $i+2k\in\{0,m\}$. For $i+2k=m$ ($k\ge1$, $i=m-2k\ge1$): $(\mathsf X^i\mathsf Y^k)_{00}=z^{m-k}y^m\zeta^e$ with $e=i(i+1)/2+k(i+2)+k(k-1)=m(m+1)/2-mk+k^2\equiv k^2\pmod m$, and its coefficient in $\mathsf M^d$ is $\binom{m-k}k_\zeta$. So $\mathsf P_{00}=1+wz^m\sum_{k\ge1}z^{-k}\zeta^{k^2}\binom{m-k}k_\zeta=1+(S_m(1/z;\zeta)-1)/(1+w)=(w+S_m)/(1+w)$.
+
+(e) By Lemma \ref{lem:cyclic} (d), $\Omega'$ is a nonzero solution of the recurrence of $\zeta^{-1}$ with the factor $1/(1+w')$. The solutions with this factor are, by (b) for $\zeta^{-1}$, the eigenvectors of the matrix $\mathsf N$ of $\zeta^{-1}$ for the eigenvalue $1+w'$, and they form a line because the two eigenvalues differ. The sequence $\Omega$ formed with $(\zeta^{-1},w',y')$ is one of them, by Lemma \ref{lem:cyclic} (a)--(c), whose proofs use only $w^2+w=z^{-m}$ and $y^m=w$. So the two are proportional, with a nonzero factor; and $\Omega'_0=\Omega_1=zy\,\zeta\,W_1$, while the first entry of the other is the sum $W_0$ of the statement.
+\end{proof}
+
+\subsection{The point $z=1$}
+At $z=1$: $\alpha=0$, $w=1/\varphi$, $y=\varphi^{-1/m}$, $V_0(X^*)=\pi^2/60$, $\beta=\sqrt5/\varphi$, and $F(1;q)=\psi_1(q)$, Ramanujan's fifth-order mock theta function \cite{I}.
+
+\begin{corollary}\label{cor:z1}
+Let $m$ be odd, $z=1$, and $A=A(h/m;1)$.
+
+\textup{(a)} $|A|^2=m\,w\,(w+S_m(1;\zeta))/(y(1+y))$, $|\fg|^2=y(1+y)/2$, and so, with Lemma \ref{lem:schur},
+\[
+|\fg\,A|=\Bigl(\frac m2\Bigr)^{1/2}\cdot\begin{cases}1&m\equiv\pm1\pmod5,\\1/\varphi&m\equiv\pm2\pmod5,\\(\sqrt5/\varphi)^{1/2}&5\mid m,\ h\equiv\pm1\pmod5,\\0&5\mid m,\ h\equiv\pm2\pmod5.\end{cases}
+\]
+
+\textup{(b)} $A(h/m;1)=0$ if and only if $5\mid m$ and $h\equiv\pm2\pmod5$. And $A(h/m;\zeta)=0$, for the point $z=\zeta$, if and only if $5\mid m$ and $h\equiv\pm1\pmod5$.
+
+\textup{(c)} For odd $m$, as $t\to0^+$,
+\[
+\bigl|\psi_1(\zeta e^{-t})\bigr|=\Bigl(\frac{\pi}{mt}\Bigr)^{1/2}e^{\pi^2/(60m^2t)}\,\bigl(\kappa+O(t)\bigr),
+\]
+with $\kappa=(\varphi/\sqrt5)^{1/2}=0.85065$ for $m\equiv\pm1$, $\kappa=(\varphi/\sqrt5)^{1/2}/\varphi=0.52573$ for $m\equiv\pm2\pmod5$, $\kappa=1$ for $5\mid m$, $h\equiv\pm1$, and $\kappa=0$ for $5\mid m$, $h\equiv\pm2\pmod5$.
+\end{corollary}
+
+\begin{proof}
+(a) $y$ is real, so $\tilde c_r=\overline{c_r}$ and $\widetilde W_0=\overline{W_0}$; Theorem \ref{thm:amp} (d) with $z=1$ and $1/(1+w)=w$ gives $|A|^2$. In $|\fg|^2=y\prod_{\rho=1}^m|(1+\zeta^\rho y)/(1+\zeta^\rho)|^{2\rho/m-1}$ the factors $\rho$ and $m-\rho$ ($1\le\rho<m$) have equal bases, because $y$ is real, and opposite exponents; the factor $\rho=m$ is $(1+y)/2$. The values: $w(w+1)=1$; $w\cdot w$; $w(w+\varphi)=w^2+1=\sqrt5\,w$; $w(w-1/\varphi)=0$.
+
+(b) The first statement is (a). For the second: at $z=1$ the point $z\zeta$ of $W_1=A(h/m;\zeta)$ has the same $z^m$, $w$ and $y$. By Theorem \ref{thm:amp} (e), $W_1=0$ if and only if the sum $W_0$ formed with $(\zeta^{-1},w')$ vanishes, $w'=-\varphi$. The proof of Theorem \ref{thm:amp} (c) uses $w$ only through \eqref{eq:eigen} and $1+2w\ne0$, so it applies to $(\zeta^{-1},w')$: that sum vanishes if and only if $T_m(1;\zeta^{-1})=0$ and $S_m(1;\zeta^{-1})=-w'=\varphi$, that is $5\mid m$ and $h\equiv\pm1$, by Lemma \ref{lem:schur}.
+
+(c) Theorem \ref{thm:odd} (a) at $z=1$ with (a): $(2\pi/(m^2t\beta))^{1/2}(m/2)^{1/2}=(\pi/(mt))^{1/2}(\varphi/\sqrt5)^{1/2}$, times $1$, $1/\varphi$, $(\sqrt5/\varphi)^{1/2}$, $0$; the term $O(1)$ of the theorem is absorbed in $O(t)$ times the growing factor.
+\end{proof}
+
+\begin{remark}\label{rem:amp}
+(a) \emph{The cusps.} Corollary \ref{cor:z1} (c) is the behaviour of the mock theta function $\psi_1$ at the cusps with odd denominator: the numbers $\kappa$ are $|c_{h/m}|$ for the entries $c_{h/m}$ of the Rogers--Ramanujan representation of the modular group that the transformation law of $\psi_1$ \cite[Theorem 2.6]{I} gives there, $\frac2{\sqrt5}\sin\frac{2\pi}5$, $\frac2{\sqrt5}\sin\frac\pi5$, $1$, $0$. Here they come from Schur's evaluation and a finite computation, without the transformation law. For $\kappa=0$ the corollary says only $\psi_1(\zeta e^{-t})=O(t^{1/2}e^{\pi^2/(60m^2t)})$; that $\psi_1$ is bounded there follows from the transformation law (repository, addendum v233).
+
+(b) \emph{Other zeros.} Theorem \ref{thm:amp} (c) bounds the number of zeros of $A(h/m;\cdot)$. On the unit circle, with $|\alpha|<\frac12$, we know no zeros besides those of Corollary \ref{cor:z1} (b). That there are none is proved in the repository (addendum v246) for every odd prime power $m$, for $m=3p^a$ and $5p^a$ with a prime $p\ge7$, and by an exact computation for every odd $m\le501$; it is not part of this paper, and for general odd $m$ it is open.
+
+(c) \emph{At a zero.} A zero of the amplitude does not by itself make $F$ bounded: at $z=\zeta$, $5\mid m$, $h\equiv\pm1$, with $z$ fixed, $|F(\zeta;\zeta e^{-t})|$ grows like $t^{1/2}e^{\pi^2/(60m^2t)}$ (repository, addenda v237, v241). This too is outside this paper.
+\end{remark}
+
 \begin{thebibliography}{99}
 \bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
 \bibitem{II} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, II: the modular group, hexagon:2612.09360 (2026).
 \bibitem{III} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis, hexagon:2612.11533 (2026).
+\bibitem{Sch} I. Schur, Ein Beitrag zur additiven Zahlentheorie und zur Theorie der Kettenbr\"uche, Sitzungsber. Preuss. Akad. Wiss. Phys.-Math. Kl. (1917), 302--321.
 \end{thebibliography}
 
 \end{document}
