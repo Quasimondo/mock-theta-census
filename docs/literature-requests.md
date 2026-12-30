@@ -1512,6 +1512,20 @@ Nothing in v296 depends on the answer; it decides only whether the S16 report ne
   3. **No other convention is at work:** the sum has μ(u − jτ, v) both in the statement and at the end of the proof. Only the prefactor differs.
   - **Grade: misprint** (the statement contradicts its own proof, and the proof's form is correct). Entered as erratum 27 in `docs/errata.md`. Nothing of ours depends on it: v296 uses the correct form. The S16 report needs no correction; a note pointing here was added under its line.
 
+### L30 — (30 Dec 2026, 16:01 CET, Fable; z-family Part V, `papers/zfamily-5-sign-twist/README.md`, block C6 and the comparisons). Formulas to read from the page images for the sign-twist paper
+
+The main line of the paper uses none of these; they are for the names and for the comparison with the literature. The repository has them only through text extraction or a page reader (`docs/library.md`: B13, Kang 2017, arXiv:2112.13482), so by the rule on page images they cannot go into a paper as they stand.
+
+1. **R. J. McIntosh, *Second order mock theta functions*, Canad. Math. Bull. 50 (2007) 284–290.** The definitions of A(q), B(q), μ(q) as printed; the relation between them and Andrews' function (the one we call 'Andrews' relation': μ(q) + 4A(−q) = (q; q)⁵∞/(q²; q²)⁴∞, as we use it: is this his formula, with which numbers?); his transformation laws with Mordell integrals (the three we call (L), (L1), (L3) in v58, v59: please give the printed forms with their equation numbers). Is μ attributed to Ramanujan's Lost Notebook and to Andrews 1981?
+2. **G. E. Andrews, *Mordell integrals and Ramanujan's "lost" notebook*, Lecture Notes in Math. 899 (1981) 10–48**, if reachable: where μ(q) is defined and the relation of item 1.
+3. **B. Gordon, R. J. McIntosh, *A survey of classical mock theta functions* (2012), §5 (second order):** the definitions and the relation (K5), μ(q⁴) + 2q·B(q) = …, as printed (v63 found that a secondary source had (q⁸; q⁸)∞ on the wrong side).
+4. **arXiv:2112.13482:** which paper is it; the Lambert series we call (AL), μ(q) = [(q; q²)∞/(q²; q²)∞]·[1 + 4Σ_{k≥1} q^{2k²+k}/(1 + q^{2k})], as printed, with its number, and whom they credit for it.
+5. **Hickerson–Mortenson, *Hecke-type double sums, Appell–Lerch sums, and mock theta functions I*** (local): the definition of m(x, q, z) as printed; the second-order functions in terms of m (their list of classical mock theta functions); the formula for changing z (our Lemma P22 is the case x = 1: m(1, q, ζ) = 𝔪(q) + [P(ζ; q) − P(−1; q)]/(q; q)³∞ in our notation; which of their theorems is it?). Is m(1, q, −1) written anywhere, and is 𝔪(q) = ¼μ(q) − A(−q) = ½μ(q) − (q; q)⁵∞/(4(q²; q²)⁴∞) consistent with their formulas for A and μ?
+6. **Dixit–Kumar, arXiv:2411.06412 (local): (1.1)**, Ramanujan's identity of page 27 of the Lost Notebook, as printed, and the sentence that says where it is in the Lost Notebook.
+7. **Costin–Dunne–Saraeb, arXiv:2604.20034 and arXiv:2609.40276 (local):** the statement of their uniqueness theorem (which growth condition, on which group, for which orders); is the second order treated?
+
+Answers may come in parts. What depends on it: the remark with the names (C6), the comparison paragraphs; no proof.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.

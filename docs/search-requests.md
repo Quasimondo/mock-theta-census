@@ -706,6 +706,21 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
     - **No paper read links this eigenvector to the radial amplitude A of a q-series.**
   - **Suggested wording for Part IV:** Theorems A–D (continuous z, amplitude, threshold a₀) are new as far as we found. At z = 1 statement (2) agrees with BKLMR Theorem 1.2 (a). GZ give the analogous theorem for Nahm sums at the positive real solution. The eigenvector is Ramanujan's evaluation (Huang Theorem 4.4; Ciolan–Neiss Theorem 4).
 
+### S18 — (16:01 CET, 30 Dec 2026, Fable; with the plan of z-family Part V, `papers/zfamily-5-sign-twist/README.md`). The sign twist at the fixed point: what is in print?
+
+- **Why.** Part V (and VI, if split) writes up v39 to v41 and v57 to v67. The addenda searched the literature only for single identities (v62, v63) and compared Theorem 31 with one formula (v42). The paper needs a search for the objects and for the structure.
+- **Looked first.** `docs/library.md` (Dixit–Kumar 2411.06412 §1; Costin–Dunne–Saraeb 2604.20034 p. 5 and 2609.40276 parts; McIntosh 2007 only through a text extraction, B13; Kang 2017 through a page reader); `docs/related-dual-false-theta.md`; v63 (no source found then for (I4) or for the sums s₀, S[θ]).
+- **The objects** (r = e^{πiτ}): u(r) = Σ_{n≥0} (−1)ⁿr^{n²+n}(−r; r²)ₙ, v(r) = Σ (−1)ⁿr^{n²+3n}(−r; r²)ₙ; that is 𝔉(z, −q^{1/2}; q) at z = −1, −q with q = r². (φ₀, φ₁ are the same sums with z = q^{∓1/2}.) The sums with signs of period 4: A₁, B₁ = Σ ε_m, ε′_m t^{m(m+1)/2}/(t²; t²)_m, A₀, B₀ = Σ ε′_m, ε_m t^{m(m−1)/2}/(t²; t²)_m, ε = (+, +, −, −), ε′ = (+, −, −, +).
+- **Questions.**
+  (a) Do u, v (or the same series written with base q) occur in the literature: as mock, false, quantum or 'mixed' objects, in lists of q-series of Rogers–Ramanujan–Slater type, or in Ramanujan's Lost Notebook (Andrews–Berndt)? A full-text search for the first coefficients may help: u = 1 − r² − r³ + r⁶ + r⁷ + …, to be taken from `psi_star/v39/` or computed.
+  (b) Theorem 31: 2u = μ₊A₁ + μ₋B₁ with μ_± = Σ (±-pattern of period 4)·r^{n(n+1)/2}·T_n, T_n the partial sums of 1/(−r; r²)∞ = Σ (−r)^m/(r²; r²)_m. Is an identity of this kind (a series with (−r; r²)ₙ in the numerator as a bilinear combination of Nahm-type sums and theta-weighted sums of tails) in print, beyond Ramanujan's page 27 as stated by Dixit–Kumar (1.1)? Andrews' 'sums of tails', Andrews–Jiménez-Urroz–Ono, Andrews–Garvan–Liang, Patkowski, Chan–Kim?
+  (c) The structure: a two-component law G(τ) = N(τ) + M(τ)G(−1/τ) where M(τ)M(−1/τ) has the eigenvalues +1 and −1, so that one component is fixed by the integrals and one is free. Is this described anywhere: vector-valued quantum modular forms, 'mixed mock–false' objects, the 'other side' papers of Costin–Dunne and co-authors, state integrals at a point where the matrix is not a root of unity times an involution?
+  (d) Below the axis: a kernel integral (a Mordell-type integral with a quantum dilogarithm) written as a coboundary G(R) − M·G(P) of q-series, with a second-order mock theta function in the free component and a sum of tails in the rigid one. Anything comparable?
+  (e) The identities: 𝔱 = −Π·S[1] (Theorem 42: a sum of tails with signs of period 4 equals a product times a Nahm sum with the denominators 1 + t^{2k+1}); s₀ − Δ = −Π·𝔪(−t) + 2𝔪(t²)/Π² − ¼Π⁶(t²; t²)∞ (Theorem 47), 𝔪(q) = m(1, q, −1). In print in some form?
+  (f) The two Mordell laws of 𝔪 (Theorems 49, 51): they must be cases of Zwegers' Proposition 1.5 or of Hickerson–Mortenson; where is the nearest printed statement, and is the weight-3/2 theta function Σ m·(−2/m)·e^{πim²w/8} named as the shadow of McIntosh's second-order functions (Bringmann–Ono–Rhoades, Kang, Zwegers)?
+  (g) Uniqueness by growth (Theorem 54: among the solutions W + E(Z)·s^h, E entire in the Hauptmodul Z of the theta group, W is the only one below the rate 5π²/12). Is this the method of Costin–Dunne–Saraeb (2604.20034, 2609.40276), and do they treat second-order functions?
+- **What depends on it.** The introduction and the literature paragraph of Part V (and VI); the words 'known' and 'not found in print'. No proof.
+
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.

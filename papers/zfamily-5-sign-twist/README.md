@@ -1,0 +1,80 @@
+# z-family, Part V: the sign twist at the fixed point
+
+**Status: stage 0 (30 Dec 2026, 16:01 CET, Claude Fable 5.2; Mario: 'Can you start with the sign-twists paper?'). Scope, inventory and plan. No text of the paper is written yet. One decision is open for Mario: one paper or two (§2). Requests S18 and L30 are filed.**
+
+Working title: *A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point.*
+
+## 0. What this is about
+
+The family 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y; q)ₙ at the fixed point y = −q^{1/2} of the modular action (Part II, Section 11) contains φ₀, φ₁ at z = q^{∓1/2}. At z = −1, −q it contains the pair
+
+u(r) = Σ (−1)ⁿr^{n²+n}(−r; r²)ₙ,  v(r) = Σ (−1)ⁿr^{n²+3n}(−r; r²)ₙ  (r = e^{πiτ}),
+
+the *sign twist*. By Part II it obeys a law w(r) = N(τ) + M(τ)·w(r̃), w = (u, v)ᵀ, r̃ = e^{−πi/τ}, with N two kernel integrals and M four state integrals. For φ₀, φ₁ the matrix M is the Rogers–Ramanujan matrix times a power. For the sign twist it is not elementary, but M(τ)·M(−1/τ) is an involution with eigenvalues +1 and −1. So one direction is rigid (determined by the integrals) and one is free, on both sides of the real axis. The paper works this out:
+
+- above the axis: the two directions as explicit Nahm-type sums with signs of period 4; the pair written as two single sums of tails (Theorem 31), one with a theta series as leading term (free), one with a false theta series (rigid); the rigid one is a combination of four kernel integrals;
+- below the axis: the continued law splits into two scalar laws; the kernel integrals are sums of Nahm type with partial theta weights; four identities between power series resolve them along the two directions; the rigid half is ½𝔱(R), an explicit sum of tails, and the law is solvable;
+- the free half: its solution is s₀ + (−R; R²)∞·𝔪(−R) with the Appell–Lerch sum 𝔪(q) = m(1, q, −1), a second-order mock theta function (¼μ − A in McIntosh's names); the kernel integrals below the axis are the coboundary of an explicit vector of q-series; the period integral of the weight-3/2 theta function of the character (−2/·); all solutions, and the one of slowest growth.
+
+Sources: addenda v39 to v41 (above the axis), v57 to v61 and v64 to v67 (below), v58, v62, v63 (earlier forms and names); in one place: `docs/zfamily-theorems-v1.md`, 11.2, 11.5, and the part of 11.6 that is v67. Part III said that this is not in it ('a paper of its own if wanted').
+
+## 1. Inventory (labels of the repository; the paper will renumber; the numbers of Parts II and III are put in when the text is written, from their PDFs)
+
+Every statement below is checked by a second model and formalised in Lean (results graph of 30 Dec: 'lean: proved, checked: True' for all of them; one exception, Corollary B of v63, which the paper does not need).
+
+| block | statement | repository | status there | inputs from Parts I to III |
+|---|---|---|---|---|
+| A1 | the law at the fixed point for z = −1, −q; N, M holomorphic on the cut plane | v39 §1 | proved | Part II, Section 9 (the exact formula with the second variable) at (a, c₀, x) = (½, −τ/2, τ), and Section 11 (the fixed point) |
+| A2 | laws G = N + M·G′ with (M·M′)² = 1: existence, the rigid and the free part | Proposition H (v39) | proved | none |
+| A3 | above the axis: E = M·M′ has eigenvalues ±1; the free direction D₊; w = w_c + f·D₊ | Proposition S (v39) | proved, given Theorem 26 | Part II, Section 10 (the frame under S) |
+| A4 | the covector ℓ and the scalar law g = g′ + n, n′ = −n | Lemma L, Proposition G (v40) | proved | A3 |
+| A5 | u, v as two single sums: 2u = μ₊A₁ + μ₋B₁, 2rv = μ₋A₃ − μ₊A₂; A₁A₃ + A₂B₁ = 2 | Theorem 31 (v41) | proved | none (q-series) |
+| A6 | two scalar laws μ_± = n_± + λ_±μ_±′, λ₊λ₊′ = 1, λ₋λ₋′ = −1; μ₋ = ½(n₋ + λ₋n₋′); leading terms: theta and false theta | Proposition G′ (v41), v41 §3 | proved | A3, A5 |
+| B1 | below the axis: M·V₊(P) = ρ₊V₊(R), M·V₋(P) = ρ₋V₋(R); det M | Propositions T (v39), T′ (v59); the Lemma of v57 §1 | proved, given Theorem 20 | Part II, Theorem 3.1 (the matrix) |
+| B2 | the kernel integrals as sums: N is a combination of three vectors of Nahm-type sums with weights 1, ψ_j, θ_j; one Mordell integral μ(½; τ) | Lemma P12, Theorem 40 (v59) | proved, given Theorem 38 | Part III, Theorem 12.1 |
+| B3 | four identities: (P); 𝔱 = −Π·S[1]; the θ-weighted sums; the ψ-weighted vector | v60 (P), Theorems 42, 43 (or Theorem 73 of v76), Theorem 44 (v61), Lemmas P14 to P16 | proved | none (q-series; Theorem 43 has a q-series proof in v76) |
+| B4 | the two components: n₋ = ½[𝔱(R) − ρ₋𝔱(P)], n₊ = R^{1/6}𝔣^{−2}μ(½; τ) + ½Δ(R) − ½ρ₊Δ(P), n₊ + ρ₊n₊′ = 0; N + M·N′ = 𝔱(R)V₋(R); the rigid half; solvability | Theorem 45 (v61); Observations S1 (v57), T (v39) | proved, given Theorems 20, 37, 38 | B1, B2 |
+| C1 | s₀ − Δ = −Π·𝔪(−t) + 2𝔪(t²)/Π² − ¼Π⁶(t²; t²)∞ | Theorem 47 (v64), Lemmas P17 to P19 | proved | none |
+| C2 | the Mordell law of 𝔪: μ(½; τ) = R^{−1/4}𝔪(R²) − i·c·P^{−1/4}𝔪(P²) − R^{−1/4}φ(R)⁴/(4(R²; R²)³∞) | Theorem 49 (v65), Lemmas P20 to P22, Proposition M | proved | none |
+| C3 | the solution: n₊ = ½[W(R) − ρ₊W(P)], N = G(R) − M·G(P), G = ½𝔱V₋ + ½WV₊, W = s₀ + Π·𝔪(−t) | Theorem 50 (v65) | proved, given Theorems 20, 37, 38 | B4, C1, C2 |
+| C4 | the second Mordell law R^{−1/8}𝔪(−R) + (−iu)^{−1/2}P^{−1/8}𝔪(−P) = N₂(u); the free half with the period integral of g₂ | Theorems 51, 52 (v66), Lemmas P23, P24, Proposition M₂ | proved | C3 |
+| C5 | all solutions: W₁ = W + E(Z)·s^h, E entire, Z = 1/𝔣²⁴; W is the only one below the growth rate 5π²/12 | Theorems 53, 54 (v67), Lemmas P25 to P28 | proved, given classical facts (Weber's functions) | C3 |
+| C6 | names: 𝔪(q) = ¼μ(q) − A(−q) with McIntosh's second-order functions | Theorem 48 (v64) | proved, given two formulas from the literature, read through a text extraction | to be read from the page (L30) |
+
+Not in the paper: the laws on the theta group for other functions (v68 to v71), the cusp 1 and the q-Borel sums (v72 to v88), ψ₁*, ψ₀* (y = −q) except for one remark (v39 §1: ψ₁* is expressed through the same pair u, v at −p).
+
+## 2. One paper or two (open; Mario decides)
+
+The sources are 176 000 characters of addenda. Written as a paper in the style of Parts I to IV this is 40 to 45 pages. The earlier parts have 20 to 31.
+
+- **Recommended: two papers.**
+  - **Part V** = blocks A and B: the law, the two directions on both sides, Theorem 31, the kernel integrals as sums, the four identities, the two components, the rigid half and solvability. About 24 pages. It ends with a complete statement: half of every solution is determined and explicit; the other half satisfies one scalar law.
+  - **Part VI** = block C: the free half. Its main proofs (C1, C2, C4) are identities for an Appell–Lerch sum and two Mordell integrals that use nothing of the family, so it reads on its own; it takes B4 from Part V. About 20 pages.
+- **Alternative: one paper** with all of A, B, C. One introduction and one story, but twice the length of the others, and proofreading in one piece.
+
+The plan below is for Part V; if Mario wants one paper, stages 5 to 7 are added to the same file.
+
+## 3. Proof chain and where a referee will look
+
+1. A1 is Part II at one point; what must be said with care is which lines the integrals run on and that N, M continue to the cut plane (Part II, Sections 4 and 9).
+2. A3 and B1 are the same computation on the two sides: the lower right blocks of the frame at the fixed point, with the eigenvectors (1, ±i) of [1, −1; 1, 1]. Below the axis there is no frame; the route is through the modulus 1/τ (I(u; τ) = I(u; 1/τ)). The constants (ν, δ, c₁) are where slips happen: five numerical checks in the program.
+3. A5 is a Casoratian that telescopes (five steps), elementary.
+4. B2 is residue calculus on the formulas of Part III; the partial theta weights come from the poles of 1/cosh.
+5. B3 holds the work: Theorem 42 (a transform to Gaussian binomials, Lemma P14), Theorem 44 (a Wronskian of sequences with sources, Lemmas P15, P16), Theorem 43 (take the q-series proof of v76 if it is not longer than a page; decide when reading).
+6. B4 puts B1 to B3 together; the cancellation n₊ + ρ₊n₊′ = 0 is the point.
+
+## 4. Stages (Part V)
+
+1. Section 2 (setting: the pair, the law, the two sets of sums with signs of period 4), Section 3 (A2), Section 4 (A3, A4), Section 5 (A5, A6).
+2. Section 6 (B1), Section 7 (B2).
+3. Section 8 (B3), Section 9 (B4 and what it says: the rigid half, solvability, the family of solutions).
+4. Introduction and abstract; literature (S18, L30); formalisation; concordance; programs in `anc/`; package; proofreading by Opus.
+
+After each stage: build, PDF to Mario, push.
+
+## 5. Literature: requests filed early (30 Dec 2026)
+
+- **S18** (`docs/search-requests.md`): is the pair u, v in print, with any modular, mock or quantum property? Laws that are half rigid and half free (an involution M·M′); 'mixed' mock and false theta objects; sums of tails with a character and Nahm-type coefficients (Theorem 31 against Ramanujan's page 27 as in Dixit–Kumar); the identities of B3 and C1; uniqueness by growth on the theta group (C5 against Costin–Dunne–Saraeb).
+- **L30** (`docs/literature-requests.md`): from the page images: McIntosh's second-order functions A, B, μ and their laws; Andrews' relation; the Lambert series of μ (arXiv:2112.13482); Hickerson–Mortenson's m(x, q, z) and the second-order functions in it; Dixit–Kumar (1.1); Costin–Dunne–Saraeb's uniqueness statements.
+
+The main line of the paper (A1 to C5) uses no formula from the literature; L30 is for the names (C6) and the comparisons.
