@@ -22,8 +22,9 @@ Checks, each at two nomes (|Q| about 0.007 and about 0.2):
  7  the finite form (their Corollary 1.5 (1.33)), k = 2, 3, 4, in the form that follows from
         Definition 1.1 by partial fractions of 1/(z;Q)_k:
         mu(u, v; k) = e^{pi i (k-1)(u - v + tau)} sum_{j<k} (-1)^{k-1-j} Q^{(k-1-j)^2/2} / ((Q;Q)_j (Q;Q)_{k-1-j}) muZ(u - j tau, v)
-        (the line for (1.33) in the S16 readings has e^{-pi i (k-1)(u - v - tau)} in front; that form is
-        printed here for comparison and is not a check: literature request L29);
+        (the statement (1.33) is printed with e^{-pi i (k-1)(u - v - tau)} in front, their proof on p. 14
+        ends with the form above: literature request L29, erratum 27; the printed form is evaluated
+        here for comparison and is not a check);
         and its limit k -> infinity against Lemma P423 (b)
 """
 from mpmath import mp, mpf, mpc, exp, pi, qp, log
