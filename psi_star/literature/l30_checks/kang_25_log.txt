@@ -1,0 +1,4 @@
+(2.5) as printed ((q^8;q^8) in the numerator), to q^160: True
+(2.5) with (q^8;q^8) in the denominator (v63 page-reader reading): False
+(2.6): True
+(2.7): True

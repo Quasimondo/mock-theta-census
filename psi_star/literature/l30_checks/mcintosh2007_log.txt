@@ -1,0 +1,8 @@
+A: two series equal            max |diff| = 0.0e+00
+B: two series equal            max |diff| = 0.0e+00
+first  (= our L1)              max |diff| = 2.0e-31
+second (= our L)               max |diff| = 1.5e-31
+third  (= our L3)              max |diff| = 2.5e-32
+J(a) = sqrt(pi^3/a^3) J(b)     max |diff| = 9.9e-32
+K(a) = sqrt(pi^3/a^3) K(b)     max |diff| = 2.0e-31
+(9) with alpha = A             max |diff| = 2.0e-31

@@ -1,0 +1,3 @@
+first terms of mu: [1, -1, 1, 2, -1, -4, 1, 5, -2, -5, 4, 7, -4, -11, 3, 13]
+definition = (AL) [Sun p. 15, first equality] to q^200: True
+definition = (6.4) to q^200: True

@@ -1,0 +1,11 @@
+(4.1) A                                          max |diff| = 6.42e-42
+(4.2) B                                          max |diff| = 1.15e-41
+(4.3) mu first                                   max |diff| = 2.87e-41
+(4.3) mu second                                  max |diff| = 1.38e-40
+Thm 48: fm = mu/2 - (q)^5/(4(q^2)^4)             max |diff| = 1.24e-41
+Thm 48: fm = mu/4 - A(-q)                        max |diff| = 1.15e-41
+Andrews relation mu + 4A(-q) = (q)^5/(q^2)^4     max |diff| = 1.83e-41
+(2.7) at x=1, z0=-1                              max |diff| = 4.61e-41
+Lemma P22 = (2.7) at x=1, z0=-1                  max |diff| = 6.89e-41
+(2.7) general x                                  max |diff| = 3.03e-39
+m(1,q,-1) first value at q=0.23: 0.36117577288882663932
