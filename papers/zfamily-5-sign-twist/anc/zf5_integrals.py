@@ -9,7 +9,8 @@ lines L* + i eta. Test points: tau = 0.3 + 0.9i above, tau = 0.3 - 0.9i and tau 
  1  Proposition 2.1 (i): the law w(r) = N + M w(r~); (ii): det M, above and below the axis
  2  Lemma 5.1 (iii) and Theorem 5.2 (i): M D_+-' = lambda_+- D_+-, m_+- M = lambda_+- m_+-'
  3  Theorem 5.2 (iii), (iv), (v): the scalar laws; mu_- = (n_- + lambda_- n_-')/2; n_+ + lambda_+ n_+' = 0
- 4  Corollary 5.3: g(tau) = g(-1/tau) + n(tau), n(-1/tau) = -n(tau)
+ 4  Corollary 5.3: g(tau) = g(-1/tau) + n(tau), n(-1/tau) = -n(tau);
+    Remark 5.4 (b): n(tau + 2) - e^{pi i/6} n(tau) is not zero (its value is printed)
  5  Lemma 6.2: the state integral below the axis as a bilinear form, at a complex alpha
  6  Theorem 6.3 (i), (ii): M V_+-(P) = rho_+- V_+-(R); rho_+ rho_+' = 1, rho_- rho_-' = -1
  7  Lemma 7.1: three values of the Mordell integral
@@ -81,6 +82,11 @@ chk('3  Theorem 5.2 (v): n_+ + lambda_+ n_+\' = 0', np_ + lam_p*npp)
 gg = lambda tau_, mu_: exp(1j*pi*tau_/12)*mu_/(2*qp(exp(2j*pi*tau_), exp(2j*pi*tau_)))
 g, gp, n, n2 = gg(tau, mup), gg(taup, mupp), gg(tau, np_), gg(taup, npp)
 chk('4  Corollary 5.3: g = g\' + n, n\' = -n', abs(g - gp - n) + abs(n2 + n))
+N3, M3 = above(tau + 2)
+n3 = gg(tau + 2, dot(mp_, N3))      # r is the same at tau + 2, so the row m_+ is the same
+dn = abs(n3 - exp(1j*pi/6)*n)
+ok = dn > mpf('0.001'); results.append(ok)
+print(('PASS  ' if ok else 'FAIL  ') + '4  Remark 5.4 (b): |n(tau+2) - e^{pi i/6} n(tau)| = ' + mp.nstr(dn, 6) + ' (not zero), |n(tau)| = ' + mp.nstr(abs(n), 6))
 print('        mu_+ = ' + mp.nstr(mup, 12) + ',  mu_- = ' + mp.nstr(mum, 12))
 
 # ---------------- below the axis ----------------

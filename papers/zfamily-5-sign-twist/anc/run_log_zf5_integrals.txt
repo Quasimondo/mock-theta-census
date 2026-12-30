@@ -9,6 +9,7 @@ PASS  3  Theorem 5.2 (iii): the two scalar laws   [8.57e-23]
 PASS  3  Theorem 5.2 (iv): mu_- = (n_- + lambda_- n_-')/2   [5.37e-23]
 PASS  3  Theorem 5.2 (v): n_+ + lambda_+ n_+' = 0   [5.84e-23]
 PASS  4  Corollary 5.3: g = g' + n, n' = -n   [3.78e-23]
+PASS  4  Remark 5.4 (b): |n(tau+2) - e^{pi i/6} n(tau)| = 0.0893506 (not zero), |n(tau)| = 0.0336059
         mu_+ = (0.964319516581 - 0.0446137335826j),  mu_- = (1.03605465322 + 0.0444727314465j)
 --- below the axis, tau = (0.3 - 0.9j)
 PASS  1  Proposition 2.1 (ii): det M (below), and c c' = -1   [2.71e-22]
@@ -36,4 +37,4 @@ PASS  10 Theorem 9.1 (ii): n_+   [1.36e-23]
 PASS  10 Theorem 9.1 (iii): n_+ + rho_+ n_+' = 0, with n_+' from a second quadrature   [2.09e-23]
 PASS  10 Corollary 9.2 (i): N + M N' = t(R) V_-(R)   [1.53e-23]
         n_+ = (0.221963854231 + 0.0673558008292j),  n_- = (0.00377931816672 - 0.0430936692244j),  t(R) = (-0.0343172909185 - 0.105329398013j)
-32 checks, 32 passed; 83 s
+33 checks, 33 passed; 96 s
