@@ -2,7 +2,7 @@
 
 **SUBMITTED (30 Dec 2026, 10:13 UTC) as hexagon:2612.12175** (Mario: 'Hexagon received this submitted package for hexagon:2612.12175 on Dec 30, 2026, 10:13 AM UTC'); draft 57698f78 made by the research session's script from the ZIP of commit 8b2eaaf9 (21 pages, final pass clean); Mario pressed submit. Do not submit again.
 
-**Status: proofread by Opus (no mathematical error), remarks taken over, draft marker removed (30 Dec 2026, 11:05 CET, Claude Fable 5.2): `main.tex`, 21 pages, clean build; package rebuilt. Ready for Mario's declarations and the submission. Nothing is submitted.**
+**Status: proofread by Opus (no mathematical error), remarks taken over, draft marker removed (30 Dec 2026, 11:05 CET, Claude Fable 5.2): `main.tex`, 21 pages, clean build; package rebuilt. Submitted from this state (commit `8b2eaaf9`) as hexagon:2612.12175, see the line above; the folder is frozen: `main.tex` and `anc/` are not changed any more, a change is a new version.**
 
 Mario, 30 Dec 2026: 'Part IV'; scope chosen by him from four options: **'Odd orders'** (the other two things Part I promised for a later part, bounds uniform in z and the roots e^{2πih/k} with a fixed numerator, are left for later parts, as is the family inside the disc at an angle).
 
