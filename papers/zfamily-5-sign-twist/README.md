@@ -1,6 +1,6 @@
 # z-family, Part V: the sign twist at the fixed point
 
-**Status: stage 0 (30 Dec 2026, 16:01 CET, Claude Fable 5.2; Mario: 'Can you start with the sign-twists paper?'). Scope, inventory and plan. No text of the paper is written yet. One decision is open for Mario: one paper or two (§2). Requests S18 and L30 are filed.**
+**Status: stage 1 of 4 written (30 Dec 2026, 16:16 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 5, 7 pages, clean build. Two papers, by Mario's decision (16:10): Part V (this folder: blocks A and B) and Part VI (block C, later, in a folder of its own). Not proofread. Requests S18 and L30 are filed and not yet answered.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point.*
 
@@ -43,7 +43,7 @@ Every statement below is checked by a second model and formalised in Lean (resul
 
 Not in the paper: the laws on the theta group for other functions (v68 to v71), the cusp 1 and the q-Borel sums (v72 to v88), ψ₁*, ψ₀* (y = −q) except for one remark (v39 §1: ψ₁* is expressed through the same pair u, v at −p).
 
-## 2. One paper or two (open; Mario decides)
+## 2. One paper or two (decided 30 Dec 2026, 16:10: two; Mario: 'Make it part V and VI')
 
 The sources are 176 000 characters of addenda. Written as a paper in the style of Parts I to IV this is 40 to 45 pages. The earlier parts have 20 to 31.
 
@@ -78,3 +78,14 @@ After each stage: build, PDF to Mario, push.
 - **L30** (`docs/literature-requests.md`): from the page images: McIntosh's second-order functions A, B, μ and their laws; Andrews' relation; the Lambert series of μ (arXiv:2112.13482); Hickerson–Mortenson's m(x, q, z) and the second-order functions in it; Dixit–Kumar (1.1); Costin–Dunne–Saraeb's uniqueness statements.
 
 The main line of the paper (A1 to C5) uses no formula from the literature; L30 is for the names (C6) and the comparisons.
+
+## 6. Stage 1 (30 Dec 2026, 16:16 CET)
+
+Written: Section 2 (the pair u, v; the integrals I and J; N, M; Proposition 2.1, the law, with det M; Remark 2.2 on F(−1; q); the sums A₁, B₁, A₂, A₃ with signs of period 4), Section 3 (Proposition 3.1 = Proposition H of v39; Corollary 3.2, the scalar form with two directions), Section 4 (Theorem 4.1 = Theorem 31 of v41; Remark 4.2; Corollary 4.3, the leading terms), Section 5 (Lemma 5.1, the frame at the fixed point; Theorem 5.2 = Propositions S of v39, G′ of v41; Corollary 5.3 = Proposition G of v40; Remark 5.4).
+
+- **Order changed against the addenda:** Theorem 31 comes before the eigenvector computation, so that the rows m_± are available; Propositions S, G, G′ are one theorem.
+- **Numbers of Part II used** (from its PDF): (2.1), Section 2, Theorem 9.3 with (9.1), (9.2), (9.3), (9.5), Proposition 9.4, Section 10 with Theorem 10.1, Section 11 with Theorem 11.2; of Part III: Proposition 3.1, Section 3; of Part I: Section 5.
+- **Re-derived when writing, in the notation of Part II:** the law from Theorem 9.3 at (½, −τ/2, τ); M as the transpose of the block of W(P); k = −i/2, δ_y = (r̃/r)^{1/6}/(b√2), λ_± = (i ± 1)δ_y; det M = −(1/τ)(r̃/r)^{4/3} (it agrees with Proposition T (ii) of v39 below the axis).
+- **Checked now:** Section 4 as exact power series to order 80 (the two single sums, A₁A₃ + A₂B₁ = 2, the inversion), with a script of the moment; the coefficients of μ₊ agree with v40. The integrals are not checked again here (v39 to v41 checked them; the paper's program comes in stage 4).
+- The macro for μ₊ had first been named like the symbol ∓ of LaTeX; renamed before the first build that produced a PDF.
+

@@ -1,0 +1,344 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\fF}{\mathfrak{F}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\tr}{\tilde r}
+\newcommand{\bh}{\mathbf{h}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Dp}{D_+}
+\newcommand{\Dm}{D_-}
+\newcommand{\mup}{\mu_+}
+\newcommand{\mum}{\mu_-}
+
+\title[A two-variable family containing the fifth-order mock theta functions, V]{A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{DRAFT, 30 December 2026 (stage 1 of 4: Sections 2 to 5)}
+\subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 33D90}
+\keywords{mock theta functions, false theta functions, state integrals, sums of tails, quantum dilogarithm}
+
+\begin{document}
+
+\begin{abstract}
+(Draft; the abstract is written in stage 4.) The family $\fF(z,y;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(y;q)_n$ at the fixed point $y=-q^{1/2}$ of the modular action contains, at $z=-1$ and $z=-q$, a pair of series whose transformation law under $\tau\mapsto-1/\tau$ has a matrix of state integrals that is not elementary but whose double is an involution with the eigenvalues $+1$ and $-1$. So one half of the pair is determined by the integrals and the other half is free.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\emph{Draft note. This file is written in stages; Sections 2 to 5 are present. The introduction, the sections on the lower half-plane, and the sections on literature, formalisation and computations follow.}
+
+\section{The sign twist and its law}\label{sec:setting}
+
+\subsection{Notation}
+Throughout, $\tau\in\C\setminus(-\infty,0]$, $b=\tau^{1/2}$ with $\re b>0$, and
+\[
+r=e^{\pi i\tau},\qquad\tr=e^{-\pi i/\tau},\qquad q=r^2=e^{2\pi i\tau},\qquad p=\tr ,
+\]
+with the fractional powers $r^\alpha=e^{\pi i\tau\alpha}$ and $\tr^\alpha=e^{-\pi i\alpha/\tau}$. In Sections \ref{sec:setting} to \ref{sec:above}, $\tau\in\HH$, so that $|r|<1$ and $|\tr|<1$. A prime on a function of $\tau$ means the function at $-1/\tau$: $f'(\tau)=f(-1/\tau)$; so $r'=\tr$, and $f''=f$. For a series in $r$ a prime means the same series in $\tr$.
+
+As in Part~II \cite[Section 9]{II}, $\fF(z,y;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(y;q)_n$. The \emph{sign twist at the fixed point} is the pair
+\begin{equation}\label{eq:uv}
+\begin{aligned}
+u(r)&=\fF(-1,-r;r^2)=\sum_{n\ge0}(-1)^n\,r^{n^2+n}\,(-r;r^2)_n ,\\
+v(r)&=\fF(-r^2,-r;r^2)=\sum_{n\ge0}(-1)^n\,r^{n^2+3n}\,(-r;r^2)_n ,
+\end{aligned}
+\qquad w=\begin{pmatrix}u\\v\end{pmatrix}.
+\end{equation}
+The fifth-order mock theta functions $\varphi_0(r)=\fF(r^{-1},-r;r^2)$ and $\varphi_1(r)=r\,\fF(r,-r;r^2)$ are the same sums with $z=q^{\mp1/2}$ in place of $z=-1$ \cite[Section 11]{II}. More generally let
+\begin{equation}\label{eq:Uj}
+U_j=\fF(-r^{2j},-r;r^2)=\sum_{n\ge0}(-1)^n\,r^{n^2+n+2jn}\,(-r;r^2)_n\qquad(j\ge0),
+\end{equation}
+so that $u=U_0$ and $v=U_1$.
+
+\subsection{The integrals}
+Faddeev's function is $\Phi_b(s)=(-q^{1/2}e^{2\pi bs};q)_\infty/(-p\,e^{2\pi s/b};p^2)_\infty$ for $\tau\in\HH$; it continues to $\tau\in\C\setminus(-\infty,0]$ \cite[Section 5]{I}, and $\Phi_b(0)=(-q^{1/2};q)_\infty/(-p;p^2)_\infty=q^{1/48}p^{-1/24}$, because Weber's function $q^{-1/48}(-q^{1/2};q)_\infty$ is invariant under $\tau\mapsto-1/\tau$. Let
+\begin{equation}\label{eq:IJ}
+I(v)=\int_L\frac{e^{-\pi is^2+2\pi vs}}{\Phi_b(s)}\,ds,\qquad J(v)=\int_{L_0}\frac{e^{-\pi is^2+2\pi vs}}{\Phi_b(s)\,\bigl(1-e^{2\pi s/b}\bigr)}\,ds ,
+\end{equation}
+where $I$ is the state integral of Parts I and II, and $L_0$ is a line that is admissible for the strip $0$ in the sense of \cite[Section 9]{II} at $\kappa=0$: it passes between the poles $-ib$ and $0$ of the kernel $1/(1-e^{2\pi s/b})$ and above the poles of $1/\Phi_b$. In the notation of \cite[(9.3)]{II}, $J=J_0$ with $\tilde w=-1$. (This is not the kernel integral of Part~I, whose kernel is $1/(1+e^{2\pi s/b})$.) Let
+\begin{equation}\label{eq:NM}
+\begin{gathered}
+a_1=\frac{1+\tau}2,\qquad\nu=\frac ib\,q^{1/48}\,p^{-1/24},\qquad N(\tau)=\nu\begin{pmatrix}J(a_1/b)\\[2pt]J\bigl((a_1+\tau)/b\bigr)\end{pmatrix},\\[4pt]
+M(\tau)=\nu\begin{pmatrix}I\bigl((a_1-1)/b\bigr)&-p\,I(a_1/b)\\[2pt]I\bigl((a_1+\tau-1)/b\bigr)&-p\,I\bigl((a_1+\tau)/b\bigr)\end{pmatrix}.
+\end{gathered}
+\end{equation}
+The four arguments of $I$ are $(b-1/b)/2$, $(b+1/b)/2$, $(3b-1/b)/2$ and $(3b+1/b)/2$.
+
+\begin{proposition}[The law]\label{prop:law}
+\begin{itemize}
+\item[(i)] For $\tau\in\HH$: $\ w(r)=N(\tau)+M(\tau)\,w(\tr)$.
+\item[(ii)] $N$ and $M$ are holomorphic on $\C\setminus(-\infty,0]$, and
+\[
+\det M(\tau)=-\frac1\tau\,\Bigl(\frac{\tr}{r}\Bigr)^{4/3},\qquad\det\bigl(M(\tau)\,M(-1/\tau)\bigr)=-1 .
+\]
+\end{itemize}
+\end{proposition}
+
+\begin{proof}
+(i) We use \cite[Theorem 9.3]{II} with $k=0$ at the point $P=(a,c_0,x)=(\frac12,-\frac\tau2,\tau)$. In the notation there, $\kappa=c_0+\frac x2=0$, which lies outside $\Xi(x)$ \cite[Section 11]{II}; $z=e^{2\pi ia}=-1$, $y=-q^{1/2}=-r$, $a_1=a-c_0=(1+\tau)/2$, $\tilde w=e^{2\pi ic_0/x}=-1$ and $T=e^{\pi i(2a-1)/x}=1$. By \cite[(9.2)]{II},
+\[
+\nu(P)=\frac{i\,\Phi_b(0)}{b\,q^{1/8}}\;e^{-\pi i/2}\;e^{\pi i\tau/4}\,e^{\pi i/2}=\frac ib\,q^{1/48}p^{-1/24}=\nu .
+\]
+The dual series are $\fF(-T,\tilde wp;p^2)=\fF(-1,-\tr;\tr^2)=u(\tr)$ and $\fF(-p^2T,\tilde wp;p^2)=v(\tr)$. So \cite[(9.5)]{II} is the first row of the law. For the second row replace $a$ by $a+\tau$: then $z=-q$, the left side is $v(r)$, $a_1$ becomes $a_1+\tau$, and $T$, $\tilde w$ and $\nu$ do not change (the factor $e^{-\pi ia}e^{-2\pi iac_0/x}$ of $\nu$ is multiplied by $e^{-\pi i\tau}e^{\pi i\tau}=1$).
+
+(ii) By \cite[Proposition 9.4 (i)]{II} the functions $\nu I$ and $\nu J$ are meromorphic in $(a,\kappa,x)$ for $x\in\C\setminus(-\infty,0]$, with poles at most at $\kappa=(m+\frac12)x+n+\frac12$, $m,n\ge0$; for $\kappa=0$ these are the points $x=-(2n+1)/(2m+1)$, which are not in the cut plane. The matrix $M$ is the transpose of the lower right block of the matrix $W(P)$ of \cite[Section 10]{II}: there $R$ has the lower block $\bigl(\begin{smallmatrix}0&1\\-p&0\end{smallmatrix}\bigr)$ at this point. By the proof of \cite[Theorem 10.1 (iii)]{II}, $\det W=\tilde w^2pT\,\delta_y^2\,(-2\mu)\,\tilde\zeta_1p^{1/2}$, with $\delta_y$, $\mu$, $\tilde\zeta_1$ as in Lemma \ref{lem:block} below: $\delta_y^2=(\tr/r)^{1/3}/(2\tau)$ and $(-2\mu)\tilde\zeta_1p^{1/2}=-2/r$. This gives $\det M$ for $\tau\in\HH$, and then on the cut plane. Under $\tau\mapsto-1/\tau$ the numbers $r$ and $\tr$ are exchanged, so $\det M\cdot\det M'=(-1/\tau)\cdot\tau=-1$.
+\end{proof}
+
+\begin{remark}[The sign twist of $\psi_1$]\label{rem:psistar}
+The function $F(-1;q)=\sum_{n\ge0}(-1)^nq^{n(n+1)/2}(-q;q)_n$, the sign twist of the fifth-order function $\psi_1$ in the family of Part~I, leads to the same pair. The exact formula \cite[(2.1)]{II} at $a=\frac12$ has $T=1$ and the dual series $\cW(1;p)=u(-p)$ and $\cW(p^2;p)=v(-p)$, so
+\[
+F(-1;q)=P\,\Bigl[J_{\mathrm I}\bigl(\tfrac1{2b}\bigr)-I\bigl(-\tfrac1{2b}\bigr)\,u(-p)+p\,I\bigl(\tfrac1{2b}\bigr)\,v(-p)\Bigr],
+\]
+with $P$ and the kernel integral $J_{\mathrm I}$ of Part~I. What is said below about $(u,v)$ is therefore also a statement about the dual side of $F(-1;q)$.
+\end{remark}
+
+\subsection{Sums with signs of period $4$}
+Let
+\begin{equation}\label{eq:G}
+G(x)=G(x;r)=\sum_{m\ge0}\frac{x^m\,r^{m(m+1)/2}}{(r^2;r^2)_m},
+\end{equation}
+an entire function of $x$; in the notation of \cite[Section 2]{II}, $G(x;r)=H(xr^{1/2};r^2)$. Let $\eps=(\eps_m)_{m\in\Z}$ and $\eps'=(\eps'_m)_{m\in\Z}$ be the sequences of period $4$ with
+\[
+(\eps_0,\eps_1,\eps_2,\eps_3)=(+1,+1,-1,-1),\qquad(\eps'_0,\eps'_1,\eps'_2,\eps'_3)=(+1,-1,-1,+1),
+\]
+that is $\eps_m=\re\bigl((1-i)\,i^m\bigr)$ and $\eps'_m=\re\bigl((1+i)\,i^m\bigr)$. Let
+\begin{equation}\label{eq:AB}
+\begin{aligned}
+A_1&=\sum_{m\ge0}\frac{\eps_m\,r^{m(m+1)/2}}{(r^2;r^2)_m},&B_1&=\sum_{m\ge0}\frac{\eps'_m\,r^{m(m+1)/2}}{(r^2;r^2)_m},\\
+A_3&=\sum_{m\ge0}\frac{\eps_m\,r^{m(m+3)/2}}{(r^2;r^2)_m},&A_2&=\sum_{m\ge0}\frac{\eps'_m\,r^{m(m+3)/2}}{(r^2;r^2)_m}.
+\end{aligned}
+\end{equation}
+Since $i^m=\frac12\bigl[(1+i)\eps_m+(1-i)\eps'_m\bigr]$,
+\begin{equation}\label{eq:Gi}
+G(\pm i)=\tfrac12\bigl[(1\pm i)A_1+(1\mp i)B_1\bigr],\qquad G(\pm ir)=\tfrac12\bigl[(1\pm i)A_3+(1\mp i)A_2\bigr].
+\end{equation}
+For real $r$ this says $G(i)=a+ib$ with $A_1=a+b$, $B_1=a-b$, and $G(ir)=c+id$ with $A_3=c+d$, $A_2=c-d$. We put
+\begin{equation}\label{eq:rows}
+\Dp=\begin{pmatrix}A_1\\-A_2/r\end{pmatrix},\qquad\Dm=\begin{pmatrix}B_1\\A_3/r\end{pmatrix},\qquad m_+=\bigl(A_3,\;-r\,B_1\bigr),\qquad m_-=\bigl(A_2,\;r\,A_1\bigr).
+\end{equation}
+
+\section{Laws whose double is an involution}\label{sec:H}
+
+The law of Proposition \ref{prop:law} relates a function to itself at $-1/\tau$. Applied twice it gives a linear condition. For the mock theta functions $\varphi_0,\varphi_1$ the matrix of the law is $(-i\tau)^{-1/2}$ times an involution, and the double of the law is empty above the real axis and determines the solution below it \cite[Proposition 3.1]{III}. For the sign twist the double is an involution with both eigenvalues, and the two cases occur together. The general statement is the following.
+
+\begin{proposition}\label{prop:H}
+Let $\mathcal D\subset\C\setminus\{0\}$ be a set that is mapped to itself by $\tau\mapsto-1/\tau$. Let $N$ be a function on $\mathcal D$ with values in $\C^n$ and $M$ a function with values in the invertible $n\times n$ matrices, and let $E=M\,M'$. Suppose that $E^2=1$. Consider the law
+\begin{equation}\label{eq:lawG}
+G=N+M\,G'\qquad\text{on }\mathcal D
+\end{equation}
+for functions $G:\mathcal D\to\C^n$.
+\begin{itemize}
+\item[(i)] Every solution satisfies $(1-E)\,G=N+M\,N'$.
+\item[(ii)] A solution exists if and only if $(1+E)(N+M\,N')=0$, and then
+\[
+G_c=\tfrac34\,N+\tfrac14\,E\,N+\tfrac12\,M\,N'
+\]
+is a solution.
+\item[(iii)] If $G$ is a solution, the solutions are the functions $G+D$ with $D=M\,D'$; such $D$ satisfy $D=E\,D$.
+\item[(iv)] If $E=-1$, the solution is unique: $G=\frac12(N+M\,N')$. If $E=+1$, a solution exists if and only if $N+M\,N'=0$, and the law does not restrict the solutions further than \eqref{eq:lawG} itself.
+\end{itemize}
+\end{proposition}
+
+\begin{proof}
+(i) Insert the law at $-1/\tau$ into the law at $\tau$: $G=N+M(N'+M'G)=N+MN'+EG$. (ii) If a solution exists, multiply (i) by $1+E$; since $E^2=1$ the left side vanishes. Conversely, $E'=M'M$ satisfies $M\,E'=E\,M$, so
+\[
+N+M\,G_c'=N+\tfrac34\,MN'+\tfrac14\,E\,MN'+\tfrac12\,E\,N ,
+\]
+and $N+M\,G_c'-G_c=\frac14(1+E)(N+MN')$. (iii) Differences of solutions satisfy $D=MD'$, hence $D=MM'D$. (iv) For $E=-1$, (i) gives $G$, and (ii) shows that it is a solution. For $E=+1$ this is (ii).
+\end{proof}
+
+So the eigenvalues of $E$ decide. On the eigenspace of $-1$ the law determines the solution: this part is \emph{rigid}. On the eigenspace of $+1$ the law is a condition on $N$ and leaves the solution \emph{free} up to solutions of the homogeneous law. The next corollary is the form in which this is used.
+
+\begin{corollary}\label{cor:scalar}
+In the situation of Proposition \ref{prop:H} let $n=2$, and suppose that there are functions $D_\pm:\mathcal D\to\C^2$, linearly independent at every point, and functions $\lambda_\pm:\mathcal D\to\C^\times$ with
+\[
+M\,D_\pm'=\lambda_\pm\,D_\pm,\qquad\lambda_+\lambda_+'=1,\qquad\lambda_-\lambda_-'=-1 .
+\]
+Let $\ell_\pm$ be the rows with $\ell_\pm D_\pm=1$, $\ell_\pm D_\mp=0$, and for a solution $G$ of \eqref{eq:lawG} write $G=g_+D_++g_-D_-$, $N=n_+D_++n_-D_-$, so $g_\pm=\ell_\pm G$ and $n_\pm=\ell_\pm N$. Then:
+\begin{itemize}
+\item[(i)] $E\,D_\pm=\pm D_\pm$, and $\ell_\pm M=\lambda_\pm\,\ell_\pm'$.
+\item[(ii)] The law is equivalent to the two scalar laws $g_\pm=n_\pm+\lambda_\pm\,g_\pm'$.
+\item[(iii)] $g_-=\frac12\bigl(n_-+\lambda_-n_-'\bigr)$ for every solution.
+\item[(iv)] A solution exists if and only if $n_++\lambda_+n_+'=0$. Then $g_+=\frac12n_+$ is one, and the solutions are $g_+=\frac12n_++s$ with $s=\lambda_+s'$.
+\end{itemize}
+\end{corollary}
+
+\begin{proof}
+(i) $E\,D_\pm=M\,M'D_\pm=M\,\lambda_\pm'D_\pm'=\lambda_\pm'\lambda_\pm D_\pm$. The row $\ell_\pm M$ maps $D_\pm'$ to $\lambda_\pm$ and $D_\mp'$ to $0$, and these two properties characterise $\lambda_\pm\ell_\pm'$. (ii) Apply $\ell_\pm$ to the law; conversely the two scalar laws give the two components of the law in the basis $D_+,D_-$. (iii) Insert the scalar law at $-1/\tau$ into itself: $g_-=n_-+\lambda_-n_-'+\lambda_-\lambda_-'g_-$. (iv) In the same way $g_+=n_++\lambda_+n_+'+g_+$ for a solution; conversely, if $n_++\lambda_+n_+'=0$ then $\frac12n_+$ satisfies the scalar law, because $n_++\lambda_+\cdot\frac12n_+'=\frac12n_+$, and $g_-$ of (iii) satisfies its law, because $n_-+\frac12\lambda_-(n_-'+\lambda_-'n_-)=\frac12(n_-+\lambda_-n_-')$.
+\end{proof}
+
+\section{The pair as two single sums}\label{sec:single}
+
+This section is about power series in $r$, $|r|<1$; no integral occurs. Let
+\[
+T_n=\sum_{m=0}^n\frac{(-r)^m}{(r^2;r^2)_m}\quad(n\ge0),\qquad\cT(x)=\sum_{n\ge0}x^n\,r^{n(n+1)/2}\,T_n .
+\]
+By Euler's formula $T_n\to1/(-r;r^2)_\infty$ for $n\to\infty$: the $T_n$ are the partial sums of the series of this product.
+
+\begin{theorem}\label{thm:single}
+For $|r|<1$:
+\begin{itemize}
+\item[(a)] $\displaystyle G(ir)\,u-i\,r\,G(i)\,v=\sum_{j\ge0}(-i)^j\,r^{j(j+1)/2}\,G(i\,r^{j+1})=\cT(-i)$.
+\item[(b)] $G(i\,r^J)\,G(-i\,r^{J+1})+G(i\,r^{J+1})\,G(-i\,r^J)=2$ for every $J\ge0$.
+\item[(c)] With the notation \eqref{eq:AB}, \eqref{eq:rows} and $w=(u,v)^{\mathsf T}$, let $\mup=m_+w=A_3\,u-r\,B_1\,v$ and $\mum=m_-w=A_2\,u+r\,A_1\,v$. Then
+\begin{gather*}
+\mup=\sum_{n\ge0}\eps'_n\,r^{n(n+1)/2}\,T_n,\qquad\mum=\sum_{n\ge0}\eps_n\,r^{n(n+1)/2}\,T_n,\\
+A_1A_3+A_2B_1=2,\qquad w=\tfrac12\bigl(\mup\,\Dp+\mum\,\Dm\bigr),
+\end{gather*}
+that is $2u=\mup A_1+\mum B_1$ and $2r\,v=\mum A_3-\mup A_2$. Moreover $m_\pm D_\pm=2$ and $m_\pm D_\mp=0$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+\emph{Step 1: the equation of the series.} Let $U(z)=\sum_{n\ge0}z^nr^{n(n+1)}(-r;r^2)_n$, so that $U_j=U(-r^{2j})$. Splitting off the last factor $1+r^{2n-1}$ of $(-r;r^2)_n$ for $n\ge1$ gives $U(z)=1+z\,r^2\,U(zr^2)+z\,r^3\,U(zr^4)$, and at $z=-r^{2j}$:
+\[
+U_j+r^{2j+2}\,U_{j+1}+r^{2j+3}\,U_{j+2}=1 .
+\]
+\emph{Step 2: the equation of $G$.} From $1-r^{2m}$ in the numerator, $G(x)-G(xr^2)=\sum_{m\ge1}x^mr^{m(m+1)/2}/(r^2;r^2)_{m-1}=x\,r\,G(xr)$.
+
+\emph{Step 3: two homogeneous solutions.} Let $h_j=(-i)^jr^{-j(j+1)/2}G(i\,r^j)$. Then
+\[
+h_j+r^{2j+2}h_{j+1}+r^{2j+3}h_{j+2}=(-i)^jr^{-j(j+1)/2}\bigl[G(ir^j)-i\,r^{j+1}G(ir^{j+1})-G(ir^{j+2})\bigr]=0
+\]
+by Step 2 at $x=ir^j$. The same holds for $\bar h_j=i^jr^{-j(j+1)/2}G(-i\,r^j)$.
+
+\emph{Step 4: the Casoratian telescopes.} Let $C_j=U_jh_{j+1}-U_{j+1}h_j$. Inserting Steps 1 and 3 for $U_j$ and $h_j$ gives $C_j=h_{j+1}+r^{2j+3}C_{j+1}$, hence for every $J\ge1$
+\[
+C_0=\sum_{j<J}r^{j(j+2)}\,h_{j+1}+r^{J(J+2)}\,C_J .
+\]
+\emph{Step 5: the remainder.} $U_J\to1$ and $G(\pm i\,r^J)\to1$ for $J\to\infty$, so $C_J=O(|r|^{-(J+1)(J+2)/2})$ and $r^{J(J+2)}C_J=O(|r|^{(J+2)(J-1)/2})\to0$.
+
+\emph{Step 6.} We have $r^{j(j+2)}h_{j+1}=(-i)^{j+1}r^{j(j+1)/2-1}G(ir^{j+1})$ and $C_0=-(i/r)\,G(ir)\,u-G(i)\,v$. Multiplying by $i\,r$ gives the first equality of (a). For the second, expand $G$: the term with the indices $(j,m)$ is $(-i)^ji^m\,r^{j(j+1)/2+m(m+1)/2+m(j+1)}/(r^2;r^2)_m$; with $n=j+m$ the exponent is $n(n+1)/2+m$ and the sign is $(-i)^n(-1)^m$. The double series converges absolutely.
+
+\emph{(b).} $W_j=h_j\bar h_{j+1}-h_{j+1}\bar h_j$ satisfies $W_j=r^{2j+3}W_{j+1}$ (Step 4 without the inhomogeneous term), so $r^{J(J+2)}W_J$ does not depend on $J$. It equals
+\[
+\frac ir\,\bigl[G(ir^J)\,G(-ir^{J+1})+G(ir^{J+1})\,G(-ir^J)\bigr],
+\]
+which tends to $2i/r$ for $J\to\infty$.
+
+\emph{(c).} Multiply (a) by $1-i$. By \eqref{eq:Gi}, $(1-i)\,G(ir)=A_3-i\,A_2$ and $(1-i)\,i\,G(i)=B_1+i\,A_1$, so the left side is $\mup-i\,\mum$. On the right, $(1-i)(-i)^n=\eps'_n-i\,\eps_n$. For real $r$ all series are real, and real and imaginary parts give the two formulas; they are identities of power series with rational coefficients, so they hold for $|r|<1$. By \eqref{eq:Gi}, $G(i)G(-ir)+G(ir)G(-i)=A_1A_3+A_2B_1$, so (b) at $J=0$ is the third formula. It is the determinant, divided by $r$, of the two linear equations $\mup=m_+w$, $\mum=m_-w$ for $u$ and $v$; solving them gives the last formula. The products $m_\pm D_\pm=A_1A_3+A_2B_1$ and $m_\pm D_\mp=0$ are read off from \eqref{eq:rows}.
+\end{proof}
+
+\begin{remark}\label{rem:onefunction}
+In complex form the pair is one function: $(1-i)\,\cT(-i)=\mup-i\,\mum$. Step 1 is the three-term equation \cite[(9.1)]{II} of the family at $y=-q^{1/2}$, and Steps 3 to 6 are a Casoratian argument for it; only the closed form of the homogeneous solutions is special to this point.
+\end{remark}
+
+\begin{corollary}[Leading terms]\label{cor:leading}
+Let $t_n=\sum_{m>n}(-r)^m/(r^2;r^2)_m$ be the tails, so $T_n=1/(-r;r^2)_\infty-t_n$. Then
+\[
+\mup=\frac{\vartheta(r)}{(-r;r^2)_\infty}-\sum_{n\ge0}\eps'_n\,r^{n(n+1)/2}\,t_n,\qquad\mum=\frac{\phi(r)}{(-r;r^2)_\infty}-\sum_{n\ge0}\eps_n\,r^{n(n+1)/2}\,t_n ,
+\]
+with $\vartheta(r)=\sum_{n\ge0}\eps'_n\,r^{n(n+1)/2}=\frac12\sum_{n\in\Z}\eps'_n\,r^{n(n+1)/2}$ and $\phi(r)=\sum_{n\ge0}\eps_n\,r^{n(n+1)/2}$. The first is a theta series. The second is a false theta series: $\sum_{n\in\Z}\eps_n\,r^{n(n+1)/2}=0$.
+\end{corollary}
+
+\begin{proof}
+The exponent $n(n+1)/2$ is invariant under $n\mapsto-1-n$, and $\eps'_{-1-n}=\eps'_n$, $\eps_{-1-n}=-\eps_n$ (check $n=0,1,2,3$).
+\end{proof}
+
+So each of $\mup$, $\mum$ is a modular or false leading term minus a sum of tails weighted by a character and by $r^{n(n+1)/2}$. Theorem \ref{thm:above} shows that this is also the splitting of the law: $\mup$ is the free half and $\mum$ the rigid half.
+
+\section{Above the real axis}\label{sec:above}
+
+In this section $\tau\in\HH$. Let
+\begin{equation}\label{eq:lambda}
+\lambda_+(\tau)=e^{\pi i/4}\,\tau^{-1/2}\,\Bigl(\frac{\tr}{r}\Bigr)^{1/6},\qquad\lambda_-(\tau)=i\,\lambda_+(\tau)=e^{3\pi i/4}\,\tau^{-1/2}\,\Bigl(\frac{\tr}{r}\Bigr)^{1/6},
+\end{equation}
+with $\tau^{-1/2}=1/b$.
+
+\begin{lemma}[The frame at the fixed point]\label{lem:block}
+At the point $P=(\frac12,-\frac\tau2,\tau)$, in the notation of \cite[Section 10]{II}:
+\begin{itemize}
+\item[(i)] $\zeta_1=i\,r^{1/2}$, $\mu=-i/r$, $\tilde\zeta_1=i\,p^{-1/2}$, $k=-i/2$ and $\delta_y=(\tr/r)^{1/6}/(b\sqrt2)$; the point $\mathsf S\cdot P$ is the point $(\frac12,\frac1{2\tau},-\frac1\tau)$ of the same kind at $-1/\tau$.
+\item[(ii)] The lower right block of the frame $\mathbf J(P)$ is
+\[
+\bh=\begin{pmatrix}G(i)&-(i/r)\,G(ir)\\G(-i)&(i/r)\,G(-ir)\end{pmatrix},\qquad\bh^{\mathsf T}\begin{pmatrix}1\\ \pm i\end{pmatrix}=(1\pm i)\,D_\pm .
+\]
+\item[(iii)] $M\,\bh'^{\,\mathsf T}=\dfrac{\delta_y}{2k}\;\bh^{\mathsf T}\begin{pmatrix}1&-1\\1&1\end{pmatrix}$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) $\zeta_1=e^{\pi ia_1}=e^{\pi i(1+\tau)/2}$; $\mu=e^{-2\pi ic_0}q^{-3/4}/\zeta_1=r\cdot r^{-3/2}/(i\,r^{1/2})$; $\tilde\zeta_1=e^{\pi ia_1/\tau}=i\,p^{-1/2}$; $k=-1/(2\tilde wp^{1/2}\tilde\zeta_1)=1/(2i)$. Further $\delta_y=\nu\,c\,e^{-\pi ia_1^2/(2\tau)}$ with $c=e^{-\pi i/4}2^{-1/2}q^{-1/24}p^{1/12}$, and $e^{-\pi i(1+\tau)^2/(8\tau)}=p^{1/8}e^{-\pi i/4}q^{-1/16}$; the product is $q^{-1/12}p^{1/6}/(b\sqrt2)$. In the coordinates $(a_0,\kappa,x)$ the point is $(0,0,\tau)$, and $\mathsf S$ maps it to $(0,0,-1/\tau)$. (ii) The block is $\bigl(\begin{smallmatrix}H(\zeta_1)&\mu H(\zeta_1q^{1/2})\\H(-\zeta_1)&-\mu H(-\zeta_1q^{1/2})\end{smallmatrix}\bigr)$ with $H(x)=\sum x^mr^{m^2/2}/(r^2;r^2)_m$, and $H(\pm i\,r^{1/2})=G(\pm i)$, $H(\pm i\,r^{3/2})=G(\pm ir)$. By \eqref{eq:Gi},
+\[
+G(i)\pm i\,G(-i)=(1\pm i)\cdot\begin{cases}A_1\\B_1\end{cases},\qquad G(ir)\mp i\,G(-ir)=(1\mp i)\cdot\begin{cases}A_2\\A_3\end{cases},
+\]
+and $-(i/r)(1-i)=-(1+i)/r$, $-(i/r)(1+i)=(1-i)/r$. (iii) By the proof of \cite[Theorem 10.1 (i)]{II}, $K\,\mathbf J(\mathsf S\cdot P)\,W(P)=\operatorname{diag}(1,\delta_y,\delta_y)\,\mathbf J(P)$ with $K=\bigl(\begin{smallmatrix}1&0&0\\0&k&-k\\0&k&k\end{smallmatrix}\bigr)$. All matrices have the first column $(1,0,0)^{\mathsf T}$, so the lower right blocks satisfy $k\bigl(\begin{smallmatrix}1&-1\\1&1\end{smallmatrix}\bigr)\,\bh'\,M^{\mathsf T}=\delta_y\,\bh$; here the block of $W(P)$ is $M^{\mathsf T}$ (proof of Proposition \ref{prop:law}) and the block of $\mathbf J(\mathsf S\cdot P)$ is $\bh'$ by (i). Transpose, and use $\bigl(\begin{smallmatrix}1&1\\-1&1\end{smallmatrix}\bigr)^{-1}=\frac12\bigl(\begin{smallmatrix}1&-1\\1&1\end{smallmatrix}\bigr)$.
+\end{proof}
+
+\begin{theorem}[The two halves above the axis]\label{thm:above}
+For $\tau\in\HH$, with $D_\pm$, $m_\pm$ of \eqref{eq:rows}, $\mu_\pm=m_\pm w$ of Theorem \ref{thm:single}, and $n_\pm=m_\pm N$:
+\begin{itemize}
+\item[(i)] $M\,D_\pm'=\lambda_\pm\,D_\pm$ and $m_\pm M=\lambda_\pm\,m_\pm'$, where $\lambda_+\lambda_+'=1$ and $\lambda_-\lambda_-'=-1$.
+\item[(ii)] $E=M\,M'$ is an involution with $E\,\Dp=\Dp$ and $E\,\Dm=-\Dm$.
+\item[(iii)] $\mu_\pm(r)=n_\pm(\tau)+\lambda_\pm(\tau)\,\mu_\pm(\tr)$.
+\item[(iv)] The rigid half: $\ \mum=\frac12\bigl(n_-+\lambda_-\,n_-'\bigr)$.
+\item[(v)] The free half: $\ n_++\lambda_+\,n_+'=0$, and the solutions of the scalar law $g=n_++\lambda_+g'$ on $\HH$ are $g=\mup+s$ with $s=\lambda_+s'$.
+\item[(vi)] $w=\frac12\bigl(\mup\,\Dp+\mum\,\Dm\bigr)$ and $(1-E)\,w=N+M\,N'=\mum\,\Dm$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(i) The vectors $c_\pm=(1,\pm i)^{\mathsf T}$ are eigenvectors of $\bigl(\begin{smallmatrix}1&-1\\1&1\end{smallmatrix}\bigr)$ with the eigenvalues $1\mp i$. So by Lemma \ref{lem:block} (iii) and (ii),
+\[
+(1\pm i)\,M\,D_\pm'=M\,\bh'^{\,\mathsf T}c_\pm=\frac{(1\mp i)\,\delta_y}{2k}\;\bh^{\mathsf T}c_\pm=(i\pm1)\,\delta_y\,(1\pm i)\,D_\pm ,
+\]
+and $(i\pm1)\,\delta_y=\lambda_\pm$, since $(i+1)/\sqrt2=e^{\pi i/4}$. Under $\tau\mapsto-1/\tau$ the factor $(\tr/r)^{1/6}$ is inverted, and $b\,b'=\tau^{1/2}(-1/\tau)^{1/2}=i$ for $\tau\in\HH$; so $\delta_y\delta_y'=-i/2$, $\lambda_+\lambda_+'=(i+1)^2(-i/2)=1$ and $\lambda_-\lambda_-'=(i-1)^2(-i/2)=-1$. By Theorem \ref{thm:single} (c) the rows $\frac12m_\pm$ are dual to the columns $D_\pm$, and $\det(\Dp,\Dm)=2/r\ne0$; so the hypotheses of Corollary \ref{cor:scalar} hold on $\mathcal D=\HH$ with $\ell_\pm=\frac12m_\pm$, and its part (i) gives the second relation and (ii) here. (iii) Apply $m_\pm$ to the law of Proposition \ref{prop:law}, or use Corollary \ref{cor:scalar} (ii) with $g_\pm=\frac12\mu_\pm$. (iv), (v) Corollary \ref{cor:scalar} (iii), (iv) for the solution $w$. (vi) The first formula is Theorem \ref{thm:single} (c); the second is Proposition \ref{prop:H} (i) with (ii).
+\end{proof}
+
+\begin{corollary}[The free half without multiplier]\label{cor:g}
+For $\tau\in\HH$ let
+\[
+g(\tau)=\frac{r^{1/12}\,\mup(r)}{2\,(r^2;r^2)_\infty},\qquad n(\tau)=\frac{r^{1/12}\,n_+(\tau)}{2\,(r^2;r^2)_\infty}.
+\]
+Then $g(\tau)=g(-1/\tau)+n(\tau)$, $\ n(-1/\tau)=-n(\tau)$, and $g(\tau+2)=e^{\pi i/6}\,g(\tau)$.
+\end{corollary}
+
+\begin{proof}
+$r^{-1/12}(r^2;r^2)_\infty=q^{-1/12}\eta(\tau)$ with Dedekind's function, and $\eta(-1/\tau)=(-i\tau)^{1/2}\eta(\tau)$; so the quotient of $r^{-1/12}(r^2;r^2)_\infty$ at $\tau$ and at $-1/\tau$ is $(\tr/r)^{1/6}(-i\tau)^{-1/2}=\lambda_+$. Divide Theorem \ref{thm:above} (iii) for $\mup$ by $2r^{-1/12}(r^2;r^2)_\infty$. The second statement is Theorem \ref{thm:above} (v), or the first one applied twice. The third holds because $\mup$ is a power series in $r$.
+\end{proof}
+
+\begin{remark}[What the theorem says]\label{rem:above}
+(a) \emph{A $q$-series given by integrals.} Part (iv) writes $\mum=\sum\eps_nr^{n(n+1)/2}T_n$, a series with integer coefficients, as a combination of four kernel integrals, two at $\tau$ and two at $-1/\tau$, with coefficients that are sums of the kind \eqref{eq:AB}. A scalar law whose multiplier satisfies $\lambda\lambda'=-1$ has exactly one solution. In Part~III this case occurred below the real axis, and its solutions were false theta functions; here it occurs above the axis, and the leading term of $\mum$ is a false theta series (Corollary \ref{cor:leading}).
+
+(b) \emph{A law of the shape of a mock theta law.} By Corollary \ref{cor:g} the free half satisfies $g(\tau)-g(-1/\tau)=n(\tau)$ with an integral $n$, and $g$ has a multiplier under $\tau\mapsto\tau+2$. Numerically the function $n$ does not have this multiplier, so the splitting of $g$ into $\frac12n$ and a function invariant under $\tau\mapsto-1/\tau$, which Corollary \ref{cor:scalar} (iv) offers, is not compatible with the translation. We do not identify $\mup$ with a known function here; the continuation of its law to the lower half-plane is solved in Sections 6 to 9 and in Part~VI.
+
+(c) \emph{Comparison with $\varphi_0$, $\varphi_1$.} For that pair $M$ is $(-i\tau)^{-1/2}$ times the Rogers--Ramanujan involution \cite[Theorem 11.2]{II}, so $E=+1$ above the axis, where both directions are free, and $E=-1$ below, where none is \cite[Section 3]{III}. At $z=-1$ the two cases occur in one pair and on the same side of the axis.
+\end{remark}
+
+\begin{thebibliography}{9}
+\bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
+\bibitem{II} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, II: the modular group, hexagon:2612.09360 (2026).
+\bibitem{III} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis, hexagon:2612.11533 (2026).
+\end{thebibliography}
+
+\end{document}
