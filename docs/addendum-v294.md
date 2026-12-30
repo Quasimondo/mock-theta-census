@@ -20,7 +20,7 @@ L(q) = Σ_{k≥0} q^{2k²+2k}/((q²;q²)ₖ(1 − q^{2k+1})), as in v292. G, H t
 Bailey pairs are taken **relative to a = Q with base Q**: for n ≥ r ≥ 0 let U(n, r) = 1/((Q;Q)_{n−r}(Q²;Q)_{n+r}), and U(n, r) = 0 for r > n. A pair (α, β) satisfies βₙ = Σ_{r=0}^{n} α_r·U(n, r).
 
 Two classical facts (from memory; L27):
-- **(B3)** the pair α⁰_r = (−1)^r Q^{r(3r+1)/2}(1 − Q^{2r+1})/(1 − Q), β⁰ₙ = 1/(Q;Q)ₙ. *(Reference, from the answer to L27, 30 Dec 2026: Mc Laughlin–Sills–Zimmer, Electron. J. Combin. Dynamic Survey DS15, Example 1 with x = q, read on the page. The name (B3) used in this addendum is only a name here: in Slater's list the pair is very likely B(2), not B(3); her paper was not available.)*;
+- **(B3)** the pair α⁰_r = (−1)^r Q^{r(3r+1)/2}(1 − Q^{2r+1})/(1 − Q), β⁰ₙ = 1/(Q;Q)ₙ. *(Reference, from the answer to L27, 30 Dec 2026: Mc Laughlin–Sills–Zimmer, Electron. J. Combin. Dynamic Survey DS15, Example 1 with x = q, read on the page. The name (B3) is right: Slater's paper was obtained later on 30 Dec 2026 and read by the research session on the page, Proc. London Math. Soc. (2) 53 (1951), p. 468, group B: the pair is her B(3); an earlier form of this note said 'very likely B(2)', which was an inference from a survey and wrong.)*;
 - **(WBL)** the weak form of Bailey's lemma: Σ_{n≥0} aⁿQ^{n²}βₙ = (1/(aQ;Q)_∞)·Σ_{n≥0} aⁿQ^{n²}αₙ, here with a = Q. *(Reference, L27: Andrews, Pacific J. Math. 114 (1984), Theorem 2, (3.1) with k = 1, p. 273; Bailey, Proc. London Math. Soc. (2) 50 (1949), 1–10.)*
 
 ## 1. Statements
