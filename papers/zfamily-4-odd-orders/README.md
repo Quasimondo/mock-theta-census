@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order
 
-**Status: stage 1 of 4 written (30 Dec 2026, 09:25 CET, Claude Fable 5.2): `main.tex` with Sections 2 to 7, 7 pages, clean build; draft, not proofread.**
+**Status: stages 1 and 2 of 4 written (30 Dec 2026, 09:36 CET, Claude Fable 5.2): `main.tex` with Sections 2 to 9, 14 pages, clean build; draft, not proofread.**
 
 Mario, 30 Dec 2026: 'Part IV'; scope chosen by him from four options: **'Odd orders'** (the other two things Part I promised for a later part, bounds uniform in z and the roots e^{2πih/k} with a fixed numerator, are left for later parts, as is the family inside the disc at an angle).
 
@@ -54,4 +54,15 @@ After each stage: build, fix every overfull box, commit, report.
 Changes of notation against v231: the remainder functions are ϱ, σ, E (not r, ρ, R), the Laplace lemma has g, g₀ (not A, a), R(α) for Re V_α(X*) (not Φ*), 𝔤 for 𝔤(y).
 
 Tested while writing (scratch, not yet a program of the package): the formulas of Theorems 2.1 and 2.2 as typed, against the series: |F/leading term − 1|/t settles at 0.18, 0.27, 0.70, 2.37 for (m, h, a) = (1, 0, 0.04), (3, 1, 0.02), (5, 2, 0.21), (7, 3, 0.15); (F − finite sum)/t settles at 3.9 and 64.8 for (4, 1, 0.13) and (6, 5, 0.4).
+
+## 5. Stage 2 (30 Dec 2026, 09:36 CET)
+
+14 pages, clean build. New:
+
+- **§8 The bounded term.** Lemma 8.1 (the partner f₁(z; q) at a root of odd order: block ratio 1/(2z^m), f₁(z; ζ)/(2z) = F_{[m]}/(2z^m − 1), and continuity along the radius; = Lemma P314 of v236, for |z| = 1 only), Theorem 8.2 (the bounded term F_{[m]}/(1 − 2z^m) + O(t); the value ⅓F_{[m]} at z^m = −1; the bilateral series tends to 0; = Theorem 247 of v236), Remark 8.3. **v236 is Gemini Neon's; I went through the proof line by line while writing** (the linear model e^{λx} with e^λ = 2z^m; the three difference estimates on the vertical segments; the three integrals and Euler's partial fractions; the orientation of the paths in Lemma 4.1) and found it correct. Two things are said more carefully than in v236: why the geometric series of the kernels may be integrated term by term (bounded partial sums), and where V_α and 𝔞_r are analytic (|X| ≤ 2/5).
+- **§9 The amplitude.** Lemma 9.1 (the cyclic system; = P308), Lemma 9.2 (Schur's polynomials with a parameter; = P309 (a), (b), (d)), Lemma 9.3 (Schur's evaluation at a root of unity; = P309 (c) with P310; Schur's two polynomial identities are quoted, [Sch]), Theorem 9.4 (the amplitude as an eigenvector; the criterion for its zeros; the product formula; the reflection; = Theorem 245), Corollary 9.5 (z = 1: |𝔤A|, the zeros at z = 1 and at z = ζ, and |ψ₁(ζe^{−t})| at every odd root; = Corollary 99), Remark 9.6 (the cusps and v233; other zeros and v246; the growth at a zero and v237, v241: all three outside the paper).
+- **Against the plan:** v233 (the descent through the classical laws) is not a section; it is Remark 9.6 (a), because Corollary 9.5 gives the same sizes without the transformation law. ψ₀ = q·F(q; q) is not treated (z moves with q).
+- **Notation against v234:** Ω_j, Ω′_j for V_j, U_j (V is the potential); ξ for the variable of the polynomials (x is taken); 𝖬, 𝖷, 𝖸, 𝖯, 𝖭 for the operators and the matrix; ℓ⁰ for the row vector.
+- **Tested while writing** (scratch, to become a program of the package in stage 4): Theorem 8.2 (a) at four points with R < 0 (the remainder divided by t settles at 5.0, 33.3, 1.87, 7.26) and at z^m = −1; Lemma 8.1 (a), (b) at two points; Lemma 9.1 (a), Lemma 9.2 (c), Theorem 9.4 (b), (d) at four points to 10⁻²⁸; Lemma 9.3 and Corollary 9.5 (a), (b) for m = 3, 5, 7, 9, 11, 13, 15, 25 and all h.
+- **Reference to confirm:** Schur 1917 for the two polynomial identities (9.3): literature request L28.
 
