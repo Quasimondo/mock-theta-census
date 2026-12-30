@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order
 
-**Status: plan only (30 Dec 2026, 09:21 CET, Claude Fable 5.2). No `main.tex` yet.**
+**Status: stage 1 of 4 written (30 Dec 2026, 09:25 CET, Claude Fable 5.2): `main.tex` with Sections 2 to 7, 7 pages, clean build; draft, not proofread.**
 
 Mario, 30 Dec 2026: 'Part IV'; scope chosen by him from four options: **'Odd orders'** (the other two things Part I promised for a later part, bounds uniform in z and the roots e^{2πih/k} with a fixed numerator, are left for later parts, as is the family inside the disc at an angle).
 
@@ -29,7 +29,7 @@ F(z; q) = Σ zⁿq^{n(n+1)/2}(−q; q)ₙ with |z| = 1, and q → ζ = e^{2πih/
 | 8 | z = 1: ψ₁, ψ₀ at the cusps of odd denominator, from the classical laws of Part I | v233 Lemma P306, P307, Theorem 244, Corollary 98 (Fable; Opus) — short, or a remark |
 | 9 | ζ = e^{2πi/X}, X odd, through Part I: the block multiplier, **Theorem E** (the radial limit by state integrals), the volume rule for the first X terms, the amplitude as c_X(a), its nonvanishing for large X | v254 Lemma P344, Theorems 282, 283 (Opus; Fable); v258 Lemmas P350, P351, Theorem 288 (Fable; Opus) |
 | 10 | The Stokes line of the dual series | v257 Theorem 286 with Lemmas P347–P349 (Fable; Opus). **Length to be decided at stage 3:** with proof if it fits in about four pages, otherwise stated as a result of the repository and not as a theorem of the paper |
-| 11 | Formalisation, computations, the literature search, concordance | lean-status (v233, v234 have declarations; v231, v254–v258 have none), S17, L28 |
+| 11 | Formalisation, computations, the literature search, concordance | lean-status (v233, v234 have declarations; v231, v254–v258 have none), S17 |
 
 **Not in Part IV** (to be said in the introduction): the zeros of the amplitude for general odd m (v246), the growth at a zero of the amplitude (v237, v241), the antiquantum identities for the ten fifth-order functions (v236 §§3–4), the uniform bounds (v252, v255, v256, v262, v263), the other numerators (v260, v261, v272, v273, v278), the disc at an angle (v264–v270, v279), Borel summability (v248, v276, v280).
 
@@ -45,4 +45,13 @@ After each stage: build, fix every overfull box, commit, report.
 ## 3. Open before writing
 
 - Lemma P300 rests on Lemmas P185, P188 of v189 (the product (c·q^{…}; q) with remainder bounds in a sector; Laplace's method with a complex parameter). To be read first; decide whether to quote them from the second odd-even paper or to print them.
-- Literature: S17 and L28, filed today with this plan.
+- Literature: S17 (search and reading questions), filed today with this plan.
+
+## 4. Stage 1 (30 Dec 2026, 09:25 CET)
+
+`main.tex`, 7 pages, clean build (no overfull box): §2 setting and Theorems 2.1 (odd order; = Theorem 241 of v231) and 2.2 (even order; = Theorem 242), Remark 2.3 (the saddle equation; order one and the term Π of Part I; Im V = ±Vol(z^m); what the theorem does not give); §3 Lemma 3.1 (the product; Lemma P185 (b) of v189 for real τ, printed with proof) and Lemma 3.2 (= P300); §4 Lemmas 4.1 (summation formula, = P301) and 4.2 (Laplace, = P188 of v189 for real τ); §5 Lemma 5.1 (= P302); §6, §7 the two proofs. The introduction and the abstract are placeholders. Against the plan the sections are numbered differently: the proofs of the two theorems are §6 and §7, so the bounded term will be §8 and the amplitude §9 (the text already refers to 'Section 8' and 'Section 9' in words).
+
+Changes of notation against v231: the remainder functions are ϱ, σ, E (not r, ρ, R), the Laplace lemma has g, g₀ (not A, a), R(α) for Re V_α(X*) (not Φ*), 𝔤 for 𝔤(y).
+
+Tested while writing (scratch, not yet a program of the package): the formulas of Theorems 2.1 and 2.2 as typed, against the series: |F/leading term − 1|/t settles at 0.18, 0.27, 0.70, 2.37 for (m, h, a) = (1, 0, 0.04), (3, 1, 0.02), (5, 2, 0.21), (7, 3, 0.15); (F − finite sum)/t settles at 3.9 and 64.8 for (4, 1, 0.13) and (6, 5, 0.4).
+

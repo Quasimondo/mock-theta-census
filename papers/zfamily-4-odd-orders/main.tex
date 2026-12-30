@@ -1,0 +1,331 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\Li}{\operatorname{Li}_2}
+\newcommand{\Vol}{\operatorname{Vol}}
+\newcommand{\fg}{\mathfrak{g}}
+\newcommand{\fa}{\mathfrak{a}}
+\newcommand{\fL}{\mathfrak{L}}
+
+\title[A two-variable family containing the fifth-order mock theta functions, IV]{A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{DRAFT, stage 1 of 4, 30 December 2026}
+\subjclass[2020]{Primary 11F37; Secondary 33D15, 41A60, 11B65}
+\keywords{mock theta functions, radial limits, roots of unity, saddle point method, Rogers--Ramanujan continued fraction, state integrals}
+
+\begin{document}
+
+\begin{abstract}
+DRAFT (stage 1). The abstract is written in the last stage.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+DRAFT. The introduction is written in the last stage. This stage contains the setting, the two theorems on the growth along a radius (Theorems \ref{thm:odd} and \ref{thm:even}) and their proofs.
+
+\section{Setting, and the growth along a radius}\label{sec:setting}
+
+\subsection{Notation}
+As in \cite{I},
+\[
+F(z;q)=\sum_{n\ge0}z^n\,q^{n(n+1)/2}\,(-q;q)_n\qquad(|q|<1),
+\]
+with $(u;q)_n=\prod_{k=0}^{n-1}(1-uq^k)$. Throughout, $m\ge1$ and $h$ are coprime integers, $\zeta=e^{2\pi ih/m}$, and
+\[
+q=\zeta\,e^{-t}\quad(t>0),\qquad T=m^2t,\qquad Q=e^{-mt}.
+\]
+The variable $z$ is on the unit circle: $z=e^{2\pi ia}$ with $a$ real, and $\alpha$ is the number with
+\[
+z^m=e^{2\pi i\alpha},\qquad-\tfrac12<\alpha\le\tfrac12 .
+\]
+All logarithms and powers are principal. The letters $C$, $c$ stand for positive constants that may depend on $m$, $h$ and $a$ but not on $t$; an $O(\cdot)$ is meant in the same way.
+
+\subsection{The potential and its saddle}
+On the half-strip $\{X=s+iy:\ s\ge0,\ |y|<\pi\}$ let
+\begin{equation}\label{eq:V}
+U(X)=-\frac{X^2}2+\Li(-e^{-X})+\frac{\pi^2}{12},\qquad V_\alpha(X)=2\pi i\alpha\,X+U(X),\qquad\Phi=\re V_\alpha .
+\end{equation}
+Here $-e^{-X}$ lies in the closed unit disc and is not $1$, so $\Li$ is the principal branch. For $|\alpha|<\frac12$ the equation
+\begin{equation}\label{eq:shape}
+w^2+w=e^{-2\pi i\alpha}
+\end{equation}
+has exactly one root $w$ in the open unit disc (Lemma \ref{lem:saddle}). Let
+\begin{equation}\label{eq:saddle}
+X^*=-\log w,\qquad y=e^{-X^*/m}=w^{1/m},\qquad\beta=\frac{1+2w}{1+w},\qquad R(\alpha)=\re V_\alpha(X^*).
+\end{equation}
+The point $X^*$ is the saddle of $V_\alpha$, and $V_\alpha''(X^*)=-\beta$. By Lemma \ref{lem:saddle} the function $R$ is even, continuous on $[-\frac12,\frac12]$ after the value $-\pi^2/3$ is given to it at $\pm\frac12$, strictly decreasing on $[0,\frac12]$, with $R(0)=\pi^2/60$; so it has exactly one zero in $(0,\frac12)$,
+\[
+a_0=0.1073658418\ldots
+\]
+The equation \eqref{eq:shape} is the equation $W^2+W=1/z$ of \cite[(2.8)]{I} for the point $z^m$ of the circle.
+
+\subsection{Odd order}
+For odd $m$ and $|\alpha|<\frac12$ put
+\begin{equation}\label{eq:A}
+A=A(h/m;z)=\sum_{r=0}^{m-1}\zeta^{r(r+1)/2}\prod_{k=1}^{r}z\,y\,(1+\zeta^ky),\qquad\fg=y^{1/2}\prod_{\rho=1}^{m}\Bigl(\frac{1+\zeta^\rho y}{1+\zeta^\rho}\Bigr)^{\rho/m-1/2},
+\end{equation}
+with $y^{1/2}=e^{-X^*/(2m)}$. We call $A$ the \emph{amplitude}. The factor $\fg$ is not $0$.
+
+\begin{theorem}[odd order]\label{thm:odd}
+Let $m$ be odd.
+
+\textup{(a)} Let $|\alpha|<\frac12$. As $t\to0^+$,
+\[
+F(z;\zeta e^{-t})=\Bigl(\frac{2\pi}{m^2t\,\beta}\Bigr)^{1/2}e^{V_\alpha(X^*)/(m^2t)}\,\bigl(\fg\,A+O(t)\bigr)+O(1),
+\]
+with the root of positive real part.
+
+\textup{(b)} Hence: for $|\alpha|<a_0$ and $A\ne0$,
+\[
+\log\bigl|F(z;\zeta e^{-t})\bigr|=\frac{R(\alpha)}{m^2t}+\frac12\log\frac1t+\log\Bigl|\Bigl(\frac{2\pi}{m^2\beta}\Bigr)^{1/2}\fg\,A\Bigr|+O(t);
+\]
+for $|\alpha|=a_0$, $F(z;\zeta e^{-t})=O(t^{-1/2})$; and for $a_0<|\alpha|\le\frac12$, the value $\alpha=\frac12$ included, $F(z;\zeta e^{-t})=O(1)$.
+\end{theorem}
+
+\begin{theorem}[even order]\label{thm:even}
+Let $m$ be even and $|z|=1$. There are $t_0>0$ and $C$, depending on $m$ only, such that for $0<t\le t_0$
+\[
+\Bigl|F(z;\zeta e^{-t})-\sum_{n=0}^{m/2-1}z^n\,\zeta^{n(n+1)/2}\,(-\zeta;\zeta)_n\Bigr|\le C\,t .
+\]
+\end{theorem}
+
+So at a root of unity of odd order $m$ the function $F(z;\cdot)$ grows along the radius on $m$ arcs of the $z$-circle, of half-width $a_0/m$ around the $m$-th roots of unity, except at the zeros of the amplitude; outside the closures of these arcs it is bounded. At even order it does not grow for any $z$, and its radial limit is the value of the series at the root of unity itself, where it terminates. For $h=1$ this finite sum is the one of \cite[Theorem 2.4]{I}, whose size for large even $m$ is given by the volume rule \cite[Theorem 2.5]{I}.
+
+\begin{remark}\label{rem:first}
+(a) \emph{The saddle equation.} $(zy)^m(1+y^m)=e^{2\pi i\alpha}\,w\,(1+w)=1$. So the sequence $c_r=\prod_{k=1}^r zy\,\zeta^k(1+\zeta^ky)$, of which $A$ is a sum with $\zeta^{r(r+1)/2}=\prod_{k\le r}\zeta^k$, has the period $m$ in $r$ (Section 9).
+
+(b) \emph{Order one.} For $m=1$: $\zeta=1$, $A=1$, $\fg=(w(1+w)/2)^{1/2}$, and the leading term of Theorem \ref{thm:odd} is
+\[
+(1+w)\,w^{1/2}\Bigl(\frac{\pi}{t\,(1+2w)}\Bigr)^{1/2}e^{V_\alpha(X^*)/t}.
+\]
+This is the term $\Pi$ of \cite[Section 2.5]{I}, there at $t=-2\pi i/X$ and here at real $t$: the radial behaviour of $F(z;q)$ as $q\to1^-$, for every $z\ne-1$ on the unit circle.
+
+(c) \emph{One saddle value, two rules.} $\im V_\alpha(X^*)=D_{BW}(-w)$, with the Bloch--Wigner function $D_{BW}(\xi)=\im\Li(\xi)+\arg(1-\xi)\log|\xi|$, and $|D_{BW}(-w)|=\Vol(z^m)$, the volume of \cite[Section 2.4]{I}. Indeed $V_\alpha(X^*)=\Li(-w)-\frac12\log^2w-2\pi i\alpha\log w+\frac{\pi^2}{12}$, so $\im V_\alpha(X^*)=\im\Li(-w)-\log|w|\,(\arg w+2\pi\alpha)=\im\Li(-w)+\log|w|\,\arg(1+w)$, by $\arg w+\arg(1+w)=-2\pi\alpha$ (proof of Lemma \ref{lem:saddle} (a)). The other root of \eqref{eq:shape} is $-1-w$, and $D_{BW}(1+w)=-D_{BW}(-w)$. So
+\[
+V_\alpha(X^*)=R(\alpha)\pm i\,\Vol(z^m):
+\]
+the imaginary part is the rate of the growth with the order at the even roots of unity \cite[Theorem 2.5]{I}, the real part is the rate of the growth along the radius at a fixed root of odd order.
+
+(d) \emph{What the theorem does not give.} The term $O(1)$ in (a) is not uniform as $\alpha\to0$ in the proof below; it is evaluated in Section 8. If $A=0$, part (a) gives only $F=O(t^{1/2}e^{R(\alpha)/(m^2t)})+O(1)$; the zeros of $A$ are the subject of Section 9.
+\end{remark}
+
+\section{The terms on a block}\label{sec:block}
+
+With $n=jm+r$, $0\le r<m$, the terms of the series are values at the integers $j$ of analytic functions. This needs the size of an infinite product near a root of unity.
+
+\begin{lemma}\label{lem:product}
+Let $\varrho(v)=1/(1-e^{-v})-1/v-\frac12$. There is an absolute constant $C_0$ such that for $0<\tau\le1$, $Q=e^{-2\tau}$ and all $u$ with $|u|\le1$, $u\ne1$,
+\[
+\log\frac1{(u;Q)_\infty}=\frac{\Li(u)}{2\tau}-\frac12\log(1-u)+E(u,\tau),\qquad|E(u,\tau)|\le\frac{C_0\,\tau}{|1-u|},
+\]
+where $E(u,\tau)=\sum_{k\ge1}u^k\varrho(2k\tau)/k$.
+\end{lemma}
+
+\begin{proof}
+For $|u|<1$, $\log(1/(u;Q)_\infty)=\sum_{k\ge1}u^k/(k(1-Q^k))$, and $1/(1-e^{-2k\tau})=1/(2k\tau)+\frac12+\varrho(2k\tau)$; this gives the formula. The function $\varrho$ is smooth on $[0,\infty)$, $\varrho(v)=v/12+O(v^3)$ at $0$ and $\varrho(v)=\frac12-1/v+O(e^{-v})$ at infinity; so $\sigma(v)=\varrho(v)/v$ has $|\sigma'(v)|\le C\min(v,v^{-2})$, and $\int_0^\infty|\sigma'|<\infty$. The coefficients $e_k=\varrho(2k\tau)/k=2\tau\,\sigma(2k\tau)$ tend to $0$ and $\sum_k|e_k-e_{k+1}|\le4\tau^2\int_0^\infty|\sigma'(2\tau v)|\,dv=2\tau\int_0^\infty|\sigma'|$. With $|u+\dots+u^k|\le2/|1-u|$, summation by parts gives the convergence of the series $E$ for $|u|\le1$, $u\ne1$, locally uniformly, and the bound. Both sides of the formula are continuous on that set, since $(u;Q)_\infty$ vanishes only at $u=1$ and outside the unit disc.
+\end{proof}
+
+For odd $m$ and $0\le r<m$ let $\varepsilon_\rho=1$ for $\rho\le r$ and $\varepsilon_\rho=0$ for $\rho>r$, and for complex $x$ with $|\im x|<\pi/T$ let
+\begin{equation}\label{eq:fr}
+f_r(x)=\zeta^{r(r+1)/2}\,z^r\,e^{2\pi i\alpha x}\,e^{-t(mx+r)(mx+r+1)/2}\prod_{\rho=1}^{m}\frac{(u^0_\rho;Q)_\infty}{(u_\rho(x);Q)_\infty},
+\end{equation}
+with $u^0_\rho=-\zeta^\rho e^{-\rho t}$ and $u_\rho(x)=-\zeta^\rho\,e^{-(\rho+m\varepsilon_\rho)t}\,e^{-mtx}$.
+
+\begin{lemma}\label{lem:block}
+Let $m$ be odd.
+
+\textup{(a)} $f_r$ is analytic in the strip $|\im x|<\pi/T$, and for every integer $j\ge0$ and $n=jm+r$,
+\[
+f_r(j)=z^n\,q^{n(n+1)/2}\,(-q;q)_n .
+\]
+
+\textup{(b)} Let $0<y_1<\pi$. There are $t_0>0$ and $C$ such that for $0<t\le t_0$, $\re x\ge0$ and $|\im x|\le y_1/T$, with $X=Tx$ and $Y=e^{-X/m}$,
+\[
+f_r(x)=e^{V_\alpha(X)/T}\,\bigl(\fa_r(X)+\epsilon_r(X,t)\bigr),\qquad|\epsilon_r|\le C\,t,
+\]
+\[
+\fa_r(X)=\zeta^{r(r+1)/2}\,(zY)^r\prod_{\rho=1}^{r}(1+\zeta^\rho Y)\cdot\fg(Y),\qquad\fg(Y)=Y^{1/2}\prod_{\rho=1}^{m}\Bigl(\frac{1+\zeta^\rho Y}{1+\zeta^\rho}\Bigr)^{\rho/m-1/2},
+\]
+with $Y^{1/2}=e^{-X/(2m)}$; and $|\fa_r|\le C$ on that set.
+\end{lemma}
+
+At $X=X^*$ we have $Y=y$, $\fg(Y)=\fg$ and $\sum_r\fa_r(X^*)=\fg\,A$.
+
+\begin{proof}
+(a) A factor of $(u_\rho(x);Q)_\infty$ vanishes only if $\zeta^\rho e^{-mtx}$ is a negative real number, that is $mt\,\im x\equiv2\pi h\rho/m-\pi\pmod{2\pi}$, or $T\,\im x\equiv2\pi h\rho-m\pi\equiv\pi\pmod{2\pi}$, since $m$ is odd. This needs $|\im x|\ge\pi/T$. So $f_r$ is analytic in the strip. Let $j\ge0$ be an integer and $n=jm+r$. The integers $1\le k\le n$ with $k\equiv\rho\pmod m$, $1\le\rho\le m$, are $k=\rho+lm$ with $0\le l\le j-1+\varepsilon_\rho$, so
+\[
+(-q;q)_n=\prod_\rho\prod_{l=0}^{j-1+\varepsilon_\rho}\bigl(1+\zeta^\rho e^{-(\rho+lm)t}\bigr)=\prod_\rho(u^0_\rho;Q)_{j+\varepsilon_\rho}=\prod_\rho\frac{(u^0_\rho;Q)_\infty}{(u^0_\rho Q^{j+\varepsilon_\rho};Q)_\infty},
+\]
+and $u^0_\rho Q^{j+\varepsilon_\rho}=u_\rho(j)$. Next, $n(n+1)-r(r+1)=jm(jm+2r+1)$ is even and divisible by $m$, and $m$ is odd, so $n(n+1)/2\equiv r(r+1)/2\pmod m$ and $q^{n(n+1)/2}=\zeta^{r(r+1)/2}e^{-tn(n+1)/2}$. Last, $z^n=z^r\,e^{2\pi i\,ma\,j}=z^r\,e^{2\pi i\alpha j}$.
+
+(b) \emph{The points $u$.} Let $u=-\zeta^\rho\lambda\,e^{-i\eta/m}$ with $0\le\lambda\le1$ and $|\eta|\le y_1$. Then $|u|\le1$, and the argument of $\zeta^\rho e^{-i\eta/m}$ differs from $\pi$ by $(2\pi h\rho-m\pi-\eta)/m$ modulo $2\pi$; here $2\pi h\rho-m\pi$ is an odd multiple of $\pi$, so this difference is at least $(\pi-y_1)/m$ in absolute value. Hence $|1-u|\ge\delta_0:=\sin((\pi-y_1)/m)$. The points $u_\rho(x)$ (with $\lambda=e^{-(\rho+m\varepsilon_\rho)t-mt\re x}$, $\eta=T\im x$), $u^0_\rho$ (with $\eta=0$) and $-\zeta^\rho Y$ are of this form.
+
+\emph{The products.} By Lemma \ref{lem:product} with $2\tau=mt$, for such $u$: $\log(u;Q)_\infty=-\Li(u)/(mt)+\frac12\log(1-u)+O(t)$. For $v=-\zeta^\rho Y$ and $\theta=\rho+m\varepsilon_\rho\le2m$,
+\[
+\Li(ve^{-\theta t})-\Li(v)=\int_0^{\theta t}\log(1-ve^{-\sigma})\,d\sigma=\theta t\,\log(1-v)+O(t^2),
+\]
+because the derivative of $\log(1-ve^{-\sigma})$ in $\sigma$ is $ve^{-\sigma}/(1-ve^{-\sigma})$, at most $1/\delta_0$ in modulus; and $\log(1-ve^{-\theta t})=\log(1-v)+O(t)$. So, uniformly on the set of (b),
+\[
+\log(u_\rho(x);Q)_\infty=-\frac{\Li(-\zeta^\rho Y)}{mt}+\Bigl(\frac12-\frac\rho m-\varepsilon_\rho\Bigr)\log(1+\zeta^\rho Y)+O(t),
+\]
+and the same for $u^0_\rho$ with $Y=1$ and $\varepsilon_\rho=0$. For $|Y|\le1$,
+\[
+\sum_{\rho=1}^{m}\Li(-\zeta^\rho Y)=\sum_{k\ge1}\frac{Y^k}{k^2}\sum_\rho(-\zeta^\rho)^k=\frac{\Li(-Y^m)}{m},
+\]
+because $\sum_\rho(-\zeta^\rho)^k$ is $m\,(-1)^{k/m}$ if $m\mid k$ (as $m$ is odd) and $0$ otherwise. With $Y^m=e^{-X}$ and $\Li(-1)=-\pi^2/12$:
+\begin{multline*}
+\log\prod_\rho\frac{(u^0_\rho;Q)_\infty}{(u_\rho(x);Q)_\infty}=\frac{\Li(-e^{-X})+\pi^2/12}{T}\\
++\sum_\rho\Bigl(\frac\rho m-\frac12\Bigr)\log\frac{1+\zeta^\rho Y}{1+\zeta^\rho}+\sum_{\rho\le r}\log(1+\zeta^\rho Y)+O(t).
+\end{multline*}
+
+\emph{The other factors.} $mx=X/(mt)$, so $t(mx+r)(mx+r+1)/2=X^2/(2T)+X(2r+1)/(2m)+t\,r(r+1)/2$ and $e^{-t(mx+r)(mx+r+1)/2}=e^{-X^2/(2T)}\,Y^{r+1/2}\,(1+O(t))$; and $e^{2\pi i\alpha x}=e^{2\pi i\alpha X/T}$. Multiplying, $f_r=e^{V_\alpha(X)/T}\,\fa_r(X)\,e^{O(t)}$. On the set of (b) the factors of $\fa_r$ are bounded ($|Y|\le1$, $\delta_0\le|1+\zeta^\rho Y|\le2$), so $|\fa_r|\le C$ and $\epsilon_r=\fa_r\,(e^{O(t)}-1)=O(t)$.
+\end{proof}
+
+\section{Two classical tools}\label{sec:tools}
+
+For real $c$ let $\Gamma(c)$ be the path from $\frac12$ along the vertical segment to $\frac12+ic$ and then along the horizontal half-line to $+\infty+ic$.
+
+\begin{lemma}[a summation formula]\label{lem:sum}
+Let $\eta>0$, and let $f$ be analytic in a neighbourhood of $\{\re x\ge\frac12,\ |\im x|\le\eta\}$ with $|f(x)|\le C/(1+|x|^2)$ there. Let $0<\eta_+,\eta_-\le\eta$ and $-\eta\le\eta_0\le\eta$. Then
+\[
+\sum_{j\ge1}f(j)=\int_{\Gamma(\eta_0)}f(x)\,dx+\int_{\Gamma(\eta_+)}f(x)\,\frac{e^{2\pi ix}}{1-e^{2\pi ix}}\,dx+\int_{\Gamma(-\eta_-)}f(x)\,\frac{e^{-2\pi ix}}{1-e^{-2\pi ix}}\,dx .
+\]
+\end{lemma}
+
+\begin{proof}
+The function $1/(e^{2\pi ix}-1)$ has simple poles at the integers with the residue $1/(2\pi i)$. For an integer $J\ge1$ apply the residue theorem to the region between $\Gamma(-\eta_-)$ and $\Gamma(\eta_+)$ to the left of $\re x=J+\frac12$:
+\[
+\sum_{j=1}^{J}f(j)=\int_{\Gamma(-\eta_-)}\frac{f\,dx}{e^{2\pi ix}-1}-\int_{\Gamma(\eta_+)}\frac{f\,dx}{e^{2\pi ix}-1}+\int_{J+\frac12-i\eta_-}^{J+\frac12+i\eta_+}\frac{f\,dx}{e^{2\pi ix}-1},
+\]
+the first two integrals over the parts with $\re x\le J+\frac12$. On $\re x=J+\frac12$ the number $e^{2\pi ix}$ is real and negative, so $|e^{2\pi ix}-1|\ge1$ and the last integral is $O(J^{-2})$. On both paths $e^{2\pi ix}\ne1$ (on the vertical parts it is negative, on the horizontal parts its modulus is not $1$). On $\Gamma(\eta_+)$, $-1/(e^{2\pi ix}-1)=1+e^{2\pi ix}/(1-e^{2\pi ix})$; on $\Gamma(-\eta_-)$, $1/(e^{2\pi ix}-1)=e^{-2\pi ix}/(1-e^{-2\pi ix})$. Let $J\to\infty$. This is the formula with $\eta_0=\eta_+$; the integral of $f$ alone over $\Gamma(\eta_+)$ equals that over $\Gamma(\eta_0)$ by Cauchy's theorem and the decay of $f$.
+\end{proof}
+
+\begin{lemma}[Laplace's method with a parameter]\label{lem:laplace}
+Let $\delta>0$, let $\Psi$ and $g_0$ be continuous on $[-\delta,\delta]$ and analytic in a neighbourhood of $0$, with $\Psi(0)=\Psi'(0)=0$, $\Psi''(0)=-\beta\ne0$, and let $\kappa>0$ be such that $\re\Psi(v)\le-\kappa v^2$ for real $|v|\le\delta$. For $0<\tau\le\tau_0$ let $g(v,\tau)$ be continuous in $v$ with $|g(v,\tau)-g_0(v)|\le K\tau$. Then, as $\tau\to0^+$,
+\[
+\int_{-\delta}^{\delta}g(v,\tau)\,e^{\Psi(v)/\tau}\,dv=\Bigl(\frac{2\pi\tau}{\beta}\Bigr)^{1/2}\bigl(g_0(0)+O(\tau)\bigr),
+\]
+with the root of positive real part; the constant in $O$ depends on $\delta$, $\kappa$, $K$ and on bounds for $\Psi$ and $g_0$.
+\end{lemma}
+
+\begin{proof}
+Letting $v\to0$ in the hypothesis, $\re\beta\ge2\kappa$, so $|e^{-\beta v^2/(2\tau)}|\le e^{-\kappa v^2/\tau}$. The part $g-g_0$ contributes at most $K\tau\int e^{-\kappa v^2/\tau}dv=O(\tau^{3/2})$. Let $\epsilon=\tau^{2/5}$. For $\epsilon\le|v|\le\delta$ the integrand is $O(e^{-\kappa\tau^{-1/5}})$. For $|v|\le\epsilon$: $\Psi(v)=-\beta v^2/2+\gamma v^3+O(v^4)$ and $|\gamma v^3/\tau|\le C\tau^{1/5}$, so $e^{\Psi/\tau}=e^{-\beta v^2/(2\tau)}(1+\gamma v^3/\tau+O(v^4/\tau+v^6/\tau^2))$, and $g_0(v)=g_0(0)+g_0'(0)v+O(v^2)$. The terms $g_0'(0)v$ and $g_0(0)\gamma v^3/\tau$ are odd and integrate to $0$ against the even function $e^{-\beta v^2/(2\tau)}$; the others give $O(\tau^{3/2})$; and $\int_{-\epsilon}^{\epsilon}e^{-\beta v^2/(2\tau)}dv=(2\pi\tau/\beta)^{1/2}+O(e^{-\kappa\tau^{-1/5}})$.
+\end{proof}
+
+\section{The saddle and three inequalities}\label{sec:saddle}
+
+\begin{lemma}\label{lem:saddle}
+Let $0\le\alpha\le\frac12$.
+
+\textup{(a)} \emph{The saddle.} For $\alpha<\frac12$ the equation \eqref{eq:shape} has exactly one root with $|w|<1$. With $X^*=s^*+iy^*=-\log w$: $s^*>0$, $0\le y^*<2\pi/3$, $y^*>0$ for $\alpha>0$, and $V_\alpha'(X^*)=0$, $V_\alpha''(X^*)=-(1+2w)/(1+w)$. At $\alpha=0$: $w=1/\varphi$ with the golden ratio $\varphi$, and $X^*=\log\varphi$. For $\alpha=\frac12$ put $w=e^{-2\pi i/3}$, $X^*=2\pi i/3$ (the limit); then $V_\alpha'(X^*)=0$ as well.
+
+\textup{(b)} \emph{The value.} $R(\alpha)=\re V_\alpha(X^*)$ is continuous on $[0,\frac12]$ and strictly decreasing, with $R(0)=\pi^2/60$ and $R(\frac12)=-\pi^2/3$.
+
+\textup{(c)} \emph{Concave along horizontal lines.} For $s\ge0$ and $|y|\le2\pi/3$: $\partial^2\Phi/\partial s^2=\re V_\alpha''(s+iy)\le-2+2/\sqrt3<-\frac45$.
+
+\textup{(d)} \emph{The vertical direction.} For $s\ge0$ and $|y|<\pi$: $\Phi(s+iy)\le U(s)-2\pi\alpha y+\frac34y^2$, with equality at $s=0$, where $U(0)=0$.
+
+\textup{(e)} \emph{The real axis.} For $s\ge0$: $U(s)\le\pi^2/60$, $U(s)\le s\log2$ and $U(s)\le\pi^2/12-s^2/2$.
+\end{lemma}
+
+\begin{proof}
+(a) The product of the two roots is $-e^{-2\pi i\alpha}$, of modulus $1$. If both have modulus $1$, then $|w|=|1+w|=1$, so $w=e^{\pm2\pi i/3}$ and $w^2+w=-1$, $\alpha=\frac12$. So for $\alpha<\frac12$ exactly one root has $|w|<1$, and $s^*=-\log|w|>0$. For this root $|1+w|=1/|w|>1$. A point $w=\lambda e^{i\theta}$ with $0<\lambda\le1$ and $2\pi/3\le|\theta|\le\pi$ has $|1+w|^2=1+\lambda^2+2\lambda\cos\theta\le1-\lambda(1-\lambda)\le1$; so $|\arg w|<2\pi/3$. If $w$ is real, then $0<w<1$ and $w^2+w=1$, so $\alpha=0$ and $w=1/\varphi$. The root is simple ($|1+2w|\ge2|1+w|-1>1$) and depends continuously on $\alpha$, so $\im w$ has one sign on $0<\alpha<\frac12$; at $\alpha=0$, $dw/d\alpha=-2\pi i/(1+2w)$ has negative imaginary part, so $\im w<0$ and $y^*=-\arg w>0$. Next, $V_\alpha'(X)=2\pi i\alpha-X+\log(1+e^{-X})$ and $V_\alpha''(X)=-(1+2e^{-X})/(1+e^{-X})$. At $X^*$: $V_\alpha'=2\pi i\alpha+\log w+\log(1+w)$. The arguments of $w$ and of $1+w$ have the sign of $\im w\le0$ and lie in $(-2\pi/3,0]$ and $(-\pi/2,0]$, so $\log w+\log(1+w)$ has its imaginary part in $(-7\pi/6,0]$ and is a logarithm of $e^{-2\pi i\alpha}$; with $-2\pi\alpha\in(-\pi,0]$ it is $-2\pi i\alpha$. So $V_\alpha'(X^*)=0$, and
+\begin{equation}\label{eq:args}
+\arg w+\arg(1+w)=-2\pi\alpha .
+\end{equation}
+At $\alpha=\frac12$: $\log w+\log(1+w)=-2\pi i/3-\pi i/3=-\pi i$.
+
+(b) Continuity at $\frac12$: the root tends to $e^{-2\pi i/3}$. For $0<\alpha<\frac12$, by $V_\alpha'(X^*)=0$: $dR/d\alpha=\re(\partial V_\alpha/\partial\alpha)(X^*)=\re(2\pi iX^*)=-2\pi y^*<0$. $R(0)=U(\log\varphi)=-\frac12\log^2\varphi+\Li(-1/\varphi)+\pi^2/12=\pi^2/60$ by the classical value $\Li(-1/\varphi)=-\pi^2/15+\frac12\log^2\varphi$. At $\alpha=\frac12$, with $\re\Li(e^{i\theta})=\pi^2/6-\theta(2\pi-\theta)/4$ for $0\le\theta\le2\pi$ at $\theta=\pi/3$: $R=\re[\pi i\cdot(2\pi i/3)+2\pi^2/9+\Li(e^{i\pi/3})+\pi^2/12]=-2\pi^2/3+2\pi^2/9+\pi^2/36+\pi^2/12=-\pi^2/3$.
+
+(c) $\partial^2\Phi/\partial s^2=\re V_\alpha''=-2+\re(1/(1+e^{-X}))$. The point $e^{-X}$ lies in the sector $\{|\arg|\le2\pi/3,\ \text{modulus}\le1\}$, whose distance from $-1$ is $\sin(\pi/3)$; so $|1/(1+e^{-X})|\le2/\sqrt3$.
+
+(d) $\partial\Phi/\partial y=-\im V_\alpha'=-2\pi\alpha+y-\arg(1+\lambda e^{-iy})$ with $\lambda=e^{-s}\le1$. For $0\le y<\pi$, $1+\lambda e^{-iy}=(1-\lambda)+\lambda(1+e^{-iy})$ is a combination with non-negative coefficients of $1$ and of $1+e^{-iy}$, whose argument is $-y/2$; so $-y/2\le\arg(1+\lambda e^{-iy})\le0$, and by symmetry $0\le\arg\le|y|/2$ for $-\pi<y\le0$, with $\arg=-y/2$ at $\lambda=1$. So $\partial\Phi/\partial y\le-2\pi\alpha+\frac32y$ for $y\ge0$ and $\partial\Phi/\partial y\ge-2\pi\alpha+\frac32y$ for $y\le0$; integrating from $0$ to $y$ in both cases, $\Phi(s+iy)\le\Phi(s)-2\pi\alpha y+\frac34y^2$, and $\Phi(s)=U(s)$ for real $s$. At $s=0$ all steps are equalities, and $U(0)=\Li(-1)+\pi^2/12=0$.
+
+(e) $U'(s)=-s+\log(1+e^{-s})$, $U''(s)<0$, and $U'(\log\varphi)=-\log\varphi+\log(1+1/\varphi)=0$; so the maximum of $U$ on $s\ge0$ is $U(\log\varphi)=\pi^2/60$. $U(0)=0$ and $U'(0)=\log2$ give $U(s)\le s\log2$ by concavity. $\Li(-e^{-s})\le0$ gives the last bound.
+\end{proof}
+
+By (b), $R$ has exactly one zero $a_0$ in $(0,\frac12)$; numerically $a_0=0.1073658418$. The function $R$ is extended to $[-\frac12,0)$ as an even function; this agrees with \eqref{eq:saddle}, because $\alpha\mapsto-\alpha$ replaces $w$, $X^*$ and $V_\alpha(X^*)$ by their complex conjugates.
+
+\section{Proof of Theorem \ref{thm:odd}}\label{sec:proofodd}
+
+$F(\bar z;\bar q)$ is the complex conjugate of $F(z;q)$; this exchanges $(a,h,\alpha)$ with $(-a,-h,-\alpha)$, and $w$, $X^*$, $y$, $\beta$, $A$, $\fg$, $V_\alpha(X^*)$ with their conjugates. So let $0\le\alpha\le\frac12$, and $X^*=s^*+iy^*$ as in Lemma \ref{lem:saddle}. The terms with $n<m$ are at most $m\,2^m$ in total. For $n\ge m$, by Lemma \ref{lem:block} (a), $\sum_{n\ge m}=\sum_r\sum_{j\ge1}f_r(j)$. Let $f=\sum_rf_r$ and $y_0=\frac1{10}$. By Lemma \ref{lem:block} (b) with $y_1=2\pi/3$ and Lemma \ref{lem:saddle} (d), (e), for $\re x\ge0$, $|\im x|\le2\pi/(3T)$ and $X=Tx=s+iy$,
+\begin{equation}\label{eq:fbound}
+|f(x)|\le C\,e^{\Phi(X)/T},\qquad\Phi(s+iy)\le\min\Bigl(\frac{\pi^2}{60},\ \frac{\pi^2}{12}-\frac{s^2}2\Bigr)-2\pi\alpha y+\frac34y^2 .
+\end{equation}
+So $f$ satisfies the hypotheses of Lemma \ref{lem:sum} with $\eta=2\pi/(3T)$, and with $\eta_0=y^*/T$, $\eta_+=\eta_-=y_0/T$,
+\[
+\sum_{j\ge1}f(j)=I_0+I_++I_- .
+\]
+
+\emph{The main integral $I_0$, horizontal part.} Here $x=(s+iy^*)/T$, $s\ge T/2$, $dx=ds/T$. By Lemma \ref{lem:saddle} (a), $\partial\Phi/\partial s\,(X^*)=\re V_\alpha'(X^*)=0$, and by (c), $\Phi(s+iy^*)\le R(\alpha)-\frac25(s-s^*)^2$ for $s\ge0$. Let first $\alpha<\frac12$, so $s^*>0$, and let $\delta=s^*/2$ and $T\le s^*$. On $|s-s^*|\le\delta$ apply Lemma \ref{lem:laplace} with $v=s-s^*$, $\Psi(v)=V_\alpha(X^*+v)-V_\alpha(X^*)$ (so $\Psi(0)=\Psi'(0)=0$, $\Psi''(0)=-\beta$), $\tau=T$, $\kappa=\frac25$, $g(v,\tau)=\sum_r(\fa_r+\epsilon_r)(X^*+v)$ and $g_0(v)=\sum_r\fa_r(X^*+v)$:
+\[
+\frac1T\int_{|s-s^*|\le\delta}f\,ds=\frac1T\,e^{V_\alpha(X^*)/T}\Bigl(\frac{2\pi T}{\beta}\Bigr)^{1/2}\Bigl(\sum_r\fa_r(X^*)+O(T)\Bigr),
+\]
+and $\sum_r\fa_r(X^*)=\fg\,A$.
+On $|s-s^*|\ge\delta$: $(1/T)\int|f|\,ds\le(C/T)\,e^{R(\alpha)/T}\int_{|v|\ge\delta}e^{-2v^2/(5T)}dv=e^{R(\alpha)/T}\,O(e^{-c/T})$. For $\alpha=\frac12$: $s^*=0$, $\Phi(s+iy^*)\le-\pi^2/3-\frac25s^2$, and the horizontal part is $O(e^{-c/T})$.
+
+\emph{The main integral, vertical part} (absent for $\alpha=0$). Here $x=\frac12+iy/T$, $0\le y\le y^*$; by \eqref{eq:fbound} and $U(T/2)\le T$, $|f|\le C\,e^{\mu(y)/T}$ with $\mu(y)=-2\pi\alpha y+\frac34y^2$. The function $\mu$ is convex, $\mu(y)\le-\pi\alpha y$ for $0\le y\le y_2:=4\pi\alpha/3$, and $\mu(y^*)=\Phi(iy^*)\le R(\alpha)-\frac25s^{*2}$ by Lemma \ref{lem:saddle} (d), (c). So on $[y_2,y^*]$ (if $y_2<y^*$), $\mu\le\max(\mu(y_2),\mu(y^*))\le\max(-\frac43\pi^2\alpha^2,\ R(\alpha)-\frac25s^{*2})$. Hence, for $\alpha<\frac12$,
+\begin{align*}
+\frac1T\int_0^{y^*}|f|\,dy&\le\frac CT\int_0^\infty e^{-\pi\alpha y/T}dy+\frac CT\Bigl(e^{-4\pi^2\alpha^2/(3T)}+e^{(R(\alpha)-2s^{*2}/5)/T}\Bigr)\\
+&=O(1)+e^{R(\alpha)/T}\,O(e^{-c/T}).
+\end{align*}
+For $\alpha=\frac12$: $y^*=2\pi/3\le y_2$, so $\mu\le-\pi y/2$ on the whole segment, and the part is $O(1)$.
+
+\emph{The kernel integral $I_+$.} On the vertical part $x=\frac12+i\eta'$, $0\le\eta'\le y_0/T$: $e^{2\pi ix}=-e^{-2\pi\eta'}$, so the kernel is at most $e^{-2\pi\eta'}$ in modulus, and by \eqref{eq:fbound}, $|f|\le C\,e^{\mu(\eta'T)/T}\le C\,e^{3\eta'^2T/4}\le C\,e^{3y_0\eta'/4}$; the integral is at most $C\int_0^\infty e^{-(2\pi-3/40)\eta'}d\eta'=O(1)$. On the horizontal part $x=(s+iy_0)/T$: $|e^{2\pi ix}|=e^{-2\pi y_0/T}\le\frac12$, the kernel is at most $2e^{-2\pi y_0/T}$, and by \eqref{eq:fbound} and $\int_0^\infty e^{(\min(\pi^2/60,\,\pi^2/12-s^2/2)-\pi^2/60)/T}ds\le3$ for $T\le1$, the integral is at most $(C/T)\,e^{(-2\pi y_0+\pi^2/60+3y_0^2/4)/T}$; the exponent is $-0.6283+0.1645+0.0075<-0.45$.
+
+\emph{The kernel integral $I_-$.} On the vertical part $x=\frac12-i\eta'$: the kernel is at most $e^{-2\pi\eta'}$, and $|f|\le C\,e^{\mu(-\eta'T)/T}\le C\,e^{(2\pi\alpha+3y_0/4)\eta'}\le C\,e^{(\pi+3/40)\eta'}$; the integral is $O(1)$. On the horizontal part $x=(s-iy_0)/T$ the kernel is at most $2e^{-2\pi y_0/T}$ and $|f|\le C\,e^{(U(s)+2\pi\alpha y_0+3y_0^2/4)/T}$; the integral is at most $(C/T)\,e^{(-2\pi y_0+\pi y_0+\pi^2/60+3y_0^2/4)/T}$, with the exponent $-0.3142+0.1645+0.0075<-0.14$.
+
+Together: $F=(2\pi/(T\beta))^{1/2}\,e^{V_\alpha(X^*)/T}\,(\fg A+O(t))+e^{R(\alpha)/T}\,O(e^{-c/T})+O(1)$ for $\alpha<\frac12$, which is (a) (if $R(\alpha)\le0$ the middle term is $O(1)$; if $R(\alpha)>0$ it is absorbed in the $O(t)$ of the bracket), and $F=O(1)$ for $\alpha=\frac12$. Part (b) follows from (a) and Lemma \ref{lem:saddle} (b): for $R(\alpha)<0$ the first term tends to $0$; for $R(\alpha)=0$ it is $O(t^{-1/2})$; for $R(\alpha)>0$ and $A\ne0$ the $O(1)$ is $O(e^{-c/t})$ times the first term, and $\fg\ne0$. \qed
+
+\section{Proof of Theorem \ref{thm:even}}\label{sec:proofeven}
+
+Let $c_k=|1+\zeta^ke^{-kt}|\le2$. Since $m$ is even, $h$ is odd, so $\zeta^{m/2}=-1$ and $c_k=1-e^{-kt}$ for $k\equiv m/2\pmod m$. Let $\delta>0$ be the minimum of $|1+\zeta^\rho\lambda|$ over $0\le\lambda\le1$ and $1\le\rho\le m$, $\rho\ne m/2$.
+
+\emph{Full blocks.} For $l\ge1$ let $\lambda=e^{-lmt}$ and $B_l=\prod_{\rho=1}^{m}c_{lm+\rho}$. For $\rho\ne m/2$: $c_{lm+\rho}\le|1+\zeta^\rho\lambda|+\lambda(1-e^{-\rho t})\le|1+\zeta^\rho\lambda|\,(1+mt/\delta)$. Since $\prod_{\rho=1}^{m}(1+\zeta^\rho\lambda)=1-\lambda^m$ for even $m$, and the factor with $\rho=m/2$ is $1-\lambda$, we have $\prod_{\rho\ne m/2}|1+\zeta^\rho\lambda|=(1-\lambda^m)/(1-\lambda)$. So
+\[
+B_l\le\Bigl(1+\frac{mt}\delta\Bigr)^{m-1}\bigl(1-e^{-lm^2t}\bigr)\,\frac{1-e^{-(l+\frac12)mt}}{1-e^{-lmt}}\le\frac32\Bigl(1+\frac{mt}\delta\Bigr)^{m-1}\bigl(1-e^{-lm^2t}\bigr),
+\]
+by $(1-e^{-c_1v})/(1-e^{-c_2v})\le c_1/c_2$ for $c_1\ge c_2>0$, $v>0$. Let $t_0$ be such that $(1+mt_0/\delta)^{m-1}\le\frac{16}{15}$. Then $B_l\le\frac85\min(1,\,lT)$ with $T=m^2t$.
+
+\emph{The terms with $n\ge m/2$.} Let $n=jm+r$, $0\le r<m$, $n\ge m/2$. The product $\prod_{k\le n}c_k$ contains the factor $c_{m/2}\le mt/2$; the other factors with $k\le m$ and those of the last, incomplete block are at most $2$. So $|(-q;q)_n|\le4^m\,m\,t\,P_j$ with $P_j=\prod_{l=1}^{j-1}B_l$ ($P_0=P_1=1$). Let $L=\lfloor1/(4T)\rfloor$. For $l\le L$, $B_l\le\frac25$. So $P_j\le(\frac25)^{j-1}$ for $j\le L+1$, and $P_j\le(\frac25)^L(\frac85)^{j-1-L}$ for $j>L+1$. With $|q^{n(n+1)/2}|\le e^{-Tj^2/2}$,
+\[
+\sum_{n\ge m/2}\bigl|z^nq^{n(n+1)/2}(-q;q)_n\bigr|\le4^m\,m^2\,t\,\Bigl(1+\sum_{j\ge1}\bigl(\tfrac25\bigr)^{j-1}+\bigl(\tfrac25\bigr)^{L}\sum_{j\ge0}\bigl(\tfrac85\bigr)^{j}e^{-Tj^2/2}\Bigr).
+\]
+Now $(\frac85)^je^{-Tj^2/2}=e^{(\log\frac85)^2/(2T)}\,e^{-T(j-j_0)^2/2}$ with $j_0=\log(\frac85)/T$, so the last sum is at most $e^{0.1105/T}\,(2+(2\pi/T)^{1/2})$, and $(\frac25)^L\le\frac52\,e^{-0.229/T}$. The bracket is bounded for $T\le1$.
+
+\emph{The terms with $n<m/2$} are finitely many smooth functions of $t$, each within $C\,t$ of its value at $t=0$. \qed
+
+\begin{thebibliography}{99}
+\bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
+\bibitem{II} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, II: the modular group, hexagon:2612.09360 (2026).
+\bibitem{III} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis, hexagon:2612.11533 (2026).
+\end{thebibliography}
+
+\end{document}
