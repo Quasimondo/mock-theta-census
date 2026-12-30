@@ -14,7 +14,7 @@ Checks, each at two values of x (|Q| about 0.007 and about 0.2):
  2  Lemma P422: A(X, Y) = i e^{pi i c} muZ(U, V; tau) with e^{2 pi i V} = 1/Y, U = V + 1/2 - c, QXY = u
  3  Lemma P422: A at (QX, Y) plus u A(X, Y) = i Q^{-1/8},  u = QXY
  4  Theorem 346: (Q;Q)_inf lmu(X, Y) = i Q^{3/8} s(QXY) + N(QXY) A(X, Y), at three (X, Y)
- 5  Zwegers' Theorem 1.11 (2) in the form  mu(c) = i [muZ(U,V;tau) + g muZ(U/tau, V/tau; -1/tau)]
+ 5  Zwegers' Proposition 1.5 (2) in the form  mu(c) = i [muZ(U,V;tau) + g muZ(U/tau, V/tau; -1/tau)]
  6  Theorem 347: M(c) = e^{-pi i c} (Q;Q)_inf lmu(u/(QY), Y) + N(u) i g muZ(U/tau, V/tau; -1/tau), two Y
  7  Corollary 164: N(u) mt(uQ) + u N(uQ) mt(u) = i Q^{-1/8} (Q;Q)_inf for mt = e^{pi i c} M(c)
 """
@@ -72,7 +72,7 @@ def run(x, label):
     for Y in (mpc('-0.45', '0.7'), mpc('1.3', '-0.4')):
         V = -log(Y)/(2j*pi); U = V + z
         dual = 1j*g*muZ(U/tau, V/tau, -1/tau)
-        chk('5  Zwegers 1.11 (2),  Y = ' + mp.nstr(Y, 3), muc - 1j*muZ(U, V, tau) - dual)
+        chk('5  Zwegers, Proposition 1.5 (2),  Y = ' + mp.nstr(Y, 3), muc - 1j*muZ(U, V, tau) - dual)
         chk('6  Theorem 347', Mc - exp(-1j*pi*c)*QQ*lmu(u/(Q*Y), Y) - N(u)*dual)
     chk('7  Corollary 164', N(u)*exp(1j*pi*(c+x))*M(c+x) + u*N(u*Q)*exp(1j*pi*c)*Mc - 1j*Qp(-mpf(1)/8)*QQ)
 

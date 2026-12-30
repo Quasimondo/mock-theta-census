@@ -4,7 +4,7 @@ Session of 30 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum
 
 **Answer.** Neither is lμ̂, and both are tied to it by exact formulas. (1) (Q;Q)_∞·lμ̂ = iQ^{3/8}·s(u) + N(u)·(an Appell–Lerch sum): the cone sum is what is left of the little μ-function when N times an Appell–Lerch sum is taken away, and it does not depend on their second variable. (2) M(c) = e^{−πic}(Q;Q)_∞·lμ̂ + N(u)·(Gaussian)·(Zwegers' μ in the nome of −1/τ). So M(c) plays for lμ̂ the part that the Mordell integral h plays for Zwegers' μ.
 
-**Not checked by a second model.** Whether this is in print I do not know: search request S16.
+**Not checked by a second model.** **In print?** Search request S16 (answered 30 Dec 2026, `psi_star/literature/s16-readings-2026-12-30.md`): neither theorem was found as stated, but both have analogues at the other parameter values: Shibukawa–Tsuchimi, SIGMA 19 (2023) 014 (arXiv:2206.15137), Corollary 3.6 (3.17) writes their generalized μ-function at a = q^{k+1} as (a function of u − v) × Zwegers' μ plus (a function of u − v), and Proposition 4.1 (4.2) carries Zwegers' law under τ ↦ −1/τ over to it, for integer k. The limit a → 0 is taken in none of their three papers; the research session checked numerically that the factor in front of Zwegers' μ tends to N. **So the right words are: Theorems 346 and 347 are the a → 0 analogues of Corollary 3.6 and Proposition 4.1 of that paper; the explicit cone sum and the law with M(c) were not found in print.** They are not called new beyond that.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**.
 
@@ -22,7 +22,7 @@ The Appell–Lerch sum used here: for X ∉ Q^ℤ, Y ∉ Q^ℤ,
 
 **A(X, Y) = −iQ^{−1/8}/(Y·(Q;Q)_∞θ(1/Y)) · Σ_{n∈ℤ} (−1)ⁿQ^{n(n+1)/2}Y^{−n}/(1 − Q^{n+1}X).**
 
-Zwegers' functions (thesis, arXiv:0807.4834, Chapter 1; numbers from memory, asked in S16): ϑ(v; τ) = Σ_{ν∈ℤ+½} e^{πiν²τ+2πiν(v+½)}, μ_Z(U, V; τ) = e^{πiU}ϑ(V; τ)^{−1}·Σ_{n∈ℤ} (−1)ⁿe^{πi(n²+n)τ+2πinV}/(1 − e^{2πinτ+2πiU}), h(z; τ) = ∫_ℝ e^{πiτs²−2πzs}/cosh(πs) ds, and **(Z)** his Theorem 1.11 (2): (−iτ)^{−1/2}e^{πi(U−V)²/τ}μ_Z(U/τ, V/τ; −1/τ) + μ_Z(U, V; τ) = h(U − V; τ)/(2i).
+Zwegers' functions (thesis, arXiv:0807.4834, Chapter 1; the numbers are as read by the research session on the page images, answer to S16: ϑ and μ in Propositions 1.3, 1.4, p. 8, h in Definition 1.1, p. 6): ϑ(v; τ) = Σ_{ν∈ℤ+½} e^{πiν²τ+2πiν(v+½)}, μ_Z(U, V; τ) = e^{πiU}ϑ(V; τ)^{−1}·Σ_{n∈ℤ} (−1)ⁿe^{πi(n²+n)τ+2πinV}/(1 − e^{2πinτ+2πiU}), h(z; τ) = ∫_ℝ e^{πiτs²−2πzs}/cosh(πs) ds, and **(Z)** his Proposition 1.5 (2), p. 11 (in the first version of this addendum I called it Theorem 1.11 (2) from memory; that is a different statement, the law of the completed function): (−iτ)^{−1/2}e^{πi(U−V)²/τ}μ_Z(U/τ, V/τ; −1/τ) + μ_Z(U, V; τ) = h(U − V; τ)/(2i).
 
 ## 1. Statements
 
@@ -47,7 +47,7 @@ The left side does not depend on Y.
 ## 2. Proofs
 
 **Lemma P422.** (a) Let S(X) = Σ_n (−1)ⁿQ^{n(n+1)/2}Y^{−n}/(1 − Q^{n+1}X). The shift n ↦ n − 1 gives S(QX) = −Y·Σ_n (−1)ⁿQ^{n(n+1)/2}Q^{−n}Y^{−n}/(1 − Q^{n+1}X). So S(QX) + QXY·S(X) = −Y·Σ_n (−1)ⁿQ^{n(n+1)/2}Y^{−n}(Q^{−n} − QX)/(1 − Q^{n+1}X) = −Y·Σ_n (−1)ⁿQ^{n(n−1)/2}Y^{−n} = −Y(Q;Q)_∞θ(1/Y), and the factor in front of A turns this into iQ^{−1/8}.
-(b) By Jacobi's triple product ϑ(V; τ) = −iQ^{1/8}ζ^{−1/2}(Q;Q)_∞θ(ζ) with ζ = e^{2πiV} = 1/Y; e^{πic}e^{πiU} = i·e^{πiV}; and e^{2πiU} = −e^{−2πic}/Y = QX, so the denominators are 1 − Q^{n+1}X. Collecting: i·e^{πic}μ_Z(U, V; τ) = i·i·ζ^{1/2}·S(X)/(−iQ^{1/8}ζ^{−1/2}(Q;Q)_∞θ(1/Y)) = A(X, Y). (The same root ζ^{1/2} = e^{πiV} stands in the numerator and, inverted, in the denominator, so only ζ occurs.) ∎
+(b) By Jacobi's triple product (Zwegers, Proposition 1.3 (8)) ϑ(V; τ) = −iQ^{1/8}ζ^{−1/2}(Q;Q)_∞θ(ζ) with ζ = e^{2πiV} = 1/Y; e^{πic}e^{πiU} = i·e^{πiV}; and e^{2πiU} = −e^{−2πic}/Y = QX, so the denominators are 1 − Q^{n+1}X. Collecting: i·e^{πic}μ_Z(U, V; τ) = i·i·ζ^{1/2}·S(X)/(−iQ^{1/8}ζ^{−1/2}(Q;Q)_∞θ(1/Y)) = A(X, Y). (The same root ζ^{1/2} = e^{πiV} stands in the numerator and, inverted, in the denominator, so only ζ occurs.) ∎
 
 **Theorem 346.** Fix Y ∉ Q^ℤ and write, as functions of u, Λ(u) = lμ̂(u/(QY), Y) and F(u) = iQ^{3/8}s(u) + N(u)·A(u/(QY), Y).
 
@@ -80,7 +80,7 @@ The left side does not depend on Y.
 | 2 | Lemma P422 (b), two Y | 2·10⁻³⁰ |
 | 3 | Lemma P422 (a), two Y | 9·10⁻³¹ |
 | 4 | Theorem 346 at three (X, Y) | 7·10⁻³¹ |
-| 5 | (Z) in the form used, two Y | 4·10⁻³⁰ |
+| 5 | (Z), Zwegers' Proposition 1.5 (2), in the form used, two Y | 4·10⁻³⁰ |
 | 6 | Theorem 347 with M(c) from the integral μ(c), two Y | 2·10⁻³⁰ |
 | 7 | Corollary 164 | 10⁻³¹ |
 
@@ -89,6 +89,6 @@ How it was found: the two relations (Corollary 164 and (ST)) were seen to agree;
 ## 5. Open
 
 1. Not read by a second model. Places to look at first: Step 3 of the proof of Theorem 346 (that the poles are simple and that zeros of N give no poles), and the signs and roots in Lemma P422 (b).
-2. Is Theorem 346 or 347 in print (in the earlier papers of Shibukawa and Tsuchimi on the generalized μ-function, or elsewhere)? Search request S16. Until it is answered they are not called new.
+2. *(Answered 30 Dec 2026, see the top.)* Is Theorem 346 or 347 in print? Not as stated; they are the a → 0 analogues of Shibukawa–Tsuchimi 2023, Corollary 3.6 and Proposition 4.1. Open on our side: to carry the limit a → 0 through their (3.17) and see Theorem 346 come out (the research session did not; it would be a second proof that does not use the elliptic-function argument). Nothing was found on a law under τ ↦ −1/τ for the Ramanujan equation elsewhere (Garoufalidis–Wheeler treat the case a = q only).
 3. (ST) is quoted from a preprint; here it is checked numerically only. With Corollary 164 it could be proved from Theorem 343 if Theorem 346 had a proof that does not use it; I do not have one.
 4. Remark 4: rewrite Theorem 12.1 of Part III with the little μ-function. Not done.
