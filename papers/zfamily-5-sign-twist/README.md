@@ -1,6 +1,6 @@
 # z-family, Part V: the sign twist at the fixed point
 
-**Status: stage 2 of 4 written (30 Dec 2026, 17:03 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 7, 12 pages, clean build. Two papers, by Mario's decision: Part V (this folder: blocks A and B) and Part VI (block C, later, in a folder of its own). Not proofread. S18 and L30 are answered (§7).**
+**Status: stage 3 of 4 written (30 Dec 2026, 17:36 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 9, 18 pages, clean build; the mathematics of Part V is complete. Open: stage 4 (introduction, abstract, Section 10 with literature, formalisation and computations, the programs, the package), then proofreading by Opus. Not proofread. S18 and L30 are answered (§7).**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point.*
 
@@ -122,4 +122,15 @@ Written: Section 6 (the lower half-plane: the continued law, Definition 6.1; V_�
 - **Small change to stage 1:** Theorem 4.1 (b) is now stated for every integer J (the proof is the same); J = −1 gives A₁B₀ + A₀B₁ = 2.
 - **Checked now by quadrature** (`anc/draft_check_below.py`, a draft of the program of stage 4; mpmath, 22 digits, 16 s; the integrals in the form of Part III, Lemma 11.1, at τ = 0.3 − 0.9i): M·V_±(P) = ρ_±·V_±(R) to 10⁻²²; det M (Proposition 2.1 (ii)) to 3·10⁻²²; Lemma 6.2 at a complex α exactly; Theorem 7.2, both components, to 5·10⁻²⁴. `anc/draft_check_series.py` is the power-series check of Section 4 from stage 1.
 - One citation of Part III was corrected after the first build (a theorem number that does not exist there was replaced by its section).
+
+## 9. Stage 3 (30 Dec 2026, 17:36 CET)
+
+Written: Section 8 (Theorem 8.1, the four identities: (i) the product formulas (P) of v60; (ii) Theorem 42 of v60, the sum of tails as a product times a sum with the denominators 1 + t^{2k+1}; (iii) Theorem 43 of v60; (iv) Theorem 44 of v61; Corollary 8.2; Lemma 8.3 = Lemma P14 with Gauss's identity; Lemma 8.4 = Step A of v60 §3; Remark 8.5; Lemmas 8.6, 8.7 = Lemmas P15, P16 of v61) and Section 9 (Theorem 9.1 = Theorem 45 of v61; Corollary 9.2: N + M·N′ = 𝔱(R)·V₋(R), the rigid half, solvability; Remark 9.3).
+
+- **Notation of Section 8:** the base of v60, v61 (there p = −t) is written ϖ = −t, because p is the dual nome in this paper; Q = t².
+- **Theorem 8.1 (iii) is proved as in v60, through two formulas for the same state integrals** and the argument 'g = c·g′ implies g = 0'; the proof among q-series (Theorem 73 of v76) is named in a remark and not printed. The 'other formula' is read off from the proof of Theorem 6.3, so Step B of v60 is two lines here.
+- **Everything was derived again when writing:** the two state integrals from Part III, Theorem 12.1 (i), with C″, E″ at a₁ and a₁ − 1; the three constants (8.4); the reduction of Theorem 7.2 to the two components; Mordell's reciprocity for (iii). All agree with v59 to v61.
+- **Checked now** (`anc/draft_check_identities.py`, mpmath, 25 digits, 13 s): the four identities at two complex t (differences below 6·10⁻²⁶); Theorem 9.1 (i), (ii) with N computed by quadrature (3·10⁻²⁷, 10⁻²⁶); (iii) and N + M·N′ = 𝔱(R)V₋(R) with a second quadrature at −1/τ (3·10⁻²⁷).
+- Three overfull lines were split after the first build.
+- **Page count:** 18 pages before the introduction and Section 10; the plan said about 24 for the whole of Part V.
 
