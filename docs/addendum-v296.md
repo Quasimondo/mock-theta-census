@@ -29,8 +29,6 @@ Euler's two sums: Σ_{m≥0} z^m/(Q;Q)_m = 1/(z;Q)_∞ for |z| < 1, and Σ_{i≥
 
 (Q;Q)_∞·lμ̂(X, Y) = iQ^{3/8}·s(u) + N(u)·A(X, Y).
 
-This is the statement of Theorem 346 of v295; the proof uses Lemma P423 and nothing else.
-
 **Corollary 165 (the relation (1.45) of Shibukawa–Tsuchimi and Theorem 343; proved, given the statement named in each part).**
 (a) (Given Theorem 343 of v293, which is proved there.) For X, Y ∉ Q^ℤ: N(XY)·lμ̂(X, Y) + XY·N(XYQ)·lμ̂(X/Q, Y) = iQ^{−1/8}. This is their (1.45), called (ST) in v295.
 (b) (Given (ST).) Conversely (ST) gives Theorem 343: N(u)N(uQ) + Q^{1/2}[N(u)s(uQ) + u·N(uQ)s(u)] = (Q;Q)_∞ for all u.
@@ -56,7 +54,7 @@ A(XQ^i, Y) = iQ^{−1/8} + (−u)^iQ^{(i−1)+(i−1)(i−2)/2}A(X, Y) + iQ^{−
 
 and (i−1) + (i−1)(i−2)/2 = i(i−1)/2, while with m′ = m + 1 the last exponent is m′(i−1) − m′(m′−1)/2 = m′i − m′(m′+1)/2; the first term iQ^{−1/8} is the term m′ = 0. ∎
 
-**Theorem 348.** Insert (c) into (b). The terms with A(X, Y) give
+**Theorem 348.** (The statement is the one that v295 states as its Theorem 346; the proof here uses Lemma P423 and nothing else.) Insert (c) into (b). The terms with A(X, Y) give
 
 A(X, Y)·Σ_{i≥0} (−1)^iQ^{i(i+1)/2}(−u)^iQ^{i(i−1)/2}/(Q;Q)_i = A(X, Y)·Σ_i Q^{i²}u^i/(Q;Q)_i = N(u)·A(X, Y).
 
