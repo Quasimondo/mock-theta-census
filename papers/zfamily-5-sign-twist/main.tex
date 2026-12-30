@@ -47,21 +47,67 @@
 \title[A two-variable family containing the fifth-order mock theta functions, V]{A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 30 December 2026 (stage 3 of 4: Sections 2 to 9)}
+\date{DRAFT, 30 December 2026}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 33D90}
 \keywords{mock theta functions, false theta functions, state integrals, sums of tails, quantum dilogarithm}
 
 \begin{document}
 
 \begin{abstract}
-(Draft; the abstract is written in stage 4.) The family $\fF(z,y;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(y;q)_n$ at the fixed point $y=-q^{1/2}$ of the modular action contains, at $z=-1$ and $z=-q$, a pair of series whose transformation law under $\tau\mapsto-1/\tau$ has a matrix of state integrals that is not elementary but whose double is an involution with the eigenvalues $+1$ and $-1$. So one half of the pair is determined by the integrals and the other half is free.
+The family $\mathfrak{F}(z,y;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(y;q)_n$ of the earlier parts, at the fixed point $y=-q^{1/2}$ of the inversion, contains the fifth-order mock theta functions $\varphi_0$, $\varphi_1$ at $z=q^{\mp1/2}$. We study the pair at $z=-1$, $z=-q$. Its law under $\tau\mapsto-1/\tau$ has a matrix $M$ of state integrals that is not elementary, but $M(\tau)M(-1/\tau)$ is an involution with the eigenvalues $+1$ and $-1$. So half of the pair is determined by the integrals and half is free, on both sides of the real axis. Above the axis the pair is equivalent to two single sums of tails, one with a theta series and one with a false theta series as leading term; the second is the rigid half and equals a combination of four kernel integrals. Below the axis, where the series diverge, the continued law splits into two scalar laws. We write the kernel integrals as sums of Nahm type with partial theta weights, prove four identities between power series, and obtain both components in closed form: the law is solvable, and half of every solution is one explicit sum of tails with integer coefficients, whose terms are those of the free half above the axis. The free half below the axis is the subject of Part~VI. The results are formalised in Lean~4.
 \end{abstract}
 
 \maketitle
 
 \section{Introduction}
 
-\emph{Draft note. This file is written in stages; Sections 2 to 9 are present: the mathematics is complete. The introduction and the section on literature, formalisation and computations (Section 10) follow.}
+\subsection*{The question}
+This is the fifth part of a series (\cite{I}, \cite{II}, \cite{III}, \cite{IV}) on the family
+\[
+\fF(z,y;q)=\sum_{n\ge0}z^n\,q^{n(n+1)/2}\,(y;q)_n .
+\]
+Part~II showed that the modular group acts on the family, with matrices of state integrals, and that the point $y=-q^{1/2}$ is fixed by the inversion $\tau\mapsto-1/\tau$ ($q=e^{2\pi i\tau}$). At that point the values $z=q^{\mp1/2}$ give Ramanujan's fifth-order mock theta functions $\varphi_0$, $\varphi_1$, and for them the matrix of state integrals is elementary: it is $(-i\tau)^{-1/2}$ times the involution of the Rogers--Ramanujan functions. Part~III continued their law to the lower half-plane, where it has exactly one solution, a pair of false theta functions.
+
+Here we take the next simplest values, $z=-1$ and $z=-q$: with $r=q^{1/2}$,
+\[
+u(r)=\sum_{n\ge0}(-1)^n\,r^{n^2+n}\,(-r;r^2)_n,\qquad v(r)=\sum_{n\ge0}(-1)^n\,r^{n^2+3n}\,(-r;r^2)_n ,
+\]
+the same sums as $\varphi_0$, $\varphi_1$ with a sign $(-1)^n$ and another power of $r$. We call the pair the \emph{sign twist}. Its law is $w(r)=N(\tau)+M(\tau)\,w(\tr)$, $w=(u,v)^{\mathsf T}$, $\tr=e^{-\pi i/\tau}$, with two kernel integrals $N$ and four state integrals $M$ (Proposition \ref{prop:law}). The matrix $M$ is not elementary. But $E=M(\tau)\,M(-1/\tau)$ is an involution with the eigenvalues $+1$ and $-1$, on both sides of the real axis. This paper works out what that means.
+
+\subsection*{Results}
+\emph{Half rigid, half free} (Section \ref{sec:H}). For a law $G=N+M\,G'$ whose double $E=MM'$ is an involution, the part of a solution in the eigenspace of $-1$ is determined by $N$ and $M$, and the part in the eigenspace of $+1$ is free up to solutions of the homogeneous law, provided one condition on $N$ holds (Proposition \ref{prop:H}, Corollary \ref{cor:scalar}). For $\varphi_0$, $\varphi_1$ the two cases occur on the two sides of the real axis. For the sign twist they occur together.
+
+\emph{Two single sums} (Theorem \ref{thm:single}). With the partial sums $T_n$ of the series of $1/(-r;r^2)_\infty$,
+\[
+\mu_+=\sum_{n\ge0}\eps'_n\,r^{n(n+1)/2}\,T_n,\qquad\mu_-=\sum_{n\ge0}\eps_n\,r^{n(n+1)/2}\,T_n,
+\]
+where $\eps=(+,+,-,-)$ and $\eps'=(+,-,-,+)$ have the period $4$, the pair is $2u=\mu_+A_1+\mu_-B_1$, $2rv=\mu_-A_3-\mu_+A_2$, with four sums $A_1,B_1,A_2,A_3$ of Nahm type that carry the same signs. Each of $\mu_\pm$ is a leading term divided by $(-r;r^2)_\infty$ minus a sum of tails; the leading term of $\mu_+$ is a theta series, that of $\mu_-$ a false theta series (Corollary \ref{cor:leading}).
+
+\emph{Above the axis} (Theorem \ref{thm:above}). The two sums are the two halves of the law: $\mu_\pm(r)=n_\pm(\tau)+\lambda_\pm(\tau)\,\mu_\pm(\tr)$ with $\lambda_+\lambda_+'=1$ and $\lambda_-\lambda_-'=-1$. So $\mu_-$, the one with the false theta leading term, is rigid: it equals $\frac12(n_-+\lambda_-n_-')$, a combination of four kernel integrals. And $\mu_+$ is free: after division by an eta function it satisfies $g(\tau)-g(-1/\tau)=n(\tau)$, the shape of a mock theta law.
+
+\emph{Below the axis} (Theorems \ref{thm:directions}, \ref{thm:kernel}, \ref{thm:components}). There the series $u$, $v$ do not converge, and the question is which functions solve the continued law (Definition \ref{def:continued}). The matrix $M$ maps two explicit directions $V_+$, $V_-$ to themselves, and the multipliers are the same functions of $\tau$ as above the axis with their roles exchanged: the multiplier of the free half above is that of the rigid half below. The two kernel integrals are sums of Nahm type in $R=1/r$ with partial theta weights, bilinear with series in $\sP=1/\tr$, and with one Mordell integral. Their components along the two directions are
+\[
+n_-=\tfrac12\bigl[\ft(R)-\rho_-\,\ft(\sP)\bigr],\qquad n_+=R^{1/6}\ff^{-2}\mu(\tfrac12;\tau)+\tfrac12\Delta(R)-\tfrac12\rho_+\Delta(\sP),\qquad n_++\rho_+n_+'=0,
+\]
+where
+\[
+\ft(t)=-\sum_{n\ge0}\eps'_n\,t^{-n(n+1)/2}\sum_{m>n}\frac{t^{m^2}}{(t^2;t^2)_m}=-(-t;t^2)_\infty\sum_{k\ge0}\frac{(-1)^k\,t^{2k^2+3k+1}}{(t^2;t^2)_k\,(1+t^{2k+1})}
+\]
+is a sum of tails. Hence (Corollary \ref{cor:rigid}): the continued law is solvable; $N+M\,N'=\ft(R)\,V_-(R)$; and every solution is $\frac12\ft(R)V_-(R)$ plus a multiple of $V_+(R)$. Half of every solution is one explicit power series with integer coefficients. Its terms are the terms of the free half $\mu_+$ above the axis, with the theta series removed (Remark \ref{rem:tails}).
+
+\emph{Four identities} (Theorem \ref{thm:four}). The reduction rests on four identities between power series in one variable: two product formulas, the two forms of $\ft$ displayed above, and the evaluation of sums of Rogers--Ramanujan type whose terms are weighted by partial sums of two theta-like series. One of them is proved here by comparing two formulas for the same state integral.
+
+\subsection*{What is new, and what is not}
+By the search described in Section \ref{sec:comp}, the pair $u$, $v$ was not found in the literature; the nearest relatives are two false theta identities of the Lost Notebook with $(-q;q^2)_n$ in the numerator \cite[Entry 11.5.1]{AB1}. Sums of tails are classical since Ramanujan, but the identities that were found take tails of partial products; Theorem \ref{thm:single} and the two forms of $\ft$ have tails of a series weighted by a character and by $r^{\pm n(n+1)/2}$, and were not found. The identity of the literature that is closest in shape to Theorem \ref{thm:single} is Ramanujan's `generalized modular relation' of page 27 of the Lost Notebook \cite[Entry 7.2.2]{AB2}, \cite[(1.1)]{DK}. A law that is half rigid and half free was not found either; in the nearest framework known to us \cite{CCFR} the square of the matrix is a scalar. Known and used: Euler's and Gauss's identities, the transformation of $\eta$ and of Weber's function, Mordell's reciprocity, and the Casoratian of the Nahm-type sums \cite[(2.3)]{II}, which is also in \cite[Section 6]{DK}. We do not claim that the functions $\mu_\pm$ or $\ft$ are new as objects of some other theory; we could not identify them.
+
+\subsection*{What is assumed}
+The paper uses Parts II and III: the exact formula with the second variable \cite[Theorem 9.3]{II}, the frame under the inversion \cite[Theorem 10.1]{II}, the formula of the state integral as a bilinear form \cite[(2.2)]{II} with its continuation \cite[Proposition 4.2]{II}, and the integrals below the axis \cite[Lemma 11.2, Theorem 12.1]{III}. The proofs of those parts, like the proofs here, were produced with AI systems (see the end of the paper); they are formalised in Lean, and have not been checked by a human mathematician.
+
+\subsection*{What is not in this part}
+The free half below the axis. Part~VI shows that $n_+=\frac12[W(R)-\rho_+W(\sP)]$ for a power series $W$ made of a second sum of tails and an Appell--Lerch sum, which is a mock theta function of the second order, so that the kernel integrals are a coboundary $N=G(R)-M\,G(\sP)$ of a vector of $q$-series; and it determines all solutions and the one of slowest growth. Also not here: an identification of $\mu_+$ above the axis.
+
+\subsection*{Plan}
+Section \ref{sec:setting}: the pair, the integrals, the law. Section \ref{sec:H}: laws whose double is an involution. Section \ref{sec:single}: the two single sums. Section \ref{sec:above}: above the axis. Section \ref{sec:directions}: the two directions below the axis. Section \ref{sec:kernel}: the kernel integrals as sums. Section \ref{sec:identities}: the four identities. Section \ref{sec:components}: the two components, the rigid half, solvability. Section \ref{sec:comp}: formalisation, computations, the literature search, concordance.
 
 \section{The sign twist and its law}\label{sec:setting}
 
@@ -714,7 +760,7 @@ and with \eqref{eq:consts}, \eqref{eq:modular} once more, $i\rho_-\Pi(R)=\nu\,b\
 \end{proof}
 
 \begin{remark}\label{rem:uniq}
-The step `$g=c\,g'$ implies $g=0$' is the uniqueness argument of \cite[Proposition 3.1]{III}. Here it turns the equality of two proved formulas for one function of $\tau$ into an identity between power series in one variable. Part (iii) also has a proof among $q$-series, which is longer: the generating function of the $\theta$-weighted sums over a lattice index is an Appell--Lerch sum that is a theta quotient (Section \ref{sec:components}, last remark).
+The step `$g=c\,g'$ implies $g=0$' is the uniqueness argument of \cite[Proposition 3.1]{III}. Here it turns the equality of two proved formulas for one function of $\tau$ into an identity between power series in one variable. Part (iii) also has a proof among $q$-series, which is longer: the generating function of the $\theta$-weighted sums over a lattice index is an Appell--Lerch sum that is a theta quotient (Section \ref{sec:comp}).
 \end{remark}
 
 \subsection{Proof of Theorem \ref{thm:four} (iv): a Wronskian of sequences with sources}
@@ -852,13 +898,58 @@ The first sum diverges; what converges is $\ft(R)$. So the rigid half below the 
 
 (c) \emph{The free half.} By Theorem \ref{thm:components} (ii) the function $n_+$ is a Mordell integral plus $\frac12\Delta(R)-\frac12\rho_+\Delta(\sP)$. Part~VI shows that $n_+=\frac12[W(R)-\rho_+W(\sP)]$ with a power series $W$ that contains the tails with the signs $\eps$ and an Appell--Lerch sum, a mock theta function of the second order; so that below the axis $N(\tau)=G(R)-M(\tau)\,G(\sP)$ for an explicit vector $G$ of series, and it determines which solution of $s=\rho_+s'$ is singled out by its growth.
 
-(d) \emph{What was used.} Theorem \ref{thm:components} rests on Parts II and III (the matrix of state integrals, and the integrals below the axis), on the four identities of Theorem \ref{thm:four}, and on classical facts: the transformation of $\eta$ and of Weber's function, Euler's and Gauss's identities, and Mordell's reciprocity. No formula for mock theta functions from the literature enters. The identity (iii) of Theorem \ref{thm:four} is proved here through state integrals; a proof that stays among $q$-series is in the repository of this project (see the section on computations).
+(d) \emph{What was used.} Theorem \ref{thm:components} rests on Parts II and III (the matrix of state integrals, and the integrals below the axis), on the four identities of Theorem \ref{thm:four}, and on classical facts: the transformation of $\eta$ and of Weber's function, Euler's and Gauss's identities, and Mordell's reciprocity. No formula for mock theta functions from the literature enters. The identity (iii) of Theorem \ref{thm:four} is proved here through state integrals; a proof that stays among $q$-series is in the repository of this project and is the one that is formalised (Section \ref{sec:comp}).
 \end{remark}
 
-\begin{thebibliography}{9}
-\bibitem{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
-\bibitem{II} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, II: the modular group, hexagon:2612.09360 (2026).
-\bibitem{III} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis, hexagon:2612.11533 (2026).
+\section{Formalisation, computations, the literature search, concordance}\label{sec:comp}
+
+\subsection*{Formalisation}
+The results of this paper are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, in the form in which they were first stated in the addenda of the repository (see the concordance below), with the exceptions and in the forms named here; the formal proofs depend on the three standard axioms of Lean only. The declarations, in the namespace \texttt{MockTheta}, are:
+\begin{itemize}
+\item Section \ref{sec:H}: \texttt{propositionH}, with \texttt{propH\_i}, \texttt{propH\_ii}, \texttt{propH\_iii}, \texttt{propH\_iv\_neg}, \texttt{propH\_iv\_pos} (Proposition \ref{prop:H}; there $M$ need not be invertible, and (i), (iii) do not need $E^2=1$).
+\item Section \ref{sec:single}: \texttt{Theorem31.theorem31}, with \texttt{theorem31\_a\_whole}, \texttt{theorem31\_b}, \texttt{theorem31\_c} (Theorem \ref{thm:single}; for formal Laurent series in $r^{1/2}$; part (b) there for $J\ge0$, and the case $J=-1$ used in \eqref{eq:detV} is the formal form of \cite[(2.3)]{II}).
+\item Section \ref{sec:above}: \texttt{N61.n61\_s\_whole} and \texttt{N58.n58\_gp\_propGp\_whole} (Theorem \ref{thm:above}; the latter contains the law of Proposition \ref{prop:law} (i)); \texttt{N54.n54\_d\_lemmaL\_whole} (the row $m_+$, in the normalisation of Corollary \ref{cor:g}); \texttt{N73.n73b\_propositionG} (Corollary \ref{cor:g}).
+\item Section \ref{sec:directions}: \texttt{N27.n27\_propositionT} (Theorem \ref{thm:directions} (i) for $V_+$, the determinant of Proposition \ref{prop:law} (ii) below the axis, and $E\,V_+=V_+$); \texttt{N27.n27\_propositionT2} (Theorem \ref{thm:directions} (i) for $V_-$).
+\item Section \ref{sec:kernel}: \texttt{N27.n27\_lemmaP12} (Lemma \ref{lem:muvalues}, there $\mu((j+\frac12)\tau)$ for every $j\ge0$); \texttt{N27.n27\_theorem40} (Theorem \ref{thm:kernel}).
+\item Section \ref{sec:identities}: \texttt{T2.theorem73\_a} (it contains Theorem \ref{thm:four} (i) as its cases $I=0,1$); \texttt{PropN.theorem42} (Theorem \ref{thm:four} (ii)); \texttt{T2.theorem43} (Theorem \ref{thm:four} (iii)); \texttt{V61.theorem44}, with \texttt{theorem44\_minus} and \texttt{theorem44\_plus} (\eqref{eq:I2m}, \eqref{eq:I2p}); \texttt{V60C.lemmaP14} (Lemma \ref{lem:binomial} (i)); \texttt{V61.lemmaP15} (Lemma \ref{lem:rec}); \texttt{V61.lemmaP16} (Lemma \ref{lem:wronski}). These are statements about formal series; the statements for $|t|<1$ follow by absolute convergence.
+\item Section \ref{sec:components}: \texttt{N27.n27\_theorem45} (Theorem \ref{thm:components}); \texttt{N73.n73b\_observationS1} and \texttt{N73.n73b\_observationT} (Corollary \ref{cor:rigid}).
+\end{itemize}
+Two differences in the route. The formal proof of Theorem \ref{thm:four} (iii) is not the proof of Section \ref{sec:identities}: it is a proof among $q$-series (from \texttt{T2.theorem73\_c}: the generating function of the $\theta$-weighted sums over a lattice index is an Appell--Lerch sum that equals a theta quotient). And the formal proofs of the statements of Section \ref{sec:above} start from the formulas of Part~I for the state integral and from \cite[(2.3)]{II}, not from \cite[Theorem 10.1]{II}. Below the axis the formal integrals are those along the lines of \cite[Lemma 11.1]{III}. Not formal declarations of their own: the vector form (iv) of Theorem \ref{thm:four}, which is the combination of \eqref{eq:I2m}, \eqref{eq:I2p} with (i) to (iii) given in its proof; Corollary \ref{cor:scalar}, Corollary \ref{cor:leading}, Lemmas \ref{lem:block}, \ref{lem:Ibelow}, \ref{lem:stepA} (steps inside the formal proofs, or not needed by them), the last sentence of Theorem \ref{thm:directions} (iii), and the remarks. Each formal statement listed was compared with the statement of the addendum by a second model (file \texttt{docs/lean-review.md} of the repository; verdict `matches' in every case). The paper differs from the addenda in notation (see the concordance) and in the arrangement of the proofs of Theorems \ref{thm:above} and \ref{thm:directions}.
+
+\subsection*{Computations}
+The ancillary files contain two programs with their logs.
+\begin{itemize}
+\item \texttt{anc/zf5\_series.py} (Python~3 with mpmath, 30 digits, half a minute), for the statements about power series: 38 checks. Theorem \ref{thm:single} (a), (b) (for $-3\le J\le4$) at two complex $r$, and (c) exactly as power series to order $80$; Corollary \ref{cor:leading} exactly to the same order; \eqref{eq:Git}, \eqref{eq:detV}; Theorem \ref{thm:four} (i) to (iv), Corollary \ref{cor:vectors}, \eqref{eq:base}, Lemma \ref{lem:binomial} (ii) for $N\le9$, Lemma \ref{lem:rec} for $i\le4$, and \eqref{eq:I2m}, \eqref{eq:I2p}, at three complex $t$ (differences below $10^{-24}$).
+\item \texttt{anc/zf5\_integrals.py} (Python~3 with mpmath, 22 digits, a minute and a half), for the statements with integrals: 32 checks. The integrals are computed by quadrature, above the axis from \eqref{eq:IJ} with the product formula for $\Phi_b$, below it in the form of \cite[Lemma 11.1]{III}. At $\tau=0.3+0.9i$: the law of Proposition \ref{prop:law} at $\tau$ and at $-1/\tau$, $\det M$, Theorem \ref{thm:above} (i), (iii), (iv), (v), Corollary \ref{cor:g}. At $\tau=0.3-0.9i$ and $\tau=-0.4-0.7i$: $\det M$, Lemma \ref{lem:Ibelow} at a complex $\alpha$, Theorem \ref{thm:directions} (i), (ii), Lemma \ref{lem:muvalues}, Theorem \ref{thm:kernel}, Lemma \ref{lem:stepA}, Theorem \ref{thm:components} (i), (ii), (iii) and Corollary \ref{cor:rigid} (i), the last two with a second quadrature at $-1/\tau$. All differences are below $10^{-20}$.
+\end{itemize}
+
+\subsection*{The literature search}
+The search was made by a separate session of Claude Opus 5.5 with access to the papers; its reports are \texttt{psi\_star/literature/s18-readings-2026-12-30.md} and \texttt{l30-readings-2026-12-30.md} in the repository (requests S18, L30). Formulas quoted from it were read from the page images; descriptions of what a paper contains rest partly on its text.
+
+\emph{The pair.} A search of the OEIS for the coefficients of $u$ and $v$ with their signs gave nothing; without signs, $u$ matches the entry A376629, which is the member $z=+1$ of the family and not $u$. In \cite{AB1} the nearest relatives are Entry 11.5.1, (11.5.3) and (11.5.4), p.~257: two false theta identities for sums with $(-q;q^2)_n$ in the numerator, the exponents $n(n+1)/2$ and $n(n+3)/2$, and the denominator $(q^{n+1};q)_{n+1}$. The pair $u$, $v$ is not there.
+
+\emph{Sums of tails.} The identities that were located (Ramanujan's of page 14 of the Lost Notebook and the families of Andrews, Jim\'enez-Urroz and Ono, as presented in \cite{DKS}; \cite{FPST}) take the tails $(a;q)_\infty-(a;q)_n$ of a product. None has partial sums of a series weighted by $r^{n(n+1)/2}$ and a character, as in Theorem \ref{thm:single}, or by $t^{-n(n+1)/2}$, as in \eqref{eq:tails}. The second form of $\ft$ in Theorem \ref{thm:four} (ii), and parts (iii), (iv) of that theorem, were not found. Ramanujan's identity of page 27 of the Lost Notebook, which is \cite[Entry 7.2.2, p.~153]{AB2} and \cite[(1.1)]{DK}, says that a bilinear combination of sums of Nahm type equals a theta function divided by a product, minus a sum over the terms of that theta function weighted by partial sums of Euler's series for the reciprocal of the product. It is the result closest in shape to Theorem \ref{thm:single} (a), which has the series $u$, $v$ of the family, with a Pochhammer symbol in the numerator, in the place of one of the two kinds of Nahm-type sums. The Casoratian of Theorem \ref{thm:single} (b) is \cite[(2.3)]{II}; it is derived in another way in \cite[Section 6]{DK}. The sum $h(1)=\sum\vp^{m(m+1)/2}/(\vp^2;\vp^2)_m$ of Section \ref{sec:identities} is, according to \cite{DK}, the main object of Andrews's paper on stacks and alternating parity in partitions (Adv.\ Math.\ 53 (1984)), which we have not read.
+
+\emph{The structure.} No source was found for a law with two components whose double has the eigenvalues $+1$ and $-1$. In the modular resurgence of Cheng, Coman, Fantini and Rella for vectors of false theta functions the corresponding matrix satisfies $(\Omega(S))^2=\pm i$ times the identity \cite[(175)]{CCFR}: both components are of one kind. The works of Costin, Dunne and co-authors on the continuation of mock theta functions to the other side concern the situation of Part~III, where the law has one solution.
+
+\subsection*{Concordance}
+The repository numbers its notes as addenda. Proposition \ref{prop:law} is \S1 of v39 (the determinant is in Proposition T (ii) there). Proposition \ref{prop:H} is Proposition H of v39. Theorem \ref{thm:single} is Theorem 31 of v41, Corollary \ref{cor:leading} is \S3 of v41. Lemma \ref{lem:block} and Theorem \ref{thm:above} are Proposition S of v39 and Proposition G$'$ of v41; Corollary \ref{cor:g} is Lemma L and Proposition G of v40. Theorem \ref{thm:directions} is Proposition T of v39 with Proposition T$'$ of v59 and \S1 of v57; Remark \ref{rem:swap} (b) is the Lemma of v57 \S1. Lemma \ref{lem:muvalues} is the case $j\le1$ of Lemma P12 of v59, and Theorem \ref{thm:kernel} is Theorem 40 of v59. Theorem \ref{thm:four}: (i) is (P) of v60, (ii) is Theorem 42 of v60, (iii) is Theorem 43 of v60 (Lemma \ref{lem:stepA} is Step A there; the proof among $q$-series is Theorem 73 of v76), (iv) is Theorem 44 of v61; Lemmas \ref{lem:binomial}, \ref{lem:rec}, \ref{lem:wronski} are Lemmas P14, P15, P16. Theorem \ref{thm:components} is Theorem 45 of v61, and Corollary \ref{cor:rigid} is Observation S1 of v57 with Observation T of v39, which that theorem proved. Notation: the addenda write $\tilde R$ or $P$ for $\sP$, $D_\pm$ with a hat for $D_\pm$, $p=-t$ for $\vp$, and (I1) to (I3) for parts (iii), (iv), (ii) of Theorem \ref{thm:four}. The statements are those of Sections 11.2 and 11.5 (items 1 to 4) of \texttt{docs/zfamily-theorems-v1.md}.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems (Claude Fable 5.2 and Claude Opus 5.5, Anthropic), which also wrote the formalisation and the programs of Section \ref{sec:comp} and carried out the literature search. The author directed the project and is responsible for the content.
+
+\begin{thebibliography}{CCFR}
+\bibitem[AB1]{AB1} G. E. Andrews, B. C. Berndt, Ramanujan's Lost Notebook, Part I, Springer, 2005.
+\bibitem[AB2]{AB2} G. E. Andrews, B. C. Berndt, Ramanujan's Lost Notebook, Part II, Springer, 2009.
+\bibitem[CCFR]{CCFR} M. Cheng, I. Coman, V. Fantini, C. Rella, Modular resurgent structures for vectors, arXiv:2608.08902.
+\bibitem[DK]{DK} A. Dixit, G. Kumar, The Rogers--Ramanujan dissection of a theta function, arXiv:2411.06412.
+\bibitem[DKS]{DKS} A. Dixit, G. Kumar, A. Srivastava, Some identities of the sums-of-tails type, arXiv:2508.04365.
+\bibitem[FPST]{FPST} A. Folsom, E. Pratt, N. Solomon, A. R. Tawfeek, Quantum Jacobi forms and sums of tails identities, Res. Number Theory 8 (2022), Paper No. 8.
+\bibitem[I]{I} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, I: the exact formula and the volume rule, hexagon:2612.07757 (2026).
+\bibitem[II]{II} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, II: the modular group, hexagon:2612.09360 (2026).
+\bibitem[III]{III} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis, hexagon:2612.11533 (2026).
+\bibitem[IV]{IV} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, IV: roots of unity of odd order, hexagon:2612.12175 (2026).
 \end{thebibliography}
 
 \end{document}

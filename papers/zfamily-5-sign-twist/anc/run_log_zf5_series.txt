@@ -1,0 +1,48 @@
+--- A: Sections 2 and 4
+PASS  A1  (2.6) at r = (0.35 + 0.25j)   [3.2e-31]
+PASS  A2  Theorem 4.1 (a), both equalities   [6.01e-31]
+PASS  A3  Theorem 4.1 (b), J = -3..4   [3.53e-30]
+PASS  A1  (2.6) at r = (-0.4 + 0.3j)   [2.75e-31]
+PASS  A2  Theorem 4.1 (a), both equalities   [5.05e-31]
+PASS  A3  Theorem 4.1 (b), J = -3..4   [1.26e-29]
+PASS  A4  Theorem 4.1 (c), exact to order 80   [0.0]
+        u   = 1 0 -1 -1 0 0 1 1 0 1 1 0 -1 -1 0 -1
+        mu+ = 1 -1 1 -1 2 -1 3 -2 3 -4 4 -5 5 -8 6 -10
+        mu- = 1 1 -1 -1 0 -1 -1 0 -1 0 0 -1 -1 -2 0 0
+PASS  A5  Corollary 4.3 (leading terms, exact; the symmetries of eps, eps')   [0.0]
+--- B, C: Sections 6 and 8
+        t(t) at t = 0.1: -0.100099899988878888   (-t - t^4 + t^7 + t^11 + t^12 + t^13 + 2t^14 = -0.10009989998888)
+    t = (0.3 + 0.2j)
+PASS  B1  (6.4), (6.5)   [9.96e-31]
+PASS  C1  Theorem 8.1 (i)   [4.01e-31]
+PASS  C1  Theorem 8.1 (ii)   [1.65e-31]
+PASS  C1  Theorem 8.1 (iii)   [4.98e-31]
+PASS  C1  Theorem 8.1 (iv)   [7.5e-32]
+PASS  C1  Corollary 8.2   [2.47e-31]
+PASS  C2  (8.3), the base -t   [8.44e-32]
+PASS  C3  Lemma 8.3 (ii), N <= 9   [1.72e-30]
+PASS  C4  Lemma 8.6, i = 0..4 (the third relative to |w|^{-i(i+1)})   [6.77e-31]
+PASS  C5  (8.9), (8.10)   [3.31e-31]
+    t = (-0.25 + 0.4j)
+PASS  B1  (6.4), (6.5)   [4.44e-31]
+PASS  C1  Theorem 8.1 (i)   [2.28e-31]
+PASS  C1  Theorem 8.1 (ii)   [1.56e-31]
+PASS  C1  Theorem 8.1 (iii)   [9.3e-31]
+PASS  C1  Theorem 8.1 (iv)   [1.23e-31]
+PASS  C1  Corollary 8.2   [4.23e-31]
+PASS  C2  (8.3), the base -t   [1.17e-31]
+PASS  C3  Lemma 8.3 (ii), N <= 9   [1.8e-30]
+PASS  C4  Lemma 8.6, i = 0..4 (the third relative to |w|^{-i(i+1)})   [3.86e-31]
+PASS  C5  (8.9), (8.10)   [1.66e-31]
+    t = (0.1 - 0.45j)
+PASS  B1  (6.4), (6.5)   [6.38e-31]
+PASS  C1  Theorem 8.1 (i)   [1.57e-31]
+PASS  C1  Theorem 8.1 (ii)   [1.39e-31]
+PASS  C1  Theorem 8.1 (iii)   [4.59e-31]
+PASS  C1  Theorem 8.1 (iv)   [6.16e-32]
+PASS  C1  Corollary 8.2   [2.54e-31]
+PASS  C2  (8.3), the base -t   [1.1e-31]
+PASS  C3  Lemma 8.3 (ii), N <= 9   [1.03e-30]
+PASS  C4  Lemma 8.6, i = 0..4 (the third relative to |w|^{-i(i+1)})   [6.36e-31]
+PASS  C5  (8.9), (8.10)   [7.4e-32]
+38 checks, 38 passed; 28 s

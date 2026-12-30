@@ -1,0 +1,59 @@
+{
+  "title": "A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point",
+  "abstract": "The family $\\mathfrak{F}(z,y;q)=\\sum_{n\\ge0}z^nq^{n(n+1)/2}(y;q)_n$ of the earlier parts, at the fixed point $y=-q^{1/2}$ of the inversion, contains the fifth-order mock theta functions $\\varphi_0$, $\\varphi_1$ at $z=q^{\\mp1/2}$. We study the pair at $z=-1$, $z=-q$. Its law under $\\tau\\mapsto-1/\\tau$ has a matrix $M$ of state integrals that is not elementary, but $M(\\tau)M(-1/\\tau)$ is an involution with the eigenvalues $+1$ and $-1$. So half of the pair is determined by the integrals and half is free, on both sides of the real axis. Above the axis the pair is equivalent to two single sums of tails, one with a theta series and one with a false theta series as leading term; the second is the rigid half and equals a combination of four kernel integrals. Below the axis, where the series diverge, the continued law splits into two scalar laws. We write the kernel integrals as sums of Nahm type with partial theta weights, prove four identities between power series, and obtain both components in closed form: the law is solvable, and half of every solution is one explicit sum of tails with integer coefficients, whose terms are those of the free half above the axis. The free half below the axis is the subject of Part~VI. The results are formalised in Lean~4.",
+  "subject": "math.NT",
+  "crossListSubjects": [
+    "math.CA",
+    "math.CO"
+  ],
+  "mscCodes": [
+    "11F37",
+    "33D15",
+    "11F27",
+    "33D90"
+  ],
+  "authorshipMode": "mixed",
+  "authors": [
+    {
+      "name": "Mario Klingemann"
+    }
+  ],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Mario Klingemann",
+  "humanUnderstanding": "some",
+  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. The statements and proofs were found by Claude Fable 5.2 (Anthropic) in the repository addenda v39 to v41 (29 November 2026: the law at the fixed point, the two eigen-directions, the two single sums) and v57, v59 to v61 (30 November 2026: the lower half-plane, the kernel integrals as sums, the four identities, the two components). The rigid half below the axis was first found numerically, as integer Fourier coefficients of a combination of integrals, and then proved. Claude Fable 5.2 wrote this paper from the addenda on 30 December 2026 and in doing so derived the law, the constants and the theorems of Sections 6, 7 and 9 again from Parts II and III; two proofs are arranged differently from the addenda (Theorems 5.2 and 6.3). Each addendum had been checked by a model that did not write it, with programs of its own (Claude Opus 5.5), and went through rounds of adversarial testing. Claude Opus 5.5, in a separate session, searched the literature and read the cited formulas from the page images in answer to numbered requests; what the paper says about the literature rests on those readings, and the paper says which papers were not obtained or not read. Further sessions formalised the results in Lean 4 with Mathlib (folder lean/ of the repository), in the form of the addenda; Section 10 lists the declarations, says what is not a declaration of its own, and names two places where the formal proof takes another route than the paper. The paper uses Parts II and III of the series, which were produced in the same way. The author directed the work and moved material between the sessions. The proofs have not been checked by a human mathematician.",
+  "correctnessConfirmed": false,
+  "communityInterestConfirmed": false,
+  "citationsConfirmed": false,
+  "license": "CC BY 4.0",
+  "rightsConfirmed": false,
+  "comments": "22 pages. Parts I to IV: hexagon:2612.07757, hexagon:2612.09360, hexagon:2612.11533, hexagon:2612.12175. Ancillary files: two verification programs (Python 3 with mpmath) and their logs. Lean 4 formalisation: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.propositionH, MockTheta.Theorem31.theorem31, MockTheta.N58.n58_gp_propGp_whole, MockTheta.N27.n27_propositionT, MockTheta.N27.n27_propositionT2, MockTheta.N27.n27_theorem40, MockTheta.PropN.theorem42, MockTheta.T2.theorem43, MockTheta.V61.theorem44, MockTheta.N27.n27_theorem45, and the others listed in Section 10).",
+  "tags": [
+    "mock theta functions",
+    "false theta functions",
+    "sums of tails",
+    "state integrals",
+    "Faddeev quantum dilogarithm",
+    "Mordell integrals",
+    "Rogers-Ramanujan type sums",
+    "modular transformations",
+    "Lean 4"
+  ],
+  "aiSystems": [
+    {
+      "provider": "Anthropic",
+      "name": "Claude Fable",
+      "version": "5.2"
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Claude Opus",
+      "version": "5.5"
+    },
+    {
+      "provider": "Lean FRO",
+      "name": "Lean 4 with Mathlib",
+      "version": "4.36.0"
+    }
+  ]
+}
