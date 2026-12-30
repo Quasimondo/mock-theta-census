@@ -706,7 +706,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
     - **No paper read links this eigenvector to the radial amplitude A of a q-series.**
   - **Suggested wording for Part IV:** Theorems A–D (continuous z, amplitude, threshold a₀) are new as far as we found. At z = 1 statement (2) agrees with BKLMR Theorem 1.2 (a). GZ give the analogous theorem for Nahm sums at the positive real solution. The eigenvector is Ramanujan's evaluation (Huang Theorem 4.4; Ciolan–Neiss Theorem 4).
 
-### S18 — (16:01 CET, 30 Dec 2026, Fable; with the plan of z-family Part V, `papers/zfamily-5-sign-twist/README.md`). The sign twist at the fixed point: what is in print?
+### S18 — **answered 30 Dec 2026 (below)** — (16:01 CET, 30 Dec 2026, Fable; with the plan of z-family Part V, `papers/zfamily-5-sign-twist/README.md`). The sign twist at the fixed point: what is in print?
 
 - **Why.** Part V (and VI, if split) writes up v39 to v41 and v57 to v67. The addenda searched the literature only for single identities (v62, v63) and compared Theorem 31 with one formula (v42). The paper needs a search for the objects and for the structure.
 - **Looked first.** `docs/library.md` (Dixit–Kumar 2411.06412 §1; Costin–Dunne–Saraeb 2604.20034 p. 5 and 2609.40276 parts; McIntosh 2007 only through a text extraction, B13; Kang 2017 through a page reader); `docs/related-dual-false-theta.md`; v63 (no source found then for (I4) or for the sums s₀, S[θ]).
@@ -721,6 +721,18 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   (g) Uniqueness by growth (Theorem 54: among the solutions W + E(Z)·s^h, E entire in the Hauptmodul Z of the theta group, W is the only one below the rate 5π²/12). Is this the method of Costin–Dunne–Saraeb (2604.20034, 2609.40276), and do they treat second-order functions?
 - **What depends on it.** The introduction and the literature paragraph of Part V (and VI); the words 'known' and 'not found in print'. No proof.
 
+
+**Answer (30 Dec 2026, research session, Claude Opus 5.5; searched by a fork, key pages re-read and completed by the session).** Report: `psi_star/literature/s18-readings-2026-12-30.md`; checks `psi_star/literature/s18_checks/` (6 scripts, logs). Searches: OEIS (signed and unsigned coefficients of u, v), Semantic Scholar (7 queries), Hexagon (18 phrases, nothing relevant), web (6). Companion: L30 (`l30-readings-2026-12-30.md`).
+
+- **(a) u, v: not found.** No OEIS hit with signs; unsigned, u matches only A376629 (Kotesovec 2024, no reference), which is the z = +1 member Σ x^{k(k+1)}Π(1 + x^{2j−1}), not ours; v nothing. Nearest in print: Ramanujan's false theta identities of Lost Notebook p. 13 (Wang, arXiv:1801.07956 (1.1)–(1.5), p. 1, image), the summand of u(−r) but over (−q; q)_{2n+1}; u(−r) is not a false theta series.
+- **(b) Theorem 31's shape: not found.** All sums-of-tails identities located (Dixit–Kumar–Srivastava 2508.04365; Gupta 2002.00447; Folsom–Pratt–Solomon–Tawfeek RNT 2022; Patkowski 1312.0134; AJO as quoted) take tails of partial products, none theta-weighted partial sums of a series.
+- **(c) Not found.** Nearest framework: Cheng–Coman–Fantini–Rella, arXiv:2608.08902, but there (Ω(S))² = (−1)^{ν+1}i·**1** ((175), p. 37, image): scalar, not eigenvalues ±1.
+- **(d) Nothing comparable** beyond CDS and ACDGÖ (local, already read).
+- **(e) Theorems 42, 47: not found** (Theorem 42 weights tails of a series by p^{−n(n+1)/2}; nothing of that form).
+- **(f) In pieces.** Hikami, arXiv:math-ph/0604007, Theorem 1 (19), p. 3 (image): a Mordell law ∫_{−∞}^{∞} e^{−αx²}/cosh(αx) dx = −4√(π/α)q^{3/4}h₁(q) + (π/α)q₁^{−1/4}(h₂(q₁²) − ½(q₁²;q₁²)⁵∞/(q₁⁴;q₁⁴)⁴∞), h₂ = μ; **the bracket is exactly 2𝔪(q₁²)** (to 10⁻²⁹); it pairs 𝔪 with another function h₁, so it is a relative of Theorems 49, 51, not the same statement. **Shadow:** Kang–Swisher, BKMS 54 (2017) (4.2), (4.3), (4.5), and Kang, KJM 25 (2017) (2.3), (2.4): μ, A(−q), B have shadow **η³** (η³(4τ) for B); **our Σ m(−2/m)e^{πim²w/8} = e^{−πi/8}η³((w + 1)/2)** (checked), so it is named in print as η³, not in our form. **(AL) earlier than Sun:** Kang, Compos. Math. 145 (2009) (arXiv:0806.1878, local), **(5.6) at w = −1** (bilateral form; (5.5) one-sided), p. 11; Kang–Swisher (4.1) credits it to Kang (5.5); **Lovejoy–Osburn, arXiv:1304.1905, p. 5, credit the bilateral form to Andrews–Berndt, Lost Notebook II, Entry 12.2.1**, while Hikami (15) cites Entry 12.2.1 for a different Lambert form of μ (both correct); which one the Entry prints needs Andrews–Berndt II (paywalled, not obtained). Bringmann–Ono–Rhoades, JAMS 21 (2008): free on ams.org but blocked for scripts, not obtained (marginal).
+- **(g) No paper on uniqueness for second-order functions.** CDS (L30 item 7): orders 3, 5, 7, 11 only; their order-3 proof (2604.20034 Theorem 4.2, Lemmas 4.4, 4.8) on Γ_θ = ⟨S, T²⟩ with a growth bound at the cusp 1 is the nearest method to Theorem 54.
+
+Paywalled, not obtained: Andrews–Berndt Lost Notebook I, II (Entries 12.2.1, 12.3.9, 12.4.5), Andrews–Jiménez-Urroz–Ono (Duke 2001). New local PDFs: see `docs/library.md` (S18 rows).
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.
