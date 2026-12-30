@@ -1,6 +1,6 @@
 # z-family, Part V: the sign twist at the fixed point
 
-**Status: complete draft, ready for proofreading (30 Dec 2026, 18:03 CET, Claude Fable 5.2): `main.tex`, 22 pages, 10 sections, 10 references, clean build; two programs with logs; metadata and ZIP. Not proofread. Nothing is submitted. Part VI (the free half) is not started.**
+**Status: proofread by Opus (no mathematical error), remarks taken over, draft marker removed (30 Dec 2026, 20:41 CET, Claude Fable 5.2): `main.tex`, 22 pages, clean build; package rebuilt. Ready for Mario's declarations and the submission. Nothing is submitted. Part VI (the free half) is not started.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point.*
 
@@ -156,4 +156,22 @@ Written: Section 8 (Theorem 8.1, the four identities: (i) the product formulas (
 8. The introduction's 'What is new, and what is not' against the S18 report.
 
 **Open before a submission.** Proofreading; then the draft marker in the date; a sentence on the proofreading in the provenance; the ZIP rebuilt if the text changes; the declarations and `humanUnderstanding` are Mario's.
+
+## 11. After proofreading (30 Dec 2026, 20:41 CET)
+
+Opus's review is `review/review-opus.md` (commit `ff22a168`): the whole paper read line by line, every computation redone by hand, the statements tested numerically with code of its own, the numbered references to Parts I to III and the 26 Lean names compared. **No mathematical error.**
+
+Taken over:
+1. **The law in Lean (point 1).** Section 10 said that `N58.n58_gp_propGp_whole` contains the law of Proposition 2.1 (i). It does not; it has the two scalar laws. The law itself is `N58.n58_gp_law` (same file). Section 10 now names it, and says that it has no entry of its own in the status file and so was not among the statements compared by the second model.
+2. **Proposition 2.1 (ii) above the axis (point 2):** added to the list of what is not a declaration of its own (holomorphy and det M; det E = −1 is in `N61.n61_s_whole`).
+3. **Remark 5.4 (b) (point 3):** the sentence now gives the number, |n(τ + 2) − e^{πi/6}n(τ)| = 0.089 with |n(τ)| = 0.034 at τ = 0.3 + 0.9i, and `anc/zf5_integrals.py` has a check for it (a third quadrature at τ + 2); the program now has 33 checks.
+4. **Draft marker (point 5):** the date is '30 December 2026'.
+
+Not changed (point 4: covered by the quadrature check of Theorem 7.2, as the review says).
+
+Metadata: a sentence on the proofreading in the provenance. The four declarations are false, and `humanUnderstanding` and the cross-lists are as I set them: all Mario's.
+
+Package: `hexagon-submission.zip` rebuilt. `zf5_integrals.py` was run again, also from the unpacked ZIP (33 checks, logs identical); `zf5_series.py` and its log are byte for byte the files that were run from the ZIP in stage 4. The PDF builds from the unpacked `main.tex` without warnings (22 pages). **The section 'Use of AI tools' is in `main.tex`** (the check introduced after Part IV: `grep -c` gives 1).
+
+For the Lean session, if wanted: an entry for `N58.n58_gp_law` in `lean/lean-status.json`, so that the second model can compare it.
 
