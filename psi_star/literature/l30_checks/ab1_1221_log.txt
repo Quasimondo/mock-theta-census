@@ -1,0 +1,2 @@
+Entry 12.2.1 as printed, general c: max |L - R| = 9.9e-32
+c = 1: 2*LHS = mu = (AL): max diff = 2.0e-31
