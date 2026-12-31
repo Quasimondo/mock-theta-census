@@ -1,0 +1,260 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\fF}{\mathfrak{F}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\sP}{\mathsf{P}}
+\newcommand{\fN}{\mathfrak{N}}
+\newcommand{\ft}{\mathfrak{t}}
+\newcommand{\ff}{\mathfrak{f}}
+\newcommand{\vp}{\varpi}
+\newcommand{\fm}{\mathfrak{m}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\gb}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}}
+\newcommand{\tr}{\tilde r}
+\newcommand{\bh}{\mathbf{h}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Dp}{D_+}
+\newcommand{\Dm}{D_-}
+\newcommand{\mup}{\mu_+}
+\newcommand{\mum}{\mu_-}
+
+\title[A two-variable family containing the fifth-order mock theta functions, VI]{A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{DRAFT, 31 December 2026 (stage 1 of 4: Sections 2 and 3)}
+\subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50}
+\keywords{mock theta functions, Appell--Lerch sums, sums of tails, Mordell integrals, state integrals}
+
+\begin{document}
+
+\begin{abstract}
+(Draft; the abstract is written in the last stage.) Part~V showed that the continued law of the sign twist at the fixed point is solvable below the real axis, that half of every solution is one explicit sum of tails, and that the other half satisfies one scalar law. This part solves that scalar law: a solution is a second sum of tails plus a product times an Appell--Lerch sum, a mock theta function of the second order.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\emph{Draft note. This file is written in stages; Sections 2 and 3 are present.}
+
+\section{Setting}\label{sec:setting}
+
+\subsection{From Part V}
+We use the notation of Part~V \cite{V}. Throughout $\im\tau<0$,
+\[
+R=e^{-\pi i\tau},\qquad\sP=e^{\pi i/\tau},\qquad c(\tau)=e^{\pi i/4}\,\tau^{-1/2},\qquad u=-\tau\in\HH,
+\]
+with $\tau^{-1/2}$ in the right half-plane and the powers $R^\alpha=e^{-\pi i\alpha\tau}$, $\sP^\alpha=e^{\pi i\alpha/\tau}$; so $(i\tau)^{-1/2}=-i\,c(\tau)$. A prime means the function at $-1/\tau$; this exchanges $R$ and $\sP$, and $c\,c'=-1$ \cite[(6.1)]{V}. The variable $t$ stands for a number with $|t|<1$, usually $R$ or $\sP$. Let $\eps=(+,+,-,-)$ and $\eps'=(+,-,-,+)$ be the two sign sequences of period $4$, and
+\begin{gather*}
+A_1=\sum_{m\ge0}\frac{\eps_m\,t^{m(m+1)/2}}{(t^2;t^2)_m},\qquad B_1=\sum_{m\ge0}\frac{\eps'_m\,t^{m(m+1)/2}}{(t^2;t^2)_m},\\
+A_0=\sum_{m\ge0}\frac{\eps'_m\,t^{m(m-1)/2}}{(t^2;t^2)_m},\qquad B_0=\sum_{m\ge0}\frac{\eps_m\,t^{m(m-1)/2}}{(t^2;t^2)_m},\\
+V_+(t)=\begin{pmatrix}A_1\\t\,A_0\end{pmatrix},\qquad V_-(t)=\begin{pmatrix}B_1\\-t\,B_0\end{pmatrix},\qquad\Pi=\Pi(t)=(-t;t^2)_\infty,\qquad\phi(t)=\sum_{n\in\Z}t^{n^2}.
+\end{gather*}
+The kernel integrals $N(\tau)\in\C^2$ and the matrix $M(\tau)$ of state integrals are those of \cite[(2.4)]{V}; a \emph{solution of the continued law} is a function $G$ on the lower half-plane with $G(\tau)=N(\tau)+M(\tau)\,G(-1/\tau)$ \cite[Definition 6.1]{V}. With
+\[
+\rho_+(\tau)=i\,c(\tau)\,\Bigl(\frac R\sP\Bigr)^{1/6},\qquad\rho_-(\tau)=c(\tau)\,\Bigl(\frac R\sP\Bigr)^{1/6},\qquad\rho_+\rho_+'=1,\quad\rho_-\rho_-'=-1,
+\]
+Part~V proved \cite[Theorems 6.3, 9.1, Corollary 9.2]{V}:
+\begin{itemize}
+\item[(V1)] $M\,V_\pm(\sP)=\rho_\pm\,V_\pm(R)$.
+\item[(V2)] $N=n_+V_+(R)+n_-V_-(R)$ with $n_-=\frac12[\ft(R)-\rho_-\ft(\sP)]$ and
+\begin{equation}\label{eq:nplus}
+n_+=R^{1/6}\,\ff(u)^{-2}\,\mu(\tfrac12;\tau)+\tfrac12\,\Delta(R)-\tfrac12\,\rho_+\,\Delta(\sP),\qquad n_++\rho_+\,n_+'=0 .
+\end{equation}
+\item[(V3)] The solutions of the continued law are the functions $G=\frac12\ft(R)\,V_-(R)+g_+\,V_+(R)$ with $g_+=n_++\rho_+\,g_+'$; these are $g_+=\frac12n_++s$ with $s=\rho_+\,s'$.
+\end{itemize}
+Here $\ff(u)=R^{-1/24}(-R;R^2)_\infty$ is Weber's function, $\mu(\frac12;\tau)=\int_0^\infty e^{-\pi i\tau s^2}/\cosh(\pi s)\,ds$ is a Mordell integral, and
+\begin{gather}
+\ft(t)=-\sum_{n\ge0}\eps'_n\,t^{-n(n+1)/2}\sum_{m>n}\frac{t^{m^2}}{(t^2;t^2)_m},\notag\\
+\Delta(t)=\frac{S[\theta](t)}{\Pi\,(t^2;t^2)_\infty},\qquad S[\theta](t)=\sum_{k\ge0}\frac{(-1)^k\,t^{2k^2+3k+1}\,\theta_k}{(t^2;t^2)_k\,(1+t^{2k+1})},\qquad\theta_k=\sum_{|n|\le k}t^{-n^2}.\label{eq:Delta}
+\end{gather}
+So the rigid half $\frac12\ft(R)V_-(R)$ is known, and what is left is the scalar law $g_+=n_++\rho_+g_+'$ of the free half.
+
+\subsection{The second sum of tails and the Appell--Lerch sum}
+The companion of $\ft$ with the other signs is
+\begin{equation}\label{eq:s0}
+s_0(t)=-\sum_{n\ge0}\eps_n\,t^{-n(n+1)/2}\sum_{m>n}\frac{t^{m^2}}{(t^2;t^2)_m}=-t-2t^3-t^4-2t^5-3t^7-2t^8-4t^9-5t^{11}-\cdots .
+\end{equation}
+Term by term it is what the rigid half $\mum=\sum\eps_nr^{n(n+1)/2}T_n$ above the axis becomes under $r=1/R$, with the false theta series removed, in the same way as $\ft$ comes from the free half $\mup$ \cite[Remark 9.3 (b)]{V}.
+
+For $|q|<1$ and $z,\,xz\notin q^\Z$ let
+\begin{equation}\label{eq:m}
+j(z;q)=(z;q)_\infty\,(q/z;q)_\infty\,(q;q)_\infty,\qquad m(x,q,z)=-\frac z{j(z;q)}\sum_{r\in\Z}\frac{(-1)^r\,q^{r(r+1)/2}\,z^r}{1-x\,z\,q^r},
+\end{equation}
+the Appell--Lerch sum in the normalisation of Hickerson and Mortenson. We write
+\begin{equation}\label{eq:fm}
+\fm(q)=m(1,q,-1)=\frac{1+4\sum_{n\ge1}q^{n(n+1)/2}/(1+q^n)}{4\,(-q;q)_\infty^2\,(q;q)_\infty}=\tfrac14+\tfrac34q-\tfrac74q^2+\tfrac72q^3-\tfrac{21}4q^4+\cdots .
+\end{equation}
+(For $z=-1$, $x=1$ the terms of \eqref{eq:m} with $r=n$ and $r=-n$ are equal, the term $r=0$ is $\frac12$, and $j(-1;q)=2(-q;q)_\infty^2(q;q)_\infty$.) Section 8 identifies $\fm$ with a combination of McIntosh's mock theta functions of the second order. Finally let
+\begin{equation}\label{eq:W}
+W(t)=s_0(t)+\Pi(t)\,\fm(-t),\qquad G(t)=\tfrac12\,\ft(t)\,V_-(t)+\tfrac12\,W(t)\,V_+(t).
+\end{equation}
+The main results of this paper are: $n_+=\frac12[W(R)-\rho_+W(\sP)]$, so that $N(\tau)=G(R)-M(\tau)\,G(\sP)$ and $G(R)$ is a solution of the continued law (Section 5); the law of $\fm(-R)$ with a period integral of a theta function of weight $3/2$ (Section 6); and the description of all solutions, among which $G$ is the one of slowest growth (Section 7).
+
+\section{The second sum of tails}\label{sec:s0}
+
+This section is about power series; the variable is $t$, $|t|<1$. As in \cite[Section 8]{V} let $\vp=-t$ and $Q=t^2=\vp^2$, and let $e_k=(\vp^k;\vp^k)_\infty$; then $\Pi=(\vp;Q)_\infty=e_1/e_2$, and by the sign rules of \cite[Section 8.2]{V}
+\begin{equation}\label{eq:basew}
+s_0=-\sum_{M\ge1}\frac{(-1)^M\,\vp^{M^2}\,\sigma_M}{(Q;Q)_M},\qquad S[\theta]=-\sum_{k\ge0}\frac{\vp^{2k^2+3k+1}\,\theta_k}{(Q;Q)_k\,(1-\vp^{2k+1})},
+\end{equation}
+with $\sigma_M=\sum_{n=0}^{M-1}(-1)^n\vp^{-n(n+1)/2}$ and $\theta_k=\sum_{|n|\le k}(-1)^n\vp^{-n^2}$.
+
+\begin{theorem}\label{thm:s0}
+For $|t|<1$:
+\[
+s_0-\Delta=-\Pi\,\fm(-t)+\frac{2\,\fm(t^2)}{\Pi^2}-\frac14\,\Pi^6\,(t^2;t^2)_\infty .
+\]
+Hence $\ W=\Delta+2\,\fm(t^2)/\Pi^2-\frac14\,\Pi^6\,(t^2;t^2)_\infty$.
+\end{theorem}
+
+So the sum of tails $s_0$ and the sum $\Delta$ with the partial theta weights differ by Appell--Lerch sums in the two bases $-t$ and $t^2$ and an eta quotient. The proof uses Euler's identities, Jacobi's triple product, and Jacobi's formula for four squares; no modular transformation.
+
+\subsection{Classical facts}
+\emph{Euler.} (E1) $\sum_{M\ge0}(-1)^MQ^{M(M-1)/2}y^M/(Q;Q)_M=(y;Q)_\infty$ for all $y$; (E2) $\sum_{i\ge0}w^i/(Q;Q)_i=1/(w;Q)_\infty$ for $|w|<1$.
+
+\emph{Jacobi's triple product.} $j(z;q)=\sum_{r\in\Z}(-1)^rq^{r(r-1)/2}z^r$. Hence, for $s\in\Z$,
+\begin{equation}\label{eq:jshift}
+j(q^sz;q)=(-1)^s\,q^{-s(s-1)/2}\,z^{-s}\,j(z;q),\qquad j(-1;q)=2\,(-q;q)_\infty^2\,(q;q)_\infty ,
+\end{equation}
+and from the definition $j(z;\vp)=j(z;Q)\,j(z\vp;Q)\,(\vp;\vp)_\infty/(Q;Q)_\infty^2$.
+
+\emph{Four squares.} $\phi(q)^4=1+8\sum_{n\ge1}n\,q^n/(1+(-q)^n)$. Expanding both sums as double series shows $\sum_{n\ge1}nq^n/(1+(-q)^n)=\sum_{n\ge1}q^n/(1+(-q)^n)^2$, so
+\begin{equation}\label{eq:four}
+\phi(-\vp)^4=1+8\sum_{n\ge1}\frac{(-1)^n\,\vp^n}{(1+\vp^n)^2},\qquad\phi(-\vp)=\frac{e_1^2}{e_2}.
+\end{equation}
+
+\emph{The shift of $m$.} For $z,xz\notin q^\Z$:
+\begin{equation}\label{eq:m1}
+m(qx,q,z)=1-x\,m(x,q,z).
+\end{equation}
+Indeed, replacing $r$ by $r-1$ in the series of $m(qx,q,z)$,
+\[
+m(qx,q,z)+x\,m(x,q,z)=-\frac z{j(z;q)}\sum_r(-1)^r\,q^{r(r-1)/2}\,z^{r-1}\,\frac{-1+xzq^r}{1-xzq^r}=\frac{z}{j(z;q)}\cdot\frac{j(z;q)}z=1 .
+\]
+
+\subsection{The partial sums are values of Appell--Lerch sums}
+
+\begin{lemma}\label{lem:partial}
+\begin{itemize}
+\item[(i)] For $M\ge0$ and $z\notin\vp^\Z$: $\ m(\vp^M,\vp,z)=(-1)^M\vp^{M(M-1)/2}\,\bigl[m(1,\vp,z)-\sigma_M\bigr]$.
+\item[(ii)] $m(\vp,Q,-1)=\frac12$.
+\item[(iii)] For $k\ge0$: $\ \theta_k=2\,(-1)^k\,\vp^{-k^2}\,m(\vp^{2k+1},Q,-1)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) Induction on $M$ with \eqref{eq:m1}: $m(\vp^{M+1})=1-\vp^Mm(\vp^M)$, and $\sigma_{M+1}=\sigma_M+(-1)^M\vp^{-M(M+1)/2}$. (ii) $m(\vp,Q,-1)=j(-1;Q)^{-1}\sum_r\vp^{r^2+r}/(1+\vp^{2r+1})$. The terms $r$ and $-r-1$ have the same numerator, and $1/(1+\vp^{2r+1})+1/(1+\vp^{-2r-1})=1$; so the sum is $\frac12\sum_rQ^{r(r+1)/2}=\frac12j(-1;Q)$. (iii) Induction on $k$ with \eqref{eq:m1} in the base $Q$: $m(Q^{k+1}\vp,Q,-1)=1-Q^k\vp\,m(Q^k\vp,Q,-1)$ gives $m(\vp^{2k+1},Q,-1)=(-1)^k\vp^{k^2}[m(\vp,Q,-1)+\sum_{l=1}^k(-1)^l\vp^{-l^2}]$, which is $\frac12(-1)^k\vp^{k^2}\theta_k$ by (ii).
+\end{proof}
+
+\subsection{An elliptic function}
+For $\zeta\notin Q^\Z\cup\vp^{-1}Q^\Z$ let
+\[
+\cA(\zeta)=\sum_{r\in\Z}\frac{(-1)^r\,Q^{r(r+1)/2}\,\zeta^r}{(1-\zeta Q^r)\,(\zeta\vp Q^r;Q)_\infty},\qquad a(\zeta)=-\frac{\zeta\,\cA(\zeta)}{j(\zeta;Q)}.
+\]
+The series converges absolutely and locally uniformly: for $r\to+\infty$ by the factor $Q^{r(r+1)/2}$; for $r=-k\to-\infty$ because $(\zeta\vp Q^{-k};Q)_\infty=(\zeta\vp Q^{-k};Q)_k\,(\zeta\vp;Q)_\infty$ and $|(\zeta\vp Q^{-k};Q)_k|\ge c\,|\zeta\vp|^k|Q|^{-k(k+1)/2}$, so that the terms are $O(|Q|^{k^2}C^k)$. Let also
+\[
+L(\zeta)=-\sum_{k\ge0}\frac{\zeta Q^k}{1-\zeta Q^k}+\sum_{k\ge1}\frac{Q^k/\zeta}{1-Q^k/\zeta},\qquad P(\zeta)=-\sum_{k\ge0}\frac{\zeta Q^k}{(1-\zeta Q^k)^2}-\sum_{k\ge1}\frac{Q^k/\zeta}{(1-Q^k/\zeta)^2},
+\]
+that is $L=\zeta\,\partial_\zeta\log j(\zeta;Q)$ and $P=\zeta\,\partial_\zeta L$. Term by term, $L(Q\zeta)=L(\zeta)-1$, $L(1/\zeta)=1-L(\zeta)$, $P(Q\zeta)=P(\zeta)$ and $P(1/\zeta)=P(\zeta)$. $L$ has simple poles at $Q^\Z$, with $(1-\zeta)L(\zeta)\to-1$ at $\zeta=1$; $P$ has double poles there, with $(1-\zeta)^2P(\zeta)\to-1$.
+
+\begin{lemma}\label{lem:elliptic}
+\begin{itemize}
+\item[(i)] $a(Q\zeta)=a(\zeta)$; $a$ is meromorphic on $\C^\times$ with poles of order at most $2$ at the points of $Q^\Z$, of order at most $1$ at the points of $\vp^{-1}Q^\Z$, and no others; and $(1-\zeta)^2a(\zeta)\to-1/(\Pi\,(Q;Q)_\infty^3)$ for $\zeta\to1$.
+\item[(ii)] There are numbers $C$, $\beta$, depending on $\vp$ only, with
+\[
+a(\zeta)=C+\frac{P(\zeta)}{\Pi\,(Q;Q)_\infty^3}+\beta\,\bigl[L(\zeta)-L(\vp\zeta)\bigr].
+\]
+\item[(iii)] $\displaystyle a(-1/\vp)-a(-1)=-\frac{\phi(-\vp)^4}{4\,\Pi\,(Q;Q)_\infty^3}=-\frac{e_1^7}{4\,e_2^6}$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) Replacing $r$ by $r-1$ in $\cA(Q\zeta)$ gives $\cA(Q\zeta)=-(Q\zeta)^{-1}\cA(\zeta)$; with $j(Q\zeta;Q)=-\zeta^{-1}j(\zeta;Q)$ the factors cancel. The term $r$ of $\cA$ has simple poles at $\zeta=Q^{-r}$ and at $\zeta=\vp^{-1}Q^{-r-i}$, $i\ge0$. At a point $Q^{-r_0}$ only the term $r_0$ is singular, because $\vp$ is not an integer power of $Q$. At a point $\vp^{-1}Q^{-n}$ the terms $r\le n$ have simple poles, and the series of the terms multiplied by $\zeta-\vp^{-1}Q^{-n}$ converges locally uniformly. So $\cA$ has at most simple poles, at $Q^\Z\cup\vp^{-1}Q^\Z$, and the zeros of $j(\zeta;Q)$ are simple and lie at $Q^\Z$. Near $\zeta=1$ the singular term of $\cA$ is $1/((1-\zeta)(\zeta\vp;Q)_\infty)$, and $j(\zeta;Q)=(1-\zeta)(Q\zeta;Q)_\infty(Q/\zeta;Q)_\infty(Q;Q)_\infty$.
+
+(ii) The function $\ell(\zeta)=L(\zeta)-L(\vp\zeta)$ is $Q$-periodic with simple poles at $Q^\Z$ and at $\vp^{-1}Q^\Z$. By (i), $E=a-P/(\Pi(Q;Q)_\infty^3)$ is $Q$-periodic with at most simple poles, at $Q^\Z\cup\vp^{-1}Q^\Z$. Choose $\beta$ so that $F=E-\beta\ell$ has no pole at $\zeta=1$, hence none on $Q^\Z$. In an annulus $\varrho|Q|<|\zeta|<\varrho$ the function $F$ has at most one pole, a simple one. The integrals of $F(\zeta)\,d\zeta/\zeta$ over the two boundary circles are equal by periodicity, so the residue at that pole is $0$. Then $F$ is holomorphic and $Q$-periodic on $\C^\times$; its Laurent coefficients satisfy $f_n(Q^n-1)=0$, and $F$ is constant.
+
+(iii) $L(-1)=\frac12$ and $L(-1/\vp)=1-L(-\vp)$, so $\ell(-1/\vp)-\ell(-1)=[L(-1/\vp)-L(-1)]-[L(-1)-L(-\vp)]=0$. Further $P(-1/\vp)=P(-\vp)$, and from the series
+\[
+P(-1)=\frac14+2\sum_{k\ge1}\frac{\vp^{2k}}{(1+\vp^{2k})^2},\qquad P(-\vp)=2\sum_{k\ge0}\frac{\vp^{2k+1}}{(1+\vp^{2k+1})^2},
+\]
+so $P(-\vp)-P(-1)=-\frac14[1+8\sum_{n\ge1}(-1)^n\vp^n/(1+\vp^n)^2]=-\frac14\phi(-\vp)^4$ by \eqref{eq:four}. Finally $\phi(-\vp)^4=e_1^8/e_2^4$ and $\Pi\,(Q;Q)_\infty^3=e_1e_2^2$.
+\end{proof}
+
+The constants $C$ and $\beta$ are not needed: in the proof below $a$ occurs only in the difference of (iii).
+
+\subsection{Proof of Theorem \ref{thm:s0}}
+\emph{Step A: for every $z\notin\vp^\Z$,}
+\begin{equation}\label{eq:stepA}
+s_0=-\Pi\,m(1,\vp,z)+\frac{a(z)+a(z/\vp)}\Pi .
+\end{equation}
+By Lemma \ref{lem:partial} (i), $-(-1)^M\vp^{M^2}\sigma_M=\vp^{M(M+1)/2}\,m(\vp^M,\vp,z)-(-1)^M\vp^{M^2}\,m(1,\vp,z)$. The numbers $m(\vp^M,\vp,z)$ are bounded in $M$, because $\inf_k|1-z\vp^k|>0$; so both sums over $M$ converge, and with $\sum_M(-1)^M\vp^{M^2}/(Q;Q)_M=\Pi$, which is (E1) at $y=\vp$,
+\[
+s_0=\sum_{M\ge0}\frac{\vp^{M(M+1)/2}\,m(\vp^M,\vp,z)}{(Q;Q)_M}-\Pi\,m(1,\vp,z).
+\]
+Insert the series \eqref{eq:m} for $m(\vp^M,\vp,z)$; the double series over $M\ge0$, $r\in\Z$ converges absolutely. Put $n=r+M$. Since $M(M+1)/2+(n-M)(n-M+1)/2=n(n+1)/2+M^2-nM$, the sum over $M$ for fixed $n$ is (E1) with $y=\vp^{1-n}/z$:
+\[
+\sum_{M\ge0}\frac{\vp^{M(M+1)/2}\,m(\vp^M,\vp,z)}{(Q;Q)_M}=-\frac z{j(z;\vp)}\sum_{n\in\Z}\frac{(-1)^n\,\vp^{n(n+1)/2}\,z^n\,(\vp^{1-n}/z;Q)_\infty}{1-z\vp^n}.
+\]
+By the definition of $j$, $(\vp^{1-n}/z;Q)_\infty=j(z\vp^{n+1};Q)/((z\vp^{n+1};Q)_\infty(Q;Q)_\infty)$. For $n=2s-1$, \eqref{eq:jshift} gives $j(zQ^s;Q)=(-1)^s\vp^{-s^2+s}z^{-s}j(z;Q)$, and the sum of these terms over $s$ is $-j(z;Q)\,\cA(z/\vp)/(z\,(Q;Q)_\infty)$. For $n=2s$, $j(z\vp Q^s;Q)=(-1)^s\vp^{-s^2}z^{-s}j(z\vp;Q)$, and the sum over $s$ is $j(z\vp;Q)\,\cA(z)/(Q;Q)_\infty$. So the left side is
+\[
+\frac{-z\,j(z\vp;Q)\,\cA(z)+j(z;Q)\,\cA(z/\vp)}{j(z;\vp)\,(Q;Q)_\infty}=\frac{(Q;Q)_\infty}{(\vp;\vp)_\infty}\,\Bigl[-\frac{z\,\cA(z)}{j(z;Q)}+\frac{\cA(z/\vp)}{j(z\vp;Q)}\Bigr]
+\]
+by the last relation of the triple product. The first term in the bracket is $a(z)$; in the second, $j(z\vp;Q)=j(Q\cdot z/\vp;Q)=-(z/\vp)^{-1}j(z/\vp;Q)$, so it is $a(z/\vp)$; and $(Q;Q)_\infty/(\vp;\vp)_\infty=1/\Pi$.
+
+\emph{Step B:}
+\begin{equation}\label{eq:stepB}
+\Delta=-\frac{2\,m(1,Q,-1)}{\Pi^2}+\frac{2\,a(-1)}\Pi .
+\end{equation}
+By Lemma \ref{lem:partial} (iii) and the series of $m(\vp^{2k+1},Q,-1)$,
+\[
+S[\theta]=-\frac2{j(-1;Q)}\sum_{r\in\Z}Q^{r(r+1)/2}\sum_{k\ge0}\frac{(-1)^k\,\vp^{k^2+3k+1}}{(Q;Q)_k\,(1-\vp^{2k+1})\,(1+\vp^{2r+2k+1})},
+\]
+absolutely convergent. Let $\mathcal G(y)=\sum_{k\ge0}(-1)^k\vp^{k^2+3k+1}/((Q;Q)_k(1-y\vp^{2k+1}))$. For $|y\vp|<1$ expand the last factor; the sum over $k$ is (E1) at $Q^{i+2}$, equal to $(Q;Q)_\infty/(Q;Q)_{i+1}$, and then (E2) gives $y\,\mathcal G(y)=(Q;Q)_\infty[1/(y\vp;Q)_\infty-1]$. Both sides are meromorphic in $y$, so this holds for all $y$. With $y=-Q^r$ and the partial fractions $1/((1-v)(1-yv))=[1/(1-v)-y/(1-yv)]/(1-y)$, the inner sum is $[\mathcal G(1)-y\,\mathcal G(y)]/(1-y)=(Q;Q)_\infty[1/\Pi-1/(-\vp Q^r;Q)_\infty]/(1+Q^r)$. So
+\[
+S[\theta]=-2\,(Q;Q)_\infty\,\Bigl[\frac{m(1,Q,-1)}\Pi-\frac{\cA(-1)}{j(-1;Q)}\Bigr]=-2\,(Q;Q)_\infty\,\Bigl[\frac{m(1,Q,-1)}\Pi-a(-1)\Bigr],
+\]
+and $\Delta=S[\theta]/(\Pi\,(Q;Q)_\infty)$.
+
+\emph{Conclusion.} \eqref{eq:stepA} at $z=-1$ and \eqref{eq:stepB} give
+\[
+s_0-\Delta=-\Pi\,m(1,\vp,-1)+\frac{2\,m(1,Q,-1)}{\Pi^2}+\frac{a(-1/\vp)-a(-1)}\Pi ,
+\]
+and by Lemma \ref{lem:elliptic} (iii) the last term is $-e_1^7/(4e_2^6\Pi)=-e_1^6/(4e_2^5)=-\frac14\Pi^6(t^2;t^2)_\infty$. Here $m(1,\vp,-1)=\fm(-t)$ and $m(1,Q,-1)=\fm(t^2)$. \qed
+
+\begin{remark}\label{rem:stepA}
+(a) Step A holds for every $z$; this freedom is used again in Section 4, where the second argument of an Appell--Lerch sum has to be moved. (b) Let $h_N(c)=\sum_m\gb Nmc^m$ be the Rogers--Szeg\H{o} polynomials in the base $\vp$ and $T(c)=\sum_{N\ge1}\vp^{N(N+1)/2}h_{N-1}(c)/(\vp;\vp)_N$. Then $T(-1)=\ft/\Pi$ and $T(1)=s_0/\Pi$: the two sums of tails are the values at $c=\mp1$ of one function, which satisfies a first-order equation in $c\mapsto\vp c$ of the kind that Appell--Lerch sums satisfy, with a right side that is not constant. This is how Step A was found; it is not used in the proof.
+\end{remark}
+
+\begin{thebibliography}{9}
+\bibitem{V} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point, hexagon:2612.12569 (2026).
+\end{thebibliography}
+
+\end{document}
