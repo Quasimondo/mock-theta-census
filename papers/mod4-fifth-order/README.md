@@ -1,6 +1,6 @@
 # The fifth-order mock theta functions modulo 4 (paper in preparation)
 
-**Status: stage 1 of 5 (31 Dec 2026, 22:39 CET, Claude Fable 5.2): inventory, plan, literature requests S19 and L32 filed. No `main.tex` yet. Mario: 'Okay start' (after the question 'what do we still need to do for mod 4?').**
+**Status: stage 1 of 5 done; S19 and L32 answered and read (31 Dec 2026, 23:04 CET, Claude Fable 5.2; §5). No `main.tex` yet. Next: stage 2.**
 
 ## 0. What the paper is about
 
@@ -57,3 +57,28 @@ In each stage the statements are derived again in one notation, not copied from 
 
 - **S19** (search): whether the fifth-order case modulo 4 has been proved since 2022; whether the class number relation of Lemma P330 and the Hecke–Rogers identities of Lemma P329 are in print. This decides what the introduction may call new.
 - **L32** (readings): the statements quoted from Wang, Chen–Garvan, Andrews 1986, Zagier / Hirzebruch–Zagier, Shimura, Mertens, Imamoglu–Raum–Richter, and the source of the two relations of Ramanujan's last letter that Lemma P311 uses (in v30 they are stated from memory).
+
+## 5. The answers to S19 and L32 (31 Dec 2026, 23:04 CET) and what follows for the paper
+
+Reports: `psi_star/literature/s19-readings-2026-12-31.md`, `l32-readings-2026-12-31.md` (research session, Claude Opus 5.5; statements from page images, checks in `s19_checks/`, `l32_checks/`).
+
+**New, as far as found.** No result modulo 4 or 8 for a fifth-order (or tenth-order) mock theta function in the 21 works citing Chen–Garvan, the 15 citing Wang, web searches and the Hexagon sweep; no statement linking ψ₀, ψ₁ to H(60n − 1), H(60n + 11). The identification of ψ₀, ψ₁ modulo 2 with the Bringmann–Lovejoy–Rolen series −F₃(1,1; q), F₁(1,1; q) was not found either.
+
+**Known, to be attributed:**
+1. **Lemma P329 for ψ₀, ψ₁ is Andrews 1986, Theorem 9**: (6.7) exactly (ψ₁); (6.3) for ψ₀ **after a correction** — as printed, (6.3) has q^{2n²+n} where q^{n²+n} is right (a copy slip in the proof on p. 127; erratum 28 of `docs/errata.md`; the research session compared the page at 400 dpi and checked both forms to q³⁹⁹). Wang's (5.10) is the correct form. The map of summation variables is in the L32 report. The paper states the identities as Andrews's (with the correction and Wang's form), and keeps the proof by the two Bailey pairs because the same pairs give the two identities for the Maass-form series; whether v244's pairs are Andrews's A_n(1,0,q), A_n(q,0,q) term by term is **not checked** (to do in stage 2).
+2. **The parity and ℤ[√15]** are Wang's: Theorems 5.3, 5.4 (ψ₀, ψ₁), Theorem 5.1 (f₀ at odd, f₁ at even index only), (5.13), (5.18): c(ψ₀; n) ≡ ½H_{ℤ[√15]}(6(60n − 1)) (mod 2). Lemma P312 (b), (c) recover this; the paper says so.
+3. **The Hecke-type sums of F₁(1,1), F₃(1,1)** are Bringmann–Lovejoy–Rolen, Proposition 3.2 (3.8) at k = ℓ = 1.
+4. **The class number relation (Lemma P330)** is of a known kind: Mertens, *Eichler–Selberg type identities for mixed mock modular forms* (arXiv:1404.5491; Adv. Math. 301 (2016)), Theorem 5.4, gives such relations in general, with sums over sm² − tn² = r weighted by √s·m − √t·n. The instance 15y² with the **finite** right side over the fundamental domain was not found; the nearest printed instance of the same shape is Humbert's relation for 8y² ((1.2) of Chen–Chen, arXiv:2107.04809; Humbert 1907 not obtained). The paper calls Lemma P330 an instance of a known type, in a form not found in print.
+5. **Chen–Garvan**: Theorem 3.2 (the second-order A: odd iff 8n − 1 = p^{4a+1}m²; ≡ 2 mod 4 iff 8n − 1 = p₁^{4a+1}p₂^{4b+1}m² with (p₁/p₂) = −1) is the model of the shape of our classification; the conclusion asks for mod-4 extensions of Wang's results and asks whether their Hecke–Rogers identities have Bailey pairs. Published: Adv. Math. 398 (2022) 108235.
+6. **The last-letter relations**: ψ₀ − f₀ + 2 = χ₀(q²), ψ₁ − f₁ = qχ₁(q²) are not printed as such; they follow in one line from (B₀), (C₀), (B₁), (C₁) of Watson, Proc. London Math. Soc. (2) 42 (1937), pp. 277–279 (= (2.12)_R … (2.19)_R of Andrews–Garvan 1989). The paper derives them from those and cites Watson. (This closes the small open item on v30 §1.)
+
+**Citations of v244 that do not hold (the mathematics is not touched):**
+- Imamoglu–Raum–Richter is Proc. Natl. Acad. Sci. USA 111 (2014) 3961–3967, and the statement is **Theorem 3.3 with Definition 3.1**, not 'Prop. 3.2' of Res. Math. Sci.; it is for vector-valued forms on Mp₂(ℤ) and gives a quasimodular form at weight 2.
+- 'Mertens, Lemma 3.3 and Theorem 3.4' (Res. Math. Sci. 2014) does not exist in that sense; that paper does not use holomorphic projection.
+- Shimura 1973 and Bringmann–Folsom–Ono–Rolen (Theorem 10.3) were not obtained. The growth of Zagier's completion at all cusps is v244's own inference.
+- Hirzebruch–Zagier, Chapter 2, Theorem 2 (pp. 90–92) agrees, constant and multiplier included.
+
+**Consequence for Section 5 (decision for stage 3).** The proof of Lemma P330 in v244 rests on 'regularised holomorphic projection at weight 2' for a scalar form on Γ₀(240) with character, for which the citable theorem (IRR, Theorem 3.3) is vector-valued and quasimodular. **The Lean proof goes another way** (`lean/MockTheta/N72P330.lean`, header): f = θ₄(15τ)·Ĥ(τ) − N̂(τ)/120 with a completed indefinite theta series N̂ (after Vignéras) is holomorphic and transforms on Γ₀(240) with (15/d); its projection to D ≡ 11, 19 (mod 20) lives on Γ₀(1200); the coefficients vanish for D < 600 (a finite check) and 2·2880 < 12·600, so it is 0 by the valence formula. That route needs Zagier's completion (Hirzebruch–Zagier, verified on the page) and the indefinite theta series, and no projection theorem. For the paper I intend to write Section 5 by the Lean route, after working it through, and to mention the projection route with the corrected citations and Mertens's Theorem 5.4 as the general statement. To settle in stage 3.
+
+**Not obtained:** Humbert 1907; Shimura 1973; BFOR; Zagier's C. R. note; several paywalled papers on other orders (list in the S19 report); Chen–Chen's published version (Ramanujan J. 64 (2024) 371–400, seen in a reference list).
+
