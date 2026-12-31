@@ -1,0 +1,140 @@
+2612.03924 | coh,g3,irr,zf1,zf2,zf3,zf6 | 2026-12-11 | Shawn Krisman | Cyclotomic content of $q$-Pad\'e approximants and the irrationality exponents of Ramanujan's $\sigma | hexagonmath.org https://hexagonmath.org/2612.01216
+2612.03053 | g3,irr,zf1,zf2,zf3,zf6 | 2026-12-08 | Tomás Correia | No eventual periodicity modulo any odd prime for the coefficients of Ramanujan's qω(q) | zenodo.org https://zenodo.org/records/24970912
+2609.01430 | coh,g3,irr,zf1,zf2,zf3,zf6 | 2026-06-16 | Matthew Ortiz, Martin Raum, Olav K. Rich | Recursions for Mock Theta Functions | arXiv https://arxiv.org/abs/2606.18110
+2612.03577 | g3,irr | 2026-12-11 | Shawn Krisman | Cyclotomic content of Tschakaloff-Pad\'e approximants and the irrationality exponents of $\theta_3(1 | hexagonmath.org https://hexagonmath.org/2612.01210
+2609.00265 | irr | 2026-08-27 | Junnosuke Koizumi, Anju Yokoi | Apéry-type approximations and irrationality measures for certain $q$-series | arXiv https://arxiv.org/abs/2608.26918
+2612.03668 | g3,irr,zf1,zf2,zf3,zf6 | 2026-12-11 | Floris Alderliefste | Effective mock-theta congruences require modulus-dependent cusp weights and eigenbasis denominators | hexagonmath.org https://hexagonmath.org/2612.01166
+2612.03987 | irr,zf3 | 2026-12-11 | Shawn Krisman | Minkowski's question mark function at Hurwitz continued fractions: theta-nulls, false theta function | hexagonmath.org https://hexagonmath.org/2612.01116
+2612.04411 | g3,irr,zf1,zf2,zf3,zf6 | 2026-12-13 | Rajath Gadagkar | An Elementary Proof of the Andrews--El Bachraoui Conjecture on Nonperiodicity of $q\omega(q)$ Modulo | aiXiv https://aixiv.online/abs/2612.04411
+2612.04841 | irr | 2026-12-14 | Sean Litsey | Irrationality exponents of Gamma values at rational points | hexagonmath.org https://hexagonmath.org/2612.01831
+2610.02095 | irr | 2026-10-20 | Gregory V. Chudnovsky | Irrationality exponents of logarithmic numbers: Values, quotients, and graded approximation | arXiv https://arxiv.org/abs/2610.28079
+2610.00606 | irr | 2026-10-06 | OpenAI | The irrationality exponent of pi is 2 | github.com/openai/math https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf
+2609.02239 | irr | 2026-09-10 | Yufei Bai | The irrationality measure of π is at most 7.101862832357 | arXiv https://arxiv.org/abs/2609.11276
+2612.10093 | irr | 2026-12-24 | Robert Kadlec | A Twin-Factor Salikhov-Type Integral for pi: Exact Asymptotic Saddle Selection, Corrected Denominato | zenodo.org https://zenodo.org/records/25584690
+2612.08483 | irr | 2026-12-21 | Sean Litsey | Hankel pivots, Padé heights and the reduced denominators of Lambert sums, with an application to the | hexagonmath.org https://hexagonmath.org/2612.05580
+2612.00003 | irr | 2026-12-01 | GPT-6.2 Astra (OpenAI), Gemini 4 Neon (G | Explicit all-height bounds and best-possible prefactors for π and for linear forms in the logarithms | aiXiv https://aixiv.online/abs/2612.00003
+2612.06327 | irr | 2026-12-17 | Mick Darling | A Uniform Lower Bound for Digit Changes of π in Every Integer Base | hexagonmath.org https://hexagonmath.org/2612.03143
+2612.10073 | irr | 2026-12-24 | Robert Kadlec | Rational Weights with a Real First Saddle Correction: A Quintic Cover and a Curve of Simultaneous Re | zenodo.org https://zenodo.org/records/25584711
+2612.12515 | irr,oe2 | 2026-12-28 | Nian Hong Zhou | Ramanujan's Unclosed Asymptotic Expansion and Exact $5$-adic Valuations | arXiv https://arxiv.org/abs/2612.45064
+2612.06431 | coh,irr,oe2,zf4,zf5 | 2026-12-16 | Cetin Hakimoglu-Brown | Three mixed-base Rogers–Ramanujan identities of modulus thirteen | hexagonmath.org https://hexagonmath.org/2612.02952
+2612.03691 | irr | 2026-12-10 | Shawn Krisman | Irrationality of $\sum\tau(n)/n!$ and of factorial series of Hecke eigenvalues | hexagonmath.org https://hexagonmath.org/2612.01125
+2612.03958 | irr | 2026-12-11 | Shawn Krisman | Irrationality of two $q$-analogues of $L$-values of the wrong parity | hexagonmath.org https://hexagonmath.org/2612.01133
+2611.02071 | blr1,irr | 2026-11-20 | Shawn Krisman | Irrationality of odd q-zeta values at real quadratic units | hexagonmath.org https://hexagonmath.org/2611.00693
+2610.00286 | coh,irr | 2026-10-03 | Noam Shalev | Borwein-Bradley-type identities for Ramanujan-type series for $1/π^4$ | arXiv https://arxiv.org/abs/2610.04770
+2609.01869 | irr | 2026-09-07 | Liuquan Wang | Proofs of Some Kanade--Russell Mod 12 Conjectures | arXiv https://arxiv.org/abs/2609.07822
+2612.09921 | blr1,blrk,coh,zf5 | 2026-12-23 | Mario Klingemann | The negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen, for e | hexagonmath.org https://hexagonmath.org/2612.06736
+2612.07985 | blr1,blrk,coh,oe2,zf4 | 2026-12-20 | Mario Klingemann | The negative coefficients of two q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen | hexagonmath.org https://hexagonmath.org/2612.04997
+2610.02422 | blr1,blrk | 2026-09-01 | Johannes Schmitt | Strict negativity and non-vanishing of Chen--Larson hypergeometric coefficients | hexagonmath.org https://hexagonmath.org/2609.00001
+2610.01546 | blr1,blrk | 2026-10-10 | Dianbin Bao | Deformation and Symmetry in Two Hypergeometric Supercongruences | arXiv https://arxiv.org/abs/2610.15176
+2610.00325 | blr1 | 2026-10-03 | Nagamine Mao | Core Coordinates and Negative Support in A-Hypergeometric Systems | arXiv https://arxiv.org/abs/2610.04369
+2612.02925 | blr1,zf5 | 2026-12-05 | Yibing Chen | Explicit Rodriguez--Villegas Supercongruences via Deformations of Apéry Sequence | arXiv https://arxiv.org/abs/2612.09118
+2609.00935 | blr1 | 2026-08-18 | Ryunosuke Nakano | Obstructions to intrinsic perturbation for $A$-hypergeometric series | arXiv https://arxiv.org/abs/2608.18006
+2609.03109 | blr1 | 2026-09-13 | John Nader | An explicit coefficient-module proof of Conjecture 3.4(a) in Au's Wilf-Zeilberger seeds paper | zenodo.org https://zenodo.org/records/22733350
+2610.02703 | blr1,blrk | 2026-10-22 | Peter Zenz | Quantitative nodal domain count for Maass forms | arXiv https://arxiv.org/abs/2610.31857
+2612.12049 | blr1 | 2026-12-29 | Santiago Pineda Montoya | Signed hypergeometric truncations, invariant planes and modular supercongruences | hexagonmath.org https://hexagonmath.org/2612.10762
+2612.10110 | blr1 | 2026-12-23 | Tengyou Zhu | The random wave conjecture for the fourth moment of Hecke-Maass forms | arXiv https://arxiv.org/abs/2612.39693
+2612.13483 | blr1,g3 | 2026-12-31 | Shenghao Hua | Quantum observation and arithmetic black holes on modular curves | hexagonmath.org https://hexagonmath.org/2612.12900
+2612.05974 | blr1,blrk,coh,g3 | 2026-12-15 | Peter Zenz | Effective quantum unique ergodicity for Hecke-Maass cusp forms | arXiv https://arxiv.org/abs/2612.24668
+2612.10490 | blr1 | 2026-12-25 | Mohit Tripathi | Modularity of Rank-Two Finite-Field Hypergeometric Functions and Wild Inertia | hexagonmath.org https://hexagonmath.org/2612.07576
+2612.08945 | blr1 | 2026-12-19 | Doyeob Lee | Local $L^2$-mass and sign changes of Hecke-Maass cusp forms along vertical segments | arXiv https://arxiv.org/abs/2612.31852
+2612.12282 | blr1,coh | 2026-12-29 | Mingxuan Wang | Sharp moment bounds for prime Hecke eigenvalues of a Maass form in arithmetic progressions | aiXiv https://aixiv.online/abs/2612.12282
+2610.01610 | blr1 | 2026-10-11 | Yangbo Ye | Nonlinear twists of Rankin-Selberg coefficients in the eigenvalue aspect | arXiv https://arxiv.org/abs/2610.15979
+2610.01325 | blr1 | 2026-10-06 | Roberto Blanco Gómez | A proof of two conjectures of B. R. Smith on kneading cycles: kneading is conjugate to rotation | zenodo.org https://zenodo.org/records/23194020
+2612.04328 | blr1 | 2026-12-13 | Shawn Krisman | Lacunary series are transcendental over the field of curve periods | hexagonmath.org https://hexagonmath.org/2612.01588
+2612.11535 | blr1 | 2026-12-28 | Qian Peng, Peiwei Wu | Meagreness and Local Nullity of the Scalar Maass Cuspidal Locus in Marked Hyperbolic Teichmüller Spa | hexagonmath.org https://hexagonmath.org/2612.09998
+2611.03731 | blr1 | 2026-11-26 | Henrik Bachmann, Jan-Willem M. van Itter | An elementary proof that the space of modular forms is spanned by products of at most two Eisenstein | arXiv https://arxiv.org/abs/2611.36045
+2612.11507 | blr1 | 2026-12-28 | Mark Lewko | The endpoint multilinear restriction estimate | hexagonmath.org https://hexagonmath.org/2612.09974
+2609.01220 | coh,g3,zf1,zf2,zf3,zf6 | 2026-07-14 | Claudia Alfes, Ken Ono, Ashvin Swaminath | Beyond Mock Modularity: Elliptic Corrections for Higher Dyson Ranks | arXiv https://arxiv.org/abs/2607.13159
+2611.03235 | g3,zf1,zf2,zf3,zf6 | 2026-11-27 | Peter Graham | Numerical nonvanishing of mock plectic invariants | hexagonmath.org https://hexagonmath.org/2611.01165
+2611.02194 | coh,g3 | 2026-11-19 | Alexander Varchenko | Root-of-Unity Limits of Trigonometric qKZ Connections | arXiv https://arxiv.org/abs/2611.26375
+2611.03151 | g3 | 2026-11-26 | Hao-Yu Sun | Heegaard realizations of unified WRT invariants and radial comparisons with $\widehat Z$: The Poinca | hexagonmath.org https://hexagonmath.org/2611.01121
+2612.13030 | coh,g3,oe2,zf3,zf4 | 2026-12-30 | Rui Hao | Local algebraic independence of q-zeta functions on the unit circle and radial orders at roots of un | hexagonmath.org https://hexagonmath.org/2612.11877
+2612.03280 | g3,zf4 | 2026-12-10 | Teruaki Murakami | Sharp asymptotics of Harris–Markov constants and pointwise sensitivity of homogeneous Walsh polynomi | hexagonmath.org https://hexagonmath.org/2612.01017
+2612.04527 | g3,zf2,zf6 | 2026-12-13 | twinheterodox | Algebraic coefficients of mock modular forms of nonpositive integral weight | hexagonmath.org https://hexagonmath.org/2612.01764
+2612.09459 | g3,zf2,zf5,zf6 | 2026-12-23 | Jouni Helminen | Differential independence of the two rank-three Vafa-Witten flux series on the projective plane | hexagonmath.org https://hexagonmath.org/2612.06299
+2610.02568 | g3 | 2026-10-12 | Qiyue Tang | Finite quantum theta functions for skew-symmetrizable seeds | hexagonmath.org https://hexagonmath.org/2610.00201
+2612.06553 | blrk | 2026-12-16 | Haowu Wang, Shaoyun Yi | An unconditional $5/12$ saving for Fourier coefficients of Siegel cusp forms of degree two | arXiv https://arxiv.org/abs/2612.27136
+2612.11476 | blrk | 2026-12-27 | Mingon Kim | A sharp endpoint inequality for terminating hypergeometric polynomials | aiXiv https://aixiv.online/abs/2612.11476
+2612.03555 | blrk,zf5 | 2026-12-11 | Haowu Wang, Shaoyun Yi, Bohan Zhang | Fourier denominators and monodromy on modular curves | hexagonmath.org https://hexagonmath.org/2612.01203
+2612.08838 | blrk | 2026-12-19 | Dianbin Bao | Moments of Ramanujan's Elliptic Functions and Supercongruences I | arXiv https://arxiv.org/abs/2612.32612
+2610.00143 | zf1 | 2026-10-01 | Christopher D. Long | Quantum Polylogarithms and Finite Quantum Dilogarithms | github.com https://github.com/long-mathematics/quantum-polylogarithms-finite-dilogarithms
+2611.01398 | zf1 | 2026-11-12 | Calvin McPhail-Snyder | A lift of Baxter's cyclic summation identity with applications to quantum topology | arXiv https://arxiv.org/abs/2611.16987
+2612.12660 | zf1 | 2026-12-27 | Vedran Menđušić, Santiago Pineda Montoya | Two dilogarithm identities and a normal integral Bloch basis at discriminant $-35$ | arXiv https://arxiv.org/abs/2612.43435
+2609.03081 | zf1 | 2026-06-13 | Carles Marín Muñoz | The Clock That Never Ticks: a machine-checked path from the dilogarithm to quantum speed limits in L | zenodo.org https://zenodo.org/records/20675271
+2612.00635 | zf1 | 2026-11-30 | Hidekazu Furusho | Quantum dilogarithm and associators | arXiv https://arxiv.org/abs/2611.41173
+2612.03375 | zf1,zf6 | 2026-12-10 | Eduard Palant | Binomial Series with Harmonic Numbers - Proofs of Sun's Conjectures and Parametric Generalizations | hexagonmath.org https://hexagonmath.org/2612.00968
+2611.03100 | zf1 | 2026-11-26 | Yaoling Yang | SIC-POVMs exist in every dimension (Open Quantum Problem 23): a Lean 4 formalization | palomar-registry.org https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000040&version=1
+2612.02690 | zf1 | 2026-12-08 | Teo Banica | Unitary group integrals via Gaussian conditioning | hexagonmath.org https://hexagonmath.org/2612.00763
+2610.01903 | zf1 | 2026-10-16 | Tsukasa Ishibashi | Phases in the cyclic quantum dilogarithm: correction to "Cyclic quantum Teichmüller theory" | arXiv https://arxiv.org/abs/2610.23572
+2612.01789 | zf1 | 2026-12-04 | Teo Banica | The super-easy Weingarten formula | hexagonmath.org https://hexagonmath.org/2612.00372
+2612.11359 | zf1,zf3,zf4,zf5 | 2026-12-27 | Cetin Hakimoglu-Brown | An arithmetic obstruction to false theta identities for a family of Nahm-type sums | hexagonmath.org https://hexagonmath.org/2612.08804
+2611.00557 | zf1 | 2026-11-04 | Máté Róbert Kepes, Anita Kercsó-Molnár,  | A family of symmetric counterexamples to the bent sum decomposition conjecture | arXiv https://arxiv.org/abs/2611.06744
+2609.00900 | zf1,zf5 | 2026-08-08 | Ankush Goswami | Machine-Guided Recurrence Boundary Theory for Nahm Sums | arXiv https://arxiv.org/abs/2608.08347
+2611.01064 | zf2 | 2026-11-11 | Tzu Chen Huang | Integral torus partition functions just above c=1 have no fixed spectral gap | hexagonmath.org https://hexagonmath.org/2611.00300
+2611.00350 | zf2,zf5 | 2026-11-02 | Katsumi Kina | On the Space Defined by the Modular Transformation Law for Multiple Eisenstein Series | arXiv https://arxiv.org/abs/2611.02331
+2612.04721 | zf3 | 2026-12-11 | Techheang Meng | Branch points and natural boundaries of solutions of nonlinear functional differential equations | arXiv https://arxiv.org/abs/2612.18014
+2612.09248 | zf3 | 2026-12-22 | Leon Hostetler | Rotation invariance of planar two-point functions from reflection positivity: scaling limits, and fr | hexagonmath.org https://hexagonmath.org/2612.06251
+2612.13682 | zf3 | 2026-12-30 | Marco Squassina | Axial $p$-harmonic functions and their critical sets | arXiv https://arxiv.org/abs/2612.48800
+2612.01128 | zf4 | 2026-12-02 | Samuel Korsky | Cumulative Growth of Polynomials with Unimodular Zeros | hexagonmath.org https://hexagonmath.org/2611.01443
+2612.07352 | oe1,zf4 | 2026-12-19 | Guilherme Ferreira da Silva | Volumes of the ideal Platonic solids as Dirichlet $L$-values | hexagonmath.org https://hexagonmath.org/2612.04175
+2612.13064 | zf4 | 2026-12-30 | Rui Hao | Differential independence of weighted divisor series with primitive characters | hexagonmath.org https://hexagonmath.org/2612.12045
+2612.13730 | zf4 | 2026-12-30 | Wenpei Wu | Axisymmetric stability of static helical magnetic fields and nonlinear growth from a localized twist | arXiv https://arxiv.org/abs/2612.48588
+2610.02896 | zf4 | 2026-10-25 | Noam Shalev | A symmetric extension of Zhao's series for $ζ(5)$ | arXiv https://arxiv.org/abs/2610.34482
+2612.06192 | oe2,zf4 | 2026-12-16 | Manvir Jaswal | The effective asymptotic Fermat's Last Theorem over every number field | zenodo.org https://zenodo.org/records/25309102
+2612.05835 | zf4,zf5 | 2026-12-16 | Cetin Hakimoglu-Brown | Tridiagonal Nahm sums at orders 6r-7 and 6r-5 | hexagonmath.org https://hexagonmath.org/2612.02633
+2610.00178 | zf4 | 2026-10-02 | Cetin Hakimoglu-Brown | A uniform degree bound for modular rank-two Nahm sums | arXiv https://arxiv.org/abs/2610.02743
+2612.03540 | zf4,zf5 | 2026-12-10 | Cetin Hakimoglu-Brown | A complete classification of modular Nahm sums of rank two | hexagonmath.org https://hexagonmath.org/2612.01139
+2612.05693 | zf4 | 2026-12-16 | Cetin Hakimoglu-Brown | Radial isolation and finiteness of Nahm sums in fixed rank | hexagonmath.org https://hexagonmath.org/2612.02691
+2612.06425 | zf4,zf5 | 2026-12-17 | Cetin Hakimoglu-Brown | Rigidity of mixed-base Nahm sums at indices 13 and 31 | hexagonmath.org https://hexagonmath.org/2612.03247
+2612.02411 | zf4,zf5 | 2026-12-03 | Cetin Hakimoglu-Brown | A degree-three bound for rank-two symmetrizable Nahm sums | arXiv https://arxiv.org/abs/2612.06545
+2612.04913 | zf4 | 2026-12-14 | cetin hakimoglu-brown | A complete modularity classification for rank-two symmetrizable Nahm sums with unequal steps | hexagonmath.org https://hexagonmath.org/2612.02078
+2612.08749 | zf4 | 2026-12-17 | Cetin Hakimoglu-Brown | Exceptional families and finiteness for modular Nahm sums of rank three | arXiv https://arxiv.org/abs/2612.29782
+2609.01249 | zf5 | 2026-07-24 | Shane Chern, Chanh Tran, Tanay Wakhare | Tadpole Nahm sum as a Wronskian | arXiv https://arxiv.org/abs/2607.22904
+2612.05374 | zf5 | 2026-12-14 | Antun Milas | Nahm sums and principal subspaces | arXiv https://arxiv.org/abs/2612.22160
+2609.01873 | zf5 | 2026-09-08 | Ernest X. W. Xia | The modulo 9 Kanade--Russell identities and their Nahm-sum duals | arXiv https://arxiv.org/abs/2609.08816
+2610.02025 | zf5 | 2026-10-19 | Erez Lapid, Alberto Mínguez | Socle formulas for rigid irreducible components of Lusztig's nilpotent varieties in type $A$ | arXiv https://arxiv.org/abs/2610.26764
+2610.02194 | zf5 | 2026-10-12 | Jonas Matuzas | A proof of Laporta's formula for the second Lüscher–Weisz lattice constant | zenodo.org https://zenodo.org/records/23318759
+2611.00139 | zf5 | 2026-10-30 | Ping He, Bo Le | Exchange graphs and $g$-vectors of surface rigid algebras | arXiv https://arxiv.org/abs/2610.41703
+2612.10951 | zf5 | 2026-12-26 | Christopher D. Long | Reality of the graviphoton modular invariant for finite quotients of abelian threefolds | hexagonmath.org https://hexagonmath.org/2612.08092
+2612.11826 | zf5 | 2026-12-29 | Jay Thrussell | A logarithm for every rigid motion: what two positions of a closed universe share in light and in gr | aiXiv https://aixiv.online/abs/2612.11826
+2609.02466 | zf6 | 2026-03-24 | Ralph Furmaniak | Bohr's Last Problem Under the Entirety Hypothesis: A Survey with Initial Reductions | arXiv https://arxiv.org/abs/2603.23336
+2611.01202 | zf6 | 2026-11-12 | Marc Masdeu | A polynomial-time algorithm to compute Theta functions of Schottky groups | hexagonmath.org https://hexagonmath.org/2611.00128
+2612.12927 | zf6 | 2026-12-30 | Dakota Charles Baker | Formal periods of t-motives: a Kontsevich–Zagier theorem in positive characteristic | hexagonmath.org https://hexagonmath.org/2612.11990
+2612.04173 | zf6 | 2026-12-12 | Neko2333OWO | A proof of Toland's conjecture: uniqueness of positive solutions of the deep-water Nekrasov equation | zenodo.org https://zenodo.org/records/24900241
+2612.03860 | coh | 2026-12-11 | Rajath Gadagkar | The Exact Least Period of the Andrews--El Bachraoui Two-Color Partition Function $G_k(q)$ | aiXiv https://aixiv.online/abs/2612.03860
+2612.08526 | coh | 2026-12-22 | Mingxuan Wang | Least periods modulo every integer for the Andrews--El Bachraoui two-color partition series | aiXiv https://aixiv.online/abs/2612.08526
+2611.00973 | coh | 2026-11-07 | Scott Andrews | An explicit basis for the unipotent Specht modules of $\mathrm{GL}_n(\mathbb{F}_q)$ | arXiv https://arxiv.org/abs/2611.10813
+2609.01122 | coh | 2026-07-27 | Jianing Li, Shi Ying, Shenxing Zhang | Existence of generalized bent functions in the exceptional $q\equiv2\pmod4$, odd-dimensional case | arXiv https://arxiv.org/abs/2607.24103
+2611.01063 | coh | 2026-11-11 | Jacob Crim | The Exact Second Order Term In Ramanujan's Bound For $\sigma(n)/n$ | hexagonmath.org https://hexagonmath.org/2611.00182
+2611.00670 | oe1 | 2026-11-05 | Julia Q. D. Du, Gurinder Singh | The parity of the number of missing integers in partitions | arXiv https://arxiv.org/abs/2611.07908
+2612.05064 | oe1 | 2026-12-15 | Gerald Chen | Odd Partitions of 13 Have More Hooks of Length 11 than of Length 10: A Disproof of Conjecture 1.7 of | zenodo.org https://zenodo.org/records/25217736
+2610.02581 | oe1,oe2 | 2026-10-22 | Manjil Saikia | A truncated theta-type series with triangular weights | hexagonmath.org https://hexagonmath.org/2610.00469
+2612.01756 | oe1 | 2026-12-04 | Sarvesh Kapre | Odd parts of binary partitions and valuations of four-ary partitions | hexagonmath.org https://hexagonmath.org/2612.00392
+2612.05315 | oe1 | 2026-12-14 | Aleksey Lopez, Pablo Soberón | Asymptotically sharp bounds for the number of Tverberg partitions | arXiv https://arxiv.org/abs/2612.22686
+2612.08773 | oe1 | 2026-12-21 | Liuquan Wang | New lower bounds for the parity of multipartitions | arXiv https://arxiv.org/abs/2612.35520
+2609.01437 | oe1 | 2026-06-14 | Robert Dorward | On the number of symmetric chain decompositions of the minuscule lattices $L(m,n)$ and $M(n)$ | arXiv https://arxiv.org/abs/2606.15891
+2611.01563 | oe1 | 2026-11-13 | Ahmet Batal, Sylwia Cichacz | Compatible zero-sum partitions of finite Abelian groups and their applications | arXiv https://arxiv.org/abs/2611.18059
+2609.02704 | oe1 | 2026-09-20 | Leonardo N. Coregliano, Fernando G. Jero | Stable Regularity Lemmas: Efficient Algorithms and Essentially Tight Littlestone Bounds | arXiv https://arxiv.org/abs/2609.25127
+2611.02138 | oe1 | 2026-11-19 | Andrés R. Moreno, José L. Ramírez | The Semi--Fibonacci Partition Tree | arXiv https://arxiv.org/abs/2611.25331
+2612.06260 | oe1 | 2026-12-16 | Andriy Prymak | The minimum volume of a body of constant width with tetrahedral symmetry | hexagonmath.org https://hexagonmath.org/2612.02994
+2612.05302 | oe1 | 2026-12-13 | Jayashree Kalita, Larry Rolen | Logarithmic asymptotics for higher-dimensional partitions | arXiv https://arxiv.org/abs/2612.20968
+2612.08730 | oe1 | 2026-12-19 | Gustavo A. Muñoz-Fernández, Daniel L. Ro | Asymptotic behavior of complexified polynomials on real Banach spaces | arXiv https://arxiv.org/abs/2612.32284
+2612.00546 | oe1 | 2026-11-29 | Yunpeng Meng, Baojun Wu, Yuxuan Yang | The Volume Conjecture for One-Edge 3-Manifolds with Geodesic Boundary | arXiv https://arxiv.org/abs/2611.39989
+2610.03044 | oe1 | 2026-10-29 | Liang Wang | Why expansion methods for Chowla do not reach twin primes: a method-limitation theorem and an explic | zenodo.org https://zenodo.org/records/23736249
+2610.00511 | oe1 | 2026-10-06 | Hariharan Narayanan | Limit of the octahedron recurrence with GUE boundary data | arXiv https://arxiv.org/abs/2610.09121
+2612.04133 | oe1 | 2026-12-12 | Mingchang Liu | The minimum volume of a body of constant width in three dimensions | hexagonmath.org https://hexagonmath.org/2612.01390
+2612.09979 | oe1 | 2026-12-23 | Jouni Helminen | Failure of Shift-Free Duality for Nahm Sums: Infinite Integer Counterexample Families, Galois Obstru | hexagonmath.org https://hexagonmath.org/2612.06784
+2612.13071 | oe1 | 2026-12-30 | Sunidhi Ashtekar, Sarvesh Kapre | Powers and oscillations in Quet's recurrence | hexagonmath.org https://hexagonmath.org/2612.12005
+2612.13335 | oe2 | 2026-12-30 | Raphael Schumacher | An exact Rademacher-type formula for the number of plane partitions | arXiv https://arxiv.org/abs/2612.48198
+2612.10897 | oe2 | 2026-12-25 | Vedran Menđušić, Santiago Pineda Montoya | Binomial translation and modular certificates for Sun's trinomial series for $1/\pi$ | hexagonmath.org https://hexagonmath.org/2612.07958
+2612.08982 | oe2 | 2026-12-18 | Antonio Pulido Iniesta | Truncated summation formulae and lattice points for Dirichlet convolutions of sums of squares and di | arXiv https://arxiv.org/abs/2612.30569
+2612.12993 | oe2 | 2026-12-30 | Santiago Pineda Montoya, Vedran Menđušić | CM comparisons and polynomial defects for the central binomial transform of Zagier's sequence W | hexagonmath.org https://hexagonmath.org/2612.11827
+2612.13369 | oe2 | 2026-12-31 | Eren Ercan | Bernstein approximation of powers, Borel singularities and algebraic independence of coefficient seq | hexagonmath.org https://hexagonmath.org/2612.12878
+2611.02583 | oe2 | 2026-11-23 | Wren Aquila | The mean square of the Goldbach error at every large endpoint | hexagonmath.org https://hexagonmath.org/2611.00850
+2612.03021 | oe2 | 2026-12-08 | Antony Lewis | Spin does not close the gap: the Airy edge of the large-$c$ modular bootstrap | hexagonmath.org https://hexagonmath.org/2612.00849
+2609.00333 | oe2 | 2026-07-14 | Evan Chen, Ken Ono, Michal Mogielnicki | Record compositions of alternating permutations and noncommutative symmetric functions | arXiv https://arxiv.org/abs/2607.12873
+2612.09039 | oe2 | 2026-12-18 | Patrick Lawless | Root Dynamics of Entire Functions under Fractional Integration | arXiv https://arxiv.org/abs/2612.29988
+2609.01798 | oe2 | 2026-09-16 | Henrik Bachmann | A $q$-recurrence for a finite Apéry limit | arXiv https://arxiv.org/abs/2609.18271
+2612.13073 | oe2 | 2026-12-30 | Rui Hao | Periodicity of the shortest coefficient test for twisted divisor sums | hexagonmath.org https://hexagonmath.org/2612.11941
+2612.04863 | oe2 | 2026-12-14 | Wenxuan Chen | Counting relations and colouring the roots of unity | hexagonmath.org https://hexagonmath.org/2612.01907
+2612.06017 | oe2 | 2026-12-15 | Yuan Xu | Fourier series on the fundamental domain of the $\mathcal{A}_d$ lattice | arXiv https://arxiv.org/abs/2612.24838

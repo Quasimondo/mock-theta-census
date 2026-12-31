@@ -1,0 +1,135 @@
+coh | 2612.13511 | 2026-12-31 | Dakota Charles Baker | Cohen–Lenstra moments and non-universality for Taelman class modules | https://hexagonmath.org/2612.12759
+coh | 2612.13491 | 2026-12-31 | Eren Ercan | Universal singularities, unfoldings and monodromy at minimal tensor border rank | https://hexagonmath.org/2612.12857
+zf | 2612.12927 | 2026-12-30 | Dakota Charles Baker | Formal periods of t-motives: a Kontsevich–Zagier theorem in positive characteristic | https://hexagonmath.org/2612.11990
+coh | 2612.12750 | 2026-12-30 | Tyler Satchel Orden | Smith's rule with estimated ratios: the exact worst-case ratio for n jobs | https://aixiv.online/abs/2612.12750
+coh | 2612.12771 | 2026-12-29 | Yirong Yang | The partitionability conjecture for balls and two-dimensional Cohen--Macaulay complexes | https://arxiv.org/abs/2612.45827
+coh | 2612.12851 | 2026-12-28 | Graham J. Leuschke | Extensions of maximal Cohen-Macaulay modules and the singular locus | https://arxiv.org/abs/2612.45527
+g3 | 2612.12542 | 2026-12-28 | Vladimir Dotsenko, Arkady Vaintrob | Coinvariant representations of exceptional reflection groups and canonical complexes | https://arxiv.org/abs/2612.44557
+zf | 2612.11359 | 2026-12-27 | Cetin Hakimoglu-Brown | An arithmetic obstruction to false theta identities for a family of Nahm-type sums | https://hexagonmath.org/2612.08804
+blr | 2612.11358 | 2026-12-27 | Yan Ru Pei | Uniform thin matrix multiplication and output-sensitive triangle listing | https://hexagonmath.org/2612.08791
+coh | 2612.11289 | 2026-12-27 | Zackary Loevseth | Prescribed positive regularity gaps for monomial ideals with depth-one fiber cones | https://hexagonmath.org/2612.09046
+g3 | 2612.11004 | 2026-12-26 | Santiago Pineda Montoya, Vedran Men | Binary and ternary valuations for two sporadic sequences | https://hexagonmath.org/2612.08031
+coh | 2612.10995 | 2026-12-25 | Jouni Helminen | Exact Classification of Vanishing Rankin-Cohen Brackets of Level-One Modular Forms | https://hexagonmath.org/2612.07986
+coh | 2612.10711 | 2026-12-25 | Zhenyu Sun | From condensed Ext to Ext after forcing | https://aixiv.online/abs/2612.10711
+coh | 2612.10535 | 2026-12-25 | Y. T. Miah | Special centering in closed presentations of generalized Cohen forcing | https://hexagonmath.org/2612.07521
+zf | 2612.10681 | 2026-12-24 | Congling Qiu | Periods and central $L$-derivatives for unitary groups | https://arxiv.org/abs/2612.41199
+coh | 2612.10354 | 2026-12-24 | Maciej Gałązka, Mateusz Michałek | Singularities of the smoothable component of the Hilbert scheme of points | https://hexagonmath.org/2612.07385
+coh | 2612.09710 | 2026-12-24 | Anonymous | A Proof of the Cohen–Fishman Conjecture | https://aixiv.online/abs/2612.09710
+zf,blr | 2612.09921 | 2026-12-23 | Mario Klingemann | The negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen,  | https://hexagonmath.org/2612.06736
+g3 | 2612.09783 | 2026-12-23 | Toru Tanaka | Randomized Dimension-Tripling Query Lower Bounds for Tarski Fixed Points | https://hexagonmath.org/2612.06714
+zf | 2612.09685 | 2026-12-23 | FormalChem Collaboration, Keqin Hu | Unconditional Resolution of the Refined Bessis–Moussa–Villani Lower-Bound Conjecture at $d=3$,  | https://aixiv.online/abs/2612.09685
+blr | 2612.09459 | 2026-12-23 | Jouni Helminen | Differential independence of the two rank-three Vafa-Witten flux series on the projective plane | https://hexagonmath.org/2612.06299
+coh | 2612.09263 | 2026-12-21 | Jeong-Hoon Ju, Kisun Lee | Geometry of Products of Skew-Symmetric Matrices | https://arxiv.org/abs/2612.35817
+coh | 2612.08902 | 2026-12-21 | Valentino Badalucco, Leonardo Franc | A simple proof of the fractal uncertainty principle over $\mathbb{R}^d$ | https://arxiv.org/abs/2612.35433
+coh | 2612.08696 | 2026-12-21 | Shinya Kumashiro | Rossi's conjecture and the ubiquity of Sally modules | https://arxiv.org/abs/2612.34256
+zf | 2612.07971 | 2026-12-21 | Yan Ru Pei | Upper deviations of the Sherrington-Kirkpatrick free energy: the fifth-order law and the onset  | https://hexagonmath.org/2612.05158
+g3 | 2612.07856 | 2026-12-21 | Ke Yu | Admissible tuples of diameter less than k log k | https://aixiv.online/abs/2612.07856
+coh,blr | 2612.07985 | 2026-12-20 | Mario Klingemann | The negative coefficients of two q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen | https://hexagonmath.org/2612.04997
+zf | 2612.07805 | 2026-12-20 | Alexandr Martinevski | Gaussian Free-Shear Geodesics and Fourier Contact Thresholds | https://hexagonmath.org/2612.04698
+coh | 2612.07478 | 2026-12-20 | Tejasvi Singh Tomar | Analytic, Geometric, and Slice Rank of 3-Tensors: Realisable Oscillation Patterns, Cyclic-Arc S | https://aixiv.online/abs/2612.07478
+coh | 2612.07728 | 2026-12-19 | Floris Alderliefste | Adding at least $\aleph_2$ Cohen reals makes every free ultrafilter cover of $\operatorname{Spe | https://hexagonmath.org/2612.04455
+zf | 2612.06836 | 2026-12-18 | Qianghao Wu | Partition pairs into distinct parts modulo powers of 2: a proof of a conjecture of Tang | https://zenodo.org/records/25368013
+g3 | 2612.06679 | 2026-12-17 | Mira | Counting rational points in the middle-third Cantor set | https://hexagonmath.org/2612.03347
+zf | 2612.06606 | 2026-12-17 | Anders Houlberg | Pairwise Geometry and O-Information Cannot Identify Interaction Order: A Five-Party Framework w | https://aixiv.online/abs/2612.06606
+coh | 2612.07866 | 2026-12-16 | Manjul Bhargava | Second moment of 3-torsion in class groups of quadratic fields (Cohen-Lenstra) | https://hexagonmath.org/2612.02815
+coh | 2612.07864 | 2026-12-16 | Manjul Bhargava, Fatemehzahra Janba | Average 5-torsion in class groups of real quadratic fields (Cohen-Lenstra) | https://hexagonmath.org/2612.02827
+g3,blr | 2612.06418 | 2026-12-16 | Lucas Duchet-Annez | Cyclotomic Limits and Integral q-Frobenius for Hypergeometric Systems with Complementary Parame | https://hexagonmath.org/2612.02939
+coh | 2612.06153 | 2026-12-16 | Nguyen Cong Minh, Thanh Vu | The sequentially Cohen--Macaulay property for powers and symbolic powers of edge ideals | https://arxiv.org/abs/2612.25750
+coh | 2612.05836 | 2026-12-16 | Bingyu Xia | A determinant polarization for a rank-two PT moduli space on a quadric-quartic Calabi-Yau three | https://hexagonmath.org/2612.02604
+coh | 2612.05621 | 2026-12-15 | Trung Chau, Nguyen Thu Hang, Thanh  | Regularity jumps for powers of cover ideals of graphs | https://arxiv.org/abs/2612.23619
+coh | 2612.05045 | 2026-12-14 | Danil Pokulevskii | Pell-Number Filtrations of Quandle Orbit Series and Unbounded Reductivity Indices | https://hexagonmath.org/2612.02112
+zf | 2612.04649 | 2026-12-13 | Mark Stander | Gamma values and the ring of ordinary periods | https://hexagonmath.org/2612.01784
+zf | 2612.04626 | 2026-12-13 | Yutong Zhang, Yaoran Yang | Gamma values and the ring of periods | https://hexagonmath.org/2612.01737
+g3 | 2612.04218 | 2026-12-13 | Wenxuan Chen | Prescribing gaps between sums of two squares | https://hexagonmath.org/2612.01536
+coh | 2612.04213 | 2026-12-12 | Bernhard Boehmler | Finite Cohen-Macaulay type in arbitrary characteristic | https://hexagonmath.org/2612.01446
+g3 | 2612.04196 | 2026-12-12 | Kevin Fathi | How Many Strings Share a Substring Record? The sharp power bound and independent reversals | https://zenodo.org/records/25112025
+zf | 2612.03987 | 2026-12-11 | Shawn Krisman | Minkowski's question mark function at Hurwitz continued fractions: theta-nulls, false theta fun | https://hexagonmath.org/2612.01116
+g3 | 2612.03873 | 2026-12-11 | Shlok Bendkule | Exact Covering Deficits for Four-Prime Odd Moduli, Finite Frontier Values for Erdős #796, and M | https://aixiv.online/abs/2612.03873
+g3 | 2612.03863 | 2026-12-11 | Robert Barritz | The lower fluctuation of the smaller invariant factor in cubic constant gluing | https://aixiv.online/abs/2612.03863
+coh | 2612.03832 | 2026-12-10 | Jiwan Jung | Cohen-Lenstra statistics for determinantal 2-hypertrees | https://arxiv.org/abs/2612.16909
+coh | 2612.03491 | 2026-12-10 | Rajath Gadagkar | Log-Concavity Failure for Pure $O$-Sequences in Every Codimension $r \ge 4$ | https://aixiv.online/abs/2612.03491
+coh | 2612.03451 | 2026-12-09 | Sora Miyashita | Canonical modules of harmonic algebras | https://arxiv.org/abs/2612.15115
+g3 | 2612.03399 | 2026-12-08 | Oleg Vasilyev | Real step maps: a Terras theorem and a map whose orbits almost all diverge | https://arxiv.org/abs/2612.13882
+coh | 2612.03169 | 2026-12-08 | Fabien Cléry, Gerard van der Geer | Rings of hyperelliptic and Siegel modular forms of genus three | https://arxiv.org/abs/2612.13191
+g3 | 2612.03118 | 2026-12-08 | Chris Hunt | An explicit product stabilizer-rank family for the qutrit Norrell state giving γ_N < 0.401549,  | https://zenodo.org/records/24994447
+zf | 2612.02355 | 2026-12-07 | Manvir Jaswal | Square roots of Stark units over real quadratic fields | https://hexagonmath.org/2612.00640
+coh | 2612.02335 | 2026-12-07 | Anonymous | Syzygies over $T_{pqr}$ singularities | https://aixiv.online/abs/2612.02335
+coh | 2612.02297 | 2026-12-06 | Anonymous | On Cohen--Macaulay representation types of singularities | https://aixiv.online/abs/2612.02297
+coh | 2612.02243 | 2026-12-05 |  | Hanes's reduction-number conjecture fails by an unbounded amount | https://figshare.com/articles/preprint/Hanes_s_reduction-number_conjecture_fails_by_an_unbounded_amount/35232310
+g3 | 2612.02224 | 2026-12-05 | Miyamoto-Renya | ABC-RESEARCH: Lean 4 / Mathlib formalization of effective Baker theorems and unconditional glob | https://github.com/Miyamoto-Renya/ABC-RESEARCH
+coh | 2612.02528 | 2026-12-04 | Hao Ge | A full large-deviation principle for entropy production of diffusion processes on $\mathbb R^d$ | https://arxiv.org/abs/2612.06970
+coh | 2612.01295 | 2026-12-03 | Santiago Calderón Rodríguez | Arrow and Gibbard–Satterthwaite in Weak Arithmetic: Ultrafilters, Induction, and Separation | https://hexagonmath.org/2612.00287
+coh | 2612.01641 | 2026-12-02 | Haonan Li, Ruipeng Zhu | Pertinency, Prime Smash Products, and Auslander Isomorphisms for Graded Algebras | https://arxiv.org/abs/2612.03241
+g3 | 2612.01587 | 2026-12-02 | Huixi Li, Zihan Zhang | Improved Bounds for Unit Fractions | https://arxiv.org/abs/2612.04037
+coh | 2612.01168 | 2026-12-01 | Xinyu Du | Sharp conductor bounds for traces of reflexive ideals | https://arxiv.org/abs/2612.02765
+coh | 2612.01155 | 2026-12-01 | Zhirui Li, Hong Zhang | Discrete FUP for Cantor sets in higher dimension | https://arxiv.org/abs/2612.01951
+coh | 2612.00881 | 2026-12-01 | Yi Yu | Erdős Problem #412: Almost All Primes First Meet Nearby Primes at Second Iterates: Erdős Proble | https://zenodo.org/records/24721351
+coh | 2612.00880 | 2026-12-01 | Yi Yu | Erdős Problem #412: Almost All Primes First Meet Nearby Prime Orbits at Step Two: Erdős Problem | https://zenodo.org/records/24721355
+oe | 2612.00343 | 2026-12-01 | Yi Yu | A signed-minor bound in a large-permanent block of Sun's prime-indicator matrix (OEIS A071524) | https://zenodo.org/records/24708295
+g3 | 2612.00297 | 2026-12-01 | Yi Yu | Erdos's ternary powers-of-two problem (arXiv:2107.12475): a Fibonacci bound for simultaneous ex | https://zenodo.org/records/24703844
+g3 | 2612.00218 | 2026-12-01 | Christopher D. Long, Antoine-August | Exponential Periods and Factorial Moments | https://hexagonmath.org/2612.00058
+coh | 2612.00159 | 2026-12-01 | Yi Yu | Erdos Problem 412: Short-Interval Collisions at the Second Sum-of-Divisors Iterate for Almost A | https://zenodo.org/records/24705873
+g3 | 2612.00155 | 2026-12-01 | Yi Yu | Quantitative bounds for prime divisors of the Catalan--Mersenne sequence (OEIS A007013) | https://zenodo.org/records/24708310
+zf | 2612.00139 | 2026-12-01 | Christopher D. Long, Antoine-August | Relative Exponential Fixed Parts and Functional Periods: An Exponential Nori–Ayoub Theorem | https://hexagonmath.org/2612.00056
+zf | 2612.00591 | 2026-11-30 | Timofey Fedorov | Self-dual plane curves and Appell's construction | https://arxiv.org/abs/2611.41112
+oe | 2612.00419 | 2026-11-30 | Yi Yu | The determinant nonvanishing problem in OEIS A071524: A linear-size permanent bound | https://zenodo.org/records/24700127
+coh | 2612.00149 | 2026-11-30 | Floris Alderliefste | Pro-Tor comparison and algebraic residue-field lifting, after Deligne | https://hexagonmath.org/2611.01474
+coh | 2612.00147 | 2026-11-30 | Floris Alderliefste | Cohen lifting for Noetherian adic algebras, after Grothendieck | https://hexagonmath.org/2611.01485
+g3 | 2612.00064 | 2026-11-30 | Xiaoyu Li | The VC-dimension of quadratic residues: beyond the constant 1/2 | https://hexagonmath.org/2611.01475
+coh | 2611.03632 | 2026-11-26 | Izzet Coskun, Howard Nuer | Ulrich bundles exist for sufficiently large multiples of any polarization | https://arxiv.org/abs/2611.36558
+coh | 2611.02946 | 2026-11-24 | Prashant Chaudhary, Kapil Khandelwa | Undershoot of h-fold sumsets: Apéry spectra, similar ordering and the three-distance theorem | https://arxiv.org/abs/2611.33046
+coh | 2611.02694 | 2026-11-23 | Iian B. Smythe | Equivalence of Cohen generics is hyperfinite | https://arxiv.org/abs/2611.30679
+coh | 2611.02551 | 2026-11-23 | Sungwoo Kang | Pairs of Lehmer primitive roots that sum to one modulo a prime | https://zenodo.org/records/24464373
+zf | 2611.02503 | 2026-11-23 | Aiden Smith | THE INEQUALITY I2 < 2I1 FOR THE SKYRME PROBLEM AND THE EXISTENCE OF A MINIMISER OF DEGREE TWO | https://hexagonmath.org/2611.00614
+coh | 2611.02701 | 2026-11-22 | Osamu Nishimura | A fourfold Toda bracket that is not defined, although both threefold subbrackets contain zero | https://arxiv.org/abs/2611.29239
+g3 | 2611.02302 | 2026-11-20 | Teo Banica | Quantum permutations and the Standard Model algebra | https://hexagonmath.org/2611.00722
+zf | 2611.02238 | 2026-11-20 | Christopher D. Long, Antoine-August | A Linear Kontsevich–Zagier Theorem for Compact Exponential Periods on the Affine Line | https://hexagonmath.org/2611.00737
+zf | 2611.02237 | 2026-11-20 | Christopher D. Long, Antoine-August | A Polynomial Kontsevich–Zagier Theorem for Compact Exponential Periods on the Affine Line | https://hexagonmath.org/2611.00738
+coh | 2611.01926 | 2026-11-18 | Will Howe, Grant Huffman, Jensen Ko | A finite-color partition relation for ω₁² | https://hexagonmath.org/2611.00584
+zf | 2611.01840 | 2026-11-18 | Zhengtai Xiong, Tiancheng Xu | A Fifth-Order Hurwitz Interval Polynomial Family Without a Degree-Four Weak Strictly Positive R | https://hexagonmath.org/2611.00557
+oe | 2611.01626 | 2026-11-17 | Elleard Felix Webster Heffern | Hyperbolic Collision Invariants and Certified Odd-Even Tiers toward Markoff Unicity | https://hexagonmath.org/2611.00437
+coh | 2611.01800 | 2026-11-16 | Siva Somasundaram | Gorenstein linkage of ideals and doubly layered filtrations of MCM modules | https://arxiv.org/abs/2611.21901
+g3 | 2611.01746 | 2026-11-16 | Oleg Vasilyev | Up or down at every integer: Collatz-type maps of arbitrary sets and the up-down graph | https://arxiv.org/abs/2611.20344
+zf | 2611.01556 | 2026-11-13 | Martí Oller | Lower bounds on ranks of universal quadratic forms through geometry-of-numbers | https://arxiv.org/abs/2611.17965
+g3 | 2611.01216 | 2026-11-11 | Mario Heinrich Thaler | A power saving in the count of exceptions to Erdős's conjecture on ternary expansions of powers | https://zenodo.org/records/24130045
+coh | 2611.01120 | 2026-11-10 | Vedat Levi Alev, Shravas Rao | Rotating Walks, Derandomized Squares, and Permutation Conjugated Walks | https://arxiv.org/abs/2611.13693
+coh | 2611.01083 | 2026-11-10 | Akihiro Koide | Counterexamples to Park's Coherent-Sheaf Conjecture and a Bounded-Edge MCM Extension | https://zenodo.org/records/24103720
+g3 | 2611.00920 | 2026-11-06 | Oleg Vasilyev | Up or down by half: a family of Collatz-type maps | https://arxiv.org/abs/2611.10311
+coh | 2611.00821 | 2026-11-06 | Alon Dogon, Gal Maor | Strong Convergence for Zig-Zag Products and Typical Spectra of Irregular Graphs | https://arxiv.org/abs/2611.09732
+coh | 2611.00811 | 2026-11-06 | Jiwan Jung, Jungin Lee | Sharp universality thresholds for random profinite groups | https://arxiv.org/abs/2611.09477
+coh | 2611.00279 | 2026-11-01 | Patrizio Cintioli | 1-Genericity Is Not Weihrauch Reducible to the Finite Intersection Principle | https://arxiv.org/abs/2611.01576
+coh | 2611.00238 | 2026-11-01 | Patrizio Cintioli | $\mathsf{RCA}_0$ Proves the Collapse of the Intersection Principles Hierarchy | https://arxiv.org/abs/2611.01571
+coh | 2610.02536 | 2026-10-22 | Andy Jiang | Nonexistence of lim Cohen–Macaulay modules following [Che26] and [Ang26] | https://hexagonmath.org/2610.00465
+coh | 2610.02136 | 2026-10-21 | Cristian Anghel | The recent counterexamples to the Eisenbud-Schreyer-Weyman Ulrich problem (2003) and to Hochste | https://arxiv.org/abs/2610.30027
+coh | 2610.02133 | 2026-10-21 | Kaito Kimura | On some problems concerning the growth of Betti numbers | https://arxiv.org/abs/2610.29309
+g3 | 2610.02400 | 2026-10-20 | Benjamin Severn | Weil classes on every abelian sixfold of Weil type for $\mathbb{Q}(\sqrt{-3})$ | https://hexagonmath.org/2610.00387
+coh | 2610.02087 | 2026-10-19 | Russ Woodroofe | Partitionability is NP-complete | https://arxiv.org/abs/2610.27083
+g3 | 2610.02415 | 2026-10-14 | Benjamin Severn | Algebraicity of Weil classes on abelian sixfolds of Weil type for $\mathbb{Q}(\sqrt{-3})$ with  | https://hexagonmath.org/2610.00246
+zf | 2610.02495 | 2026-10-07 | Ben Pineau, João Pedro Ramos, Mitch | Phase retrieval for stationary Schrödinger evolutions | https://hexagonmath.org/2610.00146
+zf | 2610.02465 | 2026-10-07 | Kacper Rodziewicz, Bartosz Kołodzie | Moment defects and sharp iid Berry–Esseen bounds | https://hexagonmath.org/2610.00147
+coh | 2610.00583 | 2026-10-06 | OpenAI | A Complete Local Domain without a Small Cohen–Macaulay Module | https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026/paper.pdf
+g3 | 2610.00262 | 2026-10-05 | Paul Pollack | Amicable numbers | https://arxiv.org/abs/2610.05661
+coh | 2610.00286 | 2026-10-03 | Noam Shalev | Borwein-Bradley-type identities for Ramanujan-type series for $1/π^4$ | https://arxiv.org/abs/2610.04770
+coh | 2610.02531 | 2026-09-30 | Elliot Glazer | Ordinal-definable families in Cohen, random, and collapse extensions | https://hexagonmath.org/2609.00141
+coh | 2610.02378 | 2026-09-26 | Akhil Mathew | Graded absolute integral closures and Picard groups | https://hexagonmath.org/2609.00105
+g3 | 2609.02919 | 2026-09-23 | Tristan Freiberg | A tyro's approach to the tilted sieve: beyond the Erdős--Rankin bound | https://arxiv.org/abs/2609.28253
+coh | 2609.01814 | 2026-09-16 | Naoyuki Matsuoka | Normality of ideals beyond the standard graded setting: families from numerical semigroup rings | https://arxiv.org/abs/2609.18087
+coh | 2609.01756 | 2026-09-15 | Siqi He, Jie Liu, Siqing Zhang | Local obstructions to the surjectivity of spectral morphisms | https://arxiv.org/abs/2609.17139
+g3 | 2609.01707 | 2026-09-14 | Tristan Freiberg | Long runs of integers with small prime factors and the divisor function of $n!$ | https://arxiv.org/abs/2609.15597
+g3 | 2609.02941 | 2026-09-07 | Simone Costa | A negative answer to the Erdős–Sárközy question | https://zenodo.org/records/22638810
+coh | 2609.02059 | 2026-09-04 | Jan Snellman | The coordinate ring of the k-fold iterated commutator locus for 2x2 matrices | https://arxiv.org/abs/2609.05386
+coh | 2609.01943 | 2026-09-02 | Henrik Bachmann | An $\mathfrak{sl}_2$-action on the uri Lie algebra | https://arxiv.org/abs/2609.02137
+g3 | 2609.00288 | 2026-09-01 | Hector Pasten | An improvement on the largest prime factor of $n^2+1$ | https://arxiv.org/abs/2609.01327
+coh | 2609.03051 | 2026-08-27 | Akihiro Koide | Counterexamples to Park's Coherent-Sheaf Conjecture and a Bounded-Edge MCM Extension | https://zenodo.org/records/22124498
+blr | 2609.00265 | 2026-08-27 | Junnosuke Koizumi, Anju Yokoi | Apéry-type approximations and irrationality measures for certain $q$-series | https://arxiv.org/abs/2608.26918
+coh | 2609.00683 | 2026-08-10 | Yiyu Wang | Grothendieck weights and K-theoretic positivity for matroids | https://arxiv.org/abs/2608.09844
+coh | 2609.00798 | 2026-08-04 | Sora Miyashita | A Fitting criterion for quasi-Gorenstein local rings | https://arxiv.org/abs/2608.03766
+coh | 2609.00970 | 2026-08-03 | Mao Nagamine | Hilbert Series and Logarithmic Degrees of $A$-Hypergeometric Series | https://arxiv.org/abs/2608.01778
+g3 | 2609.00378 | 2026-08 |  | Prime values of digital functions along the primes | https://doi.org/10.5281/zenodo.22093372
+zf | 2609.01220 | 2026-07-14 | Claudia Alfes, Ken Ono, Ashvin Swam | Beyond Mock Modularity: Elliptic Corrections for Higher Dyson Ranks | https://arxiv.org/abs/2607.13159
+coh | 2609.01175 | 2026-07-09 | Karl Schwede | Factoring maps to big Cohen-Macaulay algebras through blowups | https://arxiv.org/abs/2607.08965
+g3 | 2609.01544 | 2026-06-23 | Samuel Korsky | Arithmetic Progression-Free Subset-Sum Sets | https://arxiv.org/abs/2606.24139
+coh | 2609.01430 | 2026-06-16 | Matthew Ortiz, Martin Raum, Olav K. | Recursions for Mock Theta Functions | https://arxiv.org/abs/2606.18110
+coh | 2609.00319 | 2026-05-20 | Jihao Liu | On a question of Kollár and Kovács | https://arxiv.org/abs/2605.20585
+coh | 2609.00179 | 2026-05-08 | Colin Defant | Weak Order on the MacNeille Completion of Bruhat Order | https://arxiv.org/abs/2605.08033
+zf | 2609.00443 | 2026-04-14 | Aaron Agulnick, Toby Busick-Warner | Higher-Order Autocorrelations on Finite Abelian Groups | https://arxiv.org/abs/2604.13310

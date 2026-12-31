@@ -1,0 +1,28 @@
+irr	irrationality exponent of values of Ramanujan mock theta functions
+irr	irrationality measure of q-series values at 1/b, q-Pade approximants
+irr	irrationality of values of Rogers-Ramanujan type q-series
+blr1	negative coefficients of q-hypergeometric Maass forms of Bringmann Lovejoy Rolen
+blr1	Maass cusp forms of eigenvalue 1/4 from q-hypergeometric series, real quadratic field coefficients
+blr1	q-series with coefficients from indefinite quadratic forms and Maass waveforms, q to 1/q
+g3	radial limits of the universal mock theta function g3 at roots of unity
+g3	universal mock theta function g3(x,q) asymptotics at roots of unity
+g3	quantum modular forms from mock theta functions radial limits
+blrk	q-hypergeometric Maass forms for every k, negative Fourier coefficients
+zf1	exact formula for a q-series via state integrals with Faddeev quantum dilogarithm
+zf1	fifth-order mock theta functions two-variable family sum z^n q^{n(n+1)/2}(y;q)_n
+zf2	modular transformation of fifth-order mock theta functions via state integrals, SL2(Z) cocycle
+zf2	Mordell integrals and modular transformation laws of mock theta functions
+zf3	mock theta functions continued across the natural boundary |q|=1, other side of the unit circle
+zf3	state integrals below the real axis, false theta functions as the continuation of mock theta functions
+zf4	radial asymptotics of q-series at roots of unity, volume of the ideal tetrahedron, growth exponent
+zf4	asymptotics of Nahm sums at roots of unity, dilogarithm saddle point
+zf5	sums of tails identities, false theta series, Nahm type sums with signs
+zf5	vector of q-series whose modular transformation matrix squared is an involution, rigid and free components
+zf6	second order mock theta functions McIntosh A B mu, transformation law, Appell-Lerch sum m(1,q,-1)
+zf6	period integral of eta cubed, mock theta function of order 2, uniqueness of solutions of modular functional equations
+coh	Cohen's function sigma(q) at roots of unity, Andrews Dyson Hickerson
+coh	sigma(q) Ramanujan Lost Notebook, Maass form of Cohen, values at roots of unity size
+oe1	number of odd-even partitions asymptotics, partitions with even parts below odd parts
+oe1	asymptotic formula with oscillating parity term governed by volume of ideal tetrahedron, Clausen function
+oe2	asymptotic series of partition coefficients truncated at sqrt(n) terms with exponentially small error, non-modular generating function
+oe2	Borel summability of asymptotic expansions of q-series at roots of unity
