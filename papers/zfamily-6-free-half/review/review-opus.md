@@ -22,7 +22,7 @@
    - The product form: e^{πim²/8}(−1)ⁿ = e^{πi/8}(−2/m).
    - Numerically, the period integral k₂∫₀^{i∞}g₂(w)(w + u)^{−1/2}dw equals N₂(u) at τ = 0.3 − 0.9i and −0.4 − 0.7i to 9·10⁻¹⁹ (computed with the product form of g₂, which equals the series to 10⁻³⁰). So the constant 2e^{−πi/4}·¼, and with it the use of Part III, Lemma 4.3 at c = ¼, σ = u/2, is right.
 4. **Formal declarations against `lean/`.**
-   - All 27 names exist. The 26 other than `N55.n55b_propositionM2` are in `lean-status.json` with status *proved*, and the exception (Proposition 6.6) is named as such. The scopes agree with the paper's list: Theorem 7.5 (b) for κ ≤ 5π²/12; Proposition 7.8 (b) as |δ| ≤ Ce^{−1.1/ε} (stronger exponent, since 1.1 > π²/12, and constants not named); Lemma P11 with N₂ as a period integral; (AL) and (AR) proved in `N26`/`N27`.
+   - All 27 names exist. The 26 other than `N55.n55b_propositionM2` are in `lean-status.json` with status *proved*, and the exception (Proposition 6.7) is named as such. The scopes agree with the paper's list: Theorem 7.7 (b) for κ ≤ 5π²/12; Proposition 7.8 (b) as |δ| ≤ Ce^{−1.1/ε} (stronger exponent, since 1.1 > π²/12, and constants not named); Lemma P11 with N₂ as a period integral; (AL) and (AR) proved in `N26`/`N27`.
    - The 24 headings in `docs/lean-review.md` all exist with verdict "matches"; see point 1.
 5. **Introduction against the theorems.** It agrees: the identity of Theorem 3.1, the coboundary, the law in the base −R, the rates 2, 5π²/12 and π²/6, ¼ + E(0), and the formulas of Proposition 8.1. So do the abstract, What is new, What is assumed and What is not in this part. Part V's phrase 'the one of slowest growth' is quoted correctly (Part V, §1, 'What is not in this part').
 
@@ -33,23 +33,23 @@
   - Steps A and B: E1 at y = 𝜛^{1−n}/z; the exponent M(M + 1)/2 + (n − M)(n − M + 1)/2 = n(n + 1)/2 + M² − nM; the even/odd split of n with (3.2); the partial fractions in Step B.
   - The four-squares step in Lemma 3.3 (iii).
 - **Section 4.**
-  - Lemma 4.2: the residue e^{−πiu/4−πiw}/(πi) at s = i/2; uniqueness by J(w) = e^{−πiw}j(e^{2πiw};q).
-  - Lemma 4.3 and Proposition 4.4: the two shift relations of F; the residue at 0 vanishing by (4.1).
-  - Lemma 4.5: P(−1) − P(q^{1/2}) = φ(q^{1/2})⁴/4.
+  - Lemma 4.3: the residue e^{−πiu/4−πiw}/(πi) at s = i/2; uniqueness by J(w) = e^{−πiw}j(e^{2πiw};q).
+  - Lemma 4.4 and Proposition 4.5: the two shift relations of F; the residue at 0 vanishing by (4.1).
+  - Lemma 4.6: P(−1) − P(q^{1/2}) = φ(q^{1/2})⁴/4.
   - The proof of Theorem 4.1 and Corollary 4.2: ϑ(−1/τ) = (i/c)ϑ(τ), and Weber's function invariant.
 - **Section 5:** the coboundary computation.
 - **Section 6.**
-  - Lemma 6.4: the residues; −q^{1/2}e^{2πi(½−s)} = q^{−1/2}.
-  - Corollary 6.5.
-  - Proposition 6.6: κ₁ + κ₂u = 0 by (6.4); u(−2iu)^{−1/2} = 2^{−1/2}i(−iu)^{1/2}.
+  - Lemma 6.5: the residues; −q^{1/2}e^{2πi(½−s)} = q^{−1/2}.
+  - Corollary 6.6.
+  - Proposition 6.7: κ₁ + κ₂u = 0 by (6.1); u(−2iu)^{−1/2} = 2^{−1/2}i(−iu)^{1/2}.
   - Theorem 6.3: ρ₊ = −(−iu)^{−1/2}(R/𝖯)^{1/6}.
 - **Section 7.**
   - Lemma 7.1: X at the cusp 1 is −𝔣₂(w)^{24}.
   - Lemma 7.2: s^h = R^{1/6}θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴ from the definitions; the simple zero in u at Γ_θ·i.
   - Theorem 7.3: Ŝ(i) = 0; the quotient s/s^h is holomorphic at Γ_θ·i and at Z = 0.
-  - Lemma 7.4: the three bounds, including 2ϱ/(1 − ϱ²) ≤ 1/ε and the integral π²/(12ε).
+  - Lemma 7.5: the three bounds, including 2ϱ/(1 − ϱ²) ≤ 1/ε and the integral π²/(12ε).
   - Lemma 7.6: the leading terms 2q_w^{1/8}, 2q_w^{−1/6} (odd terms cancel), 4q_w^{1/6}, hence q_w^{−5/24}.
-  - Theorem 7.5 (b): ε ≥ πY/(Y² + ¼), and Liouville.
+  - Theorem 7.7 (b): ε ≥ πY/(Y² + ¼), and Liouville.
 - **Section 8.**
   - Proposition 8.1: the partial fractions at z = −1; the Lambert series split into even and odd n.
   - Remark 7.9 (b): the modular form 𝔣³θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ = s^h/(R^{1/8}(−R;R²)_∞).
@@ -58,7 +58,7 @@
 ## Numerical tests (own code)
 
 At two complex t, differences ≤ 5·10⁻²⁶:
-- the two forms (2.6) of 𝔪, and its first coefficients ¼, ¾, −7/4, 7/2, −21/4, 7;
+- the two forms (2.4) of 𝔪, and its first coefficients ¼, ¾, −7/4, 7/2, −21/4, 7;
 - Theorem 3.1;
 - Lemma 3.2 (i), (ii), (iii);
 - Lemma 3.3: the periodicity at a generic z, and the value (iii);
@@ -66,7 +66,7 @@ At two complex t, differences ≤ 5·10⁻²⁶:
 
 At τ = 0.3 − 0.9i and −0.4 − 0.7i (Mordell integrals and N₂ by quadrature), differences ≤ 10⁻²⁹:
 - Theorem 4.1, both lines;
-- Lemma 4.5;
+- Lemma 4.6;
 - Theorem 5.1 (i), with n₊ taken from Part V's formula (V2), which is independent of this paper;
 - Theorem 6.1;
 - Corollary 6.2 (see above);
