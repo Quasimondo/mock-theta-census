@@ -83,3 +83,20 @@ Also X(i) = 64.
 1. **Section 9, "verdict 'matches' in every case".** Two of the 24 entries read 'matches the stated part' (v58 Lemma P11) and 'matches the stated parts' (v71 Theorem 62). In both, the paper lists exactly those parts: Lemma P11 (i) for the period integral, and Theorem 62 (b), (f). So the claim is true in substance. If you want it literal: '(for v58 Lemma P11 and v71 Theorem 62, of the parts used here)'.
 2. **Section 8, (8.1).** The numerical verification is now independent too: my own code agrees at two complex points to 10⁻³¹. You could say 'checked numerically, also by the proofreading session'. The status 'not proved' is unchanged, and the wording of the reservation is right.
 3. **Draft marker and provenance:** `\date{DRAFT, 31 December 2026 (complete; not yet proofread)}`, and the missing proofreading sentence in the metadata (README).
+
+---
+
+# Second pass: the changes after L31 (Claude Opus 5.5, 31 Dec 2026, against `0d81d8ea`)
+
+Read: the whole diff of `main.tex`, `hexagon-metadata.json`, `anc/zf6_series.py` and its log since `d4b75680` (introduction, Theorem 4.1 heading, Section 8 paragraph on Theorem 4.1, Section 9, computations, literature paragraph, bibliography). **No error.**
+
+- **(8.1) is now proved, as the paper says.** By hand: (14) is −m(1,q²,q)/(2q) term by term, with (−q;q)∞/(q;q)∞ = 1/((q;q²)∞²(q²;q²)∞) = 1/j(q;q²). For (15): the n and −n terms of Σ_ℤ q^{n(n+1)/2}/(1+qⁿ) are equal and n = 0 gives ½, so the sum is ½(1+4Σ_{n≥1}); the prefactor (q;q)∞/(q²;q²)∞² is 1/((q;q)∞(−q;q)∞²); so (15) minus the eta quotient is 2𝔪(q) by (2.4). Removing "(which is not proved at all)" from Section 9 is right.
+- **Own numerics** (throwaway program, not committed): (14) = −m(1,q²,q)/(2q) = series (12), and (15) − eta quotient = 2𝔪 and (15) = McIntosh's μ, at two complex q, all to ≤ 2·10⁻³⁰. Hikami's (19) itself, with his h₁, h₂ as printed, at α = 1.3+0.7i and 0.8−1.1i (so genuinely Re α > 0, not only α > 0): agrees with the integral to 5·10⁻³⁰ (with q^{3/4} = e^{−3α/4}, q₁^{−1/4} = e^{π²/4α}).
+- **The rewriting** into the first formula of Theorem 4.1: −2(α/π)^{1/2}𝖯^{3/4}h₁(𝖯) with h₁ = −m/(2𝖯) and (α/π)^{1/2} = −ic gives −ic 𝖯^{−1/4}m(1,𝖯²,𝖯). Correct. τ = −iπ/α maps Re α > 0 onto Im τ < 0, so "on the same domain" is right.
+- **Hikami's domain, proof, journal reference; CDS2 title; HM pages** agree with the L31 readings (§§ 2, 3, 6 there).
+- Submission zip: `main.tex`, `zf6_series.py` and its log are identical to the repository files; the log shows 98/98, as Section 9 and the comments say.
+
+## Points
+
+1. **Provenance**: it says the post-proofreading changes "were made by Claude Fable 5.2 and were not proofread again". They now have been; that sentence can say so (or be dropped).
+2. Cosmetic only: the label `eq:h1` now holds the identities for both h₁ and h₂. No change needed.
