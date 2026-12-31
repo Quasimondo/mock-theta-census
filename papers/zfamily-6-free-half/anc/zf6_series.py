@@ -9,7 +9,7 @@ Python 3 with mpmath, 30 digits; run without arguments; about a minute.
  E  Section 7: (W), Lemmas 7.1, 7.2, the 'if' of Theorem 7.3, Corollary 7.4, Lemmas 7.5, 7.6,
     Proposition 7.8 (b), (c), Remark 7.9 (a)
  F  Section 8: (AL), (AR), the partial fractions, Proposition 8.1, the forms of
-    Hickerson and Mortenson, (8.1)
+    Hickerson and Mortenson, (8.1) (Hikami's two functions)
 """
 from fractions import Fraction
 from mpmath import mp, mpf, mpc, exp, pi, sqrt, qp, log
@@ -208,6 +208,10 @@ for q in (mpf('0.3'), mpc('0.2', '0.35'), mpc('-0.4', '0.1')):
         + abs(1 + 4*sum((-1)**n*q**(n*(n+1)//2)/(1+q**n) for n in range(1, 150)) - qp(q, q)**4/qp(q*q, q*q)**2))
     chk('F4  Proposition 8.1, both formulas' + lab, abs(fm(q) - mu(q)/2 + qp(q, q)**5/(4*qp(q*q, q*q)**4)) + abs(fm(q) - mu(q)/4 + A(-q)))
     chk('F5  the forms of Hickerson and Mortenson for A, B, mu' + lab, abs(A(q) + m(q, q**4, q*q)) + abs(B(q) + m(1, q**4, q**3)/q) + abs(mu(q) - 4*m(-q, q**4, -1) + jj(q*q, q**4)**4/qp(q, q)**3))
-    chk('F6  (8.1): m(1, q^2, q) = -2q h_1(q) (verified only, not proved)' + lab, m(1, q*q, q) + 2*q*h1(q))
+    chk('F6  (8.1), h_1 as the series (12) of Hikami: m(1, q^2, q) = -2q h_1(q)' + lab, m(1, q*q, q) + 2*q*h1(q))
+    h1_14 = qp(-q, q)/(2*qp(q, q))*sum((-1)**n*q**(n*(n+2))/(1 - q**(2*n+1)) for n in range(-60, 61))
+    chk('F7  (8.1), h_1 as printed in (14) of Hikami: h_1(q) = -m(1, q^2, q)/(2q)' + lab, h1_14 + m(1, q*q, q)/(2*q))
+    h2_15 = qp(q, q)/qp(q*q, q*q)**2*sum(q**(n*(n+1)//2)/(1 + q**n) for n in range(-60, 61)) + qp(q, q)**5/(2*qp(q*q, q*q)**4)
+    chk('F8  (8.1), h_2 as printed in (15) of Hikami: h_2 - (q;q)^5/(2 (q^2;q^2)^4) = 2 fm(q), and h_2 = mu' + lab, abs(h2_15 - qp(q, q)**5/(2*qp(q*q, q*q)**4) - 2*fm(q)) + abs(h2_15 - mu(q)))
 
 print('\n%d checks, %d passed, %d failed; %.0f s' % (len(results), sum(results), len(results) - sum(results), time.time() - t0))
