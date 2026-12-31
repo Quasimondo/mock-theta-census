@@ -733,6 +733,20 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
 - **(g) No paper on uniqueness for second-order functions.** CDS (L30 item 7): orders 3, 5, 7, 11 only; their order-3 proof (2604.20034 Theorem 4.2, Lemmas 4.4, 4.8) on Γ_θ = ⟨S, T²⟩ with a growth bound at the cusp 1 is the nearest method to Theorem 54.
 
 Paywalled, not obtained: Andrews–Berndt Lost Notebook I, II (Entries 12.2.1, 12.3.9, 12.4.5), Andrews–Jiménez-Urroz–Ono (Duke 2001). *Correction (research session):* Andrews–Berndt Part I was already local before S18 (`papers/Ramanujans Lost Notebook Part I- Pt. 1 -- George E. Andrews Bruce C. Berndt.pdf`, library row since 7 Dec); the 'not obtained' above was an oversight. Parts II and III are now local too. New local PDFs: see `docs/library.md` (S18 rows).
+### S19 — (31 Dec 2026, 22:39 CET, Fable; with the plan of the paper `papers/mod4-fifth-order/README.md`). The fifth-order mock theta functions modulo 4: what is in print since 2022, and are two of the tools known?
+
+The paper will contain (from v235, v244; statements in the README of the paper): (M) c(ψ₀; n) ≡ H(60n − 1) + 2A₀(60n − 1), c(ψ₁; n) ≡ H(60n + 11) + 2B₁(60n + 11) (mod 4), H the Hurwitz class number, A₀, B₁ counts of solutions of 15y² − x² = D with y > 0, 0 < x < 3y and x in classes modulo 30; (C) the classification of the even coefficients modulo 4 by the factorisation of D (class 2 exactly for D₀ = pq with a condition on (p/q)), also for f₀ at odd and f₁ at even index; progressions c(p²n + …) ≡ 0 (mod 4) for every prime p ≥ 7.
+
+The existing record (`docs/novelty-markers.md`, entry 'The fifth-order functions ψ₀, ψ₁ modulo 4 …', 18 Dec; `docs/related-arithmetic.md` §4) is from before the proof and says 'searched: partial … No search after 2022'. Please search:
+
+1. **Forward citations** of R. Chen, F. G. Garvan, *A proof of the mod 4 unimodal sequence conjectures and related mock theta functions* (arXiv:2010.14315; Adv. Math. 398 (2022)) and of L. Wang, *Parity of coefficients of mock theta functions* (arXiv:2007.03664; J. Number Theory 229 (2021) 53–99): is there a result modulo 4 (or 8) for the fifth-order functions ψ₀, ψ₁, f₀, f₁ (or F₀, F₁, φ₀, φ₁, χ₀, χ₁), or for the tenth-order φ, ψ (needed for the second paper; v245, v247)? Any statement that the coefficients of ψ₀, ψ₁ modulo 4 involve H(60n − 1), H(60n + 11)?
+2. **The class number relation** Σ_{y∈ℤ} (−1)^y H(D − 15y²) = Σ_{15y² − x² = D, y > 0, 0 < x < 3y} (−1)^{y−1}(3y − x) for D ≡ 3 (mod 4), (D/5) = +1 (Lemma P330 of v244): is it, or the family Σ (±1)^y H(D − Ny²) = (a sum over an indefinite form), in print? Candidates: M. H. Mertens (*Mock modular forms and class number relations*, Res. Math. Sci. 1 (2014); *Eichler–Selberg type identities for mixed mock modular forms*, Adv. Math. 2016), Bringmann–Kane, Ono–Saad–Saikia, Murakami; relations with an indefinite right side would be the point.
+3. **The Hecke–Rogers identities** θ₄(0, q)ψ₀(q) = Σ_{3|10r+1| > 5|6s+1|} sgn(10r + 1)(−1)^s q^{(5r² + r − 3s² − s)/2} and the same for ψ₁ with 10r + 3 and 5r² + 3r (Lemma P329 of v244): are these Andrews's identities of *The fifth and seventh order mock theta functions* (Trans. AMS 293 (1986); in the library, introduction read) in another form, or in Hickerson–Mortenson, Garvan (arXiv:1402.1884), Wang? (L32 asks for the printed forms.)
+4. **ℚ(√15) and the Maass forms:** is the relation of the coefficients of ψ₀, ψ₁ modulo 2 (or 4) to the q-hypergeometric Maass forms F₁(1, 1; q), F₃(1, 1; q) of Bringmann–Lovejoy–Rolen (ψ₀ ≡ −F₃(1, 1; q), ψ₁ ≡ F₁(1, 1; q) modulo 2 term by term; coefficients = counts on 15y² − x²) noted anywhere (BLR themselves, the ten citing works already listed in `docs/library.md`, Wang)?
+5. The two Hexagon sweeps as usual (title and abstract) for 'mock theta' with 'modulo 4', 'class number', 'parity'.
+
+What depends on it: what the introduction may call new; whether the paper is 'the fifth order modulo 4' or a new proof of a known theorem.
+
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.
