@@ -1,6 +1,6 @@
 # The fifth-order mock theta functions modulo 4 (paper in preparation)
 
-**Status: stage 1 of 5 done; S19 and L32 answered and read (31 Dec 2026, 23:04 CET, Claude Fable 5.2; §5). No `main.tex` yet. Next: stage 2.**
+**Status: stage 2 of 5 written (31 Dec 2026, 23:21 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 4, 7 pages, clean build; draft check 20/20. Request L33 filed. Not proofread. Nothing is submitted.**
 
 ## 0. What the paper is about
 
@@ -46,7 +46,7 @@ The tenth order (v245, v247: φ₁₀, ψ₁₀ modulo 4 and 8) is planned as a 
 ## 3. Stages
 
 1. **(done)** Inventory, plan, requests S19, L32.
-2. Sections 2 to 4, with a draft check.
+2. **(done)** Sections 2 to 4, with a draft check.
 3. Sections 5 to 7.
 4. Section 8.
 5. Introduction, abstract, Section 9, programs, package (**with the check that the section 'Use of AI tools' is there**), then proofreading by Opus. Submission is Mario's.
@@ -81,4 +81,27 @@ Reports: `psi_star/literature/s19-readings-2026-12-31.md`, `l32-readings-2026-12
 **Consequence for Section 5 (decision for stage 3).** The proof of Lemma P330 in v244 rests on 'regularised holomorphic projection at weight 2' for a scalar form on Γ₀(240) with character, for which the citable theorem (IRR, Theorem 3.3) is vector-valued and quasimodular. **The Lean proof goes another way** (`lean/MockTheta/N72P330.lean`, header): f = θ₄(15τ)·Ĥ(τ) − N̂(τ)/120 with a completed indefinite theta series N̂ (after Vignéras) is holomorphic and transforms on Γ₀(240) with (15/d); its projection to D ≡ 11, 19 (mod 20) lives on Γ₀(1200); the coefficients vanish for D < 600 (a finite check) and 2·2880 < 12·600, so it is 0 by the valence formula. That route needs Zagier's completion (Hirzebruch–Zagier, verified on the page) and the indefinite theta series, and no projection theorem. For the paper I intend to write Section 5 by the Lean route, after working it through, and to mention the projection route with the corrected citations and Mertens's Theorem 5.4 as the general statement. To settle in stage 3.
 
 **Not obtained:** Humbert 1907; Shimura 1973; BFOR; Zagier's C. R. note; several paywalled papers on other orders (list in the S19 report); Chen–Chen's published version (Ramanujan J. 64 (2024) 371–400, seen in a reference list).
+
+## 6. Stage 2 (31 Dec 2026, 23:21 CET)
+
+Written (`main.tex`; numbering of the paper):
+- **Section 2**: the functions; the two series 𝓜₀ = −F₃(1,1; q), 𝓜₁ = F₁(1,1; q) of Bringmann–Lovejoy–Rolen, with ψᵢ ≡ 𝓜ᵢ (mod 2), (2.2); H(D); the set 𝓕(D), the sign κ(x) (2.3) and the counts A, B, R (in the addenda A₀, B₀, R₀ and A₁, B₁, R₁; here one notation, the case is fixed by D mod 60). **Theorem 2.1** = Theorem 263 of v244 (master congruences, both forms). **Theorem 2.2** = Theorem 246 of v235 with Corollary 106 of v244. **Corollary 2.3** = Corollary 100 (a)–(d). **Lemma 2.4** = the first half of Lemma P311 (a) (f₀, f₁), proved from Watson's (C₀), (C₁) only (the relations with χ₀, χ₁ are not needed).
+- **Section 3**: **Theorem 3.1** = Lemma P329 (b), with the attribution to Andrews (Theorem 9: (6.7), and (6.3) with the misprint named) and to BLR (Proposition 3.2); the forms (3.2), (3.3) are Andrews's (6.7) and Wang's (5.10). **Lemma 3.2** = Lemma P329 (a) (the two Bailey pairs), with the recurrence (3.8) and the coupled relations (3.9).
+- **Section 4**: **Proposition 4.1** = Lemma P312 (a) (the bijection with 𝓕(D) and the sign); **Proposition 4.2** = Lemma P312 (b); **Corollary 4.3** = Lemma P312 (c) (Wang's parity theorems), with f₀, f₁.
+
+**Changed against the addenda:**
+- Proposition 4.1: the sign is derived as (−1)^{r+s} = (−1)^{x + (α+1)/2 + [ε_X ≠ ε_Y]} with X̃ ≡ 4x + 5 (mod 10), Ỹ ≡ 2x + 3 (mod 6), and the table of the eight classes is in the paper (v235: 'verified exhaustively').
+- Proposition 4.2: the proof that every ideal of norm D is principal is written out (class number 2 by Minkowski's bound; if 𝔞 were not principal, 𝔞𝔭₂ would have a generator of norm ±2D ≡ ±2 mod 5), instead of the four genera of the narrow class group.
+- Corollary 2.3 (b) is stated as 'p ≢ ±7, ±17, 11, 59 (mod 60)' (the same ten classes). The sentence after it claims progressions modulo p² for (a), (b) only (in (c) 'D/p not a square' is not a condition on a progression).
+- The Hurwitz class number parity (the 'H(D)' half of Lemma P312 (c)) is left for Section 8.
+- Lemma P311 (a), second half (the 'modular halves' as eta-theta products modulo 4), and Lemma P311 (b) are not in the paper so far; they are not used in the proofs. To decide in stage 4 whether they come as a remark.
+- Lemma P313 (the character on ℤ[√15]) is moved to Section 8, where it is used.
+
+**Checked now** (`anc/draft_check_stage2.py`, exact integer power series to q²⁶⁰ and exact polynomials, 1 s, 20 checks, all pass): θ₄ as a product; (2.2); S_r, T_r in closed form for r ≤ 8; the recurrence (3.8) and the coupled relations (3.9); the two Bailey pairs for n ≤ 7; that the inversion formula (3.5) returns the two α; the four identities of Theorem 3.1; the forms of Andrews (6.7), Wang (5.10) and BLR (3.8) at k = ℓ = 1; **Andrews's (6.3) holds with q^{n²+n} and fails as printed (first difference at q²)**; χ₆₀ against the Jacobi symbol; the bijection of Proposition 4.1 point by point with the sign (554 points); c(𝓜ᵢ; n) = A − B; R(D) = ½Σχ₆₀(d) for n < 260; the parity criterion; Watson's (C₀), (C₁); the coefficient equalities of Lemma 2.4.
+
+**From memory, to be confirmed by L33:** the bibliographic data of [An84] (Andrews, Pacific J. Math. 114 (1984) 267–283) and that the definition of a Bailey pair, Bailey's lemma and the inversion are there; the journal reference of BLR (the paper cites the arXiv number only). The statements (3.5) (inversion) and (3.6) (Bailey's lemma with ρ₂ → ∞) are tested by the check for the pairs used.
+
+**Not checked:** whether the Bailey pairs of Lemma 3.2 are Andrews's (his A_n(1, 0, q) from Lemma 7 (5.10) is a different sequence: its first term is (−1)ⁿq^{−C(n,2)}(1 + qⁿ), not −(−1)ⁿq^{C(n,2)}(1 − q^{2n}) after the factor q^{n²}; so they are at least not the same pair in the same normalisation). The paper says only that Andrews's proof also uses Bailey pairs.
+
+**To do later:** replace the hard-coded 'Sections 3 to 8' and 'Section 9' by \ref; an example with p = 7 after Corollary 2.3 (stage 4, with a check).
 
