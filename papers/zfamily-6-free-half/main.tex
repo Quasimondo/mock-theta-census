@@ -49,21 +49,63 @@
 \title[A two-variable family containing the fifth-order mock theta functions, VI]{A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 31 December 2026 (stage 3 of 4: Sections 2 to 7)}
+\date{DRAFT, 31 December 2026 (complete; not yet proofread)}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50}
 \keywords{mock theta functions, Appell--Lerch sums, sums of tails, Mordell integrals, state integrals}
 
 \begin{document}
 
 \begin{abstract}
-(Draft; the abstract is written in the last stage.) Part~V showed that the continued law of the sign twist at the fixed point is solvable below the real axis, that half of every solution is one explicit sum of tails, and that the other half satisfies one scalar law. This part solves that scalar law: a solution is a second sum of tails plus a product times an Appell--Lerch sum, a mock theta function of the second order.
+Part~V showed that the continued law of the sign twist of the family $\mathfrak{F}(z,y;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(y;q)_n$ at the fixed point of the inversion is solvable below the real axis, that half of every solution is one explicit sum of tails, and that the other half is subject to one scalar law whose inhomogeneous term contains a Mordell integral. Here we solve that law. A second sum of tails is expressed by Appell--Lerch sums; the Mordell integral is a coboundary of the Appell--Lerch sum $\mathfrak{m}(q)=m(1,q,-1)$; hence the two kernel integrals are a coboundary $N(\tau)=G(R)-M(\tau)\,G(\mathsf{P})$ of an explicit vector $G$ of $q$-series, built from the two sums of tails and $\mathfrak{m}$. The function $\mathfrak{m}$ is a combination of McIntosh's mock theta functions of the second order; we prove its transformation law, with a second Mordell integral that is a period integral of $\eta^3$, by Zwegers' method. We then describe all solutions with power series components: their free components differ from that of $G$ by an entire function of the reciprocal of a Hauptmodul of the theta group, times one modular form. Among them $G$ is the only one whose growth in the unit disc stays below an explicit rate; on the radius to $+1$ we find its leading behaviour, and there it is not the smallest solution. The two Mordell laws are known in other forms (Hikami; Andrews and McIntosh). The identity for the sum of tails, the coboundary and the classification were not found in the literature. The results are formalised in Lean~4.
 \end{abstract}
 
 \maketitle
 
 \section{Introduction}
 
-\emph{Draft note. This file is written in stages; Sections 2 to 7 are present: the mathematics is complete. The introduction and Section 8 (the names, the literature, formalisation, computations) follow.}
+\subsection*{The question}
+This is the sixth part of a series on the family $\fF(z,y;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(y;q)_n$, and the second half of the study of the \emph{sign twist}: the pair of members $z=-1$, $z=-q$ at the fixed point $y=-q^{1/2}$ of the inversion $\tau\mapsto-1/\tau$. Part~V \cite{V} found the law of the pair, $w=N+M\,w'$ with two kernel integrals $N$ and a matrix $M$ of four state integrals, and showed that $M(\tau)M(-1/\tau)$ is an involution with the eigenvalues $+1$ and $-1$: half of a solution is determined by the integrals and half is free. Below the real axis, where the series of the pair diverge, the question is which functions $G$ solve the continued law $G(\tau)=N(\tau)+M(\tau)\,G(-1/\tau)$. Part~V answered it for the rigid half: with $R=e^{-\pi i\tau}$, $\sP=e^{\pi i/\tau}$, every solution is
+\[
+G=\tfrac12\,\ft(R)\,V_-(R)+g_+\,V_+(R),\qquad g_+=n_++\rho_+\,g_+',
+\]
+where $V_\pm$ are two explicit vectors of sums of Nahm type, $\ft$ is a sum of tails with integer coefficients, $\rho_+$ is an elementary multiplier with $\rho_+\rho_+'=1$, and $n_+$ is the component of the kernel integrals along $V_+$, which contains a Mordell integral. This part is about the scalar law $g_+=n_++\rho_+g_+'$ of the free half: we give a solution in closed form, identify it, and describe all solutions.
+
+\subsection*{Results}
+\emph{The second sum of tails} (Theorem \ref{thm:s0}). The companion $s_0$ of $\ft$ with the other sign sequence, \eqref{eq:s0}, and the sum $\Delta$ that occurs in $n_+$ differ by Appell--Lerch sums and an eta quotient:
+\[
+s_0-\Delta=-\Pi\,\fm(-t)+\frac{2\,\fm(t^2)}{\Pi^2}-\frac14\,\Pi^6\,(t^2;t^2)_\infty,\qquad\fm(q)=m(1,q,-1),\quad\Pi=(-t;t^2)_\infty .
+\]
+This is an identity between power series in $t$. Its proof writes the partial sums that weight $s_0$ and $\Delta$ as values of $m(x,q,z)$ and compares two elliptic functions.
+
+\emph{The Mordell integral as a coboundary} (Theorem \ref{thm:mordell}). $\mu(\frac12;\tau)=R^{-1/4}\fm(R^2)-i\,c\,\sP^{-1/4}\fm(\sP^2)$ minus an eta quotient. The proof is Zwegers' argument \cite{Zw}, written out for this case.
+
+\emph{The solution} (Theorem \ref{thm:solution}). With $W(t)=s_0(t)+\Pi(t)\,\fm(-t)$ and $G(t)=\frac12\ft(t)V_-(t)+\frac12W(t)V_+(t)$:
+\[
+n_+=\tfrac12\bigl[W(R)-\rho_+\,W(\sP)\bigr],\qquad N(\tau)=G(R)-M(\tau)\,G(\sP).
+\]
+So the two kernel integrals are a coboundary of a vector of $q$-series, $\tau\mapsto G(R)$ solves the continued law, and all solutions are $G(R)+s\,V_+(R)$ with $s=\rho_+s'$. Both components of $G$ are sums of tails, of the same series, with the two sign sequences of period $4$; one of them carries in addition the Appell--Lerch sum.
+
+\emph{The law of the Appell--Lerch sum} (Theorems \ref{thm:second}, \ref{thm:free}, Corollary \ref{cor:period}). In the base $-R$, in which it occurs in $W$, the function $\fm$ satisfies
+\[
+R^{-1/8}\fm(-R)+(-iu)^{-1/2}\,\sP^{-1/8}\fm(-\sP)=N_2(u),\qquad u=-\tau,
+\]
+with a second Mordell integral $N_2$, which is the period integral of the theta function $e^{-\pi i/8}\eta((w+1)/2)^3$ of weight $\frac32$. So the free half of the kernel integrals is the coboundary of the sum of tails $s_0$ plus a period integral: the scalar law of the free half is the law of a mock theta function, and $R^{-1/8}\fm(-R)$ is a solution of it.
+
+\emph{All solutions, and growth} (Theorems \ref{thm:all}, \ref{thm:growth}, Proposition \ref{prop:plusone}). The free components that are holomorphic in the disc $|R|<1$ are exactly $W+E(Z)\,s^h$, where $Z=R/(-R;R^2)_\infty^{24}$ is the reciprocal of a Hauptmodul of the theta group, $s^h$ is one explicit modular form, and $E$ is any entire function. Finitely many coefficients can be prescribed at will. With $\epsilon=\log(1/|R|)$, $W$ is $O(e^{\kappa/\epsilon})$ for every $\kappa>2$, and no other solution is $O(e^{\kappa/\epsilon})$ with a $\kappa<5\pi^2/12$; the obstruction sits at $R=-1$, the second cusp of the theta group. On the radius to $R=+1$ the free component of every solution, divided by $\rho_+$, tends to $\frac14+E(0)$; so $W$ has the rate $\pi^2/6$ there, and the solutions with $E(0)=-\frac14$ are smaller there than $W$. (Part~V announced this part with the words `the one of slowest growth'; the precise statement is the one just given.)
+
+\emph{The name} (Proposition \ref{prop:names}). $\fm(q)=\frac12\mu(q)-(q;q)_\infty^5/(4(q^2;q^2)_\infty^4)=\frac14\mu(q)-A(-q)$ with McIntosh's mock theta functions $\mu$, $A$ of the second order \cite{McI}.
+
+\subsection*{What is new, and what is not}
+Section \ref{sec:names} compares with the literature in detail. In short. \emph{Known:} the two Mordell laws. Theorem \ref{thm:mordell} is, in another notation, a theorem of Hikami \cite[Theorem 1]{Hi} (this rests on an identity between two forms of one of his functions that we checked numerically). Theorem \ref{thm:second} follows from a transformation formula of Andrews, in the form given by McIntosh \cite[p.~285]{McI}, and from Proposition \ref{prop:names}. That the shadow of the second-order functions is $\eta^3$ is in \cite{KS}. The method of Sections \ref{sec:mordell} and \ref{sec:second} is Zwegers'. Uniqueness of a mock theta function among the solutions of its law, by growth at a cusp of the theta group, was proved for the third order by Costin, Dunne and Saraeb \cite{CDS}; the proof of Theorem \ref{thm:growth} is of the same kind. We include proofs of the two laws because the main line then uses no formula from the literature on mock theta functions (Remark \ref{rem:second}). \emph{Not found in the search:} the identity of Theorem \ref{thm:s0} and the sums of tails $s_0$, $\ft$ themselves; a law of a pair of $q$-series whose inhomogeneous term is a coboundary with a sum of tails in one component and a mock theta function in the other; a mock theta function of the second order in the solution of a law continued to the other side of the real axis; and, for the second order, the description of all solutions and the two rates. We could not obtain Andrews's paper of 1981 and the survey of Gordon and McIntosh; what is said about them comes from \cite{McI}, \cite{KS}, \cite{K17}.
+
+\subsection*{What is assumed}
+The paper uses Part~V: the two directions and their multipliers, the components of the kernel integrals, and the form of all solutions (the statements (V1) to (V3) of Section \ref{sec:setting}); and, for Corollary \ref{cor:period} only, one lemma of Part~III. Through Part~V it depends on Parts II and III. The proofs of those parts, like the proofs here, were produced with AI systems (see the end of the paper); they are formalised in Lean, and have not been checked by a human mathematician. Proposition \ref{prop:names} uses two formulas from the literature, which are named there.
+
+\subsection*{What is not in this part}
+The exact rate of $W$ on the radius to $R=-1$; bounds that are uniform in the argument of $\tau$; a second proof of the coboundary from an expansion at the cusp $1$ (Remark \ref{rem:second}); an identification of the free half $\mup$ of the pair above the axis; and the members of the family with other numerators.
+
+\subsection*{Plan}
+Section \ref{sec:setting}: what is taken from Part~V, the second sum of tails, the Appell--Lerch sum. Section \ref{sec:s0}: the identity for $s_0-\Delta$. Section \ref{sec:mordell}: the Mordell integral. Section \ref{sec:solution}: the solution and the coboundary. Section \ref{sec:second}: the law of $\fm(-R)$ and the period integral. Section \ref{sec:all}: all solutions, growth, the radius to $+1$. Section \ref{sec:names}: the second-order mock theta functions and the literature. Section \ref{sec:comp}: formalisation, computations, concordance.
 
 \section{Setting}\label{sec:setting}
 
@@ -113,11 +155,11 @@ the Appell--Lerch sum in the normalisation of Hickerson and Mortenson. We write
 \begin{equation}\label{eq:fm}
 \fm(q)=m(1,q,-1)=\frac{1+4\sum_{n\ge1}q^{n(n+1)/2}/(1+q^n)}{4\,(-q;q)_\infty^2\,(q;q)_\infty}=\tfrac14+\tfrac34q-\tfrac74q^2+\tfrac72q^3-\tfrac{21}4q^4+\cdots .
 \end{equation}
-(For $z=-1$, $x=1$ the terms of \eqref{eq:m} with $r=n$ and $r=-n$ are equal, the term $r=0$ is $\frac12$, and $j(-1;q)=2(-q;q)_\infty^2(q;q)_\infty$.) Section 8 identifies $\fm$ with a combination of McIntosh's mock theta functions of the second order. Finally let
+(For $z=-1$, $x=1$ the terms of \eqref{eq:m} with $r=n$ and $r=-n$ are equal, the term $r=0$ is $\frac12$, and $j(-1;q)=2(-q;q)_\infty^2(q;q)_\infty$.) Section \ref{sec:names} identifies $\fm$ with a combination of McIntosh's mock theta functions of the second order. Finally let
 \begin{equation}\label{eq:W}
 W(t)=s_0(t)+\Pi(t)\,\fm(-t),\qquad G(t)=\tfrac12\,\ft(t)\,V_-(t)+\tfrac12\,W(t)\,V_+(t).
 \end{equation}
-The main results of this paper are: $n_+=\frac12[W(R)-\rho_+W(\sP)]$, so that $N(\tau)=G(R)-M(\tau)\,G(\sP)$ and $G(R)$ is a solution of the continued law (Theorem \ref{thm:solution}); the law of $\fm(-R)$ with a period integral of a theta function of weight $3/2$ (Theorems \ref{thm:second}, \ref{thm:free}); and the description of all solutions, among which $G$ is the one of slowest growth (Theorems \ref{thm:all}, \ref{thm:growth}).
+The main results of this paper are: $n_+=\frac12[W(R)-\rho_+W(\sP)]$, so that $N(\tau)=G(R)-M(\tau)\,G(\sP)$ and $G(R)$ is a solution of the continued law (Theorem \ref{thm:solution}); the law of $\fm(-R)$ with a period integral of a theta function of weight $3/2$ (Theorems \ref{thm:second}, \ref{thm:free}); and the description of all solutions, among which $G$ is the only one below a certain rate of growth (Theorems \ref{thm:all}, \ref{thm:growth}, Proposition \ref{prop:plusone}).
 
 \section{The second sum of tails}\label{sec:s0}
 
@@ -531,7 +573,7 @@ the integrand on the left is even, so the left side is $\sqrt2\,N_2(u)$. The pro
 \end{multline*}
 which is $R^{1/6}\ff(u)\,N_2(u)$ by Theorem \ref{thm:second}, and $R^{1/6}\ff(u)=R^{1/8}(-R;R^2)_\infty$. \qed
 
-\section{All solutions, and the one of slowest growth}\label{sec:all}
+\section{All solutions, and their growth}\label{sec:all}
 
 By Theorem \ref{thm:solution} the free component of a solution is determined up to a function $s$ with $s=\rho_+s'$. This section describes these functions when they are power series in $R$, and shows that $W$ is distinguished among all solutions by its growth at the boundary of the unit disc. Throughout $u=-\tau\in\HH$, $R=e^{\pi iu}$.
 
@@ -653,16 +695,117 @@ here $1-e^{-\epsilon}\ge\epsilon/2$. Divide (a) by $\frac14\rho_+$. The last sta
 \end{proof}
 
 \begin{remark}\label{rem:rates}
-(a) \emph{The two boundary points.} Near $R=-1$, the cusp $u=1$ of the theta group, the modular form $s^h$ grows like $e^{(5\pi/12)\,\im w}$, and every further power of $Z$ adds $e^{2\pi\,\im w}$; the proof of Theorem \ref{thm:growth} (b) uses the bound on $s$ only there. Near $R=+1$ the picture is different. By Proposition \ref{prop:plusone} (b), $|W(e^{-\epsilon})|=\frac14(\pi/\epsilon)^{1/2}e^{\pi^2/(6\epsilon)}(1+o(1))$ for $\epsilon\to0$, so the exponent $2$ in Theorem \ref{thm:growth} (a) cannot be replaced by a number below $\pi^2/6=1.64\ldots$. By (c), every solution with $E(0)\ne-\frac14$ has this size on the radius to $+1$, and the solutions with $E(0)=-\frac14$ are smaller there: for instance, by (a) and the bounds in the proof of (b), $W-\frac14s^h$ is $O(\epsilon^{-2}e^{\pi^2/(12\epsilon)})$ at $R=e^{-\epsilon}$. So $W$ is not the solution of slowest growth at every point of the boundary. What singles it out is the cusp $1$: on the radius to $-1$, $W-\frac14s^h$ is at least of the size $e^{5\pi^2/(12\epsilon)}$ by Lemma \ref{lem:cusp1} at $w=i\pi/\epsilon$, while $W$ stays below $e^{2.1/\epsilon}$. (The exact rate of $W$ on the radius to $-1$ is $\pi^2/20$; this is proved in the repository of the project, addendum v71, and is not used or proved here.)
+(a) \emph{The two boundary points.} Near $R=-1$, the cusp $u=1$ of the theta group, the modular form $s^h$ grows like $e^{(5\pi/12)\,\im w}$, and every further power of $Z$ adds $e^{2\pi\,\im w}$; the proof of Theorem \ref{thm:growth} (b) uses the bound on $s$ only there. Near $R=+1$ the picture is different. By Proposition \ref{prop:plusone} (b), $|W(e^{-\epsilon})|=\frac14(\pi/\epsilon)^{1/2}e^{\pi^2/(6\epsilon)}(1+o(1))$ for $\epsilon\to0$, so the exponent $2$ in Theorem \ref{thm:growth} (a) cannot be replaced by a number below $\pi^2/6=1.64\ldots$. By (c), every solution with $E(0)\ne-\frac14$ has this size on the radius to $+1$, and the solutions with $E(0)=-\frac14$ are smaller there: for instance, by (a) and the bounds in the proof of (b), $W-\frac14s^h$ is $O(\epsilon^{-2}e^{\pi^2/(12\epsilon)})$ at $R=e^{-\epsilon}$. So $W$ is not the solution of slowest growth at every point of the boundary. What singles it out is the cusp $1$: on the radius to $-1$, $W-\frac14s^h$ is at least of the size $e^{5\pi^2/(12\epsilon)}$ by Lemma \ref{lem:cusp1} at $w=i\pi/\epsilon$, while $W$ is $O(e^{2.1/\epsilon})$ by Theorem \ref{thm:growth} (a). (The exact rate of $W$ on the radius to $-1$ is $\pi^2/20$; this is proved in the repository of the project, addendum v71, and is not used or proved here.)
 
 (b) \emph{The mock theta function.} In terms of $\hat Y$ of Corollary \ref{cor:period}: the solutions $\hat Y_1$ of the law of that corollary for which $R^{1/8}\hat Y_1$ is holomorphic in the disc are $\hat Y+E(Z)\,\ff^3\theta_3(\ff_1^8-\ff_2^8)/\ff^8$ with $E$ entire, and Theorem \ref{thm:growth} selects $E=0$, the Appell--Lerch sum. The freedom of a mock theta function with a given shadow is a modular form; here it is seen as the freedom of the solutions of the continued law of the sign twist, and the Appell--Lerch sum belongs to the only solution whose growth in the disc stays below the rate $5\pi^2/12$.
 \end{remark}
 
-\begin{thebibliography}{9}
-\bibitem{HM} D. Hickerson, E. Mortenson, Hecke-type double sums, Appell--Lerch sums, and mock theta functions, I, arXiv:1208.1421v1; Proc. London Math. Soc. (3) 109 (2014).
-\bibitem{III} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis, hexagon:2612.11533 (2026).
-\bibitem{V} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point, hexagon:2612.12569 (2026).
-\bibitem{Zw} S. Zwegers, Mock theta functions, Dissertation, Universiteit Utrecht, 2002; arXiv:0807.4834.
+\section{The mock theta functions of the second order, and the literature}\label{sec:names}
+
+Nothing in Sections \ref{sec:setting} to \ref{sec:all} depends on this section.
+
+\subsection{The name of $\fm$}
+McIntosh's mock theta functions of the second order are \cite[p.~285]{McI}
+\[
+A(q)=\sum_{n\ge0}\frac{q^{(n+1)^2}(-q;q^2)_n}{(q;q^2)_{n+1}^2},\quad B(q)=\sum_{n\ge0}\frac{q^{n(n+1)}(-q^2;q^2)_n}{(q;q^2)_{n+1}^2},\quad\mu(q)=\sum_{n\ge0}\frac{(-1)^nq^{n^2}(q;q^2)_n}{(-q^2;q^2)_n^2};
+\]
+the function $\mu$ is in Ramanujan's Lost Notebook. We quote two formulas.
+\begin{itemize}
+\item[(AL)] $\displaystyle\mu(q)=\frac{(q;q^2)_\infty}{(q^2;q^2)_\infty}\Bigl[1+4\sum_{k\ge1}\frac{q^{2k^2+k}}{1+q^{2k}}\Bigr]$. This is the case $c=1$ of \cite[Entry 12.2.1, (12.2.6)]{AB1}, a formula of the first page of the Lost Notebook, where the sum is $2\sum_{n\in\Z}q^{2n^2+n}/(1+q^{2n})$; the terms $n$ and $-n$ of that sum are equal. It is also \cite[(5.5), (5.6)]{K09} at $w=-1$ and \cite[(4.1)]{KS}.
+\item[(AR)] $\displaystyle\mu(q)+4A(-q)=\frac{(q;q)_\infty^5}{(q^2;q^2)_\infty^4}$. This is \cite[(9)]{McI} with $-q$ for $q$, which McIntosh derives from a formula of Andrews \cite{An}; in this form it is \cite[(1.2)]{KS}.
+\end{itemize}
+
+\begin{proposition}\label{prop:names}
+Given \textup{(AL)}: $\ \fm(q)=\frac12\,\mu(q)-\dfrac{(q;q)_\infty^5}{4\,(q^2;q^2)_\infty^4}$. Given also \textup{(AR)}: $\ \fm(q)=\frac14\,\mu(q)-A(-q)$. Hence
+\[
+W(t)=s_0(t)+(-t;t^2)_\infty\bigl[\tfrac14\,\mu(-t)-A(t)\bigr],\qquad\hat Y(u)=R^{-1/8}\bigl[\tfrac14\,\mu(-R)-A(R)\bigr].
+\]
+\end{proposition}
+
+\begin{proof}
+The expansion of the reciprocal of a theta function into partial fractions, $\sum_{r\in\Z}(-1)^rq^{r(r+1)/2}/(1-zq^r)=(q;q)_\infty^3/j(z;q)$, is classical. At $z=-1$ the terms $r=n$ and $r=-n$ are equal, so with \eqref{eq:jshift}
+\[
+1+4\sum_{n\ge1}\frac{(-1)^nq^{n(n+1)/2}}{1+q^n}=\frac{(q;q)_\infty^2}{(-q;q)_\infty^2}=\frac{(q;q)_\infty^4}{(q^2;q^2)_\infty^2}.
+\]
+Let $E$ be the bracket of (AL); it consists of the terms with even $n=2k$ of the Lambert series in \eqref{eq:fm}. So the numerator of \eqref{eq:fm} is $2E$ minus the left side of the last display, that is $2\mu(q)\,(q^2;q^2)_\infty^2/(q;q)_\infty-(q;q)_\infty^4/(q^2;q^2)_\infty^2$, and the denominator is $4(-q;q)_\infty^2(q;q)_\infty=4(q^2;q^2)_\infty^2/(q;q)_\infty$. The second formula follows with (AR).
+\end{proof}
+
+In the notation of Hickerson and Mortenson, $A(q)=-m(q,q^4,q^2)$, $B(q)=-q^{-1}m(1,q^4,q^3)$ and $\mu(q)=4m(-q,q^4,-1)-j(q^2;q^4)^4/(q;q)_\infty^3$ \cite[(4.1)--(4.3) of the arXiv version]{HM}; the sum $m(1,q,-1)$ in the base $q$ was not found there.
+
+\subsection{What is known}
+\emph{Theorem \ref{thm:second}.} McIntosh's second transformation formula \cite[p.~285]{McI}, for which he refers to \cite{An}, is: for $q=e^{-\alpha}$, $q_1=e^{-\pi^2/\alpha}$,
+\[
+q^{-1/8}A(q)=\sqrt{\frac\pi{16\alpha}}\;q_1^{-1/8}\mu(-q_1)-\sqrt{\frac\alpha{2\pi}}\int_0^\infty e^{-\alpha x^2/2}\,\frac{\cosh(\alpha x/2)}{\cosh(\alpha x)}\,dx .
+\]
+With $\alpha=-\pi iu$ we have $q=R$, $q_1=\sP$; the substitution $x=\pi w/\alpha$ turns the integral into $(\pi/\alpha)N_2(-1/u)/\sqrt2$, and $N_2(-1/u)=(-iu)^{1/2}N_2(u)$, which follows from Theorem \ref{thm:second} applied at $u$ and at $-1/u$. So the formula reads
+\[
+R^{-1/8}A(R)=\tfrac14\,(-iu)^{-1/2}\,\sP^{-1/8}\mu(-\sP)-\tfrac12\,N_2(u).
+\]
+Add to it the same formula at $-1/u$, multiplied by $(-iu)^{-1/2}$: the result is Theorem \ref{thm:second} for $\fm(q)=\frac14\mu(q)-A(-q)$. So, given Proposition \ref{prop:names}, Theorem \ref{thm:second} is a consequence of a known formula. The proof in Section \ref{sec:second} does not use that formula.
+
+\emph{Theorem \ref{thm:mordell}.} Hikami \cite[Theorem 1, (19)]{Hi} proved: for $q=e^{-\alpha}$, $q_1=e^{-\pi^2/\alpha}$,
+\[
+\int_{-\infty}^\infty\frac{e^{-\alpha x^2}}{\cosh(\alpha x)}\,dx=-4\sqrt{\frac\pi\alpha}\;q^{3/4}h_1(q)+\frac\pi\alpha\,q_1^{-1/4}\Bigl(\mu(q_1^2)-\frac{(q_1^2;q_1^2)_\infty^5}{2\,(q_1^4;q_1^4)_\infty^4}\Bigr),
+\]
+where $h_1(q)=\sum_{n\ge0}(-q;q)_{2n}\,q^n/(q;q^2)_{n+1}^2$.
+By Proposition \ref{prop:names} the last bracket is $2\fm(q_1^2)$. The left side is $(2\pi/\alpha)\,\mu(\frac12;\tau)$ at $\tau=-i\pi/\alpha$, where $R=q_1$, $\sP=q$ and $-i\,c(\tau)=(\alpha/\pi)^{1/2}$. So Hikami's formula is $\mu(\frac12;\tau)=R^{-1/4}\fm(R^2)-2(\alpha/\pi)^{1/2}\sP^{3/4}h_1(\sP)$, and this is the first formula of Theorem \ref{thm:mordell} if and only if
+\begin{equation}\label{eq:h1}
+m(1,q^2,q)=-2q\,h_1(q).
+\end{equation}
+We verified \eqref{eq:h1} numerically (30 digits at three values of $q$, Section \ref{sec:comp}); we did not prove it and did not compare it with the form of $h_1$ as a Lambert series that Hikami quotes from the Lost Notebook. With this reservation, Theorem \ref{thm:mordell} is Hikami's theorem in another notation, continued from the imaginary axis to the half-plane. Lemma \ref{lem:changez}, which gives the second form of the theorem, is a case of a formula of Hickerson and Mortenson (Remark \ref{rem:HM}).
+
+\emph{The shadow.} That $\eta^3$ is the shadow of $q^{-1/8}\mu(q)$ and of $q^{-1/8}A(-q)$, with $q=e^{2\pi i\tau}$, is \cite[(4.2), (4.3)]{KS}; see also \cite[(2.3)]{K17}. The base $-R$ of Corollary \ref{cor:period} is $e^{2\pi i(u+1)/2}$, so the theta function $g_2(w)=e^{-\pi i/8}\eta((w+1)/2)^3$ found there is the same shadow. We did not compare the normalising constants.
+
+\emph{Uniqueness by growth.} Costin, Dunne and Saraeb \cite[Theorem 4.2, Lemmas 4.4, 4.8]{CDS} prove that the pair $(f,\omega)$ of mock theta functions of the third order is the only pair of functions holomorphic in the disc that satisfies their two transformation laws; the proof works on the theta group, with a growth bound at the cusp $1$, holomorphy at $\infty$, and a function invariant under the group whose orders at the two cusps are bounded. The proof of Theorems \ref{thm:all} and \ref{thm:growth} is of this kind. The second order is not treated in \cite{CDS}, nor in the second paper of the same authors on the orders $3$, $5$, $7$, $11$ (arXiv:2609.40276). What Section \ref{sec:all} adds for the second order is the parametrisation of all solutions by entire functions of the Hauptmodul, the two rates $2$ and $5\pi^2/12$, and Proposition \ref{prop:plusone}.
+
+\subsection{What was not found}
+The search (see Section \ref{sec:comp}) did not find: the sums of tails $s_0$ and $\ft$, whose tails are those of Euler's series for $(-t;t^2)_\infty$ and not of a product, weighted by $t^{-n(n+1)/2}$ and a sign of period $4$; a formula for $s_0-\Delta$ (Theorem \ref{thm:s0}); a law whose inhomogeneous term is a coboundary $G(R)-M\,G(\sP)$ with a matrix $M$ of state integrals, a sum of tails in one component and a mock theta function in the other (Theorem \ref{thm:solution}); or a second-order mock theta function in a law continued to the other side of the real axis. The works on the other side that we know of concern the orders $3$, $5$, $7$ and $11$. Not obtained: Andrews's paper \cite{An} and the survey of Gordon and McIntosh; what is said above about \cite{An} is taken from \cite{McI} and \cite{AB1}. A later paper of McIntosh on the second order (Ramanujan J.\ 46 (2018)) was not read.
+
+\section{Formalisation, computations, concordance}\label{sec:comp}
+
+\subsection*{Formalisation}
+The results of this paper are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, in the form in which they were first stated in the addenda of the repository (see the concordance below), with the exceptions and in the forms named here; the formal proofs depend on the three standard axioms of Lean only. The declarations, in the namespace \texttt{MockTheta}, are:
+\begin{itemize}
+\item Section \ref{sec:s0}: \texttt{N18.n18\_theorem47} (Theorem \ref{thm:s0}); \texttt{N14.n14\_lemmaP17} (Lemma \ref{lem:partial}); \texttt{N18.n18\_lemmaP18} and \texttt{N18.n18\_lemmaP19} (Lemma \ref{lem:elliptic}).
+\item Section \ref{sec:mordell}: \texttt{N27.n27\_lemmaP20} (Lemma \ref{lem:h}); \texttt{N27.n27\_lemmaP21} (Lemma \ref{lem:AB}); \texttt{N27.n27\_propositionM} (Proposition \ref{prop:M}); \texttt{N14.n14\_lemmaP22} (Lemma \ref{lem:changez}); \texttt{N27.n27\_theorem49} (Theorem \ref{thm:mordell}).
+\item Section \ref{sec:solution}: \texttt{N27.n27\_theorem50} (Theorem \ref{thm:solution}).
+\item Section \ref{sec:second}: \texttt{N55.n55b\_lemmaP23} (Lemma \ref{lem:K}); \texttt{N55.n55b\_lemmaP24} (Lemma \ref{lem:a}); \texttt{N55.n55b\_propositionM2} (Proposition \ref{prop:M2}; proved in the same file as the next one, without an entry of its own in the status file of the repository, and therefore not among the statements compared by the second model); \texttt{N55.n55b\_theorem51} (Theorem \ref{thm:second}); \texttt{N60.n60\_lemmaP11} (the period integral of Corollary \ref{cor:period}, with $g_2$ as a series); \texttt{N73.n73b\_theorem52} (Theorem \ref{thm:free}).
+\item Section \ref{sec:all}: \texttt{N65.n65a\_lemmaP25} (Lemma \ref{lem:haupt}; the classical facts (W), ($\Gamma$) are proved there, and `bijectively onto the sphere' is stated through the fibres, the values and the two cusps); \texttt{N65.n65a\_lemmaP26} (Lemma \ref{lem:sh}); \texttt{N73.n73b\_theorem53} (Theorem \ref{thm:all}); \texttt{N60.n60\_lemmaP27} (Lemma \ref{lem:bounds}); \texttt{N73.n73b\_lemmaP28} (Lemma \ref{lem:cusp1}); \texttt{N73.n73b\_theorem54} (Theorem \ref{thm:growth}; part (b) there also for $\kappa=5\pi^2/12$); \texttt{N73.n73b\_lemmaP35} (Proposition \ref{prop:plusone} (a)); \texttt{N73.n73b\_theorem62\_b} and \texttt{N73.n73b\_theorem62\_f} (Proposition \ref{prop:plusone} (b) and (c)).
+\item Section \ref{sec:names}: \texttt{N27.n27\_theorem48}, with \texttt{N26.n26\_theorem48\_1} (Proposition \ref{prop:names}; there (AL) and (AR) are proved, not assumed).
+\end{itemize}
+Differences. The formal proof of Lemma \ref{lem:elliptic} is not the residue argument of Section \ref{sec:s0}: the representation of the elliptic function and its value come from Step~B at a general point and from the change of $z$ in $m(x,q,z)$. In Lemma \ref{lem:K}, parts (a) and (b) are obtained there from the function $h$ of Section \ref{sec:mordell}, and (c) with another theta function. Proposition \ref{prop:plusone} (b) is formalised in a stronger and less explicit form: $|\delta|\le C\,e^{-1.1/\epsilon}$ for $0<\epsilon\le\epsilon_0$ with constants that are not named, from a sharper bound for $s_0$; the inequality of (b) with its explicit constants is not a formal statement. Below the axis the formal integrals are those along the lines of \cite[Lemma 11.1]{III}. Not formal declarations of their own: Corollaries \ref{cor:H1}, \ref{cor:CD}, \ref{cor:coeff}, the product form $g_2(w)=e^{-\pi i/8}\eta((w+1)/2)^3$ of Corollary \ref{cor:period}, the identity \eqref{eq:h1} (which is not proved at all), the comparisons of Section \ref{sec:names}, and the remarks. Each formal statement listed, with the exception named, was compared with the statement of the addendum by a second model (file \texttt{docs/lean-review.md} of the repository; verdict `matches' in every case). The paper differs from the addenda in notation (see the concordance), in the proof of the period integral of Corollary \ref{cor:period}, which here comes from \cite[Lemma 4.3]{III}, and in the proof of Proposition \ref{prop:plusone} (b).
+
+\subsection*{Computations}
+The ancillary files contain two programs with their logs.
+\begin{itemize}
+\item \texttt{anc/zf6\_series.py} (Python~3 with mpmath, 30 digits), for the statements without integrals: 92 checks, under a minute. Exactly, as power series: the first coefficients of $\fm$ and $s_0$. At two complex $t$: \eqref{eq:fm}, \eqref{eq:basew}, Theorem \ref{thm:s0}, Lemma \ref{lem:partial}, Lemma \ref{lem:elliptic} (the periodicity and the value), Steps A and B, \eqref{eq:m1}. At two $\tau$: \eqref{eq:Jprime}, Lemma \ref{lem:AB} (i), (ii), Lemma \ref{lem:changez}, Lemma \ref{lem:a} and Corollary \ref{cor:CD} (the residues by a difference quotient, to $10^{-12}$), \eqref{eq:Jsecond}, the theta function in the proof of Lemma \ref{lem:K} (c), and the product form of $g_2$. At three $u$: the facts (W), Lemmas \ref{lem:haupt}, \ref{lem:sh}, and that $E(Z)s^h$ solves $s=\rho_+s'$ for two functions $E$; $X(i)=64$; the first coefficients of $s^h$ and $Z$; Lemma \ref{lem:cusp1} at four $w$ (the quotient of $|s^h|$ by the lower bound is between $2.09$ and $3.10$); Lemma \ref{lem:bounds} at $24$ points (largest quotient by the bound: $0.052$). Proposition \ref{prop:plusone} (b) at $\epsilon=1,0.5,0.3,0.2,0.15,0.1$: $\delta=-0.27$, $-0.017$, $0.0014$, $0.00021$, $1.1\cdot10^{-5}$, $-2.5\cdot10^{-8}$; the bound of (b) holds and is crude (it is below $1$ only for $\epsilon\le0.1$, where it is $0.43$). Remark \ref{rem:rates} (a) at the same $\epsilon$ and at $R=-e^{-0.2}$. At three $q$: (AL), (AR), the partial fractions, Proposition \ref{prop:names}, the forms of Hickerson and Mortenson, and \eqref{eq:h1}. Differences below $10^{-24}$ where nothing else is said.
+\item \texttt{anc/zf6\_integrals.py} (Python~3 with mpmath, 22 digits), for the statements with integrals: 49 checks, a minute. The Mordell integrals are computed from their definitions, the kernel integrals $N$ and the state integrals $M$ in the form of \cite[Lemma 11.1]{III}. At $\tau=0.3-0.9i$ and $\tau=-0.4-0.7i$: Lemma \ref{lem:h} (a), (b), Proposition \ref{prop:M}, Theorem \ref{thm:mordell} in both forms, Corollary \ref{cor:H1}; the statement (V1), Theorem \ref{thm:solution} (i), (ii), and that $W+Z\,s^h$ gives a solution as well; Lemma \ref{lem:K} (a), (b), Proposition \ref{prop:M2} at two $w$, Theorem \ref{thm:second}, the period integral of Corollary \ref{cor:period}, Theorem \ref{thm:free} with $n_+$ from the kernel integrals; Proposition \ref{prop:plusone} (a) and $|N_2|\le1$; McIntosh's formula in the notation of Section \ref{sec:names}. At $\alpha=0.8,1.3,2.5$: McIntosh's and Hikami's formulas as printed, and Hikami's in the form with $\fm$. All differences are below $10^{-20}$.
+\end{itemize}
+The statements about all solutions (the `only if' of Theorem \ref{thm:all}, and Theorem \ref{thm:growth} (b), (c)) cannot be tested numerically; for them the programs test the `if' direction and the lemmas used.
+
+\subsection*{The literature search}
+The search was made by a separate session of Claude Opus 5.5 with access to the papers; its reports are \texttt{psi\_star/literature/s18-readings-2026-12-30.md} and \texttt{l30-readings-2026-12-30.md} in the repository (requests S18, L30). The formulas quoted in Section \ref{sec:names} from \cite{AB1}, \cite{Hi}, \cite{HM}, \cite{K09}, \cite{K17}, \cite{KS}, \cite{McI} were read by that session from the page images and tested numerically as printed; descriptions of what a paper contains or does not contain rest partly on its text. The comparisons of Section \ref{sec:names} with the theorems of this paper were made by the author's sessions, with the programs above.
+
+\subsection*{Concordance}
+The repository numbers its notes as addenda. Theorem \ref{thm:s0} is Theorem 47 of v64, with Lemma \ref{lem:partial} = Lemma P17 and Lemma \ref{lem:elliptic} = Lemmas P18, P19. Theorem \ref{thm:mordell} is Theorem 49 of v65, with Lemmas \ref{lem:h}, \ref{lem:AB}, \ref{lem:changez} = Lemmas P20, P21, P22 and Proposition \ref{prop:M} = Proposition M of v65. Theorem \ref{thm:solution} is Theorem 50 of v65; it was first found numerically (Observation S2 of v57). Theorems \ref{thm:second} and \ref{thm:free} are Theorems 51 and 52 of v66, with Lemmas \ref{lem:K}, \ref{lem:a} = Lemmas P23, P24 and Proposition \ref{prop:M2} = Proposition M$_2$; the period integral of Corollary \ref{cor:period} is Lemma P11 (i) of v58. Lemmas \ref{lem:haupt}, \ref{lem:sh}, \ref{lem:bounds}, \ref{lem:cusp1} are Lemmas P25 to P28 of v67, and Theorems \ref{thm:all}, \ref{thm:growth} are Theorems 53, 54 there. Proposition \ref{prop:plusone} is Lemma P35 and Theorem 62 (b), (f) of v71, with a shorter proof and a weaker error term. Proposition \ref{prop:names} is Theorem 48 (1) of v64. Notation: the addenda write $P$ or $\tilde R$ for $\sP$, $p=-t$ for $\vp$, $\sigma$ for $u$ in v65, $c(u)$ for $(-iu)^{-1/2}$, and $\mathcal A$, $\mathcal B$ for the sums $\mathsf C$, $\mathsf D$ of Section \ref{sec:second}. The statements are those of Sections 11.5 (items 5 to 8) and 11.6 of \texttt{docs/zfamily-theorems-v1.md}.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems (Claude Fable 5.2 and Claude Opus 5.5, Anthropic), which also wrote the formalisation and the programs of Section \ref{sec:comp} and carried out the literature search. The author directed the project and is responsible for the content.
+
+\begin{thebibliography}{CDS}
+\bibitem[AB1]{AB1} G. E. Andrews, B. C. Berndt, Ramanujan's Lost Notebook, Part I, Springer, 2005.
+\bibitem[An]{An} G. E. Andrews, Mordell integrals and Ramanujan's ``lost'' notebook, in: Analytic Number Theory, Lecture Notes in Math. 899, Springer, 1981, pp. 10--48.
+\bibitem[CDS]{CDS} O. Costin, G. V. Dunne, A. Saraeb, On uniqueness of mock theta functions, arXiv:2604.20034.
+\bibitem[Hi]{Hi} K. Hikami, Transformation formula of the ``2nd'' order mock theta function, arXiv:math-ph/0604007.
+\bibitem[HM]{HM} D. Hickerson, E. Mortenson, Hecke-type double sums, Appell--Lerch sums, and mock theta functions, I, arXiv:1208.1421v1; Proc. London Math. Soc. (3) 109 (2014).
+\bibitem[K09]{K09} S.-Y. Kang, Mock Jacobi forms in basic hypergeometric series, Compos. Math. 145 (2009), 553--565.
+\bibitem[K17]{K17} S.-Y. Kang, Quantum modularity of mock theta functions of order 2, Korean J. Math. 25 (2017), 87--97.
+\bibitem[KS]{KS} S.-Y. Kang, H. Swisher, Mock theta functions of order 2 and their shadow computations, Bull. Korean Math. Soc. 54 (2017), 2155--2163.
+\bibitem[III]{III} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis, hexagon:2612.11533 (2026).
+\bibitem[V]{V} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point, hexagon:2612.12569 (2026).
+\bibitem[McI]{McI} R. J. McIntosh, Second order mock theta functions, Canad. Math. Bull. 50 (2007), 284--290.
+\bibitem[Zw]{Zw} S. Zwegers, Mock theta functions, Dissertation, Universiteit Utrecht, 2002; arXiv:0807.4834.
 \end{thebibliography}
 
 \end{document}

@@ -91,6 +91,8 @@ With r = q^{1/2}, from the series for P: P(−1) − P(r) = ¼ + 2Σ_{k≥1} r^{
 
 ## 4. Theorem 49
 
+*Note (31 Dec 2026, Claude Fable 5.2, found while writing Section 8 of the paper `papers/zfamily-6-free-half/`): Theorem 49 is in the literature in another notation.* Hikami, arXiv:math-ph/0604007, Theorem 1 (19) (read from the page for S18), is ∫_ℝ e^{−αx²}/cosh(αx) dx = −4√(π/α)·q^{3/4}h₁(q) + (π/α)·q₁^{−1/4}·2𝔪(q₁²), q = e^{−α}, q₁ = e^{−π²/α}, h₁(q) = Σ (−q;q)_{2n}qⁿ/(q;q²)²_{n+1}. At τ = −iπ/α (R = q₁, P = q, −i·c(τ) = (α/π)^{1/2}) the left side is (2π/α)·μ(½; τ), so (19) is the first form of Theorem 49 if and only if **m(1, q², q) = −2q·h₁(q)**. This identity is **verified** (30 digits at q = 0.3, 0.2 + 0.35i, −0.4 + 0.1i; `papers/zfamily-6-free-half/anc/zf6_series.py`, check F6), **not proved here**, and not yet compared with the Lambert-series form of h₁ that Hikami prints as his (14) (request L31). The S18 report compared (19) with Theorem 51 and called it 'not the same statement'; with respect to Theorem 49 it is the same statement, on the imaginary axis. The proof below is independent of Hikami's.
+
 **Theorem 49 (proved).** For Im τ < 0:
 
   μ(½;τ) = R^{−1/4}·𝔪(R²) − i·c·P^{−1/4}·m(1, P², P)
