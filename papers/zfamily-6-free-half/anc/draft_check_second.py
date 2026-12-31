@@ -121,3 +121,34 @@ for rr in ('0.5', '0.8', '0.93'):
         R = mpf(rr)*exp(2j*pi*k/8 + 0.1j); ep = log(1/abs(R))
         worst[0] = max(worst[0], abs(s0(R))/exp(2/ep)); worst[1] = max(worst[1], abs(qp(-R, R*R)*fm(-R))/(mpf(5)/4/(1-abs(R))**2*exp((1+pi**2/12)/ep)))
 print(' Lemma (bounds): largest ratio |s0|/bound and |Pi fm(-R)|/bound at |R| = 0.5, 0.8, 0.93:', mp.nstr(worst[0], 3), mp.nstr(worst[1], 3))
+
+print('== Proposition 7.8 (the radius to +1) ==')
+mp.dps = 30
+def fmL(q): return (1 + 4*sum(q**(n*(n+1)//2)/(1 + q**n) for n in range(1, 400)))/(4*qp(-q, q)**2*qp(q, q))
+def s0b(t, MM=140):   # s_0 in the base -t, (3.1)
+    vp = -t; tot = 0
+    for M in range(1, MM):
+        sig = sum((-1)**n*vp**(-(n*(n+1)//2)) for n in range(M))
+        tot -= (-1)**M*vp**(M*M)*sig/qp(vp*vp, vp*vp, M)
+    return tot
+Wb = lambda t: s0b(t) + qp(-t, t*t)*fmL(-t)
+phi3 = lambda t: sum(t**(n*n) for n in range(-200, 201))
+sh3 = lambda R: phi3(R)*(qp(R, R*R)**8 - 16*R*qp(-R*R, R*R)**8)/qp(-R, R*R)**4
+def parts(u):
+    R = exp(1j*pi*u); P = exp(-1j*pi/u)
+    rho = -(1/sqrt(-1j*u))*exp(1j*pi*u/6)*exp(1j*pi/(6*u))
+    N2 = sqrt(2)*quad(lambda x: exp(1j*pi*u*x*x/2)*cosh(pi*x/2)/cosh(pi*x), linspace(0, 40, 81))
+    return R, P, rho, N2
+for u in (mpc('-0.3', '0.9'), mpc('0.4', '0.7')):
+    R, P, rho, N2 = parts(u)
+    print(' (a) at u =', u, ':', mp.nstr(abs(Wb(R) - rho*qp(-P, P*P)*fmL(-P) - s0b(R) - exp(1j*pi*u/8)*qp(-R, R*R)*N2), 3), '  |N2| =', mp.nstr(abs(N2), 5))
+print(' int_0^oo cosh(pi w/2)/cosh(pi w) dw = 1/sqrt2:', mp.nstr(abs(quad(lambda x: cosh(pi*x/2)/cosh(pi*x), linspace(0, 60, 61)) - 1/sqrt(2)), 3))
+for e in ('1', '0.5', '0.3', '0.2', '0.15'):
+    ep = mpf(e); R, P, rho, N2 = parts(1j*ep/pi); R = R.real; rho = rho.real
+    rho_f = -sqrt(pi/ep)*exp(-ep/6)*exp(pi**2/(6*ep))
+    w = Wb(R); d = 4*w/rho - 1
+    bound_no_C0 = 16/ep**2*exp(-pi**2/(12*ep)) + 4*exp(-(pi**2/6 - mpf(1)/2)/ep)
+    first = 4*(qp(-P, P*P)*fmL(-P) - mpf(1)/4)
+    alt = w - sh3(R)/4
+    print(' (b) eps =', e, ': rho_+ formula', mp.nstr(abs(rho-rho_f)/abs(rho), 2), ' W =', mp.nstr(w, 8), ' delta =', mp.nstr(d, 4), ' term with C0:', mp.nstr(first, 3), ' the two other terms of the bound:', mp.nstr(bound_no_C0, 3),
+          ' |s0| over its bound:', mp.nstr(abs(s0b(R))*ep**2/(4*exp(pi**2/(12*ep))), 3), ' (c) with E = -1/4: (W - s^h/4)/rho_+ =', mp.nstr(alt/rho, 3), ', |W - s^h/4| eps^2 e^(-pi^2/(12 eps)) =', mp.nstr(abs(alt)*ep**2/exp(pi**2/(12*ep)), 3))

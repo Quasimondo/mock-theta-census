@@ -625,8 +625,35 @@ By (W): $\ff(u)=e^{-\pi i/24}\ff_2(w)$, $\ff_1(u)=e^{-\pi i/24}\ff(w)$, $\ff_2(u
 (a) is Lemma \ref{lem:bounds}; $1+\pi^2/12<2$. (b) Take $w$ with $|\re w|\le\frac12$ and $\im w=Y\ge1$, and $u=1-1/w$. Then $\epsilon=\pi\,\im u=\pi Y/|w|^2\ge\pi Y/(Y^2+\frac14)$, so $1/\epsilon\le(Y+1/(4Y))/\pi$ and $|s(R)|\le C\,e^{\kappa/(4\pi)}e^{\kappa Y/\pi}$. With Lemma \ref{lem:cusp1}, $|E(Z)|\le C'\,Y^{-1/2}e^{(\kappa/\pi-5\pi/12)Y}$, which tends to $0$ for $Y\to\infty$, uniformly in $\re w$. As $w$ runs through $|\re w|\le\frac12$, $\im w\ge Y_0$, the point $Z=-\ff_2(w)^{-24}$ runs through a full neighbourhood of $\infty$, because $e^{2\pi iw}$ is a local parameter at the cusp $1$ (Lemma \ref{lem:haupt}). So $E(Z)\to0$ for $Z\to\infty$, and $E=0$ by Liouville's theorem. (c) By Theorem \ref{thm:all}, $W_1-W=E(Z)s^h$; by (a) it is $O(e^{\kappa'/\epsilon})$ with $\kappa'=\max(\kappa,2.1)<5\pi^2/12$; by (b), $E=0$.
 \end{proof}
 
+\subsection{The radius to $R=+1$}
+The uniqueness in Theorem \ref{thm:growth} comes from the cusp $1$, that is from $R\to-1$. At $R\to+1$ all solutions can be compared directly, because there the law expresses $W(R)$ by $W(\sP)$ with $\sP\to0$.
+
+\begin{proposition}\label{prop:plusone}
+\begin{itemize}
+\item[(a)] For $u\in\HH$: $\ W(R)=\rho_+\,(-\sP;\sP^2)_\infty\,\fm(-\sP)+s_0(R)+R^{1/8}\,(-R;R^2)_\infty\,N_2(u)$, and $|N_2(u)|\le1$.
+\item[(b)] For $0<\epsilon\le1$ and $R=e^{-\epsilon}$, where $\rho_+=-(\pi/\epsilon)^{1/2}\,e^{-\epsilon/6}\,e^{\pi^2/(6\epsilon)}$:
+\[
+W(e^{-\epsilon})=\tfrac14\,\rho_+\,(1+\delta),\qquad|\delta|\le C_0\,e^{-\pi^2/\epsilon}+\frac{16}{\epsilon^2}\,e^{-\pi^2/(12\epsilon)}+4\,e^{-(\pi^2/6-1/2)/\epsilon},
+\]
+with an absolute constant $C_0$. In particular $|\delta|\le C_\kappa\,e^{-\kappa/\epsilon}$ for every $\kappa<\pi^2/12$.
+\item[(c)] For every solution, with the free component $W_1=W+E(Z)\,s^h$ of Theorem \ref{thm:all}: $\ W_1(e^{-\epsilon})/\rho_+\to\frac14+E(0)$ for $\epsilon\to0$.
+\end{itemize}
+\end{proposition}
+
+\begin{proof}
+(a) Multiply Theorem \ref{thm:second} by $R^{1/8}(-R;R^2)_\infty=R^{1/6}\ff(u)$. Since $\ff(u)=\ff(-1/u)=\sP^{-1/24}(-\sP;\sP^2)_\infty$, the second term on the left becomes $(-iu)^{-1/2}(R/\sP)^{1/6}(-\sP;\sP^2)_\infty\fm(-\sP)=-\rho_+(-\sP;\sP^2)_\infty\fm(-\sP)$. So $(-R;R^2)_\infty\fm(-R)=\rho_+(-\sP;\sP^2)_\infty\fm(-\sP)+R^{1/8}(-R;R^2)_\infty N_2(u)$; add $s_0(R)$. The integrand of $N_2$ has $|e^{\pi iuw^2/2}|\le1$, and $\int_0^\infty\cosh(\pi w/2)/\cosh(\pi w)\,dw=1/\sqrt2$.
+
+(b) Here $u=i\epsilon/\pi$, $\sP=e^{-\pi^2/\epsilon}\le e^{-\pi^2}$, and $|\rho_+|\ge e^{\pi^2/(6\epsilon)}$ because $(\pi/\epsilon)^{1/2}e^{-\epsilon/6}\ge1$. The function $t\mapsto(-t;t^2)_\infty\fm(-t)$ is holomorphic in $|t|<1$ with the value $\fm(0)=\frac14$ at $t=0$ by \eqref{eq:fm}, so $|(-\sP;\sP^2)_\infty\fm(-\sP)-\frac14|\le\frac14C_0\,\sP$. In \eqref{eq:basew}, $|\vp^{M^2}\sigma_M|\le M\,R^{M(M+1)/2}\le M\,R^M$, so with the bounds from the proof of Lemma \ref{lem:bounds}
+\[
+|s_0(R)|\le\frac1{(R^2;R^2)_\infty}\sum_{M\ge1}M\,R^M\le(1-R)^{-2}\,e^{\pi^2/(12\epsilon)}\le\frac4{\epsilon^2}\,e^{\pi^2/(12\epsilon)},\quad(-R;R^2)_\infty\le e^{1/(2\epsilon)};
+\]
+here $1-e^{-\epsilon}\ge\epsilon/2$. Divide (a) by $\frac14\rho_+$. The last statement holds because $\pi^2/12<\pi^2/6-\frac12$.
+
+(c) $Z(R)=Z(\sP)$ by Lemma \ref{lem:haupt} and $s^h(R)=\rho_+s^h(\sP)$ by Lemma \ref{lem:sh}, so $E(Z)s^h(R)/\rho_+=E(Z(\sP))\,s^h(\sP)$, which tends to $E(0)$ because $Z(0)=0$ and $s^h(0)=1$. With (b).
+\end{proof}
+
 \begin{remark}\label{rem:rates}
-(a) \emph{Where the two rates come from.} Near $R=-1$, the cusp $u=1$ of the theta group, the modular form $s^h$ grows like $e^{(5\pi/12)\,\im w}$, and every further power of $Z$ adds $e^{2\pi\,\im w}$; the proof of (b) uses the bound on $s$ only there. The largest growth of $W$ is at $R\to+1$: the law gives $W_1(R)=\rho_+W_1(\sP)+2n_+$ with $\sP\to0$, and $|\rho_+|$ is of the size $e^{(\pi^2/6)/\epsilon}$, while $W(0)=\frac14$. So the exponent $2$ in (a) cannot be lowered below $\pi^2/6$, provided $n_+$ is of smaller size there; this, and the growth of $W$ on the radius to $-1$, is determined in the repository of the project (addendum v71) and is not part of this paper.
+(a) \emph{The two boundary points.} Near $R=-1$, the cusp $u=1$ of the theta group, the modular form $s^h$ grows like $e^{(5\pi/12)\,\im w}$, and every further power of $Z$ adds $e^{2\pi\,\im w}$; the proof of Theorem \ref{thm:growth} (b) uses the bound on $s$ only there. Near $R=+1$ the picture is different. By Proposition \ref{prop:plusone} (b), $|W(e^{-\epsilon})|=\frac14(\pi/\epsilon)^{1/2}e^{\pi^2/(6\epsilon)}(1+o(1))$ for $\epsilon\to0$, so the exponent $2$ in Theorem \ref{thm:growth} (a) cannot be replaced by a number below $\pi^2/6=1.64\ldots$. By (c), every solution with $E(0)\ne-\frac14$ has this size on the radius to $+1$, and the solutions with $E(0)=-\frac14$ are smaller there: for instance, by (a) and the bounds in the proof of (b), $W-\frac14s^h$ is $O(\epsilon^{-2}e^{\pi^2/(12\epsilon)})$ at $R=e^{-\epsilon}$. So $W$ is not the solution of slowest growth at every point of the boundary. What singles it out is the cusp $1$: on the radius to $-1$, $W-\frac14s^h$ is at least of the size $e^{5\pi^2/(12\epsilon)}$ by Lemma \ref{lem:cusp1} at $w=i\pi/\epsilon$, while $W$ stays below $e^{2.1/\epsilon}$. (The exact rate of $W$ on the radius to $-1$ is $\pi^2/20$; this is proved in the repository of the project, addendum v71, and is not used or proved here.)
 
 (b) \emph{The mock theta function.} In terms of $\hat Y$ of Corollary \ref{cor:period}: the solutions $\hat Y_1$ of the law of that corollary for which $R^{1/8}\hat Y_1$ is holomorphic in the disc are $\hat Y+E(Z)\,\ff^3\theta_3(\ff_1^8-\ff_2^8)/\ff^8$ with $E$ entire, and Theorem \ref{thm:growth} selects $E=0$, the Appell--Lerch sum. The freedom of a mock theta function with a given shadow is a modular form; here it is seen as the freedom of the solutions of the continued law of the sign twist, and the Appell--Lerch sum belongs to the only solution whose growth in the disc stays below the rate $5\pi^2/12$.
 \end{remark}
