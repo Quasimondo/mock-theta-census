@@ -49,7 +49,7 @@
 \title[A two-variable family containing the fifth-order mock theta functions, VI]{A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 31 December 2026 (stage 2 of 4: Sections 2 to 5)}
+\date{DRAFT, 31 December 2026 (stage 3 of 4: Sections 2 to 7)}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50}
 \keywords{mock theta functions, Appell--Lerch sums, sums of tails, Mordell integrals, state integrals}
 
@@ -63,7 +63,7 @@
 
 \section{Introduction}
 
-\emph{Draft note. This file is written in stages; Sections 2 to 5 are present.}
+\emph{Draft note. This file is written in stages; Sections 2 to 7 are present: the mathematics is complete. The introduction and Section 8 (the names, the literature, formalisation, computations) follow.}
 
 \section{Setting}\label{sec:setting}
 
@@ -117,7 +117,7 @@ the Appell--Lerch sum in the normalisation of Hickerson and Mortenson. We write
 \begin{equation}\label{eq:W}
 W(t)=s_0(t)+\Pi(t)\,\fm(-t),\qquad G(t)=\tfrac12\,\ft(t)\,V_-(t)+\tfrac12\,W(t)\,V_+(t).
 \end{equation}
-The main results of this paper are: $n_+=\frac12[W(R)-\rho_+W(\sP)]$, so that $N(\tau)=G(R)-M(\tau)\,G(\sP)$ and $G(R)$ is a solution of the continued law (Theorem \ref{thm:solution}); the law of $\fm(-R)$ with a period integral of a theta function of weight $3/2$ (Section 6); and the description of all solutions, among which $G$ is the one of slowest growth (Section 7).
+The main results of this paper are: $n_+=\frac12[W(R)-\rho_+W(\sP)]$, so that $N(\tau)=G(R)-M(\tau)\,G(\sP)$ and $G(R)$ is a solution of the continued law (Theorem \ref{thm:solution}); the law of $\fm(-R)$ with a period integral of a theta function of weight $3/2$ (Theorems \ref{thm:second}, \ref{thm:free}); and the description of all solutions, among which $G$ is the one of slowest growth (Theorems \ref{thm:all}, \ref{thm:growth}).
 
 \section{The second sum of tails}\label{sec:s0}
 
@@ -391,11 +391,249 @@ G(t)=\tfrac12\,\ft(t)\begin{pmatrix}B_1\\-t\,B_0\end{pmatrix}+\tfrac12\,\bigl[s_
 plays below the axis the part that the pair $(u,v)$ plays above it. It is made of the two sums of tails, which come term by term from the two single sums above the axis, of the four Nahm-type sums with signs of period $4$, and of one Appell--Lerch sum.
 
 \begin{remark}\label{rem:second}
-(a) \emph{What is used.} Theorem \ref{thm:solution} rests on Part~V (and through it on Parts II and III), on Theorem \ref{thm:s0} and on Theorem \ref{thm:mordell}. No formula for mock theta functions from the literature enters. (b) \emph{A second proof.} The repository of this project has a proof of (ii) that uses neither the formulas of Part~III for the integrals below the axis nor the law of the Mordell integral: it comes from an expansion of the family at the cusp $1$ (addendum v88). It is not reproduced here. (c) \emph{The choice of $W$.} The law determines $g_+$ only up to the solutions of $s=\rho_+s'$. That $W$ is distinguished among them, by its growth, is the subject of Section 7.
+(a) \emph{What is used.} Theorem \ref{thm:solution} rests on Part~V (and through it on Parts II and III), on Theorem \ref{thm:s0} and on Theorem \ref{thm:mordell}. No formula for mock theta functions from the literature enters. (b) \emph{A second proof.} The repository of this project has a proof of (ii) that uses neither the formulas of Part~III for the integrals below the axis nor the law of the Mordell integral: it comes from an expansion of the family at the cusp $1$ (addendum v88). It is not reproduced here. (c) \emph{The choice of $W$.} The law determines $g_+$ only up to the solutions of $s=\rho_+s'$. That $W$ is distinguished among them, by its growth, is the subject of Section \ref{sec:all}.
+\end{remark}
+\section{The law of the Appell--Lerch sum}\label{sec:second}
+
+Theorem \ref{thm:solution} contains the Appell--Lerch sum $\fm(-R)$ in the base $-R$, while the Mordell integral of Section \ref{sec:mordell} gave $\fm(R^2)$. In this section the law of $\fm(-R)$ itself is proved, with a second Mordell integral, and the free half is written in the form in which it was first found. Here $u=-\tau\in\HH$, $R=e^{\pi iu}$, $\sP=e^{-\pi i/u}$ as before, and
+\[
+N_2(u)=\sqrt2\int_0^\infty e^{\pi iuw^2/2}\,\frac{\cosh(\pi w/2)}{\cosh\pi w}\,dw .
+\]
+
+\begin{theorem}\label{thm:second}
+For $u\in\HH$:
+\[
+R^{-1/8}\,\fm(-R)+(-iu)^{-1/2}\,\sP^{-1/8}\,\fm(-\sP)=N_2(u).
+\]
+\end{theorem}
+
+\begin{corollary}\label{cor:period}
+Let $g_2(w)=\sum_{m\ge1,\ m\ \mathrm{odd}}m\,\bigl(\frac{-2}m\bigr)\,e^{\pi im^2w/8}=e^{-\pi i/8}\,\eta\bigl(\frac{w+1}2\bigr)^3$ and $k_2=e^{-\pi i/4}/(2\sqrt2)$. Then
+\[
+N_2(u)=k_2\int_0^{i\infty}g_2(w)\,(w+u)^{-1/2}\,dw ,
+\]
+so the function $\hat Y(u)=R^{-1/8}\fm(-R)$ satisfies
+\[
+\hat Y(u)+(-iu)^{-1/2}\,\hat Y(-1/u)=k_2\int_0^{i\infty}g_2(w)\,(w+u)^{-1/2}\,dw .
+\]
+\end{corollary}
+
+\begin{theorem}\label{thm:free}
+For $\im\tau<0$, with $u=-\tau$:
+\[
+n_+=\tfrac12\,s_0(R)-\tfrac12\,\rho_+\,s_0(\sP)+\tfrac12\,R^{1/8}\,(-R;R^2)_\infty\,N_2(u).
+\]
+\end{theorem}
+
+So the free component of the kernel integrals is the coboundary of the second sum of tails plus a period integral of the theta function $g_2$ of weight $\frac32$, and $\hat Y$ is a mock theta function of weight $\frac12$ in the sense of Zwegers with the shadow $g_2$. The coefficients $\bigl(\frac{-2}m\bigr)$ of $g_2$, for $m=2n+1$, are the signs $\eps_n$: the false theta series $\phi(r)=\sum_{n\ge0}\eps_nr^{n(n+1)/2}$, which is the leading term of the rigid half $\mum$ above the axis \cite[Corollary 4.3]{V}, is $r^{-1/8}\sum_m\bigl(\frac{-2}m\bigr)r^{m^2/8}$, the same series as $g_2$ without the factors $m$.
+
+\subsection{The integral as a function of a second variable}
+For $w\in\C$ let
+\[
+K(w)=\int_\R e^{2\pi iux^2-4\pi wx}\,\frac{\cosh\pi x}{\cosh2\pi x}\,dx ,
+\]
+an entire function; substituting $w=2x$ in the integral of $N_2$ shows $N_2(u)=\sqrt2\,K(0)$.
+
+\begin{lemma}\label{lem:K}
+\begin{itemize}
+\item[(a)] $K(w)+K(w+1)=(-2iu)^{-1/2}\bigl[e^{2\pi i(w+\frac14)^2/u}+e^{2\pi i(w+\frac34)^2/u}\bigr]$.
+\item[(b)] $K(w)+e^{-4\pi iw}R^{-2}\,K(w+u)=2^{-1/2}\bigl[R^{-1/8}e^{-\pi iw}+R^{-9/8}e^{-3\pi iw}\bigr]$.
+\item[(c)] If $d$ is entire with $d(w+1)=-d(w)$ and $d(w+u)=-e^{4\pi iw}R^2\,d(w)$, then $d=0$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(a) $(1+e^{-4\pi x})\cosh\pi x/\cosh2\pi x=e^{-\pi x}+e^{-3\pi x}$, so the left side is the sum of two Gaussian integrals, $\int_\R e^{2\pi iux^2-4\pi ax}\,dx=(-2iu)^{-1/2}e^{2\pi ia^2/u}$ with $a=w+\frac14$ and $a=w+\frac34$. (b) For real $x$, $2\pi iu(x+i)^2=2\pi iux^2-4\pi ux-2\pi iu$, $\cosh\pi(x+i)=-\cosh\pi x$ and $\cosh2\pi(x+i)=\cosh2\pi x$; so the integral over $\R+i$ is $-e^{-4\pi iw}R^{-2}K(w+u)$. The integrand decays in the strip $0\le\im x\le1$; its poles there are $x=i/4$ and $x=3i/4$, and $\cosh\pi x/\cosh2\pi x$ has the residue $1/(2\sqrt2\,\pi i)$ at both. The exponential is $e^{-\pi iu/8-\pi iw}$ at $i/4$ and $e^{-9\pi iu/8-3\pi iw}$ at $3i/4$. (c) Let $\mathcal J_2(w)=e^{-2\pi iw}j(e^{4\pi iw};R^4)$. Then $\mathcal J_2(w+1)=\mathcal J_2(w)$ and $\mathcal J_2(w+u)=-R^{-2}e^{-4\pi iw}\mathcal J_2(w)$. So $d\,\mathcal J_2$ is entire, changes sign under $w\mapsto w+1$ and is invariant under $w\mapsto w+u$; its square is doubly periodic, hence constant, and $\mathcal J_2(0)=0$. So $d\,\mathcal J_2=0$ and $d=0$.
+\end{proof}
+
+\subsection{An Appell-type sum in a general base}
+For $q=e^{2\pi is}$, $\im s>0$, with $q^{1/2}=e^{\pi is}$, let $\Theta(q)=j(-1;q)=\sum_nq^{n(n-1)/2}$ and
+\[
+\mathsf a(v)=\mathsf a(v;q)=e^{\pi iv}\sum_{n\in\Z}\frac{q^{n(n+1)/2}}{1+e^{2\pi iv}q^n}.
+\]
+It is meromorphic in $v$ with at most simple poles, at the points of $\frac12+\Z+\Z s$, and $\mathsf a(0;q)=\Theta(q)\,\fm(q)$ by \eqref{eq:m}.
+
+\begin{lemma}\label{lem:a}
+\begin{itemize}
+\item[(i)] $\mathsf a(v+1)=-\mathsf a(v)$, and $\mathsf a(v+s)=q^{1/2}e^{\pi iv}\,\Theta(q)-q^{1/2}e^{2\pi iv}\,\mathsf a(v)$.
+\item[(ii)] $\mathsf a(v+2s)=q\,e^{\pi iv}\,\Theta(q)-q^2e^{3\pi iv}\,\Theta(q)+q^2e^{4\pi iv}\,\mathsf a(v)$.
+\item[(iii)] $\mathsf a(v-2s)=q^2e^{-4\pi iv}\,\mathsf a(v)-q^2e^{-3\pi iv}\,\Theta(q)+q\,e^{-\pi iv}\,\Theta(q)$.
+\item[(iv)] The residues of $\mathsf a$ at $v=\frac12$, $\frac12+s$, $\frac12-s$ are $-i/(2\pi i)$, $-i\,q^{1/2}/(2\pi i)$, $-i\,q^{1/2}/(2\pi i)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) As Lemma \ref{lem:AB} (i): with $X_n=-e^{2\pi iv}q^n$, $\mathsf a(v+s)=q^{1/2}e^{\pi iv}\sum_nq^{n(n-1)/2}/(1-X_n)$, $q^{n(n-1)/2}=-q^{n(n+1)/2}e^{2\pi iv}/X_n$, and $1/(X(1-X))=1/X+1/(1-X)$. (ii) Apply (i) twice. (iii) Replace $v$ by $v-2s$ in (ii) and solve for $\mathsf a(v-2s)$. (iv) At $v=\frac12$ only the term $n=0$ is singular, $i/(1+e^{2\pi iv})$, and $1+e^{2\pi iv}=-2\pi i(v-\frac12)+\cdots$. The other two follow from the second relation of (i): the residue at $\frac12+s$ is $-q^{1/2}e^{\pi i}$ times that at $\frac12$, and the residue at $\frac12$ is $-q^{1/2}e^{2\pi i(\frac12-s)}=q^{-1/2}$ times that at $\frac12-s$.
+\end{proof}
+
+We use two instances. With $s=(u+1)/2$: $q=-R$, $q^{1/2}=i\,R^{1/2}$ and $u=2s-1$. With $s'=(u-1)/(2u)$: $q=-\sP$, $q^{1/2}=i\,\sP^{1/2}$ and $1/u=1-2s'$. Let
+\[
+\mathsf C(w)=i\,\mathsf a(w;-R),\qquad\mathsf D(w)=\mathsf a(w/u;-\sP).
+\]
+
+\begin{corollary}\label{cor:CD}
+\begin{itemize}
+\item[(i)] $\mathsf C(w+1)=-\mathsf C(w)$ and $\mathsf C(w)+e^{-4\pi iw}R^{-2}\,\mathsf C(w+u)=i\,\Theta(-R)\,\bigl[e^{-\pi iw}+R^{-1}e^{-3\pi iw}\bigr]$.
+\item[(ii)] $\mathsf D(w+u)=-\mathsf D(w)$ and $\mathsf D(w+1)=-\sP^2e^{-4\pi iw/u}\,\mathsf D(w)+\bigl[\sP^2e^{-3\pi iw/u}+\sP\,e^{-\pi iw/u}\bigr]\,\Theta(-\sP)$.
+\item[(iii)] $\mathsf C$ and $\mathsf D$ have at most simple poles, at the points of $\frac12+\Z+\Z\frac{u+1}2$; modulo $\Z+\Z u$ these are the classes of $\frac12$ and of $\frac u2$. The residues are $1/(2\pi i)$ and $-i\,R^{1/2}/(2\pi i)$ for $\mathsf C$ at $w=\frac12$ and $w=\frac u2$, and $u\,\sP^{1/2}/(2\pi i)$ and $-i\,u/(2\pi i)$ for $\mathsf D$ at the same points.
+\end{itemize}
+\end{corollary}
+
+\begin{proof}
+(i) $\mathsf C(w+u)=-\mathsf C(w+2s)$, and Lemma \ref{lem:a} (ii) with $q=-R$. (ii) $w\mapsto w+u$ is $v\mapsto v+1$ for $v=w/u$; $w\mapsto w+1$ is $v\mapsto v+1-2s'$, so $\mathsf D(w+1)=-\mathsf a(v-2s';-\sP)$, and Lemma \ref{lem:a} (iii) with $q=-\sP$. (iii) The poles of $\mathsf C$ are at $\frac12+\Z+\Z s$. Those of $\mathsf D$ are at $u\,(\frac12+\Z+\Z s')=\frac u2+\Z u+\Z\frac{u-1}2$, the same set. The residues: for $\mathsf C$ at $\frac12$ and at $\frac12+s=1+\frac u2$ from Lemma \ref{lem:a} (iv), then the shift by $-1$; for $\mathsf D$, $u$ times the residues of $\mathsf a(\,\cdot\,;-\sP)$ at $v=\frac12-s'=1/(2u)$ and at $v=\frac12$.
+\end{proof}
+
+The theta constants are related by
+\begin{equation}\label{eq:Jsecond}
+\sP^{1/8}\,\Theta(-\sP)=(-iu)^{1/2}\,R^{1/8}\,\Theta(-R),
+\end{equation}
+because $R^{1/8}\Theta(-R)=2R^{1/8}(R;R)_\infty(R^4;R^4)_\infty/(R^2;R^2)_\infty=2\,\eta(u/2)\,\eta(2u)/\eta(u)$, and this quotient is multiplied by $(-iu)^{1/2}$ under $u\mapsto-1/u$.
+
+\begin{proposition}\label{prop:M2}
+For all $w\in\C$:
+\[
+K(w)=-\frac{i\,R^{-1/8}\,\mathsf C(w)}{\sqrt2\,\Theta(-R)}+\frac{(-2iu)^{-1/2}\,\sP^{-1/8}\,e^{2\pi iw^2/u}\,\mathsf D(w)}{\Theta(-\sP)}.
+\]
+\end{proposition}
+
+\begin{proof}
+Call the right side $F(w)=\kappa_1\mathsf C(w)+\kappa_2\,g(w)$, with $g(w)=e^{2\pi iw^2/u}\,\mathsf D(w)$.
+
+\emph{The shift by $u$.} By Corollary \ref{cor:CD} (ii), $g(w+u)=-e^{4\pi iw}R^2g(w)$, so $g(w)+e^{-4\pi iw}R^{-2}g(w+u)=0$. With (i), $F(w)+e^{-4\pi iw}R^{-2}F(w+u)=\kappa_1\,i\,\Theta(-R)[e^{-\pi iw}+R^{-1}e^{-3\pi iw}]$, the right side of Lemma \ref{lem:K} (b).
+
+\emph{The shift by $1$.} $\mathsf C(w)+\mathsf C(w+1)=0$. And $e^{2\pi i(w+1)^2/u}=e^{2\pi iw^2/u}e^{4\pi iw/u}\sP^{-2}$, so by (ii)
+\begin{align*}
+g(w+1)&=-g(w)+e^{2\pi iw^2/u}\bigl[e^{\pi iw/u}+\sP^{-1}e^{3\pi iw/u}\bigr]\Theta(-\sP)\\
+&=-g(w)+\sP^{1/8}\,\Theta(-\sP)\bigl[e^{2\pi i(w+\frac14)^2/u}+e^{2\pi i(w+\frac34)^2/u}\bigr].
+\end{align*}
+Hence $F(w)+F(w+1)$ is the right side of Lemma \ref{lem:K} (a).
+
+\emph{The poles.} The residues $\varrho(\lambda)$ of $F$ satisfy $\varrho(\lambda+1)=-\varrho(\lambda)$ and $\varrho(\lambda+u)=-e^{4\pi i\lambda}R^2\varrho(\lambda)$, so it is enough to look at $w=\frac12$ and $w=\frac u2$. By Corollary \ref{cor:CD} (iii), $2\pi i\,\varrho(\frac12)=\kappa_1+\kappa_2\,e^{\pi i/(2u)}\,u\,\sP^{1/2}=\kappa_1+\kappa_2u$ and $2\pi i\,\varrho(\frac u2)=-i\,R^{1/2}[\kappa_1+\kappa_2u]$. With $u\,(-2iu)^{-1/2}=2^{-1/2}\,i\,(-iu)^{1/2}$,
+\[
+\kappa_1+\kappa_2u=\frac i{\sqrt2}\,\Bigl[-\frac{R^{-1/8}}{\Theta(-R)}+\frac{(-iu)^{1/2}\,\sP^{-1/8}}{\Theta(-\sP)}\Bigr]=0
+\]
+by \eqref{eq:Jsecond}. So $F$ is entire, and $d=F-K$ satisfies the hypotheses of Lemma \ref{lem:K} (c).
+\end{proof}
+
+\subsection{Proofs of Theorems \ref{thm:second}, \ref{thm:free} and of Corollary \ref{cor:period}}
+\emph{Theorem \ref{thm:second}.} Proposition \ref{prop:M2} at $w=0$: $\mathsf C(0)=i\,\Theta(-R)\,\fm(-R)$ and $\mathsf D(0)=\Theta(-\sP)\,\fm(-\sP)$, so $K(0)=2^{-1/2}R^{-1/8}\fm(-R)+(-2iu)^{-1/2}\sP^{-1/8}\fm(-\sP)$. Multiply by $\sqrt2$.
+
+\emph{Corollary \ref{cor:period}.} For $m=2n+1$, $\bigl(\frac{-2}m\bigr)=\sqrt2\,(-1)^n\cos(\pi(2n+1)/4)$: both sides are $+,+,-,-$ for $n=0,1,2,3$ and have the period $4$. So $g_2(w)=2\sqrt2\,\vartheta_{1/4}(w/2)$ with the theta function $\vartheta_c$ of \cite[Section 4]{III}, and \cite[Lemma 4.3]{III} with $c=\frac14$, $\sigma=u/2$ gives, after $z=w/2$ in the period integral,
+\[
+\int_\R e^{\pi iuw^2/2}\,\frac{\cosh(\pi w/2)}{\cosh\pi w}\,dw=2e^{-\pi i/4}\cdot\frac14\int_0^{i\infty}g_2(w)\,(w+u)^{-1/2}\,dw ;
+\]
+the integrand on the left is even, so the left side is $\sqrt2\,N_2(u)$. The product form of $g_2$ follows from $\eta(z)^3=\sum_{n\ge0}(-1)^n(2n+1)e^{\pi i(2n+1)^2z/4}$ at $z=(w+1)/2$, since $e^{\pi im^2/8}(-1)^n=e^{\pi i/8}\bigl(\frac{-2}m\bigr)$ for $m=2n+1$.
+
+\emph{Theorem \ref{thm:free}.} By Theorem \ref{thm:solution} (i), $n_+=\frac12[W(R)-\rho_+W(\sP)]$ with $W=s_0+(-t;t^2)_\infty\fm(-t)$. With $(-R;R^2)_\infty=R^{1/24}\ff(u)$, the invariance of $\ff$, and $\rho_+=-(-iu)^{-1/2}(R/\sP)^{1/6}$,
+\begin{multline*}
+(-R;R^2)_\infty\,\fm(-R)-\rho_+\,(-\sP;\sP^2)_\infty\,\fm(-\sP)\\
+=R^{1/6}\,\ff(u)\,\bigl[R^{-1/8}\fm(-R)+(-iu)^{-1/2}\,\sP^{-1/8}\fm(-\sP)\bigr],
+\end{multline*}
+which is $R^{1/6}\ff(u)\,N_2(u)$ by Theorem \ref{thm:second}, and $R^{1/6}\ff(u)=R^{1/8}(-R;R^2)_\infty$. \qed
+
+\section{All solutions, and the one of slowest growth}\label{sec:all}
+
+By Theorem \ref{thm:solution} the free component of a solution is determined up to a function $s$ with $s=\rho_+s'$. This section describes these functions when they are power series in $R$, and shows that $W$ is distinguished among all solutions by its growth at the boundary of the unit disc. Throughout $u=-\tau\in\HH$, $R=e^{\pi iu}$.
+
+\subsection{Weber's functions and the theta group}
+Let
+\[
+\ff=R^{-1/24}(-R;R^2)_\infty,\qquad\ff_1=R^{-1/24}(R;R^2)_\infty,\qquad\ff_2=\sqrt2\,R^{1/12}(-R^2;R^2)_\infty,
+\]
+and
+\begin{gather*}
+X=\ff^{24},\qquad Z=\frac1X=\frac R{(-R;R^2)_\infty^{24}}=R-24R^2+\cdots,\\
+s^h(R)=\frac{\phi(R)\,\bigl[(R;R^2)_\infty^8-16R\,(-R^2;R^2)_\infty^8\bigr]}{(-R;R^2)_\infty^4}=1-26R+78R^2-300R^3+\cdots .
+\end{gather*}
+We use the following classical facts. (W) $\ff^8=\ff_1^8+\ff_2^8$ and $\ff\ff_1\ff_2=\sqrt2$; hence $(\ff_1^8-\ff_2^8)^2=\ff^{16}-64/\ff^8=(X-64)/\ff^8$. Under $u\mapsto-1/u$: $\ff\mapsto\ff$ and $\ff_1\leftrightarrow\ff_2$. Under $u\mapsto u+1$: $\ff\mapsto e^{-\pi i/24}\ff_1$, $\ff_1\mapsto e^{-\pi i/24}\ff$, $\ff_2\mapsto e^{\pi i/12}\ff_2$. For the theta functions $\theta_3(u)=\phi(R)$, $\theta_4(u)=\phi(-R)$, $\theta_2(u)=\sum_nR^{(n+\frac12)^2}$: $\theta_3(-1/u)=(-iu)^{1/2}\theta_3(u)$, $\theta_3(u+1)=\theta_4(u)$, $\theta_4(-1/w)=(-iw)^{1/2}\theta_2(w)$. ($\Gamma$) The theta group $\Gamma_\theta$ is generated by $u\mapsto u+2$ and $u\mapsto-1/u$. It has the fundamental domain $|\re u|\le1$, $|u|\ge1$, the cusps $\infty$ and $1$, and one class of elliptic points, that of $u=i$, of order $2$. The quotient with the cusps added is a compact Riemann surface $\mathfrak X$, with the local parameters $R$ at $\infty$, $e^{2\pi iw}$ at the cusp $1$, where $w=-1/(u-1)$, and $((u-i)/(u+i))^2$ at $i$.
+
+\begin{lemma}\label{lem:haupt}
+$X$ is invariant under $\Gamma_\theta$ and maps $\mathfrak X$ bijectively onto the Riemann sphere, with $X=\infty$ at the cusp $\infty$, $X=0$ at the cusp $1$ and $X=64$ at $u=i$. So every $\Gamma_\theta$-invariant holomorphic function on $\HH$ is a holomorphic function of $Z=1/X$ on $\C\setminus\{0\}$.
+\end{lemma}
+
+\begin{proof}
+$\ff(u+2)^{24}=(e^{-\pi i/12})^{24}\ff(u)^{24}$ and $\ff(-1/u)=\ff(u)$. $X$ is holomorphic on $\HH$; at $\infty$, $X=R^{-1}(1+O(R))$, a simple pole; at the cusp $1$, with $u=1-1/w$: $\ff(u)=e^{-\pi i/24}\ff_1(-1/w)=e^{-\pi i/24}\ff_2(w)$, so $X=-\ff_2(w)^{24}=-2^{12}e^{2\pi iw}(1+O(e^{2\pi iw}))$, a simple zero. A meromorphic function on a compact Riemann surface with exactly one pole, a simple one, is a bijection onto the sphere. $\ff_1(i)=\ff_2(i)$ and (W) give $\ff(i)^8=2\ff_1(i)^8$ and $\ff(i)\ff_1(i)^2=\sqrt2$, so $X(i)=\ff(i)^{24}=64$.
+\end{proof}
+
+\begin{lemma}\label{lem:sh}
+$s^h=R^{1/6}\,\theta_3\,(\ff_1^8-\ff_2^8)/\ff^4$, and $s^h(R)=\rho_+\,s^h(\sP)$. In $\HH$ the function $s^h$ vanishes exactly at the points of $\Gamma_\theta\cdot i$, to the first order.
+\end{lemma}
+
+\begin{proof}
+The first statement is the definition of $\ff,\ff_1,\ff_2$. Let $\hat S_0=\theta_3(\ff_1^8-\ff_2^8)/\ff^4$. By (W), $\hat S_0(-1/u)=-(-iu)^{1/2}\hat S_0(u)$, so $s^h(R)/s^h(\sP)=-(-iu)^{-1/2}(R/\sP)^{1/6}=\rho_+$. $\theta_3$ and $\ff$ have no zeros. $(\ff_1^8-\ff_2^8)^2=(X-64)/\ff^8$ vanishes exactly on $\Gamma_\theta\cdot i$ by Lemma \ref{lem:haupt}, and $X-64$ has a simple zero in the local parameter $((u-i)/(u+i))^2$, a double zero in $u$.
+\end{proof}
+
+\subsection{All solutions}
+
+\begin{theorem}\label{thm:all}
+Let $W_1$ be holomorphic in the disc $|R|<1$. Then $\tau\mapsto\frac12\ft(R)V_-(R)+\frac12W_1(R)V_+(R)$ is a solution of the continued law if and only if
+\[
+W_1=W+E(Z)\,s^h\qquad\text{with an entire function }E .
+\]
+\end{theorem}
+
+\begin{proof}
+By Theorem \ref{thm:solution} (iii) the condition is $s(R)=\rho_+s(\sP)$ for $s=W_1-W$. If $s=E(Z)s^h$: $Z$ is invariant under $u\mapsto-1/u$ and $s^h(R)=\rho_+s^h(\sP)$; and $Z$, $s^h$ are holomorphic in the disc. Conversely let $s$ be holomorphic in the disc with $s(R)=\rho_+s(\sP)$, and $\hat S=R^{-1/6}s$. Then $\hat S(-1/u)=-(-iu)^{1/2}\hat S(u)$; in particular $\hat S(i)=-\hat S(i)=0$. The quotient $\Phi=\hat S/\hat S_0=s/s^h$ is invariant under $u\mapsto-1/u$ and under $u\mapsto u+2$, since it is a function of $R$. It is meromorphic in $\HH$ with at most simple poles, on $\Gamma_\theta\cdot i$; it is holomorphic at $i$ because $\hat S(i)=0$, hence at all points of $\Gamma_\theta\cdot i$ by invariance. By Lemma \ref{lem:haupt}, $\Phi=E(Z)$ with $E$ holomorphic on $\C\setminus\{0\}$. Near $R=0$, $\Phi=s/s^h$ is holomorphic in $R$, because $s^h(0)=1$, and $Z=R(1+O(R))$ is a local parameter; so $E$ is holomorphic at $Z=0$ too.
+\end{proof}
+
+\begin{corollary}\label{cor:coeff}
+For $k\ge0$, $Z^ks^h=R^k+O(R^{k+1})$ is a power series with integer coefficients. For every $n$ and every choice of the first $n$ coefficients there is a solution whose free component has these coefficients.
+\end{corollary}
+
+\begin{proof}
+Take for $E$ a polynomial of degree less than $n$.
+\end{proof}
+
+So no normalisation of finitely many coefficients singles out one solution, and the solutions with power-series components correspond to the entire functions $E$.
+
+\subsection{Growth}
+Write $\varrho=|R|$ and $\epsilon=\log(1/\varrho)$.
+
+\begin{lemma}\label{lem:bounds}
+For $|R|<1$: $\ |s_0(R)|\le e^{2/\epsilon}$ and $\ |(-R;R^2)_\infty\,\fm(-R)|\le\frac54\,(1-\varrho)^{-2}\,e^{(1+\pi^2/12)/\epsilon}$.
+\end{lemma}
+
+\begin{proof}
+In the base $\vp=-R$, \eqref{eq:basew}: $|\sigma_M|\le M\varrho^{-M(M-1)/2}\le2^M\varrho^{-M(M-1)/2}$ and $|1/(\vp^2;\vp^2)_M|\le1/(\varrho;\varrho)_M$. So $|s_0|\le\sum_M(2\varrho)^M\varrho^{M(M-1)/2}/(\varrho;\varrho)_M=(-2\varrho;\varrho)_\infty\le\exp(2\varrho/(1-\varrho))\le e^{2/\epsilon}$, by Euler, $\log(1+x)\le x$, and $e^\epsilon-1\ge\epsilon$. For the second bound, by \eqref{eq:fm} and $(-\vp;\vp)_\infty=1/(\vp;\vp^2)_\infty$,
+\[
+(\vp;\vp^2)_\infty\,\fm(\vp)=\Bigl[1+4\sum_{n\ge1}\frac{\vp^{n(n+1)/2}}{1+\vp^n}\Bigr]\frac{(\vp;\vp^2)_\infty^2}{4\,(\vp^2;\vp^2)_\infty}.
+\]
+The bracket is at most $1+4\sum\varrho^n/(1-\varrho)\le5/(1-\varrho)^2$; $|(\vp;\vp^2)_\infty|^2\le(-\varrho;\varrho^2)_\infty^2\le\exp(2\varrho/(1-\varrho^2))\le e^{1/\epsilon}$; and $1/|(\vp^2;\vp^2)_\infty|\le1/(\varrho^2;\varrho^2)_\infty\le\exp\bigl(\int_0^\infty-\log(1-e^{-2x\epsilon})\,dx\bigr)=e^{\pi^2/(12\epsilon)}$.
+\end{proof}
+
+\begin{lemma}\label{lem:cusp1}
+For $u=1-1/w$ with $\im w\ge1$:
+\[
+s^h(R)=R^{1/6}\,e^{-\pi i/6}\,(-iw)^{1/2}\,\theta_2(w)\,\frac{\ff(w)^8+\ff_1(w)^8}{\ff_2(w)^4},\qquad|s^h(R)|\ge\tfrac12\,e^{-\pi/6}\,|w|^{1/2}\,e^{5\pi\,\im w/12},
+\]
+and $Z=-\ff_2(w)^{-24}=-2^{-12}e^{-2\pi iw}(1+O(e^{2\pi iw}))$.
+\end{lemma}
+
+\begin{proof}
+By (W): $\ff(u)=e^{-\pi i/24}\ff_2(w)$, $\ff_1(u)=e^{-\pi i/24}\ff(w)$, $\ff_2(u)=e^{\pi i/12}\ff_1(w)$ and $\theta_3(u)=\theta_4(-1/w)=(-iw)^{1/2}\theta_2(w)$; so $\ff_1(u)^8-\ff_2(u)^8=e^{-\pi i/3}[\ff(w)^8+\ff_1(w)^8]$. With $q_w=e^{2\pi iw}$, $|q_w|\le e^{-2\pi}$: $\theta_2(w)=2q_w^{1/8}(1+O(q_w))$, $\ff(w)^8+\ff_1(w)^8=2q_w^{-1/6}(1+O(q_w))$ and $\ff_2(w)^4=4q_w^{1/6}(1+O(q_w))$, with explicit products; the quotient is $q_w^{-5/24}$ times a factor of absolute value between $\frac12$ and $2$. And $|R^{1/6}|=e^{-\pi\,\im u/6}\ge e^{-\pi/6}$, since $\im u=\im w/|w|^2\le1$.
+\end{proof}
+
+\begin{theorem}\label{thm:growth}
+\begin{itemize}
+\item[(a)] $|W(R)|\le e^{2/\epsilon}+\frac54\,(1-\varrho)^{-2}\,e^{(1+\pi^2/12)/\epsilon}$ for $|R|<1$. In particular $|W(R)|\le C_\kappa\,e^{\kappa/\epsilon}$ for every $\kappa>2$.
+\item[(b)] Let $E$ be entire and $s=E(Z)\,s^h$. If $|s(R)|\le C\,e^{\kappa/\epsilon}$ for all $|R|<1$, with some $\kappa<5\pi^2/12=4.11\ldots$, then $E=0$.
+\item[(c)] $W$ is the only function $W_1$, holomorphic in $|R|<1$, such that $\frac12\ft V_-+\frac12W_1V_+$ solves the continued law and $|W_1(R)|\le C\,e^{\kappa/\epsilon}$ for some $C$ and some $\kappa<5\pi^2/12$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(a) is Lemma \ref{lem:bounds}; $1+\pi^2/12<2$. (b) Take $w$ with $|\re w|\le\frac12$ and $\im w=Y\ge1$, and $u=1-1/w$. Then $\epsilon=\pi\,\im u=\pi Y/|w|^2\ge\pi Y/(Y^2+\frac14)$, so $1/\epsilon\le(Y+1/(4Y))/\pi$ and $|s(R)|\le C\,e^{\kappa/(4\pi)}e^{\kappa Y/\pi}$. With Lemma \ref{lem:cusp1}, $|E(Z)|\le C'\,Y^{-1/2}e^{(\kappa/\pi-5\pi/12)Y}$, which tends to $0$ for $Y\to\infty$, uniformly in $\re w$. As $w$ runs through $|\re w|\le\frac12$, $\im w\ge Y_0$, the point $Z=-\ff_2(w)^{-24}$ runs through a full neighbourhood of $\infty$, because $e^{2\pi iw}$ is a local parameter at the cusp $1$ (Lemma \ref{lem:haupt}). So $E(Z)\to0$ for $Z\to\infty$, and $E=0$ by Liouville's theorem. (c) By Theorem \ref{thm:all}, $W_1-W=E(Z)s^h$; by (a) it is $O(e^{\kappa'/\epsilon})$ with $\kappa'=\max(\kappa,2.1)<5\pi^2/12$; by (b), $E=0$.
+\end{proof}
+
+\begin{remark}\label{rem:rates}
+(a) \emph{Where the two rates come from.} Near $R=-1$, the cusp $u=1$ of the theta group, the modular form $s^h$ grows like $e^{(5\pi/12)\,\im w}$, and every further power of $Z$ adds $e^{2\pi\,\im w}$; the proof of (b) uses the bound on $s$ only there. The largest growth of $W$ is at $R\to+1$: the law gives $W_1(R)=\rho_+W_1(\sP)+2n_+$ with $\sP\to0$, and $|\rho_+|$ is of the size $e^{(\pi^2/6)/\epsilon}$, while $W(0)=\frac14$. So the exponent $2$ in (a) cannot be lowered below $\pi^2/6$, provided $n_+$ is of smaller size there; this, and the growth of $W$ on the radius to $-1$, is determined in the repository of the project (addendum v71) and is not part of this paper.
+
+(b) \emph{The mock theta function.} In terms of $\hat Y$ of Corollary \ref{cor:period}: the solutions $\hat Y_1$ of the law of that corollary for which $R^{1/8}\hat Y_1$ is holomorphic in the disc are $\hat Y+E(Z)\,\ff^3\theta_3(\ff_1^8-\ff_2^8)/\ff^8$ with $E$ entire, and Theorem \ref{thm:growth} selects $E=0$, the Appell--Lerch sum. The freedom of a mock theta function with a given shadow is a modular form; here it is seen as the freedom of the solutions of the continued law of the sign twist, and the Appell--Lerch sum belongs to the only solution whose growth in the disc stays below the rate $5\pi^2/12$.
 \end{remark}
 
 \begin{thebibliography}{9}
 \bibitem{HM} D. Hickerson, E. Mortenson, Hecke-type double sums, Appell--Lerch sums, and mock theta functions, I, arXiv:1208.1421v1; Proc. London Math. Soc. (3) 109 (2014).
+\bibitem{III} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, III: the other side of the real axis, hexagon:2612.11533 (2026).
 \bibitem{V} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point, hexagon:2612.12569 (2026).
 \bibitem{Zw} S. Zwegers, Mock theta functions, Dissertation, Universiteit Utrecht, 2002; arXiv:0807.4834.
 \end{thebibliography}
