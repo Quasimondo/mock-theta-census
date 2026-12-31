@@ -1538,6 +1538,20 @@ Answers may come in parts. What depends on it: the remark with the names (C6), t
 7. **Costin–Dunne–Saraeb:** 2604.20034 Theorem 3.13 (p. 8, order 5, (χ₀, χ₁), no growth condition, SL₂(ℤ) after q → q²) and Theorem 4.2 (p. 10, order 3, (f, ω), via Lemma 4.4: ω unique given (36) and the growth bound (40) ω(e^{−α}) ≲ |α|^{−1/2}|q₁|^{−1/12}; **group Γ_θ = ⟨S, T²⟩**, cusps 1 and ∞; proof: h = (q^{2/3}Δω(−q)/ϑ₃)⁶ is Γ_θ-invariant with ord_∞ ≥ 4, ord₁ ≥ −1, Lemma 4.8, p. 11). 2609.40276 Theorems 3.1, 3.3 (p. 15; orders 5, 7, 11; normalisations ord₀ or growth (54), (55), (59) with κ₅ = 1/120, κ₇ = 1/168, κ₁₁ = 25/264) and 3.6 (p. 16, order 3; alternative proof with the λ-function, §4.11). **The second order is not treated in either paper.**
 
 No erratum entered (the two slips in McIntosh are typographical and obvious; the (K5) question was a misreading of ours).
+### L31 — (31 Dec 2026, 11:24 CET, Fable; z-family Part VI, `papers/zfamily-6-free-half/`, stage 4, Section 8). Hikami's Theorem 1 is our Theorem 4.1: the printed forms, and bibliographic data
+
+Found while writing Section 8 (numerically, 30 digits at q = 0.3, 0.2 + 0.35i, −0.4 + 0.1i; `papers/zfamily-6-free-half/anc/zf6_series.py`): **m(1, q², q) = −2q·h₁(q)**, with Hikami's h₁(q) = Σ_{n≥0} (−q; q)_{2n} qⁿ/(q; q²)²_{n+1} (his (12), as transcribed in the S18 report) and m in Hickerson–Mortenson's normalisation. With this and the S18 finding (the bracket of his (19) is 2𝔪(q₁²)), **Hikami's Theorem 1 (19) is the first form of Theorem 4.1 of Part VI (= Theorem 49 of v65), μ(½; τ) = R^{−1/4}𝔪(R²) − i·c·P^{−1/4}·m(1, P², P), at τ = −iπ/α** (R = q₁, P = q). The S18 report called (19) 'the nearest printed relative, not the same statement'; that compared it with Theorem 51. The draft of Part VI now says that Theorem 4.1 is Hikami's theorem in another notation, on the strength of the numerical identity. Not proved by us; no proof depends on it.
+
+Please read from the page images of **K. Hikami, arXiv:math-ph/0604007** (local `papers/0604007.pdf`):
+
+1. **(14)** as printed (the Lerch-type form of h₁, credited to Andrews–Berndt Entry 12.3.9). Is it, after rewriting, h₁(q) = −m(1, q², q)/(2q)? (In our notation m(1, q², q) = −(q/j(q; q²))·Σ_r (−1)^r q^{r(r+1)} q^r/(1 − q^{2r+1}).) If the printed form is a different Lambert series, the transcription is enough; I will compare.
+2. **Theorem 1:** for which α is it stated (α > 0, or Re α > 0)? How is it proved, in one or two sentences (from Entries of the Lost Notebook and a known Mordell integral formula, or directly)?
+3. Has the paper a **journal reference** (as printed on the arXiv page or in a later paper that cites it)? I will not put one into the bibliography from memory.
+4. **Hickerson–Mortenson I**: the journal pages of the published version (Proc. London Math. Soc. (3) 109 (2014)), if they can be seen on a page; otherwise the bibliography keeps the arXiv number only.
+5. Optional: a printed source for the Lambert series φ(−q)² = 1 + 4Σ_{n≥1} (−1)ⁿq^{n(n+1)/2}/(1 + qⁿ) (our (G); in the paper it is the case z = −1 of the partial fraction expansion of 1/j(z; q), so nothing depends on this).
+
+What depends on it: the wording of the paragraph 'What is known' of Section 8 and of the introduction of Part VI, and the bibliography; no proof.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
