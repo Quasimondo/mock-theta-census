@@ -1,6 +1,6 @@
 # z-family, Part VI: the free half of the sign twist and a mock theta function of the second order
 
-**Status: stage 1 of 4 written (31 Dec 2026, 10:11 CET, Claude Fable 5.2; Mario: 'Ok get started with VI'): `main.tex`, Sections 2 and 3, 5 pages, clean build. Not proofread. Nothing is submitted.**
+**Status: stage 2 of 4 written (31 Dec 2026, 10:21 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 5, 8 pages, clean build. Not proofread. Nothing is submitted.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order.*
 
@@ -33,7 +33,7 @@ All checked by a second model and formalised in Lean (results graph of 30 Dec).
 ## 2. Stages
 
 1. **(done)** Section 2 (setting: what is taken from Part V; s₀, the Appell–Lerch sum m, 𝔪, W, G), Section 3 (C1).
-2. Section 4 (C2), Section 5 (C3).
+2. **(done)** Section 4 (C2), Section 5 (C3).
 3. Section 6 (C4), Section 7 (C5).
 4. Section 8 (C6 and the literature), introduction and abstract, formalisation, concordance, programs, package (**with the check that the section 'Use of AI tools' is there**), then proofreading by Opus.
 
@@ -45,3 +45,13 @@ Written: Section 2 (the notation and the three results (V1) to (V3) of Part V, w
 - **Checked now** (`anc/draft_check_s0.py`, mpmath, 30 digits, at two complex t): the Lambert series of 𝔪, Theorem 3.1, Lemma 3.2 (i) to (iii), the periodicity of a, Lemma 3.3 (iii), Steps A and B: all below 2·10⁻²⁷.
 - **A slip caught before the first PDF went out:** I had written the first coefficients of 𝔪(q) from memory, and they were wrong. Computed exactly: 𝔪(q) = ¼ + ¾q − (7/4)q² + (7/2)q³ − (21/4)q⁴ + …; the paper has these now. The first terms of s₀ (−t − 2t³ − t⁴ − 2t⁵ − 3t⁷ − …) were computed exactly from the start.
 - Open in the layout: one overfull page box of 3 points on page 1 (the long title); to be settled when the abstract is written.
+
+## 4. Stage 2 (31 Dec 2026, 10:21 CET)
+
+Written: Section 4 (Theorem 4.1 = Theorem 49 of v65; Corollary 4.2 = its Corollary; Lemma 4.3 = Lemma P20; Lemma 4.4 = Lemma P21; Proposition 4.5 = Proposition M; Lemma 4.6 = Lemma P22; Remark 4.7: the lemma is a case of Hickerson–Mortenson's Theorem 2.3 (2.7), read from the page in L30) and Section 5 (Theorem 5.1 = Theorem 50 of v65: n₊ = ½[W(R) − ρ₊W(P)], N = G(R) − M·G(P), all solutions; Remark 5.2).
+
+- **Notation:** u = −τ (the σ of v65); the two Appell-type sums A, B of v65 are in sans-serif, because A₁, A₀ and the 𝒜 of Section 3 are taken; everything is written in R and P (q = R², the dual nome P²).
+- **Re-derived when writing:** the values at w = ½ (A(½) = iΘ₀𝔪(R²), B(½) = P^{−1/2}Θ₁·m(1, P², P)), the behaviour of the eta quotient ϑ under τ ↦ −1/τ from (8.3) of Part V, the two forms of H₁, and the reduction of Theorem 5.1 to (V1), (V2) of Part V.
+- **Checked now** (`anc/draft_check_mordell.py`, mpmath, 22 digits, 44 s, at τ = 0.3 − 0.9i and −0.4 − 0.7i): Lemma 4.3 (a), (b); the theta constants and (4.1); Lemma 4.4; Proposition 4.5 at a complex w; Lemma 4.6 (general ζ and ζ = q^{1/2}); Theorem 4.1 in both forms against the Mordell integral by quadrature; Corollary 4.2; and **Theorem 5.1 with the kernel and state integrals by quadrature: n₊ = ½[W(R) − ρ₊W(P)] and N = G(R) − M·G(P)**, all below 4·10⁻²².
+- The reference to Hickerson–Mortenson is to the arXiv version (the one that was read); I did not put journal page numbers from memory.
+
