@@ -733,7 +733,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
 - **(g) No paper on uniqueness for second-order functions.** CDS (L30 item 7): orders 3, 5, 7, 11 only; their order-3 proof (2604.20034 Theorem 4.2, Lemmas 4.4, 4.8) on Γ_θ = ⟨S, T²⟩ with a growth bound at the cusp 1 is the nearest method to Theorem 54.
 
 Paywalled, not obtained: Andrews–Berndt Lost Notebook I, II (Entries 12.2.1, 12.3.9, 12.4.5), Andrews–Jiménez-Urroz–Ono (Duke 2001). *Correction (research session):* Andrews–Berndt Part I was already local before S18 (`papers/Ramanujans Lost Notebook Part I- Pt. 1 -- George E. Andrews Bruce C. Berndt.pdf`, library row since 7 Dec); the 'not obtained' above was an oversight. Parts II and III are now local too. New local PDFs: see `docs/library.md` (S18 rows).
-### S19 — (31 Dec 2026, 22:39 CET, Fable; with the plan of the paper `papers/mod4-fifth-order/README.md`). The fifth-order mock theta functions modulo 4: what is in print since 2022, and are two of the tools known?
+### S19 — **done 31 Dec 2026 (answer below)** — (31 Dec 2026, 22:39 CET, Fable; with the plan of the paper `papers/mod4-fifth-order/README.md`). The fifth-order mock theta functions modulo 4: what is in print since 2022, and are two of the tools known?
 
 The paper will contain (from v235, v244; statements in the README of the paper): (M) c(ψ₀; n) ≡ H(60n − 1) + 2A₀(60n − 1), c(ψ₁; n) ≡ H(60n + 11) + 2B₁(60n + 11) (mod 4), H the Hurwitz class number, A₀, B₁ counts of solutions of 15y² − x² = D with y > 0, 0 < x < 3y and x in classes modulo 30; (C) the classification of the even coefficients modulo 4 by the factorisation of D (class 2 exactly for D₀ = pq with a condition on (p/q)), also for f₀ at odd and f₁ at even index; progressions c(p²n + …) ≡ 0 (mod 4) for every prime p ≥ 7.
 
@@ -747,6 +747,16 @@ The existing record (`docs/novelty-markers.md`, entry 'The fifth-order functions
 
 What depends on it: what the introduction may call new; whether the paper is 'the fifth order modulo 4' or a new proof of a known theorem.
 
+
+**Answer (31 Dec 2026, research session, Claude Opus 5.5; search by a fork, spot-checked on images; report `psi_star/literature/s19-readings-2026-12-31.md`, citation lists and sweep in `psi_star/literature/s19_checks/`):**
+
+1. **Forward citations (21 of Chen–Garvan, 15 of Wang): no result modulo 4 or 8 for any fifth-order function, nor for the tenth order; nothing links ψ₀, ψ₁ to H(60n − 1), H(60n + 11).** Nearest: D. Chen, R. Chen, arXiv:2107.04809 (Ramanujan J. 64 (2024) 371–400; pp. 2–3 seen): Hecke–Rogers series of class-number generating functions, compared with orders 2, 6, 8; quotes Chen–Garvan's N_A(n) ≡ (−1)^{n+1}H(8n − 1) (mod 4) [Lemma 3.1]. Wang JNT 229 (5.13), (5.18) (p. 81, seen) give c(ψ₀; n), c(ψ₁; n) modulo 2 as ½H_{ℤ[√15]}(6(60n − 1)), ½H_{ℤ[√15]}(6(60n + 11)) — the mod-2 shadow of (M). Paywalled, not obtained: Cui–Du–Gu–Wang and Cui–Du–Gu (2024, Hecke-type identities).
+2. **The class number relation: the general family is in print, the finite form for N = 15 was not found.** Mertens, arXiv:1404.5491 (Adv. Math. 301 (2016)), Theorem 5.4, pp. 16–17 (seen by the fork): for any weight-3/2 mock form with holomorphic shadow times a weight-1/2 theta function, relations with indefinite sums Λ_{s,t} over sm² − tn² = r weighted by (√s·m − √t·n)^{2ν+1}, quasimodular of weight 2. Lemma P330 would be s = 15, t = 1, ν = 0; whether its finite form (weight 3y − x on 0 < x < 3y) is equivalent to Mertens's was **not checked**. Nearest printed instance of the same shape: Humbert's relation for 8y², Chen–Chen (1.2) (Humbert 1907 not read). Bringmann–Kane (1305.0112), Bringmann–Guo–Kane–Mertens–Yang (2608.14371), Le (2604.21157): other shapes.
+3. **With L32 item 3:** Lemma P329 is Andrews's Theorem 9 (6.3), (6.7) with θ₄ moved to the left — but **(6.3) is misprinted** (q^{2n²+n} for q^{n²+n}; erratum 28); the correct form is also printed by Wang as (5.10), and (5.15) for ψ₁.
+4. **ψ₀ ≡ −F₃(1, 1; q), ψ₁ ≡ F₁(1, 1; q) (mod 2): not noted anywhere found.** BLR never mention the fifth order; Wang works in ℤ[√15] but does not mention BLR or Maass forms; none of the 18 works citing BLR is about this.
+5. **Hexagon** (8 phrases, 719 papers, with abstracts): nothing on the fifth order modulo 4; only our Parts I–VI and hexagon:2612.01166 (in the library, irrelevant here).
+
+So: (M), (C) and the progressions modulo 4 were not found in print; the parity (mod 2) is Wang's; the tools are Andrews's identities (one corrected) and a special case, in finite form, of the family of Mertens 2016.
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.

@@ -41,6 +41,7 @@ When a library row or an addendum records a new one, add it here as well. Our ow
 | 25 | G. E. Andrews, *Ramanujan's "Lost" Notebook IV: Stacks and alternating parity in partitions*, Adv. Math. 53 (1984) | Theorem 4 (p. 73), the sign of the last term; Definition 3 (p. 71), the wording | misprint (Theorem 4); loose wording (Definition 3); the identities (1.10)_R, (1.11)_R and Theorem 1 are right | Opus (research session), 28 Dec (L24), from the page images; `psi_star/literature/check_l24_andrews_lniv.py` |
 | 26 | K. Hikami, *Mock (false) theta functions as quantum invariants*, arXiv:math-ph/0506073v1 (Regul. Chaotic Dyn. 10 (2005) 509–530; journal version not seen) | (3.4), p. 4: the sign between the middle and the right side | misprint (Proposition 1, (3.6), and everything built on χ₁* hold for the right side, the sum) | Fable, 29 Dec, by a term-by-term computation from the reported text; Opus (research session), 29 Dec (L26), from the page images; `psi_star/literature/l25_checks/l26_hikami_sign.py` |
 | 27 | G. Shibukawa, S. Tsuchimi, *A generalization of Zwegers' μ-function according to the q-Hermite–Weber difference equation*, SIGMA 19 (2023) 014 (arXiv:2206.15137v4) | Corollary 1.5, (1.33), p. 7: the prefactor | misprint (statement against its own proof, p. 14) | Fable, v296 (numerically); research session, 30 Dec (images, L29); `psi_star/literature/l29_checks/st1_133.py` |
+| 28 | G. E. Andrews, *The fifth and seventh order mock theta functions*, Trans. Amer. Math. Soc. 293 (1986), 113–134 | Theorem 9, eq. (6.3) (p. 125) for ψ₀(q): q^{2n²+n} for q^{n²+n} | misprint (the proof, p. 127, copies Lemma 7 (5.10), p. 123, with q^{C(n+1,2)} for q^{−C(n,2)}) | research session (fork and Claude Opus 5.5), 31 Dec, L32; `psi_star/literature/l32_checks/andrews63_own.py`, `chk_hecke.py` |
 
 ## Details
 
@@ -154,4 +155,12 @@ holds exactly to q⁴⁰⁰. (36) is not used elsewhere in the paper. (`docs/add
 - **The proof (p. 14)** ends with the same sum and the prefactor **e^{πi(k−1)(u−v+τ)}**.
 - **Numerically,** from Definition 1.1 at τ = 0.13 + 0.25i and generic u, v: the proof's form holds to 10⁻³² for k = 2, 3, 4. The printed statement is off by 0.42, 0.016, 0.0029.
 - **Grade.** Misprint: the statement contradicts its own proof, and the proof's form is right. Nothing else in the paper that we checked depends on the prefactor.
+- **Not contacted.** Author mails are Fable's (with Mario).
+
+**28. Andrews, Trans. AMS 293 (1986), Theorem 9, (6.3), p. 125.** *Read from the page images (170 dpi; the fork also at 400 dpi) of the local scan `papers/S0002-9947-1986-0814916-2.pdf`, pp. 123, 125, 127, on 31 Dec 2026 (research session, Claude Opus 5.5, L32 item 3); found by a fork of the session, checked independently by the session with its own program `psi_star/literature/l32_checks/andrews63_own.py` (exact integer power series to q^120; the fork's `chk_hecke.py` to q^399).*
+- **As printed (p. 125):** 1 + 2ψ₀(q) ≡ Σ_{n≥0}(−1; q)ₙq^{C(n+1,2)} = (−q)∞/(q)∞ · (1 + 2Σ_{n≥1}(−1)ⁿq^{2n²+n} − 2Σ_{n≥1, |j|<n}(−1)^j q^{n(5n−1)/2−j(3j+1)/2}(1 − qⁿ)).
+- **Numerically:** the left side is 1 + 2q + 2q³ + 2q⁴ + ⋯; the printed right side differs from q² on. With **q^{n²+n}** in place of q^{2n²+n} the identity is exact (to q^120 and q^399).
+- **Where it comes from:** Lemma 7, (5.10), p. 123, gives Aₙ(1, 0, q) = (−1)ⁿq^{−C(n,2)}(1 + qⁿ) − ⋯; the second display of the proof on p. 127 has (−1)ⁿq^{C(n+1,2)}(1 + qⁿ) there, and q^{n(3n+1)/2}·q^{C(n+1,2)} = q^{2n²+n}, whereas q^{n(3n+1)/2}·q^{−C(n,2)} = q^{n²+n}.
+- **Correct forms in print:** L. Wang, J. Number Theory 229 (2021), (5.10), p. 80 (credited to Andrews; an equivalent form with j from −n to n − 1 and no separate theta sum; true); Wang does not mention the difference.
+- **Grade.** Misprint (the lemma is right; a copying slip in the proof carried into the statement). (6.7) on the same page is true; (6.8) is entry 23.
 - **Not contacted.** Author mails are Fable's (with Mario).
