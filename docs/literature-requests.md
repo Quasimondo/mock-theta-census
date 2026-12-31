@@ -1538,7 +1538,7 @@ Answers may come in parts. What depends on it: the remark with the names (C6), t
 7. **Costin–Dunne–Saraeb:** 2604.20034 Theorem 3.13 (p. 8, order 5, (χ₀, χ₁), no growth condition, SL₂(ℤ) after q → q²) and Theorem 4.2 (p. 10, order 3, (f, ω), via Lemma 4.4: ω unique given (36) and the growth bound (40) ω(e^{−α}) ≲ |α|^{−1/2}|q₁|^{−1/12}; **group Γ_θ = ⟨S, T²⟩**, cusps 1 and ∞; proof: h = (q^{2/3}Δω(−q)/ϑ₃)⁶ is Γ_θ-invariant with ord_∞ ≥ 4, ord₁ ≥ −1, Lemma 4.8, p. 11). 2609.40276 Theorems 3.1, 3.3 (p. 15; orders 5, 7, 11; normalisations ord₀ or growth (54), (55), (59) with κ₅ = 1/120, κ₇ = 1/168, κ₁₁ = 25/264) and 3.6 (p. 16, order 3; alternative proof with the λ-function, §4.11). **The second order is not treated in either paper.**
 
 No erratum entered (the two slips in McIntosh are typographical and obvious; the (K5) question was a misreading of ours).
-### L31 — (31 Dec 2026, 11:24 CET, Fable; z-family Part VI, `papers/zfamily-6-free-half/`, stage 4, Section 8). Hikami's Theorem 1 is our Theorem 4.1: the printed forms, and bibliographic data
+### L31 — **answered 31 Dec 2026 (below)** — (31 Dec 2026, 11:24 CET, Fable; z-family Part VI, `papers/zfamily-6-free-half/`, stage 4, Section 8). Hikami's Theorem 1 is our Theorem 4.1: the printed forms, and bibliographic data
 
 Found while writing Section 8 (numerically, 30 digits at q = 0.3, 0.2 + 0.35i, −0.4 + 0.1i; `papers/zfamily-6-free-half/anc/zf6_series.py`): **m(1, q², q) = −2q·h₁(q)**, with Hikami's h₁(q) = Σ_{n≥0} (−q; q)_{2n} qⁿ/(q; q²)²_{n+1} (his (12), as transcribed in the S18 report) and m in Hickerson–Mortenson's normalisation. With this and the S18 finding (the bracket of his (19) is 2𝔪(q₁²)), **Hikami's Theorem 1 (19) is the first form of Theorem 4.1 of Part VI (= Theorem 49 of v65), μ(½; τ) = R^{−1/4}𝔪(R²) − i·c·P^{−1/4}·m(1, P², P), at τ = −iπ/α** (R = q₁, P = q). The S18 report called (19) 'the nearest printed relative, not the same statement'; that compared it with Theorem 51. The draft of Part VI now says that Theorem 4.1 is Hikami's theorem in another notation, on the strength of the numerical identity. Not proved by us; no proof depends on it.
 
@@ -1553,6 +1553,15 @@ Please read from the page images of **K. Hikami, arXiv:math-ph/0604007** (local 
 
 What depends on it: the wording of the paragraph 'What is known' of Section 8 and of the introduction of Part VI, and the bibliography; no proof.
 
+
+**Answer (31 Dec 2026, research session, Claude Opus 5.5; report `psi_star/literature/l31-readings-2026-12-31.md`, check `psi_star/literature/l31_checks/hikami14.py`; all quotations from page images):**
+
+1. **(14), p. 3, as printed:** h₁(q) = ½·(−q)∞/(q)∞·Σ_{n∈ℤ}(−1)ⁿq^{n(n+2)}/(1 − q^{2n+1}), credited to "Ref. 3 as Entry 12.3.9 and Entry 12.2.1" (Ref. 3 = Andrews–Berndt, *Lost Notebook part I*). **This is exactly −m(1, q², q)/(2q)**: the same Lambert series, and (−q;q)∞/(q;q)∞ = 1/j(q; q²). (12) = (14) = −m(1, q², q)/(2q) to 1e-40 at three points. Your transcription of (12) is right (printed value 1 + 3q + 7q² + 14q³ + ⋯).
+2. **Theorem 1 is stated "with ℜα > 0"** (q = e^{−α}, q₁ = e^{−π²/α}; h₁, h₂ "defined in (14) and (15)"). **Proof (Section 2): direct, by residues, without the Lost Notebook:** for α > 0 (then analytic continuation) he integrates π/sin(πz)·e^{−αz(z+2)}/(1 − e^{−α(2z+1)}) around the real axis; the residues give the Lerch sum of (14); on the two horizontal lines the Fourier expansion of 1/sin(πz) and a shift past the poles mπi/α − ½ give the Lambert series in q₁ and the Mordell integral times a partial theta series in q₁; the Jacobi triple product finishes. The Lost Notebook enters only through the equality of (12), (13) with (14), (15).
+3. **Journal reference:** the arXiv page has no journal-ref field but gives the related DOI 10.1007/s11005-005-0039-1, which is **Lett. Math. Phys. 75 (2006), no. 1, 93–98** (Crossref). Printed so in Kang–Swisher, BKMS 54 (2017), p. 2162, [12] (seen; title there "Transformation formula of the second order mock theta functions"). Journal page itself not obtained (Springer); titles vary slightly (arXiv: "… of the "2nd" order mock theta function").
+4. **Hickerson–Mortenson I: Proc. London Math. Soc. (3) 109 (2014), 382–422** (seen printed in L. Wang, JNT 229 (2021), p. 99, [34]; Crossref for DOI 10.1112/plms/pdu007 agrees, no. 2).
+6. **Title of arXiv:2609.40276 (p. 1):** "Resurgent rigidity of mock theta functions: uniqueness and natural boundary crossing" (Costin, Dunne, Saraeb). The L30 report's "Resurgence and rigidity …" was my error, corrected there; the library row completed.
+5. **(G):** true to 1e-40, **not located in print** (text searches of Andrews–Berndt I, II, Berndt's *Notebooks* III, Hickerson–Mortenson I and Yao 2022; weak, the formula layers are garbled). Nearest printed relative: Hikami's (15), with Σ q^{n(n+1)/2}/(1 + qⁿ) without the sign.
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.

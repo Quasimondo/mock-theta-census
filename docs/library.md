@@ -143,6 +143,7 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `2001.11368v4.pdf` | C. Jennings-Shaffer, A. Milas, arXiv:2001.11368v4 (29 Dec 2026, S15 fork) | S15 (a): text layer only; false theta identities with (1 − q^{2n+1}), no G, H products seen; `psi_star/literature/s15-readings-2026-12-29.md` |
 | `2005.13620v3.pdf` | C. Jennings-Shaffer, A. Milas, arXiv:2005.13620v3 (29 Dec 2026, S15 fork) | S15 (a): text layer only; as above; `psi_star/literature/s15-readings-2026-12-29.md` |
 | `1208.1421v1.pdf` | D. Hickerson, E. Mortenson, *Hecke-type double sums, Appell–Lerch sums, and mock theta functions I*, arXiv:1208.1421v1 (29 Dec 2026, S15 fork) | S15 (b): Definition 0.2, p. 3 (image, fork): pure theta double sums, no Pochhammer denominators; `psi_star/literature/s15-readings-2026-12-29.md` |
+| `1208.1421v1.pdf` (published version, L31) | Hickerson–Mortenson I = Proc. London Math. Soc. (3) 109 (2014), 382–422 (DOI 10.1112/plms/pdu007) | seen printed in L. Wang, JNT 229 (2021) p. 99 [34]; Crossref agrees |
 | `2010.09699v2.pdf` | E. Mortenson, arXiv:2010.09699v2 (dual nature of partial theta functions and Appell–Lerch sums) (29 Dec 2026, S15 fork) | S15 (b): (1.6), pp. 1–3 (image, fork); `psi_star/literature/s15-readings-2026-12-29.md` |
 | `1807.08051v1.pdf` | J. Frye, F. Garvan, *Automatic proof of theta-function identities*, arXiv:1807.08051v1 (Springer 2019 volume) (29 Dec 2026, S15 fork) | S15 (c): Theorem 2.4 (valence formula, after Rankin p. 98), Corollary 2.5, pp. 14–15 (image, fork); `psi_star/literature/s15-readings-2026-12-29.md` |
 | `Stein_ModularForms_ComputationalApproach.pdf` | W. Stein, *Modular forms, a computational approach* (open access, 282 pp.) (29 Dec 2026, S15 fork) | S15 (c): Proposition 6.1, p. 93 (image, fork): dimension formulas; dim M₈(Γ₀(2)) = 3; `psi_star/literature/s15-readings-2026-12-29.md` |
@@ -169,6 +170,7 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `2112.13482.pdf` | L. H. Sun, *Rogers–Ramanujan type identities and Chebyshev polynomials of the third kind*, arXiv:2112.13482v1 (27 Dec 2021; downloaded 30 Dec 2026 for L30) | L30: pp. 1, 14–16; (AL) unnumbered on p. 15, credited to McIntosh 2007, 2018; (6.4) |
 | `Kang_QuantumModularityOrder2_KJM25_2017.pdf` | S.-Y. Kang, *Quantum modularity of mock theta functions of order 2*, Korean J. Math. 25 (2017) 87–97 (open access, koreascience; downloaded 30 Dec 2026 for L30) | L30: pp. 89–90: (2.5) = Gordon–McIntosh (5.2) with (q⁸;q⁸)∞ in the numerator (v63's doubt was a page-reader error), (2.6), (2.7); shadow η³ (2.3), (2.4) |
 | `0604007.pdf` | K. Hikami, *Transformation formula of the "2nd" order mock theta function*, arXiv:math-ph/0604007v1 (S18, 30 Dec 2026) | S18 (f): pp. 1–3 image; Theorem 1 (19), p. 3: Mordell law whose bracket is 2𝔪(q₁²), checked |
+| `0604007.pdf` (again, L31) | K. Hikami, arXiv:math-ph/0604007v1 = Lett. Math. Phys. 75 (2006), no. 1, 93–98 (DOI 10.1007/s11005-005-0039-1; arXiv related DOI, Crossref, Kang–Swisher BKMS 2017 [12]) | L31, 31 Dec 2026: pp. 3–5 images: (14) = −m(1, q², q)/(2q) exactly; Theorem 1 for Re α > 0; proof by residues (pp. 4–5), Lost Notebook only for (12)/(13) = (14)/(15) |
 | `KangSwisher_MockOrder2Shadows_BKMS54_2017.pdf` | S.-Y. Kang, H. Swisher, *Mock theta functions of order 2 and their shadow computations*, Bull. Korean Math. Soc. 54 (2017) 2155–2163 (open; S18) | S18 (f): (1.1)–(1.3), (4.1)–(4.5) image: shadow η³; (4.1) bilateral (AL) credited to Kang 2009 (5.5) |
 | `1304.1905.pdf`, `1201.6194.pdf` | J. Lovejoy, R. Osburn, *Mixed mock modular q-series*; *The Bailey chain and mock theta functions* (S18) | 1304.1905 p. 5 image: bilateral μ credited to Andrews–Berndt II Entry 12.2.1; rest text |
 | `1304.4012.pdf` | E. Mortenson, *Eulerian series as modular forms revisited*, arXiv:1304.4012v2 (S18) | text: HM z-change (0.3c), BOR Theorem 1.3 reproved; no μ |
@@ -250,7 +252,7 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `2402.14214v2.pdf` | Di Francesco–Kedem–Khoroshkin–Schrader–Shapiro, *Ruijsenaars wavefunctions as modular group matrix coefficients* | §1 |
 | `2403.14920v3.pdf` | Cheng–Coman–Kucharski–Passaro–Sgroi, *3d modularity revisited* | §1 |
 | `2306.14765v1.pdf` | Liles–McSpirit, *Infinite families of quantum modular 3-manifold invariants* | §1 |
-| `2609.40276v1.pdf` | Costin–Dunne–Saraeb, *Resurgent rigidity of mock theta functions* | §1 |
+| `2609.40276v1.pdf` | Costin–Dunne–Saraeb, *Resurgent rigidity of mock theta functions: uniqueness and natural boundary crossing* (full title from p. 1, L31) | §1 |
 | `2610.00516v2.pdf` | Jagadale, *Mock modularity, resurgence, and dual false theta functions* | §1 |
 | `2301.11643v1.pdf` | Deninger, *Primes, knots and periodic orbits* | |
 
