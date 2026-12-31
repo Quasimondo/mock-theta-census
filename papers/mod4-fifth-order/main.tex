@@ -1,0 +1,315 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\fa}{\mathfrak{a}}
+\newcommand{\fp}{\mathfrak{p}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\binomtwo}[1]{\tbinom{#1}{2}}
+\newcommand{\leg}[2]{\Bigl(\frac{#1}{#2}\Bigr)}
+
+\title[The fifth-order mock theta functions modulo 4]{The fifth-order mock theta functions $\psi_0$, $\psi_1$, $f_0$, $f_1$ modulo $4$}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{DRAFT, 31 December 2026 (stage 2 of 5: Sections 2 to 4)}
+
+\begin{document}
+
+\begin{abstract}
+(To be written in stage 5.)
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\emph{Draft note. This file is written in stages; Sections 2 to 4 are present. The introduction, the class number relation (Section 5), the proofs of Theorems \ref{thm:master} and \ref{thm:class} (Sections 6 to 8) and Section 9 follow.}
+
+\section{Notation and results}\label{sec:results}
+
+\subsection{The functions}
+All series are formal power series in $q$ with integer coefficients unless something else is said, and $c(g;n)$ is the coefficient of $q^n$ in $g$. We write $(a;q)_n=\prod_{k=0}^{n-1}(1-aq^k)$, $(a;q)_\infty=\prod_{k\ge0}(1-aq^k)$, and $\binomtwo{n}=n(n-1)/2$. Four of Ramanujan's mock theta functions of the fifth order are
+\begin{align*}
+\psi_0(q)&=\sum_{n\ge0}q^{(n+1)(n+2)/2}(-q;q)_n,&\psi_1(q)&=\sum_{n\ge0}q^{n(n+1)/2}(-q;q)_n,\\
+f_0(q)&=\sum_{n\ge0}\frac{q^{n^2}}{(-q;q)_n},&f_1(q)&=\sum_{n\ge0}\frac{q^{n^2+n}}{(-q;q)_n}.
+\end{align*}
+Further
+\[
+\theta_4(q)=\sum_{k\in\Z}(-1)^kq^{k^2}=\frac{(q;q)_\infty}{(-q;q)_\infty},
+\]
+and the two series
+\begin{equation}\label{eq:M}
+\cM_0(q)=\sum_{n\ge0}(-1)^nq^{(n+1)(n+2)/2}(q;q)_n,\qquad\cM_1(q)=\sum_{n\ge0}(-1)^nq^{n(n+1)/2}(q;q)_n .
+\end{equation}
+In the notation of Bringmann, Lovejoy and Rolen \cite[(1.4)]{BLR}, $\cM_1(q)=F_1(1,1;q)$ and $\cM_0(q)=-F_3(1,1;q)$; these are the first members of their families of $q$-hypergeometric series whose coefficients are those of Maass wave forms. Since $(-q;q)_n\equiv(q;q)_n$ modulo $2$,
+\begin{equation}\label{eq:mod2}
+\psi_0(q)\equiv\cM_0(q),\qquad\psi_1(q)\equiv\cM_1(q)\pmod 2 ,
+\end{equation}
+term by term. The first coefficients are $\psi_0=q+q^3+q^4+q^6+q^7+\cdots$, $\psi_1=1+q+q^2+q^3+q^4+q^5+2q^6+\cdots$, $\cM_0=q-q^3+q^4+q^6-q^7-\cdots$, $\cM_1=1-q+q^2+q^3-q^4-q^5+q^7+\cdots$.
+
+\subsection{Class numbers}
+For an integer $D$, $H(D)$ is the Hurwitz class number: for $D>0$ the number of classes of positive definite binary quadratic forms of discriminant $-D$ under $\mathrm{SL}_2(\Z)$, where the classes of the multiples of $x^2+y^2$ and of $x^2+xy+y^2$ are counted with the weights $\frac12$ and $\frac13$; $H(0)=-\frac1{12}$; and $H(D)=0$ if $D<0$ or $D\equiv1,2\pmod 4$. If $D\equiv11$ or $59\pmod{60}$, then $D\equiv3\pmod4$ and $D$ is not $3$ times a square, so $H(D)$ is a positive integer.
+
+\subsection{The form $15y^2-x^2$}
+Throughout, $D$ is a positive integer with $D\equiv59$ or $D\equiv11\pmod{60}$; the first case belongs to $\psi_0$, with $D=60n-1$, and the second to $\psi_1$, with $D=60n+11$. Let
+\[
+\cF(D)=\bigl\{(x,y)\in\Z^2:\ 15y^2-x^2=D,\ y>0,\ 0<x<3y\bigr\}.
+\]
+For $(x,y)\in\cF(D)$ we have $x^2\equiv-D\pmod{15}$ and $x^2+y^2\equiv1\pmod4$, so exactly one of $x,y$ is even, and
+\begin{align*}
+x&\equiv\pm1,\pm4,\pm11,\pm14\pmod{30}&&\text{if }D\equiv59\pmod{60},\\
+x&\equiv\pm2,\pm7,\pm8,\pm13\pmod{30}&&\text{if }D\equiv11\pmod{60}.
+\end{align*}
+We define a sign $\kappa(x)=\kappa_D(x)$:
+\begin{equation}\label{eq:kappa}
+\begin{aligned}
+D\equiv59:\qquad&\kappa(x)=+1\ \text{ for }x\equiv\pm1,\pm4,&\quad&\kappa(x)=-1\ \text{ for }x\equiv\pm11,\pm14\pmod{30};\\
+D\equiv11:\qquad&\kappa(x)=+1\ \text{ for }x\equiv\pm2,\pm7,&\quad&\kappa(x)=-1\ \text{ for }x\equiv\pm8,\pm13\pmod{30},
+\end{aligned}
+\end{equation}
+and the counts
+\[
+A(D)=\#\{(x,y)\in\cF(D):\kappa(x)=+1\},\qquad B(D)=\#\{(x,y)\in\cF(D):\kappa(x)=-1\},
+\]
+and $R(D)=A(D)+B(D)=\#\cF(D)$.
+The set $\cF(D)$ is a set of representatives of the elements of norm $-D$ in $\Z[\sqrt{15}]$ modulo units and conjugation (Proposition \ref{prop:ideals}), and $\cM_0$, $\cM_1$ are the generating functions of $A-B$ (Proposition \ref{prop:bij}).
+
+\subsection{Results}
+
+\begin{theorem}\label{thm:master}
+For $n\ge1$ and $D=60n-1$, and for $n\ge0$ and $D=60n+11$, respectively:
+\[
+c(\psi_0;n)\equiv H(D)+2A(D)\pmod4,\qquad c(\psi_1;n)\equiv H(D)+2B(D)\pmod4 .
+\]
+Equivalently,
+\[
+c(\psi_0;n)-c(\cM_0;n)\equiv H(D)+R(D),\qquad c(\psi_1;n)+c(\cM_1;n)\equiv H(D)+R(D)\pmod4 .
+\]
+\end{theorem}
+
+So both a definite and an indefinite form enter: the class number of the forms of discriminant $-D$, and the representations of $D$ by $15y^2-x^2$. From Theorem \ref{thm:master} the coefficients can be classified modulo $4$. Write $D=D_0f^2$ with $D_0$ squarefree, and $v_p$ for the $p$-adic valuation.
+
+\begin{theorem}\label{thm:class}
+Let $(c(n),D)$ be one of: $(c(\psi_0;n),60n-1)$ with $n\ge1$; $(c(\psi_1;n),60n+11)$ with $n\ge0$; $(c(f_0;n),60n-1)$ with $n$ odd; $(c(f_1;n),60n+11)$ with $n$ even.
+\begin{itemize}
+\item[(1)] $c(n)$ is odd if and only if $D_0=p$ is a prime and $v_p(D)\equiv1\pmod4$. Then $p\equiv11$ or $59\pmod{60}$.
+\item[(2)] $c(n)\equiv2\pmod4$ if and only if $D_0=pq$ with two primes $p\ne q$, $v_p(D)\equiv v_q(D)\equiv1\pmod4$, and either $p,q\equiv\pm7,\pm17\pmod{60}$ and $\leg pq=+1$, or $p,q\not\equiv\pm7,\pm17\pmod{60}$ and $\leg pq=-1$.
+\item[(3)] In all other cases $c(n)\equiv0\pmod4$.
+\end{itemize}
+\end{theorem}
+
+In (2) exactly one of $p,q$ is $\equiv1\pmod4$, so $\leg pq=\leg qp$. Part (1) is a theorem of Wang \cite[Theorems 5.1, 5.3, 5.4]{Wa}; it is proved again here (Corollary \ref{cor:parity}).
+
+\begin{corollary}\label{cor:prog}
+Let $(c(n),D)$ be as in Theorem \ref{thm:class} and let $p\ge7$ be a prime with $p\,\|\,D$, that is $v_p(D)=1$.
+\begin{itemize}
+\item[(a)] If $p\equiv\pm7,\pm17\pmod{60}$ and $\leg{D/p}{p}=-1$, then $c(n)\equiv0\pmod4$.
+\item[(b)] If $p\not\equiv\pm7,\pm17,11,59\pmod{60}$ and $\leg{D/p}{p}=+1$, then $c(n)\equiv0\pmod4$.
+\item[(c)] If $p\equiv11,59\pmod{60}$, $D/p$ is not a square, and $\leg{D/p}{p}=+1$, then $c(n)\equiv0\pmod4$.
+\end{itemize}
+Moreover $c(n)\equiv0\pmod4$ whenever $D_0$ has at least three prime factors or $v_\ell(D)\equiv3\pmod4$ for some prime $\ell$.
+\end{corollary}
+
+For a fixed prime $p$ the conditions of (a) and (b) hold on arithmetic progressions of $n$ modulo $p^2$, so the corollary gives congruences $c(p^2n+r)\equiv0\pmod4$ for every prime $p\ge7$ with $p\not\equiv11,59\pmod{60}$. Theorems \ref{thm:master}, \ref{thm:class} and Corollary \ref{cor:prog} are proved in Sections \ref{sec:hecke} to 8.
+
+\subsection{The functions $f_0$, $f_1$}
+
+\begin{lemma}\label{lem:f}
+$c(f_0;2m+1)=c(\psi_0;2m+1)$ and $c(f_1;2m)=c(\psi_1;2m)$ for all $m\ge0$.
+\end{lemma}
+
+\begin{proof}
+With $\phi_0(q)=\sum_{n\ge0}q^{n^2}(-q;q^2)_n$, $\phi_1(q)=\sum_{n\ge0}q^{(n+1)^2}(-q;q^2)_n$, $F_0(q)=\sum_{n\ge0}q^{2n^2}/(q;q^2)_n$ and $F_1(q)=\sum_{n\ge0}q^{2n^2+2n}/(q;q^2)_{n+1}$, two of the relations of Ramanujan's last letter, proved by Watson \cite[pp.~277--279, $(\mathrm{C}_0)$, $(\mathrm{C}_1)$]{Wat}, are
+\[
+f_0(-q)+2F_0(q^2)-2=\phi_0(-q^2)+\psi_0(-q),\qquad f_1(-q)-2qF_1(q^2)=q^{-1}\phi_1(-q^2)+\psi_1(-q).
+\]
+Replacing $q$ by $-q$: $\psi_0(q)-f_0(q)=2F_0(q^2)-2-\phi_0(-q^2)$ contains only even powers of $q$, and $\psi_1(q)-f_1(q)=2qF_1(q^2)+q^{-1}\phi_1(-q^2)$ only odd powers.
+\end{proof}
+
+\section{Hecke--Rogers identities}\label{sec:hecke}
+
+For $\alpha\in\{1,3\}$ let
+\[
+\cC_\alpha=\bigl\{(r,s)\in\Z^2:\ 3\,|10r+\alpha|>5\,|6s+1|\bigr\},\qquad e_\alpha(r,s)=\tfrac12\bigl(5r^2+\alpha r-3s^2-s\bigr).
+\]
+With $X=10r+\alpha$, $Y=6s+1$ we have
+\begin{equation}\label{eq:XY}
+120\,e_\alpha(r,s)=3X^2-5Y^2-(3\alpha^2-5),
+\end{equation}
+and on $\cC_\alpha$, $3X^2-5Y^2>\frac65X^2$ and $>\frac{10}3Y^2$. The numbers $r(5r+\alpha)$ and $s(3s+1)$ are even, so $e_\alpha$ is an integer; on $\cC_\alpha$ it is non-negative by \eqref{eq:XY}, because $3X^2-5Y^2>0$ and $|3\alpha^2-5|<120$; and it takes every value only finitely often. So the sums in the next theorem are well defined power series.
+
+\begin{theorem}\label{thm:hecke}
+\begin{align*}
+\theta_4(q)\,\psi_0(q)&=\sum_{(r,s)\in\cC_1}\sgn(10r+1)\,(-1)^s\,q^{e_1(r,s)},&\cM_0(q)&=\sum_{(r,s)\in\cC_1}(-1)^{r+s}\,q^{e_1(r,s)},\\
+\theta_4(q)\,\psi_1(q)&=\sum_{(r,s)\in\cC_3}\sgn(10r+3)\,(-1)^s\,q^{e_3(r,s)},&\cM_1(q)&=\sum_{(r,s)\in\cC_3}(-1)^{r+s}\,q^{e_3(r,s)}.
+\end{align*}
+\end{theorem}
+
+These identities are known. Those for $\psi_0$, $\psi_1$ are due to Andrews \cite[Theorem 9]{An86}; those for $\cM_0$, $\cM_1$ are the case $k=\ell=1$ of \cite[Proposition 3.2, (3.8)]{BLR}. In the proof below each sum appears first in the form
+\begin{align}
+\theta_4\psi_1&=\sum_{r\ge0}q^{r(5r+3)/2}(1-q^{2r+1})\sum_{s=-r}^{r}(-1)^sq^{-s(3s+1)/2},\label{eq:half1}\\
+\theta_4\psi_0&=-\sum_{r\ge1}q^{r(5r-1)/2}(1-q^{r})\sum_{s=-r}^{r-1}(-1)^sq^{-s(3s+1)/2},\label{eq:half0}
+\end{align}
+and the same with the factors $(-1)^r(1-q^{2r+1})$ and $(-1)^r(1+q^r)$ for $\cM_1$ and $\cM_0$. The identity \eqref{eq:half1} is \cite[(6.7)]{An86}. The identity for $\psi_0$ as it is printed in \cite[(6.3)]{An86} has $q^{2n^2+n}$ in its theta series where $q^{n^2+n}$ is correct; with this correction it is equivalent to \eqref{eq:half0}, which is the form in which Wang quotes it \cite[(5.10)]{Wa}. (See Section 9 for how the printed formulas were read and tested.) We give a proof because one pair of Bailey pairs gives all four identities, and because they are the basis of everything that follows.
+
+\subsection{Bailey pairs}
+Two sequences $(\alpha_r)_{r\ge0}$, $(\beta_n)_{n\ge0}$ of rational functions of $q$ are a \emph{Bailey pair relative to $a$} if
+\begin{equation}\label{eq:bp}
+\beta_n=\sum_{r=0}^{n}\frac{\alpha_r}{(q;q)_{n-r}\,(aq;q)_{n+r}}\qquad(n\ge0).
+\end{equation}
+We use two classical facts \cite{An84}. The relation \eqref{eq:bp} can be inverted: it holds for all $n$ if and only if $\alpha_0=\beta_0$ and
+\begin{equation}\label{eq:inv}
+\alpha_r=(1-aq^{2r})\sum_{j=0}^{r}\frac{(aq;q)_{r+j-1}}{(q;q)_{r-j}}\,(-1)^{r-j}\,q^{\binomtwo{r-j}}\,\beta_j\qquad(r\ge1).
+\end{equation}
+And Bailey's lemma, with one of its two parameters sent to infinity: for a Bailey pair relative to $a$,
+\begin{equation}\label{eq:bl}
+\sum_{n\ge0}(\rho;q)_n\,(-1)^nq^{\binomtwo n}\Bigl(\frac{aq}\rho\Bigr)^n\beta_n=\frac{(aq/\rho;q)_\infty}{(aq;q)_\infty}\sum_{r\ge0}\frac{(\rho;q)_r}{(aq/\rho;q)_r}\,(-1)^rq^{\binomtwo r}\Bigl(\frac{aq}\rho\Bigr)^r\alpha_r .
+\end{equation}
+For $a\in\{1,q\}$ and the pairs below this is an identity between power series in $q$ whose coefficients are Laurent polynomials in $\rho$.
+
+\begin{lemma}\label{lem:pairs}
+Let
+\begin{align*}
+\alpha^{(1)}_r&=q^{2r^2+r}\,\frac{1-q^{2r+1}}{1-q}\sum_{s=-r}^{r}(-1)^sq^{-s(3s+1)/2}&&(r\ge0),\\
+\alpha^{(0)}_r&=-q^{2r^2-r}(1-q^{2r})\sum_{s=-r}^{r-1}(-1)^sq^{-s(3s+1)/2}&&(r\ge1),
+\end{align*}
+and $\alpha^{(0)}_0=0$. Then $(\alpha^{(1)}_r)$ and $\beta_n=1$ $(n\ge0)$ are a Bailey pair relative to $a=q$, and $(\alpha^{(0)}_r)$ and $\beta_0=0$, $\beta_n=1$ $(n\ge1)$ are a Bailey pair relative to $a=1$.
+\end{lemma}
+
+\begin{proof}
+For integers $N\ge M\ge0$ let
+\[
+W(N,M)=\sum_{k=0}^{M}(-1)^kq^{\binomtwo k}\,\frac{(q;q)_{N-k}}{(q;q)_k},
+\]
+and $S_r=W(2r,r)$ for $r\ge0$, $T_r=W(2r-1,r-1)$ for $r\ge1$.
+By \eqref{eq:inv} with $a=q$, $\beta_j=1$, where $(q^2;q)_{r+j-1}=(q;q)_{r+j}/(1-q)$, and with $k=r-j$, the first statement is $\alpha^{(1)}_r=\frac{1-q^{2r+1}}{1-q}S_r$; for $r=0$ both sides are $1$. By \eqref{eq:inv} with $a=1$, $\beta_0=0$, $\beta_j=1$ $(j\ge1)$, the second is $\alpha^{(0)}_r=(1-q^{2r})T_r$ for $r\ge1$. So we have to show
+\begin{equation}\label{eq:ST}
+S_r=q^{2r^2+r}\sum_{s=-r}^{r}(-1)^sq^{-s(3s+1)/2},\qquad T_r=-q^{2r^2-r}\sum_{s=-r}^{r-1}(-1)^sq^{-s(3s+1)/2}.
+\end{equation}
+
+\emph{A recurrence.} For $1\le M\le N-1$,
+\begin{equation}\label{eq:dagger}
+W(N,M)+q^NW(N-1,M)=W(N-1,M)+q^{N-1}W(N-2,M-1).
+\end{equation}
+Indeed, $(q;q)_{N-k}=(1-q^{N-k})(q;q)_{N-1-k}$ and $(1-q^{N-k})+q^N=1-q^{N-k}(1-q^k)$, so the left side is $W(N-1,M)-\sum_{k=1}^{M}(-1)^kq^{\binomtwo k+N-k}(q;q)_{N-1-k}/(q;q)_{k-1}$, and with $k=m+1$ and $\binomtwo{m+1}-m=\binomtwo m$ the last sum is $-q^{N-1}W(N-2,M-1)$.
+
+\emph{Two coupled relations.} For $r\ge1$,
+\begin{equation}\label{eq:coupled}
+T_r+q^{2r-1}S_{r-1}=-(-1)^rq^{\binomtwo r},\qquad S_r+q^{2r}T_r=(-1)^rq^{\binomtwo{r+1}}.
+\end{equation}
+For $r=1$: $S_0=1$, $T_1=1-q$, $S_1=(1-q)(1-q^2)-1$, and both relations hold. Let $r\ge2$. By \eqref{eq:dagger} at $(N,M)=(2r-1,r-1)$, $T_r+q^{2r-1}S_{r-1}=S_{r-1}+q^{2r-2}T_{r-1}$, which is $(-1)^{r-1}q^{\binomtwo r}$ by the second relation for $r-1$. By \eqref{eq:dagger} at $(N,M)=(2r,r-1)$, with $W(2r,r-1)=S_r-(-1)^rq^{\binomtwo r}$ and $W(2r-2,r-2)=S_{r-1}-(-1)^{r-1}q^{\binomtwo{r-1}}$,
+\[
+S_r+q^{2r}T_r=(-1)^rq^{\binomtwo r}+\bigl(T_r+q^{2r-1}S_{r-1}\bigr)+(-1)^rq^{2r-1+\binomtwo{r-1}}=(-1)^rq^{\binomtwo{r+1}} .
+\]
+
+\emph{The closed forms.} \eqref{eq:ST} holds for $S_0$. If it holds for $S_{r-1}$, the first relation of \eqref{eq:coupled} gives $T_r=-q^{2r^2-r}\sum_{s=-r+1}^{r-1}(-1)^sq^{-s(3s+1)/2}-(-1)^rq^{\binomtwo r}$, and the last term is the term $s=-r$ of \eqref{eq:ST}, because $2r^2-r-r(3r-1)/2=\binomtwo r$. Then the second relation gives $S_r=(-1)^rq^{\binomtwo{r+1}}+q^{2r^2+r}\sum_{s=-r}^{r-1}(-1)^sq^{-s(3s+1)/2}$, and the first term is the term $s=r$, because $2r^2+r-r(3r+1)/2=\binomtwo{r+1}$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:hecke}}
+We apply \eqref{eq:bl} four times.
+
+\emph{$\psi_1$: the first pair, $a=q$, $\rho=-q$.} The left side is $\sum_n(-q;q)_nq^{\binomtwo{n+1}}=\psi_1$; the factor in front of the sum is $(-q;q)_\infty/(q^2;q)_\infty=(1-q)/\theta_4$; and $(\rho;q)_r/(aq/\rho;q)_r=1$. Since $\binomtwo{r+1}+2r^2+r=r(5r+3)/2$, this is \eqref{eq:half1}. The terms with $1$ are the terms of the sum over $\cC_3$ with $r\ge0$, and the terms with $-q^{2r+1}$ those at $r'=-(r+1)$: $e_3(r',s)=e_3(r,s)+2r+1$ and $\sgn(10r'+3)=-1$. For $r\ge0$ the condition $3(10r+3)>5|6s+1|$ is $-r\le s\le r$, and so is $3(10r+7)>5|6s+1|$.
+
+\emph{$\cM_1$: the first pair, $a=q$, $\rho=q$.} The left side is $\cM_1$, the factor is $(q;q)_\infty/(q^2;q)_\infty=1-q$, and the terms are those of \eqref{eq:half1} with $(-1)^r$. Since $(-1)^r=(-1)^{r'+1}$ for $r'=-(r+1)$, both kinds of terms have the sign $(-1)^{r+s}$ in the coordinates of $\cC_3$.
+
+\emph{$\psi_0$: the second pair, $a=1$, $\rho=-1$.} Since $(-1;q)_n=2(-q;q)_{n-1}$ for $n\ge1$, the left side is $2\psi_0$; the factor is $(-q;q)_\infty/(q;q)_\infty=1/\theta_4$; and $(-1;q)_r/(-q;q)_r=2/(1+q^r)$ for $r\ge1$. With $\binomtwo{r+1}+2r^2-r=r(5r-1)/2$ this is \eqref{eq:half0}. The terms with $+q^r$ are those of the sum over $\cC_1$ at $r\ge1$, since $e_1(r,s)=e_1(-r,s)+r$, and the terms with $-1$ those at $-r$, with $\sgn(-10r+1)=-1$. For $r\ge1$ both conditions $3(10r\pm1)>5|6s+1|$ are $-r\le s\le r-1$, and there is no point of $\cC_1$ with $r=0$.
+
+\emph{$\cM_0$: the second pair, $a=1$, $\rho\to1$.} Since $\alpha^{(0)}_0=\beta_0=0$, every term of \eqref{eq:bl} is divisible by $1-\rho$. Dividing by $1-\rho$ and then putting $\rho=1$: on the left $(\rho;q)_n/(1-\rho)$ becomes $(q;q)_{n-1}$, and the left side is $\sum_{n\ge1}(-1)^nq^{\binomtwo{n+1}}(q;q)_{n-1}=-\cM_0$; the factor is $1$; and $(\rho;q)_r/((1-\rho)(q/\rho;q)_r)$ becomes $1/(1-q^r)$. So
+\[
+\cM_0=\sum_{r\ge1}(-1)^rq^{r(5r-1)/2}(1+q^r)\sum_{s=-r}^{r-1}(-1)^sq^{-s(3s+1)/2},
+\]
+and both kinds of terms have the sign $(-1)^{r+s}$ in the coordinates of $\cC_1$. \qed
+
+\section{The form $15y^2-x^2$ and the two series $\cM_0$, $\cM_1$}\label{sec:indef}
+
+In this section $(\alpha,D)=(1,60n-1)$ with $n\ge1$ or $(\alpha,D)=(3,60n+11)$ with $n\ge0$. By \eqref{eq:XY}, a point $(r,s)\in\cC_\alpha$ has $e_\alpha(r,s)=n$ if and only if $3X^2-5Y^2=2D$.
+
+\begin{proposition}\label{prop:bij}
+The map
+\[
+(r,s)\longmapsto(x,y)=\Bigl(\frac{3|X|-5|Y|}2,\ \frac{|X|-|Y|}2\Bigr),\qquad X=10r+\alpha,\quad Y=6s+1,
+\]
+is a bijection from $\{(r,s)\in\cC_\alpha:e_\alpha(r,s)=n\}$ onto $\cF(D)$. Under it $|X|=5y-x$, $|Y|=3y-x$ and
+\begin{equation}\label{eq:sign}
+(-1)^{r+s}=\kappa(x).
+\end{equation}
+Consequently $c(\cM_0;n)=A(D)-B(D)$ for $D=60n-1$, $n\ge1$, and $c(\cM_1;n)=A(D)-B(D)$ for $D=60n+11$, $n\ge0$.
+\end{proposition}
+
+\begin{proof}
+$X$ and $Y$ are odd, so $x,y$ are integers; $3y-x=|Y|>0$ and $2x=3|X|-5|Y|>0$, so $0<x<3y$; and $15y^2-x^2=\frac14\bigl(15(|X|-|Y|)^2-(3|X|-5|Y|)^2\bigr)=\frac12(3X^2-5Y^2)=D$. Conversely let $(x,y)\in\cF(D)$ and $\tilde X=5y-x$, $\tilde Y=3y-x$. Exactly one of $x,y$ is even, so $\tilde X,\tilde Y$ are odd; they are positive, $3\tilde X-5\tilde Y=2x>0$ and $3\tilde X^2-5\tilde Y^2=2D$. Modulo $3$ this gives $\tilde Y^2\equiv1$, so there is exactly one sign $\eps_Y$ with $\eps_Y\tilde Y\equiv1\pmod6$; modulo $5$ it gives $3\tilde X^2\equiv2D\equiv3\alpha^2$, so there is exactly one sign $\eps_X$ with $\eps_X\tilde X\equiv\alpha\pmod{10}$. So $(x,y)$ comes from exactly one point $(r,s)$, with $X=\eps_X\tilde X$, $Y=\eps_Y\tilde Y$.
+
+For the sign: $X\equiv2r+\alpha$ and $Y\equiv2s+1\pmod4$, so $2(r+s)\equiv X+Y-\alpha-1\pmod4$. If $\eps_X=\eps_Y$, then $X+Y=\pm(8y-2x)\equiv2x\pmod4$; if $\eps_X\ne\eps_Y$, then $X+Y=\pm2y\equiv2x+2\pmod4$, because $y\equiv x+1\pmod2$. Hence
+\[
+(-1)^{r+s}=(-1)^{x+\frac{\alpha+1}2+[\eps_X\ne\eps_Y]} .
+\]
+Because $y\equiv x+1\pmod2$, $\tilde X\equiv4x+5\pmod{10}$ and $\tilde Y\equiv2x+3\pmod6$, so the two signs depend on $x$ modulo $30$ only, and both change when $x$ is replaced by $-x$. The values are
+\begin{center}
+\begin{tabular}{c|cccc|cccc}
+ & \multicolumn{4}{c|}{$\alpha=1$} & \multicolumn{4}{c}{$\alpha=3$}\\
+$x\bmod30$ & $\pm1$ & $\pm4$ & $\pm11$ & $\pm14$ & $\pm2$ & $\pm7$ & $\pm8$ & $\pm13$\\\hline
+$\eps_X\eps_Y$ & $+$ & $-$ & $-$ & $+$ & $+$ & $-$ & $-$ & $+$\\
+$(-1)^{r+s}$ & $+$ & $+$ & $-$ & $-$ & $+$ & $+$ & $-$ & $-$
+\end{tabular}
+\end{center}
+which is \eqref{eq:sign}. The last statement follows with Theorem \ref{thm:hecke}.
+\end{proof}
+
+\begin{proposition}\label{prop:ideals}
+Let $\chi_{60}$ be the Kronecker symbol of the discriminant $60$, so $\chi_{60}(d)=\leg{15}d$ for odd $d>0$. Then
+\[
+R(D)=\frac12\sum_{d\mid D}\chi_{60}(d).
+\]
+\end{proposition}
+
+\begin{proof}
+Let $\cO=\Z[\sqrt{15}]$, the ring of integers of $\Q(\sqrt{15})$, of discriminant $60$. Its unit group is $\{\pm\eps^k\}$ with $\eps=4+\sqrt{15}$ of norm $+1$; there is no unit of norm $-1$, since $u^2-15v^2=-1$ is impossible modulo $3$. The class number is $2$: by Minkowski's bound, $\frac12\sqrt{60}<4$, the class group is generated by the primes $\fp_2=(2,1+\sqrt{15})$ and $\fp_3=(3,\sqrt{15})$ above $2$ and $3$; $\fp_2^2=(2)$, $\fp_2\fp_3=(3+\sqrt{15})$; and $\fp_2$ is not principal, since $u^2-15v^2=\pm2$ is impossible modulo $5$.
+
+Let $\fa$ be an ideal of $\cO$ of norm $D$. If $\fa$ were not principal, $\fa\fp_2=(u+v\sqrt{15})$ would be, with $u^2-15v^2=\pm2D\equiv\pm2\pmod5$, which is impossible. So $\fa=(x+y\sqrt{15})$ with $x^2-15y^2=\pm D$, and the sign is $-$, because $x^2-15y^2\equiv x^2+y^2\not\equiv3\pmod4$. The generators of $\fa$ are $\pm\eps^k(x+y\sqrt{15})$. An element $\beta=x+y\sqrt{15}$ of norm $-D$ and its conjugate $\beta'$ have opposite signs; exactly one of $\pm\beta$ has $y>0$, that is $\beta>0>\beta'$, and this is preserved by $\eps$. On these elements $\eps$ acts on $t=x/y\in(-\sqrt{15},\sqrt{15})$ by the increasing map $t\mapsto(4t+15)/(t+4)$, which sends $-3$ to $3$. The values $t=\pm3$ do not occur, since $6y^2=D$ is impossible for odd $D$, and $t=0$ does not occur, since $15\nmid D$. So every ideal of norm $D$ has exactly one generator $x+y\sqrt{15}$ with $y>0$ and $-3y<x<3y$, $x\ne0$. The conjugate ideal has the generator $-x+y\sqrt{15}$, and it is a different ideal. So $\cF(D)$ contains the generator of exactly one ideal out of each pair $\{\fa,\fa'\}$, and $R(D)$ is half the number of ideals of norm $D$. That number is $\sum_{d\mid D}\chi_{60}(d)$, since $D$ is prime to the discriminant.
+\end{proof}
+
+\begin{corollary}[Wang]\label{cor:parity}
+$c(\psi_0;n)\equiv R(60n-1)$ and $c(\psi_1;n)\equiv R(60n+11)\pmod2$. The coefficient is odd if and only if $D=p^{4a+1}m^2$ with a prime $p\nmid m$ and $a\ge0$; then $p\equiv11$ or $59\pmod{60}$. The same holds for $c(f_0;n)$ with $n$ odd and for $c(f_1;n)$ with $n$ even.
+\end{corollary}
+
+\begin{proof}
+By \eqref{eq:mod2} and Proposition \ref{prop:bij}, $c(\psi_i;n)\equiv A(D)-B(D)\equiv R(D)\pmod2$. The number of ideals of norm $D$ is $\prod_{p^e\|D}N(p^e)$ with $N(p^e)=e+1$ if $\chi_{60}(p)=1$, and $N(p^e)=1$ or $0$ for $e$ even or odd if $\chi_{60}(p)=-1$. So $R(D)$ is odd if and only if exactly one factor is $\equiv2\pmod4$ and the others are odd: $D=p^{4a+1}m^2$ with $p\nmid m$ and $\chi_{60}(p)=1$. For such $D$ the condition $\chi_{60}(p)=1$ holds by itself: $m$ is prime to $60$, so $m^2\equiv1$ or $49$ and $p^{4a}\equiv1\pmod{60}$, hence $p\equiv D$ or $49D$, that is $p\equiv11$ or $59\pmod{60}$, and $\chi_{60}(11)=\chi_{60}(59)=1$. The statement for $f_0$, $f_1$ follows with Lemma \ref{lem:f}.
+\end{proof}
+
+This is the content of \cite[Theorems 5.1, 5.3, 5.4]{Wa}. Wang also starts from Andrews's identities and counts in $\Z[\sqrt{15}]$ \cite[(5.13), (5.18)]{Wa}; the series $\cM_0$, $\cM_1$ do not occur there. The two forms of Theorem \ref{thm:master} are equivalent by Proposition \ref{prop:bij}: $2A=R+(A-B)$ and $2B=R-(A-B)$.
+
+\begin{thebibliography}{An86}
+\bibitem[An84]{An84} G. E. Andrews, Multiple series Rogers--Ramanujan type identities, Pacific J. Math. 114 (1984), 267--283.
+\bibitem[An86]{An86} G. E. Andrews, The fifth and seventh order mock theta functions, Trans. Amer. Math. Soc. 293 (1986), 113--134.
+\bibitem[BLR]{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, arXiv:1603.01783.
+\bibitem[Wa]{Wa} L. Wang, Parity of coefficients of mock theta functions, J. Number Theory 229 (2021), 53--99.
+\bibitem[Wat]{Wat} G. N. Watson, The mock theta functions (2), Proc. London Math. Soc. (2) 42 (1937), 274--304.
+\end{thebibliography}
+
+\end{document}
