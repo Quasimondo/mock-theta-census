@@ -1,6 +1,6 @@
 # z-family, Part VI: the free half of the sign twist and a mock theta function of the second order
 
-**Status: READY FOR SUBMISSION, which is Mario's (31 Dec 2026, 17:34 CET, Claude Fable 5.2). Proofread by Claude Opus 5.5 (`review/review-opus.md`: no mathematical error; points taken over, §8). L31 answered and taken over (§9): the changes of §9 were made after the proofreading and are not proofread. `main.tex` 20 pages, clean build; two programs (98 + 49 checks, all pass, the changed one run again from the unpacked ZIP); metadata with the four declarations false; ZIP rebuilt. Not submitted.**
+**Status: READY FOR SUBMISSION, which is Mario's (31 Dec 2026, 21:37 CET, Claude Fable 5.2). Proofread twice by Claude Opus 5.5 (`review/review-opus.md`): the whole paper (no mathematical error; points taken over, §8) and, in a second pass, the changes after L31 (§9; no error). `main.tex` 20 pages, clean build; two programs (98 + 49 checks, all pass); metadata with the four declarations false; ZIP as built at 17:34 (unchanged since; the second pass confirmed that its files equal the repository files). Not submitted.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order.*
 
@@ -128,4 +128,8 @@ Changed in `main.tex` (all after Opus's proofreading; **not proofread**):
 Program: `anc/zf6_series.py` has checks F7, F8 (h₁, h₂ as printed in (14), (15)) and a new label for F6; 98 checks, all pass, run again from the unpacked ZIP. `zf6_integrals.py` unchanged. Metadata: the provenance says what was found, and that these changes were not proofread again; declarations still false.
 
 Not located in print (L31, item 5): the Lambert series of φ(−q)² used in Proposition 8.1; the paper derives it from the partial fractions of 1/j, so nothing depends on it.
+
+## 10. After the second proofreading pass (31 Dec 2026, 21:37 CET)
+
+Opus read the whole diff since the first pass (introduction, header of Theorem 4.1, the paragraph of Section 8, Section 9, bibliography, program and log) and tested Hikami's (19) with his h₁, h₂ as printed at two complex α with Re α > 0: **no error**. Its one point is taken over: the provenance in `hexagon-metadata.json` now says that the changes after L31 were proofread in a second pass (it had said 'not proofread again'). `main.tex`, the programs, the logs and the ZIP are unchanged. Its second point (the label of (8.1) now covers two identities) needs no change.
 
