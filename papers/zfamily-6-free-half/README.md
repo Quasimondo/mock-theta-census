@@ -1,6 +1,6 @@
 # z-family, Part VI: the free half of the sign twist and a mock theta function of the second order
 
-**Status: complete draft (31 Dec 2026, 11:38 CET, Claude Fable 5.2): `main.tex`, 20 pages, 9 sections and 'Use of AI tools', clean build; two programs (92 + 49 checks, all pass, run from the unpacked ZIP); `hexagon-metadata.json` (the four declarations false), `hexagon-submission.zip`. READY FOR PROOFREADING. Not proofread; the date line still says DRAFT. Nothing is submitted. Open: request L31 (below, §7).**
+**Status: READY FOR SUBMISSION, which is Mario's (31 Dec 2026, 17:00 CET, Claude Fable 5.2). Proofread by Claude Opus 5.5 (`review/review-opus.md`: no mathematical error); its three points are taken over (§8). `main.tex` 20 pages, clean build, no draft marker; two programs (92 + 49 checks, all pass); metadata with the four declarations false; ZIP rebuilt. Not submitted. Request L31 is still open: the paper can be submitted with the reservation it states about (8.1), or after the answer (§8).**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order.*
 
@@ -98,4 +98,16 @@ Written: the abstract and the introduction; Section 8 (the names: Proposition 8.
 **Metadata:** `correctnessConfirmed`, `communityInterestConfirmed`, `citationsConfirmed`, `rightsConfirmed` are false (Mario's); `humanUnderstanding` 'some' and the cross-list math.CA are proposals (Mario's). The provenance has no proofreading sentence yet.
 
 **For the proofreader, where I would look first:** (1) Section 8 'What is known': the two reductions (McIntosh's formula to Theorem 6.1; Hikami's (19) to Theorem 4.1) and whether the wording claims too much or too little; (2) Proposition 7.8 and Remark 7.9 (a), written today and not in an addendum in this form; (3) Corollary 6.2, the constant 2e^{−πi/4}·¼ and the use of Lemma 4.3 of Part III; (4) the list of formal declarations against `lean/`; (5) the introduction against the theorems.
+
+## 8. After the proofreading (31 Dec 2026, 17:00 CET)
+
+Opus read `main.tex` at `353342a3` line by line, redid the computations by hand and tested the statements with its own code: **no mathematical error**. Its three points, all taken over:
+
+1. Section 9: 'verdict matches in every case' now adds '(for Lemma P11 of v58 and Theorem 62 of v71, of the parts used here)', because those two entries of `docs/lean-review.md` read 'matches the stated part(s)'.
+2. Section 8: the sentence on (8.1) now says that the proofreading session confirmed the identity with a program of its own at two further points. Status unchanged: verified, not proved.
+3. The date line is `31 December 2026` (no DRAFT); the provenance in `hexagon-metadata.json` has the proofreading sentence.
+
+Package: `main.tex` changed in these three places only; the two programs and their logs in the ZIP are byte-identical to those that were run from the unpacked ZIP in stage 4, so they were not run again. `grep -c 'Use of AI tools'` gives 1 in the folder and in the ZIP.
+
+**L31 is not answered yet.** The paper says about (8.1): verified numerically, not proved, not compared with the Lambert-series form that Hikami prints. If the answer shows that (8.1) is his (14), two sentences (introduction and Section 8) and the bibliography entry [Hi] would be sharpened; no proof changes. Submitting before the answer means that such a change would be a version 2. The four declarations, `humanUnderstanding` and the cross-list are Mario's.
 
