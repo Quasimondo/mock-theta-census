@@ -1,6 +1,6 @@
 # z-family, Part VI: the free half of the sign twist and a mock theta function of the second order
 
-**Status: stage 3 of 4 written (31 Dec 2026, 11:01 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 7, 14 pages, clean build; the mathematics is complete. Missing: Section 8, introduction, abstract, final programs, package. Not proofread. Nothing is submitted.**
+**Status: complete draft (31 Dec 2026, 11:38 CET, Claude Fable 5.2): `main.tex`, 20 pages, 9 sections and 'Use of AI tools', clean build; two programs (92 + 49 checks, all pass, run from the unpacked ZIP); `hexagon-metadata.json` (the four declarations false), `hexagon-submission.zip`. READY FOR PROOFREADING. Not proofread; the date line still says DRAFT. Nothing is submitted. Open: request L31 (below, §7).**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order.*
 
@@ -35,7 +35,7 @@ All checked by a second model and formalised in Lean (results graph of 30 Dec).
 1. **(done)** Section 2 (setting: what is taken from Part V; s₀, the Appell–Lerch sum m, 𝔪, W, G), Section 3 (C1).
 2. **(done)** Section 4 (C2), Section 5 (C3).
 3. **(done)** Section 6 (C4), Section 7 (C5).
-4. Section 8 (C6 and the literature), introduction and abstract, formalisation, concordance, programs, package (**with the check that the section 'Use of AI tools' is there**), then proofreading by Opus.
+4. **(done, except the proofreading)** Section 8 (C6 and the literature), introduction and abstract, Section 9 (formalisation, computations, concordance), programs, package (**with the check that the section 'Use of AI tools' is there: `grep -c` gives 1, in the folder and in the unpacked ZIP**), then proofreading by Opus.
 
 ## 3. Stage 1 (31 Dec 2026, 10:11 CET)
 
@@ -74,4 +74,28 @@ Mario asked why the true rate of W at R → +1 was only pointed at (addendum v71
 - **Different from v71:** Theorem 62 (b) there has |δ| ≤ C·e^{−1.1/ε}, from the sharp bound s₀ = O(ε^{−κ}e^{π²/(20ε)}) of Lemma P34. Here s₀ is bounded by the crude (4/ε²)e^{π²/(12ε)} (three lines, from the proof of Lemma 7.5), which gives every κ < π²/12 = 0.82 instead of 1.1. Lemma P34 is not needed. The statement of the paper is weaker than v71's and self-contained.
 - **Remark 7.9 (a)** rewritten: the exponent 2 of Theorem 7.7 (a) cannot go below π²/6; solutions with E(0) = −¼ are smaller than W on the radius to +1 (W − ¼s^h = O(ε^{−2}e^{π²/(12ε)})), so **W is not the slowest solution at every boundary point**; it is singled out at the cusp 1. Still only pointed at, and said so: the exact rate π²/20 of W on the radius to −1 (Theorem 62 (a) of v71; it needs Lemma P34 and is not used).
 - **Checked** (`anc/draft_check_second.py`, last block, 30 digits): (a) at two complex u (10⁻³¹); the integral 1/√2; at ε = 1, 0.5, 0.3, 0.2, 0.15: the formula for ρ₊, δ = −0.27, −0.017, 0.0014, 0.00021, 0.000011 (the bound of (b) is true but crude: it is above 1 for these ε), |s₀| at most 0.06 of its bound, and (W − ¼s^h)/ρ₊ → 0. W(0.95) = −1.64·10¹⁴, as in v67.
+
+## 7. Stage 4 (31 Dec 2026, 11:38 CET)
+
+Written: the abstract and the introduction; Section 8 (the names: Proposition 8.1 = Theorem 48 (1) of v64, given (AL) and (AR); 'What is known'; 'What was not found'); Section 9 (formalisation, computations, the literature search, concordance); 'Use of AI tools'; the bibliography (12 entries). Section 7 is now called 'All solutions, and their growth'.
+
+**A finding of this stage: Theorem 4.1 is Hikami's theorem.** With Hikami's h₁(q) = Σ (−q;q)_{2n}qⁿ/(q;q²)²_{n+1}: **m(1, q², q) = −2q·h₁(q)** (30 digits at three q; check F6 of `zf6_series.py`; **verified, not proved**). Given this and Proposition 8.1, Hikami's Theorem 1 (19) (arXiv:math-ph/0604007) is the first form of Theorem 4.1 at τ = −iπ/α. The S18 report had compared (19) with Theorem 51 only. The paper says so in the introduction and in Section 8, with the reservation; a note is in `docs/addendum-v65.md`; **request L31** asks for the printed (14) of Hikami, the range of α, his method, and bibliographic data. Nothing in the proofs depends on the answer; the wording of two paragraphs and the bibliography may change.
+
+**What the paper now says is known / not found** (Section 8, introduction):
+- Known: Theorem 4.1 (Hikami, as above); Theorem 6.1 (it follows from McIntosh's second transformation formula, p. 285, which he takes from Andrews 1981, and Proposition 8.1: derived in Section 8, checks E1 to E3 of `zf6_integrals.py`); the shadow η³ (Kang–Swisher (4.2), (4.3)); the method of uniqueness by growth on the theta group (Costin–Dunne–Saraeb, order 3).
+- Not found: s₀, 𝔱 and Theorem 3.1; the coboundary N = G(R) − M·G(P); a second-order function in a law continued to the other side; for the second order, all solutions and the rates.
+- Not obtained: Andrews 1981, the Gordon–McIntosh survey; McIntosh 2018 not read. The second Costin–Dunne–Saraeb paper is cited by its arXiv number only, because `docs/library.md` and the L30 report give its title differently.
+
+**A wording of Part V that Part VI corrects.** Part V (published, not changed) announces this part with 'the one of slowest growth'. By Proposition 7.8 that holds at the cusp 1 only; the introduction of Part VI says so in one sentence.
+
+**Programs** (replace the three draft checks, which are removed):
+- `anc/zf6_series.py`, 30 digits, 45 s, 92 checks: Sections 2, 3, the parts of Sections 4, 6, 7 without integrals, Section 8.
+- `anc/zf6_integrals.py`, 22 digits, 55 s, 49 checks: everything with Mordell, kernel or state integrals, by quadrature; McIntosh's and Hikami's formulas as printed and in the notation of the paper.
+- Logs `anc/run_log_zf6_*.txt`. Both were run from the unpacked ZIP without arguments; outputs identical to the logs except the time.
+
+**Formalisation section:** the declarations are from `lean/lean-status.json`, the verdicts from `docs/lean-review.md` ('matches' for each; `N55.n55b_propositionM2` has no entry of its own and is named as not compared). Named differences: Lemma 3.3 (other proof), Lemma 6.4 (through Mordell's h; another theta function in (c)), Proposition 7.8 (b) (formal statement stronger, constants not named; the explicit inequality is not formal), the product form of g₂ and (8.1) not formal.
+
+**Metadata:** `correctnessConfirmed`, `communityInterestConfirmed`, `citationsConfirmed`, `rightsConfirmed` are false (Mario's); `humanUnderstanding` 'some' and the cross-list math.CA are proposals (Mario's). The provenance has no proofreading sentence yet.
+
+**For the proofreader, where I would look first:** (1) Section 8 'What is known': the two reductions (McIntosh's formula to Theorem 6.1; Hikami's (19) to Theorem 4.1) and whether the wording claims too much or too little; (2) Proposition 7.8 and Remark 7.9 (a), written today and not in an addendum in this form; (3) Corollary 6.2, the constant 2e^{−πi/4}·¼ and the use of Lemma 4.3 of Part III; (4) the list of formal declarations against `lean/`; (5) the introduction against the theorems.
 

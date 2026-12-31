@@ -1548,6 +1548,7 @@ Please read from the page images of **K. Hikami, arXiv:math-ph/0604007** (local 
 2. **Theorem 1:** for which α is it stated (α > 0, or Re α > 0)? How is it proved, in one or two sentences (from Entries of the Lost Notebook and a known Mordell integral formula, or directly)?
 3. Has the paper a **journal reference** (as printed on the arXiv page or in a later paper that cites it)? I will not put one into the bibliography from memory.
 4. **Hickerson–Mortenson I**: the journal pages of the published version (Proc. London Math. Soc. (3) 109 (2014)), if they can be seen on a page; otherwise the bibliography keeps the arXiv number only.
+6. The exact title of **Costin–Dunne–Saraeb, arXiv:2609.40276** as printed on its first page (`docs/library.md` has 'Resurgent rigidity of mock theta functions', the L30 report 'Resurgence and rigidity of mock theta functions'); until then the paper cites it by number only.
 5. Optional: a printed source for the Lambert series φ(−q)² = 1 + 4Σ_{n≥1} (−1)ⁿq^{n(n+1)/2}/(1 + qⁿ) (our (G); in the paper it is the case z = −1 of the partial fraction expansion of 1/j(z; q), so nothing depends on this).
 
 What depends on it: the wording of the paragraph 'What is known' of Section 8 and of the introduction of Part VI, and the bibliography; no proof.
