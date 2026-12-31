@@ -49,7 +49,7 @@
 \title[A two-variable family containing the fifth-order mock theta functions, VI]{A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 31 December 2026 (stage 1 of 4: Sections 2 and 3)}
+\date{DRAFT, 31 December 2026 (stage 2 of 4: Sections 2 to 5)}
 \subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11F50}
 \keywords{mock theta functions, Appell--Lerch sums, sums of tails, Mordell integrals, state integrals}
 
@@ -63,7 +63,7 @@
 
 \section{Introduction}
 
-\emph{Draft note. This file is written in stages; Sections 2 and 3 are present.}
+\emph{Draft note. This file is written in stages; Sections 2 to 5 are present.}
 
 \section{Setting}\label{sec:setting}
 
@@ -117,7 +117,7 @@ the Appell--Lerch sum in the normalisation of Hickerson and Mortenson. We write
 \begin{equation}\label{eq:W}
 W(t)=s_0(t)+\Pi(t)\,\fm(-t),\qquad G(t)=\tfrac12\,\ft(t)\,V_-(t)+\tfrac12\,W(t)\,V_+(t).
 \end{equation}
-The main results of this paper are: $n_+=\frac12[W(R)-\rho_+W(\sP)]$, so that $N(\tau)=G(R)-M(\tau)\,G(\sP)$ and $G(R)$ is a solution of the continued law (Section 5); the law of $\fm(-R)$ with a period integral of a theta function of weight $3/2$ (Section 6); and the description of all solutions, among which $G$ is the one of slowest growth (Section 7).
+The main results of this paper are: $n_+=\frac12[W(R)-\rho_+W(\sP)]$, so that $N(\tau)=G(R)-M(\tau)\,G(\sP)$ and $G(R)$ is a solution of the continued law (Theorem \ref{thm:solution}); the law of $\fm(-R)$ with a period integral of a theta function of weight $3/2$ (Section 6); and the description of all solutions, among which $G$ is the one of slowest growth (Section 7).
 
 \section{The second sum of tails}\label{sec:s0}
 
@@ -250,11 +250,154 @@ s_0-\Delta=-\Pi\,m(1,\vp,-1)+\frac{2\,m(1,Q,-1)}{\Pi^2}+\frac{a(-1/\vp)-a(-1)}\P
 and by Lemma \ref{lem:elliptic} (iii) the last term is $-e_1^7/(4e_2^6\Pi)=-e_1^6/(4e_2^5)=-\frac14\Pi^6(t^2;t^2)_\infty$. Here $m(1,\vp,-1)=\fm(-t)$ and $m(1,Q,-1)=\fm(t^2)$. \qed
 
 \begin{remark}\label{rem:stepA}
-(a) Step A holds for every $z$; this freedom is used again in Section 4, where the second argument of an Appell--Lerch sum has to be moved. (b) Let $h_N(c)=\sum_m\gb Nmc^m$ be the Rogers--Szeg\H{o} polynomials in the base $\vp$ and $T(c)=\sum_{N\ge1}\vp^{N(N+1)/2}h_{N-1}(c)/(\vp;\vp)_N$. Then $T(-1)=\ft/\Pi$ and $T(1)=s_0/\Pi$: the two sums of tails are the values at $c=\mp1$ of one function, which satisfies a first-order equation in $c\mapsto\vp c$ of the kind that Appell--Lerch sums satisfy, with a right side that is not constant. This is how Step A was found; it is not used in the proof.
+(a) Step A holds for every $z$; the same elliptic-function argument is used again in Lemma \ref{lem:changez}, where the second argument of an Appell--Lerch sum is moved. (b) Let $h_N(c)=\sum_m\gb Nmc^m$ be the Rogers--Szeg\H{o} polynomials in the base $\vp$ and $T(c)=\sum_{N\ge1}\vp^{N(N+1)/2}h_{N-1}(c)/(\vp;\vp)_N$. Then $T(-1)=\ft/\Pi$ and $T(1)=s_0/\Pi$: the two sums of tails are the values at $c=\mp1$ of one function, which satisfies a first-order equation in $c\mapsto\vp c$ of the kind that Appell--Lerch sums satisfy, with a right side that is not constant. This is how Step A was found; it is not used in the proof.
+\end{remark}
+\section{The Mordell integral}\label{sec:mordell}
+
+In this section $\im\tau<0$ and $u=-\tau$. We write $q=R^2=e^{2\pi iu}$, so that $\sP^2=e^{-2\pi i/u}$ is the dual nome, and $(-iu)^{-1/2}=(i\tau)^{-1/2}=-i\,c(\tau)$. For $q$ in the place of $Q$ we write $P(\zeta;q)$ for the function $P$ of Section \ref{sec:s0}.
+
+\begin{theorem}\label{thm:mordell}
+For $\im\tau<0$:
+\begin{align*}
+\mu(\tfrac12;\tau)&=R^{-1/4}\,\fm(R^2)-i\,c(\tau)\,\sP^{-1/4}\,m(1,\sP^2,\sP)\\
+&=R^{-1/4}\,\fm(R^2)-i\,c(\tau)\,\sP^{-1/4}\,\fm(\sP^2)-\frac{R^{-1/4}\,\phi(R)^4}{4\,(R^2;R^2)_\infty^3}.
+\end{align*}
+\end{theorem}
+
+\begin{corollary}\label{cor:H1}
+Let $\Omega'(t)=2\,\fm(t^2)/\Pi^2-\frac14\,\Pi^6\,(t^2;t^2)_\infty$ and $H_1(\tau)=\frac12R^{-1/6}\,\ff(u)^2\,\Omega'(R)$. Then
+\[
+\mu(\tfrac12;\tau)=H_1(\tau)-i\,c(\tau)\,H_1(-1/\tau),\qquad R^{1/6}\,\ff(u)^{-2}\,\mu(\tfrac12;\tau)=\tfrac12\,\Omega'(R)-\tfrac12\,\rho_+\,\Omega'(\sP).
+\]
+\end{corollary}
+
+So the Mordell integral of $1/\cosh$ is a coboundary of one function $H_1$, which is an Appell--Lerch sum and an eta quotient. This is the method of Zwegers for Appell--Lerch sums \cite{Zw}, written out for the one case that is needed and with every constant: the integral is the only entire function with two given quasi-periodicities (Lemma \ref{lem:h}); a combination of an Appell-type sum in $q$ and one in the dual nome has the same two properties (Lemma \ref{lem:AB}), and its poles cancel by Jacobi's imaginary transformation (Proposition \ref{prop:M}). At one point the two sums are $\fm(R^2)$ and $m(1,\sP^2,\sP)$, and the second argument of the latter is moved by the elliptic function of Section \ref{sec:s0} (Lemma \ref{lem:changez}).
+
+\subsection{The integral as a function of a second variable}
+For $w\in\C$ let
+\[
+h(w)=h(w;u)=\int_\R\frac{e^{\pi ius^2-2\pi ws}}{\cosh\pi s}\,ds .
+\]
+The integrand decays like $e^{-\pi\,\im u\,s^2}$, so $h$ is entire, and $\mu(\frac12;\tau)=\frac12h(0;-\tau)$.
+
+\begin{lemma}\label{lem:h}
+\begin{itemize}
+\item[(a)] $h(w)+h(w+1)=2\,(-iu)^{-1/2}\,e^{\pi i(w+\frac12)^2/u}$.
+\item[(b)] $h(w)+e^{-2\pi iw-\pi iu}\,h(w+u)=2\,e^{-\pi iw-\pi iu/4}$.
+\item[(c)] If $d$ is entire with $d(w+1)=-d(w)$ and $d(w+u)=-e^{2\pi iw+\pi iu}\,d(w)$, then $d=0$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(a) $(1+e^{-2\pi s})/\cosh\pi s=2e^{-\pi s}$, so the left side is $2\int_\R e^{\pi ius^2-2\pi(w+\frac12)s}\,ds$, a Gaussian integral. (b) For real $x$, $\pi iu(x+i)^2=\pi iux^2-2\pi ux-\pi iu$ and $\cosh\pi(x+i)=-\cosh\pi x$, so the integral over $\R+i$ is $-e^{-2\pi iw-\pi iu}h(w+u)$. The integrand decays in the strip $0\le\im s\le1$, and its only pole there is $s=i/2$, with the residue $e^{-\pi iu/4-\pi iw}/(\pi i)$. (c) Let $\mathcal J(w)=e^{-\pi iw}j(e^{2\pi iw};q)$. Then $\mathcal J(w+1)=-\mathcal J(w)$ and, by \eqref{eq:jshift}, $\mathcal J(w+u)=-e^{-2\pi iw-\pi iu}\mathcal J(w)$. So $d\,\mathcal J$ is entire and doubly periodic, hence constant, and $\mathcal J(0)=0$. So $d\,\mathcal J=0$, and $d=0$.
+\end{proof}
+
+\subsection{Two Appell-type sums}
+Let
+\begin{gather*}
+\mathsf A(w)=e^{\pi iw}\sum_{n\in\Z}\frac{R^{n(n+1)}}{1-e^{2\pi iw}R^{2n}},\qquad\mathsf B(w)=e^{\pi iw/u}\sum_{n\in\Z}\frac{(-1)^n\,\sP^{n^2}}{1-e^{2\pi iw/u}\,\sP^{2n}},\\
+\Theta_0=j(-1;R^2)=2\,(-R^2;R^2)_\infty^2\,(R^2;R^2)_\infty,\qquad\Theta_1=j(\sP;\sP^2)=(\sP;\sP^2)_\infty^2\,(\sP^2;\sP^2)_\infty .
+\end{gather*}
+By the triple product $\Theta_0=\sum_nR^{n(n-1)}$ and $\Theta_1=\sum_n(-1)^n\sP^{n^2}$. Both series converge absolutely and locally uniformly away from the lattice $\Z+\Z u$, and $\mathsf A$, $\mathsf B$ are meromorphic with at most simple poles, on that lattice. Jacobi's imaginary transformation, $\sum_n(-1)^ne^{-\pi in^2/u}=(-iu)^{1/2}\sum_ne^{\pi iu(n-\frac12)^2}$, reads
+\begin{equation}\label{eq:Jprime}
+\Theta_1=(-iu)^{1/2}\,R^{1/4}\,\Theta_0 .
+\end{equation}
+
+\begin{lemma}\label{lem:AB}
+\begin{itemize}
+\item[(i)] $\mathsf A(w+1)=-\mathsf A(w)$ and $\mathsf A(w+u)=R\,e^{\pi iw}\,\Theta_0+R\,e^{2\pi iw}\,\mathsf A(w)$.
+\item[(ii)] $\mathsf B(w+u)=-\mathsf B(w)$ and $\mathsf B(w+1)=e^{-\pi iw/u}\,\Theta_1-e^{-2\pi iw/u}\,\mathsf B(w)$.
+\item[(iii)] The residues at $w=0$ are $-1/(2\pi i)$ for $\mathsf A$ and $-u/(2\pi i)$ for $\mathsf B$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(i) The first relation is clear. Put $X_n=e^{2\pi iw}R^{2n}$. Shifting $n$, $\mathsf A(w+u)=R\,e^{\pi iw}\sum_nR^{n(n-1)}/(1-X_n)$. Since $R^{n(n-1)}=R^{n(n+1)}e^{2\pi iw}/X_n$ and $1/(X(1-X))=1/X+1/(1-X)$, the term is $R^{n(n-1)}+e^{2\pi iw}R^{n(n+1)}/(1-X_n)$. (ii) The first relation holds because $e^{\pi i(w+u)/u}=-e^{\pi iw/u}$. Put $Y_n=e^{2\pi iw/u}\sP^{2n}$; the shift $w\mapsto w+1$ multiplies $e^{2\pi iw/u}$ by $\sP^{-2}$. Shifting $n$, $\mathsf B(w+1)=-e^{\pi iw/u}\sum_n(-1)^n\sP^{n^2}\,\sP^{2n}/(1-Y_n)$, and $\sP^{2n}/(1-Y_n)=e^{-2\pi iw/u}[-1+1/(1-Y_n)]$. (iii) The terms $n=0$ are $e^{\pi iw}/(1-e^{2\pi iw})$ and $e^{\pi iw/u}/(1-e^{2\pi iw/u})$.
+\end{proof}
+
+\begin{proposition}\label{prop:M}
+For all $w\in\C$:
+\[
+h(w-\tfrac12)=-\frac{2i\,R^{-1/4}\,\mathsf A(w)}{\Theta_0}+\frac{2\,\sP^{1/4}\,(-iu)^{-1/2}\,e^{\pi i(w-\frac12)^2/u}\,\mathsf B(w)}{\Theta_1}.
+\]
+\end{proposition}
+
+\begin{proof}
+Call the right side $F(w)=\kappa_1\mathsf A(w)+\kappa_2\,g(w)$ with $\kappa_1=-2iR^{-1/4}/\Theta_0$, $\kappa_2=2\sP^{1/4}(-iu)^{-1/2}/\Theta_1$ and $g(w)=e^{\pi i(w-\frac12)^2/u}\,\mathsf B(w)$.
+
+\emph{The shift by $u$.} By Lemma \ref{lem:AB} (i), $\mathsf A(w)-e^{-2\pi iw}R^{-1}\mathsf A(w+u)=-e^{-\pi iw}\Theta_0$. By (ii), $g(w+u)=-e^{2\pi i(w-\frac12)+\pi iu}g(w)=e^{2\pi iw}R\,g(w)$. Hence $F(w)-e^{-2\pi iw}R^{-1}F(w+u)=2i\,R^{-1/4}e^{-\pi iw}$.
+
+\emph{The shift by $1$.} $\mathsf A(w)+\mathsf A(w+1)=0$. By (ii) and $(w+\frac12)^2=(w-\frac12)^2+2w$, $g(w+1)=e^{\pi i(w+\frac12)^2/u-\pi iw/u}\,\Theta_1-g(w)=\sP^{-1/4}e^{\pi iw^2/u}\,\Theta_1-g(w)$. Hence $F(w)+F(w+1)=2(-iu)^{-1/2}e^{\pi iw^2/u}$.
+
+\emph{The poles.} $F$ has at most simple poles, on the lattice. If $\varrho(\lambda)$ is the residue at $\lambda$, the two relations give $\varrho(\lambda+1)=-\varrho(\lambda)$ and $\varrho(\lambda+u)=e^{2\pi i\lambda}R\,\varrho(\lambda)$; so it is enough that $\varrho(0)=0$. By Lemma \ref{lem:AB} (iii), $-2\pi i\,\varrho(0)=\kappa_1+\kappa_2\,\sP^{-1/4}\,u=-2i\,[R^{-1/4}/\Theta_0-(-iu)^{1/2}/\Theta_1]$, since $u=i\cdot(-iu)$; this is $0$ by \eqref{eq:Jprime}. So $F$ is entire.
+
+\emph{Uniqueness.} The function $\tilde h(w)=F(w+\frac12)$ satisfies (a) and (b) of Lemma \ref{lem:h}: in the relation for the shift by $u$, $e^{-2\pi i(w+\frac12)}=-e^{-2\pi iw}$ and $e^{-\pi i(w+\frac12)}=-i\,e^{-\pi iw}$. So $d=\tilde h-h$ satisfies the hypotheses of (c), and $\tilde h=h$.
+\end{proof}
+
+\subsection{Changing the second argument}
+
+\begin{lemma}\label{lem:changez}
+For $|q|<1$ and $\zeta\notin q^\Z$:
+\[
+m(1,q,\zeta)=\fm(q)+\frac{P(\zeta;q)-P(-1;q)}{(q;q)_\infty^3},\qquad\text{in particular}\qquad m(1,q,q^{1/2})=\fm(q)-\frac{\phi(q^{1/2})^4}{4\,(q;q)_\infty^3}.
+\]
+\end{lemma}
+
+\begin{proof}
+As a function of $\zeta$, $m(1,q,\zeta)$ is $q$-periodic (shift $r$ in the series, and $j(q\zeta;q)=-\zeta^{-1}j(\zeta;q)$) and meromorphic on $\C^\times$, with poles only on $q^\Z$, of order at most $2$, and $(1-\zeta)^2m(1,q,\zeta)\to-1/(q;q)_\infty^3$ at $\zeta=1$ (the term $r=0$, and the zero of $j$). The same holds for $P(\zeta;q)/(q;q)_\infty^3$. The difference is $q$-periodic with at most one simple pole in a fundamental annulus; as in the proof of Lemma \ref{lem:elliptic} (ii) its residue is $0$ and the difference is constant. Its value at $\zeta=-1$ is $\fm(q)$. With $\varrho=q^{1/2}$, from the series of $P$,
+\[
+P(-1)-P(\varrho)=\frac14+2\sum_{k\ge1}\frac{\varrho^{2k}}{(1+\varrho^{2k})^2}+2\sum_{k\ge0}\frac{\varrho^{2k+1}}{(1-\varrho^{2k+1})^2}=\frac14\Bigl[1+8\sum_{n\ge1}\frac{\varrho^n}{(1+(-\varrho)^n)^2}\Bigr]=\frac{\phi(\varrho)^4}4
+\]
+by the four-squares formula in the form used for \eqref{eq:four}.
+\end{proof}
+
+\begin{remark}\label{rem:HM}
+Lemma \ref{lem:changez} is the case $x=1$, $z_0=-1$ of the formula of Hickerson and Mortenson for the change of the argument $z$ of $m(x,q,z)$ \cite[Theorem 2.3 (2.7) of the arXiv version]{HM}; the proof above does not use that formula.
+\end{remark}
+
+\subsection{Proof of Theorem \ref{thm:mordell} and Corollary \ref{cor:H1}}
+Take Proposition \ref{prop:M} at $w=\frac12$. By \eqref{eq:m}, $\mathsf A(\frac12)=i\sum_nR^{n(n+1)}/(1+R^{2n})=i\,\Theta_0\,\fm(R^2)$, so the first term is $2R^{-1/4}\fm(R^2)$. Further $\mathsf B(\frac12)=\sP^{-1/2}\sum_n(-1)^n\sP^{n^2}/(1-\sP^{2n-1})$; replacing $r$ by $n-1$ in the series of $m(1,\sP^2,\sP)$ shows that this sum is $j(\sP;\sP^2)\,m(1,\sP^2,\sP)$. So the second term is $2\sP^{1/4}\sP^{-1/2}(-iu)^{-1/2}m(1,\sP^2,\sP)=-2i\,c\,\sP^{-1/4}m(1,\sP^2,\sP)$. Dividing $h(0)$ by $2$ gives the first line of the theorem, and Lemma \ref{lem:changez} at $q=\sP^2$ gives
+\[
+\mu(\tfrac12;\tau)=R^{-1/4}\,\fm(R^2)-i\,c\,\sP^{-1/4}\,\fm(\sP^2)+i\,c\,\vartheta(-1/\tau),\qquad\vartheta(\tau)=\frac{R^{-1/4}\,\phi(R)^4}{4\,(R^2;R^2)_\infty^3}=\frac{\phi(R)^4}{4\,\eta(u)^3}.
+\]
+By $c\,\phi(\sP)=i\,\phi(R)$ and $\eta(-1/u)=(i/c)\,\eta(u)$ \cite[(8.3)]{V}, $\vartheta(-1/\tau)=(i/c)\,\vartheta(\tau)$, so $i\,c\,\vartheta(-1/\tau)=-\vartheta(\tau)$. This is the second line.
+
+For the corollary: $R^{-1/6}\ff(u)^2=R^{-1/4}\Pi(R)^2$ and $\Pi^8(R^2;R^2)_\infty=\phi(R)^4/(R^2;R^2)_\infty^3$, so $H_1(\tau)=R^{-1/4}\fm(R^2)-\frac12\vartheta(\tau)$, and $H_1(\tau)-i\,c\,H_1(-1/\tau)$ is the second line of the theorem, because $-\frac12\vartheta(\tau)+\frac12i\,c\,\vartheta(-1/\tau)=-\vartheta(\tau)$. Multiply by $R^{1/6}\ff(u)^{-2}$: Weber's function is invariant under $u\mapsto-1/u$, so $R^{1/6}\ff(u)^{-2}\cdot i\,c\,H_1(-1/\tau)=\frac12\,i\,c\,(R/\sP)^{1/6}\,\Omega'(\sP)=\frac12\rho_+\Omega'(\sP)$. \qed
+
+\section{The solution}\label{sec:solution}
+
+\begin{theorem}\label{thm:solution}
+Let $W(t)=s_0(t)+(-t;t^2)_\infty\,\fm(-t)$ and $G(t)=\frac12\ft(t)\,V_-(t)+\frac12W(t)\,V_+(t)$, as in \eqref{eq:W}. For $\im\tau<0$:
+\begin{itemize}
+\item[(i)] $n_+=\frac12\bigl[W(R)-\rho_+\,W(\sP)\bigr]$.
+\item[(ii)] $N(\tau)=G(R)-M(\tau)\,G(\sP)$.
+\item[(iii)] $\tau\mapsto G(R)$ is a solution of the continued law, and the solutions are exactly the functions $G(R)+s(\tau)\,V_+(R)$ with $s(\tau)=\rho_+(\tau)\,s(-1/\tau)$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(i) By \eqref{eq:nplus} and Corollary \ref{cor:H1}, $n_+=\frac12[(\Omega'+\Delta)(R)-\rho_+\,(\Omega'+\Delta)(\sP)]$, and $\Omega'+\Delta=W$ by Theorem \ref{thm:s0}. (ii) By (V2), (i) and (V1),
+\begin{align*}
+N&=\tfrac12\bigl[W(R)-\rho_+W(\sP)\bigr]V_+(R)+\tfrac12\bigl[\ft(R)-\rho_-\ft(\sP)\bigr]V_-(R)\\
+&=G(R)-M\,\bigl[\tfrac12W(\sP)\,V_+(\sP)+\tfrac12\ft(\sP)\,V_-(\sP)\bigr]=G(R)-M\,G(\sP).
+\end{align*}
+(iii) Under $\tau\mapsto-1/\tau$ the function $G(R)$ becomes $G(\sP)$, so (ii) is the continued law for it; the rest is (V3).
+\end{proof}
+
+So the two kernel integrals of the sign twist, continued to the lower half-plane, are the coboundary of a vector of two $q$-series: the pair
+\[
+G(t)=\tfrac12\,\ft(t)\begin{pmatrix}B_1\\-t\,B_0\end{pmatrix}+\tfrac12\,\bigl[s_0(t)+(-t;t^2)_\infty\,\fm(-t)\bigr]\begin{pmatrix}A_1\\t\,A_0\end{pmatrix}
+\]
+plays below the axis the part that the pair $(u,v)$ plays above it. It is made of the two sums of tails, which come term by term from the two single sums above the axis, of the four Nahm-type sums with signs of period $4$, and of one Appell--Lerch sum.
+
+\begin{remark}\label{rem:second}
+(a) \emph{What is used.} Theorem \ref{thm:solution} rests on Part~V (and through it on Parts II and III), on Theorem \ref{thm:s0} and on Theorem \ref{thm:mordell}. No formula for mock theta functions from the literature enters. (b) \emph{A second proof.} The repository of this project has a proof of (ii) that uses neither the formulas of Part~III for the integrals below the axis nor the law of the Mordell integral: it comes from an expansion of the family at the cusp $1$ (addendum v88). It is not reproduced here. (c) \emph{The choice of $W$.} The law determines $g_+$ only up to the solutions of $s=\rho_+s'$. That $W$ is distinguished among them, by its growth, is the subject of Section 7.
 \end{remark}
 
 \begin{thebibliography}{9}
+\bibitem{HM} D. Hickerson, E. Mortenson, Hecke-type double sums, Appell--Lerch sums, and mock theta functions, I, arXiv:1208.1421v1; Proc. London Math. Soc. (3) 109 (2014).
 \bibitem{V} M. Klingemann, A two-variable family containing the fifth-order mock theta functions, V: the sign twist at the fixed point, hexagon:2612.12569 (2026).
+\bibitem{Zw} S. Zwegers, Mock theta functions, Dissertation, Universiteit Utrecht, 2002; arXiv:0807.4834.
 \end{thebibliography}
 
 \end{document}
