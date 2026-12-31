@@ -1,6 +1,6 @@
 # z-family, Part VI: the free half of the sign twist and a mock theta function of the second order
 
-**Status: READY FOR SUBMISSION, which is Mario's (31 Dec 2026, 17:00 CET, Claude Fable 5.2). Proofread by Claude Opus 5.5 (`review/review-opus.md`: no mathematical error); its three points are taken over (§8). `main.tex` 20 pages, clean build, no draft marker; two programs (92 + 49 checks, all pass); metadata with the four declarations false; ZIP rebuilt. Not submitted. Request L31 is still open: the paper can be submitted with the reservation it states about (8.1), or after the answer (§8).**
+**Status: READY FOR SUBMISSION, which is Mario's (31 Dec 2026, 17:34 CET, Claude Fable 5.2). Proofread by Claude Opus 5.5 (`review/review-opus.md`: no mathematical error; points taken over, §8). L31 answered and taken over (§9): the changes of §9 were made after the proofreading and are not proofread. `main.tex` 20 pages, clean build; two programs (98 + 49 checks, all pass, the changed one run again from the unpacked ZIP); metadata with the four declarations false; ZIP rebuilt. Not submitted.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order.*
 
@@ -110,4 +110,22 @@ Opus read `main.tex` at `353342a3` line by line, redid the computations by hand 
 Package: `main.tex` changed in these three places only; the two programs and their logs in the ZIP are byte-identical to those that were run from the unpacked ZIP in stage 4, so they were not run again. `grep -c 'Use of AI tools'` gives 1 in the folder and in the ZIP.
 
 **L31 is not answered yet.** The paper says about (8.1): verified numerically, not proved, not compared with the Lambert-series form that Hikami prints. If the answer shows that (8.1) is his (14), two sentences (introduction and Section 8) and the bibliography entry [Hi] would be sharpened; no proof changes. Submitting before the answer means that such a change would be a version 2. The four declarations, `humanUnderstanding` and the cross-list are Mario's.
+
+## 9. L31 taken over (31 Dec 2026, 17:34 CET) — after the proofreading
+
+The research session read Hikami's paper from the page images (`psi_star/literature/l31-readings-2026-12-31.md`):
+
+- **(8.1) is no longer an unproved identity.** Hikami's Theorem 1 defines h₁, h₂ by the Lerch-type sums (14), (15). (14) is −m(1, q², q)/(2q) term by term, with (−q;q)∞/(q;q)∞ = 1/j(q;q²); (15) minus the eta quotient is 2𝔪(q) by (2.4). His theorem is stated for Re α > 0, which is Im τ < 0 under τ = −iπ/α. **So the first formula of Theorem 4.1 is Hikami's Theorem 1, on the same domain, without a reservation and without Proposition 8.1.**
+- His proof (contour integral of π/sin(πz) times the summand of h₁, α > 0 and continuation) is different from Section 4 (two functional equations, after Zwegers).
+
+Changed in `main.tex` (all after Opus's proofreading; **not proofread**):
+1. Theorem 4.1 has the attribution '[the first formula is Hikami's [Hi, Theorem 1]]' in its header.
+2. Section 8, the paragraph on Theorem 4.1, rewritten: Hikami's formula with his h₂, his definitions (14), (15), (8.1) as the two rewritings, the domain, his method, and 'we found this agreement only when this section was written'. The sentence about the proofreading session's numerical confirmation of (8.1) went with the old paragraph (that confirmation is in the review file).
+3. Introduction, 'What is new': 'The first formula of Theorem 4.1 is, in another notation, a theorem of Hikami, with a different proof' (the parenthesis about a numerical identity is gone).
+4. Section 9: '(8.1) (which is not proved at all)' removed from the list of what is not formal; the computations paragraph (98 checks; (8.1) with h₁, h₂ as printed and as series); the literature search names L31.
+5. Bibliography: [Hi] with Lett. Math. Phys. 75 (2006), 93–98; [HM] with pages 382–422; new [CDS2] with its title as printed.
+
+Program: `anc/zf6_series.py` has checks F7, F8 (h₁, h₂ as printed in (14), (15)) and a new label for F6; 98 checks, all pass, run again from the unpacked ZIP. `zf6_integrals.py` unchanged. Metadata: the provenance says what was found, and that these changes were not proofread again; declarations still false.
+
+Not located in print (L31, item 5): the Lambert series of φ(−q)² used in Proposition 8.1; the paper derives it from the partial fractions of 1/j, so nothing depends on it.
 
