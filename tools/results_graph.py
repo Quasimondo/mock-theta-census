@@ -648,6 +648,13 @@ DRAFTS = [
         'Theorem 8.1 (ii) to (iv)': ['Theorem 42', 'Theorem 43', 'Theorem 44'], 'Theorem 8.1 (iii), proof among q-series': ['Theorem 73'],
         'Lemmas 8.3, 8.6, 8.7': ['Lemma P14', 'Lemma P15', 'Lemma P16'], 'Theorem 9.1': ['Theorem 45'],
         'Corollary 9.2': ['Observation S1', 'Observation T (v39)']}),
+    # z-family Part VI (published 31 Dec 2026); concordance of its Section 9 (added by Claude Opus 5.5). Proposition 6.7 (Proposition M2 of v66) has no node of its own.
+    dict(key='paper-zfamily6', selfcontained=True, url='https://hexagonmath.org/2612.13540v1', file='papers/zfamily-6-free-half/main.pdf', title='PAPER: The z-family, Part VI: the free half of the sign twist and a mock theta function of the second order (published 31 Dec 2026, hexagon:2612.13540)', stated={
+        'Theorem 3.1, Lemmas 3.2, 3.3': ['Theorem 47', 'Lemma P17', 'Lemma P18', 'Lemma P19'],
+        'Theorem 4.1, Lemmas 4.3, 4.4, 4.6, Proposition 4.5': ['Theorem 49', 'Lemma P20', 'Lemma P21', 'Lemma P22', 'Proposition M (v65)'],
+        'Theorem 5.1': ['Theorem 50', 'Observation S2'], 'Theorems 6.1, 6.3, Lemmas 6.4, 6.5': ['Theorem 51', 'Theorem 52', 'Lemma P23', 'Lemma P24'],
+        'Corollary 6.2 (the period integral)': ['Lemma P11'], 'Lemmas 7.1, 7.2, 7.5, 7.6': ['Lemma P25', 'Lemma P26', 'Lemma P27', 'Lemma P28'],
+        'Theorems 7.3, 7.7': ['Theorem 53', 'Theorem 54'], 'Proposition 7.8': ['Lemma P35', 'Theorem 62'], 'Proposition 8.1': ['Theorem 48']}),
     dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],

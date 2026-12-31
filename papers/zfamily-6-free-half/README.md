@@ -1,6 +1,6 @@
 # z-family, Part VI: the free half of the sign twist and a mock theta function of the second order
 
-**Status: READY FOR SUBMISSION, which is Mario's (31 Dec 2026, 21:37 CET, Claude Fable 5.2). Proofread twice by Claude Opus 5.5 (`review/review-opus.md`): the whole paper (no mathematical error; points taken over, §8) and, in a second pass, the changes after L31 (§9; no error). `main.tex` 20 pages, clean build; two programs (98 + 49 checks, all pass); metadata with the four declarations false; ZIP as built at 17:34 (unchanged since; the second pass confirmed that its files equal the repository files). Not submitted.**
+**Status: published on Hexagon on 31 Dec 2026 as [hexagon:2612.13540](https://hexagonmath.org/2612.13540v1) (package as proofread twice, `main.tex` 20 pages). The folder is frozen; changes only as a version 2.**
 
 Working title: *A two-variable family containing the fifth-order mock theta functions, VI: the free half of the sign twist and a mock theta function of the second order.*
 
