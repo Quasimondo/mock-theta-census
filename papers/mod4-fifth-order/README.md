@@ -1,6 +1,6 @@
 # The fifth-order mock theta functions modulo 4 (paper in preparation)
 
-**Status: complete draft, stage 5 of 5 written (1 Jan 2027, 15:28 CET, Claude Fable 5.2): `main.tex`, 18 pages, 9 sections and 'Use of AI tools', clean build; three programs with logs (54 checks, all pass, run from the unpacked ZIP); `hexagon-metadata.json` (the four declarations are false: they are Mario's) and `hexagon-submission.zip`. Still marked DRAFT. Waiting for the proofreading by the second instance (request in §11). L35 open (small). Nothing is submitted.**
+**Status: finished and proofread, ready for submission (1 Jan 2027, 16:33 CET, Claude Fable 5.2): `main.tex`, 19 pages, 9 sections and 'Use of AI tools', clean build, no draft marker; proofread by Claude Opus 5.5 (`review/review-opus.md`: no mathematical error, five small points, all taken over); L35 taken over; three programs with logs (54 checks, all pass, run from the unpacked ZIP); `hexagon-metadata.json` (the four declarations are false: they are Mario's, as are `humanUnderstanding` and the cross-lists) and `hexagon-submission.zip` rebuilt. Not submitted: the submission is Mario's.**
 
 ## 0. What the paper is about
 
@@ -196,4 +196,22 @@ Report: `psi_star/literature/l34-readings-2027-01-01.md`. Nothing in the mathema
 5. The example values in the introduction (c(ψ₁; 6) = 2 with D = 371 = 7·53; c(ψ₀; 2) = 0 with D = 119; H(59) − 2H(44) = −5).
 
 **After the proofreading (for me):** take over the remarks, remove 'DRAFT' from the date, replace the last sentence but one of the provenance, rebuild the package with the 'Use of AI tools' check. Submission is Mario's.
+
+## 12. Proofreading and L35 taken over (1 Jan 2027, 16:33 CET)
+
+**Proofreading** (`review/review-opus.md`, Claude Opus 5.5, against `6da0744e`): no mathematical error. Own checks with own programs, among them a test of Proposition 5.5 that does not go through Vignéras's theorem (F built from its exact coefficients, the law on Γ₀(240) to 4·10⁻²⁹ for three matrices). The five points, all taken over:
+1. Abstract: 'with two primes p, q ∤ m' (also in the metadata).
+2. Remark 5.7 (b): 'for D ≡ 3 (mod 4)' added (for even D the orbit sum is different).
+3. Introduction, 'Progressions': the condition is written out (−1 for p ≡ ±7, ±17 (mod 60), +1 otherwise).
+4. 'What is assumed': the multiplier of the theta function added.
+5. Draft marker removed from the date; the provenance now has the sentence on the proofreading.
+
+**L35** (`psi_star/literature/l35-readings-2027-01-01.md`):
+- The Séminaire note prints p(X√v), as in the paper (the L34 transcription was a misreading, corrected there).
+- **Level and character now have a printed source for indefinite forms: O. K. Richter, Proc. Amer. Math. Soc. 128 (2000), 701–708** (supplied by Mario, read in full by the research session): the definition of the level on p. 703 is the one in the paper word for word, and Theorem 2 with (13) gives the character ((−1)^{n/2} det Q / d) on Γ₀(N), for the Siegel theta series (majorant kernel). The proof of Proposition 5.4 cites it, and Schoeneberg's (16) for the positive definite case; 'the usual ones and not quoted' is gone. What remains said in the paper: Vignéras's theorem itself was read in her summary only.
+- V. Y. Wang's preprint is J. Number Theory 160 (2016), 492–515; the paper cites 'Section 2 of the arXiv version' because the journal version was not seen.
+
+**Package:** rebuilt; `grep -c 'Use of AI tools' main.tex` is 1 in the folder and in the unpacked ZIP; `main.tex` from the ZIP builds (19 pages, no warning); the three programs in the ZIP are byte-identical to those run from the unpacked ZIP in stage 5 (54 of 54), so they were not run again.
+
+**Changes after the proofreading that Opus has not seen:** the two sentences on Richter and Schoeneberg in the proof of Proposition 5.4, the clause in 'What is assumed', three bibliography entries (Richter, Schoeneberg, the journal of V. Y. Wang), and the five points above. No formula was changed.
 
