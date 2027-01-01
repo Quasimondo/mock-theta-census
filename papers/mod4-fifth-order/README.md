@@ -1,6 +1,6 @@
 # The fifth-order mock theta functions modulo 4 (paper in preparation)
 
-**Status: stage 2 of 5 written; L33 answered and read (1 Jan 2027, 10:30 CET, Claude Fable 5.2; §7). `main.tex`, Sections 2 to 4, 7 pages, clean build; draft check 20/20. Not proofread. Nothing is submitted. Next: stage 3.**
+**Status: stage 3 of 5 written (1 Jan 2027, 11:06 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 7, 11 pages, clean build; Theorem 2.1 is proved in the paper. Draft checks 20/20 and 17/17. Request L34 filed. Not proofread. Nothing is submitted. Next: stage 4 (Section 8).**
 
 ## 0. What the paper is about
 
@@ -47,7 +47,7 @@ The tenth order (v245, v247: φ₁₀, ψ₁₀ modulo 4 and 8) is planned as a 
 
 1. **(done)** Inventory, plan, requests S19, L32.
 2. **(done)** Sections 2 to 4, with a draft check.
-3. Sections 5 to 7.
+3. **(done)** Sections 5 to 7.
 4. Section 8.
 5. Introduction, abstract, Section 9, programs, package (**with the check that the section 'Use of AI tools' is there**), then proofreading by Opus. Submission is Mario's.
 
@@ -122,4 +122,28 @@ Report: `psi_star/literature/l33-readings-2027-01-01.md` (research session; page
 **For stage 3 (Section 5):**
 - Vignéras's LNM paper is not obtained; her own summary (Séminaire Delange–Pisot–Poitou 17 (1975/76), exp. 20) has the theorem: for p in the class with (E − λ)p = (Δ/4π)p, Σ v^{−λ/2}p(X√v)e^{2πiτq(X)} is a (non-holomorphic) modular form of weight λ + n/2. Restatements with characteristics and the explicit law: Alexandrov–Banerjee–Manschot–Pioline, arXiv:1606.05495v3, Theorem 2.1; Westerholt-Raum, arXiv:1608.08874v2, Theorem 1.1.
 - **No printed theorem for exactly our case** (signature (1,1), linear factor, weight 2) was found. Two routes in print: (A) Vignéras with λ = 1, n = 2 — the research session's fork checked with exact algebra that the kernel B(w, X)·E(B(c₁, X)/√(−Q(c₁))) + (15/π)·exp(−πB(c₁, X)²/(−Q(c₁))) satisfies her equation and that for c₂ no Gaussian term is needed (this matches the Lean files; not compared term by term with them); (B) Zwegers's ϑ^{c₁,c₂} and a derivative in the elliptic variable. **Plan for Section 5:** route (A): state the kernel, verify Vignéras's equation in the paper, cite her theorem in the form of ABMP Theorem 2.1 for the law with the character (−1)^y, and say that the formalisation proves the law on Γ₀(240) from first principles.
+
+## 8. Stage 3 (1 Jan 2027, 11:06 CET)
+
+Written:
+- **Section 5** (the class number relation). **Theorem 5.1** = Lemma P330 of v244. (5.1) Zagier's completion (Hirzebruch–Zagier, Chapter 2, Theorem 2); **Lemma 5.2**: G = θ₄(15τ)·Ĥ has weight 2 and character χ₆₀ on Γ₀(240). (5.2) the kernel P, (5.3) the completed series N̂, (5.4) its holomorphic part N⁺; **Lemma 5.3**: (a) decay and convergence, (b) N̂ = N⁺ + θ₄(15τ)(Ĥ − 𝓗), (c) n⁺(D) = Σ_{𝓕(D)} (−1)^{y−1}(3y − x) for D ≡ 3 (4), 5 ∤ D; **Proposition 5.4**: the law of N̂ on Γ₀(240), by Vignéras's theorem, with the verification of her equation (5.5) for P written out; **Proposition 5.5**: F = G − N̂ = θ₄(15τ)𝓗 − N⁺ is a holomorphic modular form (holomorphy at the cusps from the polynomial bound on the coefficients); **Lemma 5.6**: the projection to D ≡ 3 (4), D ≡ ±1 (5) lies on Γ₀(1200), by two conjugations with translations; proof of the theorem by the valence formula (index 2880, 48 values D ≤ 480); **Remark 5.7**: F outside the class; the weight 3y − x as the sum of a geometric series over the orbit of the unit (the form of v244 and of Mertens's Theorem 5.4).
+- **Section 6**: (6.1) the formula for H(d₀f²) (Chen–Garvan (2.1)); **Lemma 6.1** = Lemma P331.
+- **Section 7**: the proof of Theorem 2.1 (= the proof of Theorem 263 of v244).
+
+**This is not the proof of v244.** v244 proves Lemma P330 by regularised holomorphic projection, with three citations that do not hold (§5 above), and by twists with Dirichlet characters (cited from Shimura's and Miyake's books, not seen). The paper follows the route of the Lean proof (`lean/MockTheta/N72Vig15.lean`, `N72Law.lean`, `N72P330.lean`), worked through again in its own notation:
+- the kernel is P(x, y) = ¼(x − 4y)[E(2x) + E(30y − 8x)] + e^{−4πx²}/(8π) (= −1/120 of the Lean kernel with c₁ = (0,1), c₂ = (1,4), w = (4,15) in the coordinates (y, x)); its Gaussian term is what makes Vignéras's equation hold (without it the defect is e^{−4πx²}/(4π));
+- (b): the correction series of c₂ vanishes by the substitution with the unit ε, that of c₁ is exactly θ₄(15τ) times the non-holomorphic part of Ĥ, by β(t) = 2e^{−t} − 2√(πt)(1 − E(√(t/π)));
+- the character (−1)^y is handled by two lattices (all y, and y even), of levels 60 and 240, so that Vignéras's theorem is used without characteristics;
+- the projection uses F(τ + j/4) and g(τ + k/5) directly (as the Lean proof does with j/20) instead of twists: T^{j/4} normalises Γ₀(240) because a ≡ d (mod 8); for γ ∈ Γ₀(1200), T^{k/5}γT^{−k′/5} ∈ Γ₀(240) with k′ ≡ d²k (mod 5).
+- No holomorphic projection, no quasimodular E₂ question, no infinite Pell sums in the proof.
+
+**What the paper takes from the literature in Section 5:** Zagier's theorem (read from the page, L32); the classical theta multiplier; **Vignéras's theorem** — her LNM paper was not obtained; the statement is taken from her own summary (Séminaire Delange–Pisot–Poitou) as read by the research session (L33), with ABMP Theorem 2.1 and Westerholt-Raum Theorem 1.1 as restatements; the valence formula. The paper says that the law of N̂ is also proved from first principles in Lean and was tested numerically.
+
+**Checked now** (`anc/draft_check_stage3.py`, 11 s, 17 checks, all pass):
+- exact: a table of H(N), N ≤ 16000, by reduced forms (tested against known values); Lemma 5.3 (c) for D < 1500; **Theorem 5.1 for the 300 values D < 3000**; the 48 values of the proof; the first coefficients of F; the index 2880; Lemma 6.1 (5792 values); the formula (6.1) for 1933 pairs (d₀, f); **Theorem 2.1 in both forms for n < 260**; the three steps of its proof point by point; Remark 5.7 (b) (120 digits).
+- analytic: the identity for β (10⁻²⁷); **Vignéras's equation for P, exactly (sympy), and its failure without the Gaussian term**; **the law of N̂ and of θ₄(15τ)Ĥ for three matrices of Γ₀(240) and Γ₀(480), two of them with χ₆₀(d) = −1, at Im τ ≈ 0.002 to 0.005: relative errors 10⁻²² to 10⁻²⁵ for N̂ and 10⁻¹⁵ for θ₄Ĥ** (the latter limited by the truncation of Σ H(n)qⁿ at n = 9000).
+
+**Re-derived by hand when writing:** Lemma 5.2 (the multiplier of θ(Mτ)); every step of Lemma 5.3; the computation of 𝔇(ℓE(b)) in Proposition 5.4; both conjugations of Lemma 5.6; the five cases of Lemma 6.1 (one sentence added: the even y give Σ_k H(D − 60k²), which differs from Σ_k (−1)^k H(D − 60k²) by 4Σ_{k>0 odd}); the comparison of signs in Section 7.
+
+**Open, for the proofreader and for L34:** (1) the exact hypotheses of Vignéras's theorem (level of a lattice, the character) are stated as I understand them from the summary; (2) bibliographic data from memory: Hirzebruch–Zagier (title, Invent. Math. 36 (1976) 57–113), ABMP and Westerholt-Raum (titles), Cox (which propositions give 2^{t−1} | h(−d₀) for all fundamental discriminants, also even ones); (3) 'Section 9' and 'Sections 3 to 8' are still hard-coded.
 
