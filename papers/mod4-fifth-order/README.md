@@ -1,6 +1,6 @@
 # The fifth-order mock theta functions modulo 4 (paper in preparation)
 
-**Status: stage 4 of 5 written (1 Jan 2027, 11:43 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 8, 14 pages, clean build; all theorems are proved in the paper. Draft checks 20/20, 17/17, 17/17. Missing: abstract, introduction, Section 9, final programs, package. L34 open. Not proofread. Nothing is submitted. Next: stage 5.**
+**Status: stage 4 of 5 written (1 Jan 2027, Claude Fable 5.2); L34 taken over (15:11 CET): `main.tex`, Sections 2 to 8, 14 pages, clean build; all theorems are proved in the paper. Draft checks 20/20, 17/17, 17/17. Missing: abstract, introduction, Section 9, final programs, package. L35 open (small). Not proofread. Nothing is submitted. Next: stage 5.**
 
 ## 0. What the paper is about
 
@@ -169,4 +169,14 @@ Written — **Section 8** (the classification):
 - Lemma 8.4 for D < 240000 with a table of class numbers by reduced forms; Pizer's congruence for 10339 pairs (p, q); 2^{t−1} | h(−D₀); Theorem 2.1 again for n < 3999.
 
 **For stage 5:** the hard-coded 'Section 9' (several places); whether Remark 8.5 (a) should give the counts per function; the final programs (one exact program for Sections 2 to 4 and 6 to 8 and one for Section 5, from the four draft checks).
+
+## 10. Answer to L34, taken over (1 Jan 2027, 15:11 CET)
+
+Report: `psi_star/literature/l34-readings-2027-01-01.md`. Nothing in the mathematics changed.
+
+- **Bibliography.** Confirmed: Hirzebruch–Zagier; the titles of ABMP, Imamoğlu–Raum–Richter, Westerholt-Raum (v2). Added: ABMP = Selecta Math. (N.S.) 24 (2018), no. 5, 3927–3972; Mertens, pp. 359–382; 'no. 11' and the arXiv number for IRR; the imprint of Vignéras's Séminaire note. Westerholt-Raum has no journal version: cited as a preprint.
+- **Cox removed** (not in the library, never seen). The genus theory statement (2-rank t − 1 for every imaginary quadratic field, even discriminants included) is now cited from **V. Y. Wang, arXiv:1508.06552, Section 2** (read on the page, pp. 4–5).
+- **Chen–Garvan (2.1)** covers every fundamental discriminant. The paper now says that it is printed there as a sum with the Möbius function and that our product is its Euler product.
+- **Vignéras's theorem.** The Séminaire note states the law with 'niveau N' and 'caractère (Δ/·)' and refers for the two definitions to another text that nobody here has seen. The proof of Proposition 5.4 now **defines** N_L (least N with N·A⁻¹ integral with even diagonal) and Δ_L = −det A, says that these are the usual definitions and not quoted, and says that the theorem was read in the summary and not in the Lecture Notes paper. With them: levels 60, 240 and characters (60/·), (240/·), as in the paper. That the form must be integral on L is exactly our situation.
+- **L35 filed** (small): the two reports differ in one character of the theta series, p(X√v) against p(X/√v) — the paper has p(X√v), which the numerical test confirms; a printed source for the scalar law on Γ₀(N); a journal version of V. Y. Wang's preprint.
 

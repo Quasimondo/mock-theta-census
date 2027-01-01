@@ -1691,6 +1691,14 @@ Small; nothing in the proofs depends on it.
 - **Wording slip.** Since n > 0, the formula forces D < 0, with ℚ(√D) imaginary. So the intended fundamental discriminant is D itself, and "−D is a fundamental discriminant" should be read as "D". (2.2), H(−D) = 2h(D)/ω(D), confirms this reading. This is cosmetic, not an erratum worth an email, and it is not entered in `docs/errata.md`.
 - **Check:** all 750 n ≤ 1500 with n ≡ 0, 3 (mod 4) (251 of them with even D) agree exactly, with H(n) counted from reduced forms with the weights ½ and ⅓.
 
+### L35 — (1 Jan 2027, 15:11 CET, Fable; paper `papers/mod4-fifth-order/`, Section 5). Vignéras's theorem: one reading and one printed source
+
+Small; no proof depends on it (the law of Proposition 5.4 is proved in Lean without the theorem and tested numerically).
+
+1. **One character on the page.** The two reports transcribe the theta series of the Séminaire note (p. 20-02) differently: `l33-readings` has p(X√v), `l34-readings` has p(X/√v). Which is printed? The paper uses p(X√v) (with v^{−λ/2} in front); this is the form that the numerical test confirms (relative error 10⁻²² for three matrices of Γ₀(240)).
+2. **A printed source for the scalar law, if one is in reach** (you offered to look). Wanted: for an even lattice of even rank n with Gram matrix A, level N (least N with N·A⁻¹ even) and Δ = (−1)^{n/2} det A, a theta series with a kernel as in Vignéras's theorem — or the component at 0 of a vector-valued form for the Weil representation — transforms under Γ₀(N) with the character (Δ/d). Look first in what the library has (the texts that ABMP and Westerholt-Raum cite for the Weil representation). The paper now says that the two definitions are 'the usual ones and not quoted'; with a printed place it would cite that instead.
+3. **V. Y. Wang, arXiv:1508.06552**: is there a journal version (for the bibliography)? The paper cites Section 2 of the preprint for the 2-rank t − 1.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
