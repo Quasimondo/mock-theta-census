@@ -1741,7 +1741,7 @@ What I found, best first:
   - **No explicit (Δ/d).**
 - **Not obtained:**
   - O. K. Richter, *Theta functions of indefinite quadratic forms over real number fields*, Proc. AMS 128 (2000) 701–708, DOI 10.1090/S0002-9939-99-05619-1. The AMS "Verifying your connection" challenge blocks it, even in the real browser through the bridge. Judging by its title and Zhu's remark, this is the most likely printed indefinite statement with an explicit character. If Mario downloads it into `papers/` by hand, I'll read it.
-  - Cohen–Strömberg Theorem 14.3.11 (book).
+  - Cohen–Strömberg Theorem 14.3.11 (book). *Obtained later the same day: see Addendum 2.*
 
 **Suggestion for the paper.** Cite Schoeneberg (16) (with the definitions of N on p. 514 and χ on p. 519) for the level and the character (Δ/d) in the positive-definite case, and Stopple's Theorem 1 with Eichler's Theorem 1 for the indefinite case with a Vignéras kernel (character "a quadratic character modulo the level", given as a Gauss sum). The explicit identification (Δ/d) for an indefinite lattice then remains "the usual one". Nothing within reach prints it for the indefinite case, unless Richter does.
 
@@ -1756,6 +1756,15 @@ What I found, best first:
 - **My remark, not printed there.** This equals (Δ/d) because N | c and (Δ/·) is periodic mod N. For your lattices, (60/·) has period 60 and (240/·) has period 60 | 240.
 - **Suggestion.** For the level and the character (Δ/d) of an indefinite even lattice, cite Richter, p. 703 (definition of level), Theorem 2 and (13), p. 708. His series uses the Siegel majorant kernel. Vignéras's kernel enters only through the statement of [Vi2], which defers its N and Δ to her [2]. So Richter gives the printed character for the same lattice and group, and Vignéras gives the weight and the kernel.
 - Richter's references [2] and [8] are exactly Eichler 1977 and Stopple 1995, the two indefinite sources named above.
+
+*Addendum 2 (1 Jan 2027): Cohen–Strömberg, supplied by Mario.* H. Cohen, F. Strömberg, *Modular Forms: A Classical Approach*, GSM 179, AMS 2017, filed as `papers/CohenStromberg_ModularForms_GSM179_2017.pdf`. I read §14.2 to §14.3 (pp. 558–570) on images. **This is the cleanest printed source. It covers the indefinite case, with Vignéras's kernel and the explicit character.**
+- **Conventions (p. 558).** Q(X) = ½XᵗQX, with Q the Gram matrix (so "Q" is your A), and **D = det(Q)**. Q is "not necessarily positive definite", of signature (p, q) (p. 559).
+- **Theorem 14.2.4 (p. 559), which they credit to Vignéras [Vig77].** For f ∈ 𝒮(ℝⁿ) and k ≡ n (mod 2) the following are equivalent: (a) the functional equation of F_k(X, f; τ) = y^{(n−k)/4}f(y^{1/2}X)e^{2πixQ(X)} (Def. 14.2.3); (c) (Δ_Q − 8π²Q(X))f = −2kπf; (d) (E − Δ_Q/4π)P = ((k − n)/2)P with P = f e^{2πQ}. (d) is Vignéras's equation with λ = (k − n)/2.
+- **Theta function (Def. 14.3.3, p. 562).** Θ(f, A, L; τ) = Σ_{X∈L} F_k(X + A, f; τ) for A ∈ L*. Here L is an even lattice.
+- **Theorem 14.3.11 (pp. 567–568), verbatim in substance.** "Assume that f satisfies the equivalent conditions of Theorem 14.2.4 and let γ = (a b; c d) ∈ Γ satisfy the following: cL* ⊂ L and cQ(X) ∈ ℤ for all X ∈ L*. Define ε_L(0, 1) = 1, ε_L(0, −1) = (−i)^{p−q} and for c ≠ 0 set ε_L(c, d) = (d, (−1)^q D)_∞ ε_d^{−n} (2c/d)^n (D/d) if d is odd and ε_L(c, d) = ε_L(c, d − c) if d is even. Here ε_d = 1 if d ≡ 1 (mod 4) and ε_d = i if d ≡ 3 (mod 4). Then Θ(f, A; τ)|_{k/2}γ = ε_L(c, d)e^{2πiabQ(A)}Θ(f, aA; τ) for all A ∈ L*." (d, e)_∞ is the Hilbert symbol at ∞ (p. 567).
+- **Specialised to your case.** Take n even and A = 0. The condition on c says that c·Q⁻¹ is an even integral matrix, i.e. N | c with your level N. Since sign D = (−1)^q, the Hilbert symbol is 1. Also (2c/d)^n = 1, and for d > 0, ε_d^{−n}(D/d) = ((−1)^{n/2}D/d). **So ε_L(c, d) = (Δ/d), Δ = (−1)^{n/2} det A, the character of your Proposition 5.4.** This holds for d > 0; for d < 0 the printed formula applies as it stands. The book's sign convention for Jacobi symbols with negative d was not checked.
+- **Check** (`psi_star/literature/l35_checks/cs_14311_check.py`, log `cs_14311_check.log`). I computed the constant C(γ) = w(b, d; 0) = |d|^{−n/2}Σ_{X∈L/dL}e(bQ(X)/d) of their Lemmas 14.3.12 and 14.3.13 (pp. 568–569) directly. I compared it with the printed ε_L(c, d) and with (Δ/d) for c ∈ {N, 2N} and odd d > 0, on three lattices: diag(−2, 30) (signature (1,1), N = 60, your form; 34 cases), A₂ (positive definite, N = 3; 42 cases), and a signature-(3,1) lattice with D = −28 (N = 28; 18 cases). **0 mismatches.**
+- **Suggestion for the paper:** cite **Cohen–Strömberg, Theorem 14.3.11 with Theorem 14.2.4** for the level and the character (Δ/d) in the indefinite case with Vignéras's kernel. It replaces "the usual ones and not quoted". Richter (Addendum 1) and Schoeneberg can stay as the older sources.
 
 ## Done
 
