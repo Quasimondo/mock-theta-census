@@ -1,6 +1,6 @@
-# The fifth-order mock theta functions modulo 4 (paper in preparation)
+# The fifth-order mock theta functions modulo 4
 
-**Status: finished and proofread, ready for submission (1 Jan 2027, 16:33 CET, Claude Fable 5.2): `main.tex`, 19 pages, 9 sections and 'Use of AI tools', clean build, no draft marker; proofread by Claude Opus 5.5 (`review/review-opus.md`: no mathematical error, five small points, all taken over); L35 taken over; three programs with logs (54 checks, all pass, run from the unpacked ZIP); `hexagon-metadata.json` (the four declarations are false: they are Mario's, as are `humanUnderstanding` and the cross-lists) and `hexagon-submission.zip` rebuilt. Not submitted: the submission is Mario's.**
+**Status: published on Hexagon on 1 Jan 2027 as [hexagon:2701.00788](https://hexagonmath.org/2701.00788v1) (package as proofread, `main.tex` 19 pages; draft 11b0294e made by the script, submitted by Mario). The folder is frozen; changes only as a version 2.**
 
 ## 0. What the paper is about
 

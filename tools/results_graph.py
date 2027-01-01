@@ -655,6 +655,11 @@ DRAFTS = [
         'Theorem 5.1': ['Theorem 50', 'Observation S2'], 'Theorems 6.1, 6.3, Lemmas 6.4, 6.5': ['Theorem 51', 'Theorem 52', 'Lemma P23', 'Lemma P24'],
         'Corollary 6.2 (the period integral)': ['Lemma P11'], 'Lemmas 7.1, 7.2, 7.5, 7.6': ['Lemma P25', 'Lemma P26', 'Lemma P27', 'Lemma P28'],
         'Theorems 7.3, 7.7': ['Theorem 53', 'Theorem 54'], 'Proposition 7.8': ['Lemma P35', 'Theorem 62'], 'Proposition 8.1': ['Theorem 48']}),
+    # mod-4 paper (published 1 Jan 2027); concordance of its Section 9 (added by Claude Opus 5.5).
+    dict(key='paper-mod4', selfcontained=True, url='https://hexagonmath.org/2701.00788v1', file='papers/mod4-fifth-order/main.pdf', title='PAPER: The fifth-order mock theta functions psi0, psi1, f0, f1 modulo 4 (published 1 Jan 2027, hexagon:2701.00788)', stated={
+        'Theorem 2.1': ['Theorem 263', 'Observation M98'], 'Theorem 2.2': ['Theorem 246', 'Corollary 106'], 'Corollary 2.3': ['Corollary 100'],
+        'Lemma 2.4': ['Lemma P311'], 'Theorem 3.1, Lemma 3.2': ['Lemma P329'], 'Propositions 4.1, 4.2, Corollary 4.3': ['Lemma P312'],
+        'Theorem 5.1 (another proof)': ['Lemma P330'], 'Lemma 6.1': ['Lemma P331'], 'Lemmas 8.1, 8.2, 8.3': ['Lemma P313']}),
     dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],
