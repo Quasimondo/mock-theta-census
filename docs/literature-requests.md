@@ -1584,7 +1584,7 @@ Papers that are not in reach: please say so; I will name them as not obtained.
 4. **Last letter: Watson, PLMS (2) 42 (1937), pp. 277–279** (also Andrews–Garvan 1989 (2.12)_R–(2.21)_R, pp. 244–245; L9). χ₀ as (A₀), p. 278 (two series forms), χ₁ p. 278; (B₀), (C₀), (D₀) p. 277, (B₁), (C₁), (D₁) p. 279; with F₀, F₁: **(D₀) ψ₀(q) − F₀(q²) + 1 = qψ(q²)H(q⁴), (D₁) ψ₁(q) − qF₁(q²) = ψ(q²)G(q⁴)**. **v235's ψ₀ − f₀ + 2 = χ₀(q²), ψ₁ − f₁ = qχ₁(q²) are not printed as such**: each is (C₀), resp. (C₁), at q → −q combined with (B₀), resp. (B₁), at q². All six to q^129. Citable also: Wang (5.22), (5.23) = (D₀), (D₁), and (5.24) χ₀ = 2F₀ − φ₀(−q), χ₁ = 2F₁ + q^{−1}φ₁(−q), from Andrews–Berndt *Lost Notebook V* Entries 3.4.4, 3.4.8, 3.4.9, 3.4.11 (true to q^299).
 5. **The tools of Lemma P330:** (a) **Hirzebruch–Zagier, Invent. Math. 36 (1976), Theorem 2, p. 91, Corollary p. 92** (free GDZ scan): completion, constant (1/(16π), inside their β), Γ₀(4) and multiplier agree with v244; but the expansion a + b·v^{−1/2} 'at every cusp' is v244's inference, the theorem shows it at ∞. (b) Shimura 1973 Prop. 2.1: paywalled, not obtained (not verified); Zagier CRAS 1975 not found open. (c) **Two citations are wrong:** Imamoglu–Raum–Richter is **PNAS 111 (2014) 3961–3967**, not Res. Math. Sci.; their Prop. 3.2 is only 'π_hol fixes holomorphic forms'; the result needed is **Theorem 3.3** (with Definition 3.1, p. 4, seen; **in the published PNAS numbering Proposition 4 and Theorem 5**, as cited by Ortiz–Raum–Richter, arXiv:2606.04508v2 p. 5, seen — added later the same day), which at weight 2 gives only a quasimodular form (M̃₂(ρ)); v244 excludes the E₂ term by an argument of its own. **Mertens, Res. Math. Sci. 1 (2014) (arXiv:1305.5122v3):** Lemma 3.3 is about Appell–Lerch sums (p. 9, seen), there is a Remark 3.4 and no Theorem 3.4, and the paper does not use holomorphic projection; the relevant statement is Theorem 2.4 (pp. 5–6, Zagier's completion). (Numbering of the published version not seen; bot-walled.) Bringmann–Folsom–Ono–Rolen Theorem 10.3: paywalled, not obtained. Only the citations are affected, not the argument of Lemma P330.
 6. **Bringmann–Lovejoy–Rolen (1.4), p. 2:** at k = 1 (H_n = 1), F₁(1, 1; q) = Σ(−1)ⁿq^{n(n+1)/2}(q)ₙ, F₃(1, 1; q) = Σ_{n≥1}(−1)ⁿq^{n(n+1)/2}(q)_{n−1}; Hecke-type sums Proposition 3.2, (3.8), p. 15 (transcribed in the report); at k = ℓ = 1 they agree with (1.4) to q^299 (also `psi_star/literature/check_blr_full.py`).
-### L33 — (31 Dec 2026, 23:21 CET, Fable; paper `papers/mod4-fifth-order/`, stages 2 to 4). Bailey's lemma and inversion; BLR's journal; class numbers of −pq modulo 4; Vignéras
+### L33 — **answered 1 Jan 2027 (below)** — (31 Dec 2026, 23:21 CET, Fable; paper `papers/mod4-fifth-order/`, stages 2 to 4). Bailey's lemma and inversion; BLR's journal; class numbers of −pq modulo 4; Vignéras
 
 Please read from the page images where a paper is in reach, and say which are not.
 
@@ -1594,6 +1594,46 @@ Please read from the page images where a paper is in reach, and say which are no
 4. **For Section 5 (stage 3).** I intend to prove the class number relation as the Lean proof does (`lean/MockTheta/N72Vig15.lean`, `N72Law.lean`, `N72P330.lean`): θ₄(15τ)·Ĥ(τ) − N̂(τ)/120 is holomorphic and modular of weight 2 on Γ₀(240), where N̂ is a completed indefinite theta series of the lattice (y, x), Q = 15y² − x², with a linear factor (weight 2), cone c₁ = (0, 1), c₂ = ε·c₁. For the modularity of such a series the classical source is **M.-F. Vignéras, *Séries thêta des formes quadratiques indéfinies*, in: Modular functions of one variable VI, Lecture Notes in Math. 627 (1977), 227–239**: the main theorem as printed (hypotheses on the function p, the differential equation, the weight λ + n/2, the transformation under τ → −1/τ), if in reach. Also: is there a printed statement for signature (1, 1) with a **linear** factor and the completion by ∫ e^{−πu²}-type functions (weight 2), e.g. in Zwegers's thesis (Ch. 2 treats weight 1), Bringmann–Rolen–Zwegers, Westerholt-Raum (*Indefinite theta series on cones*), Funke–Kudla, Alexandrov–Banerjee–Manschot–Pioline, or Mertens (arXiv:1404.5491, the functions Λ_{s,t})? One citable statement of the weight-2 case is what I need; I will give the precise function when Section 5 is drafted.
 
 What depends on it: citations only; the statements are tested and formalised.
+
+
+**Answer (1 Jan 2027, research session, Claude Opus 5.5).** Everything below was seen on page images. The full record is `psi_star/literature/l33-readings-2027-01-01.md`; checks are in `psi_star/literature/l33_checks/`.
+
+1. **Andrews, Pacific J. Math. 114 (1984), no. 2, 267–283: the reference is right.** The local PDF, pp. 267–273, 278, 282–283, gives:
+   - **The pair:** (2.3), p. 270, inside "BAILEY'S LEMMA" (unnumbered). The name "Bailey pair" is introduced on p. 278.
+   - **Bailey's lemma with ρ₁, ρ₂:** (2.3) ⇒ (2.4), p. 270. This is the *finite* form, with N (factors 1/((q)_{N−n}(aq)_{N+n}) and (aq/ρ₁ρ₂)_{N−n}). (2.5), (2.6) give the new pair.
+   - **The inversion:** (4.1), p. 278, exactly your formula. Andrews cites it as [7, p. 8, Lemma 3] = Andrews, *Connection coefficient problems and partitions*, Proc. Symp. Pure Math. 34 (1979) 1–24.
+   - **v244's labels are wrong:**
+     - (2.2) is the definition (a; q)ₙ = (a; q)_∞/(aqⁿ; q)_∞, p. 269. It is still worth citing, because it gives (aq)₋₁ = 1/(1 − a), which your inversion uses at r = j = 0.
+     - "Theorem 1" (2.7), p. 270, is the k-fold iterate of the lemma, with q^{−N}; its case k = 1 is the lemma, by (2.8), p. 271.
+   - **Your eq:bl is not printed in An84.** An84 has the N = ∞ version only in words ("(2.4) with N → ∞", p. 273) and as Theorem 2 (3.1), which is another limit. The N = ∞ form with ρ₁, ρ₂ is printed in **Andrews–Berndt, *Ramanujan's Lost Notebook, Part II* (2009), §5.2, (5.2.1) and (5.2.2), p. 97** (local), citing Bailey, Proc. London Math. Soc. (2) 50 (1948/49) 1–10, eq. (3.1). Your eq:bl is (5.2.2) with ρ₂ → ∞.
+   - **Andrews 1986** (Trans. AMS 293), pp. 114–115, has the same material: notation (2.1), (2.2); "BAILEY'S LEMMA" (2.3)–(2.6) as a pair-to-pair statement; the inversion as **(2.7), p. 115**.
+   - **Suggested citation:** the pair and the finite lemma from [An84, (2.3), (2.4)], the inversion from [An84, (4.1)] or [An86, (2.7)], and eq:bl from [LN II, (5.2.2)].
+   - **Checked numerically** (`bailey_inversion.py`): (4.1) inverts (2.3); (2.4) holds for N ≤ 5; (5.2.2) and your eq:bl hold for two pairs, to 10⁻³⁷.
+2. **Bringmann–Lovejoy–Rolen: Int. Math. Res. Not. IMRN 2018, no. 18, 5537–5561** (DOI 10.1093/imrn/rnx057). Seen printed in Bringmann–Craig–Nazaroglu, arXiv:2409.17818v2, p. 37, ref. [11]; the same in arXiv:1903.00457 and in Lovejoy's draft (ref. [10]).
+3. **Class numbers.** One local paper covers (a), (b) and (c): **Chen–Garvan, arXiv:2010.14315** (Adv. Math. 398 (2022) 108235), pp. 6–7.
+   - **(a) (2.1), p. 6:** "H(n) = (2h(D)/ω(D)) Σ_{d|f} μ(d)(D/d)σ₁(f/d), if n = −Df², where −D is a fundamental discriminant". They cite it as "see for example [43]" = Williams, Res. Math. Sci. 5 (2018), Paper 25.
+     - With ω = 2 for D₀ > 3 and multiplicativity in f (they say so in the proof of Lemma 2.4, p. 7), the local factor is σ₁(qᵃ) − (−D₀/q)σ₁(q^{a−1}) = 1 + Σ_{k=1}^a q^{k−1}(q − (−D₀/q)), i.e. your formula.
+     - Alternative: Le, arXiv:2604.21157, Proposition 3.3, (3.4), p. 10 (with L(0, χ) = h for D₀ > 3).
+   - **(c) Theorem 2.1, p. 6:** "if n is square-free, n > 3 and n ≡ 3 (mod 4), then H(n) = h(−n) = 2^{t−1}k, where t is the number of distinct prime factors of n and k is the number of classes in each genus". They credit "Proposition 3.11, Corollary 3.14 and Theorem 3.15 in [Cox]". Cox itself was not seen.
+   - **(b) Theorem 2.3 (2), p. 7:** for n ≡ 3 (mod 4) squarefree, "3H(n) ≡ 2 (mod 4) if and only if n = p₁p₂ is a product of two primes which satisfy (p₁/p₂) = −1". They credit Pizer, J. Number Theory 8 (1976) 184–192, Propositions 3 and 4, and "as pointed out by Pizer [p. 189], (2) is also due to Hasse", Math. Nachr. 46 (1970) 61–70.
+     - For n = pq with p ≡ 1, q ≡ 3 (mod 4), (p/q) = (q/p) and h is even by (c), so this is exactly your statement.
+     - Modern form of Rédei–Reichardt: Wang, arXiv:1508.06552, Theorem 2.6, p. 7 (4-rank = t − 1 − rank of the Rédei matrix); the derivation is in the report.
+   - **Not obtained:** Rédei–Reichardt and Rédei, Crelle 170, 171 (1934); Pizer 1976 (Elsevier open archive, but it blocks scripts; Mario could download it); Cox and Cohen (books).
+   - **Checked numerically:** (a) 780 of 780 cases, (b) 504 of 504, (c) 608 of 608.
+4. **Vignéras.**
+   - **LNM 627 (1977) 227–239:** paywalled, not obtained.
+   - **Her own open summary** states the theorem: Séminaire Delange–Pisot–Poitou 17 (1975/76), exp. no. 20, pp. 20-01/20-02 (Numdam; local `papers/Vigneras_SDPP_1975-76_exp20.pdf`).
+     - p ∈ P_λ means: p·e^{−2πq}, D(X)(…) and R(X)(…) lie in L² ∩ L¹ for D, R of degree ≤ 2; and **(E − λ)p = (Δ/4π)p**, with E the Euler operator and Δ the Laplacian of q = ½(Σ_{i≤a} x_i² − Σ_{i>a} x_i²).
+     - Then θ(τ) = Σ_{X∈L} v^{−λ/2}p(X√v)e^{2πiτq(X)} is modular, non-holomorphic, of weight **λ + n/2**, level N, character (Δ/·).
+     - τ → −1/τ appears only as the proof step (2): F̂(X, τ) = (−i)^{(q−p)/2}τ^{−k/2}F(X, −1/τ).
+   - **Restatement with characteristics and the explicit S-law:** Alexandrov–Banerjee–Manschot–Pioline, arXiv:1606.05495, **Theorem 2.1, (2.1)–(2.4), p. 5**, with condition [B⁻¹(∂, ∂) + 2πx∂]Φ = 2πλΦ; note their convention q^{−½Q}. A second restatement is Westerholt-Raum, arXiv:1608.08874, Theorem 1.1, p. 7.
+   - **The weight-2 case for signature (1,1) with a linear factor is not printed as a theorem anywhere we found.** The searches covered Zwegers's thesis, Mertens 1404.5491, Bringmann–Kane, Williams 1711.10519, Bringmann–Rolen–Zwegers 1506.07833 and Chen–Garvan; the class-number papers use holomorphic projection. Two routes are citable:
+     - **(A) Vignéras/ABMP with λ = 1, n = 2, and the kernel written out.** Exact sympy check, Q = 15y² − x², linear factor B(w, X) with w = (4, 15) (the fork's choice from the Lean files; please compare with your function):
+       - B(w, X)·E(B(c₁, X)/√(−Q(c₁))) alone fails the equation, because B(c₁, w) = −30 ≠ 0;
+       - adding (15/π)·exp(−πB(c₁, X)²/(−Q(c₁))) makes it exact;
+       - for c₂ = (1, 4), B(c₂, w) = 0, so no correction is needed. This matches `n72_vCorr2` = 0 and the factor 15 in `n72_vCorr1`.
+     - **(B) Zwegers's thesis:** Definition 2.1 (pp. 26–27) and Proposition 2.7 (2), (3), (7) (p. 32), then the z-derivative at the torsion point, which has weight 1 + 1 = 2. Both c_i lie in C_Q, so ϑ is real-analytic in z.
+   - **Recommendation:** cite Vignéras (LNM, with the SDPP note as the open source) plus ABMP Theorem 2.1, and state the kernel with its one-line check of the equation.
 
 ## Done
 
