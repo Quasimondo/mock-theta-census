@@ -1,4 +1,7 @@
-# Draft check for stage 2 (Sections 2 to 4) of the paper on the fifth-order functions modulo 4. Exact integer power series; run without arguments.
+# Ancillary program to 'The fifth-order mock theta functions psi_0, psi_1, f_0, f_1 modulo 4'.
+# Sections 2 to 4: the functions, the Bailey pairs, the four Hecke-Rogers identities, the bijection with the
+# fundamental domain of 15y^2 - x^2 = D, the number of representations, the parity, and Lemma 2.4.
+# Exact integer power series up to q^259. Python 3, no packages. Run without arguments.
 import sys, time
 from math import isqrt
 N = 260
@@ -45,8 +48,8 @@ while tri(n) < N:
 th4 = [0]*N
 for k in range(-isqrt(N)-1, isqrt(N)+2):
     if k*k < N: th4[k*k] += (-1)**k
-chk('theta_4 = (q;q)/(-q;q)', mul(th4, qpoch_inf(1, -1, 1)) == qpoch_inf(1, 1, 1))
-chk('psi_0 = M_0, psi_1 = M_1 (mod 2)', all((a-b) % 2 == 0 for a, b in zip(psi0, M0)) and all((a-b) % 2 == 0 for a, b in zip(psi1, M1)))
+chk('Section 2: theta_4 = (q;q)/(-q;q)', mul(th4, qpoch_inf(1, -1, 1)) == qpoch_inf(1, 1, 1))
+chk('(2.2): psi_0 = M_0, psi_1 = M_1 (mod 2)', all((a-b) % 2 == 0 for a, b in zip(psi0, M0)) and all((a-b) % 2 == 0 for a, b in zip(psi1, M1)))
 # Section 3: Bailey pairs.  Laurent polynomials as dicts
 def pmul(a, b):
     c = {}
@@ -83,11 +86,11 @@ def R0(r):
     for s in range(-r, r): d = padd(d, {2*r*r - r - s*(3*s+1)//2: -(-1)**s})
     return d
 ok = all(W(2*r, r) == R1(r) for r in range(0, 9)) and all(W(2*r-1, r-1) == R0(r) for r in range(1, 9))
-chk('S_r = R^(1)_r (r <= 8), T_r = R^(0)_r (1 <= r <= 8), exact polynomials', ok)
+chk('proof of Lemma 3.2: S_r = R^(1)_r (r <= 8), T_r = R^(0)_r (1 <= r <= 8), exact polynomials', ok)
 ok = all(padd(W(Nn, M), pmul({Nn: 1}, W(Nn-1, M))) == padd(W(Nn-1, M), pmul({Nn-1: 1}, W(Nn-2, M-1))) for Nn in range(3, 14) for M in range(1, (Nn-1)//2 + 1))
-chk('(dagger): W(N,M) + q^N W(N-1,M) = W(N-1,M) + q^(N-1) W(N-2,M-1), 3 <= N <= 13, 1 <= M <= (N-1)/2', ok)
+chk('proof of Lemma 3.2, (3.8): W(N,M) + q^N W(N-1,M) = W(N-1,M) + q^(N-1) W(N-2,M-1), 3 <= N <= 13, 1 <= M <= (N-1)/2', ok)
 ok = all(padd(W(2*r-1, r-1), pmul({2*r-1: 1}, W(2*r-2, r-1))) == {r*(r-1)//2: -(-1)**r} and padd(W(2*r, r), pmul({2*r: 1}, W(2*r-1, r-1))) == {r*(r+1)//2: (-1)**r} for r in range(1, 9))
-chk('the two coupled recurrences, 1 <= r <= 8', ok)
+chk('proof of Lemma 3.2, (3.9): the two coupled recurrences, 1 <= r <= 8', ok)
 # inversion: alpha_r from beta
 def to_ser(p):
     a = [0]*N
@@ -107,7 +110,7 @@ for n in range(0, 8):
         s1 = add(s1, mul(alpha1(r), inv(mul(poch(1, 1, 1, n-r), poch(2, 1, 1, n+r)))))
         s0 = add(s0, mul(alpha0(r), inv(mul(poch(1, 1, 1, n-r), poch(1, 1, 1, n+r)))))
     ok = ok and s1 == one and s0 == (one if n >= 1 else [0]*N)
-chk('Lemma (a): the two Bailey pairs, n <= 7 (as power series to q^%d)' % N, ok)
+chk('Lemma 3.2: the two Bailey pairs, n <= 7 (as power series to q^%d)' % N, ok)
 # the inversion formula itself, for the two beta sequences, r <= 7
 ok = True
 for r in range(1, 8):
@@ -119,7 +122,7 @@ for r in range(1, 8):
         if j >= 1: a0 = add(a0, mul(mul(poch(1, 1, 1, r+j-1), inv(poch(1, 1, 1, k))), mono(k*(k-1)//2, (-1)**k)))
     a1 = mul(a1, add(one, mono(2*r+1, -1))); a0 = mul(a0, add(one, mono(2*r, -1)))
     ok = ok and a1 == alpha1(r) and a0 == alpha0(r)
-chk('the inversion formula gives alpha^(1), alpha^(0), 1 <= r <= 7', ok)
+chk('(3.5): the inversion formula gives alpha^(1), alpha^(0), 1 <= r <= 7', ok)
 # Section 3 (b): the four cone sums
 def cone(alpha, signf):
     a = [0]*N
@@ -133,10 +136,10 @@ def cone(alpha, signf):
 sg = lambda v: 1 if v > 0 else -1
 C_psi0 = cone(1, lambda r, s: sg(10*r+1)*(-1)**s); C_psi1 = cone(3, lambda r, s: sg(10*r+3)*(-1)**s)
 C_M0 = cone(1, lambda r, s: (-1)**(r+s)); C_M1 = cone(3, lambda r, s: (-1)**(r+s))
-chk('theta_4 psi_0 = cone sum (alpha = 1, sign sgn(10r+1)(-1)^s), to q^%d' % N, mul(th4, psi0) == C_psi0)
-chk('theta_4 psi_1 = cone sum (alpha = 3, sign sgn(10r+3)(-1)^s)', mul(th4, psi1) == C_psi1)
-chk('M_0 = -F_3(1,1;q) = cone sum (alpha = 1, sign (-1)^(r+s))', M0 == C_M0)
-chk('M_1 = F_1(1,1;q) = cone sum (alpha = 3, sign (-1)^(r+s))', M1 == C_M1)
+chk('Theorem 3.1: theta_4 psi_0 = cone sum (alpha = 1, sign sgn(10r+1)(-1)^s), to q^%d' % N, mul(th4, psi0) == C_psi0)
+chk('Theorem 3.1: theta_4 psi_1 = cone sum (alpha = 3, sign sgn(10r+3)(-1)^s)', mul(th4, psi1) == C_psi1)
+chk('Theorem 3.1: M_0 = -F_3(1,1;q) = cone sum (alpha = 1, sign (-1)^(r+s))', M0 == C_M0)
+chk('Theorem 3.1: M_1 = F_1(1,1;q) = cone sum (alpha = 3, sign (-1)^(r+s))', M1 == C_M1)
 # the half-plane forms (Andrews (6.7), Wang (5.10); BLR (3.8) at k = l = 1)
 def half(kind):
     a = [0]*N
@@ -229,10 +232,10 @@ for i, (alpha, delta, Mi, psi) in enumerate(((1, -1, M0, psi0), (3, 11, M1, psi1
         if m > 1: fac[m] = fac.get(m, 0) + 1
         odd_form = sum(1 for e in fac.values() if e % 2) == 1 and [e for e in fac.values() if e % 2][0] % 4 == 1
         okpar = okpar and (psi[n_] % 2 == 1) == odd_form and (psi[n_] - len(F)) % 2 == 0
-chk('Lemma (bijection): cone points <-> fundamental domain, sign (-1)^(r+s) = kappa(x mod 30)', okbij, '%d points' % nbij)
-chk('coefficients of M_0, M_1 are A - B', okA)
-chk('R(D) = (1/2) sum_{d | D} chi_60(d), D = 60n - 1, 60n + 11, n < %d' % N, okR)
-chk('parity: c(psi_i; n) = R(D) mod 2, odd iff D = p^(4a+1) m^2', okpar)
+chk('Proposition 4.1: cone points <-> fundamental domain, sign (-1)^(r+s) = kappa(x mod 30)', okbij, '%d points' % nbij)
+chk('Proposition 4.1: the coefficients of M_0, M_1 are A - B', okA)
+chk('Proposition 4.2: R(D) = (1/2) sum_{d | D} chi_60(d), D = 60n - 1, 60n + 11, n < %d' % N, okR)
+chk('Corollary 4.3: c(psi_i; n) = R(D) mod 2, odd iff D = p^(4a+1) m^2', okpar)
 # Section 2: f_0, f_1 and Watson's (C_0), (C_1)
 f0 = [0]*N; f1 = [0]*N; phi0 = [0]*N; phi1 = [0]*N; F0 = [0]*N; F1 = [0]*N
 n = 0
@@ -252,6 +255,6 @@ c0 = lhs[:N-2] == rhs[:N-2]
 lhs = add(sub_q(f1, 1, -1), sc(shift(sub_q(F1, 2), 1), -2)); rhs = add(shift(sub_q(phi1, 2, -1), -1), sub_q(psi1, 1, -1))
 c1 = lhs[:N-2] == rhs[:N-2]
 chk("Watson's (C_0) and (C_1) (first equality of each), as power series", c0 and c1)
-chk('c(f_0; 2m+1) = c(psi_0; 2m+1), c(f_1; 2m) = c(psi_1; 2m)', all(f0[k] == psi0[k] for k in range(1, N, 2)) and all(f1[k] == psi1[k] for k in range(0, N, 2)))
+chk('Lemma 2.4: c(f_0; 2m+1) = c(psi_0; 2m+1), c(f_1; 2m) = c(psi_1; 2m)', all(f0[k] == psi0[k] for k in range(1, N, 2)) and all(f1[k] == psi1[k] for k in range(0, N, 2)))
 print('first coefficients: psi_0', psi0[:12], ' psi_1', psi1[:12], ' M_0', M0[:10], ' M_1', M1[:10])
 print('\n%d checks, %d passed, %d failed; %.0f s' % (len(results), sum(results), len(results)-sum(results), time.time()-t0))

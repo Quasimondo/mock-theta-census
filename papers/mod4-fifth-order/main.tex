@@ -38,19 +38,73 @@
 \title[The fifth-order mock theta functions modulo 4]{The fifth-order mock theta functions $\psi_0$, $\psi_1$, $f_0$, $f_1$ modulo $4$}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 1 January 2027 (stage 4 of 5: Sections 2 to 8)}
+\date{DRAFT, 1 January 2027}
+\subjclass[2020]{Primary 11F37; Secondary 11P83, 11E41, 33D15, 11F27}
+\keywords{mock theta functions, congruences, Hurwitz class numbers, Hecke--Rogers identities, indefinite theta series, class number relations}
 
 \begin{document}
 
 \begin{abstract}
-(To be written in stage 5.)
+We determine the coefficients of Ramanujan's fifth-order mock theta functions $\psi_0$ and $\psi_1$ modulo $4$, and with them those of $f_0$ at odd and of $f_1$ at even indices. Let $D=60n-1$ for $\psi_0$ and $D=60n+11$ for $\psi_1$. The $n$-th coefficient is congruent modulo $4$ to $H(D)+2A(D)$, where $H$ is the Hurwitz class number and $A(D)$ counts the representations of $D$ by the indefinite form $15y^2-x^2$ in a fundamental domain, with a condition on $x$ modulo $30$; in another form, the sum or difference of $\psi_0$, $\psi_1$ and the first members of two families of $q$-hypergeometric series of Bringmann, Lovejoy and Rolen, whose coefficients are those of Maass wave forms, has the coefficients $H(D)+R(D)$ modulo $4$, where $R(D)$ is the number of all such representations. It follows that a coefficient is odd exactly if $D=p^{4a+1}m^2$ with a prime $p\nmid m$ (a theorem of Wang), that it is $\equiv2$ modulo $4$ exactly if $D=p^{4a+1}q^{4b+1}m^2$ with two primes satisfying a condition on the Legendre symbol $(p/q)$ whose sign depends on whether the prime ideals above $p$ and $q$ in $\mathbb{Q}(\sqrt{15})$ are principal, and that it is divisible by $4$ otherwise. For every prime $p\ge7$, $p\not\equiv11,59$ modulo $60$, this gives $(p-1)/2$ congruences $c(p^2n+r)\equiv0$ modulo $4$ for each of $\psi_0$, $\psi_1$; for example $c(\psi_0;49n+2)\equiv0$. The proof combines the Hecke--Rogers identities of Andrews with a relation between the class numbers $H(D-15y^2)$ and a finite sum over the representations of $D$ by $15y^2-x^2$, which we prove by an indefinite theta series. This extends to the fifth order the theorems of Chen and Garvan for mock theta functions of orders $2$, $3$, $6$ and $8$. The results are formalised in Lean~4.
 \end{abstract}
 
 \maketitle
 
 \section{Introduction}
 
-\emph{Draft note. This file is written in stages; Sections 2 to 8 are present: all proofs. The abstract, the introduction and Section 9 (literature, formalisation, computations, concordance) follow.}
+\subsection*{The question}
+The coefficients of Ramanujan's mock theta functions are integers, and for many of the functions it is known when they are odd. Wang \cite{Wa} proved such parity theorems; among them, for the fifth-order functions $\psi_0$ and $\psi_1$ \cite[Theorems 5.3, 5.4]{Wa}: the coefficient of $q^n$ in $\psi_0$ is odd if and only if $60n-1=p^{4a+1}m^2$ with a prime $p\nmid m$, and the same holds for $\psi_1$ with $60n+11$. Chen and Garvan \cite{CG} went from the modulus $2$ to the modulus $4$ for mock theta functions of orders $2$, $3$, $6$ and $8$, by relating the coefficients to Hurwitz class numbers; for the second-order function $A(q)$, for example, the coefficient of $q^n$ is $\equiv2$ modulo $4$ if and only if $8n-1=p_1^{4a+1}p_2^{4b+1}m^2$ with two primes for which $\leg{p_1}{p_2}=-1$ \cite[Theorem 3.2]{CG}. At the end of their paper they raise the question of such extensions of parity theorems of Wang. The fifth order is not among their cases. Here we treat the functions $\psi_0$, $\psi_1$, and $f_0$, $f_1$ on half of the indices.
+
+\subsection*{Results}
+The notation is that of Section \ref{sec:results}: $c(g;n)$ is the coefficient of $q^n$ in $g$, $H(D)$ is the Hurwitz class number, and the number attached to a coefficient is $D=60n-1$ for $\psi_0$ and $D=60n+11$ for $\psi_1$.
+
+\emph{The congruence} (Theorem \ref{thm:master}). For these $D$,
+\[
+c(\psi_0;n)\equiv H(D)+2A(D),\qquad c(\psi_1;n)\equiv H(D)+2B(D)\pmod4,
+\]
+where $A(D)$ and $B(D)$ count the solutions of $15y^2-x^2=D$ with $y>0$, $0<x<3y$ and $x$ in one or the other of two sets of residues modulo $30$. The difference $A(D)-B(D)$ is the coefficient of $q^n$ in one of the two series
+\[
+\cM_0(q)=\sum_{n\ge0}(-1)^nq^{(n+1)(n+2)/2}(q;q)_n,\qquad\cM_1(q)=\sum_{n\ge0}(-1)^nq^{n(n+1)/2}(q;q)_n,
+\]
+which differ from $\psi_0$, $\psi_1$ only by signs and are the first members of two of the families of $q$-hypergeometric series of Bringmann, Lovejoy and Rolen \cite{BLR} whose coefficients are those of Maass wave forms. So the theorem can also be read as: $\psi_0-\cM_0$ and $\psi_1+\cM_1$ are, modulo $4$, the generating functions of $H(D)+R(D)$, where $R(D)=A(D)+B(D)$ is half the number of ideals of norm $D$ in $\Z[\sqrt{15}]$.
+
+\emph{The classification} (Theorem \ref{thm:class}). Write $D=D_0f^2$ with $D_0$ squarefree. The coefficient is odd exactly if $D_0=p$ is a prime and $v_p(D)\equiv1\pmod4$; this is Wang's theorem. It is $\equiv2$ modulo $4$ exactly if $D_0=pq$ with two primes, $v_p(D)\equiv v_q(D)\equiv1\pmod4$, and
+\begin{align*}
+&\leg pq=+1\ \text{ and }\ p,q\equiv\pm7,\pm17\pmod{60},\\
+\text{or}\quad&\leg pq=-1\ \text{ and }\ p,q\not\equiv\pm7,\pm17\pmod{60}.
+\end{align*}
+In all other cases it is divisible by $4$. The same holds for $c(f_0;n)$ with odd $n$ and for $c(f_1;n)$ with even $n$, which are coefficients of $\psi_0$ and $\psi_1$ (Lemma \ref{lem:f}). For example, $c(\psi_1;6)=2$ with $D=371=7\cdot53$ and $\leg7{53}=+1$, and $c(\psi_0;2)=0$ with $D=119=7\cdot17$ and $\leg7{17}=-1$.
+
+Compared with the theorem of Chen and Garvan quoted above, the condition on $\leg pq$ is reversed for the primes $\equiv\pm7,\pm17$ modulo $60$. These are the primes that split in $\Q(\sqrt{15})$ into prime ideals that are not principal (Lemma \ref{lem:primes}). The class $2$ modulo $4$ has two sources (Remark \ref{rem:counts}). For $D_0=pq$ with both exponents $\equiv1\pmod4$, the class number $H(D)$ is $\equiv2$ if and only if $\leg pq=-1$ (Lemma \ref{lem:H4}), and the term $2A(D)$ or $2B(D)$ from the indefinite form is $\equiv2$ if and only if $p$ and $q$ are such primes (Lemma \ref{lem:T}); when both are $\equiv2$, they cancel.
+
+\emph{Progressions} (Corollary \ref{cor:prog}). If a prime $p\ge7$ divides $D$ exactly once and the Legendre symbol $\leg{D/p}p$ has a value that depends on the class of $p$ modulo $60$, then the coefficient is divisible by $4$ (for $p\equiv11,59$ if in addition $D/p$ is not a square). For $p\not\equiv11,59\pmod{60}$ this is a set of $\frac{p-1}2$ congruences $c(p^2n+r)\equiv0\pmod4$ for each of $\psi_0$ and $\psi_1$; the first are
+\[
+c(\psi_0;49n+r)\equiv0\quad(r=2,30,44),\qquad c(\psi_1;49n+r)\equiv0\quad(r=20,34,41)\pmod4 .
+\]
+These six progressions were found by a numerical scan, and the work began with the question where they come from.
+
+\emph{A class number relation} (Theorem \ref{thm:cnr}). For $D\equiv3\pmod4$, $D\equiv\pm1\pmod5$,
+\[
+\sum_{y\in\Z}(-1)^y\,H(D-15y^2)=\sum_{\substack{15y^2-x^2=D\\ y>0,\ 0<x<3y}}(-1)^{y-1}\,(3y-x).
+\]
+For $D=59$ this is $H(59)-2H(44)=3-8=-5$, and the right side has the one term $x=1$, $y=2$.
+
+\subsection*{The proof}
+After multiplication by $\theta_4(q)=\sum_k(-1)^kq^{k^2}$, which is a unit in $\Z[[q]]$, both sides of the congruence become sums over the same set. On the left, the Hecke--Rogers identities of Andrews for $\theta_4\psi_0$ and $\theta_4\psi_1$ (Theorem \ref{thm:hecke}) express the coefficients as sums of signs over the solutions of $15y^2-x^2=D$ in the fundamental domain (Proposition \ref{prop:bij}); the same change of variables turns the identities of Bringmann, Lovejoy and Rolen for $\cM_0$, $\cM_1$ into the statement about $A-B$. On the right, $\theta_4(q)\sum_nH(60n-1)q^n$ has the coefficients $\sum_k(-1)^kH(D-60k^2)$; these agree modulo $4$ with the left side of the class number relation (Lemma \ref{lem:parity}), so they are a sum over the same solutions with the weights $(-1)^{y-1}(3y-x)$. Modulo $4$ the two families of weights differ by $1\pm\kappa$ with the sign $\kappa=\pm1$ that defines $A$ and $B$ (Section \ref{sec:proofmaster}). The classification then needs the two terms modulo $4$ separately: $2A(D)$ by a character of order $4$ on $\Z[\sqrt{15}]$, and $H(D)$ by the formula for $H(D_0f^2)$ and the class number of $\Q(\sqrt{-pq})$ modulo $4$ (Section \ref{sec:class}).
+
+The class number relation is proved in Section \ref{sec:cnr} without holomorphic projection: the non-holomorphic part of $\theta_4(15\tau)$ times Zagier's completed class number series is cancelled by a completed indefinite theta series for the form $15y^2-x^2$ with a linear factor; the difference is a holomorphic modular form of weight $2$ on $\Gamma_0(240)$, whose part in the classes of $D$ in question vanishes by the valence formula and a finite computation.
+
+\subsection*{What is new, and what is not}
+Known, and attributed in the text: the Hecke--Rogers identities for $\theta_4\psi_0$, $\theta_4\psi_1$ (Andrews \cite[Theorem 9]{An86}; one of the two is misprinted there, see Section \ref{sec:hecke}) and for $\cM_0$, $\cM_1$ (Bringmann, Lovejoy and Rolen \cite[Proposition 3.2]{BLR}), which we prove again from two Bailey pairs because the same two pairs give all four; the parity of the coefficients and the role of $\Z[\sqrt{15}]$ (Wang); the existence of class number relations of the kind of Theorem \ref{thm:cnr}, with an infinite sum on the right (Mertens \cite[Theorem 5.4]{Me}); the class number of $\Q(\sqrt{-pq})$ modulo $4$ (Pizer \cite[Proposition 4]{Pi}; see also \cite[Theorem 2.3]{CG}); and the plan of going from the modulus $2$ to $4$ through class numbers (Chen and Garvan). We did not find in the literature: a result modulo $4$ for a mock theta function of the fifth order; a relation between $\psi_0$, $\psi_1$ and the class numbers $H(60n-1)$, $H(60n+11)$; the congruence $\psi_i\equiv\cM_i$ modulo $2$ as a link to the series of \cite{BLR}; and the relation of Theorem \ref{thm:cnr} with its finite right side. What was searched is said in Section \ref{sec:comp}.
+
+\subsection*{What is assumed}
+The proofs are complete given the following statements from the literature, which are quoted where they are used: Bailey's lemma and the inversion of Bailey pairs; two of the relations between the fifth-order functions from Ramanujan's last letter, proved by Watson \cite{Wat}; Zagier's theorem on the completed class number series \cite{HZ}; the theorem of Vign\'eras on theta series of indefinite forms \cite{Vi2}, which we could read only in her summary and for which the definitions of level and character are the usual ones (see the proof of Proposition \ref{prop:Nmod}); the valence formula; the formula for $H(D_0f^2)$, genus theory, and Pizer's congruence for $h(-pq)$. The formalisation (Section \ref{sec:comp}) assumes none of them.
+
+\subsection*{What is not in this paper}
+The mock theta functions of the tenth order, for which the project has congruences modulo $4$ and $8$ by the same method; they are planned as a sequel. The other functions of the fifth order, and the coefficients of $f_0$ at even and of $f_1$ at odd indices, which by the proof of Lemma \ref{lem:f} involve the functions $\phi_0$, $F_0$ and $\phi_1$, $F_1$ as well. Congruences modulo $8$ for $\psi_0$, $\psi_1$.
+
+\subsection*{Plan}
+Section \ref{sec:results}: notation and statements. Section \ref{sec:hecke}: the four Hecke--Rogers identities. Section \ref{sec:indef}: the form $15y^2-x^2$, the bijection with the fundamental domain, and the parity. Section \ref{sec:cnr}: the class number relation. Section \ref{sec:parity}: the parity of $H(D-15y^2)$. Section \ref{sec:proofmaster}: proof of Theorem \ref{thm:master}. Section \ref{sec:class}: the character, the two terms modulo $4$, and the proofs of Theorem \ref{thm:class} and Corollary \ref{cor:prog}. Section \ref{sec:comp}: formalisation, computations, the literature search, and the concordance with the notes of the project.
 
 \section{Notation and results}\label{sec:results}
 
@@ -181,7 +235,7 @@ These identities are known. Those for $\psi_0$, $\psi_1$ are due to Andrews \cit
 \theta_4\psi_1&=\sum_{r\ge0}q^{r(5r+3)/2}(1-q^{2r+1})\sum_{s=-r}^{r}(-1)^sq^{-s(3s+1)/2},\label{eq:half1}\\
 \theta_4\psi_0&=-\sum_{r\ge1}q^{r(5r-1)/2}(1-q^{r})\sum_{s=-r}^{r-1}(-1)^sq^{-s(3s+1)/2},\label{eq:half0}
 \end{align}
-and the same with the factors $(-1)^r(1-q^{2r+1})$ and $(-1)^r(1+q^r)$ for $\cM_1$ and $\cM_0$. The identity \eqref{eq:half1} is \cite[(6.7)]{An86}. The identity for $\psi_0$ as it is printed in \cite[(6.3)]{An86} has $q^{2n^2+n}$ in its theta series where $q^{n^2+n}$ is correct; with this correction it is equivalent to \eqref{eq:half0}, which is the form in which Wang quotes it \cite[(5.10)]{Wa}. (See Section 9 for how the printed formulas were read and tested.) We give a proof because one pair of Bailey pairs gives all four identities, and because they are the basis of everything that follows.
+and the same with the factors $(-1)^r(1-q^{2r+1})$ and $(-1)^r(1+q^r)$ for $\cM_1$ and $\cM_0$. The identity \eqref{eq:half1} is \cite[(6.7)]{An86}. The identity for $\psi_0$ as it is printed in \cite[(6.3)]{An86} has $q^{2n^2+n}$ in its theta series where $q^{n^2+n}$ is correct; with this correction it is equivalent to \eqref{eq:half0}, which is the form in which Wang quotes it \cite[(5.10)]{Wa}. (See Section \ref{sec:comp} for how the printed formulas were read and tested.) We give a proof because one pair of Bailey pairs gives all four identities, and because they are the basis of everything that follows.
 
 \subsection{Bailey pairs}
 Two sequences $(\alpha_r)_{r\ge0}$, $(\beta_n)_{n\ge0}$ of rational functions of $q$ are a \emph{Bailey pair relative to $a$} \cite[(2.3) and p.~278]{An84} if
@@ -404,7 +458,7 @@ For $\ell=\frac14(x-4y)$: $\langle\ell,2x\rangle=-\frac14$ and $\langle\ell,30y-
 \emph{The lattices.} $(-1)^y=2\cdot[y\text{ even}]-1$, so $\widehat N=2\,\Theta_{L_2}-\Theta_{L_1}$ with $p=P$, $L_1=\Z^2$ and $L_2=\{(x,y)\in\Z^2:y\text{ even}\}$. On $L_1$ the form has the Gram matrix $\mathrm{diag}(-2,30)$, level $60$ and character $\bigl(\frac{60}\cdot\bigr)$; on $L_2$, in the coordinates $(x,y/2)$, it is $60y'^2-x^2$ with the Gram matrix $\mathrm{diag}(-2,120)$, level $240$ and character $\bigl(\frac{240}\cdot\bigr)$. Both characters are $\chi_{60}$ on integers prime to $240$.
 \end{proof}
 
-The law of Proposition \ref{prop:Nmod} is also proved from first principles in the formalisation (Section 9), and we tested it numerically for three matrices $\gamma$.
+The law of Proposition \ref{prop:Nmod} is also proved from first principles in the formalisation (Section \ref{sec:comp}), and we tested it numerically for three matrices $\gamma$.
 
 \begin{proposition}\label{prop:F}
 $F=G-\widehat N$ is a holomorphic modular form of weight $2$ on $\Gamma_0(240)$ with the character $\chi_{60}$, and
@@ -442,7 +496,7 @@ is in $\Gamma_0(240)$: $25\mid c$, $dk-ak'\equiv dk(1-ad)\equiv0\pmod5$, and the
 \end{proof}
 
 \subsection{Proof of Theorem \ref{thm:cnr}}
-Let $F$ be the form of Proposition \ref{prop:F} and $h$ its projection by Lemma \ref{lem:proj}. By Lemma \ref{lem:Nhat} (c), for $D\equiv3\pmod4$, $D\equiv\pm1\pmod5$ the coefficient $a(D)$ is the difference of the two sides of Theorem \ref{thm:cnr}. The square $h^2$ is a modular form of weight $4$ on $\Gamma_0(1200)$ with trivial character. The index of $\Gamma_0(1200)$ in $\mathrm{SL}_2(\Z)$ is $1200\cdot\frac32\cdot\frac43\cdot\frac65=2880$, so by the valence formula a form of weight $4$ on $\Gamma_0(1200)$ that is not zero vanishes at infinity to the order at most $\frac4{12}\cdot2880=960$. A computation with exact rational numbers (Section 9) shows $a(D)=0$ for the $48$ values $D\le480$ with $D\equiv11,19\pmod{20}$. So $h=O(q^{481})$, $h^2=O(q^{962})$, and $h=0$. \qed
+Let $F$ be the form of Proposition \ref{prop:F} and $h$ its projection by Lemma \ref{lem:proj}. By Lemma \ref{lem:Nhat} (c), for $D\equiv3\pmod4$, $D\equiv\pm1\pmod5$ the coefficient $a(D)$ is the difference of the two sides of Theorem \ref{thm:cnr}. The square $h^2$ is a modular form of weight $4$ on $\Gamma_0(1200)$ with trivial character. The index of $\Gamma_0(1200)$ in $\mathrm{SL}_2(\Z)$ is $1200\cdot\frac32\cdot\frac43\cdot\frac65=2880$, so by the valence formula a form of weight $4$ on $\Gamma_0(1200)$ that is not zero vanishes at infinity to the order at most $\frac4{12}\cdot2880=960$. A computation with exact rational numbers (Section \ref{sec:comp}) shows $a(D)=0$ for the $48$ values $D\le480$ with $D\equiv11,19\pmod{20}$. So $h=O(q^{481})$, $h^2=O(q^{962})$, and $h=0$. \qed
 
 \begin{remark}\label{rem:orbit}
 (a) Outside the two classes $F$ is not zero: $F=-\frac1{12}+\frac13q^3+\frac12q^4-q^6+q^7+\cdots$.
@@ -573,10 +627,42 @@ If $t\ge3$, then $4\mid H(D)$. If $t=1$, $D_0=p\equiv3\pmod4$ and $v_p(D)\equiv3
 \emph{Corollary \ref{cor:prog}.} The last sentence is contained in Theorem \ref{thm:class}. Let $p\,\|\,D$. In (a) and (b) $D/p$ is not a square: in (a) it is not a square modulo $p$, and in (b) $D=pm^2$ would give $p\equiv11$ or $59$. So in (a), (b), (c) $D_0$ has at least two prime factors and $c(n)$ is even. If $D_0=pq$, then $D/p=q^em^2$ with $e$ odd and $p\nmid m$, so $\leg{D/p}p=\leg qp=\leg pq$. In (a) the pair is of the first kind and $\leg pq=-1$; in (b) and (c) it is of the second kind and $\leg pq=+1$. By Theorem \ref{thm:class}, $c(n)\equiv0\pmod4$. \qed
 
 \begin{remark}\label{rem:counts}
-(a) Among the $60001$ coefficients $c(\psi_0;n)$, $1\le n\le30000$, and $c(\psi_1;n)$, $0\le n\le30000$, there are $18404$ odd ones, $14337$ that are $\equiv2$ and $27260$ that are $\equiv0\pmod4$; Theorem \ref{thm:class} gives the class of each of them correctly (Section 9).
+(a) Among the $60001$ coefficients $c(\psi_0;n)$, $1\le n\le30000$, and $c(\psi_1;n)$, $0\le n\le30000$, there are $18404$ odd ones, $14337$ that are $\equiv2$ and $27260$ that are $\equiv0\pmod4$; Theorem \ref{thm:class} gives the class of each of them correctly (Section \ref{sec:comp}).
 
 (b) The class $2$ has two sources, which can cancel. One is the $4$-rank of the class group of $\Q(\sqrt{-pq})$, through $H(D)$. The other is the class group of $\Q(\sqrt{15})$, through $2A(D)$: for a pair of primes whose prime ideals are not principal, the character sum $S(D)$ vanishes and the number of representations $R(D)$ alone decides.
 \end{remark}
+
+\section{Formalisation, computations, literature search, concordance}\label{sec:comp}
+
+\subsection*{Formalisation}
+The results of this paper are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, in the form in which they were first stated in the notes of the repository (see the concordance below); the formal proofs depend on the three standard axioms of Lean only, and on no statement from the literature. The declarations, in the namespace \texttt{MockTheta}, are:
+\begin{itemize}
+\item Section \ref{sec:results}: \texttt{N72.n72\_theorem263} (Theorem \ref{thm:master}, both forms); \texttt{N72.n72\_theorem246} and \texttt{N72.n72\_corollary106} (Theorem \ref{thm:class}); \texttt{N72.n72\_corollary100} (Corollary \ref{cor:prog}); \texttt{N25.n25\_lemmaP311\_a} (Lemma \ref{lem:f}, with two further statements that are not used here).
+\item Section \ref{sec:hecke}: \texttt{T4.lemmaP329\_full} (Lemma \ref{lem:pairs} and Theorem \ref{thm:hecke}; as formal series over every field, and with absolute convergence of the double sums for complex $|q|<1$); Bailey's lemma and the inversion are proved there.
+\item Section \ref{sec:indef}: \texttt{N25.n25\_lemmaP312} (Propositions \ref{prop:bij} and \ref{prop:ideals} as statements about the coefficients of $\cM_0$, $\cM_1$ and about $R(D)$, and Corollary \ref{cor:parity}).
+\item Section \ref{sec:cnr}: \texttt{N72.n72\_P330} (Theorem \ref{thm:cnr}).
+\item Section \ref{sec:parity}: \texttt{N25.n25\_lemmaP331} (Lemma \ref{lem:parity}).
+\item Section \ref{sec:class}: \texttt{N25.n25\_lemmaP313} (Lemmas \ref{lem:chi0}, \ref{lem:primes}, \ref{lem:T} and \eqref{eq:SD}).
+\end{itemize}
+Differences. Section \ref{sec:cnr} follows the formal proof of Theorem \ref{thm:cnr} (files \texttt{N72Vig15.lean}, \texttt{N72Law.lean}, \texttt{N72P330.lean}, \texttt{N72Check330.lean}), with these differences: there the indefinite theta series is $120\,\widehat N$, with the linear factor $120y-30x$; its transformation law is proved directly, through Gauss sums, and not taken from the theorem of Vign\'eras; Zagier's theorem is proved there as well, from a class number relation of Kronecker and Hurwitz that is proved in an elementary way; the projection to the classes of $D$ is made in one step, with the translations by $j/20$; and the finite computation covers $D<600$ and is carried out in the kernel of Lean. Lemma \ref{lem:parity} is proved there by a count of reduced forms and not from \eqref{eq:Hformula}. Lemma \ref{lem:H4} is not a declaration of its own: the class number modulo $4$ is determined inside the proof of Theorem \ref{thm:class}, by reduction theory and genus characters, without the results of Pizer and of Chen and Garvan. Lemma \ref{lem:primes} is formalised for integral ideals. Not formal declarations of their own: the lemmas and propositions of Section \ref{sec:cnr} in the form of this paper, Remark \ref{rem:orbit}, Remark \ref{rem:counts}, and the comparisons with the literature. Each formal statement listed was compared with the statement of the note by a second model (file \texttt{docs/lean-review.md} of the repository; verdict `matches' in every case). The paper differs from the notes in the notation, in the proof of Theorem \ref{thm:cnr}, and in the places named in the concordance.
+
+\subsection*{Computations}
+The ancillary files contain three programs with their logs; together $54$ checks, all of which pass, in half a minute.
+\begin{itemize}
+\item \texttt{anc/m4\_hecke.py} (Python~3, exact integer power series up to $q^{259}$; 20 checks): \eqref{eq:mod2}; the steps of the proof of Lemma \ref{lem:pairs} as identities of polynomials, the two Bailey pairs and the inversion for $n\le7$; the four identities of Theorem \ref{thm:hecke}; that the forms of Andrews, Wang and Bringmann--Lovejoy--Rolen are the same sums; that (6.3) of \cite{An86} fails as printed, at $q^2$, and holds with the corrected exponent; Proposition \ref{prop:bij} ($554$ points) and Proposition \ref{prop:ideals}; Corollary \ref{cor:parity}; Watson's two relations and Lemma \ref{lem:f}.
+\item \texttt{anc/m4\_classnumber.py} (Python~3 with mpmath and sympy; 17 checks). Exactly, with class numbers counted by reduced forms up to $16000$: Lemma \ref{lem:Nhat} for $D<1500$; Theorem \ref{thm:cnr} for the $300$ values $D<3000$; the $48$ values $D\le480$ of the proof and the index $2880$; Lemma \ref{lem:parity} ($5792$ values) and \eqref{eq:Hformula} ($1933$ pairs); Theorem \ref{thm:master} in both forms for $n<260$ and the steps of its proof; Remark \ref{rem:orbit} (b). Symbolically: the equation \eqref{eq:Vig} for the kernel $P$, and that it fails without the Gaussian term. Numerically: the transformation laws of $\widehat N$ (Proposition \ref{prop:Nmod}) and of $\theta_4(15\tau)\widehat{\mathcal H}$ (Lemma \ref{lem:G}) for three matrices of $\Gamma_0(240)$, with relative errors below $10^{-21}$ and $10^{-14}$.
+\item \texttt{anc/m4\_classification.py} (Python~3, exact integers; 17 checks): Theorem \ref{thm:class} directly against the coefficients modulo $4$ for all $n\le30000$ ($60001$ values; the counts are in Remark \ref{rem:counts}); Lemma \ref{lem:f} modulo $4$ on the same range; Corollary \ref{cor:prog} ($9928$, $17901$ and $5199$ cases of (a), (b), (c), and $13313$ of the last sentence); the six progressions for $p=7$ and the $\frac{p-1}2$ classes for $p=13,17,19,23,43,101$; Lemma \ref{lem:chi0}; \eqref{eq:SD}; the three cases in the proof of Lemma \ref{lem:T} separately, and the lemma, for $n<8000$; Pizer's congruence for $10339$ pairs of primes and Lemma \ref{lem:H4} for $D<240000$, with class numbers counted by reduced forms; Theorem \ref{thm:master} again for $n<3999$.
+\end{itemize}
+
+\subsection*{The literature search}
+The search was made by a separate session of Claude Opus 5.5 with access to the papers; its reports are in the folder \texttt{psi\_star/literature/} of the repository, in the files \texttt{s19-readings-2026-12-31.md}, \texttt{l32-readings-2026-12-31.md}, \texttt{l33-readings-2027-01-01.md}, \texttt{l34-readings-2027-01-01.md}. For results modulo $4$ or $8$ on mock theta functions of the fifth or tenth order it went through the works that cite \cite{CG} (21) and \cite{Wa} (15) in the lists it could reach, and made searches by keywords; nothing was found. The statements quoted from \cite{ABMP}, \cite{AB2}, \cite{An84}, \cite{An86}, \cite{BLR}, \cite{CC}, \cite{CG}, \cite{HZ}, \cite{IRR}, \cite{Me}, \cite{Pi}, \cite{VW}, \cite{Vi2}, \cite{Wa}, \cite{Wat}, \cite{WR} were read by that session from the page images; the misprint in \cite[(6.3)]{An86} was compared with the page and tested numerically. Not obtained, and therefore cited from a summary or not at all: the paper \cite{Vi} (we use the summary \cite{Vi2}); the paper of Humbert of 1907 with class number relations of this shape for other forms, of which one, for $8y^2$, is quoted as (1.2) in \cite{CC}; and the papers of R\'edei and Reichardt and of Hasse on the class number of $\Q(\sqrt{-pq})$ modulo $4$. It is possible that a relation like Theorem \ref{thm:cnr} is in Humbert's paper.
+
+\subsection*{Concordance}
+The repository numbers its notes as addenda. The statements are from the addenda v235 and v244. Theorem \ref{thm:master} is Theorem 263 of v244 (Observation M98 of v235, found numerically). Theorem \ref{thm:class} is Theorem 246 of v235 and Corollary 106 of v244; Corollary \ref{cor:prog} is Corollary 100 of v235, whose part (d) is the last sentence here. Lemma \ref{lem:f} is the first statement of Lemma P311 (a) of v235. Lemma \ref{lem:pairs} and Theorem \ref{thm:hecke} are Lemma P329 (a), (b) of v244. Propositions \ref{prop:bij}, \ref{prop:ideals} and Corollary \ref{cor:parity} are Lemma P312 (a), (b), (c) of v235. Theorem \ref{thm:cnr} is Lemma P330 of v244; the proof there is by holomorphic projection, and the proof here is another one (see above). Lemma \ref{lem:parity} is Lemma P331 of v244, and Section \ref{sec:proofmaster} is the proof of Theorem 263. Lemmas \ref{lem:chi0}, \ref{lem:primes}, \ref{lem:T} are Lemma P313 (a) to (d) of v235, where case 3 of the proof of Lemma \ref{lem:T} is argued with the signs; Lemma \ref{lem:H4} is in the proof of Theorem 246, with a reference that is replaced here by \cite{Pi}. Notation: the addenda write $A_0$, $B_0$, $R_0$ and $A_1$, $B_1$, $R_1$ for $A$, $B$, $R$ in the two cases, $-F_3(1,1;q)$ and $F_1(1,1;q)$ for $\cM_0$, $\cM_1$, and $\theta_4(0,q)$ for $\theta_4(q)$. Not taken over: the second half of Lemma P311 (a) and Lemma P311 (b) of v235 (the coefficients of $\psi_0$, $\psi_1$ on the other half of the indices as coefficients of products, modulo $4$), which are not needed for the results.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems: Gemini Neon (Google) found the statements and wrote the first proofs; Claude Opus 5.5 (Anthropic) checked them with separate programs and carried out the literature search; Claude Fable 5.2 (Anthropic) wrote the paper and the programs of Section \ref{sec:comp}, derived the statements again, and wrote the proof of the class number relation in the form given here, after the formalisation, which was written by further sessions of the two Anthropic systems. The author directed the project and is responsible for the content.
 
 \begin{thebibliography}{ABMP}
 \bibitem[ABMP]{ABMP} S. Alexandrov, S. Banerjee, J. Manschot, B. Pioline, Indefinite theta series and generalized error functions, Selecta Math. (N.S.) 24 (2018), no.~5, 3927--3972; arXiv:1606.05495.
@@ -584,6 +670,7 @@ If $t\ge3$, then $4\mid H(D)$. If $t=1$, $D_0=p\equiv3\pmod4$ and $v_p(D)\equiv3
 \bibitem[An84]{An84} G. E. Andrews, Multiple series Rogers--Ramanujan type identities, Pacific J. Math. 114 (1984), 267--283.
 \bibitem[An86]{An86} G. E. Andrews, The fifth and seventh order mock theta functions, Trans. Amer. Math. Soc. 293 (1986), 113--134.
 \bibitem[BLR]{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, Int. Math. Res. Not. IMRN 2018, no.~18, 5537--5561; arXiv:1603.01783.
+\bibitem[CC]{CC} D. Chen, R. Chen, Generating functions of the Hurwitz class numbers associated with certain mock theta functions, Ramanujan J. 64 (2024), 371--400; arXiv:2107.04809.
 \bibitem[CG]{CG} R. Chen, F. G. Garvan, A proof of the mod $4$ unimodal sequence conjectures and related mock theta functions, Adv. Math. 398 (2022), 108235; arXiv:2010.14315.
 \bibitem[HZ]{HZ} F. Hirzebruch, D. Zagier, Intersection numbers of curves on Hilbert modular surfaces and modular forms of Nebentypus, Invent. Math. 36 (1976), 57--113.
 \bibitem[IRR]{IRR} \"O. Imamo\u{g}lu, M. Raum, O. K. Richter, Holomorphic projections and Ramanujan's mock theta functions, Proc. Natl. Acad. Sci. USA 111 (2014), no.~11, 3961--3967; arXiv:1306.3919.

@@ -1,0 +1,23 @@
+PASS  Section 2: theta_4 = (q;q)/(-q;q)
+PASS  (2.2): psi_0 = M_0, psi_1 = M_1 (mod 2)
+PASS  proof of Lemma 3.2: S_r = R^(1)_r (r <= 8), T_r = R^(0)_r (1 <= r <= 8), exact polynomials
+PASS  proof of Lemma 3.2, (3.8): W(N,M) + q^N W(N-1,M) = W(N-1,M) + q^(N-1) W(N-2,M-1), 3 <= N <= 13, 1 <= M <= (N-1)/2
+PASS  proof of Lemma 3.2, (3.9): the two coupled recurrences, 1 <= r <= 8
+PASS  Lemma 3.2: the two Bailey pairs, n <= 7 (as power series to q^260)
+PASS  (3.5): the inversion formula gives alpha^(1), alpha^(0), 1 <= r <= 7
+PASS  Theorem 3.1: theta_4 psi_0 = cone sum (alpha = 1, sign sgn(10r+1)(-1)^s), to q^260
+PASS  Theorem 3.1: theta_4 psi_1 = cone sum (alpha = 3, sign sgn(10r+3)(-1)^s)
+PASS  Theorem 3.1: M_0 = -F_3(1,1;q) = cone sum (alpha = 1, sign (-1)^(r+s))
+PASS  Theorem 3.1: M_1 = F_1(1,1;q) = cone sum (alpha = 3, sign (-1)^(r+s))
+PASS  the forms of Andrews (6.7) / Wang (5.15), Wang (5.10), and BLR (3.8) at k = l = 1 are the same sums
+PASS  Andrews (6.3) with q^(n^2+n) holds; as printed (q^(2n^2+n)) it fails   [first difference of the printed form at q^2]
+PASS  chi_60(d) = (15/d) (Jacobi) for odd d < 2000 prime to 15
+PASS  Proposition 4.1: cone points <-> fundamental domain, sign (-1)^(r+s) = kappa(x mod 30)   [554 points]
+PASS  Proposition 4.1: the coefficients of M_0, M_1 are A - B
+PASS  Proposition 4.2: R(D) = (1/2) sum_{d | D} chi_60(d), D = 60n - 1, 60n + 11, n < 260
+PASS  Corollary 4.3: c(psi_i; n) = R(D) mod 2, odd iff D = p^(4a+1) m^2
+PASS  Watson's (C_0) and (C_1) (first equality of each), as power series
+PASS  Lemma 2.4: c(f_0; 2m+1) = c(psi_0; 2m+1), c(f_1; 2m) = c(psi_1; 2m)
+first coefficients: psi_0 [0, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1]  psi_1 [1, 1, 1, 1, 1, 1, 2, 1, 1, 2, 2, 2]  M_0 [0, 1, 0, -1, 1, 0, 1, -1, -1, 1]  M_1 [1, -1, 1, 1, -1, -1, 0, 1, 1, 0]
+
+20 checks, 20 passed, 0 failed; 1 s

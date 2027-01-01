@@ -1,0 +1,21 @@
+PASS  H(3), H(4), H(7), H(8), H(11), H(12), H(15), H(20), H(23), H(24), H(71)
+PASS  Lemma 5.3: coefficient of N^+ = sum over F(D) of (-1)^(y-1)(3y-x), D = 3 (4), 5 not | D, D < 1500
+PASS  Theorem 5.1: D = 3 (4), D = +-1 (5), D < 3000 (300 values)
+PASS  proof of Theorem 5.1, the finite check: a(D) = 0 for the 48 values D <= 480 of the class
+      F = theta_4(15 tau) H - N^+ outside the class, first nonzero coefficients: [(3, '1/3'), (4, '1/2'), (6, '-1'), (7, '1'), (8, '1'), (12, '4/3'), (14, '-4'), (15, '2/3')]  a(0) = -1/12
+PASS  [SL_2(Z) : Gamma_0(1200)] = 2880, and 2*481 > 4*2880/12 = 960
+PASS  Lemma 6.1: H(D - 15y^2) is an even integer for odd y, D = 11, 59 (60), D < 16000   [5792 values]
+PASS  (6.1): H(d_0 f^2) = (2h(-d_0)/w) prod_{q^a || f} (1 + sum_k q^(k-1)(q - (-d_0/q)))   [1933 pairs (d_0, f)]
+PASS  Theorem 2.1, first form: c(psi_0;n) = H + 2A, c(psi_1;n) = H + 2B (mod 4), n < 260
+PASS  Theorem 2.1, second form
+PASS  Section 7, the steps of the proof: coefficient of theta_4 psi as a sum over F(D); sigma_1 - sigma_2 = 1 -+ kappa (mod 4); the sum over 60k^2 (mod 4)
+PASS  Remark 5.7 (b): the sum of (-1)^y (sqrt15 y - |x|) over the orbit of the unit is (-1)^(y_0)(3y_0 - x_0)
+exact part: 0 s
+PASS  beta(4 pi x^2 v)/(16 pi sqrt v) = (x/4)(E(2x sqrt v) - 1) + e^(-4 pi x^2 v)/(8 pi sqrt v)   [1.46e-27]
+PASS  Vigneras's equation (E - 1)P = (Delta/4 pi)P for the kernel P (sympy, exact)
+PASS  ... and it fails without the Gaussian term   [exp(-4*pi*x**2)/(4*pi)]
+PASS  Proposition 5.4 and Lemma 5.2, gamma = (37 2; 240 13), chi_60(d) = -1: N^(gamma tau) = chi (c tau + d)^2 N^(tau); the same for theta_4(15 tau) H^(tau)   [relative errors 7.95e-25, 5.94e-15; Im tau = 0.00542, Im gamma tau = 0.0032; 3 s]
+PASS  Proposition 5.4 and Lemma 5.2, gamma = (379 15; 480 19), chi_60(d) = -1: N^(gamma tau) = chi (c tau + d)^2 N^(tau); the same for theta_4(15 tau) H^(tau)   [relative errors 1.12e-23, 1.48e-16; Im tau = 0.00167, Im gamma tau = 0.00252; 5 s]
+PASS  Proposition 5.4 and Lemma 5.2, gamma = (343 5; 480 7), chi_60(d) = +1: N^(gamma tau) = chi (c tau + d)^2 N^(tau); the same for theta_4(15 tau) H^(tau)   [relative errors 1.2e-22, 2.47e-16; Im tau = 0.00229, Im gamma tau = 0.00186; 4 s]
+
+17 checks, 17 passed, 0 failed; 13 s

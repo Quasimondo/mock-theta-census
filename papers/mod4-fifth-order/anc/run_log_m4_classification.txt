@@ -1,0 +1,22 @@
+PASS  Lemma 2.4 modulo 4: c(f_0; n) = c(psi_0; n) for odd n, c(f_1; n) = c(psi_1; n) for even n, n < 30001
+      psi_0 mod 4: [0, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 2, 1, 2]  psi_1 mod 4: [1, 1, 1, 1, 1, 1, 2, 1, 1, 2, 2, 2, 2, 2, 2, 3]  3 s
+PASS  Theorem 2.2 directly, n < 30001 (60001 values)   [odd: 18404, 2 mod 4: 14337, 0 mod 4: 27260]
+PASS  Corollary 2.3 (a), (b), (c) and the last sentence, n < 30001   [hits: {'a': 9928, 'b': 17901, 'c': 5199, 'd': 13313}]
+PASS  p = 7: c(psi_0; 49n + 2, 30, 44) = 0 and c(psi_1; 49n + 20, 34, 41) = 0 (mod 4); these are the classes of (a)
+PASS  (a)/(b) on progressions modulo p^2: (p-1)/2 classes for each of psi_0, psi_1, all coefficients 0 mod 4   [p: number of classes  13: 6, 17: 8, 19: 9, 23: 11, 43: 21, 101: 50]
+      3 s
+PASS  Lemma 8.1 (a): chi_0 is multiplicative and invariant under conjugation; chi_0(-1) = chi_0(4 + sqrt15) = 1
+PASS  Section 8: chi_0(8 + sqrt15) = -i, chi_0(7) = i, N(8 + sqrt15) = 49
+PASS  Lemma 8.1 (b): kappa(x) = chi_0(x + y sqrt15) for D = 59, and = -i chi_0 for D = 11 (mod 60), n < 8000
+PASS  (8.2): the number of ideals of norm D is 2 #F(D) = prod of the local numbers
+PASS  Lemma 8.3, case 1 (an inert prime with odd exponent): F(D) is empty   [5967 values]
+PASS  Lemma 8.3, case 2 (no such inert prime, a non-principal split prime with odd exponent): A = B   [3083 values]
+PASS  Lemma 8.3, case 3 (all primes with odd exponent principal split): 2|A - B| = prod (e+1) over the principal split primes   [6949 values]
+PASS  Lemma 8.3 (2A, 2B modulo 4 if D is not of odd type): 2 exactly if D_0 = pq, p, q = +-7, +-17 (60), both exponents = 1 (4)   [2423 values with 2 mod 4]
+      4 s
+PASS  Pizer, Proposition 4: h(-pq) = 0 or 2 (mod 4) as (p/q) = +1 or -1, for primes p = 1, q = 3 (mod 4), p, q >= 5, pq <= 240000   [10339 pairs]
+PASS  Lemma 8.4, D = 11, 59 (60), D < 240000: odd in the case of Theorem 2.2 (1); else 2 exactly if D_0 = pq, exponents = 1 (4), (p/q) = -1   [5088 even cases]
+PASS  genus theory: 2^(omega(D_0)-1) divides h(-D_0)
+PASS  Theorem 2.1 again, n < 3999
+
+17 checks, 17 passed, 0 failed; 15 s

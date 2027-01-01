@@ -1,5 +1,7 @@
-# Draft check for stage 4 (Section 8) of the paper on the fifth-order functions modulo 4. Run without arguments.
-# Exact integer arithmetic throughout.
+# Ancillary program to 'The fifth-order mock theta functions psi_0, psi_1, f_0, f_1 modulo 4'.
+# Section 8 and the statements of Section 2: Theorem 2.2 and Corollary 2.3 directly against the coefficients
+# modulo 4 for n <= 30000, the character chi_0 on Z[sqrt15], Lemmas 8.1 to 8.4.
+# Exact integer arithmetic. Python 3, no packages. Run without arguments.
 import time
 from math import isqrt, gcd
 t0 = time.time(); results = []
@@ -105,8 +107,8 @@ for _ in range(4000):
     n1, n2 = x1*x1 - 15*y1*y1, x2*x2 - 15*y2*y2
     if gcd(n1, 30) != 1 or gcd(n2, 30) != 1: continue
     okm = okm and chi0(x1*x2 + 15*y1*y2, x1*y2 + x2*y1) == chi0(x1, y1)*chi0(x2, y2) and chi0(x1, -y1) == chi0(x1, y1)
-chk('chi_0 is multiplicative and invariant under conjugation; chi_0(-1) = chi_0(4 + sqrt15) = 1', okm and chi0(-1, 0) == 1 and chi0(4, 1) == 1)
-chk('chi_0(8 + sqrt15) = -i, chi_0(7) = i, N(8 + sqrt15) = 49', chi0(8, 1) == -1j and chi0(7, 0) == 1j and 64 - 15 == 49)
+chk('Lemma 8.1 (a): chi_0 is multiplicative and invariant under conjugation; chi_0(-1) = chi_0(4 + sqrt15) = 1', okm and chi0(-1, 0) == 1 and chi0(4, 1) == 1)
+chk('Section 8: chi_0(8 + sqrt15) = -i, chi_0(7) = i, N(8 + sqrt15) = 49', chi0(8, 1) == -1j and chi0(7, 0) == 1j and 64 - 15 == 49)
 def FD(D):
     out = []; y = 1
     while 6*y*y < D:
@@ -142,12 +144,12 @@ for n in range(N2):
         if not (len(odd) == 1 and f[odd[0]] % 4 == 1):
             want = 2 if (len(odd) == 2 and all(p % 60 in NP and f[p] % 4 == 1 for p in odd)) else 0
             okT = okT and T % 4 == want; cT2 += want == 2
-chk('kappa(x) = chi_0(x + y sqrt15) for D = 59, and = -i chi_0 for D = 11 (mod 60), n < %d' % N2, okk)
-chk('the number of ideals of norm D is 2 #F(D) = prod of the local numbers', okR)
-chk('case 1 (an inert prime with odd exponent): F(D) is empty', ok1, '%d values' % c1)
-chk('case 2 (no such inert prime, a non-principal split prime with odd exponent): A = B', ok2, '%d values' % c2)
-chk("case 3 (all primes with odd exponent principal split): 2|A - B| = prod (e+1) over the principal split primes", ok3, '%d values' % c3)
-chk('Lemma (2A, 2B modulo 4): 2 exactly if D_0 = pq, p, q = +-7, +-17 (60), both exponents = 1 (4)', okT, '%d values with 2 mod 4' % cT2)
+chk('Lemma 8.1 (b): kappa(x) = chi_0(x + y sqrt15) for D = 59, and = -i chi_0 for D = 11 (mod 60), n < %d' % N2, okk)
+chk('(8.2): the number of ideals of norm D is 2 #F(D) = prod of the local numbers', okR)
+chk('Lemma 8.3, case 1 (an inert prime with odd exponent): F(D) is empty', ok1, '%d values' % c1)
+chk('Lemma 8.3, case 2 (no such inert prime, a non-principal split prime with odd exponent): A = B', ok2, '%d values' % c2)
+chk("Lemma 8.3, case 3 (all primes with odd exponent principal split): 2|A - B| = prod (e+1) over the principal split primes", ok3, '%d values' % c3)
+chk('Lemma 8.3 (2A, 2B modulo 4 if D is not of odd type): 2 exactly if D_0 = pq, p, q = +-7, +-17 (60), both exponents = 1 (4)', okT, '%d values with 2 mod 4' % cT2)
 print('      %.0f s' % (time.time()-t0))
 # class numbers
 HM = 240000
@@ -169,7 +171,7 @@ for p in range(5, 700):
     for q in range(5, HM//p + 1):
         if spf[q] != q or q == p or p % 4 != 1 or q % 4 != 3 or p*q > HM: continue
         cP += 1; okP = okP and hprim[p*q] % 4 == (0 if leg(p, q) == 1 else 2)
-chk('h(-pq) = 0 or 2 (mod 4) as (p/q) = +1 or -1, for primes p = 1, q = 3 (mod 4), p, q >= 5, pq <= %d' % HM, okP, '%d pairs' % cP)
+chk('Pizer, Proposition 4: h(-pq) = 0 or 2 (mod 4) as (p/q) = +1 or -1, for primes p = 1, q = 3 (mod 4), p, q >= 5, pq <= %d' % HM, okP, '%d pairs' % cP)
 okH = True; cH = 0; okM = True
 for D in list(range(11, HM, 60)) + list(range(59, HM, 60)):
     f = factor(D); odd = [p for p, e in f.items() if e % 2]
@@ -192,7 +194,7 @@ for n in range(n_max):
         if D <= 0 or n >= N2: continue
         F = FD(D); A = sum(1 for x, y in F if kap[i][x % 30] == 1); B = len(F) - A
         okM = okM and (c - H6[D]//6 - 2*(A if i == 0 else B)) % 4 == 0
-chk('Lemma (H(D) modulo 4), D = 11, 59 (60), D < %d: odd in the case of Theorem 2.2 (1); else 2 exactly if D_0 = pq, exponents = 1 (4), (p/q) = -1' % HM, okH, '%d even cases' % cH)
-chk('2^(omega(D_0)-1) divides h(-D_0)', okG)
+chk('Lemma 8.4, D = 11, 59 (60), D < %d: odd in the case of Theorem 2.2 (1); else 2 exactly if D_0 = pq, exponents = 1 (4), (p/q) = -1' % HM, okH, '%d even cases' % cH)
+chk('genus theory: 2^(omega(D_0)-1) divides h(-D_0)', okG)
 chk('Theorem 2.1 again, n < %d' % min(n_max, N2), okM)
 print('\n%d checks, %d passed, %d failed; %.0f s' % (len(results), sum(results), len(results)-sum(results), time.time()-t0))

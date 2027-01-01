@@ -1,5 +1,8 @@
-# Draft check for stage 3 (Sections 5 to 7) of the paper on the fifth-order functions modulo 4. Run without arguments.
-# Exact rational arithmetic for the class numbers and the congruences; mpmath and sympy for the analytic part.
+# Ancillary program to 'The fifth-order mock theta functions psi_0, psi_1, f_0, f_1 modulo 4'.
+# Sections 5 to 7: the class number relation (Theorem 5.1) and the steps of its proof, the parity of H(D - 15y^2)
+# (Lemma 6.1), the formula (6.1), and Theorem 2.1 with the steps of its proof.
+# Exact rational arithmetic for the class numbers and the congruences; mpmath and sympy for the analytic part
+# (the kernel P, the equation of Vigneras, the transformation laws). Python 3 with mpmath and sympy. Run without arguments.
 import time
 from fractions import Fraction
 from math import isqrt, gcd
@@ -47,9 +50,9 @@ def Nplus(D):        # coefficient of N^+ : (1/4) sum (-1)^y (sgn x + sgn(15y-4x
                     tot += Fraction(pm(y)*(sg(xx) + sg(15*y - 4*xx))*(xx - 4*y), 4)
     return tot
 cls = [D for D in range(1, 3000) if D % 4 == 3 and D % 5 in (1, 4)]
-chk('Lemma (holomorphic part): coefficient of N^+ = sum over F(D) of (-1)^(y-1)(3y-x), D = 3 (4), 5 not | D, D < 1500', all(Nplus(D) == sum(pm(y-1)*(3*y-x) for x, y in FD(D)) for D in range(3, 1500, 4) if D % 5))
-chk('Theorem (class number relation): D = 3 (4), D = +-1 (5), D < 3000 (%d values)' % len(cls), all(lhs330(D) == sum(pm(y-1)*(3*y-x) for x, y in FD(D)) for D in cls))
-chk('the finite check of the proof: a(D) = 0 for the %d values D <= 480 of the class' % len([D for D in cls if D <= 480]), all(lhs330(D) == Nplus(D) for D in cls if D <= 480))
+chk('Lemma 5.3: coefficient of N^+ = sum over F(D) of (-1)^(y-1)(3y-x), D = 3 (4), 5 not | D, D < 1500', all(Nplus(D) == sum(pm(y-1)*(3*y-x) for x, y in FD(D)) for D in range(3, 1500, 4) if D % 5))
+chk('Theorem 5.1: D = 3 (4), D = +-1 (5), D < 3000 (%d values)' % len(cls), all(lhs330(D) == sum(pm(y-1)*(3*y-x) for x, y in FD(D)) for D in cls))
+chk('proof of Theorem 5.1, the finite check: a(D) = 0 for the %d values D <= 480 of the class' % len([D for D in cls if D <= 480]), all(lhs330(D) == Nplus(D) for D in cls if D <= 480))
 others = [(D, lhs330(D) - Nplus(D)) for D in range(1, 200) if not (D % 4 == 3 and D % 5 in (1, 4))]
 print('      F = theta_4(15 tau) H - N^+ outside the class, first nonzero coefficients:', [(D, str(c)) for D, c in others if c != 0][:8], ' a(0) =', lhs330(0) - 0)
 # index
@@ -65,7 +68,7 @@ for D in range(11, NMAX, 60):
             if DD <= NMAX:
                 v = H(DD - 15*y*y); okpar = okpar and v.denominator == 1 and v.numerator % 2 == 0; cnt += 1
             y += 2
-chk('Lemma (parity): H(D - 15y^2) is an even integer for odd y, D = 11, 59 (60), D < %d' % NMAX, okpar, '%d values' % cnt)
+chk('Lemma 6.1: H(D - 15y^2) is an even integer for odd y, D = 11, 59 (60), D < %d' % NMAX, okpar, '%d values' % cnt)
 def kron(a, n):          # Kronecker symbol (a/n), n > 0
     if n == 1: return 1
     r = 1
@@ -104,7 +107,7 @@ for d0 in range(3, 700):
             p += 1
         okF = okF and prod == H(d0*f*f); cntF += 1
         f += 1
-chk('the formula H(d_0 f^2) = (2h(-d_0)/w) prod_{q^a || f} (1 + sum_k q^(k-1)(q - (-d_0/q)))', okF, '%d pairs (d_0, f)' % cntF)
+chk('(6.1): H(d_0 f^2) = (2h(-d_0)/w) prod_{q^a || f} (1 + sum_k q^(k-1)(q - (-d_0/q)))', okF, '%d pairs (d_0, f)' % cntF)
 # Section 7: the master congruences, n < N
 N = 260
 def mul(a, b, mod=None):
@@ -160,7 +163,7 @@ for i, (alpha, delta, psi) in enumerate(((1, -1, psi0), (3, 11, psi1))):
         oks = oks and (sum(pm(k)*H(D - 60*k*k) for k in range(-isqrt(D//60)-1, isqrt(D//60)+2)) - sum(pm(y-1)*(3*y-x) for x, y in F)) % 4 == 0
 chk('Theorem 2.1, first form: c(psi_0;n) = H + 2A, c(psi_1;n) = H + 2B (mod 4), n < %d' % N, ok1)
 chk('Theorem 2.1, second form', ok2)
-chk('the steps of the proof: coefficient of theta_4 psi as a sum over F(D); sigma_1 - sigma_2 = 1 -+ kappa (mod 4); the sum over 60k^2 (mod 4)', oks)
+chk('Section 7, the steps of the proof: coefficient of theta_4 psi as a sum over F(D); sigma_1 - sigma_2 = 1 -+ kappa (mod 4); the sum over 60k^2 (mod 4)', oks)
 from mpmath import mp as _mp, mpf as _mpf, sqrt as _sqrt
 _mp.dps = 120
 okorb = True
@@ -174,7 +177,7 @@ for D in (11, 59, 71, 119, 131, 179, 239, 1019):
         for n_ in range(1, 40):
             tot += pm(ys)*(r15*ys - abs(xs)); xs, ys = 4*xs - 15*ys, -xs + 4*ys
         okorb = okorb and abs(tot - pm(y0)*(3*y0 - x0)) < _mpf(10)**(-30)
-chk('Remark (b): the sum of (-1)^y (sqrt15 y - |x|) over the orbit of the unit is (-1)^(y_0)(3y_0 - x_0)', okorb)
+chk('Remark 5.7 (b): the sum of (-1)^y (sqrt15 y - |x|) over the orbit of the unit is (-1)^(y_0)(3y_0 - x_0)', okorb)
 print('exact part: %.0f s' % (time.time()-t0))
 
 # ---------- analytic part ----------
@@ -232,6 +235,6 @@ for (a_, b_, c_, d_), t in (((37, 2, 240, 13), mpf('1.3')), ((379, 15, 480, 19),
     g1, h1 = Ghat(tau, 9000); g2, h2 = Ghat(gt, 9000)
     eN = abs(n2 - fac*n1)/abs(n1); eG = abs(g2 - fac*g1)/abs(g1)
     F1 = g1 - n1; F2 = g2 - n2
-    chk('gamma = (%d %d; %d %d), chi_60(d) = %+d: N^(gamma tau) = chi (c tau + d)^2 N^(tau); the same for theta_4(15 tau) H^(tau)' % (a_, b_, c_, d_, chi60(d_)), eN < mpf(10)**(-12) and eG < mpf(10)**(-12),
+    chk('Proposition 5.4 and Lemma 5.2, gamma = (%d %d; %d %d), chi_60(d) = %+d: N^(gamma tau) = chi (c tau + d)^2 N^(tau); the same for theta_4(15 tau) H^(tau)' % (a_, b_, c_, d_, chi60(d_)), eN < mpf(10)**(-12) and eG < mpf(10)**(-12),
         'relative errors %s, %s; Im tau = %s, Im gamma tau = %s; %.0f s' % (mp.nstr(eN, 3), mp.nstr(eG, 3), mp.nstr(tau.imag, 3), mp.nstr(gt.imag, 3), time.time()-t1))
 print('\n%d checks, %d passed, %d failed; %.0f s' % (len(results), sum(results), len(results)-sum(results), time.time()-t0))
