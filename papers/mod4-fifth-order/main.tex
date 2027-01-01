@@ -38,7 +38,7 @@
 \title[The fifth-order mock theta functions modulo 4]{The fifth-order mock theta functions $\psi_0$, $\psi_1$, $f_0$, $f_1$ modulo $4$}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 1 January 2027 (stage 3 of 5: Sections 2 to 7)}
+\date{DRAFT, 1 January 2027 (stage 4 of 5: Sections 2 to 8)}
 
 \begin{document}
 
@@ -50,7 +50,7 @@
 
 \section{Introduction}
 
-\emph{Draft note. This file is written in stages; Sections 2 to 7 are present, with the proof of Theorem \ref{thm:master}. The introduction, the proof of Theorem \ref{thm:class} and Corollary \ref{cor:prog} (Section 8) and Section 9 follow.}
+\emph{Draft note. This file is written in stages; Sections 2 to 8 are present: all proofs. The abstract, the introduction and Section 9 (literature, formalisation, computations, concordance) follow.}
 
 \section{Notation and results}\label{sec:results}
 
@@ -137,7 +137,11 @@ Let $(c(n),D)$ be as in Theorem \ref{thm:class} and let $p\ge7$ be a prime with 
 Moreover $c(n)\equiv0\pmod4$ whenever $D_0$ has at least three prime factors or $v_\ell(D)\equiv3\pmod4$ for some prime $\ell$.
 \end{corollary}
 
-For a fixed prime $p$ the conditions of (a) and (b) hold on arithmetic progressions of $n$ modulo $p^2$, so the corollary gives congruences $c(p^2n+r)\equiv0\pmod4$ for every prime $p\ge7$ with $p\not\equiv11,59\pmod{60}$. Theorems \ref{thm:master}, \ref{thm:class} and Corollary \ref{cor:prog} are proved in Sections \ref{sec:hecke} to 8.
+For a fixed prime $p$ the conditions of (a) and (b) hold on arithmetic progressions of $n$ modulo $p^2$, so the corollary gives congruences $c(p^2n+r)\equiv0\pmod4$ for every prime $p\ge7$ with $p\not\equiv11,59\pmod{60}$: for $\psi_0$ and for $\psi_1$ the condition $p\,\|\,D$ fixes $n$ modulo $p$, and then $\leg{D/p}p$ has the required value for $\frac{p-1}2$ classes of $n$ modulo $p^2$. For $p=7$:
+\[
+c(\psi_0;49n+r)\equiv0\quad(r=2,30,44),\qquad c(\psi_1;49n+r)\equiv0\quad(r=20,34,41)\pmod4 .
+\]
+Theorem \ref{thm:master} is proved in Section \ref{sec:proofmaster}, and Theorem \ref{thm:class} and Corollary \ref{cor:prog} in Section \ref{sec:class}.
 
 \subsection{The functions $f_0$, $f_1$}
 
@@ -485,6 +489,95 @@ c(\theta_4\psi;n)-c(\theta_4\mathcal H_\alpha;n)\equiv\sum_{(x,y)\in\cF(D)}\bigl
 \]
 So $\theta_4\psi_0\equiv\theta_4\mathcal H_1+2\sum_nA(60n-1)q^n$ and $\theta_4\psi_1\equiv\theta_4\mathcal H_3+2\sum_nB(60n+11)q^n$ modulo $4$. Since $\theta_4=1+2\sum_{k\ge1}(-1)^kq^{k^2}$, we have $\theta_4^2\equiv1$ and $2\theta_4\equiv2\pmod4$; multiplying by $\theta_4$ gives the first form of Theorem \ref{thm:master}. The second form is equivalent to it (end of Section \ref{sec:indef}). \qed
 
+\section{The classification}\label{sec:class}
+
+In this section $D\equiv59$ or $11\pmod{60}$, $D=D_0f^2$ with $D_0$ squarefree, and $\cO=\Z[\sqrt{15}]$, $K=\Q(\sqrt{15})$, $\eps=4+\sqrt{15}$ as in the proof of Proposition \ref{prop:ideals}. By Theorem \ref{thm:master} we have to find $H(D)$ and $2A(D)$, $2B(D)$ modulo $4$.
+
+\subsection{A character on $\Z[\sqrt{15}]$}
+Let $\psi_5$ be the Dirichlet character modulo $5$ with $\psi_5(2)=i$. For $\alpha=x+y\sqrt{15}\in\cO$ whose norm $x^2-15y^2$ is prime to $30$ (so $x$ is prime to $15$ and $x+y$ is odd) let
+\[
+\chi_0(\alpha)=(-1)^y\,\leg x3\,\psi_5(x).
+\]
+
+\begin{lemma}\label{lem:chi0}
+\begin{itemize}
+\item[(a)] $\chi_0(\alpha\beta)=\chi_0(\alpha)\chi_0(\beta)$, $\chi_0(\alpha')=\chi_0(\alpha)$ for the conjugate $\alpha'$, and $\chi_0(-1)=\chi_0(\eps)=1$.
+\item[(b)] For $(x,y)\in\cF(D)$: $\chi_0(x+y\sqrt{15})=\kappa(x)$ if $D\equiv59$, and $=i\,\kappa(x)$ if $D\equiv11\pmod{60}$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(a) The product of $x_1+y_1\sqrt{15}$ and $x_2+y_2\sqrt{15}$ is $x+y\sqrt{15}$ with $x\equiv x_1x_2\pmod{15}$ and $y=x_1y_2+x_2y_1$; since $x_j\equiv y_j+1\pmod2$, $y\equiv y_1+y_2\pmod2$. Conjugation changes the sign of $y$. $\chi_0(-1)=\leg{-1}3\psi_5(-1)=1$ and $\chi_0(\eps)=(-1)\leg43\psi_5(4)=1$.
+
+(b) Here $y\equiv x+1\pmod2$, so $\chi_0=(-1)^{x+1}\leg x3\psi_5(x)$, which depends on $x$ modulo $30$ only and is even in $x$. Its values at $x=1,4,11,14$ are $1,1,-1,-1$, and at $x=2,7,8,13$ they are $i,i,-i,-i$; compare \eqref{eq:kappa}.
+\end{proof}
+
+By (a), $\chi_0$ is defined on quotients and is trivial on units, so $\chi((\alpha))=\chi_0(\alpha)$ is a character of the group of principal fractional ideals prime to $30$. The prime ideal $\fp_7=(7,1+\sqrt{15})$ is not principal, since $x^2-15y^2=\pm7$ is impossible modulo $5$, and $\fp_7^2=(8+\sqrt{15})$: the element $8+\sqrt{15}=7+(1+\sqrt{15})$ of $\fp_7$ has the norm $49$ and is not divisible by $7$. As the class number is $2$, every fractional ideal prime to $30$ is $(\alpha)$ or $\fp_7(\alpha)$, and $\chi$ extends to a character of the group of all of them, by the choice of a value $\chi(\fp_7)$ with $\chi(\fp_7)^2=\chi_0(8+\sqrt{15})=-i$. We fix one of the two extensions. An ideal whose norm $m$ is prime to $5$ is principal if and only if $m\equiv\pm1\pmod5$: if it is $(x+y\sqrt{15})$, then $\pm m\equiv x^2$; and the converse was shown in the proof of Proposition \ref{prop:ideals}.
+
+\begin{lemma}\label{lem:primes}
+Let $p\ge7$ be a prime.
+\begin{itemize}
+\item[(i)] If $\chi_{60}(p)=-1$, then $(p)$ is a prime ideal (`$p$ is inert').
+\item[(ii)] If $p\equiv1,11,49,59\pmod{60}$, then $(p)=\fp\fp'$ with principal prime ideals, and $\chi(\fp')=\chi(\fp)$.
+\item[(iii)] If $p\equiv\pm7,\pm17\pmod{60}$, then $(p)=\fp\fp'$ with prime ideals that are not principal, and $\chi(\fp')=-\chi(\fp)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+The primes with $\chi_{60}(p)=1$ are those in the eight classes of (ii) and (iii), and they split. In (ii) $p\equiv\pm1$ and in (iii) $p\equiv\pm2\pmod5$. In (ii), $\fp=(\pi)$ and $\chi(\fp')=\chi_0(\pi')=\chi_0(\pi)$. For $\fp_7$: $\chi(\fp_7)\chi(\fp_7')=\chi_0(7)=\psi_5(2)=i$ and $\chi(\fp_7)^2=-i$, so $\chi(\fp_7')=-\chi(\fp_7)$. Every other non-principal $\fp$ is $\fp_7(\beta)$ with $\beta\in K$, and then $\fp'=\fp_7'(\beta')$ with $\chi_0(\beta')=\chi_0(\beta)$.
+\end{proof}
+
+For a positive integer $m$ prime to $30$ let $\nu(m)$ be the number of ideals of norm $m$ and $S(m)=\sum\chi(\fa)$ the sum over these ideals. Both are multiplicative, and by Lemma \ref{lem:primes}, for a prime power $p^e$:
+\begin{equation}\label{eq:local}
+\begin{array}{lll}
+p\text{ inert:}&\nu(p^e)=[e\text{ even}],&S(p^e)=[e\text{ even}]\,\chi_0(p)^{e/2};\\
+p\text{ as in (ii):}&\nu(p^e)=e+1,&S(p^e)=(e+1)\,\chi(\fp)^e;\\
+p\text{ as in (iii):}&\nu(p^e)=e+1,&S(p^e)=[e\text{ even}]\,\chi(\fp^2)^{e/2}.
+\end{array}
+\end{equation}
+In each line $S(p^e)$ is $0$ or a fourth root of unity times $1$ or $e+1$. On the other hand, by Proposition \ref{prop:ideals} and its proof the ideals of norm $D$ are the ideals $(x\pm y\sqrt{15})$ with $(x,y)\in\cF(D)$, so by Lemma \ref{lem:chi0}
+\begin{equation}\label{eq:SD}
+\nu(D)=2R(D),\qquad S(D)=2u\,\bigl(A(D)-B(D)\bigr),\qquad u=1\ (D\equiv59),\quad u=i\ (D\equiv11).
+\end{equation}
+
+\subsection{The two terms modulo $4$}
+The classes $1,11,49,59$ are a subgroup $U$ of $(\Z/60)^\times$, and $\pm7,\pm17$ are a coset of $U$. A square prime to $60$ is $\equiv1$ or $49$, so $D_0$ is in $U$. We say that $D$ is \emph{of odd type} if $D=p^{4a+1}m^2$ with a prime $p\nmid m$; by Corollary \ref{cor:parity} this is the case in which $R(D)$, and the coefficient, is odd.
+
+\begin{lemma}\label{lem:T}
+Let $D$ be not of odd type. Then $2A(D)\equiv2B(D)\pmod4$, and this number is $\equiv2\pmod4$ if and only if $D_0=pq$ with primes $p,q\equiv\pm7,\pm17\pmod{60}$ and $v_p(D)\equiv v_q(D)\equiv1\pmod4$.
+\end{lemma}
+
+\begin{proof}
+$R(D)$ is even, so $A(D)\equiv B(D)\pmod2$. Call the primes with odd exponent in $D$, that is the prime factors of $D_0$, the odd primes of $D$.
+
+\emph{Case 1: an odd prime of $D$ is inert.} Then $\nu(D)=0$, $\cF(D)$ is empty, and $A=B=0$.
+
+\emph{Case 2: no odd prime is inert, and one is as in Lemma \ref{lem:primes} (iii).} Then $S(D)=0$ by \eqref{eq:local}, so $A=B$ by \eqref{eq:SD}, and $2A=R(D)=\frac12\nu(D)$. In $\nu(D)$ the factors of the primes with even exponent are odd, so $v_2(2A)=\sum_{\ell\mid D_0}v_2(v_\ell(D)+1)-1$. Since $D_0\in U$ is a product of split primes, the number of its prime factors in the coset $\pm7,\pm17$ is even; it is at least $2$. So $2A\equiv2\pmod4$ if and only if $D_0$ has exactly two prime factors and both have $v_\ell(D)\equiv1\pmod4$; and then both are $\equiv\pm7,\pm17$.
+
+\emph{Case 3: all odd primes are as in Lemma \ref{lem:primes} (ii).} By \eqref{eq:local}, $S(D)=\zeta\,\nu(D)/k$, where $\zeta$ is a fourth root of unity and $k$ is the product of the numbers $e+1$ over the primes as in (iii), which have even $e$; so $k$ is odd. With \eqref{eq:SD}, $A-B=\pm R(D)/k$. So $A-B$ and $R$ have the same $2$-adic valuation, which is at least $1$, and $2A=R+(A-B)\equiv0\pmod4$.
+\end{proof}
+
+\begin{lemma}\label{lem:H4}
+Let $D$ be not of odd type. Then $H(D)\equiv2\pmod4$ if $D_0=pq$ with two primes, $v_p(D)\equiv v_q(D)\equiv1\pmod4$ and $\leg pq=-1$; in all other cases $H(D)\equiv0\pmod4$.
+\end{lemma}
+
+\begin{proof}
+$D_0\equiv D\equiv3\pmod4$ and $D_0>3$, so $-D_0$ is a fundamental discriminant and \eqref{eq:Hformula} reads $H(D)=h(-D_0)\prod_{\ell^a\|f}F_\ell$ with $F_\ell=1+\sum_{k=1}^a\ell^{k-1}(\ell-\leg{-D_0}\ell)$; all $\ell$ are odd. If $\ell\nmid D_0$, then $F_\ell$ is odd. If $\ell\mid D_0$, then $v_\ell(D)=2a+1$ and $F_\ell=1+\ell+\cdots+\ell^a$: this is odd if $a$ is even; if $a$ is odd it is divisible by $1+\ell$, so it is even, and divisible by $4$ if $\ell\equiv3\pmod4$. Let $t$ be the number of prime factors of $D_0$; then $2^{t-1}\mid h(-D_0)$ \cite[Theorem 2.1]{CG}.
+
+If $t\ge3$, then $4\mid H(D)$. If $t=1$, $D_0=p\equiv3\pmod4$ and $v_p(D)\equiv3\pmod4$ because $D$ is not of odd type; so $4\mid F_p$. Let $t=2$, $D_0=pq$; then $h(-pq)$ is even. If $v_p(D)$ or $v_q(D)$ is $\equiv3\pmod4$, one of the $F_\ell$ is even and $4\mid H(D)$. Otherwise all $F_\ell$ are odd and $H(D)\equiv h(-pq)\pmod4$. One of $p,q$ is $\equiv1$ and the other $\equiv3\pmod4$, and for such primes $h(-pq)\equiv0$ or $2\pmod4$ according as $\leg pq=+1$ or $-1$ \cite[Proposition 4, (13), (14)]{Pi} (see also \cite[Theorem 2.3]{CG}).
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:class} and of Corollary \ref{cor:prog}}
+\emph{Theorem \ref{thm:class}.} By Lemma \ref{lem:f} it is enough to treat $\psi_0$ and $\psi_1$. Part (1) is Corollary \ref{cor:parity}. Let $D$ be not of odd type. By Theorem \ref{thm:master}, $c(n)\equiv H(D)+2A(D)$ or $H(D)+2B(D)\pmod4$, and by Lemmas \ref{lem:T} and \ref{lem:H4} each of the two terms is $0$ or $2$ modulo $4$; they are $0$ unless $D_0=pq$ and $v_p(D)\equiv v_q(D)\equiv1\pmod4$. In that case $D_0\in U$ and $\chi_{60}(D_0)=1$ show that either both $p,q$ are $\equiv\pm7,\pm17\pmod{60}$ or neither is. In the first case the term $2A$ is $2$, and the sum is $2$ if and only if $H(D)\equiv0$, that is $\leg pq=+1$. In the second case the term $2A$ is $0$, and the sum is $2$ if and only if $\leg pq=-1$. \qed
+
+\emph{Corollary \ref{cor:prog}.} The last sentence is contained in Theorem \ref{thm:class}. Let $p\,\|\,D$. In (a) and (b) $D/p$ is not a square: in (a) it is not a square modulo $p$, and in (b) $D=pm^2$ would give $p\equiv11$ or $59$. So in (a), (b), (c) $D_0$ has at least two prime factors and $c(n)$ is even. If $D_0=pq$, then $D/p=q^em^2$ with $e$ odd and $p\nmid m$, so $\leg{D/p}p=\leg qp=\leg pq$. In (a) the pair is of the first kind and $\leg pq=-1$; in (b) and (c) it is of the second kind and $\leg pq=+1$. By Theorem \ref{thm:class}, $c(n)\equiv0\pmod4$. \qed
+
+\begin{remark}\label{rem:counts}
+(a) Among the $60001$ coefficients $c(\psi_0;n)$, $1\le n\le30000$, and $c(\psi_1;n)$, $0\le n\le30000$, there are $18404$ odd ones, $14337$ that are $\equiv2$ and $27260$ that are $\equiv0\pmod4$; Theorem \ref{thm:class} gives the class of each of them correctly (Section 9).
+
+(b) The class $2$ has two sources, which can cancel. One is the $4$-rank of the class group of $\Q(\sqrt{-pq})$, through $H(D)$. The other is the class group of $\Q(\sqrt{15})$, through $2A(D)$: for a pair of primes whose prime ideals are not principal, the character sum $S(D)$ vanishes and the number of representations $R(D)$ alone decides.
+\end{remark}
+
 \begin{thebibliography}{ABMP}
 \bibitem[ABMP]{ABMP} S. Alexandrov, S. Banerjee, J. Manschot, B. Pioline, Indefinite theta series and generalized error functions, arXiv:1606.05495.
 \bibitem[AB2]{AB2} G. E. Andrews, B. C. Berndt, Ramanujan's Lost Notebook, Part II, Springer, 2009.
@@ -496,6 +589,7 @@ So $\theta_4\psi_0\equiv\theta_4\mathcal H_1+2\sum_nA(60n-1)q^n$ and $\theta_4\p
 \bibitem[HZ]{HZ} F. Hirzebruch, D. Zagier, Intersection numbers of curves on Hilbert modular surfaces and modular forms of Nebentypus, Invent. Math. 36 (1976), 57--113.
 \bibitem[IRR]{IRR} \"O. Imamo\u{g}lu, M. Raum, O. K. Richter, Holomorphic projections and Ramanujan's mock theta functions, Proc. Natl. Acad. Sci. USA 111 (2014), 3961--3967.
 \bibitem[Me]{Me} M. H. Mertens, Eichler--Selberg type identities for mixed mock modular forms, Adv. Math. 301 (2016); arXiv:1404.5491.
+\bibitem[Pi]{Pi} A. Pizer, On the $2$-part of the class number of imaginary quadratic number fields, J. Number Theory 8 (1976), 184--192.
 \bibitem[Vi]{Vi} M.-F. Vign\'eras, S\'eries th\^eta des formes quadratiques ind\'efinies, in: Modular functions of one variable VI, Lecture Notes in Math. 627, Springer, 1977, pp. 227--239.
 \bibitem[Vi2]{Vi2} M.-F. Vign\'eras, S\'eries th\^eta des formes quadratiques ind\'efinies, S\'eminaire Delange--Pisot--Poitou 17 (1975/76), expos\'e 20.
 \bibitem[Wa]{Wa} L. Wang, Parity of coefficients of mock theta functions, J. Number Theory 229 (2021), 53--99.
