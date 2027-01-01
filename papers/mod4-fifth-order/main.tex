@@ -389,11 +389,11 @@ $\widehat N(\gamma\tau)=\chi_{60}(d)\,(c\tau+d)^2\,\widehat N(\tau)$ for all $\g
 \end{proposition}
 
 \begin{proof}
-We use the theorem of Vignéras \cite{Vi}, \cite{Vi2}: let $L\subset\R^2$ be a lattice on which $Q$ takes integer values, of level $N_L$, and let $p$ be a function on $\R^2$ such that $p\,e^{-2\pi Q}$ and its derivatives of order at most $2$, multiplied by polynomials of degree at most $2$, are integrable and square integrable, and such that
+We use the theorem of Vignéras \cite{Vi}, \cite{Vi2}. Let $L\subset\R^2$ be a lattice on which $Q$ takes integer values, $A_L$ the Gram matrix of the bilinear form $Q(X+Y)-Q(X)-Q(Y)$ in a basis of $L$, $N_L$ the level of $L$ (the least $N\ge1$ for which $N\!A_L^{-1}$ is integral with even diagonal) and $\Delta_L=-\det A_L$ its discriminant; and let $p$ be a function on $\R^2$ such that $p\,e^{-2\pi Q}$ and its derivatives of order at most $2$, multiplied by polynomials of degree at most $2$, are integrable and square integrable, and such that
 \begin{equation}\label{eq:Vig}
 \bigl(x\partial_x+y\partial_y-\lambda\bigr)p=\frac1{4\pi}\Bigl(\frac1{30}\,\partial_y^2-\frac12\,\partial_x^2\Bigr)p
 \end{equation}
-(the operator on the right is the Laplacian of $Q$). Then $\Theta_L(\tau)=v^{-\lambda/2}\sum_{X\in L}p(X\sqrt v)\,q^{Q(X)}$ satisfies $\Theta_L(\gamma\tau)=\chi_L(d)(c\tau+d)^{\lambda+1}\Theta_L(\tau)$ for $\gamma\in\Gamma_0(N_L)$, where $\chi_L$ is the quadratic character of the discriminant of $L$. (Statements with the transformation laws written out are \cite[Theorem 2.1]{ABMP} and \cite[Theorem 1.1]{WR}.)
+(the operator on the right is the Laplacian of $Q$). Then $\Theta_L(\tau)=v^{-\lambda/2}\sum_{X\in L}p(X\sqrt v)\,q^{Q(X)}$ satisfies $\Theta_L(\gamma\tau)=\chi_L(d)(c\tau+d)^{\lambda+1}\Theta_L(\tau)$ for $\gamma\in\Gamma_0(N_L)$, where $\chi_L=\bigl(\frac{\Delta_L}\cdot\bigr)$. We have read the theorem in the summary \cite{Vi2} and not in \cite{Vi}; the summary speaks of the level and the discriminant of $Q$ on $L$ and refers for the two definitions to another text, which we have not seen, so that the definitions above are the usual ones and not quoted. (The vector-valued statements for the full modular group, which need no level, are \cite[Theorem 2.1]{ABMP} and \cite[Theorem 1.1]{WR}.)
 
 \emph{The equation for $P$, with $\lambda=1$.} Write $\mathfrak D$ for the difference of the two sides of \eqref{eq:Vig} with $\lambda=1$, and $\langle f,g\rangle=\frac1{30}f_yg_y-\frac12f_xg_x$. For linear forms $\ell$, $b$ we have $(x\partial_x+y\partial_y-1)(\ell\,E(b))=\ell\,b\,E'(b)$ and, with $E''(z)=-2\pi zE'(z)$, the Laplacian of $\ell\,E(b)$ is $2\langle\ell,b\rangle E'(b)-2\pi\langle b,b\rangle\,\ell\,b\,E'(b)$. Both $b=2x$ and $b=30y-8x$ have $\langle b,b\rangle=-2$, so
 \[
@@ -452,11 +452,11 @@ Let $F$ be the form of Proposition \ref{prop:F} and $h$ its projection by Lemma 
 
 \section{The parity of $H(D-15y^2)$}\label{sec:parity}
 
-We use the formula for the Hurwitz class number in terms of the class number $h(-d_0)$ of a fundamental discriminant $-d_0<0$ \cite[(2.1)]{CG}: for $f\ge1$,
+We use the formula for the Hurwitz class number in terms of the class number $h(-d_0)$ of a fundamental discriminant $-d_0<0$ \cite[(2.1)]{CG} (there with $\sum_{d\mid f}\mu(d)\leg{-d_0}{d}\sigma_1(f/d)$ in place of the product, which is its Euler product): for $f\ge1$,
 \begin{equation}\label{eq:Hformula}
 H(d_0f^2)=\frac{2\,h(-d_0)}{w(-d_0)}\prod_{\ell^a\|f}\Bigl(1+\sum_{k=1}^{a}\ell^{k-1}\Bigl(\ell-\leg{-d_0}\ell\Bigr)\Bigr),
 \end{equation}
-where the product is over the prime powers exactly dividing $f$, $w(-3)=6$, $w(-4)=4$ and $w=2$ otherwise; and the fact from genus theory that $h(-d_0)$ is divisible by $2^{t-1}$ if $d_0$ has $t$ distinct prime divisors \cite{Cox}.
+where the product is over the prime powers exactly dividing $f$, $w(-3)=6$, $w(-4)=4$ and $w=2$ otherwise; and the fact from genus theory that the class group of $\Q(\sqrt{-d_0})$ has $2$-rank $t-1$ if $d_0$ has $t$ distinct prime divisors, so that $2^{t-1}\mid h(-d_0)$ \cite[Section 2]{VW}.
 
 \begin{lemma}\label{lem:parity}
 Let $D\equiv11$ or $59\pmod{60}$. For every odd $y$ with $15y^2<D$, $H(D-15y^2)$ is an even integer. Consequently
@@ -579,22 +579,22 @@ If $t\ge3$, then $4\mid H(D)$. If $t=1$, $D_0=p\equiv3\pmod4$ and $v_p(D)\equiv3
 \end{remark}
 
 \begin{thebibliography}{ABMP}
-\bibitem[ABMP]{ABMP} S. Alexandrov, S. Banerjee, J. Manschot, B. Pioline, Indefinite theta series and generalized error functions, arXiv:1606.05495.
+\bibitem[ABMP]{ABMP} S. Alexandrov, S. Banerjee, J. Manschot, B. Pioline, Indefinite theta series and generalized error functions, Selecta Math. (N.S.) 24 (2018), no.~5, 3927--3972; arXiv:1606.05495.
 \bibitem[AB2]{AB2} G. E. Andrews, B. C. Berndt, Ramanujan's Lost Notebook, Part II, Springer, 2009.
 \bibitem[An84]{An84} G. E. Andrews, Multiple series Rogers--Ramanujan type identities, Pacific J. Math. 114 (1984), 267--283.
 \bibitem[An86]{An86} G. E. Andrews, The fifth and seventh order mock theta functions, Trans. Amer. Math. Soc. 293 (1986), 113--134.
 \bibitem[BLR]{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, Int. Math. Res. Not. IMRN 2018, no.~18, 5537--5561; arXiv:1603.01783.
 \bibitem[CG]{CG} R. Chen, F. G. Garvan, A proof of the mod $4$ unimodal sequence conjectures and related mock theta functions, Adv. Math. 398 (2022), 108235; arXiv:2010.14315.
-\bibitem[Cox]{Cox} D. A. Cox, Primes of the form $x^2+ny^2$, Wiley, 1989.
 \bibitem[HZ]{HZ} F. Hirzebruch, D. Zagier, Intersection numbers of curves on Hilbert modular surfaces and modular forms of Nebentypus, Invent. Math. 36 (1976), 57--113.
-\bibitem[IRR]{IRR} \"O. Imamo\u{g}lu, M. Raum, O. K. Richter, Holomorphic projections and Ramanujan's mock theta functions, Proc. Natl. Acad. Sci. USA 111 (2014), 3961--3967.
-\bibitem[Me]{Me} M. H. Mertens, Eichler--Selberg type identities for mixed mock modular forms, Adv. Math. 301 (2016); arXiv:1404.5491.
+\bibitem[IRR]{IRR} \"O. Imamo\u{g}lu, M. Raum, O. K. Richter, Holomorphic projections and Ramanujan's mock theta functions, Proc. Natl. Acad. Sci. USA 111 (2014), no.~11, 3961--3967; arXiv:1306.3919.
+\bibitem[Me]{Me} M. H. Mertens, Eichler--Selberg type identities for mixed mock modular forms, Adv. Math. 301 (2016), 359--382; arXiv:1404.5491.
 \bibitem[Pi]{Pi} A. Pizer, On the $2$-part of the class number of imaginary quadratic number fields, J. Number Theory 8 (1976), 184--192.
 \bibitem[Vi]{Vi} M.-F. Vign\'eras, S\'eries th\^eta des formes quadratiques ind\'efinies, in: Modular functions of one variable VI, Lecture Notes in Math. 627, Springer, 1977, pp. 227--239.
-\bibitem[Vi2]{Vi2} M.-F. Vign\'eras, S\'eries th\^eta des formes quadratiques ind\'efinies, S\'eminaire Delange--Pisot--Poitou 17 (1975/76), expos\'e 20.
+\bibitem[Vi2]{Vi2} M.-F. Vign\'eras, S\'eries th\^eta des formes quadratiques ind\'efinies, S\'eminaire Delange--Pisot--Poitou (Th\'eorie des nombres) 17 (1975/76), fasc.~1, expos\'e no.~20, 3~pp.
+\bibitem[VW]{VW} V. Y. Wang, On Hilbert $2$-class fields and $2$-towers of imaginary quadratic number fields, arXiv:1508.06552.
 \bibitem[Wa]{Wa} L. Wang, Parity of coefficients of mock theta functions, J. Number Theory 229 (2021), 53--99.
 \bibitem[Wat]{Wat} G. N. Watson, The mock theta functions (2), Proc. London Math. Soc. (2) 42 (1937), 274--304.
-\bibitem[WR]{WR} M. Westerholt-Raum, Indefinite theta series on cones, arXiv:1608.08874.
+\bibitem[WR]{WR} M. Westerholt-Raum, Indefinite theta series on cones, preprint, arXiv:1608.08874.
 \bibitem[Zw]{Zw} S. Zwegers, Mock theta functions, Dissertation, Universiteit Utrecht, 2002; arXiv:0807.4834.
 \end{thebibliography}
 
