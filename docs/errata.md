@@ -42,6 +42,7 @@ When a library row or an addendum records a new one, add it here as well. Our ow
 | 26 | K. Hikami, *Mock (false) theta functions as quantum invariants*, arXiv:math-ph/0506073v1 (Regul. Chaotic Dyn. 10 (2005) 509–530; journal version not seen) | (3.4), p. 4: the sign between the middle and the right side | misprint (Proposition 1, (3.6), and everything built on χ₁* hold for the right side, the sum) | Fable, 29 Dec, by a term-by-term computation from the reported text; Opus (research session), 29 Dec (L26), from the page images; `psi_star/literature/l25_checks/l26_hikami_sign.py` |
 | 27 | G. Shibukawa, S. Tsuchimi, *A generalization of Zwegers' μ-function according to the q-Hermite–Weber difference equation*, SIGMA 19 (2023) 014 (arXiv:2206.15137v4) | Corollary 1.5, (1.33), p. 7: the prefactor | misprint (statement against its own proof, p. 14) | Fable, v296 (numerically); research session, 30 Dec (images, L29); `psi_star/literature/l29_checks/st1_133.py` |
 | 28 | G. E. Andrews, *The fifth and seventh order mock theta functions*, Trans. Amer. Math. Soc. 293 (1986), 113–134 | Theorem 9, eq. (6.3) (p. 125) for ψ₀(q): q^{2n²+n} for q^{n²+n} | misprint (the proof, p. 127, copies Lemma 7 (5.10), p. 123, with q^{C(n+1,2)} for q^{−C(n,2)}) | research session (fork and Claude Opus 5.5), 31 Dec, L32; `psi_star/literature/l32_checks/andrews63_own.py`, `chk_hecke.py` |
+| 29 | L. Han, Y. Li, D. Sauzin, S. Sun, *Resurgence and partial theta series*, arXiv:2112.15223v3 (2022); Funct. Anal. Appl. 57 (2023) 248–265 | Corollary 5, last display (arXiv p. 12; Russian journal version p. 103): (∓1)^p for (±1)^p | misprint (contradicts (3.10); the first line of (5.18) holds with (±1)^p); Russian version also e^{∓itpq} for e^{∓iπ/4} | research session, 1 Jan 2027 |
 
 ## Details
 
@@ -163,4 +164,12 @@ holds exactly to q⁴⁰⁰. (36) is not used elsewhere in the paper. (`docs/add
 - **Where it comes from:** Lemma 7, (5.10), p. 123, gives Aₙ(1, 0, q) = (−1)ⁿq^{−C(n,2)}(1 + qⁿ) − ⋯; the second display of the proof on p. 127 has (−1)ⁿq^{C(n+1,2)}(1 + qⁿ) there, and q^{n(3n+1)/2}·q^{C(n+1,2)} = q^{2n²+n}, whereas q^{n(3n+1)/2}·q^{−C(n,2)} = q^{n²+n}.
 - **Correct forms in print:** L. Wang, J. Number Theory 229 (2021), (5.10), p. 80 (credited to Andrews; an equivalent form with j from −n to n − 1 and no separate theta sum; true); Wang does not mention the difference.
 - **Grade.** Misprint (the lemma is right; a copying slip in the proof carried into the statement). (6.7) on the same page is true; (6.8) is entry 23.
+- **Not contacted.** Author mails are Fable's (with Mario).
+
+**29. Han–Li–Sauzin–Sun, *Resurgence and partial theta series*, Corollary 5 (arXiv:2112.15223v3, p. 12).** *Read from the page images (130 and 300 dpi) of `papers/2112.15223v3.pdf`, p. 12, and (200 dpi) of the Russian journal version `papers/HanLiSauzinSun_FAA2023_ru.pdf` (Функц. анализ и его прил. 57:3 (2023)), p. 103, on 1 Jan 2027 (research session, Claude Opus 5.5); `psi_star/literature/hlss_checks/hlss_check.py`, log `hlss_check.log`. The English journal version (Funct. Anal. Appl. 57 (2023) 248–265) was not seen.*
+- **As printed:** G_±(±1/k) ~₁ Θ̃(±1/k; ν, F) = Σ_{p≥0} (∓1)^p L(−2p−ν, F)/p! · (πi/M)^p · k^{−p} as k → +∞.
+- **From (3.10)** (p. 6), Θ̃(τ; ν, f, M) = Σ_p L(−2p−ν, f)/p! · (πi/M)^p τ^p, so at τ = ±1/k the sign is **(±1)^p**.
+- **Numerically** (f = χ₋₈, M = 8, ν = 0, J = −i): the first line of (5.18), Θ^nt(±1/k) = −ie^{∓iπ/4}k^{1/2}JΘ^nt(∓k) + G_±(±1/k), with Θ^nt from (3.19), holds to 1.3·10⁻⁷ (k = 40) and 5·10⁻¹¹ (k = 60) with (±1)^p, and misses by 0.058 and 0.039 with the printed (∓1)^p; both signs ±1/k were tested.
+- **Russian journal version:** the same (∓1)^p (numbered (5.14)–(5.15) there), and in addition "e^{∓itpq}", "e^{±itpq}" where e^{∓iπ/4}, e^{±iπ/4} are meant.
+- **Grade.** Misprint; the first line of (5.18) and the rest of the paper that we checked ((3.10), (3.19), (5.20)) are right.
 - **Not contacted.** Author mails are Fable's (with Mario).
