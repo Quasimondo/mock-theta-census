@@ -23,6 +23,7 @@
 
 \newcommand{\Z}{\mathbb{Z}}
 \newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
 \newcommand{\cF}{\mathcal{F}}
 \newcommand{\cC}{\mathcal{C}}
 \newcommand{\cM}{\mathcal{M}}
@@ -37,7 +38,7 @@
 \title[The fifth-order mock theta functions modulo 4]{The fifth-order mock theta functions $\psi_0$, $\psi_1$, $f_0$, $f_1$ modulo $4$}
 \author{Mario Klingemann}
 \address{Munich, Germany}
-\date{DRAFT, 31 December 2026 (stage 2 of 5: Sections 2 to 4)}
+\date{DRAFT, 1 January 2027 (stage 3 of 5: Sections 2 to 7)}
 
 \begin{document}
 
@@ -49,7 +50,7 @@
 
 \section{Introduction}
 
-\emph{Draft note. This file is written in stages; Sections 2 to 4 are present. The introduction, the class number relation (Section 5), the proofs of Theorems \ref{thm:master} and \ref{thm:class} (Sections 6 to 8) and Section 9 follow.}
+\emph{Draft note. This file is written in stages; Sections 2 to 7 are present, with the proof of Theorem \ref{thm:master}. The introduction, the proof of Theorem \ref{thm:class} and Corollary \ref{cor:prog} (Section 8) and Section 9 follow.}
 
 \section{Notation and results}\label{sec:results}
 
@@ -77,11 +78,11 @@ term by term. The first coefficients are $\psi_0=q+q^3+q^4+q^6+q^7+\cdots$, $\ps
 For an integer $D$, $H(D)$ is the Hurwitz class number: for $D>0$ the number of classes of positive definite binary quadratic forms of discriminant $-D$ under $\mathrm{SL}_2(\Z)$, where the classes of the multiples of $x^2+y^2$ and of $x^2+xy+y^2$ are counted with the weights $\frac12$ and $\frac13$; $H(0)=-\frac1{12}$; and $H(D)=0$ if $D<0$ or $D\equiv1,2\pmod 4$. If $D\equiv11$ or $59\pmod{60}$, then $D\equiv3\pmod4$ and $D$ is not $3$ times a square, so $H(D)$ is a positive integer.
 
 \subsection{The form $15y^2-x^2$}
-Throughout, $D$ is a positive integer with $D\equiv59$ or $D\equiv11\pmod{60}$; the first case belongs to $\psi_0$, with $D=60n-1$, and the second to $\psi_1$, with $D=60n+11$. Let
+For a positive integer $D$ let
 \[
 \cF(D)=\bigl\{(x,y)\in\Z^2:\ 15y^2-x^2=D,\ y>0,\ 0<x<3y\bigr\}.
 \]
-For $(x,y)\in\cF(D)$ we have $x^2\equiv-D\pmod{15}$ and $x^2+y^2\equiv1\pmod4$, so exactly one of $x,y$ is even, and
+Except in Section \ref{sec:cnr}, $D\equiv59$ or $D\equiv11\pmod{60}$; the first case belongs to $\psi_0$, with $D=60n-1$, and the second to $\psi_1$, with $D=60n+11$. Then for $(x,y)\in\cF(D)$ we have $x^2\equiv-D\pmod{15}$ and $x^2+y^2\equiv1\pmod4$, so exactly one of $x,y$ is even, and
 \begin{align*}
 x&\equiv\pm1,\pm4,\pm11,\pm14\pmod{30}&&\text{if }D\equiv59\pmod{60},\\
 x&\equiv\pm2,\pm7,\pm8,\pm13\pmod{30}&&\text{if }D\equiv11\pmod{60}.
@@ -304,13 +305,203 @@ By \eqref{eq:mod2} and Proposition \ref{prop:bij}, $c(\psi_i;n)\equiv A(D)-B(D)\
 
 This is the content of \cite[Theorems 5.1, 5.3, 5.4]{Wa}. Wang also starts from Andrews's identities and counts in $\Z[\sqrt{15}]$ \cite[(5.13), (5.18)]{Wa}; the series $\cM_0$, $\cM_1$ do not occur there. The two forms of Theorem \ref{thm:master} are equivalent by Proposition \ref{prop:bij}: $2A=R+(A-B)$ and $2B=R-(A-B)$.
 
-\begin{thebibliography}{An86}
+\section{A class number relation}\label{sec:cnr}
+
+The set $\cF(D)$ of Section \ref{sec:results} is defined for every positive integer $D$.
+
+\begin{theorem}\label{thm:cnr}
+For every positive integer $D$ with $D\equiv3\pmod4$ and $D\equiv\pm1\pmod5$,
+\[
+\sum_{y\in\Z}(-1)^y\,H(D-15y^2)=\sum_{(x,y)\in\cF(D)}(-1)^{y-1}\,(3y-x).
+\]
+\end{theorem}
+
+Relations between sums of class numbers $H(D-Ny^2)$ and sums over an indefinite form go back to Kronecker and Hurwitz for $N=1$, where the other side is a divisor sum. Mertens proved that such relations exist for every mock modular form of weight $\frac32$ with a theta function as shadow, multiplied by a theta function of weight $\frac12$ \cite[Theorem 5.4]{Me}; there the right side is an infinite sum over all representations, of terms like $\sqrt{15}\,|y|-|x|$. Theorem \ref{thm:cnr} is an instance of this kind, with the right side as a finite sum (Remark \ref{rem:orbit}); we did not find it in the literature. The proof below does not use holomorphic projection: the non-holomorphic part of the class number generating function is cancelled by an indefinite theta series, in the way of Zwegers \cite{Zw}.
+
+Throughout this section $\tau=u+iv$ is in the upper half-plane, $q=e^{2\pi i\tau}$, $\theta(\tau)=\sum_{n\in\Z}q^{n^2}$, and $\chi_{60}$ is the character of Proposition \ref{prop:ideals}, so that $\theta_4(q^{15})$ is written $\theta_4(15\tau)$.
+
+\subsection{Zagier's completion}
+Let $\mathcal H(\tau)=\sum_{n\ge0}H(n)q^n$ and
+\begin{equation}\label{eq:Hhat}
+\widehat{\mathcal H}(\tau)=\mathcal H(\tau)+\frac1{16\pi\sqrt v}\sum_{x\in\Z}\beta(4\pi x^2v)\,q^{-x^2},\qquad\beta(t)=\int_1^\infty w^{-3/2}e^{-tw}\,dw .
+\end{equation}
+By a theorem of Zagier \cite[Chapter 2, Theorem 2]{HZ}, $\widehat{\mathcal H}$ transforms under $\Gamma_0(4)$ like $\theta^3$: for $\gamma=\bigl(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\bigr)\in\Gamma_0(4)$, $\widehat{\mathcal H}(\gamma\tau)=j(\gamma,\tau)^3\,\widehat{\mathcal H}(\tau)$ with $j(\gamma,\tau)=\theta(\gamma\tau)/\theta(\tau)$, and $j(\gamma,\tau)^4=(c\tau+d)^2$.
+
+\begin{lemma}\label{lem:G}
+$G(\tau)=\theta_4(15\tau)\,\widehat{\mathcal H}(\tau)$ satisfies $G(\gamma\tau)=\chi_{60}(d)\,(c\tau+d)^2\,G(\tau)$ for all $\gamma\in\Gamma_0(240)$.
+\end{lemma}
+
+\begin{proof}
+$\theta_4(15\tau)=2\theta(60\tau)-\theta(15\tau)$. Let $M\in\{15,60\}$ and $\gamma\in\Gamma_0(240)$. Then $M\gamma\tau=\gamma_M(M\tau)$ with $\gamma_M=\bigl(\begin{smallmatrix}a&Mb\\c/M&d\end{smallmatrix}\bigr)\in\Gamma_0(4)$, so $\theta(M\gamma\tau)=j(\gamma_M,M\tau)\,\theta(M\tau)$. By the classical formula $j(\gamma,\tau)=\bigl(\frac cd\bigr)\eps_d^{-1}(c\tau+d)^{1/2}$ for the theta multiplier, $j(\gamma_M,M\tau)=\bigl(\frac Md\bigr)\,j(\gamma,\tau)$, and $\bigl(\frac{15}d\bigr)=\bigl(\frac{60}d\bigr)=\chi_{60}(d)$ for odd $d$. Hence $\theta_4(15\gamma\tau)=\chi_{60}(d)\,j(\gamma,\tau)\,\theta_4(15\tau)$, and $G(\gamma\tau)=\chi_{60}(d)\,j(\gamma,\tau)^4\,G(\tau)$.
+\end{proof}
+
+\subsection{An indefinite theta series of weight $2$}
+Let $E(z)=2\int_0^ze^{-\pi t^2}dt$, an odd function with $|E(z)-\sgn z|\le e^{-\pi z^2}$, and for $(x,y)\in\R^2$
+\begin{equation}\label{eq:P}
+P(x,y)=\tfrac14\,(x-4y)\bigl[E(2x)+E(30y-8x)\bigr]+\frac1{8\pi}\,e^{-4\pi x^2}.
+\end{equation}
+We define
+\begin{align}
+\widehat N(\tau)&=v^{-1/2}\sum_{(x,y)\in\Z^2}(-1)^y\,P(x\sqrt v,y\sqrt v)\,q^{15y^2-x^2},\label{eq:Nhat}\\
+N^+(\tau)&=\frac14\sum_{(x,y)\in\Z^2}(-1)^y\,\bigl[\sgn x+\sgn(15y-4x)\bigr]\,(x-4y)\,q^{15y^2-x^2}=\sum_{D\ge1}n^+(D)\,q^D,\label{eq:Nplus}
+\end{align}
+with $\sgn0=0$. In \eqref{eq:Nplus} a term is not zero only if $x$ and $15y-4x$ do not have opposite signs; then $15y^2-x^2\ge\frac{15}{16}y^2$ and $|x|\le\frac{15}4|y|$, so $N^+$ is a power series in $q$ whose coefficients are finite sums. The quadratic form is $Q(x,y)=15y^2-x^2$, of signature $(1,1)$; the two linear forms $2x$ and $30y-8x$ are $-B(c_1,\cdot)$ and $B(c_2,\cdot)$ for the vectors $c_1=(1,0)$ and $c_2=(4,1)$ of $Q$-norm $-1$, where $B$ is the bilinear form of $Q$ and $c_2$ is the image of $c_1$ under the unit $\eps=4+\sqrt{15}$; and $x-4y$ is proportional to $B(\cdot,w)$ for $w=(15,4)$, which is orthogonal to $c_2$.
+
+\begin{lemma}\label{lem:Nhat}
+\begin{itemize}
+\item[(a)] The series \eqref{eq:Nhat} converges absolutely and locally uniformly, and there are constants $C,c>0$ with $|P(X)|\,e^{-2\pi Q(X)}\le C\,(1+|X|)\,e^{-c|X|^2}$ for $X\in\R^2$; the same holds for the derivatives of $P$.
+\item[(b)] $\widehat N(\tau)=N^+(\tau)+\theta_4(15\tau)\bigl(\widehat{\mathcal H}(\tau)-\mathcal H(\tau)\bigr)$.
+\item[(c)] If $D\equiv3\pmod4$ and $5\nmid D$, then $n^+(D)=\sum_{(x,y)\in\cF(D)}(-1)^{y-1}(3y-x)$.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(a) If $x\ge0$ and $30y-8x\ge0$, or both are $\le0$, then $y^2\ge\frac{16}{225}x^2$, so $Q(X)\ge\frac1{20}|X|^2$, and the bracket in \eqref{eq:P} is at most $2$ in absolute value. If $x\ge0\ge30y-8x$, the bracket is $-(1-E(2x))+(1-E(8x-30y))$, at most $e^{-4\pi x^2}+e^{-\pi(30y-8x)^2}$ in absolute value; and
+\[
+4x^2+2Q(X)=2x^2+30y^2,\qquad(30y-8x)^2+2Q(X)=62x^2-480xy+930y^2
+\]
+are positive definite (the second has the discriminant $-240$). The case $x\le0\le30y-8x$ follows by $X\mapsto-X$. The derivatives of $P$ are sums of terms of the same kinds. The convergence follows, since the general term of \eqref{eq:Nhat} is $v^{-1/2}(P\,e^{-2\pi Q})(X\sqrt v)$ times a number of absolute value $1$.
+
+(b) $\widehat N-N^+$ is the sum of three series,
+\begin{gather*}
+S_1=\tfrac14\sum(-1)^y(x-4y)\bigl[E(2x\sqrt v)-\sgn x\bigr]q^{Q},\qquad S_3=\sum(-1)^y\,\frac{e^{-4\pi x^2v}}{8\pi\sqrt v}\,q^{Q},\\
+S_2=\tfrac14\sum(-1)^y(x-4y)\bigl[E((30y-8x)\sqrt v)-\sgn(30y-8x)\bigr]q^{Q},
+\end{gather*}
+over $(x,y)\in\Z^2$, each absolutely convergent by the two identities in (a). In $S_2$ put $(x,y)=(4x'+15y',x'+4y')$, a bijection of $\Z^2$ that preserves $Q$: then $30y-8x=-2x'$, $x-4y=-y'$ and $(-1)^y=(-1)^{x'}$, so the terms with $y'$ and $-y'$ cancel, and $S_2=0$. In $S_1$ the part with $-4y$ is $0$ for the same reason. What remains of $S_1+S_3$ is
+\[
+\theta_4(15\tau)\sum_{x\in\Z}\Bigl\{\tfrac14\,x\,\bigl[E(2x\sqrt v)-\sgn x\bigr]+\frac{e^{-4\pi x^2v}}{8\pi\sqrt v}\Bigr\}q^{-x^2},
+\]
+and the bracket $\{\ \}$ is $\beta(4\pi x^2v)/(16\pi\sqrt v)$: an integration by parts in \eqref{eq:Hhat} gives $\beta(t)=2e^{-t}-2\sqrt{\pi t}\,\bigl(1-E(\sqrt{t/\pi})\bigr)$.
+
+(c) The terms of \eqref{eq:Nplus} with $x=0$ or $15y=4x$ have $15y^2-x^2\in\{15y^2,15k^2\}$, a multiple of $5$. For the other terms $x$ and $15y-4x$ have the same sign, and the terms at $(x,y)$ and $(-x,-y)$ are equal; so
+\[
+n^+(D)=\sum_{\substack{15y^2-x^2=D\\y>0,\ 0<x<15y/4}}(-1)^y\,(x-4y).
+\]
+The points with $0<x<3y$ are those of $\cF(D)$; $x=3y$ does not occur, since $D$ is odd. The points with $3y<x<\frac{15}4y$ are the points $(x_1,y_1)=(15y_0-4x_0,\,4y_0-x_0)$ with $(x_0,y_0)\in\cF(D)$, the images of $(-x_0,y_0)$ under $\eps$. For them $x_1-4y_1=-y_0$ and $(-1)^{y_1}=(-1)^{x_0}=-(-1)^{y_0}$, because $D\equiv3\pmod4$ makes $x_0+y_0$ odd. So the two points together contribute $(-1)^{y_0}(x_0-4y_0)+(-1)^{y_0}y_0=(-1)^{y_0-1}(3y_0-x_0)$.
+\end{proof}
+
+\begin{proposition}\label{prop:Nmod}
+$\widehat N(\gamma\tau)=\chi_{60}(d)\,(c\tau+d)^2\,\widehat N(\tau)$ for all $\gamma\in\Gamma_0(240)$.
+\end{proposition}
+
+\begin{proof}
+We use the theorem of Vignéras \cite{Vi}, \cite{Vi2}: let $L\subset\R^2$ be a lattice on which $Q$ takes integer values, of level $N_L$, and let $p$ be a function on $\R^2$ such that $p\,e^{-2\pi Q}$ and its derivatives of order at most $2$, multiplied by polynomials of degree at most $2$, are integrable and square integrable, and such that
+\begin{equation}\label{eq:Vig}
+\bigl(x\partial_x+y\partial_y-\lambda\bigr)p=\frac1{4\pi}\Bigl(\frac1{30}\,\partial_y^2-\frac12\,\partial_x^2\Bigr)p
+\end{equation}
+(the operator on the right is the Laplacian of $Q$). Then $\Theta_L(\tau)=v^{-\lambda/2}\sum_{X\in L}p(X\sqrt v)\,q^{Q(X)}$ satisfies $\Theta_L(\gamma\tau)=\chi_L(d)(c\tau+d)^{\lambda+1}\Theta_L(\tau)$ for $\gamma\in\Gamma_0(N_L)$, where $\chi_L$ is the quadratic character of the discriminant of $L$. (Statements with the transformation laws written out are \cite[Theorem 2.1]{ABMP} and \cite[Theorem 1.1]{WR}.)
+
+\emph{The equation for $P$, with $\lambda=1$.} Write $\mathfrak D$ for the difference of the two sides of \eqref{eq:Vig} with $\lambda=1$, and $\langle f,g\rangle=\frac1{30}f_yg_y-\frac12f_xg_x$. For linear forms $\ell$, $b$ we have $(x\partial_x+y\partial_y-1)(\ell\,E(b))=\ell\,b\,E'(b)$ and, with $E''(z)=-2\pi zE'(z)$, the Laplacian of $\ell\,E(b)$ is $2\langle\ell,b\rangle E'(b)-2\pi\langle b,b\rangle\,\ell\,b\,E'(b)$. Both $b=2x$ and $b=30y-8x$ have $\langle b,b\rangle=-2$, so
+\[
+\mathfrak D\bigl(\ell\,E(b)\bigr)=-\frac1{2\pi}\,\langle\ell,b\rangle\,E'(b),\qquad E'(z)=2e^{-\pi z^2}.
+\]
+For $\ell=\frac14(x-4y)$: $\langle\ell,2x\rangle=-\frac14$ and $\langle\ell,30y-8x\rangle=-1+1=0$. So $\mathfrak D$ of the first term of \eqref{eq:P} is $\frac1{4\pi}e^{-4\pi x^2}$. And for $g=\frac1{8\pi}e^{-4\pi x^2}$: $(x\partial_x-1)g=(-8\pi x^2-1)g$ and $\frac1{8\pi}\partial_x^2g=(8\pi x^2-1)g$, so $\mathfrak Dg=-2g$. Hence $\mathfrak DP=0$. The integrability is Lemma \ref{lem:Nhat} (a).
+
+\emph{The lattices.} $(-1)^y=2\cdot[y\text{ even}]-1$, so $\widehat N=2\,\Theta_{L_2}-\Theta_{L_1}$ with $p=P$, $L_1=\Z^2$ and $L_2=\{(x,y)\in\Z^2:y\text{ even}\}$. On $L_1$ the form has the Gram matrix $\mathrm{diag}(-2,30)$, level $60$ and character $\bigl(\frac{60}\cdot\bigr)$; on $L_2$, in the coordinates $(x,y/2)$, it is $60y'^2-x^2$ with the Gram matrix $\mathrm{diag}(-2,120)$, level $240$ and character $\bigl(\frac{240}\cdot\bigr)$. Both characters are $\chi_{60}$ on integers prime to $240$.
+\end{proof}
+
+The law of Proposition \ref{prop:Nmod} is also proved from first principles in the formalisation (Section 9), and we tested it numerically for three matrices $\gamma$.
+
+\begin{proposition}\label{prop:F}
+$F=G-\widehat N$ is a holomorphic modular form of weight $2$ on $\Gamma_0(240)$ with the character $\chi_{60}$, and
+\[
+F(\tau)=\theta_4(15\tau)\,\mathcal H(\tau)-N^+(\tau)=\sum_{D\ge0}a(D)\,q^D,\qquad a(D)=\sum_{y\in\Z}(-1)^yH(D-15y^2)-n^+(D).
+\]
+\end{proposition}
+
+\begin{proof}
+The formula for $F$ is Lemma \ref{lem:Nhat} (b); so $F$ is holomorphic in the upper half-plane, and it has the transformation law by Lemma \ref{lem:G} and Proposition \ref{prop:Nmod}. Its coefficients are bounded by a power of $D$: $H(n)$ is at most the number of triples $(a,b,c)$ with $|b|\le a\le c$ and $4ac-b^2=n$, and $|n^+(D)|$ is at most a sum of $|x-4y|\le8|y|$ over $|y|\le\sqrt{16D/15}$ and two values of $x$. Hence $|F(\tau)|\le C\,v^{-A}$ for $v\le1$, with constants $C$, $A$, uniformly in $u$. For $\sigma\in\mathrm{SL}_2(\Z)$ with lower row $(c',d')$, $c'\ne0$, the function $(c'\tau+d')^{-2}F(\sigma\tau)$ is then $O(v^{A})$ for $v\to\infty$ with $u$ bounded, so its expansion at infinity has no negative exponents: $F$ is holomorphic at all cusps.
+\end{proof}
+
+\subsection{Two projections}
+
+\begin{lemma}\label{lem:proj}
+Let $F=\sum_{D\ge0}a(D)q^D$ be a modular form of weight $2$ on $\Gamma_0(240)$ with the character $\chi_{60}$. Then
+\[
+h(\tau)=\sum_{\substack{D\equiv3\ (\mathrm{mod}\ 4)\\D\equiv\pm1\ (\mathrm{mod}\ 5)}}a(D)\,q^D
+\]
+is a modular form of weight $2$ on $\Gamma_0(1200)$ with the character $\chi_{60}$.
+\end{lemma}
+
+\begin{proof}
+Let $g(\tau)=\frac14\sum_{j=0}^3i^{\,j}F(\tau+\frac j4)=\sum_{D\equiv3\,(4)}a(D)q^D$. For $\gamma\in\Gamma_0(240)$ and $T^s=\bigl(\begin{smallmatrix}1&s\\0&1\end{smallmatrix}\bigr)$,
+\[
+T^{j/4}\,\gamma\,T^{-j/4}=\begin{pmatrix}a+cj/4&b+(d-a)j/4-cj^2/16\\c&d-cj/4\end{pmatrix}
+\]
+is in $\Gamma_0(240)$: $16\mid c$, and $ad\equiv1\pmod8$ gives $a\equiv d\pmod8$. Its lower right entry is $\equiv d\pmod{60}$. So $F(\gamma\tau+\frac j4)=\chi_{60}(d)(c\tau+d)^2F(\tau+\frac j4)$ for every $j$, and $g$ has the transformation law of $F$.
+
+With $\zeta=e^{2\pi i/5}$, $h(\tau)=\frac15\sum_{k=0}^4(\zeta^k+\zeta^{-k})\,g(\tau+\frac k5)$. Let $\gamma\in\Gamma_0(1200)$ and $k'\equiv d^2k\pmod5$. Then
+\[
+T^{k/5}\,\gamma\,T^{-k'/5}=\begin{pmatrix}a+ck/5&b+(dk-ak')/5-ckk'/25\\c&d-ck'/5\end{pmatrix}
+\]
+is in $\Gamma_0(240)$: $25\mid c$, $dk-ak'\equiv dk(1-ad)\equiv0\pmod5$, and the lower right entry is $\equiv d\pmod{60}$. So $g(\gamma\tau+\frac k5)=\chi_{60}(d)(c\tau+d)^2g(\tau+\frac{k'}5)$. Since $d^2\equiv\pm1\pmod5$, $k'\equiv\pm k$, and the weights $\zeta^k+\zeta^{-k}$ are even in $k$; so $h(\gamma\tau)=\chi_{60}(d)(c\tau+d)^2h(\tau)$. The coefficients of $h$ are among those of $F$, so $h$ is holomorphic at the cusps by the argument in the proof of Proposition \ref{prop:F}.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:cnr}}
+Let $F$ be the form of Proposition \ref{prop:F} and $h$ its projection by Lemma \ref{lem:proj}. By Lemma \ref{lem:Nhat} (c), for $D\equiv3\pmod4$, $D\equiv\pm1\pmod5$ the coefficient $a(D)$ is the difference of the two sides of Theorem \ref{thm:cnr}. The square $h^2$ is a modular form of weight $4$ on $\Gamma_0(1200)$ with trivial character. The index of $\Gamma_0(1200)$ in $\mathrm{SL}_2(\Z)$ is $1200\cdot\frac32\cdot\frac43\cdot\frac65=2880$, so by the valence formula a form of weight $4$ on $\Gamma_0(1200)$ that is not zero vanishes at infinity to the order at most $\frac4{12}\cdot2880=960$. A computation with exact rational numbers (Section 9) shows $a(D)=0$ for the $48$ values $D\le480$ with $D\equiv11,19\pmod{20}$. So $h=O(q^{481})$, $h^2=O(q^{962})$, and $h=0$. \qed
+
+\begin{remark}\label{rem:orbit}
+(a) Outside the two classes $F$ is not zero: $F=-\frac1{12}+\frac13q^3+\frac12q^4-q^6+q^7+\cdots$.
+
+(b) The weight $3y-x$ is the sum of a geometric series. For $(x_0,y_0)\in\cF(D)$ let $x_n+y_n\sqrt{15}=\eps^n(x_0+y_0\sqrt{15})$, $n\in\Z$. Then $\sum_{n\in\Z}(-1)^{y_n}\bigl(\sqrt{15}\,y_n-|x_n|\bigr)=(-1)^{y_0}(3y_0-x_0)$, because $(\eps-1)/(\eps+1)=\sqrt{15}/5$. In this form, with the sum over all solutions of $15y^2-x^2=D$, the relation comes out of the holomorphic projection of $G$ (\cite[Theorem 5.4]{Me}; \cite[Theorem 3.3]{IRR} for the projection at weight $2$); this is how it was first proved in the project.
+\end{remark}
+
+\section{The parity of $H(D-15y^2)$}\label{sec:parity}
+
+We use the formula for the Hurwitz class number in terms of the class number $h(-d_0)$ of a fundamental discriminant $-d_0<0$ \cite[(2.1)]{CG}: for $f\ge1$,
+\begin{equation}\label{eq:Hformula}
+H(d_0f^2)=\frac{2\,h(-d_0)}{w(-d_0)}\prod_{\ell^a\|f}\Bigl(1+\sum_{k=1}^{a}\ell^{k-1}\Bigl(\ell-\leg{-d_0}\ell\Bigr)\Bigr),
+\end{equation}
+where the product is over the prime powers exactly dividing $f$, $w(-3)=6$, $w(-4)=4$ and $w=2$ otherwise; and the fact from genus theory that $h(-d_0)$ is divisible by $2^{t-1}$ if $d_0$ has $t$ distinct prime divisors \cite{Cox}.
+
+\begin{lemma}\label{lem:parity}
+Let $D\equiv11$ or $59\pmod{60}$. For every odd $y$ with $15y^2<D$, $H(D-15y^2)$ is an even integer. Consequently
+\[
+\sum_{y\in\Z}(-1)^yH(D-15y^2)\equiv\sum_{k\in\Z}(-1)^kH(D-60k^2)\pmod4 .
+\]
+\end{lemma}
+
+\begin{proof}
+$N=D-15y^2\equiv3-3\equiv0\pmod4$. Write $N=d_0f^2$ with a fundamental discriminant $-d_0$. Now $d_0=3$ is impossible, since $3\nmid D$; $d_0=4$ is impossible, since $D=15y^2+4f^2$ gives $f^2\equiv D\equiv2\pmod3$; and $d_0=8$ is impossible, since $D=15y^2+8f^2$ gives $3f^2\equiv\pm1\pmod5$. If $d_0>8$ is even, it is divisible by $4$ and by an odd prime, so $h(-d_0)$ is even, and $H(N)$ is even by \eqref{eq:Hformula}. If $d_0>3$ is odd, then $f$ is even, and the factor of \eqref{eq:Hformula} at $\ell=2$ is even: its term $k=1$ is $2-\leg{-d_0}2$, which is odd, and the terms with $k\ge2$ are even.
+
+For the congruence, $D-15y^2\ne0$, and the terms with $y$ and $-y$ are equal. The sum over odd $y$ is twice the sum over odd $y>0$, so it is divisible by $4$. The even $y=2k$ give $\sum_kH(D-60k^2)$, and this differs from the right side by $2\sum_{k\text{ odd}}H(D-60k^2)=4\sum_{k>0\text{ odd}}H(D-60k^2)$.
+\end{proof}
+
+\section{Proof of Theorem \ref{thm:master}}\label{sec:proofmaster}
+
+Let $(\alpha,D)=(1,60n-1)$, $\psi=\psi_0$, or $(\alpha,D)=(3,60n+11)$, $\psi=\psi_1$, and let $\mathcal H_\alpha(q)=\sum_mH(60m+\frac{3\alpha^2-5}2)\,q^m$, the generating function of the class numbers $H(60m-1)$, respectively $H(60m+11)$; it has integer coefficients.
+
+\emph{The coefficient of $\theta_4\psi$.} By Theorem \ref{thm:hecke} and Proposition \ref{prop:bij}, the coefficient of $q^n$ in $\theta_4\psi$ is $\sum_{(x,y)\in\cF(D)}\sigma_1$ with $\sigma_1=\sgn(X)\,(-1)^s=\eps_X(-1)^s$, in the notation of the proof of Proposition \ref{prop:bij}: $X=\eps_X(5y-x)$, $Y=\eps_Y(3y-x)=6s+1$.
+
+\emph{The coefficient of $\theta_4\mathcal H_\alpha$.} It is $\sum_{k\in\Z}(-1)^kH(D-60k^2)$. By Lemma \ref{lem:parity} and Theorem \ref{thm:cnr} this is congruent modulo $4$ to $\sum_{(x,y)\in\cF(D)}(-1)^{y-1}(3y-x)$.
+
+\emph{Comparison.} Fix $(x,y)\in\cF(D)$. The number $\tilde Y=3y-x$ is odd; let $\eta=\pm1$ with $\tilde Y\equiv\eta\pmod4$. Since $Y=6s+1\equiv2s+1\pmod4$, $(-1)^s\equiv Y=\eps_Y\tilde Y\pmod4$, so $(-1)^s=\eps_Y\eta$ and $\sigma_1=\eps_X\eps_Y\eta$. Let $\sigma_2=(-1)^{y-1}\eta\equiv(-1)^{y-1}(3y-x)\pmod4$. Then $\sigma_1\sigma_2=\eps_X\eps_Y(-1)^{y-1}=\eps_X\eps_Y(-1)^x$, and by the formula for $(-1)^{r+s}$ in the proof of Proposition \ref{prop:bij},
+\[
+\sigma_1\sigma_2=(-1)^{\frac{\alpha+1}2}\,(-1)^{r+s}=(-1)^{\frac{\alpha+1}2}\,\kappa(x).
+\]
+For two signs, $\sigma_1-\sigma_2\equiv1-\sigma_1\sigma_2\pmod4$. Summing over $\cF(D)$:
+\[
+c(\theta_4\psi;n)-c(\theta_4\mathcal H_\alpha;n)\equiv\sum_{(x,y)\in\cF(D)}\bigl(1-(-1)^{\frac{\alpha+1}2}\kappa(x)\bigr)=\begin{cases}2A(D),&\alpha=1,\\2B(D),&\alpha=3.\end{cases}\pmod4
+\]
+So $\theta_4\psi_0\equiv\theta_4\mathcal H_1+2\sum_nA(60n-1)q^n$ and $\theta_4\psi_1\equiv\theta_4\mathcal H_3+2\sum_nB(60n+11)q^n$ modulo $4$. Since $\theta_4=1+2\sum_{k\ge1}(-1)^kq^{k^2}$, we have $\theta_4^2\equiv1$ and $2\theta_4\equiv2\pmod4$; multiplying by $\theta_4$ gives the first form of Theorem \ref{thm:master}. The second form is equivalent to it (end of Section \ref{sec:indef}). \qed
+
+\begin{thebibliography}{ABMP}
+\bibitem[ABMP]{ABMP} S. Alexandrov, S. Banerjee, J. Manschot, B. Pioline, Indefinite theta series and generalized error functions, arXiv:1606.05495.
 \bibitem[AB2]{AB2} G. E. Andrews, B. C. Berndt, Ramanujan's Lost Notebook, Part II, Springer, 2009.
 \bibitem[An84]{An84} G. E. Andrews, Multiple series Rogers--Ramanujan type identities, Pacific J. Math. 114 (1984), 267--283.
 \bibitem[An86]{An86} G. E. Andrews, The fifth and seventh order mock theta functions, Trans. Amer. Math. Soc. 293 (1986), 113--134.
 \bibitem[BLR]{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, Int. Math. Res. Not. IMRN 2018, no.~18, 5537--5561; arXiv:1603.01783.
+\bibitem[CG]{CG} R. Chen, F. G. Garvan, A proof of the mod $4$ unimodal sequence conjectures and related mock theta functions, Adv. Math. 398 (2022), 108235; arXiv:2010.14315.
+\bibitem[Cox]{Cox} D. A. Cox, Primes of the form $x^2+ny^2$, Wiley, 1989.
+\bibitem[HZ]{HZ} F. Hirzebruch, D. Zagier, Intersection numbers of curves on Hilbert modular surfaces and modular forms of Nebentypus, Invent. Math. 36 (1976), 57--113.
+\bibitem[IRR]{IRR} \"O. Imamo\u{g}lu, M. Raum, O. K. Richter, Holomorphic projections and Ramanujan's mock theta functions, Proc. Natl. Acad. Sci. USA 111 (2014), 3961--3967.
+\bibitem[Me]{Me} M. H. Mertens, Eichler--Selberg type identities for mixed mock modular forms, Adv. Math. 301 (2016); arXiv:1404.5491.
+\bibitem[Vi]{Vi} M.-F. Vign\'eras, S\'eries th\^eta des formes quadratiques ind\'efinies, in: Modular functions of one variable VI, Lecture Notes in Math. 627, Springer, 1977, pp. 227--239.
+\bibitem[Vi2]{Vi2} M.-F. Vign\'eras, S\'eries th\^eta des formes quadratiques ind\'efinies, S\'eminaire Delange--Pisot--Poitou 17 (1975/76), expos\'e 20.
 \bibitem[Wa]{Wa} L. Wang, Parity of coefficients of mock theta functions, J. Number Theory 229 (2021), 53--99.
 \bibitem[Wat]{Wat} G. N. Watson, The mock theta functions (2), Proc. London Math. Soc. (2) 42 (1937), 274--304.
+\bibitem[WR]{WR} M. Westerholt-Raum, Indefinite theta series on cones, arXiv:1608.08874.
+\bibitem[Zw]{Zw} S. Zwegers, Mock theta functions, Dissertation, Universiteit Utrecht, 2002; arXiv:0807.4834.
 \end{thebibliography}
 
 \end{document}
