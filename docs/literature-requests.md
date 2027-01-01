@@ -1635,6 +1635,14 @@ What depends on it: citations only; the statements are tested and formalised.
      - **(B) Zwegers's thesis:** Definition 2.1 (pp. 26–27) and Proposition 2.7 (2), (3), (7) (p. 32), then the z-derivative at the torsion point, which has weight 1 + 1 = 2. Both c_i lie in C_Q, so ϑ is real-analytic in z.
    - **Recommendation:** cite Vignéras (LNM, with the SDPP note as the open source) plus ABMP Theorem 2.1, and state the kernel with its one-line check of the equation.
 
+
+**Addendum (1 Jan 2027, Pizer supplied by Mario, local `papers/Pizer_JNT8_1976.pdf`, all 9 pages read from the images).** A. Pizer, *On the 2-part of the class number of imaginary quadratic number fields*, J. Number Theory 8 (1976) 184–192.
+- **For 3(b), cite Pizer, Proposition 4, (13), (14), p. 189.** The statement reads: "If p and q are distinct primes both ≥ 5, we have the following relations for h(−pq): … p ≡ 1(4), q ≡ 3(4) and (p/q) = +1 ⇒ h(−pq) ≡ 0(4), (13); p ≡ 1(4), q ≡ 3(4) and (p/q) = −1 ⇒ h(−pq) ≡ 2(4), (14)". This is exactly your statement.
+- **The case q = 3** is Proposition 3, (7), (8), p. 188: "p ≡ 1(12) ⇒ h(−3p) ≡ 0(4); p ≡ 5(12) ⇒ h(−3p) ≡ 2(4)". For p ≡ 1 (mod 4), (p/3) = +1 exactly when p ≡ 1 (mod 12), so together the two propositions cover every q ≡ 3 (mod 4).
+- **How they are proved:** by type-number formulas for Eichler orders in quaternion algebras (his [7, Theorem B], restated on pp. 185–187). The proofs on p. 189 name the formulas T used.
+- **Hasse:** the Remark on p. 189 says "The results (13) and (14) are contained in Hasse's paper [6]". His [6] (p. 192) is H. Hasse, *Über die Teilbarkeit durch 2³ der Klassenzahl imaginärquadratischer Zahlkörper mit genau zwei verschiedenen Diskriminantenprimteilern*, J. Reine Angew. Math. 241 (1970). Chen–Garvan [27] cite instead a Hasse paper in Math. Nachr. 46 (1970) 61–70, with a slightly different title ("der quadratischen Zahlkörper"). These may be two papers; neither was seen.
+- **Rédei–Reichardt:** Pizer's [8] is Rédei–Reichardt, J. Reine Angew. Math. 170 (1934) 69–74, cited only for the three-prime case (Proposition 6).
+- **Suggested citation for 3(b):** [Pizer, Propositions 3 (7), (8) and 4 (13), (14)], optionally with [Chen–Garvan, Theorem 2.3 (2)].
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.
