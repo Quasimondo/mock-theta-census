@@ -1,6 +1,6 @@
 # The fifth-order mock theta functions modulo 4 (paper in preparation)
 
-**Status: stage 2 of 5 written (31 Dec 2026, 23:21 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 4, 7 pages, clean build; draft check 20/20. Request L33 filed. Not proofread. Nothing is submitted.**
+**Status: stage 2 of 5 written; L33 answered and read (1 Jan 2027, 10:30 CET, Claude Fable 5.2; §7). `main.tex`, Sections 2 to 4, 7 pages, clean build; draft check 20/20. Not proofread. Nothing is submitted. Next: stage 3.**
 
 ## 0. What the paper is about
 
@@ -104,4 +104,22 @@ Written (`main.tex`; numbering of the paper):
 **Not checked:** whether the Bailey pairs of Lemma 3.2 are Andrews's (his A_n(1, 0, q) from Lemma 7 (5.10) is a different sequence: its first term is (−1)ⁿq^{−C(n,2)}(1 + qⁿ), not −(−1)ⁿq^{C(n,2)}(1 − q^{2n}) after the factor q^{n²}; so they are at least not the same pair in the same normalisation). The paper says only that Andrews's proof also uses Bailey pairs.
 
 **To do later:** replace the hard-coded 'Sections 3 to 8' and 'Section 9' by \ref; an example with p = 7 after Corollary 2.3 (stage 4, with a check).
+
+## 7. The answer to L33 (1 Jan 2027, 10:30 CET)
+
+Report: `psi_star/literature/l33-readings-2027-01-01.md` (research session; page images; checks in `l33_checks/`).
+
+**Taken into `main.tex` now (Section 3, bibliography):**
+- Andrews 1984 is the right reference (Pacific J. Math. 114 (1984), no. 2, 267–283). The pair is (2.3), p. 270 (the name 'Bailey pair' on p. 278); the inversion is **(4.1), p. 278** (= Andrews 1986, (2.7)); v244's '(2.2)' and 'Theorem 1' are wrong places. Bailey's lemma there, (2.4), is the finite form; the form with N = ∞ and ρ₁, ρ₂ is Andrews–Berndt, Lost Notebook Part II, (5.2.2), p. 97; the draft's (3.6) is that with ρ₂ → ∞ (checked by the research session numerically). The paper now cites these places.
+- BLR: Int. Math. Res. Not. IMRN 2018, no. 18, 5537–5561.
+
+**For stage 4 (Section 8):**
+- H(D₀f²) in terms of h(−D₀): Chen–Garvan, (2.1), p. 6 (from Williams, Res. Math. Sci. 5 (2018)), with the multiplicativity written out in the proof of their Lemma 2.4; local factor σ₁(qᵃ) − (−D₀/q)σ₁(q^{a−1}).
+- 2^{t−1} | h(−n): Chen–Garvan, Theorem 2.1 (from Cox, Proposition 3.11, Corollary 3.14, Theorem 3.15; Cox not seen).
+- h(−pq) modulo 4: **Pizer, J. Number Theory 8 (1976) 184–192, Proposition 4 (13), (14), p. 189, and Proposition 3 (7), (8) for q = 3** (read from the page; supplied by Mario); also Chen–Garvan, Theorem 2.3 (2). Pizer says the result is contained in a paper of Hasse (1970; two different references are in circulation, neither seen).
+- Not obtained: Rédei–Reichardt 1934 (so 'Rédei's theorem (1934)' of v235 is replaced by Pizer), Cox, Cohen.
+
+**For stage 3 (Section 5):**
+- Vignéras's LNM paper is not obtained; her own summary (Séminaire Delange–Pisot–Poitou 17 (1975/76), exp. 20) has the theorem: for p in the class with (E − λ)p = (Δ/4π)p, Σ v^{−λ/2}p(X√v)e^{2πiτq(X)} is a (non-holomorphic) modular form of weight λ + n/2. Restatements with characteristics and the explicit law: Alexandrov–Banerjee–Manschot–Pioline, arXiv:1606.05495v3, Theorem 2.1; Westerholt-Raum, arXiv:1608.08874v2, Theorem 1.1.
+- **No printed theorem for exactly our case** (signature (1,1), linear factor, weight 2) was found. Two routes in print: (A) Vignéras with λ = 1, n = 2 — the research session's fork checked with exact algebra that the kernel B(w, X)·E(B(c₁, X)/√(−Q(c₁))) + (15/π)·exp(−πB(c₁, X)²/(−Q(c₁))) satisfies her equation and that for c₂ no Gaussian term is needed (this matches the Lean files; not compared term by term with them); (B) Zwegers's ϑ^{c₁,c₂} and a derivative in the elliptic variable. **Plan for Section 5:** route (A): state the kernel, verify Vignéras's equation in the paper, cite her theorem in the form of ABMP Theorem 2.1 for the law with the character (−1)^y, and say that the formalisation proves the law on Γ₀(240) from first principles.
 
