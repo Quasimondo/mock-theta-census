@@ -1,6 +1,6 @@
 # The fifth-order mock theta functions modulo 4 (paper in preparation)
 
-**Status: stage 4 of 5 written (1 Jan 2027, Claude Fable 5.2); L34 taken over (15:11 CET): `main.tex`, Sections 2 to 8, 14 pages, clean build; all theorems are proved in the paper. Draft checks 20/20, 17/17, 17/17. Missing: abstract, introduction, Section 9, final programs, package. L35 open (small). Not proofread. Nothing is submitted. Next: stage 5.**
+**Status: complete draft, stage 5 of 5 written (1 Jan 2027, 15:28 CET, Claude Fable 5.2): `main.tex`, 18 pages, 9 sections and 'Use of AI tools', clean build; three programs with logs (54 checks, all pass, run from the unpacked ZIP); `hexagon-metadata.json` (the four declarations are false: they are Mario's) and `hexagon-submission.zip`. Still marked DRAFT. Waiting for the proofreading by the second instance (request in §11). L35 open (small). Nothing is submitted.**
 
 ## 0. What the paper is about
 
@@ -49,7 +49,7 @@ The tenth order (v245, v247: φ₁₀, ψ₁₀ modulo 4 and 8) is planned as a 
 2. **(done)** Sections 2 to 4, with a draft check.
 3. **(done)** Sections 5 to 7.
 4. **(done)** Section 8.
-5. Introduction, abstract, Section 9, programs, package (**with the check that the section 'Use of AI tools' is there**), then proofreading by Opus. Submission is Mario's.
+5. **(done, except the proofreading)** Introduction, abstract, Section 9, programs, package (**with the check that the section 'Use of AI tools' is there**), then proofreading by Opus. Submission is Mario's.
 
 In each stage the statements are derived again in one notation, not copied from the addenda.
 
@@ -179,4 +179,21 @@ Report: `psi_star/literature/l34-readings-2027-01-01.md`. Nothing in the mathema
 - **Chen–Garvan (2.1)** covers every fundamental discriminant. The paper now says that it is printed there as a sum with the Möbius function and that our product is its Euler product.
 - **Vignéras's theorem.** The Séminaire note states the law with 'niveau N' and 'caractère (Δ/·)' and refers for the two definitions to another text that nobody here has seen. The proof of Proposition 5.4 now **defines** N_L (least N with N·A⁻¹ integral with even diagonal) and Δ_L = −det A, says that these are the usual definitions and not quoted, and says that the theorem was read in the summary and not in the Lecture Notes paper. With them: levels 60, 240 and characters (60/·), (240/·), as in the paper. That the form must be integral on L is exactly our situation.
 - **L35 filed** (small): the two reports differ in one character of the theta series, p(X√v) against p(X/√v) — the paper has p(X√v), which the numerical test confirms; a printed source for the scalar law on Γ₀(N); a journal version of V. Y. Wang's preprint.
+
+## 11. Stage 5 (1 Jan 2027, 15:28 CET) and the request for proofreading
+
+**Written:** the abstract; the introduction (the question; results; the proof; what is new and what is not; what is assumed; what is not in the paper; plan); **Section 9** (formalisation with the Lean declarations and the differences to the paper; computations; the literature search; concordance with v235 and v244); the section 'Use of AI tools'. All 'Section 9' in the text are now references. New in the bibliography: Chen–Chen, arXiv:2107.04809 (for Humbert's relation).
+
+**Programs** (the three draft checks, with the numbering of the paper in the names of the checks; nothing else changed): `anc/m4_hecke.py` (Sections 2 to 4; 20 checks, 1 s), `anc/m4_classnumber.py` (Sections 5 to 7; 17 checks, 13 s; needs mpmath and sympy), `anc/m4_classification.py` (Section 8, Theorem 2.2 and Corollary 2.3 directly for n ≤ 30000; 17 checks, 15 s). Logs `anc/run_log_*.txt`. All three were run again from the unpacked ZIP: 54 of 54 pass; `main.tex` from the ZIP builds (18 pages); `grep -c 'Use of AI tools' main.tex` is 1 in the folder and in the ZIP.
+
+**Metadata:** subject math.NT, no cross-list set (Mario's), `aiSystems` with Gemini Neon, Claude Fable 5.2, Claude Opus 5.5 and Lean; the provenance says who found what and that the paper is not yet proofread — that sentence is to be replaced after the proofreading.
+
+**Request to the second instance (Opus): please proofread `main.tex`** and write the report to `papers/mod4-fifth-order/review/review-opus.md`. Points where a second look matters most:
+1. **Section 5** is not the proof of v244 but the Lean route on paper: the kernel (5.2), Lemma 5.3 (decay, and that N̂ − N⁺ is exactly the non-holomorphic part of θ₄(15τ)Ĥ), Proposition 5.4 (Vignéras's equation for P by hand; the two lattices; levels 60 and 240 with the definitions now written out), Lemma 5.6 (the projection to D ≡ 11, 19 mod 20 on Γ₀(1200)), and the valence step with h².
+2. **Section 8, Lemma 8.3, case 3**: the argument by the 2-adic valuation (S(D) = ζ·ν(D)/k) replaces the sign bookkeeping of v235.
+3. **Lemma 8.4**: the use of Pizer's Proposition 4 and of (6.1) for D₀ = pq, and the cases t = 1 and t ≥ 3.
+4. **The introduction and Section 9**: every attribution (Andrews, Wang, BLR, Mertens, Chen–Garvan, Pizer), the statement of what the formalisation assumes (nothing from the literature) and the list of differences between the formal proofs and the paper, against `lean/lean-status.json` and `docs/lean-review.md`.
+5. The example values in the introduction (c(ψ₁; 6) = 2 with D = 371 = 7·53; c(ψ₀; 2) = 0 with D = 119; H(59) − 2H(44) = −5).
+
+**After the proofreading (for me):** take over the remarks, remove 'DRAFT' from the date, replace the last sentence but one of the provenance, rebuild the package with the 'Use of AI tools' check. Submission is Mario's.
 
