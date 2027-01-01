@@ -1,6 +1,6 @@
 # The fifth-order mock theta functions modulo 4 (paper in preparation)
 
-**Status: stage 3 of 5 written (1 Jan 2027, 11:06 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 7, 11 pages, clean build; Theorem 2.1 is proved in the paper. Draft checks 20/20 and 17/17. Request L34 filed. Not proofread. Nothing is submitted. Next: stage 4 (Section 8).**
+**Status: stage 4 of 5 written (1 Jan 2027, 11:43 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 8, 14 pages, clean build; all theorems are proved in the paper. Draft checks 20/20, 17/17, 17/17. Missing: abstract, introduction, Section 9, final programs, package. L34 open. Not proofread. Nothing is submitted. Next: stage 5.**
 
 ## 0. What the paper is about
 
@@ -48,7 +48,7 @@ The tenth order (v245, v247: φ₁₀, ψ₁₀ modulo 4 and 8) is planned as a 
 1. **(done)** Inventory, plan, requests S19, L32.
 2. **(done)** Sections 2 to 4, with a draft check.
 3. **(done)** Sections 5 to 7.
-4. Section 8.
+4. **(done)** Section 8.
 5. Introduction, abstract, Section 9, programs, package (**with the check that the section 'Use of AI tools' is there**), then proofreading by Opus. Submission is Mario's.
 
 In each stage the statements are derived again in one notation, not copied from the addenda.
@@ -146,4 +146,27 @@ Written:
 **Re-derived by hand when writing:** Lemma 5.2 (the multiplier of θ(Mτ)); every step of Lemma 5.3; the computation of 𝔇(ℓE(b)) in Proposition 5.4; both conjugations of Lemma 5.6; the five cases of Lemma 6.1 (one sentence added: the even y give Σ_k H(D − 60k²), which differs from Σ_k (−1)^k H(D − 60k²) by 4Σ_{k>0 odd}); the comparison of signs in Section 7.
 
 **Open, for the proofreader and for L34:** (1) the exact hypotheses of Vignéras's theorem (level of a lattice, the character) are stated as I understand them from the summary; (2) bibliographic data from memory: Hirzebruch–Zagier (title, Invent. Math. 36 (1976) 57–113), ABMP and Westerholt-Raum (titles), Cox (which propositions give 2^{t−1} | h(−d₀) for all fundamental discriminants, also even ones); (3) 'Section 9' and 'Sections 3 to 8' are still hard-coded.
+
+## 9. Stage 4 (1 Jan 2027, 11:43 CET)
+
+Written — **Section 8** (the classification):
+- **Lemma 8.1** = Lemma P313 (a): the function χ₀(x + y√15) = (−1)^y (x/3) ψ₅(x); (b) is new in this form: χ₀ = κ on 𝓕(D) for D ≡ 59 and = i·κ for D ≡ 11 (mod 60). The extension χ to all ideals prime to 30 (χ(𝔭₇)² = χ₀(8 + √15) = −i).
+- **Lemma 8.2** = Lemma P313 (b): inert, principal split (p ≡ 1, 11, 49, 59) with χ(𝔭′) = χ(𝔭), non-principal split (p ≡ ±7, ±17) with χ(𝔭′) = −χ(𝔭). (8.1) the local values of ν and S; (8.2) ν(D) = 2R(D), S(D) = 2u(A − B).
+- **Lemma 8.3** = Lemma P313 (d) (2A, 2B modulo 4). **Lemma 8.4** = the class number part of the proof of Theorem 246 (H(D) modulo 4).
+- Proofs of **Theorem 2.2** and **Corollary 2.3**; the example p = 7 and the count (p − 1)/2 of classes modulo p² are now after Corollary 2.3. **Remark 8.5**: the counts for n ≤ 30000; the two sources of the class 2.
+
+**Changed against v235:**
+- Case 3 of Lemma 8.3 is shorter: S(D) = ζ·ν(D)/k with ζ a fourth root of unity and k odd, so A − B = ±R/k has the 2-adic valuation of R; no signs are followed.
+- Case 2: that D₀ has an even number of prime factors in the coset ±7, ±17 is said with the subgroup U = {1, 11, 49, 59} of (ℤ/60)^×.
+- 'Rédei's theorem (1934)' is replaced by **Pizer, Proposition 4 (13), (14)** (read from the page, L33), and 2^{t−1} | h(−D₀) is cited from Chen–Garvan, Theorem 2.1.
+- Corollary 2.3: the proof says explicitly why D/p is not a square in (a), (b).
+- Not in the paper: Lemma P311 (a), second half (the 'modular halves' as eta-theta products modulo 4), Lemma P311 (b), and the ternary-form remark. They are not used; the dissections they rest on have no verified printed source in the repository. To be mentioned in Section 9 as left out.
+
+**Checked now** (`anc/draft_check_stage4.py`, exact integers, 12 s, 17 checks, all pass):
+- **Theorem 2.2 directly against the coefficients modulo 4 for all n ≤ 30000 (60001 values: 18404 odd, 14337 ≡ 2, 27260 ≡ 0)**; Lemma 2.4 modulo 4 on the same range; Corollary 2.3 (a), (b), (c) and its last sentence (9928, 17901, 5199, 13313 hits); the six progressions for p = 7 and the (p − 1)/2 classes for p = 13, 17, 19, 23, 43, 101;
+- χ₀: multiplicative, conjugation, units; χ₀(8 + √15) = −i, χ₀(7) = i; Lemma 8.1 (b) for n < 8000;
+- the three cases of Lemma 8.3 separately (𝓕(D) empty; A = B; 2|A − B| = Π(e + 1) over the principal split primes) and the lemma itself, n < 8000;
+- Lemma 8.4 for D < 240000 with a table of class numbers by reduced forms; Pizer's congruence for 10339 pairs (p, q); 2^{t−1} | h(−D₀); Theorem 2.1 again for n < 3999.
+
+**For stage 5:** the hard-coded 'Section 9' (several places); whether Remark 8.5 (a) should give the counts per function; the final programs (one exact program for Sections 2 to 4 and 6 to 8 and one for Section 5, from the four draft checks).
 
