@@ -1,0 +1,61 @@
+module
+
+public import MockTheta.N77WChk
+public import MockTheta.N77WC841aU
+public import MockTheta.N77WC841aV
+
+/-!
+# v261 Observation M106: one Frobenius orbit for `(r, ℓ) = (841, 5)` (factor a)
+
+`Φ_{841} ≡ g_a g_b (mod 5)` with two irreducible factors of degree `406`. Here the
+certificate (Corollary 125 (4), `N17.N17Cert`) for the factor `g_a`, checked by
+`n77_ww_chk` (the checker of `N17` without large `Nat.pow`, `N77WChk`), so
+`N17.n17_chk n77_ww_c841a = true`. Generated data (hexadecimal).
+-/
+
+@[expose] public section
+
+namespace MockTheta.N77
+
+open MockTheta.N1 MockTheta.N17
+
+set_option maxHeartbeats 0 in
+-- elaborating the long literal lists
+set_option maxRecDepth 100000 in
+/-- The certificate for `(r, ℓ) = (841, 5)`. -/
+def n77_ww_c841a : N17Cert where
+  r := 841
+  l := 5
+  f := 406
+  K := 50
+  k := 3
+  s := 27
+  mu := 26843546
+  G := [
+    0x40000000000000000000010000000000000,
+    0x4000000000000000000000000000000000000000000100000000000000000000020000000000000000,
+    0x30000000000000000000002000000000000000000000c0000000000000000000020000000000000000000,
+    0x4000000000000000000000000000000000000000000100000000000000000000010000000000000000000001]
+  M := [
+    0x20000000000000000000002000000000000,
+    0x80000000000000000000000000000000000000000003000000000000000,
+    0x800000000000000000000080000000000000000000018000000000000000000001000000000000000000,
+    0x400000000000000000000000000000000000000000018000000000000000000000000000000000000000000]
+  U := [n77_ww_c841a_U]
+  V := [n77_ww_c841a_V]
+  inv := [
+    (29, [
+    0x10000000000000,
+    0x1000000000000000000000800000000000000000000100000000000000000000010000000000000000,
+    0x2000000000000000000000c0000000000000000000020000000000000000000,
+    0x2000000000000000000000000000000000000000000000000000000000000000018000000000000000000002])]
+
+set_option maxRecDepth 100000 in
+/-- The certificate `n77_ww_c841a` passes the check of `N17`. -/
+theorem n77_ww_c841a_ok : n17_chk n77_ww_c841a = true := by
+  rw [← n77_ww_chk_eq]
+  decide +kernel
+
+end MockTheta.N77
+
+end
