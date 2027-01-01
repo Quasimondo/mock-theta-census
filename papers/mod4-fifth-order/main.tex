@@ -179,15 +179,15 @@ These identities are known. Those for $\psi_0$, $\psi_1$ are due to Andrews \cit
 and the same with the factors $(-1)^r(1-q^{2r+1})$ and $(-1)^r(1+q^r)$ for $\cM_1$ and $\cM_0$. The identity \eqref{eq:half1} is \cite[(6.7)]{An86}. The identity for $\psi_0$ as it is printed in \cite[(6.3)]{An86} has $q^{2n^2+n}$ in its theta series where $q^{n^2+n}$ is correct; with this correction it is equivalent to \eqref{eq:half0}, which is the form in which Wang quotes it \cite[(5.10)]{Wa}. (See Section 9 for how the printed formulas were read and tested.) We give a proof because one pair of Bailey pairs gives all four identities, and because they are the basis of everything that follows.
 
 \subsection{Bailey pairs}
-Two sequences $(\alpha_r)_{r\ge0}$, $(\beta_n)_{n\ge0}$ of rational functions of $q$ are a \emph{Bailey pair relative to $a$} if
+Two sequences $(\alpha_r)_{r\ge0}$, $(\beta_n)_{n\ge0}$ of rational functions of $q$ are a \emph{Bailey pair relative to $a$} \cite[(2.3) and p.~278]{An84} if
 \begin{equation}\label{eq:bp}
 \beta_n=\sum_{r=0}^{n}\frac{\alpha_r}{(q;q)_{n-r}\,(aq;q)_{n+r}}\qquad(n\ge0).
 \end{equation}
-We use two classical facts \cite{An84}. The relation \eqref{eq:bp} can be inverted: it holds for all $n$ if and only if $\alpha_0=\beta_0$ and
+We use two classical facts. The relation \eqref{eq:bp} can be inverted \cite[(4.1)]{An84}, \cite[(2.7)]{An86}: it holds for all $n$ if and only if $\alpha_0=\beta_0$ and
 \begin{equation}\label{eq:inv}
 \alpha_r=(1-aq^{2r})\sum_{j=0}^{r}\frac{(aq;q)_{r+j-1}}{(q;q)_{r-j}}\,(-1)^{r-j}\,q^{\binomtwo{r-j}}\,\beta_j\qquad(r\ge1).
 \end{equation}
-And Bailey's lemma, with one of its two parameters sent to infinity: for a Bailey pair relative to $a$,
+And Bailey's lemma in the form \cite[(5.2.2)]{AB2} (the finite form is \cite[(2.4)]{An84}), with one of its two parameters sent to infinity, $(\rho_2;q)_n\rho_2^{-n}\to(-1)^nq^{\binomtwo n}$: for a Bailey pair relative to $a$,
 \begin{equation}\label{eq:bl}
 \sum_{n\ge0}(\rho;q)_n\,(-1)^nq^{\binomtwo n}\Bigl(\frac{aq}\rho\Bigr)^n\beta_n=\frac{(aq/\rho;q)_\infty}{(aq;q)_\infty}\sum_{r\ge0}\frac{(\rho;q)_r}{(aq/\rho;q)_r}\,(-1)^rq^{\binomtwo r}\Bigl(\frac{aq}\rho\Bigr)^r\alpha_r .
 \end{equation}
@@ -305,9 +305,10 @@ By \eqref{eq:mod2} and Proposition \ref{prop:bij}, $c(\psi_i;n)\equiv A(D)-B(D)\
 This is the content of \cite[Theorems 5.1, 5.3, 5.4]{Wa}. Wang also starts from Andrews's identities and counts in $\Z[\sqrt{15}]$ \cite[(5.13), (5.18)]{Wa}; the series $\cM_0$, $\cM_1$ do not occur there. The two forms of Theorem \ref{thm:master} are equivalent by Proposition \ref{prop:bij}: $2A=R+(A-B)$ and $2B=R-(A-B)$.
 
 \begin{thebibliography}{An86}
+\bibitem[AB2]{AB2} G. E. Andrews, B. C. Berndt, Ramanujan's Lost Notebook, Part II, Springer, 2009.
 \bibitem[An84]{An84} G. E. Andrews, Multiple series Rogers--Ramanujan type identities, Pacific J. Math. 114 (1984), 267--283.
 \bibitem[An86]{An86} G. E. Andrews, The fifth and seventh order mock theta functions, Trans. Amer. Math. Soc. 293 (1986), 113--134.
-\bibitem[BLR]{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, arXiv:1603.01783.
+\bibitem[BLR]{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, Int. Math. Res. Not. IMRN 2018, no.~18, 5537--5561; arXiv:1603.01783.
 \bibitem[Wa]{Wa} L. Wang, Parity of coefficients of mock theta functions, J. Number Theory 229 (2021), 53--99.
 \bibitem[Wat]{Wat} G. N. Watson, The mock theta functions (2), Proc. London Math. Soc. (2) 42 (1937), 274--304.
 \end{thebibliography}
