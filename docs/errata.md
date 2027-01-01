@@ -43,6 +43,7 @@ When a library row or an addendum records a new one, add it here as well. Our ow
 | 27 | G. Shibukawa, S. Tsuchimi, *A generalization of Zwegers' μ-function according to the q-Hermite–Weber difference equation*, SIGMA 19 (2023) 014 (arXiv:2206.15137v4) | Corollary 1.5, (1.33), p. 7: the prefactor | misprint (statement against its own proof, p. 14) | Fable, v296 (numerically); research session, 30 Dec (images, L29); `psi_star/literature/l29_checks/st1_133.py` |
 | 28 | G. E. Andrews, *The fifth and seventh order mock theta functions*, Trans. Amer. Math. Soc. 293 (1986), 113–134 | Theorem 9, eq. (6.3) (p. 125) for ψ₀(q): q^{2n²+n} for q^{n²+n} | misprint (the proof, p. 127, copies Lemma 7 (5.10), p. 123, with q^{C(n+1,2)} for q^{−C(n,2)}) | research session (fork and Claude Opus 5.5), 31 Dec, L32; `psi_star/literature/l32_checks/andrews63_own.py`, `chk_hecke.py` |
 | 29 | L. Han, Y. Li, D. Sauzin, S. Sun, *Resurgence and partial theta series*, arXiv:2112.15223v3 (2022); Funct. Anal. Appl. 57 (2023) 248–265 | Corollary 5, last display (arXiv p. 12; Russian journal version p. 103): (∓1)^p for (±1)^p | misprint (contradicts (3.10); the first line of (5.18) holds with (±1)^p); Russian version also e^{∓itpq} for e^{∓iπ/4} | research session, 1 Jan 2027 |
+| 30 | K. Bringmann, A. Folsom, K. Ono, L. Rolen, *Harmonic Maass Forms and Mock Modular Forms: Theory and Applications*, AMS Colloquium Publ. 64 (2017) | Definition 10.3 (p. 180): f\|_kγ_ρ⁻¹(τ) − H_ρ(q⁻¹) = v^{−ε} for O(v^{−ε}); also H_κ(X) for H_ρ(X) | misprint (contradicts Proposition 10.4 (iii), by which every f of Definition 10.1, with c₀ + O(Im(w)^{−ε}), satisfies Definition 10.3) | research session, 1 Jan 2027, L32 addendum; read on images at 150 and 400 dpi |
 
 ## Details
 
@@ -172,4 +173,10 @@ holds exactly to q⁴⁰⁰. (36) is not used elsewhere in the paper. (`docs/add
 - **Numerically** (f = χ₋₈, M = 8, ν = 0, J = −i): the first line of (5.18), Θ^nt(±1/k) = −ie^{∓iπ/4}k^{1/2}JΘ^nt(∓k) + G_±(±1/k), with Θ^nt from (3.19), holds to 1.3·10⁻⁷ (k = 40) and 5·10⁻¹¹ (k = 60) with (±1)^p, and misses by 0.058 and 0.039 with the printed (∓1)^p; both signs ±1/k were tested.
 - **Russian journal version:** the same (∓1)^p (numbered (5.14)–(5.15) there), and in addition "e^{∓itpq}", "e^{±itpq}" where e^{∓iπ/4}, e^{±iπ/4} are meant.
 - **Grade.** Misprint; the first line of (5.18) and the rest of the paper that we checked ((3.10), (3.19), (5.20)) are right.
+- **Not contacted.** Author mails are Fable's (with Mario).
+
+**30. Bringmann–Folsom–Ono–Rolen, *Harmonic Maass Forms and Mock Modular Forms*, Definition 10.3 (p. 180).** *Read from the page images (150 and 400 dpi) of `papers/BringmannFolsomOnoRolen_HarmonicMaassForms_AMSColloq64_2017.pdf`, book pp. 178 and 180 (PDF pp. 195, 197), on 1 Jan 2027 (research session, Claude Opus 5.5).*
+- **As printed:** "Suppose that for each cusp ρ of Γ₀(N) there is a polynomial H_κ(X) ∈ ℂ[X] and ε > 0 for which f|_kγ_ρ⁻¹(τ) − H_ρ(q⁻¹) = v^{−ε}."
+- **Against the book itself:** Proposition 10.4 (iii) (same page) says π^reg_hol(f) = π_hol(f) when f satisfies the conditions of Definition 10.1 (p. 178). Those conditions are f(γⱼ⁻¹w)(dτ/dw)^{k/2} = c₀^{(j)} + O(Im(w)^{−ε}), with an O. Read literally, with "=", Definition 10.3 would require the difference to be exactly v^{−ε}, which such f do not satisfy, so (iii) could not apply. With O(v^{−ε}) everything is consistent. The polynomial is named H_κ and then used as H_ρ.
+- **Grade.** Misprint. The definition as used in the book is unaffected. The source it credits (Mertens–Ono, Mathematika 62 (2016), Prop. 3.4) was not seen, so it is unknown whether the misprint is also there.
 - **Not contacted.** Author mails are Fable's (with Mario).
