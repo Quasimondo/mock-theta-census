@@ -120,3 +120,10 @@ Report: `psi_star/literature/s20-readings-2027-01-02.md` (research session; forw
 - **Section 6 depends on L37.** If (D) is a component of Williams's identity, the paper cites his theorem, writes the component out, and the proof by the Lean route is not needed on paper (it stays as the formal proof); the paper then claims (D) only as 'a case of Williams's theorem that is not written out there'. If it is not, Section 6 follows the Lean route as planned.
 - Section 5 (Ramanujan's identities and the congruences modulo 8) does not depend on L37.
 
+## 9. Lost Notebook Part V, Chapter 8, taken over (2 Jan 2027, 13:11 CET)
+
+Mario supplied Chapter 8 of Andrews–Berndt, *Ramanujan's Lost Notebook*, Part V ('Tenth order mock theta functions: Part I, the first four identities', pp. 149–183); the research session read it on page images (addendum to `psi_star/literature/s20-readings-2027-01-02.md`, check `psi_star/literature/lnv_checks/ch8_check.py`, erratum 32 for Entries 8.4.3, 8.4.4, which this paper does not use).
+- **The double sums (3.1), (3.2) of the paper are (8.3.9) and (8.3.12) there**, proved in §8.3 (Theorems 8.3.1 to 8.3.4 give the sums for all four functions). Section 3.1 of `main.tex` now quotes them from the book, with Zwegers, Moore, Mortenson as further places; it still says that Choi's paper was not seen.
+- The chapter has the cube-root-of-unity identities only, **not the two identities with q⁴ and q⁸** that Section 5 needs (they are in a later chapter, not supplied; the paper cites Mortenson (1.6), (1.7)).
+- No congruence, dissection or remark on classes modulo 8 in the chapter.
+
