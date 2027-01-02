@@ -793,7 +793,11 @@ S19 already went through the works citing Chen–Garvan and Wang (nothing modulo
   - The mock-theta hits are already in the library: Alderliefste hexagon:2612.01166; Ortiz–Raum–Richter; the qω(q) papers. So are the others: Krisman and Zhou.
   - B. Kim (Mahlburg's conjecture) and Jin–Jo (k-ranks) are new but not about order 10.
   - The corpus snapshot of 31 Dec (23 147 titles; titles only) has no title with tenth order, Hurwitz class number, 5y² or M2-rank.
-- No errata.
+- **Lost Notebook Part V, Chapter 8 (added 2 Jan 2027, PDF from Mario; `papers/AndrewsBerndt_LostNotebookV_Ch8_TenthOrderI.pdf`):**
+  - Chapter 8 is "Tenth order, Part I: the first four identities". Entries 8.4.1–8.4.4 are the cube-root-of-unity identities, **not** the q⁴/q⁸ identities used in the tenth-order paper. Those are among identities 5–8, in the later tenth-order chapters, which are still missing.
+  - No congruence, dissection or mod-8 remark.
+  - Citable for the paper: Theorems 8.3.1 and 8.3.2 (pp. 163, 165) give φ₁₀ and ψ₁₀ as Hecke-type sums over φ(−q) = θ₄. The ψ₁₀ form is the usual printed one, (−1)^{r+s+1}q^{(r+s)²+rs+3(r+s)+2}, so the q(Σ − Σ)(−1)^{a+b}q^{a²+3ab+b²+2a+2b} form (L36) is still unprinted. Theorems 8.3.3 and 8.3.4 (pp. 166, 168) give χ₁₀ and X₁₀ over ψ(q).
+  - All checked. **Errata 32:** the denominators of Entries 8.4.3 and 8.4.4 are misprinted, as the book's own proofs show.
 
 ## Done
 
