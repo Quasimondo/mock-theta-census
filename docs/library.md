@@ -14,7 +14,7 @@ Errors found in papers listed here are collected in [`errata.md`](errata.md); wh
 | `0712.4002v1.pdf` | Mingarelli, *On the irrationality of Ramanujan's mock theta functions and other q-series at an infinite number of points* | B36 (downloaded 23 Dec, not read) |
 | `1002.1175v1.pdf` | Zwegers, *Maass waveforms arising from σ and related indefinite theta functions* | §1 |
 | `10613098.pdf` | Folsom–Metacarpa, *Quantum q-series and mock theta functions*, Res. Math. Sci. 11 (2024) 41 | §1 |
-| `1207.0909v2.pdf` | W. Moore, *Modular transformations of Ramanujan's tenth order mock theta functions* | B20 (downloaded 23 Dec, not read) |
+| `1207.0909v2.pdf` | W. Moore, *Modular transformations of Ramanujan's tenth order mock theta functions*, arXiv:1207.0909v2 | B20 (downloaded 23 Dec); §2 (p. 5) read on images 2 Jan 2027 for L36: (2.1) φ, ψ as Hecke-type double sums, attributed to Choi (p. 508 of Choi I, p. 192 of Choi II), as in Zwegers (1.1) (`psi_star/literature/l36-readings-2027-01-02.md`, item 7); rest not read |
 | `1311.3043v1.pdf`, `1311.3044v1.pdf` | Li–Ngo–Rhoades, *Renormalization and quantum modular forms*, I and II | §1 L8 (23 Dec): I pp. 1–8, II pp. 4–6, 8, 10 from page images. |
 | `1409.3782v4.pdf` | Bringmann–Rolen, *Radial limits of mock theta functions* | not yet in §1 |
 | `1504.05365v3.pdf`, `S0002-9939-2016-13065-7.pdf` | Jang–Löbrich, *Radial limits of the universal mock theta function g₃* (arXiv and Proc. AMS 145) | §1 |
