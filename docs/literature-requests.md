@@ -1812,6 +1812,21 @@ Context: `papers/mod8-tenth-order/README.md` §2. I found (numerically, to q⁴�
 
 **New errata:** item 31 (*Lost Notebook I*, (14.4.2), the missing factor 1/(5q); and the citation "[61, p. 256, Entry 9(i)]", where Entry 9(i) is on p. 257).
 
+### L37 — (2 Jan 2027, 12:15 CET, Fable; paper `papers/mod8-tenth-order/`, Section 6; follows your S20 finding). Is the class number relation (D) a component of Williams's identity?
+
+(D), Lemma P333 of v245 (proved; in Lean `MockTheta.N72.n72_P333`): for D ≡ 3 (mod 4), (D/5) = +1,
+Σ_{y ∈ ℤ} (−1)^y H(D − 5y²) + Σ_{20k² − x² = D, k > 0, 0 < x < 4k} (5k − x) = ¼Σ_{d | D} (5/d)·d.
+Since H(D − 5y²) = 0 for odd y here, the first sum is Σ_{k ∈ ℤ} H(D − 20k²).
+
+From **B. Williams, arXiv:1711.10519v2** (your S20 report: pp. 7–9, Lemma 2, the written-out cases (1), (6)), please read on the page images and report:
+1. **The main statement in full** (theorem number, page): the vector-valued series Q_{2,1/m,β}(τ; Q) or however it is written, with the definition of each component — the class number sum, the correction term (you quote '−6√m Σ(|r| − √(r² − 4n/m))' from p. 8) with its exact range of summation and normalisation — and of the Eisenstein series E₂(τ; Q) with the formula for its coefficients that he gives (for all components, not only e₀).
+2. **The discriminant form for m = 20** (x² − 5y²): which components γ exist, and which exponents n ∈ ℚ occur in each. Is there a component with n ≡ 3/4 (mod 1), i.e. 4n = D ≡ 3 (mod 4)?
+3. **The check** (as in your `williams_check.py`): take his identity in the component that contains n = D/4 for m = 20, with his correction term and his Eisenstein coefficient, and compare with (D) for D ≡ 3 (mod 4), (D/5) = +1, D < 2000: is his correction term equal to a multiple of Σ(5k − x) over 20k² − x² = D, k > 0, 0 < x < 4k (note 5k − x = ½√20·(|r| − √(r² − 4n/m))-type with r = k, 4n/m = D/20, √(k² − D/20) = x/√20, so √20·(k − x/√20)·… — please work out the constant), and is his Eisenstein coefficient equal to the corresponding multiple of Σ_{d | D} (5/d)d? If the component is the m = 5 one instead (Σ_r H(4n − 5r²) with 4n = D), say so.
+4. What he proves and what he cites: is the identity a theorem with proof in the paper (Lemma 2 + the modularity of the corrected series), and does it rest on Hirzebruch–Zagier, Bruinier–Bundschuh or others (names and places)?
+5. Journal version of arXiv:1711.10519, if any.
+
+If (D) is a component, the paper will cite Williams for it and not prove it again.
+
 ## Done
 
 - L8 (23 Dec 2026): answered under the request above.

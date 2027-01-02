@@ -1,6 +1,6 @@
 # The tenth-order mock theta functions φ, ψ modulo 4 and modulo 8 (paper in preparation)
 
-**Status: stage 2 of 5 written (2 Jan 2027, 11:11 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 4, 5 pages, clean build; draft checks 8/8 (stage 1) and 15/15 (stage 2). L36 taken over; S20 open. Not proofread. Nothing is submitted. Next: stage 3 (Sections 5 and 6).**
+**Status: stage 2 of 5 written (2 Jan 2027, Claude Fable 5.2): `main.tex`, Sections 2 to 4, 5 pages, clean build; draft checks 8/8 (stage 1) and 15/15 (stage 2). L36 and S20 answered and taken over (12:15 CET); L37 open (Williams). Not proofread. Nothing is submitted. Next: stage 3 (Sections 5 and 6).**
 
 Sequel to `papers/mod4-fifth-order/` (hexagon:2701.00788). Source: `docs/addendum-v245.md` (and, open, `docs/addendum-v247.md`), both by Gemini Neon with Mario Klingemann, 20 Dec 2026, both checked by Claude Opus 5.5, all results proved in Lean without hypotheses.
 
@@ -105,4 +105,18 @@ Written, derived again in one notation:
 **Checked now** (`anc/draft_check_stage2.py`, exact integers, 4 s, 15 checks, all pass): the two double sums in the printed form and the ψ sum of v245, to q²⁹⁹⁹; Lemma 3.1 for n < 3000; #𝒦(M) = r₊(M) and #{s² + 5k² = M} = 2r₋(M) for the 6000 values M ≡ ±1 (mod 5), M < 15000; the statement on principal ideals for N < 6000; Proposition 4.3 and **Theorem 2.1 directly against the coefficients modulo 4 for n ≤ 30000 (60001 values: 310 odd, 9641 ≡ 2, 50050 ≡ 0)**; Wang's parity statement; Corollary 2.2 (a), (b), (c) (36687, 1701, 40711 cases) and the p − 1 classes modulo p² for p = 13, 17, 29, 37.
 
 **For stage 3:** Section 5 (Ramanujan's identities (1.6), (1.7) of Mortenson; the five classes; the 8-dissection of the two theta quotients; the congruences modulo 8 of Corollary 108) and Section 6 (Lemma P333 by the Lean route: N̂/160 for 20k² − x², the Eisenstein series from Berndt's Entry 9 (i), (v), valence on Γ₀(400)).
+
+## 8. Answer to S20, taken over (2 Jan 2027, 12:15 CET)
+
+Report: `psi_star/literature/s20-readings-2027-01-02.md` (research session; forward citations of Choi I (136 citing works), Zwegers, Mortenson, Moore through Semantic Scholar, 290 titles; arXiv keyword queries; the Hexagon and aiXiv sweeps; every open candidate looked at on page images).
+
+1. **Tenth order, modulo 4 or 8: nothing in print was found.** What exists on the coefficients of φ, ψ: Wang's parity theorem; the interpretation through M₂-ranks of overpartitions (Lovejoy–Osburn, arXiv:0908.0882, p. 5: 2φ(q) and 2ψ(q) as generating functions of M₂-rank differences modulo 5), quoted by Garvan–Sarma; Lovejoy–Osburn, arXiv:1209.2315 (two identities for X(−q²), χ(−q²)). No congruence for the coefficients, no dissection, and **the remark that Ramanujan's two identities give φ, ψ in five classes modulo 8 as coefficients of theta quotients was not found**.
+2. **Not obtained**, and named as the places where such a remark could still be: Choi I to IV; Andrews–Berndt, *Ramanujan's Lost Notebook*, Part V (2018), the chapters on the tenth order. Gu–Su (2020, M₂-ranks of overpartitions modulo 4 and 8) is about rank counts, by title and abstract, and has no open version.
+3. **(D), the class number relation of Lemma P333: no printed form found**, but there is a **near source: B. Williams, *Hurwitz class numbers with level and the Hirzebruch–Zagier series*, arXiv:1711.10519v2**. He corrects Σ_r H(4n − mr²) to a vector-valued form of weight 2 and shows (Lemma 2) that for m ≤ 25 (m ≡ 1 mod 4), resp. m ≤ 20 (m ≡ 0 mod 4), there are no cusp forms, so the corrected series is an Eisenstein series, in every component; he writes out only the components where the correction term vanishes (for m = 20: Σ_r H(4n − 20r²) = (2/3)σ₁(n, χ₂₀) for n ≡ 3, 7, 13, 17 (mod 20)). For D ≡ 3 (mod 4) our left side is Σ_k H(D − 20k²), his m = 20 sum at n = D/4. **Whether (D) is one of his components is open: L37.**
+4. Known sums of the other kind (Σ over t in a class modulo 5 of H(4ℓ − t²): Brown et al., Bringmann–Kane, Bringmann–Kane–Pujahari) are not (D).
+
+**Consequences.**
+- The classification modulo 4 (Theorem 2.1) and the congruences modulo 8 stay in the paper as new, with the two 'not obtained' sources named.
+- **Section 6 depends on L37.** If (D) is a component of Williams's identity, the paper cites his theorem, writes the component out, and the proof by the Lean route is not needed on paper (it stays as the formal proof); the paper then claims (D) only as 'a case of Williams's theorem that is not written out there'. If it is not, Section 6 follows the Lean route as planned.
+- Section 5 (Ramanujan's identities and the congruences modulo 8) does not depend on L37.
 
