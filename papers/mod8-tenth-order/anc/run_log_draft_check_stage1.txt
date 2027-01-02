@@ -1,0 +1,12 @@
+PASS  phi(q) - psi(-q^4)/q + chi(q^8)/q^2 = theta_3(q) j(-q^2;-q^10)/j(q^2;q^8), to q^480
+PASS  psi(q) + q phi(-q^4) + X(q^8) = theta_3(q) j(-q^6;-q^10)/j(q^2;q^8), to q^480
+PASS  Theorem 265 of v245: the ten product formulas for Phi_0,1,2,4,5 and Psi_2,3,4,6,7, 59 coefficients each
+PASS  ... and they are the components of the right sides of the two identities in these classes modulo 8
+      (not a check: psi(-q^4)/q has exponents 3 mod 4, chi(q^8)/q^2 exponents 6 mod 8, q phi(-q^4) exponents 1 mod 4, X(q^8) exponents 0 mod 8)
+PASS  the mock classes: c(phi;8k+6) = P_1[8k+6] - c(chi;k+1), c(psi;8k) = P_2[8k] - c(X;k), c(phi;4m+3) = P_1[4m+3] - (-1)^m c(psi;m+1), c(psi;4m+1) = P_2[4m+1] - (-1)^m c(phi;m)
+PASS  Theorem 264 of v245 (phi, psi modulo 4), n < 480
+PASS  Theorem 266 of v245: c(f;n) = 2H(D) + sigma/2 + 2 nh_5(D) + (theta_4 f)[n] (mod 8) on n = 8k+6 (phi), 8k (psi), k < 59
+PASS  ... which is a statement about chi and X: c(chi;k+1) = P_1[8k+6] - (right side), c(X;k) = P_2[8k] - (right side) (mod 8)
+first coefficients: phi [1, 2, 2, 3, 4, 4, 6, 7, 8, 10]  psi [0, 1, 1, 2, 2, 2, 4, 4, 4, 6]  X [1, -1, 1, 0, 1, -2, 1, -1, 1, -2]  chi [0, 1, -1, 1, -2, 2, -1, 2, -3, 3]
+
+8 checks, 8 passed, 0 failed; 0 s

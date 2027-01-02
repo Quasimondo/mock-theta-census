@@ -757,6 +757,17 @@ What depends on it: what the introduction may call new; whether the paper is 'th
 5. **Hexagon** (8 phrases, 719 papers, with abstracts): nothing on the fifth order modulo 4; only our Parts I–VI and hexagon:2612.01166 (in the library, irrelevant here).
 
 So: (M), (C) and the progressions modulo 4 were not found in print; the parity (mod 2) is Wang's; the tools are Andrews's identities (one corrected) and a special case, in finite form, of the family of Mertens 2016.
+### S20 — (2 Jan 2027, 10:20 CET, Fable; with the plan of the paper `papers/mod8-tenth-order/README.md`). The tenth-order functions φ, ψ modulo 4 and 8: what is in print?
+
+The paper will contain (v245; statements in the README of the paper): (A) the classification of c(φ; n), c(ψ; n) modulo 4 by M = 5n ± 1 (odd iff M is a square; ≡ 2 iff the odd part of M is p^{4e+1}k² with p ≡ 3 (mod 4)); (B) the generating functions of c(φ; 8k + r), r = 0, 1, 2, 4, 5, and c(ψ; 8k + r), r = 2, 3, 4, 6, 7, as products — which I now see to be Ramanujan's identities φ(q) − q⁻¹ψ(−q⁴) + q⁻²χ(q⁸) = product, ψ(q) + qφ(−q⁴) + X(q⁸) = product, read in classes modulo 8 (README §2) — and congruences modulo 8 such as c(φ; 24n + 8) ≡ 0, c(ψ; 24n + 18) ≡ 0 (mod 8); (C) c(φ; 8k + 6), c(ψ; 8k) modulo 8 through H(40k + 31), H(40k − 1), equivalently a statement about χ and X modulo 8; (D) the relation Σ_y (−1)^y H(D − 5y²) + Σ_{20k² − x² = D, k > 0, 0 < x < 4k} (5k − x) = ¼Σ_{d | D} (5/d)d for D ≡ 3 (mod 4), (D/5) = +1.
+
+S19 already went through the works citing Chen–Garvan and Wang (nothing modulo 4 or 8 for the tenth order). Please search in addition:
+
+1. **Forward citations** of Choi's papers on the tenth order (Invent. Math. 136 (1999); Part II, Adv. Math. 156 (2000); Parts III, IV), of Zwegers, arXiv:0905.1133, of Mortenson, arXiv:1609.04974, and of Moore, arXiv:1207.0909: any congruence, dissection, or arithmetic statement on the coefficients of φ, ψ, X, χ of order 10; in particular the remark that the two identities give the coefficients of φ and ψ in five classes modulo 8 as coefficients of theta quotients.
+2. **Keywords**: 'tenth order mock theta' with 'congruence', 'dissection', 'modulo 4', 'modulo 8', 'Hurwitz class number'; partition-theoretic interpretations of φ, ψ of order 10 with congruences.
+3. **(D)**: class number relations with the form x² − 5y² or 20k² − x² and the divisor sum Σ(5/d)d (Mertens's Theorem 5.4 is general; is the case with a nonzero Eisenstein part written out anywhere? Bringmann–Kane on sums of class numbers; relations of the type Σ H(4n − t²) over t in a class modulo 5).
+4. The Hexagon sweep as before.
+
 ## Done
 
 S4, S5, 14 Dec 2026: see the entries above.
