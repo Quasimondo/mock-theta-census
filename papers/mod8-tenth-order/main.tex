@@ -1,0 +1,250 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\fa}{\mathfrak{a}}
+\newcommand{\fp}{\mathfrak{p}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\binomtwo}[1]{\tbinom{#1}{2}}
+\newcommand{\leg}[2]{\Bigl(\frac{#1}{#2}\Bigr)}
+
+\newcommand{\cK}{\mathcal{K}}
+
+\title[The tenth-order mock theta functions modulo 4 and 8]{The tenth-order mock theta functions $\phi$ and $\psi$ modulo $4$ and modulo $8$}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{DRAFT, 2 January 2027 (stage 2 of 5: Sections 2 to 4)}
+
+\begin{document}
+
+\begin{abstract}
+(To be written in stage 5.)
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\emph{Draft note. This file is written in stages; Sections 2 to 4 are present (the functions, the double sums, the classification modulo $4$). Sections 5 to 7 (Ramanujan's identities and the classes modulo $8$; the class number relation; the congruence modulo $8$ through class numbers), the introduction, the abstract and Section 8 follow.}
+
+\section{Notation and results}\label{sec:results}
+
+\subsection{The functions}
+All series are formal power series in $q$ with integer coefficients unless something else is said, and $c(g;n)$ is the coefficient of $q^n$ in $g$. We write $(a;q)_n=\prod_{k=0}^{n-1}(1-aq^k)$ and $(a;q)_\infty=\prod_{k\ge0}(1-aq^k)$. Two of the four mock theta functions of the tenth order in Ramanujan's lost notebook are
+\[
+\phi(q)=\sum_{n\ge0}\frac{q^{n(n+1)/2}}{(q;q^2)_{n+1}}=1+2q+2q^2+3q^3+4q^4+4q^5+6q^6+7q^7+\cdots,
+\]
+\[
+\psi(q)=\sum_{n\ge0}\frac{q^{(n+1)(n+2)/2}}{(q;q^2)_{n+1}}=q+q^2+2q^3+2q^4+2q^5+4q^6+4q^7+\cdots .
+\]
+To the coefficient of $q^n$ we attach the number
+\[
+M=5n+1\quad\text{for }\phi\ (n\ge0),\qquad M=5n-1\quad\text{for }\psi\ (n\ge1).
+\]
+Further $\theta_4(q)=\sum_{k\in\Z}(-1)^kq^{k^2}$, and $\chi_{-4}$ is the character modulo $4$ with $\chi_{-4}(m)=(-1)^{(m-1)/2}$ for odd $m$ and $\chi_{-4}(m)=0$ for even $m$.
+
+\subsection{Modulo $4$}
+
+\begin{theorem}\label{thm:mod4}
+Let $f=\phi$ or $f=\psi$, and let $M$ be the number attached to $c(f;n)$.
+\begin{enumerate}
+\item[(1)] $c(f;n)$ is odd if and only if $M$ is a square. If $M=s^2$ with $s>0$, and $s'$ is the odd part of $s$, then
+\[
+c(f;n)\equiv(-1)^{\lfloor 2s/5\rfloor}\,\chi_{-4}(s')\pmod4 .
+\]
+\item[(2)] If $M$ is not a square, then $c(f;n)\equiv2\pmod4$ if and only if
+\[
+M=2^a\,p^{4e+1}k^2\qquad\text{with a prime }p\equiv3\pmod4,\ a,e\ge0,\ k\text{ odd},\ p\nmid k,
+\]
+and $c(f;n)\equiv0\pmod4$ otherwise.
+\end{enumerate}
+\end{theorem}
+
+The first sentence of (1) is a theorem of Wang \cite[Theorem 9.1]{Wa}, who states it as: $c(\phi;n)$ is odd if and only if $n=5k^2+2k$, and $c(\psi;n)$ is odd if and only if $n=5k^2+4k+1$, for an integer $k$. For example, for $\phi$ and $n=0,\dots,7$ the numbers $M$ are $1$, $2\cdot3$, $11$, $4^2$, $3\cdot7$, $2\cdot13$, $31$, $6^2$, and the theorem gives the classes $1,2,2,3,0,0,2,3$ modulo $4$ of the coefficients $1,2,2,3,4,4,6,7$.
+
+\begin{corollary}\label{cor:mod4}
+Let $f$, $n$, $M$ be as in Theorem \ref{thm:mod4}. Then $c(f;n)\equiv0\pmod4$ in each of the following cases:
+\begin{enumerate}
+\item[(a)] a prime $p\equiv1\pmod4$, $p\ne5$, divides $M$ exactly once;
+\item[(b)] a prime $p\equiv3\pmod4$ divides $M$ to a power $p^j$ with $j\equiv3\pmod4$ exactly;
+\item[(c)] two different odd primes divide $M$ to an odd power exactly.
+\end{enumerate}
+In particular, for every prime $p\equiv1\pmod4$, $p\ne5$, there are $p-1$ classes $r$ modulo $p^2$ with $c(\phi;p^2k+r)\equiv0\pmod4$ for all $k\ge0$, and $p-1$ such classes for $\psi$; for $p=13$,
+\begin{align*}
+c(\phi;169k+r)&\equiv0\pmod4\qquad\text{for }r\equiv5\pmod{13},\ r\ne135,\\
+c(\psi;169k+r)&\equiv0\pmod4\qquad\text{for }r\equiv8\pmod{13},\ r\ne34 .
+\end{align*}
+Moreover the number of $n\le N$ with $c(f;n)\not\equiv0\pmod4$ is $O(N/\log N)$.
+\end{corollary}
+
+\section{The double sums and the cone}\label{sec:cone}
+
+\subsection{The double sums}
+Choi \cite{Ch1} found that the products of $\phi$ and $\psi$ with $\theta_4$ are double sums of the type of Hecke and Rogers. We could not obtain Choi's paper and quote the two identities in the form in which Zwegers gives them \cite[(1.1)]{Zw} (see also \cite[(2.1)]{Moo} and \cite[(3.3), (3.4)]{Mo}):
+\begin{align}
+\theta_4(q)\,\phi(q)&=\Bigl(\sum_{r,s\ge0}-\sum_{r,s<0}\Bigr)(-1)^{r+s}q^{r^2+3rs+s^2+r+s},\label{eq:dphi}\\
+\theta_4(q)\,\psi(q)&=-\Bigl(\sum_{r,s\ge0}-\sum_{r,s<0}\Bigr)(-1)^{r+s}q^{r^2+3rs+s^2+3r+3s+2}.\label{eq:dpsi}
+\end{align}
+In the formalisation of this paper they are proved from two Bailey pairs.
+
+\subsection{The cone}
+For an integer $M\ge1$ let
+\[
+\cK(M)=\{(x,y)\in\Z^2:\ x^2-5y^2=4M,\ x>0,\ 5|y|<x\},\qquad\eps(x)=(-1)^{\lfloor x/5\rfloor}.
+\]
+
+\begin{lemma}\label{lem:cone}
+\[
+\theta_4(q)\,\phi(q)=\sum_{n\ge0}\Bigl(\sum_{(x,y)\in\cK(5n+1)}\eps(x)\Bigr)q^n,\qquad
+\theta_4(q)\,\psi(q)=\sum_{n\ge1}\Bigl(\sum_{(x,y)\in\cK(5n-1)}\eps(x)\Bigr)q^n .
+\]
+\end{lemma}
+
+\begin{proof}
+Put $u=r+s$, $y=r-s$, so that $u\equiv y\pmod2$ and $r^2+3rs+s^2=\frac14(5u^2-y^2)$.
+
+For $\phi$: the exponent in \eqref{eq:dphi} is $n=\frac14(5u^2-y^2)+u$, which is $x^2-5y^2=4(5n+1)$ for $x=5u+2$. If $r,s\ge0$, then $u\ge0$ and $|y|\le u$, so $x>0$, $5|y|\le5u<x$, and $(-1)^{r+s}=(-1)^u=\eps(x)$. If $r,s<0$, then $u\le-2$ and $|y|\le-u-2$; we take $x=-(5u+2)=5(-u-1)+3>0$ instead, so that $5|y|\le x-8<x$ and $-(-1)^{r+s}=(-1)^{-u-1}=\eps(x)$. So every term of \eqref{eq:dphi} is a term $\eps(x)q^n$ with $(x,y)\in\cK(5n+1)$, and different $(r,s)$ give different $(x,y)$. Conversely let $(x,y)\in\cK(5n+1)$. Then $x\equiv y\pmod2$ and $x^2\equiv4\pmod5$. If $x\equiv2\pmod5$, put $u=(x-2)/5\ge0$; then $u\equiv x\equiv y\pmod2$, and $5|y|<5u+2$ gives $|y|\le u$, so that $r=\frac12(u+y)$, $s=\frac12(u-y)$ are integers $\ge0$. If $x\equiv3\pmod5$, put $x=5w+3$ and $u=-w-1$; then $y\equiv x\equiv w+1\pmod2$, and $5|y|<5w+3$ gives $|y|\le w$, hence $|y|\le w-1$ by the parity, so that $r,s$ are integers $<0$.
+
+For $\psi$: the exponent in \eqref{eq:dpsi} is $n=\frac14(5u^2-y^2)+3u+2$, which is $x^2-5y^2=4(5n-1)$ for $x=5u+6$. If $r,s\ge0$, then $x=5(u+1)+1>0$, $5|y|\le5u<x$, and $-(-1)^{r+s}=(-1)^{u+1}=\eps(x)$. If $r,s<0$, we take $x=-(5u+6)=5(-u-2)+4>0$, so that $5|y|\le5(-u-2)<x$ and $(-1)^{r+s}=(-1)^{-u-2}=\eps(x)$. Conversely let $(x,y)\in\cK(5n-1)$, so $x^2\equiv1\pmod5$. If $x=5w+1$, then $y\equiv w+1\pmod2$ and $5|y|<5w+1$ give $|y|\le w-1$ (in particular $w\ge1$), and $u=w-1$, $r,s\ge0$. If $x=5w+4$, then $y\equiv w\pmod2$ and $|y|\le w$, and $u=-w-2$, $r,s<0$.
+\end{proof}
+
+\section{Modulo \texorpdfstring{$4$}{4}}\label{sec:mod4}
+
+\subsection{Two counts of ideals}
+Let $\cO_+=\Z[\omega]$, $\omega=\frac12(1+\sqrt5)$, be the ring of integers of $\Q(\sqrt5)$, and $\cO_-=\Z[\sqrt{-5}]$ that of $\Q(\sqrt{-5})$. For an integer $M\ge1$ prime to $5$ let $r_+(M)$ and $r_-(M)$ be the numbers of ideals of norm $M$ in $\cO_+$ and in $\cO_-$. By the decomposition of the primes,
+\begin{equation}\label{eq:rpm}
+r_+(M)=\sum_{d\mid M}\leg d5,\qquad r_-(M)=\sum_{d\mid M}\leg{-20}d,
+\end{equation}
+and both are multiplicative. For $M=2^a\prod_pp^{e_p}$ the factors are as follows; we divide the odd primes $p\ne5$ into four types:
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+type & $p$ modulo $20$ & factor of $r_+$ & factor of $r_-$\\
+\midrule
+I & $1,\ 9$ & $e_p+1$ & $e_p+1$\\
+II & $11,\ 19$ & $e_p+1$ & $1$ if $e_p$ is even, $0$ if odd\\
+III & $3,\ 7$ & $1$ if $e_p$ is even, $0$ if odd & $e_p+1$\\
+IV & $13,\ 17$ & $1$ if $e_p$ is even, $0$ if odd & $1$ if $e_p$ is even, $0$ if odd\\
+\bottomrule
+\end{tabular}
+\end{center}
+and the prime $2$, which is inert in $\Q(\sqrt5)$ and ramified in $\Q(\sqrt{-5})$, gives the factor $1$ or $0$ of $r_+$ as $a$ is even or odd, and the factor $1$ of $r_-$. The primes $\equiv3\pmod4$ are those of the types II and III.
+
+\begin{lemma}\label{lem:plus}
+Let $M\ge1$ be prime to $5$. The map $(x,y)\mapsto\bigl(\frac12(x+y\sqrt5)\bigr)$ is a bijection from $\cK(M)$ to the set of ideals of norm $M$ of $\cO_+$, and it takes $(x,-y)$ to the conjugate ideal. Hence $\#\cK(M)=r_+(M)$, and the number $N_+(M)$ of $(x,y)\in\cK(M)$ with $y>0$ satisfies
+\[
+r_+(M)=2N_+(M)+[M\text{ is a square}].
+\]
+\end{lemma}
+
+\begin{proof}
+The elements of $\cO_+$ are the numbers $\frac12(x+y\sqrt5)$ with $x\equiv y\pmod2$, and $x^2-5y^2=4M$ implies $x\equiv y\pmod2$. The ring $\cO_+$ is a principal ideal domain, and its units are $\pm\omega^k$, with $\omega$ of norm $-1$. So every ideal has a generator $\alpha$ that is totally positive ($\alpha>0$ and $\alpha'>0$ for the conjugate), and the totally positive generators are the numbers $\eta^k\alpha$, $k\in\Z$, with $\eta=\omega^2=\frac12(3+\sqrt5)$. For totally positive $\alpha=\frac12(x+y\sqrt5)$ put $t(\alpha)=\alpha'/\alpha>0$; then $t(\eta\alpha)=\eta^{-2}t(\alpha)$, so exactly one of the generators $\eta^k\alpha$ has $\eta^{-1}<t\le\eta$. Now
+\[
+\frac{x-y\sqrt5}{x+y\sqrt5}<\frac{3+\sqrt5}2\iff0<(1+\sqrt5)(x+5y)\iff x+5y>0,
+\]
+and in the same way $t(\alpha)>\eta^{-1}$ if and only if $x-5y>0$. Equality $x=\pm5y$ is impossible, because it gives $4M=20y^2$. So exactly one totally positive generator has $5|y|<x$, and the totally positive $\alpha$ of norm $M$ are the $\frac12(x+y\sqrt5)$ with $x^2-5y^2=4M$, $x>0$. The conjugate ideal is generated by $\frac12(x-y\sqrt5)$, and an ideal of norm $M$ with $y=0$ exists only if $M=(x/2)^2$.
+\end{proof}
+
+\begin{lemma}\label{lem:minus}
+Let $M\ge1$ be prime to $5$ with $\leg M5=+1$. Then every ideal of norm $M$ of $\cO_-$ is principal, the number of $(s,k)\in\Z^2$ with $s^2+5k^2=M$ is $2r_-(M)$, and the number $N_-(M)$ of such pairs with $s>0$, $k>0$ satisfies
+\[
+r_-(M)=2N_-(M)+[M\text{ is a square}].
+\]
+\end{lemma}
+
+\begin{proof}
+The class number of $\cO_-$ is $2$, and the class that is not principal contains the prime ideal $\fp_2$ over $2$, with $\fp_2^2=(2)$. Let $\fa$ be an ideal of norm $N$ prime to $5$. If $\fa=(s+k\sqrt{-5})$ is principal, then $N=s^2+5k^2\equiv s^2\pmod5$, so $\leg N5=+1$. If not, then $\fa\fp_2$ is principal, $2N=s^2+5k^2$, and $\leg N5=\leg25=-1$. This proves the first statement. The units of $\cO_-$ are $\pm1$, so every ideal of norm $M$ has exactly two generators $s+k\sqrt{-5}$, which gives $2r_-(M)$ pairs. Among them, $s=0$ does not occur ($5\nmid M$), $k=0$ occurs for two pairs if $M$ is a square and not otherwise, and the others come in fours $(\pm s,\pm k)$.
+\end{proof}
+
+\subsection{The congruence}
+
+\begin{proposition}\label{prop:master}
+Let $f$, $n$, $M$ be as in Theorem \ref{thm:mod4}. Then
+\[
+c(f;n)\equiv r_+(M)+r_-(M)-\bigl[M=s^2\bigr](-1)^{\lfloor2s/5\rfloor}\pmod4,
+\]
+where the last term is present only if $M$ is the square of an integer $s>0$.
+\end{proposition}
+
+\begin{proof}
+Let $a(m)$ be the coefficient of $q^m$ in $\theta_4f$. Since $\theta_4=1+2\sum_{k\ge1}(-1)^kq^{k^2}$, we have $\theta_4^2\equiv1\pmod4$ and $f\equiv\theta_4\cdot\theta_4f$, that is
+\[
+c(f;n)\equiv a(n)+2\sum_{k\ge1}a(n-k^2)\pmod4 .
+\]
+By Lemma \ref{lem:cone}, $a(m)$ is the sum of $\eps(x)$ over $\cK(M_m)$, where $M_m$ is the number attached to $m$. The points $(x,y)$ and $(x,-y)$ with $y\ne0$ have the same sign, and a point with $y=0$ exists only if $M_m=s^2$, when it is $(2s,0)$. Hence
+\[
+a(m)\equiv\bigl[M_m=s^2\bigr]\eps(2s)+2N_+(M_m)\pmod4,\qquad a(m)\equiv\bigl[M_m\text{ is a square}\bigr]\pmod2 .
+\]
+Since $M_{n-k^2}=M-5k^2$, the sum $\sum_{k\ge1}a(n-k^2)$ is congruent modulo $2$ to the number of $k\ge1$ for which $M-5k^2$ is a positive square, which is $N_-(M)$. (If $M-5k^2=s^2\ge1$, then $n-k^2\ge0$ for $\phi$ and $n-k^2\ge1$ for $\psi$, so that no term is lost.) Therefore
+\[
+c(f;n)\equiv\bigl[M=s^2\bigr]\eps(2s)+2N_+(M)+2N_-(M)\pmod4 .
+\]
+The number $M$ is $\equiv\pm1\pmod5$, so Lemmas \ref{lem:plus} and \ref{lem:minus} apply: $2N_++2N_-=r_++r_--2[M\text{ is a square}]$, and $\eps-2\equiv-\eps\pmod4$ for $\eps=\pm1$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:mod4}}
+Write $M=2^a\prod_pp^{e_p}$ and let $P$, $A$, $B$ be the products of $e_p+1$ over the primes of the types I, II, III. By the table,
+\[
+r_+(M)=[a\text{ even}]\,[\text{all }e_p\text{ even in III, IV}]\;PA,\qquad r_-(M)=[\text{all }e_p\text{ even in II, IV}]\;PB .
+\]
+The primes with $\leg p5=-1$ are $2$ and those of the types III and IV, so $\leg M5=+1$ says that
+\begin{equation}\label{eq:parity}
+a+\sum_{\mathrm{III}}e_p+\sum_{\mathrm{IV}}e_p\quad\text{is even.}
+\end{equation}
+
+\emph{$M=s^2$.} All exponents are even, $e_p=2v_p$ with $v_p=v_p(s)$, and a product of odd numbers $2v_p+1$ is $\equiv(-1)^{\sum v_p}\pmod4$. So
+\[
+r_++r_-=P(A+B)\equiv(-1)^{\sum_{\mathrm I}v_p}\Bigl((-1)^{\sum_{\mathrm{II}}v_p}+(-1)^{\sum_{\mathrm{III}}v_p}\Bigr)\equiv1+\chi_{-4}(s')\pmod4,
+\]
+because the bracket is $\pm2$ or $0$ as $\sum_{\mathrm{II}}v_p+\sum_{\mathrm{III}}v_p$ is even or odd, and $\chi_{-4}(s')=(-1)^{\sum v_p}$ with the sum over the primes $\equiv3\pmod4$. By Proposition \ref{prop:master}, $c(f;n)\equiv1+\chi_{-4}(s')-\eps(2s)$, and this is $\eps(2s)\chi_{-4}(s')$ modulo $4$ for the four choices of the two signs. In particular $c(f;n)$ is odd.
+
+\emph{$M$ not a square.} Then $c(f;n)\equiv r_++r_-$, and both numbers are even by Lemmas \ref{lem:plus}, \ref{lem:minus}. If a prime of type IV has an odd exponent, then $r_+=r_-=0$. Let all exponents of type IV be even; by \eqref{eq:parity}, $a+\sum_{\mathrm{III}}e_p$ is even.
+\begin{itemize}
+\item $a$ odd. Then $r_+=0$, and a prime of type III has an odd exponent. So $r_-\equiv2\pmod4$ if and only if all exponents of type II are even and exactly one factor of $PB$ is even, and it is $\equiv2\pmod4$; this factor belongs to a prime of type III. That is: $M=2^ap^{4e+1}k^2$ with $p$ of type III.
+\item $a$ even and a prime of type III has an odd exponent. Then there are at least two such primes, $r_+=0$ and $4\mid B$, so $r_-\equiv0\pmod4$.
+\item $a$ even, all exponents of type III even, and a prime of type II has an odd exponent. Then $r_-=0$ and $r_+=PA$, which is $\equiv2\pmod4$ if and only if exactly one factor is even, and it is $\equiv2\pmod4$; this factor belongs to a prime of type II. That is: $M=2^ap^{4e+1}k^2$ with $p$ of type II.
+\item $a$ even and all exponents of the types II, III even. Then $A$ and $B$ are odd, and $P$ is even because $M$ is not a square; so $r_++r_-=P(A+B)\equiv0\pmod4$.
+\end{itemize}
+Conversely, if $M=2^ap^{4e+1}k^2$ with a prime $p\equiv3\pmod4$ and $k$ odd, $p\nmid k$, then $M$ is not a square, $p$ is of type II or III, and we are in the first case if $p$ is of type III (then $a$ is odd by \eqref{eq:parity}) and in the third if $p$ is of type II. \qed
+
+\subsection{Proof of Corollary \ref{cor:mod4}}
+In the cases (a), (b), (c) the number $M$ is not a square, and it is not of the form of Theorem \ref{thm:mod4} (2): in that form exactly one odd prime has an odd exponent, this prime is $\equiv3\pmod4$, and its exponent is $\equiv1\pmod4$. For the progressions: $M$ is a linear function of $n$ with the coefficient $5$, so $p\mid M$ for $n$ in one class modulo $p$, that is in $p$ classes modulo $p^2$, and $p^2\mid M$ in one of them. For $p=13$: $13\mid5n+1$ if and only if $n\equiv5\pmod{13}$, and $169\mid5n+1$ if and only if $n\equiv135\pmod{169}$; $13\mid5n-1$ if and only if $n\equiv8$, and $169\mid5n-1$ if and only if $n\equiv34$.
+
+For the last statement let $X\ge2$. If $c(f;n)\not\equiv0\pmod4$, then $M$ is a square or $M=j\,p^{4e+1}$ with $j=2^ak^2$. The number of squares up to $X$ is at most $\sqrt X$. The number of $j=2^ak^2\le Y$ is $O(\sqrt Y)$, so the sum of $1/j$ over these $j$ converges, and the sum over $j>\sqrt X$ is $O(X^{-1/4})$. For a given $j$ the number of prime powers $p^{4e+1}\le X/j$ is $O\bigl((X/j)/\log(X/j)\bigr)$ and at most $X/j$. With the first bound for $j\le\sqrt X$ and the second for $j>\sqrt X$, the number of such $M\le X$ is $O(X/\log X)+O(X^{3/4})$. \qed
+
+\begin{thebibliography}{Moo}
+\bibitem[Ch1]{Ch1} Y.-S. Choi, Tenth order mock theta functions in Ramanujan's lost notebook, Invent. Math. 136 (1999), no.~3, 497--569.
+\bibitem[Mo]{Mo} E. T. Mortenson, On the tenth-order mock theta functions, J. Aust. Math. Soc. 104 (2018), 44--62; arXiv:1609.04974.
+\bibitem[Moo]{Moo} W. Moore, Modular transformations of Ramanujan's tenth order mock theta functions, arXiv:1207.0909.
+\bibitem[Wa]{Wa} L. Wang, Parity of coefficients of mock theta functions, J. Number Theory 229 (2021), 53--99; arXiv:2007.03664.
+\bibitem[Zw]{Zw} S. Zwegers, The tenth order mock theta functions revisited, Bull. Lond. Math. Soc. 42 (2010), 301--311; arXiv:0905.1133.
+\end{thebibliography}
+
+\end{document}

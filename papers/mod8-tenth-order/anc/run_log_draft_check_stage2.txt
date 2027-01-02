@@ -1,0 +1,19 @@
+PASS  theta_4 phi = (sum_{r,s>=0} - sum_{r,s<0}) (-1)^(r+s) q^(r^2+3rs+s^2+r+s), to q^2999
+PASS  theta_4 psi = -(sum - sum) (-1)^(r+s) q^(r^2+3rs+s^2+3r+3s+2)  (the printed form)
+PASS  ... = q (sum - sum) (-1)^(r+s) q^(r^2+3rs+s^2+2r+2s)  (the form of addendum v245)
+PASS  Lemma 3.1: theta_4 phi, theta_4 psi are the sums of (-1)^[x/5] over the cone of x^2 - 5y^2 = 4M, n < 3000
+PASS  in the cone x = +-2 (mod 5) for M = 5n+1, x = +-1 (mod 5) for M = 5n-1, and x = y (mod 2)
+PASS  r_+(M) = sum_{d|M} (d/5), r_-(M) = sum_{d|M} (-20/d) as products of local factors, M < 3000
+PASS  #cone(M) = r_+(M) for M = +-1 (mod 5), M < 15000   [6000 values]
+PASS  #{(s,k) in Z^2: s^2 + 5k^2 = M} = 2 r_-(M) for M = +-1 (mod 5), M < 15000 (every ideal of norm M in Z[sqrt(-5)] is principal)
+PASS  an integer N prime to 5 that is a norm of an ideal of Z[sqrt(-5)] is of the form s^2 + 5k^2 iff (N/5) = +1, and else 2N is, N < 6000
+PASS  Proposition 4.3: c(f;n) = r_+(M) + r_-(M) - [M = s^2] (-1)^[2s/5] (mod 4), n <= 30000
+PASS  Theorem 2.1 directly against the coefficients modulo 4, n <= 30000 (60001 values)   [odd: 310, 2 mod 4: 9641, 0 mod 4: 50050]
+PASS  the parity (Wang's Theorem 9.1): odd iff M is a square, iff n = 5k^2 + 2k (phi), n = 5k^2 + 4k + 1 (psi)
+PASS  Corollary 2.2 (a), (b), (c), n <= 30000   [cases: {'a': 36687, 'b': 1701, 'c': 40711}]
+PASS  Corollary 2.2 (a) on progressions: p - 1 classes modulo p^2 for each of phi, psi, all coefficients 0 mod 4   [p: classes  13: 12, 17: 16, 29: 28, 37: 36]
+PASS  the first of them: c(phi; 169k + r) = 0 (mod 4) for r = 5 (mod 13), r != 135; c(psi; 169k + r) = 0 for r = 8 (mod 13), r != 34
+      not divisible by 4: 9951 of 60001 coefficients with n <= 30000 (16.58%); among n <= 3000: 1353 of 6001
+first coefficients: phi [1, 2, 2, 3, 4, 4, 6, 7, 8, 10, 12, 14]  psi [0, 1, 1, 2, 2, 2, 4, 4, 4, 6, 7, 8]
+
+15 checks, 15 passed, 0 failed; 4 s
