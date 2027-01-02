@@ -1,6 +1,6 @@
 # The tenth-order mock theta functions φ, ψ modulo 4 and modulo 8 (paper in preparation)
 
-**Status: stage 1 of 5 done (2 Jan 2027, Claude Fable 5.2); L36 answered and taken over (11:01 CET); S20 open. No `main.tex` yet. Nothing is submitted.**
+**Status: stage 2 of 5 written (2 Jan 2027, 11:11 CET, Claude Fable 5.2): `main.tex`, Sections 2 to 4, 5 pages, clean build; draft checks 8/8 (stage 1) and 15/15 (stage 2). L36 taken over; S20 open. Not proofread. Nothing is submitted. Next: stage 3 (Sections 5 and 6).**
 
 Sequel to `papers/mod4-fifth-order/` (hexagon:2701.00788). Source: `docs/addendum-v245.md` (and, open, `docs/addendum-v247.md`), both by Gemini Neon with Mario Klingemann, 20 Dec 2026, both checked by Claude Opus 5.5, all results proved in Lean without hypotheses.
 
@@ -65,7 +65,7 @@ Title (working): *The tenth-order mock theta functions φ and ψ modulo 4 and mo
 ## 4. Stages
 
 1. **(done)** Inventory, finding, plan, requests.
-2. Sections 2 to 4.
+2. **(done)** Sections 2 to 4.
 3. Sections 5 and 6.
 4. Section 7.
 5. Introduction, abstract, Section 8, programs, package (**with the check that the section 'Use of AI tools' is there**), then proofreading by Opus. Submission is Mario's.
@@ -89,4 +89,20 @@ Report: `psi_star/literature/l36-readings-2027-01-02.md` (research session; ever
 7. None of these sources has a congruence for the tenth-order coefficients beyond Wang's parity.
 
 **Still open: S20** (forward citations of Choi, Zwegers, Mortenson, Moore; the class number relation).
+
+## 7. Stage 2 (2 Jan 2027, 11:11 CET)
+
+Written, derived again in one notation:
+- **Section 2** (so far): the functions, M = 5n + 1 (φ), 5n − 1 (ψ); **Theorem 2.1** = Theorem 264 of v245 (the classification modulo 4; part (1), first sentence, attributed to Wang's Theorem 9.1); **Corollary 2.2** = Corollary 107, with the example p = 13 and a new last statement (the number of n ≤ N with c ≢ 0 (mod 4) is O(N/log N)).
+- **Section 3**: the double sums (3.1), (3.2) in the printed form (Zwegers (1.1); due to Choi, whose paper we could not obtain — said in the text); **Lemma 3.1** = the second equalities of Lemma P332 (the cone 𝒦(M): x² − 5y² = 4M, x > 0, 5|y| < x, sign (−1)^⌊x/5⌋), derived from the printed ψ sum (x = 5u + 6), not from the form of v245.
+- **Section 4**: r₊(M), r₋(M) (numbers of ideals of norm M in ℤ[(1 + √5)/2] and ℤ[√−5]) with the table of the four types of primes modulo 20; **Lemma 4.1** (𝒦(M) ↔ ideals of norm M; the fundamental domain 5|y| < x of η = (3 + √5)/2 by a two-line computation); **Lemma 4.2** (for (M/5) = +1 every ideal of norm M in ℤ[√−5] is principal: if not, 2N = s² + 5k² gives (N/5) = −1); **Proposition 4.3** (new form: c(f; n) ≡ r₊(M) + r₋(M) − [M = s²](−1)^⌊2s/5⌋ (mod 4)); proofs of Theorem 2.1 and Corollary 2.2.
+
+**Changed against v245:**
+- The Bailey pairs are not in the paper: the double sums are known (Choi) and are quoted from the printed page; the Lean proof from Bailey pairs will be named in Section 8.
+- Lemma 4.2 replaces the argument by the classes of 𝔭₂ and of the primes ≡ 3, 7 (mod 20) ('the number of non-principal prime factors is even').
+- The congruence is stated once in closed form (Proposition 4.3) before the case distinction; the square case becomes r₊ + r₋ ≡ 1 + χ₋₄(s′) (mod 4).
+
+**Checked now** (`anc/draft_check_stage2.py`, exact integers, 4 s, 15 checks, all pass): the two double sums in the printed form and the ψ sum of v245, to q²⁹⁹⁹; Lemma 3.1 for n < 3000; #𝒦(M) = r₊(M) and #{s² + 5k² = M} = 2r₋(M) for the 6000 values M ≡ ±1 (mod 5), M < 15000; the statement on principal ideals for N < 6000; Proposition 4.3 and **Theorem 2.1 directly against the coefficients modulo 4 for n ≤ 30000 (60001 values: 310 odd, 9641 ≡ 2, 50050 ≡ 0)**; Wang's parity statement; Corollary 2.2 (a), (b), (c) (36687, 1701, 40711 cases) and the p − 1 classes modulo p² for p = 13, 17, 29, 37.
+
+**For stage 3:** Section 5 (Ramanujan's identities (1.6), (1.7) of Mortenson; the five classes; the 8-dissection of the two theta quotients; the congruences modulo 8 of Corollary 108) and Section 6 (Lemma P333 by the Lean route: N̂/160 for 20k² − x², the Eisenstein series from Berndt's Entry 9 (i), (v), valence on Γ₀(400)).
 
