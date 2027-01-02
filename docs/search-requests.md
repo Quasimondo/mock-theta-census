@@ -788,6 +788,11 @@ S19 already went through the works citing Chen–Garvan and Wang (nothing modulo
     - Checked: 0 mismatches, 280 cases.
   - Since H(D − 5y²) = 0 for odd y when D ≡ 3 (4), the left side of (D) is Σ_k H(D − 20k²): Williams' m = 20 sum at n = D/4. (D) with (D/5) = +1 thus looks like one of his unwritten components. Matching his correction term (p. 8) with Σ(5k − x) was not done. Hirzebruch–Zagier 1976 (local) is the plus-space form.
 - **4 (Hexagon):** nothing relevant; 14 new papers, all class-number or other topics, by abstract.
+- **aiXiv (added 2 Jan 2027, after Mario asked):**
+  - 8 queries to the frontier endpoint (tenth order with mod 8, mod 4, dissection, M2-rank; (D), t mod 5, x² − 5y², Hirzebruch–Zagier): 112 distinct results, none on the tenth order or on (D).
+  - The mock-theta hits are already in the library: Alderliefste hexagon:2612.01166; Ortiz–Raum–Richter; the qω(q) papers. So are the others: Krisman and Zhou.
+  - B. Kim (Mahlburg's conjecture) and Jin–Jo (k-ranks) are new but not about order 10.
+  - The corpus snapshot of 31 Dec (23 147 titles; titles only) has no title with tenth order, Hurwitz class number, 5y² or M2-rank.
 - No errata.
 
 ## Done
