@@ -1,6 +1,6 @@
 # The tenth-order mock theta functions φ, ψ modulo 4 and modulo 8 (paper in preparation)
 
-**Status: stage 1 of 5 done (2 Jan 2027, 10:20 CET, Claude Fable 5.2): inventory, one finding about the literature, plan, requests S20 and L36. No `main.tex` yet. Nothing is submitted.**
+**Status: stage 1 of 5 done (2 Jan 2027, Claude Fable 5.2); L36 answered and taken over (11:01 CET); S20 open. No `main.tex` yet. Nothing is submitted.**
 
 Sequel to `papers/mod4-fifth-order/` (hexagon:2701.00788). Source: `docs/addendum-v245.md` (and, open, `docs/addendum-v247.md`), both by Gemini Neon with Mario Klingemann, 20 Dec 2026, both checked by Claude Opus 5.5, all results proved in Lean without hypotheses.
 
@@ -75,3 +75,18 @@ Title (working): *The tenth-order mock theta functions φ and ψ modulo 4 and mo
 - **L36**: the definitions and the two identities as printed (Choi; Mortenson; Zwegers), Choi's Hecke-type sums (the pinpoint of v245 is not verified), Wang's parity theorems for the tenth order, the source for the Rogers–Ramanujan ratio and the Eisenstein series, Hirzebruch–Zagier as before.
 - **S20**: congruences or dissections for the tenth-order functions in print; the class number relation of Lemma P333.
 - Nothing in stage 2 waits for them except the attributions.
+
+## 6. Answer to L36, taken over (2 Jan 2027, 11:01 CET)
+
+Report: `psi_star/literature/l36-readings-2027-01-02.md` (research session; everything read on page images; its own checks in `psi_star/literature/l36_checks/`).
+
+1. **The finding of §2 stands on the printed page.** Mortenson, arXiv:1609.04974v2, (1.6), (1.7), p. 2, are exactly the two identities used, with the definitions of φ, ψ, X, χ used in the draft check. Attribution as printed there: the six identities are in the lost notebook and were first proved by Choi; **(1.6), (1.7) are from Choi's Part III (Proc. Lond. Math. Soc. (3) 94 (2007), 26–52)**; Mortenson proves them again in his §6. Zwegers (arXiv:0905.1133; Bull. Lond. Math. Soc. 42 (2010) 301–311) treats only the first four identities, not these two.
+2. **Choi's papers were not obtained** (Parts I to IV are at publishers). What the paper can say without them: the double sums are 'due to Choi' as quoted by Zwegers (his (1.1): Choi I, §2.2, pp. 507–513), Moore ((2.1): p. 508) and Mortenson ((3.3), (3.4)); the pinpoint of v245 ('§2, Theorem 2.1 / (2.1)–(2.2)') is not confirmed and is not used. The paper proves the double sums from the two Bailey pairs anyway.
+3. **The ψ sum of v245 is printed nowhere in that form.** Printed (Zwegers, Moore, Mortenson): θ₄(q)ψ(q) = −q²(Σ_{r,s ≥ 0} − Σ_{r,s < 0})(−1)^{r+s}q^{r² + 3rs + s² + 3r + 3s}; v245 has q(Σ − Σ)(−1)^{a+b}q^{a² + 3ab + b² + 2a + 2b}. Equal (checked numerically by the research session). The paper will state the printed form and say that the other is equivalent, or derive its own form and say so.
+4. **Wang, §9:** Theorem 9.1 (c(φ; n) odd iff n = 5k² + 2k; c(ψ; n) odd iff n = 5k² + 4k + 1), from Choi's single-sum forms (Wang's (9.1), (9.2) = Choi I (2.15), (2.18)); Theorem 9.2, (9.5), (9.6): X, χ modulo 2 as products over (q; q)³_∞. Nothing modulo 4. Wang's ψ and χ are the same functions with the index shifted.
+5. **Chen–Garvan:** the tenth order is not mentioned at all.
+6. **The Eisenstein series of Section 6:** Berndt, *Ramanujan's Notebooks*, Part III, Chapter 19, Entry 9 (i), p. 257 ((q; q)⁵/(q⁵; q⁵) as a Lambert series) and Entry 9 (v), p. 258 (the logarithmic derivative of the Rogers–Ramanujan ratio). The form in Andrews–Berndt, *Lost Notebook I*, (14.4.2) has a misprint (erratum 31); cite Berndt.
+7. None of these sources has a congruence for the tenth-order coefficients beyond Wang's parity.
+
+**Still open: S20** (forward citations of Choi, Zwegers, Mortenson, Moore; the class number relation).
+
