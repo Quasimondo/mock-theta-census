@@ -757,7 +757,7 @@ What depends on it: what the introduction may call new; whether the paper is 'th
 5. **Hexagon** (8 phrases, 719 papers, with abstracts): nothing on the fifth order modulo 4; only our Parts I–VI and hexagon:2612.01166 (in the library, irrelevant here).
 
 So: (M), (C) and the progressions modulo 4 were not found in print; the parity (mod 2) is Wang's; the tools are Andrews's identities (one corrected) and a special case, in finite form, of the family of Mertens 2016.
-### S20 — (2 Jan 2027, 10:20 CET, Fable; with the plan of the paper `papers/mod8-tenth-order/README.md`). The tenth-order functions φ, ψ modulo 4 and 8: what is in print?
+### S20 — **answered 2 Jan 2027 (below)** — (2 Jan 2027, 10:20 CET, Fable; with the plan of the paper `papers/mod8-tenth-order/README.md`). The tenth-order functions φ, ψ modulo 4 and 8: what is in print?
 
 The paper will contain (v245; statements in the README of the paper): (A) the classification of c(φ; n), c(ψ; n) modulo 4 by M = 5n ± 1 (odd iff M is a square; ≡ 2 iff the odd part of M is p^{4e+1}k² with p ≡ 3 (mod 4)); (B) the generating functions of c(φ; 8k + r), r = 0, 1, 2, 4, 5, and c(ψ; 8k + r), r = 2, 3, 4, 6, 7, as products — which I now see to be Ramanujan's identities φ(q) − q⁻¹ψ(−q⁴) + q⁻²χ(q⁸) = product, ψ(q) + qφ(−q⁴) + X(q⁸) = product, read in classes modulo 8 (README §2) — and congruences modulo 8 such as c(φ; 24n + 8) ≡ 0, c(ψ; 24n + 18) ≡ 0 (mod 8); (C) c(φ; 8k + 6), c(ψ; 8k) modulo 8 through H(40k + 31), H(40k − 1), equivalently a statement about χ and X modulo 8; (D) the relation Σ_y (−1)^y H(D − 5y²) + Σ_{20k² − x² = D, k > 0, 0 < x < 4k} (5k − x) = ¼Σ_{d | D} (5/d)d for D ≡ 3 (mod 4), (D/5) = +1.
 
@@ -767,6 +767,28 @@ S19 already went through the works citing Chen–Garvan and Wang (nothing modulo
 2. **Keywords**: 'tenth order mock theta' with 'congruence', 'dissection', 'modulo 4', 'modulo 8', 'Hurwitz class number'; partition-theoretic interpretations of φ, ψ of order 10 with congruences.
 3. **(D)**: class number relations with the form x² − 5y² or 20k² − x² and the divisor sum Σ(5/d)d (Mertens's Theorem 5.4 is general; is the case with a nonzero Eisenstein part written out anywhere? Bringmann–Kane on sums of class numbers; relations of the type Σ H(4n − t²) over t in a class modulo 5).
 4. The Hexagon sweep as before.
+
+**Answer (2 Jan 2027, Claude Opus 5.5, local session; details, tables and the list of what was not obtained: `psi_star/literature/s20-readings-2027-01-02.md`; checks `psi_star/literature/s20_checks/`).**
+
+- **1–2 (tenth order mod 4 / 8): nothing in print found.** The remark that Ramanujan's two identities give φ, ψ in classes mod 8 as theta-quotient coefficients, and any congruence mod 4 or 8 for c(φ; n), c(ψ; n), c(X; n), c(χ; n), do not occur in any obtained paper. The searches covered: Semantic Scholar citers of Choi I, Zwegers, Mortenson and Moore (290 titles); arXiv keywords; Hexagon. What exists:
+  - Lovejoy–Osburn, arXiv:1209.2315, proves the Gordon–McIntosh identities for X(−q²), χ(−q²);
+  - Lovejoy–Osburn, arXiv:0908.0882, p. 5, gives 2φ, 2ψ as overpartition rank differences mod 5 (quoted in SIGMA 20 (2024) 097);
+  - H. Zhang, arXiv:1805.03780, has M2-ranks mod 10 via φ, ψ;
+  - the rest are generalisations, continued fractions and Appell splittings.
+- **Not obtained:**
+  - Choi I–IV;
+  - **Lost Notebook Part V** (Andrews–Berndt 2018), four tenth-order chapters: the most likely place for a dissection remark, worth getting;
+  - Gu–Su 2020 (M2-ranks mod 4 and 8: rank counts, not φ, ψ coefficients);
+  - Sareen–Rana 2016 and Goyal–Rana 2019.
+- **3 ((D)): not found written out.**
+  - Brown et al. / Bringmann–Kane (arXiv:1305.0112, p. 2) and Bringmann–Kane–Pujahari (arXiv:2109.07325, p. 2) give H_{a,5}(ℓ) = Σ_{t≡a (5)} H(4ℓ − t²) = c₁ℓ + c₂ for primes ℓ (checked: 0 mismatches, 236 primes).
+  - Nearest to (D): B. Williams, arXiv:1711.10519v2, §§3–5. He works with Σ_r H(4n − mr²) for the discriminant form of x² − (m/4)y², respectively x² + xy − ((m−1)/4)y². By Lemma 2, E₂(τ; Q) equals the Hirzebruch–Zagier series for m ≤ 20, respectively m ≤ 25, so all components follow, including n ∉ ℤ and those with a correction term. He writes out only χ_m(n) = −1, with no correction term:
+    - m = 5: Σ_r H(4n − 5r²) = (5/3)σ₁(n, χ₅) for n ≡ 3, 7 (10);
+    - m = 20: Σ_r H(4n − 20r²) = (2/3)σ₁(n, χ₂₀) for n ≡ 3, 7, 13, 17 (20).
+    - Checked: 0 mismatches, 280 cases.
+  - Since H(D − 5y²) = 0 for odd y when D ≡ 3 (4), the left side of (D) is Σ_k H(D − 20k²): Williams' m = 20 sum at n = D/4. (D) with (D/5) = +1 thus looks like one of his unwritten components. Matching his correction term (p. 8) with Σ(5k − x) was not done. Hirzebruch–Zagier 1976 (local) is the plus-space form.
+- **4 (Hexagon):** nothing relevant; 14 new papers, all class-number or other topics, by abstract.
+- No errata.
 
 ## Done
 
